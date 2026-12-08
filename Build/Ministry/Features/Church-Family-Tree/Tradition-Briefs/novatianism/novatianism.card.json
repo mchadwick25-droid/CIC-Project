@@ -1,0 +1,1452 @@
+{
+  "shortDescription": "At Rome, Novatian, an elder, led a church that called itself the Katharoi, the pure; it shut out from communion those who had sacrificed to the gods, left their pardon to God, and spread east to Constantinople and Phrygia. Novatianism is the name outsiders gave it.",
+  "briefSources": [
+    {
+      "title": "Church History, with Cornelius's letter to Fabius and Dionysius's letters, and Life of Constantine, in English",
+      "author": "Eusebius of Caesarea",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+      "title": "Chronicle, in Jerome's Latin",
+      "author": "Eusebius of Caesarea",
+      "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt"
+    },
+    {
+      "title": "Letters, with those of Cornelius and the Roman confessors, and Novatian, On the Trinity and On the Jewish Meats, and the anonymous Against the Heretic Novatian, in English",
+      "author": "Cyprian of Carthage",
+      "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+    },
+    {
+      "title": "Letters, including Letter 30 from the Roman clergy, in Latin",
+      "author": "Cyprian of Carthage",
+      "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt"
+    },
+    {
+      "title": "On the Trinity, in Latin",
+      "author": "Novatian",
+      "file": "cic/texts/novatian_de-trinitate-lat_fausset1909.txt"
+    },
+    {
+      "title": "Church History, in English",
+      "author": "Socrates of Constantinople",
+      "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+    },
+    {
+      "title": "Church History, Book I, in Greek with a Latin translation",
+      "author": "Socrates of Constantinople",
+      "file": "cic/texts/socrates_historia-ecclesiastica-tomus1-grc-lat_hussey1853.txt"
+    },
+    {
+      "title": "Church History, Books V to VII, in Greek with a Latin translation",
+      "author": "Socrates of Constantinople",
+      "file": "cic/texts/socrates_historia-ecclesiastica-tomus2-grc-lat_hussey1853.txt"
+    },
+    {
+      "title": "Church History, in English",
+      "author": "Sozomen",
+      "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+    },
+    {
+      "title": "Canons 8 of Nicaea, 7 of Laodicea and 7 of Constantinople, in English",
+      "file": "cic/texts/npnf214_seven-ecumenical-councils.xml"
+    },
+    {
+      "title": "Laws against heretics, Book XVI.5, in Latin",
+      "file": "cic/texts/codex-theodosianus_latinlibrary.txt"
+    },
+    {
+      "title": "On Repentance, in English",
+      "author": "Ambrose of Milan",
+      "file": "cic/texts/npnf210_ambrose-select-works-letters.xml"
+    },
+    {
+      "title": "Lives of Illustrious Men and Apology against Rufinus, in English",
+      "author": "Jerome",
+      "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
+    {
+      "title": "Letter 42, to Marcella, in English",
+      "author": "Jerome",
+      "file": "cic/texts/npnf206_jerome-principal-works.xml"
+    },
+    {
+      "title": "On Heresies 38, in Latin",
+      "author": "Augustine of Hippo",
+      "file": "cic/texts/augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt"
+    },
+    {
+      "title": "Questions on the Old and New Testament 102, printed among Augustine's works, and his Homilies on the First Letter of John, in Latin",
+      "file": "cic/texts/augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt"
+    },
+    {
+      "title": "Panarion 59, in Greek",
+      "author": "Epiphanius of Salamis",
+      "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt"
+    },
+    {
+      "title": "Compendium of Heretical Fables III.5, in Greek with a Latin translation",
+      "author": "Theodoret of Cyrrhus",
+      "file": "cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt"
+    },
+    {
+      "title": "Oration 39, in English",
+      "author": "Gregory of Nazianzus",
+      "file": "cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml"
+    },
+    {
+      "title": "Letters 188 and 199, in English",
+      "author": "Basil of Caesarea",
+      "file": "cic/texts/npnf208_basil-letters-select-works.xml"
+    },
+    {
+      "title": "Letters to Himerius of Tarragona and to the bishops of Africa, in Latin",
+      "author": "Siricius of Rome",
+      "file": "cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901.txt"
+    },
+    {
+      "title": "Letter 12, in English",
+      "author": "Leo of Rome",
+      "file": "cic/texts/npnf212_leo-great-gregory-great.xml"
+    },
+    {
+      "title": "Against the Arians, in English",
+      "author": "Athanasius of Alexandria",
+      "file": "cic/texts/npnf204_athanasius-select-works-letters.xml"
+    },
+    {
+      "title": "List of the bishops of Rome, in Latin",
+      "author": "The Chronographer of 354",
+      "file": "cic/texts/prosper_chronica-minora-1-lat_mommsen1892.txt"
+    },
+    {
+      "title": "Book of the Popes, life of Cornelius, in English",
+      "file": "cic/texts/liber-pontificalis_book-of-the-popes-v1_loomis1916.txt"
+    }
+  ],
+  "timeline": [
+    {
+      "when": "Before 250",
+      "headline": "Novatian's life before the persecution, as his rival tells it",
+      "witness": "Cornelius, Novatian's rival as bishop of Rome, writing to Fabius of Antioch, as Eusebius copies him",
+      "lines": [
+        {
+          "when": "date unknown",
+          "text": "Cornelius writes that Novatian received baptism by affusion, with water poured over him, on the bed where he lay.",
+          "reference": "Cornelius to Fabius, in Eusebius, Church History VI.43, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38633-38635",
+          "note": "An opponent's account. Eusebius's copy gives the name as Novatus."
+        },
+        {
+          "when": "date unknown",
+          "text": "Cornelius writes that all the clergy and many of the laity resisted Novatian's ordination as presbyter, because it was unlawful for a man baptized in his sickbed to enter any clerical office. He says the bishop who ordained him did so out of favor.",
+          "reference": "Cornelius to Fabius, in Eusebius, Church History VI.43, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38730-38734, 38753-38755",
+          "note": "An opponent's account."
+        }
+      ]
+    },
+    {
+      "when": "About 250",
+      "headline": "Under Decius, Rome has no bishop, and its clergy write what to do about those who sacrificed",
+      "lines": [
+        {
+          "when": "about 250, the first year of Decius",
+          "text": "Eusebius's Chronicle, in Jerome's Latin, says that Decius killed the two Philips, father and son, and, out of hatred for them, began a persecution of the Christians.",
+          "reference": "Eusebius, Chronicle, in Jerome's Latin, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 43895-43899; the year is a conversion from the Chronicle's first year of Decius, counting his reign from 249",
+          "note": "Written more than a century later."
+        },
+        {
+          "when": "during the persecution",
+          "text": "Cornelius writes that Novatian said he no longer wished to be a presbyter, as he was an admirer of another philosophy.",
+          "reference": "Cornelius to Fabius, in Eusebius, Church History VI.43, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38709-38717",
+          "note": "An opponent's account."
+        },
+        {
+          "when": "250, after Fabian's death",
+          "text": "The clergy of Rome write to Cyprian that, since the departure of Fabian of most noble memory, no bishop has yet been appointed, because of the difficulties of the times.",
+          "reference": "The Roman clergy to Cyprian, Letter 30, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 31709-31711",
+          "note": "Letter numbers for Cyprian, here and below, are those of the Ante-Nicene Fathers, which agree with Hartel's Latin for this letter. Cyprian names Novatian as the writer of this letter (Letter 51, lines 33498-33503)."
+        },
+        {
+          "when": "250, before a bishop was chosen",
+          "text": "Cyprian writes that Novatian wrote a letter for the Roman clergy and recited it aloud, with the presbyter Moyses, then still a confessor, signing it. It said that peace should be given to the fallen who were sick and at the point of death, and it was sent throughout the whole world.",
+          "reference": "Cyprian, Letter 51, to Antonianus, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 33498-33503",
+          "note": "A confessor is a Christian who held to the faith under arrest or torture and lived. Cyprian does not give the letter's number; what it says of the sick and dying matches Letter 30."
+        },
+        {
+          "when": "250",
+          "text": "The letter asks what is so fitting in peace, or so needed in a war of persecution, as keeping the due severity of God's rigor, and says this is read of among them as the ancient severity, the ancient faith, the ancient discipline.",
+          "reference": "The Roman clergy to Cyprian, Letter 30, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 31596-31598, 31609-31610"
+        },
+        {
+          "when": "250",
+          "text": "It says that whoever looks for deceitful tricks to excuse himself has denied Christ, speaking of those who bought certificates, papers saying they had sacrificed.",
+          "reference": "The Roman clergy to Cyprian, Letter 30, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 31651-31652"
+        },
+        {
+          "when": "250",
+          "text": "It says that far be it from the Roman church to slacken her vigor with so profane an ease, and so to loosen the strength of her severity by overthrowing the majesty of faith.",
+          "reference": "The Roman clergy to Cyprian, Letter 30, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 31659-31661"
+        },
+        {
+          "when": "250",
+          "text": "It says that a physician who hides the wound, and does not let the needed remedy of time close the scar, does not cure but, if we are to speak the truth, kills.",
+          "reference": "The Roman clergy to Cyprian, Letter 30, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 31667-31672"
+        },
+        {
+          "when": "250",
+          "text": "The clergy say they have letters agreeing with their own from the confessors, whom the dignity of their confession still keeps shut up in prison.",
+          "reference": "The Roman clergy to Cyprian, Letter 30, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 31676-31678"
+        },
+        {
+          "when": "250",
+          "text": "They write that the peace of the church must be kept first. Then an assembly for counsel is to be gathered, with bishops, presbyters, deacons and confessors, and with the laity who stand firm, and the case of the fallen is to be dealt with.",
+          "reference": "The Roman clergy to Cyprian, Letter 30, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 31715-31722"
+        },
+        {
+          "when": "250",
+          "text": "They ask that all pray for the fallen, that they may be raised up, and for those who stand, that they may not be tempted until they are destroyed.",
+          "reference": "The Roman clergy to Cyprian, Letter 30, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 31745-31749"
+        },
+        {
+          "when": "250",
+          "text": "The letter says the fallen may knock at the doors, but must not break them down, and may come to the threshold of the church, but must not leap over it.",
+          "reference": "The Roman clergy to Cyprian, Letter 30, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 31758-31761; Latin, Hartel, cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt lines 4222-4223"
+        },
+        {
+          "when": "250",
+          "text": "It says that God, as he is merciful, also demands obedience to his commands, and demands it carefully. He has prepared heaven, it says, and he has also prepared hell.",
+          "reference": "The Roman clergy to Cyprian, Letter 30, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 31795-31800"
+        },
+        {
+          "when": "250",
+          "text": "For those whom approaching death does not let wait, if they have shown a grieving and truly penitent spirit with tears and groans, the letter asks careful help, God himself knowing what he will do with them.",
+          "reference": "The Roman clergy to Cyprian, Letter 30, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 31820-31827"
+        }
+      ]
+    },
+    {
+      "when": "251",
+      "headline": "Cornelius is chosen bishop of Rome, and Novatian is made a rival bishop",
+      "lines": [
+        {
+          "when": "after Fabian's death",
+          "text": "The Chronicle says that after the death of Fabian, bishop of Rome, which it calls glorious, Cornelius took up the office of bishop there.",
+          "reference": "Eusebius, Chronicle, in Jerome's Latin, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 43918-43921"
+        },
+        {
+          "when": "date unknown",
+          "text": "Cyprian of Carthage writes that Cornelius was made bishop by the judgment of God and of Christ, by the witness of nearly all the clergy, by the vote of the people then present, and by the gathering of the senior bishops.",
+          "reference": "Cyprian, Letter 51, to Antonianus, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 33577-33580",
+          "note": "Cyprian sided with Cornelius."
+        },
+        {
+          "when": "about 251",
+          "text": "Cornelius counts the church of Rome as forty-six presbyters, seven deacons, seven subdeacons, forty-two acolytes, fifty-two exorcists, readers and doorkeepers together, and over fifteen hundred widows and persons in distress.",
+          "reference": "Cornelius to Fabius, in Eusebius, Church History VI.43, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38565-38615",
+          "note": "Cornelius's own count."
+        },
+        {
+          "when": "date unknown",
+          "text": "Socrates writes that Novatus, a presbyter of the church of Rome, broke from it because Cornelius the bishop took back into communion believers who had sacrificed to the gods in the persecution Decius raised.",
+          "reference": "Socrates, Church History IV.28, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 14061-14082",
+          "note": "Socrates writes the name Novatus; Cyprian and Jerome give Novatian. He wrote in the 5th century."
+        },
+        {
+          "when": "date unknown",
+          "text": "Eusebius writes that Novatus, as he gives the name, a presbyter of the church at Rome, held that the fallen had no more hope of salvation, even if they did all a true change of heart asks. He became leader, Eusebius says, of those who call themselves Cathari, the pure.",
+          "reference": "Eusebius, Church History VI.43, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38265-38270; the Greek word kathari, pure, the editor's note at line 38270",
+          "note": "Eusebius, an opponent, says they call themselves so in the pride of their imagination."
+        },
+        {
+          "when": "date unknown",
+          "text": "Eusebius writes that a synod of sixty bishops and many more presbyters and deacons met at Rome. It ruled that Novatus and those who held his opinion were strangers to the church, and that the fallen should be healed with the medicines of repentance.",
+          "reference": "Eusebius, Church History VI.43, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38272-38299"
+        },
+        {
+          "when": "date unknown",
+          "text": "Cornelius writes that Novatian had long wanted the bishopric but kept this to himself and hid it, using as a cloak for his rebellion the confessors who had held to him from the beginning.",
+          "reference": "Cornelius to Fabius, in Eusebius, Church History VI.43, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38383-38387",
+          "note": "An opponent's account of his motive. Eusebius's copy gives the name as Novatus."
+        },
+        {
+          "when": "date unknown",
+          "text": "Cornelius writes that Novatian had bound himself with terrible oaths never to seek the bishopric, and then suddenly appeared as a bishop.",
+          "reference": "Cornelius to Fabius, in Eusebius, Church History VI.43, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38462-38463, 38511-38512",
+          "note": "An opponent's account. Eusebius's copy gives the name as Novatus."
+        },
+        {
+          "when": "date unknown",
+          "text": "Cornelius, writing to Fabius, bishop of Antioch, says that Novatian sent two companions to a small corner of Italy to bring three country bishops to Rome. There, he says, Novatian shut them in and, by the tenth hour of the day, forced them to lay hands on him as bishop.",
+          "reference": "Cornelius to Fabius, in Eusebius, Church History VI.43, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38518-38534; Fabius of Antioch, lines 38819-38820",
+          "note": "An opponent's account. Eusebius's copy gives the name as Novatus."
+        },
+        {
+          "when": "date unknown",
+          "text": "Cornelius writes that one of the three bishops who made Novatian a bishop soon came back to the church, confessing his wrong, and was received as a layman, and that successors were ordained for the other two.",
+          "reference": "Cornelius to Fabius, in Eusebius, Church History VI.43, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38536-38540"
+        },
+        {
+          "when": "date unknown",
+          "text": "Cornelius writes that when Novatian gives the bread of communion, he holds the receiver's hands and will not let go until he swears by the body and blood of Christ never to turn to Cornelius.",
+          "reference": "Cornelius to Fabius, in Eusebius, Church History VI.43, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38761-38774",
+          "note": "An opponent's charge. Eusebius's copy gives the name as Novatus."
+        },
+        {
+          "when": "date unknown",
+          "text": "Cornelius writes that a blessed martyr, who had lately died among them, refused to commune with Novatian and with the five presbyters who had separated from the church with him.",
+          "reference": "Cornelius to Fabius, in Eusebius, Church History VI.43, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38803-38807",
+          "note": "An opponent's account."
+        },
+        {
+          "when": "date unknown",
+          "text": "Cornelius writes that Novatian has been left bare and desolate, as the brethren leave him every day and return to the church.",
+          "reference": "Cornelius to Fabius, in Eusebius, Church History VI.43, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38777-38778",
+          "note": "An opponent's account."
+        },
+        {
+          "when": "date unknown",
+          "text": "Jerome lists four letters of Cornelius to Fabius: on the Roman, Italian and African councils; on Novatian and those who had fallen from the faith; on the acts of the council; and a long one on the causes of the Novatian heresy, with an anathema of it.",
+          "reference": "Jerome, Lives of Illustrious Men 66, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40800-40806",
+          "note": "The letters are held only as Eusebius quotes them."
+        },
+        {
+          "when": "in the first year of Gallus and Volusianus, so about 251",
+          "text": "The Chronicle says that Novatus, a presbyter of Cyprian, came to Rome and joined Novatian and the other confessors to himself, because Cornelius had taken back apostates who repented.",
+          "reference": "Eusebius, Chronicle, in Jerome's Latin, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 43960-43973; the year is a conversion from the Chronicle's first year of Gallus and Volusianus, counting their reign from 251",
+          "note": "Jerome's Chronicle gives two men, Novatus of Carthage and Novatian of Rome."
+        },
+        {
+          "when": "date unknown",
+          "text": "Cyprian writes to Cornelius that Novatus, with his own storm, sailed also to Rome to overthrow the church and tried to do there what he had done at Carthage. He who in one place had made a deacon against the church, he says, made a bishop in the other.",
+          "reference": "Cyprian, Letter 48, to Cornelius, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 33218-33231",
+          "note": "An opponent's account. Here the Novatus of Carthage and the one who made the bishop at Rome are told as one man."
+        }
+      ]
+    },
+    {
+      "when": "251 and 252",
+      "headline": "Novatian's envoys go out to the churches, and bishops write against the division",
+      "lines": [
+        {
+          "when": "251",
+          "text": "Cyprian writes to Cornelius that Maximus the presbyter, Augendus the deacon, Machaeus and Longinus have come to Carthage, sent by Novatian, to say that Novatian had been made bishop.",
+          "reference": "Cyprian, Letter 40, to Cornelius, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 32590-32594"
+        },
+        {
+          "when": "251",
+          "text": "Cyprian writes that Novatian's party burst in with abuse and loud clamor, demanding that the accusations they said they would prove be investigated in public.",
+          "reference": "Cyprian, Letter 40, to Cornelius, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 32616-32622",
+          "note": "As Cyprian tells it."
+        },
+        {
+          "when": "251",
+          "text": "Cyprian writes that they run about from door to door, through the houses of many, or from city to city through certain districts, seeking companions in their obstinacy and error to join to themselves in their schism.",
+          "reference": "Cyprian, Letter 40, to Cornelius, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 32633-32637",
+          "note": "An opponent's words."
+        },
+        {
+          "when": "251",
+          "text": "Cyprian writes that when Novatian sent ambassadors to Africa asking to be received into communion, a council of several priests then present told him he had excluded himself.",
+          "reference": "Cyprian, Letter 66, to Stephen, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 37288-37291"
+        },
+        {
+          "when": "251",
+          "text": "Cornelius writes to Cyprian that Nicostratus, Novatus, Evaristus, Primus and Dionysius, he thinks, have already come to Africa.",
+          "reference": "Cornelius to Cyprian, in Cyprian, Letter 47, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 33132-33133"
+        },
+        {
+          "when": "251 or 252",
+          "text": "Cyprian writes to Antonianus that Novatian is sending his new apostles through very many cities to set up foundations of his own appointment, and dares to create other and false bishops over the existing ones.",
+          "reference": "Cyprian, Letter 51, to Antonianus, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 33993-33998",
+          "note": "An opponent's words."
+        },
+        {
+          "when": "252",
+          "text": "Cyprian writes to Cornelius that Novatian's party is said to have made Maximus the presbyter, who was lately sent to Carthage as an ambassador for Novatian and refused communion there, their false bishop in that place.",
+          "reference": "Cyprian, Letter 54, to Cornelius, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 34777-34780",
+          "note": "Cyprian gives it as a report: is also said."
+        },
+        {
+          "when": "date unknown",
+          "text": "Cyprian writes to Stephen that Marcianus, who abides at Arles in Gaul, has joined Novatian and left the unity of the catholic church, holding that the comforts of divine love are closed to the servants of God who repent.",
+          "reference": "Cyprian, Letter 66, to Stephen, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 37258-37263",
+          "note": "An opponent's account of a bishop's teaching."
+        },
+        {
+          "when": "date unknown",
+          "text": "Eusebius writes that Fabius, bishop of Antioch, seemed to lean somewhat toward this schism, and that Dionysius of Alexandria wrote him a letter.",
+          "reference": "Eusebius, Church History VI.44, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38828-38830"
+        },
+        {
+          "when": "date unknown",
+          "text": "Dionysius of Alexandria tells Fabius of Antioch that he had commanded that persons at the point of death who asked for it, especially those who had asked before, should receive remission, so that they might depart with a good hope.",
+          "reference": "Dionysius of Alexandria, in Eusebius, Church History VI.44, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38856-38859"
+        },
+        {
+          "when": "date unknown",
+          "text": "Eusebius writes that Novatian gave out that some of the brethren had caused his apostasy and schism, as if they had forced him to what he did.",
+          "reference": "Eusebius, Church History VI.45, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38911-38913",
+          "note": "Eusebius's word is pretended. Novatian's own account is not held."
+        },
+        {
+          "when": "date unknown",
+          "text": "Dionysius of Alexandria writes to Novatus that if, as he says, he was led on unwillingly, he will prove it by withdrawing willingly. It would be better to suffer anything, Dionysius says, than to divide the church of God, and to die as a martyr to keep it whole would be no less glorious than to die for refusing to worship idols.",
+          "reference": "Dionysius of Alexandria, Letter to Novatus, in Eusebius, Church History VI.45, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38922-38928"
+        },
+        {
+          "when": "date unknown",
+          "text": "Dionysius of Alexandria writes to Dionysius, then a presbyter at Rome, that they have good reason to hate Novatian, who has divided the church and drawn some of the brethren into impiety and blasphemy, has brought in impious teaching about God, has slandered the compassionate Lord Jesus Christ as unmerciful, and rejects holy baptism.",
+          "reference": "Dionysius of Alexandria, in Eusebius, Church History VII.8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 39719-39723",
+          "note": "An opponent's charge."
+        },
+        {
+          "when": "250s",
+          "text": "Eusebius says that Dionysius of Alexandria wrote that Helenus, bishop of Tarsus, with Firmilian, bishop in Cappadocia, and Theoctistus of Palestine, had invited him to meet them at the synod in Antioch, where some persons were trying to establish the schism of Novatus.",
+          "reference": "Eusebius, Church History VI.46, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 39037-39039"
+        },
+        {
+          "when": "date unknown",
+          "text": "Dionysius of Alexandria writes that all the churches throughout the East and beyond, which were formerly divided, have become united, and all the bishops everywhere are of one mind.",
+          "reference": "Dionysius of Alexandria, in Eusebius, Church History VII.5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 39358-39361",
+          "note": "The passage does not name the schism; it comes in a chapter on the peace that followed the persecution."
+        },
+        {
+          "when": "251 or 252",
+          "text": "Cyprian writes that Antonianus's mind, moved by Novatian's letters, had begun to waver. Antonianus asked him to write what heresy Novatian had brought in, and why Cornelius holds communion with Trophimus and the sacrificers.",
+          "reference": "Cyprian, Letter 51, to Antonianus, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 33428-33432",
+          "note": "The charge against Cornelius, as Cyprian reports it. Novatian's letters are not held."
+        },
+        {
+          "when": "251 or 252",
+          "text": "Cyprian answers that Trophimus was admitted only to communicate as a layman, not, as the letters of Novatian's party told Antonianus, so as to take a priest's place.",
+          "reference": "Cyprian, Letter 51, to Antonianus, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 33650-33653",
+          "note": "The two accounts differ; Novatian's letters are not held."
+        },
+        {
+          "when": "251 or 252",
+          "text": "Cyprian writes that the philosophers and Stoics hold that all sins are equal, and that a grave man ought not easily to be moved. He sets the church's rule against theirs.",
+          "reference": "Cyprian, Letter 51, to Antonianus, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 33745-33747",
+          "note": "Cyprian's comparison. Ambrose gives a similar charge and also says the Novatians forgave lesser sins."
+        },
+        {
+          "when": "251 or 252",
+          "text": "Cyprian writes that anyone who thinks he can tell the tares from the wheat, or separate the chaff from the wheat, does what the Lord did not grant even to the apostles.",
+          "reference": "Cyprian, Letter 51, to Antonianus, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 34020-34021",
+          "note": "Cyprian does not name Novatian in this sentence; the letter is about Cornelius and Novatian."
+        },
+        {
+          "when": "251 or 252",
+          "text": "Cyprian writes that the new heretics must not flatter themselves that they do not communicate with idolaters.",
+          "reference": "Cyprian, Letter 51, to Antonianus, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 34056-34058",
+          "note": "Their claim, as Cyprian reports it."
+        },
+        {
+          "when": "251 or 252",
+          "text": "Cyprian writes that they exhort the fallen to the repentance of atonement and then take away the healing from the atonement: they tell them to mourn, shed tears and groan day and night, but give no relief.",
+          "reference": "Cyprian, Letter 51, to Antonianus, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 34104-34108",
+          "note": "Cyprian's account of their practice."
+        },
+        {
+          "when": "date unknown",
+          "text": "Cyprian writes to Antonianus that whoever is not in the church of Christ is not a Christian. After a bishop had been made by sixteen fellow bishops, he says, Novatian strove by bribery to be made a bishop by the hands of deserters.",
+          "reference": "Cyprian, Letter 51, to Antonianus, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 33971-33985",
+          "note": "Cyprian's charge of bribery is one of three accounts of how Novatian was made bishop."
+        },
+        {
+          "when": "252 or 253",
+          "text": "Cyprian asks whether Novatian will lay aside his error, and calls him a deserter of the church, a foe to mercy and a destroyer of repentance.",
+          "reference": "Cyprian, Letter 56, to Cornelius, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 35707-35711",
+          "note": "An opponent's abuse."
+        },
+        {
+          "when": "under Gallus",
+          "text": "Cyprian writes to Lucius, bishop of Rome, that the persecution which suddenly struck the church and Cornelius, the blessed martyr, came so that the Lord might show which was the church, to the confusion of heretics.",
+          "reference": "Cyprian, Letter 57, to Lucius, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 35804-35818",
+          "note": "An opponent's claim. Cyprian does not name Novatian in the passage."
+        }
+      ]
+    },
+    {
+      "when": "251",
+      "headline": "The Roman confessors who stood with Novatian go back to Cornelius",
+      "lines": [
+        {
+          "when": "date unknown",
+          "text": "Cyprian writes to Maximus, Nicostratus and the other Roman confessors, who had confessed the faith under persecution, that it grieves him that they agreed to the making of another bishop. He begs them to come back to the church they came from.",
+          "reference": "Cyprian, Letter 43, to the Roman confessors, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 32833-32857"
+        },
+        {
+          "when": "date unknown",
+          "text": "Cornelius writes to Cyprian that the confessors Maximus, Urbanus and Sidonius came before the presbyters and said they had been deceived. Before a great gathering of believers, who wept for joy, they confessed Cornelius as bishop.",
+          "reference": "Cornelius to Cyprian, in Cyprian, Letter 45, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 32952-33019"
+        },
+        {
+          "when": "date unknown",
+          "text": "Cornelius writes that when the presbyters asked them to account for the letters of calumny sent in their name to nearly all the churches, they said they had been deceived and had not known what was in those letters.",
+          "reference": "Cornelius to Cyprian, in Cyprian, Letter 45, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 32977-32980"
+        },
+        {
+          "when": "date unknown",
+          "text": "The confessors say before the Roman church that Cornelius is bishop of the most holy catholic church, elected by almighty God and by Christ. They confess their error, say they were deceived by crafty perfidy and talk, and say there is one God, one Christ, one Holy Spirit, and in the catholic church one bishop.",
+          "reference": "The confessors, in Cornelius to Cyprian, Cyprian, Letter 45, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 33015-33025"
+        },
+        {
+          "when": "date unknown",
+          "text": "Cornelius writes that there was one voice from all, giving thanks to God, and that all expressed the joy of their hearts with tears, embracing the confessors as if they had that day been freed from the penalty of the dungeon.",
+          "reference": "Cornelius to Cyprian, in Cyprian, Letter 45, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 33012-33015"
+        },
+        {
+          "when": "date unknown",
+          "text": "Maximus, Urbanus, Sidonius and Macharius write to Cyprian that they have made peace with Cornelius their bishop and all the clergy, with the joy of the whole church. They say they took advice, considered the peace of the church, passed over all other matters and left them to God's judgment.",
+          "reference": "The confessors to Cyprian, in Cyprian, Letter 49, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 33288-33301; Latin, cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt lines 7245-7249"
+        },
+        {
+          "when": "date unknown",
+          "text": "Cornelius writes in his letter to Fabius that the confessors found Novatian out, his craft, his perjuries and his unsociability, and returned to the church. He says they told it in the presence of many bishops, presbyters and laity, with lamentations and repentance.",
+          "reference": "Cornelius to Fabius, in Eusebius, Church History VI.43, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38449-38458",
+          "note": "An opponent's account."
+        }
+      ]
+    },
+    {
+      "when": "The 250s",
+      "headline": "Cyprian argues against their baptism",
+      "lines": [
+        {
+          "when": "date unknown",
+          "text": "Cyprian writes that the Novatians re-baptize those whom they entice from the church, and that this does not disturb him, since it does not matter what the enemies of the church do.",
+          "reference": "Cyprian, Letter 72, to Jubaianus, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 38453-38454",
+          "note": "An opponent's account of their practice."
+        },
+        {
+          "when": "date unknown",
+          "text": "Cyprian writes that if Novatian thinks those baptized in the church are to be baptized again outside it, he ought to begin by himself.",
+          "reference": "Cyprian, Letter 72, to Jubaianus, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 38471-38482"
+        },
+        {
+          "when": "date unknown",
+          "text": "Magnus asks Cyprian whether, among other heretics, those who come from Novatian ought to be baptized after his profane washing. The letter answers him.",
+          "reference": "Cyprian, Letter 75, to Magnus, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 40120-40123"
+        },
+        {
+          "when": "date unknown",
+          "text": "Cyprian records an objection that Novatian holds the same law as the catholic church, baptizes with the same creed, and knows the same God the Father, the same Christ the Son and the same Holy Spirit. The question put at baptism is the same: Do you believe in the forgiveness of sins and eternal life through the holy church?",
+          "reference": "Cyprian, Letter 75, to Magnus, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 40310-40319",
+          "note": "An objection Cyprian records and answers; the baptismal question is told as theirs."
+        }
+      ]
+    },
+    {
+      "when": "Mid-3rd century",
+      "headline": "Novatian writes to the churches and to his people, and later writers remember his death and his books",
+      "lines": [
+        {
+          "when": "date unknown",
+          "text": "Socrates writes that Novatus, made bishop by those who held his views, wrote to all the churches about those who had sacrificed. The churches should keep them from the mysteries, the sacraments, he wrote, and urge them to repent, leaving their pardon to God, who has power to forgive all sin.",
+          "reference": "Socrates, Church History IV.28, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 14082-14090",
+          "note": "Socrates gives Novatian's words as his own letter's. Eusebius, Theodoret and an anonymous bishop say Novatian gave the fallen no hope of salvation."
+        },
+        {
+          "when": "date unknown",
+          "text": "Theodoret writes that Novatus was not pleased with these counsels, but openly spoke against them, saying that those who had denied the faith should not obtain salvation.",
+          "reference": "Theodoret, Compendium of Heretical Fables III.5, Greek, cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt lines 32422-32424; Migne's Latin column, a modern translation, lines 32460-32462",
+          "note": "Theodoret wrote in the fifth century. The scan's marks in the Greek are left out of this reading."
+        },
+        {
+          "when": "date unknown",
+          "text": "Socrates writes that when Novatus asked that those who had committed a deadly sin after baptism not be received to the sacraments, this seemed to some a cruel and merciless course. Others took the rule as just and as helping the keeping of discipline and a more devoted life.",
+          "reference": "Socrates, Church History IV.28, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 14093-14101"
+        },
+        {
+          "when": "date unknown",
+          "text": "Socrates writes that Novatian made no change in the time of keeping Easter, but always held the practice of the Western churches.",
+          "reference": "Socrates, Church History IV.28, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 14123-14130"
+        },
+        {
+          "when": "in the reign of Valerian",
+          "text": "Socrates writes that Novatus suffered martyrdom in the reign of Valerian.",
+          "reference": "Socrates, Church History IV.28, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 14132-14133",
+          "note": "Socrates alone, of the held witnesses, says so."
+        },
+        {
+          "when": "date unknown",
+          "text": "Jerome writes that Novatian, a presbyter of Rome, tried to seize the chair of Cornelius and set up the teaching of the Novatians, called in Greek the Cathari, by refusing to take back apostates who repented. Among his books he names a great volume On the Trinity.",
+          "reference": "Jerome, Lives of Illustrious Men 70, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40887-40897; written in 392, lines 38784-38785, a conversion from the fourteenth year of Theodosius, counting his reign from 379",
+          "note": "Jerome says many wrongly give the book to Cyprian."
+        },
+        {
+          "when": "date unknown",
+          "text": "Jerome also lists Novatian's books On the Passover, On the Sabbath, On Circumcision, On the Priesthood, On Prayer, On the food of the Jews, On Zeal and On Attalus, and many others, and calls On the Trinity a sort of epitome of Tertullian's work.",
+          "reference": "Jerome, Lives of Illustrious Men 70, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40891-40897",
+          "note": "Of these only On the Trinity and On the Jewish Meats are held."
+        },
+        {
+          "when": "date unknown",
+          "text": "Jerome writes that Novatus, the author of this doctrine, was a presbyter of Cyprian.",
+          "reference": "Jerome, Lives of Illustrious Men 70, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40890-40891",
+          "note": "Jerome makes the Novatus of Carthage the author of the teaching. Eusebius and Socrates give one man at Rome."
+        },
+        {
+          "when": "date unknown",
+          "text": "Novatian's On the Trinity opens on the rule of truth: first of all, to believe in God the Father and Lord almighty, the founder of all things.",
+          "reference": "Novatian, On the Trinity 1, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 60470-60472; Latin, cic/texts/novatian_de-trinitate-lat_fausset1909.txt lines 2553-2554",
+          "note": "His own words. The work gives no date and does not speak of the fallen."
+        },
+        {
+          "when": "date unknown",
+          "text": "On the Trinity says that Christ is not only and alone man, but was also God, through the divinity of the Word joined to that body.",
+          "reference": "Novatian, On the Trinity, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 61323-61327",
+          "note": "His own words."
+        },
+        {
+          "when": "date unknown",
+          "text": "On the Trinity says the apostles, armed and strengthened by the same Spirit, trod under foot the powers of the world and its tortures.",
+          "reference": "Novatian, On the Trinity, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 63321-63322",
+          "note": "His own words."
+        },
+        {
+          "when": "date unknown",
+          "text": "On the Trinity says the Holy Spirit places prophets in the church, instructs teachers, directs tongues, gives powers and healings, does wonderful works, gives discernment of spirits, powers of government and counsels.",
+          "reference": "Novatian, On the Trinity, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 63325-63330",
+          "note": "His own words."
+        },
+        {
+          "when": "date unknown",
+          "text": "On the Trinity says the Spirit keeps down sects, orders the rule of truth, overcomes heretics, turns out the wicked and guards the Gospel, and that he keeps the church unspoiled and unharmed in lasting purity and truth.",
+          "reference": "Novatian, On the Trinity, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 63376-63377, 63402-63409; Latin, cic/texts/novatian_de-trinitate-lat_fausset1909.txt lines 11708-11709",
+          "note": "His own words. The passage speaks of the church in general."
+        },
+        {
+          "when": "date unknown",
+          "text": "In a letter to his people, On the Jewish Meats, Novatian tells them that nothing stirs him with such anxious care as the fear that they may suffer any loss because he is absent from them.",
+          "reference": "Novatian, On the Jewish Meats, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 63740-63745",
+          "note": "His own words. The work gives no place or date; it does not say he wrote in hiding."
+        },
+        {
+          "when": "date unknown",
+          "text": "He tells them that they hold the Gospel pure and purged from all stain of perverse doctrine, and teach it energetically, and seek no man as a master.",
+          "reference": "Novatian, On the Jewish Meats, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 63754-63756",
+          "note": "His own words."
+        },
+        {
+          "when": "date unknown",
+          "text": "He writes that he has fully shown in two former letters that the Jewish people are ignorant of what the true circumcision and the true Sabbath are.",
+          "reference": "Novatian, On the Jewish Meats, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 63770-63774",
+          "note": "His own words. The two letters are not held."
+        },
+        {
+          "when": "date unknown",
+          "text": "He writes that God rejoices in faith alone, innocence alone, truth alone and virtues alone, and that these dwell in the soul and not in the belly.",
+          "reference": "Novatian, On the Jewish Meats, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 64110-64112",
+          "note": "His own words."
+        },
+        {
+          "when": "date unknown",
+          "text": "He writes that freedom to eat any meat does not mean luxury is allowed, and that because the Gospel has dealt so freely with us it has not taken away self-control.",
+          "reference": "Novatian, On the Jewish Meats, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 64135-64138",
+          "note": "His own words."
+        },
+        {
+          "when": "date unknown",
+          "text": "He describes people still fasting and already drunk, who carry the tavern about with them.",
+          "reference": "Novatian, On the Jewish Meats, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 64169-64171",
+          "note": "His own words."
+        },
+        {
+          "when": "date unknown",
+          "text": "He writes that plain eating suits those who are about to pray to God and give him thanks, by night as well as by day.",
+          "reference": "Novatian, On the Jewish Meats, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 64181-64183",
+          "note": "His own words."
+        },
+        {
+          "when": "date unknown",
+          "text": "He writes that meat offered to demons is polluted so long as it is offered to the idols, and no longer belongs to God, but to the idol.",
+          "reference": "Novatian, On the Jewish Meats, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 64197-64200",
+          "note": "His own words."
+        }
+      ]
+    },
+    {
+      "when": "3rd century, after a second persecution",
+      "headline": "An anonymous bishop writes against Novatian and his people",
+      "witness": "An anonymous bishop, writing against Novatian from a place the work does not give",
+      "lines": [
+        {
+          "when": "date unknown",
+          "text": "He says of Novatian and his friends that Novatian declares he and the friends he collects are gold.",
+          "reference": "Anonymous, Against the Heretic Novatian, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 64354-64355",
+          "note": "An opponent's report of what Novatian said."
+        },
+        {
+          "when": "date unknown",
+          "text": "He calls on the Novatians, among whom, he says, the heavenly Scriptures are read rather than understood, to hear him.",
+          "reference": "Anonymous, Against the Heretic Novatian, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 64410-64411"
+        },
+        {
+          "when": "date unknown",
+          "text": "He says the people whom these schismatics do not shrink from calling wood, hay and stubble are glorious and dear to the Lord.",
+          "reference": "Anonymous, Against the Heretic Novatian, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 64538-64540",
+          "note": "An opponent's report of what they say."
+        },
+        {
+          "when": "date unknown",
+          "text": "He says they judge that those who denied the faith cannot be restored, from the Lord's saying that whoever shall deny him before men, him will he deny before his Father in heaven.",
+          "reference": "Anonymous, Against the Heretic Novatian, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 64543-64546"
+        },
+        {
+          "when": "date unknown",
+          "text": "He says that Novatians, once Christians, have changed their first faith by a later faithlessness in the calling of their name.",
+          "reference": "Anonymous, Against the Heretic Novatian, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 64572-64574",
+          "note": "An opponent's words."
+        },
+        {
+          "when": "date unknown",
+          "text": "He charges that Novatian has made heathens again of many wretched brethren, by saying that the repentance of the fallen is vain and cannot help them to salvation.",
+          "reference": "Anonymous, Against the Heretic Novatian, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 64732-64735",
+          "note": "Like Eusebius, this opponent says Novatian gave the fallen no hope; Socrates gives Novatian's letter as leaving their pardon to God."
+        },
+        {
+          "when": "date unknown",
+          "text": "He charges that Novatian, after many great crimes he had known to be committed in the church, had himself once taught that these might be wiped from memory if good works followed.",
+          "reference": "Anonymous, Against the Heretic Novatian, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 64742-64747",
+          "note": "An opponent's charge. No other held source tells of a change in Novatian's teaching."
+        }
+      ]
+    },
+    {
+      "when": "Under Constantine",
+      "headline": "Constantine and the council of Nicaea deal with the Novatians",
+      "lines": [
+        {
+          "when": "under Constantine, date unknown",
+          "text": "Constantine's edict to the heretics names the Novatians first, with the Valentinians, Marcionites, Paulians and Cataphrygians, and their private gatherings.",
+          "reference": "Constantine, edict to the heretics, in Eusebius, Life of Constantine III.64, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 66068-66080"
+        },
+        {
+          "when": "325, at the council of Nicaea",
+          "text": "Socrates writes that Constantine called Acesius, the Novatian bishop, to the council. Acesius said the council had set down nothing new on the faith or on the date of Easter. Asked why he then stayed apart, he told what had happened in the persecution under Decius. He spoke of the strict rule that those who commit a deadly sin after baptism may be urged to repent, but must look for forgiveness from God, not from the priest.",
+          "reference": "Socrates, Church History I.10, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 3690-3716; Greek, cic/texts/socrates_historia-ecclesiastica-tomus1-grc-lat_hussey1853.txt lines 9866-9913",
+          "note": "Socrates says he heard it from a very old man, and that no other writer he names tells it. Sozomen tells it too, below."
+        },
+        {
+          "when": "325, at the council of Nicaea",
+          "text": "Socrates writes that Constantine answered Acesius: Place a ladder, Acesius, and climb alone into heaven.",
+          "reference": "Socrates, Church History I.10, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 3720-3721; Greek, cic/texts/socrates_historia-ecclesiastica-tomus1-grc-lat_hussey1853.txt lines 9912-9913"
+        },
+        {
+          "when": "325, at the council of Nicaea",
+          "text": "Socrates names his informant: Auxanon, a very aged presbyter of the Novatian church, who as a youth went with Acesius to the council at Nicaea, and who lived until the reign of Theodosius the Younger.",
+          "reference": "Socrates, Church History I.13, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 3855-3857"
+        },
+        {
+          "when": "325, at the council of Nicaea",
+          "text": "Sozomen writes that Acesius answered that the council's exposition defined no new doctrine, and that he agreed with the synod. Asked why he then kept apart, he said the dissension first broke out under Decius, between Novatius and Cornelius, and that he thought unworthy of communion those who after baptism had fallen into sins the Scriptures call unto death, since their remission depended on the authority of God only.",
+          "reference": "Sozomen, Church History I.22, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28067-28086",
+          "note": "A second witness. Sozomen wrote in the 5th century and adds the emperor's question."
+        },
+        {
+          "when": "325, at the council of Nicaea",
+          "text": "Sozomen writes that he does not think the emperor meant to praise Acesius by his answer, but to blame him, because, being only a man, he fancied himself free of sin.",
+          "reference": "Sozomen, Church History I.22, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28086-28090",
+          "note": "Sozomen's reading of the emperor's words."
+        },
+        {
+          "when": "325, at the council of Nicaea",
+          "text": "The council's eighth canon rules that clergy of those who call themselves Cathari may stay in the clergy if they come over to the church. First they must promise in writing to share communion with the twice married, and with those who fell in persecution and have done penance.",
+          "reference": "Council of Nicaea, canon 8, cic/texts/npnf214_seven-ecumenical-councils.xml lines 3768-3779"
+        },
+        {
+          "when": "325, at the council of Nicaea",
+          "text": "The canon adds that wherever, in villages or cities, all the ordained are of these only, they stay in the clergy in the rank in which they are found.",
+          "reference": "Council of Nicaea, canon 8, cic/texts/npnf214_seven-ecumenical-councils.xml lines 3779-3782",
+          "note": "The canon goes on to say how rank is settled where a catholic bishop is also present. No held source says whether the Novatians accepted its terms."
+        },
+        {
+          "when": "326, 25 September, at Spoleto",
+          "text": "Constantine writes in a law that the Novatians have not been so condemned beforehand that what they ask should be refused. He rules that they may keep without disturbance their church houses and burial places, which they have held a long time, bought or gained by some other means, but that they must not try to take anything that clearly belonged to the churches of perpetual holiness before the split.",
+          "reference": "Theodosian Code XVI.5.2, cic/texts/codex-theodosianus_latinlibrary.txt line 7040",
+          "note": "The date is the Code's own, the seventh consulate of Constantine and the consulate of Constantius as Caesar."
+        },
+        {
+          "when": "under Constantine, date unknown",
+          "text": "Sozomen writes that under Constantine's law against heretics the Novatians alone, who had good leaders and held the same opinions about the Divinity as the catholic church, were numerous from the beginning and remained so, not much injured by the law.",
+          "reference": "Sozomen, Church History II.32, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 30559-30568"
+        },
+        {
+          "when": "under Constantine, date unknown",
+          "text": "Sozomen writes that Acesius, then bishop of this sect in Constantinople, was much esteemed by the emperor for his virtuous life, and that it is probable the church he governed met protection for his sake.",
+          "reference": "Sozomen, Church History II.32, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 30570-30573",
+          "note": "Sozomen gives the reason as probable."
+        },
+        {
+          "when": "under Constantine, date unknown",
+          "text": "Socrates writes that Eutychian, a devout man of the Novatian church, was honored for working similar miracles, and says he heard of him from Auxanon.",
+          "reference": "Socrates, Church History I.13, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 3851-3860",
+          "note": "A wonder, told in Socrates's voice."
+        },
+        {
+          "when": "under Constantine, date unknown",
+          "text": "Sozomen writes that Eutychianus of the Novatian sect lived near Olympus in Bithynia, healed diseases and worked miracles, and that the fame of his life led Constantine to keep his friendship.",
+          "reference": "Sozomen, Church History I.14, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 27506-27526",
+          "note": "A wonder, told in Sozomen's voice; he says it is related."
+        }
+      ]
+    },
+    {
+      "when": "Under Constantius",
+      "headline": "The Novatians suffer beside the catholics under Macedonius, and keep their churches",
+      "witness": "Socrates, who heard much of it from the aged Novatian elder Auxanon, with Sozomen as a second witness",
+      "lines": [
+        {
+          "when": "under Constantius, date unknown",
+          "text": "The Eastern bishops write to Julius, bishop of Rome, that they had offered no opposition when Novatus was cast out of the church, and that their predecessors in the East had made none to the deposition of Novatian by the church of Rome.",
+          "reference": "Socrates, Church History II.15, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 6333-6335; Sozomen, Church History III.8, lines 31280-31283",
+          "note": "Both writers give the letter in nearly these terms."
+        },
+        {
+          "when": "354, as the list is named",
+          "text": "The list of the bishops of Rome called the Chronographer of 354 says that at that time Novatus came from Africa and separated Novatian and some confessors from the church, after Moyses had died in prison. It adds that Novatus ordained Novatian outside the church in the city of Rome, and Nicostratus in Africa.",
+          "reference": "Chronographer of 354, list of Roman bishops, cic/texts/prosper_chronica-minora-1-lat_mommsen1892.txt lines 13030-13037",
+          "note": "A Roman list, written about a century after. The scan is faulty in places and its Latin is read here in outline."
+        },
+        {
+          "when": "354, as the list is named",
+          "text": "The Book of the Popes, which copies this list, says that while Cornelius was bishop Novatus ordained Novatian without the church, and Nicostratus in Africa. After this, it says, the confessors who had left Cornelius returned into the church.",
+          "reference": "Book of the Popes, life of Cornelius, cic/texts/liber-pontificalis_book-of-the-popes-v1_loomis1916.txt lines 2624-2627",
+          "note": "Written later; it copies the Roman list."
+        },
+        {
+          "when": "under Constantius, when Macedonius was bishop of Constantinople",
+          "text": "Socrates writes that Macedonius's persecutions extended also to the Novatians, because he knew they held the doctrine that the Son is of one being with the Father. After torture, the men were forced to take communion, their mouths forced open with a piece of wood and the consecrated bread thrust in, and women who would not communicate were tortured.",
+          "reference": "Socrates, Church History II.38, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 9002-9026",
+          "note": "Socrates says the aged Auxanon told him these things."
+        },
+        {
+          "when": "under Constantius, when Macedonius was bishop of Constantinople",
+          "text": "Socrates writes that Auxanon, before he became a presbyter, was thrown into prison and beaten with many stripes together with Alexander the Paphlagonian, his companion in the monastic life. Auxanon bore it, and Alexander died in prison from the beating.",
+          "reference": "Socrates, Church History II.38, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 9031-9035",
+          "note": "Socrates's report of what Auxanon told him."
+        },
+        {
+          "when": "under Constantius, when Macedonius was bishop of Constantinople",
+          "text": "Socrates writes that when the Novatian church at Pelargus was about to be destroyed, an immense multitude of Novatians, joined by others of like mind, took it down and carried the materials to another place. Even women and children helped, counting it the greatest honor to be the faithful guardians of things given to God.",
+          "reference": "Socrates, Church History II.38, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 9051-9063; Sozomen, Church History IV.20, lines 34160-34174",
+          "note": "Socrates's report, from Auxanon. Sozomen tells it too, and names the place Sycae."
+        },
+        {
+          "when": "under Constantius, when Macedonius was bishop of Constantinople",
+          "text": "Socrates writes that the catholics, driven from their own churches, went to the other three churches, for that is the number the Novatians have in the city, and worshiped there with them. They would have been wholly united, he says, had the Novatians not refused out of regard for their ancient precepts. Meanwhile they showed one another so much goodwill that they were ready to lay down their lives for one another.",
+          "reference": "Socrates, Church History II.38, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 9074-9096",
+          "note": "Sozomen says the slander of a few, who claimed an old law forbade the union, kept the churches apart (Church History IV.20, lines 34187-34191)."
+        },
+        {
+          "when": "under Constantius, when Macedonius was bishop of Constantinople",
+          "text": "Socrates writes that at Cyzicus Eleusius, the bishop there, did the same kind of harm to the Christians, and completely pulled down the church of the Novatians at Cyzicus.",
+          "reference": "Socrates, Church History II.38, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 9098-9102",
+          "note": "In another place, Socrates says Euzoius pulled it down (lines 11011-11015). Sozomen names Eleusius."
+        },
+        {
+          "when": "under Constantius, when Macedonius was bishop of Constantinople",
+          "text": "Socrates writes that Macedonius, hearing that there were many Novatians in the province of Paphlagonia, especially at Mantinium, had four companies of soldiers sent against them. The people of Mantinium armed themselves with long reaping hooks, hatchets and whatever weapons came to hand and met them. Many of the Paphlagonians were killed, and nearly all the soldiers.",
+          "reference": "Socrates, Church History II.38, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 9103-9115; Sozomen, Church History IV.21, lines 34206-34215",
+          "note": "Socrates says he had it from a peasant of Paphlagonia who was present."
+        }
+      ]
+    },
+    {
+      "when": "Under Julian",
+      "headline": "Julian lets them rebuild their church, and a bishop must rebuild another",
+      "lines": [
+        {
+          "when": "under Julian",
+          "text": "Socrates writes that the emperor Julian ordered the former site of the Pelargus church restored and let them rebuild it there. The people carried the materials back, put the church up again in its old place, and called it Anastasia.",
+          "reference": "Socrates, Church History II.38, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 9065-9070; Sozomen, Church History IV.20, lines 34160-34176"
+        },
+        {
+          "when": "under Julian",
+          "text": "Socrates writes that Julian soon ordered the Novatian church at Cyzicus, which Euzoius had pulled down, rebuilt, with a heavy penalty on Eleusius. Sozomen writes that Julian ordered Eleusius, bishop of Cyzicus, to rebuild at his own cost, within two months, a church of the Novatians that he had destroyed.",
+          "reference": "Socrates, Church History III.11, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 11011-11015; Sozomen, Church History V.5, lines 35612-35615",
+          "note": "The two writers differ on who pulled the church down: Socrates here says Euzoius, Sozomen says Eleusius."
+        }
+      ]
+    },
+    {
+      "when": "4th century, dates not given",
+      "headline": "Athanasius and the canons of Laodicea name them",
+      "lines": [
+        {
+          "when": "date unknown",
+          "text": "Athanasius writes of the names groups were given: the Cataphrygians from Phrygia, and from Novatus the Novatians.",
+          "reference": "Athanasius, Against the Arians I.3, cic/texts/npnf204_athanasius-select-works-letters.xml lines 41338-41339"
+        },
+        {
+          "when": "4th century, date unknown",
+          "text": "The canon of Laodicea rules that persons converted from the heresies of the Novatians, the Photinians and the Quartodecimans, whether catechumens or communicants among them, shall not be received until they have anathematized every heresy.",
+          "reference": "Canons of Laodicea, canon 7, cic/texts/npnf214_seven-ecumenical-councils.xml lines 10713-10716"
+        }
+      ]
+    },
+    {
+      "when": "Under Valens",
+      "headline": "Valens closes their churches and sends Agelius into exile; a few of their bishops keep Easter at Pazum",
+      "witness": "Socrates, with Sozomen as a second witness",
+      "lines": [
+        {
+          "when": "under Valens",
+          "text": "Socrates writes that Valens drove from Constantinople those who held that the Son is of one being with the Father, and because the Novatians held the same faith they were treated the same way. He had their churches shut up and sent their bishop Agelius into exile. Agelius had led their churches from the time of Constantine, Socrates says, and led an apostolic life, always walking barefoot and owning but one coat, keeping the command of the gospel.",
+          "reference": "Socrates, Church History IV.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 12648-12652",
+          "note": "Sozomen says Agelius led the church from the time of Constantius (VI.9, lines 37888-37897)."
+        },
+        {
+          "when": "under Valens",
+          "text": "Socrates writes that the emperor's anger against the Novatians was softened by a pious and eloquent man named Marcian, who had once served in the imperial palace and was then a presbyter of the Novatian church, and who taught the emperor's daughters Anastasia and Carosa grammar. From respect for him, Socrates says, the Novatian churches that had been closed for some time were opened again.",
+          "reference": "Socrates, Church History IV.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 12658-12677",
+          "note": "Sozomen says Agelius was recalled from banishment not long after, and received his churches through Marcian's influence (Church History VI.9, lines 37888-37900)."
+        },
+        {
+          "when": "in the time of Valens",
+          "text": "Socrates writes that a few obscure Novatian bishops met in a synod at the village of Pazum, near the sources of the river Sangarius, and ruled that Easter be kept on the day the Jewish people keep the feast of Unleavened Bread.",
+          "reference": "Socrates, Church History IV.28, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 14152-14156; Sozomen, Church History VI.24, lines 38975-38980",
+          "note": "Socrates heard it from a man who was present as a boy."
+        },
+        {
+          "when": "in the time of Valens",
+          "text": "Socrates writes that Agelius, bishop of the Novatians at Constantinople, and Maximus of Nicaea, with the bishops of Nicomedia and Cotyaeum, were absent from the Pazum synod, although the Novatians' affairs were for the most part under these bishops.",
+          "reference": "Socrates, Church History IV.28, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 14158-14162"
+        }
+      ]
+    },
+    {
+      "when": "From about 375 to the 390s",
+      "headline": "Bishops and writers answer their teaching, and Rome and the East set terms for receiving them",
+      "lines": [
+        {
+          "when": "about 375",
+          "text": "Epiphanius lists the Cathari as those who joined Novatus the Roman and wholly reject the twice married.",
+          "reference": "Epiphanius, Panarion 59, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 16649-16650",
+          "note": "Epiphanius wrote in Cyprus about 375."
+        },
+        {
+          "when": "about 375",
+          "text": "Epiphanius writes that the saying of the apostle misleads them: that it is impossible for those once enlightened and who tasted the good gift of God, and then fell away, to be renewed.",
+          "reference": "Epiphanius, Panarion 59, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 28405-28406",
+          "note": "The saying is Hebrews 6."
+        },
+        {
+          "when": "the 370s",
+          "text": "Basil answers a question about the Cathari: the custom of each region should be followed, since those who gave judgment on their baptism in earlier times held different opinions. Cyprian and Firmilian rejected their baptism, he says, but since it has seemed good to some of those of Asia to accept it, let it be accepted.",
+          "reference": "Basil, Letters 188 and 199, cic/texts/npnf208_basil-letters-select-works.xml lines 34761-34769, 34887-34888, 34910-34913",
+          "note": "Basil says the custom differed by region."
+        },
+        {
+          "when": "the 370s",
+          "text": "Basil's canon says that of the Novatians a canon has been pronounced, although a different one.",
+          "reference": "Basil, Letter 199, cic/texts/npnf208_basil-letters-select-works.xml lines 36548-36549"
+        },
+        {
+          "when": "around 379 to 381, while Gregory was at Constantinople",
+          "text": "Gregory of Nazianzus, preaching at Constantinople, answers those who say Novatus would not receive those who lapsed in the persecution: if they were unrepentant he was right, but if he refused those who wore themselves out with weeping, Gregory will not imitate him. He adds that Novatus never punished covetousness, a second idolatry, yet condemned fornication.",
+          "reference": "Gregory of Nazianzus, Oration 39.18, cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml lines 37753-37764",
+          "note": "An opponent's words."
+        },
+        {
+          "when": "around 379 to 381, while Gregory was at Constantinople",
+          "text": "Gregory asks whether those who refuse young widows liberty to marry on account of the risk at their age will do so.",
+          "reference": "Gregory of Nazianzus, Oration 39.18, cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml lines 37743-37745",
+          "note": "Gregory's question to them; no other held source says they forbade young widows to remarry."
+        },
+        {
+          "when": "late 4th century",
+          "text": "Jerome writes that if Novatian says none but renegade Christians can sin against the Holy Spirit, then the Jewish people who blasphemed Christ were not guilty of that sin. He says that if Novatian can bring an instance of a renegade who has called Christ Beelzebub, he will give up his position.",
+          "reference": "Jerome, Letter 42, to Marcella, cic/texts/npnf206_jerome-principal-works.xml lines 8404-8406, 8452-8454",
+          "note": "Novatian's reading, as an opponent gives it."
+        },
+        {
+          "when": "385, 3 Ides of February",
+          "text": "Siricius, bishop of Rome, writes to Himerius of Tarragona that the Novatians, with other heretics, are joined to the catholic assembly, as a synod ruled, by the invocation alone of the sevenfold Spirit, through the laying on of the bishop's hand, and that the whole East and West keeps this.",
+          "reference": "Siricius, to Himerius, cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901.txt lines 65212-65216",
+          "note": "The date is the letter's own: the consulship of Arcadius and Bauto."
+        },
+        {
+          "when": "386, by the editor's correction",
+          "text": "A letter of Siricius to the bishops of Africa, after a synod of Rome, rules in its eighth item that those coming from the Novatians or the Montanists be received by the laying on of hands, since they rebaptize.",
+          "reference": "Siricius, to the bishops of Africa, cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901.txt lines 66780-66782"
+        },
+        {
+          "when": "late 4th century",
+          "text": "Ambrose, bishop of Milan, writes of the Novatians, who call themselves pure, that they say they show great reverence for God, to whom alone they reserve the power of forgiving sins.",
+          "reference": "Ambrose, On Repentance I, cic/texts/npnf210_ambrose-select-works-letters.xml lines 33464-33465, 33521-33523",
+          "note": "An opponent's account."
+        },
+        {
+          "when": "late 4th century",
+          "text": "Ambrose writes that they say those who fell into denial of the faith must not be restored to communion.",
+          "reference": "Ambrose, On Repentance I, cic/texts/npnf210_ambrose-select-works-letters.xml lines 33503-33507"
+        },
+        {
+          "when": "late 4th century",
+          "text": "Ambrose writes that they think all sins equal in gravity, and that he who has stolen a hen, as they say, no less than he who has smothered his father, is to be shut out for ever from the mysteries.",
+          "reference": "Ambrose, On Repentance I, cic/texts/npnf210_ambrose-select-works-letters.xml lines 33512-33515",
+          "note": "An opponent's charge; Ambrose himself reports their answer in the next entry."
+        },
+        {
+          "when": "late 4th century",
+          "text": "Ambrose writes that they say they grant forgiveness to lesser sins and refuse only the graver ones. This, he says, is not the teaching of their father Novatian, who thought that no one should be admitted to penance.",
+          "reference": "Ambrose, On Repentance I, cic/texts/npnf210_ambrose-select-works-letters.xml lines 33592-33595",
+          "note": "Ambrose reports their own answer."
+        },
+        {
+          "when": "late 4th century",
+          "text": "Ambrose asks why they lay on hands, and believe it works by blessing if a sick person recovers, why they think any can be cleansed by them from the devil's pollution, and why they baptize if sins cannot be forgiven by man.",
+          "reference": "Ambrose, On Repentance I, cic/texts/npnf210_ambrose-select-works-letters.xml lines 34011-34015",
+          "note": "Ambrose's questions show their practice."
+        },
+        {
+          "when": "late 4th century",
+          "text": "Ambrose says that the Novatians, who say they do not come together to the church because a hope of return was given to the fallen by penance, only pretend, for Novatian contrived his schism through grief at the loss of the episcopal office.",
+          "reference": "Ambrose, On Repentance I, cic/texts/npnf210_ambrose-select-works-letters.xml lines 34767-34771",
+          "note": "Their stated reason, set against an opponent's account of his motive."
+        },
+        {
+          "when": "late 4th century",
+          "text": "Ambrose writes that they bring forward the text that every sin and blasphemy shall be forgiven men, but blasphemy against the Spirit shall not be forgiven, and that from Peter's words if perchance they think forgiveness would not be granted on repentance.",
+          "reference": "Ambrose, On Repentance II, cic/texts/npnf210_ambrose-select-works-letters.xml lines 35204-35208, 35338-35341"
+        },
+        {
+          "when": "late 4th century",
+          "text": "A question printed among Augustine's works, headed Against Novatian, says the Novatian claim turns the Lord's words, whoever denies me, I will deny, into a rule that a Christian who has denied the faith for any reason cannot return, or if he returns is not to be received.",
+          "reference": "Questions on the Old and New Testament 102, cic/texts/augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt lines 73284-73289",
+          "note": "The editors of the printed volume give the work to another writer, of the late 4th century."
+        },
+        {
+          "when": "392",
+          "text": "Jerome names writers who wrote against the Novatians: Reticius of Autun, a great volume against Novatian; Eusebius of Emesa, against Jews, pagans and Novatians; and Pacian of Barcelona, against the Novatians.",
+          "reference": "Jerome, Lives of Illustrious Men 82, 91, 106, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 41086-41087, 41219, 41421-41423",
+          "note": "None of the three books is held."
+        }
+      ]
+    },
+    {
+      "when": "Under Theodosius",
+      "headline": "Theodosius lets them keep their churches, and Agelius names Marcian as his successor",
+      "witness": "Socrates, with Sozomen as a second witness",
+      "lines": [
+        {
+          "when": "under Theodosius, date unknown",
+          "text": "Socrates writes that Nectarius, bishop of Constantinople, told Agelius, bishop of the Novatians, that the emperor would meet the heads of every party, since Agelius held the same sentiments on the faith. Agelius, though a pious man, was no match for a dispute on doctrine, and Socrates says he passed the matter to Sisinnius, one of his clergy.",
+          "reference": "Socrates, Church History V.10, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 15290-15294"
+        },
+        {
+          "when": "under Theodosius, date unknown",
+          "text": "Sisinnius advises that the emperor ask the heads of each party whether they would defer to the ancients who lived before the schism. If they reject them, they will be driven out by their own people; if they will not set the fathers aside, their books can be brought out.",
+          "reference": "Socrates, Church History V.10, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 15307-15317; Sozomen, Church History VII.12, lines 41095-41103",
+          "note": "Sozomen tells the same in nearly the same words."
+        },
+        {
+          "when": "under Theodosius",
+          "text": "Socrates writes that when Theodosius approved the creed that Nectarius and Agelius, the Novatian bishop, defended, he gave the Novatians a law securing their own church buildings and equal privileges, and they held their meetings in the city again.",
+          "reference": "Socrates, Church History V.10, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 15291, 15349-15366"
+        },
+        {
+          "when": "under Theodosius",
+          "text": "Socrates writes that the others were allowed to build churches outside the cities, but because the Novatians held the same faith as the emperor, he ordered that they be left unmolested in their churches within the cities.",
+          "reference": "Socrates, Church History V.20, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 16007-16010"
+        },
+        {
+          "when": "under Theodosius",
+          "text": "Socrates writes that Theodosius, to gratify Leontius, the bishop of the Novatian church at Rome, who interceded for Symmachus, graciously pardoned him for his crime.",
+          "reference": "Socrates, Church History V.14, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 15594-15596"
+        },
+        {
+          "when": "about 384, in the sixth year of Theodosius",
+          "text": "Socrates writes that Agelius, bishop of the Novatians at Constantinople for forty years in all, from Constantine's reign until the sixth year of Theodosius, ordained Sisinnius as his successor. The Novatian laity were dissatisfied, wanting Marcian, on account of whose influence their sect had been left unmolested under Valens, so Agelius laid his hands on Marcian too.",
+          "reference": "Socrates, Church History V.21, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 16031-16056; the year is a conversion from the sixth year of Theodosius, counting his reign from 379",
+          "note": "Sozomen says Agelius led the church from the time of Constantius, not Constantine (lines 41259-41264)."
+        },
+        {
+          "when": "about 384",
+          "text": "Agelius tells the people that after his death Marcian is to be their bishop, and after Marcian, Sisinnius. Sozomen adds that Agelius died soon after, and that some say he had openly confessed the name of Christ in the pagan persecutions.",
+          "reference": "Socrates, Church History V.21, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 16058-16059; Sozomen, Church History VII.14, lines 41259-41264",
+          "note": "The confession is what some assert, in Sozomen alone."
+        },
+        {
+          "when": "under bishop Marcian",
+          "text": "Socrates writes that Marcian had made a convert from Judaism named Sabbatius a presbyter, and that Sabbatius, ambitious to be a bishop and keeping some Jewish ways, privately withdrew from the church, saying he was grieved over certain persons he thought unworthy to share in the sacrament. Marcian said it would have been better for him to have laid his hands on thorns than on Sabbatius.",
+          "reference": "Socrates, Church History V.21, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 16073-16081"
+        },
+        {
+          "when": "under bishop Marcian",
+          "text": "Socrates writes that Marcian called his bishops to a synod at Angarum, a commercial town near Helenopolis in Bithynia. They asked Sabbatius his grievance, and when he spoke of the date of Easter, they suspected he wanted the bishop's chair and made him swear never to accept a bishopric.",
+          "reference": "Socrates, Church History V.21, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 16089-16098; Sozomen, Church History VII.18, lines 41665-41677",
+          "note": "Socrates names the place Angarum, Sozomen Sangarus."
+        },
+        {
+          "when": "under bishop Marcian",
+          "text": "The synod passed a canon on Easter, which they entitled indifferent, declaring that disagreement on such a point was not a sufficient reason for separation from the church, and that the council of Pazum had done nothing against the catholic canon. The ancients nearest the apostles differed on the feast without breaking communion, and the Novatians of Rome had never followed the Jewish date.",
+          "reference": "Socrates, Church History V.21, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 16099-16109; Greek, cic/texts/socrates_historia-ecclesiastica-tomus2-grc-lat_hussey1853.txt lines 8684-8697"
+        },
+        {
+          "when": "under bishop Marcian",
+          "text": "Sozomen writes that the synod voted to hold the church together, since the difference over the Easter feast ought never to be a cause of separation from communion, and decided that each person should be at liberty to keep the feast by his own judgment.",
+          "reference": "Sozomen, Church History VII.18, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 41665-41677",
+          "note": "Sozomen alone says each was free to keep it by his own judgment; Socrates gives the canon."
+        },
+        {
+          "when": "under bishop Marcian",
+          "text": "Sozomen writes that even the Novatians themselves, who have studied the subject with some care, say the founder of their sect and his first disciples did not follow the Jewish custom for Easter, and that those who did introduced it later.",
+          "reference": "Sozomen, Church History VII.18, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 41707-41712"
+        },
+        {
+          "when": "on the day Rufinus was killed, so about 395",
+          "text": "Socrates writes that on the very day Rufinus was killed, Marcian, bishop of the Novatians, died, and Sisinnius followed him as bishop.",
+          "reference": "Socrates, Church History VI.1, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 17026-17028; the year is a conversion from the day of Rufinus's death, which the editor's note gives as 395"
+        }
+      ]
+    },
+    {
+      "when": "About 400",
+      "headline": "Sisinnius answers Chrysostom, and the Novatians divide over Easter",
+      "lines": [
+        {
+          "when": "about 400",
+          "text": "Socrates writes that Sisinnius, bishop of the Novatians, wrote a book against John Chrysostom's saying that sinners should approach even if they had repented a thousand times, and severely rebuked him for it.",
+          "reference": "Socrates, Church History VI.21, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 18626-18639"
+        },
+        {
+          "when": "about 401",
+          "text": "Socrates writes that John, bishop of Constantinople, deprived many Novatians and Quartodecimans in Asia and Lydia of their churches, and that some said this was why his deposition was deserved.",
+          "reference": "Socrates, Church History VI, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 17976-17977, 18562-18564"
+        },
+        {
+          "when": "about 400",
+          "text": "Socrates writes that Sisinnius was a remarkably eloquent man, well taught in philosophy and skilled in logic and the interpretation of Scripture, so that the heretic Eunomius often shrank from his reasoning, and that he was loved by all the sects.",
+          "reference": "Socrates, Church History VI.22, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 18659-18740"
+        },
+        {
+          "when": "about 400",
+          "text": "Socrates writes that when asked where it is written that a bishop should wear black, Sisinnius answered with a question of his own about white garments and the Lord's clothing.",
+          "reference": "Socrates, Church History VI.22, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 18672-18674; Sozomen, Church History VIII.1, lines 42622-42626",
+          "note": "Sozomen tells it too, with the scriptural texts and adds his own judgment that Sisinnius lived prudently but indulged in luxury (lines 42608-42610)."
+        },
+        {
+          "when": "about 400",
+          "text": "When Leontius, bishop of Ancyra in Galatia, who had taken a church from the Novatians, was at Constantinople, Sisinnius went to ask for it back. Leontius said the Novatians ought to have no churches, since they take away repentance and shut out God's mercy. Sisinnius answered that no one repents more heartily than he does, and when asked why, said it was for coming to see Leontius.",
+          "reference": "Socrates, Church History VI.22, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 18692-18701; Sozomen, Church History VIII.1, lines 42633-42636",
+          "note": "Sozomen tells it with the same words."
+        },
+        {
+          "when": "about 400",
+          "text": "Socrates writes that John told Sisinnius the city cannot have two bishops, and that Sisinnius answered that it does not.",
+          "reference": "Socrates, Church History VI.22, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 18701-18717"
+        },
+        {
+          "when": "in Chrysostom's time",
+          "text": "Sozomen writes that Sisinnius saw in his sleep a man of striking beauty and stature near the altar of the church the Novatians had built in honor of Stephen the first martyr, who said he had searched the whole city and found but one good man, Eutropius.",
+          "reference": "Sozomen, Church History VIII.24, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 44169-44174",
+          "note": "A dream, told in Sozomen's voice."
+        },
+        {
+          "when": "under Arcadius",
+          "text": "Sozomen writes that most of the Novatians stayed in quiet possession of their churches and were not troubled by the penalties or laws made against other heretics, because they held that the three Persons of the Trinity are of the same substance.",
+          "reference": "Sozomen, Church History VIII.1, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 42587-42592"
+        },
+        {
+          "when": "under bishop Sisinnius",
+          "text": "Socrates writes that the presbyter Sabbatius, formerly a Jew, who held separate meetings at Xerolophus apart from his bishop Sisinnius, read out the Gospel passage on the Passover with words added that were never written: cursed be he who keeps the Passover outside the days of unleavened bread. The simpler Novatian laity, deceived by this device, flocked to him.",
+          "reference": "Socrates, Church History VII.5, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 18975-19006",
+          "note": "Socrates's account of a division among the Novatians over Easter; he says Sabbatius made the Jewish Passover his pretext."
+        }
+      ]
+    },
+    {
+      "when": "About 407 to 433",
+      "headline": "Chrysanthus and Paul lead the Novatians of Constantinople, while bishops elsewhere take their churches and emperors limit them",
+      "lines": [
+        {
+          "when": "about 407, in the seventh consulate of Honorius",
+          "text": "Socrates writes that Sisinnius, bishop of the Novatians, died, and Chrysanthus was ordained in his place.",
+          "reference": "Socrates, Church History VII.6, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 19081-19083; the year is a conversion from the seventh consulate of Honorius and the second of Theodosius, which the editor's note gives as 407"
+        },
+        {
+          "when": "about 407",
+          "text": "Socrates writes that Chrysanthus was made bishop of the Novatians against his will, and that the people, disgusted with his obstinacy, tracked him down in Bithynia and brought him back by force and gave him the bishopric.",
+          "reference": "Socrates, Church History VII.12, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 19340-19362"
+        },
+        {
+          "when": "about 407 to 419",
+          "text": "Socrates writes that Chrysanthus was the first to give gold to the poor out of his own property, and that he would take nothing from the churches but two loaves of the consecrated bread every Lord's day.",
+          "reference": "Socrates, Church History VII.12, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 19364-19374"
+        },
+        {
+          "when": "fifth century",
+          "text": "Socrates writes that Chrysanthus won over Ablabius, the foremost orator of his day, from the school of Troilus, and ordained him presbyter; his sermons were in circulation. Ablabius was later made bishop of the Novatians at Nicaea, where he also taught rhetoric.",
+          "reference": "Socrates, Church History VII.12, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 19375-19380",
+          "note": "Ablabius's sermons are not held."
+        },
+        {
+          "when": "about 412, soon after Cyril became bishop",
+          "text": "Socrates writes that Cyril, bishop of Alexandria, shut up the churches of the Novatians there at once, took all their consecrated vessels and ornaments, and stripped their bishop Theopemptus of all he had.",
+          "reference": "Socrates, Church History VII.7, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 19119-19122"
+        },
+        {
+          "when": "under Innocent, bishop of Rome",
+          "text": "Socrates writes of Innocent that he was the first persecutor of the Novatians at Rome, and took away many of their churches.",
+          "reference": "Socrates, Church History VII.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 19227-19228"
+        },
+        {
+          "when": "under Celestine, bishop of Rome",
+          "text": "Socrates writes that Celestine took away the churches of the Novatians at Rome too, and forced their bishop Rusticula to hold meetings in secret in private houses. Until then, he says, the Novatians had flourished greatly in Rome, with many churches and large congregations.",
+          "reference": "Socrates, Church History VII.11, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 19290-19294"
+        },
+        {
+          "when": "fifth century, date unknown",
+          "text": "Socrates writes that the bishops of Constantinople kept free of this conduct: besides tolerating the Novatians and letting them hold their assemblies within the city, they treated them with every mark of Christian regard.",
+          "reference": "Socrates, Church History VII.11, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 19301-19308"
+        },
+        {
+          "when": "413, 21 March",
+          "text": "An imperial law, given at Constantinople, deals with men who have left the Novatian body and wish to be called Protopaschites. It rules that if the Novatians keep Easter on a day other than that of the orthodox bishops, those who began that gathering are to suffer deportation and confiscation.",
+          "reference": "Theodosian Code, law of 413, cic/texts/codex-theodosianus_latinlibrary.txt line 7299",
+          "note": "The date is the Code's own, in the consulship of Lucius."
+        },
+        {
+          "when": "423, 9 April",
+          "text": "An imperial law, given at Constantinople, rules that the Novatians and Sabbatians, with other heretics, are denied everything that earlier general laws forbade them.",
+          "reference": "Theodosian Code XVI.5.59, cic/texts/codex-theodosianus_latinlibrary.txt line 7246",
+          "note": "The date is the Code's own, in the consulship of Asclepiodotus and Marinianus."
+        },
+        {
+          "when": "428, 30 May",
+          "text": "An imperial law rules that the Novatians and Sabbatians are denied all freedom to make any innovation they might try.",
+          "reference": "Theodosian Code XVI.5.65, cic/texts/codex-theodosianus_latinlibrary.txt line 7262",
+          "note": "The date is the Code's own. The law forbids other heretics to hold churches in any city; the Novatians are named apart."
+        },
+        {
+          "when": "under bishop Atticus, in the 400s",
+          "text": "Socrates writes that when some said the Novatians ought not to be allowed to hold assemblies within the cities, Atticus, bishop of Constantinople, answered that they had suffered with the catholics in the persecution under Constantius and Valens, and that they are witnesses to the creed, for although they separated from the church long ago, they have never brought in any innovation about the faith.",
+          "reference": "Socrates, Church History VII.25, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 20303-20311"
+        },
+        {
+          "when": "under bishop Atticus",
+          "text": "Socrates writes that at Nicaea Atticus met the aged Asclepiades, bishop of the Novatians, and learned he had been a bishop fifty years. Atticus said he approved of Novatus for refusing communion to those who had sacrificed, but could not praise the Novatians for shutting out laymen for trivial faults.",
+          "reference": "Socrates, Church History VII.25, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 20311-20329"
+        },
+        {
+          "when": "under bishop Atticus",
+          "text": "Asclepiades answered that the Scriptures name many sins unto death besides sacrificing to idols; for those, he said, even Atticus's church shut out only clergy, while the Novatians shut out laymen too, leaving the power of pardon to God alone.",
+          "reference": "Socrates, Church History VII.25, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 20329-20337",
+          "note": "Asclepiades's own words, as Socrates gives them."
+        },
+        {
+          "when": "under bishop Nestorius",
+          "text": "Socrates writes that Nestorius, bishop of Constantinople, was moved to jealousy because Paul, the Novatian bishop, was respected everywhere for his piety, but the emperor checked his anger.",
+          "reference": "Socrates, Church History VII.29, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 20599-20601"
+        },
+        {
+          "when": "about 433, 17 August, in the fourteenth consulate of Theodosius",
+          "text": "Socrates writes that when Paul saw the Pelargus church in danger he ran to the altar and prayed for the church and its contents. The church was left unharmed by the fire, and since then, Socrates says, the Novatians have held a thanksgiving to God each year on 17 August.",
+          "reference": "Socrates, Church History VII.39, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 21243-21261; the year is a conversion from the fourteenth consulate of Theodosius II",
+          "note": "A wonder, told in Socrates's voice."
+        },
+        {
+          "when": "under bishop Paul",
+          "text": "Socrates writes that Paul founded a monastery of religious men and lived much as the monks of the desert do. He was solicitous for the poor, visited those in prison without tiring, and pleaded with the judges for many criminals.",
+          "reference": "Socrates, Church History VII.17, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 19640-19653"
+        },
+        {
+          "when": "under bishop Paul",
+          "text": "Socrates writes that a Jewish man who had gained money by being baptized by several Christian sects came to Paul, bishop of the Novatians, and asked for baptism. Paul told him he could not perform the rite until he had been instructed in the basics of the faith and given himself to fasting and prayer for many days. Pressed by the man, Paul then prepared the baptism, and, Socrates says, an invisible power of God made the water in the font suddenly vanish.",
+          "reference": "Socrates, Church History VII.17, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 19671-19685",
+          "note": "A wonder, told in Socrates's voice."
+        }
+      ]
+    },
+    {
+      "when": "About 438",
+      "headline": "Paul dies, and all the sects follow his body",
+      "witness": "Socrates of Constantinople",
+      "lines": [
+        {
+          "when": "21 July, in the sixteenth consulate of Theodosius, so 438",
+          "text": "Socrates writes that Paul, bishop of the Novatians, died, and that all the sects followed his body to the grave, singing psalms. Before he died, he named Marcian, a presbyter he had trained, to follow him.",
+          "reference": "Socrates, Church History VII.46, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 21490-21535; the consulate, lines 21469-21471, 21491-21492; the year is a conversion from the consulate"
+        },
+        {
+          "when": "about 438",
+          "text": "Paul told the people to give their attention, while he was alive, to the choice of a bishop to preside over them, so that the peace of their churches might not be disturbed after.",
+          "reference": "Socrates, Church History VII.46, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 21510-21513"
+        },
+        {
+          "when": "about 438",
+          "text": "Socrates writes that Paul wrote the name of Marcian on a paper without telling those present what he had written, sealed it, and had the chief presbyters seal it. He gave it to Marcus, a Novatian bishop in Scythia who was then staying at Constantinople.",
+          "reference": "Socrates, Church History VII.46, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 21526-21528"
+        }
+      ]
+    },
+    {
+      "when": "5th century",
+      "headline": "Writers of the fifth century tell of Novatian churches in their own day, and Leo of Rome receives a Novatian bishop and his people",
+      "lines": [
+        {
+          "when": "in Socrates's own day",
+          "text": "Socrates writes that the strict discipline of the Novatian church is kept to his own day in Phrygia and Paphlagonia.",
+          "reference": "Socrates, Church History IV.28, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 14059-14061"
+        },
+        {
+          "when": "in Socrates's own day",
+          "text": "Socrates writes that the Phrygians seem more temperate than other nations, and that the Paphlagonians and Phrygians are prone to neither of the vices he names, and hold the sports of the circus and the theater in little esteem. It seems to him, he says, that for this reason these peoples readily accepted the letters Novatus wrote.",
+          "reference": "Socrates, Church History IV.28, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 14109-14118",
+          "note": "Socrates's own guess: he says it seems to him."
+        },
+        {
+          "when": "in Socrates's own day",
+          "text": "Socrates writes that the Novatians at Constantinople, like the people of Greece, Jerusalem and Thessaly, go to prayers as soon as the candles are lit, and that the Novatians of the Hellespont do not pray altogether in the same manner as those of Constantinople.",
+          "reference": "Socrates, Church History V.22, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 16489-16496"
+        },
+        {
+          "when": "in Socrates's own day",
+          "text": "Socrates writes that at Caesarea in Cappadocia they exclude from communion those who have sinned after baptism, as the Novatians do, and that the Novatians in Phrygia do not admit those who have twice married.",
+          "reference": "Socrates, Church History V.22, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 16521-16525"
+        },
+        {
+          "when": "date unknown",
+          "text": "Socrates writes that when the catholic bishops added the office of the presbyter of penitence, before whom those who had sinned after baptism confessed, the Novatians would never admit it. The Homoousians, he says, have now given the office up too, and Sozomen adds that the custom of penance never gained ground among the Novatians.",
+          "reference": "Socrates, Church History V.19, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 15886-15914; Sozomen, Church History VII.16, lines 41450-41452",
+          "note": "Socrates says the bishops added the office when the Novatians separated from the church over those who had lapsed under Decius. He names no city."
+        },
+        {
+          "when": "in Socrates's own day",
+          "text": "Socrates writes that the Novatians were divided among themselves over the feast of Easter, in different provinces taking different views on the month and the days.",
+          "reference": "Socrates, Church History V.22, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 16645-16647"
+        },
+        {
+          "when": "in Sozomen's own day",
+          "text": "Sozomen writes that in other nations a bishop serves as priest even over a village, as he has himself seen in Arabia, in Cyprus and among the Novatians and Montanists of Phrygia.",
+          "reference": "Sozomen, Church History VII.19, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 41788-41790"
+        },
+        {
+          "when": "early 5th century",
+          "text": "Augustine writes that those who proudly call themselves by this name, as if for cleanness, refuse second marriages and deny penance, following Novatus, and are also called Novatians.",
+          "reference": "Augustine, On Heresies 38, cic/texts/augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt lines 1725-1729",
+          "note": "The scan reads the name they give themselves as Carmani followed by an asterisk; the name stands in Augustine's list with the mark."
+        },
+        {
+          "when": "early 5th century",
+          "text": "Augustine writes that when one asks the Novatians, they confess that Jesus Christ came in the flesh.",
+          "reference": "Augustine, Homilies on the First Letter of John 6, cic/texts/augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt lines 50396-50398"
+        },
+        {
+          "when": "5th century",
+          "text": "Theodoret writes that Novatus's successors added further teachings: they drive from the sacred mysteries those who have married a second time, bar the word of repentance from their gatherings entirely, and do not offer the holy chrism to those they baptize.",
+          "reference": "Theodoret, Compendium of Heretical Fables III.5, Greek, cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt lines 32567-32573; Migne's Latin column, a modern translation, lines 32527-32533",
+          "note": "Theodoret wrote at Cyrrhus in the fifth century; the scan's stray marks in the Greek are left out of this reading."
+        },
+        {
+          "when": "5th century, date unknown",
+          "text": "A canon printed as the seventh of the council of Constantinople says that Arians, Macedonians, Sabbatians, Novatians, who call themselves Cathari or Aristori, Quartodecimans and Apollinarians are received when they give a written renunciation and anathematize every heresy. They are then sealed, anointed with holy oil on the forehead, eyes, nostrils, mouth and ears.",
+          "reference": "Canons of Constantinople, canon 7, cic/texts/npnf214_seven-ecumenical-councils.xml lines 14977-14988",
+          "note": "Printed among the canons of the council of 381, but missing from the old Latin versions of the canons. Its date is not known; it sits here as the notes of the printed volume place it (lines 14946-14947, 14965-14971)."
+        },
+        {
+          "when": "in the time of Leo of Rome, 5th century",
+          "text": "Leo, bishop of Rome, writes to the bishops of Mauretania Caesariensis that Donatus of Salacia, who has been converted from the Novatians with his people, is to preside over the Lord's flock, on condition that he sends Leo a certificate of his faith in which he condemns the error of the Novatian teaching and openly confesses the catholic truth.",
+          "reference": "Leo, Letter 12.6, cic/texts/npnf212_leo-great-gregory-great.xml lines 2684-2694",
+          "note": "The last held notice of a Novatian bishop and his people. No held old source says how long they lasted."
+        }
+      ]
+    }
+  ],
+  "uncertain": [
+    "Novatus or Novatian. Eusebius and Socrates call the leader at Rome Novatus. Cyprian and Jerome call him Novatian. Jerome's Chronicle gives two men: Novatus, a presbyter of Cyprian, who came to Rome and joined Novatian and the confessors to himself. In his Lives of Illustrious Men Jerome makes the Novatus of Carthage the author of the teaching. Cyprian says Novatus, who had made a deacon against the church at Carthage, made a bishop at Rome. The Chronographer of 354 and the Book of the Popes say Novatus came from Africa, ordained Novatian outside the church, and ordained Nicostratus in Africa.",
+    "How he was made bishop. Only Cornelius, his rival, tells of three country bishops brought to Rome and forced, at the tenth hour, to lay hands on him. Cyprian says he was made bishop by bribery, by the hands of deserters. Socrates says bishops who shared his views raised him to the office. The Roman list and the Book of the Popes say Novatus ordained him. Novatian's own account of it is not held.",
+    "Why he broke from Cornelius. Cornelius says Novatian had long wanted the bishopric and hid it, and had bound himself by oaths never to seek it. Ambrose says he made the schism through grief at the loss of the bishop's office. Eusebius says Novatian claimed some of the brethren forced him, and Dionysius answers that if he was led on unwillingly he would prove it by withdrawing willingly. Novatian's own account is not held.",
+    "What he taught about the fallen. Eusebius, an opponent, says he held that they had no hope of salvation. Theodoret and an anonymous bishop say the same. Socrates says he wrote that they should be urged to repent, with their pardon left to God. Acesius, as Socrates and Sozomen tell it, said the same of every deadly sin after baptism.",
+    "Which sins they shut out. Ambrose says they held all sins equal, and then reports their own answer, that they forgave the lesser sins and refused only the graver ones. Cyprian sets the Stoic rule of equal sins against them. Asclepiades, as Socrates gives him, says the Scriptures name many sins unto death besides sacrifice, and that they put laymen out for them. Augustine, Epiphanius and Theodoret say they refuse a second marriage, and Socrates says the Novatians of Phrygia do. Gregory of Nazianzus asks of them about young widows, and no other held source says it.",
+    "Trophimus. Cyprian says Novatian's letters charged Cornelius with holding communion with Trophimus and the sacrificers. The letters, he says, claimed Trophimus kept a priest's place; Cyprian says he was received only as a layman. Novatian's letters are not held.",
+    "The name. Eusebius and the council of Nicaea say they called themselves Cathari, the pure. Eusebius says they did so in the pride of their imagination. Ambrose says they call themselves pure. Athanasius says they are named from Novatus, and Augustine says they are also called Novatians.",
+    "Which of Novatian's writings are held. Three are held whole: On the Trinity; On the Jewish Meats, a letter to his people; and the letter of the Roman clergy to Cyprian, whose writer Cyprian names as Novatian. Jerome names On the Passover, On the Sabbath, On Circumcision, On the Priesthood, On Prayer, On Zeal and On Attalus; none is held. Socrates quotes a few lines of his letter to the churches. On the Jewish Meats gives no place or date and does not say he wrote in hiding; On the Trinity gives no date and does not speak of the fallen.",
+    "Of the church after him, the confessors' short letter is held whole, and it was written after they had left him. The words of their bishops, Acesius, Agelius, Marcian, Sisinnius and Asclepiades, are those that Socrates and Sozomen give them.",
+    "Whose On the Trinity was read. Jerome says in his Lives that many wrongly give it to Cyprian. In his Apology he says Rufinus is wrong that it is read at Constantinople under Tertullian's name, and that it passes under Novatian's own.",
+    "Novatian's death. Socrates says he suffered martyrdom under Valerian. No other held witness tells of his death.",
+    "Their faith. Acesius, in Socrates and Sozomen, said the council of Nicaea set down nothing new on the faith, and Sozomen adds that he said he agreed with the synod. No held source says he signed the creed. Socrates says Theodosius approved the creed of Agelius, the Novatian bishop, with that of Nectarius. Atticus, in Socrates, said they had brought in no innovation about the faith. Cyprian records that Novatian baptizes with the same creed and knows the same Father, Son and Holy Spirit. Sozomen says they were left in their churches under Arcadius because they held the Three Persons of the same substance.",
+    "Whether they would have united with the catholics. Socrates says the Novatians refused for their ancient precepts. Sozomen says the slander of a few, who claimed an old law forbade it, kept the churches apart.",
+    "Who pulled down the church at Cyzicus. Socrates names Eleusius in one place and Euzoius in another. Sozomen names Eleusius. All three say Julian ordered it rebuilt.",
+    "When Agelius's time as bishop began. Socrates says from Constantine's reign and counts forty years to the sixth year of Theodosius. Sozomen says from Constantius's.",
+    "The synod at Angarum. Socrates names the place Angarum and gives its canon: a difference over the feast is no sufficient reason for separation. Sozomen names it Sangarus, says each person was left free to keep the feast by his own judgment, and gives Sabbatius's oath as Socrates does.",
+    "Whether Rome's Novatians kept Easter with the Jewish date. Socrates says Novatian made no change in the Western practice, and the canon at Angarum says they never followed the Jewish date. Sozomen says the Novatians themselves hold that the founder and his first disciples did not follow the Jewish custom.",
+    "How the elder of penitence began. Socrates says the catholic bishops added the office when the Novatians separated, and names no city.",
+    "Nicostratus. Cornelius says only that Nicostratus and others have already come to Africa. The Roman list and the Book of the Popes say Novatus ordained him in Africa. No held source says he went there with Novatian's party.",
+    "Charges only an opponent makes. Cornelius says Novatian made those who took communion from him swear never to return to Cornelius. Cyprian says they tried to tell the tares from the wheat. An anonymous bishop says Novatian once taught that such crimes could be wiped away, and that Novatian said he and his friends were gold, and that they call the church wood, hay and stubble. No other held source makes these charges.",
+    "Why Phrygia and Paphlagonia. Socrates guesses, and says so, that the temperate habits of those peoples made them ready to accept Novatus's letters. No other held source gives a cause.",
+    "Wonders and a dream. Socrates tells that Eutychian worked miracles, that the water of a font vanished before an unprepared man, and that the fire left the church at Pelargus unharmed. Sozomen tells of Eutychianus's cures and of a dream of Sisinnius. Each is told in the witness's own voice.",
+    "How long they lasted. No held old source says. The last held notice is Leo of Rome's letter receiving Donatus of Salacia and his people in Mauretania, which falls after Paul's death about 438."
+  ],
+  "quotationOriginals": [
+    {
+      "modern": "Let them knock at the doors, but not break them down. Let them come to the threshold of the church, but not leap over it.",
+      "printed": "pulsent sane fores, sed non utique confringant. adeant ad limen ecclesiae, sed non utique transiliant.",
+      "work": "The Roman clergy to Cyprian, Letter 30, ed. Hartel",
+      "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+      "lines": "4222-4223",
+      "secondReading": "minor",
+      "englishPrinted": "Let them indeed knock at the doors, but assuredly let them not break them down; let them present themselves at the threshold of the church, but certainly let them not leap over it",
+      "englishFile": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "englishLines": "31758-31761"
+    },
+    {
+      "modern": "He keeps the church unspoiled and unharmed, holy in lasting purity and truth.",
+      "printed": "ecclesiam incorruptam et inuiolatam perpetuae uirginitatis et ueritatis sanctitate custodit.",
+      "work": "Novatian, On the Trinity 29, ed. Fausset",
+      "file": "cic/texts/novatian_de-trinitate-lat_fausset1909.txt",
+      "lines": "11708-11709",
+      "uncertain": "The Latin breaks uirginitatis across two lines of the scan, with a hyphen, and is given whole here. The subject, the Holy Spirit, is named earlier in the chapter.",
+      "secondReading": "minor",
+      "englishPrinted": "keeps the Church uncorrupt and inviolate, in the sanctity of a perpetual virginity and truth.",
+      "englishFile": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "englishLines": "63407-63409"
+    },
+    {
+      "modern": "The council has laid down nothing new, my emperor. This is how I received it from the start, from the apostles' time: both the statement of the faith and the time of Easter.",
+      "printed": "οὐδὲν καινὸν, ἔφη, ὦ βασιλεῦ, ἡ σύνο- ς δος ὥρισεν. οὕτω γὰρ ἄνωθεν καὶ ἐξ ἀρχῆς ἐκ τῶν 2 ^ , / s Ν L4 ^ ἀποστολικῶν χρόνων παρείληφα καὶ τὸν ὅρον τῆς πίστεως καὶ τὸν χρόνον τῆς τοῦ Πάσχα ἑορτῆς.",
+      "work": "Acesius at Nicaea, in Socrates, Church History I.10, ed. Hussey",
+      "file": "cic/texts/socrates_historia-ecclesiastica-tomus1-grc-lat_hussey1853.txt",
+      "lines": "9868-9872",
+      "uncertain": "Spelled as the scan of Hussey's print reads. The stray ς after σύνο- belongs to the next line, and a line of stray marks, 2 ^ , / s Ν L4 ^, falls between ἐκ τῶν and ἀποστολικῶν.",
+      "secondReading": "minor",
+      "englishPrinted": "The Synod has determined nothing new, my prince: for thus heretofore, even from the beginning, from the times of the apostles, I traditionally received the definition of the faith, and the time of the celebration of Easter.",
+      "englishFile": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+      "englishLines": "3694-3697"
+    },
+    {
+      "modern": "Set up a ladder, Acesius, and climb up to heaven alone.",
+      "printed": "θὲς ὦ ᾿Ακέσιε κλίμακα, καὶ μόνος ἀνάβηθι εἰς τὸν οὐρανόν",
+      "work": "Constantine to Acesius, in Socrates, Church History I.10, ed. Hussey",
+      "file": "cic/texts/socrates_historia-ecclesiastica-tomus1-grc-lat_hussey1853.txt",
+      "lines": "9912-9913",
+      "uncertain": "Spelled as Hussey's print has it. The scan sets a footnote mark after Ακέσιε, a stray ao after τὸν and a stray φ before οὐρανόν; none belongs to the text.",
+      "secondReading": "same",
+      "englishPrinted": "Place a ladder, Acesius, and climb alone into heaven.",
+      "englishFile": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+      "englishLines": "3720-3721"
+    },
+    {
+      "modern": "A disagreement over the feast is no good reason to split the church.",
+      "printed": "μὴ ἀξιόλογον εἶναι αἰτίαν πρὸς χωρισμὸν τῆς ἐκκλησίας τὴν διαφωνίαν τῆς ἑορτῆς",
+      "work": "The canon of the Novatian synod at Angarum, in Socrates, Church History V.21, ed. Hussey",
+      "file": "cic/texts/socrates_historia-ecclesiastica-tomus2-grc-lat_hussey1853.txt",
+      "lines": "8685-8686",
+      "secondReading": "minor",
+      "englishPrinted": "a disagreement on such a point was not a sufficient reason for separation from the church",
+      "englishFile": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+      "englishLines": "16100-16102"
+    }
+  ],
+  "modernWorks": [
+    {
+      "title": "Vox Populi: Popular Opinion and Violence in the Religious Controversies of the Fifth Century",
+      "author": "T. E. Gregory",
+      "year": "1979",
+      "publisher": "Ohio State University Press",
+      "note": "A study of religious violence and dissident congregations in Asia Minor."
+    }
+  ]
+}

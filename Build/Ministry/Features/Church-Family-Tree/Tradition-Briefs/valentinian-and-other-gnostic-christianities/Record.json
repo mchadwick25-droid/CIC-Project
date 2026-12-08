@@ -1,0 +1,86 @@
+{
+  "kind": "tradition",
+  "parts": 3,
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "OPEN"
+    },
+    {
+      "stage": "outside",
+      "result": "MARK"
+    }
+  ],
+  "outcome": "released",
+  "usage": {
+    "research": 253748,
+    "research-check": 196087,
+    "research-mend": 224368,
+    "author": 1112385,
+    "seat-seeker": 150851,
+    "seat-skeptic": 233940,
+    "claims-check": 101880,
+    "seats": 519628,
+    "source-check": 203649,
+    "seat-pastor": 81935,
+    "recheck": 142618,
+    "ai-skeptic": 79336,
+    "outside-mend": 244911,
+    "outside-check": 106893,
+    "apply-choice": 43173,
+    "card": 319740,
+    "card-check": 194488,
+    "batch-mend": 140190,
+    "batch-check": 170929,
+    "batch-apply": 207412,
+    "batch-check-2": 165218,
+    "card-sync": 172440,
+    "card-check-2": 130436,
+    "seam-mend": 113237,
+    "check": 284342,
+    "release": 49512
+  },
+  "reported": {
+    "research": 253748,
+    "research-check": 196087,
+    "research-mend": 224368,
+    "author": 109755,
+    "seat-seeker": 75703,
+    "seat-skeptic": 82672,
+    "claims-check": 101880,
+    "seats": 519628,
+    "source-check": 203649,
+    "seat-pastor": 81935,
+    "recheck": 142618,
+    "ai-skeptic": 79336,
+    "outside-mend": 244911,
+    "outside-check": 106893,
+    "apply-choice": 43173,
+    "card": 319740,
+    "card-check": 194488,
+    "batch-mend": 140190,
+    "batch-check": 170929,
+    "batch-apply": 207412,
+    "batch-check-2": 165218,
+    "card-sync": 172440,
+    "card-check-2": 130436,
+    "seam-mend": 113237,
+    "check": 87218,
+    "release": 49512
+  },
+  "settled": [
+    "outside"
+  ]
+}

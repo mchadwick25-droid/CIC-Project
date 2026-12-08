@@ -1105,6 +1105,13 @@
    "scan": "Cliristus",
    "reads": "Christus",
    "kind": "OCR misread"
+  },
+  {
+   "file": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+   "lines": "3855",
+   "scan": "oí",
+   "reads": "οἱ",
+   "kind": "OCR misread"
   }
  ]
 }

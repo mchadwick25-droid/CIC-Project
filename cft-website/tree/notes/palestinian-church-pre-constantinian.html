@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Church of Roman Palestine before Constantine: sources and notes</title>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --parchment:#F6F6F2; --vellum:#FFFFFF;
+  --ink:#2A2521; --ink-faded:#6C6257; --madder:#A13E2B; --madder-deep:#7E2F20;
+  --tyrian:#6B3FA0; --graphite:#8A837C; --rule:rgba(241,233,221,.16);
+  --ground:#17130F; --surface:#1E1913;
+  --text:#F1E9DD; --muted:#B8AEA1;
+  --action:#CFA55C; --action-hover:#E3C27F;
+  --control:#A39B92;
+  --link-grow:#86cf9c; --link-influence:#c79a5e; --link-conflict:#f06a64; --link-contact:#a39a8c;
+  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#CFA55C;
+  --serif:'Alegreya','Iowan Old Style',Georgia,serif;
+  --sans:'Alegreya Sans','Trebuchet MS',system-ui,sans-serif;
+  --wide:64rem; --col:44rem; --measure:38rem;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--text);font-family:var(--serif);font-size:1.0625rem;line-height:1.65}
+a{color:var(--action);text-decoration-thickness:1px;text-underline-offset:.16em}
+a:hover{color:var(--action-hover)}
+:focus-visible{outline:2px solid var(--action);outline-offset:3px;border-radius:2px}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:2rem;margin-bottom:1rem}
+h2{font-size:1.4rem;margin:1.5rem 0 .75rem}
+h3{font-size:1.1rem;margin:1rem 0 .5rem}
+p{margin:0 0 1rem}
+ul{padding-left:1.5rem}
+li{margin-bottom:.5rem}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:absolute;left:-999px;top:auto;background:var(--ink);color:var(--parchment);padding:.6rem 1rem;z-index:100;font-family:var(--sans)}
+.skip-link:focus{position:fixed;left:1rem;top:1rem}
+.eyebrow{font-family:var(--sans);font-size:.8125rem;letter-spacing:.13em;text-transform:uppercase;color:var(--action);font-weight:600;margin:0 0 .6rem}
+.site-header{background:var(--surface);border-bottom:1px solid var(--rule)}
+.site-header .row{max-width:var(--wide);margin:0 auto;padding:.6rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.wordmark{font-family:var(--serif);font-weight:700;font-size:1.2rem;letter-spacing:.01em;color:var(--text);text-decoration:none;white-space:nowrap;padding:.5rem 0;display:inline-block}
+.wordmark em{font-style:italic;font-weight:400}
+.page{max-width:var(--col);margin:0 auto;padding:2rem 1.25rem;overflow-wrap:break-word}
+.titleblock{margin-bottom:2rem}
+.ident{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:0 0 .5rem}
+.kind-label{display:inline-block;font-family:var(--sans);font-size:.9rem;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:.1rem .7rem;margin:-.4rem 0 0}
+.lineage-section{margin:1.5rem 0;padding-left:.9rem;border-left:3px solid var(--link-contact)}
+.lineage-section.link-grow{border-left-color:var(--link-grow)}.lineage-section.link-grow h3{color:var(--link-grow)}
+.lineage-section.link-influence{border-left-color:var(--link-influence)}.lineage-section.link-influence h3{color:var(--link-influence)}
+.lineage-section.link-conflict{border-left-color:var(--link-conflict)}.lineage-section.link-conflict h3{color:var(--link-conflict)}
+.lineage-section.link-contact h3{color:var(--link-contact)}
+.lineage-list{list-style:none;padding:0}
+.lineage-section h4{font-size:1.05rem;margin:.2rem 0 .4rem}
+.lineage-section.link-influence h4{color:var(--link-influence)}.lineage-section.link-conflict h4{color:var(--link-conflict)}.lineage-section.link-contact h4{color:var(--link-contact)}.lineage-section.link-grow h4{color:var(--link-grow)}
+.lineage-rest-heading{margin:2rem 0 .2rem}
+.lineage-kind{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);margin-right:.2rem}
+.lineage-none{color:var(--muted);font-style:italic}
+.lineage-strip{display:flex;flex-wrap:wrap;gap:.3rem .7rem;align-items:baseline;font-family:var(--sans);font-size:.95rem;background:var(--surface);border-radius:4px;padding:.55rem .8rem;margin:1rem 0 0}
+.lineage-arrow{color:var(--muted)}
+.lineage-list li{margin:0 0 .5rem;padding:0}
+.lineage-list a{color:var(--action)}
+.confidence-note{font-style:italic;color:var(--muted);font-size:.95rem}
+.lineage-major{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;font-weight:600;color:var(--action);white-space:nowrap}
+.lineage-outcome{display:block;font-size:.95rem;margin-top:.2rem}
+.lineage-confidence{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);border:1px solid currentColor;border-radius:3px;padding:0 4px;white-space:nowrap}
+.sources-list{list-style:none;padding:0}
+.sources-list li{margin:0 0 .75rem;padding:0}
+.sources-list a{font-weight:600}
+.source-type{font-family:var(--sans);font-size:.85rem;color:var(--muted)}
+.source-note{font-size:.95rem;color:var(--muted)}
+.quotes-note{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:.6rem 0}
+.quotes-panel{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
+.quotes-panel summary{cursor:pointer;font-family:var(--sans);font-weight:600}
+.narration{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:1.5rem 0}
+.narration audio{display:block;height:2.2rem;max-width:220px;width:220px;flex:0 0 auto}
+.narration-label{flex:1 1 100%;font-family:var(--sans);font-weight:700;margin:0}
+.narration-label span{font-weight:400;color:var(--muted)}
+.action-links{margin:1.5rem 0;padding:1rem;background:var(--surface);border-radius:4px}
+.action-links p{margin:0 0 .8rem;font-family:var(--sans);font-size:.95rem}
+.action-links a{display:inline-block;padding:.6rem 1rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px;margin-right:.5rem;margin-bottom:.5rem}
+.action-links a:hover{background:var(--madder-deep)}
+.door-quiet{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:1.5rem 0}
+.told-within{font-family:var(--sans);font-size:.95rem;margin:.4rem 0 0}
+.people-list{list-style:none;padding:0;margin:0}
+.people-list li{margin:.4rem 0}
+.people-list .ident{display:inline;margin:0 0 0 .4rem}
+.people-note{color:var(--muted)}
+.facts{margin:0 0 1.5rem}
+.short-desc{font-size:1.15rem;line-height:1.55;margin:0 0 1rem}
+.brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
+.read-along{margin:1rem 0}
+.read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
+.brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
+.brief-part-title:first-child{margin-top:.5rem}
+.notes-link{margin:1rem 0}
+.notes-link a{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1px solid var(--rule);border-radius:999px;font-family:var(--sans);font-weight:600;text-decoration:none}
+.tl-all{font-family:var(--sans);font-weight:600;font-size:.95rem;min-height:44px;padding:0 1rem;margin:0 0 .6rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
+details.tl-period{border-bottom:1px solid var(--rule)}
+details.tl-period>summary{cursor:pointer;padding:.6rem 0;min-height:44px;box-sizing:border-box}
+.tl-pw{font-family:var(--sans);font-weight:700;color:var(--action);font-variant-numeric:tabular-nums}
+.tl-wit{font-style:italic;color:var(--muted)}
+ol.tl{list-style:none;padding:0 0 0 1rem;border-left:2px solid var(--rule);margin:.4rem 0 1rem}
+ol.tl li{margin:0 0 .7rem}
+.tl-when{display:block;font-family:var(--sans);font-weight:700;font-size:.9rem}
+.tl-note{display:block;font-size:.88rem;color:var(--muted)}
+.facts dt{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin-top:.7rem}
+.facts dd{margin:.1rem 0 0}
+.part-group{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin:1rem 0 .2rem}
+.verdict{font-family:var(--sans);font-size:.78rem;letter-spacing:.04em;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:0 .5rem;margin-left:.4rem;white-space:nowrap}
+.source-group{font-family:var(--sans);font-weight:600;margin:1rem 0 .3rem}
+.review-status{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
+.site-footer{border-top:1px solid var(--rule);background:var(--surface);font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:3rem;padding:1.5rem 1.25rem}
+.site-footer .row{max-width:var(--wide);margin:0 auto}
+.top-links{border-bottom:1px solid var(--rule)}
+.site-header .top-links .row{flex-wrap:nowrap;justify-content:flex-end;gap:0 1.1rem;padding-top:0;padding-bottom:0;font-family:var(--sans);font-size:.85rem}
+.top-links a,.site-header .top-links button.feedback-toggle{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--action);font:inherit;font-weight:400;text-decoration:none;white-space:nowrap;cursor:pointer}
+@media (max-width:30rem){.site-header .top-links .row{gap:0 .75rem;padding-left:.9rem;padding-right:.9rem;font-size:.8rem}}
+.top-links a:hover,.site-header .top-links button.feedback-toggle:hover,.site-header .top-links button.feedback-toggle[aria-expanded="true"]{color:var(--action-hover);text-decoration:underline}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.6rem}
+.site-footer nav a{display:inline-flex;align-items:center;min-height:44px}
+.site-footer a{color:var(--action)}
+.give{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.give a{display:inline-block;padding:.6rem 1.2rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px}
+.terms{margin:0 0 1rem}
+.terms dt{font-family:var(--sans);font-weight:600;margin-top:.9rem}
+.terms dd{margin:.2rem 0 0}
+.terms svg{display:inline-block;vertical-align:middle;margin-right:.5rem}
+.cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
+.cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
+.notes-back{margin:0 0 1.2rem;font-family:var(--sans);font-size:.95rem}.notes-back a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.notes-scroll{overflow-x:auto;margin:0 0 1rem}.notes-scroll table{border-collapse:collapse;font-family:var(--sans);font-size:.92rem;line-height:1.45;min-width:36rem}.notes-scroll th,.notes-scroll td{border-bottom:1px solid var(--rule);padding:.55rem .7rem .55rem 0;vertical-align:top;text-align:left}.notes-scroll th{font-size:.8rem;font-weight:600;letter-spacing:.03em;color:var(--muted)}main.notes h2{margin-top:2.2rem}
+</style>
+<link rel="stylesheet" href="../../assets/feedback.css">
+<style>
+.feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
+.feedback-card .btn{border-color:#CFA55C}
+.feedback-card .btn.primary{background:#CFA55C;color:#17130F}
+.feedback-card .btn.primary:hover{background:#E3C27F;border-color:#E3C27F}
+.feedback-card .btn.secondary{color:#CFA55C;border-color:#CFA55C}
+.feedback-card .btn.secondary:hover{background:rgba(207,165,92,.12)}
+.feedback-card textarea:focus-visible,.feedback-card input:focus-visible,.feedback-card button:focus-visible{outline:2px solid #CFA55C;outline-offset:2px}
+.page-feedback .pf-like:hover,.page-feedback .pf-report:hover,.page-feedback .pf-like[aria-pressed="true"]{color:#CFA55C}
+.page-feedback button:focus-visible,.page-feedback textarea:focus-visible,.page-feedback input:focus-visible,.page-feedback .pf-chip input:focus-visible + label{outline-color:#CFA55C}
+.page-feedback .pf-chip input:checked + label{border-color:#CFA55C}
+.page-feedback .pf-send{background:#CFA55C;border-color:#CFA55C;color:#17130F}
+.page-feedback .pf-send:hover:not(:disabled){background:#E3C27F;border-color:#E3C27F}
+.page-feedback .pf-cancel{color:#CFA55C;border-color:#CFA55C}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a href="../../" class="skip-link">Skip to the map</a>
+  <nav class="top-links" aria-label="Site"><div class="row">
+    <a href="../../support.html">Help us grow</a>
+    <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
+  </div></nav>
+  <div class="row">
+    <a href="../../" class="wordmark">Church Family Tree</a>
+  </div>
+</header>
+<main class="page notes" id="content">
+<p class="notes-back"><a href="../palestinian-church-pre-constantinian.html">← The Church of Roman Palestine before Constantine</a></p>
+<p class="ident">Sources and notes</p>
+<h1>The Church of Roman Palestine before Constantine</h1>
+<h2>The old sources</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>Work and author, with its source id</th><th>Where and when it was written</th><th>Whose voice</th><th>What the brief takes from it</th></tr><tr><td>The closing words of the bishops of Palestine on the passover (S1)</td><td>Palestine, in the time of Victor of Rome; quoted by Eusebius a century and more later</td><td>their own</td><td>the request to send copies to every church</td></tr><tr><td>Alexander and Theoctistus, letter to Demetrius (S3)</td><td>Palestine, while Origen first stayed at Caesarea</td><td>their own</td><td>their answer on laymen preaching</td></tr><tr><td>Julius Africanus, Letter to Origen about the History of Susanna (S4)</td><td>place and date not stated</td><td>his own</td><td>his doubt about Susanna</td></tr><tr><td>Origen, Letter to Africanus (S7)</td><td>Nicomedia, in his Caesarean years</td><td>his own</td><td>his reply</td></tr><tr><td>Gregory, Oration and Panegyric addressed to Origen (S8)</td><td>Caesarea, after some years in Origen&#x27;s school</td><td>a pupil&#x27;s own</td><td>the school and his leaving</td></tr><tr><td>Pamphilus, Apology for Origen, Book I, in Rufinus&#x27;s Latin (S9)</td><td>Caesarea, from prison in the persecution; the Latin about ninety years later</td><td>Pamphilus&#x27;s own, through Rufinus</td><td>the defense of Origen</td></tr><tr><td>Eusebius, The Martyrs of Palestine (S10)</td><td>Caesarea, soon after 311, by an eyewitness</td><td>their own</td><td>the persecution, name by name</td></tr><tr><td>Eusebius, Church History, on Palestine (S11)</td><td>Caesarea, finished by the 320s</td><td>their own</td><td>the passover synod, Origen&#x27;s years, the persecution, the libraries</td></tr><tr><td>Eusebius, Life of Pamphilus, as Jerome quotes it (S12)</td><td>Caesarea, after 310; the English renders Jerome&#x27;s Latin</td><td>their own, a friend</td><td>Pamphilus&#x27;s lending of books</td></tr><tr><td>Jerome, Lives of Illustrious Men 75 (S14)</td><td>Bethlehem, 392</td><td>later writer</td><td>Pamphilus&#x27;s copies and Jerome&#x27;s own volumes</td></tr><tr><td>Jerome, Letter 34 to Marcella (S15)</td><td>Rome or Bethlehem, 380s</td><td>later writer</td><td>Pamphilus&#x27;s search for Origen&#x27;s books</td></tr><tr><td>Alexander of Jerusalem, letters, as Eusebius quotes them (S2)</td><td>Jerusalem, early third century</td><td>his own</td><td>Narcissus&#x27;s prayer and age</td></tr><tr><td>Photius, Library 118 (S19)</td><td>Constantinople, ninth century</td><td>later writer</td><td>who wrote the Defence of Origen</td></tr><tr><td>Eusebius&#x27;s Chronicle in Jerome&#x27;s Latin (S17)</td><td>Caesarea, early fourth century; Jerome&#x27;s Latin about 380</td><td>later writer, from a near-contemporary&#x27;s tables</td><td>the year of Origen&#x27;s move, set against Eusebius&#x27;s own</td></tr><tr><td>The Passion of Procopius, in Latin (S20)</td><td>Caesarea, soon after 311</td><td>their own, Eusebius&#x27;s longer form</td><td>Procopius&#x27;s life and death</td></tr></table></div></div>
+<h2>The quotes</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>Quote as it stands in the brief</th><th>Whose words, and the work that keeps them</th><th>Rendered from</th></tr><tr><td>&quot;Try to send copies of our letter to every church, so that we give no opening to those who easily lead their own souls astray. We show you that in Alexandria too they keep it on the same day as we do.&quot;</td><td>The bishops of Palestine, in the closing words of their letter on the passover, as Eusebius quotes them in his Church History V.25</td><td>the printed English</td></tr><tr><td>&quot;Wherever people are found who are fit to help the brothers, the holy bishops call on them to speak to the people.&quot;</td><td>Alexander of Jerusalem and Theoctistus of Caesarea, in their letter to Demetrius, as Eusebius quotes it in his Church History VI.19</td><td>Greek</td></tr><tr><td>&quot;I have struck the blow; now you send back the echo. Answer me, and teach me.&quot;</td><td>Julius Africanus, in his Letter to Origen about the History of Susanna</td><td>the printed English</td></tr><tr><td>&quot;The only truth to be received and believed is the one that in nothing goes against what the apostles and the church teach.&quot;</td><td>Pamphilus, in his Apology for Origen, Book I, as Rufinus put it into Latin</td><td>Latin</td></tr></table></div></div>
+<h2>What the sources leave open</h2><ul><li>Eusebius wrote the Martyrs of Palestine in a shorter and a longer form, and the two differ on particular claims. The month the persecution began is April in the shorter form and March in the Church History; both agree on the year and on the time near the feast of the passion.</li><li>Procopius&#x27;s death day is the seventh before the ides of June (7 June) in the shorter form and the seventh of Desius, the Nones of July (7 July), in the Latin of the longer form. The brief says only &quot;summer of 303&quot;, which holds for both.</li><li>Procopius&#x27;s line is quoted in the shorter form as a sentence &quot;which displeased them&quot;; the words of Homer, that it is not good to have many lords, one Lord and one King, are given only in the Latin Passion of Procopius, the longer form, and the brief tells them as Procopius&#x27;s own answer.</li><li>Of the confessors beheaded at the mines of Phaeno, the shorter Martyrs of Palestine counts forty lacking one (thirty-nine), and the Church History says Silvanus died with thirty-nine others. The brief says &quot;about forty&quot; and does not choose.</li><li>Pamphilus was jailed in the fifth year of the persecution, about 307, and the shorter form says he and his companions lay in prison two entire years before the Egyptians came to Caesarea. A February death after two entire years falls about 309 or 310; the brief says about 310, open by a year.</li><li>The brief calls Eusebius a witness, not an eyewitness of every event. He saw the churches torn down, the Scriptures burned and some martyrs, and he lived in Pamphilus&#x27;s house; for other events he is a later reporter, not a witness on the spot.</li><li>The persecution in Palestine ended after eight complete years with a recantation by the rulers (the shorter form, 13.11 and 13.14). That is not the same as the measure of 311 or the later persecution under Maximinus, which these sources do not hold; the brief ends with John and the mines and leaves the end of the persecution to the card.</li><li>The church of Roman Palestine here is the church of Caesarea and its school. The wider Palestinian landscape, the Jewish-Christian currents and Jerusalem&#x27;s own identity as the mother city and a place of pilgrimage belong to other entries; the brief shows Jerusalem only through Narcissus and Alexander.</li><li>Origen&#x27;s move to Caesarea is the tenth year of the emperor Alexander in Eusebius&#x27;s History and the eleventh in Jerome&#x27;s Chronicle.</li><li>Photius, six centuries later, says Pamphilus wrote five of the six books of the Defence of Origen in prison with Eusebius; the Life of Pamphilus as Jerome quotes it says he wrote only letters.</li><li>Eusebius names Theoctistus as the bishop of Caesarea who ordained Origen with Alexander; Photius&#x27;s summary names Theotecnus.</li><li>Only a seventh-century chronicle says Pamphilus taught Eusebius; Eusebius calls him his dearest friend.</li><li>The Latin of the Defence of Origen is Rufinus&#x27;s, and the book has no surviving Greek.</li><li>The three of Origen&#x27;s guesses and the claims about the Jewish elders are Origen&#x27;s own view, given as his guess.</li></ul>
+<h2>Rough dates in the brief</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>The brief says</th><th>Their own reckoning</th><th>How it is reached</th></tr><tr><td>In the time of Victor, bishop of Rome</td><td>from the tenth year of Commodus (Church History V.22)</td><td>Victor&#x27;s accession; the synod itself is not dated</td></tr><tr><td>In the spring of 303</td><td>the nineteenth year of Diocletian, near the feast of the passion</td><td>Widely Accepted; the Martyrs of Palestine and the Church History differ on the month</td></tr><tr><td>In the summer of 303 (Procopius)</td><td>the seventh of Desius in the first year of the persecution</td><td>worked out; the month is Contested</td></tr><tr><td>About 231</td><td>the tenth year of the emperor Alexander</td><td>worked out; the sources differ by a year</td></tr><tr><td>About 310</td><td>the nineteenth of Peritius, February 16, after two entire years in prison</td><td>worked out from the fifth year of the persecution; open by a year</td></tr><tr><td>The next year</td><td>the second year of the persecution</td><td>counted from the spring of 303</td></tr><tr><td>About 307</td><td>the fifth year of the persecution, counted from the spring of 303</td><td>worked out; open by a year</td></tr></table></div></div>
+<h2>Told elsewhere</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>A piece of the record</th><th>Where it is told</th></tr><tr><td>Jerusalem&#x27;s church of the circumcision before Hadrian; the Lord&#x27;s relatives from Nazara and Cochaba</td><td><a href="../ebionite-nazoraean-current.html">Ebionite / Nazoraean Current</a></td></tr><tr><td>Abgar at Edessa, as Africanus has it</td><td><a href="../syriac-edessa-nisibis.html">Syriac Christianity (Edessa/Nisibis)</a></td></tr><tr><td>Origen&#x27;s life: the ordination quarrel, his move, his writing, his suffering and death, his guess on the Jewish elders, the places he visited</td><td><a href="../origen.html">Origen</a></td></tr><tr><td>Pamphilus&#x27;s own life, his school, his books and what later writers say of him</td><td><a href="../pamphilus-of-caesarea.html">Pamphilus of Caesarea</a></td></tr><tr><td>Eusebius&#x27;s own history and what he made of Palestine&#x27;s past</td><td><a href="../eusebius-of-caesarea.html">Eusebius of Caesarea</a></td></tr><tr><td>The library&#x27;s later fortunes and Jerome&#x27;s use of Origen&#x27;s translations</td><td><a href="../hieronymian-ascetic-literary.html">Hieronymian Ascetic-Literary Christianity</a></td></tr><tr><td>The chair of James at Jerusalem</td><td><a href="../jerusalem-liturgical-pilgrimage-christianity.html">Jerusalem Liturgical-Pilgrimage Christianity</a></td></tr><tr><td>The statue at Paneas</td><td><a href="../sozomen.html">Sozomen</a></td></tr><tr><td>The passover quarrel with Rome and Asia</td><td><a href="../irenaeus-of-lyon.html">Irenaeus of Lyon</a>; <a href="../cyprian-of-carthage.html">Cyprian of Carthage</a></td></tr><tr><td>Ties with Antioch, Alexandria and the Novatian synod</td><td><a href="../antiochene-church-third-century.html">The Church of Antioch in the Third Century</a>; <a href="../alexandria-catechetical.html">Alexandrian Catechetical / Christian-Platonist Tradition</a>; <a href="../novatianism.html">Novatianism (the Katharoi)</a></td></tr><tr><td>Gregory&#x27;s classes and the other pupils at Caesarea</td><td><a href="../anatolian-church-third-century.html">The Anatolian Church in the Third Century</a></td></tr></table></div></div>
+</main>
+<footer class="site-footer">
+  <div class="row">
+    <p>&copy; 2026 Faithways Studio, Inc. &middot; <a href="../../license.html">License</a>. From the team behind <a href="https://churchinconversation.com/">Church in Conversation</a>.</p>
+    <nav aria-label="About the tree">
+      <a href="../../about.html">About</a>
+      <a href="../../method.html">Method</a>
+      <a href="../../data.html">Data and citation</a>
+      <a href="../../privacy.html">Privacy</a>
+      <a href="../../terms.html">Terms</a>
+      <a href="../../license.html">License</a>
+      <a href="../../support.html">Help us grow</a>
+    </nav>
+  </div>
+</footer>
+<script src="../../assets/feedback.js" defer></script>
+</body>
+</html>

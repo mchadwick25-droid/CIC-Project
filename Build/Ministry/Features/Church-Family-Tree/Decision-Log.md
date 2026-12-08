@@ -8589,3 +8589,107 @@ Every brief passed on its first attempt, and every minute passed the voice check
 **Mark's words.** "i dont want to make a shift, just a slight pressure to not say he wrote so much, we have the sourcenotes", then "what is the update on the small refinement to the engine and he said frequency".
 
 **What changed.** The tradition engine keeps its own copy of the writing rule, so the Kit sentence of the entry above does not reach it. Change order M22 adds the same sentence to `Engine/standard/witness-aloud.md`, after "People who speak and act in the brief are part of it, not citations". `Rulings.md` has the M22 row; `Lock.md` is written under M22; the rulings check, the replay and the engine tests pass. No check counts it and no limit is set.
+
+## 2026-12-08 — Era 1: the batch comparison, its mend, and the Palestine opening (Mark)
+
+**Mark's words.**
+
+- Asking for the review: "i would like one outside opus review that compares the 5 in the batch to the 2 best earlier (sysriac and scattared). just to make sure we maintained the quality in a full batch run through as we did with the individual processes. from the various customer perspectives".
+- On its finding (the batch "slipped, modestly": rigor and restraint held; story and one-hearing clarity fell in Valentinian, Bardaisan and Modalism, and Palestine's part 1 was weak): "Targeted mends first (Recommended)".
+- On the 22 findings the fresh Opus checks of that mend left standing: "Checker's words, all 22 (Recommended)".
+- On Palestine's part 1 opening: "Pamphilus opening (Recommended)".
+
+**What changed.** Each of the five briefs had one author mend at the points the review named, with American spelling and the batch-wide formulas removed. A fresh Opus check heard each changed sentence in context (`Batch-Check.md` in each folder), and a Haiku hand applied the checkers' words. Each `Evidence.md` lists the mend, the check and Mark's choice under "The batch review". Palestine's `Plan.md` opening line, its part 1 title (now "Pamphilus, the letter and the edicts") and `Short-Telling.txt` follow the new opening.
+
+## 2026-12-08 — Valentinian part 3: Epiphanes and Marcus leave the brief (Mark)
+
+**Mark's words.** Shown that part 3 still read as a catalogue after the batch mend, and that Epiphanes (R46) and Marcus (R52) stood in it only because the plan listed them: "Cut Epiphanes and Marcus (Recommended)".
+
+**What changed.** The plan's part 3 drops R46 and R52, which go to the card and notes page; Marcus keeps his waiting-list entry. Julius Cassian stays, so marriage keeps both sides. The author tells the remaining teachers more fully, and a fresh Opus check hears part 3.
+
+## 2026-12-08 — Era 1: every edit by Opus (Mark)
+
+**Mark's words.** "Let's make sure the edits are happening in line with the quality of the original engine, all edits are opus and quality".
+
+**What changed.** The Haiku hands applying the checkers' words were stopped. The two finished (Modalist, Bardaisan) and the three partly done were undone, back to the briefs as the Opus checks heard them. Opus hands now apply the checkers' words, hearing each changed sentence in context, and do Valentinian's part 3 mend. Whether this becomes the engine's standing rule (`steps/` name Haiku for applying choices and Sonnet for the author) is a change order for Mark.
+
+## 2026-12-08 — Valentinian: the part 3 check (Mark)
+
+**Mark's words.** Shown that the fresh Opus check of the new part 3 found it held and no longer a catalogue, with two part 1 findings (Clement given no place; the Epiphanius sentence nested): "Checker's words (Recommended)".
+
+**What changed.** Opus applied both, and Isidore's singular "a brother" in 3.4.2. Evidence.md lists them under "The check of part 3".
+
+## 2026-12-08 — Palestine: Agapius, not Theotecnus (Mark)
+
+**Mark's words.** Shown that part 1 gave Theotecnus the care of the poor that Eusebius (HE VII.32.24) gives his successor Agapius: "Fix it as worded (Recommended)".
+
+**What changed.** 1.7.1 now reads "At Caesarea, Eusebius says, the bishop Agapius, who followed Theotecnus, cared for all the poor with a generous hand." R106's quote now opens with Agapius's succession.
+
+## 2026-12-08 — Era 1: the batch seat (Mark)
+
+**Mark's words.** Shown that the skeptic seat, hearing the five in a row, judged them "one narrator with five subjects" (14 repeated moves, some required by the engine's own standard, and seams in four briefs where an edit lost a credit or pronoun): "Fix seams; repeats to engine (Recommended)".
+
+**What changed.** Opus mends only the seats' seams (repeat 15 in `Tradition-Briefs/Batch-Seat.md`), and a fresh Opus check hears each fix in context before release. The 14 repeated moves go to Mark as engine change orders with the final report.
+
+## 2026-12-08 — Palestine: an Opus author hears it whole (Mark)
+
+**What was found.** `steps/coordinator.md` (C75, "narritives/briefs in opus") runs the author on Opus. This session ran Palestine's author on Sonnet from its plan through its outside mend, Valentinian's outside mend on Sonnet, and the five batch-review mends on Sonnet. All their checks ran on Opus.
+
+**Mark's words.** "Opus author hears it whole (Recommended)".
+
+**What changed.** A fresh Opus author reads the whole Palestine brief against its plan, research and the standard, mends only what falls short, and a fresh Opus check hears each change in context before release.
+
+## 2026-12-08 — Modalism: the seam check (Mark)
+
+**Mark's words.** Shown that the seam fix made Hippolytus seem to deny Praxeas and claimed they were two men, which no row holds: "Checker's words (Recommended)".
+
+**What changed.** 3.1.3 now reads "He says the teaching Cleomenes upheld had been brought to Rome by Epigonus. Tertullian names Praxeas instead." Novatianism, Bardaisan and Valentinian passed the seam check.
+
+## 2026-12-08 — M23: every point of the outside review is acted on (Mark)
+
+**Mark's words.** Asked why the outside review had not caught the batch's slip, and shown that it had flagged the crowding, the abrupt ending and the stock lines, but that the mend marked them "not a finding, no bar": "The external review informs you, the process should have made corrections then". Shown the change order page: "Approve as written (Recommended)".
+
+**What changed.**
+- `Engine/Bar.md`, How findings are given: at the outside review every point is a finding; the author mends it, or holds it wrong and it goes to Mark.
+- `Engine/steps/outside-review.md`: in the mend, every point (the review's, each AI-skeptic row, any still open) is a finding, and only a mend that would make a sentence false or lose a plan row may be disputed; the check hears each mend as a first-time listener and gives its view on each disputed point; each disputed point goes to Mark with both views. The approved wording was tightened to keep the page inside its 400-word limit, with the same meaning.
+- `Engine/checks/build_notes.py`: the fixed request now also asks where a first-time listener would lose the story (too many names, an idea unexplained, a list of witnesses, a stock line, a flat ending), and no longer says to leave out preferred wording.
+- `Rulings.md` has the M23 row; C71, the old outside-review test it replaces, is removed. `Lock.md` is written under M23. The rulings check (131/131), the lock (122 files), the replay and the engine tests (64 passed) pass. It applies from the next batch; released briefs are not reopened.
+
+## 2026-12-08 — M23 revised: every point is evaluated, and mended where it is right
+
+**Mark:** "I would say evaluated and mended, not every comment is right." Asked who has the final word when the author judges a point wrong, he chose "Checker rules; you see splits (Recommended)".
+
+**What changed.**
+- `Engine/Bar.md`: at the outside review, every point is evaluated and mended where it is right; "no bar" is no reason to leave one.
+- `Engine/steps/outside-review.md`: the author mends each point that is right and leaves one it judges wrong under Disputed, with a reason from the record or from how a listener hears it. The Opus check rules on each disputed point: where it agrees, the point stays out; where it sides with the review, the point goes to Mark with the checker's words. "The third and last round of checking" (C76) is kept.
+- `Rulings.md`: the M23 row quotes both rulings; its line is now "Every point is evaluated". `Lock.md` rewritten under M23. Rulings 131/131, lock 122 files, replay and 64 engine tests pass.
+
+## 2026-12-08 — The whole-text listen, and the 33 seams
+
+**Mark:** "Also check the changes fit smoothly in the text, not just the pieces." Then, on the 33 seams the five listens found: "Checker's words, all 33 (Recommended)".
+
+**What was done.** A fresh Opus listener heard each brief part by part, straight through, at every sentence changed today and the ones beside it (`Flow-Check.md` in each folder). Seams: Novatianism 3, Modalism 7, Valentinian 7, Bardaisan 11, Palestine 5. Palestine's include the part 2 reorder the Opus check upheld (`Opus-Author-Check.md`): part 2 now opens on the bishops asking Origen to preach, as Plan.md has it, with "On a first stay", "of Palestine" and "Origen's own city" (R21); and two lines Mark had chosen before, "Long before that," before the bishops' letter, and Agapius "whom he knew" (R106) for "who followed Theotecnus". Opus authors apply all 33; a fresh Opus listener hears each changed part whole again. A whole-text listen after any round of mends goes to the final report as a proposed standing step.
+
+## 2026-12-08 — The re-listen, and closing the loop
+
+**Mark:** "Apply 19, check just those (Recommended)".
+
+The re-listen (`Relisten.md` in each folder) heard every changed part whole again and found 19 smaller stumbles (Novatianism 2, Modalism 3, Bardaisan 5, Valentinian 4, Palestine 5), about half older than today. It upheld the Valentinian author's two points left out (F1, F3). Opus authors apply all 19; a fresh Opus check reads only each changed sentence with the ones beside it and its rows, for truth and fit. Then the release, unless the check finds a real break, which goes to Mark.
+
+## 2026-12-08 — The last check's two breaks
+
+**Mark:** "Checker's words, both (Recommended)".
+
+The narrow last check (`Last-Check.md`) read only the sentences changed in the re-listen round: Modalism, Valentinian and Palestine clean; one break each in Novatianism and Bardaisan. Applied by Opus: Novatianism 2.3.1 "later in that century" is now "late in the fourth century" (after Socrates "of the next century" it was heard as the fifth); Bardaisan 1.5.1 is now "Jerome, writing at Bethlehem in 392, agrees with Eusebius that Bardaisan first followed the teacher Valentinus, then turned against him." (the old clause put Eusebius at Bethlehem). Both checked against their source lines (npnf203 38785, 40139-40141); both scripts pass. All five briefs go to release.
+
+## 2026-12-08 — The map card's list: every recording on the card
+
+**Mark:** "this is fine, but it should not only have the chapters, but all the people and stories (marked as such) wand a verticle scroll bar so this is what appears but you can then scroll down and see every recording on the card as part of the selection"
+
+**Found.** The list inside the map card's player already holds the brief's chapters, then Tradition, People and Stories. But on cards built as worlds (Syriac Edessa/Nisibis and the others in `audio/worlds-tree/`), the documented-story and legacy recordings the card plays elsewhere never reach the list: it looks for stories only in `audio/docstories/`. The list scrolls, but on many screens no scroll bar shows.
+
+**Doing.** The list is filled from every recording the card plays, each under a heading that names its kind, with a visible scroll bar. Tested across every card on the map, phone and desktop. It ships in the same pull request as the five briefs.
+
+## 2026-12-08 — The five briefs' recording approved
+
+**Mark:** "bring me the token count for recording now"; then, on 47,790 characters (Valentinian 9,154; Novatianism 11,112; Palestine 9,898; Modalism 7,801; Bardaisan 9,825; Daniel, the approved settings, one attempt each, each run capped at 25,000): "Approve, record all five (Recommended)".

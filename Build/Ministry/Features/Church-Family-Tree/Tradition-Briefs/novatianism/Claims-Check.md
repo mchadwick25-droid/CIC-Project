@@ -1,0 +1,18 @@
+```
+sentences: 84
+findings: 6
+bars: 1, 6, 17, 22
+```
+
+| Part, paragraph, sentence | The sentence | Bar | Witness or row it rests on | What a listener would wrongly take or hear |
+|---|---|---|---|---|
+| 1, 8, 1 | Few of their own words survive, and most of what is known of their later life comes from Constantinople, where the church historian Socrates heard it from their aged presbyter Auxanon. | 1 | R83, R93, R95; Sources held S4 and S10 say Socrates heard *some* of it from Auxanon, and Sozomen (S11) tells much of the same life | That one old man is the source of most of what is known of their later life. The record holds Socrates's own narration and Sozomen beside what Auxanon told; "heard it" joins them all to one informant. |
+| 1, 5, 4 | "He keeps the church unspoiled and unharmed, holy in lasting purity and truth." | 22 | R65 (S2, On the Trinity); Do not say, row R65: the work gives no date, says nothing of the fallen, and the chapter is about the church in general | Set straight after "the church they had left", and after the name Cathari, "the pure", the line is heard as Novatian's case for his own pure church against the lax one. That is the reading the Do not say row bars. |
+| 3, 1, 3 | Agelius was devout but no debater, so he passed it to his reader, Sisinnius. | 6 | R109 (S10, Socrates's own narration: "eminently pious") | Socrates's praise of Agelius is told as the narrator's own judgment. The act (he passed it to Sisinnius because he was no debater) stands; "devout" is Socrates's word and needs his voice or goes. |
+| 3, 3, 4 | They opened again out of respect for Marcian, one of their presbyters, or elders, a former palace soldier who taught the emperor's daughters grammar. | 17 | craft.md, Nothing machine-made: a later part brings a term in again in fresh words | "presbyter, or elder" is part one's gloss (1, 1, 3) word for word. A phrase of the narrator's used twice. |
+| 2, 2, 2 | A believer who, after baptism, committed what the Scriptures call a sin unto death, one so grave the church could not take the sinner back, was not to share in the sacraments again. | 17 | craft.md, Nothing machine-made; the checker's "phrase used again" line | The gloss repeats part one's "a sin too grave for the church to take back" (1, 2, 3) in nearly the same words. The term may come again; its gloss should be fresh. |
+| 3, 6, 6 | Their ruling was plain: "A disagreement over the feast is no good reason to split the church." | 17 | R119 (S4, the Novatian synod at Angarum) | "Their ruling was plain" is a signpost announcing what the quote shows, and lands as a summing-up line at the close. |
+
+Rulings on the checker's other look lines, none a finding: the patterns of three it lists are the sources' own (the Trinity in R51 and R62-R64; faith, innocence, truth and virtue in R71, which gives four; the twice married and the fallen in R86), or not patterns of three at all. Constantine's question "Then why…" is Sozomen's own (R163), not a question asked only to answer it. No pointer or word about the site appears (bar 29). Every date and span sits within the Dates table or its row (R114 for forty years, R144 for fifty). No Do not say wording is used.
+
+Doubts on the tables, not findings: "tiles, stones and timber" (1, 9, 3) rests on R95, whose quoted lines say only "the materials" with an ellipsis; the source check should confirm the three items are in the elided lines. And the brief's "In Milan … Ambrose … heard them" (2, 3, 1) takes Milan from R52's place column; Ambrose writes to "you Novatians" without placing them, so "heard" may say more than the row holds.
