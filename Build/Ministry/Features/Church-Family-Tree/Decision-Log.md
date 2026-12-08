@@ -8625,3 +8625,11 @@ Every brief passed on its first attempt, and every minute passed the voice check
 **Mark's words.** Shown that the skeptic seat, hearing the five in a row, judged them "one narrator with five subjects" (14 repeated moves, some required by the engine's own standard, and seams in four briefs where an edit lost a credit or pronoun): "Fix seams; repeats to engine (Recommended)".
 
 **What changed.** Opus mends only the seats' seams (repeat 15 in `Tradition-Briefs/Batch-Seat.md`), and a fresh Opus check hears each fix in context before release. The 14 repeated moves go to Mark as engine change orders with the final report.
+
+## 2026-12-08 — Palestine: an Opus author hears it whole (Mark)
+
+**What was found.** `steps/coordinator.md` (C75, "narritives/briefs in opus") runs the author on Opus. This session ran Palestine's author on Sonnet from its plan through its outside mend, Valentinian's outside mend on Sonnet, and the five batch-review mends on Sonnet. All their checks ran on Opus.
+
+**Mark's words.** "Opus author hears it whole (Recommended)".
+
+**What changed.** A fresh Opus author reads the whole Palestine brief against its plan, research and the standard, mends only what falls short, and a fresh Opus check hears each change in context before release.
