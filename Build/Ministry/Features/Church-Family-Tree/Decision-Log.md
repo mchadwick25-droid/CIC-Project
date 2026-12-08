@@ -8619,3 +8619,9 @@ Every brief passed on its first attempt, and every minute passed the voice check
 **Mark's words.** Shown that part 1 gave Theotecnus the care of the poor that Eusebius (HE VII.32.24) gives his successor Agapius: "Fix it as worded (Recommended)".
 
 **What changed.** 1.7.1 now reads "At Caesarea, Eusebius says, the bishop Agapius, who followed Theotecnus, cared for all the poor with a generous hand." R106's quote now opens with Agapius's succession.
+
+## 2026-12-08 — Era 1: the batch seat (Mark)
+
+**Mark's words.** Shown that the skeptic seat, hearing the five in a row, judged them "one narrator with five subjects" (14 repeated moves, some required by the engine's own standard, and seams in four briefs where an edit lost a credit or pronoun): "Fix seams; repeats to engine (Recommended)".
+
+**What changed.** Opus mends only the seats' seams (repeat 15 in `Tradition-Briefs/Batch-Seat.md`), and a fresh Opus check hears each fix in context before release. The 14 repeated moves go to Mark as engine change orders with the final report.
