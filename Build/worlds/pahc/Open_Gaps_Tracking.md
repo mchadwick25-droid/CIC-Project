@@ -941,3 +941,9 @@ The review of the tree's narrator rewrites (`Build/Ministry/Features/Church-Fami
 - `pahc.story.ignatius-guarded-journey` telling: "he pressed the point hard because that unity was still being argued over" and "He believed his coming death gave his words unusual weight." Both give motive and belief as fact; boundary-drawing is Inferential-Thin beyond his addressees, and authority-consolidation is Contested. Tree text: "he pressed the point hard, which suggests that unity was still being argued over", with the belief sentence cut.
 
 Status: OPEN. Owner: this world's record owner (the fix goes in `records/pahc/` and the world rebuild).
+
+### OG-52. The Library map assigns two Athenian writers this world does not reach, 2026-12-08.
+
+`cic/corpus-map/post-apostolic-house-church.yaml` assigns Aristides and Athenagoras, both of Athens, to this world. Doc_01 sets the core regions as Antioch and Syria, Asia Minor, and Rome. The Range Maps pilot (`Build/Ministry/Features/Range-Maps/Decision-Log.md`, entry 11) ruled that a map covers the world's network: the core regions plus the in-window churches its own letters reach, such as Corinth and Philippi. Athens's apologists stand outside that network, so the maps leave them out. The cost is real. Aristides is the one held witness who says plainly that enslaved converts were called brothers "without distinction", and Athenagoras speaks on abortion, exposure and second marriage. Open: whether the corpus map's assignment is wrong for this world, or whether these voices belong to another world's shelf.
+
+Status: OPEN. Owner: Library corpus-map thread.

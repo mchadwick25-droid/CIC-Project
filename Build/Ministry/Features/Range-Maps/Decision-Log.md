@@ -16,3 +16,7 @@ Append-only. Numbers never change.
 10. **Order: calibrate before mapping the rest.** C1 (core belief) and C8 (range under strain) are mapped and checked first, for Mark to judge, before the other five clusters are mapped. This follows the pilot's step 3 ("the checks must agree with your verdicts before we trust them on the rest").
 
 Left open, not blocking the pilot: what the Tree's search covers; whether the V7 reading-card test and the offer assembler continue, fold into this work or stop; and the separate question of live conversations running since 2026-10-11 with no passing admission report (flagged to Mark 2026-12-08).
+
+## 2026-12-08 — Which places a map covers
+
+11. **A map covers the world's network, not only its core regions.** Mark ruled (b). A row may come from the core regions (Antioch and Syria, Asia Minor, Rome, per Doc_01) or from an in-window church the world's own letters reach, such as Corinth and Philippi. Writers outside that network, such as the Athenian apologists Aristides and Athenagoras, are listed in the sweep and set aside, even where the Library map assigns them to the world. That mismatch is logged as pahc OG-52. Raised by the C8 mapper and sharpened by the C8 check, which found the map already used Dionysius of Corinth while setting Athens aside.
