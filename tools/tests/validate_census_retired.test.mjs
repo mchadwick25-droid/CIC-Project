@@ -1,16 +1,27 @@
 // A retired movement with no redirect keeps its address, which serves a retired notice.
 // Run: node --test tools/tests/validate_census_retired.test.mjs
-import { test } from "node:test";
+import { test, afterEach } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, writeFileSync, mkdtempSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdtempSync, mkdirSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
 
+const tempDirs = [];
+function tempDir(prefix) {
+  const dir = mkdtempSync(join(tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+afterEach(() => {
+  for (const dir of tempDirs.splice(0)) rmSync(dir, { recursive: true, force: true });
+});
+
+
 const census = JSON.parse(readFileSync("cic-website/data/world-census.json", "utf8"));
 
 function retiredErrors(pageHtml, record = {}) {
-  const dir = mkdtempSync(join(tmpdir(), "census-retired-"));
+  const dir = tempDir("census-retired-");
   const tree = join(dir, "tree");
   mkdirSync(tree);
   for (const m of census.movements) writeFileSync(join(tree, `${m.id}.html`), census.edges

@@ -1,19 +1,30 @@
 // Listed renderings map to their originals and record their second reading
 // (Decision-Log 2026-11-16, "Renderings made at the point of use and checked twice").
 // Run: node --test tools/tests/validate_census_renderings.test.mjs
-import { test } from "node:test";
+import { test, afterEach } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
+
+const tempDirs = [];
+function tempDir(prefix) {
+  const dir = mkdtempSync(join(tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+afterEach(() => {
+  for (const dir of tempDirs.splice(0)) rmSync(dir, { recursive: true, force: true });
+});
+
 
 const listing = JSON.parse(readFileSync("tools/quote_renderings.json", "utf8"));
 
 function errorsFor(change) {
   const l = structuredClone(listing);
   change(l.renderings[0], l);
-  const dir = mkdtempSync(join(tmpdir(), "census-renderings-"));
+  const dir = tempDir("census-renderings-");
   const path = join(dir, "renderings.json");
   writeFileSync(path, JSON.stringify(l));
   const run = spawnSync("node", ["tools/validate-census.mjs", "--skip-quotes", "--renderings", path, "cic-website/data/world-census.json"], { encoding: "utf8" });

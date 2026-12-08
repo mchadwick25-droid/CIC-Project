@@ -1,18 +1,29 @@
 // Story cards show reader text only: no census or story id, and no builder's note in "How it connects".
 // Run: node --test tools/tests/validate_census_story_text.test.mjs
-import { test } from "node:test";
+import { test, afterEach } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
+
+const tempDirs = [];
+function tempDir(prefix) {
+  const dir = mkdtempSync(join(tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+afterEach(() => {
+  for (const dir of tempDirs.splice(0)) rmSync(dir, { recursive: true, force: true });
+});
+
 
 const censusPath = "cic-website/data/world-census.json";
 const census = JSON.parse(readFileSync(censusPath, "utf8"));
 const stories = census.stories;
 
 function run(list, extraArgs = []) {
-  const dir = mkdtempSync(join(tmpdir(), "census-stories-"));
+  const dir = tempDir("census-stories-");
   const file = join(dir, "world-census.json");
   writeFileSync(file, JSON.stringify({ ...census, stories: list }, null, 1));
   const out = spawnSync("node", ["tools/validate-census.mjs", "--skip-quotes", file, ...extraArgs], { encoding: "utf8" });
@@ -78,7 +89,7 @@ test("a repeated story id fails", () => {
 });
 
 test("a story published in the base census may not disappear", () => {
-  const dir = mkdtempSync(join(tmpdir(), "census-stories-base-"));
+  const dir = tempDir("census-stories-base-");
   const base = join(dir, "base.json");
   writeFileSync(base, JSON.stringify(census));
   const errs = run(stories.slice(1), ["--base", base]);
@@ -87,7 +98,7 @@ test("a story published in the base census may not disappear", () => {
 
 test("the map page's copy must equal the census's", () => {
   const page = readFileSync("cft-website/index.html", "utf8");
-  const dir = mkdtempSync(join(tmpdir(), "census-stories-page-"));
+  const dir = tempDir("census-stories-page-");
   const atlas = join(dir, "index.html");
   const altered = page.replace(stories[0].teaser, stories[0].teaser + " Extra.");
   assert.notEqual(altered, page);

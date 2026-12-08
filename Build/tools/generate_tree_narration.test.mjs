@@ -1,10 +1,21 @@
-import { test } from 'node:test';
+import { test, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
 import path from 'path';
 import fs from 'fs';
 import os from 'os';
 import { levelAndEncode, parseEbur128Summary, LOUDNESS_TARGET_LUFS, MAX_BRIEF_ATTEMPTS, recordWhole, wholeManifestEntry, describeGain, pickAttempt, closestAttempt, reserveChars, CharCapReached, loudnessGain, applyGain, assembleBrief, recordChunk, chunkTextHash, chunkSettingsHash, writeCachedChunk, readCachedChunk, retakeCacheStatus, cacheDirFor, joinsPathFor, loadVoiceReferences, MAX_CHUNK_ATTEMPTS, TRUE_PEAK_CEILING_DBTP, splitParagraphs, chunkParagraphs, chunkRequestsFor, continuityFields, segmentFormatForTier, requireFfmpeg, tailKeepSeconds, equalPowerCrossfade, trimSegment, joinSegments, soundBounds, frameLevelsDb, floatToPcm16, pcm16ToFloat, recordChunked, describeChunks, wordCount, speechSeconds, WORDS_PER_MINUTE, CHUNK_MAX_SECONDS, JOIN_PAUSE_SECONDS, JOIN_LEAD_SECONDS, JOIN_CROSSFADE_SECONDS, SEGMENT_SAMPLE_RATE } from './generate_tree_narration.mjs';
 import { readsAudioTags, parseArgs, requireApprovedRun, requirePaidSettings, parseVoiceSettings, parseOutputFormat, parseAudioTag, requestTextFor, applyPronunciations, pronunciationsUsed, loadPronunciations, lastSentenceStart, onlyIds, planNarration, synthesize, synthesizeWithCost, audioPathFor, audioDir, resolveVoiceId, narrationTextFor, defaultVoiceSettings, narrationFingerprint, recordingMatchesText, hasOwnWorldStory, eraAudioId, eraRows } from './generate_tree_narration.mjs';
+
+const tempDirs = [];
+function tempDir(prefix) {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+afterEach(() => {
+  for (const dir of tempDirs.splice(0)) fs.rmSync(dir, { recursive: true, force: true });
+});
+
 
 function movement(id, overrides = {}) {
   return { id, name: id, longDescription: `The story of ${id}.`, ...overrides };
@@ -718,7 +729,7 @@ const report = (lufs, f0, { tp = -6, ref = { integrated_lufs: -25.2, median_f0_h
   if (df < -0.1 * ref.median_f0_hz) reasons.push('low');
   return { lufs, true_peak_dbtp: tp, f0_median_hz: f0, gated: true, pass: reasons.length === 0, score: Math.abs(dl) / 4 + Math.abs(df) / (0.1 * ref.median_f0_hz), reasons };
 };
-const tmpCache = () => fs.mkdtempSync(path.join(os.tmpdir(), 'narration-cache-test-'));
+const tmpCache = () => tempDir('narration-cache-test-');
 
 /** A fetch that returns a fresh fake PCM segment per call and records each body. */
 function fakeFetch() {
@@ -1061,7 +1072,7 @@ test('pronunciation list: every entry carries who set it and when; contested ent
   assert.ok(list.entries.every((e) => e.tag === 'ruled' && e.setBy === 'Mark' && e.date));
   assert.ok(list.held.every((e) => e.tag === 'contested' && e.setBy === 'Claude draft' && e.date), 'held entries are drafts waiting for a ruling');
   assert.ok(!list.entries.some((e) => list.held.some((h) => h.written === e.written)));
-  const file = path.join(os.tmpdir(), `pron-${process.pid}.json`);
+  const file = path.join(tempDir('pron-'), 'pronunciations.json');
   fs.writeFileSync(file, JSON.stringify({ entries: [
     { written: 'Athanasius', say: 'ath-uh-NAY-shus', form: 'respelling', tag: 'settled' },
     { written: 'Nicaea', say: 'nye-SEE-uh', form: 'respelling', tag: 'contested' },
@@ -1073,7 +1084,6 @@ test('pronunciation list: every entry carries who set it and when; contested ent
   assert.throws(() => loadPronunciations(file), /tag must be one of/);
   fs.writeFileSync(file, JSON.stringify({ entries: [{ written: 'A', say: 'a', form: 'x' }, { written: 'A', say: 'b', form: 'x' }] }));
   assert.throws(() => loadPronunciations(file), /listed twice/);
-  fs.unlinkSync(file);
 });
 
 test('names tested as written are listed, and none also has a respelling', () => {
@@ -1083,10 +1093,9 @@ test('names tested as written are listed, and none also has a respelling', () =>
   assert.ok(['Edessa', 'Qona', "Sha'ad", 'Antioch'].every((n) => list.asWritten.includes(n)));
   const spoken = new Set([...list.entries, ...list.held].map((e) => e.written));
   assert.ok(list.asWritten.every((n) => !spoken.has(n)));
-  const file = path.join(os.tmpdir(), `pron-aw-${process.pid}.json`);
+  const file = path.join(tempDir('pron-aw-'), 'pronunciations.json');
   fs.writeFileSync(file, JSON.stringify({ asWritten: { tested: [{ names: ['Nicaea'] }] }, entries: [{ written: 'Nicaea', say: 'x', form: 'respelling' }] }));
   assert.throws(() => loadPronunciations(file), /both tested as written/);
-  fs.unlinkSync(file);
 });
 
 test('Gaul is respelled for Alice only; Toledo and Melitius for both voices', () => {

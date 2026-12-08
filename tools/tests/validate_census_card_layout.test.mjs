@@ -2,18 +2,29 @@
 // open questions, quotation originals and the timeline, on a tradition, a person's card, a council and an era.
 // Each fault sits on its own entry, so two validator runs cover every case.
 // Run: node --test tools/tests/validate_census_card_layout.test.mjs
-import { test } from "node:test";
+import { test, afterEach } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
+
+const tempDirs = [];
+function tempDir(prefix) {
+  const dir = mkdtempSync(join(tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+afterEach(() => {
+  for (const dir of tempDirs.splice(0)) rmSync(dir, { recursive: true, force: true });
+});
+
 
 const census = JSON.parse(readFileSync("cic-website/data/world-census.json", "utf8"));
 const FILE = "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml";
 
 function errorsFor(c) {
-  const dir = mkdtempSync(join(tmpdir(), "census-layout-"));
+  const dir = tempDir("census-layout-");
   const path = join(dir, "census.json");
   writeFileSync(path, JSON.stringify(c));
   const run = spawnSync("node", ["tools/validate-census.mjs", "--skip-quotes", path], { encoding: "utf8" });

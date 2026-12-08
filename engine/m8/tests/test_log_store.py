@@ -1,4 +1,3 @@
-import tempfile
 from pathlib import Path
 
 from engine.m8.log_store import UsageLogStore
@@ -8,13 +7,12 @@ from engine.provider.bedrock import NormalizedUsage
 USAGE = NormalizedUsage(input_tokens=10, output_tokens=5, cache_creation_input_tokens=1600, cache_read_input_tokens=0)
 
 
-def _store():
-    tmp = tempfile.NamedTemporaryFile(suffix=".sqlite3", delete=False)
-    return UsageLogStore(Path(tmp.name))
+def _store(tmp_path: Path) -> UsageLogStore:
+    return UsageLogStore(tmp_path / "usage.sqlite3")
 
 
-def test_append_and_read_all_round_trips_the_record():
-    store = _store()
+def test_append_and_read_all_round_trips_the_record(tmp_path):
+    store = _store(tmp_path)
     record = record_usage(usage=USAGE, session_id="s1", call_kind="safety_call", model_id="m")
     store.append(record)
     all_records = store.read_all()
@@ -23,8 +21,8 @@ def test_append_and_read_all_round_trips_the_record():
     assert all_records[0].usage == USAGE
 
 
-def test_read_for_session_filters_correctly():
-    store = _store()
+def test_read_for_session_filters_correctly(tmp_path):
+    store = _store(tmp_path)
     store.append(record_usage(usage=USAGE, session_id="s1", call_kind="safety_call", model_id="m"))
     store.append(record_usage(usage=USAGE, session_id="s2", call_kind="safety_call", model_id="m"))
     store.append(record_usage(usage=USAGE, session_id="s1", call_kind="reader_call", model_id="m"))
@@ -34,21 +32,20 @@ def test_read_for_session_filters_correctly():
     assert all(r.session_id == "s1" for r in s1_records)
 
 
-def test_append_is_idempotent_on_trace_id():
-    store = _store()
+def test_append_is_idempotent_on_trace_id(tmp_path):
+    store = _store(tmp_path)
     record = record_usage(usage=USAGE, session_id="s1", call_kind="safety_call", model_id="m", trace_id="fixed-trace-id")
     store.append(record)
     store.append(record)  # retried append, same trace_id
     assert len(store.read_all()) == 1
 
 
-def test_two_independent_store_instances_see_the_same_data():
+def test_two_independent_store_instances_see_the_same_data(tmp_path):
     """Same 'any instance can serve any session' discipline as engine.m4.
     store.Store - a second Store instance against the same file sees what
     the first wrote."""
-    tmp = tempfile.NamedTemporaryFile(suffix=".sqlite3", delete=False)
-    store1 = UsageLogStore(Path(tmp.name))
+    store1 = UsageLogStore(tmp_path / "usage.sqlite3")
     store1.append(record_usage(usage=USAGE, session_id="s1", call_kind="safety_call", model_id="m"))
 
-    store2 = UsageLogStore(Path(tmp.name))
+    store2 = UsageLogStore(tmp_path / "usage.sqlite3")
     assert len(store2.read_all()) == 1
