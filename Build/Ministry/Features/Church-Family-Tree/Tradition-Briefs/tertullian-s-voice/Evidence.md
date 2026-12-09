@@ -44,9 +44,8 @@ One line for each sentence of the brief, in order.
 | 2 | 5 | 2 | Near Italy was Rome, whose church | R39 | R39: S10, `anf03_tertullian.xml` 21658-21680 | The same | his praise, credited |
 | 2 | 6 | 1 | These churches, he held, were one church | R38 | R38: S10, `anf03_tertullian.xml` 20910-20918 | The churches of his day | credited (claims check 5) |
 | 2 | 6 | 2 | They kept peace with one another | R38 | R38: S10, `anf03_tertullian.xml` 20910-20918 | The same | the source's own list |
-| 2 | 6 | 3 | And all of them, he said, held | R36 | R36: S10, `anf03_tertullian.xml` 20642-20644 | No place or year | credited (claims check 6) |
-| 2 | 6 | 4 | It named one God, the maker of the world | R36 | R36: S10, `anf03_tertullian.xml` 20642-20662 | The same | the summary as he gives it (source check F2) |
-| 2 | 6 | 5 | Born of the Virgin Mary as Jesus Christ | R36 | R36: S10, `anf03_tertullian.xml` 20642-20662 | The same | the summary as he gives it (source check F2) |
+| 2 | 6 | 3 | And all of them, he said, held | R36 | R36: S10, `anf03_tertullian.xml` 20642-20662 | No place or year | credited (claims check 6); the summary as he gives it (source check F2) |
+| 2 | 6 | 4 | Born of the Virgin Mary as Jesus Christ | R36 | R36: S10, `anf03_tertullian.xml` 20642-20662 | The same | the summary as he gives it (source check F2) |
 | 2 | 7 | 1 | Tertullian spoke for these churches like | R40 | R40: S10, `anf03_tertullian.xml` 21744-21751 | No place or year | no |
 | 2 | 7 | 2 | He asked Marcion by what right he | R40 | R40: S10, `anf03_tertullian.xml` 21744-21751 | The same | in his voice |
 | 2 | 7 | 3 | The churches had held it long, he said | R40 | R40: S10, `anf03_tertullian.xml` 21744-21751 | The same | in his voice |
