@@ -42,7 +42,8 @@
     "recheck-seat-pastor": 90764,
     "recheck-seat-skeptic": 91231,
     "recheck": 206739,
-    "ai-skeptic": 85116
+    "ai-skeptic": 85116,
+    "last-check": 159589
   },
   "reported": {
     "research": 352678,
@@ -66,6 +67,7 @@
     "recheck-seat-pastor": 90764,
     "recheck-seat-skeptic": 91231,
     "recheck": 206739,
-    "ai-skeptic": 85116
+    "ai-skeptic": 85116,
+    "last-check": 159589
   }
 }
