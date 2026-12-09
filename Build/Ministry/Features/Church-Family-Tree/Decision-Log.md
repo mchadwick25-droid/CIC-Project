@@ -8778,3 +8778,9 @@ The author mends `Tradition-Briefs/apocryphal-and-pseudepigraphal-literature/` w
 **Mark:** on the recheck's open bar 27 finding (what came of the books takes about 40% of the words, against the plan's 22%, because the plan's own reader scenes cannot also fit in three parts): "A: The scenes govern (Recommended)".
 
 The plan's reader scenes stand, the share is settled at about 40%, and the author mends the seven smaller findings and cuts about 60 words (`Tradition-Briefs/apocryphal-and-pseudepigraphal-literature/`).
+
+## 2026-12-09 — Latin apologists: the outside check's standing point
+
+**Mark:** on the one point the outside check left standing (Part 2's sentence made the meetings the bond of one body, where Tertullian names faith, rule of life and hope, Apology 39): "The checker's words (Recommended)".
+
+An Opus hand applies the checker's words to `Tradition-Briefs/latin-apologists/`, then `tally.py settled` is run.

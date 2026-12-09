@@ -49,7 +49,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Thecla's other scenes and endings | R6, R9, R11, R12, R14, R19, R20 | the card | yes |
 | The Gospel of Peter's women at the tomb | R127 | the card | yes |
 | The Infancy Gospel of Thomas's teacher story | R123 | the card | yes |
-| John's exile and his prayer | R43, R122 | the card | yes |
+| John's exile, his prayer and his empty trench; Andrew greets his cross | R43, R122, R121, R37 | the card | yes |
 | Pilate's letter and Veronica | R46, R47 | the card | yes |
 | Pseudo-Matthew, the Nativity of Mary, Joseph the Carpenter, the Arabic Infancy, Mary's passing | R48, R49, R50, R51, R52, R53, R54, R55 | the card | yes |
 | Other revelations, testaments and lives | R58, R59, R60, R61, R62, R63, R64, R65, R66, R67 | the card | yes |
@@ -65,7 +65,6 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | S6, the Acts of Peter and Paul | Place and date not given | the books' own | Simon's fall, the Lord on the road, the apostles' deaths | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 47496-47571 |
 | S8, the Acts of Thomas | Place and date not given | the books' own | Thomas sent to India and killed there, in a clause | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 51749-51759, 53246-53259 |
 | S9, the Acts of Philip | Place and date not given | the books' own | Mariamme and Philip at Hierapolis | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 48505-48714 |
-| S10, the Acts of John | Place and date not given | the books' own | The trench, the sandals and the spring | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 54099-54164 |
 | S42, the editor's introduction to the Gospel of Peter (1896) | Modern | used only for the modern find | The fragment found at Akhmim in 1886 | `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 434-440 |
 | S2, the Acts of Paul and Thecla | Place and date not given; Tertullian says a presbyter in Asia wrote it | the books' own | Thecla's story, from Iconium to Myra | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 47762-48098; `acta-martyrum-selecta_gebhardt1902.txt` 10407-10540 |
 | S3, the Gospel of Peter (Akhmim fragment) | Place and date not given | the books' own | Herod's order, the silent Lord and his cry, the disciples hiding, the guarded tomb and the cross; Peter's voice | `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 636-786 |
@@ -98,19 +97,25 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 - The Revelation of Paul says it was found under Paul's house at Tarsus, and its forms name different rulers. Sozomen heard from Cilix, a presbyter of Tarsus, that no such finding was known there.
 - The Muratorian list does not give its own place or date.
 - Egeria's date is the editors' reckoning from her own account.
+- Apocryphal and pseudepigraphal are not the same. Apocryphal books were kept out of the list of books read as scripture; pseudepigraphal books were written under another's name. Some books are both, and some books outside the list name no writer at all, so not every book kept out was falsely signed.
+- Thecla's words in the arena and Paul's charge "Go, and teach the word of God" are rendered from the Greek of the Acts of Paul and Thecla (Gebhardt's edition of the Greek, which holds the book's later chapters only); the printed English adds a second ending from another manuscript.
+- The Ananias prologue belongs to the first Greek form of the Acts of Pilate, in the Gospel of Nicodemus; the Latin forms differ.
+- The Apocalypse of Peter is told from the fragment found at Akhmim; the Revelation of Paul has Greek and Latin forms, which name different rulers for its finding.
+- Leo's letter of 447 answers Turribius, bishop of Asturia in Spain, about the Priscillianists; his order to burn concerns the apocryphal scriptures under the apostles' names that they used, not every book told in this brief.
+- Serapion's rule, in his own words: "We receive Peter and the other apostles as we receive Christ. But the writings falsely put under their names we refuse, as people who know."
+- Athanasius, in his Easter letter of 367, set the apocryphal books apart from the books read to newcomers and called them an invention of heretics.
 
 ## Dates the brief told roughly, with how each is reached
 
 | The brief says | Their own reckoning | How it is reached | Rows |
 |---|---|---|---|
 | About 200, at Rhossus | none in the sources held | Rough: while Serapion was bishop of Antioch, from the tenth year of Commodus | R80, R85 |
-| By the late second century; late in the second century, Irenaeus in Gaul | none in the lines held | Rough: Irenaeus's own time | R104 |
 | About 200, Tertullian at Carthage | "in the reigns of Severus and Antoninus Caracalla" (Jerome, on Tertullian) | Rough | R86, R87 |
 | About 200, Clement at Alexandria | none in the sources held | Rough | R28 |
 | In the third century, Origen | none in the lines held | Rough | R89 |
-| Early in the fourth century, Eusebius | none in the lines held | Rough | R92, R110 |
-| In 367, Athanasius | "For 367" | Fixed by the letter's heading | R94 |
+| About 400, Augustine answers Faustus in Africa | none in the lines held | Rough: the date of Augustine's answer; when Faustus first wrote is not given | R117 |
 | Late in the fourth century, Egeria | none in her text | Rough: the editors' reckoning from her own account | R99, R101 |
+| Under the emperor Theodosius, by the Gospel of Nicodemus's own prologue (first Greek form) | "the seventeenth year of the reign of our Lord Flavius Theodosius, and the sixth of Flavius Valentinianus" | The book's own reckoning; no year is worked from it | R44 |
 | In 447, Leo | "in the consulship of the illustrious Calipius and Ardaburis" | Fixed by the consuls of 447 | R113 |
 | In the fifth century, Sozomen | none in the lines held | Rough | R111, R112 |
 | In the reign of an emperor Theodosius, by the book's own account | "in the government of Theodosius the worshipful king, and of the most illustrious Gratianus"; "In the consulship of Theodosius Augustus the Younger and Cynegius" | The book's own reckoning; the forms differ | R56 |
