@@ -78,7 +78,7 @@ One line for each sentence of the brief, in order.
 | 3 | 7 | 3 | Augustine of Hippo gave no such reason | R106 | R106: S37, `augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt` 2868-2873 | Augustine's judgment, two centuries on | Augustine: the sources differ |
 | 3 | 8 | 1 | A bishop he does not name, whom he mocked | R79 | R79: S29, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 7179-7218; Latin `tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt` 12497-12500 | A bishop he does not name; the edict read in church | his mockery, in his voice (Do not say: the bishop unnamed; source check F4) |
 | 3 | 8 | 2 | Tertullian admitted that he had once stood | R79 | R79: S29, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 7207-7218 | On Modesty 1, after his turn | his own admission (source check F4) |
-| 3 | 9 | 1 | He agreed that the church had power | R80 | R80: S29, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 9468-9473 | His own day | in his voice |
+| 3 | 9 | 1 | He agreed the church had power | R80 | R80: S29, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 9468-9473 | His own day | in his voice |
 | 3 | 9 | 2 | Yet, as he believed, the Spirit had said | R80, R79 | R80: S29, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 9455-9473; R79: S29, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 7179-7189 | The same | his belief, credited; "such sins": the adultery and fornication of the edict |
 | 3 | 9 | 3 | "The church will forgive sins, yes | R81 | R81: S29, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 9543-9545; Latin `tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt` 15312-15314 | The same | quote |
 
