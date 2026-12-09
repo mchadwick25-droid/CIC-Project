@@ -27,7 +27,6 @@ One line for each sentence of the brief, in order.
 | 1 | 7 | 3 | If these were true, he told | R76 | R76: S7, `anf02…xml` 11553-11560 | addressed to the two emperors | Athenagoras |
 | 1 | 8 | 1 | "Among us you would find ordinary | R80 | R80: S7, `anf02…xml` 11921-11924 | Athenagoras's account of them | Athenagoras, the quote's writer |
 | 1 | 8 | 2 | "If they cannot show in words | R80 | R80: S7, `anf02…xml` 11921-11924 | Athenagoras's account of them | Athenagoras |
-| 1 | 8 | 3 | Struck, they did not strike back; | R80 | R80: S7, `anf02…xml` 11924-11927 | Athenagoras's account of them | Athenagoras's claim, carried from his quote |
 | 1 | 9 | 1 | They would not even watch a | R85 | R85: S7, `anf02…xml` 13330-13349 | Athenagoras's account | Athenagoras's claim |
 | 1 | 9 | 2 | To end a pregnancy with drugs, | R86 | R86: S7, `anf02…xml` 13349-13363 | Athenagoras's account | Athenagoras, carried |
 | 1 | 9 | 3 | A person should marry once or | R83 | R83: S7, `anf02…xml` 13247-13263 | Athenagoras's account of them | Athenagoras: his rule, "he held" |
@@ -176,3 +175,5 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | 3 | 2 | 4 | ... gladly served them in all else, and prayed that the rulers might judge wisely. | ... gladly served the rulers in all else, and prayed for them to judge wisely. | Last check 3.2.4 (20) | R31 |
 | 3 | 4 | 1 | (sentence unchanged) | R42 now cited with Rauschen 148, anf01 16837-16840 and npnf201 24087-24091 | Last check 3.4.1 (1, record only) | R42, R41 |
 | 3 | 6 | 1 | The record of Justin's trial says that decrees were passed ... | The record of Justin's trial says that decrees, official orders, were passed ... | Last check 3.6.1 (21) | R136 |
+| 1 | 8 | 3 | Struck, they did not strike back; robbed, they did not go to court. | (cut) | Part 1 length, to about 525: the same deeds stand in Athenagoras's quote just before | R80 |
+| 1 | 6 | 1 | ... Melito, bishop of Sardis in the Roman province of Asia, ... | ... Melito, bishop of Sardis in the province of Asia, ... | Part 1 length | R107, R106 |
