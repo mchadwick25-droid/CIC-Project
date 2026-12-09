@@ -24,7 +24,8 @@
     "seat-reassessing-brief": 88530,
     "seat-skeptic-brief": 89559,
     "seat-teacher-brief": 89321,
-    "seat-scholar-brief": 90078
+    "seat-scholar-brief": 90078,
+    "claims-check": 124126
   },
   "reported": {
     "research": 310552,
@@ -38,6 +39,7 @@
     "seat-reassessing-brief": 88530,
     "seat-skeptic-brief": 89559,
     "seat-teacher-brief": 89321,
-    "seat-scholar-brief": 90078
+    "seat-scholar-brief": 90078,
+    "claims-check": 124126
   }
 }
