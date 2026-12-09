@@ -23,7 +23,7 @@ Where the record names a person, the brief names them, with their role the first
 - No moral, summing-up or callback line, at a close or anywhere: no "So" or "That was" line that ties off what the listener has just heard.
 - No pattern of three the record does not set. Give as many items, acts or clauses as the source gives. Never round a list to three, or build three clauses for rhythm.
 - No word, phrase or sentence that adds nothing: no filler such as "simply", "indeed" or "in fact", no line that says the one before again, and no signpost that announces what the next sentence shows.
-- No phrase of the narrator's used twice. A later part may bring in a person or a term again so that it can be started alone, but in fresh words.
+- No phrase of the narrator's used twice. A later part may bring in a person or a term again so that it can be started alone, in the fewest words that do it.
 - No sentence that only says what is missing, except where Explain it, the outside witness row of `Focus.md`, or `standard/witness-aloud.md` allows one.
 - No "not X but Y" turn, no dash for drama, no question asked only to answer it.
 - No stock word: legacy, profound, testament, tapestry, enduring, remarkable.

@@ -8699,3 +8699,69 @@ The narrow last check (`Last-Check.md`) read only the sentences changed in the r
 **Mark:** "a" — on Open-Gaps, "Scattered Households: the card's line on the old records quotes Ignatius's longer recension" (2026-12-08), option (a): move the row and the card line to the shorter recension, rather than label them as the later text or drop the line.
 
 Applied as a fix to a live text (`Engine/steps/changes.md`). R161 now quotes `anf01_apostolic-fathers-justin-irenaeus.xml` 7763-7770, the shorter form that S3 names, and the card's timeline line follows it, with the note that the word is read two ways. The card check passed (`Tradition-Briefs/post-apostolic-house-church/R161-Card-Check.md`). The census line and the tree page are updated (`Tradition-Briefs/post-apostolic-house-church/Release.md`, The fix to R161). Files: `Research.md`, `post-apostolic-house-church.card.json`, `Card_Edits.md` in that folder.
+## 2026-12-08 — M24: a whole-text listen after every round of mends (Mark)
+
+**Mark's words.** "Also check the changes fit smoothly in the text, not just the pieces." Shown the change order (one listen after every round, or one listen on the final text): "Yes, every round (Recommended)".
+
+**What changed.**
+- New page `Engine/steps/listen.md`. A fresh Opus hand that has seen no draft or report hears each part that holds a changed sentence, whole and once, and notes only what a first-time listener would stumble on, with the fewest words that settle it (`Listen.md`). The author applies them. A fresh Opus hand then reads only the sentences the listen changed, each with the one on either side and its rows (`Last-Check.md`). Its words are applied as given, nothing is heard again, and a break it cannot word goes to Mark. The listen follows every round of mends: the mend and its recheck, the outside mend and its check, a batch's repeats, the card check's fixes to the brief, and Mark's choices.
+- `Engine/steps/coordinator.md`, step 7: the recheck is followed by the listen, "which follows every round of mends".
+- `Engine/steps/batch.md`, What a brief's folder holds: `Listen.md` and `Last-Check.md` added, so the folder list names the new files.
+- `Rulings.md` has the M24 row; `Lock.md` is written under M24.
+
+## 2026-12-08 — M25: Opus makes every edit and applies every choice (Mark)
+
+**Mark's words.** "Let's make sure the edits are happening in line with the quality of the original engine, all edits are opus and quality". Shown the change order, with the card left on Sonnet as ruled on 28 November (C75): "Edits only; card on Sonnet (Recommended)".
+
+**What changed.**
+- `Engine/steps/coordinator.md`, Who runs what: the Opus row now ends "every edit and every applied choice", and the Haiku row is gone. The card, release and the thread stay on Sonnet.
+- `Engine/steps/release.md`, `Engine/steps/outside-review.md` and `Engine/steps/changes.md`: "A Haiku hand" becomes "An Opus hand" in each. A search of the engine finds no other mention of Haiku.
+- `Rulings.md` has the M25 row; `Lock.md` is written under M25.
+
+## 2026-12-08 — M26: the batch seat's repeats go into the checks and the standard (Mark)
+
+**Mark's words.** On the skeptic seat's 14 repeated moves (`Tradition-Briefs/Batch-Seat.md`): "Fix seams; repeats to engine (Recommended)". Shown the change order: "Yes, scripts and standard (Recommended)".
+
+**What changed.**
+- `Engine/checks/check_brief.py` lists, as look lines that never fail: part one's opening beside the later parts'; sentences in part one that call the witnesses opponents or outsiders; a witness tagged by time; each credit verb other than "says"; a witness credited more than five times; a paragraph that opens on a witness; "still" near the end of a part; a colon before the narrator's own words; a sentence that says what is missing; and a name or term glossed in more than one part, glosses side by side.
+- `Engine/checks/check_batch.py` sets the same lists brief beside brief, with each part's first sentence, each brief's center line (`Center.txt`), glosses repeated across parts or briefs, and four-word phrases shared between the parts of one brief. It still never fails a batch.
+- `Engine/checks/test_checks.py`: two tests for the new lines. The replay files were written again under M26; only new look lines were added, and no verdict changed.
+- `Engine/standard/witness-aloud.md`: a witness's leaning is given once in a brief; a witness who comes back is named with their role, and their time only where trust turns on it; credit with "says", and "claims", "charges" or "reports" only where the source's doubt or charge is the point; an opponent is named as one inside the sentence that gives the charge.
+- `Engine/standard/craft.md`: a later part brings a person or term in again "in the fewest words that do it", no longer "in fresh words".
+- `Engine/standard/telling.md`: the first words of an opening need not be a time or a place.
+- `Rulings.md` has the M26 row; `Lock.md` is written under M26. The judged set has not yet been run on the changed standard (Open-Gaps, "Engine M24 to M28: the judged set waits", 2026-12-08).
+
+## 2026-12-08 — M27: release removes old-brief reference lines (Mark)
+
+**Mark's words.** Shown that the Bardaisan and Modalism entries still showed `briefReferences` written for their old briefs: "Yes (Recommended)".
+
+**What changed.** `Engine/steps/release.md`, step 2: "Remove `briefReferences`; change no other field." `Rulings.md` has the M27 row; `Lock.md` is written under M27.
+
+## 2026-12-08 — M28: the card check words every false entry field (Mark)
+
+**Mark's words.** Shown that false entry fields stayed live in three of the five briefs because no one was asked to word the fix: "Yes (Recommended)".
+
+**What changed.** `Engine/steps/card-check.md`, new step 8: test each field under Entry fields in `Card_Edits.md`; where one is false or not held, give FIX with new words the evidence holds; a start or end year that moves the entry on the map goes to Mark with those words. Release already applies each entry-field change the card check passed. `Rulings.md` has the M28 row; `Lock.md` is written under M28.
+
+**The checks, after all five.** Rulings 136/136, lock 123 files, page limits all inside, the replay (2 standards) and the engine tests (66 passed) pass. These orders apply from the next batch; released briefs are not reopened.
+## 2026-12-08 — Old reference lines removed from two released briefs
+
+**Mark:** "go ahead in that order" (first, the stale reference lines; then the final report with the engine changes as change orders; then the next batch).
+
+The Bardaisan and Modalism entries still carried `briefReferences` written for their old briefs (11 and 14 lines), shown under "Quotations and references". No brief released by the engine carries the field; its card lists its sources and quotations. Both fields are removed (Modalism's `Card_Edits.md` named this as one of its two choices); the tree pages now show only each card's own quotations, as Novatianism's does. The release step will say so for the next batch (in the final report's change orders).
+
+## 2026-12-08 — The judged set after M24 to M28
+
+`Engine/README.md` asks for the judged set after a change to the standard. Run after the merge: the counts and the tally reach the same answers, line for line, as the engine before the change orders. M26 adds look lines only. The seats read `Foundation.md`, `Bar.md` and the text, none of which changed, so they were not sat again. The set's older misses stand as before (Opus 1 of 8, Sonnet 3 of 12); the orders neither cause nor mend them.
+
+## 2026-12-08 — The second era 1 batch: writers and literature
+
+**Mark:** on which era 1 traditions go next: "Writers and literature".
+
+The batch is four traditions of one kind: the Greek apologists of the second century, the Latin apologists, Tertullian's voice, and apocryphal and pseudepigraphal literature. It runs on the engine with M24 to M28.
+
+## 2026-12-08 — The first tradition models
+
+**Mark:** on which approved briefs are the models: "Syriac, Households, Antioch (Recommended)".
+
+Copied to `Engine/models/tradition/`, each with its brief, `Plan.md` and `Evidence.md` (`steps/batch.md`): Syriac Christianity of Edessa and Nisibis and the Scattered Households, which Mark named the best and which are the engine's replay standards; the Antiochene church of the third century as the thin record.
