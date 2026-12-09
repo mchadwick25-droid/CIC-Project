@@ -27,7 +27,7 @@ Lopsided (said once, Part 1): all is written to outsiders, showing their people 
 
 ## Part 1: A New People
 
-**Told short:** An Athenian philosopher, Aristides, told an emperor that the world held four kinds of people: barbarians, Greeks, Jews and Christians. The Christians, he said, do good to their enemies and hide their kindness, a new people. Through the second century, Greek-speaking Christians at Athens, Rome, Sardis and beyond, hated for their name alone, asked emperors and neighbors to judge them by their lives. They worshipped one Maker, they said, and the prophets had foretold Jesus. Under Marcus Aurelius, men greedy for their goods used new orders to rob them in Asia. At Rome, Justin and his companions refused to sacrifice and were beheaded. Believers kept their written defenses and copied them on.
+**Told short:** An Athenian philosopher, Aristides, told an emperor that the world held four kinds of people: barbarians, Greeks, Jews and Christians. The Christians, he said, do good to their enemies and hide their kindness, a new people. Through the second century, Greek-speaking Christians at Athens, Rome, Sardis and beyond, hated for their name alone, asked emperors and neighbors to judge them by their lives. They worshipped one Maker, they said, and the prophets had foretold Jesus. Under Marcus Aurelius, men greedy for their goods used new orders to rob them in Asia. At Rome, Justin and his companions refused to sacrifice and were beheaded. Believers kept and copied their defenses.
 
 **Rows:** R6, R4, R8, R11, R1, R2, R18, R19, R21, R75, R28, R132, R107, R108, R137, R143, R153, R3, R142
 

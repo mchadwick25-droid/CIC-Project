@@ -392,6 +392,8 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | "The church condemned their books" | A later list under Gelasius's name sets them among books not to be received, beside Eusebius's own History; "not to be received" is not condemnation; who made it, and when, is disputed | R129 |
 | "Octavius converted Caecilius" without the frame | In Minucius's dialogue, Caecilius yields and believes | R41, R63, R64 |
 | "Commodian lived in the third century" or "came from Gaza" | His date is not known; the acrostic's word (Gasei) is read differently | R73, R120 |
+| "Over the next century" (or any span after Tertullian) with Rome or Minucius inside it | Name Rome without a time. No old source dates the Octavius, and Lactantius names Minucius before Tertullian | R40, R99, R113 |
+| "the learned of his day mocked" Cyprian, or any wording that puts the mockery in Cyprian's lifetime | Lactantius says the learned of his own time mock Cyprian | R101 |
 
 ## Not for the brief
 

@@ -37,14 +37,14 @@ One line for each sentence of the brief, in order.
 | 2 | 1 | 3 | About 207, Tertullian of Carthage wrote | R45, R42, R86 | R45: S11, `anf03_tertullian.xml` 23458-23460; Latin `tertullian_opera-pars3-lat_kroymann-csel47.txt` 15393-15394; R42: S11, `anf03_tertullian.xml` 22502-22506; R86: S32, `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40494-40499 | The year he writes Book I | no; "about 207" worked out from the fifteenth year of Severus |
 | 2 | 2 | 1 | Marcion of Pontus taught that there were | R44 | R44: S11, `anf03_tertullian.xml` 22609-22845 | Marcion's teaching, as Tertullian gives it | an opponent's report; credited in the next sentence |
 | 2 | 2 | 2 | Marcion, Tertullian said, used a knife | R41 | R41: S10, `anf03_tertullian.xml` 21810-21817 | No place or year | Tertullian: an opponent's charge |
-| 2 | 2 | 3 | Valentinus, another teacher, kept the words | R41 | R41: S10, `anf03_tertullian.xml` 21810-21817 | No place or year | his charge, in the paragraph he is credited in |
+| 2 | 2 | 2 | Valentinus, another teacher, kept the words | R41 | R41: S10, `anf03_tertullian.xml` 21810-21817 | No place or year | his charge, in the sentence he is credited in |
 | 2 | 3 | 1 | Teachers like these, Tertullian held, drew | R35 | R35: S10, `anf03_tertullian.xml` 20370-20382 | Said against heresies drawn from philosophy | his view |
 | 2 | 3 | 2 | He asked what Athens had to do | R35 | R35: S10, `anf03_tertullian.xml` 20370-20382; Latin `tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt` 678-681 | The same | in his voice (Do not say: kept with the heretics line) |
 | 2 | 3 | 3 | With their faith, he said, Christians wanted | R35 | R35: S10, `anf03_tertullian.xml` 20370-20382 | The same | in his voice |
 | 2 | 4 | 1 | He answered such teachers with a plea | R37 | R37: S10, `anf03_tertullian.xml` 20852-20861 | No place or year | no; the plea is the book's form, not a claim that he was a lawyer |
 | 2 | 4 | 2 | Before anyone argued from Scripture, he said | R37 | R37: S10, `anf03_tertullian.xml` 20852-20861 | The same | in his voice |
-| 2 | 4 | 3 | They belonged to the churches founded | R37, R39 | R37: S10, `anf03_tertullian.xml` 20852-20861; R39: S10, `anf03_tertullian.xml` 21658-21680 | The same | no |
-| 2 | 4 | 4 | Anyone could go to Corinth, Philippi | R39 | R39: S10, `anf03_tertullian.xml` 21658-21680 | Corinth, Philippi, Thessalonica, Ephesus and Rome, his own day | the source's own list |
+| 2 | 4 | 2 | they belonged to the churches founded | R37, R39 | R37: S10, `anf03_tertullian.xml` 20852-20861; R39: S10, `anf03_tertullian.xml` 21658-21680 | The same | no |
+| 2 | 4 | 3 | Anyone could go to Corinth, Philippi | R39 | R39: S10, `anf03_tertullian.xml` 21658-21680 | Corinth, Philippi, Thessalonica, Ephesus and Rome, his own day | the source's own list |
 | 2 | 5 | 1 | Those churches, many as they were, made | R38 | R38: S10, `anf03_tertullian.xml` 20910-20918 | The churches of his day | no |
 | 2 | 5 | 2 | They were joined by peace, by calling | R38 | R38: S10, `anf03_tertullian.xml` 20910-20918 | The same | the source's own list |
 | 2 | 5 | 3 | All of them held one short summary | R36 | R36: S10, `anf03_tertullian.xml` 20642-20644 | No place or year | no |
