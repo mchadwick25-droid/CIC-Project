@@ -190,7 +190,7 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | 2 | 6 | 3 | Even untaught people in the street, he said, called on God by habit. | Even their untaught neighbors in the street, he held, called on God by habit. | Listen 4: a jump in subject; "he said" three times running | R38, R39 |
 | 3 | 1 | 1 | In a dialogue he wrote, Minucius Felix, a lawyer at Rome, tells how... | Minucius Felix, a lawyer at Rome, wrote a dialogue that tells how... | Listen 5: "he" before anyone is named | R40, R42, R113 |
 | 3 | 1 | 4 | His friend Octavius, a Christian, rebuked Minucius... | Octavius, a Christian, rebuked Minucius... | Listen 6: "his" unclear; "friend" twice | R43 |
-| 3 | 2 | 1 | Minucius wrote the dialogue after Octavius had died... | Minucius wrote it after Octavius had died... | Listen 7: told twice | R40 |
+| 3 | 2 | 1 | Minucius wrote the dialogue after Octavius had died... | Minucius wrote of that day after Octavius had died... | Listen 7: told twice; last check | R40 |
 | 3 | 5 | 2 | As lawyers, he and his friends had defended... | As lawyers, Octavius and his friends had defended... | Listen 8: "he" heard as Caecilius | R51, R52 |
 
 Not taken: the note that "secret crimes" (1.4.1) no longer names the crimes. Naming child-eating and incest there would tell the charge twice again, which the outside review's overlap point asked to end; Part 3 tells it in full, in Caecilius's mouth (R47, R48).
