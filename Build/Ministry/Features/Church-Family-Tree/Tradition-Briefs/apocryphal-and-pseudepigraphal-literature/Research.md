@@ -498,6 +498,8 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | Eusebius rejected the Acts of Paul as heretical | Eusebius set the Acts of Paul among the rejected writings known to most church writers; the books cited by heretics, among them the gospels of Peter and Thomas and the Acts of Andrew and John, he set lower still | R91, R92 |
 | Athanasius listed the apocrypha | Athanasius says there is no mention of apocryphal writings in his list, and calls them an invention of heretics | R94 |
 | Everyone read these books / all churches read them | Name the place: Rhossus, Alexandria, Seleucia; the record does not show where most books were read | R80, R88, R101 |
+| Thecla seized Alexander and was condemned (with no word of why) | The book says Alexander, a Syriarch, fell for her, and when Paul would not deal with him, embraced her in the street; she cried out against being forced, tore his cloak and pulled off his crown, and he took her before the governor (`anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 47944-47957) | R13 |
+| Paul answered her news of her baptism with "Go, and teach" | The book says she told him of her baptism, he heard all her story, and when she said she was going to Iconium, Paul said, "Go, and teach the word of God" (`anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 48090-48097; `acta-martyrum-selecta_gebhardt1902.txt` 10538-10540) | R17 |
 
 ## Not for the brief
 

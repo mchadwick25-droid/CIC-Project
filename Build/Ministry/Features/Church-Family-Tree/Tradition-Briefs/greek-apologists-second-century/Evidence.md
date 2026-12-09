@@ -62,10 +62,10 @@ One line for each sentence of the brief, in order.
 | 2 | 8 | 4 | After their talk the two said | R96 | R96: S9, `anf02…xml` 8244-8249 | Theophilus to Autolycus, after their talk | no |
 | 2 | 8 | 5 | Autolycus still thought the Christians' writings | R98 | R98: S9, `anf02…xml` 10155-10159 | Theophilus to Autolycus | no |
 | 2 | 8 | 6 | At his friend's urging, Theophilus set | R96, R103 | R96: S9, `anf02…xml` 8244-8249; R103: S9, `anf02…xml` 10883-10886 | Theophilus's argument | no; his claim, told as his argument |
-| 3 | 1 | 1 | Justin, who taught the Christian faith | R18, R37 | R18: S3, `anf01…xml` 13966-13969; R37: S3, `anf01…xml` 16215-16218 | Rome, to Antoninus Pius | Justin |
+| 3 | 1 | 1 | Justin, a teacher of the faith at | R18, R37 | R18: S3, `anf01…xml` 13966-13969; R37: S3, `anf01…xml` 16215-16218 | Rome, to Antoninus Pius | Justin |
 | 3 | 1 | 2 | They were unschooled and rough in | R37 | R37: S3, `anf01…xml` 16215-16218 | Justin's argument | Justin |
 | 3 | 2 | 1 | No one, he said, had trusted | R45 | R45: S4, `anf01…xml` 17092-17118 | Justin's argument | Justin |
-| 3 | 2 | 2 | Yet in Christ not only philosophers | R45 | R45: S4, `anf01…xml` 17092-17118 | Justin's argument | Justin, carried |
+| 3 | 2 | 2 | Yet in Christ philosophers and scholars | R45 | R45: S4, `anf01…xml` 17092-17118 | Justin's argument | Justin, carried |
 | 3 | 2 | 3 | Every people, Justin taught, had a | R34 | R34: S3, `anf01…xml` 15684-15693 | Justin's argument | Justin |
 | 3 | 2 | 4 | Those who lived by that reason, | R34 | R34: S3, `anf01…xml` 15684-15693 | Justin's argument | Justin |
 | 3 | 2 | 5 | "So whatever has been well said | R46 | R46: S4, `anf01…xml` 17235-17236 | Justin's argument | Justin, the quote's writer |
