@@ -43,7 +43,8 @@
     "recheck-seat-skeptic": 91231,
     "recheck": 206739,
     "ai-skeptic": 85116,
-    "last-check": 159589
+    "last-check": 159589,
+    "listen-outside-round": 102016
   },
   "reported": {
     "research": 352678,
@@ -68,6 +69,7 @@
     "recheck-seat-skeptic": 91231,
     "recheck": 206739,
     "ai-skeptic": 85116,
-    "last-check": 159589
+    "last-check": 159589,
+    "listen-outside-round": 102016
   }
 }

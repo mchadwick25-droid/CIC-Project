@@ -43,7 +43,8 @@
     "recheck": 195385,
     "ai-skeptic": 84861,
     "last-check": 150393,
-    "outside-check": 145516
+    "outside-check": 145516,
+    "listen-outside-round": 109345
   },
   "reported": {
     "research": 408107,
@@ -64,7 +65,8 @@
     "recheck": 195385,
     "ai-skeptic": 84861,
     "last-check": 150393,
-    "outside-check": 145516
+    "outside-check": 145516,
+    "listen-outside-round": 109345
   },
   "settled": [
     "outside",
