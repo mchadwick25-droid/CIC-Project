@@ -52,17 +52,17 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 
 | Work and author, with its source id | Where and when it was written | Whose voice | What the brief takes from it | File and lines |
 |---|---|---|---|---|
-| S1 Tertullian, Apology | To Rome's governors who sit as judges; no place or year in the book | his own | Made, not born; prayer and the monthly gift; living beside neighbors; condemned unheard; the blood of Christians is seed | `anf03_tertullian.xml` 1448-4661 |
+| S1 Tertullian, Apology | To Rome's governors who sit as judges; no place or year in the book | his own | Condemned unheard (ch. 1); Christians too once laughed, made not born (ch. 18); prayer for the emperors (ch. 30); one body, prayer and the monthly gift (ch. 39); living beside neighbors (ch. 42); injustice the proof of innocence, the blood of Christians is seed (ch. 50) | `anf03_tertullian.xml` 1448-1450, 2710-2712, 3506-3507, 3870-3904, 4114-4127, 4653-4661 |
 | S4 Tertullian, On Idolatry | No place or year | his own | Idolatry the chief crime | `anf03_tertullian.xml` 4980-4982 |
 | S5 Tertullian, The Shows | To those learning the faith and the baptized | his own | The games and theatre forbidden | `anf03_tertullian.xml` 6548-6550 |
-| S6 Tertullian, The Chaplet | Soon after a bounty to soldiers; no place named | his own | The soldier with the crown in his hand; his critics; soldiering | `anf03_tertullian.xml` 7688-8295 |
+| S6 Tertullian, The Chaplet | Soon after a bounty to soldiers; no place named | his own | The soldier with the crown in his hand, "I am a Christian", his critics (ch. 1); whether soldiering is right for Christians (ch. 11) | `anf03_tertullian.xml` 7688-7728, 8251-8295 |
 | S7 Tertullian, To Scapula | An open letter to a governor at Carthage | his own | Spare Carthage | `anf03_tertullian.xml` 8898-8899 |
-| S10 Tertullian, The Prescription Against Heretics | No place or year | his own | Athens and Jerusalem; whose the Scriptures are; the apostles' churches; heir of the apostles | `anf03_tertullian.xml` 20370-21817 |
+| S10 Tertullian, The Prescription Against Heretics | No place or year | his own | What has Athens to do with Jerusalem (ch. 7); the short summary of the faith (ch. 13); whose the Scriptures are (ch. 19); one first church (ch. 20); the apostles' chairs and the churches near the reader (ch. 36); heir of the apostles (ch. 37); the knife and the twisted meaning (ch. 38) | `anf03_tertullian.xml` 20370-20382, 20642-20662, 20852-20861, 20910-20918, 21658-21680, 21744-21751, 21810-21817 |
 | S11 Tertullian, Against Marcion | The fifteenth year of Severus, about 207 | his own | The three versions; Marcion's two gods | `anf03_tertullian.xml` 22502-23460 |
-| S14 Tertullian, On the Flesh of Christ | No place or year | his own | The Son of God truly died and rose | `anf03_tertullian.xml` 45004-45009 |
+| S14 Tertullian, On the Flesh of Christ | No place or year | his own | Not ashamed of the cross; "to be believed, because it is absurd"; "certain, because it is impossible", said to show Christ had real flesh (ch. 5) | `anf03_tertullian.xml` 45000-45012 |
 | S16 Tertullian, Against Praxeas | After his side withdrew | his own | Praxeas's teaching; one God, Father, Son and Spirit; root and tree; the withdrawal | `anf03_tertullian.xml` 51015-51569 |
-| S18 Tertullian, On Repentance | No place or year | his own | One repentance after baptism; public confession | `anf03_tertullian.xml` 56471-56575 |
-| S19 Tertullian, On Baptism | No place or year | his own | Little fishes after their Fish | `anf03_tertullian.xml` 56962-56964 |
+| S18 Tertullian, On Repentance | No place or year | his own | The second repentance waiting at the door, once only (ch. 7); public confession in sackcloth and ashes (ch. 9) | `anf03_tertullian.xml` 56464-56473, 56571-56575 |
+| S19 Tertullian, On Baptism | No place or year | his own | "We, little fishes, after the example of our Fish", born in water (ch. 1) | `anf03_tertullian.xml` 56962-56964 |
 | S21 Tertullian, To the Martyrs | To Christians in prison awaiting death | his own | The church and the brothers feeding the prisoners | `anf03_tertullian.xml` 59175-59178 |
 | S25 Tertullian, On the Veiling of Virgins | No place or year | his own | The Spirit leading the way of life to full strength | `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 2715-2741 |
 | S28 Tertullian, On Monogamy | No place or year | his own | One marriage; the charge of heresy | `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 5731-5772 |
@@ -80,7 +80,10 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 - No old source gives a year for the Apology. The year 197 often given is a modern estimate.
 - The bishop whose edict On Modesty answers, and the bishop of Rome in Against Praxeas, are not named by Tertullian. Names often given for them are modern guesses.
 - Jerome's Latin makes his father a centurion on the governor's staff; the printed English wrongly says "son of a proconsul".
-- The story that Cyprian called him "the master" reached Jerome at two removes: an old man of Concordia had met Cyprian's aged secretary at Rome.
+- The story that Cyprian called him "the master" reached Jerome at two removes: Paul, an old man of Concordia, had as a young man met Cyprian's aged secretary at Rome (Jerome, Lives 53).
+- "Christians are made, not born" is said of Christians as a whole ("with us, too"); it is not a report of Tertullian's own conversion, of which no source tells.
+- In On Modesty, the Spirit's refusal to forgive concerns the sins of the bishop's edict, adultery and fornication; Tertullian also owns there that he once shared the other side's view.
+- Jerome's reason for the break, the envy of "the clergy of the Roman church", is his alone; the brief tells no date for the break, and no source describes the group's organisation.
 - Augustine says Tertullian had once argued against the prophets he later joined. No surviving work of his does so.
 - The English word "Persons" in Against Praxeas is partly the translator's; the Latin of chapter 2 names the three without it.
 - Eusebius says the Apology was addressed to the Roman Senate; the Apology itself names the rulers who sit as judges.
@@ -94,9 +97,10 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 |---|---|---|---|
 | Around the year 200 | Jerome: at his height under Severus and Caracalla; the Chronicle sets him at Severus's sixteenth year | rough, from the reigns | R86, R94 |
 | About 207 | "the fifteenth of the Emperor Severus" | counted from the start of Severus's reign in 193 | R45 |
-| Some 170 years later (Jerome) | the fourteenth year of Theodosius | Jerome's book about 393, against the reigns he names | R93, R86 |
+| Nearly two centuries later (Jerome) | the fourteenth year of Theodosius | Jerome's book about 393, against "around the year 200" | R93, R86 |
+| Under Severus and Caracalla (the soldier's story) | Jerome: at his height under Severus and Caracalla | rough; The Chaplet names only "our most excellent emperors" | R26, R86 |
 | A century later (Eusebius) | none | Eusebius wrote early in the 300s | R99 |
-| About two centuries (the church named for him) | Augustine: "some years ago", while he was at Carthage | rough | R105 |
+| Down to Augustine's own time (the church named for him) | Augustine: dwindling "down to our time"; its end "some years ago", while he was at Carthage | Augustine's own words; no length is told | R105 |
 
 ## Census leads the sources do not hold
 
