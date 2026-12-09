@@ -2,10 +2,36 @@ seat: skeptic
 story_or_list: list
 match: partly
 
-1. **Whose story is this?** Tertullian's, mostly. He is the one acting in nearly every sentence: changing his cloak, writing to the judges, writing against Marcion and Praxeas, defending the soldier, answering the bishop. His people come through him, in his words ("his people prayed", "his side withdrew", "his followers lasted"). Only the soldier with the crown, and the last followers handing over their basilica, act without him speaking for them. I heard one writer's career, with his community behind him.
+# Plan seat: skeptic (Short-Telling.txt, heard once)
 
-2. **What did these people care about most?** Keeping clear of the gods: they lived and traded beside their neighbors but touched nothing that served an idol, and a soldier would not wear the crown. Standing firm under the courts, even to death, with no flight from persecution. Holding the one faith the apostles' churches handed down, one God who made the world, against Marcion, Valentinus and Praxeas. And, later, following the Paraclete into a stricter way of life: veils, one marriage, longer fasts, no forgiveness of adultery.
+## 1. Whose story is this?
 
-3. **Story or list?** A list, mostly. Part 1 runs one fact to a sentence across a whole life (cloak, conversion, appeal, the community's habits, "seed", the break, then Eusebius and Cyprian), and ends on two later writers rather than on the people. Part 2 is a run of books and positions: against Marcion, against those who denied the flesh, against Praxeas. Part 3 opens on a real scene, the soldier with the crown in his hand, and that is the one place I heard people acting. Then it goes back to a list of rules. Part 1 also tells the Paraclete break that Part 3 tells again.
+Tertullian's. He is the one who acts and speaks in all three parts. Part 1 opens on the Carthage Christians in prison and gives a few lines on what his people did. After that it is one man's writings: to the martyrs, against Marcion, against Praxeas, on the soldier's crown, against the bishop's pardon. The people appear mostly as the ones he speaks for, or the ones he leaves.
 
-4. **Does it match `Center.txt`?** Partly. My answer to 2 matches the center almost point for point: heir of the apostles, the apostolic faith, Rome's judges and dying rather than deny Christ, clear of every idol, the Paraclete bringing discipline to full strength. My answer to 1 does not. The center speaks as "we", a people. What I heard was one man's career, with the people mostly inside his sentences.
+## 2. What did these people care about most?
+
+Standing firm to death rather than deny Christ. Touching no idol. Keeping what the apostles' churches handed down, against teachers like Marcion who cut the Scriptures. Later, for Tertullian's own circle, following the Spirit through the new prophets: longer fasts, one marriage, no pardon for adultery.
+
+## 3. Story or list?
+
+Mostly a list, with one real scene.
+
+- Part 1 is a run of facts after its first line. They prayed, prayed for the emperor, gave monthly, traded with neighbors. Then the brief steps outside the story: his defense was read in Greek, Cyprian read him daily, a church named for him lasted two centuries. That last stretch is a report about the record and its later life, not people acting.
+- Part 2 has a lively start (the stolen draft) and one strong line ("By what right, Marcion, do you cut my wood?"). Otherwise it sums up two books' arguments, one after the other.
+- Part 3 opens on a true scene: the soldier with the crown in his hand. Then it turns into positions again: fasts, marriage, the bishop, the church of the Spirit.
+
+On one hearing I came away with a list of what Tertullian held and wrote, not with something that happened to a people.
+
+## 4. Against Center.txt
+
+Partly.
+
+- Question 1 matches: the center is Tertullian's own voice speaking for a people, and that is what I heard.
+- Question 2 matches the first half almost word for word: the apostles' faith, no idol, death before denial. Part 1 says these lines nearly as the center does.
+- The center's last clause did not come through as written. It says the Spirit leads "our way of life to its full strength." What I heard in part 3 was a split: others called it new, and they "withdrew from the rest." I took it as a break away from the church, not as a faith reaching its full strength.
+
+## Notes heard in passing (not blocking)
+
+- Part 3: "the church of the Spirit, not a count of bishops" sounded like a "not X but Y" turn.
+- Part 1: the jump from the prison to Cyprian and a church lasting two centuries lost the thread for me. I could not tell where the brief was going next.
+- Part 2: "Against Praxeas" arrives with no word on who Praxeas was beyond one clause. The root-and-tree picture helped.

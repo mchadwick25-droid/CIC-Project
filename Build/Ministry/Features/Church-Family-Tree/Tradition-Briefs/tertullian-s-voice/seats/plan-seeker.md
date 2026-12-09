@@ -1,17 +1,11 @@
 seat: seeker
-story_or_list: list
-match: partly
+story_or_list: story
+match: yes
 
-1. **Whose story is this?**
-I heard one man's story: Tertullian, at Carthage, around 200. He changes his clothes, writes to judges, writes against Marcion and Praxeas, defends a soldier, then leaves with "his side." His people are there, but mostly as the people he speaks for. I followed him, not them. At the end, "his followers" give their basilica away, and I was not sure who they were, or when this happened.
+1. **Whose story is this?** Tertullian of Carthage, around 200, and the Christians he spoke for: people in prison waiting to die, and a church that fed them and cared for orphans and the old. In part three it becomes the story of Tertullian and those who listened to the new prophets, and how they pulled away from the rest.
 
-2. **What did these people care about most?**
-Keeping clear of the gods: they prayed for the emperor and traded with neighbors, but touched nothing that served the gods, and a soldier would not wear the crown. Holding the faith of the churches the apostles founded: one God, the maker of the world, and Christ in real flesh. Not denying Christ, even when the courts killed them. Later, following the Paraclete into a stricter life: veils, one marriage, longer fasts, no flight.
+2. **What did these people care about most?** Keeping what the apostles' churches handed down, touching no idol, and dying before denying Christ. Tertullian argued that the Scriptures belong to the churches the apostles founded, and that there is one God who made the world. Later he cared most about the Holy Spirit speaking through new prophets, which meant a stricter life: longer fasts, one marriage, no forgiveness of adultery by a bishop.
 
-3. **Is it a story or a list?**
-A list, mostly. Part 1 is many short facts in a row: the cloak, "Christians are made, not born," the judges, the orphans, the blood as seed, the Paraclete, then Eusebius and Cyprian. Each sentence is a new thing, and I could not hold them all on one hearing. It ends on two writers, not on the people. Part 2 is a list of opponents, each with one sentence: Marcion, Valentinus, those who denied the flesh, Praxeas. "Root and tree" helped me. Part 3 starts as a real moment, the soldier with his crown in his hand, and that I remember best. Then it becomes a list again: veils, marriage, fasts, the bishop, the basilica.
+3. **Story or list?** A story, mostly. Parts two and three have people acting: a stolen draft, Marcion cutting the Scriptures, a soldier holding his crown in his hand. Part one felt closer to a list to me. It runs through practices (praying, giving monthly, trading) and then jumps ahead to the end: his book read in Greek, Cyprian reading him daily, a church named for him lasting two centuries. After that, part two goes back to 207. As a second-language listener I followed it, but part one gave me facts more than a moment.
 
-Words I did not know as a second-language listener: "Paraclete" (never said plainly what it is), "those he called merely natural," "rule of faith," "Praxeas," "penance," "Catholic church" at the end.
-
-4. **Do my answers to 1 and 2 match `Center.txt`?**
-Partly. Question 2 matches: the apostles' faith, standing before Rome's judges, dying rather than denying Christ, no idols, the Paraclete's discipline. All four are in what I heard. Question 1 does not match well. The center speaks as "we," the people: "I am the heir of the apostles" is said for all of them. I heard it as one man's line in Part 2, said against his opponents, and the whole telling as his life and his writings more than his people's. The center's first words were in the middle of Part 2 for me, not at the start.
+4. **Does it match Center.txt?** Yes. The center says he speaks for a people who keep the apostles' faith, touch no idol and die rather than deny Christ, and that he follows the Spirit toward a stronger way of life. My answers to 1 and 2 hold both halves. The fight with Marcion and Praxeas in part two is not named in the center, but I heard it as his defense of the apostles' faith, so it fits.

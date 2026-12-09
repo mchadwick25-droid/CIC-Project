@@ -29,7 +29,7 @@ Lopsided (said once, Part 1): the books survive in late copies and say almost no
 
 ## Part 1: Written to all the churches
 
-**Told short:** A book of the apostle Andrew's death opens in the names of the presbyters and deacons of Achaia, who say they wrote to all the churches what they saw. By the late second century, Christians were reading such books in the names of apostles and others who knew Jesus. They told of Mary's birth and Jesus' childhood, of his death, his descent among the dead and his rising, and of apostles who called men and women to chastity and died in far countries. Most bishops judged them false. Yet in the fifth century some churches of Palestine still read Peter's vision of sinners punished on the Friday before Easter.
+**Told short:** In a book of the apostle Andrew's death, the presbyters and deacons of Achaia say they wrote to all the churches what they saw. By the late second century, Christians were reading such books in the names of apostles and others who knew Jesus. They told of Mary's birth and Jesus' childhood, of his death, his descent among the dead and his rising, and of apostles who called men and women to chastity and died in far countries. Most bishops judged them false. Yet in the fifth century some churches of Palestine still read Peter's vision of sinners punished on the Friday before Easter.
 
 **Rows** (numbers only): R36, R37, R104, R30, R5, R1, R31, R45, R72, R122, R27, R28, R102, R114, R92, R94, R111
 
@@ -47,7 +47,7 @@ Deeper into the apostles' acts: chastity, force, one book's readers.
 
 Deeper into the books on the Lord and his mother, and one judgment.
 
-**Told short:** About 200, the Christians of Rhossus in Syria quarrelled over a gospel under Peter's name, and Serapion, bishop of Antioch, let it be read. In it, the Lord keeps silent on the cross as though he felt no pain, and a cross follows him from the tomb. Told of false teaching, Serapion read it and found most of it true, with some things added. The Book of James told of Mary fed by an angel in the temple and given to Joseph, an old man with children. From one book or the other, Origen says, some held that Jesus' brothers were Joseph's sons, to keep Mary's honor.
+**Told short:** About 200, the Christians of Rhossus in Syria quarrelled over a gospel under Peter's name, and Serapion, bishop of Antioch, let it be read. In it, the Lord keeps silent on the cross as though he felt no pain, and a cross follows him from the tomb. Told of false teaching, Serapion read it and found most of it true, with some things added. In the Book of James, an angel feeds Mary in the temple, and she is given to Joseph, an old man with children. From one book or the other, Origen says, some held that Jesus' brothers were Joseph's sons, to keep Mary's honor.
 
 **Rows** (numbers only): R80, R21, R23, R126, R81, R83, R79, R2, R3, R89
 
