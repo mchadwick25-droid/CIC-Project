@@ -1,0 +1,8 @@
+seat: skeptic
+part_one: whole
+
+## Part one alone, question 1
+
+Retell it: this is about Christians who read books written in the names of apostles and others who knew Jesus, books that most bishops refused. Around 200 the Christians of Rhossus in Syria quarrelled over a gospel under Peter's name; Serapion of Antioch first let it be read, then, hearing its readers had slipped into teaching he thought false, got the book from a group he calls the Docetae and judged much of it true and some of it added. The books told of Mary's birth, Jesus' boyhood, his death, descent and rising, apostles calling people to chastity and dying in India and Rome, and visions of reward and punishment. Two are told: a book under James's name (Joachim, Mary in the temple fed by an angel, Joseph the old widower, the virgin birth in a cave, Herod's killings and Zacharias's murder), which Origen links to the belief that Jesus' brothers were Joseph's sons by an earlier wife; and a boyhood book under Thomas's name (clay sparrows, the boy struck dead, parents asking that Jesus bless, not curse). Bishops answered: Athanasius in 367 called them heretics' forgeries, Leo in 447 had them taken from houses and burned. Why it matters: these books carried how many ordinary Christians pictured Mary and the child Jesus, while nearly all we know of their readers comes from bishops who judged against them.
+
+Whole picture or episode: whole. Paragraph two gives the center plainly (books in apostles' names, what they told, bishops refused, readers kept them), and part one carries the arc from reading through refusal to burning.

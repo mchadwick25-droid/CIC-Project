@@ -30,7 +30,8 @@
     "seat-skeptic-brief": 87893,
     "seat-scholar-brief": 89718,
     "claims-check": 131374,
-    "source-check": 223131
+    "source-check": 223131,
+    "listen": 45000
   },
   "reported": {
     "research": 408107,
@@ -46,6 +47,7 @@
     "seat-skeptic-brief": 87893,
     "seat-scholar-brief": 89718,
     "claims-check": 131374,
-    "source-check": 223131
+    "source-check": 223131,
+    "listen": 45000
   }
 }

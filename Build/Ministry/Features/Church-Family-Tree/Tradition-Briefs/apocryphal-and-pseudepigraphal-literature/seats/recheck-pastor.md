@@ -1,0 +1,8 @@
+seat: pastor
+part_one: whole
+
+## Part one, heard alone
+
+1. Retell it: This is the tradition of books written in the names of apostles and others who knew Jesus, and of the Christians who read and kept them. The opening is around 200 at Rhossus, on the Syrian coast, where the Christians quarrel over a gospel under Peter's name; Bishop Serapion of Antioch, not having read it, lets it be read, then later hears its readers have slid into what he judged false teaching, gets the book, and finds much true and some things added. The books told of Mary's birth, Jesus' childhood, his death, descent among the dead and rising, apostles calling people to chastity and dying in India and Rome, and visions of the next life. Two are told: the book under James's name (Joachim childless, Mary in the temple fed by an angel, given at twelve to old Joseph, the birth in a cave, the midwife, Herod's killings, Zacharias murdered), which Origen links to the belief that Jesus' brothers were Joseph's sons by an earlier wife, guarding Mary's virginity; and the boyhood book under Thomas's name (clay sparrows, the boy who falls dead, the parents begging Joseph to teach him to bless). Bishops answered: Athanasius in 367 called them heretics' forgeries; Leo in 447 ordered them taken from houses and burned. Most bishops refused them, but readers kept them. The connection: these books were read by ordinary Christians alongside the church's own, and shaped what people believed about Mary and Jesus even as bishops pushed them out.
+
+Whole or episode: whole. Part one gives the whole shape of the tradition (what the books were, who read them, what they told, that bishops refused them and readers kept them), not just the Rhossus episode.
