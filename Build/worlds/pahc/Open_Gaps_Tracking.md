@@ -947,3 +947,27 @@ Status: OPEN. Owner: this world's record owner (the fix goes in `records/pahc/` 
 `cic/corpus-map/post-apostolic-house-church.yaml` assigns Aristides and Athenagoras, both of Athens, to this world. Doc_01 sets the core regions as Antioch and Syria, Asia Minor, and Rome. The Range Maps pilot (`Build/Ministry/Features/Range-Maps/Decision-Log.md`, entry 11) ruled that a map covers the world's network: the core regions plus the in-window churches its own letters reach, such as Corinth and Philippi. Athens's apologists stand outside that network, so the maps leave them out. The cost is real. Aristides is the one held witness who says plainly that enslaved converts were called brothers "without distinction", and Athenagoras speaks on abortion, exposure and second marriage. Open: whether the corpus map's assignment is wrong for this world, or whether these voices belong to another world's shelf.
 
 Status: OPEN. Owner: Library corpus-map thread.
+
+### OG-53. Two records say no one explained how Jesus and the Father are both God, 2026-12-09.
+
+`pahc.witness.jesus-as-god` says "none of this world's own six primary voices explains how calling Jesus God relates to calling the Father God", and its spoken text goes wider: "No one whose writing survives explained how calling Jesus God fits together with calling the Father God, with there being one God." `pahc.demo.center-jesus-as-god` has the Representative say the same. Justin, a primary voice, works the question out: the Son "in the second place" (First Apology 13), "another God and Lord subject to the Maker", begotten "not by abscission" (Dialogue 56, 128), the word and the fire (Dialogue 61, `cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml` 20889-20909). Tatian and Theophilus (To Autolycus II.10, II.22) explain it too. What holds: Ignatius does not explain it, none of the six uses the word Trinity, and no one uses the later one-being, three-persons formula. Found by the Range Maps pilot: `Build/Ministry/Features/Range-Maps/maps/pahc/C2.check.md`, F1.
+
+Status: OPEN. Owner: this world's record owner (the fix goes in `records/pahc/` and the world rebuild).
+
+### OG-54. A record says the world's only real fights were over leadership and the flesh, 2026-12-09.
+
+`pahc.witness.god-and-argument` says "What this world actually argued about, at length and in writing, was two things" (who should lead, and whether Christ truly suffered in the flesh), and that the surviving arguments are "not about the nature of God". Its line that no gathering decided what God is holds. But in-window network witnesses argue at length about God: Justin and Irenaeus on Cerdo and Marcion at Rome, over whether the God of the law is the Father of Jesus. Found by `Build/Ministry/Features/Range-Maps/maps/pahc/C2.check.md`, F8.
+
+Status: OPEN. Owner: this world's record owner.
+
+### OG-55. A demonstration says the world was never given an answer to why God allows suffering, 2026-12-09.
+
+In `pahc.demo.lament-suffering` the Representative says of why God allows suffering: "We were never given that answer ourselves." Justin, a primary voice, poses that question and answers it ("this, too, I will solve"), with the fallen angels and with free will (First Apology, `cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml` 16918-16927). Only that sentence is wrong; choosing not to give a reason can stand as a choice of voice. Found by `Build/Ministry/Features/Range-Maps/maps/pahc/C2.check.md`, F8.
+
+Status: OPEN. Owner: this world's record owner.
+
+### OG-56. A record says nothing teaches forgiving someone who is not sorry, 2026-12-09.
+
+`pahc.witness.prayer-and-struggle` states as a silence that no source teaches forgiving someone who is not sorry. Three of the world's own voices teach love and prayer for those who hate and harm you: the Didache 1 (`cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 12712-12716), Polycarp to the Philippians 12 (`cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml` 3594-3597) and Justin, First Apology 14 (same file, 14418-14424). They teach love and prayer, not the word "forgive", so the record should say that rather than state a silence. Found by `Build/Ministry/Features/Range-Maps/maps/pahc/C14.check.md`, F6.
+
+Status: OPEN. Owner: this world's record owner.
