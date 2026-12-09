@@ -73,3 +73,9 @@ R161 quoted the longer form of Philadelphians 8; it now quotes the shorter form,
 | timeline, Ignatius, the Philadelphia quarrel: text | "He has heard some say: if I do not find the Gospel in the old records, I will not believe it. To them he says that his records are Jesus Christ." | "He writes that some said they would not believe the Gospel unless they found it in the old writings. When he told them it is written there, they answered that this was the question. For him, he says, Jesus Christ is in the place of all that is ancient." | R161 |
 | the same line: reference | "lines 7784-7786" | "lines 7763-7770" | R161 |
 | the same line: note | none | "The word is read two ways, ancient writings or archives; the longer form has archives." | R161 |
+
+## Mark's wording on the R161 line (2026-12-09)
+
+| Field | Old words | New words | Evidence |
+|---|---|---|---|
+| timeline, Ignatius, the Philadelphia quarrel: text | "they answered that this was the question." | "they answered that this had yet to be proved." | R161; Mark's change (Decision-Log, "Scattered Households: Mark's wording on the R161 card line", 2026-12-09); `R161-Wording-Check.md` |

@@ -8765,3 +8765,9 @@ The batch is four traditions of one kind: the Greek apologists of the second cen
 **Mark:** on which approved briefs are the models: "Syriac, Households, Antioch (Recommended)".
 
 Copied to `Engine/models/tradition/`, each with its brief, `Plan.md` and `Evidence.md` (`steps/batch.md`): Syriac Christianity of Edessa and Nisibis and the Scattered Households, which Mark named the best and which are the engine's replay standards; the Antiochene church of the third century as the thin record.
+
+## 2026-12-09 — Scattered Households: Mark's wording on the R161 card line
+
+**Mark:** "apply the plainer wording" — the card check's non-blocking note on the R161 fix (`Tradition-Briefs/post-apostolic-house-church/R161-Card-Check.md`) offered "they answered that this had yet to be proved" for "they answered that this was the question".
+
+Applied word for word by a Haiku hand in the card and the census line, under `Engine/steps/changes.md` (Mark's own changes). A fresh source checker found it held (`Tradition-Briefs/post-apostolic-house-church/R161-Wording-Check.md`). Research row R161's rendering, "That is the question", is unchanged.
