@@ -24,7 +24,8 @@
     "seat-seeker-brief": 87133,
     "seat-teacher-brief": 87946,
     "seat-skeptic-brief": 87893,
-    "seat-scholar-brief": 89718
+    "seat-scholar-brief": 89718,
+    "claims-check": 131374
   },
   "reported": {
     "research": 408107,
@@ -38,6 +39,7 @@
     "seat-seeker-brief": 87133,
     "seat-teacher-brief": 87946,
     "seat-skeptic-brief": 87893,
-    "seat-scholar-brief": 89718
+    "seat-scholar-brief": 89718,
+    "claims-check": 131374
   }
 }

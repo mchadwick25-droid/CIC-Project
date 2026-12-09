@@ -1,0 +1,8 @@
+seat: scholar
+part_one: whole
+
+## Part one, before opening part two
+
+**Retell it.** This is the Christians of Carthage in Roman Africa around 200, heard almost entirely through one voice, Tertullian. The brief opens on Christians in prison awaiting death, fed by their church and their brothers' purses, whom he greets as martyrs-to-be. He had been a pagan who laughed at the faith. He spoke for a people who kept the apostolic churches' faith, refused anything serving the gods and would die before denying Christ; later he held that the Spirit, the promised Helper, was bringing their discipline to full strength. Jerome, writing much later, makes him a presbyter and a centurion's son. The community: one body of faith, discipline and hope; prayer, reading, prayer for the emperors; a voluntary monthly fund for the poor, orphans, the old and burials; baptism in water, the "little fishes" after the Fish. They lived beside pagans in forum, baths and army, yet held idolatry the chief crime and kept away from games and theatre. To governors he asked only a hearing, warned Scapula, and answered persecution with "the blood of Christians is seed." Then the after-life: the Apology in Greek, quoted by Eusebius; Cyprian reading him daily ("give me the master"); a small church named for him lasting two centuries until its last members joined Augustine's church and handed over their building. Why it matters: this one voice is how a persecuted African church is known at all, and it fed Cyprian and the Latin church after him.
+
+**Whole or episode.** Whole picture. Part one carries the people, their life and belief, their conflict with Rome, and the after-story to its end with Augustine. Part two will have to deepen, not complete it.
