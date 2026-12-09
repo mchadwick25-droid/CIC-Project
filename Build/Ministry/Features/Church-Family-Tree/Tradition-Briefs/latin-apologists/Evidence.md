@@ -161,6 +161,19 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | 3 | 5 | 2 | As lawyers, he said, they had defended... | As lawyers, he said, he and his friends had defended... | Listen 12. The source's "we" is Octavius speaking of himself and his friends before they believed (R52, `anf04…xml` 18836-18842; the research gives "Octavius and his friends"); the row does not name Minucius, so "his friends" stands in place of "Minucius" | R51, R52 |
 | 3 | 5 | 4 | The speech against them by Fronto of Cirta, which Caecilius had cited, gave no evidence, Octavius said, and only threw insults. | The speech against the Christians by Fronto of Cirta, which Caecilius had cited, gave no evidence and only threw insults. | Listen 12 and 13: the person of "them"; "Octavius said" twice in a row | R48, R54 |
 
+## Changed after the last check
+
+| Part | Paragraph | Sentence | Before | After | Finding it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 7 | 5 | Cyprian, he said, was the most famous, though mocked by the learned of Lactantius's own day. | Cyprian, he judged, was the most famous, though mocked by the learned of Lactantius's own day. | Last check 1, bar 17: "he said" twice running | R101 |
+| 2 | 1 | 1 | ...the crowd cried for the Christians to be thrown to the lion. | ...the crowd cried for Christians to be thrown to the lion. | Room inside 525 words for the last check's words; same sense | R23 |
+| 2 | 6 | 3 | He wrote of the pagans: "Look," ... | Tertullian wrote of the pagans: "Look," ... | Last check 2, bars 18 and 22: the nearest "he" was the giver | R20 |
+| 2 | 8 | 2 | Pagans complained that people of every age and rank were going over, and called them a third race, a race apart. | Pagans complained, he wrote, that people of every age and rank were going over, and called them a third race, a race apart. | Last check 3, bars 9 and 6: the third race kept with its speaker | R27, R142 |
+| 2 | 8 | 3 | Crowds stoned and burned them and did not spare even their dead. | Crowds stoned and burned them and spared not even their dead. | Room inside 525 words; same sense | R12 |
+| 3 | 1 | 2-3 | Caecilius, a pagan, saw an image of Serapis, an Egyptian god, and, as common people did to their gods, raised his hand to his mouth and pressed a kiss on it. | Caecilius, a pagan, saw an image of Serapis, an Egyptian god. As common people did to their gods, he raised his hand to his mouth and pressed a kiss on it. | Last check note: the 32-word sentence split, in the words it gave | R43 |
+| 3 | 5 | 2 | As lawyers, he said, he and his friends had defended... | As lawyers, he and his friends had defended... | Last check note: two "he"s side by side; the credit is carried from "Octavius answered" in the sentence before | R51, R52 |
+| 3 | 5 | 4 | ...gave no evidence and only threw insults. | ...gave no evidence, he held, and only threw insults. | Last check 4, bar 6: Octavius's verdict on Fronto kept in his voice | R48, R54 |
+
 ## Disputed
 
 | Finding, with its bar number | Why you think it wrong |

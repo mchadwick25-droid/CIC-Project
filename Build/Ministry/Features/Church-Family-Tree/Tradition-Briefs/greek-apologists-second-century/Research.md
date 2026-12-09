@@ -472,6 +472,11 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | "Athenagoras of Athens" (as his town of work) | The Plea calls him Athenagoras the Athenian, philosopher and Christian; it does not say where he wrote | R73 |
 | "Tatian rejected marriage" (in this brief) | Irenaeus says Tatian taught it after Justin's death; the Address holds no such teaching. Tell it in Tatian's own home | R151 |
 | "all Christians believed in the thousand years" | Justin says he and many others held it, and many true Christians did not | R58 |
+| "All they wrote faced outward" | Their defenses faced outward. Melito's Extracts were made for a fellow believer, and the Syriac pieces under his name are not addressed to outsiders | R112, R159-R164 |
+| "new decrees, written orders of the ruler" (of the Asia decrees) | Melito asks whether the decree was the emperor's at all; gloss "decree" without naming who issued it | R107, R108 |
+| Christ "the eternal and final law given to them" (the Jewish people, or their ancestors) | Justin says it "has been given to us", the Christians | R53 |
+| "Theophilus showed that the law of Moses was older than the Trojan war" (as the narrator's) | It is his claim, told as his argument: he set out to show it | R103 |
+| "pieces under the name of Melito, bishop of Sardis" (of the God-put-to-death lines in Syriac) | Parts V and VI are headed "Melito, bishop of Attica" and "of the city of Ittica"; only Anastasius's line comes simply under Melito's name | R163, R164, R168 |
 
 ## Not for the brief
 
