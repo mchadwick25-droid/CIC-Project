@@ -19,7 +19,8 @@ One line for each sentence of the brief, in order.
 | 1 | 6 | 1 | Under Marcus Aurelius, the Christians of | R107, R106 | R107: S10, `npnf201…xml` 25820-25826; R106: S18, `npnf201…xml` 25471-25476 | Asia, under Marcus Aurelius | no |
 | 1 | 6 | 2 | Informers, people who laid charges to | R107 | R107: S10, `npnf201…xml` 25820-25826 | Asia, Melito's own time | no; Melito's account, credited in the next sentence |
 | 1 | 6 | 3 | Melito, bishop of Sardis in Asia, | R108, R106 | R108: S10, `npnf201…xml` 25826-25838; R106: S18, `npnf201…xml` 25471-25476 | Asia, addressed to the emperor | Melito, the quote's writer |
-| 1 | 6 | 4 | If the decree was not his, | R108 | R108: S10, `npnf201…xml` 25826-25838 | Asia, addressed to the emperor | Melito |
+| 1 | 6 | 4 | A just king would never plan | R108 | R108: S10, `npnf201…xml` 25826-25829 | Asia, addressed to the emperor | Melito, the quote's writer |
+| 1 | 6 | 5 | If the decree was not his, | R108 | R108: S10, `npnf201…xml` 25826-25838 | Asia, addressed to the emperor | Melito |
 | 1 | 7 | 1 | While Marcus and his son Commodus | R73 | R73: S7, `anf02…xml` 11412-11414 | addressed to the two emperors | no |
 | 1 | 7 | 2 | Three things were charged against Christians, | R76 | R76: S7, `anf02…xml` 11553-11560 | addressed to the two emperors | Athenagoras: the charges as he gives them |
 | 1 | 7 | 3 | If these were true, he told | R76 | R76: S7, `anf02…xml` 11553-11560 | addressed to the two emperors | Athenagoras |
