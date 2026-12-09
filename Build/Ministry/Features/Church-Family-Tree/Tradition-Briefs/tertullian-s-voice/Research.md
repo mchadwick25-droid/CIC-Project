@@ -277,7 +277,7 @@ Each of his own works, weighed whole (`Focus.md`, Their own weight). The works a
 | S3 | The soul in plain people bears witness to God | Ch. 1, the soul called as it is untaught (R20); ch. 2-6, its sayings (read; same ground as R5) | R20 |
 | S4 | Idolatry is the chief sin, and a Christian must avoid every trade and office touching it | Ch. 1, idolatry the chief crime (R21); ch. 2-18, trades, schoolmasters, festivals, office (read; covered by R21); ch. 19, military service (R22) | R21, R22 |
 | S5 | Christians must keep away from the games, races and theatre | Ch. 1-2, the discipline and what holds people back (R23, R24); ch. 3-29, the shows and their idols (read); ch. 30, the spectacle of Christ's coming (R25) | R23, R24, R25 |
-| S6 | A Christian soldier refuses the laurel crown, and Tertullian defends him | Ch. 1, the soldier and the judgments (R26, R27, R28); ch. 2-10, the argument from custom and nature against crowns (read; covered by R26); ch. 11, whether warfare is proper for Christians at all, and believers already serving (R117); ch. 12-15, crowns of other kinds (read; covered by R26) | R26, R27, R28, R117 |
+| S6 | A Christian soldier refuses the laurel crown, and Tertullian defends him | Ch. 1, the soldier and the judgments (R26, R27, R28); ch. 2-10, the argument from custom and nature against crowns (read; covered by R26); ch. 11, whether warfare is proper for Christians at all, and believers already serving (R117); ch. 12-15, the laurel sacred to idols, civic crowns, and the crown God gives (read; covered by R26) | R26, R27, R28, R117 |
 | S7 | An open letter warning a governor of Africa against persecution | Ch. 1, love of enemies (R29); ch. 2, freedom of worship (R30); ch. 3, signs of judgment on persecutors (R118); ch. 4, governors who spared Christians, healings, and Severus's kindness (R119, R120); ch. 5, the Asian story and the plea for Carthage (R31, R32) | R29, R30, R31, R32, R118, R120 |
 | S8 | That the Gentiles have received God's grace and Christ is foretold, after a dispute with a proselyte | Ch. 1, the occasion (R33); ch. 2-14, the argument from the prophets (read; teaching segment) | R33 |
 | S9 | What the soul is: one, bodily, from God, handed on at birth | Ch. 1-8, the soul's nature and corporeity (R115); ch. 9, the sister's vision (R34); ch. 10-54, origin, sleep, death (read; teaching segment); ch. 55, the dead held below until the resurrection, save the martyrs, with Perpetua's vision (R121); ch. 56-58 (read; teaching segment) | R34, R115 |
@@ -306,22 +306,22 @@ Each of his own works, weighed whole (`Focus.md`, Their own weight). The works a
 
 ## Their own weight
 
-Counted from rows R1-R85 and R115 (his own works) against R86-R114 (others).
+Counted from rows R1-R85, R115 and R116-R121 (his own works) against R86-R114 and R122-R148 (others).
 
 | Theme | Rows from their own sources | Rows from others |
 |---|---|---|
 | A Life and conversion | 7 (R6, R42, R45, R67, R68, R69, R73) | 2 (R86, R99) |
 | B Defense before Rome | 10 (R1, R2, R3, R4, R5, R8, R15, R19, R20, R30) | 0 |
-| C Community, worship and giving | 9 (R7, R9, R10, R11, R12, R13, R14, R38, R74) | 0 |
-| D Life apart from the world: idolatry, army, shows, dress | 8 (R21, R22, R23, R24, R25, R26, R27, R70) | 0 |
+| C Community, worship and giving | 10 (R7, R9, R10, R11, R12, R13, R14, R38, R74, R119) | 0 |
+| D Life in the world and apart from it: trade, idolatry, army, shows, dress | 10 (R21, R22, R23, R24, R25, R26, R27, R70, R116, R117) | 0 |
 | E Scripture, the rule of faith, and rival teachers | 15 (R33, R35, R36, R37, R39, R40, R41, R43, R44, R46, R47, R48, R49, R50, R115) | 0 |
 | F One God, three | 5 (R52, R55, R56, R57, R58) | 0 |
-| G Persecution and martyrdom | 10 (R16, R17, R18, R29, R31, R32, R59, R66, R84, R85) | 0 |
-| H The New Prophecy, its discipline, and the break | 16 (R28, R34, R51, R53, R54, R71, R72, R75, R76, R77, R78, R79, R80, R81, R82, R83) | 5 (R88, R89, R90, R91, R106) |
+| G Persecution and martyrdom | 13 (R16, R17, R18, R29, R31, R32, R59, R66, R84, R85, R118, R120, R121) | 0 |
+| H The New Prophecy, its discipline, and the break | 16 (R28, R34, R51, R53, R54, R71, R72, R75, R76, R77, R78, R79, R80, R81, R82, R83) | 6 (R88, R89, R90, R91, R106, R124) |
 | I Repentance, baptism, prayer | 6 (R60, R61, R62, R63, R64, R65) | 0 |
-| J What came of him | 0 | 22 (R87, R92-R98, R100-R105, R107-R114) |
+| J What came of him | 0 | 48 (R87, R92-R98, R100-R105, R107-R114, R122, R123, R125-R148) |
 
-Where the surviving record is lopsided, and why: almost all of it is his own writing, and almost none of it tells his life. His books give no place or year for themselves, save the Pallium to the men of Carthage, To Scapula's "Spare Carthage", and Against Marcion's fifteenth year of Severus. His birth, conversion, ordination and death are in no held source; Jerome alone says he was a presbyter, and gives the reason for his turn some 170 years later. His books weigh most on two things: the defense of the Christians before Rome and their persecutors (B, G), and Scripture and the rule of faith against rival teachers (E). Next come the New Prophecy's stricter discipline in his later books (H) and the ordinary life of the church he describes (C). Nearly every voice in the record is his: the bishop, the Psychics, Praxeas, Hermogenes and the soldier's critics speak only through him. Later witnesses (J) are many but brief, and mostly weigh his style and his error.
+Where the surviving record is lopsided, and why: almost all of it is his own writing, and almost none of it tells his life. Theme D holds both sides in his own voice: the strict line on idolatry, the army, the shows and dress, and beside it the Apology's claim that Christians trade, sail, farm and serve as soldiers with their neighbours (R116), and his report that many soldiers left the army once they believed (R117). His books give no place or year for themselves, save the Pallium to the men of Carthage, To Scapula's "Spare Carthage", and Against Marcion's fifteenth year of Severus. His birth, conversion, ordination and death are in no held source; Jerome alone says he was a presbyter, and gives the reason for his turn some 170 years later. His books weigh most on two things: the defense of the Christians before Rome and their persecutors (B, G), and Scripture and the rule of faith against rival teachers (E). Next come the New Prophecy's stricter discipline in his later books (H) and the ordinary life of the church he describes (C). Nearly every voice in the record is his: the bishop, the Psychics, Praxeas, Hermogenes and the soldier's critics speak only through him. Later witnesses (J) are many but brief. They weigh his style and his error, and they also show his books read, lent and cited by name, from the Apology to Scorpiace and Against Marcion; Jerome praises his learning (R126) and in the same years condemns his heresy (R141). No pagan or other outside witness names him: every voice on him is his own or a later Christian's.
 
 ## What came of them
 
@@ -329,12 +329,15 @@ What later witnesses carried on and used, heaviest first.
 
 | What was carried on or used | Each later witness who shows it, and when | Rows |
 |---|---|---|
-| His books were read and quoted as an authority, chiefly the Apology | Eusebius quotes the Apology in Greek translation, early 300s; Lactantius names it, the next century; Augustine says many of his works are read, early 400s; Jerome lists him among the Latin authors, late 300s | R99, R100, R101, R102, R104, R105, R98 |
+| His books were read and quoted as an authority, chiefly the Apology | Eusebius quotes the Apology in Greek translation and draws his Pliny and Trajan account from it, early 300s; Lactantius names it, the next century; Jerome lists him among the Latin authors, cites him on marriage, Hebrews, John and the reign of Christ, and uses Scorpiace against Vigilantius, late 300s and early 400s; Rufinus points to Against Marcion, about 400; Augustine says many of his works are read, and quotes his joke on the gods, early 400s; Gennadius says Commodian followed him, late 400s | R99, R100, R101, R102, R125, R104, R98, R128, R131, R133, R134, R135, R136, R137, R142, R105, R144, R143 |
+| His books passed from hand to hand | Jerome, Letter 5: Rufinus has a copy of Tertullian, and Paul asks for it back, 370s; Jerome, Letter 22, sends a reader to his books on virginity | R130, R127 |
 | He was read as a master by Cyprian | Jerome, Lives 53, by report through Paul of Concordia; Jerome, Letter 84, from Cyprian's writings | R87, R96 |
-| He was ranked first, or chief, among Latin writers | Jerome, Lives 53 (first after Victor and Apollonius), about 393; Vincent, 434 | R86, R109 |
-| His teaching on the Trinity was taken up, and his name carried a Trinity book | Jerome on Novatian's On the Trinity, an epitome of his work; Rufinus on a Trinity treatise under his name slipped among Cyprian's letters at Constantinople | R92, R111 |
-| He was counted outside the church for his turn | Jerome, Lives 24 and 53, and Against Helvidius; Augustine, On Heresies and On the Good of Widowhood; Vincent, quoting Hilary; the Gelasian decree | R88, R90, R97, R106, R108, R110, R113 |
-| A small community bore his name at Carthage until it ended | Augustine, On Heresies 86 | R105 |
+| He was ranked first, or chief, among Latin writers, and praised for his learning | Jerome, Lives 53 (first after Victor and Apollonius), about 393; Jerome, Letter 70, on his learning and his Apology; Vincent, 434; Jerome's Chronicle entry carried on by Cassiodorus in the 500s and Isidore in the 600s | R86, R126, R109, R94, R147, R148 |
+| He was read for his learning, with his errors set aside | Jerome, Letter 61 and Apology against Rufinus III | R129, R141 |
+| His teaching on the Trinity was taken up, and a Trinity book was said to carry his name | Jerome on Novatian's On the Trinity, an epitome of his work; Rufinus on a Trinity treatise under his name slipped among Cyprian's letters at Constantinople, which Jerome denies: the book is Novatian's | R92, R111, R138 |
+| His teaching on the soul was disputed | Augustine, On Heresies 86 and On the Soul and its Origin; Rufinus and Jerome on the soul's origin, about 400; Isidore on the Tertullianists, 600s | R107, R122, R123, R145, R139, R140, R146 |
+| He was counted outside the church for his turn | Jerome, Lives 24 and 53, and Against Helvidius; Augustine, On Heresies and On the Good of Widowhood; Vincent, quoting Hilary and in his own words; the Gelasian decree | R88, R90, R97, R106, R108, R110, R124, R113 |
+| A small community bore his name at Carthage until it ended, and its name was still listed among heresies | Augustine, On Heresies 86; Isidore, Etymologies, 600s | R105, R146 |
 | His style was judged hard | Lactantius; Jerome, Letter 58 | R103, R95 |
 | He was named among those who confuted the old heresies | Optatus, late 300s; Vincent, 434 | R112, R109 |
 
@@ -344,6 +347,7 @@ What later witnesses carried on and used, heaviest first.
 |---|---|---|---|---|
 | His active years | "around the year 200", "in the reigns of Severus and Caracalla" | rough | Jerome: flourished chiefly under Severus and Antoninus Caracalla; the Chronicle sets him at Severus's sixteenth year | R86, R94 |
 | The Apology | "around the year 200" | rough | none in the book; the ANF editor notes that critics differ (Mosheim and Kaye give different years). The census's 197 rests on modern works, not the old sources | R1 |
+| To Scapula | "after Severus's reign, it seems" | rough | Severus is spoken of in the past tense, as "the father of Antonine"; no year in the text | R120 |
 | Against Marcion, Book I | "about 207" | worked out | "the fifteenth of the Emperor Severus" (Severus's reign counted from 193, Widely Accepted) | R45 |
 | His turn to the New Prophecy | "in middle life", "later in life" | rough | Jerome: presbyter "until middle life" | R88 |
 | Against Praxeas, On Modesty, On Monogamy, On Fasting | "after his turn", "in his later books" | rough | none; each cites the Paraclete or the new prophets | R54, R80, R78, R83 |
@@ -376,10 +380,17 @@ What later witnesses carried on and used, heaviest first.
 | Cyprian read him daily and took him for master, without following Montanus | cyprian-of-carthage | taught (through his books) | R87, R96 |
 | Novatian's On the Trinity, by Jerome's judgment, an epitome of his work | novatian | taught (through his books) | R92 |
 | Lactantius named his Apology and judged his style | lactantius | read by | R103, R104 |
-| Jerome wrote his life, judged his style, and called him outside the church | jerome | read by | R86-R98 |
+| Jerome wrote his life, judged his style, and called him outside the church | jerome | read by | R86-R98, R126-R138, R140, R141 |
 | He answered those who cited Thecla's acts | apocryphal-and-pseudepigraphal-literature | argued against | R63 |
-| Eusebius quoted his Apology in Greek | eusebius-of-caesarea | read by | R99-R102 |
+| Eusebius quoted his Apology in Greek | eusebius-of-caesarea | read by | R99-R102, R125 |
 | He is told within the Latin apologists, whose Apology is his | latin-apologists | told within | R1-R4, R104 |
+| He cited Perpetua's vision of Paradise | perpetua-and-felicity | received from | R121 |
+| Augustine counted him a heretic, attacked his teaching on the soul, and quoted his wit | augustine-of-hippo | read by | R105-R108, R122, R123, R144, R145 |
+| Rufinus read his books, cited Against Marcion, and told of a Trinity book under his name | rufinus-of-aquileia | read by | R111, R139, R142 |
+| Gennadius says Commodian followed him as an authority | gennadius-of-marseilles | read by | R143 |
+| Cassiodorus's Chronicle carries Jerome's notice of him | cassiodorus | read by | R147 |
+| Isidore lists the Tertullianists among heresies, and his Chronicle carries Jerome's notice | isidore-of-seville | read by | R146, R148 |
+| Hilary's judgment of him reaches us through Vincent | hilary-of-poitiers | read by | R110 |
 
 ## Words to explain
 
@@ -407,6 +418,9 @@ What later witnesses carried on and used, heaviest first.
 | basilica | a church building |
 | pallium | the Greek cloak of philosophers, in place of the Roman toga |
 | Pontifex Maximus | Rome's chief priest; his mocking title for a bishop |
+| Brahmins, Gymnosophists | holy men of India, the "naked sages", who lived apart in the woods |
+| forum, shambles | the town square; the meat market |
+| the soul passed on with the seed (traducem) | the teaching that each soul comes from the parents, not newly made by God |
 
 ## Do not say
 
@@ -435,6 +449,16 @@ What later witnesses carried on and used, heaviest first.
 | "the Apology was written in 197" | around the year 200; the old sources give no year | R1 |
 | "Whole churches bought peace" as every church | His charge against "whole Churches", no place named | R85 |
 | Hilary's judgment as Hilary's own text | Hilary's words reach us only through Vincent | R110 |
+| "Christians lived apart from society" as his whole view | He also says Christians trade, sail, farm and serve as soldiers beside their neighbours, and are "not Indian Brahmins" who live in the woods; keep both sides | R116, R21-R27 |
+| "Tertullian forbade all Christians to be soldiers" with nothing more | He asks whether warfare is proper for Christians at all; a man already serving when he believes is a different case, and must leave or face evasions, as many left | R22, R117 |
+| "Severus persecuted the Christians", or "Severus protected the Christians", as fact | His report: Severus kept the Christian Proculus in his palace and saved Christians of rank from a crowd; no other held source tells it | R120 |
+| Healings and exorcisms told as the narrator's fact | His report, in his voice: men "delivered from devils, and healed of diseases" | R119 |
+| "The blinded governor" told as God's judgment, in the narrator's voice | His words: Vigellius Saturninus "lost his eyesight"; the sign of judgment is his reading | R118 |
+| "Tertullian wrote the Trinity book that passed under Cyprian's name" | Rufinus says so; Jerome denies it, and says the book is Novatian's | R111, R138 |
+| "Tertullian says John convicted the presbyter who wrote Thecla's acts" | Jerome adds John; Tertullian's own words say only that the presbyter was convicted and removed | R63, R136 |
+| "On Monogamy says the children of believers are holy", from Jerome's Letter 85 | Jerome names On Monogamy; the editor finds the passage in To His Wife | R131 |
+| "Tertullian taught that wicked souls become demons" as his own written words | Augustine and Isidore report it of him and name no work for it; keep it in their voice | R123, R146 |
+| "Jerome called him a heretic and would not read him" | Jerome praises his learning and style, sends readers to his books, and condemns his heresy | R126, R129, R141, R97 |
 
 ## Not for the brief
 
@@ -461,5 +485,6 @@ What later witnesses carried on and used, heaviest first.
 |---|---|---|
 | Hermogenes, the painter-teacher of Carthage's day, known only from Tertullian | R46 | no entry on the tree; card or teaching segment |
 | Praxeas's written retraction among the carnally-minded | R54 | modalist-monarchianism (already its subject) |
-| The teaching on the soul as bodily, and Augustine's answer | R107, R115 | teaching segment |
+| The teaching on the soul as bodily and passed on from the parents, and the answers of Augustine, Rufinus and Jerome | R107, R115, R122, R123, R139, R140, R145 | teaching segment |
+| His use of his books by later writers on Hebrews, John, Thecla's acts and Christ's reign on earth | R133, R135, R136, R137 | card, or the entries those subjects belong to |
 | The Tertullianists at Carthage, a community with a basilica down to Augustine's day | R105 | this brief, or a story; the census has no separate entry |
