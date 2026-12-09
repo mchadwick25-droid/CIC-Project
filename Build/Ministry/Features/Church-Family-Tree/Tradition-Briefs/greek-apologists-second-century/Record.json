@@ -13,6 +13,10 @@
     {
       "stage": "brief",
       "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "OPEN"
     }
   ],
   "outcome": "",
@@ -31,7 +35,8 @@
     "seat-scholar-brief": 89718,
     "claims-check": 131374,
     "source-check": 223131,
-    "listen": 96706
+    "listen": 96706,
+    "recheck": 195385
   },
   "reported": {
     "research": 408107,
@@ -48,6 +53,7 @@
     "seat-scholar-brief": 89718,
     "claims-check": 131374,
     "source-check": 223131,
-    "listen": 96706
+    "listen": 96706,
+    "recheck": 195385
   }
 }
