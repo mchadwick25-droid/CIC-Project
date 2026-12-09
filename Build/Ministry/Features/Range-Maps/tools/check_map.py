@@ -45,6 +45,13 @@ def tables(text: str):
 LINES = re.compile(r"(\d+)\s*[-–]\s*(\d+)|(\d+)")
 
 
+def runs(cell: str) -> list[str]:
+    """Every quoted run in a cell, split where words are left out, of any length but a stray letter or two."""
+    quoted = re.findall(r'"([^"]+)"', cell)
+    parts = [part for q in quoted for part in re.split(r"…|\.\.\.|\[[^\]]*\]", q)]
+    return [p for p in (cr.letters(part) for part in parts) if len(p) >= 3]
+
+
 def exact(path: Path, first: int, last: int, cache: dict[Path, list[str]]) -> str:
     """The cited lines only, with no margin: a quote must sit inside the lines it names."""
     lines = cache.setdefault(path, path.read_text(encoding="utf-8", errors="replace").splitlines())
@@ -91,7 +98,7 @@ def check(path: Path) -> list[str]:
                 out.append(f"file  {row[0]}: no Library file or no lines in \"{where[:70]}\"")
                 continue
             held = [exact(p, a, b, cache) for p, a, b in places]
-            missing = [f for f in cr.fragments(row[words_at]) if not any(f in t for t in held)]
+            missing = [f for f in runs(row[words_at]) if not any(f in t for t in held)]
             if missing:
                 out.append(f"look  {row[0]}: not found at its lines: \"{missing[0][:50]}\" ({where[:60]})")
     for sub in SUB.findall(text):
