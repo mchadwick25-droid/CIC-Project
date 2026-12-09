@@ -33,7 +33,8 @@
     "source-check": 209445,
     "recheck-seat-teacher": 87310,
     "recheck-seat-reassessing": 87262,
-    "recheck-seat-skeptic": 90054
+    "recheck-seat-skeptic": 90054,
+    "recheck-seat-scholar": 91815
   },
   "reported": {
     "research": 310552,
@@ -52,7 +53,8 @@
     "source-check": 209445,
     "recheck-seat-teacher": 87310,
     "recheck-seat-reassessing": 87262,
-    "recheck-seat-skeptic": 90054
+    "recheck-seat-skeptic": 90054,
+    "recheck-seat-scholar": 91815
   },
   "settled": [
     "brief"

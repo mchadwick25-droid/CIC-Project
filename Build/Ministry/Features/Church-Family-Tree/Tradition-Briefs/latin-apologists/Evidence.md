@@ -29,7 +29,7 @@ One line for each sentence of the brief, in order.
 | 1 | 7 | 2 | Lactantius, called there to teach | R102 | `anf07_…liturgies.xml` 4487; Latin `lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt` 22773-22777 | Nicomedia, when the persecution began | Lactantius, of himself |
 | 1 | 7 | 3 | Many Christians wavered, he saw | R97, R98 | `anf07_…liturgies.xml` 4442-4446, 4460-4468 | Lactantius's time, during the persecution | Lactantius |
 | 1 | 7 | 4 | Of the earlier defenders, he wrote | R99, R100 | `anf07_…liturgies.xml` 4470-4472 | Lactantius's time, looking back | Lactantius: his praise and blame, credited (Recheck finding 2) |
-| 1 | 7 | 5 | Cyprian, he said, was the most famous | R101 | `anf07_…liturgies.xml` 4472-4474 | The mockery in Lactantius's own day | Lactantius: his praise, credited |
+| 1 | 7 | 5 | Cyprian, he judged, was the most famous | R101 | `anf07_…liturgies.xml` 4472-4474 | The mockery in Lactantius's own day | Lactantius: his praise, credited |
 | 1 | 7 | 6 | Tertullian had answered accusers, he said | R104 | `anf07_…liturgies.xml` 4569-4571 | Lactantius's time | Lactantius |
 | 1 | 8 | 1 | Those who gave way and sacrificed came back | R152 | `anf07_…liturgies.xml` 4937 | Nicomedia or after, during the persecution | Lactantius, named for his claim |
 | 1 | 8 | 2 | The just, he held, support the poor | R108 | `anf07_…liturgies.xml` 5698-5706 | Lactantius's time | Lactantius |
@@ -47,11 +47,11 @@ One line for each sentence of the brief, in order.
 | 2 | 5 | 2 | There they read their Scriptures | R16 | `anf03_tertullian.xml` 3878-3890 | Carthage | No |
 | 2 | 6 | 1 | Once a month each who wished | R18 | `anf03_tertullian.xml` 3893-3899 | Carthage only (Do not say) | No |
 | 2 | 6 | 2 | The gifts fed and buried the poor | R19 | `anf03_tertullian.xml` 3899-3907 | Carthage | No |
-| 2 | 6 | 3 | He wrote of the pagans: "Look," | R20 | `anf03_tertullian.xml` 3907-3913; Latin `tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt` 26763 | Carthage | Tertullian, keeping the outsiders' words |
+| 2 | 6 | 3 | Tertullian wrote of the pagans | R20 | `anf03_tertullian.xml` 3907-3913; Latin `tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt` 26763 | Carthage | Tertullian, keeping the outsiders' words |
 | 2 | 7 | 1 | They lived among their neighbors | R24 | `anf03_tertullian.xml` 4114-4125 | Carthage | No; the soldiering clause left to the card (Do not say) |
 | 2 | 7 | 2 | The untaught soul of the street | R38, R39 | `anf03_tertullian.xml` 14793-14800, 14815-14818 | Carthage, The Soul's Testimony | Tertullian |
 | 2 | 8 | 1 | They were new, he said, yet they filled | R14, R27 | `anf03_tertullian.xml` 3797-3801, 9003-9007 | Carthage | Tertullian: his own boast, credited (Source F4) |
-| 2 | 8 | 2 | Pagans complained that people of every age | R27, R142 | `anf03_tertullian.xml` 9657-9704 | Carthage, To the Nations | The name kept as the pagans' (Do not say) |
+| 2 | 8 | 2 | Pagans complained, he wrote, that people | R27, R142 | `anf03_tertullian.xml` 9003-9007, 9657-9704 | Carthage, To the Nations | Tertullian, who reports the complaint and the name (Do not say) |
 | 2 | 8 | 3 | Crowds stoned and burned them | R12 | `anf03_tertullian.xml` 3779-3786 | Carthage | No |
 | 2 | 8 | 4 | One night and a torch or two | R13 | `anf03_tertullian.xml` 3786-3792 | Carthage | Tertullian |
 | 2 | 9 | 1 | To Scapula, the governor of the province | R29 | `anf03_tertullian.xml` 8665-8672 | Carthage, under Scapula | Tertullian (carried) |
@@ -64,7 +64,8 @@ One line for each sentence of the brief, in order.
 | 2 | 11 | 4 | Though they were many, none of them | R81 | `anf05_…novatian.xml` 46060-46063 | Carthage | No |
 | 3 | 1 | 1 | On a holiday when Rome's courts closed | R42 | `anf04_…origen1-2.xml` 17235-17250 | Rome and Ostia, the day of the dialogue | No |
 | 3 | 1 | 2 | Caecilius, a pagan, saw an image of Serapis | R43 | `anf04_…origen1-2.xml` 17256-17271 | Ostia | Caecilius, in the scene |
-| 3 | 1 | 3 | His friend Octavius, a Christian, rebuked | R43 | `anf04_…origen1-2.xml` 17256-17271 | Ostia | Octavius, in the scene |
+| 3 | 1 | 3 | As common people did to their gods, he raised | R43 | `anf04_…origen1-2.xml` 17256-17271 | Ostia | Caecilius (carried) |
+| 3 | 1 | 4 | His friend Octavius, a Christian, rebuked | R43 | `anf04_…origen1-2.xml` 17256-17271 | Ostia | Octavius, in the scene |
 | 3 | 2 | 1 | Minucius, a lawyer at Rome, set down | R40, R42, R52 | `anf04_…origen1-2.xml` 17195-17204, 17235-17250, 18836-18842 | Rome, after Octavius's death; no date (Do not say) | Minucius: the one witness of this part, said once |
 | 3 | 2 | 2 | Octavius had come to Rome leaving | R42 | `anf04_…origen1-2.xml` 17235-17250 | Rome | No |
 | 3 | 2 | 3 | When Minucius came out of the dark | R41 | `anf04_…origen1-2.xml` 17213-17221 | Rome, the friends' lifetime | No |
@@ -76,9 +77,9 @@ One line for each sentence of the brief, in order.
 | 3 | 4 | 4 | Most of them were poor, cold, worn with work | R49 | `anf04_…origen1-2.xml` 17783-17794 | as above | Caecilius (carried) |
 | 3 | 4 | 5 | They kept away from the shows | R50 | `anf04_…origen1-2.xml` 17802-17807 | as above | Caecilius (carried) |
 | 3 | 5 | 1 | Octavius answered that Christians had once | R51 | `anf04_…origen1-2.xml` 18826-18828 | Rome, Octavius of his own past | Octavius |
-| 3 | 5 | 2 | As lawyers, he said, he and his friends | R52 | `anf04_…origen1-2.xml` 18836-18842 | Rome, before they believed | Octavius |
+| 3 | 5 | 2 | As lawyers, he and his friends had | R52 | `anf04_…origen1-2.xml` 18836-18842 | Rome, before they believed | Octavius (carried from "Octavius answered") |
 | 3 | 5 | 3 | They had even tortured Christians | R52 | `anf04_…origen1-2.xml` 18836-18842 | as above | Octavius (carried) |
-| 3 | 5 | 4 | The speech against the Christians by Fronto | R48, R54 | `anf04_…origen1-2.xml` 17640-17663, 18997-19003 | Rome, as Octavius speaks | Octavius, on an opponent's speech |
+| 3 | 5 | 4 | The speech against the Christians by Fronto | R48, R54 | `anf04_…origen1-2.xml` 17640-17663, 18997-19003 | Rome, as Octavius speaks | Octavius ("he held"), on an opponent's speech |
 | 3 | 6 | 1 | It was pagans, Octavius said | R53 | `anf04_…origen1-2.xml` 18956-18982 | Rome, as Octavius speaks | Octavius |
 | 3 | 6 | 2 | Christians might not even watch a killing | R53 | `anf04_…origen1-2.xml` 18956-18982 | as above | Octavius (carried) |
 | 3 | 6 | 3 | They kept to one marriage | R55 | `anf04_…origen1-2.xml` 19018-19026 | as above | Octavius (carried) |
