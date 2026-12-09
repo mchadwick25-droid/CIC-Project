@@ -47,7 +47,7 @@ One line for each sentence of the brief, in order.
 | 2 | 5 | 2 | There they read their Scriptures | R16 | `anf03_tertullian.xml` 3878-3890 | Carthage | No |
 | 2 | 6 | 1 | Once a month each who wished | R18 | `anf03_tertullian.xml` 3893-3899 | Carthage only (Do not say) | No |
 | 2 | 6 | 2 | The gifts fed and buried the poor | R19 | `anf03_tertullian.xml` 3899-3907 | Carthage | No |
-| 2 | 6 | 3 | He wrote: "Look," they say | R20 | `anf03_tertullian.xml` 3907-3913; Latin `tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt` 26763 | Carthage | Tertullian, keeping the outsiders' words |
+| 2 | 6 | 3 | He wrote of the pagans: "Look," | R20 | `anf03_tertullian.xml` 3907-3913; Latin `tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt` 26763 | Carthage | Tertullian, keeping the outsiders' words |
 | 2 | 7 | 1 | They lived among their neighbors | R24 | `anf03_tertullian.xml` 4114-4125 | Carthage | No; the soldiering clause left to the card (Do not say) |
 | 2 | 7 | 2 | The untaught soul of the street | R38, R39 | `anf03_tertullian.xml` 14793-14800, 14815-14818 | Carthage, The Soul's Testimony | Tertullian |
 | 2 | 8 | 1 | They were new, he said, yet they filled | R14, R27 | `anf03_tertullian.xml` 3797-3801, 9003-9007 | Carthage | Tertullian: his own boast, credited (Source F4) |
@@ -76,9 +76,9 @@ One line for each sentence of the brief, in order.
 | 3 | 4 | 4 | Most of them were poor, cold, worn with work | R49 | `anf04_…origen1-2.xml` 17783-17794 | as above | Caecilius (carried) |
 | 3 | 4 | 5 | They kept away from the shows | R50 | `anf04_…origen1-2.xml` 17802-17807 | as above | Caecilius (carried) |
 | 3 | 5 | 1 | Octavius answered that Christians had once | R51 | `anf04_…origen1-2.xml` 18826-18828 | Rome, Octavius of his own past | Octavius |
-| 3 | 5 | 2 | As lawyers, he said, they had defended | R52 | `anf04_…origen1-2.xml` 18836-18842 | Rome, before they believed | Octavius |
+| 3 | 5 | 2 | As lawyers, he said, he and his friends | R52 | `anf04_…origen1-2.xml` 18836-18842 | Rome, before they believed | Octavius |
 | 3 | 5 | 3 | They had even tortured Christians | R52 | `anf04_…origen1-2.xml` 18836-18842 | as above | Octavius (carried) |
-| 3 | 5 | 4 | The speech against them by Fronto of Cirta | R48, R54 | `anf04_…origen1-2.xml` 17640-17663, 18997-19003 | Rome, as Octavius speaks | Octavius, on an opponent's speech |
+| 3 | 5 | 4 | The speech against the Christians by Fronto | R48, R54 | `anf04_…origen1-2.xml` 17640-17663, 18997-19003 | Rome, as Octavius speaks | Octavius, on an opponent's speech |
 | 3 | 6 | 1 | It was pagans, Octavius said | R53 | `anf04_…origen1-2.xml` 18956-18982 | Rome, as Octavius speaks | Octavius |
 | 3 | 6 | 2 | Christians might not even watch a killing | R53 | `anf04_…origen1-2.xml` 18956-18982 | as above | Octavius (carried) |
 | 3 | 6 | 3 | They kept to one marriage | R55 | `anf04_…origen1-2.xml` 19018-19026 | as above | Octavius (carried) |
@@ -139,6 +139,26 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | 3 | 2 | 3 | When Minucius came out of the dark into the light of wisdom and truth, Octavius had not left him behind. | When Minucius came out of the dark into what he called the light of wisdom and truth, Octavius had not left him behind. | Claims 7, bars 6 and 24: Minucius's own image, in his voice | R41 |
 | 3 | 4 | 4 | Most of them were poor, cold and hungry, and for them there were threats, tortures and crosses. | Most of them were poor, cold, worn with work and hungry, and for them there were threats, punishments, tortures and crosses. | Claims 8, bar 17: four and four, as Caecilius gives them | R49 |
 | 3 | 5 | 1 | Octavius answered that Christians had once been blind like him... | Octavius answered that Christians had once been blind like Caecilius... | Claims note: "him" heard as Octavius | R51 |
+
+## Changed after the listen and recheck
+
+| Part | Paragraph | Sentence | Before | After | Finding it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 3 | 1 | ...books written mostly to outsiders by educated men, most of them... | ...books written chiefly to outsiders by educated men, most of them... | Listen 1: a word repeated close by | Research, Their own weight |
+| 1 | 5 | 2 | He had once worshipped idols: ... | Arnobius had once worshipped idols: ... | Listen 2; Recheck finding 1, bar 22: Arnobius named, so no "he", "I" or "he said" is heard as Jerome | R88, R117 |
+| 1 | 5 | 4-5 | Lawyers and doctors were coming over, he said, while slaves bore torture from their masters, and wives were divorced and children disinherited, rather than betray Christ. | Lawyers and doctors were coming over, he said. Rather than betray Christ, slaves bore torture from their masters, wives were divorced and children disinherited. | Listen 3: a shape that loses the thread | R89 |
+| 1 | 5 | 6 | In meeting places being torn down, he said, they prayed... | In meeting places being torn down, he wrote, Christians prayed... | Listen 4: a shape repeated; a "they" with no clear person | R91, R87 |
+| 1 | 7 | 1 | ...the church at Nicomedia, Diocletian's capital in Bithynia. | ...the church at Nicomedia, the emperor Diocletian's capital in Bithynia. | Listen 5: a plain word on who Diocletian was | R102, R110 |
+| 1 | 7 | 2 | ...heard two men mock the faith as it lay overthrown. | ...heard two men mock the overthrown faith. | Room inside 525 words for the fixes in this paragraph; same sense | R102 |
+| 1 | 7 | 4-5 | He looked back on the earlier defenders. Minucius Felix was a noted court lawyer; Tertullian was learned but rough and obscure. Cyprian was the most famous, though the learned of Lactantius's own day mocked him. | Of the earlier defenders, he wrote, Minucius Felix was a noted court lawyer, and Tertullian learned but rough and obscure. Cyprian, he said, was the most famous, though mocked by the learned of Lactantius's own day. | Recheck finding 2, bar 6: Lactantius's praise and blame credited to him | R99, R100, R101 |
+| 1 | 7 | 6 | Tertullian had answered accusers, he said; he meant to teach. | Tertullian had answered accusers, he said; he himself meant to teach. | Listen 6; Recheck note 2: the second "he" heard as Tertullian | R104 |
+| 2 | 6 | 3 | He wrote: "Look," they say, ... | He wrote of the pagans: "Look," they say, ... | Listen 7: the "they" that changes person | R20 |
+| 2 | 7 | 2 | The untaught soul of the street, he said, called on God by habit. | Even the untaught soul of the street, he said, called on God by habit. | Listen 8: a jump in subject | R38, R39 |
+| 2 | 8 | 1-2 | They were new, he said, yet they filled every place but the temples, and pagans complained that people of every age and rank were going over. Pagans called them a third race, a race apart. | They were new, he said, yet they filled every place but the temples. Pagans complained that people of every age and rank were going over, and called them a third race, a race apart. | Listen 9: a word repeated close by | R14, R27, R142 |
+| 2 | 10-11 | — | (paragraphs 10 and 11 run together) | the blank line before "Later Cyprian" restored | Listen 10; Recheck note 1; the record's paragraphs 10 and 11 now match the text | R25, R76 |
+| 3 | 1 | 2 | ...an Egyptian god, raised his hand to his mouth and pressed a kiss on it, as common people did to their gods. | ...an Egyptian god, and, as common people did to their gods, raised his hand to his mouth and pressed a kiss on it. | Listen 11: a pronoun with no clear object | R43 |
+| 3 | 5 | 2 | As lawyers, he said, they had defended... | As lawyers, he said, he and his friends had defended... | Listen 12. The source's "we" is Octavius speaking of himself and his friends before they believed (R52, `anf04…xml` 18836-18842; the research gives "Octavius and his friends"); the row does not name Minucius, so "his friends" stands in place of "Minucius" | R51, R52 |
+| 3 | 5 | 4 | The speech against them by Fronto of Cirta, which Caecilius had cited, gave no evidence, Octavius said, and only threw insults. | The speech against the Christians by Fronto of Cirta, which Caecilius had cited, gave no evidence and only threw insults. | Listen 12 and 13: the person of "them"; "Octavius said" twice in a row | R48, R54 |
 
 ## Disputed
 

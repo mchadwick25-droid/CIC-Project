@@ -8766,3 +8766,9 @@ Copied to `Engine/models/tradition/`, each with its brief, `Plan.md` and `Eviden
 **Mark:** on the full check's MARK, with bar 26 heard by four seats (reassessing, scholar, skeptic, teacher): "A: Mend toward the churches (Recommended)".
 
 The author mends Parts 2 and 3 of `Tradition-Briefs/tertullian-s-voice/` to put the churches forward, within three parts, along with the 6 source and 12 claims findings. The recheck follows.
+
+## 2026-12-09 — Apocryphal and pseudepigraphal literature: the judges outweigh the books
+
+**Mark:** on the full check's MARK, with bar 26 heard by four seats (pastor, reassessing, skeptic, teacher), two seats hearing a list and a bar 27 finding on proportions: "A: Mend to the plan's weights (Recommended)".
+
+The author mends `Tradition-Briefs/apocryphal-and-pseudepigraphal-literature/` within three parts to the plan's own weights, along with the source and claims findings. The recheck follows.

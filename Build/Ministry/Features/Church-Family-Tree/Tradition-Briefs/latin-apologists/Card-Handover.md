@@ -16,7 +16,7 @@ Three sections are printed on the visitor's notes page exactly as written (`chec
 - Whose book On the Deaths of the Persecutors is (R110, R111).
 - Lactantius faults Cyprian's answer to Demetrianus, and cites the Octavius (R105, R109).
 - Commodian's acrostic and his other rebukes: the synagogue, war, a false peace and schism, worldly shepherds (R67, R69, R70, R72, R73, R145, R146).
-- Further lines left out by weight: R7, R17, R26, R21, R22, R31, R32, R36, R78, R85, R90, R137, R138, R139, R141, R149, R157.
+- Further lines left out by weight: R7, R17, R26, R21, R22, R31, R32, R36, R78, R90, R137, R138, R139, R141, R149, R157.
 
 ## Told elsewhere
 
@@ -33,7 +33,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Cyprian's charge against the persecutors: homes, goods, chains, sword, beasts and fire; Demetrianus who came to argue; the barns shut | R77, R79, R149 | cyprian-of-carthage | yes |
 | Eusebius's Greek quotations of the Apology | R127, R156, R157, R158, R159 | eusebius-of-caesarea | yes |
 | Lactantius's own words, "Religion must be defended not by killing but by dying...", as a quote (the brief gives them in the narrator's words) | R107 | lactantius | yes |
-| Arguments on the gods; the word "persons" | R82, R83, R92, R93, R94, R96, R128 | the teaching segment | no: waiting list |
+| Arguments on the gods; the word "persons" | R82, R83, R92, R93, R96, R128 | the teaching segment | no: waiting list |
 | The morning Nicomedia's church came down; the edict torn down; Donatus's tortures | R110, R111, R112, R154 | story: The Morning the Church at Nicomedia Came Down | no: waiting list |
 | Governors who spared Christians; Proculus at Severus's court; Arrius Antoninus | R34, R35, R36 | a story | no: waiting list |
 | Maximilian at Theveste | R163 | a martyr story for Roman Africa under Diocletian | no: waiting list |
