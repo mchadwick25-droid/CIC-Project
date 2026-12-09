@@ -54,3 +54,6 @@ Checks, each with its output line:
 - `python tools/check_spelling.py --enforce --base origin/main`: "0 British spelling(s) found in 0 file(s); 0 in enforced trees".
 - `python tools/check_standard_lock.py --base origin/main`: "No locked standard file changed."
 - `python checks/check_lock.py`: "122 locked files match Lock.md".
+- `node --test tools/tests/validate_census_*.test.mjs`: 59 "ok", 0 "not ok" before a 15-minute local cap (each test re-reads the whole census); the full suite runs in CI on this pull request.
+- `python tools/check_live_commentary.py --base origin/main --enforce`: exit 0, no REWRITE or ROUTE line.
+- `python tools/check_open_gaps_numbers.py`: exit 0.
