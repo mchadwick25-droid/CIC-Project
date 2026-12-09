@@ -10,13 +10,12 @@ One line for each sentence of the brief, in order.
 | 1 | 2 | 1 | He had once laughed at the faith himself | R6 | R6: S1, `anf03_tertullian.xml` 2710-2712 | His own life before he believed; no place or year | in his voice (Do not say: the order kept) |
 | 1 | 2 | 2 | He spoke for a people who kept | R39, R36, R21, R16, R18 | R39: S10, `anf03_tertullian.xml` 21658-21680; R36: S10, `anf03_tertullian.xml` 20642-20644; R21: S4, `anf03_tertullian.xml` 4980-4982; R16: S1, `anf03_tertullian.xml` 4653-4654; R18: S1, `anf03_tertullian.xml` 4660-4661 | The churches of his day; the governors' courts, his own day | the center |
 | 1 | 2 | 3 | In his later books he held one thing more | R72, R54 | R72: S25, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 2715-2741; R54: S16, `anf03_tertullian.xml` 51069-51076 | His teaching, after his turn | the center's last clause, as his belief |
-| 1 | 3 | 1 | Almost all that survives of these Christians | R86, R54, R79, R52, R27 | R86: S32, `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40494-40499; R54: S16, `anf03_tertullian.xml` 51069-51076; R79: S29, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 7179-7189; R52: S16, `anf03_tertullian.xml` 51015-51016; R27: S6, `anf03_tertullian.xml` 7719-7722 | The research file's lopsided record | the lopsided record, said once |
-| 1 | 3 | 2 | Jerome, writing some 170 years later, says | R86 | R86: S32, `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40494-40499; Latin `jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt` 55613-55617 | Bethlehem, about 393 | Jerome: the only witness to his office and father; wrote long after |
-| 1 | 4 | 1 | They were one body, he said, knit | R9 | R9: S1, `anf03_tertullian.xml` 3870-3872 | The Christians he speaks for, his own day | in his voice; the source's own list |
+| 1 | 3 | 1 | His own words are almost all that survives | R86, R54, R79, R52, R27 | R86: S32, `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40494-40499; Latin `jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt` 55613-55617; R54: S16, `anf03_tertullian.xml` 51069-51076; R79: S29, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 7179-7189; R52: S16, `anf03_tertullian.xml` 51015-51016; R27: S6, `anf03_tertullian.xml` 7719-7722 | The research file's lopsided record; Bethlehem, about 393 | the one-witness record, said once inside a sentence about the witness; Jerome: the only witness to his office and father, wrote long after |
+| 1 | 4 | 1 | Christians were one body, Tertullian said | R9 | R9: S1, `anf03_tertullian.xml` 3870-3872 | The Christians he speaks for, his own day | in his voice; the source's own list |
 | 1 | 4 | 2 | They met to pray and to read | R10, R7 | R10: S1, `anf03_tertullian.xml` 3874-3879; R7: S1, `anf03_tertullian.xml` 3506-3507 | The same | in the paragraph credited to him |
 | 1 | 5 | 1 | Once a month, he wrote, each gave | R12 | R12: S1, `anf03_tertullian.xml` 3895-3904 | The same | credited: his picture of his side (claims check 1) |
-| 1 | 5 | 2 | The fund fed and buried the poor | R12 | R12: S1, `anf03_tertullian.xml` 3895-3904 | The same | in the sentence after the credit; the source's own list |
-| 1 | 5 | 3 | A new believer was washed in water | R62 | R62: S19, `anf03_tertullian.xml` 56962-56964 | His teaching on baptism | his image |
+| 1 | 5 | 2 | The gifts fed and buried the poor | R12 | R12: S1, `anf03_tertullian.xml` 3895-3904 | The same | in the sentence after the credit; the source's own list |
+| 1 | 5 | 3 | New believers were washed in water | R62 | R62: S19, `anf03_tertullian.xml` 56962-56964 | His teaching on baptism | his image, his "we" kept |
 | 1 | 6 | 1 | He told the pagans that Christians lived | R116 | R116: S1, `anf03_tertullian.xml` 4114-4127 | The Christians he speaks for, his own day | in his voice; the source's own list |
 | 1 | 6 | 2 | Yet he held that serving idols was | R21, R23 | R21: S4, `anf03_tertullian.xml` 4980-4982; R23: S5, `anf03_tertullian.xml` 6548-6550; `anf03_tertullian.xml` 6545-6552 | No place or year; catechumens and the baptized | his teaching (Do not say: both sides kept) |
 | 1 | 7 | 1 | To Rome's governors, who sat as judges | R1, R3 | R1: S1, `anf03_tertullian.xml` 1448-1450; R3: S1, `anf03_tertullian.xml` 1463-1465 | The courts of Roman governors, his own day | no (Do not say: to the rulers who judge) |
@@ -25,43 +24,42 @@ One line for each sentence of the brief, in order.
 | 1 | 7 | 4 | "We grow more each time you mow | R18 | R18: S1, `anf03_tertullian.xml` 4660-4661; Latin `tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt` 30954-30955 | The same | quote (Do not say: "the blood of Christians is seed") |
 | 1 | 8 | 1 | His defense of them, the book called | R99, R104, R100 | R99: S35, `npnf201_eusebius-church-history-life-of-constantine.xml` 10272-10304; R104: S36, `lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt` 23225-23226; R100: S35, `npnf201_eusebius-church-history-life-of-constantine.xml` 13840-13842 | Caesarea in Palestine, early 300s | Eusebius: a later writer, for what he did with the text |
 | 1 | 8 | 2 | At Carthage a generation after him | R87 | R87: S32, `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40500-40505; Jerome, Lives 67, `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40815-40820 (bishop of Carthage) | Carthage, a generation later | no; credited in the next sentence |
-| 1 | 8 | 3 | The story reached Jerome through Cyprian's | R87 | R87: S32, `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40500-40505; Latin `jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt` 55618-55625 | Told at Rome, then in Italy | Jerome: at two removes (Do not say: Paul is not the secretary) |
+| 1 | 8 | 3 | Jerome heard it from Paul, an old man | R87 | R87: S32, `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40500-40505; Latin `jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt` 55618-55625 | Told at Rome, then in Italy | Jerome: at two removes (Do not say: Paul is not the secretary) |
 | 1 | 9 | 1 | A small church named after Tertullian | R105 | R105: S37, `augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt` 2827-2835 | Carthage, down to Augustine's time | no |
 | 1 | 9 | 2 | When Augustine, a bishop of North Africa | R105 | R105: S37, `augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt` 2827-2835 | Carthage, some years before Augustine wrote as bishop at Hippo | Augustine: present in the city |
 | 1 | 9 | 3 | They handed it their building | R105 | R105: S37, `augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt` 2827-2835 | The same | no |
-| 2 | 1 | 1 | Tertullian wrote his book against Marcion | R42 | R42: S11, `anf03_tertullian.xml` 22502-22506 | His own work | no |
+| 2 | 1 | 1 | Tertullian of Carthage wrote his book | R42, R86 | R42: S11, `anf03_tertullian.xml` 22502-22506; R86: S32, `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40494-40499 | His own work | no |
 | 2 | 1 | 2 | By his own account, the first was rushed | R42 | R42: S11, `anf03_tertullian.xml` 22502-22508; Latin `tertullian_opera-pars3-lat_kroymann-csel47.txt` 14520-14523 ("fraude tunc fratris, dehinc apostatae") | His own work | his own account only (claims check 3) |
-| 2 | 1 | 3 | About 207, Tertullian of Carthage wrote | R45, R42, R86 | R45: S11, `anf03_tertullian.xml` 23458-23460; Latin `tertullian_opera-pars3-lat_kroymann-csel47.txt` 15393-15394; R42: S11, `anf03_tertullian.xml` 22502-22506; R86: S32, `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40494-40499 | The year he writes Book I | no; "about 207" worked out from the fifteenth year of Severus |
+| 2 | 1 | 3 | About 207, he wrote it a third time | R45, R42 | R45: S11, `anf03_tertullian.xml` 23458-23460; Latin `tertullian_opera-pars3-lat_kroymann-csel47.txt` 15393-15394; R42: S11, `anf03_tertullian.xml` 22502-22506 | The year he writes Book I | no; "about 207" worked out from the fifteenth year of Severus |
 | 2 | 2 | 1 | Marcion of Pontus taught two gods | R44 | R44: S11, `anf03_tertullian.xml` 22609-22845 | Marcion's teaching, as Tertullian gives it | an opponent's report; credited in the next sentence |
 | 2 | 2 | 2 | Tertullian said that Marcion took a knife | R41 | R41: S10, `anf03_tertullian.xml` 21810-21817 | No place or year | Tertullian: an opponent's charge |
 | 2 | 3 | 1 | Such teachers, Tertullian held, took their | R35 | R35: S10, `anf03_tertullian.xml` 20370-20382 | Said against heresies drawn from philosophy | his view |
 | 2 | 3 | 2 | He asked what Athens had to do | R35 | R35: S10, `anf03_tertullian.xml` 20370-20382; Latin `tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt` 678-681 | The same | in his voice (Do not say: kept with the heretics line) |
-| 2 | 3 | 3 | Having their faith, he wrote, Christians | R35 | R35: S10, `anf03_tertullian.xml` 20370-20382 | The same | in his voice |
 | 2 | 4 | 1 | Before anyone argued from Scripture, he said | R37 | R37: S10, `anf03_tertullian.xml` 20852-20861 | No place or year | in his voice; the plea is the book's form, not a claim that he was a lawyer |
 | 2 | 4 | 2 | They belonged to the churches founded | R37, R39 | R37: S10, `anf03_tertullian.xml` 20852-20861; R39: S10, `anf03_tertullian.xml` 21658-21680 | The same | in the paragraph credited to him |
-| 2 | 4 | 3 | In those churches, he said, the apostles' | R39 | R39: S10, `anf03_tertullian.xml` 21658-21680 | Corinth, Philippi, Thessalonica, Ephesus and Rome, his own day | credited (claims check 4) |
-| 2 | 5 | 1 | Near Greece were Corinth, Philippi | R39 | R39: S10, `anf03_tertullian.xml` 21658-21680 | The same | the source's own list (source check F5) |
-| 2 | 5 | 2 | Near Italy was Rome, whose church | R39 | R39: S10, `anf03_tertullian.xml` 21658-21680 | The same | his praise, credited |
+| 2 | 4 | 3 | There, he said, the apostles' chairs | R39 | R39: S10, `anf03_tertullian.xml` 21658-21680 | Corinth, Philippi, Thessalonica, Ephesus and Rome, his own day | credited (claims check 4) |
+| 2 | 5 | 1 | If you lived near Greece, he told | R39 | R39: S10, `anf03_tertullian.xml` 21658-21680 | The same | the source's own list, his reader kept (recheck R2) |
+| 2 | 5 | 2 | If you were close to Italy, you had Rome | R39 | R39: S10, `anf03_tertullian.xml` 21658-21680 | The same | his praise, credited |
 | 2 | 6 | 1 | These churches, he held, were one church | R38 | R38: S10, `anf03_tertullian.xml` 20910-20918 | The churches of his day | credited (claims check 5) |
 | 2 | 6 | 2 | They kept peace with one another | R38 | R38: S10, `anf03_tertullian.xml` 20910-20918 | The same | the source's own list |
 | 2 | 6 | 3 | And all of them, he said, held | R36 | R36: S10, `anf03_tertullian.xml` 20642-20662 | No place or year | credited (claims check 6); the summary as he gives it (source check F2) |
-| 2 | 6 | 4 | Born of the Virgin Mary as Jesus Christ | R36 | R36: S10, `anf03_tertullian.xml` 20642-20662 | The same | the summary as he gives it (source check F2) |
+| 2 | 6 | 4 | Born of the Virgin Mary as Jesus Christ | R36 | R36: S10, `anf03_tertullian.xml` 20642-20662 | The same | the summary as he gives it, credited (source check F2) |
 | 2 | 7 | 1 | Tertullian spoke for these churches like | R40 | R40: S10, `anf03_tertullian.xml` 21744-21751 | No place or year | no |
 | 2 | 7 | 2 | He asked Marcion by what right he | R40 | R40: S10, `anf03_tertullian.xml` 21744-21751 | The same | in his voice |
-| 2 | 7 | 3 | The churches had held it long, he said | R40 | R40: S10, `anf03_tertullian.xml` 21744-21751 | The same | in his voice |
-| 2 | 7 | 4 | "I am the heir of the apostles." | R40 | R40: S10, `anf03_tertullian.xml` 21751; Latin `tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt` 2289 | The same | quote |
-| 2 | 8 | 1 | Their faith gave Christ real flesh | R49 | R49: S14, `anf03_tertullian.xml` 45004-45009 | Said against those who denied Christ real flesh | his teaching |
+| 2 | 7 | 3 | The churches had held this ground long | R40 | R40: S10, `anf03_tertullian.xml` 21744-21751 | The same | in his voice |
+| 2 | 7 | 4 | He gave the church these words | R40 | R40 | R40: S10, `anf03_tertullian.xml` 21751; Latin `tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt` 2289 | The same | quote |
+| 2 | 8 | 1 | Their faith held that Christ had real flesh | R49 | R49: S14, `anf03_tertullian.xml` 45004-45009 | Said against those who denied Christ real flesh | his teaching |
 | 2 | 8 | 2 | Against teachers who said Christ's body | R49 | R49: S14, `anf03_tertullian.xml` 45004-45006 | The same | in his voice, with its occasion (source check F3) |
-| 2 | 8 | 3 | Christ died, he wrote, and that must | R49 | R49: S14, `anf03_tertullian.xml` 45004-45009 | The same | in his voice (Do not say: no motto) |
-| 2 | 9 | 1 | At Rome a teacher named Praxeas said | R52, R53 | R52: S16, `anf03_tertullian.xml` 51015-51016; R53: S16, `anf03_tertullian.xml` 51044-51057 | Rome, as Tertullian tells it | Praxeas's teaching as Tertullian gives it; answered in the next sentence |
-| 2 | 9 | 2 | Tertullian, taught better by the Holy Spirit | R55, R54 | R55: S16, `anf03_tertullian.xml` 51097-51149; R54: S16, `anf03_tertullian.xml` 51069-51076 | His own teaching, after his side withdrew | his teaching (Do not say: no "Persons") |
-| 2 | 10 | 1 | To show how they could be distinct | R57 | R57: S16, `anf03_tertullian.xml` 51561-51569 | His own teaching | no |
+| 2 | 8 | 3 | Christ died, he wrote, and that is wholly | R49 | R49: S14, `anf03_tertullian.xml` 45004-45009 | The same | in his voice (Do not say: no motto) |
+| 2 | 9 | 1 | Tertullian wrote that at Rome a teacher | R52, R53 | R52: S16, `anf03_tertullian.xml` 51015-51016; R53: S16, `anf03_tertullian.xml` 51044-51057 | Rome, as Tertullian tells it | an opponent's report, credited (recheck note 1) |
+| 2 | 9 | 2 | He answered that he and his side | R55, R54 | R55: S16, `anf03_tertullian.xml` 51097-51149; R54: S16, `anf03_tertullian.xml` 51069-51076 | His own teaching, after his side withdrew | his side's belief, their "we" (recheck R3; Do not say: no "Persons") |
+| 2 | 10 | 1 | To show it, he reached for things | R57 | R57: S16, `anf03_tertullian.xml` 51561-51569 | His own teaching | no |
 | 2 | 10 | 2 | "The root and the tree are two | R57 | R57: S16, `anf03_tertullian.xml` 51561-51564; Latin `tertullian_opera-pars3-lat_kroymann-csel47.txt` 12221-12224 | The same | quote |
 | 2 | 10 | 3 | The spring and the river are two | R57 | R57: S16, `anf03_tertullian.xml` 51561-51564; Latin `tertullian_opera-pars3-lat_kroymann-csel47.txt` 12221-12224 | The same | quote, continued |
 | 2 | 10 | 4 | The sun and the ray are two | R57 | R57: S16, `anf03_tertullian.xml` 51561-51564; Latin `tertullian_opera-pars3-lat_kroymann-csel47.txt` 12221-12224 | The same | quote, continued |
 | 3 | 1 | 1 | The emperors had sent their soldiers a gift | R26 | R26: S6, `anf03_tertullian.xml` 7688-7704 | A camp, at a bounty of "our most excellent emperors"; no place named | no |
 | 3 | 1 | 2 | One came up bareheaded, the useless crown | R26 | R26: S6, `anf03_tertullian.xml` 7688-7704 | The same | the soldier's own words |
-| 3 | 1 | 3 | Tertullian of Carthage told the story around | R28, R86, R94 | R28: S6, `anf03_tertullian.xml` 7718-7728; R86: S32, `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40494-40499; R94: S33, `jerome_eusebii-chronici-canones-lat_fotheringham1923.txt` 43480-43483 | The soldier in prison when Tertullian writes; "around the year 200" from the Dates table | no (Do not say: his end is not told) |
+| 3 | 1 | 3 | Tertullian of Carthage told the story in | R28, R86, R94 | R28: S6, `anf03_tertullian.xml` 7718-7728; R86: S32, `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40494-40499; R94: S33, `jerome_eusebii-chronici-canones-lat_fotheringham1923.txt` 43480-43483 | The soldier in prison when Tertullian writes; "in the reigns of Severus and Caracalla" from the Dates table | no (Do not say: his end is not told) |
 | 3 | 2 | 1 | Some called the soldier headstrong and rash | R27 | R27: S6, `anf03_tertullian.xml` 7719-7722 | The same | no |
 | 3 | 2 | 2 | Tertullian was not sure whether Christians | R27 | R27: S6, `anf03_tertullian.xml` 7719-7722 | The same | his own doubt |
 | 3 | 2 | 3 | He blamed those who had rejected | R28 | R28: S6, `anf03_tertullian.xml` 7718-7728 | The same | his charge, in his voice |
@@ -70,16 +68,16 @@ One line for each sentence of the brief, in order.
 | 3 | 3 | 3 | People could not take in everything at once | R72 | R72: S25, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 2715-2741 | His teaching | in his voice |
 | 3 | 4 | 1 | He asked whether soldiering was right | R117 | R117: S6, `anf03_tertullian.xml` 8251-8253 | Christian soldiers of his day; no place named | no |
 | 3 | 4 | 2 | A man who came to faith while already | R117 | R117: S6, `anf03_tertullian.xml` 8288-8295 | The same | in his voice |
-| 3 | 4 | 3 | Once he believed, he must leave at once | R117 | R117: S6, `anf03_tertullian.xml` 8288-8295 | The same | his report that many left (Do not say: both cases kept) |
-| 3 | 4 | 4 | As more persecutions threatened, a brother | R84 | R84: S31, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 10993-11001 | His own day; no place named | no; the answer is the book's subject (Research, core of S31) |
+| 3 | 4 | 3 | After he believed, he must leave at once | R117 | R117: S6, `anf03_tertullian.xml` 8288-8295 | The same | his report that many left (Do not say: both cases kept) |
+| 3 | 4 | 4 | Nor, when more persecutions threatened | R84 | R84: S31, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 10993-11001 | His own day; no place named | no; the answer is the book's subject (Research, core of S31) |
 | 3 | 5 | 1 | His circle fasted more often than other | R83 | R83: S30, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 9772-9783 | His side, his own day | no |
 | 3 | 5 | 2 | They kept their fast-days on into the evening | R83, R77, R78 | R83: S30, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 9772-9783; R77: S28, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 5731-5733; R78: S28, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 5769-5772 | The same | the source's own list; dry meals glossed from the Words to explain |
-| 3 | 5 | 3 | Other Christians charged them with keeping | R83, R78 | R83: S30, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 9772-9783; R78: S28, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 5769-5772 | The same | their charge, as he reports it |
+| 3 | 5 | 3 | The others charged them with keeping | R83, R78 | R83: S30, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 9772-9783; R78: S28, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 5769-5772 | The same | their charge, as he reports it |
 | 3 | 5 | 4 | The prophets preached no other God | R83 | R83: S30, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 9772-9783 | The same | in his voice |
-| 3 | 6 | 1 | Later his circle withdrew from the rest | R54 | R54: S16, `anf03_tertullian.xml` 51069-51076 | His own side; no city named | his words (Do not say: what the withdrawal was is not said) |
+| 3 | 6 | 1 | His circle withdrew from the rest because | R54 | R54: S16, `anf03_tertullian.xml` 51069-51076 | His own side; no city named | his words (Do not say: what the withdrawal was is not said) |
 | 3 | 6 | 2 | Jerome, long after, blamed the envy | R88 | R88: S32, `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40506-40509; Latin `jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt` 55626-55630 | Jerome's reason, some 170 years on | Jerome: the sources differ, and he wrote long after (Contested) |
 | 3 | 6 | 3 | Augustine of Hippo gave no such reason | R106 | R106: S37, `augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt` 2868-2873 | Augustine's judgment, two centuries on | Augustine: the sources differ |
-| 3 | 7 | 1 | In the churches, Tertullian taught, a Christian | R60 | R60: S18, `anf03_tertullian.xml` 56464-56473 | His teaching | his image of the door |
+| 3 | 7 | 1 | Tertullian taught that in the churches | R60 | R60: S18, `anf03_tertullian.xml` 56464-56473 | His teaching | his image of the door |
 | 3 | 7 | 2 | The sinner confessed in public, lying | R61 | R61: S18, `anf03_tertullian.xml` 56571-56575 | The church's practice as he gives it | no |
 | 3 | 8 | 1 | A bishop he does not name, whom he mocked | R79 | R79: S29, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 7179-7218; Latin `tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt` 12497-12500 | A bishop he does not name; the edict read in church | his mockery, in his voice (Do not say: the bishop unnamed; source check F4) |
 | 3 | 8 | 2 | Tertullian admitted that he had once stood | R79 | R79: S29, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 7207-7218 | On Modesty 1, after his turn | his own admission (source check F4) |
@@ -138,6 +136,41 @@ Mark's ruling of 2026-12-09 ("Mend toward the churches") answers bar 26 for Part
 | 3 | 7 | 1-2 | "He taught that God left one more repentance after baptism…"; "It was made in public…" | "In the churches, Tertullian taught, a Christian who fell into grave sin after baptism could come back once…"; "The sinner confessed in public…" | bar 26 (Mark's ruling) | R60, R61 |
 | 3 | 8 | 1-2 | "Then a bishop he does not name… announced that he would forgive adultery…" | "A bishop he does not name… issued an edict forgiving adultery and fornication to those who had done that public mourning, and it was read out in church."; "Tertullian admitted that he had once stood with the bishop's side, and said he did not blush at an error he had left." | source check F4, bar 22; claims check 11, bar 1 | R79 |
 | 3 | 9 | 2 | "Yet the Spirit, speaking through the new prophets, had said that the church could forgive, and would not…" | "Yet, as he believed, the Spirit had said through the new prophets that the church could forgive sins and he himself would not, lest people sin again." | claims check 12, bar 24; source check note 3 | R80 |
+
+## Changed after the listen and recheck
+
+| Part | Paragraph | Sentence | Before | After | What it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 2 | 1 | "He had once laughed at the faith himself…" | "He had once laughed at the faith…" (length) | part length | R6 |
+| 1 | 3 | 1 | "Almost all that survives of these Christians comes in his words." "Jerome, writing some 170 years later, says…" | "His own words are almost all that survives of these Christians, and of the man himself, Jerome, writing some 170 years later, says…" | recheck seats, bar 17: the one-witness line now sits inside a sentence about the witness | R86, R54, R79, R52, R27 |
+| 1 | 4 | 1 | "They were one body, he said…" | "Christians were one body, Tertullian said…" | listen 1 | R9 |
+| 1 | 5 | 2 | "The fund fed…" | "The gifts fed…" | listen 2 | R12 |
+| 1 | 5 | 3 | "A new believer was washed in water, and Tertullian called them little fishes, born in water like Jesus Christ, whom they called the Fish." | "New believers were washed in water, and Tertullian wrote that they and he were little fishes, born in it like Jesus Christ, whom he called the Fish." | listen 3; recheck seats ("we little fishes") | R62 |
+| 1 | 8 | 1 | "…Eusebius of Caesarea in Palestine quoted it." | "…Eusebius of Caesarea quoted it." (length) | part length | R99 |
+| 1 | 8 | 2 | "Cyprian, later the city's bishop" | "Cyprian, who became the city's bishop" | recheck note 3 | R87 |
+| 1 | 8 | 3 | "The story reached Jerome through Cyprian's aged secretary and an old man who had met him…" | "Jerome heard it from Paul, an old man of Concordia, who had met Cyprian's aged secretary…" | recheck R1, bar 18; listen 4 | R87 |
+| 1 | 9 | 1 | "slowly dwindling" | "dwindling" (length) | part length | R105 |
+| 1 | 9 | 2 | "…crossed over to the church Augustine belonged to." | "…crossed over to his church." | listen 5 | R105 |
+| 2 | 1 | 1, 3 | "Tertullian wrote his book…"; "About 207, Tertullian of Carthage wrote it a third time." | "Tertullian of Carthage wrote his book…"; "About 207, he wrote it a third time." | listen 6 | R42, R86, R45 |
+| 2 | 3 | 3 | "Having their faith, he wrote, Christians wanted nothing more to believe." | cut (length); R35 is still told in sentence 2 with its heretics line | part length | R35 |
+| 2 | 4 | 1, 3 | "…whose the Scriptures were, as in a case at law."; "In those churches, he said…" | "…who owned the Scriptures."; "There, he said…" | listen 7; part length | R37, R39 |
+| 2 | 5 | 1-2 | "Near Greece were Corinth…"; "Near Italy was Rome…" | "If you lived near Greece, he told his reader, you had Corinth, Philippi and Thessalonica; if you could cross to Asia, Ephesus." "If you were close to Italy, you had Rome…" | recheck R2, bar 22; listen 8 | R39 |
+| 2 | 6 | 4 | "Born of the Virgin Mary as Jesus Christ, he was crucified…" | "Born of the Virgin Mary as Jesus Christ, the summary went on, he was crucified…" | recheck seats: the creed credited | R36 |
+| 2 | 7 | 3-4 | "The churches had held it long…"; the quote alone | "The churches had held this ground long…"; "He gave the church these words: 'I am the heir of the apostles.'" | listen 9, 10 | R40 |
+| 2 | 8 | 1 | "Their faith gave Christ real flesh." | "Their faith held that Christ had real flesh." | listen 11 | R49 |
+| 2 | 8 | 3 | "…that must be believed because it is absurd" | "…that is wholly to be believed because it is absurd" | recheck seats, bar 2 (prorsus credibile) | R49 |
+| 2 | 9 | 1 | "At Rome a teacher named Praxeas said…" | "Tertullian wrote that at Rome a teacher named Praxeas said…" | recheck note 1 | R52, R53 |
+| 2 | 9 | 2 | "Tertullian, taught better by the Holy Spirit as he said, answered that the churches' God was Father, Son and Spirit…" | "He answered that he and his side, better taught by the Holy Spirit, believed in one God as Father, Son and Spirit…" | recheck R3, bar 22; listen 12, its "churches' God" left out as R3 requires | R55, R54 |
+| 2 | 10 | 1 | "To show how they could be distinct and still be one, he reached…" | "To show it, he reached…" (length) | part length | R57 |
+| 3 | 1 | 3 | "…told the story around the year 200…" | "…told the story in the reigns of Severus and Caracalla…" | recheck seats: no date after Part 2's "about 207" that runs the clock back; Dates table wording | R28, R86, R94 |
+| 3 | 2 | 2 | "…since pagans said the same." | "…; pagans said the same." | listen 13 | R27 |
+| 3 | 3 | 2-3 | "…as a Helper now spoke through them…"; "…lead the church's rule of life…" | "…as a Helper spoke through them…"; "…lead their rule of life…" (length) | part length | R83, R72 |
+| 3 | 4 | 3 | "Once he believed…" | "After he believed…" | listen 14 | R117 |
+| 3 | 4 | 4 | "As more persecutions threatened, a brother named Fabius asked whether a Christian might flee, and Tertullian answered that he must stand." | "Nor, when more persecutions threatened and a brother named Fabius asked whether a Christian might flee, would Tertullian allow it: he must stand." | listen 15; held by R84 and the research file's core table for S31 ("A Christian must not flee persecution") | R84 |
+| 3 | 5 | 3 | "Other Christians charged them…" | "The others charged them…" | listen 16 | R83, R78 |
+| 3 | 6 | 1 | "Later his circle withdrew from the rest, because…" | "His circle withdrew from the rest because…" | recheck R4, bar 4 | R54 |
+| 3 | 7 | 1 | "In the churches, Tertullian taught, a Christian…" | "Tertullian taught that in the churches a Christian…" | listen 17, without its "Earlier… had taught": R79's admission (On Modesty 1) says he once shared the bishop's view, but no row or Dates line places On Repentance before his turn, so no order is told | R60 |
+| 3 | 9 | 2 | "…that the church could forgive sins and he himself would not…" | "…that the church could forgive, but the Spirit himself would not…" | listen 18; recheck note 2 | R80 |
 
 ## Disputed
 

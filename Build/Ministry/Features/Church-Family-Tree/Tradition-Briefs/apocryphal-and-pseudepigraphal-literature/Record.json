@@ -35,7 +35,8 @@
     "listen": 91709,
     "recheck-seat-teacher": 88082,
     "recheck-seat-reassessing": 88392,
-    "recheck-seat-pastor": 90764
+    "recheck-seat-pastor": 90764,
+    "recheck-seat-skeptic": 91231
   },
   "reported": {
     "research": 352678,
@@ -56,6 +57,7 @@
     "listen": 91709,
     "recheck-seat-teacher": 88082,
     "recheck-seat-reassessing": 88392,
-    "recheck-seat-pastor": 90764
+    "recheck-seat-pastor": 90764,
+    "recheck-seat-skeptic": 91231
   }
 }
