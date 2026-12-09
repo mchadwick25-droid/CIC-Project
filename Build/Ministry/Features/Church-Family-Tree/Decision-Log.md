@@ -8806,3 +8806,7 @@ An Opus hand applies each choice, then `tally.py settled` is run for each brief.
 ## 2026-12-09 — Tertullian's voice card: the map years
 
 **Mark:** on the card's start and active year (197, a modern date; the held evidence says "around the year 200"): "200 for both (Recommended)". Both become 200 and the dates text reads "Around the year 200". The end year 220 has no held source and stays an open item.
+
+## 2026-12-09 — Apocryphal literature card: the map years
+
+**Mark:** on the card's start, end and dates text (map had 100 and 367): "180 to 447 (Recommended)". Start 180, end 447, dates "late 2nd to mid 5th c.". Applied at release with the card-check fixes.
