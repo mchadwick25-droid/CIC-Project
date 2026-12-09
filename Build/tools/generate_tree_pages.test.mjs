@@ -666,7 +666,7 @@ test('the map card: one layout for every kind, the line opens the Family line vi
 });
 
 // A brief in parts (census briefParts): one recording, the parts as chapters.
-const partsEntry = census.movements.find(x => x.longDescription && x.longDescription.split('\n\n').length >= 3 && !fs.existsSync(path.join(root, `cic-website/data/worlds/${x.id}.json`)));
+const partsEntry = census.movements.find(x => x.longDescription && !x.briefParts && x.longDescription.split('\n\n').length >= 3 && !fs.existsSync(path.join(root, `cic-website/data/worlds/${x.id}.json`)));
 const partsCensus = () => {
   const c = structuredClone(census), m = c.movements.find(x => x.id === partsEntry.id), n = m.longDescription.split('\n\n').length;
   m.briefParts = [{ title: 'How it began', paragraphs: 1 }, { title: 'What it became & why', paragraphs: n - 1 }];
