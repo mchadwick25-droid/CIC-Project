@@ -17,13 +17,13 @@ Kind: tradition · Parts: 3 of a top of 3
 | A His own life | 8% | 6%: Part 1, Part 2's opening |
 | I Repentance, baptism, prayer | 7% | 5%: Part 2 |
 | F One God, three | 5% | 6%: Part 2 |
-| What came of them, heaviest first: his books read and quoted, chiefly the Apology; lent; Cyprian's master; ranked first; read with errors set aside; counted outside the church; the Tertullianists | 48 others' rows | 7%: Part 1 (the first and third); Part 3 (the Tertullianists) |
+| What came of them, heaviest first: books quoted, chiefly the Apology; Cyprian's master; ranked first; counted outside the church; the Tertullianists | 48 others' rows | 7%: Parts 1 and 3 |
 
-Lopsided (said once, Part 1): nearly every word is his own, yet almost none tells his life; bishop, opponents and critics speak only through him; his books rarely give a place or a year. B sits a little under, since latin-apologists tells the Apology in depth; H a little over, as Part 3 carries the center's last clause.
+Lopsided (said once, Part 1): nearly every word is his own, almost none tells his life, and his opponents speak only through him. B sits under, as latin-apologists holds the Apology; H over, as Part 3 carries the center's last clause.
 
 **Whose record this is, and where the brief says so:** one man's books, speaking for the Christians he knew, then for his own side; his life rests on Jerome, some 170 years on. Part 1, the sentence after the center.
 
-**Kept distinct from latin-apologists:** that brief tells the Apology's case and Scapula's plea as a shared Latin defense. Here the Apology is a few clauses; the weight is what his own books alone carry: the rule of faith, the Three, the soldier, the Paraclete's discipline, the break and what came of him.
+**Distinct from latin-apologists,** which tells the Apology's case in depth: here it is a few clauses, and the weight goes to what only his books carry.
 
 ## Part 1: Men of Carthage
 
@@ -31,7 +31,7 @@ Lopsided (said once, Part 1): nearly every word is his own, yet almost none tell
 
 **Rows:** R68, R69, R6, R86, R67, R1, R3, R7, R9, R12, R38, R116, R21, R15, R30, R32, R66, R59, R16, R18, R54, R99, R109, R141, R87
 
-R86 credited to Jerome, a presbyter, his father a centurion on the governor's staff. R141 and R109 give praise and blame in one clause each, credited. R87 credited to Jerome, at two removes.
+R86, R87, R109, R141 credited to their witnesses.
 
 ## Part 2: The heir of the apostles
 
@@ -51,7 +51,7 @@ Deeper into his discipline, the New Prophecy and the break.
 
 **Rows:** R26, R27, R28, R22, R117, R23, R70, R72, R71, R73, R74, R77, R78, R82, R83, R84, R85, R79, R80, R81, R88, R106, R105
 
-R70 in his voice. R85 as his charge. R88 (Jerome's reason) and R106 (Augustine's) credited and set side by side. The soldier's end is not told (R28).
+R70 in his voice; R85 as his charge; R88 and R106 credited side by side.
 
 ## Across the brief
 
@@ -76,7 +76,7 @@ R70 in his voice. R85 as his charge. R88 (Jerome's reason) and R106 (Augustine's
 | Hermogenes; the soul bodily and its origin; souls into demons; Christ's reign (R46, R107, R115, R122, R123, R137, R139, R140, R145) | the teaching segment | no: waiting |
 | Every other row | the card | yes |
 
-**To the card:** no year for the Apology, the census's 197 modern (R1); the fifteenth of Severus (R45); the bishops unnamed (R53, R79); "son of a proconsul" a mistranslation (R86, R94); Paul of Concordia at two removes (R87, R130); "quos ante destruxerat" (R106); "Persons" the translator's (R55, R58); Eusebius's Senate (R102); the Trinity book disputed (R111, R138); Jerome warm and cold (R95, R97, R126, R129); books lent and cited (R100, R101, R125, R127, R128, R131-R135, R142-R144); lost works and old age (R89, R132); later verdicts and lists (R108, R110, R112-R114, R124, R146-R148); R17, R24, R25, R33, R75, R93.
+**To the card:** no year for the Apology (R1); the fifteenth of Severus (R45); the unnamed bishops (R53, R79); "son of a proconsul" (R86, R94); Paul of Concordia (R87, R130); "quos ante destruxerat" (R106); "Persons" (R55, R58); the Senate (R102); the Trinity book (R111, R138); Jerome warm and cold (R95, R97, R126, R129); books lent and cited (R100, R101, R125, R127, R128, R131-R135, R142-R144); lost works, old age (R89, R132); later verdicts (R108, R110, R112-R114, R124, R146-R148); R17, R24, R25, R33, R75, R93.
 
 **Flags for Mark:**
 - Three parts, the top: it fits by sending Scapula's governors and the Asian crowd to the waiting list, and the Apology's depth to latin-apologists.
