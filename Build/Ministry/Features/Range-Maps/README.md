@@ -26,8 +26,8 @@ This moves the hard work from conversation time to build time. That is the lesso
 
 | Step | State |
 |---|---|
-| 1 Map | C1 and C8 drafted 2026-12-08; other five wait for calibration |
+| 1 Map | C1 and C8 done; C2, C3, C4, C7, C14 started 2026-12-09 |
 | 2 Check | C1 cleared at round 3; C8 cleared under a cap ruling (System Hub Decision Log, 2026-12-09) |
-| 3 Calibrate | C1 and C8 with Mark for judgment, 2026-12-09 |
+| 3 Calibrate | Done 2026-12-09: Mark judged C1 and C8 good (Decision-Log 13) |
 | 4 Converse | not started |
 | 5 Judge | not started |

@@ -24,3 +24,7 @@ Left open, not blocking the pilot: what the Tree's search covers; whether the V7
 ## 2026-12-09 — Witnesses at the network's edge
 
 12. **A witness outside the network counts only for what they report about a network church.** Mark ruled (c). Irenaeus (writing from Gaul) counts for what he saw of Polycarp at Smyrna, not for his own teaching. Hegesippus counts for what he reports of Corinth and Rome. The letter of the churches of Lyons and Vienne counts only where it reports on network churches or people from them, never as the household churches' own view. Each such row names the writer's own place and marks the voice as not the world's own. Raised by the C1 round-2 recheck (Irenaeus, Hegesippus).
+
+## 2026-12-09 — Calibration
+
+13. **Both calibration maps judged good.** Mark read C1 and C8 and ruled "both good, map the other five". The map and check steps stand as calibrated. The other five clusters (C2, C3, C4, C7, C14) are mapped the same way. Lessons from calibration folded into the mapper's brief: the first pass drifted toward a tidier picture than the sources give (rivals, outsiders' charges and minority views were the usual omissions), and cited spans must hold every quoted word exactly.
