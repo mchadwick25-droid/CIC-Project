@@ -28,7 +28,7 @@ Adds: a connection, with a row, to the Perpetua entry. The Connections table lac
 
 ### Passages in the later sources the file already uses, with no row
 
-**M5. Augustine, On Heresies 86 (S37): God a body, and souls turned into demons.** R107 stops at "corpus esse contendit". `augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt` 2837-2838: "neque hanc tantum, sed ipsum etiam Deum" (not only the soul, but God himself, the editor's text adding "corporeum esse"). And 2873-2874: "Dicit sane etiam ipse animas hominum pessimas post mortem in daemones verti" (he also says that after death the souls of the worst men are turned into demons).
+**M5. Augustine, On Heresies 86 (S37): God a body, and souls turned into demons.** R107 stops at "corpus esse contendit". `augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt` 2838: "neque hanc tantum, sed ipsum etiam Deum" (not only the soul, but God himself; the editor's note at 2847 gives the fuller reading "ipsum etiam Deum corporeum esse"). And 2873-2874: "Dicit sane etiam ipse animas hominum pessimas post mortem in daemones verti" (he also says that after death the souls of the worst men are turned into demons).
 Adds: two further points of his teaching as an opponent reports them.
 
 **M6. Vincent, Commonitory 18 (S39): the turn as Vincent tells it.** R109 and R110 stop at "a great trial in the Church". `npnf211_sulpitius-severus-vincent-lerins-cassian.xml` 13581-13582 and 13596-13598: "contrary to the injunction of Moses, by asserting the novel furies of Montanus" … "which arose in the Church, and those mad dreams of new doctrine dreamed by mad women, to be true prophecies, he deservedly made both himself and his writings obnoxious to the words"
@@ -124,7 +124,7 @@ Also opened and found sound: R66, R69, R81, R86, R109.
 
 **F1. R103, rendering.** "in eloquendo parum facilis" is rendered "not fluent in speaking". Lactantius is judging his style as a writer. In modern English "speaking" means oral delivery, so it misleads. Mend: "not easy in his style" or "not fluent as a writer".
 
-**F2. R105, rendering adds what the quote does not hold.** The quoted lines skip "me autem ibi posito ante aliquot annos … omni ex parte consumpti sunt" (2829-2831) and stop at "quae nuncetiam notissima est". Yet the rendering includes "While I was there some years ago they came wholly to an end" and "handed over their basilica" ("Catholicae tradiderunt", 2834). Mend: extend the quoted lines to cover every clause the rendering gives, through line 2834, or cut the rendering to the quote.
+**F2. R105, rendering adds what the quote does not hold.** The quoted words skip "me autem ibi posito ante aliquot annos … omni ex parte consumpti sunt" (2831-2833) and stop at "quae nuncetiam notissima est". Yet the rendering includes "While I was there some years ago they came wholly to an end" and "handed over their basilica" ("Catholicz tradiderunt", 2835). Mend: quote every clause the rendering gives, through "tradiderunt" on line 2835, or cut the rendering to the quote.
 
 **F3. R47, Contested on a source not held.** The row says "Irenaeus tells no such break", but Irenaeus is not in Sources held, and no file or lines are given. Irenaeus's silence is also not a differing account. Mend: either add the Irenaeus passage, with file and lines, as a held source that tells Valentinus's story another way, or rate the row "Documented (as an opponent's report; no other held source tells it)". The rest of the file handles one-witness polemic that way (R43, R44, R46).
 

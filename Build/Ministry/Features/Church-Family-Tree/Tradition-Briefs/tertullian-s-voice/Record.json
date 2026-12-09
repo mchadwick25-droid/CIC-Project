@@ -4,9 +4,11 @@
   "rounds": [],
   "outcome": "",
   "usage": {
-    "research": 310552
+    "research": 310552,
+    "research-check": 190807
   },
   "reported": {
-    "research": 310552
+    "research": 310552,
+    "research-check": 190807
   }
 }
