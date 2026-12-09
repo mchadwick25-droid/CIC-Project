@@ -16,7 +16,7 @@ Three sections are printed on the visitor's notes page exactly as written (`chec
 - Whose book On the Deaths of the Persecutors is (R110, R111).
 - Lactantius faults Cyprian's answer to Demetrianus, and cites the Octavius (R105, R109).
 - Commodian's acrostic and his other rebukes: the synagogue, war, a false peace and schism, worldly shepherds (R67, R69, R70, R72, R73, R145, R146).
-- Further lines left out by weight: R7, R17, R21, R22, R31, R32, R36, R78, R85, R90, R137, R138, R139, R141, R149, R157.
+- Further lines left out by weight: R7, R17, R26, R21, R22, R31, R32, R36, R78, R85, R90, R137, R138, R139, R141, R149, R157.
 
 ## Told elsewhere
 
@@ -31,7 +31,8 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Lactantius's own life and work: Constantine, Crispus, the Sibyl, Nicomedia's philosopher and governor | R95, R103, R106, R118, R119, R155, R161 | lactantius | yes |
 | Jerome and Augustine on these writers | R123, R124, R125, R126, R160 | jerome, augustine-of-hippo | yes |
 | Cyprian's charge against the persecutors: homes, goods, chains, sword, beasts and fire; Demetrianus who came to argue; the barns shut | R77, R79, R149 | cyprian-of-carthage | yes |
-| Eusebius's Greek quotations of the Apology | R127, R133, R156, R157, R158, R159 | eusebius-of-caesarea | yes |
+| Eusebius's Greek quotations of the Apology | R127, R156, R157, R158, R159 | eusebius-of-caesarea | yes |
+| Lactantius's own words, "Religion must be defended not by killing but by dying...", as a quote (the brief gives them in the narrator's words) | R107 | lactantius | yes |
 | Arguments on the gods; the word "persons" | R82, R83, R92, R93, R94, R96, R128 | the teaching segment | no: waiting list |
 | The morning Nicomedia's church came down; the edict torn down; Donatus's tortures | R110, R111, R112, R154 | story: The Morning the Church at Nicomedia Came Down | no: waiting list |
 | Governors who spared Christians; Proculus at Severus's court; Arrius Antoninus | R34, R35, R36 | a story | no: waiting list |
@@ -40,7 +41,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Minucius Felix's own life and his other book | R113 | a person entry for Minucius Felix | no: waiting list |
 | Arnobius's own turning | R122 | a person entry for Arnobius | no: waiting list |
 | Commodian's own life and poems: his turning in the Song of Defense, his brush with magic, the careless rich, his counsel on martyrdom and the poor guest | R69, R70, R74, R75, R120, R145, R147 | a person entry for Commodian | no: waiting list |
-| The donkey's head as To the Nations tells it; the burial grounds | R28, R32 | the card | yes |
+| The donkey's head as To the Nations tells it; the burial grounds; Nero the first persecutor and Domitian who stopped, as Tertullian tells it; thanks given when sentenced | R28, R32, R133, R26 | the card | yes |
 
 ## Sources this brief stands on
 
@@ -77,7 +78,6 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Around 200, Tertullian at Carthage | Jerome: in the reigns of Severus and Caracalla | The reigns are Widely Accepted; the works give no year | R114 |
 | In 303 the church at Nicomedia was pulled down | The eighth consulship of Diocletian and seventh of Maximian, on the feast of Terminus | The start of the Great Persecution in 303 is Widely Accepted | R110 |
 | About three hundred years since Christians began | Arnobius: "almost three hundred years, something less or more" | His own words | R86 |
-| Over the next century | none | From Tertullian around 200 to Nicomedia in 303 | R114, R110 |
 
 ## Census leads the sources do not hold
 

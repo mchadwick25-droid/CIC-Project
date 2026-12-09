@@ -49,7 +49,7 @@ One line for each sentence of the brief, in order.
 | 2 | 4 | 3 | A woman named Tryphaena sent her | R18 | R18: S2, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 48097-48098 | Myra, as the book tells it | the book's telling |
 | 2 | 5 | 1 | Some readers took her as their example | R86 | R86: S33, `anf03_tertullian.xml` 57780-57789 | Carthage, about 200 | in Tertullian's report, next sentence |
 | 2 | 5 | 2 | Writings under Paul's name, Tertullian complains | R86 | R86: S33, `anf03_tertullian.xml` 57780-57789 | Carthage, about 200 | Tertullian: an opponent's account of the readers |
-| 2 | 5 | 3 | He would not have it | R87 | R87: S33, `anf03_tertullian.xml` 57770-57794 | Carthage, about 200 | Tertullian: his argument |
+| 2 | 5 | 3 | He would not allow it, since Paul | R87 | R87: S33, `anf03_tertullian.xml` 57770-57794 | Carthage, about 200 | Tertullian: his argument |
 | 2 | 6 | 1 | In Africa, Faustus, a Manichaean | R117 | R117: S51, `npnf104_augustine-anti-manichaean-anti-donatist.xml` 8874-8883 | Africa, about 400, Faustus as Augustine quotes him | Faustus acts |
 | 2 | 6 | 2 | Augustine of Hippo, his opponent, quotes him | R117 | R117: S51, `npnf104_augustine-anti-manichaean-anti-donatist.xml` 8874-8883 | Africa, about 400 | Augustine: the opponent who keeps his words |
 | 2 | 6 | 3 | At Iconium, Faustus said, Thecla | R117 | R117: S51, `npnf104_augustine-anti-manichaean-anti-donatist.xml` 8874-8883 | Africa, about 400 | Faustus: his argument |
@@ -67,7 +67,7 @@ One line for each sentence of the brief, in order.
 | 3 | 3 | 1 | Clement treated the vision as scripture | R28 | R28: S36, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 4347-4409 | Alexandria, about 200 | Clement |
 | 3 | 3 | 2 | Eusebius of Caesarea, writing early | R110 | R110: S37, `npnf201_eusebius-church-history-life-of-constantine.xml` 34274-34281 | Caesarea, early fourth century, on Clement's Outlines | Eusebius: a second witness, later |
 | 3 | 3 | 3 | A list of the books read in one church | R29 | R29: S35, `anf05_hippolytus-cyprian-caius-novatian.xml` 60163-60178 | The fragment's own church; place and date not given | the list, named as a work of unknown place and date |
-| 3 | 4 | 1 | Another book of visions went under | R56 | R56: S18, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 55033-55036 | The book's own claim | the book's claim |
+| 3 | 4 | 1 | Another book of visions bore Paul's name | R56 | R56: S18, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 55033-55036 | The book's own claim | the book's claim |
 | 3 | 4 | 2 | It tells of its own finding | R56 | R56: S18, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 55033-55036; `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 11022-11026 | Tarsus, the book's account of its finding | the book's claim; the forms name different rulers (card) |
 | 3 | 4 | 3 | In it Paul sees the punished | R57 | R57: S18, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 55486-55488; `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 12012-12014 | The place of punishment, as the book shows it | the book's vision |
 | 3 | 5 | 1 | In the fifth century Sozomen | R112 | R112: S48, `npnf202_socrates-sozomen-ecclesiastical-histories.xml` 41834-41843 | The monks, Sozomen's day, fifth century | Sozomen: his report |

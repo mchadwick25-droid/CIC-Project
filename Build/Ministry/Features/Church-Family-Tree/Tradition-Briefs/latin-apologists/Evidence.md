@@ -49,8 +49,8 @@ One line for each sentence of the brief, in order.
 | 2 | 6 | 2 | The gifts fed and buried the poor | R19 | `anf03_tertullian.xml` 3899-3907 | Carthage | No |
 | 2 | 6 | 3 | He wrote: "Look," they say | R20 | `anf03_tertullian.xml` 3907-3913; Latin `tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt` 26763 | Carthage | Tertullian, keeping the outsiders' words |
 | 2 | 7 | 1 | They lived among their neighbors | R24 | `anf03_tertullian.xml` 4114-4125 | Carthage | No; the soldiering clause left to the card (Do not say) |
-| 2 | 7 | 2 | Even the untaught soul of the street | R38, R39 | `anf03_tertullian.xml` 14793-14800, 14815-14818 | Carthage, The Soul's Testimony | Tertullian |
-| 2 | 8 | 1 | They were new, yet they filled every place | R14, R27 | `anf03_tertullian.xml` 3797-3801, 9003-9007 | Carthage | No |
+| 2 | 7 | 2 | The untaught soul of the street | R38, R39 | `anf03_tertullian.xml` 14793-14800, 14815-14818 | Carthage, The Soul's Testimony | Tertullian |
+| 2 | 8 | 1 | They were new, he said, yet they filled | R14, R27 | `anf03_tertullian.xml` 3797-3801, 9003-9007 | Carthage | Tertullian: his own boast, credited (Source F4) |
 | 2 | 8 | 2 | Pagans called them a third race | R142 | `anf03_tertullian.xml` 9657-9704 | Carthage, To the Nations | The name kept as the pagans' (Do not say) |
 | 2 | 8 | 3 | Crowds stoned and burned them | R12 | `anf03_tertullian.xml` 3779-3786 | Carthage | No |
 | 2 | 8 | 4 | One night and a torch or two | R13 | `anf03_tertullian.xml` 3786-3792 | Carthage | Tertullian |
@@ -73,7 +73,7 @@ One line for each sentence of the brief, in order.
 | 3 | 4 | 1 | They gathered the least educated | R45 | `anf04_…origen1-2.xml` 17583-17589 | Rome, as Caecilius speaks | Caecilius: the charge in his mouth (Do not say) |
 | 3 | 4 | 2 | They scorned the temples as tombs | R46, R47 | `anf04_…origen1-2.xml` 17589-17592, 17617-17628 | as above | Caecilius (carried) |
 | 3 | 4 | 3 | He had heard that they worshipped | R47, R48 | `anf04_…origen1-2.xml` 17617-17628, 17640-17663 | as above | Caecilius |
-| 3 | 4 | 4 | Most of them were poor, cold and hungry | R49 | `anf04_…origen1-2.xml` 17783-17794 | as above | Caecilius (carried) |
+| 3 | 4 | 4 | Most of them were poor, cold, worn with work | R49 | `anf04_…origen1-2.xml` 17783-17794 | as above | Caecilius (carried) |
 | 3 | 4 | 5 | They kept away from the shows | R50 | `anf04_…origen1-2.xml` 17802-17807 | as above | Caecilius (carried) |
 | 3 | 5 | 1 | Octavius answered that Christians had once | R51 | `anf04_…origen1-2.xml` 18826-18828 | Rome, Octavius of his own past | Octavius |
 | 3 | 5 | 2 | As lawyers, he said, they had defended | R52 | `anf04_…origen1-2.xml` 18836-18842 | Rome, before they believed | Octavius |
@@ -108,6 +108,37 @@ The first three columns are printed on the visitor's notes page as written. Unde
 
 | Part | Paragraph | Sentence | Before | After | Finding it answers, with its bar number | Rows |
 |---|---|---|---|---|---|---|
+| 1 | 1 | 1 | ...wrote to the rulers of the Roman Empire as they sat in judgment... | ...wrote to Rome's rulers as they sat judging... | Room for the mends below; same sense | R1, R114 |
+| 1 | 1 | 3 | For the Christians it asked one thing of earthly rulers: not to be condemned unheard. | It asked one thing for the Christians: not to be condemned unheard. | Room for the mends below; same sense | R2 |
+| 1 | 2 | 1 | Over the next century, Latin-speaking Christians in Africa, at Rome and at Nicomedia made the same plea. | Latin-speaking Christians in Africa, at Rome and at Nicomedia made the same plea. | Source F1, bar 4; Claims 1, bars 4 and 9: no span that dates the Octavius | R2, R85, R40, R102 |
+| 1 | 3 | 1 | Their side survives in books written to outsiders ..., and nearly half of it comes from Carthage. | Their side survives in books written mostly to outsiders ..., many from Carthage. | Claims note (Commodian speaks inward); seat note ("nearly half" heard as a modern count) | Research, Their own weight |
+| 1 | 3 | 2 | No woman, slave or ordinary member of their churches speaks in these books. | No woman, slave or ordinary member speaks in them. | Room for the mends; same sense | Research, Their own weight |
+| 1 | 4 | 2 | ...and said the gods had left the earth since the Christians came. | ...saying the gods had left the earth since Christians came. | Room for the mends; same sense | R76, R84, R23 |
+| 1 | 5 | 1 | At Sicca, a town of Roman Africa, Arnobius taught public speaking. | Jerome, writing long after, says Arnobius taught public speaking at Sicca, a town of Roman Africa. | Claims 2, bar 6: the place is Jerome's, written long after | R117 |
+| 1 | 5 | 3 | Now he counted about three hundred years since Christians began. | He counted about three hundred years since Christians began. | Room for the mends; same sense | R86 |
+| 1 | 5 | 4 | ...slaves bore torture from their masters, wives divorce and children disinheritance rather than betray Christ. | ...slaves bore torture from their masters, and wives were divorced and children disinherited, rather than betray Christ. | Seat note: the verbless clause | R89 |
+| 1 | 5 | 5 | In meeting places that were being torn down, they prayed... | In meeting places being torn down, he said, they prayed... | Claims 2, bar 6: the prayer is Arnobius's Africa, not heard as Sicca | R91, R87 |
+| 1 | 6 | 1 | Commodian ... had also left the pagan shrines... | Commodian ... had left the pagan shrines... | Room for the mends; same sense | R65, R73 |
+| 1 | 6 | 3 | Alms paid from loans at twenty-four per cent, he told one lender, were wrung from tears. | Gifts to the poor from loans at twenty-four per cent, he told one lender, were wrung from tears. | Seat note: "alms" plain; the figure checked at R144, `anf04…xml` 20986-20991 | R144 |
+| 1 | 7 | 1 | In 303 the church at Nicomedia, the emperor Diocletian's capital in Bithynia, was pulled down. | In 303, on a feast chosen to end the Christian religion, guards leveled the church at Nicomedia, Diocletian's capital in Bithynia. | Source F3, bar 15: who did it, and why | R102, R110 |
+| 1 | 7 | 2 | Lactantius, a teacher of public speaking who had been called there, heard... | Lactantius, called there to teach public speaking, heard... | Room for the mends; same sense | R102 |
+| 1 | 7 | 4-6 | He looked back on those who had pleaded before him: Minucius Felix, a noted court lawyer; Tertullian, learned but rough and obscure; and Cyprian, the most famous, whom the learned of his day mocked. | He looked back on the earlier defenders. Minucius Felix was a noted court lawyer; Tertullian was learned but rough and obscure. Cyprian was the most famous, though the learned of Lactantius's own day mocked him. | Source F2, bar 7 (the mockery in Lactantius's day); Source F5, bar 20 (recast the 34-word sentence) | R99, R100, R101 |
+| 1 | 7 | 7 | Tertullian had answered accusers, he said, while he himself meant to teach. | Tertullian had answered accusers, he said; he meant to teach. | Room for the mends; same sense | R104 |
+| 1 | 8 | 1 | Those who gave way under torture came back to God... | Those who gave way and sacrificed came back to God... | Source note and Claims note on R152: "defiled by sacrifice" | R152 |
+| 1 | 8 | 2 | The just, he held, feed the poor, buy back captives and bury strangers. | The just, he held, support the poor, buy back captives, protect orphans and widows, care for the sick and, greatest of all, bury strangers. | Claims 3, bar 17: the source's five works, not three | R108 |
+| 1 | 8 | 3 | In the same book he wrote, "Religion must be defended not by killing but by dying, not by cruelty but by endurance, not by crime but by faithfulness." | In his Divine Institutes, a handbook of the faith, he wrote that religion is defended by dying rather than killing, by endurance rather than cruelty, and by faithfulness rather than crime. | Source F6, bar 21 (the work's own title); tree overlap, bars 8 and 18: the quote stays with the lactantius brief, Lactantius's own work; this tradition brief gives his words in the narrator's voice | R107, R94 |
+| 2 | 1 | 1 | ...the crowd cried out for the Christians... | ...the crowd cried for the Christians... | Room for the mends; same sense | R23 |
+| 2 | 5 | 2 | ...urged one another on, and cut off a grave sinner from shared prayer. | ...urged one another on, rebuked and judged, and cut off a grave sinner from shared prayer. | Claims 4, bar 17: the source's list | R16 |
+| 2 | 6 | 1 | ...gave a small gift, only if he could, and no one was forced. | ...gave a small gift, if he could; no one was forced. | Room for the mends; same sense | R18 |
+| 2 | 6 | 2 | ...kept orphans and old people who could not leave the house, and helped those in prison for the church's sake. | ...kept orphans and the housebound old, and helped the shipwrecked and those in mines, on islands or in prison for the church's sake. | Claims 5, bar 17: the source's list | R19 |
+| 2 | 7 | 2 | Even the untaught soul of the street... | The untaught soul of the street... | Room for the mends; same sense | R38, R39 |
+| 2 | 8 | 1 | They were new, yet they filled every place but the temples... | They were new, he said, yet they filled every place but the temples... | Source F4, bar 25: Tertullian's boast credited | R14, R27 |
+| 2 | 10 | 2 | When sentenced, they gave thanks on the spot. | (cut) | Room for the five list mends inside 525 words; R26 goes to the card | R26 |
+| 2 | 11 | 1 | ...blamed the Christians for wars, plague and long droughts. | ...blamed the Christians for wars, plague, famines and long droughts. | Claims 6, bar 17: the source's four | R76 |
+| 3 | 1 | 2 | ...raised his hand to his mouth and kissed it, as common people did. | ...raised his hand to his mouth and pressed a kiss on it, as common people did to their gods. | Source note and seat note: the kiss on his own hand | R43 |
+| 3 | 2 | 3 | When Minucius came out of the dark into the light of wisdom and truth, Octavius had not left him behind. | When Minucius came out of the dark into what he called the light of wisdom and truth, Octavius had not left him behind. | Claims 7, bars 6 and 24: Minucius's own image, in his voice | R41 |
+| 3 | 4 | 4 | Most of them were poor, cold and hungry, and for them there were threats, tortures and crosses. | Most of them were poor, cold, worn with work and hungry, and for them there were threats, punishments, tortures and crosses. | Claims 8, bar 17: four and four, as Caecilius gives them | R49 |
+| 3 | 5 | 1 | Octavius answered that Christians had once been blind like him... | Octavius answered that Christians had once been blind like Caecilius... | Claims note: "him" heard as Octavius | R51 |
 
 ## Disputed
 
