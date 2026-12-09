@@ -51,7 +51,10 @@
     "card": 358335,
     "card-check": 303025,
     "release-apply": 148289,
-    "story-rewrite": 190679
+    "story-rewrite": 190679,
+    "story-check": 120201,
+    "release-census": 133093,
+    "release-fix": 78824
   },
   "reported": {
     "research": 348566,
@@ -80,7 +83,10 @@
     "card": 358335,
     "card-check": 303025,
     "release-apply": 148289,
-    "story-rewrite": 190679
+    "story-rewrite": 190679,
+    "story-check": 120201,
+    "release-census": 133093,
+    "release-fix": 78824
   },
   "settled": [
     "outside"
