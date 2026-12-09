@@ -16,10 +16,11 @@ One line for each sentence of the brief, in order.
 | 1 | 4 | 1 | Their neighbors charged them with killing | R5, R45, R48 | `anf03_tertullian.xml` 1946-1948; `anf04_…origen1-2.xml` 17583-17589, 17640-17663 | Carthage and Rome | The charge kept as their neighbors', as the Christians report it (Do not say) |
 | 1 | 4 | 2 | In Africa people also blamed them | R76, R84, R23 | `anf05_…novatian.xml` 45668-45671; `anf06_…arnobius.xml` 39492-39498; `anf03_tertullian.xml` 3995-4003 | Carthage and Africa | No |
 | 1 | 5 | 1 | Jerome, writing long after, says Arnobius | R117 | `npnf203_…rufinus.xml` 41022-41025 | Sicca, as Jerome tells it two generations and more later | Jerome: the place rests on him, writing long after; his contested date left out |
-| 1 | 5 | 2 | He had once worshipped idols | R88 | `anf06_…arnobius.xml` 40657-40670; Latin `arnobius_adversus-nationes-lat_reifferscheid1875-csel-tei.txt` 1128-1135 | Africa, Arnobius before he believed | Arnobius, his own words |
+| 1 | 5 | 2 | Arnobius had once worshipped idols | R88 | `anf06_…arnobius.xml` 40657-40670; Latin `arnobius_adversus-nationes-lat_reifferscheid1875-csel-tei.txt` 1128-1135 | Africa, Arnobius before he believed | Arnobius, his own words |
 | 1 | 5 | 3 | He counted about three hundred years | R86 | `anf06_…arnobius.xml` 39891-39896 | Africa, Arnobius's time | Arnobius, his own count (Dates table) |
 | 1 | 5 | 4 | Lawyers and doctors were coming over | R89 | `anf06_…arnobius.xml` 42036-42041 | Africa, Arnobius's time | Arnobius |
-| 1 | 5 | 5 | In meeting places being torn down, he said | R91, R87 | `anf06_…arnobius.xml` 48676-48684, 40172-40175 | Africa, Arnobius's time; no town named | Arnobius, so the place is his Africa, not Jerome's Sicca |
+| 1 | 5 | 5 | Rather than betray Christ, slaves bore | R89 | `anf06_…arnobius.xml` 42036-42041 | Africa, Arnobius's time | Arnobius (carried) |
+| 1 | 5 | 6 | In meeting places being torn down, he wrote | R91, R87 | `anf06_…arnobius.xml` 48676-48684, 40172-40175 | Africa, Arnobius's time; no town named | Arnobius, so the place is his Africa, not Jerome's Sicca |
 | 1 | 6 | 1 | Commodian, a poet whose home and time | R65, R73 | `anf04_…origen1-2.xml` 19637-19641, 21262-21264 | Place and time unknown, said plainly | Commodian, of himself |
 | 1 | 6 | 2 | He told Christian wives who dressed like society | R68 | `anf04_…origen1-2.xml` 20826-20849 | Place and time unknown | Commodian |
 | 1 | 6 | 3 | Gifts to the poor from loans at twenty-four | R144 | `anf04_…origen1-2.xml` 20986-20991 | Place and time unknown | Commodian |
@@ -27,10 +28,9 @@ One line for each sentence of the brief, in order.
 | 1 | 7 | 1 | In 303, on a feast chosen to end | R102, R110 | `anf07_…liturgies.xml` 4487, 10152-10161 | Nicomedia, 303 (Dates table: fixed); the capital from Words to explain | No: the fall told as an event, with no author given for On the Deaths of the Persecutors (Do not say) |
 | 1 | 7 | 2 | Lactantius, called there to teach | R102 | `anf07_…liturgies.xml` 4487; Latin `lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt` 22773-22777 | Nicomedia, when the persecution began | Lactantius, of himself |
 | 1 | 7 | 3 | Many Christians wavered, he saw | R97, R98 | `anf07_…liturgies.xml` 4442-4446, 4460-4468 | Lactantius's time, during the persecution | Lactantius |
-| 1 | 7 | 4 | He looked back on the earlier defenders | R99, R100, R101 | `anf07_…liturgies.xml` 4470-4474 | Lactantius's time, looking back | Lactantius |
-| 1 | 7 | 5 | Minucius Felix was a noted court lawyer | R99, R100 | `anf07_…liturgies.xml` 4470-4472 | Lactantius's time, looking back | Lactantius (carried) |
-| 1 | 7 | 6 | Cyprian was the most famous, though | R101 | `anf07_…liturgies.xml` 4472-4474 | The mockery in Lactantius's own day | Lactantius |
-| 1 | 7 | 7 | Tertullian had answered accusers, he said | R104 | `anf07_…liturgies.xml` 4569-4571 | Lactantius's time | Lactantius |
+| 1 | 7 | 4 | Of the earlier defenders, he wrote | R99, R100 | `anf07_…liturgies.xml` 4470-4472 | Lactantius's time, looking back | Lactantius: his praise and blame, credited (Recheck finding 2) |
+| 1 | 7 | 5 | Cyprian, he said, was the most famous | R101 | `anf07_…liturgies.xml` 4472-4474 | The mockery in Lactantius's own day | Lactantius: his praise, credited |
+| 1 | 7 | 6 | Tertullian had answered accusers, he said | R104 | `anf07_…liturgies.xml` 4569-4571 | Lactantius's time | Lactantius |
 | 1 | 8 | 1 | Those who gave way and sacrificed came back | R152 | `anf07_…liturgies.xml` 4937 | Nicomedia or after, during the persecution | Lactantius, named for his claim |
 | 1 | 8 | 2 | The just, he held, support the poor | R108 | `anf07_…liturgies.xml` 5698-5706 | Lactantius's time | Lactantius |
 | 1 | 8 | 3 | In his Divine Institutes, a handbook | R107, R94 | `anf07_…liturgies.xml` 5158, 569; Latin `lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt` 26240-26249 | Lactantius's time | Lactantius, in the narrator's words: the quote is told by the lactantius brief |
@@ -51,7 +51,7 @@ One line for each sentence of the brief, in order.
 | 2 | 7 | 1 | They lived among their neighbors | R24 | `anf03_tertullian.xml` 4114-4125 | Carthage | No; the soldiering clause left to the card (Do not say) |
 | 2 | 7 | 2 | The untaught soul of the street | R38, R39 | `anf03_tertullian.xml` 14793-14800, 14815-14818 | Carthage, The Soul's Testimony | Tertullian |
 | 2 | 8 | 1 | They were new, he said, yet they filled | R14, R27 | `anf03_tertullian.xml` 3797-3801, 9003-9007 | Carthage | Tertullian: his own boast, credited (Source F4) |
-| 2 | 8 | 2 | Pagans called them a third race | R142 | `anf03_tertullian.xml` 9657-9704 | Carthage, To the Nations | The name kept as the pagans' (Do not say) |
+| 2 | 8 | 2 | Pagans complained that people of every age | R27, R142 | `anf03_tertullian.xml` 9657-9704 | Carthage, To the Nations | The name kept as the pagans' (Do not say) |
 | 2 | 8 | 3 | Crowds stoned and burned them | R12 | `anf03_tertullian.xml` 3779-3786 | Carthage | No |
 | 2 | 8 | 4 | One night and a torch or two | R13 | `anf03_tertullian.xml` 3786-3792 | Carthage | Tertullian |
 | 2 | 9 | 1 | To Scapula, the governor of the province | R29 | `anf03_tertullian.xml` 8665-8672 | Carthage, under Scapula | Tertullian (carried) |
@@ -133,7 +133,7 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | 2 | 6 | 2 | ...kept orphans and old people who could not leave the house, and helped those in prison for the church's sake. | ...kept orphans and the housebound old, and helped the shipwrecked and those in mines, on islands or in prison for the church's sake. | Claims 5, bar 17: the source's list | R19 |
 | 2 | 7 | 2 | Even the untaught soul of the street... | The untaught soul of the street... | Room for the mends; same sense | R38, R39 |
 | 2 | 8 | 1 | They were new, yet they filled every place but the temples... | They were new, he said, yet they filled every place but the temples... | Source F4, bar 25: Tertullian's boast credited | R14, R27 |
-| 2 | 10 | 2 | When sentenced, they gave thanks on the spot. | (cut) | Room for the five list mends inside 525 words; R26 goes to the card | R26 |
+| 2 | 10 | 2 | When sentenced, they gave thanks on the spot. | (cut) | Out by weight: what it carries, dying gladly rather than deny, is told by R25 in the same paragraph and by R6, R89 and R59; R26 goes to its one home, the card | R26 |
 | 2 | 11 | 1 | ...blamed the Christians for wars, plague and long droughts. | ...blamed the Christians for wars, plague, famines and long droughts. | Claims 6, bar 17: the source's four | R76 |
 | 3 | 1 | 2 | ...raised his hand to his mouth and kissed it, as common people did. | ...raised his hand to his mouth and pressed a kiss on it, as common people did to their gods. | Source note and seat note: the kiss on his own hand | R43 |
 | 3 | 2 | 3 | When Minucius came out of the dark into the light of wisdom and truth, Octavius had not left him behind. | When Minucius came out of the dark into what he called the light of wisdom and truth, Octavius had not left him behind. | Claims 7, bars 6 and 24: Minucius's own image, in his voice | R41 |
