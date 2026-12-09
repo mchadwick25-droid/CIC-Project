@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apocryphal and Pseudepigraphal Literature: sources and notes</title>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --parchment:#F6F6F2; --vellum:#FFFFFF;
+  --ink:#2A2521; --ink-faded:#6C6257; --madder:#A13E2B; --madder-deep:#7E2F20;
+  --tyrian:#6B3FA0; --graphite:#8A837C; --rule:rgba(241,233,221,.16);
+  --ground:#17130F; --surface:#1E1913;
+  --text:#F1E9DD; --muted:#B8AEA1;
+  --action:#CFA55C; --action-hover:#E3C27F;
+  --control:#A39B92;
+  --link-grow:#86cf9c; --link-influence:#c79a5e; --link-conflict:#f06a64; --link-contact:#a39a8c;
+  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#CFA55C;
+  --serif:'Alegreya','Iowan Old Style',Georgia,serif;
+  --sans:'Alegreya Sans','Trebuchet MS',system-ui,sans-serif;
+  --wide:64rem; --col:44rem; --measure:38rem;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--text);font-family:var(--serif);font-size:1.0625rem;line-height:1.65}
+a{color:var(--action);text-decoration-thickness:1px;text-underline-offset:.16em}
+a:hover{color:var(--action-hover)}
+:focus-visible{outline:2px solid var(--action);outline-offset:3px;border-radius:2px}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:2rem;margin-bottom:1rem}
+h2{font-size:1.4rem;margin:1.5rem 0 .75rem}
+h3{font-size:1.1rem;margin:1rem 0 .5rem}
+p{margin:0 0 1rem}
+ul{padding-left:1.5rem}
+li{margin-bottom:.5rem}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:absolute;left:-999px;top:auto;background:var(--ink);color:var(--parchment);padding:.6rem 1rem;z-index:100;font-family:var(--sans)}
+.skip-link:focus{position:fixed;left:1rem;top:1rem}
+.eyebrow{font-family:var(--sans);font-size:.8125rem;letter-spacing:.13em;text-transform:uppercase;color:var(--action);font-weight:600;margin:0 0 .6rem}
+.site-header{background:var(--surface);border-bottom:1px solid var(--rule)}
+.site-header .row{max-width:var(--wide);margin:0 auto;padding:.6rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.wordmark{font-family:var(--serif);font-weight:700;font-size:1.2rem;letter-spacing:.01em;color:var(--text);text-decoration:none;white-space:nowrap;padding:.5rem 0;display:inline-block}
+.wordmark em{font-style:italic;font-weight:400}
+.page{max-width:var(--col);margin:0 auto;padding:2rem 1.25rem;overflow-wrap:break-word}
+.titleblock{margin-bottom:2rem}
+.ident{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:0 0 .5rem}
+.kind-label{display:inline-block;font-family:var(--sans);font-size:.9rem;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:.1rem .7rem;margin:-.4rem 0 0}
+.lineage-section{margin:1.5rem 0;padding-left:.9rem;border-left:3px solid var(--link-contact)}
+.lineage-section.link-grow{border-left-color:var(--link-grow)}.lineage-section.link-grow h3{color:var(--link-grow)}
+.lineage-section.link-influence{border-left-color:var(--link-influence)}.lineage-section.link-influence h3{color:var(--link-influence)}
+.lineage-section.link-conflict{border-left-color:var(--link-conflict)}.lineage-section.link-conflict h3{color:var(--link-conflict)}
+.lineage-section.link-contact h3{color:var(--link-contact)}
+.lineage-list{list-style:none;padding:0}
+.lineage-section h4{font-size:1.05rem;margin:.2rem 0 .4rem}
+.lineage-section.link-influence h4{color:var(--link-influence)}.lineage-section.link-conflict h4{color:var(--link-conflict)}.lineage-section.link-contact h4{color:var(--link-contact)}.lineage-section.link-grow h4{color:var(--link-grow)}
+.lineage-rest-heading{margin:2rem 0 .2rem}
+.lineage-kind{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);margin-right:.2rem}
+.lineage-none{color:var(--muted);font-style:italic}
+.lineage-strip{display:flex;flex-wrap:wrap;gap:.3rem .7rem;align-items:baseline;font-family:var(--sans);font-size:.95rem;background:var(--surface);border-radius:4px;padding:.55rem .8rem;margin:1rem 0 0}
+.lineage-arrow{color:var(--muted)}
+.lineage-list li{margin:0 0 .5rem;padding:0}
+.lineage-list a{color:var(--action)}
+.confidence-note{font-style:italic;color:var(--muted);font-size:.95rem}
+.lineage-major{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;font-weight:600;color:var(--action);white-space:nowrap}
+.lineage-outcome{display:block;font-size:.95rem;margin-top:.2rem}
+.lineage-confidence{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);border:1px solid currentColor;border-radius:3px;padding:0 4px;white-space:nowrap}
+.sources-list{list-style:none;padding:0}
+.sources-list li{margin:0 0 .75rem;padding:0}
+.sources-list a{font-weight:600}
+.source-type{font-family:var(--sans);font-size:.85rem;color:var(--muted)}
+.source-note{font-size:.95rem;color:var(--muted)}
+.quotes-note{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:.6rem 0}
+.quotes-panel{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
+.quotes-panel summary{cursor:pointer;font-family:var(--sans);font-weight:600}
+.narration{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:1.5rem 0}
+.narration audio{display:block;height:2.2rem;max-width:220px;width:220px;flex:0 0 auto}
+.narration-label{flex:1 1 100%;font-family:var(--sans);font-weight:700;margin:0}
+.narration-label span{font-weight:400;color:var(--muted)}
+.action-links{margin:1.5rem 0;padding:1rem;background:var(--surface);border-radius:4px}
+.action-links p{margin:0 0 .8rem;font-family:var(--sans);font-size:.95rem}
+.action-links a{display:inline-block;padding:.6rem 1rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px;margin-right:.5rem;margin-bottom:.5rem}
+.action-links a:hover{background:var(--madder-deep)}
+.door-quiet{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:1.5rem 0}
+.told-within{font-family:var(--sans);font-size:.95rem;margin:.4rem 0 0}
+.people-list{list-style:none;padding:0;margin:0}
+.people-list li{margin:.4rem 0}
+.people-list .ident{display:inline;margin:0 0 0 .4rem}
+.people-note{color:var(--muted)}
+.facts{margin:0 0 1.5rem}
+.short-desc{font-size:1.15rem;line-height:1.55;margin:0 0 1rem}
+.brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
+.read-along{margin:1rem 0}
+.read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
+.brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
+.brief-part-title:first-child{margin-top:.5rem}
+.notes-link{margin:1rem 0}
+.notes-link a{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1px solid var(--rule);border-radius:999px;font-family:var(--sans);font-weight:600;text-decoration:none}
+.tl-all{font-family:var(--sans);font-weight:600;font-size:.95rem;min-height:44px;padding:0 1rem;margin:0 0 .6rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
+details.tl-period{border-bottom:1px solid var(--rule)}
+details.tl-period>summary{cursor:pointer;padding:.6rem 0;min-height:44px;box-sizing:border-box}
+.tl-pw{font-family:var(--sans);font-weight:700;color:var(--action);font-variant-numeric:tabular-nums}
+.tl-wit{font-style:italic;color:var(--muted)}
+ol.tl{list-style:none;padding:0 0 0 1rem;border-left:2px solid var(--rule);margin:.4rem 0 1rem}
+ol.tl li{margin:0 0 .7rem}
+.tl-when{display:block;font-family:var(--sans);font-weight:700;font-size:.9rem}
+.tl-note{display:block;font-size:.88rem;color:var(--muted)}
+.facts dt{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin-top:.7rem}
+.facts dd{margin:.1rem 0 0}
+.part-group{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin:1rem 0 .2rem}
+.verdict{font-family:var(--sans);font-size:.78rem;letter-spacing:.04em;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:0 .5rem;margin-left:.4rem;white-space:nowrap}
+.source-group{font-family:var(--sans);font-weight:600;margin:1rem 0 .3rem}
+.review-status{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
+.site-footer{border-top:1px solid var(--rule);background:var(--surface);font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:3rem;padding:1.5rem 1.25rem}
+.site-footer .row{max-width:var(--wide);margin:0 auto}
+.top-links{border-bottom:1px solid var(--rule)}
+.site-header .top-links .row{flex-wrap:nowrap;justify-content:flex-end;gap:0 1.1rem;padding-top:0;padding-bottom:0;font-family:var(--sans);font-size:.85rem}
+.top-links a,.site-header .top-links button.feedback-toggle{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--action);font:inherit;font-weight:400;text-decoration:none;white-space:nowrap;cursor:pointer}
+@media (max-width:30rem){.site-header .top-links .row{gap:0 .75rem;padding-left:.9rem;padding-right:.9rem;font-size:.8rem}}
+.top-links a:hover,.site-header .top-links button.feedback-toggle:hover,.site-header .top-links button.feedback-toggle[aria-expanded="true"]{color:var(--action-hover);text-decoration:underline}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.6rem}
+.site-footer nav a{display:inline-flex;align-items:center;min-height:44px}
+.site-footer a{color:var(--action)}
+.give{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.give a{display:inline-block;padding:.6rem 1.2rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px}
+.terms{margin:0 0 1rem}
+.terms dt{font-family:var(--sans);font-weight:600;margin-top:.9rem}
+.terms dd{margin:.2rem 0 0}
+.terms svg{display:inline-block;vertical-align:middle;margin-right:.5rem}
+.cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
+.cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
+.notes-back{margin:0 0 1.2rem;font-family:var(--sans);font-size:.95rem}.notes-back a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.notes-scroll{overflow-x:auto;margin:0 0 1rem}.notes-scroll table{border-collapse:collapse;font-family:var(--sans);font-size:.92rem;line-height:1.45;min-width:36rem}.notes-scroll th,.notes-scroll td{border-bottom:1px solid var(--rule);padding:.55rem .7rem .55rem 0;vertical-align:top;text-align:left}.notes-scroll th{font-size:.8rem;font-weight:600;letter-spacing:.03em;color:var(--muted)}main.notes h2{margin-top:2.2rem}
+</style>
+<link rel="stylesheet" href="../../assets/feedback.css">
+<style>
+.feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
+.feedback-card .btn{border-color:#CFA55C}
+.feedback-card .btn.primary{background:#CFA55C;color:#17130F}
+.feedback-card .btn.primary:hover{background:#E3C27F;border-color:#E3C27F}
+.feedback-card .btn.secondary{color:#CFA55C;border-color:#CFA55C}
+.feedback-card .btn.secondary:hover{background:rgba(207,165,92,.12)}
+.feedback-card textarea:focus-visible,.feedback-card input:focus-visible,.feedback-card button:focus-visible{outline:2px solid #CFA55C;outline-offset:2px}
+.page-feedback .pf-like:hover,.page-feedback .pf-report:hover,.page-feedback .pf-like[aria-pressed="true"]{color:#CFA55C}
+.page-feedback button:focus-visible,.page-feedback textarea:focus-visible,.page-feedback input:focus-visible,.page-feedback .pf-chip input:focus-visible + label{outline-color:#CFA55C}
+.page-feedback .pf-chip input:checked + label{border-color:#CFA55C}
+.page-feedback .pf-send{background:#CFA55C;border-color:#CFA55C;color:#17130F}
+.page-feedback .pf-send:hover:not(:disabled){background:#E3C27F;border-color:#E3C27F}
+.page-feedback .pf-cancel{color:#CFA55C;border-color:#CFA55C}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a href="../../" class="skip-link">Skip to the map</a>
+  <nav class="top-links" aria-label="Site"><div class="row">
+    <a href="../../support.html">Help us grow</a>
+    <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
+  </div></nav>
+  <div class="row">
+    <a href="../../" class="wordmark">Church Family Tree</a>
+  </div>
+</header>
+<main class="page notes" id="content">
+<p class="notes-back"><a href="../apocryphal-and-pseudepigraphal-literature.html">← Apocryphal and Pseudepigraphal Literature</a></p>
+<p class="ident">Sources and notes</p>
+<h1>Apocryphal and Pseudepigraphal Literature</h1>
+<h2>The old sources</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>Work and author, with its source id</th><th>Where and when it was written</th><th>Whose voice</th><th>What the brief takes from it</th></tr><tr><td>S1, the Book of James (Protevangelium)</td><td>Place and date not given; the book names James as its writer</td><td>the books&#x27; own</td><td>Joachim, Mary in the temple, Joseph, the birth, Herod and Zacharias; the book&#x27;s claim of its writer</td></tr><tr><td>S6, the Acts of Peter and Paul</td><td>Place and date not given</td><td>the books&#x27; own</td><td>Simon&#x27;s fall, the Lord on the road, the apostles&#x27; deaths</td></tr><tr><td>S8, the Acts of Thomas</td><td>Place and date not given</td><td>the books&#x27; own</td><td>Thomas sent to India and killed there, in a clause</td></tr><tr><td>S9, the Acts of Philip</td><td>Place and date not given</td><td>the books&#x27; own</td><td>Mariamme and Philip at Hierapolis</td></tr><tr><td>S42, the editor&#x27;s introduction to the Gospel of Peter (1896)</td><td>Modern</td><td>used only for the modern find</td><td>The fragment found at Akhmim in 1886</td></tr><tr><td>S2, the Acts of Paul and Thecla</td><td>Place and date not given; Tertullian says a presbyter in Asia wrote it</td><td>the books&#x27; own</td><td>Thecla&#x27;s story, from Iconium to Myra</td></tr><tr><td>S3, the Gospel of Peter (Akhmim fragment)</td><td>Place and date not given</td><td>the books&#x27; own</td><td>Herod&#x27;s order, the silent Lord and his cry, the disciples hiding, the guarded tomb and the cross; Peter&#x27;s voice</td></tr><tr><td>S4, the Apocalypse of Peter</td><td>Place and date not given</td><td>the books&#x27; own</td><td>The righteous and the punished</td></tr><tr><td>S5, the Infancy Gospel of Thomas</td><td>Place and date not given</td><td>the books&#x27; own</td><td>Its claim of its writer; the sparrows</td></tr><tr><td>S7, the Acts and Martyrdom of Andrew</td><td>Place and date not given</td><td>the books&#x27; own</td><td>Its claim of its witnesses; Andrew greets the cross</td></tr><tr><td>S11, the Gospel of Nicodemus</td><td>Place not given</td><td>the books&#x27; own</td><td>Ananias&#x27;s claim; the standards and Pilate&#x27;s hands; the light among the dead</td></tr><tr><td>S18, the Revelation of Paul</td><td>Its own account puts its finding at Tarsus</td><td>the books&#x27; own</td><td>Its finding; rest for the punished</td></tr><tr><td>S32, Serapion of Antioch, in Eusebius, Church History VI.12</td><td>Antioch, about 200</td><td>a bishop who first allowed the book, then refused it</td><td>Rhossus, his reading, his rule</td></tr><tr><td>S33, Tertullian, On Baptism 17</td><td>Carthage, about 200</td><td>an opponent of the book</td><td>The presbyter; the readers who cited Thecla</td></tr><tr><td>S34, Origen, Commentary on Matthew</td><td>Third century</td><td>a reader and judge</td><td>Readers keeping Mary&#x27;s honor</td></tr><tr><td>S35, the Muratorian fragment</td><td>Place and date not given</td><td>a church list</td><td>Peter&#x27;s vision received, with doubts</td></tr><tr><td>S36, Clement of Alexandria, Prophetic Selections</td><td>Alexandria, about 200</td><td>a reader</td><td>Peter&#x27;s vision quoted as scripture</td></tr><tr><td>S37, Eusebius of Caesarea, Church History</td><td>Caesarea, early fourth century</td><td>a later writer who judged the books</td><td>Serapion as bishop of Antioch</td></tr><tr><td>S38, Athanasius, Festal Letter 39</td><td>Alexandria, 367</td><td>an opponent</td><td>The books called an invention of heretics</td></tr><tr><td>S40, Egeria, Pilgrimage</td><td>Late fourth century</td><td>a reader at the shrine</td><td>Thecla&#x27;s shrine, Marthana, the reading</td></tr><tr><td>S48, Sozomen, Church History VII.19</td><td>Constantinople, fifth century</td><td>a later writer</td><td>The monks and Paul&#x27;s vision; Cilix; Peter&#x27;s vision at the fast</td></tr><tr><td>S49, Leo of Rome, Letter 15</td><td>Rome, 447</td><td>an opponent</td><td>The order to take the books away and burn them</td></tr><tr><td>S51, Faustus the Manichaean, in Augustine&#x27;s Reply to Faustus</td><td>Africa, about 400</td><td>a reader the bishops opposed, in his opponent&#x27;s quotation</td><td>Faustus argues from Thecla and the apostles</td></tr></table></div></div>
+<h2>The quotes</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>Quote as it stands in the brief</th><th>Whose words, and the work that keeps them</th><th>Rendered from</th></tr><tr><td>&quot;If this is the only thing that seems to cause bad feeling among you, let it be read.&quot;</td><td>Serapion, bishop of Antioch, to the church at Rhossus, kept in Eusebius, Church History VI.12</td><td>Greek</td></tr><tr><td>&quot;Let them know that the presbyter in Asia who put that writing together, as if adding to Paul&#x27;s fame things of his own making, was found out. He confessed that he had done it for love of Paul, and he left his office.&quot;</td><td>Tertullian, On Baptism 17</td><td>Latin</td></tr><tr><td>&quot;Now is the time for me to wash.&quot;</td><td>Thecla, in the Acts of Paul and Thecla</td><td>Greek</td></tr><tr><td>&quot;In the name of Jesus Christ I am baptized, on the last day.&quot;</td><td>Thecla, in the Acts of Paul and Thecla</td><td>Greek</td></tr><tr><td>&quot;Go, and teach the word of God.&quot;</td><td>Paul, in the Acts of Paul and Thecla</td><td>Greek</td></tr><tr><td>&quot;When prayer had been made at the shrine, and all the Acts of Saint Thecla had been read too, I gave endless thanks to Christ our God.&quot;</td><td>Egeria, Pilgrimage</td><td>Latin</td></tr></table></div></div>
+<h2>What the sources leave open</h2><ul><li>The books name their own writers, such as James, Thomas and Peter; no old source shows that those people wrote them.</li><li>Thecla&#x27;s book ends in two ways. One form has her die at Seleucia; the other gives her seventy-two years in a cave, then Rome, and burial near Paul.</li><li>Tertullian names no one who convicted the presbyter. Jerome, writing later and giving the story as Tertullian&#x27;s, says the apostle John did.</li><li>Eusebius, Hippolytus and Cyril each name a Gospel of Thomas. None of them is tied to the book of Jesus&#x27; childhood printed under Thomas&#x27;s name, and the words Hippolytus quotes are not in it.</li><li>Irenaeus tells the story of the boy Jesus and his teacher but names no book; the same story is in the book of Jesus&#x27; childhood under Thomas&#x27;s name.</li><li>Origen names a Book of James; whether it is the book that survives, the old sources do not say.</li><li>A gospel fragment in Peter&#x27;s voice was found at Akhmim in Egypt in 1886. That it is the gospel Serapion read is a modern identification.</li><li>The Revelation of Paul says it was found under Paul&#x27;s house at Tarsus, and its forms name different rulers. Sozomen heard from Cilix, a presbyter of Tarsus, that no such finding was known there.</li><li>The Muratorian list does not give its own place or date.</li><li>Egeria&#x27;s date is the editors&#x27; reckoning from her own account.</li><li>Apocryphal and pseudepigraphal are not the same. Apocryphal books were kept out of the list of books read as scripture; pseudepigraphal books were written under another&#x27;s name. Some books are both, and some books outside the list name no writer at all, so not every book kept out was falsely signed.</li><li>Thecla&#x27;s words in the arena and Paul&#x27;s charge &quot;Go, and teach the word of God&quot; are rendered from the Greek of the Acts of Paul and Thecla (Gebhardt&#x27;s edition of the Greek, which holds the book&#x27;s later chapters only); the printed English adds a second ending from another manuscript.</li><li>The Ananias prologue belongs to the first Greek form of the Acts of Pilate, in the Gospel of Nicodemus; the Latin forms differ.</li><li>The Apocalypse of Peter is told from the fragment found at Akhmim; the Revelation of Paul has Greek and Latin forms, which name different rulers for its finding.</li><li>Leo&#x27;s letter of 447 answers Turribius, bishop of Asturia in Spain, about the Priscillianists; his order to burn concerns the apocryphal scriptures under the apostles&#x27; names that they used, not every book told in this brief.</li><li>Serapion&#x27;s rule, in his own words: &quot;We receive Peter and the other apostles as we receive Christ. But the writings falsely put under their names we refuse, as people who know.&quot;</li><li>Athanasius, in his Easter letter of 367, set the apocryphal books apart from the books read to newcomers and called them an invention of heretics.</li></ul>
+<h2>Rough dates in the brief</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>The brief says</th><th>Their own reckoning</th><th>How it is reached</th></tr><tr><td>About 200, at Rhossus</td><td>none in the sources held</td><td>Rough: while Serapion was bishop of Antioch, from the tenth year of Commodus</td></tr><tr><td>About 200, Tertullian at Carthage</td><td>&quot;in the reigns of Severus and Antoninus Caracalla&quot; (Jerome, on Tertullian)</td><td>Rough</td></tr><tr><td>About 200, Clement at Alexandria</td><td>none in the sources held</td><td>Rough</td></tr><tr><td>In the third century, Origen</td><td>none in the lines held</td><td>Rough</td></tr><tr><td>About 400, Augustine answers Faustus in Africa</td><td>none in the lines held</td><td>Rough: the date of Augustine&#x27;s answer; when Faustus first wrote is not given</td></tr><tr><td>Late in the fourth century, Egeria</td><td>none in her text</td><td>Rough: the editors&#x27; reckoning from her own account</td></tr><tr><td>Under the emperor Theodosius, by the Gospel of Nicodemus&#x27;s own prologue (first Greek form)</td><td>&quot;the seventeenth year of the reign of our Lord Flavius Theodosius, and the sixth of Flavius Valentinianus&quot;</td><td>The book&#x27;s own reckoning; no year is worked from it</td></tr><tr><td>In 447, Leo</td><td>&quot;in the consulship of the illustrious Calipius and Ardaburis&quot;</td><td>Fixed by the consuls of 447</td></tr><tr><td>In the fifth century, Sozomen</td><td>none in the lines held</td><td>Rough</td></tr><tr><td>In the reign of an emperor Theodosius, by the book&#x27;s own account</td><td>&quot;in the government of Theodosius the worshipful king, and of the most illustrious Gratianus&quot;; &quot;In the consulship of Theodosius Augustus the Younger and Cynegius&quot;</td><td>The book&#x27;s own reckoning; the forms differ</td></tr></table></div></div>
+<h2>Told elsewhere</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>A piece of the record</th><th>Where it is told</th></tr><tr><td>Thomas sold into India, his preaching and death; the wine-pourer</td><td><a href="../st-thomas-christians-of-india.html">St. Thomas Christians of India</a></td></tr><tr><td>The Teaching of Addaeus, the letter to Abgar, Thaddaeus of Edessa</td><td><a href="../syriac-edessa-nisibis.html">Syriac Christianity (Edessa/Nisibis)</a></td></tr><tr><td>Rufinus&#x27;s translation of the Recognitions; Rufinus on the books read in church</td><td><a href="../rufinus-of-aquileia.html">Rufinus of Aquileia</a></td></tr><tr><td>Jerome&#x27;s judgments on Peter&#x27;s books, Thecla&#x27;s Acts, Enoch, the Apocrypha from Spain</td><td><a href="../jerome.html">Jerome</a></td></tr><tr><td>Augustine on Joachim, the Apocrypha and John&#x27;s end</td><td><a href="../augustine-of-hippo.html">Augustine of Hippo</a></td></tr><tr><td>The hymn under Christ&#x27;s name found in apocryphal scriptures</td><td><a href="../priscillianist-asceticism.html">Priscillianist Asceticism</a></td></tr><tr><td>Ambrose holds Thecla up to virgins</td><td><a href="../ambrose-of-milan.html">Ambrose of Milan</a></td></tr><tr><td>The Naassenes&#x27; Gospel under Thomas&#x27;s name</td><td><a href="../valentinian-and-other-gnostic-christianities.html">Valentinian &amp; other Gnostic Christianities</a></td></tr><tr><td>Cyril on the apocryphal writings and the Gospel according to Thomas</td><td><a href="../cyril-of-jerusalem.html">Cyril of Jerusalem</a></td></tr><tr><td>Irenaeus on the Marcosians and the story of the boy Jesus and his teacher</td><td><a href="../irenaeus-of-lyon.html">Irenaeus of Lyon</a></td></tr><tr><td>Eusebius sorts the books; Clement&#x27;s notes on the Apocalypse of Peter</td><td><a href="../eusebius-of-caesarea.html">Eusebius of Caesarea</a></td></tr><tr><td>Serapion&#x27;s rule against writings falsely put under the apostles&#x27; names</td><td><a href="../antiochene-church-third-century.html">The Church of Antioch in the Third Century</a></td></tr><tr><td>Athanasius calls such books an invention of heretics</td><td><a href="../athanasius-of-alexandria.html">Athanasius of Alexandria</a></td></tr><tr><td>Tertullian on Enoch</td><td><a href="../tertullian-s-voice.html">Tertullian</a></td></tr><tr><td>Origen on the Acts of Paul, the Doctrine of Peter, Enoch and Isaiah</td><td><a href="../origen.html">Origen</a></td></tr><tr><td>Justin and Tertullian on the records of Pilate</td><td><a href="../justin-martyr.html">Justin Martyr</a></td></tr><tr><td>Clement on the Preaching of Peter and Mary&#x27;s virginity</td><td><a href="../clement-of-alexandria.html">Clement of Alexandria</a></td></tr></table></div></div>
+</main>
+<footer class="site-footer">
+  <div class="row">
+    <p>&copy; 2026 Faithways Studio, Inc. &middot; <a href="../../license.html">License</a>. From the team behind <a href="https://churchinconversation.com/">Church in Conversation</a>.</p>
+    <nav aria-label="About the tree">
+      <a href="../../about.html">About</a>
+      <a href="../../method.html">Method</a>
+      <a href="../../data.html">Data and citation</a>
+      <a href="../../privacy.html">Privacy</a>
+      <a href="../../terms.html">Terms</a>
+      <a href="../../license.html">License</a>
+      <a href="../../support.html">Help us grow</a>
+    </nav>
+  </div>
+</footer>
+<script src="../../assets/feedback.js" defer></script>
+</body>
+</html>

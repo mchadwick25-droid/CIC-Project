@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tertullian&#x27;s Voice: sources and notes</title>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --parchment:#F6F6F2; --vellum:#FFFFFF;
+  --ink:#2A2521; --ink-faded:#6C6257; --madder:#A13E2B; --madder-deep:#7E2F20;
+  --tyrian:#6B3FA0; --graphite:#8A837C; --rule:rgba(241,233,221,.16);
+  --ground:#17130F; --surface:#1E1913;
+  --text:#F1E9DD; --muted:#B8AEA1;
+  --action:#CFA55C; --action-hover:#E3C27F;
+  --control:#A39B92;
+  --link-grow:#86cf9c; --link-influence:#c79a5e; --link-conflict:#f06a64; --link-contact:#a39a8c;
+  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#CFA55C;
+  --serif:'Alegreya','Iowan Old Style',Georgia,serif;
+  --sans:'Alegreya Sans','Trebuchet MS',system-ui,sans-serif;
+  --wide:64rem; --col:44rem; --measure:38rem;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--text);font-family:var(--serif);font-size:1.0625rem;line-height:1.65}
+a{color:var(--action);text-decoration-thickness:1px;text-underline-offset:.16em}
+a:hover{color:var(--action-hover)}
+:focus-visible{outline:2px solid var(--action);outline-offset:3px;border-radius:2px}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:2rem;margin-bottom:1rem}
+h2{font-size:1.4rem;margin:1.5rem 0 .75rem}
+h3{font-size:1.1rem;margin:1rem 0 .5rem}
+p{margin:0 0 1rem}
+ul{padding-left:1.5rem}
+li{margin-bottom:.5rem}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:absolute;left:-999px;top:auto;background:var(--ink);color:var(--parchment);padding:.6rem 1rem;z-index:100;font-family:var(--sans)}
+.skip-link:focus{position:fixed;left:1rem;top:1rem}
+.eyebrow{font-family:var(--sans);font-size:.8125rem;letter-spacing:.13em;text-transform:uppercase;color:var(--action);font-weight:600;margin:0 0 .6rem}
+.site-header{background:var(--surface);border-bottom:1px solid var(--rule)}
+.site-header .row{max-width:var(--wide);margin:0 auto;padding:.6rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.wordmark{font-family:var(--serif);font-weight:700;font-size:1.2rem;letter-spacing:.01em;color:var(--text);text-decoration:none;white-space:nowrap;padding:.5rem 0;display:inline-block}
+.wordmark em{font-style:italic;font-weight:400}
+.page{max-width:var(--col);margin:0 auto;padding:2rem 1.25rem;overflow-wrap:break-word}
+.titleblock{margin-bottom:2rem}
+.ident{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:0 0 .5rem}
+.kind-label{display:inline-block;font-family:var(--sans);font-size:.9rem;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:.1rem .7rem;margin:-.4rem 0 0}
+.lineage-section{margin:1.5rem 0;padding-left:.9rem;border-left:3px solid var(--link-contact)}
+.lineage-section.link-grow{border-left-color:var(--link-grow)}.lineage-section.link-grow h3{color:var(--link-grow)}
+.lineage-section.link-influence{border-left-color:var(--link-influence)}.lineage-section.link-influence h3{color:var(--link-influence)}
+.lineage-section.link-conflict{border-left-color:var(--link-conflict)}.lineage-section.link-conflict h3{color:var(--link-conflict)}
+.lineage-section.link-contact h3{color:var(--link-contact)}
+.lineage-list{list-style:none;padding:0}
+.lineage-section h4{font-size:1.05rem;margin:.2rem 0 .4rem}
+.lineage-section.link-influence h4{color:var(--link-influence)}.lineage-section.link-conflict h4{color:var(--link-conflict)}.lineage-section.link-contact h4{color:var(--link-contact)}.lineage-section.link-grow h4{color:var(--link-grow)}
+.lineage-rest-heading{margin:2rem 0 .2rem}
+.lineage-kind{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);margin-right:.2rem}
+.lineage-none{color:var(--muted);font-style:italic}
+.lineage-strip{display:flex;flex-wrap:wrap;gap:.3rem .7rem;align-items:baseline;font-family:var(--sans);font-size:.95rem;background:var(--surface);border-radius:4px;padding:.55rem .8rem;margin:1rem 0 0}
+.lineage-arrow{color:var(--muted)}
+.lineage-list li{margin:0 0 .5rem;padding:0}
+.lineage-list a{color:var(--action)}
+.confidence-note{font-style:italic;color:var(--muted);font-size:.95rem}
+.lineage-major{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;font-weight:600;color:var(--action);white-space:nowrap}
+.lineage-outcome{display:block;font-size:.95rem;margin-top:.2rem}
+.lineage-confidence{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);border:1px solid currentColor;border-radius:3px;padding:0 4px;white-space:nowrap}
+.sources-list{list-style:none;padding:0}
+.sources-list li{margin:0 0 .75rem;padding:0}
+.sources-list a{font-weight:600}
+.source-type{font-family:var(--sans);font-size:.85rem;color:var(--muted)}
+.source-note{font-size:.95rem;color:var(--muted)}
+.quotes-note{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:.6rem 0}
+.quotes-panel{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
+.quotes-panel summary{cursor:pointer;font-family:var(--sans);font-weight:600}
+.narration{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:1.5rem 0}
+.narration audio{display:block;height:2.2rem;max-width:220px;width:220px;flex:0 0 auto}
+.narration-label{flex:1 1 100%;font-family:var(--sans);font-weight:700;margin:0}
+.narration-label span{font-weight:400;color:var(--muted)}
+.action-links{margin:1.5rem 0;padding:1rem;background:var(--surface);border-radius:4px}
+.action-links p{margin:0 0 .8rem;font-family:var(--sans);font-size:.95rem}
+.action-links a{display:inline-block;padding:.6rem 1rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px;margin-right:.5rem;margin-bottom:.5rem}
+.action-links a:hover{background:var(--madder-deep)}
+.door-quiet{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:1.5rem 0}
+.told-within{font-family:var(--sans);font-size:.95rem;margin:.4rem 0 0}
+.people-list{list-style:none;padding:0;margin:0}
+.people-list li{margin:.4rem 0}
+.people-list .ident{display:inline;margin:0 0 0 .4rem}
+.people-note{color:var(--muted)}
+.facts{margin:0 0 1.5rem}
+.short-desc{font-size:1.15rem;line-height:1.55;margin:0 0 1rem}
+.brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
+.read-along{margin:1rem 0}
+.read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
+.brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
+.brief-part-title:first-child{margin-top:.5rem}
+.notes-link{margin:1rem 0}
+.notes-link a{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1px solid var(--rule);border-radius:999px;font-family:var(--sans);font-weight:600;text-decoration:none}
+.tl-all{font-family:var(--sans);font-weight:600;font-size:.95rem;min-height:44px;padding:0 1rem;margin:0 0 .6rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
+details.tl-period{border-bottom:1px solid var(--rule)}
+details.tl-period>summary{cursor:pointer;padding:.6rem 0;min-height:44px;box-sizing:border-box}
+.tl-pw{font-family:var(--sans);font-weight:700;color:var(--action);font-variant-numeric:tabular-nums}
+.tl-wit{font-style:italic;color:var(--muted)}
+ol.tl{list-style:none;padding:0 0 0 1rem;border-left:2px solid var(--rule);margin:.4rem 0 1rem}
+ol.tl li{margin:0 0 .7rem}
+.tl-when{display:block;font-family:var(--sans);font-weight:700;font-size:.9rem}
+.tl-note{display:block;font-size:.88rem;color:var(--muted)}
+.facts dt{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin-top:.7rem}
+.facts dd{margin:.1rem 0 0}
+.part-group{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin:1rem 0 .2rem}
+.verdict{font-family:var(--sans);font-size:.78rem;letter-spacing:.04em;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:0 .5rem;margin-left:.4rem;white-space:nowrap}
+.source-group{font-family:var(--sans);font-weight:600;margin:1rem 0 .3rem}
+.review-status{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
+.site-footer{border-top:1px solid var(--rule);background:var(--surface);font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:3rem;padding:1.5rem 1.25rem}
+.site-footer .row{max-width:var(--wide);margin:0 auto}
+.top-links{border-bottom:1px solid var(--rule)}
+.site-header .top-links .row{flex-wrap:nowrap;justify-content:flex-end;gap:0 1.1rem;padding-top:0;padding-bottom:0;font-family:var(--sans);font-size:.85rem}
+.top-links a,.site-header .top-links button.feedback-toggle{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--action);font:inherit;font-weight:400;text-decoration:none;white-space:nowrap;cursor:pointer}
+@media (max-width:30rem){.site-header .top-links .row{gap:0 .75rem;padding-left:.9rem;padding-right:.9rem;font-size:.8rem}}
+.top-links a:hover,.site-header .top-links button.feedback-toggle:hover,.site-header .top-links button.feedback-toggle[aria-expanded="true"]{color:var(--action-hover);text-decoration:underline}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.6rem}
+.site-footer nav a{display:inline-flex;align-items:center;min-height:44px}
+.site-footer a{color:var(--action)}
+.give{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.give a{display:inline-block;padding:.6rem 1.2rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px}
+.terms{margin:0 0 1rem}
+.terms dt{font-family:var(--sans);font-weight:600;margin-top:.9rem}
+.terms dd{margin:.2rem 0 0}
+.terms svg{display:inline-block;vertical-align:middle;margin-right:.5rem}
+.cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
+.cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
+.notes-back{margin:0 0 1.2rem;font-family:var(--sans);font-size:.95rem}.notes-back a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.notes-scroll{overflow-x:auto;margin:0 0 1rem}.notes-scroll table{border-collapse:collapse;font-family:var(--sans);font-size:.92rem;line-height:1.45;min-width:36rem}.notes-scroll th,.notes-scroll td{border-bottom:1px solid var(--rule);padding:.55rem .7rem .55rem 0;vertical-align:top;text-align:left}.notes-scroll th{font-size:.8rem;font-weight:600;letter-spacing:.03em;color:var(--muted)}main.notes h2{margin-top:2.2rem}
+</style>
+<link rel="stylesheet" href="../../assets/feedback.css">
+<style>
+.feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
+.feedback-card .btn{border-color:#CFA55C}
+.feedback-card .btn.primary{background:#CFA55C;color:#17130F}
+.feedback-card .btn.primary:hover{background:#E3C27F;border-color:#E3C27F}
+.feedback-card .btn.secondary{color:#CFA55C;border-color:#CFA55C}
+.feedback-card .btn.secondary:hover{background:rgba(207,165,92,.12)}
+.feedback-card textarea:focus-visible,.feedback-card input:focus-visible,.feedback-card button:focus-visible{outline:2px solid #CFA55C;outline-offset:2px}
+.page-feedback .pf-like:hover,.page-feedback .pf-report:hover,.page-feedback .pf-like[aria-pressed="true"]{color:#CFA55C}
+.page-feedback button:focus-visible,.page-feedback textarea:focus-visible,.page-feedback input:focus-visible,.page-feedback .pf-chip input:focus-visible + label{outline-color:#CFA55C}
+.page-feedback .pf-chip input:checked + label{border-color:#CFA55C}
+.page-feedback .pf-send{background:#CFA55C;border-color:#CFA55C;color:#17130F}
+.page-feedback .pf-send:hover:not(:disabled){background:#E3C27F;border-color:#E3C27F}
+.page-feedback .pf-cancel{color:#CFA55C;border-color:#CFA55C}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a href="../../" class="skip-link">Skip to the map</a>
+  <nav class="top-links" aria-label="Site"><div class="row">
+    <a href="../../support.html">Help us grow</a>
+    <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
+  </div></nav>
+  <div class="row">
+    <a href="../../" class="wordmark">Church Family Tree</a>
+  </div>
+</header>
+<main class="page notes" id="content">
+<p class="notes-back"><a href="../tertullian-s-voice.html">← Tertullian&#x27;s Voice</a></p>
+<p class="ident">Sources and notes</p>
+<h1>Tertullian&#x27;s Voice</h1>
+<h2>The old sources</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>Work and author, with its source id</th><th>Where and when it was written</th><th>Whose voice</th><th>What the brief takes from it</th></tr><tr><td>S1 Tertullian, Apology</td><td>To Rome&#x27;s governors who sit as judges; no place or year in the book</td><td>his own</td><td>Condemned unheard (ch. 1); Christians too once laughed, made not born (ch. 18); prayer for the emperors (ch. 30); one body, prayer and the monthly gift (ch. 39); living beside neighbors (ch. 42); injustice the proof of innocence, the blood of Christians is seed (ch. 50)</td></tr><tr><td>S4 Tertullian, On Idolatry</td><td>No place or year</td><td>his own</td><td>Idolatry the chief crime</td></tr><tr><td>S5 Tertullian, The Shows</td><td>To those learning the faith and the baptized</td><td>his own</td><td>The games and theatre forbidden</td></tr><tr><td>S6 Tertullian, The Chaplet</td><td>Soon after a bounty to soldiers; no place named</td><td>his own</td><td>The soldier with the crown in his hand, &quot;I am a Christian&quot;, his critics (ch. 1); whether soldiering is right for Christians (ch. 11)</td></tr><tr><td>S7 Tertullian, To Scapula</td><td>An open letter to a governor at Carthage</td><td>his own</td><td>Spare Carthage</td></tr><tr><td>S10 Tertullian, The Prescription Against Heretics</td><td>No place or year</td><td>his own</td><td>What has Athens to do with Jerusalem (ch. 7); the short summary of the faith (ch. 13); whose the Scriptures are (ch. 19); one first church (ch. 20); the apostles&#x27; chairs and the churches near the reader (ch. 36); heir of the apostles (ch. 37); the knife and the twisted meaning (ch. 38)</td></tr><tr><td>S11 Tertullian, Against Marcion</td><td>The fifteenth year of Severus, about 207</td><td>his own</td><td>The three versions; Marcion&#x27;s two gods</td></tr><tr><td>S14 Tertullian, On the Flesh of Christ</td><td>No place or year</td><td>his own</td><td>Not ashamed of the cross; &quot;to be believed, because it is absurd&quot;; &quot;certain, because it is impossible&quot;, said to show Christ had real flesh (ch. 5)</td></tr><tr><td>S16 Tertullian, Against Praxeas</td><td>After his side withdrew</td><td>his own</td><td>Praxeas&#x27;s teaching; one God, Father, Son and Spirit; root and tree; the withdrawal</td></tr><tr><td>S18 Tertullian, On Repentance</td><td>No place or year</td><td>his own</td><td>The second repentance waiting at the door, once only (ch. 7); public confession in sackcloth and ashes (ch. 9)</td></tr><tr><td>S19 Tertullian, On Baptism</td><td>No place or year</td><td>his own</td><td>&quot;We, little fishes, after the example of our Fish&quot;, born in water (ch. 1)</td></tr><tr><td>S21 Tertullian, To the Martyrs</td><td>To Christians in prison awaiting death</td><td>his own</td><td>The church and the brothers feeding the prisoners</td></tr><tr><td>S25 Tertullian, On the Veiling of Virgins</td><td>No place or year</td><td>his own</td><td>The Spirit leading the way of life to full strength</td></tr><tr><td>S28 Tertullian, On Monogamy</td><td>No place or year</td><td>his own</td><td>One marriage; the charge of heresy</td></tr><tr><td>S29 Tertullian, On Modesty</td><td>Answering a bishop&#x27;s edict</td><td>his own</td><td>The edict; the church of the Spirit</td></tr><tr><td>S30 Tertullian, On Fasting</td><td>After On Monogamy</td><td>his own</td><td>The prophets named; their fasts; why they were rejected</td></tr><tr><td>S31 Tertullian, Flight in Persecution</td><td>To his brother Fabius</td><td>his own</td><td>Whether to flee persecution</td></tr><tr><td>S32 Jerome, Lives of Illustrious Men 53</td><td>Bethlehem, about 393</td><td>a later writer</td><td>His father and office; Cyprian&#x27;s &quot;give me the master&quot;; Jerome&#x27;s reason for his turn</td></tr><tr><td>S33 Jerome, Chronicle</td><td>Late 300s</td><td>a later writer</td><td>His time, under Severus</td></tr><tr><td>S35 Eusebius, Church History</td><td>Caesarea in Palestine, early 300s</td><td>a later writer</td><td>The Apology read in Greek and quoted</td></tr><tr><td>S36 Lactantius, Divine Institutes</td><td>The next century</td><td>a later writer</td><td>The book called the Apology</td></tr><tr><td>S37 Augustine, On Heresies 86</td><td>Hippo in North Africa, when Augustine was bishop</td><td>a later writer</td><td>The church named for him at Carthage; Augustine&#x27;s account of his turn</td></tr></table></div></div>
+<h2>The quotes</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>Quote as it stands in the brief</th><th>Whose words, and the work that keeps them</th><th>Rendered from</th></tr><tr><td>&quot;We grow more each time you mow us down. The blood of Christians is seed.&quot;</td><td>Tertullian, Apology 50</td><td>Latin</td></tr><tr><td>&quot;I am the heir of the apostles.&quot;</td><td>Tertullian, The Prescription Against Heretics 37</td><td>Latin</td></tr><tr><td>&quot;The root and the tree are two things, but joined. The spring and the river are two, but undivided. The sun and the ray are two, but they hold together.&quot;</td><td>Tertullian, Against Praxeas 8</td><td>Latin</td></tr><tr><td>give me the master (spoken without quotation marks in the brief)</td><td>Cyprian, as Jerome reports him at two removes, Lives of Illustrious Men 53</td><td>Latin</td></tr><tr><td>&quot;The church will forgive sins, yes, but the church of the Spirit, through a spiritual man, not the church that is a number of bishops.&quot;</td><td>Tertullian, On Modesty 21</td><td>Latin</td></tr></table></div></div>
+<h2>What the sources leave open</h2><ul><li>No old source gives a year for the Apology. The year 197 often given is a modern estimate.</li><li>The bishop whose edict On Modesty answers, and the bishop of Rome in Against Praxeas, are not named by Tertullian. Names often given for them are modern guesses.</li><li>Jerome&#x27;s Latin makes his father a centurion on the governor&#x27;s staff; the printed English wrongly says &quot;son of a proconsul&quot;.</li><li>The story that Cyprian called him &quot;the master&quot; reached Jerome at two removes: Paul, an old man of Concordia, had as a young man met Cyprian&#x27;s aged secretary at Rome (Jerome, Lives 53).</li><li>&quot;Christians are made, not born&quot; is said of Christians as a whole (&quot;with us, too&quot;); it is not a report of Tertullian&#x27;s own conversion, of which no source tells.</li><li>In On Modesty, the Spirit&#x27;s refusal to forgive concerns the sins of the bishop&#x27;s edict, adultery and fornication; Tertullian also owns there that he once shared the other side&#x27;s view.</li><li>Jerome&#x27;s reason for the break, the envy of &quot;the clergy of the Roman church&quot;, is his alone; the brief tells no date for the break, and no source describes the group&#x27;s organisation.</li><li>Augustine says Tertullian had once argued against the prophets he later joined. No surviving work of his does so.</li><li>The English word &quot;Persons&quot; in Against Praxeas is partly the translator&#x27;s; the Latin of chapter 2 names the three without it.</li><li>Eusebius says the Apology was addressed to the Roman Senate; the Apology itself names the rulers who sit as judges.</li><li>Rufinus said a book on the Trinity under Tertullian&#x27;s name was slipped among Cyprian&#x27;s letters; Jerome denied it, saying the book was Novatian&#x27;s.</li><li>What became of the crownless soldier is not told; he was in prison when Tertullian wrote.</li><li>Jerome praised his learning and his Apology, sent readers to his books, and also said he did not belong to the Church.</li></ul>
+<h2>Rough dates in the brief</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>The brief says</th><th>Their own reckoning</th><th>How it is reached</th></tr><tr><td>Around the year 200</td><td>Jerome: at his height under Severus and Caracalla; the Chronicle sets him at Severus&#x27;s sixteenth year</td><td>rough, from the reigns</td></tr><tr><td>About 207</td><td>&quot;the fifteenth of the Emperor Severus&quot;</td><td>counted from the start of Severus&#x27;s reign in 193</td></tr><tr><td>Nearly two centuries later (Jerome)</td><td>the fourteenth year of Theodosius</td><td>Jerome&#x27;s book about 393, against &quot;around the year 200&quot;</td></tr><tr><td>Under Severus and Caracalla (the soldier&#x27;s story)</td><td>Jerome: at his height under Severus and Caracalla</td><td>rough; The Chaplet names only &quot;our most excellent emperors&quot;</td></tr><tr><td>A century later (Eusebius)</td><td>none</td><td>Eusebius wrote early in the 300s</td></tr><tr><td>Down to Augustine&#x27;s own time (the church named for him)</td><td>Augustine: dwindling &quot;down to our time&quot;; its end &quot;some years ago&quot;, while he was at Carthage</td><td>Augustine&#x27;s own words; no length is told</td></tr></table></div></div>
+<h2>Told elsewhere</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>A piece of the record</th><th>Where it is told</th></tr><tr><td>The sister&#x27;s vision; Prisca&#x27;s sayings; Rome&#x27;s bishop recalls his letter of peace; Jerome on his books for the prophets</td><td><a href="../montanism-the-new-prophecy.html">Montanism (the New Prophecy)</a></td></tr><tr><td>The simple believers startled by the Three</td><td><a href="../modalist-monarchianism.html">Modalist Monarchianism</a></td></tr><tr><td>Marcion&#x27;s homeland</td><td><a href="../marcion-marcionism.html">Marcion / Marcionism</a></td></tr><tr><td>Valentinus&#x27;s break with the church</td><td><a href="../valentinian-and-other-gnostic-christianities.html">Valentinian &amp; other Gnostic Christianities</a></td></tr><tr><td>Justin named among earlier writers</td><td><a href="../greek-apologists-second-century.html">The Second-Century Greek Apologists</a></td></tr><tr><td>The presbyter who wrote Thecla&#x27;s acts</td><td><a href="../apocryphal-and-pseudepigraphal-literature.html">Apocryphal and Pseudepigraphal Literature in Christian Transmission</a></td></tr><tr><td>The Apology&#x27;s other chapters; love of enemies; freedom of worship; the soul&#x27;s testimony; Ad Nationes</td><td><a href="../latin-apologists.html">The Latin Apologists</a></td></tr><tr><td>Cyprian takes him for master, from his writings</td><td><a href="../cyprian-of-carthage.html">Cyprian of Carthage</a></td></tr><tr><td>Novatian&#x27;s On the Trinity, an epitome of his work</td><td><a href="../novatian.html">Novatian</a></td></tr><tr><td>Lactantius on his style</td><td><a href="../lactantius.html">Lactantius</a></td></tr></table></div></div>
+</main>
+<footer class="site-footer">
+  <div class="row">
+    <p>&copy; 2026 Faithways Studio, Inc. &middot; <a href="../../license.html">License</a>. From the team behind <a href="https://churchinconversation.com/">Church in Conversation</a>.</p>
+    <nav aria-label="About the tree">
+      <a href="../../about.html">About</a>
+      <a href="../../method.html">Method</a>
+      <a href="../../data.html">Data and citation</a>
+      <a href="../../privacy.html">Privacy</a>
+      <a href="../../terms.html">Terms</a>
+      <a href="../../license.html">License</a>
+      <a href="../../support.html">Help us grow</a>
+    </nav>
+  </div>
+</footer>
+<script src="../../assets/feedback.js" defer></script>
+</body>
+</html>
