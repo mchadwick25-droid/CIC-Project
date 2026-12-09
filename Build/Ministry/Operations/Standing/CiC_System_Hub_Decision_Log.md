@@ -7463,3 +7463,7 @@ After round 4 (`R4_recheck.md`, PASS), the project lead read it and asked "does 
 ## 2026-11-16 - Cap ruling: Church Family Tree, Polycarp clean write, fresh cold write
 
 Round 5 (`R5_recheck.md`) returned REVISE: the legacy was given words but not weight. The project lead ruled "1, fresh writer cold". A new writer works from only the one-page standard and the writer's sheet, and sees none of the five drafts or their reviews. This is a fresh cycle with its own three-round cap. Its first review is `Cold_R1_review.md`.
+
+## 2026-12-09 - Cap ruling: Range Maps, pahc C8
+
+The Range Maps pilot's C8 map for the Scattered Households (`Build/Ministry/Features/Range-Maps/maps/pahc/C8.md`) reached the cap at round 3. Its review files are `C8.check.md`, `C8.recheck.md` and `C8.recheck-3.md`. Round 3 found two points in the four rows round 3 added: three cited line spans each miss one line of their quote, and row R78 says Tatian left "the Roman church" where Irenaeus says only "the Church". The project lead ruled option (a): correct the three spans, reword R78 to Irenaeus's own words and cite Tatian's own Address for Rome, then one targeted check of those rows only. That check is `C8.cap-check.md`. It is the only review this ruling covers.

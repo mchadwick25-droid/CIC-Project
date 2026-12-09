@@ -4,7 +4,7 @@
 
 It reads each table whose header has an "own lines" column and a "file and lines" column, and prints:
 
-- `look`   the quoted words are not found at the cited lines (a scan's Greek or Latin may not match letter for letter);
+- `look`   the quoted words are not found inside the cited lines, with no margin (a scan's Greek or Latin may not match letter for letter);
 - `file`   a row names no Library file that exists, or no lines;
 - `rows`   a row id is used twice, or a sub-question has no Positions table.
 
@@ -43,6 +43,12 @@ def tables(text: str):
 
 
 LINES = re.compile(r"(\d+)\s*[-–]\s*(\d+)|(\d+)")
+
+
+def exact(path: Path, first: int, last: int, cache: dict[Path, list[str]]) -> str:
+    """The cited lines only, with no margin: a quote must sit inside the lines it names."""
+    lines = cache.setdefault(path, path.read_text(encoding="utf-8", errors="replace").splitlines())
+    return cr.letters("\n".join(lines[max(first - 1, 0): last]))
 
 
 def cited(where: str) -> list[tuple[Path, int, int]]:
@@ -84,7 +90,7 @@ def check(path: Path) -> list[str]:
             if not places:
                 out.append(f"file  {row[0]}: no Library file or no lines in \"{where[:70]}\"")
                 continue
-            held = [cr.window(p, a, b, cache) for p, a, b in places]
+            held = [exact(p, a, b, cache) for p, a, b in places]
             missing = [f for f in cr.fragments(row[words_at]) if not any(f in t for t in held)]
             if missing:
                 out.append(f"look  {row[0]}: not found at its lines: \"{missing[0][:50]}\" ({where[:60]})")
