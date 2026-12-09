@@ -28,3 +28,7 @@ Left open, not blocking the pilot: what the Tree's search covers; whether the V7
 ## 2026-12-09 — Calibration
 
 13. **Both calibration maps judged good.** Mark read C1 and C8 and ruled "both good, map the other five". The map and check steps stand as calibrated. The other five clusters (C2, C3, C4, C7, C14) are mapped the same way. Lessons from calibration folded into the mapper's brief: the first pass drifted toward a tidier picture than the sources give (rivals, outsiders' charges and minority views were the usual omissions), and cited spans must hold every quoted word exactly.
+
+## 2026-12-09 — A later writer reporting an in-window event
+
+14. **A writer after the window counts only where they quote or closely report an in-window document.** Mark ruled (c). Eusebius quoting or closely reporting an earlier source on an event at a network church inside the window (for example Victor's excommunication of Theodotus at Rome) counts, marked "later writer" with the writer's own date and place, at no higher confidence than the source allows. A later writer's own account, judgment or opinion stays set aside. This matches how C1 already used Eusebius on Papias. Raised by the C2 check, which found C2 and C8 had set such material aside under the C8 Apollonius precedent.
