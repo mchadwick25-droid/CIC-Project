@@ -1,0 +1,884 @@
+{
+ "shortDescription": "The Latin Apologists is the tree's own name for Christian writers who defended their faith in Latin at Carthage, Rome, Sicca and Nicomedia, from around 200 into the persecution that began in 303. Charged with secret crimes and blamed for plague and drought, they asked to be heard, and said they harmed no one.",
+ "briefSources": [
+  {
+   "title": "The Apology, To the Nations, To Scapula, The Soul's Testimony and other works, in English",
+   "author": "Tertullian",
+   "file": "cic/texts/anf03_tertullian.xml"
+  },
+  {
+   "title": "The Apology, in Latin (a poorly read scan)",
+   "author": "Tertullian",
+   "file": "cic/texts/tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt"
+  },
+  {
+   "title": "Octavius, in Latin",
+   "author": "Minucius Felix",
+   "file": "cic/texts/minucius-felix_octavius-lat_halm1867-csel2-tei.txt"
+  },
+  {
+   "title": "The Octavius, Commodian's Instructions and Tertullian's On Monogamy, in English",
+   "author": "Minucius Felix, Commodian and Tertullian",
+   "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+  },
+  {
+   "title": "To Demetrianus, in English",
+   "author": "Cyprian",
+   "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+  },
+  {
+   "title": "To Demetrianus, in Latin",
+   "author": "Cyprian",
+   "file": "cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt"
+  },
+  {
+   "title": "Against the Nations, in Latin",
+   "author": "Arnobius of Sicca",
+   "file": "cic/texts/arnobius_adversus-nationes-lat_reifferscheid1875-csel-tei.txt"
+  },
+  {
+   "title": "Against the Heathen, in English",
+   "author": "Arnobius of Sicca",
+   "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml"
+  },
+  {
+   "title": "Divine Institutes, in Latin",
+   "author": "Lactantius",
+   "file": "cic/texts/lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt"
+  },
+  {
+   "title": "The Divine Institutes and On the Deaths of the Persecutors, in English",
+   "author": "Lactantius",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml"
+  },
+  {
+   "title": "Lives of Illustrious Men, with Gennadius's chapter on Commodian, in English",
+   "author": "Jerome and Gennadius",
+   "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "Before Tertullian's day, from Tiberius to Marcus Aurelius",
+   "headline": "Tertullian points the judges back to earlier emperors, and Tacitus tells how Nero punished the Christians",
+   "witness": "Tertullian, in his own Apology, with Tacitus's Annals on Nero",
+   "lines": [
+    {
+     "when": "as lately as the proconsulship of Tiberius, no year given",
+     "text": "Tertullian says children were sacrificed openly in Africa to Saturn until the proconsulship of Tiberius, who exposed the priests to public view.",
+     "reference": "Tertullian, Apology 9, cic/texts/anf03_tertullian.xml lines 2078-2079"
+    },
+    {
+     "when": "in the days of Tiberius",
+     "text": "Tertullian says Tiberius, having word from Palestine of events that showed Christ's divinity, brought the matter before the senate with his own decision in favor of Christ.",
+     "reference": "Tertullian, Apology 5, cic/texts/anf03_tertullian.xml lines 1828-1832",
+     "note": "Tertullian tells this alone. Eusebius repeats it from him (Church History II.2)."
+    },
+    {
+     "when": "under Nero",
+     "text": "Tertullian tells the judges to consult their own histories: Nero was the first to strike the Christian sect with the imperial sword, when it was growing above all at Rome.",
+     "reference": "Tertullian, Apology 5, cic/texts/anf03_tertullian.xml lines 1835-1837"
+    },
+    {
+     "when": "after the fire of Rome in 64",
+     "text": "Tacitus writes that Nero laid the guilt on a class hated for their shameful acts, whom the crowd called Christians, and put them to the most refined tortures.",
+     "reference": "Tacitus, Annals 15.44, cic/texts/tacitus_annals-15-44_church-brodribb1876.txt lines 66-68",
+     "note": "Tacitus was a Roman senator who disliked the Christians."
+    },
+    {
+     "when": "under Domitian",
+     "text": "Tertullian says Domitian, as cruel as Nero, also tried persecution, but soon stopped and even brought back those he had exiled.",
+     "reference": "Tertullian, Apology 5, cic/texts/anf03_tertullian.xml lines 1841-1844"
+    },
+    {
+     "when": "in the German war of Marcus Aurelius",
+     "text": "Tertullian says the letters of Marcus Aurelius bear witness that a drought in Germany ended with rain won by the prayers of Christians fighting under him, and that Marcus laid a heavier sentence on their accusers.",
+     "reference": "Tertullian, Apology 5, cic/texts/anf03_tertullian.xml lines 1850-1857",
+     "note": "The letter is not held. Eusebius repeats the story from Tertullian (Church History V.5)."
+    }
+   ]
+  },
+  {
+   "when": "Around 200, under Severus and Caracalla",
+   "headline": "Tertullian defends the Christians in Latin at Carthage",
+   "witness": "Tertullian of Carthage, in his own books",
+   "lines": [
+    {
+     "when": "in the reigns of Severus and Antoninus Caracalla",
+     "text": "Jerome writes that Tertullian, a presbyter from Carthage in the province of Africa, flourished in these reigns.",
+     "reference": "Jerome, Lives of Illustrious Men 53, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40494-40499",
+     "note": "Jerome wrote much later."
+    },
+    {
+     "when": "the sixteenth year of Severus, about 208",
+     "text": "Eusebius's Chronicle, in Jerome's Latin, says that Tertullian of Africa, son of a proconsular centurion, is spoken of in all the churches.",
+     "reference": "Eusebius, Chronicle, in Jerome's Latin, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 43480-43483; the year is a conversion, worked out from the Chronicle's own date, the sixteenth year of Severus, counting his reign from 193",
+     "note": "Written more than a century later."
+    },
+    {
+     "when": "date unknown",
+     "text": "Tertullian addresses his Apology, a defense speech, to the rulers who sit in judgment on their tribunals, asking them to look into the charges against the Christians.",
+     "reference": "Tertullian, Apology 1, cic/texts/anf03_tertullian.xml lines 1448-1453"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the one thing the truth asks of earthly rulers, for now, is not to be condemned unheard.",
+     "reference": "Tertullian, Apology 1, cic/texts/anf03_tertullian.xml lines 1463-1465",
+     "note": "The English prints not to be condemned unknown."
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that only Christians may not speak in their own defense, and that all the court cares about is that they confess the name, not whether the charge is examined.",
+     "reference": "Tertullian, Apology 2, cic/texts/anf03_tertullian.xml lines 1548-1552"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Christians are accused of killing and eating a little child at a holy rite, and of incest after the feast, when dogs overturn the lights.",
+     "reference": "Tertullian, Apology 7, cic/texts/anf03_tertullian.xml lines 1946-1950",
+     "note": "The charge is the pagans', as Tertullian reports it."
+    },
+    {
+     "when": "date unknown",
+     "text": "Torture, he writes, is turned around for Christians: the executioner is to make them deny what they are, not confess what they do.",
+     "reference": "Tertullian, Apology 7, cic/texts/anf03_tertullian.xml lines 1956-1958"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says enemies surround the Christians every day, they are betrayed every day, and they are often caught at their meetings.",
+     "reference": "Tertullian, Apology 7, cic/texts/anf03_tertullian.xml lines 1964-1966"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that since killing is forbidden to Christians once and for all, they may not destroy even the unborn child in the womb.",
+     "reference": "Tertullian, Apology 9, cic/texts/anf03_tertullian.xml lines 2112-2113"
+    },
+    {
+     "when": "date unknown",
+     "text": "He tells the judges they are mistaken to think the Christians' god is a donkey's head, and says Cornelius Tacitus first put the notion into people's minds.",
+     "reference": "Tertullian, Apology 16, cic/texts/anf03_tertullian.xml lines 2566-2571"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that on every tongue are the words God is great and good and God grant it, and that the soul cries out God sees, I commend myself to God, and God will repay me.",
+     "reference": "Tertullian, Apology 17, cic/texts/anf03_tertullian.xml lines 2677-2683"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Christians pray for the emperors' safety to the true and living God, hands spread out and heads bare. They ask for long life, a safe empire, brave armies, a faithful senate, a good people and a world at peace.",
+     "reference": "Tertullian, Apology 30, cic/texts/anf03_tertullian.xml lines 3506-3528"
+    },
+    {
+     "when": "date unknown",
+     "text": "He asks why Christians keep the emperors' festival days with chastity and sobriety, yet hang no laurels on their doorposts and light no lamps by day, and so are charged with a lesser sacrilege for not keeping the holidays with the pagans.",
+     "reference": "Tertullian, Apology 35, cic/texts/anf03_tertullian.xml lines 3679-3689"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the crowd, ignoring the judges, takes the law into its own hands and attacks Christians with stones and fire, and does not spare even the Christian dead.",
+     "reference": "Tertullian, Apology 37, cic/texts/anf03_tertullian.xml lines 3779-3786"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says a single night with a torch or two could take ample revenge, if it were right among Christians to repay evil with evil.",
+     "reference": "Tertullian, Apology 37, cic/texts/anf03_tertullian.xml lines 3786-3792"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Christians are new, yet fill every place the pagans have and have left them only the temples of their gods.",
+     "reference": "Tertullian, Apology 37, cic/texts/anf03_tertullian.xml lines 3797-3801"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Christians are one body, bound by one faith, one rule of life and one hope.",
+     "reference": "Tertullian, Apology 39, cic/texts/anf03_tertullian.xml lines 3870-3872"
+    },
+    {
+     "when": "date unknown",
+     "text": "He writes that Christians pray for the emperors, their ministers and all in authority, and for peace.",
+     "reference": "Tertullian, Apology 39, cic/texts/anf03_tertullian.xml lines 3872-3877"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says they meet to read their Scriptures, to urge one another on, to rebuke and to judge, and that a grave sinner is cut off from shared prayer and from the meeting.",
+     "reference": "Tertullian, Apology 39, cic/texts/anf03_tertullian.xml lines 3878-3890"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says proven elders lead them, and gain that honor by their character and not by paying for it.",
+     "reference": "Tertullian, Apology 39, cic/texts/anf03_tertullian.xml lines 3890-3892"
+    },
+    {
+     "when": "date unknown",
+     "text": "Each month, he says, those who wish give a small gift. It supports and buries the poor, and keeps orphans, old people, the shipwrecked, and those in the mines, on the islands or in prison for their faith.",
+     "reference": "Tertullian, Apology 39, cic/texts/anf03_tertullian.xml lines 3895-3907",
+     "note": "He tells this of his own church at Carthage."
+    },
+    {
+     "when": "date unknown",
+     "text": "He says this love puts a brand on Christians in the eyes of others: see how they love one another, say people who hate one another.",
+     "reference": "Tertullian, Apology 39, cic/texts/anf03_tertullian.xml lines 3907-3913"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that, one in mind and soul, Christians gladly share their goods, and that everything is shared among them except their wives.",
+     "reference": "Tertullian, Apology 39, cic/texts/anf03_tertullian.xml lines 3926-3927"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the shared meal, the love feast, explains itself by its name: its food helps the needy, they eat to satisfy hunger and drink as befits the modest, and then each sings a hymn, from Scripture or of his own making.",
+     "reference": "Tertullian, Apology 39, cic/texts/anf03_tertullian.xml lines 3953-3974"
+    },
+    {
+     "when": "date unknown",
+     "text": "If the Tiber floods or the Nile fails, if no rain falls, if there is earthquake, famine or plague, he says, the cry goes up at once to throw the Christians to the lion.",
+     "reference": "Tertullian, Apology 40, cic/texts/anf03_tertullian.xml lines 3995-4003"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Christians live among the pagans, eat the same food, wear the same clothes, use the forum, the meat market, the baths, shops, inns and weekly markets, and sail and serve as soldiers beside them.",
+     "reference": "Tertullian, Apology 42, cic/texts/anf03_tertullian.xml lines 4114-4125",
+     "note": "In On the Crown he asks whether war is fitting for Christians at all."
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Christians buy no incense, and when the pagans complain that temple income is falling, he answers that Christian mercy spends more in the streets than the pagans give the temples, and that the honesty which keeps Christians from cheating a brother makes them pay every tax in full.",
+     "reference": "Tertullian, Apology 42, cic/texts/anf03_tertullian.xml lines 4146-4161"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says some people may complain that Christians bring them no profit: pimps and procurers, bath attendants, hired killers, poisoners, sorcerers, soothsayers, diviners and astrologers.",
+     "reference": "Tertullian, Apology 43, cic/texts/anf03_tertullian.xml lines 4171-4175"
+    },
+    {
+     "when": "date unknown",
+     "text": "He challenges the judges to look through their long lists of people accused of crimes: no killer, pickpocket, temple-robber or seducer is entered there as a Christian, and a Christian found there for any other reason is a Christian no longer.",
+     "reference": "Tertullian, Apology 44, cic/texts/anf03_tertullian.xml lines 4194-4204"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Christians conquer by dying, and that the pagans may call them brushwood men and half-axle men because they are tied to a stake made from half an axle and burned in a ring of firewood.",
+     "reference": "Tertullian, Apology 50, cic/texts/anf03_tertullian.xml lines 4606-4612"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the judges lately sentenced a Christian woman to the brothel-keeper instead of the lion, and that the more Christians are cut down, the more they grow: the blood of Christians is seed.",
+     "reference": "Tertullian, Apology 50, cic/texts/anf03_tertullian.xml lines 4654-4661"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Christians give thanks on the spot when they are sentenced.",
+     "reference": "Tertullian, Apology 50, cic/texts/anf03_tertullian.xml lines 4672-4673"
+    },
+    {
+     "when": "date unknown",
+     "text": "In To the Nations he says the pagans keep crying that the state is overrun, that Christians are in their fields, camps and islands, and that men and women of every age and rank are coming over.",
+     "reference": "Tertullian, To the Nations I.1, cic/texts/anf03_tertullian.xml lines 9003-9007"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Christians are called the third race of men, and warns that those called the third race may win first place, since there is no nation that is not Christian.",
+     "reference": "Tertullian, To the Nations I.8, cic/texts/anf03_tertullian.xml lines 9657-9704"
+    },
+    {
+     "when": "date unknown",
+     "text": "Tertullian writes that Cornelius Tacitus first suggested that the Christians' god is an ass's head.",
+     "reference": "Tertullian, To the Nations I.11, cic/texts/anf03_tertullian.xml lines 10078-10082"
+    },
+    {
+     "when": "date unknown",
+     "text": "To Scapula, the governor, he says he writes out of concern for him and for all the Christians' enemies, and that only Christians love those who hate them.",
+     "reference": "Tertullian, To Scapula 1, cic/texts/anf03_tertullian.xml lines 8665-8672"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says it is a human right, given by nature, for each person to worship as he believes, and that it is no part of religion to force religion.",
+     "reference": "Tertullian, To Scapula 2, cic/texts/anf03_tertullian.xml lines 8684-8688"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says a Christian is no one's enemy, least of all the emperor's.",
+     "reference": "Tertullian, To Scapula 2, cic/texts/anf03_tertullian.xml lines 8708-8709"
+    },
+    {
+     "when": "date unknown, in the time of the governor Hilarian",
+     "text": "He says that under the governor Hilarian a crowd stirred up over the Christians' burial places and shouted that they should have none.",
+     "reference": "Tertullian, To Scapula 3, cic/texts/anf03_tertullian.xml lines 8749-8753"
+    },
+    {
+     "when": "date unknown",
+     "text": "He begs Scapula to spare himself, if not the Christians, and to spare Carthage, which he would have to decimate.",
+     "reference": "Tertullian, To Scapula 5, cic/texts/anf03_tertullian.xml lines 8887-8898"
+    },
+    {
+     "when": "date unknown",
+     "text": "In The Soul's Testimony he calls on the soul as it is in the road, the street and the workshop, plain and untaught, and says a person becomes a Christian and is not born one.",
+     "reference": "Tertullian, The Soul's Testimony 1, cic/texts/anf03_tertullian.xml lines 14793-14800"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that at home and in public the pagans themselves say God grant it and if God wills.",
+     "reference": "Tertullian, The Soul's Testimony 2, cic/texts/anf03_tertullian.xml lines 14815-14818"
+    }
+   ]
+  },
+  {
+   "when": "Date unknown, in Tertullian's other books and as Jerome tells his life",
+   "headline": "Tertullian names Justin, writes against Marcion, asks whether war suits Christians, and turns to the New Prophecy",
+   "witness": "Tertullian, in his own books, and Jerome on his life",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "He names Justin first among the earlier writers who had refuted the heretics.",
+     "reference": "Tertullian, Against the Valentinians 5, cic/texts/anf03_tertullian.xml lines 43158-43163"
+    },
+    {
+     "when": "date unknown",
+     "text": "He writes against Marcion, a teacher of Pontus who brought in two Gods, the Creator and a god of his own.",
+     "reference": "Tertullian, Against Marcion I.2, cic/texts/anf03_tertullian.xml lines 22609-22612"
+    },
+    {
+     "when": "date unknown",
+     "text": "In On the Crown he says that before anything else we must ask whether war is fitting for Christians at all.",
+     "reference": "Tertullian, On the Crown 11, cic/texts/anf03_tertullian.xml lines 8251-8253"
+    },
+    {
+     "when": "date unknown",
+     "text": "In Scorpiace he speaks of the pagan crowds in their own circus, where they gladly join in the cry of death to the third race.",
+     "reference": "Tertullian, Scorpiace 10, cic/texts/anf03_tertullian.xml lines 54874-54875"
+    },
+    {
+     "when": "in middle life",
+     "text": "Jerome says the envy and abuse of the clergy of the Roman church drove Tertullian to the teaching of Montanus, the New Prophecy, which he mentions in many of his books.",
+     "reference": "Jerome, Lives of Illustrious Men 53, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40506-40509",
+     "note": "The motive is Jerome's account. The New Prophecy held that the Holy Spirit, the Paraclete, now gave a stricter rule (Tertullian, On Monogamy 2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 5769-5773)."
+    },
+    {
+     "when": "date unknown",
+     "text": "In On Monogamy, Tertullian writes that opponents reject the Paraclete, the Holy Spirit, because they hold him the giver of a new and harsh discipline.",
+     "reference": "Tertullian, On Monogamy 2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 5769-5773"
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "Minucius Felix writes the Octavius, a day of argument on the shore at Ostia",
+   "witness": "Minucius Felix, in his own dialogue",
+   "lines": [
+    {
+     "when": "after his friend Octavius had died",
+     "text": "Minucius looks back on his friend Octavius, and on the argument by which Octavius won Caecilius to the faith.",
+     "reference": "Minucius Felix, Octavius 1, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17195-17221"
+    },
+    {
+     "when": "date unknown",
+     "text": "Octavius had come to Rome, leaving his home, his wife and his small children. The courts' holiday at the grape harvest had freed Minucius from his cares, so the friends agreed to go to Ostia.",
+     "reference": "Octavius 2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17235-17250"
+    },
+    {
+     "when": "at the vintage, on a court holiday",
+     "text": "Minucius, Octavius and Caecilius go to Ostia, near Rome, and walk along the shore early in the morning.",
+     "reference": "Octavius 2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17245-17255"
+    },
+    {
+     "when": "date unknown",
+     "text": "Caecilius sees an image of the god Serapis, raises his hand to his mouth and kisses it. Octavius rebukes Minucius for letting his friend give himself up to stones anointed and crowned.",
+     "reference": "Octavius 2-3, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17256-17273; Latin, cic/texts/minucius-felix_octavius-lat_halm1867-csel2-tei.txt lines 220-224"
+    },
+    {
+     "when": "date unknown",
+     "text": "The three sit down on the rocks of the breakwater to argue it out.",
+     "reference": "Octavius 4, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17321-17331"
+    },
+    {
+     "when": "date unknown",
+     "text": "Caecilius holds that the old religion is ancient and useful, and calls the Christians a people that lurks and shuns the light, silent in public and talkative in corners.",
+     "reference": "Octavius 8, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17558-17563, 17582-17589; Latin, cic/texts/minucius-felix_octavius-lat_halm1867-csel2-tei.txt lines 826-827",
+     "note": "Minucius gives the pagan's case."
+    },
+    {
+     "when": "date unknown",
+     "text": "Caecilius says they gather the least educated from the bottom of society, and women who believe anything, and that night meetings, fasts and inhuman food bind them together.",
+     "reference": "Octavius 8, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17583-17588"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says they scorn the temples as tombs, reject the gods and laugh at holy things, and that, half-clothed themselves, they scorn office and the purple.",
+     "reference": "Octavius 8, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17589-17592"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says they love one another almost before they meet and call one another brothers and sisters, and that he hears they worship a donkey's head.",
+     "reference": "Octavius 9, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17617-17628",
+     "note": "Caecilius gives these as what he has heard."
+    },
+    {
+     "when": "date unknown",
+     "text": "By common report, Caecilius says, a newcomer is made to kill an infant hidden in flour. Their feasts, he says, end in incest when a dog tied to the lamp puts out the light. He cites a speech of the orator Fronto for the feast.",
+     "reference": "Octavius 9, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17640-17666"
+    },
+    {
+     "when": "date unknown",
+     "text": "Caecilius says most Christians, by their own account, are poor, cold, worn with work and hungry, and that for them there are threats, punishments, tortures and crosses.",
+     "reference": "Octavius 12, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17783-17794"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says they stay away from the shows and the public feasts, wear no flower crowns and no perfume, and keep scented oils for burials.",
+     "reference": "Octavius 12, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17802-17807"
+    },
+    {
+     "when": "date unknown",
+     "text": "Octavius answers that he and his friends once believed these fables, never looked into. As lawyers they defended the worst criminals, but sometimes tortured Christians who confessed, to make them deny it.",
+     "reference": "Octavius 28, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 18824-18845"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says it is the pagans who leave their own babies out for beasts and birds, while Christians may not even watch or hear of a killing and eat no animal's blood.",
+     "reference": "Octavius 30, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 18956-18982"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Fronto, whom Caecilius cited, gave no evidence as an accuser would, and only threw insults like an orator.",
+     "reference": "Octavius 31, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 18997-19003"
+    },
+    {
+     "when": "date unknown",
+     "text": "Christians, Octavius says, keep to one marriage, share sober meals, and love one another because they do not know how to hate.",
+     "reference": "Octavius 31, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 19018-19044"
+    },
+    {
+     "when": "date unknown",
+     "text": "No temple can hold God, he says, and the offering God wants is a good and pure mind.",
+     "reference": "Octavius 32, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 19058-19076"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says whoever saves a person from danger offers God the most acceptable victim.",
+     "reference": "Octavius 32, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 19058-19074"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says it is no disgrace to them, but their glory, that many of them are called poor.",
+     "reference": "Octavius 36, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 19293-19294"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says a Christian fighting pain is a fine sight for God, and that boys and young women among them scorn crosses, tortures and wild beasts.",
+     "reference": "Octavius 37, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 19337-19363"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Christians keep away from the pagans' processions and shows, and that the pagans call for real killing in the arena and weep at pretend killing on the stage.",
+     "reference": "Octavius 37, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 19394-19407"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Christians wear flowers round their necks but do not crown the dead, and bury them as calmly as they live.",
+     "reference": "Octavius 38, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 19432-19444"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Christians do not talk of great things; they live them.",
+     "reference": "Octavius 38, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 19457-19461; Latin, cic/texts/minucius-felix_octavius-lat_halm1867-csel2-tei.txt lines 4351-4352"
+    },
+    {
+     "when": "as the sun is setting",
+     "text": "Beaten with the philosophers' own weapons, Caecilius yields. He puts off what remains until the next day, and the three part glad.",
+     "reference": "Octavius 39-41, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 19475-19526"
+    }
+   ]
+  },
+  {
+   "when": "Date unknown, while Cyprian was bishop of Carthage",
+   "headline": "Cyprian answers Demetrianus, who blamed the Christians for wars, plague and drought",
+   "witness": "Cyprian, in his own To Demetrianus",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Cyprian tells Demetrianus that many complain that the Christians are to blame for more frequent wars, for plague and famine, and for long droughts.",
+     "reference": "Cyprian, To Demetrianus 2, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 45668-45671"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the world has grown old and no longer has its old strength.",
+     "reference": "Cyprian, To Demetrianus 3, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 45686-45688"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says being a Christian is either a crime or it is not. If it is, he asks, why not put to death the man who confesses it; if it is not, why persecute an innocent man.",
+     "reference": "Cyprian, To Demetrianus 13, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 45970-45973; Latin, cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt lines 541-544"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says none of the Christians resists when arrested or takes revenge, though they are many, because they are sure God will avenge.",
+     "reference": "Cyprian, To Demetrianus 17, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 46060-46063; Latin, cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt lines 653-668"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the Christians pray constantly, day and night, for the peace and safety of those who persecute them.",
+     "reference": "Cyprian, To Demetrianus 20, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 46157-46161"
+    }
+   ]
+  },
+  {
+   "when": "About 295, in the consulship of Tuscus and Anullinus",
+   "headline": "At Theveste in Africa, Maximilian refuses to serve as a soldier",
+   "witness": "The Acts of Maximilian, a Christian record of the hearing",
+   "lines": [
+    {
+     "when": "12 March, in the consulship of Tuscus and Anullinus, about 295",
+     "text": "The record says that at Theveste Maximilian told the proconsul Dion that he might not serve as a soldier, because he was a Christian.",
+     "reference": "Acts of Maximilian 1, cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt lines 6456, 6460-6463; the year is worked out from the consuls the act names",
+     "note": "The scan's Latin is damaged in places; the lines are read from the Latin."
+    },
+    {
+     "when": "date unknown",
+     "text": "Dion answers that in the sacred guard of the emperors there are Christian soldiers, and they serve. Maximilian replies that they know what suits them, but that he is a Christian and cannot do wrong.",
+     "reference": "Acts of Maximilian 2, cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt lines 6486-6487, 6525-6526"
+    }
+   ]
+  },
+  {
+   "when": "In Diocletian's reign, by Jerome's Lives; in Constantine's twenty-first year, by Jerome's Chronicle",
+   "headline": "Arnobius, a teacher of rhetoric at Sicca, becomes a Christian and writes seven books against the gods",
+   "witness": "Arnobius in his own books; the story of his life rests on Jerome",
+   "lines": [
+    {
+     "when": "in the reign of Diocletian",
+     "text": "Jerome writes that Arnobius taught rhetoric, the art of public speaking, at Sicca in Africa, and wrote books against the pagans.",
+     "reference": "Jerome, Lives of Illustrious Men 79, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 41022-41025",
+     "note": "Jerome's Chronicle sets the same man in the years of Constantine.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "in the twenty-first year of Constantine, about 327, by the Chronicle",
+     "text": "Jerome's Chronicle says dreams drove Arnobius, still a pagan, toward belief, and the bishop would not take him in. So he wrote brilliant books against his old religion, and at last, as if with hostages for his devotion, he was let in.",
+     "reference": "Jerome, Chronicle, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 45066-45076; cic/texts/monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt lines 21713-21718",
+     "note": "Jerome's two books set Arnobius in different reigns. The story rests on Jerome alone. About 327: counted from the start of Constantine's reign in 306; the Chronicle's own count of years gives the same.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Arnobius answers the charge that since the Christians came the world has gone to ruin, and the gods have left the earth.",
+     "reference": "Arnobius, Against the Nations I.1, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 39480-39515"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that, as far as his modest gifts allow, he has set himself to oppose public prejudice and refute the slanders.",
+     "reference": "Arnobius, Against the Nations I.1, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 39498-39500"
+    },
+    {
+     "when": "date unknown",
+     "text": "He writes that Christians have been in the world almost three hundred years, something less or more.",
+     "reference": "Arnobius, Against the Nations I.13, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 39891-39896"
+    },
+    {
+     "when": "date unknown",
+     "text": "He tells the pagans they seize the Christians' goods, drive them from their family homes, put them to death, torture, mangle and burn them, and at last throw them to wild beasts.",
+     "reference": "Arnobius, Against the Nations I.26, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 40172-40175"
+    },
+    {
+     "when": "date unknown",
+     "text": "He owns his past: whenever he saw a stone smeared with olive oil, he fawned on it as if a power were in it, and begged favors from it.",
+     "reference": "Arnobius, Against the Nations I.39, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 40657-40670; Latin, cic/texts/arnobius_adversus-nationes-lat_reifferscheid1875-csel-tei.txt lines 1132-1135"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says gifted men, speakers, scholars, teachers of rhetoric, lawyers and doctors are coming over, and that slaves accept torture from their masters, wives accept divorce and children accept disinheritance, rather than be unfaithful to Christ.",
+     "reference": "Arnobius, Against the Nations II.5, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 42036-42041"
+    },
+    {
+     "when": "date unknown",
+     "text": "He tells the pagans that the fire, exile, torture and beasts with which they tear the Christians' bodies do not take their life; they only strip off their skins.",
+     "reference": "Arnobius, Against the Nations II.77, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 45713-45716"
+    },
+    {
+     "when": "date unknown",
+     "text": "He asks why the Christians' writings are given to the flames and their meetings broken up. At those meetings, he says, prayer is made for all in authority, for soldiers, kings, friends and enemies, the living and the dead.",
+     "reference": "Arnobius, Against the Nations IV.36, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 48676-48684"
+    }
+   ]
+  },
+  {
+   "when": "303, the eighth consulship of Diocletian and the seventh of Maximian",
+   "headline": "At Nicomedia the church is leveled, and an edict follows the next day",
+   "witness": "On the Deaths of the Persecutors, a book that names no author",
+   "lines": [
+    {
+     "when": "the feast of Terminus, in the eighth consulship of Diocletian and the seventh of Maximian, 303",
+     "text": "At dawn the prefect and his officers force the church at Nicomedia, burn the Scriptures, and the Praetorian Guards level the building, on a day chosen to end the Christian religion.",
+     "reference": "On the Deaths of the Persecutors 12, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 10152-10161; the year is a conversion, worked out from the consuls the book names",
+     "note": "The book names no author. Jerome lists a book On Persecution among Lactantius's works, and editors join the two; no old source does."
+    },
+    {
+     "when": "the next day",
+     "text": "An edict strips Christians of all honors, and lays them open to torture whatever their rank.",
+     "reference": "On the Deaths of the Persecutors 13, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml line 10174",
+     "note": "The book names no author."
+    }
+   ]
+  },
+  {
+   "when": "After 303, during the persecution",
+   "headline": "At Nicomedia, Lactantius writes the Divine Institutes to join wisdom to religion",
+   "witness": "Lactantius, in his own Divine Institutes",
+   "lines": [
+    {
+     "when": "in the reign of Diocletian",
+     "text": "Jerome writes that Lactantius, a pupil of Arnobius, was called to Nicomedia to teach rhetoric. Few pupils came, since it was a Greek city, and he turned to writing.",
+     "reference": "Jerome, Lives of Illustrious Men 80, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 41033-41038",
+     "note": "That he was Arnobius's pupil rests on Jerome."
+    },
+    {
+     "when": "date unknown",
+     "text": "Lactantius says that lawyers wrote handbooks of the civil law, called Institutes, and that he will write divine Institutes, about hope, life, salvation, immortality and God.",
+     "reference": "Lactantius, Divine Institutes I.1, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml line 569"
+    },
+    {
+     "when": "date unknown",
+     "text": "Lactantius cites the Octavius of Minucius Felix by name.",
+     "reference": "Lactantius, Divine Institutes I.11, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml line 890"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the pagans torture, kill and exile the worshippers of the Most High God. He writes to steady his own people, whose minds are not settled, since many waver, above all the educated, and he wished to join wisdom to religion.",
+     "reference": "Lactantius, Divine Institutes V.1, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 4442-4446"
+    },
+    {
+     "when": "date unknown",
+     "text": "The learned, he writes, give the Scriptures no credit, because the prophets spoke in common and simple language.",
+     "reference": "Lactantius, Divine Institutes V.1, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 4456-4468"
+    },
+    {
+     "when": "date unknown",
+     "text": "Of the writers known to him, he says, Minucius Felix stood well among the pleaders, and his Octavius shows how fit a champion of truth he might have been. Tertullian was skilled in every kind of literature, but lacked readiness and polish in speech.",
+     "reference": "Lactantius, Divine Institutes V.1, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 4470-4472; Latin, cic/texts/lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt lines 22701-22705"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Cyprian was the most renowned of them all, yet the learned of Lactantius's own day mock him, and one clever man changed a letter of his name to call him Coprianus.",
+     "reference": "Lactantius, Divine Institutes V.1, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 4472-4474"
+    },
+    {
+     "when": "date unknown",
+     "text": "Lactantius writes that he was teaching rhetoric in Bithynia when the temple of God was overthrown, and that two men there insulted the truth as it lay overthrown.",
+     "reference": "Lactantius, Divine Institutes V.2, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml line 4487"
+    },
+    {
+     "when": "date unknown",
+     "text": "Tertullian's Apology, Lactantius grants, pleaded the same cause in full. But answering accusers is one thing, and teaching the whole faith another, and he takes on the second.",
+     "reference": "Lactantius, Divine Institutes V.4, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 4565-4571"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Cyprian did not finish the task in his answer to Demetrianus: a man who thought Scripture false should have been answered with reasons, not with Scripture.",
+     "reference": "Lactantius, Divine Institutes V.4, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 4571-4573"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the number of Christians keeps growing from the worshippers of the gods and never shrinks, even in persecution; people who sin by sacrificing return to God when they can, and faith restored by repentance is always stronger.",
+     "reference": "Lactantius, Divine Institutes V.13, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml line 4937"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says religion must be defended not by killing but by dying, not by cruelty but by endurance, not by crime but by faithfulness, and that nothing is so much a matter of free will as religion.",
+     "reference": "Lactantius, Divine Institutes V.20, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml line 5158; Latin, cic/texts/lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt lines 26240-26249"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the just support the poor and buy back captives, protect orphans and widows, care for the sick, and, last and greatest, bury strangers and the poor.",
+     "reference": "Lactantius, Divine Institutes VI.12, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 5698-5706"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says a just man may not go to war, since justice itself is his warfare, nor accuse anyone on a charge that carries death, and that it is as wicked to expose a baby as to kill it.",
+     "reference": "Lactantius, Divine Institutes VI.20, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 5936, 5950"
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "Commodian, a convert, writes acrostic poems to his own church",
+   "witness": "Commodian, in his own Instructions",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "He says he too wandered a long time, going to the pagan shrines, his parents knowing no better, and left them by reading the law, the Scriptures.",
+     "reference": "Commodian, Instructions, Preface, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 19637-19641"
+    },
+    {
+     "when": "date unknown",
+     "text": "He grieves for the crowd of citizens who do not know what they lose in seeking empty gods.",
+     "reference": "Commodian, Instructions, Preface, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 19641-19643"
+    },
+    {
+     "when": "date unknown",
+     "text": "He asks a man why he runs to the synagogue: he wants to live between both ways, and so he will perish.",
+     "reference": "Commodian, Instructions XXIV, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 20052-20056"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says a man should die rather than live under a barbarian king, and tells another to hide when the enemy crosses the river.",
+     "reference": "Commodian, Instructions L, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 20652-20657",
+     "note": "The poem does not name the war or the enemy."
+    },
+    {
+     "when": "date unknown",
+     "text": "He tells a Christian woman who wants the church's married women to look like society ladies to show her wealth by giving.",
+     "reference": "Commodian, Instructions LIX, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 20826-20849"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that out of so many none wins the martyr's crown, that the brother labors in arms against a world opposed to him, and he tells his hearers to bring a poor man from the crowd home to dinner.",
+     "reference": "Commodian, Instructions LXI, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 20883-20904"
+    },
+    {
+     "when": "date unknown",
+     "text": "To a son who longs for martyrdom he says that, if he has won by good deeds, he is already a martyr in Christ.",
+     "reference": "Commodian, Instructions LXII, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 20910-20923"
+    },
+    {
+     "when": "date unknown",
+     "text": "He tells a lender who took twenty-four per cent that what he now gives to the poor was wrung from tears.",
+     "reference": "Commodian, Instructions LXV, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 20986-20991"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says a time of peace is coming for the church, yet ruin weighs on those who have split into factions: persecution is everywhere, but the wounds do not show, and so they are destroyed without slaughter.",
+     "reference": "Commodian, Instructions LXVI, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 21002-21008"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says a shepherd who cares for worldly things is held at fault, and that a people with such a shepherd is nearly ruined.",
+     "reference": "Commodian, Instructions LXIX, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 21045-21050"
+    },
+    {
+     "when": "date unknown",
+     "text": "He tells his hearers not to visit a sick brother empty-handed, and that if a poor sister lies ill, the married women should bring her food.",
+     "reference": "Commodian, Instructions LXXI, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 21081-21089"
+    },
+    {
+     "when": "date unknown",
+     "text": "In the last poem he says the curious and the learned will find his name in it; its first letters give the name.",
+     "reference": "Commodian, Instructions LXXX, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 21262-21264"
+    }
+   ]
+  },
+  {
+   "when": "Early 4th century and after",
+   "headline": "Later writers name, judge and list the Latin defenders",
+   "lines": [
+    {
+     "when": "in the early 300s",
+     "text": "Eusebius, writing in Greek, quotes Tertullian's Apology from a Greek translation, and calls him well versed in the laws of the Romans and one of the most distinguished men in Rome.",
+     "reference": "Eusebius, Church History II.2.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 10241-10242, 10272-10273, 10279-10280, 10292, 10303-10304"
+    },
+    {
+     "when": "in the early 300s",
+     "text": "Eusebius says Tertullian is a trustworthy witness, and that in his Apology he cites letters of Marcus in which Marcus testifies that his army, about to die of thirst in Germany, was saved by the prayers of the Christians.",
+     "reference": "Eusebius, Church History V.5.5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27899-27918",
+     "note": "Eusebius says the Apology was addressed to the Roman senate."
+    },
+    {
+     "when": "in his extreme old age",
+     "text": "Jerome writes that Lactantius became tutor in Gaul to Crispus Caesar, a son of Constantine.",
+     "reference": "Jerome, Lives of Illustrious Men 80, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 41051-41054"
+    },
+    {
+     "when": "date unknown",
+     "text": "Gennadius writes that Commodian, a man of secular learning, read the Christians' writings, accepted the faith, and wrote Against the Pagans in barely tolerable language, half in verse. He says Commodian followed Tertullian, Lactantius and Papias as authorities.",
+     "reference": "Gennadius, Lives of Illustrious Men 15, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 42424-42437",
+     "note": "His date is not known."
+    },
+    {
+     "when": "date unknown",
+     "text": "Asked why he quotes pagan books, Jerome names Tertullian, Minucius Felix, Arnobius and Lactantius together, and says their books are full of the pagans' own learning.",
+     "reference": "Jerome, Letter 70, to Magnus, cic/texts/npnf206_jerome-principal-works.xml lines 16477-16480, 16704-16721"
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome judges their style: Tertullian packed with meaning but rugged and uncouth, Lactantius with a flow of eloquence worthy of Cicero, Arnobius lengthy and unequal.",
+     "reference": "Jerome, Letter 58, cic/texts/npnf206_jerome-principal-works.xml lines 14107-14116"
+    },
+    {
+     "when": "date unknown",
+     "text": "Augustine writes that many Latin writers of authority said three persons, since they could find no fitter way to put in words what they understood without words. He names none of them.",
+     "reference": "Augustine, On the Trinity V.9, cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml lines 8211-8227"
+    },
+    {
+     "when": "date unknown",
+     "text": "A Latin list of books not to be received, carried under the name of Gelasius, sets the works of Tertullian, Lactantius, Commodian and Arnobius among the apocrypha, beside Eusebius's History.",
+     "reference": "The list under Gelasius's name, in Mansi, volume 8, cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-8-492-536-lat_welter-facsimile1901.txt lines 17218-17233, 17301",
+     "note": "Not to be received is not a condemnation. Who made the list, and when, is disputed: its heading names Gelasius with seventy-two bishops, and a manuscript of Urgel names Hormisdas.",
+     "confidence": "Contested"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "When Tertullian wrote. None of his books gives a year. Around 200 rests on Jerome, who says he flourished in the reigns of Severus and Caracalla; the Chronicle sets him spoken of in all the churches in about 208, counted from the Chronicle's own year.",
+  "When Minucius wrote. No old source fixes the date of the Octavius. Lactantius names Minucius before Tertullian, and Jerome names him after.",
+  "When and where Commodian lived. His poems give no place and no year. Gennadius says he followed Tertullian, Lactantius and Papias as authorities, and gives no date.",
+  "When Arnobius taught. Jerome's Lives of Illustrious Men puts him at Sicca in the reign of Diocletian; Jerome's Chronicle files the same entry among the years of Constantine. Arnobius himself writes that Christians had been in the world almost three hundred years, something less or more.",
+  "How Arnobius became a Christian. The dreams, the bishop's refusal and the books written as hostages rest on Jerome's Chronicle alone, written about eighty years later.",
+  "Arnobius's pupil. That Lactantius was Arnobius's pupil rests on Jerome alone, in his Lives and in his letter to Magnus.",
+  "Whose book On the Deaths of the Persecutors is. The book names no author. Jerome lists a book On Persecution among the works of Lactantius, and editors join the two; no old source does.",
+  "Whether the Divine Institutes was addressed to Constantine. The address stands in the English translation, but the Latin editor keeps it out of his text and gives it in his notes, as found in some manuscripts only.",
+  "Why Tertullian went over to the New Prophecy. The reason, the envy and abuse of the clergy of the Roman church, is Jerome's alone.",
+  "Soldiering. Their own record is not one voice. Tertullian's Apology says Christians served as soldiers beside the pagans, his On the Crown asks whether war is fitting for Christians at all, and Lactantius says a just man may not go to war. At Theveste, Maximilian refused service, and the proconsul answered that Christians served in the emperors' guard.",
+  "Tiberius and Marcus Aurelius. That Tiberius brought the matter of Christ to the senate, and that Marcus Aurelius's letter ended a drought in Germany, are told by Tertullian. The letter is not held, and Eusebius repeats both from Tertullian.",
+  "Whose charges these are. The charges of killing and eating a child, and of incest, are the pagans' charges, reported by the Christians or put in a pagan's mouth.",
+  "The charges in full. Caecilius says the Christians gather the dregs of the people, the unlearned and credulous women; that they meet at night; that they worship the head of an ass, and a man punished for his crime, with the wood of his cross; and that they have no altars, temples or images. For the feast he cites a speech of the orator Fronto. Tertullian says Cornelius Tacitus first suggested the ass's head.",
+  "Caecilius's own words. He says that as Octavius is his conqueror, so he triumphs over error, and puts off what remains until the next day, since the sun is setting.",
+  "The monthly gift. Tertullian tells it of his own church at Carthage. He says it also kept old people confined to the house, the shipwrecked, and any in the mines, banished to the islands or shut up in prison for their faith.",
+  "Tertullian's other quarrels. He names Justin, philosopher and martyr, among the earlier writers against the heretics, and he wrote against Marcion, a teacher who brought in two Gods, the Creator and a god of his own.",
+  "What Arnobius answered. His books answer the charge that since the Christians came the world has gone to ruin and the gods have left the earth. He asks why the Christians' writings are given to the flames and their meetings broken up, where prayer is made for all in authority, for soldiers, kings, friends and enemies, the living and the dead.",
+  "Lactantius on the learned. He says the wise and the learned give the Scriptures no credit, because the prophets spoke in common and simple language, so that wisdom and truth need fit heralds; the learned who came over had not been enough to defend it.",
+  "Lactantius at Nicomedia. Jerome says he had few pupils there, since it was a Greek city, and so turned to writing.",
+  "Three persons. Augustine later wrote that many Latin writers of authority said three persons, because they could find no fitter way to put in words what they understood without words. He names none of them.",
+  "The list of books not to be received. It is carried under the name of Gelasius, and a manuscript of Urgel names Hormisdas instead; who made it, and when, is disputed."
+ ],
+ "quotationOriginals": [
+  {
+   "modern": "Whenever I saw a stone made slick and smeared with olive oil, I flattered it as if a power lived in it. I spoke to it, and begged favors from a block that felt nothing.",
+   "printed": "si quando conspexeram lubricatum lapidem et ex oliui unguine sordidatum, tamquam inesset uis praesens, adulabar, adfabar et beneficia poscebam nihil sentiente de trunco",
+   "work": "Arnobius, Against the Nations I.39, ed. Reifferscheid",
+   "file": "cic/texts/arnobius_adversus-nationes-lat_reifferscheid1875-csel-tei.txt",
+   "lines": "1132-1135",
+   "englishPrinted": "whenever I espied an anointed stone and one bedaubed with olive oil, as if some power resided in it I worshipped it, I addressed myself to it and begged blessings from a senseless stock",
+   "englishFile": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+   "englishLines": "40667-40670"
+  },
+  {
+   "modern": "Look, how they love one another",
+   "printed": "Vide, inquiunt, ut invicem se diligant",
+   "work": "Tertullian, Apology 39, ed. Oehler",
+   "file": "cic/texts/tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+   "lines": "26763",
+   "uncertain": "Oehler's scan is poor elsewhere on the page; the words printed here read cleanly. The brief breaks the quotation around they say, and this entry joins its two spans.",
+   "englishPrinted": "See, they say, how they love one another",
+   "englishFile": "cic/texts/anf03_tertullian.xml",
+   "englishLines": "3909-3912"
+  },
+  {
+   "modern": "Being a Christian is either a crime or it is not. If it is a crime, why not kill the one who confesses it?",
+   "printed": "christianum esse aut est crimen aut non est. si crimen est, quid non interficis confitentem",
+   "work": "Cyprian, To Demetrianus 13, ed. Hartel",
+   "file": "cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt",
+   "lines": "541-543",
+   "englishPrinted": "To be a Christian is either a crime, or it is not. If it be a crime, why do you not put the man that confesses it to death?",
+   "englishFile": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+   "englishLines": "45970-45972"
+  },
+  {
+   "modern": "So we love one another, which galls you, because we do not know how to hate.",
+   "printed": "sic nos mutuo, quod doletis, amore diligimus, quoniam odisse non nouimus",
+   "work": "Minucius Felix, Octavius 31, ed. Halm",
+   "file": "cic/texts/minucius-felix_octavius-lat_halm1867-csel2-tei.txt",
+   "lines": "3560-3561",
+   "englishPrinted": "Thus we love one another, to your regret, with a mutual love, because we do not know how to hate.",
+   "englishFile": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "englishLines": "19040-19042"
+  }
+ ]
+}
