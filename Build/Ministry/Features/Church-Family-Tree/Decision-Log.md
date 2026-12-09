@@ -8802,3 +8802,7 @@ An Opus hand applies each choice, then `tally.py settled` is run for each brief.
 ## 2026-12-09 — Greek apologists card: the map start year
 
 **Mark:** on the card's start year for the entry and Quadratus's people year (the card said 124; no held source gives it; the Chronicle gives about 125 to 126): "125 (Recommended)". Both become 125. Applied at release with the card-check fixes.
+
+## 2026-12-09 — Tertullian's voice card: the map years
+
+**Mark:** on the card's start and active year (197, a modern date; the held evidence says "around the year 200"): "200 for both (Recommended)". Both become 200 and the dates text reads "Around the year 200". The end year 220 has no held source and stays an open item.
