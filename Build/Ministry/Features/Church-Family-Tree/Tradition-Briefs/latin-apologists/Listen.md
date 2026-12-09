@@ -1,73 +1,59 @@
-# Listen: latin-apologists
+# Listen: The Latin Apologists
 
-Heard whole, once each: part 1, part 2 and part 3. Every part holds sentences changed in the mend. Each part stands alone. The stumbles below are what a first-time listener would trip on. Each fix uses the fewest words and rests on the rows already under that sentence.
+The round heard: the outside review's changes and the changes after the outside check. They touch all three parts, so each part was heard once, whole, as a first-time listener. Places are part.paragraph.sentence, as in `Evidence.md`.
 
 ## Part 1
 
-1. **Paragraph 3, sentence 1. A word repeated close by.**
-   Now: "Their side survives in books written mostly to outsiders by educated men, most of them lawyers or teachers of public speaking, many from Carthage."
-   Settle: "mostly" → "chiefly". ("written chiefly to outsiders")
-   Rows: Research, Their own weight.
+**1. 1.4.1, a pronoun that lost its person.**
+"Their neighbors charged them with secret crimes and blamed them for war, plague, famine and drought..."
+The paragraph before now ends on the defenders and "heard only through them," so "their" and "them" are heard as the defenders, not the Christians at large.
+Settle: "The Christians' neighbors charged them with secret crimes and blamed them for war, plague, famine and drought, saying the gods had left the earth since Christians came."
+Rows: R5, R45, R76, R84, R23.
 
-2. **Paragraph 5, sentence 2. A pronoun that lost its person.** The sentence before now opens on Jerome, so "He" is heard as Jerome, not Arnobius.
-   Now: "He had once worshipped idols: ..."
-   Settle: "He had once" → "Arnobius had once".
-   Rows: R117 and the quote's own row.
+**2. 1.7.2, a split that lost its referent.**
+"A Christian book of the time says the feast day was chosen to end the Christian religion."
+Since the split, no feast has been spoken of, so "the feast day" points at nothing.
+Settle: 1.7.1 "In 303, on a feast day, guards leveled the church at Nicomedia, the emperor Diocletian's capital in Bithynia." 1.7.2 "A Christian book of the time says the day was chosen to end the Christian religion."
+Rows: R102, R110.
 
-3. **Paragraph 5, sentence 4. A shape that loses the thread.** The sentence runs past 30 words, and "rather than betray Christ" arrives after a passive pair ("were divorced ... disinherited") it does not fit.
-   Now: "Lawyers and doctors were coming over, he said, while slaves bore torture from their masters, and wives were divorced and children disinherited, rather than betray Christ."
-   Settle: "Lawyers and doctors were coming over, he said. Rather than betray Christ, slaves bore torture from their masters, wives were divorced and children disinherited."
-   Rows: R89.
-
-4. **Paragraph 5, sentence 5. A shape repeated close by, and a "they" with no clear person.** "he said" now sits in two sentences in a row. "they" follows slaves, wives and children, so it is unclear who prayed.
-   Now: "In meeting places being torn down, he said, they prayed for peace and pardon for kings, soldiers, friends and enemies."
-   Settle: "he said, they prayed" → "he wrote, Christians prayed".
-   Rows: R91, R87.
-
-5. **Paragraph 7, sentence 1. A name with no plain word on who he was.** The mend dropped "the emperor". Part 1 gives no other word on Diocletian.
-   Now: "... guards leveled the church at Nicomedia, Diocletian's capital in Bithynia."
-   Settle: "Diocletian's capital" → "the emperor Diocletian's capital". (This was the wording before the mend.)
-   Rows: R102, R110.
-
-6. **Paragraph 7, sentence 7. A pronoun that lost its person.** After "Tertullian had answered accusers, he said;" the second "he" is heard as Tertullian.
-   Now: "Tertullian had answered accusers, he said; he meant to teach."
-   Settle: "he meant to teach" → "he himself meant to teach".
-   Rows: R104.
+**3. 1.7.3-1.7.4 and 1.8.3, a credit repeated close by, and a work spoken of before its title.**
+"...two men in the city, he wrote, mocked the Christians..." / "Many Christians wavered, he wrote, above all the educated..." / "In his Divine Institutes, a handbook of the faith, he wrote that religion is defended..."
+"He wrote" comes in two sentences running, and a third time at the paragraph's end. The listener hears Lactantius's book quoted three times before its title comes, last.
+Settle: 1.7.4 "In his Divine Institutes, a handbook of the faith, he says many Christians wavered, above all the educated, so he set out to join wisdom to religion." 1.8.3 "Religion, he wrote, is defended by dying rather than killing, by endurance rather than cruelty, and by faithfulness rather than crime."
+Rows: R97, R98 (1.7.4); R107, R94 (1.8.3). All three passages are from the Divine Institutes (`anf07…xml` 4442-4446, 4487, 5158).
 
 ## Part 2
 
-7. **Paragraph 6, sentence 3. A "they" that changes person mid-paragraph.** Every "they" so far in the paragraph means the Christians. Here "they say" and "they themselves" mean the pagans, and the listener does not hear the switch.
-   Now: He wrote: "Look," they say, "how they love one another," for they themselves hate one another.
-   Settle: "He wrote:" → "He wrote of the pagans:". (Outside the quote marks; the quote itself is untouched.)
-   Rows: the quote's own row (Apology, on the common fund).
-
-8. **Paragraph 7, sentence 2. A jump in subject.** The sentence before is about Christians living among their neighbors. Without the mend's cut word, "the untaught soul of the street" is heard as one of those Christians, not as the ordinary pagan.
-   Now: "The untaught soul of the street, he said, called on God by habit."
-   Settle: "The untaught" → "Even the untaught". (This was the wording before the mend.)
-   Rows: R38, R39.
-
-9. **Paragraph 8, sentences 1–2. A word repeated close by.** "pagans complained" is followed at once by "Pagans called them".
-   Now: "They were new, he said, yet they filled every place but the temples, and pagans complained that people of every age and rank were going over. Pagans called them a third race, a race apart."
-   Settle: "They were new, he said, yet they filled every place but the temples. Pagans complained that people of every age and rank were going over, and called them a third race, a race apart."
-   Rows: R14, R27, and the row for "third race".
-
-10. **Paragraphs 10–11. A break lost.** The cut of paragraph 10's second sentence left no blank line between "the blood of Christians is seed." and "Later Cyprian, bishop of Carthage, ...". Tertullian's closing line and the move to Cyprian run together, with no pause for the change of speaker and time.
-    Settle: restore the blank line before "Later Cyprian".
-    Rows: no wording changes.
+**4. 2.6.3, a jump in subject, and a credit repeated close by.**
+"Even untaught people in the street, he said, called on God by habit."
+After the soldiers sentence, "untaught people" is heard as more Christians, and the point (that even their neighbors call on God) is lost. "He said" also falls in three sentences running (2.6.2, 2.6.3, 2.7.1).
+Settle: "Even their untaught neighbors in the street, he held, called on God by habit."
+Rows: R38, R39 ("of the road, the street, the work-shop").
 
 ## Part 3
 
-11. **Paragraph 1, sentence 2. A pronoun with no clear object.** "pressed a kiss on it, as common people did to their gods" lets "it" be heard as the image, not his own hand.
-    Now: "Caecilius, a pagan, saw an image of Serapis, an Egyptian god, raised his hand to his mouth and pressed a kiss on it, as common people did to their gods."
-    Settle: "Caecilius, a pagan, saw an image of Serapis, an Egyptian god, and, as common people did to their gods, raised his hand to his mouth and pressed a kiss on it."
-    Rows: R43.
+**5. 3.1.1, a pronoun before its person.**
+"In a dialogue he wrote, Minucius Felix, a lawyer at Rome, tells how..."
+The first word the listener hears for the writer is "he," with no one yet named.
+Settle: "Minucius Felix, a lawyer at Rome, wrote a dialogue that tells how three friends went down to Ostia, Rome's port, on a holiday when the courts closed for the grape harvest."
+Rows: R40, R42, R113.
 
-12. **Paragraph 5, sentences 1–3. Credit that lost its persons.** "Christians had once been blind" and then "As lawyers, he said, they had defended..." makes it sound as if Christians in general were lawyers. In the Octavius this is "we": Octavius and Minucius, both lawyers. "against them" in sentence 4 then has no clear person either.
-    Now: "As lawyers, he said, they had defended temple-robbers ..."
-    Settle: "they had defended" → "he and Minucius had defended". In sentence 4, "The speech against them" → "The speech against the Christians".
-    Rows: R51 and each sentence's own rows. The author confirms at the row that the source's "we" is Octavius and Minucius.
+**6. 3.1.4, a word repeated close by and an unclear "his."**
+"His friend Octavius, a Christian, rebuked Minucius for letting a friend give himself to carved stones, oiled and garlanded."
+"His" is heard as Caecilius's, and "friend" comes twice in one sentence, after "three friends" just before.
+Settle: "Octavius, a Christian, rebuked Minucius for letting a friend give himself to carved stones, oiled and garlanded."
+Rows: R43.
 
-13. **Paragraph 5, sentence 4, into paragraph 6, sentence 1. A shape repeated close by.** "Octavius said" closes one paragraph and opens the next.
-    Now: "... gave no evidence, Octavius said, and only threw insults." / "It was pagans, Octavius said, who ..."
-    Settle: in paragraph 5, drop ", Octavius said," → "gave no evidence and only threw insults." The paragraph already opens with "Octavius answered".
-    Rows: the Fronto sentence's own rows.
+**7. 3.2.1, a matter told twice.**
+"Minucius wrote the dialogue after Octavius had died, and missed him without end."
+With 3.1.1 now saying he wrote a dialogue, this says it again.
+Settle: "Minucius wrote it after Octavius had died, and missed him without end."
+Rows: R40.
+
+**8. 3.5.2, a pronoun that lost its person (older).**
+"As lawyers, he and his friends had defended temple-robbers..."
+The man named last is Caecilius ("blind like Caecilius"), so "he" is heard as Caecilius.
+Settle: "As lawyers, Octavius and his friends had defended temple-robbers and even men who killed their fathers, yet thought Christians should not be heard at all."
+Rows: R51, R52 (credit still carried from "Octavius answered").
+
+Eight stumbles. Nothing else stopped the ear: each part stands alone, and the order holds.

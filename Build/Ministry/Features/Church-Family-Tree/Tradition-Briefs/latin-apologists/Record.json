@@ -45,7 +45,8 @@
     "ai-skeptic": 87224,
     "last-check": 118904,
     "outside-check": 132030,
-    "author": 459670
+    "author": 459670,
+    "listen-outside-round": 102984
   },
   "reported": {
     "research": 348566,
@@ -68,7 +69,8 @@
     "ai-skeptic": 87224,
     "last-check": 118904,
     "outside-check": 132030,
-    "author": 459670
+    "author": 459670,
+    "listen-outside-round": 102984
   },
   "settled": [
     "outside"
