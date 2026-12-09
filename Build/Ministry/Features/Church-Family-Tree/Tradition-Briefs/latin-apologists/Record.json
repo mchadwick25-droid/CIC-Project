@@ -48,7 +48,8 @@
     "author": 538289,
     "listen-outside-round": 102984,
     "last-check-outside-round": 108817,
-    "card": 358335
+    "card": 358335,
+    "card-check": 303025
   },
   "reported": {
     "research": 348566,
@@ -74,7 +75,8 @@
     "author": 78619,
     "listen-outside-round": 102984,
     "last-check-outside-round": 108817,
-    "card": 358335
+    "card": 358335,
+    "card-check": 303025
   },
   "settled": [
     "outside"

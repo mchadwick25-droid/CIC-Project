@@ -8814,3 +8814,11 @@ An Opus hand applies each choice, then `tally.py settled` is run for each brief.
 ## 2026-12-09 — The Thundering Legion: where the story lives
 
 **Mark:** "Waiting list (Recommended)". The story stays off the Greek apologists card and joins the batch's waiting list for a later entry.
+
+## 2026-12-09 — Latin apologists card: the map years
+
+**Mark:** on the card's start, end and Arnobius's people year (197, 320 and 295; none held): "200, 317, Arnobius 300 (Recommended)". Applied at release with the card-check fixes.
+
+## 2026-12-09 — Latin apologists card: the Gelasian list
+
+**Mark:** on how the card words the Gelasian list (the held list ends by condemning the listed books and their authors under anathema, Mansi 17328-17376, against the research row "not to be received is not condemnation"): "Say it condemns (Recommended)". The card says the list ends by declaring such books condemned with their authors; who made it and when stays disputed. The brief text does not mention the list, so it does not change. The research row's wording is corrected in the build record.
