@@ -8760,3 +8760,9 @@ The batch is four traditions of one kind: the Greek apologists of the second cen
 **Mark:** on which approved briefs are the models: "Syriac, Households, Antioch (Recommended)".
 
 Copied to `Engine/models/tradition/`, each with its brief, `Plan.md` and `Evidence.md` (`steps/batch.md`): Syriac Christianity of Edessa and Nisibis and the Scattered Households, which Mark named the best and which are the engine's replay standards; the Antiochene church of the third century as the thin record.
+
+## 2026-12-09 — Tertullian's voice: four seats hear the writers' story
+
+**Mark:** on the full check's MARK, with bar 26 heard by four seats (reassessing, scholar, skeptic, teacher): "A: Mend toward the churches (Recommended)".
+
+The author mends Parts 2 and 3 of `Tradition-Briefs/tertullian-s-voice/` to put the churches forward, within three parts, along with the 6 source and 12 claims findings. The recheck follows.

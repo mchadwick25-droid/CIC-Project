@@ -459,6 +459,10 @@ What later witnesses carried on and used, heaviest first.
 | "On Monogamy says the children of believers are holy", from Jerome's Letter 85 | Jerome names On Monogamy; the editor finds the passage in To His Wife | R131 |
 | "Tertullian taught that wicked souls become demons" as his own written words | Augustine and Isidore report it of him and name no work for it; keep it in their voice | R123, R146 |
 | "Jerome called him a heretic and would not read him" | Jerome praises his learning and style, sends readers to his books, and condemns his heresy | R126, R129, R141, R97 |
+| "A brother stole the second version before it was finished" | He lost it before it had gone out in copies ("nondum exemplariis suffectam"): a man then a brother, later an apostate, copied parts of it full of mistakes and put them out; Kroymann 14520-14523 | R42 |
+| The rule of faith as only "one God, who made the world" | That is its opening; Prescription 13 goes on to the Word, his Son, born of the Virgin Mary as Jesus Christ, crucified, risen, at the Father's right hand, the Spirit sent, his coming in glory (`anf03_tertullian.xml` 20642-20662) | R36 |
+| "The Son of God was crucified, and he was not ashamed", or any wording that makes the Son the one not ashamed | Tertullian: "I am not ashamed because men must needs be ashamed of it" | R49 |
+| The bishop's edict told as a break with Tertullian's own teaching, or Tertullian as always holding adultery unforgivable | On Repentance names no sin left out of the one second repentance; On Modesty 1 owns that he once shared the bishop's side, "an error which I have ceased to hold" (`anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 7207-7218) | R60, R79 |
 
 ## Not for the brief
 
