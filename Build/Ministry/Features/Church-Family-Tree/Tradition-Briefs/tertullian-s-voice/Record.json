@@ -48,7 +48,8 @@
     "card": 353339,
     "card-check": 275968,
     "batch-recheck": 134278,
-    "release-apply": 126245
+    "release-apply": 126245,
+    "release-census": 52944
   },
   "reported": {
     "research": 310552,
@@ -78,7 +79,8 @@
     "card": 353339,
     "card-check": 275968,
     "batch-recheck": 134278,
-    "release-apply": 126245
+    "release-apply": 126245,
+    "release-census": 52944
   },
   "settled": [
     "brief"

@@ -50,7 +50,8 @@
     "card-check": 267406,
     "batch-seat": 112424,
     "batch-recheck": 111709,
-    "release-apply": 135209
+    "release-apply": 135209,
+    "release-census": 52943
   },
   "reported": {
     "research": 352678,
@@ -82,6 +83,7 @@
     "card-check": 267406,
     "batch-seat": 112424,
     "batch-recheck": 111709,
-    "release-apply": 135209
+    "release-apply": 135209,
+    "release-census": 52943
   }
 }

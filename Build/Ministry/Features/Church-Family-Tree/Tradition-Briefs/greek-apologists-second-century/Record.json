@@ -48,7 +48,8 @@
     "last-check-outside-round": 135753,
     "card": 367611,
     "card-check": 290840,
-    "release-apply": 136526
+    "release-apply": 136526,
+    "release-census": 52944
   },
   "reported": {
     "research": 408107,
@@ -74,7 +75,8 @@
     "last-check-outside-round": 135753,
     "card": 367611,
     "card-check": 290840,
-    "release-apply": 136526
+    "release-apply": 136526,
+    "release-census": 52944
   },
   "settled": [
     "outside",

@@ -49,7 +49,9 @@
     "listen-outside-round": 102984,
     "last-check-outside-round": 108817,
     "card": 358335,
-    "card-check": 303025
+    "card-check": 303025,
+    "release-apply": 148289,
+    "story-rewrite": 190679
   },
   "reported": {
     "research": 348566,
@@ -76,7 +78,9 @@
     "listen-outside-round": 102984,
     "last-check-outside-round": 108817,
     "card": 358335,
-    "card-check": 303025
+    "card-check": 303025,
+    "release-apply": 148289,
+    "story-rewrite": 190679
   },
   "settled": [
     "outside"
