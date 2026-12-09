@@ -197,6 +197,38 @@ Mark chose the checker's words for Outside-Check rows 12 and 24; the note on row
 | 3 | 8 | 1 | "…to those who had done that public mourning…" | "…to those who had done that mourning…" (length) | part length | R79 |
 | 3 | 9 | 1 | "He agreed that the church had power…" | "He agreed the church had power…" (length) | part length | R80 |
 
+## Changed after the listen (outside round)
+
+Listen.md's 18 fixes, applied with the fewest words on the same rows; trims keep each part within its length. "Shifts" (Part 3 ¶4) is left as Mark chose it.
+
+| Part | Paragraph | Sentence | Before | After | What it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 2 | 1 | "Christians too had once laughed at the faith, he told the pagans; they are made, not born." | "He told the pagans that Christians too had once laughed at the faith; Christians are made, not born." | listen 1 | R6 |
+| 1 | 2 | 3-4 | "As he set out their calling, they touched…, though other Christians did not always agree with him." | "In the life he set out for them, they touched…" "Other Christians did not always agree with him." | listen 2 | R21, R16, R18, R27, R78 |
+| 1 | 3 | 2 | "Jerome, writing nearly two centuries later…" | "Jerome, a Christian scholar writing nearly two centuries later…" | listen 3 | R86, R93 |
+| 1 | 4 | 2 | "…and they prayed for the emperors…" | "…and in those prayers they remembered the emperors…" | listen 4 | R10, R7 |
+| 1 | 6 | 1 | (end of the gifts paragraph) "New believers were washed in water, and… little fishes, born in water, following…" | own paragraph: "New believers were baptized in water, and… little fishes, born there, following…" | listen 5 | R62 |
+| 1 | 7 | 1 | "He told the pagans that Christians lived beside them, using…" | "Christians lived beside the pagans, he told them, using…" (a phrase no longer repeated after listen 1) | check_brief phrase used again | R116 |
+| 1 | 8 | 3 | "To the courts that killed them he answered that their injustice proved the Christians innocent." | "The courts that killed them, he answered, proved the Christians innocent by their injustice." | listen 6 | R16 |
+| 1 | 9 | 2-3 | "…read him every day, as Jerome was told, and would ask for his books with the words, give me the master." | "…read him every day, as Jerome was told." "Cyprian would ask for Tertullian's books with the words, give me the master." | listen 7 | R87 |
+| 1 | 10 | 1-2 | "…dwindling little by little." "…crossed over to the church he belonged to." "They handed it their building." | "…dwindling." "…crossed over to the church he belonged to and handed over their building." | listen 8; length | R105 |
+| 2 | 2 | 1 | "…the other mild, gentle and only good." | "…the other mild and only good." (length) | part length | R44 |
+| 2 | 3 | 1 | "…what heretics, as he called those who broke from the church's faith, had to do with Christians." | "…what heretics, as he called those who broke from the church, had to do with Christians." The bridge sentence was too long for the part, so the listen's shorter fix is used. | listen 9 | R35 |
+| 2 | 4 | 1 | "…who held the legal right to the Scriptures." | "…who had legal right to the Scriptures." (length) | part length | R37 |
+| 2 | 4 | 3 | "…and their own letters were read aloud." | "…and the letters the apostles wrote were read aloud." | listen 10 | R39 |
+| 2 | 6 | 1 | "…one church, the first the apostles left." | "…one church, the first, which came from the apostles." | listen 11 | R38 |
+| 2 | 6 | 3 | "And he set out the short summary of the faith that, he said, they held in common, naming…" | "He set out the short summary of the faith they held in common, he said, naming…" (length) | part length | R36, R38 |
+| 2 | 7 | 1 | "…by what right he was cutting down their wood, and Valentinus by whose leave he was turning their streams aside." | "…by what right he cut down their wood, and Valentinus by whose leave he turned their streams aside." (length) | part length | R40 |
+| 2 | 8 | 1 | "Their faith held that Christ had real flesh." | "That faith held that Christ had real flesh." | listen 12 | R49 |
+| 2 | 9 | 2 | "He answered that he and his side, better taught by the Holy Spirit, believed…" | "Tertullian answered that he and those with him, better taught, he said, by the Holy Spirit, believed…" | listen 13 | R55, R54 |
+| 3 | 1 | 1-2 | "…a gift of money, and in a camp the men came up to take it…" "One came up bareheaded, the useless crown in his hand, and answered: I am a Christian." | "…a gift, and in a camp the men came up for it…" "One stood bareheaded, the useless crown in his hand, and when asked why, answered: I am a Christian." (The Chaplet 1, `anf03_tertullian.xml` 7701-7704) | listen 14; length | R26 |
+| 3 | 3 | 2-3 | "…said that the Spirit…; and Tertullian's circle took their words as the Spirit's own." "…and now it was growing to maturity." | "…said the Spirit…, and Tertullian's circle held their words to be the Spirit's own." "…and now that rule was growing to maturity." | listen 15; length | R83, R72, R80 |
+| 3 | 5 | 1 | "…one marriage in a lifetime." | "…one marriage only." (length) | part length | R77, R78 |
+| 3 | 6 | 1 | "Tertullian taught that in the churches a Christian…" | "Tertullian taught that a Christian…" (length) | part length | R60 |
+| 3 | 7 | 2 | "Jerome, long after, blamed…" | "Jerome, a scholar writing long after, blamed…" | listen 16 (worded to avoid repeating Part 1's phrase) | R88 |
+| 3 | 8 | 1 | "…to those who had done that mourning…" | "…to those who had done that public penance…" (the listen's "that penance in sackcloth and ashes" repeated the sentence before word for word, so "public penance" points back to "confessed in public") | listen 17 | R79, R61 |
+| 3 | 9 | 2 | "Yet, as he believed, the Spirit had said…" | "Yet he believed the Spirit had said…" | listen 18 | R80, R79 |
+
 ## The outside review
 
 Each point of the review, and each finding the recheck left open.
