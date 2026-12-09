@@ -43,7 +43,8 @@
     "recheck": 218186,
     "ai-skeptic": 84908,
     "last-check": 157642,
-    "listen-outside-round": 120111
+    "listen-outside-round": 120111,
+    "last-check-outside-round": 137757
   },
   "reported": {
     "research": 310552,
@@ -68,7 +69,8 @@
     "recheck": 218186,
     "ai-skeptic": 84908,
     "last-check": 157642,
-    "listen-outside-round": 120111
+    "listen-outside-round": 120111,
+    "last-check-outside-round": 137757
   },
   "settled": [
     "brief"
