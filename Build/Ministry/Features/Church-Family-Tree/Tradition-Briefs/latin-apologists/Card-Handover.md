@@ -16,7 +16,7 @@ Three sections are printed on the visitor's notes page exactly as written (`chec
 - Whose book On the Deaths of the Persecutors is (R110, R111).
 - Lactantius faults Cyprian's answer to Demetrianus, and cites the Octavius (R105, R109).
 - Commodian's acrostic and his other rebukes: the synagogue, war, a false peace and schism, worldly shepherds (R67, R69, R70, R72, R73, R145, R146).
-- Further lines left out by weight: R7, R17, R21, R22, R31, R32, R36, R77, R78, R79, R85, R90, R137, R138, R139, R141, R149, R157.
+- Further lines left out by weight: R7, R17, R21, R22, R31, R32, R36, R78, R85, R90, R137, R138, R139, R141, R149, R157.
 
 ## Told elsewhere
 
@@ -30,6 +30,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Saturninus, first to use the sword at Carthage | R33 | scillitan-martyrs | yes |
 | Lactantius's own life and work: Constantine, Crispus, the Sibyl, Nicomedia's philosopher and governor | R95, R103, R106, R118, R119, R155, R161 | lactantius | yes |
 | Jerome and Augustine on these writers | R123, R124, R125, R126, R160 | jerome, augustine-of-hippo | yes |
+| Cyprian's charge against the persecutors: homes, goods, chains, sword, beasts and fire; Demetrianus who came to argue; the barns shut | R77, R79, R149 | cyprian-of-carthage | yes |
 | Eusebius's Greek quotations of the Apology | R127, R133, R156, R157, R158, R159 | eusebius-of-caesarea | yes |
 | Arguments on the gods; the word "persons" | R82, R83, R92, R93, R94, R96, R128 | the teaching segment | no: waiting list |
 | The morning Nicomedia's church came down; the edict torn down; Donatus's tortures | R110, R111, R112, R154 | story: The Morning the Church at Nicomedia Came Down | no: waiting list |
@@ -55,7 +56,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | S10 Arnobius, Against the Nations | Africa, almost three hundred years after the Christians began, by his count | A teacher of public speaking who had worshipped idols | His oiled stones, the converts, the persecution, the prayers | `anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml` 39466-55045 |
 | S11 Lactantius, Divine Institutes | Nicomedia and after, during the persecution | A teacher of public speaking at Nicomedia | The fall of the church, the earlier defenders, the lapsed, religion defended by dying | `anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 538-7138 |
 | S12 On the Deaths of the Persecutors | After the persecution; the book names no author | A Christian writer at or near Nicomedia | Only the year and the fall of Nicomedia's church | `anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 9967-10797 |
-| S13 Jerome, Lives of Illustrious Men | Late fourth century, long after | A later writer | Tertullian's reigns, Arnobius's town and calling, Commodian's turning (Gennadius) | `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40488-41060 |
+| S13 Jerome, Lives of Illustrious Men | Late fourth century, long after | A later writer | Tertullian's reigns, Arnobius's town and calling | `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40488-41060 |
 
 ## Qualifications and disputes the brief left out
 

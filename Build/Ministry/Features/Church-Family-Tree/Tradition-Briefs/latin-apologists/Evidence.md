@@ -20,7 +20,7 @@ One line for each sentence of the brief, in order.
 | 1 | 5 | 3 | Now he counted about three hundred years | R86 | `anf06_…arnobius.xml` 39891-39896 | Africa, Arnobius's time | Arnobius, his own count (Dates table) |
 | 1 | 5 | 4 | Lawyers and doctors were coming over | R89 | `anf06_…arnobius.xml` 42036-42041 | Africa, Arnobius's time | Arnobius |
 | 1 | 5 | 5 | In meeting places that were being torn down | R91, R87 | `anf06_…arnobius.xml` 48676-48684, 40172-40175 | Africa, Arnobius's time | No |
-| 1 | 6 | 1 | Commodian, a poet whose home and time | R65, R73, R120 | `anf04_…origen1-2.xml` 19637-19641, 21262-21264; `npnf203_…rufinus.xml` 42426-42439 | Place and time unknown, said plainly | Commodian, of himself |
+| 1 | 6 | 1 | Commodian, a poet whose home and time | R65, R73 | `anf04_…origen1-2.xml` 19637-19641, 21262-21264 | Place and time unknown, said plainly | Commodian, of himself |
 | 1 | 6 | 2 | He told Christian wives who dressed like society | R68 | `anf04_…origen1-2.xml` 20826-20849 | Place and time unknown | Commodian |
 | 1 | 6 | 3 | Alms paid from loans at twenty-four per cent | R144 | `anf04_…origen1-2.xml` 20986-20991 | Place and time unknown | Commodian |
 | 1 | 6 | 4 | When a poor sister lay sick | R71 | `anf04_…origen1-2.xml` 21081-21089 | Place and time unknown | Commodian (carried) |
@@ -33,7 +33,7 @@ One line for each sentence of the brief, in order.
 | 1 | 8 | 2 | The just, he held, feed the poor | R108 | `anf07_…liturgies.xml` 5698-5706 | Lactantius's time | Lactantius |
 | 1 | 8 | 3 | In the same book he wrote | R107 | `anf07_…liturgies.xml` 5158; Latin `lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt` 26240-26242 | Lactantius's time | Lactantius, speaker of the quote |
 | 2 | 1 | 1 | If the Tiber flooded or the Nile failed | R23 | `anf03_tertullian.xml` 3995-4003 | Carthage, the time of the Apology | Carried into sentence 2 |
-| 2 | 1 | 2 | Tertullian of Carthage, in Roman Africa | R23, R1, R114 | `anf03_tertullian.xml` 3995-4003, 1448-1453; `npnf203_…rufinus.xml` 40494-40499 | Carthage, around 200 | Tertullian, the witness of this part |
+| 2 | 1 | 2 | Tertullian set down that cry at Carthage | R23, R1, R114 | `anf03_tertullian.xml` 3995-4003, 1448-1453; `npnf203_…rufinus.xml` 40494-40499 | Carthage, around 200 | Tertullian, the witness of this part |
 | 2 | 2 | 1 | In court, he said, Christians alone | R3 | `anf03_tertullian.xml` 1548-1552 | Carthage, the time of the Apology | Tertullian |
 | 2 | 2 | 2 | Torture was used on others | R6 | `anf03_tertullian.xml` 1956-1958 | Carthage, the time of the Apology | Carried |
 | 2 | 3 | 1 | Rumor said they killed an infant | R5 | `anf03_tertullian.xml` 1946-1948 | Carthage, the time of the Apology | The charge kept as rumor, in the Christians' report (Do not say) |
