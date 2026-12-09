@@ -23,7 +23,7 @@ One line for each sentence of the brief, in order.
 | 1 | 7 | 2 | Yet he held that serving idols was | R21, R23 | R21: S4, `anf03_tertullian.xml` 4980-4982; R23: S5, `anf03_tertullian.xml` 6548-6550; `anf03_tertullian.xml` 6545-6552 | No place or year; catechumens and the baptized | his teaching (Do not say: both sides kept) |
 | 1 | 8 | 1 | To Roman governors, who sat as judges | R1, R3 | R1: S1, `anf03_tertullian.xml` 1448-1450; R3: S1, `anf03_tertullian.xml` 1463-1465 | The courts of Roman governors, his own day | no (Do not say: to the rulers who judge) |
 | 1 | 8 | 2 | In an open letter to Scapula, a governor | R32 | R32: S7, `anf03_tertullian.xml` 8898-8899 | Carthage, under this governor | no |
-| 1 | 8 | 3 | The courts that killed them, he answered | R16 | R16: S1, `anf03_tertullian.xml` 4653-4654 | The governors' courts, his own day | in his voice |
+| 1 | 8 | 3 | The courts that killed them, he answered | R16 | R16: S1, `anf03_tertullian.xml` 4653-4654 ("good presidents") | The governors' courts, his own day | in his voice, to the governors |
 | 1 | 8 | 4 | "We grow more each time you mow | R18 | R18: S1, `anf03_tertullian.xml` 4660-4661; Latin `tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt` 30954-30955 | The same | quote (Do not say: "the blood of Christians is seed") |
 | 1 | 9 | 1 | His defense of them, the book called | R99, R104, R100 | R99: S35, `npnf201_eusebius-church-history-life-of-constantine.xml` 10272-10304; R104: S36, `lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt` 23225-23226; R100: S35, `npnf201_eusebius-church-history-life-of-constantine.xml` 13840-13842 | Caesarea in Palestine, early 300s | Eusebius: a later writer, for what he did with the text |
 | 1 | 9 | 2 | At Carthage a generation after him | R87 | R87: S32, `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40500-40505; Latin `jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt` 55618-55625; Jerome, Lives 67, `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40815-40820 (bishop of Carthage) | Carthage, a generation later; told to Jerome | Jerome credited in the sentence, as he was told it; the chain through Paul of Concordia and Cyprian's secretary goes to the notes |
@@ -77,7 +77,7 @@ One line for each sentence of the brief, in order.
 | 3 | 7 | 1 | He wrote that his circle parted from | R54 | R54: S16, `anf03_tertullian.xml` 51069-51076 | His own side; no city named | his words (Do not say: what the withdrawal was is not said) |
 | 3 | 7 | 2 | Jerome, a scholar writing long after | R88 | R88: S32, `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40506-40509; Latin `jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt` 55626-55630 ("clericorum Romanae ecclesiae") | Jerome's reason, some 170 years on | Jerome: the sources differ, and he wrote long after (Contested) |
 | 3 | 7 | 3 | Augustine of Hippo gave no such reason | R106 | R106: S37, `augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt` 2868-2873 | Augustine's judgment, two centuries on | Augustine: the sources differ |
-| 3 | 8 | 1 | A bishop he does not name, whom he mocked | R79, R61 | R61: S18, `anf03_tertullian.xml` 56571-56575; R79: S29, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 7179-7218; Latin `tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt` 12497-12500 | A bishop he does not name; the edict read in church | his mockery, in his voice (Do not say: the bishop unnamed; source check F4) |
+| 3 | 8 | 1 | A bishop he does not name, whom he mocked | R79, R61 | R61: S18, `anf03_tertullian.xml` 56571-56575; On Modesty 13, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 8298-8306 (the penitent brought into the church in sackcloth and ashes); R79: S29, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 7179-7218; Latin `tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt` 12497-12500 | A bishop he does not name; the edict read in church | his mockery, in his voice (Do not say: the bishop unnamed; source check F4) |
 | 3 | 8 | 2 | Tertullian admitted that he had once stood | R79 | R79: S29, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 7207-7218 | On Modesty 1, after his turn | his own admission (source check F4) |
 | 3 | 9 | 1 | He agreed the church had power | R80 | R80: S29, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 9468-9473 | His own day | in his voice |
 | 3 | 9 | 2 | Yet he believed the Spirit had said | R80, R79 | R80: S29, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 9455-9473; R79: S29, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 7179-7189 | The same | his belief, credited; "such sins": the adultery and fornication of the edict |
@@ -228,6 +228,16 @@ Listen.md's 18 fixes, applied with the fewest words on the same rows; trims keep
 | 3 | 7 | 2 | "Jerome, long after, blamed…" | "Jerome, a scholar writing long after, blamed…" | listen 16 (worded to avoid repeating Part 1's phrase) | R88 |
 | 3 | 8 | 1 | "…to those who had done that mourning…" | "…to those who had done that public penance…" (the listen's "that penance in sackcloth and ashes" repeated the sentence before word for word, so "public penance" points back to "confessed in public") | listen 17 | R79, R61 |
 | 3 | 9 | 2 | "Yet, as he believed, the Spirit had said…" | "Yet he believed the Spirit had said…" | listen 18 | R80, R79 |
+
+## Changed after the last check (outside round)
+
+| Part | Paragraph | Sentence | Before | After | What it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 7 | 1 | "…and that they sailed with them…" | "…and they sailed with them…" | last check, break 1 | R116 |
+| 1 | 8 | 3 | "The courts that killed them, he answered, proved…" | "The courts that killed them, he answered the governors, proved…" (the Apology's "good presidents") | last check note | R16 |
+| 1 | 10 | 2 | "…crossed over to the church he belonged to…" | "…crossed into the church he belonged to…" | last check, break 2 | R105 |
+| 2 | 9 | 2 | "…better taught, he said, by the Holy Spirit…" | "…better taught by the Holy Spirit…" | last check, break 3 | R55, R54 |
+| 3 | 8 | 1 | (evidence only) | On Modesty 13, `anf04_…` 8298-8306, added to the row for "that public penance" | last check note | R79, R61 |
 
 ## The outside review
 
