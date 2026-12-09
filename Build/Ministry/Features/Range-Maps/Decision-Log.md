@@ -38,3 +38,7 @@ Correction to entry 14, 2026-12-09: its example was wrong. The work Eusebius quo
 ## 2026-12-09 — The Odes of Solomon
 
 15. **The Odes of Solomon stay out of pahc.** Mark ruled (a). Their place and date are disputed, and no network church inside the window is shown to have held them. They belong to the Syriac world, which already carries them (`records/syr/source/syr.source.odes-of-solomon.md`; `cic/corpus-map/syriac-edessa-nisibis.yaml`). C7 stands as cleared.
+
+## 2026-12-09 — The conversation test's question set
+
+16. **Fourteen questions, two per cluster.** Mark ruled (a). Real visitor questions are used where the Question Repository marks them (`s: REAL`); the rest are the Repository's own wordings, chosen from the sub-questions where the map shows the widest range, since narrowing shows most there. Each question is answered twice, with today's context and with the map, and Mark reads the fourteen pairs blind.
