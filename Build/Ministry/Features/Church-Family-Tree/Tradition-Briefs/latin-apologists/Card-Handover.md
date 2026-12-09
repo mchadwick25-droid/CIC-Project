@@ -6,7 +6,7 @@ Three sections are printed on the visitor's notes page exactly as written (`chec
 
 ## Sent to the card by the plan
 
-- Soldiering, where the record speaks both ways (R24, R153, R162, R163).
+- Soldiering, where the record speaks both ways: the brief tells Tertullian's two sayings (R24, R162); Lactantius's just man who may not go to war, and Maximilian at Theveste, stay on the card (R153, R163).
 - Arnobius's date and the dreams Jerome's Chronicle tells (R117, R122).
 - Tiberius and the senate; Marcus Aurelius and the rain in Germany, as Tertullian tells them and Eusebius repeats (R132, R134, R159).
 - Tacitus on Nero (R135); Nero the first persecutor in Tertullian's telling (R133).
@@ -16,7 +16,7 @@ Three sections are printed on the visitor's notes page exactly as written (`chec
 - Whose book On the Deaths of the Persecutors is (R110, R111).
 - Lactantius faults Cyprian's answer to Demetrianus, and cites the Octavius (R105, R109).
 - Commodian's acrostic and his other rebukes: the synagogue, war, a false peace and schism, worldly shepherds (R67, R69, R70, R72, R73, R145, R146).
-- Further lines left out by weight: R7, R17, R26, R21, R22, R31, R32, R36, R78, R90, R137, R138, R139, R141, R149, R157.
+- Further lines left out by weight: R7, R9, R17, R26, R21, R22, R31, R32, R36, R78, R90, R137, R138, R139, R141, R149, R157.
 
 ## Told elsewhere
 
@@ -47,15 +47,15 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 
 | Work and author, with its source id | Where and when it was written | Whose voice | What the brief takes from it | File and lines |
 |---|---|---|---|---|
-| S1 Tertullian, Apology | Carthage, around 200; the work gives no year | A Christian of Carthage pleading for the Christians | The plea to be heard, the charges and the courts, prayer for the emperor, the meeting and its gifts, the crowds, growth | `anf03_tertullian.xml` 1434-4678 |
+| S1 Tertullian, Apology | Carthage, around 200; the work gives no year | A Christian of Carthage pleading for the Christians | The plea to be heard, the charges and the courts, prayer for the emperor, the meeting and its gifts, the crowds, growth; Christians serving as soldiers (ch. 42); "the blood of Christians is seed" (ch. 50) | `anf03_tertullian.xml` 1434-4678; ch. 42 at 4114-4125; ch. 50 at 4654-4661 |
 | S2 Tertullian, To the Nations | Carthage; no year | The same writer | Growth, and the name "third race" | `anf03_tertullian.xml` 8965-12507 |
-| S3 Tertullian, To Scapula | Carthage, under the governor Scapula | The same writer | Love of enemies, the right to worship freely, "spare Carthage" | `anf03_tertullian.xml` 8640-8915 |
+| S3 Tertullian, To Scapula | Carthage, under the governor Scapula | The same writer | Love of enemies; the right to worship freely, "no part of religion to force religion" (ch. 2); "spare Carthage" | `anf03_tertullian.xml` 8640-8915; ch. 2 at 8684-8688 |
 | S4 Tertullian, The Soul's Testimony | Carthage; no year | The same writer | The untaught soul that calls on God | `anf03_tertullian.xml` 14722-15120 |
-| S5 Minucius Felix, Octavius | Rome and Ostia, after Octavius died; no year | A Roman lawyer who became a Christian | The day at Ostia, whole | `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 17185-19528 |
+| S5 Minucius Felix, Octavius | Rome and Ostia, after Octavius died; no year | A Roman lawyer who became a Christian | The day at Ostia, whole, as his dialogue tells it; "we do not speak great things, but we live them" (ch. 38) | `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 17185-19528; ch. 38 at 19457-19461; Latin `minucius-felix_octavius-lat_halm1867-csel2-tei.txt` 4351-4352 |
 | S6 Commodian, Instructions | Place and date unknown | A convert writing to his own church | His turning, and his rebukes of the rich | `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 19597-21272 |
 | S8 Cyprian, To Demetrianus | Carthage, while Cyprian was bishop | The bishop of Carthage answering an accuser | Blame for disasters, "crime or not", prayer for persecutors, no resistance | `anf05_hippolytus-cyprian-caius-novatian.xml` 45605-46327 |
 | S10 Arnobius, Against the Nations | Africa, almost three hundred years after the Christians began, by his count | A teacher of public speaking who had worshipped idols | His oiled stones, the converts, the persecution, the prayers | `anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml` 39466-55045 |
-| S11 Lactantius, Divine Institutes | Nicomedia and after, during the persecution | A teacher of public speaking at Nicomedia | The fall of the church, the earlier defenders, the lapsed, religion defended by dying | `anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 538-7138 |
+| S11 Lactantius, Divine Institutes | Nicomedia and after, during the persecution | A teacher of public speaking at Nicomedia | The fall of the church, the earlier defenders, the lapsed; religion defended by dying rather than killing (Book V, ch. 20) | `anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 538-7138; V.20 at 5158; Latin `lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt` 26240-26249 |
 | S12 On the Deaths of the Persecutors | After the persecution; the book names no author | A Christian writer at or near Nicomedia | Only the year and the fall of Nicomedia's church | `anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 9967-10797 |
 | S13 Jerome, Lives of Illustrious Men | Late fourth century, long after | A later writer | Tertullian's reigns, Arnobius's town and calling | `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40488-41060 |
 

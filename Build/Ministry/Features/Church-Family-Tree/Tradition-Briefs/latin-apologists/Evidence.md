@@ -7,14 +7,13 @@ One line for each sentence of the brief, in order.
 | 1 | 1 | 1 | Around 200, Tertullian, a Christian of Carthage | R1, R114 | `anf03_tertullian.xml` 1448-1453; `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40494-40499 | Carthage, the time of the Apology; the date from Jerome's reigns (Dates table) | Tertullian: the speaker in the opening scene |
 | 1 | 1 | 2 | His Apology was a defense speech | R104, R1 | `anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 4569-4571; `anf03_tertullian.xml` 1448-1453 | Lactantius names the work "the Apology" | No; the work's own title, with its plain sense (Words to explain: apology) |
 | 1 | 1 | 3 | It asked one thing for the Christians | R2 | `anf03_tertullian.xml` 1463-1465 | Carthage, the time of the Apology | Carried from sentence 1 |
-| 1 | 2 | 1 | Latin-speaking Christians in Africa, at Rome | R2, R85, R40, R102 | `anf03_tertullian.xml` 1463-1465; `anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml` 39498-39500; `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 17195-17204; `anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 4487 | Carthage, Africa, Rome (no date for the Octavius), Nicomedia | No |
+| 1 | 2 | 1 | Their defenders in Africa, at Rome | R2, R85, R40, R102 | `anf03_tertullian.xml` 1463-1465; `anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml` 39498-39500; `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 17195-17204; `anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 4487 | Carthage, Africa, Rome (no date for the Octavius), Nicomedia | No |
 | 1 | 2 | 2 | They harmed no one, they said | R140, R11, R91, R148 | `anf03_tertullian.xml` 4194-4204, 3506-3528; `anf06_…arnobius.xml` 48676-48684; `anf05_hippolytus-cyprian-caius-novatian.xml` 46157-46161 | Carthage and Sicca: more than one place | No: the center, told as their own claim |
 | 1 | 2 | 3 | They shared what they had with the poor | R18, R19, R108, R71, R29, R56, R91 | `anf03_tertullian.xml` 3893-3907, 8665-8672; `anf07_…liturgies.xml` 5698-5706; `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 21081-21089, 19034-19042 | Carthage, Rome, Sicca, Nicomedia | No |
 | 1 | 2 | 4 | They would rather die than deny the name | R6, R25, R89, R30, R107 | `anf03_tertullian.xml` 1956-1958, 4654-4661, 8684-8688; `anf06_…arnobius.xml` 42036-42041; `anf07_…liturgies.xml` 5158 | Carthage, Sicca, Nicomedia | No |
-| 1 | 3 | 1 | Their side survives in books written mostly | R40, R99, R117, R118; Research, Their own weight (lopsided) | `anf07_…liturgies.xml` 4470; `npnf203_…rufinus.xml` 41022-41025, 41033-41038 | The whole record | No: the lopsided record, said once |
-| 1 | 3 | 2 | No woman, slave or ordinary member | Research, Their own weight (lopsided) | Research.md, Their own weight | The whole record | No |
-| 1 | 4 | 1 | Their neighbors charged them with killing | R5, R45, R48 | `anf03_tertullian.xml` 1946-1948; `anf04_…origen1-2.xml` 17583-17589, 17640-17663 | Carthage and Rome | The charge kept as their neighbors', as the Christians report it (Do not say) |
-| 1 | 4 | 2 | In Africa people also blamed them | R76, R84, R23 | `anf05_…novatian.xml` 45668-45671; `anf06_…arnobius.xml` 39492-39498; `anf03_tertullian.xml` 3995-4003 | Carthage and Africa | No |
+| 1 | 3 | 1 | These defenders were educated men | R99, R102, R117, R118; Research, Their own weight (lopsided) | `anf07_…liturgies.xml` 4470, 4487; `npnf203_…rufinus.xml` 41022-41025, 41033-41038 | The whole record: Minucius a court lawyer, Arnobius and Lactantius teachers of rhetoric; three of the six | No: the defenders as people, said once |
+| 1 | 3 | 2 | They wrote chiefly to outsiders, and the women | Research, Their own weight (lopsided) | Research.md, Their own weight: "their congregations are seen only as the writers describe them" | The whole record | No |
+| 1 | 4 | 1 | Their neighbors charged them with secret crimes | R5, R45, R76, R84, R23 | `anf03_tertullian.xml` 1946-1948, 3995-4003; `anf04_…origen1-2.xml` 17583-17589; `anf05_…novatian.xml` 45668-45671; `anf06_…arnobius.xml` 39492-39498 | Carthage, Rome and Africa | The charges kept as their neighbors', as the Christians report them (Do not say) |
 | 1 | 5 | 1 | Jerome, writing long after, says Arnobius | R117 | `npnf203_…rufinus.xml` 41022-41025 | Sicca, as Jerome tells it two generations and more later | Jerome: the place rests on him, writing long after; his contested date left out |
 | 1 | 5 | 2 | Arnobius had once worshipped idols | R88 | `anf06_…arnobius.xml` 40657-40670; Latin `arnobius_adversus-nationes-lat_reifferscheid1875-csel-tei.txt` 1128-1135 | Africa, Arnobius before he believed | Arnobius, his own words |
 | 1 | 5 | 3 | He counted about three hundred years | R86 | `anf06_…arnobius.xml` 39891-39896 | Africa, Arnobius's time | Arnobius, his own count (Dates table) |
@@ -25,12 +24,10 @@ One line for each sentence of the brief, in order.
 | 1 | 6 | 2 | He told Christian wives who dressed like society | R68 | `anf04_…origen1-2.xml` 20826-20849 | Place and time unknown | Commodian |
 | 1 | 6 | 3 | Gifts to the poor from loans at twenty-four | R144 | `anf04_…origen1-2.xml` 20986-20991 | Place and time unknown | Commodian |
 | 1 | 6 | 4 | When a poor sister lay sick | R71 | `anf04_…origen1-2.xml` 21081-21089 | Place and time unknown | Commodian (carried) |
-| 1 | 7 | 1 | In 303, on a feast chosen to end | R102, R110 | `anf07_…liturgies.xml` 4487, 10152-10161 | Nicomedia, 303 (Dates table: fixed); the capital from Words to explain | No: the fall told as an event, with no author given for On the Deaths of the Persecutors (Do not say) |
-| 1 | 7 | 2 | Lactantius, called there to teach | R102 | `anf07_…liturgies.xml` 4487; Latin `lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt` 22773-22777 | Nicomedia, when the persecution began | Lactantius, of himself |
-| 1 | 7 | 3 | Many Christians wavered, he saw | R97, R98 | `anf07_…liturgies.xml` 4442-4446, 4460-4468 | Lactantius's time, during the persecution | Lactantius |
-| 1 | 7 | 4 | Of the earlier defenders, he wrote | R99, R100 | `anf07_…liturgies.xml` 4470-4472 | Lactantius's time, looking back | Lactantius: his praise and blame, credited (Recheck finding 2) |
-| 1 | 7 | 5 | Cyprian, he judged, was the most famous | R101 | `anf07_…liturgies.xml` 4472-4474 | The mockery in Lactantius's own day | Lactantius: his praise, credited |
-| 1 | 7 | 6 | Tertullian had answered accusers, he said | R104 | `anf07_…liturgies.xml` 4569-4571 | Lactantius's time | Lactantius |
+| 1 | 7 | 1 | In 303, on a feast day that a Christian book | R102, R110 | `anf07_…liturgies.xml` 4487, 10152-10161 | Nicomedia, 303 (Dates table: fixed); the capital from Words to explain | The aim credited to the book, which names no author (Do not say) |
+| 1 | 7 | 2 | Lactantius had been called there to teach | R102 | `anf07_…liturgies.xml` 4487; Latin `lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt` 22773-22777 | Nicomedia, when the persecution began | Lactantius, of himself |
+| 1 | 7 | 3 | Many Christians wavered, he wrote | R97, R98 | `anf07_…liturgies.xml` 4442-4446, 4460-4468 | Lactantius's time, during the persecution | Lactantius: the "so" is his own, "on this account" (4446) |
+| 1 | 7 | 4 | He weighed the earlier defenders | R99, R100, R101, R104 | `anf07_…liturgies.xml` 4470-4474, 4569-4571 | Lactantius's time, looking back | Lactantius; the three names are his own list |
 | 1 | 8 | 1 | Those who gave way and sacrificed came back | R152 | `anf07_…liturgies.xml` 4937 | Nicomedia or after, during the persecution | Lactantius, named for his claim |
 | 1 | 8 | 2 | The just, he held, support the poor | R108 | `anf07_…liturgies.xml` 5698-5706 | Lactantius's time | Lactantius |
 | 1 | 8 | 3 | In his Divine Institutes, a handbook | R107, R94 | `anf07_…liturgies.xml` 5158, 569; Latin `lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt` 26240-26249 | Lactantius's time | Lactantius, in the narrator's words: the quote is told by the lactantius brief |
@@ -38,35 +35,34 @@ One line for each sentence of the brief, in order.
 | 2 | 1 | 2 | Tertullian set down that cry at Carthage | R23, R1, R114 | `anf03_tertullian.xml` 3995-4003, 1448-1453; `npnf203_…rufinus.xml` 40494-40499 | Carthage, around 200 | Tertullian, the witness of this part |
 | 2 | 2 | 1 | In court, he said, Christians alone | R3 | `anf03_tertullian.xml` 1548-1552 | Carthage, the time of the Apology | Tertullian |
 | 2 | 2 | 2 | Torture was used on others | R6 | `anf03_tertullian.xml` 1956-1958 | Carthage, the time of the Apology | Carried |
-| 2 | 3 | 1 | Rumor said they killed an infant | R5 | `anf03_tertullian.xml` 1946-1948 | Carthage, the time of the Apology | The charge kept as rumor, in the Christians' report (Do not say) |
-| 2 | 3 | 2 | Since killing was forbidden to them | R9 | `anf03_tertullian.xml` 2112-2113 | Carthage, the time of the Apology | Tertullian |
-| 2 | 3 | 3 | Search your lists of the accused | R140 | `anf03_tertullian.xml` 4194-4204 | Carthage, the courts | Tertullian's challenge, in his voice (Do not say) |
-| 2 | 4 | 1 | They prayed for the emperors to the living God | R11 | `anf03_tertullian.xml` 3506-3528 | Carthage, the time of the Apology | No |
-| 2 | 4 | 2 | They asked for long life, a safe empire | R11 | `anf03_tertullian.xml` 3506-3528 | as above | No; the list is the source's own |
-| 2 | 5 | 1 | They met as one body | R15 | `anf03_tertullian.xml` 3870-3877 | Carthage | No; the source's own three |
-| 2 | 5 | 2 | There they read their Scriptures | R16 | `anf03_tertullian.xml` 3878-3890 | Carthage | No |
-| 2 | 6 | 1 | Once a month each who wished | R18 | `anf03_tertullian.xml` 3893-3899 | Carthage only (Do not say) | No |
-| 2 | 6 | 2 | The gifts fed and buried the poor | R19 | `anf03_tertullian.xml` 3899-3907 | Carthage | No |
-| 2 | 6 | 3 | Tertullian wrote of the pagans | R20 | `anf03_tertullian.xml` 3907-3913; Latin `tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt` 26763 | Carthage | Tertullian, keeping the outsiders' words |
-| 2 | 7 | 1 | They lived among their neighbors | R24 | `anf03_tertullian.xml` 4114-4125 | Carthage | No; the soldiering clause left to the card (Do not say) |
-| 2 | 7 | 2 | The untaught soul of the street | R38, R39 | `anf03_tertullian.xml` 14793-14800, 14815-14818 | Carthage, The Soul's Testimony | Tertullian |
-| 2 | 8 | 1 | They were new, he said, yet they filled | R14, R27 | `anf03_tertullian.xml` 3797-3801, 9003-9007 | Carthage | Tertullian: his own boast, credited (Source F4) |
-| 2 | 8 | 2 | Pagans complained, he wrote, that people | R27, R142 | `anf03_tertullian.xml` 9003-9007, 9657-9704 | Carthage, To the Nations | Tertullian, who reports the complaint and the name (Do not say) |
-| 2 | 8 | 3 | Crowds stoned and burned them | R12 | `anf03_tertullian.xml` 3779-3786 | Carthage | No |
-| 2 | 8 | 4 | One night and a torch or two | R13 | `anf03_tertullian.xml` 3786-3792 | Carthage | Tertullian |
-| 2 | 9 | 1 | To Scapula, the governor of the province | R29 | `anf03_tertullian.xml` 8665-8672 | Carthage, under Scapula | Tertullian (carried) |
-| 2 | 9 | 2 | It is a human right, he said | R30 | `anf03_tertullian.xml` 8684-8688 | Carthage, under Scapula | Tertullian |
-| 2 | 9 | 3 | Spare Carthage, he begged him | R37 | `anf03_tertullian.xml` 8887-8898 | Carthage, under Scapula | Tertullian |
-| 2 | 10 | 1 | The more you cut us down | R25 | `anf03_tertullian.xml` 4654-4661 | Carthage, the end of the Apology | Tertullian |
-| 2 | 11 | 1 | Later Cyprian, bishop of Carthage | R76 | `anf05_…novatian.xml` 45668-45671 | Carthage, Cyprian's time as bishop | Cyprian, a voice of the community |
-| 2 | 11 | 2 | "Being a Christian is either a crime | R80 | `anf05_…novatian.xml` 45970-45973; Latin `cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt` 541-543 | Carthage | Cyprian, speaker of the quote |
-| 2 | 11 | 3 | Day and night, he said, they prayed | R148 | `anf05_…novatian.xml` 46157-46161 | Carthage | Cyprian |
-| 2 | 11 | 4 | Though they were many, none of them | R81 | `anf05_…novatian.xml` 46060-46063 | Carthage | No |
-| 3 | 1 | 1 | On a holiday when Rome's courts closed | R42 | `anf04_…origen1-2.xml` 17235-17250 | Rome and Ostia, the day of the dialogue | No |
+| 2 | 2 | 3 | He challenged the judges to search | R140 | `anf03_tertullian.xml` 4194-4204 | Carthage, the courts | Tertullian's challenge, as the challenge it is (Do not say) |
+| 2 | 3 | 1 | Christians prayed for the emperors, he told them | R11 | `anf03_tertullian.xml` 3506-3528 | Carthage, the time of the Apology | Tertullian: his testimony, credited |
+| 2 | 3 | 2 | They asked for long life, a safe empire | R11 | `anf03_tertullian.xml` 3506-3528 | as above | Carried; the list is the source's own |
+| 2 | 4 | 1 | Their meetings, he wrote, bound them | R15 | `anf03_tertullian.xml` 3870-3877 | Carthage | Tertullian: his testimony, credited; the source's own three |
+| 2 | 4 | 2 | There they read their Scriptures | R16 | `anf03_tertullian.xml` 3878-3890 | Carthage | Carried |
+| 2 | 5 | 1 | Once a month each who wished | R18 | `anf03_tertullian.xml` 3893-3899 | Carthage only (Do not say) | Carried |
+| 2 | 5 | 2 | The gifts fed and buried the poor | R19 | `anf03_tertullian.xml` 3899-3907 | Carthage | Carried |
+| 2 | 5 | 3 | Tertullian wrote of the pagans | R20 | `anf03_tertullian.xml` 3907-3913; Latin `tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt` 26763 | Carthage | Tertullian, keeping the outsiders' words |
+| 2 | 6 | 1 | Christians lived among their neighbors, he wrote | R24 | `anf03_tertullian.xml` 4114-4125 | Carthage | Tertullian: his testimony, credited |
+| 2 | 6 | 2 | In the Apology he said they served | R24, R162 | `anf03_tertullian.xml` 4124-4125, 8251-8253 | Carthage: the Apology, and On the Crown 11 | Tertullian, both his sayings, so the record is told both ways (Do not say) |
+| 2 | 6 | 3 | Even untaught people in the street | R38, R39 | `anf03_tertullian.xml` 14793-14800, 14815-14818 | Carthage, The Soul's Testimony | Tertullian |
+| 2 | 7 | 1 | They were new, he said, yet they filled | R14, R27 | `anf03_tertullian.xml` 3797-3801, 9003-9007 | Carthage | Tertullian: his own boast, credited (Source F4) |
+| 2 | 7 | 2 | Pagans complained, he wrote, that people | R27, R142 | `anf03_tertullian.xml` 9003-9007, 9657-9704 | Carthage, To the Nations | Tertullian, who reports the complaint and the name (Do not say) |
+| 2 | 7 | 3 | Crowds stoned and burned them | R12 | `anf03_tertullian.xml` 3779-3786 | Carthage | No |
+| 2 | 7 | 4 | One night and a torch or two | R13 | `anf03_tertullian.xml` 3786-3792 | Carthage | Tertullian |
+| 2 | 8 | 1 | To Scapula, the governor of the province | R29 | `anf03_tertullian.xml` 8665-8672 | Carthage, under Scapula | Tertullian (carried) |
+| 2 | 8 | 2 | It is a human right, he said | R30 | `anf03_tertullian.xml` 8684-8688 | Carthage, under Scapula: To Scapula 2 | Tertullian |
+| 2 | 8 | 3 | Spare Carthage, he begged him | R37 | `anf03_tertullian.xml` 8887-8898 | Carthage, under Scapula | Tertullian |
+| 2 | 9 | 1 | The more you cut us down | R25 | `anf03_tertullian.xml` 4654-4661 | Carthage, Apology 50, its end | Tertullian |
+| 2 | 10 | 1 | Later Cyprian, bishop of Carthage | R76 | `anf05_…novatian.xml` 45668-45671, 45684-45685 | Carthage, Cyprian's time as bishop; Demetrianus a pagan by Cyprian's own words, "your gods are not worshipped by us" | Cyprian, a voice of the community |
+| 2 | 10 | 2 | "Being a Christian is either a crime | R80 | `anf05_…novatian.xml` 45970-45973; Latin `cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt` 541-543 | Carthage | Cyprian, speaker of the quote |
+| 2 | 10 | 3 | Day and night, he said, they prayed | R148 | `anf05_…novatian.xml` 46157-46161 | Carthage | Cyprian |
+| 2 | 10 | 4 | Though they were many, none of them | R81 | `anf05_…novatian.xml` 46060-46063 | Carthage | No |
+| 3 | 1 | 1 | In a dialogue he wrote, Minucius Felix | R40, R42, R113 | `anf04_…origen1-2.xml` 17195-17204, 17235-17250; `npnf203_…rufinus.xml` 40646-40652 | Rome and Ostia, the day of the dialogue; no date (Do not say) | Minucius: the one witness of this part, and his book named as a dialogue at its start |
 | 3 | 1 | 2 | Caecilius, a pagan, saw an image of Serapis | R43 | `anf04_…origen1-2.xml` 17256-17271 | Ostia | Caecilius, in the scene |
 | 3 | 1 | 3 | As common people did to their gods, he raised | R43 | `anf04_…origen1-2.xml` 17256-17271 | Ostia | Caecilius (carried) |
 | 3 | 1 | 4 | His friend Octavius, a Christian, rebuked | R43 | `anf04_…origen1-2.xml` 17256-17271 | Ostia | Octavius, in the scene |
-| 3 | 2 | 1 | Minucius, a lawyer at Rome, set down | R40, R42, R52 | `anf04_…origen1-2.xml` 17195-17204, 17235-17250, 18836-18842 | Rome, after Octavius's death; no date (Do not say) | Minucius: the one witness of this part, said once |
+| 3 | 2 | 1 | Minucius wrote the dialogue after Octavius | R40 | `anf04_…origen1-2.xml` 17195-17204 | Rome, after Octavius's death; no date (Do not say) | Minucius, of himself |
 | 3 | 2 | 2 | Octavius had come to Rome leaving | R42 | `anf04_…origen1-2.xml` 17235-17250 | Rome | No |
 | 3 | 2 | 3 | When Minucius came out of the dark | R41 | `anf04_…origen1-2.xml` 17213-17221 | Rome, the friends' lifetime | No |
 | 3 | 3 | 1 | They sat down on the stone breakwater | R44 | `anf04_…origen1-2.xml` 17326-17331 | Ostia | No |
@@ -100,7 +96,7 @@ The first three columns are printed on the visitor's notes page as written. Unde
 
 | Quote as it stands in the brief | Whose words, and the work that keeps them | Rendered from | Rows | File and lines of the printed wording | The original, with its file and lines, or "not held" |
 |---|---|---|---|---|---|
-| "Whenever I saw a stone made slick and smeared with olive oil, I fawned on it as if a power lived in it. I spoke to it, and begged favors from a block that felt nothing." | Arnobius of Sicca, Against the Nations I.39 | Latin | R88 | `anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml` 40667-40670 | "si quando conspexeram lubricatum lapidem et ex oliui unguine sordidatum, tamquam inesset uis praesens, adulabar, adfabar et beneficia poscebam nihil sentiente de trunco" `arnobius_adversus-nationes-lat_reifferscheid1875-csel-tei.txt` 1131-1134 |
+| "Whenever I saw a stone made slick and smeared with olive oil, I flattered it as if a power lived in it. I spoke to it, and begged favors from a block that felt nothing." | Arnobius of Sicca, Against the Nations I.39 | Latin | R88 | `anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml` 40667-40670 | "si quando conspexeram lubricatum lapidem et ex oliui unguine sordidatum, tamquam inesset uis praesens, adulabar, adfabar et beneficia poscebam nihil sentiente de trunco" `arnobius_adversus-nationes-lat_reifferscheid1875-csel-tei.txt` 1131-1134 |
 | "Look," they say, "how they love one another," for they themselves hate one another. | Tertullian of Carthage, Apology 39 | Latin (Oehler's scan, read past its slip enira for enim) | R20 | `anf03_tertullian.xml` 3909-3912 | "Vide, inquiunt, ut invicem se diligant; ipsi enira invicem oderunt" `tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt` 26763 |
 | "Being a Christian is either a crime or it is not. If it is a crime, why not kill the one who confesses it?" | Cyprian, bishop of Carthage, To Demetrianus 13 | Latin | R80 | `anf05_hippolytus-cyprian-caius-novatian.xml` 45970-45971 | "christianum esse aut est crimen aut non est. si crimen est, quid non interficis confitentem" `cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt` 541-543 |
 | "So we love one another, which galls you, because we do not know how to hate." | Minucius Felix, Octavius 31, in Octavius's mouth | Latin | R56 | `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 19040-19042 | "sic nos mutuo, quod doletis, amore diligimus, quoniam odisse non nouimus" `minucius-felix_octavius-lat_halm1867-csel2-tei.txt` 3560-3561 |
