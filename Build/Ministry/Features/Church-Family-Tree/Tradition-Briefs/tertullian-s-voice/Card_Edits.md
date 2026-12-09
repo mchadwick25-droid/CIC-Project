@@ -46,6 +46,27 @@ The card is `tertullian-s-voice.card.json`, made from the entry's existing card.
 - Lactantius's lines (R103, R104) and the line on Novatian (R92) left the timeline for Connections; `legacy` still tells both.
 - The Tiber and the lion (R15) left the timeline for Connections; `keyWorks[0]` still tells it.
 - The old two-scenes period is split: the soldier now sits with the Chaplet (R26-R28, R117), the Asian crowd with To Scapula (R31).
+- The first period: Jerome's "Born at Carthage" line and his "first of the Latin writers" line (from the About 393 period) are joined into one line; "Born" is dropped. Eusebius's "well versed in the laws" line moves to his own period, joined with the Greek translation. The old headline "A convert from Carthage" goes. R6, R86, R99.
+- Apology 1: "Argues that to condemn the name of Christian unheard, out of ignorance, is unjust …" becomes "Says the truth asks one thing of earthly rulers: not to be condemned unheard." The hatred of the name goes to Connections. R3.
+- Prescription 38: "Says one rival teacher cut the Scriptures with a knife, Marcion, and another kept them whole but bent their meaning, Valentinus." becomes "Says Marcion used the knife, not the pen, on the Scriptures, while Valentinus kept the whole text but bent its meaning by taking the proper sense from every word." R41.
+- Prescription 36 adds "He calls the church of Rome happy …". R39.
+- On Monogamy 1: "the unspiritual take them again and again" becomes "the Psychics, the merely natural ones, pile them up". R78.
+- Against Praxeas 1, the withdrawal: "was separated from the carnally-minded by its acknowledgment" becomes "later withdrew from the carnally-minded, on its acknowledgment"; its note now says the text names no city. R54.
+- Against Praxeas 1, the bishop: "and gave his peace to the churches of Asia and Phrygia" goes to Connections; "brought in heresy, put the Paraclete to flight" is added. R53.
+- Against Praxeas 2: "three in degree, form and aspect, not in condition, substance or power, yet of one substance" becomes "three in degree, not in condition, yet of one substance, one condition and one power". R55.
+- Against Praxeas 12: "in the sense of person, not of substance" is dropped. R58.
+- Against Praxeas, the Latin words: the reference becomes Kroymann's lines, and the note adds "No old source says he coined them." R55, R57, R58.
+- On Modesty 1: "I remit, to those who have done the repentance" becomes "I forgive, to those who have done penance", and "from one he mocks as the chief priest, the bishop of bishops" is added. R79.
+- Jerome's list of the volumes against the church moves from the On Modesty period to Jerome's own period, joined with the old age line; the "Old age" period goes. R89.
+- Augustine's period: "About 428" becomes "In Augustine's time as bishop", and the basilica line is reworded. R105; the Dates table.
+- Vincent 18, the second line: "changed his belief" is dropped and "too little tenacious of Catholic doctrine" added. R110.
+- The decree: "lists Opuscula Tertulliani among the books not received, beside the History of Eusebius and the works of Lactantius" becomes "lists the little works of Tertullian among the books not received, apocryphal". R113.
+- Every kept line's reference now gives its file and lines.
+- `uncertain`, The governors: "who sat as judges for Rome" becomes "who sat as judges". R1.
+- `uncertain`, Why he turned: "whom he had earlier refuted" moves to the new item "Whom he had refuted", and "; he alone gives that reason" is added after Jerome's reason. R88, R106.
+- `uncertain`, The witnesses: the label "The witnesses." is added.
+- `uncertain`, The quoted Latin: "Kroymann's scan misreads one word of the sentence on the Spirit, which Oehler's print confirms" is dropped, as that quotation is no longer on the card.
+- `sources.about`, Jerome's Lives: the title now names chapters 5, 7, 18, 24, 40, 53 and 70.
 
 ## Moved out of the timeline, to Connections
 

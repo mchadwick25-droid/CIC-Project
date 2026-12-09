@@ -8822,3 +8822,7 @@ An Opus hand applies each choice, then `tally.py settled` is run for each brief.
 ## 2026-12-09 — Latin apologists card: the Gelasian list
 
 **Mark:** on how the card words the Gelasian list (the held list ends by condemning the listed books and their authors under anathema, Mansi 17328-17376, against the research row "not to be received is not condemnation"): "Say it condemns (Recommended)". The card says the list ends by declaring such books condemned with their authors; who made it and when stays disputed. The brief text does not mention the list, so it does not change. The research row's wording is corrected in the build record.
+
+## 2026-12-09 — Era 1 batch 2 (Writers and literature): release
+
+**Mark:** asked whether to release the four briefs (greek-apologists-second-century, latin-apologists, tertullian-s-voice, apocryphal-and-pseudepigraphal-literature): "Approved". Confirmed again in this session: "Approved, release all four". Release runs per `Engine/steps/release.md`; no recording is run, and nothing is promoted to live.

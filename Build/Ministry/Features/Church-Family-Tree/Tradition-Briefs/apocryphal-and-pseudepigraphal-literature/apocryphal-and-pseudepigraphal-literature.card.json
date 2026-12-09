@@ -143,7 +143,7 @@
    "lines": [
     {
      "when": "date unknown",
-     "text": "A book under James's name tells of Joachim, a rich man whose offering is turned back because he has made no seed in Israel. It tells of an angel's promise to his wife, Anna, that she will conceive, and of the birth of their daughter, Mary.",
+     "text": "A book under James's name tells of Joachim, a rich man who is told he may not bring his offering first because he has made no seed in Israel. It tells of an angel's promise to his wife, Anna, that she will conceive, and of the birth of their daughter, Mary.",
      "reference": "Book of James 1-5, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 36611-36628, 36648, 36694-36697, 36729-36736",
      "note": "The English is printed from one late manuscript. Many other forms of the book exist (lines 36602-36603)."
     },
@@ -377,7 +377,7 @@
     },
     {
      "when": "date unknown",
-     "text": "A prologue to the Gospel of Nicodemus says its writer is Ananias of the governor's guard, who found these memorials in Hebrew and, by God's favor, translated them into Greek.",
+     "text": "A prologue to the Gospel of Nicodemus is in the voice of Ananias of the governor's guard, who says he found these memorials in Hebrew and, by God's favor, translated them into Greek.",
      "reference": "Gospel of Nicodemus, prologue, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 41528-41537",
      "note": "The book's own claim. The prologue belongs to the first Greek form of the Acts of Pilate; the Latin forms differ."
     },
@@ -743,9 +743,9 @@
     },
     {
      "when": "date unknown",
-     "text": "He borrows the gospel from those who had used it from the first, and reads it through. Most of it, he finds, agrees with the Savior's true teaching, but some things have been added, and he sets them out for the church.",
+     "text": "He borrows the gospel from the successors of those who first used it, and reads it through. Most of it, he finds, agrees with the Savior's true teaching, but some things have been added, and he sets them out for the church.",
      "reference": "Serapion, in Eusebius, Church History VI.12.6, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 2621-2627; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33741-33743, 33812-33815",
-     "note": "He calls those who first used it Docetae and says no more of what they held. Eusebius does not copy the list of additions."
+     "note": "He gives these people the name Docetae and says no more of what they held. Eusebius does not copy the list of additions."
     },
     {
      "when": "date unknown",
@@ -896,7 +896,7 @@
     },
     {
      "when": "date unknown",
-     "text": "Eusebius keeps in a Syriac copy a letter under Jesus' name to Abgar, ruler of Edessa: blessed is he that has believed in me without seeing me, and when I have been taken up I will send one of my disciples to heal your disease.",
+     "text": "A Syriac copy of Eusebius's Church History keeps a letter under Jesus' name to Abgar, ruler of Edessa: blessed is he that has believed in me without seeing me, and when I have been taken up I will send one of my disciples to heal your disease.",
      "reference": "Eusebius, Church History I.13, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 61114-61128",
      "note": "The letter is under Jesus' name, and Eusebius keeps it as copied from Edessa's records."
     }
@@ -1106,10 +1106,10 @@
   }
  ],
  "uncertain": [
-  "Who wrote the books. They name their own writers: James, Thomas, Peter, Ananias, Clement and others. These names are the books' claims, and no old source held shows that those people wrote them.",
+  "Who wrote the books. They name their own writers: James, Thomas, Peter, Clement and others. These names are the books' claims, and no old source held shows that those people wrote them.",
   "When the books were written. No old source held dates most of them. A gospel under Peter's name was read at Rhossus about 200, Clement of Alexandria quoted Peter's vision about 200, and Tertullian knew the Acts of Paul and Thecla by about 200. For the rest, the old sources give no year, and the dates in modern editions are the editors' reckoning.",
   "What the words mean. Apocryphal books were kept out of the list of books read as scripture. Pseudepigraphal books were written under another's name. Some books are both, and some books outside the list name no writer at all, so not every book kept out was falsely signed.",
-  "What the teaching at Rhossus was. Serapion was told only that the backers' minds were caught up in some heresy. He writes that he saw what one Marcianus held, a man who contradicted himself, not understanding what he said. He calls those who had used the book from the first, the successors of those who began it, Docetae. He says no more of what either held, and no other writer of his time ties that name to Rhossus.",
+  "What the teaching at Rhossus was. Serapion was told only that the backers' minds were caught up in some heresy. He writes that he saw what one Marcianus held, a man who contradicted himself, not understanding what he said. He got the book from the successors of those who began it, and gives these people the name Docetae. He says no more of what either held, and no other writer of his time ties that name to Rhossus.",
   "What Serapion did next. He promised the church at Rhossus to come again soon, and the record does not say that he came. He set out for them the things added to the gospel, but Eusebius quotes only the lines about his rule and his reading, so the list is lost.",
   "When Serapion was bishop. Eusebius names him as bishop of Antioch in the tenth year of Commodus, about 189 counted from the start of Commodus's reign alone. Jerome puts his ordination in the eleventh year. No old source held gives the year he visited Rhossus or wrote to the church there, so the card says about 200.",
   "The gospel found at Akhmim. A fragment of a gospel told in Peter's voice was found in a grave at Akhmim, in Upper Egypt, in 1886, and published in 1892. That it is the book Serapion read at Rhossus is a modern identification.",
@@ -1131,7 +1131,7 @@
   "The Gospel of Nicodemus. The prologue that names Ananias belongs to the first Greek form of the Acts of Pilate. The Latin forms differ.",
   "Records of Pilate. Justin and Tertullian say Acts of Pontius Pilate exist. No old source held ties them to the books under Pilate's name.",
   "Leo's order. His letter of 447 answers Turribius, bishop of Asturia in Spain, about the Priscillianists. The order to burn concerns the apocryphal scriptures under the apostles' names that they used, not every book told here.",
-  "How widely the books were read. The sources held show them read aloud at Rhossus and at Thecla's shrine, quoted at Alexandria, read on the day of preparation in churches of Palestine, and prized by most monks in Sozomen's day. They show no wider reading than that."
+  "How widely the books were read. The sources held show them read aloud at Rhossus and at Thecla's shrine, quoted at Alexandria, read on the day of preparation in churches of Palestine, received by the church of the Muratorian list, and prized by most monks in Sozomen's day. Groups the bishops opposed used them too: the Marcosians, as Irenaeus tells it, the Naassenes, as Hippolytus tells it, the Manichaeans, as Cyril and Augustine tell it, and the Priscillianists, as Leo tells it. They show no wider reading than that."
  ],
  "quotationOriginals": [
   {

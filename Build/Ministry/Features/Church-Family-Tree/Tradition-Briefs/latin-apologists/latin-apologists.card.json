@@ -1,5 +1,5 @@
 {
- "shortDescription": "The Latin Apologists is the tree's own name for Christian writers who defended their faith in Latin at Carthage, Rome, Sicca and Nicomedia, from around 200 into the persecution that began in 303. Charged with secret crimes and blamed for plague and drought, they asked to be heard, and said they harmed no one.",
+ "shortDescription": "The Latin Apologists is the tree's own name for Christian writers who defended their faith in Latin: at Carthage from around 200, at Rome and at Sicca, and at Nicomedia in the persecution that began in 303. Charged with secret crimes and blamed for plague and drought, they asked to be heard, and said they harmed no one.",
  "briefSources": [
   {
    "title": "The Apology, To the Nations, To Scapula, The Soul's Testimony and other works, in English",
@@ -47,8 +47,7 @@
    "file": "cic/texts/lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt"
   },
   {
-   "title": "The Divine Institutes and On the Deaths of the Persecutors, in English",
-   "author": "Lactantius",
+   "title": "Lactantius's Divine Institutes, and On the Deaths of the Persecutors, a book that names no author, in English",
    "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml"
   },
   {
@@ -88,7 +87,8 @@
     {
      "when": "under Domitian",
      "text": "Tertullian says Domitian, as cruel as Nero, also tried persecution, but soon stopped and even brought back those he had exiled.",
-     "reference": "Tertullian, Apology 5, cic/texts/anf03_tertullian.xml lines 1841-1844"
+     "reference": "Tertullian, Apology 5, cic/texts/anf03_tertullian.xml lines 1841-1844",
+     "note": "Eusebius quotes this line of Tertullian's in Greek (Church History III.20, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 16942-16949)."
     },
     {
      "when": "in the German war of Marcus Aurelius",
@@ -528,13 +528,13 @@
     {
      "when": "12 March, in the consulship of Tuscus and Anullinus, about 295",
      "text": "The record says that at Theveste Maximilian told the proconsul Dion that he might not serve as a soldier, because he was a Christian.",
-     "reference": "Acts of Maximilian 1, cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt lines 6456, 6460-6463; the year is worked out from the consuls the act names",
+     "reference": "Acts of Maximilian 1-2, cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt lines 6456, 6460-6463; the year is worked out from the consuls the act names",
      "note": "The scan's Latin is damaged in places; the lines are read from the Latin."
     },
     {
      "when": "date unknown",
      "text": "Dion answers that in the sacred guard of the emperors there are Christian soldiers, and they serve. Maximilian replies that they know what suits them, but that he is a Christian and cannot do wrong.",
-     "reference": "Acts of Maximilian 2, cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt lines 6486-6487, 6525-6526"
+     "reference": "Acts of Maximilian 9, cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt lines 6486-6487, 6525-6526"
     }
    ]
   },
@@ -554,7 +554,7 @@
      "when": "in the twenty-first year of Constantine, about 327, by the Chronicle",
      "text": "Jerome's Chronicle says dreams drove Arnobius, still a pagan, toward belief, and the bishop would not take him in. So he wrote brilliant books against his old religion, and at last, as if with hostages for his devotion, he was let in.",
      "reference": "Jerome, Chronicle, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 45066-45076; cic/texts/monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt lines 21713-21718",
-     "note": "Jerome's two books set Arnobius in different reigns. The story rests on Jerome alone. About 327: counted from the start of Constantine's reign in 306; the Chronicle's own count of years gives the same.",
+     "note": "Jerome's two books set Arnobius in different reigns. The story rests on Jerome alone. About 327: the Chronicle sets Constantine's twenty-first year in the year of Abraham 2343, which is 327.",
      "confidence": "Contested"
     },
     {
@@ -698,8 +698,8 @@
   },
   {
    "when": "Date unknown",
-   "headline": "Commodian, a convert, writes acrostic poems to his own church",
-   "witness": "Commodian, in his own Instructions",
+   "headline": "Commodian, a convert, writes acrostic poems to pagans, Jews and his own church",
+   "witness": "Commodian, in his own Instructions and Song of Defense",
    "lines": [
     {
      "when": "date unknown",
@@ -729,6 +729,12 @@
     },
     {
      "when": "date unknown",
+     "text": "In his Song of Defense he says he does not blame the riches the Most High gives; the one to blame is the man who lifts himself up on them, and such a man should share his goodness with all.",
+     "reference": "Commodian, Song of Defense, cic/texts/commodian_carmen-apologeticum-lat_dombart1887-csel-tei.txt lines 190-193",
+     "note": "The lines are read from the Latin."
+    },
+    {
+     "when": "date unknown",
      "text": "He says that out of so many none wins the martyr's crown, that the brother labors in arms against a world opposed to him, and he tells his hearers to bring a poor man from the crowd home to dinner.",
      "reference": "Commodian, Instructions LXI, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 20883-20904"
     },
@@ -739,13 +745,13 @@
     },
     {
      "when": "date unknown",
-     "text": "He tells a lender who took twenty-four per cent that what he now gives to the poor was wrung from tears.",
+     "text": "He tells a lender who took twenty-four percent that what he now gives to the poor was wrung from tears.",
      "reference": "Commodian, Instructions LXV, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 20986-20991"
     },
     {
      "when": "date unknown",
-     "text": "He says a time of peace is coming for the church, yet ruin weighs on those who have split into factions: persecution is everywhere, but the wounds do not show, and so they are destroyed without slaughter.",
-     "reference": "Commodian, Instructions LXVI, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 21002-21008"
+     "text": "He says the appointed time has come for his people and there is peace in the world, yet the world's lures weigh them down; to those who split the people into factions he says a treacherous peace is coming: persecution is rife, the wounds do not show, and so they are destroyed without slaughter.",
+     "reference": "Commodian, Instructions LXVI, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 21002-21009"
     },
     {
      "when": "date unknown",
@@ -759,8 +765,8 @@
     },
     {
      "when": "date unknown",
-     "text": "In the last poem he says the curious and the learned will find his name in it; its first letters give the name.",
-     "reference": "Commodian, Instructions LXXX, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 21262-21264"
+     "text": "In the last poem he says the curious and the learned will find his name in it; its first letters, read from the last line up, give the name.",
+     "reference": "Commodian, Instructions LXXX, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 21262-21264; Latin, cic/texts/commodian_instructiones-lat_dombart1887-csel-tei.txt lines 5233-5310"
     }
    ]
   },
@@ -809,7 +815,7 @@
      "when": "date unknown",
      "text": "A Latin list of books not to be received, carried under the name of Gelasius, sets the works of Tertullian, Lactantius, Commodian and Arnobius among the apocrypha, beside Eusebius's History.",
      "reference": "The list under Gelasius's name, in Mansi, volume 8, cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-8-492-536-lat_welter-facsimile1901.txt lines 17218-17233, 17301",
-     "note": "Not to be received is not a condemnation. Who made the list, and when, is disputed: its heading names Gelasius with seventy-two bishops, and a manuscript of Urgel names Hormisdas.",
+     "note": "The list ends by declaring these books, and all like them, rejected and condemned under anathema with their authors. Who made the list, and when, is disputed: its heading names Gelasius with seventy-two bishops, and a manuscript of Urgel names Hormisdas.",
      "confidence": "Contested"
     }
    ]
@@ -847,7 +853,8 @@
    "lines": "1132-1135",
    "englishPrinted": "whenever I espied an anointed stone and one bedaubed with olive oil, as if some power resided in it I worshipped it, I addressed myself to it and begged blessings from a senseless stock",
    "englishFile": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
-   "englishLines": "40667-40670"
+   "englishLines": "40667-40670",
+   "secondReading": "minor"
   },
   {
    "modern": "Look, how they love one another",
@@ -858,7 +865,8 @@
    "uncertain": "Oehler's scan is poor elsewhere on the page; the words printed here read cleanly. The brief breaks the quotation around they say, and this entry joins its two spans.",
    "englishPrinted": "See, they say, how they love one another",
    "englishFile": "cic/texts/anf03_tertullian.xml",
-   "englishLines": "3909-3912"
+   "englishLines": "3909-3912",
+   "secondReading": "same"
   },
   {
    "modern": "Being a Christian is either a crime or it is not. If it is a crime, why not kill the one who confesses it?",
@@ -868,7 +876,8 @@
    "lines": "541-543",
    "englishPrinted": "To be a Christian is either a crime, or it is not. If it be a crime, why do you not put the man that confesses it to death?",
    "englishFile": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
-   "englishLines": "45970-45972"
+   "englishLines": "45970-45972",
+   "secondReading": "same"
   },
   {
    "modern": "So we love one another, which galls you, because we do not know how to hate.",
@@ -878,7 +887,8 @@
    "lines": "3560-3561",
    "englishPrinted": "Thus we love one another, to your regret, with a mutual love, because we do not know how to hate.",
    "englishFile": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
-   "englishLines": "19040-19042"
+   "englishLines": "19040-19042",
+   "secondReading": "minor"
   }
  ]
 }

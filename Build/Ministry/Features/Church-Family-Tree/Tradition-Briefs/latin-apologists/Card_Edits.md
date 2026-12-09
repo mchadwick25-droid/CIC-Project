@@ -38,6 +38,7 @@ The card is `latin-apologists.card.json`. A tradition keeps its card fields on t
   - Minucius Felix, "So we love one another, which galls you ... hate" (Octavius 31): Latin in Halm (3560-3561), English in anf04 (19040-19042). Old: none.
 - Dropped: the Octavius "people that lurks and shuns the light" entry, and the Jerome Chronicle entry on Arnobius's hostages. The brief quotes neither now.
 - None of the four carries a `secondReading` yet. All are six words or more (the Tertullian entry counts six), so each awaits a blind second reading; the validator names exactly these four.
+- The Arnobius printed English drops its final full stop.
 - Lactantius's "Religion must be defended not by killing but by dying ..." (R107) is not quoted in the brief, which gives it in the narrator's words. The handover sends the quotation to the `lactantius` entry. The timeline gives it without quotation marks.
 
 ## E5. Timeline
@@ -53,6 +54,9 @@ The card is `latin-apologists.card.json`. A tradition keeps its card fields on t
   - The list under Gelasius's name: text adds "beside Eusebius's History", note replaced: "Not to be received is not a condemnation. Who made the list, and when, is disputed: its heading names Gelasius with seventy-two bishops, and a manuscript of Urgel names Hormisdas." Marked Contested (R129; Do not say).
   - The Octavius lines are kept as they stood; new lines fall between them in the order of the dialogue.
   - The old Lactantius lines on the earlier defenders are split: Minucius and Tertullian stay as one line (R99, R100); Cyprian's renown and the mockery by the learned of Lactantius's own day is a new line (R101).
+  - References moved: Arnobius I.13 now ends at line 39896, not 39895; the Gelasian list now starts at line 17218, the line that names Eusebius's History.
+  - The Arnobius period's date now gives both of Jerome's books, and the period names its witness.
+  - The old line on Minucius and Tertullian is kept word for word; the Cyprian line (R101) is new, not split from it.
 - Added, from the plan's "To the card" list, each at its cited lines: soldiering both ways (R24, R153, R162, R163); Arnobius's date and the dreams (R117, R122; already on the card); Tiberius, Marcus Aurelius's rain, Nero, Domitian and Tacitus (R132, R133, R134, R135, R159); the donkey's head (R10, R28); children sacrificed to Saturn (R8); the circus cry against the third race (R143, R142); the list under Gelasius's name (R129); whose book On the Deaths of the Persecutors is (R110, R111, on the lines and in the open questions); Lactantius on Cyprian's answer to Demetrianus, and his judgment on each earlier defender (R99, R100, R101, R105, R109); Commodian's other rebukes (R67, R69, R70, R72, R73, R145, R146); R78, R90 and the other lines left out by weight (R7, R9, R17, R21, R22, R31, R32, R137, R138, R139, R141).
 - Added, from the handover's "the card" rows: R26 (thanks on the spot), R32 (the burial grounds, under Hilarian), R133 (Nero and Domitian).
 - Added from the rest of the research, with a home on the card: the Apology (R2, R3, R7, R9, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R25, R27); To Scapula (R29, R30, R31, R37); The Soul's Testimony (R38, R39); the Octavius (R42, R45, R46, R47, R49, R50, R53, R54, R57, R58, R59, R60, R61, R62); Cyprian, To Demetrianus (R76, R78, R80, R81, R148); Arnobius (R85, R87, R89, R90); the Divine Institutes (R94, R97, R101, R105, R107, R108, R152); Commodian (R65, R66, R68, R71, R144); Eusebius on Marcus (R159).
@@ -124,6 +128,23 @@ The census has no connections key on an entry, so the handover's list is kept he
 - `dates`, `start`, `end`, `people` years: "c. 200 to early 4th c.", start 197, end 320, and the people years (Minucius 205, Commodianus 250, Arnobius 295, Lactantius and Tertullian from their entries). The old sources hold: Tertullian in the reigns of Severus and Caracalla (193 to 217), the leveling of Nicomedia's church in 303, and Maximilian about 295. They hold no date for Minucius or Commodian, and Arnobius is in Diocletian's reign by Jerome's Lives and in Constantine's twenty-first year by his Chronicle. The years on the entry are the map's own. For Mark to rule; nothing is changed here.
 - `people`: the brief draws on Cyprian's To Demetrianus (Part 2) and Lactantius's judgments of him, but the entry's people list has five names and no Cyprian, who has his own entry, cyprian-of-carthage. For Mark.
 - `documentedStories`: the Nicomedia story was not rewritten; see E7 for what in it the sources do not hold.
+
+## E10. Changes from the card check (`Final_Check.md`)
+
+- Short description: "at Carthage, Rome, Sicca and Nicomedia, from around 200 into the persecution that began in 303" became "at Carthage from around 200, at Rome and at Sicca, and at Nicomedia in the persecution that began in 303", so Rome is not set inside a span of time (Do not say; R40, R99, R113).
+- `briefSources`, the anf07 item: retitled "Lactantius's Divine Institutes, and On the Deaths of the Persecutors, a book that names no author, in English", and its `author` key removed (R110, R111).
+- The Gelasian list note: "Not to be received is not a condemnation." became "The list ends by declaring these books, and all like them, rejected and condemned under anathema with their authors." The held list closes by declaring the books condemned with their authors (Mansi 17328-17376). Mark ruled this wording.
+- Commodian: a Song of Defense line added after the Christian woman and her wealth (R75; Dombart, lines 190-193), and the period's witness is now "Commodian, in his own Instructions and Song of Defense".
+- Domitian line: a note added that Eusebius quotes it in Greek (R157; Church History III.20).
+- Quotations: `secondReading` set to minor (Arnobius), same (Tertullian), same (Cyprian) and minor (Minucius), from the source checker's renderings.
+- Acts of Maximilian: the references now read sections 1-2 and 9 (Knopf 6460, 6486).
+- Arnobius in the Chronicle: the note now says the Chronicle sets Constantine's twenty-first year in the year of Abraham 2343, which is 327.
+- Commodian, Instructions LXVI: the line now keeps "treacherous" and the order of the poem, and its reference ends at line 21009.
+- Commodian, Instructions LXXX: the acrostic is read from the last line up, and the reference adds the Latin (Dombart, lines 5233-5310).
+- Commodian's headline: the poems are addressed to pagans, Jews and his own church.
+- "twenty-four per cent" became "twenty-four percent".
+- Entry fields the check sends to the census are in `Census_Entry_Edits.md`, with Mark's rulings on the dates and the Gelasian words. The census was not edited.
+- Not applied: Cyprian is not added to the people list, since his entry is told within latin-pastoral-congregational-christianity. The check recommends a census link, latin-apologists to cyprian-of-carthage, "in contact with", for later.
 
 ## Checks
 

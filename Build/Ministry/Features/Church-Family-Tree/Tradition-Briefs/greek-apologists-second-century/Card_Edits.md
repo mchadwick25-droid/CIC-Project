@@ -40,6 +40,7 @@ The card is `greek-apologists-second-century.card.json`. A tradition keeps its c
 
 - Old: 8 periods, 45 lines. New: 12 periods, 144 lines, in time order, each with its date and a one-line headline, each line with its reference. Lines the research rates Contested carry that mark.
 - Changed old lines:
+  - Period 1 headline: "Quadratus and Aristides give the emperor Hadrian defenses of the faith" becomes "Quadratus and Aristides write defenses, and Hadrian writes about the Christians of Asia", since the period now holds Hadrian's letter (R138, R199).
   - Aristides to Hadrian: now "Eusebius says" with the Syriac's short heading, marked Contested, and a note that the longer heading names Caesar Titus Hadrianus Antoninus, the names Justin gives Antoninus Pius. Old: "Aristides ... also leaves a defense ... addressed to Hadrian." Evidence: R4, R5, R18.
   - The Chronicle line under Hadrian was one line of three events. It is now four: Hadrian at Eleusis, "about 125, in the ninth year of Hadrian" (R195); the books of Quadratus and Aristides and Serenus Granius's letter, "about 126, in the tenth year" (R144, R197); and Hadrian's letter to Fundanus, "about 127, in the eleventh year" (R138). Old date: "about 125 to 127, in the 226th Olympiad". Evidence: `jerome_eusebii-chronici-canones-lat_fotheringham1923.txt` 42526-42547, where the year numbers IX, X and XI stand against the entries. The Olympiad stays in the first reference.
   - Quadratus's passage: the Greek (Otto 17749-17760) added to the reference (R2).

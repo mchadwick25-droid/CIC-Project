@@ -157,9 +157,9 @@
      "note": "No older held source tells of this."
     },
     {
-     "when": "about 126, in the tenth year of Hadrian",
+     "when": "about 125 to 126, in the ninth and tenth years of Hadrian",
      "text": "Eusebius's Chronicle, in Jerome's Latin, says that Quadratus, a disciple of the apostles, and Aristides of Athens, a philosopher, gave Hadrian books written for the Christian religion.",
-     "reference": "Eusebius, Chronicle, in Jerome's Latin, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 42531-42535; the year is a conversion, worked out from the Chronicle's own date, the tenth year of Hadrian, counting his reign from 117",
+     "reference": "Eusebius, Chronicle, in Jerome's Latin, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 42531-42535; the year is a conversion, worked out from the Chronicle's own date, the ninth and tenth years of Hadrian, counting his reign from 117",
      "note": "Written about two centuries later. The Chronicle says gave. The works' own headings say addressed. No old source says how they reached the emperor."
     },
     {
@@ -319,7 +319,7 @@
     {
      "when": "in Antoninus's fifteenth year of tribune's power, as the appended copy gives it",
      "text": "A letter under the name of the emperor Antoninus Pius to the Common Assembly of Asia, the yearly council of the cities of the province, is appended to the First Apology after Hadrian's letter. It says that if anyone brings a charge against a person only for being a Christian, the accused is to be cleared, even if found to be one, and the accuser is to answer to the law.",
-     "reference": "Justin, First Apology, appended letter, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16590-16620; as Eusebius gives it, Church History IV.13, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 22795-22812",
+     "reference": "Justin, First Apology, appended letter, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16590-16620; as Eusebius gives it, Church History IV.13, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 22689-22812",
      "note": "The copy Eusebius gives opens with Marcus Aurelius's name, yet he gives the letter as Antoninus's. No held old source ties it to any defense.",
      "confidence": "Contested"
     }
@@ -419,7 +419,7 @@
      "when": "date unknown, at Rome under the prefect Urbicus",
      "text": "Justin tells how Urbicus, asked about nothing but whether Ptolemaeus, a Christian, was a Christian, ordered him led away to punishment on his confession. Lucius, also a Christian, asked Urbicus why he had punished a man convicted of no crime, who had only confessed that he bore the name of Christian. Urbicus answered only that Lucius seemed to be such a one too, and when Lucius said he was, had him led away. A third man who came forward was condemned.",
      "reference": "Justin, Second Apology 2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16763-16843; Eusebius, Church History IV.17, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 24177-24181",
-     "note": "The whole case is told in a story on this entry."
+     "note": "The whole case is told in a story on this entry. Lucius tells Urbicus that his judgment does not become the emperor Pius, nor the philosopher, the son of Caesar (lines 16830-16835)."
     },
     {
      "when": "date unknown",
@@ -445,18 +445,18 @@
     {
      "when": "date unknown",
      "text": "The record of Justin's trial says that wicked decrees were passed against the Christians in town and country, to force them to pour offerings to idols. The prefect Rusticus tells Justin to obey the gods at once and submit to the kings.",
-     "reference": "The Martyrdom of Justin 1-2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29267-29272"
+     "reference": "The Martyrdom of Justin 1, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29267-29272"
     },
     {
      "when": "date unknown",
      "text": "Justin, who says he is living at Rome for the second time, is tried with his companions before Rusticus, prefect of Rome.",
-     "reference": "The Martyrdom of Justin 3, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29307-29311",
+     "reference": "The Martyrdom of Justin 2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29307-29311",
      "note": "From the record of the trial."
     },
     {
      "when": "date unknown",
      "text": "Justin's companions say, as he has said, that they will do what Rusticus likes, for they are Christians and do not sacrifice to idols.",
-     "reference": "The Martyrdom of Justin 5, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29385-29387"
+     "reference": "The Martyrdom of Justin 4, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29385-29387"
     },
     {
      "when": "date unknown",
@@ -844,6 +844,11 @@
      "note": "Celsus's place and year are not given. Origen answers him in the third century."
     },
     {
+     "when": "date unknown",
+     "text": "Jerome says that in the Dispute between Jason and Papiscus, written in Greek, he found it written that the one who is hanged is cursed by God.",
+     "reference": "Jerome, Commentary on Galatians, on chapter 3, as given among the fragments of Aristo, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 70073-70075"
+    },
+    {
      "when": "in the early 300s",
      "text": "Eusebius says that Justin left a great many works of a mind educated and practiced in divine things, and that many of them are still in the hands of many of the believers.",
      "reference": "Eusebius, Church History IV.18, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 24209-24333"
@@ -914,9 +919,9 @@
   "Who wrote the Letter to Diognetus and the two Greek discourses printed under Justin's name. The letter names no writer, place or date. The Discourse to the Greeks and On the Sole Government of God are printed among Justin's doubtful works, and give no writer, place or date either.",
   "The words under Melito's name. Two Syriac pieces carry a Melito's name, one headed Melito, bishop of Attica, and one headed of the city of Ittica, and no old source explains the headings. The line that God was put to death by Israel also comes down under Melito's name from Anastasius, a later collector. A Syriac speech before Antoninus Caesar is headed with Melito's name too. None of the passages Eusebius copies from Melito's petition are in it, and no old source ties the two together.",
   "What the writers say of the Jewish people. Justin charges that Trypho's people curse believers in their synagogues, and that they laid hands on Christians whenever they could, and says Bar Kokhba ordered Christians alone punished unless they denied Jesus. The Letter to Diognetus laughs at Jewish fasts and new moons, and the Syriac pieces under Melito's name say Israel put God to death. Aristides praises the Jewish people for pitying the poor, freeing captives and burying the dead, and Justin would share all things as brothers with a believer who keeps the law of Moses, on conditions. Each of these is one writer's word.",
-  "How far these writers speak for ordinary believers. Every defense here is written to outsiders, and shows its own people at their best. Justin grants once that some who bear the name live wickedly. Craftsmen, old women, slaves and girls appear only as the writers describe them. The believers in the record of Justin's trial are the only ones whose own words are held, and only a few.",
-  "Years from the Chronicle. Jerome's Chronicle sets the books of Quadratus and Aristides in Hadrian's ninth to tenth years, Justin's in Antoninus's fourth, and Melito's in Marcus's tenth. The years on this card are counted from the start of each reign, and are the card's own counting, written about two centuries after the events.",
-  "What the card does not hold. Melito's homily On the Passover, recovered in the twentieth century, is not in the Library. The rest of Quadratus's defense, the defenses of Melito, Apollinaris and Miltiades beyond what Eusebius copies, Justin's books against Marcion and against all heresies, and Theophilus's book against Marcion are lost, and known only from Eusebius, Jerome and Irenaeus. No reply from any ruler is held, and nothing in the words of Crescens or Autolycus. No writing of these apologists by a woman is held."
+  "How far these writers speak for ordinary believers. Every defense here is written to outsiders, and shows its own people at their best. Justin grants once that some who bear the name live wickedly. Craftsmen, old women, slaves and girls appear only as the writers describe them. Only a few words of ordinary believers are held: Lucius's question to Urbicus, as Justin reports it, and the answers of Justin's companions in the record of his trial.",
+  "Years from the Chronicle. Jerome's Chronicle sets the books of Quadratus and Aristides in Hadrian's ninth to tenth years, Justin's in Antoninus's fourth, and Melito's in Marcus's tenth. The years on this card are the card's own counting from the start of each reign. The Chronicle was written about two centuries after the events.",
+  "What the card does not hold. Melito's homily On the Passover is not in the Library. The rest of Quadratus's defense, the defenses of Melito, Apollinaris and Miltiades beyond what Eusebius copies, Justin's books against Marcion and against all heresies, and Theophilus's book against Marcion are lost, and known only from Eusebius, Jerome and Irenaeus. No reply from any ruler is held, and nothing in the words of Crescens or Autolycus. No writing of these apologists by a woman is held."
  ],
  "quotationOriginals": [
   {
@@ -927,7 +932,8 @@
    "lines": "93-96",
    "englishPrinted": "we reckon that no evil can be done us, unless we be convicted as evil-doers or be proved to be wicked men; and you, you can kill, but not hurt us",
    "englishFile": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
-   "englishLines": "13992-13994"
+   "englishLines": "13992-13994",
+   "secondReading": "minor"
   },
   {
    "modern": "If this is done at your command, well and good. A just king would never plan anything unjust, and we gladly bear the honor of such a death.",
@@ -935,7 +941,8 @@
    "work": "Melito of Sardis, petition to Marcus Aurelius, as quoted by Eusebius, Church History IV.26.5 (tr. A. C. McGiffert, Nicene and Post-Nicene Fathers, second series, 1, 1890)",
    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
    "lines": "25826-25829",
-   "uncertain": "Eusebius's Greek for this book is held only in a damaged scan (Otto's print, lines 21036-21042 of the file named in the sources), so the English stands alone. The Greek word for the ruler there is basileus, a king. Melito's words survive only as Eusebius copied them."
+   "uncertain": "Eusebius's Greek for this book is held only in a damaged scan (Otto's print, cic/texts/apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt lines 21036-21042), so the English stands alone. The Greek word for the ruler there is basileus, a king. Melito's words survive only as Eusebius copied them.",
+   "secondReading": "minor"
   },
   {
    "modern": "Among us you would find ordinary people, craftsmen and old women. If they cannot show in words the good our teaching does, they show by their deeds the good that comes from choosing it.",
@@ -945,18 +952,17 @@
    "lines": "472-475",
    "englishPrinted": "But among us you will find uneducated persons, and artisans, and old women, who, if they are unable in words to prove the benefit of our doctrine, yet by their deeds exhibit the benefit arising from their persuasion of its truth",
    "englishFile": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
-   "englishLines": "11921-11924"
+   "englishLines": "11921-11924",
+   "secondReading": "minor"
   },
   {
    "modern": "So whatever has been well said by anyone belongs to us Christians.",
-   "printed": "Ὅσα οὖν παρὰ καλῶς εἴρηται, ἡμῶν τᾶν Χριστιανῶν ἐστι",
-   "work": "Justin, Second Apology 13 (ed. G. Rauschen, 1911)",
-   "file": "cic/texts/justin-martyr_second-apology-grc_rauschen1911.txt",
-   "lines": "408",
-   "uncertain": "Spelled as the scan reads. The scan leaves out the word pasi, among all, which the printed English keeps, and gives tan for ton.",
-   "englishPrinted": "Whatever things were rightly said among all men, are the property of us Christians.",
-   "englishFile": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
-   "englishLines": "17235-17236"
+   "printed": "Whatever things were rightly said among all men, are the property of us Christians.",
+   "work": "Justin, Second Apology 13 (tr. M. Dods and G. Reith, Ante-Nicene Fathers 1)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "17235-17236",
+   "uncertain": "Justin's Greek here is held only in a damaged scan (Rauschen's print, cic/texts/justin-martyr_second-apology-grc_rauschen1911.txt line 408, which leaves out pasi, among all), so the English stands alone.",
+   "secondReading": "same"
   }
  ],
  "modernWorks": [

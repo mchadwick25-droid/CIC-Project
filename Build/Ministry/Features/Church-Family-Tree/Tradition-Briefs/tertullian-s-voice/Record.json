@@ -47,7 +47,8 @@
     "last-check-outside-round": 137757,
     "card": 353339,
     "card-check": 275968,
-    "batch-recheck": 134278
+    "batch-recheck": 134278,
+    "release-apply": 126245
   },
   "reported": {
     "research": 310552,
@@ -76,7 +77,8 @@
     "last-check-outside-round": 137757,
     "card": 353339,
     "card-check": 275968,
-    "batch-recheck": 134278
+    "batch-recheck": 134278,
+    "release-apply": 126245
   },
   "settled": [
     "brief"

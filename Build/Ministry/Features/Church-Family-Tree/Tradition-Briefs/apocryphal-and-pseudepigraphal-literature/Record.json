@@ -49,7 +49,8 @@
     "card": 375198,
     "card-check": 267406,
     "batch-seat": 112424,
-    "batch-recheck": 111709
+    "batch-recheck": 111709,
+    "release-apply": 135209
   },
   "reported": {
     "research": 352678,
@@ -80,6 +81,7 @@
     "card": 375198,
     "card-check": 267406,
     "batch-seat": 112424,
-    "batch-recheck": 111709
+    "batch-recheck": 111709,
+    "release-apply": 135209
   }
 }
