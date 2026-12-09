@@ -57,3 +57,7 @@ Checks, each with its output line:
 - `node --test tools/tests/validate_census_*.test.mjs`: 59 "ok", 0 "not ok" before a 15-minute local cap (each test re-reads the whole census); the full suite runs in CI on this pull request.
 - `python tools/check_live_commentary.py --base origin/main --enforce`: exit 0, no REWRITE or ROUTE line.
 - `python tools/check_open_gaps_numbers.py`: exit 0.
+
+## Mark's wording on the R161 line (2026-12-09)
+
+Mark's own change under `Engine/steps/changes.md`: "apply the plainer wording". A Haiku hand replaced "they answered that this was the question." with "they answered that this had yet to be proved." in the card and in the census `timeline` line, and nothing else. A fresh source checker found the sentence held (`R161-Wording-Check.md`: sentences 1, not_held 0, findings 0). The tree page and map page were rebuilt.
