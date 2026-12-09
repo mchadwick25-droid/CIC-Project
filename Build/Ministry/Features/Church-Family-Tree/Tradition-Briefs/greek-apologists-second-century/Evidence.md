@@ -31,13 +31,14 @@ One line for each sentence of the brief, in order.
 | 1 | 9 | 1 | They would not even watch a | R85 | R85: S7, `anf02…xml` 13330-13349 | Athenagoras's account | Athenagoras's claim |
 | 1 | 9 | 2 | To end a pregnancy with drugs, | R86 | R86: S7, `anf02…xml` 13349-13363 | Athenagoras's account | Athenagoras, carried |
 | 1 | 9 | 3 | A person should marry once or | R83 | R83: S7, `anf02…xml` 13247-13263 | Athenagoras's account of them | Athenagoras: his rule, "he held" |
-| 1 | 9 | 4 | They owned slaves, some more and | R84 | R84: S7, `anf02…xml` 13324-13326 | Athenagoras's account | Athenagoras: his claim |
+| 1 | 9 | 4 | They owned slaves, he said, some | R84 | R84: S7, `anf02…xml` 13324-13326 | Athenagoras's account | Athenagoras: his claim |
+| 1 | 9 | 5 | Yet not one had ever made | R84 | R84: S7, `anf02…xml` 13318-13326 (the "such things": eating human flesh and incest) | Athenagoras's account | Athenagoras, carried |
 | 1 | 10 | 1 | In the early 300s, a great | R3, R142 | R3: S18, `npnf201…xml` 21050-21051; R142: S18, `npnf201…xml` 24209-24333 | Caesarea, early 300s | Eusebius: what he saw in believers' hands |
 | 2 | 1 | 1 | One morning in the second century, | R48, R18 | R48: S5, `anf01…xml` 17317-17321; R18: S3, `anf01…xml` 13966-13969 | the Xystus; the Dialogue names no city or year | no |
 | 2 | 1 | 2 | A man came up to him | R48 | R48: S5, `anf01…xml` 17317-17321 | the Xystus | no |
 | 2 | 1 | 3 | He was Trypho, a Jewish man. | R52, R51 | R52: S5, `anf01…xml` 17955-17959; R51: S5, `anf01…xml` 17944-17947 | the Xystus | no |
 | 2 | 1 | 4 | He had carefully read the commands | R52 | R52: S5, `anf01…xml` 17955-17959 | Trypho, as Justin writes him | Trypho's words in Justin's book |
-| 2 | 2 | 1 | Justin asked what else Trypho's people | R51 | R51: S5, `anf01…xml` 17944-17947 | the Xystus | Justin |
+| 2 | 2 | 1 | Justin asked what else Trypho's people | R51, R52 | R51: S5, `anf01…xml` 17944-17947; R52: S5, `anf01…xml` 17955-17967 (Trypho names it: "you observe no festivals or sabbaths, and do not have the rite of circumcision ... while you do not obey His commandments") | the Xystus | Justin |
 | 2 | 2 | 2 | Justin answered that Christians did not | R53 | R53: S5, `anf01…xml` 17986-18008 | the Xystus | Justin |
 | 2 | 2 | 3 | He alone was God who led | R53 | R53: S5, `anf01…xml` 17986-18008 | the Xystus | Justin |
 | 2 | 3 | 1 | A believer who still kept the | R56 | R56: S5, `anf01…xml` 19899-19925 | the Xystus, Justin's own time | Justin, in his own words "weakness of mind" |
@@ -45,7 +46,7 @@ One line for each sentence of the brief, in order.
 | 2 | 3 | 3 | Some Christians would not mix with | R56 | R56: S5, `anf01…xml` 19899-19925 | the Xystus | Justin's report |
 | 2 | 3 | 4 | Justin disagreed: if those believers chose | R56 | R56: S5, `anf01…xml` 19899-19925 | the Xystus | Justin |
 | 2 | 4 | 1 | Justin also charged that Trypho's people | R54 | R54: S5, `anf01…xml` 18290-18292 | Justin to Trypho | Justin: his charge, which no other source in the brief makes |
-| 2 | 4 | 2 | Writing to the emperor, he rested his | R33 | R33: S3, `anf01…xml` 15086-15089; research Core S3, chs. 31-53, Christ foretold by the prophets | the First Apology, to Antoninus Pius | Justin |
+| 2 | 4 | 2 | In his petition to the emperor, | R33 | R33: S3, `anf01…xml` 15068-15089 (First Apology 30: "we will now offer proof ... persuaded by those who prophesied [of Him] before these things came to pass") | the First Apology, to Antoninus Pius | Justin |
 | 2 | 4 | 3 | Among the Jewish people, he said, there | R33 | R33: S3, `anf01…xml` 15086-15089 | the First Apology, to Antoninus Pius | Justin |
 | 2 | 5 | 1 | In the same petition he said that | R179 | R179: S3, `anf01…xml` 15104-15110 | Judea, the Jewish revolt, as Justin tells Antoninus Pius | Justin: his charge |
 | 2 | 5 | 2 | An unnamed Christian, writing to a | R120 | R120: S12, `anf01…xml` 2678-2679 | the writer to Diognetus; no place or date | the writer, unnamed: his scorn in his voice |
@@ -68,7 +69,7 @@ One line for each sentence of the brief, in order.
 | 3 | 3 | 1 | Tatian, whom Irenaeus of Lyon later | R151, R72 | R151: S21, `anf01…xml` 33663-33666; R72: S6, `anf02…xml` 7457-7461 | Lyon, Irenaeus on Tatian; Tatian's own words | Irenaeus, a later writer, for the link to Justin |
 | 3 | 3 | 2 | Among the Christians, Tatian said, the | R70 | R70: S6, `anf02…xml` 7076-7082 | Tatian's account; no place | Tatian |
 | 3 | 3 | 3 | Their women studied, and the girls | R71 | R71: S6, `anf02…xml` 7113-7141 | Tatian's account | Tatian, carried |
-| 3 | 4 | 1 | At Rome, under Urbicus, the governor | R42, R41 | R42: S4, `npnf201…xml` 24177-24181; S4, `anf01…xml` 16763-16843 (Ptolemaeus, "led away to punishment"); R41: S4, `anf01…xml` 16739-16743 | Rome, under the prefect Urbicus | no |
+| 3 | 4 | 1 | At Rome, under Urbicus, the governor | R42, R41 | R42: S4, `npnf201…xml` 24177-24181; Greek "Οὐρβίκου κελεύσαντος αὐτὸν ἀπαχθῆναι" `justin-martyr_second-apology-grc_rauschen1911.txt` 148; Lucius "going to the Father" `anf01…xml` 16837-16840; Eusebius's heading "others that suffered martyrdom before him" `npnf201…xml` 24087-24091 (what Eusebius did with the text he copies); S4, `anf01…xml` 16763-16843 (Ptolemaeus, "led away to punishment"); R41: S4, `anf01…xml` 16739-16743 | Rome, under the prefect Urbicus | no |
 | 3 | 4 | 2 | A believer named Lucius asked Urbicus | R42 | R42: S4, `npnf201…xml` 24177-24181 | Rome, under Urbicus | Lucius, the speaker |
 | 3 | 5 | 1 | Justin wrote again to the rulers: | R41 | R41: S4, `anf01…xml` 16739-16743 | Rome, under Urbicus | Justin: the writing is the act |
 | 3 | 5 | 2 | No one, he said, had trusted | R45 | R45: S4, `anf01…xml` 17092-17118 | the Second Apology | Justin |
@@ -162,3 +163,16 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | 3 | 5 | 3 | (none) | Whatever lawgivers or philosophers said well, Justin held, they worked out by finding some part of the Word. | Listen 3.5.3: the ground of the quote, taken from R45; R46 itself gives no "since", so the Listen's words were not used | R45 |
 | 3 | 6 | 1 | The record of his trial says ... | The record of Justin's trial says ... | Listen 3.6.1 | R136 |
 | 3 | 6 | 2 | Justin was brought with his companions before Rusticus ... | He was brought with his companions before Rusticus ... | Listen 3.6.1 | R136 |
+
+## Changed after the last check
+
+| Part | Paragraph | Sentence | Before | After | Break it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 3 | 2 | ... and that they likely gave others cause to accuse all Christians. | ... and that they likely gave cause to those who rashly accused all Christians. | Last check 1.3.2 (2) | R22, R18 |
+| 1 | 9 | 4-5 | They owned slaves, some more and some fewer, and he said not one slave had ever made up such tales against them. | They owned slaves, he said, some more and some fewer, who could not help seeing them. Yet not one had ever made up tales against them of eating human flesh or sleeping with their own kin. | Last check 1.9.4 (20) | R84 |
+| 2 | 2 | 1 | (sentence unchanged) | R52 added to its rows, at anf01 17955-17967 | Last check 2.2.1 (1, record only) | R51, R52 |
+| 2 | 4 | 2 | Writing to the emperor, he rested his case for Christ on the prophets. | In his petition to the emperor, he rested his case for Christ on the prophets. | Last check 2.4.2 and 2.5.1 (20); R33 now cited at anf01 15068-15089 (1, record) | R33 |
+| 2 | 6 | 1 | ... cried out that God had been put to death by Israel's hand. | ... cried out that God had suffered, and been put to death, at Israel's hand. | Last check 2.6.1 (7) | R163, R164, R168 |
+| 3 | 2 | 4 | ... gladly served them in all else, and prayed that the rulers might judge wisely. | ... gladly served the rulers in all else, and prayed for them to judge wisely. | Last check 3.2.4 (20) | R31 |
+| 3 | 4 | 1 | (sentence unchanged) | R42 now cited with Rauschen 148, anf01 16837-16840 and npnf201 24087-24091 | Last check 3.4.1 (1, record only) | R42, R41 |
+| 3 | 6 | 1 | The record of Justin's trial says that decrees were passed ... | The record of Justin's trial says that decrees, official orders, were passed ... | Last check 3.6.1 (21) | R136 |
