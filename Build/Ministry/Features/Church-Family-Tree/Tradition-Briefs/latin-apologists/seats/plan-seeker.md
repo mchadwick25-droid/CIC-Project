@@ -1,30 +1,15 @@
 seat: seeker
 story_or_list: story
-match: partly
+match: yes
 
-## 1. Whose story is this?
+1. **Whose story is this?**
+It is the story of Latin-speaking Christians, at Carthage and Sicca in Africa, at Rome and its port Ostia, and at Nicomedia, from about 200 to 303. They stood before Roman judges and angry crowds who accused them of terrible things. Some of them spoke and wrote for the rest: Tertullian, Arnobius, Lactantius, Cyprian as bishop, Minucius Felix and his friend Octavius. But the story felt like the people's, not only these writers'. I heard the crowds crying "Christians to the lion," the slaves bearing torture, the wives who would rather divorce than betray Christ.
 
-The Latin-speaking Christians of Carthage, Rome, Sicca and Nicomedia, from about 200 to 303. Romans accused them and attacked them: crowds, governors and judges. They answered back, mostly in court language, asking to be heard before they were condemned. Tertullian at Carthage is the main voice. In Part 3 it is three friends at Ostia, two Christians and one pagan.
+2. **What did these people care about most?**
+First, to be heard before being condemned. Then, to show they were not what the rumors said: they harmed no one, they did not kill infants, they prayed for the emperor and even for their enemies, and they gave to orphans, the old and prisoners. Most of all, they would not deny the name of Christ, even under torture, and they did not strike back. Two lines stayed with me: religion is defended by dying, not by killing, and no one can force religion.
 
-## 2. What did these people care about most?
+3. **Is it a story or a list?**
+A story, with one weak spot. Part 3 is a clear scene: a day at Ostia, a pagan friend, an argument on the breakwater, and he gives in. Part 2 has people acting, crowds, judges, mobs, the Christians meeting and giving. Part 1 moves fast across many places, names and years in a few sentences. As a second-language listener I held the main idea, but I had to work to keep Sicca, Nicomedia and the three writers apart on one hearing. It still told people acting, not a list of books.
 
-- Being heard before being condemned. That is the first thing Tertullian asks.
-- Showing they harmed no one: they did not kill infants, they prayed for the emperor, they met to pray and read Scripture.
-- Caring for the poor: a monthly gift for orphans, the old and prisoners.
-- Not taking revenge, even when mobs stoned them. They did not resist arrest.
-- Religion cannot be forced. It is defended by dying, not by killing.
-- In Part 3, a clean way of living: one marriage, no shows, burying the dead calmly.
-
-## 3. Is it a story or a list?
-
-A story, overall. Parts 2 and 3 have people acting in a place: the crowd shouting about the lion, the friends on the breakwater, Caecilius giving in. Part 3 was the easiest to follow and to remember.
-
-One worry, from a second-language ear. The middle of Part 1 ran as three one-line writers with no names: "A Roman lawyer remembered... A teacher at Sicca recalled... A poet of unknown home rebuked..." There I heard a list of writers, not people acting, and I could not hold who they were. The lawyer comes back by name in Part 3, but I did not hear "teacher at Sicca" or "poet" again. "Begging favors of oiled stones" I did not understand at first hearing. "Grape-harvest holiday" and "Serapis" also passed me by without a plain word.
-
-## 4. Do my answers to 1 and 2 match Center.txt?
-
-Partly.
-
-- Match: "hear us before you condemn us", "we harm no one", "we pray for the emperor", "we share what we have with the poor", and "no one can force religion". All of these I had in my answers before opening it.
-- Close: "we would rather die than deny what we are". I heard it through the torture-to-deny line, Lactantius's "dying, not killing" and Cyprian's word on arrest. It came through, but as pieces, not as one clear point.
-- Missing: "we love those who hate us". I heard that they would not take revenge, and the torch line. Holding back revenge is not the same as love. I would not have said "they loved their enemies" from this telling.
+4. **Do your answers to 1 and 2 match `Center.txt`?**
+Yes. The center is: hear us before you condemn us; we harm no one, pray for the emperor, share with the poor, love those who hate us, and would rather die than deny the name, because no one can force religion. Every part of it was in what I took away after one hearing. "Hear us before you condemn us" came in the very first sentence, as "not to be condemned unheard."
