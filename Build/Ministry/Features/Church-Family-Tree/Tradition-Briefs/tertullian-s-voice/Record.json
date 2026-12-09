@@ -40,7 +40,8 @@
     "recheck-seat-skeptic": 90054,
     "recheck-seat-scholar": 91815,
     "listen": 98195,
-    "recheck": 218186
+    "recheck": 218186,
+    "ai-skeptic": 84908
   },
   "reported": {
     "research": 310552,
@@ -62,7 +63,8 @@
     "recheck-seat-skeptic": 90054,
     "recheck-seat-scholar": 91815,
     "listen": 98195,
-    "recheck": 218186
+    "recheck": 218186,
+    "ai-skeptic": 84908
   },
   "settled": [
     "brief"
