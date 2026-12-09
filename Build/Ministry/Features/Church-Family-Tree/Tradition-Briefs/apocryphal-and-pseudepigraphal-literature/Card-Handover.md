@@ -38,6 +38,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Irenaeus on the Marcosians and the story of the boy Jesus and his teacher | R104 | irenaeus-of-lyon | yes |
 | Eusebius sorts the books; Clement's notes on the Apocalypse of Peter | R90, R91, R92, R110 | eusebius-of-caesarea | yes |
 | Serapion's rule against writings falsely put under the apostles' names | R79 | antiochene-church-third-century | yes |
+| Athanasius calls such books an invention of heretics | R94 | athanasius-of-alexandria | yes |
 | Tertullian on Enoch | R136 | tertullian-s-voice | yes |
 | Origen on the Acts of Paul, the Doctrine of Peter, Enoch and Isaiah | R88, R107, R137, R138 | origen | yes |
 | Justin and Tertullian on the records of Pilate | R146 | justin-martyr | yes |
