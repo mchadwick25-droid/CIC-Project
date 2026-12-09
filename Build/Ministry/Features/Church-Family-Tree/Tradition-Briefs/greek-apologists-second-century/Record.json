@@ -46,7 +46,8 @@
     "outside-check": 145516,
     "listen-outside-round": 109345,
     "last-check-outside-round": 135753,
-    "card": 367611
+    "card": 367611,
+    "card-check": 290840
   },
   "reported": {
     "research": 408107,
@@ -70,7 +71,8 @@
     "outside-check": 145516,
     "listen-outside-round": 109345,
     "last-check-outside-round": 135753,
-    "card": 367611
+    "card": 367611,
+    "card-check": 290840
   },
   "settled": [
     "outside",
