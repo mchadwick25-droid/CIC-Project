@@ -24,10 +24,11 @@ One line for each sentence of the brief, in order.
 | 1 | 6 | 2 | He told Christian wives who dressed like society | R68 | `anf04_…origen1-2.xml` 20826-20849 | Place and time unknown | Commodian |
 | 1 | 6 | 3 | Gifts to the poor from loans at twenty-four | R144 | `anf04_…origen1-2.xml` 20986-20991 | Place and time unknown | Commodian |
 | 1 | 6 | 4 | When a poor sister lay sick | R71 | `anf04_…origen1-2.xml` 21081-21089 | Place and time unknown | Commodian (carried) |
-| 1 | 7 | 1 | In 303, on a feast day that a Christian book | R102, R110 | `anf07_…liturgies.xml` 4487, 10152-10161 | Nicomedia, 303 (Dates table: fixed); the capital from Words to explain | The aim credited to the book, which names no author (Do not say) |
-| 1 | 7 | 2 | Lactantius had been called there to teach | R102 | `anf07_…liturgies.xml` 4487; Latin `lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt` 22773-22777 | Nicomedia, when the persecution began | Lactantius, of himself |
-| 1 | 7 | 3 | Many Christians wavered, he wrote | R97, R98 | `anf07_…liturgies.xml` 4442-4446, 4460-4468 | Lactantius's time, during the persecution | Lactantius: the "so" is his own, "on this account" (4446) |
-| 1 | 7 | 4 | He weighed the earlier defenders | R99, R100, R101, R104 | `anf07_…liturgies.xml` 4470-4474, 4569-4571 | Lactantius's time, looking back | Lactantius; the three names are his own list |
+| 1 | 7 | 1 | In 303, guards leveled the church at Nicomedia | R102, R110 | `anf07_…liturgies.xml` 4487, 10152-10161 | Nicomedia, 303 (Dates table: fixed); the capital from Words to explain | No |
+| 1 | 7 | 2 | A Christian book of the time says the feast | R110 | `anf07_…liturgies.xml` 10152-10161 | Nicomedia, the feast of Terminus | The aim credited to the book, which names no author (Do not say) |
+| 1 | 7 | 3 | Lactantius had been called there to teach | R102 | `anf07_…liturgies.xml` 4487; Latin `lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt` 22773-22777 | Nicomedia, when the persecution began | Lactantius, of himself |
+| 1 | 7 | 4 | Many Christians wavered, he wrote | R97, R98 | `anf07_…liturgies.xml` 4442-4446, 4460-4468 | Lactantius's time, during the persecution | Lactantius: the "so" is his own, "on this account" (4446) |
+| 1 | 7 | 5 | He weighed the earlier defenders | R99, R100, R101, R104 | `anf07_…liturgies.xml` 4470-4474, 4569-4571 | Lactantius's time, looking back | Lactantius; the three names are his own list |
 | 1 | 8 | 1 | Those who gave way and sacrificed came back | R152 | `anf07_…liturgies.xml` 4937 | Nicomedia or after, during the persecution | Lactantius, named for his claim |
 | 1 | 8 | 2 | The just, he held, support the poor | R108 | `anf07_…liturgies.xml` 5698-5706 | Lactantius's time | Lactantius |
 | 1 | 8 | 3 | In his Divine Institutes, a handbook | R107, R94 | `anf07_…liturgies.xml` 5158, 569; Latin `lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt` 26240-26249 | Lactantius's time | Lactantius, in the narrator's words: the quote is told by the lactantius brief |
@@ -176,6 +177,9 @@ The first three columns are printed on the visitor's notes page as written. Unde
 |---|---|---|---|---|---|---|
 | 2 | 4 | 1-2 | Their meetings, he wrote, bound them as one body, with one faith, one rule of life and one hope. There they read their Scriptures, urged one another on, rebuked and judged, and cut off a grave sinner from shared prayer. | One faith, one rule of life and one hope, he wrote, bound them as one body. At their meetings they read their Scriptures, urged one another on, rebuked and judged, and cut off a grave sinner from shared prayer. | Outside check 2.4.1, bar 1; Mark chose the checker's words (Apology 39) | R15, R16 |
 | 2 | 6 | 1 | Christians lived among their neighbors, he wrote, and used the same forum, baths, shops and markets. | Christians lived among their neighbors and used the same forum, baths, shops and markets. | Outside check note: the run of "he said" and "he wrote" in Part 2; the words traded for the sentence above. The credit stands in the next sentence, "In the Apology he said" | R24 |
+| 1 | 7 | 1-2 | In 303, on a feast day that a Christian book of the time says was chosen to end the Christian religion, guards leveled the church at Nicomedia, the emperor Diocletian's capital in Bithynia. | In 303, guards leveled the church at Nicomedia, the emperor Diocletian's capital in Bithynia. A Christian book of the time says the feast day was chosen to end the Christian religion. | Outside check note: the 33-word sentence split; same words and credit | R102, R110 |
+
+Not taken: the note that "secret crimes" (1.4.1) no longer names the crimes. Naming child-eating and incest there would tell the charge twice again, which the outside review's overlap point asked to end; Part 3 tells it in full, in Caecilius's mouth (R47, R48).
 
 ## Disputed
 

@@ -44,7 +44,8 @@
     "recheck": 170631,
     "ai-skeptic": 87224,
     "last-check": 118904,
-    "outside-check": 132030
+    "outside-check": 132030,
+    "author": 459670
   },
   "reported": {
     "research": 348566,
@@ -66,6 +67,10 @@
     "recheck": 170631,
     "ai-skeptic": 87224,
     "last-check": 118904,
-    "outside-check": 132030
-  }
+    "outside-check": 132030,
+    "author": 459670
+  },
+  "settled": [
+    "outside"
+  ]
 }
