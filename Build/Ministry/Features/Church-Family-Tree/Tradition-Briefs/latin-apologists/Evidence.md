@@ -38,12 +38,12 @@ One line for each sentence of the brief, in order.
 | 2 | 2 | 3 | He challenged the judges to search | R140 | `anf03_tertullian.xml` 4194-4204 | Carthage, the courts | Tertullian's challenge, as the challenge it is (Do not say) |
 | 2 | 3 | 1 | Christians prayed for the emperors, he told them | R11 | `anf03_tertullian.xml` 3506-3528 | Carthage, the time of the Apology | Tertullian: his testimony, credited |
 | 2 | 3 | 2 | They asked for long life, a safe empire | R11 | `anf03_tertullian.xml` 3506-3528 | as above | Carried; the list is the source's own |
-| 2 | 4 | 1 | Their meetings, he wrote, bound them | R15 | `anf03_tertullian.xml` 3870-3877 | Carthage | Tertullian: his testimony, credited; the source's own three |
-| 2 | 4 | 2 | There they read their Scriptures | R16 | `anf03_tertullian.xml` 3878-3890 | Carthage | Carried |
+| 2 | 4 | 1 | One faith, one rule of life and one hope | R15 | `anf03_tertullian.xml` 3870-3877 | Carthage, Apology 39 | Tertullian: his testimony, credited; the source's own three |
+| 2 | 4 | 2 | At their meetings they read their Scriptures | R16 | `anf03_tertullian.xml` 3878-3890 | Carthage | Carried |
 | 2 | 5 | 1 | Once a month each who wished | R18 | `anf03_tertullian.xml` 3893-3899 | Carthage only (Do not say) | Carried |
 | 2 | 5 | 2 | The gifts fed and buried the poor | R19 | `anf03_tertullian.xml` 3899-3907 | Carthage | Carried |
 | 2 | 5 | 3 | Tertullian wrote of the pagans | R20 | `anf03_tertullian.xml` 3907-3913; Latin `tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt` 26763 | Carthage | Tertullian, keeping the outsiders' words |
-| 2 | 6 | 1 | Christians lived among their neighbors, he wrote | R24 | `anf03_tertullian.xml` 4114-4125 | Carthage | Tertullian: his testimony, credited |
+| 2 | 6 | 1 | Christians lived among their neighbors and | R24 | `anf03_tertullian.xml` 4114-4125 | Carthage | Tertullian: credited by "In the Apology he said" in the next sentence |
 | 2 | 6 | 2 | In the Apology he said they served | R24, R162 | `anf03_tertullian.xml` 4124-4125, 8251-8253 | Carthage: the Apology, and On the Crown 11 | Tertullian, both his sayings, so the record is told both ways (Do not say) |
 | 2 | 6 | 3 | Even untaught people in the street | R38, R39 | `anf03_tertullian.xml` 14793-14800, 14815-14818 | Carthage, The Soul's Testimony | Tertullian |
 | 2 | 7 | 1 | They were new, he said, yet they filled | R14, R27 | `anf03_tertullian.xml` 3797-3801, 9003-9007 | Carthage | Tertullian: his own boast, credited (Source F4) |
@@ -169,6 +169,13 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | 3 | 1 | 2-3 | Caecilius, a pagan, saw an image of Serapis, an Egyptian god, and, as common people did to their gods, raised his hand to his mouth and pressed a kiss on it. | Caecilius, a pagan, saw an image of Serapis, an Egyptian god. As common people did to their gods, he raised his hand to his mouth and pressed a kiss on it. | Last check note: the 32-word sentence split, in the words it gave | R43 |
 | 3 | 5 | 2 | As lawyers, he said, he and his friends had defended... | As lawyers, he and his friends had defended... | Last check note: two "he"s side by side; the credit is carried from "Octavius answered" in the sentence before | R51, R52 |
 | 3 | 5 | 4 | ...gave no evidence and only threw insults. | ...gave no evidence, he held, and only threw insults. | Last check 4, bar 6: Octavius's verdict on Fronto kept in his voice | R48, R54 |
+
+## Changed after the outside check
+
+| Part | Paragraph | Sentence | Before | After | Finding it answers | Rows |
+|---|---|---|---|---|---|---|
+| 2 | 4 | 1-2 | Their meetings, he wrote, bound them as one body, with one faith, one rule of life and one hope. There they read their Scriptures, urged one another on, rebuked and judged, and cut off a grave sinner from shared prayer. | One faith, one rule of life and one hope, he wrote, bound them as one body. At their meetings they read their Scriptures, urged one another on, rebuked and judged, and cut off a grave sinner from shared prayer. | Outside check 2.4.1, bar 1; Mark chose the checker's words (Apology 39) | R15, R16 |
+| 2 | 6 | 1 | Christians lived among their neighbors, he wrote, and used the same forum, baths, shops and markets. | Christians lived among their neighbors and used the same forum, baths, shops and markets. | Outside check note: the run of "he said" and "he wrote" in Part 2; the words traded for the sentence above. The credit stands in the next sentence, "In the Apology he said" | R24 |
 
 ## Disputed
 
