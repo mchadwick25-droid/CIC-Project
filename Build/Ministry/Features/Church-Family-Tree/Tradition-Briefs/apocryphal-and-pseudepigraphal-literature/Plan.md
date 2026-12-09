@@ -79,5 +79,5 @@ Deeper into the books on the Lord and his mother, and one judgment.
 
 **Flags for Mark:**
 - Three parts, the top: it fits by sending Peter's death, the Akhmim find and the lighter books to the card.
-- A body of books, not a community: the center speaks in the books' own voice; readers and judges carry what came of them.
+- A body of books: the center speaks in the books' voice; readers and judges carry what came of them.
 - R36 is not among the quotes offered, so it is told in the narrator's words.
