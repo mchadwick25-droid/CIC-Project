@@ -21,7 +21,7 @@ One line for each sentence of the brief, in order.
 | 1 | 6 | 2 | Informers, accusers greedy for others' goods, | R107 | R107: S10, `npnf201…xml` 25820-25826 ("shameless informers and coveters of the property of others") | Asia, Melito's own time | Melito, "he said" |
 | 1 | 6 | 3 | "If this is done at your | R108 | R108: S10, `npnf201…xml` 25826-25829 | Asia, addressed to the emperor | Melito, the quote's writer |
 | 1 | 6 | 4 | A just king would never plan | R108 | R108: S10, `npnf201…xml` 25826-25829 | Asia, addressed to the emperor | Melito |
-| 1 | 6 | 5 | If the decree was not his, | R108 | R108: S10, `npnf201…xml` 25834-25838 | Asia, addressed to the emperor | Melito |
+| 1 | 6 | 5 | If this new decree was not | R108 | R108: S10, `npnf201…xml` 25834-25838 | Asia, addressed to the emperor | Melito |
 | 1 | 7 | 1 | While Marcus and his son Commodus | R73 | R73: S7, `anf02…xml` 11412-11414 | addressed to the two emperors | no |
 | 1 | 7 | 2 | Three things were charged against Christians, | R76 | R76: S7, `anf02…xml` 11553-11560 | addressed to the two emperors | Athenagoras: the charges as he gives them |
 | 1 | 7 | 3 | If these were true, he told | R76 | R76: S7, `anf02…xml` 11553-11560 | addressed to the two emperors | Athenagoras |
@@ -36,32 +36,32 @@ One line for each sentence of the brief, in order.
 | 2 | 1 | 1 | Justin, a Christian teacher, tells in | R48, R18 | R48: S5, `anf01…xml` 17317-17321; R18: S3, `anf01…xml` 13966-13969 | the Dialogue's own opening; it names the Xystus, no city or year | Justin: the encounter as his book tells it |
 | 2 | 1 | 2 | A Jewish man named Trypho came | R48, R52 | R48: S5, `anf01…xml` 17317-17321; R52: S5, `anf01…xml` 17955-17959 | the Xystus, as Justin tells it | no |
 | 2 | 1 | 3 | Trypho had carefully read the commands | R52 | R52: S5, `anf01…xml` 17955-17959 | Trypho, as Justin writes him | Trypho's words in Justin's book |
-| 2 | 2 | 1 | Justin asked what else Trypho's people | R51, R52 | R51: S5, `anf01…xml` 17944-17947; R52: S5, `anf01…xml` 17955-17967 (Trypho names it: "you observe no festivals or sabbaths, and do not have the rite of circumcision ... while you do not obey His commandments") | the Xystus | Justin |
+| 2 | 2 | 1 | Justin asked what Trypho's people blamed | R51, R52 | R51: S5, `anf01…xml` 17944-17947; R52: S5, `anf01…xml` 17955-17967 (Trypho names it: "you observe no festivals or sabbaths, and do not have the rite of circumcision ... while you do not obey His commandments") | the Xystus | Justin |
 | 2 | 2 | 2 | Justin answered that Christians did not | R53 | R53: S5, `anf01…xml` 17986-18008 | the Xystus | Justin |
 | 2 | 2 | 3 | He alone was God who led | R53 | R53: S5, `anf01…xml` 17986-18008 | the Xystus | Justin |
 | 2 | 3 | 1 | A believer who still kept the | R56 | R56: S5, `anf01…xml` 19899-19925 | the Xystus, Justin's own time | Justin, in his own words "weakness of mind" |
-| 2 | 3 | 2 | Only, he must still confess Jesus | R56 | R56: S5, `anf01…xml` 19899-19945 (those who go back and deny that Jesus is Christ "shall by no means be saved") | the Xystus | Justin |
+| 2 | 3 | 2 | Only, that believer must confess Jesus | R56 | R56: S5, `anf01…xml` 19899-19945 (those who go back and deny that Jesus is Christ "shall by no means be saved") | the Xystus | Justin |
 | 2 | 3 | 3 | Some Christians would not mix with | R56 | R56: S5, `anf01…xml` 19899-19925 | the Xystus | Justin's report |
 | 2 | 3 | 4 | Justin disagreed: if those believers chose | R56 | R56: S5, `anf01…xml` 19899-19925 | the Xystus | Justin |
 | 2 | 4 | 1 | Justin also charged, speaking of Trypho's | R54 | R54: S5, `anf01…xml` 18290-18292 | Justin to Trypho | Justin: his charge, his generalization, no other source in the brief makes it |
-| 2 | 4 | 2 | In his petition to the emperor, | R33 | R33: S3, `anf01…xml` 15068-15089 (First Apology 30: "we will now offer proof ... persuaded by those who prophesied [of Him] before these things came to pass") | the First Apology, to Antoninus Pius | Justin |
+| 2 | 4 | 2 | Elsewhere, in a petition he wrote | R33 | R33: S3, `anf01…xml` 15068-15089 (First Apology 30: "we will now offer proof ... persuaded by those who prophesied [of Him] before these things came to pass") | the First Apology, to Antoninus Pius | Justin |
 | 2 | 4 | 3 | Among the Jewish people, he said, there | R33 | R33: S3, `anf01…xml` 15086-15089 | the First Apology, to Antoninus Pius | Justin |
-| 2 | 5 | 1 | In the same petition he said that | R179 | R179: S3, `anf01…xml` 15104-15110 | Judea, the Jewish revolt, as Justin tells Antoninus Pius | Justin: his charge |
-| 2 | 5 | 2 | An unnamed Christian, writing to a | R120 | R120: S12, `anf01…xml` 2678-2679 | the writer to Diognetus; no place or date | the writer, unnamed: his scorn in his voice |
-| 2 | 6 | 1 | Lines that later copies set under | R163, R164, R168 | R163: S28, `anf08…xml` 70830-70850; R164: S28, `anf08…xml` 70877-70880, 70920-70922; R168: S28, `anf08…xml` 71216-71217 | Syriac Parts V and VI, and Anastasius, a later collector; no place or year | "later copies", "a Melito": how they come to us, the detail on the notes page |
-| 2 | 6 | 2 | Yet Aristides, the Athenian philosopher, praised | R15 | R15: S2, `anf09…xml` 19554-19556 | Aristides on the Jewish people | Aristides: his praise |
+| 2 | 5 | 1 | There he said that in the | R179 | R179: S3, `anf01…xml` 15104-15110 | Judea, the Jewish revolt, as Justin tells Antoninus Pius | Justin: his charge |
+| 2 | 6 | 1 | An unnamed Christian, writing to a | R120 | R120: S12, `anf01…xml` 2678-2679 | the writer to Diognetus; no place or date | the writer, unnamed: his scorn in his voice |
+| 2 | 6 | 2 | Lines that later copies set under | R163, R164, R168 | R163: S28, `anf08…xml` 70830-70850; R164: S28, `anf08…xml` 70877-70880, 70920-70922; R168: S28, `anf08…xml` 71216-71217 | Syriac Parts V and VI, and Anastasius, a later collector; no place or year | "later copies", "a Melito": how they come to us, the detail on the notes page |
+| 2 | 6 | 3 | Yet Aristides, the Athenian philosopher, praised | R15 | R15: S2, `anf09…xml` 19554-19556 | Aristides on the Jewish people | Aristides: his praise |
 | 2 | 7 | 1 | Theophilus, a Christian whom Eusebius of | R105, R96 | R105: S18, `npnf201…xml` 25228-25261; R96: S9, `anf02…xml` 8244-8249 | Caesarea, early 300s; Theophilus to Autolycus | Eusebius: Theophilus's own books do not name his office (Do not say) |
 | 2 | 7 | 2 | They parted on warm terms, though | R96 | R96: S9, `anf02…xml` 8244-8249 ("with much mutual friendliness each to his own house") | Theophilus to Autolycus, after their talk | no |
-| 2 | 7 | 3 | Theophilus had once doubted that the | R95 | R95: S9, `anf02…xml` 8170-8173 | Theophilus's own account | Theophilus |
-| 2 | 7 | 4 | If his friend asked to see | R93 | R93: S9, `anf02…xml` 7780-7784 | Theophilus to Autolycus | Theophilus: his hypothetical answer |
+| 2 | 7 | 3 | Theophilus wrote to him that he | R95 | R95: S9, `anf02…xml` 8170-8173 | Theophilus's own account | Theophilus |
+| 2 | 7 | 4 | If Autolycus asked to see his | R93 | R93: S9, `anf02…xml` 7780-7784 | Theophilus to Autolycus | Theophilus: his hypothetical answer |
 | 2 | 7 | 5 | Autolycus thought the Christians' writings were | R98, R103 | R98: S9, `anf02…xml` 10155-10159; R103: S9, `anf02…xml` 10883-10886 | Theophilus to Autolycus, Book III | Theophilus's claim: "set out to show" |
-| 2 | 8 | 1 | When their talk was done, Trypho | R63 | R63: S5, `anf01…xml` 25311-25328 | the Xystus, at parting | Trypho, as Justin gives him |
+| 2 | 8 | 1 | When the talk in the colonnade | R63, R48 | R48: S5, `anf01…xml` 17317-17321; R63: S5, `anf01…xml` 25311-25328 | the Xystus, at parting | Trypho, as Justin gives him |
 | 2 | 8 | 2 | They wished him a safe voyage | R63 | R63: S5, `anf01…xml` 25311-25328 | the Xystus, at parting | no |
 | 3 | 1 | 1 | Justin, a teacher of the faith | R18, R37 | R18: S3, `anf01…xml` 13966-13969; R37: S3, `anf01…xml` 16215-16218 | Rome, to Antoninus Pius | Justin |
 | 3 | 1 | 2 | They were unschooled and rough in | R37 | R37: S3, `anf01…xml` 16215-16218 | Justin's argument | Justin |
 | 3 | 2 | 1 | Christ, Justin taught, was God's firstborn, | R34 | R34: S3, `anf01…xml` 15684-15693 | Justin's argument, First Apology | Justin |
 | 3 | 2 | 2 | Those who lived by that Word, | R34 | R34: S3, `anf01…xml` 15684-15700 ("even they who lived before Christ") | Justin's argument, First Apology | Justin: his judgment, looking back |
-| 3 | 2 | 3 | He told the emperor how their | R175 | R175: S3, `anf01…xml` 14414-14418 | Justin's account of his fellow believers | Justin |
+| 3 | 2 | 3 | He wrote of how Christians' lives | R175 | R175: S3, `anf01…xml` 14414-14418 | Justin's account of his fellow believers | Justin |
 | 3 | 2 | 4 | They worshipped God alone, he said, | R31 | R31: S3, `anf01…xml` 14580-14595 | Justin's claim | Justin |
 | 3 | 3 | 1 | Tatian, whom Irenaeus of Lyon later | R151, R72 | R151: S21, `anf01…xml` 33663-33666; R72: S6, `anf02…xml` 7457-7461 | Lyon, Irenaeus on Tatian; Tatian's own words | Irenaeus, a later writer, for the link to Justin |
 | 3 | 3 | 2 | Among the Christians, Tatian said, the | R70 | R70: S6, `anf02…xml` 7076-7082 | Tatian's account; no place | Tatian |
@@ -218,3 +218,23 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | Part | Paragraph | Sentence | Before | After | Point it answers | Rows |
 |---|---|---|---|---|---|---|
 | 1 | 6 | 2 | Informers, greedy for others' goods, used them, he said, to rob openly, night and day. | Informers, accusers greedy for others' goods, used them, he said, to rob openly, night and day. | Outside check 1.6.2 (bar 21): Mark chose the checker's words, the plain word for "informer" restored | R107 |
+
+## Changed after the listen (outside round)
+
+| Part | Paragraph | Sentence | Before | After | Stumble it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 5 | 2-3 | ... or found to be wicked," he told the rulers. | ... or found to be wicked," he wrote. | Listen 1.5.2 | R19 |
+| 1 | 6 | 2 | Informers, accusers greedy for others' goods, used them, he said, ... | ... used the orders, he said, ... | Listen 1.6.2 | R107 |
+| 1 | 6 | 5 | If the decree was not his, ... | If this new decree was not his, ... | Listen 1.6.5 | R108 |
+| 2 | 2 | 1 | Justin asked what else Trypho's people blamed them for, ... | Justin asked what Trypho's people blamed the Christians for, ... | Listen 2.2.1 | R51, R52 |
+| 2 | 3 | 2 | Only, he must still confess Jesus as the Christ, ... | Only, that believer must confess Jesus as the Christ, ... | Listen 2.3.2 | R56 |
+| 2 | 4 | 2 | In his petition to the emperor, he rested ... | Elsewhere, in a petition he wrote to the emperor, he rested ... | Listen 2.4.2 | R33 |
+| 2 | 5 | 1 | In the same petition he said that ... | There he said that ... | words traded for the additions in Part 2 | R179 |
+| 2 | 6 | 1 | (2.5.2) An unnamed Christian, writing to a man called Diognetus, laughed at Jewish fasts and new moons. | (moved to open paragraph 6) ... laughed at Jewish fasts and new moons, the monthly feast days. | Listen 2.5.2 | R120 |
+| 2 | 6 | 2 | Lines that later copies set under the name of a Melito cried out ... | Lines that later copies set under Melito's name cried out ... | Listen 2.6.1 | R163, R164, R168 |
+| 2 | 7 | 3 | Theophilus had once doubted that the dead would rise, he said, until ... | Theophilus wrote to him that he had once doubted that the dead would rise, until ... | Listen 2.7.3 | R95 |
+| 2 | 7 | 4 | If his friend asked to see his God, he would answer that his friend must first show himself, ... | If Autolycus asked to see his God, he would answer that Autolycus must first show himself, ... | Listen 2.7.4 | R93 |
+| 2 | 7 | 5 | ... older than the Trojan war, the Greeks' ancient fight at Troy. | ... older than the Greeks' war at Troy. | words traded for the additions in Part 2 | R103 |
+| 2 | 8 | 1 | When their talk was done, Trypho ... | When the talk in the colonnade was done, Trypho ... | Listen 2.8.1 | R63, R48 |
+| 3 | 2 | 3 | He told the emperor how their lives had changed: ... | He wrote of how Christians' lives had changed: ... | Listen 3.2.3 | R175 |
+| 3 | 5 | 1 | ... what governors were doing everywhere, had made him write. | ... what governors were doing everywhere, had driven him to it. | Listen 3.5.1 | R41 |
