@@ -24,6 +24,8 @@ One line for each sentence of the brief, in order.
 | 1 | 6 | 1 | At Rhossus, Serapion heard that | R81 | R81: S32, `npnf201_eusebius-church-history-life-of-constantine.xml` 33712-33715 | Antioch, writing to Rhossus | Serapion: his judgment |
 | 1 | 6 | 2 | He read it in copies from its first users | R83 | R83: S32, `npnf201_eusebius-church-history-life-of-constantine.xml` 33741-33815 | Antioch, writing to Rhossus | Serapion: his judgment |
 | 1 | 6 | 3 | He wrote to Rhossus: "Brothers | R79 | R79: S32, `npnf201_eusebius-church-history-life-of-constantine.xml` 33704-33707 | Antioch, writing to Rhossus, about 200 | Serapion, the quote's writer |
+| 1 | 6 | 4 | But the writings falsely put under their names | R79 | R79: S32, `npnf201_eusebius-church-history-life-of-constantine.xml` 33704-33707 | Antioch, writing to Rhossus, about 200 | Serapion, the quote continued |
+| 1 | 6 | 5 | We know that such things were not handed down | R79 | R79: S32, `npnf201_eusebius-church-history-life-of-constantine.xml` 33704-33707 | Antioch, writing to Rhossus, about 200 | Serapion, the quote continued |
 | 1 | 7 | 1 | In the third century Origen | R89 | R89: S34, `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 30601-30608 | Origen's Commentary on Matthew, third century | Origen: he reports the readers |
 | 1 | 7 | 2 | They wished, he says, to keep | R89 | R89: S34, `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 30601-30608 | Origen's Commentary on Matthew, third century | Origen gives their reason |
 | 1 | 8 | 1 | Early in the fourth century Eusebius | R92 | R92: S37, `npnf201_eusebius-church-history-life-of-constantine.xml` 18256-18334 | Caesarea, early fourth century | Eusebius: his judgment |
