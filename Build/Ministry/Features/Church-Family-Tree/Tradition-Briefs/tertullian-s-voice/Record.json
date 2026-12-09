@@ -30,7 +30,10 @@
     "seat-teacher-brief": 89321,
     "seat-scholar-brief": 90078,
     "claims-check": 124126,
-    "source-check": 209445
+    "source-check": 209445,
+    "recheck-seat-teacher": 87310,
+    "recheck-seat-reassessing": 87262,
+    "recheck-seat-skeptic": 90054
   },
   "reported": {
     "research": 310552,
@@ -46,7 +49,10 @@
     "seat-teacher-brief": 89321,
     "seat-scholar-brief": 90078,
     "claims-check": 124126,
-    "source-check": 209445
+    "source-check": 209445,
+    "recheck-seat-teacher": 87310,
+    "recheck-seat-reassessing": 87262,
+    "recheck-seat-skeptic": 90054
   },
   "settled": [
     "brief"
