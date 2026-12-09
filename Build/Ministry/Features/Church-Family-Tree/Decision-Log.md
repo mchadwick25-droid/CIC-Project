@@ -8810,3 +8810,7 @@ An Opus hand applies each choice, then `tally.py settled` is run for each brief.
 ## 2026-12-09 — Apocryphal literature card: the map years
 
 **Mark:** on the card's start, end and dates text (map had 100 and 367): "180 to 447 (Recommended)". Start 180, end 447, dates "late 2nd to mid 5th c.". Applied at release with the card-check fixes.
+
+## 2026-12-09 — The Thundering Legion: where the story lives
+
+**Mark:** "Waiting list (Recommended)". The story stays off the Greek apologists card and joins the batch's waiting list for a later entry.
