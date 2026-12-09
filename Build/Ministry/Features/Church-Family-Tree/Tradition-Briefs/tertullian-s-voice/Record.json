@@ -46,7 +46,8 @@
     "listen-outside-round": 120111,
     "last-check-outside-round": 137757,
     "card": 353339,
-    "card-check": 275968
+    "card-check": 275968,
+    "batch-recheck": 134278
   },
   "reported": {
     "research": 310552,
@@ -74,7 +75,8 @@
     "listen-outside-round": 120111,
     "last-check-outside-round": 137757,
     "card": 353339,
-    "card-check": 275968
+    "card-check": 275968,
+    "batch-recheck": 134278
   },
   "settled": [
     "brief"

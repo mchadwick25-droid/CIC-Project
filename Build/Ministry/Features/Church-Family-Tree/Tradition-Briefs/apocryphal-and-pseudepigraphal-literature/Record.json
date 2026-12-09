@@ -48,7 +48,8 @@
     "last-check-outside-round": 146319,
     "card": 375198,
     "card-check": 267406,
-    "batch-seat": 112424
+    "batch-seat": 112424,
+    "batch-recheck": 111709
   },
   "reported": {
     "research": 352678,
@@ -78,6 +79,7 @@
     "last-check-outside-round": 146319,
     "card": 375198,
     "card-check": 267406,
-    "batch-seat": 112424
+    "batch-seat": 112424,
+    "batch-recheck": 111709
   }
 }
