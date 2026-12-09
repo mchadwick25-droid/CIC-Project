@@ -20,3 +20,7 @@ Left open, not blocking the pilot: what the Tree's search covers; whether the V7
 ## 2026-12-08 — Which places a map covers
 
 11. **A map covers the world's network, not only its core regions.** Mark ruled (b). A row may come from the core regions (Antioch and Syria, Asia Minor, Rome, per Doc_01) or from an in-window church the world's own letters reach, such as Corinth and Philippi. Writers outside that network, such as the Athenian apologists Aristides and Athenagoras, are listed in the sweep and set aside, even where the Library map assigns them to the world. That mismatch is logged as pahc OG-52. Raised by the C8 mapper and sharpened by the C8 check, which found the map already used Dionysius of Corinth while setting Athens aside.
+
+## 2026-12-09 — Witnesses at the network's edge
+
+12. **A witness outside the network counts only for what they report about a network church.** Mark ruled (c). Irenaeus (writing from Gaul) counts for what he saw of Polycarp at Smyrna, not for his own teaching. Hegesippus counts for what he reports of Corinth and Rome. The letter of the churches of Lyons and Vienne counts only where it reports on network churches or people from them, never as the household churches' own view. Each such row names the writer's own place and marks the voice as not the world's own. Raised by the C1 round-2 recheck (Irenaeus, Hegesippus).
