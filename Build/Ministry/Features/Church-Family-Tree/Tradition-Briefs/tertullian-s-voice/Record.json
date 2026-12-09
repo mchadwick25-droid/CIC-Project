@@ -23,7 +23,8 @@
     "seat-pastor-brief": 87959,
     "seat-reassessing-brief": 88530,
     "seat-skeptic-brief": 89559,
-    "seat-teacher-brief": 89321
+    "seat-teacher-brief": 89321,
+    "seat-scholar-brief": 90078
   },
   "reported": {
     "research": 310552,
@@ -36,6 +37,7 @@
     "seat-pastor-brief": 87959,
     "seat-reassessing-brief": 88530,
     "seat-skeptic-brief": 89559,
-    "seat-teacher-brief": 89321
+    "seat-teacher-brief": 89321,
+    "seat-scholar-brief": 90078
   }
 }
