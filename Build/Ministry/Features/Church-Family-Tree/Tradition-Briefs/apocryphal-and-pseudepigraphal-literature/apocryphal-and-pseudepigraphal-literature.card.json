@@ -1,0 +1,1473 @@
+{
+ "shortDescription": "The tree gives one name to books written under the names of the apostles and of others who knew Jesus; they were never one church or one body of readers. Christians at Rhossus, Alexandria and Thecla's shrine at Seleucia read them, and many bishops refused them.",
+ "briefSources": [
+  {
+   "title": "The Book of James, the Acts of Paul and Thecla, the Acts of Peter and Paul, of Andrew, Thomas, Philip and John, the Gospel of Nicodemus, the Revelation of Paul and other apocryphal books, with Clement's Prophetic Selections, in English",
+   "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml"
+  },
+  {
+   "title": "The Gospel and Apocalypse of Peter, the Revelation of Paul, the Apocalypse of the Mother of God, and Origen's Commentary on Matthew, in English",
+   "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+  },
+  {
+   "title": "The Acts of Paul and Thecla, in Greek",
+   "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt"
+  },
+  {
+   "title": "Church History, in English: Serapion on the so-called Gospel of Peter, and the books sorted",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+  },
+  {
+   "title": "Church History, Books VI-X, in Greek, with Rufinus's Latin: Serapion on the so-called Gospel of Peter",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt"
+  },
+  {
+   "title": "On Baptism, in English",
+   "author": "Tertullian",
+   "file": "cic/texts/anf03_tertullian.xml"
+  },
+  {
+   "title": "On Baptism, in Latin",
+   "author": "Tertullian",
+   "file": "cic/texts/tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt"
+  },
+  {
+   "title": "On the Apparel of Women, in English; On First Principles, Against Celsus and the Letter to Africanus, in English",
+   "author": "Tertullian; Origen",
+   "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+  },
+  {
+   "title": "The Muratorian fragment, and Hippolytus on the Naassenes, in English",
+   "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+  },
+  {
+   "title": "Refutation of All Heresies, in Greek",
+   "author": "Hippolytus",
+   "file": "cic/texts/hippolytus_refutatio-omnium-haeresium-grc_wendland-gcs26-1916.txt"
+  },
+  {
+   "title": "Stromata, in English",
+   "author": "Clement of Alexandria",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+  },
+  {
+   "title": "First Apology and Against Heresies, in English",
+   "author": "Justin; Irenaeus",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+  },
+  {
+   "title": "Apostolic Constitutions, in English",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml"
+  },
+  {
+   "title": "Festal Letter 39, in English",
+   "author": "Athanasius of Alexandria",
+   "file": "cic/texts/npnf204_athanasius-select-works-letters.xml"
+  },
+  {
+   "title": "Lives of Illustrious Men, with Rufinus, Gennadius and the Apology against Rufinus, in English",
+   "author": "Jerome; Rufinus; Gennadius",
+   "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+  },
+  {
+   "title": "Lives of Illustrious Men, in Latin",
+   "author": "Jerome",
+   "file": "cic/texts/jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt"
+  },
+  {
+   "title": "Letter 107, to Laeta, in English",
+   "author": "Jerome",
+   "file": "cic/texts/npnf206_jerome-principal-works.xml"
+  },
+  {
+   "title": "Catechetical Lectures, in English",
+   "author": "Cyril of Jerusalem",
+   "file": "cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml"
+  },
+  {
+   "title": "On Virgins, in English",
+   "author": "Ambrose of Milan",
+   "file": "cic/texts/npnf210_ambrose-select-works-letters.xml"
+  },
+  {
+   "title": "Pilgrimage, in English",
+   "author": "Egeria",
+   "file": "cic/texts/egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt"
+  },
+  {
+   "title": "Pilgrimage, in Latin and a second English translation",
+   "author": "Egeria",
+   "file": "cic/texts/egeria_pilgrimage-of-silvia_bernard1896.txt"
+  },
+  {
+   "title": "Church History, in English: the books read in Palestine and at Tarsus",
+   "author": "Sozomen",
+   "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+  },
+  {
+   "title": "Letter 15, to Turribius, in English",
+   "author": "Leo of Rome",
+   "file": "cic/texts/npnf212_leo-great-gregory-great.xml"
+  },
+  {
+   "title": "Reply to Faustus, in English",
+   "author": "Augustine of Hippo",
+   "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml"
+  },
+  {
+   "title": "City of God, in English",
+   "author": "Augustine of Hippo",
+   "file": "cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml"
+  },
+  {
+   "title": "Tractates on John, in English",
+   "author": "Augustine of Hippo",
+   "file": "cic/texts/npnf107_augustine-homilies-john-soliloquies.xml"
+  },
+  {
+   "title": "Letter 237, to Ceretius, in Latin",
+   "author": "Augustine of Hippo",
+   "file": "cic/texts/augustine_epistulae-maurist-order-lat_migne-pl33.txt"
+  },
+  {
+   "title": "The Apostolical Canons, the canons of Laodicea and Carthage, and the Council in Trullo, in English",
+   "file": "cic/texts/npnf214_seven-ecumenical-councils.xml"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "Date unknown",
+   "headline": "Books about Mary and the childhood of Jesus",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "A book under James's name tells of Joachim, a rich man whose offering is turned back because he has made no seed in Israel. It tells of an angel's promise to his wife, Anna, that she will conceive, and of the birth of their daughter, Mary.",
+     "reference": "Book of James 1-5, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 36611-36628, 36648, 36694-36697, 36729-36736",
+     "note": "The English is printed from one late manuscript. Many other forms of the book exist (lines 36602-36603)."
+    },
+    {
+     "when": "date unknown",
+     "text": "At three, the book says, Mary is taken to the temple, and she lives there as if she were a dove, fed from the hand of an angel.",
+     "reference": "Book of James 7-8, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 36784-36799",
+     "note": "A wonder, in the book's own voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "When she is twelve, a sign marks Joseph to take her into his keeping. He refuses at first, saying that he has children and is an old man.",
+     "reference": "Book of James 8-9, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 36799-36827",
+     "note": "The copies give her age differently."
+    },
+    {
+     "when": "date unknown",
+     "text": "At the birth in a cave near Bethlehem, a midwife tells Salome that a virgin has brought forth, a thing her nature does not allow. Salome will not believe it until she tests it, and her hand is as if burned. She is healed when she carries the child, and says she will worship him because a great King has been born to Israel.",
+     "reference": "Book of James 19-20, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 37055-37075",
+     "note": "A wonder, in the book's own voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "Herod, mocked by the Magi, sends murderers to kill the children from two years old and under. The priest Zacharias refuses to give up his son, says he is God's martyr, and is murdered at the temple at daybreak.",
+     "reference": "Book of James 22-23, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 37107-37135"
+    },
+    {
+     "when": "date unknown",
+     "text": "The book's writer names himself James, who wrote it in Jerusalem.",
+     "reference": "Book of James, closing lines, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 37167-37171",
+     "note": "That James wrote it is the book's claim. No old source held shows it."
+    },
+    {
+     "when": "date unknown",
+     "text": "A book of Jesus' childhood under Thomas's name says its writer is Thomas, an Israelite, who writes so that all the brethren among the nations may know the miracles of Jesus in his infancy.",
+     "reference": "Infancy Gospel of Thomas 1, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 39682-39685",
+     "note": "That Thomas wrote it is the book's claim."
+    },
+    {
+     "when": "date unknown",
+     "text": "At five, on the Sabbath, the boy Jesus makes twelve sparrows from clay and tells them to go. They fly.",
+     "reference": "Infancy Gospel of Thomas 2, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 39690-39700",
+     "note": "A wonder, in the book's own voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "A boy runs into Jesus, and Jesus tells him he will not go back the way he came. The boy falls dead. His parents tell Joseph to teach his son to bless and not to curse.",
+     "reference": "Infancy Gospel of Thomas 4, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 39721-39728"
+    },
+    {
+     "when": "date unknown",
+     "text": "Jesus tells his teacher Zacchaeus all the letters from Alpha to Omega, and asks how a man who does not know the nature of Alpha can teach others Beta.",
+     "reference": "Infancy Gospel of Thomas 6, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 39761-39765",
+     "note": "Irenaeus tells the same story of the boy Jesus and his teacher and names no book. No old source held says his story came from this one."
+    },
+    {
+     "when": "date unknown",
+     "text": "A Latin book headed as written in Hebrew by Matthew and translated by the presbyter Jerome opens with a letter that says apocryphal books hold many things against the faith and ought all to be rejected.",
+     "reference": "Gospel of Pseudo-Matthew, heading and letter, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 37193-37202",
+     "note": "The headings and letters are themselves set under other men's names."
+    },
+    {
+     "when": "date unknown",
+     "text": "The same letters say a disciple of Manichaeus named Leucius also wrote the falsely styled Acts of the Apostles, and that this little book is not added to the canonical writings.",
+     "reference": "Gospel of Pseudo-Matthew, letters, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 37240-37258",
+     "note": "Leucius is named in prefaces that are themselves set under others' names. No old source held shows that he wrote the Acts."
+    },
+    {
+     "when": "date unknown",
+     "text": "A Latin book of Mary's passing opens in one form under the name of Melito of Sardis, who says he has often written of Leucius, who had turned aside from the apostles and marred the account of Mary's assumption by his impious writing.",
+     "reference": "Passing of Mary, preface, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 56723-56734",
+     "note": "The preface is itself set under another's name."
+    },
+    {
+     "when": "date unknown",
+     "text": "After the birth, Mary places the child in the stall, and the ox and the ass adore him.",
+     "reference": "Gospel of Pseudo-Matthew, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 37908-37910",
+     "note": "A wonder, in the book's own voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "A book of the Nativity of Mary says her parents divide all they have into three parts, spending one on the temple and its servants and giving another to strangers and the poor.",
+     "reference": "Nativity of Mary, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 38771-38774"
+    },
+    {
+     "when": "date unknown",
+     "text": "A book of Joseph the Carpenter says his whole life was one hundred and eleven years, that Jesus himself told this history to the disciples on the Mount of Olives, and that the apostles left it written down in the library at Jerusalem.",
+     "reference": "History of Joseph the Carpenter, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 39111-39118",
+     "note": "The book's own claim."
+    },
+    {
+     "when": "date unknown",
+     "text": "The Arabic Gospel of the Infancy says it is found in the book of Joseph the high priest, who lived in the time of Christ. In it the child in the cradle says he is Jesus, the Son of God, the Word.",
+     "reference": "Arabic Gospel of the Infancy, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 40587-40594",
+     "note": "The book's own claim. It adds that some say Joseph is Caiaphas."
+    },
+    {
+     "when": "date unknown",
+     "text": "A book of Mary's falling asleep opens with her going, as she was used to do, to the holy tomb of her Lord to burn incense.",
+     "reference": "Falling Asleep of Mary, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 56075-56077"
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "The Acts of Paul and Thecla",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "At Iconium, in the house of Onesiphorus, Paul teaches that those who have kept the flesh chaste will become a temple of God, and that the bodies of virgins will be well pleasing to God.",
+     "reference": "Acts of Paul and Thecla, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 47738-47752"
+    },
+    {
+     "when": "date unknown",
+     "text": "Thecla, a girl of Iconium promised to a man named Thamyris, listens from a window night and day as Paul speaks of virginity and prayer.",
+     "reference": "Acts of Paul and Thecla, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 47762-47767",
+     "note": "The story as the book's later copies tell it."
+    },
+    {
+     "when": "date unknown",
+     "text": "Paul is charged with depriving young men of wives and maidens of husbands, saying that there is no resurrection unless they remain chaste.",
+     "reference": "Acts of Paul and Thecla, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 47809-47812"
+    },
+    {
+     "when": "date unknown",
+     "text": "Before the proconsul, Paul says God has sent him to reclaim people from corruption, uncleanness, pleasure and death, so that they may not sin.",
+     "reference": "Acts of Paul and Thecla, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 47847-47851"
+    },
+    {
+     "when": "date unknown",
+     "text": "Thecla's mother cries out that her daughter should be burned in the middle of the theater, so that all the women Paul has taught may be afraid.",
+     "reference": "Acts of Paul and Thecla, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 47886-47889"
+    },
+    {
+     "when": "date unknown",
+     "text": "The governor condemns Thecla to be burned for refusing to marry Thamyris. The book says a cloud full of water and hail puts out the fire, and she is saved.",
+     "reference": "Acts of Paul and Thecla, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 47884-47911",
+     "note": "A wonder, in the book's own voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "Thecla tells Paul she will cut her hair and follow him wherever he goes, and asks only for the seal in Christ, which is baptism, so that temptation may not touch her. Paul tells her to wait for the water.",
+     "reference": "Acts of Paul and Thecla, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 47933-47941"
+    },
+    {
+     "when": "date unknown",
+     "text": "At Antioch, Alexander, a Syriarch, falls for her and tries to win Paul over with gifts. Paul says he does not know the woman, and Alexander embraces her in the street. She cries out against being forced, tears his cloak, pulls off his crown and makes him a laughing-stock. He leads her before the governor, who condemns her to the wild beasts.",
+     "reference": "Acts of Paul and Thecla, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 47943-47957"
+    },
+    {
+     "when": "date unknown",
+     "text": "The women of the city cry out that the judgment is evil and impious.",
+     "reference": "Acts of Paul and Thecla, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 47958-47970"
+    },
+    {
+     "when": "date unknown",
+     "text": "In the arena she throws herself into a pit of water, saying that in the name of Jesus Christ she is baptized on her last day.",
+     "reference": "Acts of Paul and Thecla, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 48023-48028; Greek, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 10407-10413"
+    },
+    {
+     "when": "date unknown",
+     "text": "The governor releases her, calling her the God-fearing Thecla, the servant of God. The women cry out that there is one God, the God of Thecla.",
+     "reference": "Acts of Paul and Thecla, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 48072-48076"
+    },
+    {
+     "when": "date unknown",
+     "text": "At Myra in Lycia she finds Paul and tells him she has received baptism. When she says she is going to Iconium, Paul tells her to go and teach the word of God.",
+     "reference": "Acts of Paul and Thecla, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 48086-48097; Greek, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 10538-10540"
+    },
+    {
+     "when": "date unknown",
+     "text": "Tryphaena sends her much clothing and gold, and she leaves much of it with Paul for the service of the poor.",
+     "reference": "Acts of Paul and Thecla, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 48097-48098"
+    },
+    {
+     "when": "date unknown",
+     "text": "The forms of the book end differently. In the Greek, Thecla goes to Seleucia, enlightens many with the word of God and falls asleep. In the English print's other form, she lives in a cave there for seventy-two years, then goes to Rome and is buried about two or three stadia from Paul's tomb.",
+     "reference": "Acts of Paul and Thecla, Greek, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 10557-10559; English, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 48109-48121",
+     "note": "The Greek held here gives the book's later chapters only.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "A second ending, from another manuscript, calls her the first martyr of God, apostle and virgin, says she lived to ninety, and gives her commemoration as the twenty-fourth of September.",
+     "reference": "Acts of Paul and Thecla, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 48200-48206",
+     "note": "Only this form of the book gives the day."
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "Books about the Lord's trial, death and rising",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "In the Gospel of Peter fragment, Herod the king orders the Lord taken. On the cross the Lord keeps silent, as though having no pain.",
+     "reference": "Gospel of Peter, fragment, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 636-664",
+     "note": "The book says he kept silent as though having no pain."
+    },
+    {
+     "when": "date unknown",
+     "text": "He cries out that his power has forsaken him, and is taken up.",
+     "reference": "Gospel of Peter, fragment, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 682-683"
+    },
+    {
+     "when": "date unknown",
+     "text": "The body is given to Joseph to bury. Guards are asked for, so that the disciples may not steal the body and the people suppose he has risen. Pilate gives Petronius the centurion with soldiers, and they put on seven seals and pitch a tent to guard the tomb.",
+     "reference": "Gospel of Peter, fragment, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 692-722"
+    },
+    {
+     "when": "date unknown",
+     "text": "In Peter's voice, he and his companions hide, wounded in mind, sought as malefactors and as men who wished to set fire to the temple. They fast and sit mourning and weeping night and day until the Sabbath.",
+     "reference": "Gospel of Peter, fragment, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 700-705"
+    },
+    {
+     "when": "date unknown",
+     "text": "In the night before the Lord's day, three men are seen to come out of the tomb, two supporting one, and a cross following them. A voice speaks of his having preached to those who sleep, and a response is heard from the cross, Yes.",
+     "reference": "Gospel of Peter, fragment, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 736-741",
+     "note": "A wonder, in the book's own voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "At dawn on the Lord's day, Mary Magdalen, a disciple of the Lord, fearing the Jewish people, who were burning with wrath, had not done at the tomb what women are used to do for the dead and for those they love.",
+     "reference": "Gospel of Peter, fragment, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 757-760"
+    },
+    {
+     "when": "date unknown",
+     "text": "The fragment ends in Peter's voice: Simon Peter and his brother Andrew take their nets and go to the sea.",
+     "reference": "Gospel of Peter, fragment, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 784-786",
+     "note": "The book's claim of its own voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "A prologue to the Gospel of Nicodemus says its writer is Ananias of the governor's guard, who found these memorials in Hebrew and, by God's favor, translated them into Greek.",
+     "reference": "Gospel of Nicodemus, prologue, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 41528-41537",
+     "note": "The book's own claim. The prologue belongs to the first Greek form of the Acts of Pilate; the Latin forms differ."
+    },
+    {
+     "when": "in the seventeenth year of the reign of Flavius Theodosius, and the sixth of Flavius Valentinianus, by the book's own prologue",
+     "text": "The prologue dates its Greek translation to these years.",
+     "reference": "Gospel of Nicodemus, prologue, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 41528-41537",
+     "note": "The book's own reckoning. No year is worked from it here."
+    },
+    {
+     "when": "date unknown",
+     "text": "When Jesus comes into Pilate's court, the standard-bearers hold their standards, and the tops of the standards bend down and adore him.",
+     "reference": "Gospel of Nicodemus, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 41640-41643",
+     "note": "A wonder, in the book's own voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "Pilate takes water and washes his hands in the face of the sun, saying he is innocent of the blood of this just man.",
+     "reference": "Gospel of Nicodemus, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 41972-41974"
+    },
+    {
+     "when": "date unknown",
+     "text": "The dead tell that at midnight a light like the sun rose and shone into their dark place.",
+     "reference": "Gospel of Nicodemus, the Descent into Hades, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 43388-43390"
+    },
+    {
+     "when": "date unknown",
+     "text": "A letter under Pilate's name to Tiberius says no age has had so pious and strict a man, and that his disciples are flourishing, in their work and the ordering of their lives not belying their master.",
+     "reference": "Letter of Pilate to Tiberius, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 45653-45661",
+     "note": "A letter under Pilate's name, in a book that is itself under another's name."
+    },
+    {
+     "when": "date unknown",
+     "text": "In the Death of Pilate, a messenger of Pilate meets a woman named Veronica, who had been a friend of Jesus, and asks why the Jewish people put the physician to death.",
+     "reference": "Death of Pilate, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 46054-46055"
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "Books about the apostles' journeys and deaths",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "At Rome, Simon the magician flies from a tower before Nero. Peter adjures the angels of Satan who carry him to let him go, and Simon falls and is divided into four parts.",
+     "reference": "Acts of Peter and Paul, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 47496-47521",
+     "note": "A wonder, in the book's own voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "Paul is beheaded on the Ostesian road. Peter asks that his cross be fixed head down, since he is not worthy to be crucified like his Lord.",
+     "reference": "Acts of Peter and Paul, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 47549-47561"
+    },
+    {
+     "when": "date unknown",
+     "text": "Peter tells how, on the road from Rome, he asked the Lord where he was going, and the Lord said he was going to Rome to be crucified.",
+     "reference": "Acts of Peter and Paul, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 47568-47571"
+    },
+    {
+     "when": "date unknown",
+     "text": "A book of Andrew's death is written, it says, by the presbyters and deacons of Achaia, who beheld it with their own eyes and wrote to all the churches. The proconsul Aegeates, at Patras, begins to compel the believers to worship the idols.",
+     "reference": "Acts of Andrew, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 49718-49735",
+     "note": "The writers named are the book's claim."
+    },
+    {
+     "when": "date unknown",
+     "text": "Andrew greets the cross, asking that it take him away from men and restore him to his Master.",
+     "reference": "Acts of Andrew, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 49974-49988"
+    },
+    {
+     "when": "date unknown",
+     "text": "India falls to Thomas by lot. He does not wish to go, and the Savior appears to him in the night and tells him not to fear. He still refuses.",
+     "reference": "Acts of Thomas, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 51749-51759"
+    },
+    {
+     "when": "date unknown",
+     "text": "Jesus, as the book has it, writes that he has sold his slave Judas to Abbanes, a merchant of Gundaphoros, king of the Indians.",
+     "reference": "Acts of Thomas, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 51769-51772"
+    },
+    {
+     "when": "date unknown",
+     "text": "At a wedding feast in Andrapolis, a wine-pourer strikes Thomas. Thomas says God will forgive him in the world to come but will show his wonders in this one, and that he will soon see the hand that struck him dragged by a dog. A lion kills the man at the fountain.",
+     "reference": "Acts of Thomas, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 51842-51900",
+     "note": "A wonder, in the book's own voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "At the end, four men strike Thomas and kill him, at the order of King Misdeus. Tertia and Mygdonia are afflicted but not persuaded to give up their opinions.",
+     "reference": "Consummation of Thomas, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 53246-53259"
+    },
+    {
+     "when": "date unknown",
+     "text": "Philip preaches the Gospel through the cities of Lydia and Asia. At Hierapolis his sister Mariamme, sitting at the entry of the house of Stachys, urges those who come to listen to the apostles.",
+     "reference": "Acts of Philip, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 48505-48520",
+     "note": "The book sets itself in the reign of Trajan."
+    },
+    {
+     "when": "date unknown",
+     "text": "Enemies say Mariamme deceives the women and call for her to be stripped. Philip is to be hanged head downward on a tree opposite the temple.",
+     "reference": "Acts of Philip, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 48706-48714"
+    },
+    {
+     "when": "date unknown",
+     "text": "Under Domitian, a persecution of the righteous begins, and John sails to Patmos, where he is thought worthy to see the revelation of the end.",
+     "reference": "Acts of John, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 53851-53853, 54010-54011"
+    },
+    {
+     "when": "date unknown",
+     "text": "At Ephesus, in his last prayer, John thanks the Lord who kept him pure and free from women, and who appeared to him when he wished in his youth to marry and said he had need of him.",
+     "reference": "Acts of John, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 54127-54130"
+    },
+    {
+     "when": "date unknown",
+     "text": "John has the brethren dig a trench at the tomb of one of them, and tells them to make it deeper. The next morning they do not find him, but his sandals and a fountain welling up.",
+     "reference": "Acts of John, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 54099-54164",
+     "note": "Augustine reports from certain apocryphal scriptures that John lay down alive in the grave.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "A book of Barnabas has John, who accompanies Barnabas and Paul, told that his name will be changed to Mark.",
+     "reference": "Acts of Barnabas, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 48227-48234",
+     "note": "The book's own claim."
+    },
+    {
+     "when": "date unknown",
+     "text": "In the Acts of Andrew and Matthias, it falls to Matthias by lot to go to the country of the man-eaters.",
+     "reference": "Acts of Andrew and Matthias, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 50205-50206"
+    },
+    {
+     "when": "date unknown",
+     "text": "In the Acts of Peter and Andrew, a luminous cloud snatches a man up and carries him to the mountain where Peter, Matthew and Alexander are sitting.",
+     "reference": "Acts of Peter and Andrew, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 50989-50991",
+     "note": "A wonder, in the book's own voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "In the Acts of Matthew, Jesus comes to Matthew in the likeness of the infants who sing in paradise.",
+     "reference": "Acts of Matthew, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml line 51150"
+    },
+    {
+     "when": "date unknown",
+     "text": "In the Martyrdom of Bartholomew, the apostle goes to India and takes up his quarters in the temple of Astaruth, living as one of the pilgrims and the poor.",
+     "reference": "Martyrdom of Bartholomew, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 53308-53310"
+    },
+    {
+     "when": "date unknown",
+     "text": "In the Acts of Thaddaeus, Lebbaeus, who is also Thaddaeus, is of the city of Edessa.",
+     "reference": "Acts of Thaddaeus, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 53701-53702"
+    },
+    {
+     "when": "date unknown",
+     "text": "In the Teaching of Addaeus, the king's scribe Labubna writes of the apostle Addaeus from beginning to end, and the record is laid among the records of the kings.",
+     "reference": "Teaching of Addaeus, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 62504-62525",
+     "note": "The book's own claim of its writer."
+    },
+    {
+     "when": "date unknown",
+     "text": "Addaeus lays his hand on King Abgar, in the name of him in whom Abgar has believed, and Abgar is healed of the disease he had long suffered.",
+     "reference": "Teaching of Addaeus, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 61589-61593",
+     "note": "A wonder, in the book's own voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "The book says neither Abgar nor Addaeus compelled anyone by force to believe in Christ, since the force of the signs compelled many.",
+     "reference": "Teaching of Addaeus, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 62048-62050"
+    },
+    {
+     "when": "date unknown",
+     "text": "In the Life of Xanthippe, Polyxena and Rebecca, a servant of a ruler of Spain comes to Rome while Paul is there.",
+     "reference": "Life and Conduct of Xanthippe, Polyxena and Rebecca, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 14217-14219"
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "Books of visions",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "In the Apocalypse of Peter, on a mountain, the Lord shows the twelve their brethren the righteous, whose forms they had wished to see.",
+     "reference": "Apocalypse of Peter, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 10756-10758"
+    },
+    {
+     "when": "date unknown",
+     "text": "Peter sees a place of punishment where the rich who trusted in their riches and had no pity on orphans and widows are punished, and the book has them say that God's judgment is just.",
+     "reference": "Apocalypse of Peter, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 10822-10854"
+    },
+    {
+     "when": "in the government of Theodosius the worshipful king, and of the most illustrious Gratianus; in another form, in the consulship of Theodosius Augustus the Younger and Cynegius",
+     "text": "Each form of the Revelation of Paul says it was found in the house of Paul at Tarsus, in the time of a Theodosius, by a nobleman who lived there.",
+     "reference": "Revelation of Paul, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 55033-55036; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 11022-11026",
+     "note": "The book's own account of its finding. The forms name different rulers, and Sozomen reports that a presbyter of Tarsus knew of no such finding.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "In the same book, the Lord gives all who are in punishment a night and a day of rest, on the Lord's day on which he rose, as refreshment forever.",
+     "reference": "Revelation of Paul, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 55486-55488; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 12012-12014"
+    },
+    {
+     "when": "date unknown",
+     "text": "The Revelation of Moses is headed as the account and life of Adam and Eve, revealed by God to his servant Moses.",
+     "reference": "Revelation of Moses, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 54179-54181",
+     "note": "The book's own claim."
+    },
+    {
+     "when": "date unknown",
+     "text": "In the Revelation of Esdras, Esdras asks God to judge him rather than the souls of sinners, since it is better that one soul be punished than that the whole world be destroyed.",
+     "reference": "Revelation of Esdras, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 54737-54739"
+    },
+    {
+     "when": "date unknown",
+     "text": "In the apocryphal Revelation of John, John is alone on Mount Tabor after the Lord's taking up and asks him what will happen when he comes to the earth.",
+     "reference": "Revelation of John, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 55624-55632",
+     "note": "The book's own claim of its voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "In the Apocalypse of the Mother of God, Mary sees Christian sinners chastised and asks to go forth and be chastised herself for the Christians.",
+     "reference": "Apocalypse of the Holy Mother of God, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 12647-12649"
+    },
+    {
+     "when": "date unknown",
+     "text": "The Apocalypse of Sedrach opens with a sermon: let us prefer nothing in honor except sincere love.",
+     "reference": "Apocalypse of Sedrach, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 12786-12787"
+    },
+    {
+     "when": "date unknown",
+     "text": "The Testament of Abraham tells that the righteous Abraham was exceedingly hospitable and received everyone, rich and poor, yet death came to him too.",
+     "reference": "Testament of Abraham, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 13179-13184"
+    },
+    {
+     "when": "date unknown",
+     "text": "The Narrative of Zosimus tells of a man who for forty years ate no bread, drank no wine and saw no human face, and who asked God to see the way of life of the blessed.",
+     "reference": "Narrative of Zosimus, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 15267-15270"
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "Testaments, letters and a romance under others' names",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "In the Testaments of the Twelve Patriarchs, Reuben on his deathbed calls God to witness that his children must not walk in the ignorance of youth and fornication.",
+     "reference": "Testaments of the Twelve Patriarchs, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 1029-1031"
+    },
+    {
+     "when": "date unknown",
+     "text": "Other testaments in the book say that God has taken a body and eaten with men and saved men, and that when he appeared as a deliverer, God in the flesh, they believed him.",
+     "reference": "Testaments of the Twelve Patriarchs, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 1331-1332, 3688-3689"
+    },
+    {
+     "when": "date unknown",
+     "text": "Two letters on virginity are headed as the letters of Clement, the disciple of Peter, to the blessed brother virgins and the holy sister virgins.",
+     "reference": "Two Epistles concerning Virginity, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 4755-4769",
+     "note": "The heading is the letters' own claim."
+    },
+    {
+     "when": "date unknown",
+     "text": "The Recognitions begin with Clement, who says he was born in the city of Rome and was a lover of chastity from his earliest age.",
+     "reference": "Recognitions of Clement, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 6412-6417",
+     "note": "The book's own claim of its writer."
+    },
+    {
+     "when": "date unknown",
+     "text": "Clement tells that his father had twin sons by his mother before him, and that his mother, warned in a vision, left the city with the twins for ten years or all would perish.",
+     "reference": "Recognitions of Clement, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 15224-15240",
+     "note": "The Homilies give the names otherwise."
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "Lists, canons and rules with no date in their lines",
+   "lines": [
+    {
+     "when": "date unknown; place not given in the text",
+     "text": "A list of books, the Muratorian fragment, says there are letters in circulation to the Laodiceans and to the Alexandrians, forged under Paul's name. It says its church receives the Apocalypse of John and that of Peter, though some among them will not have the latter read in church.",
+     "reference": "Muratorian fragment, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 60163-60178",
+     "note": "The fragment's date and place are modern reckonings; the text gives neither."
+    },
+    {
+     "when": "date unknown",
+     "text": "A canon under the apostles' name says that anyone who reads in church, as holy scripture, falsely inscribed books of impious men, to the destruction of the people and clergy, is to be deposed.",
+     "reference": "Apostolical Canons, canon 60, cic/texts/npnf214_seven-ecumenical-councils.xml lines 42932-42937"
+    },
+    {
+     "when": "date unknown",
+     "text": "Canon 85 of the same collection lists the books to be held, among them two epistles of Clement, the Constitutions of Clement addressed to bishops in eight books, which are not to be published to all, and the Acts of the apostles.",
+     "reference": "Apostolical Canons, canon 85, cic/texts/npnf214_seven-ecumenical-councils.xml lines 43089-43092",
+     "note": "The canon is itself under the apostles' name."
+    },
+    {
+     "when": "date unknown",
+     "text": "A church-order book under the apostles' name says its readers must not receive the books that go in the apostles' names but are written by the ungodly, and must look to the nature of the things, not the names. It adds that some among the ancients wrote apocryphal books under the names of Moses, Enoch, Adam, Isaiah, David, Elijah and the three patriarchs.",
+     "reference": "Apostolic Constitutions VI.16, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml line 15602"
+    },
+    {
+     "when": "date not given in the canon",
+     "text": "A canon under the name of Laodicea says that no psalms composed by private persons and no uncanonical books may be read in church, but only the canonical books of the Old and New Testaments.",
+     "reference": "Canons of Laodicea, canon 59, cic/texts/npnf214_seven-ecumenical-councils.xml lines 13096-13098"
+    },
+    {
+     "when": "date unknown",
+     "text": "The canons of the African church say that nothing besides the canonical Scriptures is to be read in church under the name of divine Scripture, and that the passions of the martyrs may be read on their anniversary days.",
+     "reference": "African Code, canons 24 and 46, cic/texts/npnf214_seven-ecumenical-councils.xml lines 33259-33262, 34007-34008"
+    }
+   ]
+  },
+  {
+   "when": "Middle of the second century",
+   "headline": "Justin points to the Acts of Pontius Pilate",
+   "lines": [
+    {
+     "when": "middle of the second century, at Rome",
+     "text": "Justin says that what was done to Christ can be learned from the Acts of Pontius Pilate.",
+     "reference": "Justin, First Apology 35 and 48, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 15291-15294, 15752-15753",
+     "note": "Justin names records of Pilate. No old source held ties them to the books under Pilate's name."
+    }
+   ]
+  },
+  {
+   "when": "Late second century",
+   "headline": "Irenaeus writes of the Marcosians' books",
+   "lines": [
+    {
+     "when": "late second century, in Gaul",
+     "text": "Irenaeus writes that the Marcosians bring forward an unspeakable number of apocryphal and spurious writings that they themselves forged, to bewilder foolish men. He tells a false and wicked story of the boy Jesus, who, when his teacher says Alpha, replies Alpha, but when told to say Beta, asks the teacher first to say what Alpha is.",
+     "reference": "Irenaeus, Against Heresies I.20.1, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 32807-32826",
+     "note": "Irenaeus names no book. The same story is in the book of Jesus' childhood under Thomas's name."
+    }
+   ]
+  },
+  {
+   "when": "Around 200, while Serapion was bishop of Antioch",
+   "headline": "Serapion of Antioch lets a gospel under Peter's name be read, then reads it and judges it",
+   "witness": "Serapion, in what he wrote to the church at Rhossus, kept by Eusebius",
+   "lines": [
+    {
+     "when": "in the tenth year of Commodus, about 189",
+     "text": "Eusebius names Serapion, the eighth bishop from the apostles, as bishop of the church at Antioch in these years.",
+     "reference": "Eusebius, Church History V.22, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31003, 31060-31061",
+     "note": "Eusebius's account, written about a century later. About 189: counted from the start of Commodus's reign alone, in 180. Jerome puts Serapion's ordination in the eleventh year of Commodus."
+    },
+    {
+     "when": "date unknown",
+     "text": "On a visit to the parish of Rhossus, Serapion supposes all there hold the true faith. Without reading the gospel they put forward under Peter's name, he says that if this is the only thing causing bad feeling among them, let it be read.",
+     "reference": "Serapion, in Eusebius, Church History VI.12.2-4, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 2504-2505, 2513-2516; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33696-33712"
+    },
+    {
+     "when": "date unknown",
+     "text": "Told afterward that the backers' minds were caught up in some heresy, a teaching he held false, he promises to come to them again soon.",
+     "reference": "Serapion, in Eusebius, Church History VI.12.4, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 2516-2519; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33712-33715",
+     "note": "The record does not say that he came."
+    },
+    {
+     "when": "date unknown",
+     "text": "He writes that he saw what heresy one Marcianus held, a man who contradicted himself, not understanding what he said.",
+     "reference": "Serapion, in Eusebius, Church History VI.12.5, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 2519, 2621; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33717-33719, 33738-33739",
+     "note": "What Marcianus held is not given."
+    },
+    {
+     "when": "date unknown",
+     "text": "He borrows the gospel from those who had used it from the first, and reads it through. Most of it, he finds, agrees with the Savior's true teaching, but some things have been added, and he sets them out for the church.",
+     "reference": "Serapion, in Eusebius, Church History VI.12.6, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 2621-2627; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33741-33743, 33812-33815",
+     "note": "He calls those who first used it Docetae and says no more of what they held. Eusebius does not copy the list of additions."
+    },
+    {
+     "when": "date unknown",
+     "text": "His rule: we receive Peter and the other apostles as we receive Christ, but refuse the writings falsely put under their names, knowing such things were not handed down to us.",
+     "reference": "Serapion, in Eusebius, Church History VI.12.3, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 2510-2513; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33704-33707"
+    }
+   ]
+  },
+  {
+   "when": "Around 200, at Alexandria",
+   "headline": "Clement of Alexandria quotes Peter's books",
+   "witness": "Clement of Alexandria, in his own writings",
+   "lines": [
+    {
+     "when": "about 200, at Alexandria",
+     "text": "Clement writes that Scripture says exposed infants are delivered to a guardian angel, and that Peter says in the Revelation that abortive infants are committed to a guardian angel, so that, on receiving knowledge, they may obtain the better abode.",
+     "reference": "Clement, Prophetic Selections 41, 48, 49, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 4347-4409",
+     "note": "Clement gives the Apocalypse of Peter as scripture."
+    },
+    {
+     "when": "about 200, at Alexandria",
+     "text": "Clement quotes Peter in the Preaching: there is one God, who made the beginning of all things, the invisible who needs nothing, who made all things by the Word of his power, that is, Clement adds, his Son.",
+     "reference": "Clement, Stromata VI.5, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 46343-46349",
+     "note": "Clement quotes it as Peter's words."
+    },
+    {
+     "when": "about 200, at Alexandria",
+     "text": "Clement writes that many even in his own time regard Mary, because of the birth of her child, as having been in the puerperal state, though she was not, for some say that after she brought forth she was found, when examined, to be a virgin.",
+     "reference": "Clement, Stromata VII.16, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 52530-52533",
+     "note": "Clement names no book. The Book of James tells of a midwife's examination of Mary."
+    }
+   ]
+  },
+  {
+   "when": "Around 200, under Severus and Caracalla",
+   "headline": "Tertullian, at Carthage, answers those who cite Thecla's example",
+   "witness": "Tertullian of Carthage, in his own On Baptism and other works",
+   "lines": [
+    {
+     "when": "in the reigns of Severus and Antoninus Caracalla",
+     "text": "Jerome writes that Tertullian, of Carthage in the province of Africa, flourished in these reigns.",
+     "reference": "Jerome, Lives of Illustrious Men 53, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40496-40499",
+     "note": "Jerome wrote much later."
+    },
+    {
+     "when": "date unknown",
+     "text": "Some cite Thecla's example, from writings wrongly under Paul's name, as leave for women to teach and baptize. Tertullian answers that a woman who takes it on herself to teach gains no right to baptize.",
+     "reference": "Tertullian, On Baptism 17, cic/texts/tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt lines 12256-12262; cic/texts/anf03_tertullian.xml lines 57770-57782"
+    },
+    {
+     "when": "date unknown",
+     "text": "The presbyter in Asia who put the writing together, Tertullian says, was found out, confessed that he had done it for love of Paul, and left his office.",
+     "reference": "Tertullian, On Baptism 17, cic/texts/tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt lines 12262-12264; cic/texts/anf03_tertullian.xml lines 57782-57789",
+     "note": "Tertullian names no judge."
+    },
+    {
+     "when": "date unknown",
+     "text": "Paul, Tertullian writes, did not even let a woman learn too boldly, so he could not have given her power to teach and baptize.",
+     "reference": "Tertullian, On Baptism 17, cic/texts/tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt lines 12264-12267; cic/texts/anf03_tertullian.xml lines 57790-57794"
+    },
+    {
+     "when": "about 200, at Carthage",
+     "text": "Tertullian writes that he knows the Scripture of Enoch is not received by some, because it is not admitted into the Jewish canon either. But since Enoch preached of the Lord in the same Scripture, he says, nothing that bears on us is to be rejected, and Enoch has a testimony in the apostle Jude.",
+     "reference": "Tertullian, On the Apparel of Women I.3, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 1618-1660"
+    },
+    {
+     "when": "about 200, at Carthage",
+     "text": "Tertullian writes that Pilate, now in his own convictions a Christian, sent word of Christ to the reigning Caesar, who was then Tiberius.",
+     "reference": "Tertullian, Apology 21, cic/texts/anf03_tertullian.xml lines 2978-2980",
+     "note": "Tertullian names records of Pilate. No old source held ties them to the books under Pilate's name."
+    }
+   ]
+  },
+  {
+   "when": "Early third century",
+   "headline": "Hippolytus reports a Gospel under Thomas's name",
+   "lines": [
+    {
+     "when": "early third century, at Rome",
+     "text": "Hippolytus writes that the Naassenes hand down, in the Gospel inscribed according to Thomas, that he who seeks me will find me in children from seven years old, for there, hidden, I shall in the fourteenth age be made manifest.",
+     "reference": "Hippolytus, Refutation of All Heresies V.7, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 5297-5312; Greek, cic/texts/hippolytus_refutatio-omnium-haeresium-grc_wendland-gcs26-1916.txt lines 6859-6860",
+     "note": "These words are not in the book of Jesus' childhood printed under Thomas's name."
+    }
+   ]
+  },
+  {
+   "when": "3rd century",
+   "headline": "Origen judges and uses books outside the list the church reads",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Origen writes that the saying that here is the Word a living being, found in the Acts of Paul, appears to him rightly used.",
+     "reference": "Origen, On First Principles I.2.3, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23063-23077"
+    },
+    {
+     "when": "date unknown",
+     "text": "Origen writes that some, drawing on the Gospel according to Peter or a Book of James, held that the brothers of Jesus were Joseph's sons by an earlier wife. Those who say so, he writes, wish to keep Mary's virginity honored to the end.",
+     "reference": "Origen, Commentary on Matthew X.17, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 30600-30610",
+     "note": "Whether his Book of James is the one that survives, the old sources do not say."
+    },
+    {
+     "when": "date unknown",
+     "text": "Origen says that if someone cites the little treatise called the Doctrine of Peter, in which the Savior seems to say that he is not an incorporeal demon, the work is not among the ecclesiastical books, and it was not composed by Peter or any other person inspired by God's Spirit.",
+     "reference": "Origen, On First Principles, Preface 8, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 22564-22585"
+    },
+    {
+     "when": "date unknown",
+     "text": "Answering Celsus, Origen says that the books which bear the name of Enoch do not at all circulate in the churches as divine.",
+     "reference": "Origen, Against Celsus V.54, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 53360-53364",
+     "note": "This differs from Tertullian's view of Enoch."
+    },
+    {
+     "when": "date unknown",
+     "text": "Origen writes to Africanus that tradition says Isaiah the prophet was sawn asunder, and that this is found in some apocryphal work which the Jewish people have probably tampered with.",
+     "reference": "Origen, Letter to Africanus 9, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 35376-35378"
+    }
+   ]
+  },
+  {
+   "when": "Early 4th century",
+   "headline": "Eusebius sorts the books in his Church History",
+   "witness": "Eusebius of Caesarea, in his own Church History",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Eusebius writes that the Acts, Gospel, Preaching and Apocalypse of Peter were not handed down among the writings of the whole church, since no church writer drew on them.",
+     "reference": "Eusebius, Church History III.3.2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 14462-14463, 14565-14572"
+    },
+    {
+     "when": "date unknown",
+     "text": "He counts the Acts of Paul, the so-called Shepherd and the Apocalypse of Peter among the rejected writings, books known to most church writers but not genuine.",
+     "reference": "Eusebius, Church History III.25.4 and III.25.6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 18031-18034, 18255-18257"
+    },
+    {
+     "when": "date unknown",
+     "text": "The books heretics cite under the apostles' names, among them the gospels of Peter, Thomas and Matthias and the Acts of Andrew and John, he sets lower still. No church writer thought them worth mention, he says, and their style and thought show them to be fictions of heretics, to be cast aside as absurd and impious.",
+     "reference": "Eusebius, Church History III.25.6-7, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 18256-18262, 18321-18334"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius keeps Serapion's writing on the so-called Gospel of Peter, which he says Serapion wrote to refute the falsehoods the gospel contained, on account of some in the parish of Rhossus. He copies passages from it.",
+     "reference": "Eusebius, Church History VI.12.1-6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33690-33702, 33815-33816"
+    },
+    {
+     "when": "date unknown",
+     "text": "He writes that Clement, in his Outlines, gave abridged accounts of all the canonical Scripture and did not leave out the disputed books, Jude and the other Catholic epistles, Barnabas and the so-called Apocalypse of Peter.",
+     "reference": "Eusebius, Church History VI.14, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 34274-34281"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius keeps in a Syriac copy a letter under Jesus' name to Abgar, ruler of Edessa: blessed is he that has believed in me without seeing me, and when I have been taken up I will send one of my disciples to heal your disease.",
+     "reference": "Eusebius, Church History I.13, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 61114-61128",
+     "note": "The letter is under Jesus' name, and Eusebius keeps it as copied from Edessa's records."
+    }
+   ]
+  },
+  {
+   "when": "4th century",
+   "headline": "Cyril of Jerusalem tells those preparing for baptism to read none of them",
+   "lines": [
+    {
+     "when": "fourth century, at Jerusalem",
+     "text": "Cyril tells those preparing for baptism to read none of the apocryphal writings, but to study only those that are read openly in the church.",
+     "reference": "Cyril of Jerusalem, Catechetical Lecture IV.33-36, cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml lines 8299-8443"
+    },
+    {
+     "when": "fourth century, at Jerusalem",
+     "text": "He says the Manichaeans also wrote a Gospel according to Thomas, which, tinged with the fragrance of the gospel title, corrupts the souls of the simple, and that Mani had three disciples, Thomas, Baddas and Hermas. Let none read it, he says, for it is the work of one of the three wicked disciples of Mani, not of one of the twelve apostles.",
+     "reference": "Cyril of Jerusalem, Catechetical Lectures IV and VI.31, cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml lines 8299-8443, 10034-10045",
+     "note": "Cyril's charge. No old source held ties the Gospel according to Thomas he names to the book of Jesus' childhood."
+    }
+   ]
+  },
+  {
+   "when": "367",
+   "headline": "Athanasius sets the apocryphal books apart",
+   "lines": [
+    {
+     "when": "367, by the letter's heading",
+     "text": "Athanasius of Alexandria, in his thirty-ninth festal letter, fears that some of the simple will be led astray by other books, those called apocryphal, because their names are like those of the true books.",
+     "reference": "Athanasius, Festal Letter 39, cic/texts/npnf204_athanasius-select-works-letters.xml lines 68754-68759"
+    },
+    {
+     "when": "367, by the letter's heading",
+     "text": "He says that apocryphal writings are an invention of heretics, who write them when they choose, and give them a date, so as to lead the simple astray.",
+     "reference": "Athanasius, Festal Letter 39, cic/texts/npnf204_athanasius-select-works-letters.xml lines 68714, 68824-68829"
+    },
+    {
+     "when": "367, by the letter's heading",
+     "text": "Besides the canonical books, he names others that the Fathers appointed to be read to those who newly join and want instruction: the Wisdom of Solomon, the Wisdom of Sirach, Esther, Judith, Tobit, the Teaching of the Apostles and the Shepherd.",
+     "reference": "Athanasius, Festal Letter 39, cic/texts/npnf204_athanasius-select-works-letters.xml lines 68716-68823",
+     "note": "Of these books, only the Teaching of the Apostles is under the apostles' name. In the lines that follow he sets the apocryphal writings apart from all of them."
+    }
+   ]
+  },
+  {
+   "when": "Late 4th century",
+   "headline": "Jerome, Rufinus, Ambrose and Egeria on the books",
+   "lines": [
+    {
+     "when": "about 392, by Jerome's own date",
+     "text": "Jerome writes that of Peter's books, one is entitled his Acts, another his Gospel, a third his Preaching, a fourth his Revelation, a fifth his Judgment, and that they are rejected as apocryphal.",
+     "reference": "Jerome, Lives of Illustrious Men 1, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 39251-39260"
+    },
+    {
+     "when": "about 392, by Jerome's own date",
+     "text": "Jerome counts the Acts of Paul and Thecla, and the fable of a lion baptized by Paul, among the apocryphal writings. He says Tertullian's presbyter in Asia was convicted by John and resigned his office.",
+     "reference": "Jerome, Lives of Illustrious Men 7, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 39502-39515; Latin, cic/texts/jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt lines 49221-49230; the year is a conversion, worked out from Jerome's preface, which takes the work down to the fourteenth year of the emperor Theodosius, line 38785, counting his reign from 379",
+     "note": "Tertullian names no judge. Jerome gives the story as Tertullian's own report.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "about 392, by Jerome's own date",
+     "text": "Jerome says that because Jude quotes the apocryphal book of Enoch, the letter is rejected by many, but by age and use it has gained authority and is reckoned among the Holy Scriptures.",
+     "reference": "Jerome, Lives of Illustrious Men 4, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 39378-39383"
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome writes to a mother that her daughter should avoid all apocryphal writings. If she reads them, she must know they are not by those whose names they bear, and that it takes great discretion to look for gold in the midst of dirt.",
+     "reference": "Jerome, Letter 107, to Laeta, cic/texts/npnf206_jerome-principal-works.xml lines 20705-20710"
+    },
+    {
+     "when": "late in the 4th century, at Aquileia",
+     "text": "Rufinus writes that there are books the fathers call not canonical but ecclesiastical, which they would have read in the churches but not appealed to for proof of doctrine. The other writings they named apocrypha, and these they would not have read in the churches.",
+     "reference": "Rufinus, Commentary on the Apostles' Creed 38, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 58129-58146"
+    },
+    {
+     "when": "late in the 4th century, at Aquileia",
+     "text": "Rufinus says his translation of the Recognitions of Clement pays a debt owed to the virgin Sylvia, who demanded of him that he translate Clement into Latin, and that there are two Greek editions of the work.",
+     "reference": "Rufinus, Preface to the Recognitions of Clement, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 58593-58597, 58631-58632"
+    },
+    {
+     "when": "late in the 4th century, at Milan",
+     "text": "Ambrose holds up Thecla to virgins: holy Mary will instruct them in the discipline of life and Thecla teach them how to be offered, for she, avoiding marriage and condemned through her husband's rage, changed the disposition of wild beasts by their reverence for virginity.",
+     "reference": "Ambrose, On Virgins II.3.19-21, cic/texts/npnf210_ambrose-select-works-letters.xml lines 37694-37730",
+     "note": "Ambrose differs from the book: he speaks of her husband's rage, where the book has a man she was promised to."
+    },
+    {
+     "when": "late in the 4th century",
+     "text": "Egeria, a pilgrim from far-distant lands, comes to Seleucia in Isauria. Thecla's church stands on a low hill outside the city, with countless cells of men and women around it.",
+     "reference": "Egeria, Pilgrimage, cic/texts/egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt lines 3419-3421, 3757-3759, 3779-3787",
+     "note": "Her date is the editors' reckoning from her own account."
+    },
+    {
+     "when": "late in the 4th century",
+     "text": "There Egeria finds her friend Marthana, a deaconess, who rules over the cells of the renouncers and virgins.",
+     "reference": "Egeria, Pilgrimage, cic/texts/egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt lines 3787-3792"
+    },
+    {
+     "when": "late in the 4th century",
+     "text": "Prayer is made at the memorial, and the whole of the Acts of Thecla is read.",
+     "reference": "Egeria, Pilgrimage, cic/texts/egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt lines 3815-3819; cic/texts/egeria_pilgrimage-of-silvia_bernard1896.txt lines 12639-12641"
+    }
+   ]
+  },
+  {
+   "when": "About 400 and after",
+   "headline": "Augustine answers a Manichaean reader of the books",
+   "witness": "Augustine of Hippo, and Faustus in his words as Augustine keeps them",
+   "lines": [
+    {
+     "when": "about 400, in Africa",
+     "text": "Augustine says the Manichaeans have apocryphal books, a collection of fables published by unknown authors under the apostles' names. One tells that the apostle Thomas, at a marriage feast in a country where he was unknown, was struck by a servant and by his curse brought a terrible punishment on the man.",
+     "reference": "Augustine, Reply to Faustus XXII.79, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 8216-8217"
+    },
+    {
+     "when": "about 400, in Africa",
+     "text": "Faustus the Manichaean argues that the Virgin's father Joachim was a priest and that his name does not occur in the genealogy.",
+     "reference": "Faustus, in Augustine, Reply to Faustus XXIII.4, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml line 8491"
+    },
+    {
+     "when": "about 400, in Africa",
+     "text": "Augustine answers that he is not bound to admit the uncanonical account of Mary's birth which Faustus adopts, that her father was a priest of the tribe of Levi named Joachim, and that he feels no duty to the apocryphal scripture in which Joachim is called her father.",
+     "reference": "Augustine, Reply to Faustus XXIII.9, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 8534-8536"
+    },
+    {
+     "when": "about 400, in Africa",
+     "text": "Faustus argues that Paul would be in danger if he must be thought to have brought the doctrines of devils into Iconium, when Thecla, betrothed, was inflamed by his talk with the desire of perpetual virginity. He adds that he does not mention Peter, Andrew, Thomas and John, because Augustine's side does not admit them into the canon.",
+     "reference": "Faustus, in Augustine, Reply to Faustus XXX.4, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 8874-8883",
+     "note": "Faustus's words are kept in Augustine's answer."
+    },
+    {
+     "when": "early 5th century, at Hippo in Africa",
+     "text": "Augustine writes that the fables of the scriptures called apocryphal are to be left out, because their obscure origin was unknown to the fathers from whom the authority of the true Scriptures has come down, and that they have no canonical authority.",
+     "reference": "Augustine, City of God XV.23, cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml lines 29247-29270"
+    },
+    {
+     "when": "early 5th century, at Hippo in Africa",
+     "text": "Augustine writes that of John there is a tradition, found in certain apocryphal scriptures, that he had a tomb dug, lay down in it as in a bed and became at once lifeless, while the dust bubbling up showed that he lived.",
+     "reference": "Augustine, Tractates on John 124.2, cic/texts/npnf107_augustine-homilies-john-soliloquies.xml lines 13504-13506",
+     "note": "The Acts of John held here say the brethren found only his sandals and a spring.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Augustine writes to the bishop Ceretius that the hymn which they say is our Lord Jesus Christ's is usually found in apocryphal scriptures, and that these belong not to the Priscillianists alone, since other heretics of several sects also use them.",
+     "reference": "Augustine, Letter 237, to Ceretius, Latin, cic/texts/augustine_epistulae-maurist-order-lat_migne-pl33.txt lines 75742-75747",
+     "note": "The lines do not say where Ceretius was."
+    },
+    {
+     "when": "about 400, in Jerome's quarrel with Rufinus",
+     "text": "Jerome writes that many, not knowing the truth, follow the ravings of the Apocrypha and prefer to the inspired books the melancholy trash that comes to us from Spain.",
+     "reference": "Jerome, Apology against Rufinus I.26, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 54122-54124"
+    }
+   ]
+  },
+  {
+   "when": "5th century",
+   "headline": "Gennadius, Sozomen and Leo",
+   "lines": [
+    {
+     "when": "fifth century",
+     "text": "Gennadius, in his Lives of Illustrious Men, names the Recognitions of Clement of Rome.",
+     "reference": "Gennadius, Lives of Illustrious Men 17, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 42471-42472"
+    },
+    {
+     "when": "fifth century, in Sozomen's day",
+     "text": "Sozomen writes that the Apocalypse of Peter, thought wholly spurious by the ancients, is still read in some churches of Palestine on the day of preparation, when the people fast in memory of the Savior's passion.",
+     "reference": "Sozomen, Church History VII.19, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 41830-41834"
+    },
+    {
+     "when": "fifth century, in Sozomen's day",
+     "text": "He writes that the Apocalypse of Paul, though not recognized by the ancients, is still esteemed by most of the monks. Some say it was found in a marble box beneath the soil in Paul's house at Tarsus. Cilix, a presbyter of Tarsus of very advanced age, told him the report is false, that no such occurrence is known among them, and that he wonders whether the heretics invented the story.",
+     "reference": "Sozomen, Church History VII.19, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 41834-41843",
+     "note": "An account that opposes the book's own account of its finding.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "447, by the letter's date in the consulship of Calipius and Ardaburis",
+     "text": "Leo of Rome writes to Turribius, bishop of Asturia, that the apocryphal scriptures put under the apostles' names are to be proscribed and taken away and burned to ashes, because through the allurements of their stories they first beguile men with miraculous narratives and then catch them in some error. A bishop who has not forbidden the possession of such writings in men's houses, or who has let copies altered by Priscillian be read in church as canonical, is to be accounted a heretic.",
+     "reference": "Leo, Letter 15, cic/texts/npnf212_leo-great-gregory-great.xml lines 3699-3715, 3851-3852",
+     "note": "The letter answers Turribius about the Priscillianists, and the order concerns the apocryphal scriptures they used."
+    }
+   ]
+  },
+  {
+   "when": "Late 7th century",
+   "headline": "A council refuses the Constitutions under Clement's name",
+   "lines": [
+    {
+     "when": "late in the 7th century, at Constantinople",
+     "text": "The Council in Trullo receives the eighty-five canons handed down in the name of the apostles, and rejects the Constitutions of the apostles by Clement, saying matter had been added to them through those who erred from the faith.",
+     "reference": "Council in Trullo, canon 2, cic/texts/npnf214_seven-ecumenical-councils.xml lines 26716-26731"
+    }
+   ]
+  },
+  {
+   "when": "1886",
+   "headline": "A gospel fragment told in Peter's voice is found in Egypt",
+   "lines": [
+    {
+     "when": "1886",
+     "text": "A fragment of a gospel told in Peter's voice is found in a grave at Akhmim, in Upper Egypt. It is published in 1892.",
+     "reference": "The editor's introduction to the Gospel of Peter, Ante-Nicene Fathers 9, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 434-440, 784",
+     "note": "That it is the gospel Serapion read at Rhossus is a modern identification."
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Who wrote the books. They name their own writers: James, Thomas, Peter, Ananias, Clement and others. These names are the books' claims, and no old source held shows that those people wrote them.",
+  "When the books were written. No old source held dates most of them. A gospel under Peter's name was read at Rhossus about 200, Clement of Alexandria quoted Peter's vision about 200, and Tertullian knew the Acts of Paul and Thecla by about 200. For the rest, the old sources give no year, and the dates in modern editions are the editors' reckoning.",
+  "What the words mean. Apocryphal books were kept out of the list of books read as scripture. Pseudepigraphal books were written under another's name. Some books are both, and some books outside the list name no writer at all, so not every book kept out was falsely signed.",
+  "What the teaching at Rhossus was. Serapion was told only that the backers' minds were caught up in some heresy. He writes that he saw what one Marcianus held, a man who contradicted himself, not understanding what he said. He calls those who had used the book from the first, the successors of those who began it, Docetae. He says no more of what either held, and no other writer of his time ties that name to Rhossus.",
+  "What Serapion did next. He promised the church at Rhossus to come again soon, and the record does not say that he came. He set out for them the things added to the gospel, but Eusebius quotes only the lines about his rule and his reading, so the list is lost.",
+  "When Serapion was bishop. Eusebius names him as bishop of Antioch in the tenth year of Commodus, about 189 counted from the start of Commodus's reign alone. Jerome puts his ordination in the eleventh year. No old source held gives the year he visited Rhossus or wrote to the church there, so the card says about 200.",
+  "The gospel found at Akhmim. A fragment of a gospel told in Peter's voice was found in a grave at Akhmim, in Upper Egypt, in 1886, and published in 1892. That it is the book Serapion read at Rhossus is a modern identification.",
+  "The Apocalypse of Peter. The Muratorian fragment, whose date and place are modern reckonings, says that some would not have it read in the church. The book is told here from the fragment found at Akhmim.",
+  "Origen and a Book of James. Origen, in his Commentary on Matthew, reports that some, drawing on the Gospel according to Peter or a Book of James, held that the brothers of Jesus were Joseph's sons by an earlier wife. Those who say so, he writes, wish to keep Mary's virginity honored to the end. Whether his Book of James is the book that survives under James's name, the old sources do not say, and modern editors differ.",
+  "Joseph in the book under James's name. When Mary is given to him by a sign, Joseph at first refuses, saying that he has children and is an old man. The English is printed from one late manuscript, and many other forms of the book exist.",
+  "Which Gospel of Thomas. Eusebius names a Gospel of Thomas among the books heretics cite, Hippolytus says the Naassenes quote one, and Cyril says a disciple of Mani wrote one. No old source held ties any of them to the book of Jesus' childhood printed under Thomas's name, and the words Hippolytus quotes are not in it.",
+  "Irenaeus's story of the boy and his teacher. He names no book. The same story is in the book of Jesus' childhood under Thomas's name, and the old sources do not say that his story came from it.",
+  "Eusebius's two lower classes. He sets the Acts of Paul, the so-called Shepherd and the Apocalypse of Peter among the rejected writings, books known to most church writers. The books that heretics cite under the apostles' names, among them the gospels of Peter, Thomas and Matthias and the Acts of Andrew and John, he sets lower still. No church writer in the succession had thought them worth mention, he says. Their style was unlike the apostles', and their thoughts and purpose were so far from true teaching that they showed themselves to be the fictions of heretics.",
+  "The books Athanasius had read to newcomers. In 367 he names books outside the canon that the Fathers appointed to be read to those newly joining, among them the Teaching of the Apostles and the Shepherd. In the lines after, he sets the apocryphal writings apart from all of them.",
+  "The presbyter and his judge. Tertullian names no judge, and says that the presbyter left his office. Jerome, nearly two centuries later, gives the story as Tertullian's report, and in his telling the presbyter was convicted by John and resigned his office. Jerome also counts the fable of a lion baptized by Paul among the apocryphal writings. In Tertullian's Latin, the words that would read before John stand only as an early editor's conjecture.",
+  "Leucius. Prefaces set under the names of Jerome and of Melito of Sardis say that Leucius, a disciple of Manichaeus, wrote the false Acts of the Apostles. These prefaces are themselves under others' names, and no old source held shows that Leucius wrote the Acts.",
+  "Thecla's end. The forms of her book differ. In the Greek, she goes to Seleucia, enlightens many with the word of God and falls asleep there. In the English print's other form, she lives in a cave at Seleucia for seventy-two years, and later goes to Rome and is buried near Paul's tomb. A second ending from another manuscript calls her the first martyr and gives her commemoration as the twenty-fourth of September.",
+  "Thecla's words. Her words in the arena and Paul's charge to teach are rendered from the Greek of the Acts of Paul and Thecla, in Gebhardt's edition, which holds the book's later chapters only. The printed English adds a second ending from another manuscript.",
+  "Thecla's shrine. Egeria writes of numberless cells of men and women around the church, and of a deaconess named Marthana who ruled the cells of the renouncers and virgins. She does not say whether the renouncers were men or women.",
+  "Egeria. Her name, and the date of her journey in the late fourth century, are editors' reckoning from her own account.",
+  "How the Revelation of Paul was found. The book says it was found under Paul's house at Tarsus, and its forms name different rulers: one form names a Theodosius and Gratian, and another the consulship of Theodosius the Younger and Cynegius. Sozomen heard from Cilix, an aged presbyter of Tarsus, that no such finding was known there.",
+  "John's end. The Acts of John held here have the brethren find only his sandals and a spring. The apocryphal scriptures Augustine knew have John lie down alive in the grave, the dust stirred by his breath.",
+  "The Gospel of Nicodemus. The prologue that names Ananias belongs to the first Greek form of the Acts of Pilate. The Latin forms differ.",
+  "Records of Pilate. Justin and Tertullian say Acts of Pontius Pilate exist. No old source held ties them to the books under Pilate's name.",
+  "Leo's order. His letter of 447 answers Turribius, bishop of Asturia in Spain, about the Priscillianists. The order to burn concerns the apocryphal scriptures under the apostles' names that they used, not every book told here.",
+  "How widely the books were read. The sources held show them read aloud at Rhossus and at Thecla's shrine, quoted at Alexandria, read on the day of preparation in churches of Palestine, and prized by most monks in Sozomen's day. They show no wider reading than that."
+ ],
+ "quotationOriginals": [
+  {
+   "modern": "If this is the only thing that seems to cause bad feeling among you, let it be read.",
+   "printed": "If this is the only thing which occasions dispute among you, let it be read.",
+   "work": "Serapion, in Eusebius, Church History VI.12.4, tr. McGiffert",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "lines": "33711-33712",
+   "secondReading": "minor",
+   "original": "εἰ τοῦτό ἐστιν μόνον τὸ do- >z00» ὑμῖν παρέχειν μιχροφυχίαν. ἀναγινωσχέσϑω",
+   "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+   "originalLines": "2515-2516",
+   "uncertain": "The Greek is spelled as the scan of Schwartz's print reads: \"do- >z00»\" stands for δοκοῦν, μιχροφυχίαν for μικροψυχίαν and ἀναγινωσχέσϑω for ἀναγινωσκέσθω. Rufinus's Latin in the same file, lines 2582-2583, confirms the reading: \"si hoc est solum, quod inter vos simultatem videtur inferre, legatur codex\"."
+  },
+  {
+   "modern": "Let them know that the presbyter in Asia who put that writing together, as if adding to Paul's fame things of his own making, was found out. He confessed that he had done it for love of Paul, and he left his office.",
+   "printed": "sciant in Asia presbyterum, qui eam scripturam construxit, quasi titulo Pauli de suo cumulans, conuictum atque confessum id se amore Pauli fecisse loco decessisse",
+   "work": "Tertullian, On Baptism 17, ed. Reifferscheid and Wissowa",
+   "file": "cic/texts/tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+   "lines": "12262-12264",
+   "secondReading": "minor",
+   "englishPrinted": "let them know that, in Asia, the presbyter who composed that writing, as if he were augmenting Paul’s fame from his own store, after being convicted, and confessing that he had done it from love of Paul, was removed from his office.",
+   "englishFile": "cic/texts/anf03_tertullian.xml",
+   "englishLines": "57782-57789"
+  },
+  {
+   "modern": "Now is the time for me to wash.",
+   "printed": "Now it is time to wash myself.",
+   "work": "Acts of Paul and Thecla, in Ante-Nicene Fathers 8",
+   "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "lines": "48026",
+   "secondReading": "same",
+   "original": "Νῦν καιρὸς τοῦ λούσασϑαί 15 με",
+   "originalFile": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+   "originalLines": "10410-10412",
+   "uncertain": "The Greek is spelled as the scan of Gebhardt's print reads: ϑ stands for θ, and the 15 between λούσασϑαί and με is the margin's line number. The English print says myself where the Greek has me only."
+  },
+  {
+   "modern": "In the name of Jesus Christ I am baptized, on the last day.",
+   "printed": "In the name of Jesus Christ I am baptized on my last day.",
+   "work": "Acts of Paul and Thecla, in Ante-Nicene Fathers 8",
+   "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "lines": "48027-48028",
+   "secondReading": "same",
+   "original": "Ἔν τῷ ὀνόματι Ἰησοῦ Χριστοῦ ὑστέρᾳ ἡμέρᾳ βαπτίζομαι",
+   "originalFile": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+   "originalLines": "10412-10413",
+   "uncertain": "The English print has my last day, and the Greek has no my. The Greek is spelled as the scan of Gebhardt's print reads."
+  },
+  {
+   "modern": "Go, and teach the word of God.",
+   "printed": "Go, and teach the word of God.",
+   "work": "Acts of Paul and Thecla, in Ante-Nicene Fathers 8",
+   "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "lines": "48096-48097",
+   "secondReading": "same",
+   "original": "Ὕπαγε καὶ δίδασχε τὸν λόγον τοῦ ϑεοῦ",
+   "originalFile": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+   "originalLines": "10538-10540",
+   "uncertain": "The Greek is spelled as the scan of Gebhardt's print reads: δίδασχε stands for δίδασκε and ϑεοῦ for θεοῦ."
+  },
+  {
+   "modern": "When prayer had been made at the shrine, and all the Acts of Saint Thecla had been read too, I gave endless thanks to Christ our God.",
+   "printed": "prayer was made at the memorial, and the whole of the acts of saint Thecla having been read, I gave endless thanks to Christ our God",
+   "work": "Egeria, Pilgrimage, tr. McClure and Feltoe",
+   "file": "cic/texts/egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt",
+   "lines": "3815-3819",
+   "secondReading": "minor",
+   "original": "facta oratione ad martyrium, nee non etiam et lectus omnis actus sanctae Teclae, gratias Christo Deo nostro egi infinitas",
+   "originalFile": "cic/texts/egeria_pilgrimage-of-silvia_bernard1896.txt",
+   "originalLines": "12639-12642",
+   "uncertain": "The Latin is spelled as the scan of Bernard's print reads: nee stands for nec, and infinitas is broken across two lines."
+  }
+ ],
+ "modernWorks": [
+  {
+   "title": "Eusebius Pamphilius: Church History, Life of Constantine, Oration in Praise of Constantine (Nicene and Post-Nicene Fathers, second series, volume 1)",
+   "author": "Arthur Cushman McGiffert (tr.)",
+   "year": "1890",
+   "note": "The English of Eusebius's Church History, with the translator's notes."
+  },
+  {
+   "title": "Eusebius Werke, zweiter Band: Die Kirchengeschichte",
+   "author": "Eduard Schwartz and Theodor Mommsen (eds.)",
+   "year": "1908",
+   "publisher": "J. C. Hinrichs, Leipzig",
+   "note": "Greek text of Eusebius's Church History, books 6 to 10, with Rufinus's Latin translation."
+  },
+  {
+   "title": "The Twelve Patriarchs, Excerpts and Epistles, the Clementina, Apocrypha, Decretals, Memoirs of Edessa and Syriac Documents, Remains of the First Ages (Ante-Nicene Fathers, volume 8)",
+   "author": "Alexander Roberts and James Donaldson (eds.), revised by A. Cleveland Coxe",
+   "note": "The English of the Book of James, the Acts of Paul and Thecla, the other apocryphal gospels and acts, Clement's Prophetic Selections and the Teaching of Addaeus, with the editors' notes."
+  },
+  {
+   "title": "The Gospel of Peter, the Diatessaron of Tatian, Origen's Commentaries (Ante-Nicene Fathers, volume 9)",
+   "author": "Allan Menzies (ed.)",
+   "year": "1896",
+   "note": "The English of the Gospel and Apocalypse of Peter, the Revelation of Paul and Origen's Commentary on Matthew, with the editors' introductions."
+  },
+  {
+   "title": "Acta martyrum selecta: Ausgewaehlte Maertyreracten und andere Urkunden aus der Verfolgungszeit der christlichen Kirche",
+   "author": "Oscar von Gebhardt (ed.)",
+   "year": "1902",
+   "publisher": "Alexander Duncker, Berlin",
+   "note": "The Greek of the Acts of Paul and Thecla, chapters 34 to 43."
+  },
+  {
+   "title": "Q. Sept. Flor. Tertulliani Opera, Pars I (Corpus scriptorum ecclesiasticorum latinorum 20)",
+   "author": "August Reifferscheid and Georg Wissowa (eds.)",
+   "year": "1890",
+   "publisher": "F. Tempsky, Vienna",
+   "note": "The Latin text of On Baptism."
+  },
+  {
+   "title": "Latin Christianity: Its Founder, Tertullian (Ante-Nicene Fathers, volume 3)",
+   "author": "Alexander Roberts and James Donaldson (eds.), A. Cleveland Coxe (American editor)",
+   "year": "1885",
+   "note": "The English of On Baptism and the Apology, with the editors' notes."
+  },
+  {
+   "title": "Fathers of the Third Century: Tertullian, Part Fourth; Minucius Felix; Commodian; Origen, Parts First and Second (Ante-Nicene Fathers, volume 4)",
+   "author": "Frederick Crombie (tr.)",
+   "year": "1885",
+   "note": "The English of On the Apparel of Women, On First Principles, Against Celsus and the letter to Africanus."
+  },
+  {
+   "title": "Fathers of the Third Century: Hippolytus, Cyprian, Caius, Novatian, Appendix (Ante-Nicene Fathers, volume 5)",
+   "author": "Alexander Roberts and James Donaldson (eds.), revised by A. Cleveland Coxe",
+   "year": "1886",
+   "publisher": "T & T Clark",
+   "note": "The English of Hippolytus's Refutation and the Muratorian fragment, with the editors' notes."
+  },
+  {
+   "title": "Hippolytus Werke, dritter Band: Refutatio omnium haeresium",
+   "author": "Paul Wendland (ed.)",
+   "year": "1916",
+   "publisher": "J. C. Hinrichs, Leipzig",
+   "note": "The Greek text of Hippolytus's Refutation of All Heresies."
+  },
+  {
+   "title": "Fathers of the Second Century: Hermas, Tatian, Athenagoras, Theophilus, and Clement of Alexandria (Ante-Nicene Fathers, volume 2)",
+   "author": "Alexander Roberts and James Donaldson (eds.)",
+   "year": "1885",
+   "note": "The English of Clement's Stromata."
+  },
+  {
+   "title": "The Apostolic Fathers with Justin Martyr and Irenaeus (Ante-Nicene Fathers, volume 1)",
+   "author": "Alexander Roberts and James Donaldson (eds.)",
+   "year": "1885",
+   "note": "The English of Justin's First Apology and Irenaeus's Against Heresies."
+  },
+  {
+   "title": "Lactantius, Venantius, Asterius, Victorinus, Dionysius, Apostolic Teaching and Constitutions, Homily, and Liturgies (Ante-Nicene Fathers, volume 7)",
+   "author": "Alexander Roberts and James Donaldson (eds.)",
+   "year": "1886",
+   "note": "The English of the Apostolic Constitutions."
+  },
+  {
+   "title": "Athanasius: Select Works and Letters (Nicene and Post-Nicene Fathers, second series, volume 4)",
+   "author": "Archibald Robertson (ed.)",
+   "year": "1892",
+   "note": "The English of Athanasius's Festal Letter 39."
+  },
+  {
+   "title": "Theodoret, Jerome, Gennadius and Rufinus: Historical Writings (Nicene and Post-Nicene Fathers, second series, volume 3)",
+   "author": "Blomfield Jackson, Ernest Cushing Richardson and W. H. Fremantle (tr.)",
+   "year": "1892",
+   "note": "The English of Jerome's Lives of Illustrious Men and Apology against Rufinus, Gennadius's Lives of Illustrious Men and Rufinus's prefaces."
+  },
+  {
+   "title": "Patrologiae cursus completus, Series Latina, volumes 23 and 33",
+   "author": "J.-P. Migne (ed.)",
+   "publisher": "Paris",
+   "note": "The Latin of Jerome's Lives of Illustrious Men and of Augustine's Letter 237."
+  },
+  {
+   "title": "The Principal Works of St. Jerome (Nicene and Post-Nicene Fathers, second series, volume 6)",
+   "author": "W. H. Fremantle (tr.)",
+   "year": "1893",
+   "note": "The English of Jerome's Letter 107."
+  },
+  {
+   "title": "Cyril of Jerusalem, Gregory Nazianzen (Nicene and Post-Nicene Fathers, second series, volume 7)",
+   "author": "Charles Gordon Browne and James Edward Swallow (tr.)",
+   "year": "1894",
+   "note": "The English of Cyril's Catechetical Lectures."
+  },
+  {
+   "title": "Ambrose: Select Works and Letters (Nicene and Post-Nicene Fathers, second series, volume 10)",
+   "author": "Philip Schaff and Henry Wace (eds.)",
+   "note": "The English of Ambrose's On Virgins."
+  },
+  {
+   "title": "The Pilgrimage of Etheria",
+   "author": "M. L. McClure and C. L. Feltoe (eds.)",
+   "year": "1919",
+   "publisher": "SPCK, London",
+   "note": "The English of Egeria's Pilgrimage, with the editors' notes."
+  },
+  {
+   "title": "The Pilgrimage of S. Silvia of Aquitania to the Holy Places",
+   "author": "John H. Bernard (ed.)",
+   "year": "1896",
+   "publisher": "Palestine Pilgrims' Text Society, London",
+   "note": "The Latin of Egeria's Pilgrimage, with a second English translation."
+  },
+  {
+   "title": "Socrates and Sozomenus: Ecclesiastical Histories (Nicene and Post-Nicene Fathers, second series, volume 2)",
+   "author": "A. C. Zenos and Chester D. Hartranft (tr.)",
+   "year": "1890",
+   "note": "The English of Sozomen's Church History."
+  },
+  {
+   "title": "Leo the Great, Gregory the Great (Nicene and Post-Nicene Fathers, second series, volume 12)",
+   "author": "Philip Schaff and Henry Wace (eds.)",
+   "note": "The English of Leo's letters."
+  },
+  {
+   "title": "St. Augustin: The Writings against the Manichaeans and against the Donatists; City of God; Homilies on John (Nicene and Post-Nicene Fathers, first series, volumes 4, 2 and 7)",
+   "author": "Philip Schaff (ed.)",
+   "note": "The English of Augustine's Reply to Faustus, City of God and Tractates on John."
+  },
+  {
+   "title": "The Seven Ecumenical Councils of the Undivided Church (Nicene and Post-Nicene Fathers, second series, volume 14)",
+   "author": "Henry R. Percival (ed.)",
+   "year": "1900",
+   "note": "The English of the Apostolical Canons and the canons of Laodicea, Carthage and the Council in Trullo."
+  }
+ ],
+ "connections": [
+  {
+   "text": "Thomas sold as a slave and sent to India, his preaching and death, and the wine-pourer he cursed.",
+   "entry": "st-thomas-christians-of-india"
+  },
+  {
+   "text": "The Teaching of Addaeus, the letter to Abgar and Thaddaeus of Edessa.",
+   "entry": "syriac-edessa-nisibis"
+  },
+  {
+   "text": "Rufinus's translation of the Recognitions of Clement, and Rufinus on the books read in church.",
+   "entry": "rufinus-of-aquileia"
+  },
+  {
+   "text": "Jerome's judgments on Peter's books, Thecla's Acts, Enoch and the Apocrypha from Spain.",
+   "entry": "jerome"
+  },
+  {
+   "text": "Augustine on Joachim, the Apocrypha and John's end.",
+   "entry": "augustine-of-hippo"
+  },
+  {
+   "text": "The hymn under Christ's name that Augustine says is found in apocryphal scriptures.",
+   "entry": "priscillianist-asceticism"
+  },
+  {
+   "text": "Ambrose holds Thecla up to virgins.",
+   "entry": "ambrose-of-milan"
+  },
+  {
+   "text": "The Naassenes' Gospel under Thomas's name, as Hippolytus reports it.",
+   "entry": "valentinian-and-other-gnostic-christianities"
+  },
+  {
+   "text": "Cyril on the apocryphal writings and the Gospel according to Thomas.",
+   "entry": "cyril-of-jerusalem"
+  },
+  {
+   "text": "Irenaeus on the Marcosians and the story of the boy Jesus and his teacher.",
+   "entry": "irenaeus-of-lyon"
+  },
+  {
+   "text": "Eusebius sorts the books, and his account of Clement's notes on the Apocalypse of Peter.",
+   "entry": "eusebius-of-caesarea"
+  },
+  {
+   "text": "Serapion's rule against writings falsely put under the apostles' names.",
+   "entry": "antiochene-church-third-century"
+  },
+  {
+   "text": "Athanasius calls such books an invention of heretics.",
+   "entry": "athanasius-of-alexandria"
+  },
+  {
+   "text": "Tertullian on Enoch.",
+   "entry": "tertullian-s-voice"
+  },
+  {
+   "text": "Origen on the Acts of Paul, the Doctrine of Peter, Enoch and Isaiah.",
+   "entry": "origen"
+  },
+  {
+   "text": "Justin and Tertullian on the records of Pilate.",
+   "entry": "justin-martyr"
+  },
+  {
+   "text": "Clement on the Preaching of Peter and Mary's virginity.",
+   "entry": "clement-of-alexandria"
+  },
+  {
+   "text": "The Clementine romance, the Recognitions and the Homilies. Not yet on the tree."
+  },
+  {
+   "text": "The Apostolical Canons, the councils' canons on what may be read in church, and the Council in Trullo. Not yet on the tree."
+  },
+  {
+   "text": "A church-order book under the apostles' name that refuses books in their name. Not yet on the tree."
+  }
+ ],
+ "entryFields": {
+  "teaser": "Books written under the names of the apostles and of others who knew Jesus, read in churches from about 200, and judged by bishops and teachers, many of whom refused them.",
+  "sourcing": "The books survive, and the Library holds them almost wholly in English, printed from late manuscripts, many in more than one form: the Book of James, the Acts of Paul and Thecla, the Gospel and Apocalypse of Peter, the Infancy Gospel of Thomas, the Acts of Andrew, John, Philip and Thomas, the Gospel of Nicodemus, the Revelation of Paul and the Testaments of the Twelve Patriarchs, among others. Only part of the Acts of Paul and Thecla is held in Greek. No old source dates most of them. What we know of their readers comes mostly from bishops and teachers who judged the books, among them Serapion, Tertullian, Origen, Eusebius, Athanasius, Jerome and Augustine. Egeria and Sozomen show how some were read.",
+  "relationsSummary": "This is not a community and not a tradition. It is a body of writing that Christians in many places read, among them the churches of Rhossus, Alexandria and Seleucia. Origen, for one, reports what some drew from a Book of James.",
+  "voices[1]": "The apocryphal Acts of Andrew, John, Philip and Thomas - stories of the apostles' travels and deaths, in which they call men and women to chastity",
+  "voices[2]": "The Testaments of the Twelve Patriarchs - the twelve sons of Jacob, dying, warn their children against sin and foretell salvation",
+  "voices[3]": "The Gospel of Peter - a gospel under Peter's name that Serapion of Antioch let the church at Rhossus read, then read himself and found to hold some things added to the Savior's teaching; a gospel fragment in Peter's voice was found in an Egyptian grave in 1886, and that it is Serapion's book is a modern identification",
+  "voices[4]": "The Apocalypse of Peter - a book of visions that the Muratorian fragment, a church list of books, receives, though some of that church would not have it read aloud, and that Clement of Alexandria quoted as scripture",
+  "legacy, sentence 4": "The ox and the ass at the manger come from Pseudo-Matthew, a Latin book set under the names of Matthew and Jerome.",
+  "documentedStories[0].text": "Serapion, bishop of Antioch, visited the small church at Rhossus on the coast and found a dispute over a book called the Gospel of Peter. His first ruling, by his own account, was relaxed: ‘If this is the only thing that seems to be causing bad feeling among you, let it be read.’ He assumed the congregation was orthodox and had not read the book himself. Once he learned that the people pressing for it were caught up in some heresy, he obtained a copy from the successors of those who first used it, read it through, and wrote to Rhossus about the things he found added. His writing, which Eusebius quotes, is measured: he found ‘many things in accordance with the true doctrine of the Saviour, but some things added to that doctrine’, and he set them out for the church. He also explained his method: ‘we receive Peter and the other apostles as we receive Christ. But the writings falsely put under their names we refuse.’ A gospel fragment in Peter’s voice turned up in a grave at Akhmim in 1886; that it is the book Serapion read is a modern identification.",
+  "documentedStories[0].modernWorks[0].note": "On the Rhossus episode and the Akhmim fragment.",
+  "documentedStories[1].when": "about 200",
+  "documentedStories[1].text": "Tertullian, writing at Carthage about 200 on baptism, answered some who cited Thecla's example as leave for women to teach and baptize: the Acts of Paul, in which Thecla, a young woman of Iconium, baptizes herself in a pit full of water and is sent by Paul to teach. The book, he said, was put together by a presbyter in Asia who, when found out, ‘confessed that he had done it for love of Paul’ and left his office. He added that Paul, who would not let a woman even learn with over-boldness, could not have given her the power to teach and baptize. The notice shows that readers of the book cited Thecla for women's teaching and baptizing, and that the presbyter was found out. Late in the fourth century Egeria heard the whole of the Acts of Thecla read at her shrine at Seleucia, and about 392 Jerome counted the book among the apocryphal writings. No old source held names the presbyter.",
+  "documentedStories[1].modernWorks[0].note": "On the presbyter's confession and on books written under others' names.",
+  "longDescription": "About 200, the Christians of Rhossus in Syria were quarrelling over a gospel under the name of the apostle Peter. Serapion, bishop of Antioch, had not read the book when he visited them. Believing they all held the true faith, he told them: \"If this is the only thing that seems to cause bad feeling among you, let it be read.\"\n\nBooks like it told how Mary was born and what the child Jesus did, and how the Lord died, went down among the dead and rose. Often they spoke in the names of apostles and others who had known Jesus. Apostles in these books called men and women to chastity, and travelled as far as India and Rome, where they died for Christ. In one, the elders and deacons of Achaia say they saw Andrew's death with their own eyes and wrote of it to all the churches. Visions showed what waits for the righteous and for sinners. Some teachers quoted such books as scripture, and many bishops came to refuse them.\n\nAfter he left Rhossus, Serapion heard that the gospel's readers held a false teaching, as he judged it. He got the gospel and read it, and found many things in it in line with the Savior's true teaching, and some things added to it.\n\nHe wrote that his church received the apostles as Christ but refused writings falsely put under their names. Like most of those who tell of such books' readers, Serapion argued against what they read.\n\nA book that names James as its writer begins with Mary's father Joachim, a rich man who may not bring his offering first at the temple because he has no child. From the age of three Mary lives in the temple, and takes food, it says, from an angel's hand. At twelve she is given to Joseph, who protests that he is an old man with children of his own.\n\nWhen she gives birth in a cave, the book goes on, a midwife tells a woman named Salome that a virgin has given birth. Then Herod's men kill the young children of Bethlehem, and murder the priest Zacharias at the temple.\n\nIn the third century the teacher Origen wrote of people who held that Jesus' brothers were Joseph's sons by an earlier wife, because they wanted to honor Mary, he says, as a virgin all her life. By his account, they drew on a tradition in books he calls the Gospel of Peter and the Book of James; whether these are the books that survive, no old writer says.\n\nA book of Jesus' boyhood under Thomas's name was written, it says, so that all the believers among the nations might know his wonders. Its boy Jesus shapes twelve sparrows from clay on the Sabbath and tells them to fly, and they fly. When another boy runs into him and strikes his shoulder, Jesus is angry and tells him he will not go back the way he came, and the boy falls dead. The dead boy's parents blame Joseph and say he cannot stay in the village unless his son learns to bless, not curse.\n\nIn 447 Leo of Rome wrote to a bishop in Spain about writings under the apostles' names, read by followers of a teacher named Priscillian. The stories in them, he said, lure readers first with wonders and then into error, and the books must be taken out of people's houses and burned.\n\n\"Let them know that the presbyter in Asia who put that writing together, as if adding to Paul's fame things of his own making, was found out. He confessed that he had done it for love of Paul, and he left his office.\" Tertullian, a Christian writer at Carthage in North Africa, wrote this about 200 against writings under Paul's name that held up a young woman named Thecla. A presbyter is an elder of the church.\n\nThecla's story survives in the Acts, or travels and deeds, of Paul and Thecla, which begins at Iconium, where Paul preached on virginity and prayer. Thecla, the daughter of Theocleia, was engaged to a man named Thamyris, and she listened to Paul night and day from a window close by. Accusers charged that Paul took wives from young men and husbands from young women, teaching that only those who stayed chaste and unmarried would rise again. When Thecla would not marry, Theocleia cried out before the judge that her daughter should be burned in the theatre, so that every woman Paul had taught would be afraid.\n\nThe fire did not touch her, the book says, and she followed Paul to Antioch. There a powerful man named Alexander desired her, offered Paul gifts for her, and then took hold of her by force in the street. She tore his cloak, pulled off his crown and made him a laughing-stock, and she was condemned to the wild beasts. A woman named Tryphaena, whose daughter had died, took Thecla into her keeping. In the arena Thecla said, \"Now is the time for me to wash.\" She threw herself into a pit full of water there, saying, \"In the name of Jesus Christ I am baptized, on the last day.\"\n\nLater she was set free and found Paul at Myra. When she said she was going home to Iconium, Paul answered: \"Go, and teach the word of God.\" Tryphaena sent her clothing and gold, and Thecla left much of it with Paul for the poor.\n\nIn a book of Philip, another woman, his sister Mariamme, urges people at a house door in Hierapolis to hear the apostles. Enemies, saying she leads the women astray, call for her to be stripped, and Philip is hanged head down from a tree.\n\nSome readers took Thecla's example as permission for women to teach and to baptize, Tertullian complains, and he argues that Paul would never give a woman that power. Later, Faustus held up Thecla as an example of a life without marriage, and Peter, Andrew, Thomas and John beside her. He followed Mani, a teacher the bishops held to be outside the church. Faustus's words are kept in the answer his opponent Augustine of Hippo wrote in Africa about 400.\n\nLate in the fourth century, a traveller named Egeria came to Thecla's shrine at Seleucia, the third stopping-place on the road from Tarsus. Around its church stood numberless cells of men and women. Marthana, whom Egeria had known at Jerusalem, ruled the cells of virgins and of renouncers, people living apart from the world. She was a deaconess, a woman in an appointed office of the church. \"When prayer had been made at the shrine,\" Egeria writes, \"and all the Acts of Saint Thecla had been read too, I gave endless thanks to Christ our God.\"\n\nAbout 200 in Alexandria, Clement, a Christian teacher, wrote that infants left out to die are handed over to a guardian angel. He gave this as what scripture says, and pointed to Peter. He was drawing on a book of visions under the apostle's name, the Apocalypse of Peter.\n\nIn that vision, the Lord takes the twelve to a mountain and shows them their righteous brothers and the land where they dwell. Then Peter sees a place where the rich who trusted in riches and pitied no orphans or widows are punished.\n\nAnother book of visions bore Paul's name. It says it was found in Paul's old house at Tarsus in the reign of an emperor Theodosius. Paul too sees the punished, and the Lord grants them all, for all time, a night and a day of rest each Lord's day, the day on which he rose. Cilix, an aged presbyter, or elder, of Tarsus, told the historian Sozomen that no one there knew of such a finding. Sozomen, writing in the fifth century, adds that most monks still prized the book.\n\nAmong the books that told the Lord's death was a gospel in Peter's voice. Part of it was found in 1886 in a grave at Akhmim in Egypt, though no old writer ties it to the gospel of Peter read at Rhossus in Syria about 200. In that part, Herod orders the Lord taken, and on the cross the Lord keeps silent, as though he felt no pain, then cries out that his power has forsaken him. Peter and his friends hide, fasting and weeping, hunted as men who meant to set fire to the temple. Soldiers close the tomb and guard it, and in the night three men come out of it, with a cross following them.\n\nOne Greek form of the Gospel of Nicodemus opens with a guard officer named Ananias, who says he found it in Hebrew and put it into Greek under the emperor Theodosius. When Jesus comes into Pilate's court, the standards the Roman soldiers carry bow down to him. Later Pilate washes his hands of the blood of this just man. Then the dead tell how a light like the sun rose at midnight in their dark place.\n\nA book of Peter and Paul at Rome tells its own story of their deaths. Simon the magician flies from a tower before the emperor Nero, and falls to his death when Peter commands the angels of Satan to let him go. Paul is beheaded. At his own cross Peter tells how, urged by the brothers, he had left the city and met the Lord. The Lord said he was going to Rome to be crucified in Peter's place, and Peter had turned back. He asks to be crucified head down, unworthy to die as his Lord had.\n\nA list of books from an unknown church and date received Peter's vision beside John's Revelation, though some of that church would not have Peter's read aloud. Sozomen says the ancients held it spurious, falsely put under Peter's name. Yet in his day some churches of Palestine read it on the day of preparation, the Friday before Easter, when the people fasted in memory of the Savior's death.",
+  "briefParts": [
+   {
+    "title": "Let it be read",
+    "paragraphs": 9
+   },
+   {
+    "title": "For love of Paul",
+    "paragraphs": 7
+   },
+   {
+    "title": "On the day of preparation",
+    "paragraphs": 7
+   }
+  ]
+ }
+}
