@@ -29,5 +29,5 @@ This moves the hard work from conversation time to build time. That is the lesso
 | 1 Map | All seven done: C1, C2, C3, C4, C7, C8, C14 |
 | 2 Check | All seven cleared 2026-12-09: C3, C4, C14 at round 2; C1, C2, C7 at round 3; C8 under a cap ruling (System Hub Decision Log, 2026-12-09) |
 | 3 Calibrate | Done 2026-12-09: Mark judged C1 and C8 good (Decision-Log 13) |
-| 4 Converse | not started |
-| 5 Judge | not started |
+| 4 Converse | Done 2026-12-09: 14 questions, both arms drafted in-session (`steps/converse.md`; Decision-Log 16, 17) |
+| 5 Judge | With Mark: blind pairs sent 2026-12-09 |
