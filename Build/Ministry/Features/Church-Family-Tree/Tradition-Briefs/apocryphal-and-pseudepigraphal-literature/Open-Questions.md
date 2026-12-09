@@ -19,3 +19,7 @@ The recheck printed OPEN (`tally.py recheck`), with 8 findings. All four recheck
 The choices: A, the scenes govern: keep the reader scenes as the plan wrote them, rule F14 settled at this share, and mend the seven smaller findings (recommended); B, the 22% governs: cut the reader scenes down and tell more of the books' visions, chastity and own voice, which weakens the scenes the seats now hear as people acting; C, a fourth part, which is past the kind's top.
 
 **Mark's answer (2026-12-09):** "A: The scenes govern (Recommended)"
+
+## Later: the map years (answered)
+
+**Mark's answer (2026-12-09):** "180 to 447 (Recommended)", dates "late 2nd to mid 5th c.".
