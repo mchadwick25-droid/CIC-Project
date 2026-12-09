@@ -368,10 +368,12 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 
 | What was carried on or used | Each later witness who shows it, and when | Rows |
 |---|---|---|
-| The books were judged against what was handed down from the apostles, and most were refused | Serapion (about 200); Tertullian (about 200); the Muratorian fragment (date not given); Eusebius (early fourth century); Athanasius (367); Jerome (late fourth century); the Apostolical Canons (date not given); the prefaces to Pseudo-Matthew and the Passing of Mary; Cyril of Jerusalem (fourth century); the Apostolic Constitutions (date not given) | R29, R35, R49, R55, R77, R102, R103, R79, R83, R86, R90, R91, R92, R93, R94, R96, R98 |
-| The books were read aloud and used in teaching | Serapion at Rhossus (about 200); Clement of Alexandria (about 200); Origen (third century); Athanasius on books read to newcomers (367); Egeria at Thecla's shrine (late fourth century) | R28, R80, R88, R89, R95, R101 |
-| The books were copied, retold and translated, and later books rewrote earlier ones | Rufinus (late fourth century) and Gennadius (fifth century); Pseudo-Matthew's prefaces; the Passing of Mary's preface; the second ending of Thecla's book; the two forms of the Revelation of Paul | R19, R48, R55, R56, R75 |
-| Thecla's shrine at Seleucia, with cells of men and women, and her commemoration | Egeria (late fourth century); the second ending of her book | R20, R99, R100, R101 |
+| The books were judged against what was handed down from the apostles, and most were refused | Irenaeus (late second century); Serapion (about 200); Tertullian (about 200); the Muratorian fragment (date not given); Origen (third century); Eusebius (early fourth century); Athanasius (367); Cyril of Jerusalem (fourth century); Jerome and Rufinus (late fourth century); Augustine (about 400 and after); the canons of Laodicea and of the African church; Leo, who ordered them burned (447); the Apostolical Canons and the Apostolic Constitutions (date not given); the prefaces to Pseudo-Matthew and the Passing of Mary | R29, R35, R49, R55, R77, R102, R103, R104, R106, R107, R113, R116, R118, R133, R134, R137, R139, R140, R79, R83, R86, R90, R91, R92, R93, R94, R96, R98 |
+| The books were read aloud and used in teaching | Serapion at Rhossus (about 200); Clement of Alexandria (about 200); Tertullian on Enoch (about 200); Origen (third century); Athanasius on books read to newcomers (367); Egeria at Thecla's shrine (late fourth century); the Palestinian churches on the day of preparation, and the monks, in Sozomen (fifth century) | R28, R80, R88, R89, R95, R101, R108, R110, R111, R112, R136, R138 |
+| The books were read and argued from by groups the bishops opposed | Marcosians in Irenaeus (late second century); Naassenes in Hippolytus (early third century); Manichaeans in Cyril and Augustine, and Faustus in his own words (fourth century, about 400); Priscillianists and other sects in Augustine and Leo (about 400, 447); readers of the Apocrypha from Spain in Jerome (about 400) | R104, R105, R106, R114, R115, R117, R119, R113, R135 |
+| The books were copied, retold and translated, and later books rewrote earlier ones | Rufinus (late fourth century) and Gennadius (fifth century); Ambrose's retelling of Thecla (late fourth century); Augustine's report of John's end (early fifth century); Pseudo-Matthew's prefaces; the Passing of Mary's preface; the second ending of Thecla's book; the two forms of the Revelation of Paul | R19, R48, R55, R56, R75, R120, R147 |
+| Thecla's shrine at Seleucia, with cells of men and women, and her commemoration; Thecla held up to virgins | Egeria (late fourth century); the second ending of her book; Ambrose at Milan (late fourth century); Faustus the Manichaean (about 400) | R20, R99, R100, R101, R117, R147 |
+| The canons under the apostles' name kept, and the Constitutions under Clement's name refused | The Council in Trullo (late seventh century) | R141 |
 | A gospel fragment in Peter's voice found in a grave in Egypt | The modern editors (1886, published 1892) | R25 |
 
 ## Dates, worded for the brief
@@ -391,6 +393,15 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | The Acts of Pilate's Greek translation, by its prologue | in the reign of the emperor Theodosius, by its own account | Rough (the book's own reckoning; no year is to be worked from it here) | "the seventeenth year of the reign of our Lord Flavius Theodosius, and the sixth of Flavius Valentinianus, in the ninth indiction" | R44 |
 | The Revelation of Paul found at Tarsus, by its own account | in the reign of a Theodosius, by its own account | Rough (the forms differ) | "in the government of Theodosius the worshipful king, and of the most illustrious Gratianus"; "In the consulship of Theodosius Augustus the Younger and Cynegius" | R56 |
 | The Gospel of Peter fragment found | 1886, at Akhmim in Upper Egypt; published in 1892 | Fixed (modern event) | — | R25 |
+| Irenaeus on the Marcosians' apocryphal writings | late in the second century, in Gaul | Rough | none in the lines held | R104 |
+| Justin points to the Acts of Pontius Pilate | in the middle of the second century, at Rome | Rough | none in the lines held | R146 |
+| Hippolytus on the Naassenes' Gospel under Thomas's name | early in the third century, at Rome | Rough | none in the lines held | R105 |
+| Clement quotes the Preaching of Peter | about 200, in Alexandria | Rough | none in the lines held | R108, R109 |
+| Tertullian defends the Scripture of Enoch | about 200, in Carthage | Rough | none in the lines held | R136 |
+| Augustine answers Faustus the Manichaean | about 400, in Africa | Rough | none in the lines held | R114-R117 |
+| Leo orders the apocryphal scriptures burned | 447 | Fixed by the letter's dating by consuls, the consuls of 447 | "in the consulship of the illustrious Calipius and Ardaburis" | R113 |
+| Sozomen reports the Apocalypse of Peter read in Palestine | in the fifth century | Rough | none in the lines held | R111, R112 |
+| The Council in Trullo refuses the Constitutions | late in the seventh century, at Constantinople | Rough | none in the lines held | R141 |
 
 ## Quotes offered
 
