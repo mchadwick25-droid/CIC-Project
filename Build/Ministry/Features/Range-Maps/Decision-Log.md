@@ -42,3 +42,7 @@ Correction to entry 14, 2026-12-09: its example was wrong. The work Eusebius quo
 ## 2026-12-09 — The conversation test's question set
 
 16. **Fourteen questions, two per cluster.** Mark ruled (a). Real visitor questions are used where the Question Repository marks them (`s: REAL`); the rest are the Repository's own wordings, chosen from the sub-questions where the map shows the widest range, since narrowing shows most there. Each question is answered twice, with today's context and with the map, and Mark reads the fourteen pairs blind.
+
+## 2026-12-09 — What Mark judges in step 4
+
+17. **Mark judges the first drafts of both arms, before the engine's citation check.** Mark ruled (a). In the run, the engine sent back 9 of the 14 map-arm answers, because sentences drawn from map rows marked "new" had no record to cite; its second call is built without the map. So the pairs compared are the first voice drafts, where the only difference is the map. The finding stands on its own: for the range to reach a visitor, the engine must accept map rows as citable ground. That is work for after the verdict, if the map wins.
