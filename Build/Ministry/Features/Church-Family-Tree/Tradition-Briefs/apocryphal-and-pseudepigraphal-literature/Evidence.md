@@ -16,7 +16,7 @@ One line for each sentence of the brief, in order.
 | 1 | 3 | 1 | After he left Rhossus, Serapion heard | R81 | R81: S32, `npnf201_eusebius-church-history-life-of-constantine.xml` 33712-33715 | Antioch, writing to Rhossus | Serapion: his judgment ("as he judged it") |
 | 1 | 3 | 2 | He got the gospel and read it | R83 | R83: S32, `npnf201_eusebius-church-history-life-of-constantine.xml` 33741-33815 | Antioch, writing to Rhossus | Serapion: his judgment, in his terms ("in accordance with the true doctrine of the Saviour") |
 | 1 | 4 | 1 | He wrote that his church received the apostles | R79 | R79: S32, `npnf201_eusebius-church-history-life-of-constantine.xml` 33704-33707 | Antioch, writing to Rhossus, about 200 | Serapion: his rule |
-| 1 | 4 | 2 | Like most of those who tell of such books' readers | R79, R83 | R79: S32, `npnf201_eusebius-church-history-life-of-constantine.xml` 33704-33707; R83: S32, `npnf201_eusebius-church-history-life-of-constantine.xml` 33741-33815; Research.md, Their own weight (the lopsided record) | Antioch, about 200 | Serapion: the lopsided record, said once inside a sentence about him |
+| 1 | 4 | 2 | Most who wrote of such readers judged against | R79, R83 | R79: S32, `npnf201_eusebius-church-history-life-of-constantine.xml` 33704-33707; R83: S32, `npnf201_eusebius-church-history-life-of-constantine.xml` 33741-33815; Research.md, Their own weight (the lopsided record) | Antioch, about 200 | Serapion: the lopsided record, said once inside a sentence about him |
 | 1 | 4 | 1 | A book that names James as its writer | R5, R1 | R5: S1, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 37167-37169; R1: S1, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 36611-36628 | The book's own claim | the book's claim |
 | 1 | 4 | 3 | From the age of three Mary lives | R2 | R2: S1, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 36784-36799 | The temple, as the book tells it | a wonder, in the book's voice ("it says") |
 | 1 | 4 | 4 | At twelve she is given to Joseph | R3 | R3: S1, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 36822-36827 | The temple, as the book tells it | the book's telling |
@@ -31,7 +31,7 @@ One line for each sentence of the brief, in order.
 | 1 | 9 | 1 | In 447 Leo of Rome wrote | R113 | R113: S49, `npnf212_leo-great-gregory-great.xml` 3683-3715 (the letter to Turribius, on the Priscillianists) | Rome to a bishop in Asturia, Spain, 447 | Leo: the writings he addresses |
 | 1 | 9 | 2 | The stories in them, he said, lure readers | R113 | R113: S49, `npnf212_leo-great-gregory-great.xml` 3699-3715, 3851-3852 | Rome, 447 | Leo: his order |
 | 2 | 1 | 1 | "Let them know that the presbyter | R86 | R86: S33, `anf03_tertullian.xml` 57780-57789; `tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt` 12260-12264 | Carthage, about 200, on a presbyter in Asia | Tertullian, the quote's writer |
-| 2 | 1 | 2 | Tertullian, a Christian writer at Carthage | R86 | R86: S33, `anf03_tertullian.xml` 57780-57789 | Carthage, in the reigns of Severus and Caracalla | Tertullian: an opponent of the book |
+| 2 | 1 | 2 | Writings under Paul's name held up a young woman | R86 | R86: S33, `anf03_tertullian.xml` 57780-57789 | Carthage, in the reigns of Severus and Caracalla | Tertullian: an opponent of the book |
 | 2 | 1 | 3 | A presbyter is an elder of the church | R86, R7 | R86: S33, `anf03_tertullian.xml` 57780-57789; R7: S2, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 47762-47767 | Carthage; the book | no; a gloss and the book's title |
 | 2 | 2 | 1 | Thecla's story survives in the Acts | R7 | R7: S2, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 47762-47767 | Iconium, as the book tells it | the book's telling |
 | 2 | 2 | 2 | Thecla, the daughter of Theocleia | R7 | R7: S2, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 47762-47767 | Iconium, as the book tells it | the book's telling |
@@ -57,8 +57,8 @@ One line for each sentence of the brief, in order.
 | 2 | 7 | 3 | Marthana, whom Egeria had known at Jerusalem | R100 | R100: S40, `egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt` 3789-3792 | Seleucia, Thecla's shrine | Egeria's account |
 | 2 | 7 | 4 | She was a deaconess, a woman in an appointed office | R100 | R100: S40, `egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt` 3789-3792; Research.md, Words to explain | Seleucia, Thecla's shrine | no; a gloss |
 | 2 | 7 | 4 | "When prayer had been made at the shrine | R101 | R101: S40, `egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt` 3815-3818; `egeria_pilgrimage-of-silvia_bernard1896.txt` 12639-12641 | Seleucia, Thecla's shrine, late fourth century | Egeria, the quote's writer |
-| 3 | 1 | 1 | About 200 in Alexandria, Clement | R28 | R28: S36, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 4347-4409 | Alexandria, about 200 | Clement acts |
-| 3 | 1 | 2 | He gave this as what scripture says | R28 | R28: S36, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 4347-4409 | Alexandria, about 200 | Clement |
+| 3 | 1 | 1 | Scripture says, wrote Clement | R28 | R28: S36, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 4347-4409 | Alexandria, about 200 | Clement acts |
+| 3 | 1 | 2 | He was a Christian teacher at Alexandria | R28 | R28: S36, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 4347-4409 | Alexandria, about 200 | Clement |
 | 3 | 1 | 3 | He was drawing on a book of visions | R28 | R28: S36, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 4347-4409 | Alexandria, about 200 | Clement |
 | 3 | 2 | 1 | In that vision, the Lord takes the twelve | R26 | R26: S4, `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 10756-10758 (the part 10721-10780) | A mountain, the twelve with the Lord, as the book tells it | the book's vision |
 | 3 | 2 | 2 | Then Peter sees a place where the rich | R27 | R27: S4, `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 10822-10854 | The place of punishment, as the book shows it | the book's vision |
@@ -279,3 +279,21 @@ Mark's ruling A stands: the reader scenes govern, at about 40%. Sections 12 to 1
 | AI-Skeptic row 1 (bar 17) | Changed | (see above) | Recast as a line of two acts, teachers and bishops | R28, R94, R113 |
 | AI-Skeptic row 2 (bar 17) | Changed, and disputed in part | (see above) | Recast; the lopsided record stays once, as `standard/witness-aloud.md` asks | R79, R83 |
 | AI-Skeptic row 3 (bar 17) | Changed | (see above) | Andrew and John cut; the run of three is gone | R37, R121 |
+
+## Changed after the batch hearing
+
+Mark's ruling: fix the line repeats only. Each row answers `Batch-Seat.md`, "Era 1 batch 2", where this brief is the last heard. The spelling rows carry the American spelling the batch asked for.
+
+| Part | Paragraph | Sentence | Before | After | Finding it answers | Rows |
+|---|---|---|---|---|---|---|
+| 3 | 1 | 1-2 | About 200 in Alexandria, Clement, a Christian teacher, wrote that infants left out to die are handed over to a guardian angel. He gave this as what scripture says, and pointed to Peter. | Scripture says, wrote Clement, that infants left out to die are handed over to a guardian angel. He was a Christian teacher at Alexandria, about 200, and he pointed to Peter. | Batch seat: a part opens on "About 200", then name and role (bar 17, a phrase used again); part 1 keeps its date opening | R28 |
+| 2 | 1 | 2 | Tertullian, a Christian writer at Carthage in North Africa, wrote this about 200 against writings under Paul's name that held up a young woman named Thecla. | Writings under Paul's name held up a young woman named Thecla, and Tertullian, at Carthage, wrote this against them about 200. | Batch seat: Tertullian given the same tag again (bar 17, a phrase used again); the tag cut to a light one, and the sentence no longer opens on his name and role | R86 |
+| 1 | 4 | 2 | Like most of those who tell of such books' readers, Serapion argued against what they read. | Most who wrote of such readers judged against their books, as he did. | Batch seat: the same how-we-know sentence in part 1 (bar 17, a stock how-we-know sentence); the lopsided record kept once, beside Serapion's rule, as `standard/witness-aloud.md` and the plan ask | R79, R83; Research.md, Their own weight ("Most of those witnesses judged against the books") |
+| 1 | 1 | 1 | quarrelling | quarreling | American spelling | R80 |
+| 1 | 2 | 3 | travelled | traveled | American spelling | R8, R38, R40, R33 |
+| 2 | 2 | 4 | theatre | theater | American spelling | R10 |
+| 2 | 7 | 1 | traveller | traveler | American spelling | R99 |
+
+## Not changed after the batch hearing
+
+None. Each of the three repeats was settled without cutting anything the plan requires.
