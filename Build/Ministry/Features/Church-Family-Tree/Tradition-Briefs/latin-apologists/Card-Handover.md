@@ -15,6 +15,7 @@ Three sections are printed on the visitor's notes page exactly as written (`chec
 - The list under Gelasius's name (R129).
 - Whose book On the Deaths of the Persecutors is (R110, R111).
 - Lactantius faults Cyprian's answer to Demetrianus, and cites the Octavius (R105, R109).
+- Lactantius's judgments on each earlier defender: Minucius a noted court lawyer, Tertullian learned but rough and obscure, Cyprian the most renowned yet mocked by the learned of Lactantius's own day (R99, R100, R101).
 - Commodian's acrostic and his other rebukes: the synagogue, war, a false peace and schism, worldly shepherds (R67, R69, R70, R72, R73, R145, R146).
 - Further lines left out by weight: R7, R9, R17, R26, R21, R22, R31, R32, R36, R78, R90, R137, R138, R139, R141, R149, R157.
 
