@@ -47,7 +47,7 @@ One line for each sentence of the brief, in order.
 | 2 | 7 | 1 | Tertullian spoke for these churches like | R40 | R40: S10, `anf03_tertullian.xml` 21744-21751 | No place or year | no |
 | 2 | 7 | 2 | He asked Marcion by what right he | R40 | R40: S10, `anf03_tertullian.xml` 21744-21751 | The same | in his voice |
 | 2 | 7 | 3 | The churches had held this ground long | R40 | R40: S10, `anf03_tertullian.xml` 21744-21751 | The same | in his voice |
-| 2 | 7 | 4 | He gave the church these words | R40 | R40 | R40: S10, `anf03_tertullian.xml` 21751; Latin `tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt` 2289 | The same | quote |
+| 2 | 7 | 4 | He gave the church these words | R40 | R40: S10, `anf03_tertullian.xml` 21751; Latin `tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt` 2289 | The same | quote |
 | 2 | 8 | 1 | Their faith held that Christ had real flesh | R49 | R49: S14, `anf03_tertullian.xml` 45004-45009 | Said against those who denied Christ real flesh | his teaching |
 | 2 | 8 | 2 | Against teachers who said Christ's body | R49 | R49: S14, `anf03_tertullian.xml` 45004-45006 | The same | in his voice, with its occasion (source check F3) |
 | 2 | 8 | 3 | Christ died, he wrote, and that is wholly | R49 | R49: S14, `anf03_tertullian.xml` 45004-45009 | The same | in his voice (Do not say: no motto) |
@@ -94,6 +94,7 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | "We grow more each time you mow us down. The blood of Christians is seed." | Tertullian, Apology 50 | Latin | R18 | `anf03_tertullian.xml` 4660-4661 | `tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt` 30954-30955: "quotiens  metimur  a  vobis;  semen  est  sanguis Christianorum" |
 | "I am the heir of the apostles." | Tertullian, The Prescription Against Heretics 37 | Latin | R40 | `anf03_tertullian.xml` 21751 | `tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt` 2289: "Ego  sum  haeres  apostolorum" |
 | "The root and the tree are two things, but joined. The spring and the river are two, but undivided. The sun and the ray are two, but they hold together." | Tertullian, Against Praxeas 8 | Latin | R57 | `anf03_tertullian.xml` 51561-51564 | `tertullian_opera-pars3-lat_kroymann-csel47.txt` 12221-12224: "nam  et  radix  et frutex  duae  res  sunt,  sed  coniunctae;  et  fons  et  flumen  duae species  sunt,  sed  indiuisae;  et  sol  et  radius  duae  formae sunt,  sed  cohaerentes" |
+| give me the master (spoken without quotation marks in the brief) | Cyprian, as Jerome reports him at two removes, Lives of Illustrious Men 53 | Latin | R87 | `npnf203_theodoret-jerome-gennadius-rufinus.xml` 40505 | `jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt` 55625: "Da  magistrum" |
 | "The church will forgive sins, yes, but the church of the Spirit, through a spiritual man, not the church that is a number of bishops." | Tertullian, On Modesty 21 | Latin | R81 | `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 9543-9545 | `tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt` 15312-15314: "ecclesia  quidem  delicta  do- nabit, sed  ecclesia  spiritus  per  spiritalem  hominem,  non  ecclesia numerus  episcoporum" |
 
 ## Changed in the mend
@@ -171,6 +172,14 @@ Mark's ruling of 2026-12-09 ("Mend toward the churches") answers bar 26 for Part
 | 3 | 6 | 1 | "Later his circle withdrew from the rest, because…" | "His circle withdrew from the rest because…" | recheck R4, bar 4 | R54 |
 | 3 | 7 | 1 | "In the churches, Tertullian taught, a Christian…" | "Tertullian taught that in the churches a Christian…" | listen 17, without its "Earlier… had taught": R79's admission (On Modesty 1) says he once shared the bishop's view, but no row or Dates line places On Repentance before his turn, so no order is told | R60 |
 | 3 | 9 | 2 | "…that the church could forgive sins and he himself would not…" | "…that the church could forgive, but the Spirit himself would not…" | listen 18; recheck note 2 | R80 |
+
+## Changed after the last check
+
+| Part | Paragraph | Sentence | Before | After | What it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 1 | 3 | "…for what their bodies needed." | "…for their bodily needs." (length) | part length | R66 |
+| 1 | 3 | 1 | "…survives of these Christians, and of the man himself, Jerome,…" | "…survives of these Christians; of the man himself, Jerome,…" | last check, bar 20 | R86, R54, R79, R52, R27 |
+| 1 | 9 | 2 | "…crossed over to his church." | "…crossed over to the church he belonged to." | last check note; the same row: Augustine says they crossed into the Catholic church while he was there | R105 |
 
 ## Disputed
 

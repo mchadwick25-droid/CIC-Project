@@ -8772,3 +8772,9 @@ The author mends Parts 2 and 3 of `Tradition-Briefs/tertullian-s-voice/` to put 
 **Mark:** on the full check's MARK, with bar 26 heard by four seats (pastor, reassessing, skeptic, teacher), two seats hearing a list and a bar 27 finding on proportions: "A: Mend to the plan's weights (Recommended)".
 
 The author mends `Tradition-Briefs/apocryphal-and-pseudepigraphal-literature/` within three parts to the plan's own weights, along with the source and claims findings. The recheck follows.
+
+## 2026-12-09 — Apocryphal and pseudepigraphal literature: which of the plan's two numbers governs
+
+**Mark:** on the recheck's open bar 27 finding (what came of the books takes about 40% of the words, against the plan's 22%, because the plan's own reader scenes cannot also fit in three parts): "A: The scenes govern (Recommended)".
+
+The plan's reader scenes stand, the share is settled at about 40%, and the author mends the seven smaller findings and cuts about 60 words (`Tradition-Briefs/apocryphal-and-pseudepigraphal-literature/`).

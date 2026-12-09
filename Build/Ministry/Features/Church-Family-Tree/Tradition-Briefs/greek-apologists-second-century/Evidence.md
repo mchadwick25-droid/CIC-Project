@@ -14,7 +14,7 @@ One line for each sentence of the brief, in order.
 | 1 | 3 | 1 | Their defenses, written for rulers and | R18, R73, R74, R4 | R18: S3, `anf01…xml` 13966-13969; R73: S7, `anf02…xml` 11412-11414; R74: S7, `anf02…xml` 11419-11439; R4: S2, `anf09…xml` 19005-19009 | the heads of the defenses, each addressed to rulers | no; the lopsided record, said once, of the defenses only |
 | 1 | 3 | 2 | Justin, a teacher at Rome, granted | R22, R18 | R22: S3, `anf01…xml` 14072-14074; R18: S3, `anf01…xml` 13966-13969 | Rome, to Antoninus Pius | Justin's own admission, with his "likely" |
 | 1 | 4 | 1 | Under Hadrian, says Eusebius of Caesarea, | R1 | R1: S18, `npnf201…xml` 20993-21050 | Caesarea, early 300s, of Hadrian's time | Eusebius: he wrote long after |
-| 1 | 5 | 1 | Under the emperor Antoninus Pius, Justin, | R18 | R18: S3, `anf01…xml` 13966-13969 | Rome, to Antoninus Pius and his sons | no |
+| 1 | 5 | 1 | In the reign of the emperor Antoninus | R18 | R18: S3, `anf01…xml` 13966-13969 | Rome, to Antoninus Pius and his sons | no |
 | 1 | 5 | 2 | "We reckon that no one can | R19 | R19: S3, `anf01…xml` 13992-13994 | Rome, to Antoninus Pius | Justin, the quote's writer |
 | 1 | 5 | 3 | "You can kill us, but you | R19 | R19: S3, `anf01…xml` 13992-13994 | Rome, to Antoninus Pius | Justin |
 | 1 | 6 | 1 | Under Marcus Aurelius, Melito, bishop of | R107, R106 | R107: S10, `npnf201…xml` 25820-25826; R106: S18, `npnf201…xml` 25471-25476 | Asia, under Marcus Aurelius | Melito: his account of his side's suffering |
@@ -41,22 +41,24 @@ One line for each sentence of the brief, in order.
 | 2 | 2 | 2 | Justin answered that Christians did not | R53 | R53: S5, `anf01…xml` 17986-18008 | the Xystus | Justin |
 | 2 | 2 | 3 | He alone was God who led | R53 | R53: S5, `anf01…xml` 17986-18008 | the Xystus | Justin |
 | 2 | 3 | 1 | A believer who still kept the | R56 | R56: S5, `anf01…xml` 19899-19925 | the Xystus, Justin's own time | Justin, in his own words "weakness of mind" |
-| 2 | 3 | 2 | He must only not press others | R56 | R56: S5, `anf01…xml` 19899-19925 | the Xystus | Justin |
+| 2 | 3 | 2 | Only, he must not press others | R56 | R56: S5, `anf01…xml` 19899-19925 | the Xystus | Justin |
 | 2 | 3 | 3 | Some Christians would not mix with | R56 | R56: S5, `anf01…xml` 19899-19925 | the Xystus | Justin's report |
-| 2 | 3 | 4 | Justin disagreed: if they chose to | R56 | R56: S5, `anf01…xml` 19899-19925 | the Xystus | Justin |
+| 2 | 3 | 4 | Justin disagreed: if those believers chose | R56 | R56: S5, `anf01…xml` 19899-19925 | the Xystus | Justin |
 | 2 | 4 | 1 | Justin also charged that Trypho's people | R54 | R54: S5, `anf01…xml` 18290-18292 | Justin to Trypho | Justin: his charge, which no other source in the brief makes |
-| 2 | 4 | 2 | To the emperor, he said that | R179 | R179: S3, `anf01…xml` 15104-15110 | Judea, the Jewish revolt, as Justin tells Antoninus Pius | Justin: his charge |
-| 2 | 4 | 3 | An unnamed Christian, writing to a | R120 | R120: S12, `anf01…xml` 2678-2679 | the writer to Diognetus; no place or date | the writer, unnamed: his scorn in his voice |
-| 2 | 5 | 1 | Two Syriac pieces headed with the | R163, R164, R168 | R163: S28, `anf08…xml` 70830-70850; R164: S28, `anf08…xml` 70877-70880, 70920-70922; R168: S28, `anf08…xml` 71216-71217 | Syriac Parts V and VI, and Anastasius, a later collector; no place or year | how they come to us, named aloud (Do not say); "a Melito", since the headings are not "of Sardis" |
-| 2 | 5 | 2 | Yet Aristides, the Athenian philosopher, praised | R15 | R15: S2, `anf09…xml` 19554-19556 | Aristides on the Jewish people | Aristides: his praise |
-| 2 | 6 | 1 | The talk in the Xystus ended | R63 | R63: S5, `anf01…xml` 25311-25328 | the Xystus, at parting | no |
-| 2 | 6 | 2 | Trypho said he had greatly enjoyed | R63 | R63: S5, `anf01…xml` 25311-25328 | the Xystus, at parting | Trypho, as Justin gives him |
-| 2 | 6 | 3 | They wished him a safe voyage | R63 | R63: S5, `anf01…xml` 25311-25328 | the Xystus, at parting | no |
-| 2 | 7 | 1 | Theophilus, a Christian whom Eusebius of | R105, R96 | R105: S18, `npnf201…xml` 25228-25261; R96: S9, `anf02…xml` 8244-8249 | Caesarea, early 300s; Theophilus to Autolycus | Eusebius: Theophilus's own books do not name his office (Do not say) |
-| 2 | 7 | 2 | He and Autolycus had argued, and | R96 | R96: S9, `anf02…xml` 8244-8249 | Theophilus to Autolycus, after their talk | no |
-| 2 | 7 | 3 | Theophilus had once doubted that the | R95 | R95: S9, `anf02…xml` 8170-8173 | Theophilus's own account | Theophilus |
-| 2 | 7 | 4 | If his friend asked to see | R93 | R93: S9, `anf02…xml` 7780-7784 | Theophilus to Autolycus | Theophilus: his hypothetical answer |
-| 2 | 7 | 5 | Autolycus thought the Christians' writings were | R98, R103 | R98: S9, `anf02…xml` 10155-10159; R103: S9, `anf02…xml` 10883-10886 | Theophilus to Autolycus, Book III | Theophilus's claim: "set out to show" |
+| 2 | 4 | 2 | Writing to the emperor, he rested his | R33 | R33: S3, `anf01…xml` 15086-15089; research Core S3, chs. 31-53, Christ foretold by the prophets | the First Apology, to Antoninus Pius | Justin |
+| 2 | 4 | 3 | Among the Jewish people, he said, there | R33 | R33: S3, `anf01…xml` 15086-15089 | the First Apology, to Antoninus Pius | Justin |
+| 2 | 5 | 1 | In the same petition he said that | R179 | R179: S3, `anf01…xml` 15104-15110 | Judea, the Jewish revolt, as Justin tells Antoninus Pius | Justin: his charge |
+| 2 | 5 | 2 | An unnamed Christian, writing to a | R120 | R120: S12, `anf01…xml` 2678-2679 | the writer to Diognetus; no place or date | the writer, unnamed: his scorn in his voice |
+| 2 | 6 | 1 | Lines kept under the name of a Melito | R163, R164, R168 | R163: S28, `anf08…xml` 70830-70850; R164: S28, `anf08…xml` 70877-70880, 70920-70922; R168: S28, `anf08…xml` 71216-71217 | Syriac Parts V and VI, and Anastasius, a later collector; no place or year | how they come to us, named aloud (Do not say); "a Melito", since the headings are not "of Sardis" |
+| 2 | 6 | 2 | Yet Aristides, the Athenian philosopher, praised | R15 | R15: S2, `anf09…xml` 19554-19556 | Aristides on the Jewish people | Aristides: his praise |
+| 2 | 7 | 1 | The talk in the Xystus ended | R63 | R63: S5, `anf01…xml` 25311-25328 | the Xystus, at parting | no |
+| 2 | 7 | 2 | Trypho said he had greatly enjoyed | R63 | R63: S5, `anf01…xml` 25311-25328 | the Xystus, at parting | Trypho, as Justin gives him |
+| 2 | 7 | 3 | They wished him a safe voyage | R63 | R63: S5, `anf01…xml` 25311-25328 | the Xystus, at parting | no |
+| 2 | 8 | 1 | Theophilus, a Christian whom Eusebius of | R105, R96 | R105: S18, `npnf201…xml` 25228-25261; R96: S9, `anf02…xml` 8244-8249 | Caesarea, early 300s; Theophilus to Autolycus | Eusebius: Theophilus's own books do not name his office (Do not say) |
+| 2 | 8 | 2 | He and Autolycus had argued, and | R96 | R96: S9, `anf02…xml` 8244-8249 | Theophilus to Autolycus, after their talk | no |
+| 2 | 8 | 3 | Theophilus had once doubted that the | R95 | R95: S9, `anf02…xml` 8170-8173 | Theophilus's own account | Theophilus |
+| 2 | 8 | 4 | If his friend asked to see | R93 | R93: S9, `anf02…xml` 7780-7784 | Theophilus to Autolycus | Theophilus: his hypothetical answer |
+| 2 | 8 | 5 | Autolycus thought the Christians' writings were | R98, R103 | R98: S9, `anf02…xml` 10155-10159; R103: S9, `anf02…xml` 10883-10886 | Theophilus to Autolycus, Book III | Theophilus's claim: "set out to show" |
 | 3 | 1 | 1 | Justin, a teacher of the faith | R18, R37 | R18: S3, `anf01…xml` 13966-13969; R37: S3, `anf01…xml` 16215-16218 | Rome, to Antoninus Pius | Justin |
 | 3 | 1 | 2 | They were unschooled and rough in | R37 | R37: S3, `anf01…xml` 16215-16218 | Justin's argument | Justin |
 | 3 | 2 | 1 | Every people, Justin taught, had a | R34 | R34: S3, `anf01…xml` 15684-15693 | Justin's argument, First Apology | Justin |
@@ -70,10 +72,11 @@ One line for each sentence of the brief, in order.
 | 3 | 4 | 2 | A believer named Lucius asked Urbicus | R42 | R42: S4, `npnf201…xml` 24177-24181 | Rome, under Urbicus | Lucius, the speaker |
 | 3 | 5 | 1 | Justin wrote again to the rulers: | R41 | R41: S4, `anf01…xml` 16739-16743 | Rome, under Urbicus | Justin: the writing is the act |
 | 3 | 5 | 2 | No one, he said, had trusted | R45 | R45: S4, `anf01…xml` 17092-17118 | the Second Apology | Justin |
-| 3 | 5 | 3 | "So whatever has been well said | R46 | R46: S4, `anf01…xml` 17235-17236 | the Second Apology | Justin, the quote's writer |
-| 3 | 5 | 4 | He asked the rulers to publish | R47 | R47: S4, `anf01…xml` 17252-17253 | Rome, to the rulers | Justin |
-| 3 | 6 | 1 | The record of his trial says | R136 | R136: S17, `anf01…xml` 29267-29272 | Rome, before the prefect Rusticus | the trial record, named as the witness |
-| 3 | 6 | 2 | Justin was brought with his companions | R136 | R136: S17, `anf01…xml` 29267-29272 | Rome, before Rusticus | no |
+| 3 | 5 | 3 | Whatever lawgivers or philosophers said well, | R45 | R45: S4, `anf01…xml` 17092-17118 | the Second Apology | Justin |
+| 3 | 5 | 4 | "So whatever has been well said | R46 | R46: S4, `anf01…xml` 17235-17236 | the Second Apology | Justin, the quote's writer |
+| 3 | 5 | 5 | He asked the rulers to publish | R47 | R47: S4, `anf01…xml` 17252-17253 | Rome, to the rulers | Justin |
+| 3 | 6 | 1 | The record of Justin's trial says | R136 | R136: S17, `anf01…xml` 29267-29272 | Rome, before the prefect Rusticus | the trial record, named as the witness |
+| 3 | 6 | 2 | He was brought with his companions | R136 | R136: S17, `anf01…xml` 29267-29272 | Rome, before Rusticus | no |
 | 3 | 6 | 3 | Obey the gods at once, Rusticus | R136 | R136: S17, `anf01…xml` 29270-29272 | Rome, before Rusticus | Rusticus, the speaker |
 | 3 | 6 | 4 | Justin refused, and his companions said: | R139, R137 | R139: S17, `anf01…xml` 29385-29387; R137: S17, `anf01…xml` 29396-29403 | Rome, before Rusticus | the companions, the speakers |
 | 3 | 6 | 5 | Rusticus ordered that those who refused | R137 | R137: S17, `anf01…xml` 29396-29403 | Rome, before Rusticus | Rusticus, the sentence |
@@ -136,3 +139,26 @@ The first three columns are printed on the visitor's notes page as written. Unde
 
 | Point, with the bar number it breaks, or "no bar" | Changed or disputed | Before | After, or why it is not a finding | Rows |
 |---|---|---|---|---|
+
+## Changed after the listen and recheck
+
+| Part | Paragraph | Sentence | Before | After | Finding or stumble it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 3 | 2 | Justin, a teacher at Rome, granted only that some who bore the name likely lived wickedly, and gave others cause to accuse them all. | Justin, a teacher at Rome, granted that some who bore the name lived wickedly, and that they likely gave others cause to accuse all Christians. | Recheck 1.3.2 (2): the hedge back on the cause; Listen 1.3.2 | R22, R18 |
+| 1 | 4 | 1 | Under Hadrian, says Eusebius of Caesarea, the church historian, Quadratus addressed the emperor a defense, ... | Under Hadrian, says Eusebius of Caesarea, writing two centuries later, Quadratus addressed a defense to the emperor, ... | Listen 1.4.1; Recheck note 1 | R1 |
+| 1 | 5 | 1 | Under the emperor Antoninus Pius, Justin petitioned ... | In the reign of the emperor Antoninus Pius, Justin petitioned ... | Listen 1.5.1 | R18 |
+| 1 | 9 | 4 | ... and he said not one had ever made up such tales about them. | ... and he said not one slave had ever made up such tales against them. | Listen 1.9.4 | R84 |
+| 2 | 2 | 1 | Justin asked what else Trypho's people blamed them for, beyond this: that they did not live ... | Justin asked what else Trypho's people blamed them for, and Trypho named it: they did not live ... | Listen 2.2.1; Recheck note 2 | R51 |
+| 2 | 3 | 2 | He must only not press others to be circumcised or to keep the Sabbath. | Only, he must not press others to be circumcised or to keep the Sabbath. | Listen 2.3.2; Recheck note 3 | R56 |
+| 2 | 3 | 4 | Justin disagreed: if they chose to live with the Christians, ... | Justin disagreed: if those believers chose to live with the Christians, ... | Listen 2.3.4 | R56 |
+| 2 | 4 | 2-3 | (none) | Writing to the emperor, he rested his case for Christ on the prophets. Among the Jewish people, he said, there had been prophets of God, through whom the Spirit announced things before they happened. | Recheck R33 (27): the prophets told in their own setting, the First Apology to the emperor, credited to Justin | R33 |
+| 2 | 5 | 1 | To the emperor, he said that in the recent revolt ... | In the same petition he said that in the recent revolt ... | follows the R33 sentences (the petition now named just before) | R179 |
+| 2 | 6 | 1 | Two Syriac pieces headed with the name of a Melito, and a later collector, Anastasius, quoting Melito, cried out ... | Lines kept under the name of a Melito, in two Syriac pieces and in a later collector, Anastasius, cried out ... | Listen 2.5.1 | R163, R164, R168 |
+| 2 | 8 | 5 | ... older than the Trojan war, the Greeks' ancient war at Troy. | ... older than the Trojan war, the Greeks' ancient fight at Troy. | Listen 2.7.5 | R98, R103 |
+| 3 | 1 | 1 | ... told the emperor Antoninus Pius that among his people you could ... | ... told the emperor Antoninus Pius that among the Christians you could ... | Listen 3.1.1 | R18, R37 |
+| 3 | 2 | 4 | ... gladly served the rulers in all else, and prayed that they might judge wisely. | ... gladly served them in all else, and prayed that the rulers might judge wisely. | Listen 3.2.4 | R31 |
+| 3 | 4 | 1 | ... and Urbicus ordered him led away to punishment. | ... and Urbicus ordered him led away to be put to death. | Recheck 3.4.1 (15) | R42, R41 |
+| 3 | 5 | 2 | ... yet in Christ craftsmen and people with no schooling at all believed. | ... yet in Christ not only philosophers and scholars believed, but also craftsmen and people with no schooling at all. | Recheck 3.5.2 (2) | R45 |
+| 3 | 5 | 3 | (none) | Whatever lawgivers or philosophers said well, Justin held, they worked out by finding some part of the Word. | Listen 3.5.3: the ground of the quote, taken from R45; R46 itself gives no "since", so the Listen's words were not used | R45 |
+| 3 | 6 | 1 | The record of his trial says ... | The record of Justin's trial says ... | Listen 3.6.1 | R136 |
+| 3 | 6 | 2 | Justin was brought with his companions before Rusticus ... | He was brought with his companions before Rusticus ... | Listen 3.6.1 | R136 |
