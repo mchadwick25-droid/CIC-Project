@@ -183,6 +183,19 @@ Mark's ruling of 2026-12-09 ("Mend toward the churches") answers bar 26 for Part
 | Finding, with its bar number | Why you think it wrong |
 |---|---|
 
+## Changed after the outside check
+
+Mark chose the checker's words for Outside-Check rows 12 and 24; the note on row 14 is taken; three trims keep Part 3 within its length.
+
+| Part | Paragraph | Sentence | Before | After | What it answers | Rows |
+|---|---|---|---|---|---|---|
+| 2 | 3 | 1 | "…Jerusalem, Greek learning with the faith,…" | "…Jerusalem, Greek philosophy with the faith,…" | Outside-Check row 12 (Mark's choice) | R35 |
+| 2 | 4 | 3 | "…the apostles' teaching chairs still held first place…" | "…the apostles' teaching chairs still presided in their places…" ("suis locis praesident") | Outside-Check note on row 14 | R39 |
+| 3 | 1 | 2 | "…and his answer was: I am a Christian." | "…and answered: I am a Christian." (length) | part length | R26 |
+| 3 | 4 | 3 | "…what would offend God, not allowed even outside the army." | "…what would offend God, shifts he said were not allowed even outside the army." | Outside-Check row 24 (Mark's choice) | R117 |
+| 3 | 8 | 1 | "…to those who had done that public mourning…" | "…to those who had done that mourning…" (length) | part length | R79 |
+| 3 | 9 | 1 | "He agreed that the church had power…" | "He agreed the church had power…" (length) | part length | R80 |
+
 ## The outside review
 
 Each point of the review, and each finding the recheck left open.
