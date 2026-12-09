@@ -49,7 +49,7 @@ One line for each sentence of the brief, in order.
 | 2 | 5 | 1 | In that petition he said that | R179 | R179: S3, `anf01…xml` 15104-15110 | Judea, the Jewish revolt, as Justin tells Antoninus Pius | Justin: his charge |
 | 2 | 6 | 1 | An unnamed Christian, writing to a | R120 | R120: S12, `anf01…xml` 2678-2679 | the writer to Diognetus; no place or date | the writer, unnamed: his scorn in his voice |
 | 2 | 6 | 2 | Lines that later copies set under | R163, R164, R168 | R163: S28, `anf08…xml` 70830-70850; R164: S28, `anf08…xml` 70877-70880, 70920-70922; R168: S28, `anf08…xml` 71216-71217 | Syriac Parts V and VI, and Anastasius, a later collector; no place or year | "later copies", "a Melito": how they come to us, the detail on the notes page |
-| 2 | 6 | 3 | Yet Aristides, the Athenian philosopher, praised | R15 | R15: S2, `anf09…xml` 19554-19556 | Aristides on the Jewish people | Aristides: his praise |
+| 2 | 6 | 3 | Yet Aristides of Athens praised the | R15 | R15: S2, `anf09…xml` 19554-19556 | Aristides on the Jewish people | Aristides: his praise |
 | 2 | 7 | 1 | Theophilus, a Christian whom Eusebius of | R105, R96 | R105: S18, `npnf201…xml` 25228-25261; R96: S9, `anf02…xml` 8244-8249 | Caesarea, early 300s; Theophilus to Autolycus | Eusebius: Theophilus's own books do not name his office (Do not say) |
 | 2 | 7 | 2 | They parted on warm terms, though | R96 | R96: S9, `anf02…xml` 8244-8249 ("with much mutual friendliness each to his own house") | Theophilus to Autolycus, after their talk | no |
 | 2 | 7 | 3 | Theophilus wrote to him that he | R95 | R95: S9, `anf02…xml` 8170-8173 | Theophilus's own account | Theophilus |
@@ -247,3 +247,6 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | 2 | 6 | 2 | Lines that later copies set under Melito's name cried out ... | Lines that later copies set under the name Melito cried out ... | Last check 2.6.2 (9, 22) | R163, R164, R168 |
 | 2 | 7 | 3 | Theophilus wrote to him that he had once doubted ... | Theophilus wrote to him that he himself had once doubted ... | Last check 2.7.3 (20) | R95 |
 | 2 | 7 | 4 | If Autolycus asked to see his God, ... | If Autolycus asked to see his friend's God, ... | Last check 2.7.4 (20, 22) | R93 |
+| 2 | 1 | 1 | Justin, a Christian teacher, tells in one of his books how, ... | Justin, a Christian teacher, tells in a book how, ... | words traded for the additions above | R48, R18 |
+| 2 | 6 | 3 | Yet Aristides, the Athenian philosopher, praised ... | Yet Aristides of Athens praised ... | words traded for the additions above | R15 |
+| 2 | 7 | 1 | ... argued with a pagan friend named Autolycus. | ... argued with a pagan friend, Autolycus. | words traded for the additions above | R105, R96 |
