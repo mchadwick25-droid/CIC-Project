@@ -1,32 +1,23 @@
 seat: seeker
-story_or_list: list
-match: partly
+story_or_list: story
+match: yes
 
 ## 1. Whose story is this?
 
-Greek-speaking Christians in the second century, in Athens, Rome, Asia and other places. People hated them for the name "Christian" alone, and they asked emperors and neighbors to look at how they lived. I heard it as half their story and half the story of the men who wrote for them: Aristides, Athenagoras, Tatian, Justin, and Melito at the end. Each part felt led by one or two writers more than by the ordinary believers.
+The Greek-speaking Christians of the second century, who were hated just for being called Christians. Their story is told through the people who spoke up for them: Aristides, Justin, Melito, Athenagoras, Tatian and Theophilus. But the ordinary believers are there too: the craftsmen, the old women, the girls singing at their spinning, the Christians of Asia who were robbed. It ends with Justin and his companions killed at Rome.
 
 ## 2. What did these people care about most?
 
-- To be judged by their lives, not by their name or by rumors (eating flesh, sleeping with sisters, denying the gods).
-- Worship of one God, the Maker of all.
-- That the prophets had foretold Jesus, and that their writings (Moses) were older than Homer and the Greeks.
-- Living well: not striking back, not watching killings in the arena, not leaving babies to die, one marriage, sharing with the poor, paying taxes, praying for the emperors.
-- That God's reason, his Word, was shared by every people, so good things others said belonged to them too.
+Being judged by how they lived, not hated for their name. Living well even toward enemies: making friends of those who wronged them, not striking back. The faith of plain people, people who could not read, craftsmen, the poor, which they held up as proof. One God, the God who led Israel out of Egypt, whom the prophets spoke about. And in the end, they would not sacrifice, even to save their lives.
 
 ## 3. Is it a story or a list?
 
-A list, as I heard it. Part 1 felt like a story: the four kinds of people is a strong start, and the robbing in Asia and Justin's beheading are things that happen. Parts 2 and 3 mostly tell what one writer said, then the next: "he said... he said... Justin held... he charged...". Part 2 is a list of good conduct. Part 3 moves from Tatian to Moses and Homer to Justin and Trypho to Melito, one writer after another, with little action. The ending (Trypho and Justin parted as friends) is a moment, and it helped.
+A story, mostly. Part 2 (the morning in the colonnade with Trypho) and Part 3 (Justin at Rome, Urbicus, Lucius, then Rusticus and the beheading) are people acting, and Part 3 pulled me to the end.
 
-## 4. Do my answers match Center.txt?
+Part 1 came close to a list for me. It goes one defender to a sentence: Aristides, then Justin, then Melito, then Athenagoras. Each one says something to an emperor. I could follow it, but it felt like a roll call before the story starts. The jump to Theophilus at the end of Part 2 also felt added on, a second person after the scene had ended.
 
-Partly. My answer to 2 holds nearly all of the center: lives, not name; one God who made all things; his Word, in whom every people has a share; and the conduct of plain people. But I did not hear "our plainest people show it" as the heart. The craftsmen and old women were one line in Part 2, and I put prophecy and "older than Homer" level with it. On question 1, the center speaks as "us", the believers. I heard the telling as much about the writers as about the people, so my sense of whose story it is only partly matches.
+## 4. Center.txt: do my answers match?
 
-## Lines I stumbled on (notes, second-language listener)
+Yes. The center says hated for the name, asking to be judged by how they live, one God, and even the plainest showing it by what they do. My answers 1 and 2 have all of those.
 
-- "In the covered walks of the Xystus": I did not know what the Xystus was, or where.
-- "destroy us root and branch": an idiom; I understood it only roughly.
-- "words kept under Melito's name blamed Israel for God's death": Melito was never introduced, and the line came fast and heavy, then the part ended.
-- "his Word": I was not sure if this meant a word, the Bible, or Jesus.
-- "Sardis" is named in Part 1 but nobody from there appears.
-- "new orders": I did not know whose orders, or what they ordered.
+One piece came through weakly: "as the prophets and the oldest writings teach." I heard the argument about the prophets with Trypho, and Theophilus showing Moses wrote before the Trojan war. But I took the Moses line as a side detail at the end of a part, not as something they cared about most. I also did not hear "the one God who made all things" as such; I heard the God who led Israel out of Egypt.

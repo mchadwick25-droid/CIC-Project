@@ -1,35 +1,19 @@
 seat: skeptic
-story_or_list: list
+story_or_list: story
 match: yes
 
 ## 1. Whose story is this?
 
-Greek-speaking Christians of the second century, in Athens, Rome, Sardis and Asia, who were hated for their name and asked emperors and neighbours to look at how they lived. I heard them mostly through the men who wrote for them: Aristides, Athenagoras, Tatian, Justin, and the words under Melito's name. The craftsmen, old women, slaves and Justin's companions appear, but as examples inside the writers' arguments. So it is the people's story, but the people speak only through their writers, one or two per part.
+The Greek-speaking Christians of the second century, hated for their name, as their defenders spoke for them to emperors, governors and friends. The people themselves come through in the details: craftsmen and old women who do not strike back, the Christians of Asia robbed of their goods, people who cannot read but are wise in faith, girls singing of God at their spinning. Justin is the thread through all three parts, and he ends as one of the people he spoke for, beheaded with his companions.
 
 ## 2. What did these people care about most?
 
-- Being judged by their lives, not by the name "Christian".
-- Worshipping one Maker, not the gods.
-- Showing it in daily conduct: no striking back, no arena, no exposing infants, one marriage, sharing with the needy, taxes paid, prayer for the emperors.
-- Jesus as the one the prophets foretold, and their teaching as older than Homer.
-- God's reason, his Word, shared by every people, so that anything said well belonged to them.
+To be judged by how they lived, not condemned for the name alone. They worshipped one God, the God who led Israel out of Egypt, and held that the prophets foretold Jesus and that Moses wrote before the Trojan war. They prized a faith the plainest could hold and live: friends made of enemies, the poor taught for free. In the end they would not sacrifice: "Do what you will, we are Christians."
 
-## 3. Story or list?
+## 3. Is it a story or a list?
 
-List. Little happens; mostly people state claims. Three reasons, using the test in `steps/seats.md`:
+A story, with one reservation. Parts 2 and 3 are scenes with people acting: a morning in the colonnade, an argument, a parting as friends; a governor, a confession, a protest, a refusal, a death. Part 1 is the weak spot. It runs four writers, each with an emperor, close to one to a sentence (Aristides, Justin, Melito, Athenagoras) and ends on a summing-up line about copying. On one hearing it sounded nearer a roll call than a moment. Because Part 1 carries the center, this is where the telling could tip into a list. The Theophilus sentence at the end of Part 2 is also tacked onto the Justin scene, with "later" jumping to another man and another friend.
 
-- **It sums up, then tells again.** Part 1 already gives "one Maker", "the prophets had foretold Jesus" and "do good to their enemies". Part 2 tells the conduct again ("do not strike back"), and Part 3 tells the prophecy again ("the prophets foretold Christ").
-- **Its order is by theme, not by events.** Part 1 ends with Justin beheaded. Then Part 2 brings Justin back alive ("Justin admitted that some lived wickedly"), and Part 3 ends with him parting from Trypho as a friend. That goes back after the ending has been told.
-- **It is a run of arguments joined by commentary.** Aristides said, Athenagoras wrote, Tatian found, Justin held, Justin argued, Melito's words blamed. "Believers kept and copied their defenses" is a report about the written record, not something people did in the story. The only real scenes are the beheading at Rome and the robbing in Asia, and each gets one sentence.
+## 4. Against Center.txt
 
-As a skeptic of machine-made text, I also noticed a few lines that sounded assembled rather than told. Part 2 lists virtues: "They kept to one marriage, shared with anyone in need, paid their taxes and prayed for the emperors." In Part 3, the "Yet" before "Trypho and Justin parted as friends" works like a closing callback.
-
-## 4. Center check
-
-Center: "Judge us by our lives, not our name: we worship the one God who made all things, and his Word, in whom every people has a share, and our plainest people show it by what they do."
-
-My answers match on every clause. Judge by lives, not name: Part 1 says it outright. One Maker: Part 1. Plainest people show it: Part 2's craftsmen and old women. The Word shared by every people: Part 3. Match: yes.
-
-Two notes, not blocking from this seat:
-- The Word clause arrives only in Part 3, credited to Justin. In Part 1 I did not hear it as part of the center.
-- Prophecy and "older than Homer" took more room in what I heard than the center gives them. So did Justin's death and the Trypho dialogue.
+My answers match. The center speaks in the people's own "we": hated for the name alone, asking to be judged by how they live, one God the maker, the prophets and the oldest writings, the plainest showing it by what they do. Each of these I had taken from the telling on one hearing, including the oldest writings, which I heard through Theophilus and Moses before Troy. The one difference is in weight: the center is the people's voice, while the telling reaches them mostly through named writers, so the "whose" answer depends on Part 1 holding the people in view.
