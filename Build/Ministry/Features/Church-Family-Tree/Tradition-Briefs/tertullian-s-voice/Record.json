@@ -13,6 +13,10 @@
     {
       "stage": "brief",
       "result": "MARK"
+    },
+    {
+      "stage": "recheck",
+      "result": "OPEN"
     }
   ],
   "outcome": "",
@@ -35,7 +39,8 @@
     "recheck-seat-reassessing": 87262,
     "recheck-seat-skeptic": 90054,
     "recheck-seat-scholar": 91815,
-    "listen": 98195
+    "listen": 98195,
+    "recheck": 218186
   },
   "reported": {
     "research": 310552,
@@ -56,7 +61,8 @@
     "recheck-seat-reassessing": 87262,
     "recheck-seat-skeptic": 90054,
     "recheck-seat-scholar": 91815,
-    "listen": 98195
+    "listen": 98195,
+    "recheck": 218186
   },
   "settled": [
     "brief"

@@ -34,7 +34,10 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | The hymn under Christ's name found in apocryphal scriptures | R119 | priscillianist-asceticism | yes |
 | Ambrose holds Thecla up to virgins | R147 | ambrose-of-milan | yes |
 | The Naassenes' Gospel under Thomas's name | R105 | valentinian-and-other-gnostic-christianities | yes |
-| Cyril on the Gospel according to Thomas | R106 | cyril-of-jerusalem | yes |
+| Cyril on the apocryphal writings and the Gospel according to Thomas | R102, R106 | cyril-of-jerusalem | yes |
+| Irenaeus on the Marcosians and the story of the boy Jesus and his teacher | R104 | irenaeus-of-lyon | yes |
+| Eusebius sorts the books; Clement's notes on the Apocalypse of Peter | R90, R91, R92, R110 | eusebius-of-caesarea | yes |
+| Serapion's rule against writings falsely put under the apostles' names | R79 | antiochene-church-third-century | yes |
 | Tertullian on Enoch | R136 | tertullian-s-voice | yes |
 | Origen on the Acts of Paul, the Doctrine of Peter, Enoch and Isaiah | R88, R107, R137, R138 | origen | yes |
 | Justin and Tertullian on the records of Pilate | R146 | justin-martyr | yes |
@@ -42,41 +45,42 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | The Clementine romance | R74, R131 | a home for the Clementine writings | no: waiting list |
 | The Apostolical Canons; councils on reading in church; Trullo | R77, R78, R139, R140, R141 | homes for church-order books and councils' canons | no: waiting list |
 | A book under the apostles' name refuses books in their name | R103 | a home for church-order books | no: waiting list |
-| The Book of James: Mary in the temple, Joseph chosen, the birth, Herod and Zacharias | R2, R3, R4, R124 | the card | yes |
-| Thecla's other scenes and endings | R6, R9, R11, R14, R19, R20 | the card | yes |
-| The Gospel of Peter's other scenes | R22, R125, R126, R127 | the card | yes |
-| The Infancy Gospel of Thomas's other wonders | R32, R123 | the card | yes |
-| Peter and Paul at Rome, Simon's fall | R33, R34, R128 | the card | yes |
-| Philip, Mariamme, John's exile and end | R41, R42, R43, R121, R122 | the card | yes |
-| The Acts of Pilate and the Pilate cycle | R44, R46, R47, R129, R130 | the card | yes |
+| Thecla's other scenes and endings | R6, R9, R11, R12, R14, R19, R20 | the card | yes |
+| The Gospel of Peter's women at the tomb | R127 | the card | yes |
+| The Infancy Gospel of Thomas's teacher story | R123 | the card | yes |
+| John's exile and his prayer | R43, R122 | the card | yes |
+| Pilate's letter and Veronica | R46, R47 | the card | yes |
 | Pseudo-Matthew, the Nativity of Mary, Joseph the Carpenter, the Arabic Infancy, Mary's passing | R48, R49, R50, R51, R52, R53, R54, R55 | the card | yes |
 | Other revelations, testaments and lives | R58, R59, R60, R61, R62, R63, R64, R65, R66, R67 | the card | yes |
 | Later acts of apostles | R68, R69, R70, R71, R72 | the card | yes |
 | Letters to virgins under Clement's name | R76 | the card | yes |
-| The Akhmim find; Serapion's judgment in detail; Eusebius and Athanasius in detail | R25, R82, R84, R85, R90, R91, R93, R95 | the card | yes |
+| Serapion's judgment in detail; Athanasius's other books | R82, R84, R85, R93, R95 | the card | yes |
 
 ## Sources this brief stands on
 
 | Work and author, with its source id | Where and when it was written | Whose voice | What the brief takes from it | File and lines |
 |---|---|---|---|---|
-| S1, the Book of James (Protevangelium) | Place and date not given; the book names James as its writer | the books' own | Joachim at the temple; the book's claim of its writer | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 36611-36628, 37167-37169 |
+| S1, the Book of James (Protevangelium) | Place and date not given; the book names James as its writer | the books' own | Joachim, Mary in the temple, Joseph, the birth, Herod and Zacharias; the book's claim of its writer | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 36611-37169 |
+| S6, the Acts of Peter and Paul | Place and date not given | the books' own | Simon's fall, the Lord on the road, the apostles' deaths | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 47496-47571 |
+| S8, the Acts of Thomas | Place and date not given | the books' own | Thomas sent to India and killed there, in a clause | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 51749-51759, 53246-53259 |
+| S9, the Acts of Philip | Place and date not given | the books' own | Mariamme and Philip at Hierapolis | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 48505-48714 |
+| S10, the Acts of John | Place and date not given | the books' own | The trench, the sandals and the spring | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 54099-54164 |
+| S42, the editor's introduction to the Gospel of Peter (1896) | Modern | used only for the modern find | The fragment found at Akhmim in 1886 | `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 434-440 |
 | S2, the Acts of Paul and Thecla | Place and date not given; Tertullian says a presbyter in Asia wrote it | the books' own | Thecla's story, from Iconium to Myra | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 47762-48098; `acta-martyrum-selecta_gebhardt1902.txt` 10407-10540 |
-| S3, the Gospel of Peter (Akhmim fragment) | Place and date not given | the books' own | The Lord silent on the cross; the cross from the tomb; Peter's voice | `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 636-786 |
+| S3, the Gospel of Peter (Akhmim fragment) | Place and date not given | the books' own | Herod's order, the silent Lord and his cry, the disciples hiding, the guarded tomb and the cross; Peter's voice | `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 636-786 |
 | S4, the Apocalypse of Peter | Place and date not given | the books' own | The righteous and the punished | `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 10756-10854 |
 | S5, the Infancy Gospel of Thomas | Place and date not given | the books' own | Its claim of its writer; the sparrows | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 39682-39700 |
 | S7, the Acts and Martyrdom of Andrew | Place and date not given | the books' own | Its claim of its witnesses; Andrew greets the cross | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 49718-49988 |
-| S11, the Gospel of Nicodemus | Place not given | the books' own | The light among the dead | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 43388-43390 |
+| S11, the Gospel of Nicodemus | Place not given | the books' own | Ananias's claim; the standards and Pilate's hands; the light among the dead | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 41528-43390 |
 | S18, the Revelation of Paul | Its own account puts its finding at Tarsus | the books' own | Its finding; rest for the punished | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 55033-55036, 55486-55488 |
 | S32, Serapion of Antioch, in Eusebius, Church History VI.12 | Antioch, about 200 | a bishop who first allowed the book, then refused it | Rhossus, his reading, his rule | `npnf201_eusebius-church-history-life-of-constantine.xml` 33704-33815 |
 | S33, Tertullian, On Baptism 17 | Carthage, about 200 | an opponent of the book | The presbyter; the readers who cited Thecla | `anf03_tertullian.xml` 57770-57794 |
 | S34, Origen, Commentary on Matthew | Third century | a reader and judge | Readers keeping Mary's honor | `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 30601-30608 |
 | S35, the Muratorian fragment | Place and date not given | a church list | Peter's vision received, with doubts | `anf05_hippolytus-cyprian-caius-novatian.xml` 60163-60178 |
 | S36, Clement of Alexandria, Prophetic Selections | Alexandria, about 200 | a reader | Peter's vision quoted as scripture | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 4347-4409 |
-| S37, Eusebius of Caesarea, Church History | Caesarea, early fourth century | a later writer who judged the books | The books set aside; Clement's notes; Serapion as bishop | `npnf201_eusebius-church-history-life-of-constantine.xml` 18256-18334, 31003-31061, 34274-34281 |
+| S37, Eusebius of Caesarea, Church History | Caesarea, early fourth century | a later writer who judged the books | Serapion as bishop of Antioch | `npnf201_eusebius-church-history-life-of-constantine.xml` 31003-31061 |
 | S38, Athanasius, Festal Letter 39 | Alexandria, 367 | an opponent | The books called an invention of heretics | `npnf204_athanasius-select-works-letters.xml` 68824-68829 |
 | S40, Egeria, Pilgrimage | Late fourth century | a reader at the shrine | Thecla's shrine, Marthana, the reading | `egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt` 3757-3818 |
-| S43, Cyril of Jerusalem, Catechetical Lecture IV | Jerusalem, fourth century | an opponent | Read none of them; the Manichaeans' gospel | `npnf207_cyril-jerusalem-gregory-nazianzen.xml` 8299-8443 |
-| S45, Irenaeus, Against Heresies I.20.1 | Gaul, late second century | an opponent | The Marcosians and the Alpha story | `anf01_apostolic-fathers-justin-irenaeus.xml` 32807-32826 |
 | S48, Sozomen, Church History VII.19 | Constantinople, fifth century | a later writer | The monks and Paul's vision; Cilix; Peter's vision at the fast | `npnf202_socrates-sozomen-ecclesiastical-histories.xml` 41830-41843 |
 | S49, Leo of Rome, Letter 15 | Rome, 447 | an opponent | The order to take the books away and burn them | `npnf212_leo-great-gregory-great.xml` 3699-3715, 3851-3852 |
 | S51, Faustus the Manichaean, in Augustine's Reply to Faustus | Africa, about 400 | a reader the bishops opposed, in his opponent's quotation | Faustus argues from Thecla and the apostles | `npnf104_augustine-anti-manichaean-anti-donatist.xml` 8874-8883 |
