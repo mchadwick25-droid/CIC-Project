@@ -61,10 +61,10 @@ One line for each sentence of the brief, in order.
 | 3 | 1 | 2 | He gave this as what scripture says | R28 | R28: S36, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 4347-4409 | Alexandria, about 200 | Clement |
 | 3 | 1 | 3 | He was drawing on a book of visions | R28 | R28: S36, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 4347-4409 | Alexandria, about 200 | Clement |
 | 3 | 2 | 1 | In that vision, the Lord takes the twelve | R26 | R26: S4, `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 10756-10758 (the part 10721-10780) | A mountain, the twelve with the Lord, as the book tells it | the book's vision |
-| 3 | 2 | 2 | Then he shows them a place where the rich | R27 | R27: S4, `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 10822-10854 | The place of punishment, as the book shows it | the book's vision |
+| 3 | 2 | 2 | Then Peter sees a place where the rich | R27 | R27: S4, `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 10822-10854 | The place of punishment, as the book shows it | the book's vision |
 | 3 | 4 | 1 | Among the books that told the Lord's death | R24 | R24: S3, `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 784-786; R25: S42, `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 434-440 | Akhmim in Upper Egypt, 1886 (a modern event) | no; told as an event only, with no tie to Serapion's book |
 | 3 | 4 | 2 | Part of it was found in 1886 in a grave | R25, R80, R83 | R25: S42, `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 434-440; R80: S32, `npnf201_eusebius-church-history-life-of-constantine.xml` 33709-33712 (Rhossus, about 200, Dates table); R83: S32, `npnf201_eusebius-church-history-life-of-constantine.xml` 33741-33815; Research.md, Do not say (the Akhmim fragment row) | Akhmim, 1886; Rhossus, about 200 | no; the identification is modern, so the brief says no old writer makes it |
-| 3 | 4 | 2 | In it, Herod orders the Lord taken | R21, R22 | R21: S3, `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 636-664; R22: S3, `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 682-683 | Jerusalem, the trial and cross, as the book tells it | the book's telling |
+| 3 | 4 | 3 | In that part, Herod orders the Lord taken | R21, R22 | R21: S3, `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 636-664; R22: S3, `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 682-683 | Jerusalem, the trial and cross, as the book tells it | the book's telling |
 | 3 | 3 | 3 | Peter and his friends hide | R126 | R126: S3, `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 700-705 | Jerusalem, after the cross, as the book tells it | the book's telling, in Peter's voice |
 | 3 | 3 | 4 | Soldiers close the tomb and guard it | R125, R23 | R125: S3, `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 692-722; R23: S3, `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 736-741 | The tomb, as the book tells it | a wonder, in the book's voice |
 | 3 | 4 | 1 | The Gospel of Nicodemus opens | R44 | R44: S11, `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 41528-41537 | The book's own claim of its translation | the book's claim |
@@ -210,6 +210,16 @@ Each stumble of the replaced `Listen.md`, applied in its own words.
 | 3 | 4 | 1-2 | Among the books… was a gospel in Peter's voice, part of which was found in 1886… though no old writer ties it to the book read at Rhossus. | Among the books that told the Lord's death was a gospel in Peter's voice. / Part of it was found in 1886 in a grave at Akhmim in Egypt, though no old writer ties it to the gospel of Peter read at Rhossus in Syria about 200. (Dates: Serapion's visit, about 200) | Listen 11 | R24, R25, R80, R83 |
 | 3 | 6 | 4-5 | At the cross Peter tells how… met the Lord, who said he was going to Rome… | At his own cross Peter tells how, urged by the brothers, he had left the city and met the Lord. / The Lord said he was going to Rome to be crucified in Peter's place, and Peter had turned back. | Listen 12 | R33, R34 |
 | 3 | 7 | 1 | …would not have it read aloud. | …would not have Peter's read aloud. | Listen 13 | R29 |
+
+## Changed after the last check (outside round)
+
+Each break of the replaced `Last-Check.md`, applied in its own words.
+
+| Part | Paragraph | Sentence | Before | After | Break it answers | Rows |
+|---|---|---|---|---|---|---|
+| 2 | 6 | 4 | Faustus's words survive because his opponent Augustine of Hippo answered them in Africa about 400. | Faustus's words are kept in the answer his opponent Augustine of Hippo wrote in Africa about 400. | Last check 1 | R117 |
+| 3 | 2 | 2 | Then he shows them a place where the rich… are punished. | Then Peter sees a place where the rich… are punished. | Last check 2 | R27 |
+| 3 | 4 | 3 | In it, Herod orders the Lord taken… | In that part, Herod orders the Lord taken… | Last check 3 | R21, R22 |
 
 ## Disputed
 
