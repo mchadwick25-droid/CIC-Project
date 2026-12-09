@@ -46,7 +46,7 @@ One line for each sentence of the brief, in order.
 | 2 | 4 | 1 | Justin also charged, speaking of Trypho's | R54 | R54: S5, `anf01…xml` 18290-18292 | Justin to Trypho | Justin: his charge, his generalization, no other source in the brief makes it |
 | 2 | 4 | 2 | Elsewhere, in a petition he wrote | R33 | R33: S3, `anf01…xml` 15068-15089 (First Apology 30: "we will now offer proof ... persuaded by those who prophesied [of Him] before these things came to pass") | the First Apology, to Antoninus Pius | Justin |
 | 2 | 4 | 3 | Among the Jewish people, he said, there | R33 | R33: S3, `anf01…xml` 15086-15089 | the First Apology, to Antoninus Pius | Justin |
-| 2 | 5 | 1 | There he said that in the | R179 | R179: S3, `anf01…xml` 15104-15110 | Judea, the Jewish revolt, as Justin tells Antoninus Pius | Justin: his charge |
+| 2 | 5 | 1 | In that petition he said that | R179 | R179: S3, `anf01…xml` 15104-15110 | Judea, the Jewish revolt, as Justin tells Antoninus Pius | Justin: his charge |
 | 2 | 6 | 1 | An unnamed Christian, writing to a | R120 | R120: S12, `anf01…xml` 2678-2679 | the writer to Diognetus; no place or date | the writer, unnamed: his scorn in his voice |
 | 2 | 6 | 2 | Lines that later copies set under | R163, R164, R168 | R163: S28, `anf08…xml` 70830-70850; R164: S28, `anf08…xml` 70877-70880, 70920-70922; R168: S28, `anf08…xml` 71216-71217 | Syriac Parts V and VI, and Anastasius, a later collector; no place or year | "later copies", "a Melito": how they come to us, the detail on the notes page |
 | 2 | 6 | 3 | Yet Aristides, the Athenian philosopher, praised | R15 | R15: S2, `anf09…xml` 19554-19556 | Aristides on the Jewish people | Aristides: his praise |
@@ -238,3 +238,12 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | 2 | 8 | 1 | When their talk was done, Trypho ... | When the talk in the colonnade was done, Trypho ... | Listen 2.8.1 | R63, R48 |
 | 3 | 2 | 3 | He told the emperor how their lives had changed: ... | He wrote of how Christians' lives had changed: ... | Listen 3.2.3 | R175 |
 | 3 | 5 | 1 | ... what governors were doing everywhere, had made him write. | ... what governors were doing everywhere, had driven him to it. | Listen 3.5.1 | R41 |
+
+## Changed after the last check (outside round)
+
+| Part | Paragraph | Sentence | Before | After | Break it answers | Rows |
+|---|---|---|---|---|---|---|
+| 2 | 5 | 1 | There he said that in the recent revolt ... | In that petition he said that in the recent revolt ... | Last check 2.5.1 (20) | R179 |
+| 2 | 6 | 2 | Lines that later copies set under Melito's name cried out ... | Lines that later copies set under the name Melito cried out ... | Last check 2.6.2 (9, 22) | R163, R164, R168 |
+| 2 | 7 | 3 | Theophilus wrote to him that he had once doubted ... | Theophilus wrote to him that he himself had once doubted ... | Last check 2.7.3 (20) | R95 |
+| 2 | 7 | 4 | If Autolycus asked to see his God, ... | If Autolycus asked to see his friend's God, ... | Last check 2.7.4 (20, 22) | R93 |
