@@ -193,7 +193,7 @@ Step 8 tests each field under Entry fields, so I read both stories against the M
 - Old: `‘in accordance with the laws’`
 - New: `‘according to the laws’`
 
-No held source makes Rusticus a Stoic or Marcus's teacher; the "court transcript" is a modern judgment. The three quoted spans are not the record's words (anf01 29276-29277, 29308-29309, 29399).
+No held source makes Rusticus a Stoic or Marcus's teacher; the "court transcript" is a modern judgment. The three quoted spans are not the record's words (anf01 29276-29277, 29308-29309, 29402-29403).
 
 **19. `documentedStories[0]` `caveat`** (bar 3: modern judgments).
 
@@ -205,7 +205,7 @@ No held source makes Rusticus a Stoic or Marcus's teacher; the "court transcript
 - Old: `"when": "c. 150–160",`
 - New: `"when": "under Antoninus Pius, by Lucius’s words to Urbicus",`
 
-**21. `documentedStories[1]` `text`** (bar 22; bar 7). Two changes. The case happened at Rome ("Romans, the things which have recently happened in your city", anf01 16733-16739); Justin came from Flavia Neapolis (R18). And the woman did not divorce against her friends' advice: she stayed on their advice, and sent the divorce only after her husband went to Alexandria and was reported worse than ever (anf01 16775-16790).
+**21. `documentedStories[1]` `text`** (bar 22; bar 7). Two changes. The case happened at Rome ("Romans, the things which have recently happened in your city", anf01 16733-16739); Justin came from Flavia Neapolis (R18). And the woman did not divorce against her friends' advice: she stayed on their advice, and sent the divorce only after her husband went to Alexandria and was reported worse than ever (anf01 16775-16795).
 
 - Old: `Justin opens his Second Apology with a case from his own city`
 - New: `Justin opens his Second Apology with a case at Rome`
