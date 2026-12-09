@@ -6,7 +6,7 @@ Kind: tradition · Parts: 3 of a top of 3 (plan 2 of 2)
 
 We read and pass on, in the names of the apostles and of those who knew the Lord, what they saw, so that all the brethren may know it: Mary's birth and the child Jesus, his death, his descent to the dead and his rising, the apostles who called men and women to chastity, and the rest of the righteous and the punishment of sinners; and we keep these books, though most of our bishops refuse them.
 
-**Whose story:** the Christians who wrote, read and kept these books. The books' stories are told as what those readers read and heard, never as the narrator's tour of a shelf. Bishops and teachers come in as what pressed on the readers, and as witnesses credited once, never as the actors of a part.
+**Whose story:** the Christians who wrote, read and kept these books. The books' stories come as what they read and heard. Bishops come in as what pressed on them, never as a part's actors.
 
 **The weights**
 
@@ -25,7 +25,7 @@ We read and pass on, in the names of the apostles and of those who knew the Lord
 | Families parted and found | 1% | 0% |
 | What came of them (heaviest first: judged, mostly refused; read aloud and taught; kept by groups the bishops opposed) | — | 22% |
 
-Visions and chastity sit over, as Parts 2 and 3 carry the center's call to chastity and its last clause; apostles sit under, as Thomas in India goes to his own home.
+Visions and chastity sit over, carrying the center's last clauses; apostles under, as Thomas goes home.
 
 Lopsided (said once, Part 1): the books survive in late copies and say almost nothing of their readers; nearly all we know of those readers comes from bishops and teachers who judged the books, mostly against.
 
@@ -36,9 +36,6 @@ Lopsided (said once, Part 1): the books survive in late copies and say almost no
 **Told short:** About 200, the Christians of Rhossus in Syria quarrelled over a gospel under Peter's name, and Serapion, bishop of Antioch, let them read it. Such books spoke in the names of apostles and others who knew Jesus, so that all the brethren might know what they had seen: Mary's birth and the child Jesus, the Lord's death, descent to the dead and rising, apostles calling men and women to chastity, and sinners punished. Some held from them that Jesus' brothers were Joseph's sons, to keep Mary's honor. Serapion later refused it, as most bishops refused such books. In 447 Leo of Rome ordered them taken from people's houses and burned.
 
 **Rows** (numbers only): R80, R30, R36, R5, R104, R1, R31, R21, R23, R45, R37, R89, R81, R83, R79, R92, R94, R102, R113
-
-The Rhossus church, Origen's readers and the houses in Leo's letter carry the people; R92 and R94 are one clause, credited.
-
 ## Part 2: For love of Paul
 
 Deeper into the apostles' call to chastity, through one book's writer and readers.
@@ -47,7 +44,7 @@ Deeper into the apostles' call to chastity, through one book's writer and reader
 
 **Rows** (numbers only): R86, R7, R8, R10, R13, R15, R17, R18, R87, R117, R99, R100, R101
 
-Tertullian is credited once, inside the presbyter's sentence. R117: Faustus held Thecla, Peter, Andrew, Thomas and John up for virginity.
+Tertullian credited once, inside the presbyter's sentence.
 
 ## Part 3: On the day of preparation
 
@@ -85,4 +82,4 @@ Deeper into what waits for the righteous and for sinners, through the visions' r
 
 **Flags for Mark:**
 - Three parts, the top: it fits by sending Thomas home, and the Gospel of Peter's scenes, the Book of James and the lighter books to the card.
-- A body of books: the story is their readers'; the books' stories come as what was read.
+- A body of books: the story is its readers'.

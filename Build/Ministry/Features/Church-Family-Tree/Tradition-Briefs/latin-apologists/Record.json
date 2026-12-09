@@ -19,7 +19,9 @@
     "seat-skeptic-plan": 81564,
     "seat-seeker-plan": 81862,
     "seat-seeker-plan2": 80705,
-    "seat-skeptic-plan2": 81513
+    "seat-skeptic-plan2": 81513,
+    "seat-pastor-brief": 88327,
+    "seat-seeker-brief": 88200
   },
   "reported": {
     "research": 348566,
@@ -28,6 +30,8 @@
     "seat-skeptic-plan": 81564,
     "seat-seeker-plan": 81862,
     "seat-seeker-plan2": 80705,
-    "seat-skeptic-plan2": 81513
+    "seat-skeptic-plan2": 81513,
+    "seat-pastor-brief": 88327,
+    "seat-seeker-brief": 88200
   }
 }
