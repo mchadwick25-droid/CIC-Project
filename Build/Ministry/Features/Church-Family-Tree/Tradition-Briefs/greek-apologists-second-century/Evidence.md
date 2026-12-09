@@ -18,7 +18,7 @@ One line for each sentence of the brief, in order.
 | 1 | 5 | 2 | "We reckon that no one can | R19 | R19: S3, `anf01…xml` 13992-13994 | Rome, to Antoninus Pius | Justin, the quote's writer |
 | 1 | 5 | 3 | "You can kill us, but you | R19 | R19: S3, `anf01…xml` 13992-13994 | Rome, to Antoninus Pius | Justin |
 | 1 | 6 | 1 | Under Marcus Aurelius, Melito, bishop of | R107, R106 | R107: S10, `npnf201…xml` 25820-25826; R106: S18, `npnf201…xml` 25471-25476 | Asia, under Marcus Aurelius | Melito: his account of his side's suffering |
-| 1 | 6 | 2 | Informers, greedy for others' goods, | R107 | R107: S10, `npnf201…xml` 25820-25826 ("shameless informers and coveters of the property of others") | Asia, Melito's own time | Melito, "he said" |
+| 1 | 6 | 2 | Informers, accusers greedy for others' goods, | R107 | R107: S10, `npnf201…xml` 25820-25826 ("shameless informers and coveters of the property of others") | Asia, Melito's own time | Melito, "he said" |
 | 1 | 6 | 3 | "If this is done at your | R108 | R108: S10, `npnf201…xml` 25826-25829 | Asia, addressed to the emperor | Melito, the quote's writer |
 | 1 | 6 | 4 | A just king would never plan | R108 | R108: S10, `npnf201…xml` 25826-25829 | Asia, addressed to the emperor | Melito |
 | 1 | 6 | 5 | If the decree was not his, | R108 | R108: S10, `npnf201…xml` 25834-25838 | Asia, addressed to the emperor | Melito |
@@ -212,3 +212,9 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | 3 | 6 | 1 | The record of Justin's trial says that decrees were passed ... | The record of Justin's trial says that decrees, official orders, were passed ... | Last check 3.6.1 (21) | R136 |
 | 1 | 8 | 3 | Struck, they did not strike back; robbed, they did not go to court. | (cut) | Part 1 length, to about 525: the same deeds stand in Athenagoras's quote just before | R80 |
 | 1 | 6 | 1 | ... Melito, bishop of Sardis in the Roman province of Asia, ... | ... Melito, bishop of Sardis in the province of Asia, ... | Part 1 length | R107, R106 |
+
+## Changed after the outside check
+
+| Part | Paragraph | Sentence | Before | After | Point it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 6 | 2 | Informers, greedy for others' goods, used them, he said, to rob openly, night and day. | Informers, accusers greedy for others' goods, used them, he said, to rob openly, night and day. | Outside check 1.6.2 (bar 21): Mark chose the checker's words, the plain word for "informer" restored | R107 |

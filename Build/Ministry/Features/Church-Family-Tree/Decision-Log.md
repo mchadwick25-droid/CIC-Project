@@ -8784,3 +8784,17 @@ The plan's reader scenes stand, the share is settled at about 40%, and the autho
 **Mark:** on the one point the outside check left standing (Part 2's sentence made the meetings the bond of one body, where Tertullian names faith, rule of life and hope, Apology 39): "The checker's words (Recommended)".
 
 An Opus hand applies the checker's words to `Tradition-Briefs/latin-apologists/`, then `tally.py settled` is run.
+
+## 2026-12-09 — Greek apologists: the outside check's standing points
+
+**Mark:** on the three points the outside check left standing (the plain word for "informer" in Part 1; naming the Dialogue with Trypho at Part 2's opening; why Lucius was led away in Part 3): "1: Informers, plain word (Recommended)".
+
+Point 1 takes the checker's words; points 2 and 3 stand as written. An Opus hand applies the choice to `Tradition-Briefs/greek-apologists-second-century/`, then `tally.py settled` is run.
+
+## 2026-12-09 — Tertullian's voice and apocryphal literature: the outside checks' standing points
+
+**Mark:** on the two points the outside check left standing for Tertullian's voice (Athens and Jerusalem, Part 2; "ways around what would offend God", Part 3): "1: Greek philosophy (Recommended), 2: Shifts not allowed (Recommended)". Both take the checker's words.
+
+**Mark:** on the three points the outside check left standing for the apocryphal literature brief (Serapion's judgment, Part 1; the Akhmim gospel and Rhossus, Part 3; the order of Peter and Paul at Rome, Part 3): "1: Serapion's judgment (Recommended), 2: Akhmim and Rhossus (Recommended), 3: Peter and Paul order (Recommended)". All three take the checker's words.
+
+An Opus hand applies each choice, then `tally.py settled` is run for each brief.

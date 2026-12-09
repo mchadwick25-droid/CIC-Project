@@ -17,6 +17,10 @@
     {
       "stage": "recheck",
       "result": "OPEN"
+    },
+    {
+      "stage": "outside",
+      "result": "MARK"
     }
   ],
   "outcome": "",
@@ -24,7 +28,7 @@
     "research": 408107,
     "research-check": 259652,
     "research-mend": 291100,
-    "author": 456849,
+    "author": 460784,
     "seat-seeker-plan": 163460,
     "seat-skeptic-plan": 164073,
     "seat-reassessing-brief": 87305,
@@ -38,13 +42,14 @@
     "listen": 96706,
     "recheck": 195385,
     "ai-skeptic": 84861,
-    "last-check": 150393
+    "last-check": 150393,
+    "outside-check": 145516
   },
   "reported": {
     "research": 408107,
     "research-check": 259652,
     "research-mend": 291100,
-    "author": 456849,
+    "author": 460784,
     "seat-seeker-plan": 81706,
     "seat-skeptic-plan": 81761,
     "seat-reassessing-brief": 87305,
@@ -58,6 +63,10 @@
     "listen": 96706,
     "recheck": 195385,
     "ai-skeptic": 84861,
-    "last-check": 150393
-  }
+    "last-check": 150393,
+    "outside-check": 145516
+  },
+  "settled": [
+    "outside"
+  ]
 }
