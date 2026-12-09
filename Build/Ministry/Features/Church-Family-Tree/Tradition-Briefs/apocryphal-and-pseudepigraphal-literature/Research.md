@@ -430,7 +430,20 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | The Acts of Thomas tells of Thomas sent to India | st-thomas-christians-of-india | tells of (the book's story) | R38-R40 |
 | The Acts of Thaddaeus makes him a man of Edessa | syriac-edessa-nisibis | tells of (the book's story) | R73 |
 | Pseudo-Matthew's preface calls Leucius, writer of false Acts, a disciple of Manichaeus; Cyril says the Manichaeans wrote a Gospel according to Thomas | manichaeism | named | R49, R102 |
-| Cyril told those preparing for baptism to read no apocryphal writings | cyril-of-jerusalem | argued against | R102 |
+| Cyril told those preparing for baptism to read no apocryphal writings, and none the Gospel according to Thomas | cyril-of-jerusalem | argued against | R102, R106 |
+| Irenaeus answered the Marcosians' apocryphal writings | irenaeus-of-lyon; valentinian-and-other-gnostic-christianities | argued against | R104 |
+| Hippolytus reported the Naassenes' Gospel under Thomas's name | hippolytus-of-rome; valentinian-and-other-gnostic-christianities | argued against | R105 |
+| Clement quoted the Preaching of Peter, and treated the Apocalypse of Peter in his Outlines | clement-of-alexandria | received from (read and used) | R108, R110 |
+| Origen refused the Doctrine of Peter and the books of Enoch, and cited an apocryphal work on Isaiah | origen | argued against; received from | R107, R137, R138 |
+| Tertullian defended the Scripture of Enoch | tertullian-s-voice | received from (defended) | R136 |
+| Justin and Tertullian pointed to records of Pilate | justin-martyr; tertullian-s-voice | named | R146 |
+| Sozomen reported the Apocalypse of Peter still read in Palestine, and the finding of the Apocalypse of Paul denied at Tarsus | sozomen | named | R111, R112 |
+| Leo ordered the apocryphal scriptures burned, against the Priscillianists | leo-of-rome; priscillianist-asceticism | argued against | R113 |
+| Augustine answered Faustus the Manichaean, who argued from Joachim and from Thecla, and wrote of the Apocrypha | augustine-of-hippo; manichaeism; priscillianist-asceticism | argued against | R114-R120 |
+| Rufinus set the books read in church apart from the Apocrypha | rufinus-of-aquileia | argued against | R133 |
+| Jerome on Jude and Enoch, and on the Apocrypha from Spain | jerome | argued against | R134, R135 |
+| Ambrose held Thecla up to virgins | ambrose-of-milan | received from (retold) | R147 |
+| The Teaching of Addaeus and the letter under Jesus' name to Abgar | syriac-edessa-nisibis | tells of (the book's story) | R142-R145 |
 
 ## Words to explain
 
@@ -447,26 +460,38 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | Heresy, heretics | a teaching held to be false; those who hold it |
 | Seal (in Christ) | baptism |
 | Deaconess | a woman serving the church in an appointed office |
-| Apotactitae (afotactitae) | renouncers, men and women who had given up property and marriage |
+| Apotactitae (afotactitae) | renouncers: people living apart from the world. Egeria names Marthana's cells as cells "of afotactitae and virgins" and does not explain the word; she does not say whether these renouncers were men or women |
 | Memorial, martyrium | the shrine over a martyr's resting place |
 | Hades | the place of the dead |
+| Ecclesiastical books (Rufinus) | books read in church but not used to prove teaching |
+| Manichaeans | followers of Mani, a teacher the bishops held to be outside the church |
+| Priscillianists | followers of Priscillian, whom Leo answers in a letter to a bishop in Spain |
+| Marcosians, Naassenes | groups that Irenaeus and Hippolytus wrote against |
+| The day of preparation | the Friday before Easter, kept as a fast in memory of Christ's death |
+| Spurious | falsely put under someone's name |
 
 ## Do not say
 
 | A wording a writer could get wrong | The right wording | Rows |
 |---|---|---|
-| The church banned these books | Bishops and teachers judged them, mostly against; some still used them, and Athanasius had some books read to newcomers. No single ban is in the record | R80, R88, R95 |
+| The church banned these books | Bishops, teachers and councils judged them, mostly against, and some readers still used them. Rules came piece by piece: a canon under the apostles' name deposes a cleric who reads falsely inscribed books in church; the canons of Laodicea and of the African church let only canonical books be read in church. The first order in the record to burn them is Leo's, sent to a bishop in Spain in 447, after the years this entry covers. Athanasius had other books read to newcomers, among them the Teaching of the Apostles, and set the apocryphal writings apart from all of them | R77, R80, R88, R94, R95, R113, R139, R140 |
 | Serapion banned the Gospel of Peter at once | He first let it be read, then, told of heresy, read it and wrote against what had been added | R80, R81, R83 |
 | The Gospel of Peter taught that Christ felt no pain | The book says he kept silent "as though having no pain" | R21 |
 | The Akhmim fragment is the gospel Serapion read | A gospel fragment in Peter's voice was found; that it is Serapion's book is a modern identification | R25, R83 |
-| The presbyter was tried before the apostle John | Tertullian names no judge; Jerome, two centuries later, says John convicted him | R86, R96 |
+| The presbyter was tried before the apostle John | Tertullian names no judge. Jerome, two centuries later, gives the story as Tertullian's own report, and in his telling John convicted the presbyter; the text of Tertullian held does not say so | R86, R96 |
 | The presbyter was punished for forgery | Tertullian says he was found out, confessed he did it for love of Paul, and left his office | R86 |
 | Thecla baptized other women | The book says she baptized herself; Paul then sent her to teach. Tertullian answers those who cited her example as leave to teach and baptize | R15, R17, R86 |
 | Thecla lived ninety years and was buried in Rome | The forms of the book end differently: one has her die at Seleucia, the other gives the cave, Rome and burial near Paul | R19 |
 | A fire was put out by a storm (as narration) | The book says a cloud full of water and hail put out the fire | R11 |
 | Mary was fed by an angel in the temple (as narration) | The book says she received food from the hand of an angel | R2 |
 | The Book of James Origen names is the Protevangelium | Origen names a Book of James; whether it is the book that survives, the old sources do not say | R89 |
-| The Gospel of Thomas Eusebius names is the Infancy Gospel of Thomas | Eusebius names a Gospel of Thomas, and Cyril says the Manichaeans wrote one; no old source held ties either to the infancy book printed under that title | R92, R102, R30 |
+| The Gospel of Thomas Eusebius names is the Infancy Gospel of Thomas | Eusebius names a Gospel of Thomas, Hippolytus says the Naassenes quoted one, and Cyril says a disciple of Mani wrote one; no old source held ties any of them to the infancy book printed under that title, and the words Hippolytus quotes are not in it | R92, R102, R105, R106, R30 |
+| The Marcosians used the Infancy Gospel of Thomas | Irenaeus tells the same story of the boy Jesus and his teacher, and names no book | R104, R123 |
+| Justin read the Acts of Pilate that survive | Justin says the Acts of Pontius Pilate show these things; no old source held ties his Acts to the book under Pilate's name | R146, R44 |
+| Augustine says these readers were in Spain | Augustine's letter names the Priscillianists and other sects; it does not place them. Leo's letter goes to a bishop in Spain, and Jerome speaks of trash from Spain | R113, R119, R135 |
+| Thomas cursed a servant out of anger (as narration) | The book says Thomas told the man God would forgive him in the world to come, and that he would see the hand dragged by a dog; the lion and the dog are the book's wonder | R132 |
+| John was buried alive and still breathes (as narration) | Augustine reports this from apocryphal scriptures and thinks it needless to argue with; the Acts of John held say the brethren found only his sandals and a spring | R120, R121 |
+| The church read the Apocalypse of Peter on Good Friday | Sozomen says some churches of Palestine still read it on that day, though the ancients held it spurious | R111 |
 | James, Thomas, Peter or Nicodemus wrote these books | The books name these writers for themselves | R5, R24, R30, R44 |
 | Leucius wrote the apocryphal Acts | Prefaces set under Jerome's and Melito's names say so; they are themselves books under others' names | R49, R55 |
 | These books were written in the second century | No old source held dates most of them; dates are modern reckonings | — |
@@ -490,7 +515,7 @@ What only a modern work says, and rows rated Dominant Modern Reconstruction or I
 
 ## Census leads the sources do not hold
 
-- That Anna and Joachim, and the presentation of Mary in the Temple, came from the Book of James into the church's calendar and its sacred images (census `legacy`). No old source held shows the calendar or images taking them from the book.
+- That Anna and Joachim, and the presentation of Mary in the Temple, came from the Book of James into the church's calendar and its sacred images (census `legacy`). No old source held shows the calendar or images taking them from the book. What is held is the Joachim story used in argument: Faustus the Manichaean argued from it, and Augustine answered that he was not bound by the apocryphal scripture that names Joachim as Mary's father (R115, R116).
 - That the ox and the ass at the manger came from Pseudo-Matthew into later images (census `legacy`). The book holds the ox and ass (R50); no source held shows the images.
 - The census `sourcing` names "around a dozen works" and that "dates and provenance are disputed for nearly all of them": a modern judgment.
 - The census `dates` "late 2nd to late 4th c." and `start` 100: no old source held fixes the beginning.
@@ -503,4 +528,6 @@ What only a modern work says, and rows rated Dominant Modern Reconstruction or I
 |---|---|---|
 | Thecla's shrine at Seleucia, with its cells of men and women and the deaconess Marthana | R99, R100, R101 | A story or a place on an existing entry's card (jerusalem-liturgical-pilgrimage-christianity, or a story of Egeria's visit) |
 | The Apostolical Canons as a body of church rules under the apostles' name | R77, R78 | A home for church order books (the Apostolic Constitutions and Canons) |
-| The Recognitions and Homilies of Clement as a story of Peter and Clement | R74, R75 | A home for the Clementine writings |
+| The Recognitions and Homilies of Clement as a story of Peter and Clement | R74, R75, R131 | A home for the Clementine writings |
+| The Teaching of Addaeus, the letter under Jesus' name to Abgar, the Teaching of the Apostles and the Teaching of Simon Cephas in Rome (ANF 8, from lines 60979, 61566, 62571, 63150) | R142, R143, R144, R145 | syriac-edessa-nisibis, whose map holds them; this entry notes them as books under apostles' and Jesus' names |
+| The canons on reading in church, of Laodicea and the African church, and Trullo's refusal of the Constitutions | R139, R140, R141 | A home for the councils' canons on the books read in church |
