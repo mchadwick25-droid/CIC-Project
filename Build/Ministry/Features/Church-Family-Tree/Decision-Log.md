@@ -8798,3 +8798,7 @@ Point 1 takes the checker's words; points 2 and 3 stand as written. An Opus hand
 **Mark:** on the three points the outside check left standing for the apocryphal literature brief (Serapion's judgment, Part 1; the Akhmim gospel and Rhossus, Part 3; the order of Peter and Paul at Rome, Part 3): "1: Serapion's judgment (Recommended), 2: Akhmim and Rhossus (Recommended), 3: Peter and Paul order (Recommended)". All three take the checker's words.
 
 An Opus hand applies each choice, then `tally.py settled` is run for each brief.
+
+## 2026-12-09 — Greek apologists card: the map start year
+
+**Mark:** on the card's start year for the entry and Quadratus's people year (the card said 124; no held source gives it; the Chronicle gives about 125 to 126): "125 (Recommended)". Both become 125. Applied at release with the card-check fixes.
