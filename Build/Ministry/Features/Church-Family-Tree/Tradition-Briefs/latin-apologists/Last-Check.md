@@ -1,49 +1,29 @@
-Verdict: sentences 14 | not_held 0 | findings 4
+Verdict: rows 9 | not_held 0 | breaks 1
 
-Scope: the sentences changed after the listen and recheck (Evidence.md, "Changed after the listen and recheck"), each read with the sentence on either side, their rows in Research.md, and the Library lines those rows cite.
+Scope: the sentences changed after the listen in the outside round (Evidence.md, "Changed after the listen (outside round)": the eight Listen findings, in nine rows). Each was read in the brief's text with the sentence on either side, against its rows in Research.md and, where the wording turns on it, the Library lines those rows cite.
 
-| Sentence | Truth | Fit | Rows and lines |
-|---|---|---|---|
-| 1.3.1 "Their side survives in books written chiefly to outsiders..." | Held. The research's own weight: "almost all written to outsiders". | Holds. | Research, Their own weight |
-| 1.5.2 "Arnobius had once worshipped idols: ..." | Held. The quote matches the Quotes table rendering of Arnobius I.39 word for word; the Latin "adulabar" gives "fawned". | Holds. The name now carries "I" to Arnobius, not Jerome. | R88, `anf06…arnobius.xml` 40657-40670; `arnobius…reifferscheid1875…txt` 1131-1134; R117 |
-| 1.5.4-5 "Lawyers and doctors were coming over, he said. Rather than betray Christ, slaves bore torture..." | Held. "orators, critics, rhetoricians, lawyers, and physicians ... slaves choose to be tortured by their masters ... wives to be divorced, children to be disinherited ... rather than be unfaithful to Christ". | Holds. The run sits between "he said" and "he wrote" in a paragraph wholly Arnobius's. | R89, `anf06…arnobius.xml` 42036-42041 |
-| 1.5.6 "In meeting places being torn down, he wrote, Christians prayed..." | Held. "our meetings to be cruelly broken up ... peace and pardon are asked for all in authority, for soldiers, kings, friends, enemies". | Holds. | R91, `anf06…arnobius.xml` 48676-48684; R87 |
-| 1.7.1 "...the church at Nicomedia, the emperor Diocletian's capital in Bithynia." | Held. The gloss is the research's Words to explain entry for Nicomedia; R110 names Diocletian's consulship. | Holds. | R102, R110, `anf07…xml` 4487, 10152-10161 |
-| 1.7.2 "...heard two men mock the overthrown faith." | Held. "two men who insulted the truth as it lay prostrate and overthrown". | Holds. | R102, `anf07…xml` 4487 |
-| 1.7.4 "Of the earlier defenders, he wrote, Minucius Felix was a noted court lawyer, and Tertullian learned but rough and obscure." | Held. "of no ignoble rank among pleaders"; "skilled in literature of every kind ... not sufficiently polished, and very obscure". | Holds. Praise and blame now credited to Lactantius. | R99, R100, `anf07…xml` 4470-4472 |
-| 1.7.5 "Cyprian, he said, was the most famous, though mocked by the learned of Lactantius's own day." | Held. "above all others distinguished and renowned ... derided by the learned men of this age". Keeps the mockery in Lactantius's time, as the Do not say list requires. | Break: see finding 1. | R101, `anf07…xml` 4472-4474 |
-| 1.7.6 "Tertullian had answered accusers, he said; he himself meant to teach." | Held. "it is one thing to answer accusers ... and another thing to instruct, which we do". | Holds once 1.7.5 is mended; "he himself" falls on Lactantius. | R104, `anf07…xml` 4569-4571 |
-| 2.6.3 "He wrote of the pagans: "Look," they say, "how they love one another," for they themselves hate one another." | Held. The quote matches the Quotes table rendering of Apology 39 word for word. | Break: see finding 2. | R20, `anf03_tertullian.xml` 3907-3913 |
-| 2.7.2 "Even the untaught soul of the street, he said, called on God by habit." | Held. "simple, rude, uncultured and untaught ... of the road, the street, the work-shop"; "Which may God grant", "If God so will". | Holds. "Even" ties the soul to the neighbors of 2.7.1. | R38, R39, `anf03_tertullian.xml` 14793-14818 |
-| 2.8.1-2 "They were new, he said, yet they filled every place but the temples. Pagans complained that people of every age and rank were going over, and called them a third race, a race apart." | Held. "we have filled every place among you ... nothing ... but the temples"; "every age—in short, every rank—is passing over"; "We are indeed said to be the 'third race'". | Break: see finding 3. | R14, R27, R142, `anf03_tertullian.xml` 3797-3801, 9003-9007, 9657-9704 |
-| 2.10 / 2.11 paragraph break restored | Held. R25 ends the Apology; R76 is Cyprian's. | Holds. | R25, R76 |
-| 3.1.2 "Caecilius, a pagan, saw an image of Serapis, an Egyptian god, and, as common people did to their gods, raised his hand to his mouth and pressed a kiss on it." | Held. "raised his hand to his mouth, as is the custom of the superstitious common people, and pressed a kiss on it with his lips". | Holds. "It" now falls on the hand, as in the source. | R43, `anf04…xml` 17256-17271 |
-| 3.5.2 "As lawyers, he said, he and his friends had defended temple-robbers..." | Held. "We, however, when we undertook to defend and protect some sacrilegious and incestuous persons, and even parricides"; the research gives "Octavius and his friends". | Holds. | R51, R52, `anf04…xml` 18826-18842 |
-| 3.5.4 "The speech against the Christians by Fronto of Cirta, which Caecilius had cited, gave no evidence and only threw insults." | Held in substance. "he did not produce testimony ... but he scattered reproaches as a rhetorician". | Break: see finding 4. | R48, R54, `anf04…xml` 17640-17663, 18997-19003 |
+| Sentence | Truth | Fit | Verdict | Rows and lines |
+|---|---|---|---|---|
+| 1.4.1 "The Christians' neighbors charged them with secret crimes and blamed them for war, plague, famine and drought, saying the gods had left the earth since Christians came." | Held. The charge of child-eating and incest (R5), the blame for wars, plague, famine and drought (R76, R23), and the gods driven from the earth since Christians began (R84). | Holds. "Them" now falls on the Christians, not on the defenders of 1.3. | OK | R5, R45, R76, R84, R23 |
+| 1.7.1-2 "In 303, on a feast day, guards leveled the church at Nicomedia, the emperor Diocletian's capital in Bithynia. A Christian book of the time says the day was chosen to end the Christian religion." | Held. "the festival of the god Terminus ... was chosen ... to terminate ... the Christian religion"; "they in a few hours levelled that very lofty edifice". The choice of day stays the book's word, and the book stays unnamed, as R110's confidence note requires. | Holds. "The day" now points to "a feast day" one sentence back. | OK | R102, R110, `anf07…xml` 4487, 10152-10161 |
+| 1.7.4 "In his Divine Institutes, a handbook of the faith, he says many Christians wavered, above all the educated, so he set out to join wisdom to religion." | Held. "many of them waver, and especially those who have any acquaintance with literature ... on this account I wished to connect wisdom with religion" (the "so" stands on "on this account"). The gloss is R94's Institutes as a handbook. | Holds. "He" and "his" fall on Lactantius, named one sentence back; the next sentence's "he said" does not repeat "he says". | OK | R97, R98, R94, `anf07…xml` 569, 4442-4446 |
+| 1.8.3 "Religion, he wrote, is defended by dying rather than killing, by endurance rather than cruelty, and by faithfulness rather than crime." | Held. "religion is to be defended, not by putting to death, but by dying; not by cruelty, but by patient endurance; not by guilt, but by good faith". The three pairs are the record's own. | Holds. The credit is carried by "Lactantius wrote" two sentences back; "he wrote" here does not run beside another "he wrote". | OK | R107, `anf07…xml` 5158 |
+| 2.6.3 "Even their untaught neighbors in the street, he held, called on God by habit." | Held. "simple, rude, uncultured and untaught ... of the road, the street, the work-shop"; "Which may God grant," and "If God so will", said "both in private and in public". | Holds. "Their" falls on the Christians, the last plural named; "neighbors" picks up the paragraph's first sentence; "he held" breaks the run of "he said". | OK | R38, R39, `anf03_tertullian.xml` 14793-14818 |
+| 3.1.1 "Minucius Felix, a lawyer at Rome, wrote a dialogue that tells how three friends went down to Ostia, Rome's port, on a holiday when the courts closed for the grape harvest." | Held. "Minucius Felix, a distinguished advocate of Rome, wrote a dialogue"; "we agreed to go to that very pleasant city Ostia ... the holidays of the courts at the vintage-time". | Holds. The name now comes first; the trip is the moment the part opens on. | OK | R40, R42, R113 |
+| 3.1.4 "Octavius, a Christian, rebuked Minucius for letting a friend give himself to carved stones, oiled and garlanded." | Held. "to give himself up to stones, however they may be carved into images, anointed and crowned". | Holds. It mirrors "Caecilius, a pagan" two sentences back; "a friend" is heard as Caecilius. | OK | R43, `anf04…xml` 17256-17271 |
+| 3.2.1 "Minucius wrote it after Octavius had died, and missed him without end." | Held. "that remarkable and holy man, when he departed this life, left to me an unbounded regret for him". | Break: see finding 1. | BREAK | R40, R42 |
+| 3.5.2 "As lawyers, Octavius and his friends had defended temple-robbers and even men who killed their fathers, yet thought Christians should not be heard at all." | Held. "when we undertook to defend and protect some sacrilegious and incestuous persons, and even parricides, did not think that these (Christians) were to be heard at all"; R52 places it with "Octavius and his friends before they believed". | Holds. The name settles the "he" that was heard as Caecilius; the credit is carried by "Octavius answered" in 3.5.1. | OK | R51, R52, `anf04…xml` 18826-18842 |
 
 ## Findings
 
-1. Part 1, 1.7.5 (bar 17: a phrase used again).
-   - As it stands: "Cyprian, he said, was the most famous, though mocked by the learned of Lactantius's own day. Tertullian had answered accusers, he said; he himself meant to teach."
-   - The words that settle it: "he judged" in place of "he said" in 1.7.5, so it reads "Cyprian, he judged, was the most famous, though mocked by the learned of Lactantius's own day."
-   - Why: "he said" now ends two sentences running, after "he wrote" just before. "Above all others distinguished and renowned" is Lactantius's ranking, so "judged" is held by R101. Leave "Lactantius's own day" as it is: "his own day" would put the mockery in Cyprian's lifetime, which the Do not say list bars.
-
-2. Part 2, 2.6.3 (bar 18 and bar 22: a pronoun that lost its person).
-   - As it stands: "He wrote of the pagans: ..."
-   - The words that settle it: "Tertullian wrote of the pagans:" in place of "He wrote of the pagans:".
-   - Why: the nearest "he" is the giver in 2.6.1, "each who wished gave a small gift, if he could". Tertullian was last named in 2.3. R20 is his.
-
-3. Part 2, 2.8.2 (bar 9: the Do not say line on the third race; bar 6).
-   - As it stands: "Pagans complained that people of every age and rank were going over, and called them a third race, a race apart."
-   - The words that settle it: "Pagans complained, he wrote, that people of every age and rank were going over, and called them a third race, a race apart."
-   - Why: the split took this sentence out from under the "he said" of 2.8.1. The Do not say list bars the third race "left without its speaker": Tertullian reports the name (R142) and the complaint (R27). "He wrote" keeps the credit without repeating the "he said" of 2.8.1 and 2.8.4.
-
-4. Part 3, 3.5.4 (bar 6: blame told as the narrator's).
-   - As it stands: "The speech against the Christians by Fronto of Cirta, which Caecilius had cited, gave no evidence and only threw insults."
-   - The words that settle it: "The speech against the Christians by Fronto of Cirta, which Caecilius had cited, gave no evidence, he held, and only threw insults."
-   - Why: dropping "Octavius said" put Octavius's verdict on Fronto in the narrator's voice (R54: "your own Fronto ... scattered reproaches as a rhetorician"). "He" is Octavius, who speaks through 3.5, and "he held" does not repeat "Octavius said" in 3.6.1.
+1. Part 3, 3.2.1 (bar 18 and bar 20: a pronoun that lost its noun).
+   - As it stands: "As common people did to their gods, he raised his hand to his mouth and pressed a kiss on it. Octavius, a Christian, rebuked Minucius for letting a friend give himself to carved stones, oiled and garlanded. / Minucius wrote it after Octavius had died, and missed him without end."
+   - The words that settle it: "Minucius wrote of that day after Octavius had died, and missed him without end."
+   - Why: the dialogue was named three sentences back, across the paragraph break. The last "it" the listener heard was the hand Caecilius kissed, and the nearest things are the carved stones, so "wrote it" has nothing clear to point to. "That day" points to the holiday of 3.1.1, does not name the dialogue a second time (the repeat Listen 7 removed), and is held: the dialogue tells that day (R42) and was written in remembrance after Octavius died (R40).
 
 ## Notes, not blocking
 
-- 3.1.2 runs to 32 words with an aside after "and". A listener can follow it, and its truth holds. If the author wants it shorter, the same rows hold "Caecilius, a pagan, saw an image of Serapis, an Egyptian god. As common people did to their gods, he raised his hand to his mouth and pressed a kiss on it."
-- 3.5.2 "he said, he and his friends" puts two "he"s side by side. They name the same man, so the sense is clear.
+- 1.4.1 says "Christians" twice in one sentence. The second sets "since Christians came" in the neighbors' mouth, and a pronoun there would be heard as the neighbors, so it stands.
+- 1.7.3 still gives Lactantius's "he wrote" one sentence before the Divine Institutes is named in 1.7.4. The title now comes at his first claim about the faith, and the listener hears the work named before its three passages are done; the listen chose that order.
+
+FIX (1 break)

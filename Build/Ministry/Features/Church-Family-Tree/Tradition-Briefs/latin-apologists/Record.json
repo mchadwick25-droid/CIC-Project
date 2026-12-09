@@ -46,7 +46,8 @@
     "last-check": 118904,
     "outside-check": 132030,
     "author": 459670,
-    "listen-outside-round": 102984
+    "listen-outside-round": 102984,
+    "last-check-outside-round": 108817
   },
   "reported": {
     "research": 348566,
@@ -70,7 +71,8 @@
     "last-check": 118904,
     "outside-check": 132030,
     "author": 459670,
-    "listen-outside-round": 102984
+    "listen-outside-round": 102984,
+    "last-check-outside-round": 108817
   },
   "settled": [
     "outside"
