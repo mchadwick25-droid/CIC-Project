@@ -8848,3 +8848,11 @@ Applied word for word by a Haiku hand in the card and the census line, under `En
 **Mark:** on which years win for the Latin apologists' map entry, after release found the entry is also the built world `latap`, whose record sets its window at 197 to 320 and syncs it to the census: "World's 197 to 320 (Recommended)".
 
 The census start and end go back to 197 and 320 by `python -m engine.m6.cli sync`; the 200 and 317 of 2026-12-09 no longer apply to this entry. Arnobius's people year stays 300.
+
+## 2026-12-10 — The writers and literature briefs recorded
+
+**Mark:** on 35,863 characters (Greek apologists 8,972; Latin apologists 8,896; Tertullian's voice 8,969; the apocrypha 9,026; Daniel, the approved settings, one attempt each, each run capped at 25,000): "Approve record all four". On main the count was 35,862: "travellers" became "travelers" in Tertullian's voice after the dry-run.
+
+Then, because the census lists Tertullian's voice as a person, and a person records in Alice's approved person settings (`Brief-Kit/Recording_Settings.md`): "Alice, as a person (Recommended)".
+
+Each passed on its first attempt, every minute within the voice check. Credits: Greek 4,350; Latin 4,313; the apocrypha 4,376; Tertullian 4,348 (17,387 in all). Read-back by local speech-to-text found no missing or added word. A second, closer pass heard "informers", "twenty-four percent" and "Tertullian complains" as written. What remains are sound-alikes (pardon/pardoned, wholly/holy, threw/through, describe/described, a/the) and British and American spellings of the same word.
