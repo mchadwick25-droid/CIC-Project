@@ -29,3 +29,7 @@ Plan (PASS, seeker and skeptic: story, match yes); the full check (MEND: five so
 Mark asked "Why the toll beforetge scene", and on the offer to name the stakes in paragraph 2 and hold the toll for the scene: "Yes". Paragraph 2 now has no number of the dead; "more than two thousand" is told in paragraph 6, credited to the scribes (`Mark-Change-Check.md`: both sentences held). One word in 2.2 changed after the listen ("beside" to "by", to stop an echo with the next sentence; `Last-Check-2.md`: no break).
 
 **For Mark, his call:** the source checker notes that 2.2's wording ("a flood would change the way the city lived by its river") is close to a sentence the AI-skeptic reading flagged under bar 17 as a signpost, which the listen round had removed. It is your wording and stands as it is unless you say otherwise.
+
+## Mark's ruling: a card line, not a story (2026-12-10)
+
+Mark ruled the Edessa flood a card line, not a story ("1", Decision-Log, "The Edessa flood is a card line, not a story", 2026-12-10). This mended draft is not adopted as a model. It stays here as the record of the run. The live flood story brief comes off the tree at the stage's pull request; the flood stays on the Syriac card's timeline as a line.
