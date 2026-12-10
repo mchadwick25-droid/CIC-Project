@@ -10,11 +10,11 @@ By Mark's ruling (Decision-Log, 2026-12-10), six people are named in one line ea
 
 - Vettius Epagathus: his plea that there is nothing godless among the Christians, his name "the Christians' advocate" and the Advocate, the Spirit, within him (R7, R8).
 - Maturus: the letter's praise, "a brave fighter" (R14), and his torments with Sanctus past one clause (R28).
-- Attalus: "a pillar" of the church (R14); led round the arena behind a board reading "This is Attalus the Christian" (R31); on the iron chair, his words to the crowd: "Look, what you are doing is eating people. We do not eat people, and we do nothing else wicked"; and asked what name God has, his answer, "God does not have a name as a human does" (R36).
+- Attalus: "a pillar" of the church (R14); led round the arena behind a board reading "This is Attalus the Christian" (R31); on the iron chair (sent to the beasts again to please the crowd, which the brief tells), his words to the crowd: "Look, what you are doing is eating people. We do not eat people, and we do nothing else wicked"; and asked what name God has, his answer, "God does not have a name as a human does" (R36).
 - Biblias: her question, "How could people eat children who think it wrong even to taste the blood of animals?" (R21).
 - Alexander: known to nearly everyone for his love of God and bold speech, he looked like a woman in labor as he urged them on; in the arena he made no sound, and spoke with God in his heart (R35, R36).
 - Ponticus: brought each day to watch, and pressed to swear by the gods (R37).
-- Also from the plan: the two kinds of face as the prisoners went out (R26); the prison, the stocks, and the young dying there (R22); what cannot be told (R2); the letter's readings of their endurance and of the pagans' rage (R69, R71, R72); the mockers' "Where is their God?" (R40); Alcibiades and his bread and water (R45); the Greek of the refused name against the English (R73).
+- Also from the plan: the two kinds of face as the prisoners went out (R26); the prison, the stocks, and the young dying there (R22); what cannot be told (R2); the letter's readings of the crown and of the pagans' rage (R71, R72); the mockers' "Where is their God?" (R40); Alcibiades and his bread and water (R45); the Greek of the refused name against the English (R73).
 
 ## Told elsewhere
 
@@ -31,7 +31,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | The two kinds of face | R26 | post-apostolic-house-church | yes; item not yet made |
 | The prison and the stocks | R22 | post-apostolic-house-church | yes; item not yet made |
 | What cannot be told | R2 | post-apostolic-house-church | yes; item not yet made |
-| The letter's readings: the sufferings of this time, the crown, the rage at the dead | R69, R71, R72 | post-apostolic-house-church | yes; item not yet made |
+| The letter's readings: the crown, the rage at the dead | R71, R72 | post-apostolic-house-church | yes; item not yet made |
 | "Where is their God?" | R40 | post-apostolic-house-church | yes; item not yet made |
 | Alcibiades's bread and water | R45 | post-apostolic-house-church | yes; also told in its brief's part three |
 | The refused name in Greek and English | R73 | post-apostolic-house-church | yes; item not yet made |
