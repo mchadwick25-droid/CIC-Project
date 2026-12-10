@@ -1,0 +1,16 @@
+# The listen: the witnesses of Vienne and Lyon, about 177
+
+Part 1 heard once, whole and straight through. Eight stumbles. Each gives the sentence as it stands, what a listener trips on, and the fewest words that settle it, held by the same rows.
+
+| # | Paragraph, sentence | As it stands | The stumble | Settled by | Rows |
+|---|---|---|---|---|---|
+| 1 | 2, 2 | "God's grace, the survivors say, made even the weak stand firm as pillars, …" | "The survivors" twice in two sentences: the sentence before opens "the survivors of the two churches told it". Heard as a repeat. | "the survivors say" becomes "they write". The survivors are the only "they" before it, so the credit still has its person. | R4, R69 |
+| 2 | 6, 2 and 6, 3 | "Blandina's mistress, herself one of the witnesses, feared she was too weak in body to confess. But Blandina was filled with such power, …" | "She" can be heard as the mistress fearing for herself. The name comes back only in the next sentence. | 6, 2: "feared she was" becomes "feared Blandina was". 6, 3: "But Blandina was filled" becomes "But she was filled". | R15 |
+| 3 | 8, 1 | "Biblias, who had denied, was tortured to make her accuse the others, and she declared herself a Christian." | With "and", the listener misses that she did the opposite of what the torture was meant to win. | "and she declared" becomes "but she declared". | R21 |
+| 4 | 12, 1 | "… and the governor sent him back to prison to wait for the emperor's answer." | An answer to what? The brief has not said that the governor wrote to the emperor. Paragraph 15 then opens on the emperor's ruling. | "… and the governor, who had written to the emperor about the prisoners, sent him back to prison to wait for the answer." (E 27323-27326) | R31 |
+| 5 | 14, 5 | "They prayed for those who tortured them, as Stephen did." | Stephen is named with no word on who he was. A listener who does not know him loses the point. | "as Stephen did" becomes "as Stephen did for those who stoned him". (E 27585-27588) | R43 |
+| 6 | 15, 2 | "… the governor brought the prisoners before him again to make a show of them." | Straight after "The emperor ruled …", "before him" can be heard as before the emperor. | "before him again" becomes "to his judgment seat again". (E 27356-27357) | R33 |
+| 7 | 15, 7 | "He said he was a Christian, and went to the beasts the next day with Attalus, whom the governor sent back to the beasts to please the crowd." | "The beasts" twice in one sentence, and "the crowd" again straight after "the angry crowd blamed him". | "whom the governor sent back to the beasts to please the crowd" becomes "whom the governor handed over again to please the people". (E 27383-27390: "to gratify the people") | R35, R36 |
+| 8 | 16, 3 | "Through her hope and her closeness to Christ, their letter says, she no longer felt what was done to her, …" | The sentence before now ends "and killed", so this one reads as a jump back in time to what she felt under the bull. | "she no longer felt" becomes "she had stopped feeling". | R38 |
+
+Heard and left alone: the church as a mother receiving alive the children she bore as dead comes in paragraph 2 and again in paragraph 13. The first is the center, and the second is the event in its place, in the letter's own figure. It is heard as the center coming true, not as a stumble.
