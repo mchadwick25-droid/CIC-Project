@@ -8836,3 +8836,9 @@ An Opus hand applies each choice, then `tally.py settled` is run for each brief.
 **Mark:** "apply the plainer wording" — the card check's non-blocking note on the R161 fix (`Tradition-Briefs/post-apostolic-house-church/R161-Card-Check.md`) offered "they answered that this had yet to be proved" for "they answered that this was the question".
 
 Applied word for word by a Haiku hand in the card and the census line, under `Engine/steps/changes.md` (Mark's own changes). A fresh source checker found it held (`Tradition-Briefs/post-apostolic-house-church/R161-Wording-Check.md`). Research row R161's rendering, "That is the question", is unchanged.
+
+## 2026-12-09 — Era 1 batch 2: the batch hearing's repeats, and the Nicomedia story
+
+**Mark:** on the 20 repeats the skeptic's seat found when it heard the four briefs in a row: "Fix line repeats only (Recommended)". The line repeats go to the later briefs' authors (Tertullian's voice, apocryphal literature) and only their changed sentences are rechecked. The tics (charged, writing later, the colon, still) go to the Lessons list for his ruling.
+
+**Mark:** on the Latin apologists' documented story "The Morning the Church at Nicomedia Came Down" (claims no held source gives; the card check flagged it without wording a replacement): "Rewrite it first (Recommended)". It was rewritten, checked (`Story_Check.md`) and applied at release.
