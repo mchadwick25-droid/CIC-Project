@@ -54,7 +54,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 |---|---|---|---|---|
 | S1 Tertullian, Apology | To Rome's governors who sit as judges; no place or year in the book | his own | Condemned unheard (ch. 1); Christians too once laughed, made not born (ch. 18); prayer for the emperors (ch. 30); one body, prayer and the monthly gift (ch. 39); living beside neighbors (ch. 42); injustice the proof of innocence, the blood of Christians is seed (ch. 50) | `anf03_tertullian.xml` 1448-1450, 2710-2712, 3506-3507, 3870-3904, 4114-4127, 4653-4661 |
 | S4 Tertullian, On Idolatry | No place or year | his own | Idolatry the chief crime | `anf03_tertullian.xml` 4980-4982 |
-| S5 Tertullian, The Shows | To those learning the faith and the baptized | his own | The games and theatre forbidden | `anf03_tertullian.xml` 6548-6550 |
+| S5 Tertullian, The Shows | To those learning the faith and the baptized | his own | The games and theater forbidden | `anf03_tertullian.xml` 6548-6550 |
 | S6 Tertullian, The Chaplet | Soon after a bounty to soldiers; no place named | his own | The soldier with the crown in his hand, "I am a Christian", his critics (ch. 1); whether soldiering is right for Christians (ch. 11) | `anf03_tertullian.xml` 7688-7728, 8251-8295 |
 | S7 Tertullian, To Scapula | An open letter to a governor at Carthage | his own | Spare Carthage | `anf03_tertullian.xml` 8898-8899 |
 | S10 Tertullian, The Prescription Against Heretics | No place or year | his own | What has Athens to do with Jerusalem (ch. 7); the short summary of the faith (ch. 13); whose the Scriptures are (ch. 19); one first church (ch. 20); the apostles' chairs and the churches near the reader (ch. 36); heir of the apostles (ch. 37); the knife and the twisted meaning (ch. 38) | `anf03_tertullian.xml` 20370-20382, 20642-20662, 20852-20861, 20910-20918, 21658-21680, 21744-21751, 21810-21817 |
@@ -83,7 +83,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 - The story that Cyprian called him "the master" reached Jerome at two removes: Paul, an old man of Concordia, had as a young man met Cyprian's aged secretary at Rome (Jerome, Lives 53).
 - "Christians are made, not born" is said of Christians as a whole ("with us, too"); it is not a report of Tertullian's own conversion, of which no source tells.
 - In On Modesty, the Spirit's refusal to forgive concerns the sins of the bishop's edict, adultery and fornication; Tertullian also owns there that he once shared the other side's view.
-- Jerome's reason for the break, the envy of "the clergy of the Roman church", is his alone; the brief tells no date for the break, and no source describes the group's organisation.
+- Jerome's reason for the break, the envy of "the clergy of the Roman church", is his alone; the brief tells no date for the break, and no source describes the group's organization.
 - Augustine says Tertullian had once argued against the prophets he later joined. No surviving work of his does so.
 - The English word "Persons" in Against Praxeas is partly the translator's; the Latin of chapter 2 names the three without it.
 - Eusebius says the Apology was addressed to the Roman Senate; the Apology itself names the rulers who sit as judges.
