@@ -8842,3 +8842,9 @@ Applied word for word by a Haiku hand in the card and the census line, under `En
 **Mark:** on the 20 repeats the skeptic's seat found when it heard the four briefs in a row: "Fix line repeats only (Recommended)". The line repeats go to the later briefs' authors (Tertullian's voice, apocryphal literature) and only their changed sentences are rechecked. The tics (charged, writing later, the colon, still) go to the Lessons list for his ruling.
 
 **Mark:** on the Latin apologists' documented story "The Morning the Church at Nicomedia Came Down" (claims no held source gives; the card check flagged it without wording a replacement): "Rewrite it first (Recommended)". It was rewritten, checked (`Story_Check.md`) and applied at release.
+
+## 2026-12-10 — The Latin apologists' map years follow the built world
+
+**Mark:** on which years win for the Latin apologists' map entry, after release found the entry is also the built world `latap`, whose record sets its window at 197 to 320 and syncs it to the census: "World's 197 to 320 (Recommended)".
+
+The census start and end go back to 197 and 320 by `python -m engine.m6.cli sync`; the 200 and 317 of 2026-12-09 no longer apply to this entry. Arnobius's people year stays 300.

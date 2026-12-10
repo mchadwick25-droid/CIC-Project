@@ -11,3 +11,5 @@ Cyprian cannot go in the card's people list. His entry is told within another tr
 ## 3. The map years (answered)
 
 **Mark's answer (2026-12-09):** "200, 317, Arnobius 300 (Recommended)".
+
+**Mark's answer (2026-12-10):** "World's 197 to 320 (Recommended)". The entry is also the built world `latap`, whose record sets its window; the map follows it. Arnobius stays 300.
