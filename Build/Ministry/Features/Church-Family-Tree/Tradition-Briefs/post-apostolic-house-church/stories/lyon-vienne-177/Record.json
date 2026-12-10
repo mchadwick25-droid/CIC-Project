@@ -1,12 +1,33 @@
 {
   "kind": "story",
-  "parts": null,
-  "rounds": [],
+  "parts": 1,
+  "rounds": [
+    {
+      "stage": "brief",
+      "result": "MEND"
+    }
+  ],
   "outcome": "",
   "usage": {
-    "author": 250000
+    "author": 250000,
+    "seat-brief-scholar": 84764,
+    "seat-brief-pastor": 83707,
+    "seat-brief-teacher": 84211,
+    "seat-brief-reassessing": 84281,
+    "seat-brief-seeker": 84037,
+    "seat-brief-skeptic": 83654,
+    "claims-check": 116695,
+    "source-check": 115000
   },
   "reported": {
-    "author": 250000
+    "author": 250000,
+    "seat-brief-scholar": 84764,
+    "seat-brief-pastor": 83707,
+    "seat-brief-teacher": 84211,
+    "seat-brief-reassessing": 84281,
+    "seat-brief-seeker": 84037,
+    "seat-brief-skeptic": 83654,
+    "claims-check": 116695,
+    "source-check": 115000
   }
 }
