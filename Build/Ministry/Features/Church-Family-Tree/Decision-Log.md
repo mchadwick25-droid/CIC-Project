@@ -8881,3 +8881,19 @@ The quarrel gets its own story brief. The portraits of Polycrates, Irenaeus and 
 **Not changed.** Someone known only for one happening is still a story (`kinds/person.md`, Who is a person). Bar 29 already allows a short mention. The engine keeps the word "person"; the site's word is a separate question.
 
 **Watch.** Mark asked that the quality impact be monitored (Open-Gaps, "M29: watching its effect on quality", 2026-12-10).
+
+## 2026-12-10 — The Edessa flood story judged, and compared with published history
+
+**Mark:** on the Edessa flood story, the first story brief made on the engine (`Tradition-Briefs/syriac-edessa-nisibis/stories/edessa-flood-201/`): "Looks good to me, but compare it to the most successful historical briefs online".
+
+An agent read six published pieces (National Geographic twice, Smithsonian twice, Aeon, and one history podcast transcript; History Extra and World History Encyclopedia refused it). The flood story matched or bettered them on quotation, honest absence, the order of its scene and its ending on what changed. It fell short in five ways that need no new fact: the night is told twice (paragraph 2 sums it up, paragraph 4 tells it); the paragraph on the scribes, archive and chronicler is heavy; nothing marks the return to the scene after it; quotations carry no spoken credit, which `standard/witness-aloud.md` already asks for; and it opens on regnal dating rather than the moment.
+
+## 2026-12-10 — Brief engine change order M30: story shapes
+
+**Mark's words.** "What about story structure,"; "Can we have a few structures that fit different stories and give variety"; on the four shapes drafted: "Yes"; on the wording: "Yes".
+
+**What changed.** A new page, `Engine/kinds/story-shapes.md`: four shapes (the arc; the trial; two sides; the moment, then back), each with how it runs and the record it fits, and the ring as a finish any shape may use where the record gives an image to return to. The record picks the shape; the plan names it and says why; nothing is added to make a shape work; a shared shape in a batch is no fault. `kinds/story.md`, The telling, points to it. No limit changed (`kinds/story.md` 550 of 550).
+
+**Checks.** Rulings 138/138, 124 locked files match, both standards replay as locked, 66 tests pass, no page over its limit.
+
+**Next.** The flood story is mended in the arc shape for the five shortfalls above, under `Engine/steps/changes.md`, and comes back to Mark as the first story model.
