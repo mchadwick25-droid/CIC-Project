@@ -32,4 +32,4 @@ Mark asked "Why the toll beforetge scene", and on the offer to name the stakes i
 
 ## Mark's ruling: a card line, not a story (2026-12-10)
 
-Mark ruled the Edessa flood a card line, not a story ("1", Decision-Log, "The Edessa flood is a card line, not a story", 2026-12-10). This mended draft is not adopted as a model. It stays here as the record of the run. The live flood story brief comes off the tree at the stage's pull request; the flood stays on the Syriac card's timeline as a line.
+Mark ruled the Edessa flood a card line, not a story ("1", in the Decision-Log, 2026-12-10). This mended draft is not adopted as a model. It stays here as the record of the run. The live flood story brief comes off the tree at the stage's pull request; the flood stays on the Syriac card's timeline as a line.
