@@ -5,17 +5,21 @@
     {
       "stage": "plan",
       "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "PASS"
     }
   ],
   "outcome": "",
   "usage": {
-    "author": 184000,
-    "seat-plan-seeker": 79773,
-    "seat-plan-skeptic": 79613
+    "author": 269000,
+    "seat-plan-seeker": 159199,
+    "seat-plan-skeptic": 159252
   },
   "reported": {
-    "author": 184000,
-    "seat-plan-seeker": 79773,
-    "seat-plan-skeptic": 79613
+    "author": 60000,
+    "seat-plan-seeker": 79426,
+    "seat-plan-skeptic": 79639
   }
 }
