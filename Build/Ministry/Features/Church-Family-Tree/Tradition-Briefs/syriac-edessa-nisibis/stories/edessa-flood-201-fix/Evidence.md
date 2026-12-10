@@ -9,10 +9,10 @@ One line for each sentence of the brief, in order.
 | 1 | 1 | 3 | When the king saw it, he went up | R3 | `chronicle-of-edessa_cowper.txt` 53; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 613-617 | Edessa, at the time (archive record, S1) | no |
 | 1 | 2 | 1 | It was November, about the year 201 | R1 | `chronicle-of-edessa_cowper.txt` 53; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 607-608 | Edessa, at the time (archive record, S1) | no |
 | 1 | 2 | 2 | Before that month was over, the river would kill | R1, R4, R7, R9, R17 | `chronicle-of-edessa_cowper.txt` 53, 255; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 607-608, 636-638, 1451-1465 | Edessa, at the time (archive record, S1); the month of the walls' breaking also in the Chronicle of Edessa, about 540 (S2) | no |
-| 1 | 2 | 3 | The lasting orders that Abgar son of Ma'nu gave afterwards | R1, R10, R11, R12, R13 | `chronicle-of-edessa_cowper.txt` 53-55; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 607-608, 639-677 | Edessa, at the time (archive record, S1) | no |
+| 1 | 2 | 3 | Afterwards Abgar son of Ma'nu gave orders for its banks | R1, R10, R11, R12 | `chronicle-of-edessa_cowper.txt` 53-55; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 607-608, 639-677 | Edessa, at the time (archive record, S1) | no |
 | 1 | 3 | 1 | The city's scribes, Mar Yahab bar Shemesh | R16 | `chronicle-of-edessa_cowper.txt` 59; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 687-690 | Edessa, at the time (archive record, S1) | yes: the whole brief rests on this one account, said once, early, in a sentence about its writers |
 | 1 | 3 | 2 | Theirs is the only account made in those days | R16, R3, R6, R10, R12, R15 | `chronicle-of-edessa_cowper.txt` 53-59; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 604-690; research, Their own weight (lopsided note) and The sweep | Edessa, at the time (archive record, S1) | yes: the lopsided record, said once |
-| 1 | 3 | 3 | The city's Christians appear in it once | R8 | `chronicle-of-edessa_cowper.txt` 53; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 635-636; research, Their own weight (lopsided note) | Edessa, at the time (archive record, S1) | yes: the lopsided record, said once |
+| 1 | 3 | 3 | Edessa's Christians appear in it once | R8 | `chronicle-of-edessa_cowper.txt` 53; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 635-636; research, Their own weight (lopsided note) | Edessa, at the time (archive record, S1) | yes: the lopsided record, said once |
 | 1 | 3 | 4 | About 340 years later a Christian chronicler | R17 | `chronicle-of-edessa_cowper.txt` 255; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 1451-1465 | Edessa, about 540 (Chronicle of Edessa, S2) | yes: a later writer, named for what he did with the text (copied it, counted it) |
 | 1 | 4 | 1 | The water from the spring was still high | R4 | `chronicle-of-edessa_cowper.txt` 53; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 617-619 | Edessa, at the time (archive record, S1) | no |
 | 1 | 4 | 2 | The Daisan, the river that runs through Edessa | R4 | `chronicle-of-edessa_cowper.txt` 53; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 619-620 | Edessa, at the time (archive record, S1) | no |
@@ -34,7 +34,7 @@ One line for each sentence of the brief, in order.
 | 1 | 8 | 3 | Anyone who heard the water coming in | R28 | `chronicle-of-edessa_cowper.txt` 55; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 672-676 | Edessa, at the time (archive record, S1) | no; told in the Do not say wording, which both printed versions bear; their difference goes to the card |
 | 1 | 8 | 4 | The order was made to stand for ever | R13 | `chronicle-of-edessa_cowper.txt` 55; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 676-677 | Edessa, at the time (archive record, S1) | no |
 | 1 | 9 | 1 | To bring back the city's former well-being | R15 | `chronicle-of-edessa_cowper.txt` 57; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 683-686 | Edessa, at the time (archive record, S1) | no |
-| 1 | 9 | 2 | No tax was asked of them for five years | R15 | `chronicle-of-edessa_cowper.txt` 57; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 686-687 | Edessa, at the time (archive record, S1) | yes: spoken credit for the quote (`standard/witness-aloud.md`) |
+| 1 | 9 | 2 | No tax was asked of them for five years | R15, R16 | `chronicle-of-edessa_cowper.txt` 57, 59; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 686-690 | Edessa, at the time (archive record, S1) | yes: spoken credit for the quote (`standard/witness-aloud.md`) |
 
 ## Quotes
 
@@ -69,6 +69,20 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | — | — | — | Research.md, Do not say: no row on whose the dead were | Row added as the source check gave it: "the king's people" (for the dead) | Source check F1, section 3 | R9 |
 
 Seat notes not taken, as named in no finding and holding the record's own wording: the scribes paragraph early (`standard/witness-aloud.md`, said once, early); the center as a forward look (source check: bars 11 and 13 hold); "colonnade", "surveyors" (the research's plain words); the church in one line (the record gives one line); "as it had done before" (R2's own); the chronicler unnamed (the record gives no name).
+
+## Changed in the listen
+
+The listen's six fixes applied as given (`Listen.md`), rows unchanged, except where the AI-skeptic flag on 2.3 overtakes the first; and that flag settled.
+
+| Part | Paragraph | Sentence | Before | After | What it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 2 | 3 | The lasting orders that Abgar son of Ma'nu gave afterwards would change the way the city lived beside its river. | Afterwards Abgar son of Ma'nu gave orders for its banks and for the people who worked beside it. | AI-Skeptic, bar 17: a summing-up that told what the orders changed before they were told. Now it names only what the orders touched, as R10-R12 hold (the workshops moved and the channel widened; those working in the colonnade facing the river; the guards on the wall), and gives none of their content or effect, so nothing is told twice (bar 13). The center stays in the first minute (bar 11): paragraph 2 gives when, the cost and that the king answered it. "its" takes the river from 2.2, which also settles the listen's repeated "river"; the listen's own wording for this sentence is overtaken | R1, R10, R11, R12 |
+| 1 | 3 | 1 | … and the city's archive kept it. | … and the archive kept it. | Listen 2: "the city's" four times in a row | R16 |
+| 1 | 3 | 2 | Theirs is the only account made in those days, and it follows the king. | Theirs is the only account made in those days, and it follows the king: what he saw and what he ordered. | Listen 3: "follows" heard as "takes his side" | R16, R3, R6, R10, R12, R15 |
+| 1 | 3 | 3 | The city's Christians appear in it once, … | Edessa's Christians appear in it once, … | Listen 2 | R8 |
+| 1 | 3 | 4 | … copied it, as the first of four floods to break the city's walls since Christ ascended. | … copied it, and counted this flood the first of four to break the city's walls since Christ ascended. | Listen 4: the account heard as the flood | R17 |
+| 1 | 7 | 1 | … and forbade anyone to build a workshop near it again. | … and forbade anyone to build one near it again. | Listen 5: "workshop" repeated | R10 |
+| 1 | 9 | 2 | … for five years, Mar Yahab and Qayoma say, … | … for five years, the scribes Mar Yahab and Qayoma say, … | Listen 6: the credit lost its person. Evidence row now gives R16 as well, as the recheck noted | R15, R16 |
 
 ## Disputed
 
