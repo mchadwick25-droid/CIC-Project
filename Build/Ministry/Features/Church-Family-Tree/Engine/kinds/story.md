@@ -34,7 +34,7 @@ A story's tier says how it stands in its sources, by the Construction Framework'
 
 ## The telling
 
-Scene first, close to the account. Tell the one happening once, in order, and never retell the whole life around it. A martyrdom is told plainly, with no drama the record does not hold. A wonder is told as the source reports it, neither as fact nor explained away. End on the happening: its words, its end, or what came of it.
+Scene first, close to the account, in the plan's shape (`kinds/story-shapes.md`). Tell the one happening once, in order, and never retell the whole life around it. A martyrdom is told plainly, with no drama the record does not hold. A wonder is told as the source reports it, neither as fact nor explained away. End on the happening: its words, its end, or what came of it.
 
 ## Length
 

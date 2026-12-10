@@ -9,7 +9,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `Foundation.md` | 23724b7ed6cf7fa6 | V1 |
 | `Length.md` | d3a9276cbb425a7d | M15 |
 | `README.md` | a2860a80aca29a91 | M29 |
-| `Rulings.md` | 19986b7b92c0dbc7 | M29 |
+| `Rulings.md` | 14afbec53916668d | M30 |
 | `checks/build_notes.py` | 35ace11bef6dc01c | M23 |
 | `checks/build_page.py` | 34b42a1ddfeb2a3c | M12 |
 | `checks/check_batch.py` | 161094fa38f04cc9 | M26 |
