@@ -49,7 +49,8 @@
     "card": 367611,
     "card-check": 290840,
     "release-apply": 136526,
-    "release-census": 52944
+    "release-census": 52944,
+    "release-notes": 41610
   },
   "reported": {
     "research": 408107,
@@ -76,7 +77,8 @@
     "card": 367611,
     "card-check": 290840,
     "release-apply": 136526,
-    "release-census": 52944
+    "release-census": 52944,
+    "release-notes": 41610
   },
   "settled": [
     "outside",

@@ -54,7 +54,8 @@
     "story-rewrite": 190679,
     "story-check": 120201,
     "release-census": 133093,
-    "release-fix": 78824
+    "release-fix": 78824,
+    "release-notes": 41610
   },
   "reported": {
     "research": 348566,
@@ -86,7 +87,8 @@
     "story-rewrite": 190679,
     "story-check": 120201,
     "release-census": 133093,
-    "release-fix": 78824
+    "release-fix": 78824,
+    "release-notes": 41610
   },
   "settled": [
     "outside"

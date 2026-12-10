@@ -50,7 +50,8 @@
     "batch-recheck": 134278,
     "release-apply": 126245,
     "release-census": 52944,
-    "release-fix": 202946
+    "release-fix": 202946,
+    "release-notes": 41610
   },
   "reported": {
     "research": 310552,
@@ -82,7 +83,8 @@
     "batch-recheck": 134278,
     "release-apply": 126245,
     "release-census": 52944,
-    "release-fix": 86855
+    "release-fix": 86855,
+    "release-notes": 41610
   },
   "settled": [
     "brief"

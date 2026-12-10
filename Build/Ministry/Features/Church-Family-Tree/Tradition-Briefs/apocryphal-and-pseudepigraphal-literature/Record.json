@@ -51,7 +51,8 @@
     "batch-seat": 112424,
     "batch-recheck": 111709,
     "release-apply": 135209,
-    "release-census": 52943
+    "release-census": 52943,
+    "release-notes": 41610
   },
   "reported": {
     "research": 352678,
@@ -84,6 +85,7 @@
     "batch-seat": 112424,
     "batch-recheck": 111709,
     "release-apply": 135209,
-    "release-census": 52943
+    "release-census": 52943,
+    "release-notes": 41610
   }
 }
