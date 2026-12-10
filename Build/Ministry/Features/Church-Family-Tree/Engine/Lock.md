@@ -5,17 +5,17 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | File | Fingerprint | Change order |
 |---|---|---|
 | `Bar.md` | 53c25891e41d9714 | M23 |
-| `Focus.md` | 6c4fe0a40ff6dcfc | V1 |
+| `Focus.md` | ed34f8a0e010ea78 | M29 |
 | `Foundation.md` | 23724b7ed6cf7fa6 | V1 |
 | `Length.md` | d3a9276cbb425a7d | M15 |
-| `README.md` | 25dbb5ac66374a47 | M15 |
-| `Rulings.md` | b2293136573536c4 | M26 |
+| `README.md` | a2860a80aca29a91 | M29 |
+| `Rulings.md` | 19986b7b92c0dbc7 | M29 |
 | `checks/build_notes.py` | 35ace11bef6dc01c | M23 |
 | `checks/build_page.py` | 34b42a1ddfeb2a3c | M12 |
 | `checks/check_batch.py` | 161094fa38f04cc9 | M26 |
 | `checks/check_brief.py` | b47d8b34ac69b151 | M26 |
-| `checks/check_lock.py` | 11892d8795b00e17 | V1 |
-| `checks/check_pages.py` | 64c9b5bf502f66ef | M14 |
+| `checks/check_lock.py` | 8585184968a055ca | M29 |
+| `checks/check_pages.py` | e89a118c6ad5f7d0 | M29 |
 | `checks/check_record.py` | 7fb52b3a161bbc96 | V1 |
 | `checks/check_rulings.py` | 17e2575e3730de3a | V1 |
 | `checks/replay/post-apostolic-house-church.txt` | e2b47756f6535d8e | M26 |
@@ -99,6 +99,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `checks/replay.py` | 159601f5590fa992 | V1 |
 | `checks/tally.py` | dc6c032418353d44 | M21 |
 | `checks/test_checks.py` | a91f95bfa1735bdd | M26 |
+| `kinds/home.md` | e5d4ca633b7630bf | M29 |
 | `standard/accessibility.md` | c9216dc5a444e931 | V1 |
 | `standard/craft.md` | ecb038aab74bdd54 | M26 |
 | `standard/rigor.md` | 18ff15c867b65b26 | V1 |
@@ -114,7 +115,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `steps/judged-set.md` | f00e1954b785eff7 | V1 |
 | `steps/listen.md` | ca756b50bed4a950 | M24 |
 | `steps/outside-review.md` | 5c5d39f210ba3d54 | M25 |
-| `steps/plan.md` | 05e577dcd5c31ba3 | M15 |
+| `steps/plan.md` | c8c9a97bb40d85c6 | M29 |
 | `steps/recheck.md` | 3b79b3b179540e8a | M12 |
 | `steps/release.md` | 4af7f69571503866 | M27 |
 | `steps/research-check.md` | 7547a77e3562588b | M12 |

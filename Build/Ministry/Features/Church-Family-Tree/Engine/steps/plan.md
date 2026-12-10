@@ -12,7 +12,7 @@ The plan is the brief told short, in 1,200 words at most. It names rows by numbe
 6. **The fit.** A tradition's part past 110 will not fit: send the lightest pieces home or add a part inside the top, never squeezing the telling. Other kinds: past it, each piece earns its place; none is cut to fit.
 7. **Under each part, the rows** it stands on, by number, and its quotes, each with its job. Each row listed under a part is told in that part.
 8. **The opening and the ending,** each from the record, with rows.
-9. **What is out, and where it goes.** Each piece with its one home (`Focus.md`, Portrait or story). A home not yet made goes on the waiting list.
+9. **What is out, and where it goes.** Each piece with its one home (`kinds/home.md`). A home not yet made goes on the waiting list.
 10. **To the card:** the debates, fine points and qualifications left out.
 
 Copy the center, alone, into `Center.txt`, and the short tellings into `Short-Telling.txt`.

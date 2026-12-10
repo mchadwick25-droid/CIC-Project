@@ -8856,3 +8856,28 @@ The census start and end go back to 197 and 320 by `python -m engine.m6.cli sync
 Then, because the census lists Tertullian's voice as a person, and a person records in Alice's approved person settings (`Brief-Kit/Recording_Settings.md`): "Alice, as a person (Recommended)".
 
 Each passed on its first attempt, every minute within the voice check. Credits: Greek 4,350; Latin 4,313; the apocrypha 4,376; Tertullian 4,348 (17,387 in all). Read-back by local speech-to-text found no missing or added word. A second, closer pass heard "informers", "twenty-four percent" and "Tertullian complains" as written. What remains are sound-alikes (pardon/pardoned, wholly/holy, threw/through, describe/described, a/the) and British and American spellings of the same word.
+
+## 2026-12-10 — The Easter quarrel is a story of its own
+
+**Mark:** on where the quarrel over the Easter fast under Victor goes (the Scattered Households handover lists it as "waiting list (a story brief), or polycrates-of-ephesus and irenaeus-of-lyon as now"): "I think the easter is its own story that can be mentioned in person briefs but it should be told focused as a story too".
+
+The quarrel gets its own story brief. The portraits of Polycrates, Irenaeus and Polycarp may name it and tell what it did to them, without retelling it (change order M29, below).
+
+## 2026-12-10 — Brief engine change order M29: portrait or story
+
+**Mark's words.** Reached by discussion (divergent, then converged): "It's ok to have multiple perspectives of a event."; "I think in a profile we can reference a story and not retell it, just how it impacted the person, it's one event in a larger profile."; "If it's a single person event like the death of polycarp that is His story, so it stays in the profile and told well"; "A story is told to the impact of the event. Profile is impact with regards to the person"; "Yes but polycarp impact in the church"; "For story we can include examples, like example of faithfulness that shaped how people understood"; "Only if originals sources call it out, otherwise we read it as they did"; "We may classify it for search but not told"; "Yrs". On the wording: "This is how to select what is prrofile and story, it should impact the brief engine"; "Yes, but we still need to monitor quality impact". On the page limits: "1".
+
+**What changed.**
+- New page `Engine/kinds/home.md`, "Portrait or story": every happening has one home, chosen by whose happening it is. A happening that is one person's alone, such as Polycarp's death, is told in full in that person's portrait. A happening shared by more than one person is a story, told for what it changed. A portrait names a shared happening and tells only what it did to that person. Several tellings are welcome; only the home tells the happening whole. It is locked, since every plan reads it.
+- `steps/plan.md`, item 9, points to it.
+- `Focus.md`: the person's center adds "what their life's events did to them, and what they did for the church"; the story's center is "What happened, and what it changed".
+- `kinds/person.md`: the same center, and a line under The main things on a happening theirs alone and a shared one.
+- `kinds/story.md`: scope and center told for what it changed; an example it set for later believers is told only where an original source calls it out, otherwise the happening is told as those who lived and recorded it read it; the kind is a label for finding the story and claims no impact the sources do not give.
+- Limits, by Mark's choice 1: `Focus.md` 610, `steps/plan.md` 410, `kinds/person.md` and `kinds/story.md` 550. The README's limits line now names the page exceptions by pointing to `checks/check_pages.py`, to stay within its own 400.
+- Ruling C91's phrase follows the new person line ("What they gave their life to, what they taught or wrote"); its substance, personal and theological, is unchanged.
+
+**Checks.** Rulings 137/137, 124 locked files match, both standards replay as locked, 66 tests pass, no page over its limit.
+
+**Not changed.** Someone known only for one happening is still a story (`kinds/person.md`, Who is a person). Bar 29 already allows a short mention. The engine keeps the word "person"; the site's word is a separate question.
+
+**Watch.** Mark asked that the quality impact be monitored (Open-Gaps, "M29: watching its effect on quality", 2026-12-10).
