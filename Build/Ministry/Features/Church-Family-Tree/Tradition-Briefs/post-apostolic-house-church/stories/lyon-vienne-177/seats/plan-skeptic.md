@@ -1,8 +1,11 @@
 seat: skeptic
-story_or_list: story
-match: partly
+story_or_list: list
+match: yes
 
-1. Whose story: the Christians of Vienne and Lyon in Gaul, about 177, above all Blandina, Sanctus and Pothinus, with the survivors who wrote to Asia and Phrygia.
-2. What they cared about most: saying "I am a Christian" whatever was done to them, and holding to one another. The prisoners cared for those who denied, and would not take the name of witnesses for themselves.
-3. Story or list: a story, though a tight one. People act in order, and the quoted line and the care for the fallen carry it. The closing run of six names who died in the arena reads close to a roll call. Watch that.
-4. Against Center.txt: partly. I had who and what right: the confession under torture, the refusal of the title, the return of the fallen. I missed the weight Center puts on God's grace making the weak firm, and on the dead being made alive through those who held. Short-Telling gives the fallen's return only as "most of the fallen confessed", with no sense that the martyrs' holding is what brought it about. I read the center as endurance and loyalty, not as grace and restoration. The telling does not give the "made alive" link a listener could follow.
+1. Whose story is this? The Christians of Vienne and Lyon in Gaul, about 177. Blandina and Pothinus are the named faces. The church wrote a letter to its brothers in Asia and Phrygia.
+
+2. What did these people care about most? Holding to Christ under torture, and saying only "I am a Christian". They also cared about the fallen, whom they nursed like a mother, so that the dead were brought back to life through the living.
+
+3. Story or list? A list. It is a run of one-line events: barred, stoned, tortured, Blandina, Pothinus, ten denied, beheaded, ashes. Each sentence is a fact, with no scene and little linking, so it reads as a summary. The sentence "By God's grace, the survivors wrote to their brothers in Asia and Phrygia, the weak were made firm" is hard to follow aloud. "By God's grace" is also in the narrator's voice, which is a witness risk.
+
+4. Center check: yes. The center says the weak held, saying only "I am a Christian", and that the fallen were restored through those who held. My answers to 1 and 2 match. The center's own wording, "foul crimes", appears in the telling only as "eating children and incest". The telling says "most of the fallen confessed", and the center says the same.
