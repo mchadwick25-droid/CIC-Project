@@ -20,7 +20,7 @@
     "research": 450000,
     "research-check": 200000,
     "research-mend": 190000,
-    "author": 180000,
+    "author": 200000,
     "seat-plan-seeker": 160085,
     "seat-plan-skeptic": 159633,
     "seat-brief-scholar": 85208,
@@ -30,13 +30,13 @@
     "seat-brief-seeker": 84075,
     "seat-brief-skeptic": 85499,
     "claims-check": 141518,
-    "source-check": 142000
+    "source-check": 248000
   },
   "reported": {
     "research": 450000,
     "research-check": 200000,
     "research-mend": 190000,
-    "author": 70000,
+    "author": 90000,
     "seat-plan-seeker": 79991,
     "seat-plan-skeptic": 79829,
     "seat-brief-scholar": 85208,
@@ -46,6 +46,6 @@
     "seat-brief-seeker": 84075,
     "seat-brief-skeptic": 85499,
     "claims-check": 141518,
-    "source-check": 142000
+    "source-check": 106000
   }
 }
