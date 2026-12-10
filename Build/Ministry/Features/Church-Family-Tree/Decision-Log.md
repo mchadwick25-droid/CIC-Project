@@ -8905,3 +8905,15 @@ An agent read six published pieces (National Geographic twice, Smithsonian twice
 **What follows.** The flood is no longer a story brief and is not a story model; it stays a line on the Syriac card's timeline, and the story coordinator (claude/story-batch-1) takes the brief off the tree at its next pull request. The cut to paragraph 2 is not applied, since the brief is withdrawn. The first story model is the witnesses of Lyon and Vienne, about 177.
 
 **Change order M31.** `Engine/kinds/home.md` gains: "A story is about the Christians in it: they act, speak or suffer at its center. A happening that only mentions them is not a story; it may be a line on a card." Rulings 139/139, 124 locked files match, both standards replay as locked, 66 tests pass.
+
+## 2026-12-10 — The era 10 completeness sweep starts, at the eras 7 to 9 detail (Mark)
+
+**Decided (Mark, 2026-12-10).** "Can we now do the library scan for era 10 with the same detail as other eras". Shown three scopes (https://claude.ai/artifact/FtvwYnYmqxdhqktrgJpv9k): "A".
+
+**Why a new sweep.** The era 10 global sweep of 2026-11-09 covered Africa; Latin America and the Caribbean; Asia and the Pacific; and Eastern Europe, the former Soviet world and the Middle East. It did not cover North America or Western, Southern and Northern Europe, where 29 and 21 of the 71 era 10 rows sit. It tested traditions only, with the classes enter, enter once, named line and hold. It came before the six kinds and the four directions of 2026-12-04.
+
+**Scope, option (a).** Six read-only passes. North America, and Western, Southern and Northern Europe, are swept in full: every river, the six kinds, the names table. The four regions swept on 2026-11-09 each get one pass for what that sweep did not look for: stories inside a tradition, gap stories, people, visitor names and items named with no source held. In those four, the 2026-11-09 sweep's held and "enter once" candidates are tested again, and its "Not swept" places (Open-Gaps 138 among them) are swept in full. Traditions that sweep ruled in are not tested again.
+
+**Method.** That of the eras 7 to 9 sweep and its brief, with Mark's directions of 2026-12-04: the sources decide the story; earlier rulings are context, not a bar; what has no opened source is still named; an open source in any language is a primary source. One merged record, an independent review capped at three rounds, then Mark's gate. Passes drafted on Sonnet, the review on Opus, no metered model calls.
+
+**Not changed.** The census and the map. Era 10 is frozen (2026-08-14), so every addition Mark admits is a change order. Library batches follow the gate. The brief and the passes are in `Build/Ministry/Operations/Audits/2026-12-10_era10-sweep/`.
