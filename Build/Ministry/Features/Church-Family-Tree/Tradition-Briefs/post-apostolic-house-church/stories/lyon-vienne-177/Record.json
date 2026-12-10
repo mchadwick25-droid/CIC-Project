@@ -19,7 +19,7 @@
       "result": "OPEN"
     }
   ],
-  "outcome": "",
+  "outcome": "exception",
   "usage": {
     "research": 450000,
     "research-check": 200000,
@@ -37,13 +37,15 @@
     "source-check": 248000,
     "recheck": 125000,
     "listen": 114000,
-    "ai-skeptic": 85159
+    "ai-skeptic": 85159,
+    "last-check": 45000,
+    "outside-check": 79000
   },
   "reported": {
     "research": 450000,
     "research-check": 200000,
     "research-mend": 190000,
-    "author": 45000,
+    "author": 25000,
     "seat-plan-seeker": 79991,
     "seat-plan-skeptic": 79829,
     "seat-brief-scholar": 85208,
@@ -56,6 +58,8 @@
     "source-check": 106000,
     "recheck": 125000,
     "listen": 39000,
-    "ai-skeptic": 85159
+    "ai-skeptic": 85159,
+    "last-check": 45000,
+    "outside-check": 79000
   }
 }

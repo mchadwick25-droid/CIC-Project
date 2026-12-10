@@ -53,10 +53,11 @@ One line for each sentence of the brief, in order. Every S1, S2 and S3 line is i
 | 1 | 11 | 5 | He was dragged off and beaten | R24 | R24: S1, 27187-27192 | Lyon | the crowd's reason, as the letter gives it, for all of them |
 | 1 | 11 | 6 | Thrown back into prison, he died | R24 | R24: S1, 27180-27193 | Lyon | no |
 | 1 | 12 | 1 | Those who had denied at their first | R25 | R25: S1, 27205-27211 | Lyon, in prison | no |
-| 1 | 12 | 2 | They were jailed with the rest as | R25 | R25: S1, 27205-27211 | Lyon, in prison | no; the letter gives no further reason |
-| 1 | 12 | 3 | The letter says that joy in their | R26 | R26: S1, 27213-27217 | Lyon, in prison | the letter: its own reason, credited |
-| 1 | 12 | 4 | When the prisoners were led out | R26 | R26: S1, 27218-27229 | Lyon | the letter: its praise and blame, credited |
-| 1 | 12 | 5 | Seeing this, those still free | R26 | R26: S1, 27229-27232 | Lyon | no |
+| 1 | 12 | 2 | They were jailed with the rest. | R25 | R25: S1, 27205-27208 | Lyon, in prison | no |
+| 1 | 12 | 3 | Those who had confessed faced no | R25 | R25: S1, 27208-27211 | Lyon, in prison | no; R25's plain word for "as murderers" |
+| 1 | 12 | 4 | The letter says that joy in their | R26 | R26: S1, 27213-27217 | Lyon, in prison | the letter: its own reason, credited |
+| 1 | 12 | 5 | When the prisoners were led out | R26 | R26: S1, 27218-27229 | Lyon | the letter: its praise and blame, carried by the credit in S4 |
+| 1 | 12 | 6 | Seeing this, those still free | R26 | R26: S1, 27229-27232 | Lyon | no |
 | 1 | 13 | 1 | The letter pictures their deaths | R71 | R71: S1, 27237-27248 | Lyon, the arena days | the letter: its own image |
 | 1 | 13 | 2 | A day of beast-fights was set | R27 | R27: S1, 27250-27254 | Lyon, the arena | no |
 | 1 | 13 | 3 | Maturus and Sanctus ran between | R28 | R28: S1, 27256-27287 | Lyon, the arena | no |
@@ -70,21 +71,22 @@ One line for each sentence of the brief, in order. Every S1, S2 and S3 line is i
 | 1 | 15 | 2 | But the governor learned that he | R31, R33 | R31: S1, 27323-27326; R33: S1, 27357-27359 | Lyon, the arena | no; citizenship explained by what the governor did with citizens (R33) |
 | 1 | 15 | 3 | The governor sent Attalus back | R31 | R31: S1, 27323-27326 | Lyon | no |
 | 1 | 16 | 1 | That time of waiting, the letter says | R32 | R32: S1, 27328-27342 | Lyon, in prison | the letter's reading, credited |
-| 1 | 16 | 2 | Their church, a virgin mother | R32 | R32: S1, 27328-27342 | Lyon, in prison | the letter's image, carried by the credit in S1 |
+| 1 | 16 | 2 | Their church, like a virgin mother | R32 | R32: S1, 27328-27342 | Lyon, in prison | the letter's image, carried by the credit in S1 |
 | 1 | 16 | 3 | The prisoners shared with the fallen | R44 | R44: S1, 27593-27610 | Lyon, in prison | the letter: its praise, credited |
 | 1 | 16 | 4 | They spoke up for everyone and | R43 | R43: S1, 27563-27588 | Lyon, in prison | the letter's words for Stephen, credited |
-| 1 | 17 | 1 | Burned and scarred from the beasts | R42 | R42: S1, 27525-27553 | Lyon, in prison | no; "confessors" given its plain word |
-| 1 | 17 | 2 | Those are witnesses already, they said | R42 | R42: S1, 27545-27547; Greek `apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt` 18738-18745; `acta-martyrum-selecta_gebhardt1902.txt` 2323-2326 | Lyon, in prison | the prisoners' own words, with spoken credit |
-| 1 | 17 | 3 | The letter says they refused the name | R73, R42 | R73: S1, 27555-27561; Greek `acta-martyrum-selecta_gebhardt1902.txt` 2328-2333; R42: S1, 27525-27553 | Lyon, in prison | the letter: its reason, credited; the Greek's reason (Do not say) |
+| 1 | 17 | 1 | Burned and scarred from the beasts | R42 | R42: S1, 27525-27553 | Lyon, in prison | no |
+| 1 | 17 | 2 | They called themselves confessors | R42 | R42: S1, 27545-27547 | Lyon, in prison | no; "confessors" given its plain word |
+| 1 | 17 | 3 | Those are witnesses already, they said | R42 | R42: S1, 27545-27547; Greek `apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt` 18738-18745; `acta-martyrum-selecta_gebhardt1902.txt` 2323-2326 | Lyon, in prison | the prisoners' own words, with spoken credit |
+| 1 | 17 | 4 | The letter says they refused the name | R73, R42 | R73: S1, 27555-27561; Greek `acta-martyrum-selecta_gebhardt1902.txt` 2328-2333; R42: S1, 27525-27553 | Lyon, in prison | the letter: its reason, credited; the Greek's reason (Do not say) |
 | 1 | 18 | 1 | In prison Alcibiades kept to the | R45 | R45: S1, 27633-27653 | Lyon, in prison | no |
-| 1 | 18 | 2 | After his first day in the arena | R45 | R45: S1, 27633-27653 | Lyon, in prison | a revelation, in the letter's voice |
+| 1 | 18 | 2 | After Attalus's first day in the | R45 | R45: S1, 27633-27653 | Lyon, in prison | a revelation, in the letter's voice |
 | 1 | 18 | 3 | Alcibiades obeyed, and from then | R45 | R45: S1, 27633-27653 | Lyon, in prison | no |
 | 1 | 19 | 1 | From prison they also sent Irenaeus | R46, R54, R55 | R46: S2, 27733-27739; R54: S3, 27726-27731; R55: S3, 27953-27956 | Gaul, from prison, to Rome; Lyon, after | no; a pointer to Irenaeus |
 | 1 | 20 | 1 | At last the emperor answered that | R33 | R33: S1, 27344-27359 | Lyon, the festival | no |
 | 1 | 20 | 2 | At the start of a public festival | R33 | R33: S1, 27344-27359 | Lyon, the festival | no; no month or season (Do not say) |
 | 1 | 20 | 3 | He beheaded those who seemed to | R33 | R33: S1, 27344-27359 | Lyon, the festival | no |
 | 1 | 20 | 4 | Those who had denied were questioned | R34 | R34: S1, 27361-27372 | Lyon, the festival | no |
-| 1 | 20 | 5 | Those who had never had a trace | R34 | R34: S1, 27365-27372; Greek `acta-martyrum-selecta_gebhardt1902.txt` 2147-2151 | Lyon, the festival | the letter: its judgment, credited |
+| 1 | 20 | 5 | Some stayed outside the church | R34 | R34: S1, 27365-27372; Greek `acta-martyrum-selecta_gebhardt1902.txt` 2147-2151 | Lyon, the festival | the letter: its judgment, credited |
 | 1 | 21 | 1 | As they were questioned, Alexander | R35 | R35: S1, 27372-27386 | Lyon, the festival | no |
 | 1 | 21 | 2 | The crowd blamed him, and when | R35 | R35: S1, 27372-27386 | Lyon, the festival | no |
 | 1 | 22 | 1 | The next day Alexander went into | R36 | R36: S1, 27384-27386 | Lyon, the arena | no |
@@ -195,6 +197,20 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | 1 | 23 | 3 | (split from S2) | Because they stood firm, the furious crowd showed no pity for the boy's youth or respect for the woman. | listen 10 | R37 |
 | 1 | 24 | 2 | lay in the open for six days under guard, and | lay in the open for six days, and | listen 11; evidence line adds R41 | R39, R41 |
 
+## Changed in the last check
+
+| Part | Paragraph | Sentence | Before | After | Finding it answers, with its bar number | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 2 | 3 | who counted their pain as nothing beside the glory to come | who counted their great pain as little beside the glory to come | last check 1, bar 2 | R4, R69 |
+| 1 | 7 | 2 | from morning until evening, until | from morning to evening, until | last check 2, bar 17 | R15 |
+| 1 | 12 | 2 | They were jailed with the rest, but while those who had confessed were held as Christians, with no other charge, they were held as murderers and foul men, and punished twice as hard. | They were jailed with the rest. | last check 3, bar 20 (split) | R25 |
+| 1 | 12 | 3 | (split from S2) | Those who had confessed faced no charge but being Christians, while those who had denied were held as murderers and foul men, and punished twice as hard. | last check 3, bar 20 | R25 |
+| 1 | 16 | 2 | Their church, a virgin mother, now took back alive those who had denied, whom she had borne dead. | Their church, like a virgin mother, rejoiced to take back alive those who had denied, whom she had borne dead. | last check 4, bars 20 and 16 | R32 |
+| 1 | 17 | 1 | they still rebuked any brother who called them witnesses, and called themselves confessors, people who had said before a judge that they were Christians, and still lived. | they still rebuked any brother who called them witnesses. | last check 5, bar 20 (split) | R42 |
+| 1 | 17 | 2 | (split from S1) | They called themselves confessors, people who had said before a judge that they were Christians, and lived on. | last check 5, bar 20 | R42 |
+| 1 | 18 | 2 | After his first day in the arena, the letter says, it was revealed to Attalus that | After Attalus's first day in the arena, the letter says, it was revealed to him that | last check 6, bar 22; outside check P18 S2, bar 22 | R45 |
+| 1 | 20 | 5 | Those who had never had a trace of faith stayed outside the church, the letter says. | Some stayed outside the church, the letter says, people who had never had a trace of faith. | last check 7, bar 22 | R34 |
+
 ## Disputed
 
 | Finding, with its bar number | Why you think it wrong |
@@ -202,6 +218,7 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | Seat notes on "murderers" (P12 S2: why the deniers were held as murderers) | The letter gives no reason beyond "treated afterwards as murderers and defiled" and "bearing the accusation of murderers" (S1, 27205-27211, 27225-27227). Adding one would break bar 1, and "a why the old sources never give is not a finding" (bar 15). The sentence is left as it was. |
 | Source check note 2 (P23 S5, "the King" may be heard as the emperor) | Not mended: the letter says only "to the King" (S1, 27416-27420), and naming him would add an identification the line does not give. A note, not blocking; left for the recheck. |
 | The plan's "lopsided record, said once" (P2 S5's closing clause) | Cut, as the claims check asks (bar 1, the "so"). The record's one witness and its missing list of names are still said once, in P2 S2 and S5. The card carries the rest (Qualifications). |
+| Outside check, P12 S5, bar 17 ("those who had confessed" three times in a row) | Not applied: Mark's line-by-line choice. As it stands: "When the prisoners were led out, those who had confessed went rejoicing, their chains like a bride's ornaments, while the others went with their heads down, mocked by the pagans as cowards." The checker's words: "When the prisoners were led out, the confessors went rejoicing, their chains like a bride's ornaments, while the others went with their heads down, mocked by the pagans as cowards." The last check held the repeat as one name for one group in a contrast (Last-Check.md, Held, 1, 12, 3 and 4); the outside check hears it as a phrase used again. |
 
 ## The outside review
 
@@ -209,3 +226,17 @@ Each point of the review, and each finding the recheck left open.
 
 | Point, with the bar number it breaks, or "no bar" | Changed or disputed | Before | After, or why it is not a finding | Rows |
 |---|---|---|---|---|
+| Recheck, P1 S2, bar 22 ("shut them up") | changed | stoned them and shut them up. | stoned them and shut them in. | R5 |
+| Recheck, P20 S5, bar 2 ("only a few"; outside what) | changed | Only a few stayed outside, the letter says, people who had never had a trace of faith. | Some stayed outside the church, the letter says, people who had never had a trace of faith. (after the listen and the last check) | R34 |
+| Recheck, P17 S1, bar 21 (gloss of "confessors") | changed | people who had owned Christ before a judge and still lived | They called themselves confessors, people who had said before a judge that they were Christians, and lived on. | R42 |
+| Recheck, credits piled up, bar 17 (P5, P6, P12, P14, P16; "as the letter puts it") | changed | credits in back-to-back sentences; "as the letter puts it"; "they wrote" | one credit carries each run; credits say "says"; P5 S4 told as the Christians' belief | R13, R14, R26, R30, R32, R43, R44, R70 |
+| Recheck, P12 S2, bar 15 ("murderers": the dispute fell) | changed | They were jailed with the rest as murderers and treated twice as harshly. | They were jailed with the rest. Those who had confessed faced no charge but being Christians, while those who had denied were held as murderers and foul men, and punished twice as hard. | R25 |
+| Recheck note 1, P16 S3 ("grace" not in R44), no bar | changed | the life and grace they had in plenty | the life they had in plenty | R44 |
+| Recheck note 2, "confessors" first heard in P12, no bar | changed | the confessors (P12 S4, S5) | those who had confessed | R26 |
+| Recheck note 3, P17 S4 ("made perfect"), no bar | not changed | — | A note, not a finding: the letter's own word (τελειωθῆναι); a plain word would add a reading the line does not give. Left as the recheck left it. | R42 |
+| Source check note 2, P23 S6 ("the King"), no bar | not changed | — | The recheck ruled no finding: the wedding feast puts the King beyond death. | R38 |
+| AI-skeptic, P2 S1, bar 17 (a list of three) | changed | torture, prison and the wild beasts of the arena | torture, prison, fire and the wild beasts of the arena | R18, R28 |
+| Listen 1 to 11 (P1 S2, P4 S3, P5 S3, P6 S2-S4, P7 S2, P12 S3-S4, P16 S2, P18 S2, P20 S5, P23 S2, P24 S2) | changed | as listed under Changed in the outside mend and the listen | as listed there; listen 8 settled only in the last check | R5, R10, R13, R14, R15, R26, R32, R45, R34, R37, R39, R41 |
+| Last check 1 to 7, bars 2, 17, 20, 16, 22 | changed | as listed under Changed in the last check | as listed there | R4, R69, R15, R25, R32, R42, R45, R34 |
+| Outside check, P18 S2, bar 22 ("his" heard as Alcibiades's) | changed | After his first day in the arena … revealed to Attalus | After Attalus's first day in the arena … revealed to him (last check 6) | R45 |
+| Outside check, P12 S5, bar 17 ("those who had confessed" three times) | disputed: Mark's choice | as it stands | listed under Disputed with both wordings | R26 |
