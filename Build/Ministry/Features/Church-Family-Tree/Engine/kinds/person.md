@@ -12,12 +12,13 @@ Someone who led or shaped the tradition or the faith, whom others recognized as 
 
 ## The center
 
-What they gave their life to, and what they taught or wrote, as they would say it.
+What they gave their life to, and what they taught or wrote, as they would say it. What their life's events did to them, and what they did for the church.
 
 ## The main things
 
 - Their teaching, in their own words first: their major doctrines, what was unique to them, what they defended and what they challenged, and why. Never only that they taught.
 - The life that carried it, told once, in order.
+- A happening that is theirs alone, such as their death, is told in full here. A happening shared with others has its own story: the portrait names it and tells only what it did to this person, without retelling it.
 - Why others saw them as shaping the faith: who learned from them, read them or answered them.
 - What came of them, weighed by what later witnesses carried on and used.
 

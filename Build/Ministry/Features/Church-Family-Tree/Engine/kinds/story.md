@@ -4,25 +4,25 @@
 
 ## Scope
 
-One episode: one happening, and what it shows of those who lived it.
+One episode: one happening, and what it changed.
 
 ## What is a story
 
-A person or group who lived out their faith in a memorable way: martyrs, the faithful, and those whose impact does not reach the level of a person (`kinds/person.md`). One happening.
+A person or group who lived out their faith in a memorable way: martyrs, the faithful, and those whose impact does not reach the level of a person (`kinds/person.md`). One happening. A happening that is one person's alone, where that person has a portrait, is told in their portrait and is not a story.
 
 ## The center
 
-What happened, and what it shows of them.
+What happened, and what it changed.
 
 ## The main things
 
 - The happening: who was there, what they did and said, and what it cost, from the account nearest the event.
 - What it shows of the tradition it belongs to. A gap story, which belongs to no one tradition, gives where and when through the telling.
-- What came of it, where the record holds it.
+- What it changed: for those in it, for the churches, and after, where the record holds it. An example it set for later believers is told only where an original source calls it out. Otherwise the happening is told as those who lived and recorded it read it.
 
 ## The kind
 
-Nine kinds help find stories in the sources and label them once found: sacrifice, faithfulness, testimony, love in action, turning, renunciation, wonder, a church in crisis, a hard story. The plan names the one it is. The story comes first. No kind is filled to a quota, and no story is shaped to fit its kind. Martyr stories come first in the search, and hard stories are told as plainly as faithful ones.
+Nine kinds help find stories in the sources and label them once found: sacrifice, faithfulness, testimony, love in action, turning, renunciation, wonder, a church in crisis, a hard story. The plan names the one it is. The story comes first. No kind is filled to a quota, and no story is shaped to fit its kind. Martyr stories come first in the search, and hard stories are told as plainly as faithful ones. The kind is a label for finding the story. The telling claims no impact the label suggests unless an original source gives it.
 
 ## The card
 

@@ -93,7 +93,7 @@ Each ruling the engine carries, with the line that holds it. Every change to the
 | C88 | 2026-11-25 | "why do we say trust before craft, they are both equal one without the other fails" | Foundation.md | Rigor and craft are two gates of equal force |
 | C89 | 2026-11-16 | "non accademic feel not rigor" | standard/craft.md | never a report about the record |
 | C90 | 2026-11-16 | "add the century and a stronger opening and ending" | standard/telling.md | Give who and where by the third sentence |
-| C91 | 2026-11-11 | "i want the brief to be both perosonal (their story) and theological" | Focus.md | What they gave their life to, and what they taught or wrote |
+| C91 | 2026-11-11 | "i want the brief to be both perosonal (their story) and theological" | Focus.md | What they gave their life to, what they taught or wrote |
 | C92 | 2026-11-16 | "Two kinds, kept apart (Recommended)" | steps/card-check.md | Set each quote's `secondReading` |
 | C93 | 2026-11-17 | "yes, make that change" | steps/card.md | A claim with no support found stays, listed as not found |
 | C94 | 2026-11-25 | "a, and yes to the scans and guess as F" | standard/rigor.md | A date that rests only on one editor's guess |
@@ -121,6 +121,7 @@ Each ruling the engine carries, with the line that holds it. Every change to the
 | M26 | 2026-12-08 | "Fix seams; repeats to engine (Recommended)"; "Yes, scripts and standard (Recommended)" | standard/witness-aloud.md | Credit with "says"; use "claims", "charges" or "reports" only where the source's doubt or charge is the point |
 | M27 | 2026-12-08 | "Yes (Recommended)" (release removes the old brief's reference lines) | steps/release.md | Remove `briefReferences`; change no other field |
 | M28 | 2026-12-08 | "Yes (Recommended)" (the card check words every false entry field) | steps/card-check.md | Where one is false or not held, give FIX with new words the evidence holds |
+| M29 | 2026-12-10 | "If it's a single person event like the death of polycarp that is His story, so it stays in the profile and told well"; "A story is told to the impact of the event. Profile is impact with regards to the person"; "Yes but polycarp impact in the church"; "Only if originals sources call it out, otherwise we read it as they did"; "We may classify it for search but not told"; "This is how to select what is prrofile and story, it should impact the brief engine"; "Yes, but we still need to monitor quality impact"; "1" (the selection test on its own page, with small limit raises) | kinds/home.md | Every happening has one home, chosen by whose happening it is |
 | N1 | 2026-11-18 | "1 but the warning is 6 not 8 but not a cap" | standard/craft.md | a warning, not a cap |
 | N2 | 2026-11-15 | "Make the small improvements but we are checking the hundreds against the eight" (approved item 4) | standard/witness-aloud.md | give their leaning in a few words |
 | N3 | 2026-11-11 | "if a name is common we need to clarify from where"; "dont forget the newer ones like name full or place of common names like we did for socratise"; "socrates from constantinopel" | standard/craft.md | Socrates of Constantinople |

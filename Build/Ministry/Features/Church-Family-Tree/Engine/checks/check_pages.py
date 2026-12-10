@@ -8,7 +8,7 @@ LIMITS = {
     "README.md": 400,
     "Foundation.md": 600,
     "standard": 600,
-    "Focus.md": 600,
+    "Focus.md": 610,
     "Length.md": 600,
     "Bar.md": 1100,
     "steps": 400,
@@ -18,6 +18,9 @@ PAGE_LIMITS = {
     "standard/craft.md": 630,
     "steps/research.md": 420,
     "steps/card.md": 410,
+    "steps/plan.md": 410,
+    "kinds/person.md": 550,
+    "kinds/story.md": 550,
 }
 
 
