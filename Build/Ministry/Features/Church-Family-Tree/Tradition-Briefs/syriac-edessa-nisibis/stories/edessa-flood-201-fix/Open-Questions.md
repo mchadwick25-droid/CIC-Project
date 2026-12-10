@@ -23,3 +23,9 @@ The mend lightened the scribes paragraph by sending two pieces to the card (`Car
 ## What ran
 
 Plan (PASS, seeker and skeptic: story, match yes); the full check (MEND: five source findings, two claims findings); the mend; the recheck (PASS, 0 open); the listen (6 stumbles, applied); the AI-skeptic reading (1 flag, applied); the last check (no breaks). All six seats heard it as a story of the people, witness kept, no talking down. Research and the research check were not re-run: nothing new was added.
+
+## Mark's ruling applied (2026-12-10)
+
+Mark asked "Why the toll beforetge scene", and on the offer to name the stakes in paragraph 2 and hold the toll for the scene: "Yes". Paragraph 2 now has no number of the dead; "more than two thousand" is told in paragraph 6, credited to the scribes (`Mark-Change-Check.md`: both sentences held). One word in 2.2 changed after the listen ("beside" to "by", to stop an echo with the next sentence; `Last-Check-2.md`: no break).
+
+**For Mark, his call:** the source checker notes that 2.2's wording ("a flood would change the way the city lived by its river") is close to a sentence the AI-skeptic reading flagged under bar 17 as a signpost, which the listen round had removed. It is your wording and stands as it is unless you say otherwise.

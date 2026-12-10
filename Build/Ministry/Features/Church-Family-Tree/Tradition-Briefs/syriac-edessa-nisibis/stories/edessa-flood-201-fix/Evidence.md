@@ -8,7 +8,7 @@ One line for each sentence of the brief, in order.
 | 1 | 1 | 2 | It overflowed and ran out on every side | R2 | `chronicle-of-edessa_cowper.txt` 53; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 608-611 | Edessa, at the time (archive record, S1) | no |
 | 1 | 1 | 3 | When the king saw it, he went up | R3 | `chronicle-of-edessa_cowper.txt` 53; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 613-617 | Edessa, at the time (archive record, S1) | no |
 | 1 | 2 | 1 | It was November, about the year 201 | R1 | `chronicle-of-edessa_cowper.txt` 53; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 607-608 | Edessa, at the time (archive record, S1) | no |
-| 1 | 2 | 2 | Before that month was over, the river would kill | R1, R4, R7, R9, R17 | `chronicle-of-edessa_cowper.txt` 53, 255; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 607-608, 636-638, 1451-1465 | Edessa, at the time (archive record, S1); the month of the walls' breaking also in the Chronicle of Edessa, about 540 (S2) | no |
+| 1 | 2 | 2 | Before that month was over, a flood would change | R1, R10, R11, R12, R13, R17 | `chronicle-of-edessa_cowper.txt` 53-55, 255; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 607-608, 639-677, 1451-1465 | Edessa, at the time (archive record, S1); the month of the walls' breaking also in the Chronicle of Edessa, about 540 (S2) | no |
 | 1 | 2 | 3 | Afterwards Abgar son of Ma'nu gave orders for its banks | R1, R10, R11, R12 | `chronicle-of-edessa_cowper.txt` 53-55; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 607-608, 639-677 | Edessa, at the time (archive record, S1) | no |
 | 1 | 3 | 1 | The city's scribes, Mar Yahab bar Shemesh | R16 | `chronicle-of-edessa_cowper.txt` 59; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 687-690 | Edessa, at the time (archive record, S1) | yes: the whole brief rests on this one account, said once, early, in a sentence about its writers |
 | 1 | 3 | 2 | Theirs is the only account made in those days | R16, R3, R6, R10, R12, R15 | `chronicle-of-edessa_cowper.txt` 53-59; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 604-690; research, Their own weight (lopsided note) and The sweep | Edessa, at the time (archive record, S1) | yes: the lopsided record, said once |
@@ -24,7 +24,7 @@ One line for each sentence of the brief, in order.
 | 1 | 5 | 3 | In that same hour the water broke down | R7 | `chronicle-of-edessa_cowper.txt` 53; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 630-632 | Edessa, at the time (archive record, S1) | no |
 | 1 | 5 | 4 | It threw down the king's great and beautiful palace | R7 | `chronicle-of-edessa_cowper.txt` 53; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 632-635 | Edessa, at the time (archive record, S1) | no |
 | 1 | 6 | 1 | The waters also struck the church of the Christians | R8 | `chronicle-of-edessa_cowper.txt` 53; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 635-636 | Edessa, at the time (archive record, S1) | no |
-| 1 | 6 | 2 | Of those who died, the scribes say | R9 | `chronicle-of-edessa_cowper.txt` 53; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 636-638 | Edessa, at the time (archive record, S1) | yes: spoken credit for the quote (`standard/witness-aloud.md`) |
+| 1 | 6 | 2 | The scribes say that more than two thousand | R1, R9 | `chronicle-of-edessa_cowper.txt` 53; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 636-638 | Edessa, at the time (archive record, S1) | yes: spoken credit for the quote (`standard/witness-aloud.md`) |
 | 1 | 6 | 3 | The city "was filled with the sound | R9 | `chronicle-of-edessa_cowper.txt` 53; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 638-639 | Edessa, at the time (archive record, S1) | no: credit carried from the sentence before |
 | 1 | 7 | 1 | Seeing the ruin, Abgar ordered all the city's craftsmen | R10 | `chronicle-of-edessa_cowper.txt` 55; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 639-641 | Edessa, at the time (archive record, S1) | no |
 | 1 | 7 | 2 | On the advice of surveyors and other experts | R11 | `chronicle-of-edessa_cowper.txt` 55; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 641-645 | Edessa, at the time (archive record, S1) | no |
@@ -83,6 +83,25 @@ The listen's six fixes applied as given (`Listen.md`), rows unchanged, except wh
 | 1 | 3 | 4 | … copied it, as the first of four floods to break the city's walls since Christ ascended. | … copied it, and counted this flood the first of four to break the city's walls since Christ ascended. | Listen 4: the account heard as the flood | R17 |
 | 1 | 7 | 1 | … and forbade anyone to build a workshop near it again. | … and forbade anyone to build one near it again. | Listen 5: "workshop" repeated | R10 |
 | 1 | 9 | 2 | … for five years, Mar Yahab and Qayoma say, … | … for five years, the scribes Mar Yahab and Qayoma say, … | Listen 6: the credit lost its person. Evidence row now gives R16 as well, as the recheck noted | R15, R16 |
+
+## Changed in Mark's ruling
+
+Mark's own change (`steps/changes.md`). His words: "Why the toll beforetge scene"; on the offer "name the stakes in paragraph 2 and hold the death toll for the scene": "Yes".
+
+| Part | Paragraph | Sentence | Before | After | What it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 2 | 2 | Before that month was over, the river would kill more than two thousand of the people of Edessa. | Before that month was over, a flood would change the way the city lived beside its river. | Mark's ruling: the stakes named in paragraph 2, the toll held for the scene. The center stays in the first minute (bar 11): when, the flood, and what it changed. The toll is now spoken once, in the scene (bar 13) | R1, R10-R13, R17 |
+| 1 | 6 | 2 | Of those who died, the scribes say, "the water came suddenly on many of them as they slept in the night, and they drowned." | The scribes say that more than two thousand of the people of Edessa died: "the water came suddenly on many of them as they slept in the night, and they drowned." | Mark's ruling: the toll moved to where the water reaches the sleepers, credited aloud as the quote is | R1, R9 |
+
+## Changed in the listen (2)
+
+Applied as given (`Listen-2.md`), rows unchanged. Mark's wording otherwise stands; the source check's bar 17 finding on it goes to Mark as his call (`Mark-Change-Check.md`).
+
+| Part | Paragraph | Sentence | Before | After | What it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 2 | 2 | … a flood would change the way the city lived beside its river. | … a flood would change the way the city lived by its river. | Listen 2: "beside its river" then "worked beside it", a set echo | R1, R10, R11, R12, R13, R17 |
+
+Brought in line with Mark's ruling (`Mark-Change-Check.md`, note b): `Center.txt` and the center in `Plan.md` no longer carry the toll; `Plan.md`'s shortfall 1 and paragraph list now hold the toll for paragraph 6. `Short-Telling.txt` already tells the toll in the scene, after the palace falls, and is unchanged.
 
 ## Disputed
 

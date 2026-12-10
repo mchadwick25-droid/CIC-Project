@@ -17,7 +17,7 @@
   ],
   "outcome": "exception",
   "usage": {
-    "author": 200000,
+    "author": 221666,
     "seat-plan-seeker": 79413,
     "seat-plan-skeptic": 79433,
     "seat-brief-scholar": 82625,
@@ -32,10 +32,13 @@
     "listen": 95464,
     "ai-skeptic": 79553,
     "last-check": 49000,
-    "coordinator-none": 0
+    "coordinator-none": 0,
+    "mark-change-check": 140378,
+    "listen-2": 92772,
+    "last-check-2": 25000
   },
   "reported": {
-    "author": 200000,
+    "author": 221666,
     "seat-plan-seeker": 79413,
     "seat-plan-skeptic": 79433,
     "seat-brief-scholar": 82625,
@@ -50,6 +53,9 @@
     "listen": 95464,
     "ai-skeptic": 79553,
     "last-check": 49000,
-    "coordinator-none": 0
+    "coordinator-none": 0,
+    "mark-change-check": 140378,
+    "listen-2": 92772,
+    "last-check-2": 25000
   }
 }

@@ -8897,3 +8897,9 @@ An agent read six published pieces (National Geographic twice, Smithsonian twice
 **Checks.** Rulings 138/138, 124 locked files match, both standards replay as locked, 66 tests pass, no page over its limit.
 
 **Next.** The flood story is mended in the arc shape for the five shortfalls above, under `Engine/steps/changes.md`, and comes back to Mark as the first story model.
+
+## 2026-12-10 — The flood story's toll moves into the scene
+
+**Mark:** on why the death toll stands before the scene in paragraph 2 of the mended flood story ("Why the toll beforetge scene"), then on the offer to name the stakes in paragraph 2 and hold the toll for the scene, where the water reaches the sleepers: "Yes". The question and answer reached this thread through the parent coordinator.
+
+Paragraph 2 now names the happening and what it changed, with no number of the dead. "More than two thousand of the people of Edessa" is told once, in paragraph 6, credited to the scribes. Applied under `Engine/steps/changes.md` (Mark's own changes); a fresh source checker found both changed sentences held. It raised one point of its own: paragraph 2's wording, "a flood would change the way the city lived beside its river", sits near a phrase the AI-skeptic reading had flagged under bar 17 in another sentence. The wording is Mark's, so the point goes to him.

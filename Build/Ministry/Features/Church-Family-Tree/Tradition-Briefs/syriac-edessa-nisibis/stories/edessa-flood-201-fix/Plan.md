@@ -6,7 +6,7 @@ A fix to a live text (`steps/changes.md`), on Mark's ruling of 2026-12-10 and M3
 
 **The center** (one line, as they would say it):
 
-One November night, about the year 201, the river broke into Edessa and killed more than two thousand of its people, and King Abgar answered it: he moved the craftsmen's workshops back from the water, widened the river, set a watch on the wall every winter for ever, and lifted the city's taxes for five years while it filled again.
+One November night, about the year 201, the river broke into Edessa and changed the way the city lived by it: King Abgar moved the craftsmen's workshops back from the water, widened the river, set a watch on the wall every winter for ever, and lifted the city's taxes for five years while it filled again.
 
 **The shape, and why**
 
@@ -31,7 +31,7 @@ Lopsided, said once: one account, the king's; the Christians appear once; no Chr
 
 ## The five shortfalls: what changes, and where
 
-1. **Night told twice.** The center (paragraph 2) names the happening by its cost and its answer, as stakes, with no scene: no rain, river, wall or palace. "More than two thousand" is spoken there only; paragraph 6 tells how they died. The orders are named in a phrase, not listed.
+1. **Night told twice.** The center (paragraph 2) names the stakes, the flood and what it changed, with no scene: no rain, river, wall or palace. By Mark's ruling "more than two thousand" is held for paragraph 6, where the water reaches the sleepers. The orders are named in a phrase, not listed.
 2. **Heavy record paragraph.** Paragraph 3 goes from five sentences to three: the scribes wrote it down for the city's archive (R16); the lopsided line, kept; the chronicler and four floods (R17). The keepers Bar Din and Bulid, who neither act nor link, go to the card.
 3. **No marked return.** Paragraph 4 opens on a time clause picking up the risen water, from R4's own link ("while the wise men considered"), with no place added.
 4. **No spoken credit.** Each quoting paragraph credits the scribes aloud once, each credit worded differently: at R4, R9, and R15 before its last words. "Wrote" only in paragraph 3.
@@ -45,7 +45,7 @@ At Edessa one November, about the year 201, the spring under King Abgar's palace
 
 **Rows** (numbers only): R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R28, R13, R15, R16, R17
 
-Paragraphs: 1 opening (R2, R3) · 2 center (R1, R9 toll; R10-R15 named) · 3 whose record (R16, R17; R8 as reference) · 4 return: rain, river, floodgates (R4, R5) · 5 tower, gates, wall, palace (R6, R7) · 6 church, the drowned, mourning (R8, R9) · 7 workshops, river widened (R10, R11) · 8 winter rule, guards, alarm, for ever (R12, R28, R13) · 9 relief (R15).
+Paragraphs: 1 opening (R2, R3) · 2 center (R1; R10-R13 named) · 3 whose record (R16, R17; R8 as reference) · 4 return: rain, river, floodgates (R4, R5) · 5 tower, gates, wall, palace (R6, R7) · 6 church, the toll and the drowned, mourning (R8, R9) · 7 workshops, river widened (R10, R11) · 8 winter rule, guards, alarm, for ever (R12, R28, R13) · 9 relief (R15).
 ## Across the brief
 
 **Opening** (the moment in a line, with row numbers): the spring under the great palace rises as before and fills the courtyards, and Abgar goes up the hill above (R2, R3). When by the end of the center (R1).
