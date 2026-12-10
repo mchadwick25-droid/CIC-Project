@@ -1,0 +1,42 @@
+# Brief Videos — Decision Log
+
+## 2026-12-08: what the videos are (converged with Mark)
+
+- **Purpose:** a channel of its own, to make the briefs more accessible.
+- **Format:** a hybrid of slideshow and animated maps. Each episode is one brief, 7 to 15 minutes long, with the brief's parts as YouTube chapters.
+- **Pictures:** real objects only, each captioned with what it is and when it was made.
+  - Later art of people and events stays in, labeled "Later imagining".
+  - A text card stands in where no fitting picture exists.
+  - Every picture is credited, and free licences are preferred.
+  - The Didache gets a plain title card.
+  - Faces are used for Justin, Pothinus and Polycarp's death, each labeled.
+- **Pace:** two or three camera moves per picture.
+- **Production:** rendered by code from a reviewed picture script, using the newest chaptered briefs on the site, with the recorded narration.
+- **Pilot:** Scattered Households (`post-apostolic-house-church`).
+
+## 2026-12-09: the 90-second test
+
+- Some picture changes came slightly early. Every change is now aligned to a spoken word, using local word timings.
+- Mark asked for an emperor bust at the opening and a letter picture where letters are mentioned. Both were added, and Mark said "Works great, can we continue".
+
+## 2026-12-10: the six-seat review and Mark's rulings
+
+All six seats (scholar, pastor, teacher, reassessing, seeker, AI skeptic) were reviewing the full first cut, and all gave the same verdict: "helped: partly · would share: maybe". Reports: `Reviews/2026-12-10_six-seat/`.
+
+- **Captions, Mark chose A.** This is a change order on the earlier "very subtle" choice.
+  - The caption is a readable line on a soft dark band.
+  - Older art carries a separate "Later imagining" tag.
+- **Letters, Mark chose A.** Both Paul papyri are dropped.
+  - At 0:33, the First Clement page, captioned as a second-century church letter in a 5th-century copy.
+  - At 0:50, a map of the letters the episode names: Rome to Corinth, Smyrna to Philippi, Smyrna to Philomelium, and Lyon to Asia.
+- **The review's fixes were made inside the agreed plan:**
+  - The Polycarp mosaic is labeled a later imagining.
+  - The undated, late slave collar and the Bertrand painting are dropped. A card, "Justin's companions at his trial", leads into the names Euelpistus and Charito.
+  - The copying diagram is two separate strands. The second is "What the note at its end says", and Socrates is described only as "a copyist".
+  - The Alexamenos graffito comes in at "mocked the wool workers", with its contrast raised. A Celsus card comes before it, and the fuller's wall is dropped.
+  - The Priscilla meal scene is captioned "often called 'Breaking the bread'" and is used twice only. A Didache 14 card replaces the third use.
+  - Captions are corrected for Tavias, Pliny, Trajan, the catacomb copies and the Dionysiou fresco.
+  - Justin's portrait appears twice instead of five times. The Ignatius miniature and the reused slaves relief are replaced with cards.
+  - The night amphitheater is brightened.
+  - The description has hand-written credits, a content note on torture and execution, and the list of ancient sources.
+- **Approved to proceed (Mark, "1"):** version 2 of the pilot, its renderer and its description go into the repository.

@@ -1,0 +1,36 @@
+```
+seat: reassessing
+helped: partly
+would_share: maybe
+```
+
+1. **Retell it.** In the second century, Christians were small groups meeting in homes scattered across Roman cities, from Rome to Smyrna to Lyon. Their letters held them together. They met on Sundays for bread and a cup, shared money with widows, orphans and prisoners, and some of them died rather than curse Christ. Some did curse Christ, and some came back. The episode is about how ordinary, divided and fragile these groups were, and how their letters and stories got passed on. What stays with me: the Dura-Europos baptistery photo with its honest "some 80 years after Justin", the plain name cards (Euelpistus and Charito, Biblias), and the Alexamenos graffito, because it shows outsiders mocking the faith without the video mocking it too.
+
+2. **Did the pictures help or get in the way?** Mostly they helped. The maps work: the Rome-to-Corinth line and the Antioch-Smyrna-Rome route make "letters held them together" something I can see. The name cards slow things down for real people. The quote cards let me read words I would otherwise half-hear. Some pictures got in the way. A papyrus of Paul's letters is on screen while the narrator talks about the *second-century* churches' own letters (shot 6). Ignatius being mauled by lions fills the screen twice, while the narrator is reading his greetings and his warnings about teachers (35, 52). The narration never describes his death. A sentimental 19th-century painting of a young woman's body being lifted from a river covers the plain line about Justin's companions being beheaded (18). That is where I felt the pictures were turning up the drama that the words had kept quiet.
+
+3. **Claiming more than it can show.** The Polycarp mosaic (19, 53) was made about 400 years after he died, but it is captioned simply "Polycarp" with no "Later imagining", while the Justin fresco gets the label. The diagram of how the Polycarp account was passed on (55) turns "a note at its end says" into a clean chain of fact. It also adds a link the narration never makes, from "farther away" to Irenaeus. The slave collar (16) has no date at all. These collars are generally late Roman, not from Justin's time, so a viewer will take it as Euelpistus's world. The "Breaking the bread" and "Bread and fish" captions (7, 25, 26, 58) state one reading of the catacomb scenes, and they show up exactly as the narration describes the Eucharist. The 1903 copies (26, 32) never give the date of the original painting. Shots 45 and 54 are labelled "Later imagining", but the label is too faint to read on those busy images, so in practice the label isn't doing its job there.
+
+4. **Readability and pacing.** Captions disappear on pale or busy images (6, 10, 12, 15, 20, 37, 45, 54, 58, 62). Shots 12 and 62 each hold one manuscript page for about 30 seconds. The Justin fresco appears four times (2, 22, 30, 43), and the Priscilla meal fresco three times. The Alexamenos graffito is a white scratch on white, and nothing on screen tells you what it shows.
+
+5. **What would trouble me.** The episode doesn't sell anything. It keeps in those who denied Christ, a quarrel at Corinth, deacons who robbed widows, and Pliny's contempt, and I trusted it more for that. The places where it loses me are small but they add up. Scripture papyri get slipped in where the words are about other letters. A medieval portrait is passed off as a likeness. Gore and sentiment appear that the narration didn't ask for. A tidy diagram stands in for "a note says". Each one is the kind of polishing I'm watching for.
+
+6. **The description.** The summary and chapter list are clear and honest. The credit lines are not edited. They paste raw Wikimedia author fields ("Unbekannt, 4. Jahrhundert"; "File Upload Bot (Eloquence) derivative work: QuodvultDeus (talk)"; "[1] … (Online on Vatican site)"; "Gary Todd from Xinzheng, China"). They credit "Pliny the Younger" as author of a photo of a 15th-century manuscript, and they leave the glass cup with no author. Item 19 says the Good Shepherd is "circa 100-150 A.D." with no caution, which is earlier than that painting is usually dated. Items 29 (Dionysiou fresco) and 11 (slave collar) give no date. This part reads machine-assembled.
+
+| Shot | What is on screen | What you noticed | Blocks? |
+|---|---|---|---|
+| 6 | Letters of Paul papyrus, about 200 | Shown over "Their letters called each one God's church, living as a stranger in its city". That wording comes from 2nd-century letters (First Clement, Polycarp, Smyrna), not Paul. The picture implies Paul's letters are the source. | yes |
+| 8 | Paul to the Corinthians papyrus | Over "Letters and their elders held the churches together", just before First Clement to Corinth. Paul's letters could get blurred with Rome's letter. | no |
+| 16 | Roman slave collar, bronze | No date and no place, against the video's own rule. Collars like this are generally late Roman, so the picture implies Justin's companions' era. | yes |
+| 18 | Bertrand painting, bodies from the Tiber | The caption doesn't say what it shows. It adds a river and a romanticised dead young woman to a plain account of a beheading and a quiet burial. Viewers may take her for Charito. | no |
+| 19, 53 | Polycarp mosaic, Ravenna, 6th century | Made about 400 years after his death but not labelled "Later imagining", so it reads as a likeness. The Justin fresco is labelled. | yes |
+| 35, 52 | Menologion, Ignatius killed by lions | Graphic death shown twice over his greetings and his warnings. The narration never mentions his death. It feels like added intensity. | no |
+| 45, 54 | Blandina etching; Polycarp fresco | The "Later imagining" labels can't be read on these busy images. Shot 54's caption also has no date. | yes |
+| 7, 25, 58; 26 | "Breaking the bread" fresco; "Bread and fish" copy | The captions state one interpretation of the scenes and are timed to the Eucharist lines. Shot 26 gives only "copy, 1903", not the date of the original. | no |
+| 55 | Diagram of how the Polycarp account was passed on | The title states as fact what the narration calls "a note at its end says". It draws a link from "farther away" to Irenaeus that no source in the brief makes. | yes |
+| 37 | Slave relief from Smyrna, reused | Comes right after the Smyrna household names, under Aristides' line about masters. It could suggest these are Christian households' slaves at Smyrna. | no |
+| 2, 22, 30, 43 | Justin fresco | Used four times. The caption never names Justin. | no |
+| 12, 62 | First Clement page; Muratorian list | Each holds about 30 seconds on one page, with the caption unreadable against the parchment. | no |
+| 41 | Alexamenos graffito | Barely visible, and nothing says it mocks a Christian. This is a good choice that needs a word on screen. | no |
+| Description | Credit lines | Raw Wikimedia author fields pasted unedited. "Pliny the Younger" is credited for a manuscript photo. Glass cup has no author. Reads machine-made. | yes |
+| Description | Item 19, Good Shepherd | "circa 100-150 A.D." is stated flatly. That is earlier than this painting's usual dating and doesn't match the on-screen "copy, 1903". | yes |
+| 21 | Dura-Europos baptistery | "Some 80 years after Justin" is exactly the honesty I want. Keep it. | no |
