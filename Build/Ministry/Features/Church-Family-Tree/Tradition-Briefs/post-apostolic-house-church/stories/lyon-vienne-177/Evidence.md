@@ -6,12 +6,12 @@ One line for each sentence of the brief, in order. E is `npnf201_eusebius-church
 |---|---|---|---|---|---|---|---|
 | 1 | 1 | 1 | At Vienne and Lyon in Gaul, the Christians were barred | R3 | E 26886-26888 | S1: Gaul, the survivors' letter, soon after | No. The letter's doer is the adversary, so the sentence stays passive |
 | 1 | 1 | 2 | Crowds shouted at them, beat them, dragged them | R5 | E 26899-26908 | S1 | No. The letter's six acts, all given |
-| 1 | 1 | 3 | Then Lyon's military commander and officials brought | R6 | E 26910-26915 | S1 | No |
+| 1 | 1 | 3 | Then the military commander and the city's officials brought | R6 | E 26910-26915; G 1748-1752 | S1 | No. The letter names no city here |
 | 1 | 1 | 4 | They were jailed until the Roman governor came | R6 | E 26910-26915 | S1 | No |
 | 1 | 2 | 1 | The year was about 177, and the survivors | R47, R1, R50 | E 26677-26738, 26870-26873, 26803-26813 | S3: Caesarea, early fourth century, for the year; S1 for the letter | The survivors, as the letter's writers, once |
-| 1 | 2 | 2 | God's grace, the survivors say, made even the weak | R4, R69 | E 26890-26897 | S1 | Yes: the letter's reading and its reason for enduring |
-| 1 | 2 | 3 | Through those who held, most of those who had denied | R32, R34 | E 27328-27342, 27361-27372 | S1 | Carried by the credit before: the center in the letter's words |
-| 1 | 2 | 4 | Eusebius of Caesarea kept parts of the letter | R49, R51 | E 26739-26766, 27741-27753 | S3: Caesarea, early fourth century | Yes: the one witness the brief rests on, said once, with his time |
+| 1 | 2 | 2 | God's grace, they write, made even the weak | R4, R69 | E 26890-26897 | S1 | Yes: the letter's reading and its reason for enduring |
+| 1 | 2 | 3 | Through those who held, most of those who had denied | R32, R34 | E 27328-27342, 27361-27372 | S1 | Carried by the credit before: the center. The mother image is kept for its place (13.2) |
+| 1 | 2 | 4 | Eusebius of Caesarea kept parts of the letter | R49, R51 | E 26739-26766, 27741-27753 | S3: Caesarea, early fourth century | Yes: the one witness the brief rests on, said once, with his time. "Almost all of them about the suffering" is the lopsided record, said once (Research, Their own weight) |
 | 1 | 3 | 1 | When the governor treated the prisoners cruelly | R7 | E 26917-26959 | S1 | No |
 | 1 | 3 | 2 | Asked only whether he too was a Christian | R8 | E 26961-26982 | S1 | Yes: "the letter's word", for the gloss |
 | 1 | 4 | 1 | About ten of the prisoners denied Christ | R9 | E 26984-26986 | S1 | No |
@@ -24,7 +24,7 @@ One line for each sentence of the brief, in order. E is `npnf201_eusebius-church
 | 1 | 5 | 4 | Their letter blames Satan, who now wanted | R70 | E 27041-27043 | S1 | Yes: the letter's reading of why they were tortured |
 | 1 | 6 | 1 | The worst fell on Sanctus, the deacon, or church helper | R14 | E 27054-27073 | S1 | No. The letter's praise of Maturus and Attalus is left out |
 | 1 | 6 | 2 | Blandina's mistress, herself one of the witnesses | R15 | E 27075-27078 | S1 | No |
-| 1 | 6 | 3 | But Blandina was filled with such power, they say | R15 | E 27078-27084 | S1 | Yes: the letter's reading of why she outlasted them |
+| 1 | 6 | 3 | But she was filled with such power, they say | R15 | E 27078-27084 | S1 | Yes: the letter's reading of why she outlasted them |
 | 1 | 6 | 4 | Her relief from the pain was to cry out | R16 | E 27086-27090; G 1870-1871 | S1 | Blandina, speaking |
 | 1 | 7 | 1 | Sanctus would not give his name, his people | R17 | E 27092-27103 | S1 | No |
 | 1 | 7 | 2 | To every question he answered in Latin | R17 | E 27092-27103; G 1879-1880 | S1 | Sanctus, speaking |
@@ -43,17 +43,17 @@ One line for each sentence of the brief, in order. E is `npnf201_eusebius-church
 | 1 | 11 | 3 | Blandina was hung on a stake for the beasts | R29 | E 27289-27292 | S1 | No |
 | 1 | 11 | 4 | She seemed to hang on a cross, and her prayer | R29 | E 27292-27301 | S1 | Yes: what they saw, in the letter's voice |
 | 1 | 11 | 5 | No beast touched her that day, and she | R30 | E 27303-27312 | S1 | No |
-| 1 | 12 | 1 | The crowd called loudly for Attalus, who was well known | R31 | E 27314-27326 | S1 | No |
+| 1 | 12 | 1 | The crowd called loudly for Attalus, who was well known | R31 | E 27314-27326, 27323-27326 | S1 | No |
 | 1 | 13 | 1 | In that time of waiting, the prisoners who held | R32 | E 27328-27342 | S1 | No |
 | 1 | 13 | 2 | The letter calls it the dead brought back to life | R32 | E 27328-27342 | S1 | Yes: the letter's figure and its name for the church |
 | 1 | 14 | 1 | Though they came back from the beasts covered | R42 | E 27525-27544 | S1 | No |
 | 1 | 14 | 2 | They left that name to Christ and to those | R42 | E 27536-27547; Ro 18738-18745 | S1 | The prisoners, speaking |
 | 1 | 14 | 3 | In the letter's words, "They spoke up for everyone | R43 | E 27563-27580; G 2336-2337 | S1 | Yes: the letter's words of the prisoners, never an office |
 | 1 | 14 | 4 | They set everyone free and bound no one | R43 | E 27563-27580; G 2336-2337 | S1 | The second half of the letter's words |
-| 1 | 14 | 5 | They prayed for those who tortured them, as Stephen | R43 | E 27585-27588; G 2337-2339 | S1 | Carried by the credit before |
+| 1 | 14 | 5 | They prayed for those who tortured them, as Stephen | R43 | E 27585-27588; G 2337-2339 | S1 | Carried by the credit two sentences before; "the perfect witness" is the letter's own word for Stephen |
 | 1 | 14 | 6 | Out of real love they did not boast over | R44 | E 27593-27599 | S1 | Carried by the credit before. "A mother's tenderness" is left out |
 | 1 | 15 | 1 | The emperor ruled that those who held should die | R33 | E 27344-27346 | S1 | No |
-| 1 | 15 | 2 | At the start of a public festival, the governor brought | R33 | E 27346-27359 | S1 | No. No month or season |
+| 1 | 15 | 2 | At the start of a public festival, the governor brought | R33 | E 27346-27359, 27356-27357 | S1 | No. No month or season |
 | 1 | 15 | 3 | He beheaded those who seemed to be Roman citizens | R33 | E 27357-27359 | S1 | No |
 | 1 | 15 | 4 | Those who had denied were questioned apart | R34 | E 27361-27368 | S1 | No. "Most", by the letter's next line |
 | 1 | 15 | 5 | The rest stayed outside the church | R34 | E 27368-27372 | S1 | Yes: the letter's judgment of them |
@@ -61,7 +61,8 @@ One line for each sentence of the brief, in order. E is `npnf201_eusebius-church
 | 1 | 15 | 7 | He said he was a Christian, and went to the beasts | R35, R36 | E 27383-27390 | S1 | No |
 | 1 | 16 | 1 | On the last day Blandina was brought in again | R37 | E 27401-27414 | S1 | No. "Sister" and "brother" are left out |
 | 1 | 16 | 2 | Then she went through the whips, the beasts | R38 | E 27416-27431 | S1 | No |
-| 1 | 16 | 3 | Through her hope and her closeness to Christ, their letter says | R38 | E 27416-27431 | S1 | Yes: the letter's reading, and what it reports the pagans said |
+| 1 | 16 | 3 | As it tossed her, their letter says, she felt nothing | R38 | E 27420-27428 | S1 | Yes: the letter's reading, in its order: tossed, feeling nothing, then killed |
+| 1 | 16 | 4 | Even those who worshipped the old gods admitted | R38 | E 27429-27431 | S1 | Carried by the credit before: what the letter reports the pagans said |
 | 1 | 17 | 1 | The dead were kept from burial | R39 | E 27455-27477 | S1 | No |
 | 1 | 17 | 2 | Those who had choked in prison were thrown | R39, R41 | E 27455-27461, 27482-27485 | S1 | No |
 | 1 | 17 | 3 | Then they were burned to ashes and swept | R41 | E 27482-27485 | S1 | No |
@@ -123,6 +124,25 @@ Paragraph and sentence numbers are those of the mended brief.
 | 1 | 16 | 2 | … and was thrown in a net to a bull. | … and was thrown in a net to a bull and killed. | Tightening: the death moved up from the sentence after | R38 |
 | 1 | 16 | 3 | Through her hope and her closeness to Christ, the letter says, she no longer felt what was done to her, and then she too was killed. The pagans said no woman among them had ever suffered so much. | Through her hope and her closeness to Christ, their letter says, she no longer felt what was done to her, and even those who worshipped the old gods admitted that no woman among them had ever suffered so much. | Claims 2, bar 6: the pagans' words credited to the letter; claims 3, bar 17; seat notes on "pagan" | R38 |
 
+## Changed in the outside mend and the listen
+
+| Part | Paragraph | Sentence | Before | After | Finding it answers, with its bar number | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 1 | 3 | Then Lyon's military commander and officials brought … | Then the military commander and the city's officials brought … | Recheck 1.3, bar 1: the letter names no city (E 26910-26915) | R6 |
+| 1 | 2 | 2 | God's grace, the survivors say, made … | God's grace, they write, made … | Listen 1: "the survivors" twice in two sentences | R4, R69 |
+| 1 | 2 | 3 | Through those who held, most of those who had denied Christ came back, and the church, their mother, received alive the children she had borne as dead. | Through those who held, most of those who had denied Christ came back to confess. | AI-skeptic 1.2, bar 17: the image told ahead of its place; the center stays in the first minute (bar 11) | R32, R34 |
+| 1 | 2 | 4 | … more than a century later, without its list of names, and what survives tells mostly of suffering. | … more than a century later, almost all of them about the suffering, without its list of names. | AI-skeptic 1.2, bar 17: ends on the fact, not a summing-up | R49, R51 |
+| 1 | 6 | 2 | … feared she was too weak in body to confess. | … feared Blandina was too weak in body to confess. | Listen 2 | R15 |
+| 1 | 6 | 3 | But Blandina was filled with such power … | But she was filled with such power … | Listen 2 | R15 |
+| 1 | 8 | 1 | … and she declared herself a Christian. | … but she declared herself a Christian. | Listen 3 | R21 |
+| 1 | 12 | 1 | … and the governor sent him back to prison to wait for the emperor's answer. | … and the governor, who had written to the emperor about the prisoners, sent him back to prison to wait for the answer. | Listen 4 (E 27323-27326) | R31 |
+| 1 | 14 | 5 | They prayed for those who tortured them, as Stephen did. | They prayed for those who tortured them, as Stephen, the perfect witness, prayed for those who stoned him. | Recheck 14.5, bar 15, and listen 5, settled by one fix (E 27585-27588) | R43 |
+| 1 | 15 | 2 | … brought the prisoners before him again … | … brought the prisoners to his judgment seat again … | Listen 6 (E 27356-27357) | R33 |
+| 1 | 15 | 7 | … whom the governor sent back to the beasts to please the crowd. | … whom the governor handed over again to please the people. | Listen 7 (E 27383-27390) | R35, R36 |
+| 1 | 16 | 2 | … and was thrown in a net to a bull and killed. | … and was thrown in a net to a bull. | Recheck 16.2-16.3, bar 13: the letter's order | R38 |
+| 1 | 16 | 3 | Through her hope and her closeness to Christ, their letter says, she no longer felt what was done to her, and even those who worshipped the old gods admitted that no woman among them had ever suffered so much. | As it tossed her, their letter says, she felt nothing of what was done to her, through her hope and her closeness to Christ, and then she too was killed. | Recheck 16.2-16.3, bar 13: tossed, feeling nothing, then killed; the 39-word sentence split; listen 8 settled by the same fix | R38 |
+| 1 | 16 | 4 | (part of the sentence before) | Even those who worshipped the old gods admitted that no woman among them had ever suffered so much. | As above | R38 |
+
 ## Disputed
 
 | Finding, with its bar number | Why you think it wrong |
@@ -134,3 +154,9 @@ Each point of the review, and each finding the recheck left open.
 
 | Point, with the bar number it breaks, or "no bar" | Changed or disputed | Before | After, or why it is not a finding | Rows |
 |---|---|---|---|---|
+| Recheck 1.3: "Lyon's" names a city the letter does not give (bar 1) | Changed | Then Lyon's military commander and officials brought … | Then the military commander and the city's officials brought … | R6 |
+| Recheck 14.5: Stephen with no plain word (bar 15) | Changed | … as Stephen did. | … as Stephen, the perfect witness, prayed for those who stoned him. | R43 |
+| Recheck 16.2-16.3: death told before what she felt; 39-word sentence (bar 13) | Changed | … to a bull and killed. Through her hope … she no longer felt …, and even those who worshipped the old gods admitted … | … to a bull. As it tossed her, their letter says, she felt nothing …, and then she too was killed. Even those who worshipped the old gods admitted … | R38 |
+| Listen 1-8 (no bar; stumbles) | Changed | As listed in Listen.md | As worded in Listen.md, merged with the recheck where they overlap (5 with 14.5, 8 with 16.2-16.3) | R4, R69, R15, R21, R31, R43, R33, R35, R36, R38 |
+| AI-skeptic 1.2: summing-up told ahead of its event (bar 17) | Changed | … came back, and the church, their mother, received alive the children she had borne as dead. | … came back to confess. | R32, R34 |
+| AI-skeptic 1.2: how-we-know sentence ending on a summing-up (bar 17) | Changed | … without its list of names, and what survives tells mostly of suffering. | … almost all of them about the suffering, without its list of names. | R49, R51 |
