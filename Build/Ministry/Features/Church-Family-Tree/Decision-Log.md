@@ -8897,3 +8897,11 @@ An agent read six published pieces (National Geographic twice, Smithsonian twice
 **Checks.** Rulings 138/138, 124 locked files match, both standards replay as locked, 66 tests pass, no page over its limit.
 
 **Next.** The flood story is mended in the arc shape for the five shortfalls above, under `Engine/steps/changes.md`, and comes back to Mark as the first story model.
+
+## 2026-12-10 — The Edessa flood is a card line; brief engine change order M31: a story is about Christians
+
+**Mark's words.** On the mended flood story's paragraph 2: "You can't say the prince gave orders and not say what they are" (offered: cut the line, recommended, or name the orders there): "1". Then: "how is this a Christian story if the heart is he moved the workshops". Offered: keep it as a card line, not a story (recommended); retell it around the church; keep it as it is: "1". Then: "It must be about Christians in it, not just a mention, yes" and "Lyon is now the story to work on".
+
+**What follows.** The flood is no longer a story brief and is not a story model; it stays a line on the Syriac card's timeline, and the story coordinator (claude/story-batch-1) takes the brief off the tree at its next pull request. The cut to paragraph 2 is not applied, since the brief is withdrawn. The first story model is the witnesses of Lyon and Vienne, about 177.
+
+**Change order M31.** `Engine/kinds/home.md` gains: "A story is about the Christians in it: they act, speak or suffer at its center. A happening that only mentions them is not a story; it may be a line on a card." Rulings 139/139, 124 locked files match, both standards replay as locked, 66 tests pass.
