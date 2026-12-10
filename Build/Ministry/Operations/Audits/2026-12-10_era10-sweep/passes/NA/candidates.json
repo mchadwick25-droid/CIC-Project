@@ -1,0 +1,853 @@
+{
+ "pass_code": "NA",
+ "pass_type": "full",
+ "region": "North America (United States, Canada, Greenland, Alaska)",
+ "era": 10,
+ "date": "2026-12-10",
+ "limit": "archive.org was refused by the session network proxy; no online primary was opened; every V is a file in cic/texts",
+ "candidates": [
+  {
+   "id": "NA-01",
+   "title": "The Catholic Church in the United States, 1906 to c. 2010",
+   "kind": "Tradition",
+   "span": "1906-c. 2010",
+   "region": "North America",
+   "countries": [
+    "United States"
+   ],
+   "river": "Latin West & Catholicism",
+   "rows_overlapping": [
+    "catholic-lay-renewal-worlds-catholic-worker-foco",
+    "the-liturgical-movement",
+    "the-post-vatican-ii-parish-world",
+    "the-catholic-church-pius-x-to-the-council"
+   ],
+   "evidence": [
+    {
+     "item": "Pius XI, letter to Cardinal Bonzano, legate to the Chicago Eucharistic Congress, May 1926; cic/texts/acta-apostolicae-sedis_v18-lat_1926.txt lines 15488-15605",
+     "state": "V"
+    },
+    {
+     "item": "The Catholic Worker, June 1969; cic/texts/catholic-worker_v37-no2-june-1969.txt",
+     "state": "V"
+    },
+    {
+     "item": "Orate Fratres vols. 1-4 (1926-1930); cic/texts",
+     "state": "V (by header and one footnote)"
+    },
+    {
+     "item": "Maurin, Catholic Radicalism (1949); cic/texts",
+     "state": "V (by header)"
+    },
+    {
+     "item": "Guilday (ed.), The National Pastorals of the American Hierarchy, 1792-1919 (1923)",
+     "state": "[S]"
+    },
+    {
+     "item": "Bishops' Program of Social Reconstruction (1919); Ryan, A Living Wage (1906); Sapienti consilio (1908)",
+     "state": "[S]"
+    },
+    {
+     "item": "Dolan, The American Catholic Experience (Doubleday, 1985); Hennesey, American Catholics (OUP, 1981)",
+     "state": "[S]"
+    }
+   ],
+   "library_holds": "The 1926 papal letter; one Catholic Worker issue (1969); Orate Fratres 1926-1930; Maurin 1949; Shea and Guilday (to 1866); the Baltimore councils (to 1884)",
+   "library_lacks": "Any statement of the American bishops after 1884; the 1919 pastoral and program; a parish, school or sister's voice; everything from the Council on",
+   "reach": "In reach to 1930 (Guilday 1923, the 1919 texts); R7 book by book for 1931-1963; cite-and-link from the Council on",
+   "earlier_ruling": "None for the United States in era 10. LA-1 (G-LA1) ruled the same gap in for Latin America. S-11 (a), 2026-12-04, ruled the era 9 row in (to 1906).",
+   "recommendation": "Enter as a Tier 1 tradition row after a source pass; name it until then.",
+   "question": {
+    "text": "How should the American Catholic church of 1906 to 2010 enter?",
+    "options": [
+     "(a) One row, 1906-c. 2010",
+     "(b) Two rows split at the Council",
+     "(c) No row: American lines in the two Rome rows"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "NA-02",
+   "title": "The new evangelicals: the NAE, Billy Graham, Fuller Seminary and Christianity Today, 1942 to 1974",
+   "kind": "Tradition (cross-church movement)",
+   "span": "1942-1974",
+   "region": "North America",
+   "countries": [
+    "United States",
+    "Canada"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "fundamentalism-1910-1970s",
+    "lausanne-era-global-evangelicalism",
+    "the-megachurch-and-seeker-movement",
+    "the-christian-right"
+   ],
+   "evidence": [
+    {
+     "item": "NAE, Evangelical Action! (1942)",
+     "state": "[S]"
+    },
+    {
+     "item": "Henry, The Uneasy Conscience of Modern Fundamentalism (Eerdmans, 1947)",
+     "state": "[S]"
+    },
+    {
+     "item": "Christianity Today vol. 1 no. 1 (1956)",
+     "state": "[S]"
+    },
+    {
+     "item": "BGEA timeline: Los Angeles 1949, incorporation September 1950 (verified in CiC_Step0_Era10_Movements_V1_0.md, M4)",
+     "state": "verified in an earlier repo record; not reopened"
+    },
+    {
+     "item": "Marsden, Reforming Fundamentalism (Eerdmans, 1987); Carpenter, Revive Us Again (OUP, 1997)",
+     "state": "[S]"
+    }
+   ],
+   "library_holds": "Nothing of the movement; the fundamentalist texts it answered (The Fundamentals, Machen 1923, Riley 1924, the Scopes transcript)",
+   "library_lacks": "Every founding text",
+   "reach": "R7 question for the 1942 report and Henry 1947; otherwise cite-and-link",
+   "earlier_ruling": "G-34: mass evangelism folded as named lines. G-62: student movement held. G-66: L'Abri left out. The new evangelicalism itself was never tested.",
+   "recommendation": "Enter as a cross-church movement row once one founding text and one study are opened.",
+   "question": {
+    "text": "Is this a movement of its own or part of one the tree already carries?",
+    "options": [
+     "(a) Its own row, 1942-1974",
+     "(b) Widen the Lausanne row back to 1942",
+     "(c) Named lines only"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "NA-03",
+   "title": "The Pentecostal churches of North America after Azusa, c. 1907 to c. 2010",
+   "kind": "Tradition",
+   "span": "c. 1907-c. 2010",
+   "region": "North America",
+   "countries": [
+    "United States",
+    "Canada"
+   ],
+   "river": "Global Revival & Pentecostal",
+   "rows_overlapping": [
+    "azusa-street-and-early-pentecostalism",
+    "oneness-pentecostalism",
+    "the-black-church-in-the-twentieth-century",
+    "charismatic-renewal-and-the-jesus-movement",
+    "global-south-pentecostal-christianity"
+   ],
+   "evidence": [
+    {
+     "item": "Census rows oneness-pentecostalism (the 1916 Statement) and the-black-church-in-the-twentieth-century (COGIC 1907)",
+     "state": "row text"
+    },
+    {
+     "item": "Assemblies of God, Statement of Fundamental Truths (1916); McPherson, This Is That (1919; 1923); Hot Springs minutes (1914)",
+     "state": "[S]"
+    },
+    {
+     "item": "Blumhofer, Restoring the Faith (Illinois, 1993); Wacker, Heaven Below (Harvard, 2001); Butler, Women in the Church of God in Christ (UNC, 2007)",
+     "state": "[S]"
+    }
+   ],
+   "library_holds": "Barratt 1909 (Norway); one mention in the Montevideo 1925 report; nothing American",
+   "library_lacks": "Every American Pentecostal church text",
+   "reach": "In reach for 1914-1930; R7 then cite-and-link",
+   "earlier_ruling": "G-71 (d) and G-72 (c): healing revival held. G-75 (a): Word of Faith as named lines. G-132 (b) narrowed the Global South row.",
+   "recommendation": "Enter one family row once the 1916 Statement or one church's early minutes are held.",
+   "question": {
+    "text": "One row or several?",
+    "options": [
+     "(a) One family row",
+     "(b) Rows for the Assemblies of God and the Church of God in Christ, lines for the rest",
+     "(c) Extend the Azusa row to c. 2010"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "NA-04",
+   "title": "The United Church of Canada, 1925 to c. 2010",
+   "kind": "Tradition",
+   "span": "1925-c. 2010",
+   "region": "North America",
+   "countries": [
+    "Canada"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "the-ecumenical-movement-and-the-wcc"
+   ],
+   "evidence": [
+    {
+     "item": "Basis of Union (approved January 1924), in Bell, Documents on Christian Unity 1920-24; cic/texts/bell_documents-on-christian-unity-1920-24_1924.txt lines 12000-12062",
+     "state": "V"
+    },
+    {
+     "item": "T. Albert Moore at Lausanne 1927; cic/texts/faith-and-order_lausanne-1927-proceedings_bate1927.txt lines 25648-25665",
+     "state": "V"
+    },
+    {
+     "item": "Inauguration 10 June 1925; apology of 1986; decision of 1988",
+     "state": "[S]"
+    },
+    {
+     "item": "Grant, The Church in the Canadian Era (1972); Airhart, A Church with the Soul of a Nation (McGill-Queen's, 2014)",
+     "state": "[S]"
+    }
+   ],
+   "library_holds": "The Basis of Union; Moore 1927; mentions in IRM 1925-1930; Gregg 1885 and Playter 1862 for the uniting churches",
+   "library_lacks": "The first General Council's record (1925); the continuing Presbyterians; anything after 1930",
+   "reach": "In reach to 1930; later cite-and-link",
+   "earlier_ruling": "S-97 (a), 2026-12-04: the era 9 regional row of British North America is held.",
+   "recommendation": "Enter as a Tier 2 row on the held Basis of Union.",
+   "question": {
+    "text": "A row for this one church, or one for Canadian Protestants as a whole?",
+    "options": [
+     "(a) The United Church, 1925-c. 2010",
+     "(b) Protestant Churches of Canada in the Twentieth Century",
+     "(c) A gap story of the 1925 union only"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "NA-05",
+   "title": "The Catholic Church in Quebec and Canada, 1906 to c. 2010",
+   "kind": "Tradition",
+   "span": "1906-c. 2010",
+   "region": "North America",
+   "countries": [
+    "Canada"
+   ],
+   "river": "Latin West & Catholicism",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "Pius X, letter of 1910 on the Catholic Church Extension Society in Canada; cic/texts/acta-apostolicae-sedis_v2-lat_1910.txt lines 28548-28592",
+     "state": "V"
+    },
+    {
+     "item": "The Quiet Revolution of the 1960s",
+     "state": "[S]"
+    },
+    {
+     "item": "Gauvreau, The Catholic Origins of Quebec's Quiet Revolution (McGill-Queen's, 2005); Fay, A History of Canadian Catholics (McGill-Queen's, 2002)",
+     "state": "[S]"
+    }
+   ],
+   "library_holds": "The 1910 letter; earlier centuries only otherwise (Quebec Mandements, Ursulines, Marie de l'Incarnation)",
+   "library_lacks": "Every Canadian Catholic text of the era",
+   "reach": "In reach to 1930 (French originals count); the 1960s are cite-and-link",
+   "earlier_ruling": "S-13 (a), 2026-12-04: the Catholic Church in Canada after 1650, to 1906.",
+   "recommendation": "Name it now; enter behind S-13 once one Quebec text of the era is held.",
+   "question": {
+    "text": "How should it enter?",
+    "options": [
+     "(a) Its own era 10 row",
+     "(b) Carry the S-13 row past 1906",
+     "(c) A line in NA-01"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "NA-06",
+   "title": "Native American and First Nations Christians and the church-run schools",
+   "kind": "Named, no source held yet (would be a tradition row and a gap story)",
+   "span": "1906-c. 2010",
+   "region": "North America",
+   "countries": [
+    "United States",
+    "Canada"
+   ],
+   "river": "Independent, indigenous; cross-church",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "Bryce, The Story of a National Crime (1922); Meriam Report (1928)",
+     "state": "[S]"
+    },
+    {
+     "item": "United Church apology (1986); TRC final report (2015, a later inquiry)",
+     "state": "[S]"
+    },
+    {
+     "item": "Miller, Shingwauk's Vision (Toronto, 1996); Milloy, A National Crime (Manitoba, 1999); Treat (ed.), Native and Christian (Routledge, 1996)",
+     "state": "[S]"
+    }
+   ],
+   "library_holds": "Nothing after 1836 on Native Christians",
+   "library_lacks": "Everything for era 10",
+   "reach": "Bryce 1922 and the Meriam Report are in reach; the rest cite-and-link",
+   "earlier_ruling": "S-23 (a), 2026-12-04: one regional row to c. 1830.",
+   "recommendation": "Name it; source Bryce and the Meriam Report first.",
+   "question": {
+    "text": "Once sourced, what shape?",
+    "options": [
+     "(a) A gap story of the schools first, a tradition row later",
+     "(b) One regional row carrying the schools",
+     "(c) Lines in NA-04 and NA-05"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "NA-07",
+   "title": "Montgomery, 1955 to 1956",
+   "kind": "Story inside a tradition",
+   "span": "December 1955-December 1956",
+   "region": "North America",
+   "countries": [
+    "United States"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "the-black-church-in-the-twentieth-century"
+   ],
+   "evidence": [
+    {
+     "item": "Holt Street Baptist Church mass meeting, 5 December 1955; King, Stride Toward Freedom (1958)",
+     "state": "[S]"
+    },
+    {
+     "item": "Branch, Parting the Waters (1988)",
+     "state": "[S]"
+    },
+    {
+     "item": "John Hope, 'The Negro in the United States of America', Jerusalem 1928 vol. 4, lines 1850-1866 (background, 1928)",
+     "state": "V"
+    }
+   ],
+   "library_holds": "Hope 1928; Wright's AME encyclopaedia (1916)",
+   "library_lacks": "Every text of the movement",
+   "reach": "Cite-and-link (ruling R10 on King's works)",
+   "earlier_ruling": "None.",
+   "recommendation": "Add as a third story once a source is opened; add the search names now.",
+   "question": {
+    "text": "Wait, or add names now?",
+    "options": [
+     "(a) Wait for an opened source",
+     "(b) Add 'Montgomery', 'Selma' and 'bus boycott' as search names now, the story later"
+    ],
+    "recommended": "(b)"
+   }
+  },
+  {
+   "id": "NA-08",
+   "title": "Greek Catholics in North America (Ruthenians and Ukrainians), 1884 to c. 2010",
+   "kind": "Tradition",
+   "span": "1884-c. 2010",
+   "region": "North America",
+   "countries": [
+    "United States",
+    "Canada"
+   ],
+   "river": "Greek East / Latin West bridge",
+   "rows_overlapping": [
+    "the-ukrainian-greek-catholic-underground",
+    "american-orthodoxy-autocephaly-and-the-convert-wave",
+    "ruthenian-greek-catholic-polotsk-to-galicia"
+   ],
+   "evidence": [
+    {
+     "item": "Orate Fratres vol. 4, footnote; cic/texts/orate-fratres_v4-1929-1930.txt lines 22696-22702",
+     "state": "V"
+    },
+    {
+     "item": "Acta Sanctae Sedis vol. 40 (1907), line 11971: Ortynsky named titular bishop of Daulia",
+     "state": "V (the American posting is [S])"
+    },
+    {
+     "item": "Pius X 1910, Ruthenians of the North-West; acta-apostolicae-sedis_v2-lat_1910.txt",
+     "state": "V"
+    },
+    {
+     "item": "Sheptytsky, Kanadiiskym Rusynam (1911); cic/texts",
+     "state": "V (title page and first line only)"
+    },
+    {
+     "item": "Ea semper (1907); Cum data fuerit (1929); exarchates of 1924; diocese of 1938; Toth 1891",
+     "state": "[S]"
+    },
+    {
+     "item": "Magocsi, Our People (1984)",
+     "state": "[S]"
+    }
+   ],
+   "library_holds": "Four items above",
+   "library_lacks": "Ea semper and Cum data fuerit; any American parish or priest's voice",
+   "reach": "In reach (the Acts of 1908 and 1929)",
+   "earlier_ruling": "S-93 (a), 2026-12-04: Eastern Christians in North America before 1906, hold.",
+   "recommendation": "Enter as one bridge row once Ea semper is held.",
+   "question": {
+    "text": "Its own story, or the homeland church abroad?",
+    "options": [
+     "(a) Its own row",
+     "(b) Lines in the Ukrainian row and in American Orthodoxy",
+     "(c) One row for all Eastern Christians of the immigration to 1970"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "NA-09",
+   "title": "American Orthodoxy before 1970",
+   "kind": "Label or search name (row-span question)",
+   "span": "1906-1970",
+   "region": "North America",
+   "countries": [
+    "United States",
+    "Canada"
+   ],
+   "river": "Greek East & Orthodoxy",
+   "rows_overlapping": [
+    "american-orthodoxy-autocephaly-and-the-convert-wave",
+    "alaskan-mission-herman-veniaminov",
+    "the-russian-new-martyrs-and-the-catacomb-church",
+    "the-greek-church-and-the-ecumenical-patriarchate"
+   ],
+   "evidence": [
+    {
+     "item": "Emhardt, Religion in Soviet Russia (1929), Part VI 'Interference in America'; cic/texts lines 338-348, 740-790, 6244-6247",
+     "state": "V (contents, chronology and one statement)"
+    },
+    {
+     "item": "The Christian East 1926-1929 on Metropolitan Platon",
+     "state": "V (by line)"
+    },
+    {
+     "item": "Tikhon in America, the 1907 council, Raphael of Brooklyn, the Greek Archdiocese",
+     "state": "[S]"
+    },
+    {
+     "item": "Erickson, Orthodox Christians in America (OUP, 1999)",
+     "state": "[S]"
+    }
+   ],
+   "library_holds": "Emhardt 1929; The Christian East; one line on Raphael Hawaweeny",
+   "library_lacks": "Any American Orthodox paper, council record or parish history; Hapgood's Service Book (1906)",
+   "reach": "In reach to 1930",
+   "earlier_ruling": "None on the span.",
+   "recommendation": "Move the row's start to 1906, or add two dated lines.",
+   "question": {
+    "text": "How should 1906-1970 be carried?",
+    "options": [
+     "(a) Move the start to 1906 and rename the row 'American Orthodoxy'",
+     "(b) Keep 1970 and add a reach-back paragraph",
+     "(c) A second row, 1906-1970"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "NA-10",
+   "title": "The Protestant church families after 1906 (Baptists, Methodists, Lutherans, Holiness churches, Presbyterians and Episcopalians)",
+   "kind": "Named, no source held yet (five traditions)",
+   "span": "1906-c. 2010",
+   "region": "North America",
+   "countries": [
+    "United States",
+    "Canada"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "the-mainline-century-liberal-and-neo-orthodox",
+    "fundamentalism-1910-1970s",
+    "the-anglican-communion-twentieth-century",
+    "nineteenth-century-baptists",
+    "nineteenth-century-methodism",
+    "confessional-lutheran-revival-emigrations",
+    "the-holiness-movement"
+   ],
+   "evidence": [
+    {
+     "item": "Hymnal for Church and Home (Danish Lutheran synods in America, 1927); cic/texts",
+     "state": "V (title page)"
+    },
+    {
+     "item": "Baptist Faith and Message (1925); Nazarene Manual (1908)",
+     "state": "[S]"
+    },
+    {
+     "item": "Leonard, God's Last and Only Hope (Eerdmans, 1990)",
+     "state": "[S]"
+    }
+   ],
+   "library_holds": "The 1927 hymnal; Wright's AME encyclopaedia (1916); Lambeth 1908-1930; McGlothlin 1911",
+   "library_lacks": "Every church family's own texts of the era",
+   "reach": "In reach to 1930",
+   "earlier_ruling": "G-16 (a), 2026-11-08: named as gaps, to be drafted once a base is staged.",
+   "recommendation": "Keep named; source the Southern Baptists and the Lutherans first.",
+   "question": {
+    "text": "How should the families enter?",
+    "options": [
+     "(a) A row per family as each gets a base",
+     "(b) One row, 'American Denominations in the Twentieth Century'",
+     "(c) Disclosure lines on the era 9 rows"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "NA-11",
+   "title": "Mennonites, Amish and Hutterites in North America, 1890 to c. 2010",
+   "kind": "Tradition",
+   "span": "1890-c. 2010",
+   "region": "North America",
+   "countries": [
+    "United States",
+    "Canada"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "mennonites-and-amish-after-1650",
+    "nickel-mines-forgiveness"
+   ],
+   "evidence": [
+    {
+     "item": "Geschicht-Buch der Hutterischen Brüder (Standoff Colony, Alberta, 1923), title page and preface; cic/texts lines 3, 88-101",
+     "state": "V"
+    },
+    {
+     "item": "Dorothy Day, The Catholic Worker, June 1969, lines 169-173",
+     "state": "V"
+    },
+    {
+     "item": "Hartzler, Mennonites in the World War (1921); MCC 1920; Bender 1944",
+     "state": "[S]"
+    },
+    {
+     "item": "Juhnke, Vision, Doctrine, War (Herald, 1989); Keim and Stoltzfus, The Politics of Conscience (Herald, 1988)",
+     "state": "[S]"
+    }
+   ],
+   "library_holds": "The 1923 Geschicht-Buch; Wolkan 1918; Day 1969",
+   "library_lacks": "Mennonite and Amish texts of the era",
+   "reach": "Hartzler 1921 in reach; Bender 1944 an R7 question; Nickel Mines cite-and-link",
+   "earlier_ruling": "None for era 10. GlobalSweep V1.0 flagged the Paraguay and Mexico colonies for the Anabaptist river.",
+   "recommendation": "Enter one row once Hartzler or a conference record is held.",
+   "question": {
+    "text": "What shape?",
+    "options": [
+     "(a) One row for the three Anabaptist peoples, 1890-c. 2010",
+     "(b) Extend the era 8 row",
+     "(c) A cross-church 'Historic Peace Churches' row with the Friends"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "NA-12",
+   "title": "Latter-day Saints, Jehovah's Witnesses and Christian Science after 1906",
+   "kind": "Tradition (beyond-the-floor register)",
+   "span": "1906-c. 2010",
+   "region": "North America",
+   "countries": [
+    "United States"
+   ],
+   "river": "Non-Nicene Traditions",
+   "rows_overlapping": [
+    "latter-day-saints-lds",
+    "jehovah-s-witnesses-bible-students",
+    "christian-science"
+   ],
+   "evidence": [
+    {
+     "item": "LDS Conference Reports to 1930; Rutherford, Millions Now Living Will Never Die (1920)",
+     "state": "[S]"
+    },
+    {
+     "item": "Alexander, Mormonism in Transition (Illinois, 1986); Penton, Apocalypse Delayed (Toronto, 1985)",
+     "state": "[S]"
+    }
+   ],
+   "library_holds": "Nineteenth-century texts only",
+   "library_lacks": "Everything after 1906",
+   "reach": "In reach to 1930; later cite-and-link",
+   "earlier_ruling": "G-17 (a), 2026-11-08: one-line disclosures on the era 9 rows; no era 10 rows.",
+   "recommendation": "Mark's choice; era 10 register rows for the Latter-day Saints and the Witnesses once one text each is held.",
+   "question": {
+    "text": "Keep G-17 or add rows?",
+    "options": [
+     "(a) Keep G-17",
+     "(b) Register rows for the Latter-day Saints and the Witnesses once sourced",
+     "(c) One register row for all three"
+    ],
+    "recommended": "(b)"
+   }
+  },
+  {
+   "id": "NA-13",
+   "title": "Latino Christians in the United States; Chávez at Forty Acres",
+   "kind": "Named, no source held yet (lines in NA-01 and NA-03); one story lead held",
+   "span": "1906-c. 2010",
+   "region": "North America",
+   "countries": [
+    "United States"
+   ],
+   "river": "Catholic; Pentecostal",
+   "rows_overlapping": [
+    "oneness-pentecostalism",
+    "protestantism-in-latin-america"
+   ],
+   "evidence": [
+    {
+     "item": "Dorothy Day, 'On Pilgrimage', The Catholic Worker, June 1969, lines 169-186 and 1905-1962",
+     "state": "V"
+    },
+    {
+     "item": "Olazábal; the 1972 Encuentro",
+     "state": "[S]"
+    },
+    {
+     "item": "Espinosa, Latino Pentecostals in America (Harvard, 2014); Matovina, Latino Catholicism (Princeton, 2012)",
+     "state": "[S]"
+    }
+   ],
+   "library_holds": "Day 1969",
+   "library_lacks": "Any Latino church's own text",
+   "reach": "Cite-and-link",
+   "earlier_ruling": "GlobalSweep V1.0, Latin America: 'US Latino Pentecostalism ... for that sweep'.",
+   "recommendation": "Lines in NA-01 and NA-03; the Forty Acres story inside NA-01.",
+   "question": {
+    "text": "Lines or a row?",
+    "options": [
+     "(a) Lines and one story inside the two church rows",
+     "(b) A row of its own"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "NA-14",
+   "title": "Asian American churches",
+   "kind": "Named, no source held yet",
+   "span": "1906-c. 2010",
+   "region": "North America",
+   "countries": [
+    "United States"
+   ],
+   "river": "Protestant & Evangelical; diaspora",
+   "rows_overlapping": [
+    "korean-protestantism-twentieth-century",
+    "japanese-christianity-after-1906"
+   ],
+   "evidence": [
+    {
+     "item": "Galen M. Fisher, Jerusalem 1928 vol. 4 ch. IV, lines 7003-7072",
+     "state": "V"
+    },
+    {
+     "item": "Korean churches of Hawai'i from 1903; the camps of 1942-1945",
+     "state": "[S]"
+    },
+    {
+     "item": "Yoo, Contentious Spirits (Stanford, 2010)",
+     "state": "[S]"
+    }
+   ],
+   "library_holds": "Fisher 1928; Oldham 1924",
+   "library_lacks": "Every Asian American church text",
+   "reach": "In reach to 1930; later cite-and-link",
+   "earlier_ruling": "None.",
+   "recommendation": "Name it; no row yet.",
+   "question": {
+    "text": "Where would it sit?",
+    "options": [
+     "(a) Lines in the homeland rows",
+     "(b) A diaspora row once sourced"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "NA-15",
+   "title": "Who: ten people scored WANTED whose sources the Library now holds",
+   "kind": "Who",
+   "span": "1906-c. 2010",
+   "region": "North America",
+   "countries": [
+    "United States"
+   ],
+   "river": "several",
+   "rows_overlapping": [
+    "the-social-gospel",
+    "fundamentalism-1910-1970s",
+    "the-mainline-century-liberal-and-neo-orthodox",
+    "dispensational-prophecy-culture",
+    "catholic-lay-renewal-worlds-catholic-worker-foco",
+    "the-liturgical-movement"
+   ],
+   "evidence": [
+    {
+     "item": "Who_Scan_Era10.md rows: Rauschenbusch, Machen, Fosdick, Niebuhr, Scofield, Riley, Bryan, Maurin, Day, Michel (all WANTED, 2026-11-12)",
+     "state": "V"
+    },
+    {
+     "item": "CFT-Wants, 'Era 10, batch 1, filled (2026-11-15)': the files named in candidates.md",
+     "state": "V (files present in cic/texts)"
+    }
+   ],
+   "library_holds": "The named files",
+   "library_lacks": "A re-score",
+   "reach": "Held",
+   "earlier_ruling": "The era 10 Who scan (2026-11-12) scored each WANTED for lack of the file now held.",
+   "recommendation": "Re-score the ten.",
+   "question": {
+    "text": "Re-score now or later?",
+    "options": [
+     "(a) Re-score the ten now",
+     "(b) Wait for the next full era 10 Who scan"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "NA-16",
+   "title": "Women ordained in the Protestant churches, 1956 to 1976",
+   "kind": "Named, no source held yet (would be a gap story)",
+   "span": "1956-1976",
+   "region": "North America",
+   "countries": [
+    "United States",
+    "Canada"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "Methodist and Presbyterian acts of 1956; Philadelphia 1974; General Convention 1976; United Church of Canada 1936",
+     "state": "[S]"
+    },
+    {
+     "item": "Chaves, Ordaining Women (Harvard, 1997)",
+     "state": "[S]"
+    }
+   ],
+   "library_holds": "Lambeth 1920 and 1930 (deaconesses; not read for this)",
+   "library_lacks": "Every act named",
+   "reach": "Cite-and-link",
+   "earlier_ruling": "None.",
+   "recommendation": "Name it.",
+   "question": {
+    "text": "What shape once sourced?",
+    "options": [
+     "(a) A gap story",
+     "(b) Lines in each church's row"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "NA-17",
+   "title": "Labels and search names (see names.md)",
+   "kind": "Label or search name",
+   "span": "1906-c. 2010",
+   "region": "North America",
+   "countries": [
+    "United States",
+    "Canada"
+   ],
+   "river": "several",
+   "rows_overlapping": [
+    "fundamentalism-1910-1970s",
+    "disciples-of-christ-and-independent-christian-churches",
+    "branch-davidians-and-apocalyptic-splinters",
+    "the-christian-right",
+    "charismatic-renewal-and-the-jesus-movement",
+    "the-third-wave-and-the-vineyard",
+    "the-black-church-in-the-twentieth-century",
+    "catholic-lay-renewal-worlds-catholic-worker-foco",
+    "american-orthodoxy-autocephaly-and-the-convert-wave",
+    "dispensational-prophecy-culture",
+    "lausanne-era-global-evangelicalism",
+    "the-social-gospel"
+   ],
+   "evidence": [
+    {
+     "item": "world-census.json rows and search-names.json, read in this run",
+     "state": "V"
+    }
+   ],
+   "library_holds": "n/a",
+   "library_lacks": "n/a",
+   "reach": "n/a",
+   "earlier_ruling": "None.",
+   "recommendation": "Add the names.",
+   "question": {
+    "text": "Add these search names now?",
+    "options": [
+     "(a) Yes",
+     "(b) No"
+    ],
+    "recommended": "(a)"
+   }
+  }
+ ],
+ "holds": [
+  {
+   "id": "H-1",
+   "title": "Oriental Orthodox and Syriac immigrant churches in North America",
+   "would_be": "lines in the homeland rows",
+   "earlier_ruling": null
+  },
+  {
+   "id": "H-2",
+   "title": "The Polish National Catholic Church",
+   "would_be": "a small tradition row or a line in the Old Catholic row",
+   "earlier_ruling": null
+  },
+  {
+   "id": "H-3",
+   "title": "The churches and Prohibition",
+   "would_be": "a gap story",
+   "earlier_ruling": null
+  },
+  {
+   "id": "H-4",
+   "title": "The healing revival (1947-c. 1958) and the Latter Rain",
+   "would_be": "lines in NA-03",
+   "earlier_ruling": "G-71 (d), G-72 (c): held; condition not met"
+  },
+  {
+   "id": "H-5",
+   "title": "The Friends after 1906",
+   "would_be": "a row continuing the era 9 Quaker row",
+   "earlier_ruling": "V2.0 1A: no pick-up"
+  },
+  {
+   "id": "H-6",
+   "title": "Father Divine's Peace Mission; Unity and New Thought after 1906; the Unitarian Universalist Association (1961)",
+   "would_be": "register lines",
+   "earlier_ruling": null
+  },
+  {
+   "id": "H-7",
+   "title": "The evangelical student movement",
+   "would_be": "a cross-church movement",
+   "earlier_ruling": "G-62 (c): held; not met"
+  },
+  {
+   "id": "H-8",
+   "title": "Greenland's Lutheran church; Inuit and Alaska Native churches",
+   "would_be": "lines in a Nordic row and in NA-09",
+   "earlier_ruling": "S-57 (b), 2026-12-04"
+  },
+  {
+   "id": "H-9",
+   "title": "The Council in America; the abuse crisis of 2002",
+   "would_be": "stories inside NA-01",
+   "earlier_ruling": null
+  },
+  {
+   "id": "H-10",
+   "title": "Japanese American churches in the camps, 1942-1945; the Hutterite objectors of 1918",
+   "would_be": "gap stories",
+   "earlier_ruling": null
+  }
+ ]
+}
