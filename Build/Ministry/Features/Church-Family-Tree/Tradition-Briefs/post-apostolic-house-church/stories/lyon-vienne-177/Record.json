@@ -13,6 +13,10 @@
     {
       "stage": "brief",
       "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "OPEN"
     }
   ],
   "outcome": "",
@@ -30,7 +34,10 @@
     "seat-brief-seeker": 84075,
     "seat-brief-skeptic": 85499,
     "claims-check": 141518,
-    "source-check": 248000
+    "source-check": 248000,
+    "recheck": 125000,
+    "listen": 75000,
+    "ai-skeptic": 85159
   },
   "reported": {
     "research": 450000,
@@ -46,6 +53,9 @@
     "seat-brief-seeker": 84075,
     "seat-brief-skeptic": 85499,
     "claims-check": 141518,
-    "source-check": 106000
+    "source-check": 106000,
+    "recheck": 125000,
+    "listen": 75000,
+    "ai-skeptic": 85159
   }
 }
