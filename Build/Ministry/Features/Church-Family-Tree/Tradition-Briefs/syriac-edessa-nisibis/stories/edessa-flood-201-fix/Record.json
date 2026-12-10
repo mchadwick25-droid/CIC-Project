@@ -1,0 +1,21 @@
+{
+  "kind": "story",
+  "parts": null,
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PASS"
+    }
+  ],
+  "outcome": "",
+  "usage": {
+    "author": 95000,
+    "seat-plan-seeker": 79413,
+    "seat-plan-skeptic": 79433
+  },
+  "reported": {
+    "author": 95000,
+    "seat-plan-seeker": 79413,
+    "seat-plan-skeptic": 79433
+  }
+}
