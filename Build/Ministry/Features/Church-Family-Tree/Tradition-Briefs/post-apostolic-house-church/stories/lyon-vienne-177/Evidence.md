@@ -23,7 +23,7 @@ One line for each sentence of the brief, in order. E is `npnf201_eusebius-church
 | 1 | 5 | 3 | The whole town turned on them, even old friends | R13 | E 27033-27036 | S1 | No. The letter's "like wild beasts" is left out |
 | 1 | 5 | 4 | Their letter blames Satan, who now wanted | R70 | E 27041-27043 | S1 | Yes: the letter's reading of why they were tortured |
 | 1 | 6 | 1 | The worst fell on Sanctus, the deacon, or church helper | R14 | E 27054-27073 | S1 | No. The letter's praise of Maturus and Attalus is left out |
-| 1 | 6 | 2 | Blandina's mistress, herself one of the witnesses | R15 | E 27075-27078 | S1 | No |
+| 1 | 6 | 2 | Her mistress, herself one of the witnesses | R15 | E 27075-27078 | S1 | No |
 | 1 | 6 | 3 | But she was filled with such power, they say | R15 | E 27078-27084 | S1 | Yes: the letter's reading of why she outlasted them |
 | 1 | 6 | 4 | Her relief from the pain was to cry out | R16 | E 27086-27090; G 1870-1871 | S1 | Blandina, speaking |
 | 1 | 7 | 1 | Sanctus would not give his name, his people | R17 | E 27092-27103 | S1 | No |
@@ -43,7 +43,8 @@ One line for each sentence of the brief, in order. E is `npnf201_eusebius-church
 | 1 | 11 | 3 | Blandina was hung on a stake for the beasts | R29 | E 27289-27292 | S1 | No |
 | 1 | 11 | 4 | She seemed to hang on a cross, and her prayer | R29 | E 27292-27301 | S1 | Yes: what they saw, in the letter's voice |
 | 1 | 11 | 5 | No beast touched her that day, and she | R30 | E 27303-27312 | S1 | No |
-| 1 | 12 | 1 | The crowd called loudly for Attalus, who was well known | R31 | E 27314-27326, 27323-27326 | S1 | No |
+| 1 | 12 | 1 | The crowd called loudly for Attalus, who was well known | R31 | E 27314-27322 | S1 | No |
+| 1 | 12 | 2 | So the governor sent him back to prison with the others | R31 | E 27323-27326 | S1 | No. The "so" stands on E 27323-27326 |
 | 1 | 13 | 1 | In that time of waiting, the prisoners who held | R32 | E 27328-27342 | S1 | No |
 | 1 | 13 | 2 | The letter calls it the dead brought back to life | R32 | E 27328-27342 | S1 | Yes: the letter's figure and its name for the church |
 | 1 | 14 | 1 | Though they came back from the beasts covered | R42 | E 27525-27544 | S1 | No |
@@ -143,10 +144,19 @@ Paragraph and sentence numbers are those of the mended brief.
 | 1 | 16 | 3 | Through her hope and her closeness to Christ, their letter says, she no longer felt what was done to her, and even those who worshipped the old gods admitted that no woman among them had ever suffered so much. | As it tossed her, their letter says, she felt nothing of what was done to her, through her hope and her closeness to Christ, and then she too was killed. | Recheck 16.2-16.3, bar 13: tossed, feeling nothing, then killed; the 39-word sentence split; listen 8 settled by the same fix | R38 |
 | 1 | 16 | 4 | (part of the sentence before) | Even those who worshipped the old gods admitted that no woman among them had ever suffered so much. | As above | R38 |
 
+## Changed in the last check
+
+| Part | Paragraph | Sentence | Before | After | Finding it answers, with its bar number | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 6 | 2 | Blandina's mistress, herself one of the witnesses, feared Blandina was too weak in body to confess. | Her mistress, herself one of the witnesses, feared Blandina was too weak in body to confess. | Last check 1.6.2, bar 17: the name three times in about twenty words | R15 |
+| 1 | 12 | 1 | The crowd called loudly for Attalus, who was well known, but he was a Roman citizen, and the governor, who had written to the emperor about the prisoners, sent him back to prison to wait for the answer. | The crowd called loudly for Attalus, who was well known, but he was a Roman citizen. | Last check 1.12.1, bar 20: 38 words, a clause inside a clause | R31 |
+| 1 | 12 | 2 | (part of the sentence before) | So the governor sent him back to prison with the others he had written to the emperor about, to wait for the answer. | As above; split as worded | R31 |
+
 ## Disputed
 
 | Finding, with its bar number | Why you think it wrong |
 |---|---|
+| Outside check, row 14: 1.16.4, bar 6, the pagans' admission left without its credit | Not applied; goes to Mark as a line-by-line choice. As it stands: "Even those who worshipped the old gods admitted that no woman among them had ever suffered so much." (credit carried by "their letter says" in 16.3). The checker's words: "Even those who worshipped the old gods, the letter adds, admitted that no woman among them had ever suffered so much." Rows R38, E 27429-27431 |
 
 ## The outside review
 
