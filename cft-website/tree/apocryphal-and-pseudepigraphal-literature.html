@@ -140,6 +140,82 @@ ol.tl li{margin:0 0 .7rem}
 .cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
 .cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
 </style>
+<style>
+.brief-part-title{display:flex;align-items:center;flex-wrap:wrap}
+.bp{margin:1.5rem 0}
+.bp-label,.bp-inbrief{font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 .6rem}
+.bp-inbrief{margin:1.2rem 0 0}
+.bp-pnow{margin:.15rem 0 0;font-family:var(--sans);font-size:.88rem;color:var(--action)}
+.bp-pnow[hidden]{display:none}
+.bp audio{display:block;width:100%;max-width:28rem}
+.bp audio[hidden]{display:none}
+.bp-card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;font-family:var(--sans)}
+.bp-head{display:flex;align-items:center;gap:.9rem}
+.bp-play,.bp-dplay{width:56px;height:56px;border-radius:50%;border:0;background:var(--action);color:var(--ground);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-play:hover,.bp-dplay:hover{background:var(--action-hover)}
+.bp-play svg{width:20px;height:20px;fill:currentColor}
+.bp-now{min-width:0}
+.bp-sub{margin:0;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-title{margin:.1rem 0 0;font-family:var(--serif);font-size:1.2rem;line-height:1.25}
+.bp-track{display:flex;gap:3px;height:24px;align-items:center;cursor:pointer;touch-action:none}
+.bp-seg{height:6px;min-width:4px;background:rgba(241,233,221,.18);border-radius:3px;overflow:hidden}
+.bp-fill{display:block;height:100%;width:0;background:var(--action)}
+.bp-times{display:flex;justify-content:space-between;margin-top:-.6rem;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.bp-btn{font:inherit;font-size:.92rem;min-height:44px;min-width:44px;padding:0 .75rem;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--text);cursor:pointer;font-variant-numeric:tabular-nums}
+.bp-btn:hover{border-color:var(--action)}
+.bp-speed{font-weight:700;min-width:3.6rem}
+.bp-stop{margin-left:auto}
+.bp-stop[aria-pressed="true"]{border-color:var(--action);background:rgba(207,165,92,.16)}
+.bp-btn[hidden]{display:none}
+.bp-parts{list-style:none;margin:.6rem 0 0;padding:0}
+.bp-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;min-height:52px;padding:.3rem .25rem;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-n{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--muted)}
+.bp-t{font-size:1.05rem;line-height:1.3}
+.bp-len{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-part:hover .bp-t{color:var(--action-hover)}
+.bp-part[aria-current="true"] .bp-n,.bp-part[aria-current="true"] .bp-t{color:var(--action)}
+.bp-p{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:.4rem;margin-left:-.5rem;margin-right:-.5rem;padding:.35rem .5rem;border-radius:8px;cursor:pointer}
+.bp-p.bp-on{background:#2a221b}
+.bp-from{align-self:start;min-height:32px;padding:.25rem 0 0;border:0;background:none;color:var(--muted);font-family:var(--sans);font-size:.8rem;text-align:left;font-variant-numeric:tabular-nums;cursor:pointer}
+.bp-p.bp-on .bp-from,.bp-from:hover{color:var(--action)}
+.bp-hplay{width:40px;height:40px;margin-right:.6rem;border-radius:50%;border:1px solid var(--action);background:none;color:var(--action);display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-hplay svg{width:14px;height:14px;fill:currentColor}
+.bp-hlen{margin-left:.5rem;font-family:var(--sans);font-size:.85rem;font-weight:400;color:var(--muted)}
+.bp-dock{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px));max-width:40rem;margin:0 auto;z-index:50;padding:.6rem .75rem;background:#2a221b;border:1px solid rgba(241,233,221,.22);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--sans)}
+.bp-dock[hidden]{display:none}
+.bp-dline{height:3px;margin-bottom:.5rem;background:rgba(241,233,221,.18);border-radius:2px;overflow:hidden}
+.bp-dline span{display:block;height:100%;width:0;background:var(--action)}
+.bp-drow{display:flex;align-items:center;gap:.6rem}
+.bp-dplay{width:44px;height:44px}
+.bp-dplay svg{width:16px;height:16px;fill:currentColor}
+.bp-dnow{min-width:0;flex:1}
+.bp-dsub,.bp-dtitle{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bp-dsub{font-size:.78rem;color:var(--muted)}
+.bp-dtitle{font-size:.98rem;font-weight:500}
+.bp-icon{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);background:none;color:var(--text);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-icon[hidden]{display:none}
+.bp-line{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+body.bp-docked{padding-bottom:6.5rem}
+@media (prefers-reduced-motion:no-preference){.bp-dock{animation:bp-up .2s ease-out}}
+@keyframes bp-up{from{transform:translateY(1rem);opacity:0}}
+.bp-next{margin:1.2rem 0 0;font-family:var(--sans)}
+.bp-next[hidden]{display:none}
+.bp-next-head{padding:1rem;margin:0 0 .4rem;background:var(--surface);border:1px solid var(--rule);border-radius:16px}
+.bp-next-head p{margin:0}
+.bp-next-sub{font-size:.82rem;color:var(--muted)}
+.bp-next-title{font-family:var(--serif);font-size:1.3rem}
+.bp-group{margin:1rem 0 .2rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.bp-links{list-style:none;margin:0;padding:0}
+.bp-link{display:grid;grid-template-columns:44px minmax(0,1fr);gap:.75rem;align-items:center;min-height:60px;padding:.3rem 0;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-ico{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);display:flex;align-items:center;justify-content:center;color:var(--text)}
+.bp-ico svg{width:16px;height:16px;fill:currentColor}
+.bp-ico svg.bp-line{fill:none}
+.bp-ico-read{border-radius:10px;color:var(--muted)}
+.bp-ln{display:block;font-family:var(--serif);font-size:1.1rem;line-height:1.3}
+.bp-lm{font-size:.85rem;color:var(--muted)}
+.bp-link:hover .bp-ln{color:var(--action-hover)}
+</style>
 <link rel="stylesheet" href="../assets/feedback.css">
 <style>
 .feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
@@ -186,7 +262,12 @@ ol.tl li{margin:0 0 .7rem}
   <section>
     <h2>About This Tradition</h2>
     
-    <div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · Let it be read</h3><p>About 200, the Christians of Rhossus in Syria were quarreling over a gospel under the name of the apostle Peter. Serapion, bishop of Antioch, had not read the book when he visited them. Believing they all held the true faith, he told them: &quot;If this is the only thing that seems to cause bad feeling among you, let it be read.&quot;</p><p>Books like it told how Mary was born and what the child Jesus did, and how the Lord died, went down among the dead and rose. Often they spoke in the names of apostles and others who had known Jesus. Apostles in these books called men and women to chastity, and traveled as far as India and Rome, where they died for Christ. In one, the elders and deacons of Achaia say they saw Andrew&#039;s death with their own eyes and wrote of it to all the churches. Visions showed what waits for the righteous and for sinners. Some teachers quoted such books as scripture, and many bishops came to refuse them.</p><p>After he left Rhossus, Serapion heard that the gospel&#039;s readers held a false teaching, as he judged it. He got the gospel and read it, and found many things in it in line with the Savior&#039;s true teaching, and some things added to it.</p><p>He wrote that his church received the apostles as Christ but refused writings falsely put under their names. Most who wrote of such readers judged against their books, as he did.</p><p>A book that names James as its writer begins with Mary&#039;s father Joachim, a rich man who may not bring his offering first at the temple because he has no child. From the age of three Mary lives in the temple, and takes food, it says, from an angel&#039;s hand. At twelve she is given to Joseph, who protests that he is an old man with children of his own.</p><p>When she gives birth in a cave, the book goes on, a midwife tells a woman named Salome that a virgin has given birth. Then Herod&#039;s men kill the young children of Bethlehem, and murder the priest Zacharias at the temple.</p><p>In the third century the teacher Origen wrote of people who held that Jesus&#039; brothers were Joseph&#039;s sons by an earlier wife, because they wanted to honor Mary, he says, as a virgin all her life. By his account, they drew on a tradition in books he calls the Gospel of Peter and the Book of James; whether these are the books that survive, no old writer says.</p><p>A book of Jesus&#039; boyhood under Thomas&#039;s name was written, it says, so that all the believers among the nations might know his wonders. Its boy Jesus shapes twelve sparrows from clay on the Sabbath and tells them to fly, and they fly. When another boy runs into him and strikes his shoulder, Jesus is angry and tells him he will not go back the way he came, and the boy falls dead. The dead boy&#039;s parents blame Joseph and say he cannot stay in the village unless his son learns to bless, not curse.</p><p>In 447 Leo of Rome wrote to a bishop in Spain about writings under the apostles&#039; names, read by followers of a teacher named Priscillian. The stories in them, he said, lure readers first with wonders and then into error, and the books must be taken out of people&#039;s houses and burned.</p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · For love of Paul</h3><p>&quot;Let them know that the presbyter in Asia who put that writing together, as if adding to Paul&#039;s fame things of his own making, was found out. He confessed that he had done it for love of Paul, and he left his office.&quot; Writings under Paul&#039;s name held up a young woman named Thecla, and Tertullian, at Carthage, wrote this against them about 200. A presbyter is an elder of the church.</p><p>Thecla&#039;s story survives in the Acts, or travels and deeds, of Paul and Thecla, which begins at Iconium, where Paul preached on virginity and prayer. Thecla, the daughter of Theocleia, was engaged to a man named Thamyris, and she listened to Paul night and day from a window close by. Accusers charged that Paul took wives from young men and husbands from young women, teaching that only those who stayed chaste and unmarried would rise again. When Thecla would not marry, Theocleia cried out before the judge that her daughter should be burned in the theater, so that every woman Paul had taught would be afraid.</p><p>The fire did not touch her, the book says, and she followed Paul to Antioch. There a powerful man named Alexander desired her, offered Paul gifts for her, and then took hold of her by force in the street. She tore his cloak, pulled off his crown and made him a laughing-stock, and she was condemned to the wild beasts. A woman named Tryphaena, whose daughter had died, took Thecla into her keeping. In the arena Thecla said, &quot;Now is the time for me to wash.&quot; She threw herself into a pit full of water there, saying, &quot;In the name of Jesus Christ I am baptized, on the last day.&quot;</p><p>Later she was set free and found Paul at Myra. When she said she was going home to Iconium, Paul answered: &quot;Go, and teach the word of God.&quot; Tryphaena sent her clothing and gold, and Thecla left much of it with Paul for the poor.</p><p>In a book of Philip, another woman, his sister Mariamme, urges people at a house door in Hierapolis to hear the apostles. Enemies, saying she leads the women astray, call for her to be stripped, and Philip is hanged head down from a tree.</p><p>Some readers took Thecla&#039;s example as permission for women to teach and to baptize, Tertullian complains, and he argues that Paul would never give a woman that power. Later, Faustus held up Thecla as an example of a life without marriage, and Peter, Andrew, Thomas and John beside her. He followed Mani, a teacher the bishops held to be outside the church. Faustus&#039;s words are kept in the answer his opponent Augustine of Hippo wrote in Africa about 400.</p><p>Late in the fourth century, a traveler named Egeria came to Thecla&#039;s shrine at Seleucia, the third stopping-place on the road from Tarsus. Around its church stood numberless cells of men and women. Marthana, whom Egeria had known at Jerusalem, ruled the cells of virgins and of renouncers, people living apart from the world. She was a deaconess, a woman in an appointed office of the church. &quot;When prayer had been made at the shrine,&quot; Egeria writes, &quot;and all the Acts of Saint Thecla had been read too, I gave endless thanks to Christ our God.&quot;</p><h3 class="brief-part-title" id="part-3" tabindex="-1">3 · On the day of preparation</h3><p>Scripture says, wrote Clement, that infants left out to die are handed over to a guardian angel. He was a Christian teacher at Alexandria, about 200, and he pointed to Peter. He was drawing on a book of visions under the apostle&#039;s name, the Apocalypse of Peter.</p><p>In that vision, the Lord takes the twelve to a mountain and shows them their righteous brothers and the land where they dwell. Then Peter sees a place where the rich who trusted in riches and pitied no orphans or widows are punished.</p><p>Another book of visions bore Paul&#039;s name. It says it was found in Paul&#039;s old house at Tarsus in the reign of an emperor Theodosius. Paul too sees the punished, and the Lord grants them all, for all time, a night and a day of rest each Lord&#039;s day, the day on which he rose. Cilix, an aged presbyter, or elder, of Tarsus, told the historian Sozomen that no one there knew of such a finding. Sozomen, writing in the fifth century, adds that most monks still prized the book.</p><p>Among the books that told the Lord&#039;s death was a gospel in Peter&#039;s voice. Part of it was found in 1886 in a grave at Akhmim in Egypt, though no old writer ties it to the gospel of Peter read at Rhossus in Syria about 200. In that part, Herod orders the Lord taken, and on the cross the Lord keeps silent, as though he felt no pain, then cries out that his power has forsaken him. Peter and his friends hide, fasting and weeping, hunted as men who meant to set fire to the temple. Soldiers close the tomb and guard it, and in the night three men come out of it, with a cross following them.</p><p>One Greek form of the Gospel of Nicodemus opens with a guard officer named Ananias, who says he found it in Hebrew and put it into Greek under the emperor Theodosius. When Jesus comes into Pilate&#039;s court, the standards the Roman soldiers carry bow down to him. Later Pilate washes his hands of the blood of this just man. Then the dead tell how a light like the sun rose at midnight in their dark place.</p><p>A book of Peter and Paul at Rome tells its own story of their deaths. Simon the magician flies from a tower before the emperor Nero, and falls to his death when Peter commands the angels of Satan to let him go. Paul is beheaded. At his own cross Peter tells how, urged by the brothers, he had left the city and met the Lord. The Lord said he was going to Rome to be crucified in Peter&#039;s place, and Peter had turned back. He asks to be crucified head down, unworthy to die as his Lord had.</p><p>A list of books from an unknown church and date received Peter&#039;s vision beside John&#039;s Revelation, though some of that church would not have Peter&#039;s read aloud. Sozomen says the ancients held it spurious, falsely put under Peter&#039;s name. Yet in his day some churches of Palestine read it on the day of preparation, the Friday before Easter, when the people fasted in memory of the Savior&#039;s death.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“If this is the only thing that seems to cause bad feeling among you, let it be read.”<br><span class="source-type">As printed</span><br>“If this is the only thing which occasions dispute among you, let it be read.”<br><span class="source-note">Serapion, in Eusebius, Church History VI.12.4, tr. McGiffert</span><br><span class="source-note">The Greek is spelled as the scan of Schwartz&#039;s print reads: &quot;do- &gt;z00»&quot; stands for δοκοῦν, μιχροφυχίαν for μικροψυχίαν and ἀναγινωσχέσϑω for ἀναγινωσκέσθω. Rufinus&#039;s Latin in the same file, lines 2582-2583, confirms the reading: &quot;si hoc est solum, quod inter vos simultatem videtur inferre, legatur codex&quot;.</span></li><li><span class="source-type">In our modern English</span><br>“Let them know that the presbyter in Asia who put that writing together, as if adding to Paul&#039;s fame things of his own making, was found out. He confessed that he had done it for love of Paul, and he left his office.”<br><span class="source-type">As printed</span><br>“sciant in Asia presbyterum, qui eam scripturam construxit, quasi titulo Pauli de suo cumulans, conuictum atque confessum id se amore Pauli fecisse loco decessisse”<br><span class="source-note">Tertullian, On Baptism 17, ed. Reifferscheid and Wissowa</span></li><li><span class="source-type">In our modern English</span><br>“Now is the time for me to wash.”<br><span class="source-type">As printed</span><br>“Now it is time to wash myself.”<br><span class="source-note">Acts of Paul and Thecla, in Ante-Nicene Fathers 8</span><br><span class="source-note">The Greek is spelled as the scan of Gebhardt&#039;s print reads: ϑ stands for θ, and the 15 between λούσασϑαί and με is the margin&#039;s line number. The English print says myself where the Greek has me only.</span></li><li><span class="source-type">In our modern English</span><br>“In the name of Jesus Christ I am baptized, on the last day.”<br><span class="source-type">As printed</span><br>“In the name of Jesus Christ I am baptized on my last day.”<br><span class="source-note">Acts of Paul and Thecla, in Ante-Nicene Fathers 8</span><br><span class="source-note">The English print has my last day, and the Greek has no my. The Greek is spelled as the scan of Gebhardt&#039;s print reads.</span></li><li><span class="source-type">In our modern English</span><br>“Go, and teach the word of God.”<br><span class="source-type">As printed</span><br>“Go, and teach the word of God.”<br><span class="source-note">Acts of Paul and Thecla, in Ante-Nicene Fathers 8</span><br><span class="source-note">The Greek is spelled as the scan of Gebhardt&#039;s print reads: δίδασχε stands for δίδασκε and ϑεοῦ for θεοῦ.</span></li><li><span class="source-type">In our modern English</span><br>“When prayer had been made at the shrine, and all the Acts of Saint Thecla had been read too, I gave endless thanks to Christ our God.”<br><span class="source-type">As printed</span><br>“prayer was made at the memorial, and the whole of the acts of saint Thecla having been read, I gave endless thanks to Christ our God”<br><span class="source-note">Egeria, Pilgrimage, tr. McClure and Feltoe</span><br><span class="source-note">The Latin is spelled as the scan of Bernard&#039;s print reads: nee stands for nec, and infinitas is broken across two lines.</span></li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>The Book of James, the Acts of Paul and Thecla, the Acts of Peter and Paul, of Andrew, Thomas, Philip and John, the Gospel of Nicodemus, the Revelation of Paul and other apocryphal books, with Clement&#039;s Prophetic Selections, in English</li><li>The Gospel and Apocalypse of Peter, the Revelation of Paul, the Apocalypse of the Mother of God, and Origen&#039;s Commentary on Matthew, in English</li><li>The Acts of Paul and Thecla, in Greek</li><li>Eusebius of Caesarea, Church History, in English: Serapion on the so-called Gospel of Peter, and the books sorted</li><li>Eusebius of Caesarea, Church History, Books VI-X, in Greek, with Rufinus&#039;s Latin: Serapion on the so-called Gospel of Peter</li><li>Tertullian, On Baptism, in English</li><li>Tertullian, On Baptism, in Latin</li><li>Tertullian; Origen, On the Apparel of Women, in English; On First Principles, Against Celsus and the Letter to Africanus, in English</li><li>The Muratorian fragment, and Hippolytus on the Naassenes, in English</li><li>Hippolytus, Refutation of All Heresies, in Greek</li><li>Clement of Alexandria, Stromata, in English</li><li>Justin; Irenaeus, First Apology and Against Heresies, in English</li><li>Apostolic Constitutions, in English</li><li>Athanasius of Alexandria, Festal Letter 39, in English</li><li>Jerome; Rufinus; Gennadius, Lives of Illustrious Men, with Rufinus, Gennadius and the Apology against Rufinus, in English</li><li>Jerome, Lives of Illustrious Men, in Latin</li><li>Jerome, Letter 107, to Laeta, in English</li><li>Cyril of Jerusalem, Catechetical Lectures, in English</li><li>Ambrose of Milan, On Virgins, in English</li><li>Egeria, Pilgrimage, in English</li><li>Egeria, Pilgrimage, in Latin and a second English translation</li><li>Sozomen, Church History, in English: the books read in Palestine and at Tarsus</li><li>Leo of Rome, Letter 15, to Turribius, in English</li><li>Augustine of Hippo, Reply to Faustus, in English</li><li>Augustine of Hippo, City of God, in English</li><li>Augustine of Hippo, Tractates on John, in English</li><li>Augustine of Hippo, Letter 237, to Ceretius, in Latin</li><li>The Apostolical Canons, the canons of Laodicea and Carthage, and the Council in Trullo, in English</li></ul></div><p class="notes-link"><a href="notes/apocryphal-and-pseudepigraphal-literature.html">Open the sources and notes for this brief</a></p>
+    <div class="bp" data-brief-id="apocryphal-and-pseudepigraphal-literature" data-name="Apocryphal and Pseudepigraphal Literature in Christian Transmission" data-text-sha256="d4fd13bc4dfa1fdca157dc701d00d21f31f1765188ee2a7e138de7fb71fb194f" data-paragraphs="23" data-duration="682">
+      <p class="bp-label">The brief · Apocryphal and Pseudepigraphal Literature in Christian Transmission</p>
+      <audio controls preload="none" src="../audio/tree/apocryphal-and-pseudepigraphal-literature.mp3"></audio><p class="bp-inbrief">In this brief</p><ol class="bp-parts" aria-label="Parts of the brief"><li><a class="bp-part" href="#part-1" data-para="0"><span class="bp-n">1</span><span class="bp-t">Let it be read</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-2" data-para="9"><span class="bp-n">2</span><span class="bp-t">For love of Paul</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-3" data-para="16"><span class="bp-n">3</span><span class="bp-t">On the day of preparation</span><span class="bp-len"></span></a></li></ol><div class="bp-next" hidden><div class="bp-next-head"><p class="bp-next-sub">Finished · Apocryphal and Pseudepigraphal Literature in Christian Transmission</p><p class="bp-next-title">Keep listening</p></div><p class="bp-group">Stories</p><ul class="bp-links"><li><a class="bp-link" href="#story-1"><span class="bp-ico bp-ico-read"><svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M4 4h9l3 3v9H4z"/><path d="M7 9h6M7 12h6"/></svg></span><span><span class="bp-ln">Serapion Reads the Gospel of Peter Properly</span><span class="bp-lm">Story · read on this page</span></span></a></li><li><a class="bp-link" href="#story-2"><span class="bp-ico bp-ico-read"><svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M4 4h9l3 3v9H4z"/><path d="M7 9h6M7 12h6"/></svg></span><span><span class="bp-ln">The Presbyter Who Wrote the Acts of Paul ‘For Love of Paul’</span><span class="bp-lm">Story · read on this page</span></span></a></li></ul></div>
+    </div>
+    
+    <details class="read-along"><summary>Read along</summary><div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · Let it be read</h3><p>About 200, the Christians of Rhossus in Syria were quarreling over a gospel under the name of the apostle Peter. Serapion, bishop of Antioch, had not read the book when he visited them. Believing they all held the true faith, he told them: &quot;If this is the only thing that seems to cause bad feeling among you, let it be read.&quot;</p><p>Books like it told how Mary was born and what the child Jesus did, and how the Lord died, went down among the dead and rose. Often they spoke in the names of apostles and others who had known Jesus. Apostles in these books called men and women to chastity, and traveled as far as India and Rome, where they died for Christ. In one, the elders and deacons of Achaia say they saw Andrew&#039;s death with their own eyes and wrote of it to all the churches. Visions showed what waits for the righteous and for sinners. Some teachers quoted such books as scripture, and many bishops came to refuse them.</p><p>After he left Rhossus, Serapion heard that the gospel&#039;s readers held a false teaching, as he judged it. He got the gospel and read it, and found many things in it in line with the Savior&#039;s true teaching, and some things added to it.</p><p>He wrote that his church received the apostles as Christ but refused writings falsely put under their names. Most who wrote of such readers judged against their books, as he did.</p><p>A book that names James as its writer begins with Mary&#039;s father Joachim, a rich man who may not bring his offering first at the temple because he has no child. From the age of three Mary lives in the temple, and takes food, it says, from an angel&#039;s hand. At twelve she is given to Joseph, who protests that he is an old man with children of his own.</p><p>When she gives birth in a cave, the book goes on, a midwife tells a woman named Salome that a virgin has given birth. Then Herod&#039;s men kill the young children of Bethlehem, and murder the priest Zacharias at the temple.</p><p>In the third century the teacher Origen wrote of people who held that Jesus&#039; brothers were Joseph&#039;s sons by an earlier wife, because they wanted to honor Mary, he says, as a virgin all her life. By his account, they drew on a tradition in books he calls the Gospel of Peter and the Book of James; whether these are the books that survive, no old writer says.</p><p>A book of Jesus&#039; boyhood under Thomas&#039;s name was written, it says, so that all the believers among the nations might know his wonders. Its boy Jesus shapes twelve sparrows from clay on the Sabbath and tells them to fly, and they fly. When another boy runs into him and strikes his shoulder, Jesus is angry and tells him he will not go back the way he came, and the boy falls dead. The dead boy&#039;s parents blame Joseph and say he cannot stay in the village unless his son learns to bless, not curse.</p><p>In 447 Leo of Rome wrote to a bishop in Spain about writings under the apostles&#039; names, read by followers of a teacher named Priscillian. The stories in them, he said, lure readers first with wonders and then into error, and the books must be taken out of people&#039;s houses and burned.</p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · For love of Paul</h3><p>&quot;Let them know that the presbyter in Asia who put that writing together, as if adding to Paul&#039;s fame things of his own making, was found out. He confessed that he had done it for love of Paul, and he left his office.&quot; Writings under Paul&#039;s name held up a young woman named Thecla, and Tertullian, at Carthage, wrote this against them about 200. A presbyter is an elder of the church.</p><p>Thecla&#039;s story survives in the Acts, or travels and deeds, of Paul and Thecla, which begins at Iconium, where Paul preached on virginity and prayer. Thecla, the daughter of Theocleia, was engaged to a man named Thamyris, and she listened to Paul night and day from a window close by. Accusers charged that Paul took wives from young men and husbands from young women, teaching that only those who stayed chaste and unmarried would rise again. When Thecla would not marry, Theocleia cried out before the judge that her daughter should be burned in the theater, so that every woman Paul had taught would be afraid.</p><p>The fire did not touch her, the book says, and she followed Paul to Antioch. There a powerful man named Alexander desired her, offered Paul gifts for her, and then took hold of her by force in the street. She tore his cloak, pulled off his crown and made him a laughing-stock, and she was condemned to the wild beasts. A woman named Tryphaena, whose daughter had died, took Thecla into her keeping. In the arena Thecla said, &quot;Now is the time for me to wash.&quot; She threw herself into a pit full of water there, saying, &quot;In the name of Jesus Christ I am baptized, on the last day.&quot;</p><p>Later she was set free and found Paul at Myra. When she said she was going home to Iconium, Paul answered: &quot;Go, and teach the word of God.&quot; Tryphaena sent her clothing and gold, and Thecla left much of it with Paul for the poor.</p><p>In a book of Philip, another woman, his sister Mariamme, urges people at a house door in Hierapolis to hear the apostles. Enemies, saying she leads the women astray, call for her to be stripped, and Philip is hanged head down from a tree.</p><p>Some readers took Thecla&#039;s example as permission for women to teach and to baptize, Tertullian complains, and he argues that Paul would never give a woman that power. Later, Faustus held up Thecla as an example of a life without marriage, and Peter, Andrew, Thomas and John beside her. He followed Mani, a teacher the bishops held to be outside the church. Faustus&#039;s words are kept in the answer his opponent Augustine of Hippo wrote in Africa about 400.</p><p>Late in the fourth century, a traveler named Egeria came to Thecla&#039;s shrine at Seleucia, the third stopping-place on the road from Tarsus. Around its church stood numberless cells of men and women. Marthana, whom Egeria had known at Jerusalem, ruled the cells of virgins and of renouncers, people living apart from the world. She was a deaconess, a woman in an appointed office of the church. &quot;When prayer had been made at the shrine,&quot; Egeria writes, &quot;and all the Acts of Saint Thecla had been read too, I gave endless thanks to Christ our God.&quot;</p><h3 class="brief-part-title" id="part-3" tabindex="-1">3 · On the day of preparation</h3><p>Scripture says, wrote Clement, that infants left out to die are handed over to a guardian angel. He was a Christian teacher at Alexandria, about 200, and he pointed to Peter. He was drawing on a book of visions under the apostle&#039;s name, the Apocalypse of Peter.</p><p>In that vision, the Lord takes the twelve to a mountain and shows them their righteous brothers and the land where they dwell. Then Peter sees a place where the rich who trusted in riches and pitied no orphans or widows are punished.</p><p>Another book of visions bore Paul&#039;s name. It says it was found in Paul&#039;s old house at Tarsus in the reign of an emperor Theodosius. Paul too sees the punished, and the Lord grants them all, for all time, a night and a day of rest each Lord&#039;s day, the day on which he rose. Cilix, an aged presbyter, or elder, of Tarsus, told the historian Sozomen that no one there knew of such a finding. Sozomen, writing in the fifth century, adds that most monks still prized the book.</p><p>Among the books that told the Lord&#039;s death was a gospel in Peter&#039;s voice. Part of it was found in 1886 in a grave at Akhmim in Egypt, though no old writer ties it to the gospel of Peter read at Rhossus in Syria about 200. In that part, Herod orders the Lord taken, and on the cross the Lord keeps silent, as though he felt no pain, then cries out that his power has forsaken him. Peter and his friends hide, fasting and weeping, hunted as men who meant to set fire to the temple. Soldiers close the tomb and guard it, and in the night three men come out of it, with a cross following them.</p><p>One Greek form of the Gospel of Nicodemus opens with a guard officer named Ananias, who says he found it in Hebrew and put it into Greek under the emperor Theodosius. When Jesus comes into Pilate&#039;s court, the standards the Roman soldiers carry bow down to him. Later Pilate washes his hands of the blood of this just man. Then the dead tell how a light like the sun rose at midnight in their dark place.</p><p>A book of Peter and Paul at Rome tells its own story of their deaths. Simon the magician flies from a tower before the emperor Nero, and falls to his death when Peter commands the angels of Satan to let him go. Paul is beheaded. At his own cross Peter tells how, urged by the brothers, he had left the city and met the Lord. The Lord said he was going to Rome to be crucified in Peter&#039;s place, and Peter had turned back. He asks to be crucified head down, unworthy to die as his Lord had.</p><p>A list of books from an unknown church and date received Peter&#039;s vision beside John&#039;s Revelation, though some of that church would not have Peter&#039;s read aloud. Sozomen says the ancients held it spurious, falsely put under Peter&#039;s name. Yet in his day some churches of Palestine read it on the day of preparation, the Friday before Easter, when the people fasted in memory of the Savior&#039;s death.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“If this is the only thing that seems to cause bad feeling among you, let it be read.”<br><span class="source-type">As printed</span><br>“If this is the only thing which occasions dispute among you, let it be read.”<br><span class="source-note">Serapion, in Eusebius, Church History VI.12.4, tr. McGiffert</span><br><span class="source-note">The Greek is spelled as the scan of Schwartz&#039;s print reads: &quot;do- &gt;z00»&quot; stands for δοκοῦν, μιχροφυχίαν for μικροψυχίαν and ἀναγινωσχέσϑω for ἀναγινωσκέσθω. Rufinus&#039;s Latin in the same file, lines 2582-2583, confirms the reading: &quot;si hoc est solum, quod inter vos simultatem videtur inferre, legatur codex&quot;.</span></li><li><span class="source-type">In our modern English</span><br>“Let them know that the presbyter in Asia who put that writing together, as if adding to Paul&#039;s fame things of his own making, was found out. He confessed that he had done it for love of Paul, and he left his office.”<br><span class="source-type">As printed</span><br>“sciant in Asia presbyterum, qui eam scripturam construxit, quasi titulo Pauli de suo cumulans, conuictum atque confessum id se amore Pauli fecisse loco decessisse”<br><span class="source-note">Tertullian, On Baptism 17, ed. Reifferscheid and Wissowa</span></li><li><span class="source-type">In our modern English</span><br>“Now is the time for me to wash.”<br><span class="source-type">As printed</span><br>“Now it is time to wash myself.”<br><span class="source-note">Acts of Paul and Thecla, in Ante-Nicene Fathers 8</span><br><span class="source-note">The Greek is spelled as the scan of Gebhardt&#039;s print reads: ϑ stands for θ, and the 15 between λούσασϑαί and με is the margin&#039;s line number. The English print says myself where the Greek has me only.</span></li><li><span class="source-type">In our modern English</span><br>“In the name of Jesus Christ I am baptized, on the last day.”<br><span class="source-type">As printed</span><br>“In the name of Jesus Christ I am baptized on my last day.”<br><span class="source-note">Acts of Paul and Thecla, in Ante-Nicene Fathers 8</span><br><span class="source-note">The English print has my last day, and the Greek has no my. The Greek is spelled as the scan of Gebhardt&#039;s print reads.</span></li><li><span class="source-type">In our modern English</span><br>“Go, and teach the word of God.”<br><span class="source-type">As printed</span><br>“Go, and teach the word of God.”<br><span class="source-note">Acts of Paul and Thecla, in Ante-Nicene Fathers 8</span><br><span class="source-note">The Greek is spelled as the scan of Gebhardt&#039;s print reads: δίδασχε stands for δίδασκε and ϑεοῦ for θεοῦ.</span></li><li><span class="source-type">In our modern English</span><br>“When prayer had been made at the shrine, and all the Acts of Saint Thecla had been read too, I gave endless thanks to Christ our God.”<br><span class="source-type">As printed</span><br>“prayer was made at the memorial, and the whole of the acts of saint Thecla having been read, I gave endless thanks to Christ our God”<br><span class="source-note">Egeria, Pilgrimage, tr. McClure and Feltoe</span><br><span class="source-note">The Latin is spelled as the scan of Bernard&#039;s print reads: nee stands for nec, and infinitas is broken across two lines.</span></li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>The Book of James, the Acts of Paul and Thecla, the Acts of Peter and Paul, of Andrew, Thomas, Philip and John, the Gospel of Nicodemus, the Revelation of Paul and other apocryphal books, with Clement&#039;s Prophetic Selections, in English</li><li>The Gospel and Apocalypse of Peter, the Revelation of Paul, the Apocalypse of the Mother of God, and Origen&#039;s Commentary on Matthew, in English</li><li>The Acts of Paul and Thecla, in Greek</li><li>Eusebius of Caesarea, Church History, in English: Serapion on the so-called Gospel of Peter, and the books sorted</li><li>Eusebius of Caesarea, Church History, Books VI-X, in Greek, with Rufinus&#039;s Latin: Serapion on the so-called Gospel of Peter</li><li>Tertullian, On Baptism, in English</li><li>Tertullian, On Baptism, in Latin</li><li>Tertullian; Origen, On the Apparel of Women, in English; On First Principles, Against Celsus and the Letter to Africanus, in English</li><li>The Muratorian fragment, and Hippolytus on the Naassenes, in English</li><li>Hippolytus, Refutation of All Heresies, in Greek</li><li>Clement of Alexandria, Stromata, in English</li><li>Justin; Irenaeus, First Apology and Against Heresies, in English</li><li>Apostolic Constitutions, in English</li><li>Athanasius of Alexandria, Festal Letter 39, in English</li><li>Jerome; Rufinus; Gennadius, Lives of Illustrious Men, with Rufinus, Gennadius and the Apology against Rufinus, in English</li><li>Jerome, Lives of Illustrious Men, in Latin</li><li>Jerome, Letter 107, to Laeta, in English</li><li>Cyril of Jerusalem, Catechetical Lectures, in English</li><li>Ambrose of Milan, On Virgins, in English</li><li>Egeria, Pilgrimage, in English</li><li>Egeria, Pilgrimage, in Latin and a second English translation</li><li>Sozomen, Church History, in English: the books read in Palestine and at Tarsus</li><li>Leo of Rome, Letter 15, to Turribius, in English</li><li>Augustine of Hippo, Reply to Faustus, in English</li><li>Augustine of Hippo, City of God, in English</li><li>Augustine of Hippo, Tractates on John, in English</li><li>Augustine of Hippo, Letter 237, to Ceretius, in Latin</li><li>The Apostolical Canons, the canons of Laodicea and Carthage, and the Council in Trullo, in English</li></ul></div><p class="notes-link"><a href="notes/apocryphal-and-pseudepigraphal-literature.html">Open the sources and notes for this brief</a></p></details>
   </section>
 
   <section id="timeline">
@@ -249,6 +330,300 @@ ol.tl li{margin:0 0 .7rem}
     </nav>
   </div>
 </footer>
+<script>(function () {
+  'use strict';
+  var box = document.querySelector('.bp');
+  if (!box) return;
+  var audio = box.querySelector('audio');
+  var RATE_KEY = 'cic.narration.rate';
+  var RATES = [1, 1.25, 1.5, 2, 0.75];
+  var POS_KEY = 'cft.brief.pos';
+  var PLAY = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg>';
+  var PAUSE = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>';
+  var NEXT = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 4l8 6-8 6z"/><path d="M16 4v12"/></svg>';
+  var UP = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 12l5-5 5 5"/></svg>';
+
+  var name = box.getAttribute('data-name');
+  var guess = +box.getAttribute('data-duration') || 0;
+  var links = [].slice.call(box.querySelectorAll('.bp-part'));
+  var firsts = links.map(function (a) { return +a.getAttribute('data-para'); });
+  var titles = links.map(function (a) { return a.querySelector('.bp-t').textContent; });
+  var heads = [].slice.call(document.querySelectorAll('.brief-part-title'));
+  var paras = [].slice.call(document.querySelectorAll('.read-along > .reading > p'));
+  var after = box.querySelector('.bp-next');
+  var starts = null, stopOn = false, stopAt = Infinity, lastPart = -2, lastPara = -2;
+  var briefId = box.getAttribute('data-brief-id'), briefSha = box.getAttribute('data-text-sha256');
+  var briefFile = (audio.getAttribute('src') || '').split('/').pop();
+  function positions() { try { return JSON.parse(localStorage.getItem(POS_KEY)) || {}; } catch (e) { return {}; } }
+  function savedAt() { var p = positions()[briefId]; return p && p.sha === briefSha && p.file === briefFile && p.t > 0 ? p.t : 0; }
+  function keep(t) {
+    var all = positions();
+    if (t > 5 && !(audio.duration > 0 && audio.duration - t < 10)) all[briefId] = { sha: briefSha, file: briefFile, t: Math.floor(t) };
+    else delete all[briefId];
+    try { localStorage.setItem(POS_KEY, JSON.stringify(all)); } catch (e) {}
+  }
+  var resumeAt = savedAt(), keptAt = -1;
+  function begun() { return !audio.paused || audio.currentTime > 0; }
+  function now() { return begun() ? audio.currentTime : resumeAt; }
+
+  function clock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  function span(s) { return clock(Math.round(s)); }
+  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : guess; }
+  function partStart(i) { return starts[firsts[i]]; }
+  function partEnd(i) { return i + 1 < firsts.length ? partStart(i + 1) : length(); }
+  function partAt(t) { var at = 0; for (var i = 0; i < firsts.length; i++) if (t >= partStart(i)) at = i; return at; }
+  function paraAt(t) { var at = 0; for (var i = 0; i < starts.length; i++) if (t >= starts[i]) at = i; return at; }
+  function timed() { return !!starts && firsts.length > 1; }
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; return e; }
+
+  function rate() {
+    try { var r = parseFloat(localStorage.getItem(RATE_KEY)); return RATES.indexOf(r) >= 0 ? r : 1; } catch (e) { return 1; }
+  }
+  function applyRate() {
+    var r = rate();
+    audio.defaultPlaybackRate = r; audio.playbackRate = r;
+    audio.preservesPitch = true; audio.webkitPreservesPitch = true;
+    speed.textContent = r + '×';
+    speed.setAttribute('aria-label', 'Speed ' + r + ' times. Change speed');
+  }
+
+  function playFrom(at) {
+    if (audio.readyState >= 1) audio.currentTime = at;
+    else audio.addEventListener('loadedmetadata', function () { audio.currentTime = at; aim(); }, { once: true });
+    aim();
+    var p = audio.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function toggle() {
+    if (audio.paused) {
+      if (!begun() && resumeAt > 0) { playFrom(resumeAt); return; }
+      if (audio.ended) audio.currentTime = 0;
+      var p = audio.play(); if (p && p.catch) p.catch(function () {});
+    }
+    else audio.pause();
+  }
+  function skip(by) {
+    if (!begun()) { playFrom(Math.max(0, resumeAt + by)); return; }
+    if (audio.readyState >= 1) audio.currentTime = Math.min(length(), Math.max(0, audio.currentTime + by));
+  }
+  function nextPart() { if (!timed()) return; var i = partAt(audio.currentTime); if (i + 1 < firsts.length) playFrom(partStart(i + 1)); }
+  function prevPart() {
+    if (!timed()) return;
+    var i = partAt(audio.currentTime);
+    playFrom(audio.currentTime - partStart(i) > 3 || i === 0 ? partStart(i) : partStart(i - 1));
+  }
+  function aim() { if (!timed()) return; stopAt = partEnd(partAt(audio.currentTime)); }
+
+  var card = el('div', 'bp-card');
+  card.innerHTML =
+    '<div class="bp-head"><button type="button" class="bp-play"></button>' +
+    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>' +
+    '<div class="bp-track" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>' +
+    '<div class="bp-times" aria-hidden="true"><span></span><span></span></div>' +
+    '<div class="bp-row"><button type="button" class="bp-btn" aria-label="Back 15 seconds">−15s</button>' +
+    '<button type="button" class="bp-btn bp-speed"></button>' +
+    '<button type="button" class="bp-btn" aria-label="Forward 15 seconds">+15s</button>' +
+    '<button type="button" class="bp-btn bp-stop" aria-pressed="false" hidden>Stop after part</button>' +
+    '<button type="button" class="bp-btn bp-over" hidden>Start over</button></div>';
+  audio.insertAdjacentElement('afterend', card);
+  audio.controls = false;
+  audio.hidden = true;
+  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title'), pnow = card.querySelector('.bp-pnow');
+  var track = card.querySelector('.bp-track'), times = card.querySelectorAll('.bp-times span');
+  var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3], over = row[4];
+  var fills = [];
+
+  function buildTrack() {
+    track.innerHTML = '';
+    fills = [];
+    var spans = timed() ? firsts.map(function (f, i) { return [partStart(i), partEnd(i)]; }) : [[0, length() || 1]];
+    spans.forEach(function (s) {
+      var seg = el('span', 'bp-seg'), fill = el('span', 'bp-fill');
+      seg.style.flex = String(Math.max(1, s[1] - s[0]));
+      seg.appendChild(fill); track.appendChild(seg);
+      fills.push([fill, s[0], s[1]]);
+    });
+  }
+
+  var dock = el('div', 'bp-dock');
+  dock.hidden = true;
+  dock.setAttribute('role', 'region');
+  dock.setAttribute('aria-label', 'Audio brief player');
+  dock.innerHTML =
+    '<div class="bp-dline"><span></span></div><div class="bp-drow">' +
+    '<button type="button" class="bp-dplay"></button>' +
+    '<div class="bp-dnow"><p class="bp-dsub"></p><p class="bp-dtitle"></p></div>' +
+    '<button type="button" class="bp-icon" aria-label="Next part" hidden>' + NEXT + '</button>' +
+    '<button type="button" class="bp-icon" aria-label="Back to the full player">' + UP + '</button></div>';
+  document.body.appendChild(dock);
+  var dplay = dock.querySelector('.bp-dplay'), dline = dock.querySelector('.bp-dline span');
+  var dsub = dock.querySelector('.bp-dsub'), dtitle = dock.querySelector('.bp-dtitle');
+  var dicons = dock.querySelectorAll('.bp-icon'), dnext = dicons[0], dup = dicons[1];
+  var cardSeen = true, finished = false;
+
+  function draw() {
+    var t = now(), d = length(), playing = !audio.paused && !audio.ended;
+    var word = playing ? 'Pause' : t > 0 && !audio.ended ? 'Resume' : 'Play';
+    [play, dplay].forEach(function (b) { b.innerHTML = playing ? PAUSE : PLAY; b.setAttribute('aria-label', word + ' the audio brief'); });
+    var i = timed() ? partAt(t) : -1;
+    sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
+    title.textContent = name;
+    pnow.hidden = i < 0;
+    pnow.textContent = i >= 0 ? 'Part ' + (i + 1) + ' of ' + firsts.length + ': ' + titles[i] : '';
+    fills.forEach(function (f) { f[0].style.width = Math.min(100, Math.max(0, (t - f[1]) / (f[2] - f[1]) * 100)) + '%'; });
+    var pct = d > 0 ? Math.min(100, t / d * 100) : 0;
+    track.setAttribute('aria-valuenow', String(Math.round(pct)));
+    track.setAttribute('aria-valuetext', clock(t) + (d ? ' of ' + span(d) : ''));
+    times[0].textContent = clock(t);
+    over.hidden = !(t > 5) || audio.ended;
+    times[1].textContent = d ? span(d) : '';
+    dline.style.width = pct + '%';
+    if (finished) { dsub.textContent = 'Finished · ' + name; dtitle.textContent = after ? 'Keep listening' : name; }
+    else { dsub.textContent = i >= 0 ? name + ' · Part ' + (i + 1) + ' of ' + firsts.length : name; dtitle.textContent = i >= 0 ? titles[i] : 'Audio brief'; }
+    dnext.hidden = !(i >= 0 && i + 1 < firsts.length) || finished;
+    if (i !== lastPart) {
+      lastPart = i;
+      links.forEach(function (a, k) { if (k === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      media();
+    }
+    if (starts && paras.length === starts.length) {
+      var p = t > 0 || playing ? paraAt(t) : -1;
+      if (p !== lastPara) {
+        if (paras[lastPara]) paras[lastPara].classList.remove('bp-on');
+        if (paras[p]) paras[p].classList.add('bp-on');
+        lastPara = p;
+      }
+    }
+    docking();
+  }
+
+  function docking() {
+    var started = !audio.paused || audio.currentTime > 0 || finished;
+    var show = started && !cardSeen;
+    if (dock.hidden === show) { dock.hidden = !show; document.body.classList.toggle('bp-docked', show); }
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { cardSeen = es[0].isIntersecting; docking(); }).observe(card);
+  }
+
+  function media() {
+    if (!('mediaSession' in navigator) || !window.MediaMetadata) return;
+    navigator.mediaSession.metadata = new MediaMetadata({ title: lastPart >= 0 ? titles[lastPart] : name, artist: name, album: 'Church Family Tree' });
+  }
+  if ('mediaSession' in navigator) {
+    var on = function (a, f) { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+    on('play', toggle); on('pause', toggle);
+    on('seekbackward', function () { skip(-15); }); on('seekforward', function () { skip(15); });
+  }
+
+  play.addEventListener('click', toggle);
+  dplay.addEventListener('click', toggle);
+  row[0].addEventListener('click', function () { skip(-15); });
+  row[2].addEventListener('click', function () { skip(15); });
+  speed.addEventListener('click', function () {
+    try { localStorage.setItem(RATE_KEY, String(RATES[(RATES.indexOf(rate()) + 1) % RATES.length])); } catch (e) {}
+    applyRate();
+  });
+  over.addEventListener('click', function () { resumeAt = 0; keep(0); playFrom(0); });
+  stop.addEventListener('click', function () { stopOn = !stopOn; stop.setAttribute('aria-pressed', String(stopOn)); aim(); });
+  dnext.addEventListener('click', nextPart);
+  dup.addEventListener('click', function () {
+    var to = finished && after ? after : box;
+    to.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  function seek(x) {
+    var d = length(); if (!(d > 0)) return;
+    var r = track.getBoundingClientRect();
+    playFrom(Math.min(1, Math.max(0, (x - r.left) / r.width)) * d);
+  }
+  track.addEventListener('pointerdown', function (e) {
+    track.setPointerCapture(e.pointerId); seek(e.clientX);
+    track.onpointermove = function (m) { seek(m.clientX); };
+  });
+  track.addEventListener('pointerup', function () { track.onpointermove = null; });
+  track.addEventListener('keydown', function (e) {
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'ArrowUp') skip(5);
+    else if (k === 'ArrowLeft' || k === 'ArrowDown') skip(-5);
+    else if (k === 'Home') skip(-length());
+    else if (k === 'End') skip(length());
+    else if (k === ' ' || k === 'Enter') toggle();
+    else return;
+    e.preventDefault();
+  });
+
+  function showText(i) {
+    var h = heads[i]; if (!h) return;
+    var d = h.closest('details'); if (d) d.open = true;
+    h.scrollIntoView({ block: 'start' }); h.focus({ preventScroll: true });
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) { e.preventDefault(); if (timed()) playFrom(partStart(i)); else showText(i); });
+  });
+
+  ['play', 'seeked'].forEach(function (t) { audio.addEventListener(t, function () { finished = false; if (after) after.hidden = true; aim(); }); });
+  ['play', 'pause', 'timeupdate', 'loadedmetadata', 'durationchange', 'seeked'].forEach(function (t) { audio.addEventListener(t, draw); });
+  audio.addEventListener('loadedmetadata', function () { applyRate(); buildTrack(); draw(); });
+  audio.addEventListener('timeupdate', function () {
+    if (stopOn && !audio.paused && audio.currentTime >= stopAt) { var end = stopAt; audio.pause(); audio.currentTime = end; }
+  });
+  audio.addEventListener('timeupdate', function () {
+    var k = Math.floor(audio.currentTime / 5);
+    if (begun() && k !== keptAt) { keptAt = k; keep(audio.currentTime); }
+  });
+  audio.addEventListener('pause', function () { if (!audio.ended) keep(audio.currentTime); });
+  audio.addEventListener('ended', function () {
+    resumeAt = 0; keep(0);
+    finished = true;
+    if (after) after.hidden = false;
+    draw();
+  });
+
+  function timesReady() {
+    stop.hidden = !timed();
+    if (timed() && 'mediaSession' in navigator) {
+      try { navigator.mediaSession.setActionHandler('nexttrack', nextPart); navigator.mediaSession.setActionHandler('previoustrack', prevPart); } catch (e) {}
+    }
+    links.forEach(function (a, i) { if (timed()) a.querySelector('.bp-len').textContent = span(partEnd(i) - partStart(i)); });
+    if (timed()) heads.forEach(function (h, i) {
+      var b = el('button', 'bp-hplay', PLAY);
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play part ' + (i + 1) + ': ' + titles[i]);
+      b.addEventListener('click', function () { playFrom(partStart(i)); });
+      h.insertBefore(b, h.firstChild);
+      h.appendChild(el('span', 'bp-hlen', span(partEnd(i) - partStart(i))));
+    });
+    if (paras.length === starts.length) paras.forEach(function (p, k) {
+      var b = el('button', 'bp-from', clock(starts[k]));
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play from here, at ' + clock(starts[k]));
+      b.addEventListener('click', function (e) { e.stopPropagation(); playFrom(starts[k]); });
+      p.insertBefore(b, p.firstChild);
+      p.classList.add('bp-p');
+      p.addEventListener('click', function (e) {
+        var s = window.getSelection && window.getSelection();
+        if (s && !s.isCollapsed) return;
+        if (e.target.closest('a')) return;
+        playFrom(starts[k]);
+      });
+    });
+    lastPart = -2;
+    buildTrack();
+    draw();
+  }
+
+  applyRate();
+  buildTrack();
+  draw();
+  media();
+  fetch('../audio/tree/paragraph-times.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+    var rec = all[box.getAttribute('data-brief-id')];
+    if (!rec || rec.text_sha256 !== box.getAttribute('data-text-sha256') || !rec.starts || rec.starts.length !== +box.getAttribute('data-paragraphs')) return;
+    starts = rec.starts;
+    timesReady();
+  }).catch(function () {});
+})();
+</script>
 <script>document.querySelectorAll('.tl-all').forEach(function(b){var ps=b.parentNode.querySelectorAll('details.tl-period');b.hidden=false;b.addEventListener('click',function(){var open=[].some.call(ps,function(p){return !p.open;});[].forEach.call(ps,function(p){p.open=open;});b.textContent=open?'Close every period':'Open every period';});});</script>
 <script src="../assets/notes-sheet.js" defer></script>
 <script src="../assets/feedback.js" defer></script>

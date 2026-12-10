@@ -145,9 +145,9 @@
  },
  "apocryphal-and-pseudepigraphal-literature": {
   "file": "apocryphal-and-pseudepigraphal-literature.mp3",
-  "bytes": 2150443,
-  "chars": 3574,
-  "text_sha256": "0f0a7e1ecb2ca7cd0004eaf8611907bde0aaf2487ceb884f248e3f0e398f4060",
+  "bytes": 5453366,
+  "chars": 8957,
+  "text_sha256": "d4fd13bc4dfa1fdca157dc701d00d21f31f1765188ee2a7e138de7fb71fb194f",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -156,7 +156,13 @@
    "similarity_boost": 0.68,
    "style": 0,
    "use_speaker_boost": true
-  }
+  },
+  "segmentFormat": "pcm_44100",
+  "requestId": "JCOpzlIDUybWH8g71n5D",
+  "attempts": 1,
+  "credits": 4376,
+  "gainDb": -0.1,
+  "targetLufs": -23.5
  },
  "apollinarian-christianity": {
   "file": "apollinarian-christianity.mp3",
@@ -817,9 +823,9 @@
  },
  "greek-apologists-second-century": {
   "file": "greek-apologists-second-century.mp3",
-  "bytes": 2309894,
-  "chars": 3889,
-  "text_sha256": "21b3ee4e1858b99760a3b1e43445936d21f242c5c0529ba5689e34e307e8b2bf",
+  "bytes": 5190261,
+  "chars": 8961,
+  "text_sha256": "04431167cc8eb43d032f43ba92214157605feced1c0a18a466fabb5a9d99de2a",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -828,7 +834,13 @@
    "similarity_boost": 0.68,
    "style": 0,
    "use_speaker_boost": true
-  }
+  },
+  "segmentFormat": "pcm_44100",
+  "requestId": "C4QJfGfqWOtyDTs8ePCp",
+  "attempts": 1,
+  "credits": 4350,
+  "gainDb": -0.1,
+  "targetLufs": -23.5
  },
  "haitian-church-rupture-to-concordat": {
   "file": "haitian-church-rupture-to-concordat.mp3",
@@ -1021,9 +1033,9 @@
  },
  "latin-apologists": {
   "file": "latin-apologists.mp3",
-  "bytes": 2360885,
-  "chars": 3837,
-  "text_sha256": "f7041fffc3ec1fb36b13307fa6740f4a550cccd7c15c5770521f92f538059041",
+  "bytes": 5341144,
+  "chars": 8869,
+  "text_sha256": "5d0e65562e9c396ff08f2b8a13fa39ecc47fa06b1c3259a4f2db61d61266eb1b",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -1032,7 +1044,13 @@
    "similarity_boost": 0.68,
    "style": 0,
    "use_speaker_boost": true
-  }
+  },
+  "segmentFormat": "pcm_44100",
+  "requestId": "ayfR2QXq2CGOQ7ik9WSH",
+  "attempts": 1,
+  "credits": 4313,
+  "gainDb": 0,
+  "targetLufs": -23.5
  },
  "latin-church-of-outremer": {
   "file": "latin-church-of-outremer.mp3",
@@ -1846,9 +1864,9 @@
  },
  "tertullian-s-voice": {
   "file": "tertullian-s-voice.mp3",
-  "bytes": 5146793,
-  "chars": 4576,
-  "text_sha256": "0c1824cd162c34a4ab0943b440228d5362c6cc3c251e577986d2c13136d2a42a",
+  "bytes": 9845490,
+  "chars": 8951,
+  "text_sha256": "5e54dadfa6204fa19f170e88d25052c9aa5b8f85c1f4778d22b1938f73871130",
   "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_128",
@@ -1860,12 +1878,12 @@
    "speed": 0.95
   },
   "segmentFormat": "pcm_44100",
-  "requestId": "0PJV52OUv3Vb5E9w2KcM",
+  "requestId": "PJVvDlVFmHnAsCVgBoY7",
   "attempts": 1,
-  "credits": 2219,
-  "gainDb": -1.4,
+  "credits": 4348,
+  "gainDb": -1.7,
   "targetLufs": -23.5,
-  "charsSent": 4576,
+  "charsSent": 8968,
   "openTag": null,
   "closingTag": null
  },
