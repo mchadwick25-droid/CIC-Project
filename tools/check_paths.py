@@ -138,9 +138,20 @@ def resolves(tok: str) -> bool:
     return False
 
 
+def named_in_gitignore(tok: str) -> bool:
+    """A derived file that .gitignore names by its exact path (the full-text index, say) is
+    absent from every clean checkout by design. A citation of that exact path is real; one of
+    any other path under the same folder still has to resolve."""
+    try:
+        lines = (REPO / ".gitignore").read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return False
+    return tok.rstrip("/") in {l.strip().lstrip("/") for l in lines}
+
+
 def resolves_here(tok: str) -> bool:
     target = REPO / tok.rstrip("/")
-    if target.exists() or in_package_manifest(tok):
+    if target.exists() or in_package_manifest(tok) or named_in_gitignore(tok):
         return True
     # A filename wrapped across lines ("anf01_apostolic-fathers-justin-") or cited
     # by its stem ("cic/texts/anf01") resolves if exactly one entry carries that prefix.

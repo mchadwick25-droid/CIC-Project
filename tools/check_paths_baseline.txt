@@ -9,7 +9,6 @@ Build/Ministry/Communication/CiC_Messaging_Branding_Kit_V0_1_DRAFT.md: Build/Min
 Build/Ministry/Features/Atlas-World-Map/Design/CiC_World_Map_Integration_Assessment_V0_1.md: cic-poc/frontend/src/components/TheTable.tsx
 Build/Ministry/Features/Atlas-World-Map/Design/CiC_World_Map_Integration_Assessment_V0_1.md: cic-poc/frontend/src/components/WorldSelector.tsx
 Build/Ministry/Features/Atlas-World-Map/Integration-Notes.md: Build/Ministry/Technology/CiC_Website_Alexandria_Status_Fix_Thread_Launch_2026-07-20.md
-Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/alexandria-catechetical/Research.md: cic/texts/INDEX.sqlite
 Build/Ministry/Features/Conversation-Transparency-Engine/Adjusted-Design.md: engine/m5/reports/safety-script-run-1..8.json
 Build/Ministry/Features/Conversation-Transparency-Engine/Rulings-Pending.md: Build/reference/method/CiC_Record_Native_World_Build_Process_V1.9.md
 Build/Ministry/Features/Full-UX-Design/Design/CiC_Logo_and_Motion_Brief_V1_0.md: Build/Ministry/Communication/CiC_Logo_Motion_Study_V0_1.html
@@ -31,7 +30,6 @@ Build/Ministry/Features/Library-Access-Gate/Sandbox/D1-Directions.md: records/wo
 Build/Ministry/Features/Library-Access-Gate/Sandbox/D1-Directions.md: tools/gen_shelf.py
 Build/Ministry/Features/Library-Access-Gate/Sandbox/D2-Struggle.md: cic/engine/corpus_index.files_for_entry
 Build/Ministry/Features/Library-Access-Gate/Sandbox/D2-Struggle.md: cic/engine/corpus_map.load
-Build/Ministry/Features/Library-Access-Gate/Sandbox/D2-Struggle.md: cic/texts/INDEX.sqlite
 Build/Ministry/Features/Library-Access-Gate/Sandbox/D2-Struggle.md: records/worlds.yaml
 Build/Ministry/Features/Library-Access-Gate/Sandbox/D2-Struggle.md: tools/gen_shelf.py
 Build/Ministry/Features/Library-Access-Gate/Sandbox/D3-Freeze-Check.md: Sandbox/D3-Converged-Design.md
@@ -876,7 +874,6 @@ Build/worlds/witt/witt_PhaseC_Scoping_Note.md: Build/reference/method/CiC_Record
 Build/worlds/witt/witt_PhaseC_Scoping_Note.md: cic-poc/backend
 Build/worlds/witt/witt_PhaseC_Scoping_Note.md: records/worlds.yaml
 Build/worlds/witt/witt_World_Profile.md: World-Builds/Lutheran-Wittenberg
-cic/corpus-map/README.md: cic/texts/INDEX.sqlite
 engine/BASELINES.md: packages/alx/2026-08-24T00-43-33Z
 engine/BASELINES.md: packages/desert/2026-08-24T00-43-34Z
 engine/BASELINES.md: packages/fix/2026-08-24T00-43-37Z
