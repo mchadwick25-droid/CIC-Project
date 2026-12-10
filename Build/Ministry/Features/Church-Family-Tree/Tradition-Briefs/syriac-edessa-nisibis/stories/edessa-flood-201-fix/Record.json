@@ -13,7 +13,7 @@
   ],
   "outcome": "",
   "usage": {
-    "author": 140000,
+    "author": 185000,
     "seat-plan-seeker": 79413,
     "seat-plan-skeptic": 79433,
     "seat-brief-scholar": 82625,
@@ -26,7 +26,7 @@
     "source-check": 149637
   },
   "reported": {
-    "author": 140000,
+    "author": 185000,
     "seat-plan-seeker": 79413,
     "seat-plan-skeptic": 79433,
     "seat-brief-scholar": 82625,
