@@ -307,6 +307,8 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | "Some pagan household slaves were seized" (no owner, no reason) | the Christians' own pagan slaves, seized because the governor had ordered all of them examined | R12 |
 | "Her torturers ... until there was nothing more they could do to her" | they admitted they were beaten and could do nothing more to her; the letter says she was filled with power | R15 |
 | "Attalus, a Roman citizen ... went to the beasts" (with no reason) | the governor sent him back to the beasts to please the crowd | R36 |
+| "Sanctus and Maturus, newly baptized" | "Maturus, newly baptized, and Sanctus": only Maturus was "a late convert"; Sanctus was the deacon from Vienne | R14 |
+| "Blandina hung on a stake … and they saw the one crucified for them" (with the cross shape dropped) | she "appeared as if hanging on a cross", and with her prayers this is why they saw in her the one crucified for them | R29 |
 
 ## Not for the brief
 
