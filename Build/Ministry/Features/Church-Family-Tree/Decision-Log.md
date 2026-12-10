@@ -8766,8 +8766,85 @@ The batch is four traditions of one kind: the Greek apologists of the second cen
 
 Copied to `Engine/models/tradition/`, each with its brief, `Plan.md` and `Evidence.md` (`steps/batch.md`): Syriac Christianity of Edessa and Nisibis and the Scattered Households, which Mark named the best and which are the engine's replay standards; the Antiochene church of the third century as the thin record.
 
+## 2026-12-09 — Tertullian's voice: four seats hear the writers' story
+
+**Mark:** on the full check's MARK, with bar 26 heard by four seats (reassessing, scholar, skeptic, teacher): "A: Mend toward the churches (Recommended)".
+
+The author mends Parts 2 and 3 of `Tradition-Briefs/tertullian-s-voice/` to put the churches forward, within three parts, along with the 6 source and 12 claims findings. The recheck follows.
+
+## 2026-12-09 — Apocryphal and pseudepigraphal literature: the judges outweigh the books
+
+**Mark:** on the full check's MARK, with bar 26 heard by four seats (pastor, reassessing, skeptic, teacher), two seats hearing a list and a bar 27 finding on proportions: "A: Mend to the plan's weights (Recommended)".
+
+The author mends `Tradition-Briefs/apocryphal-and-pseudepigraphal-literature/` within three parts to the plan's own weights, along with the source and claims findings. The recheck follows.
+
+## 2026-12-09 — Apocryphal and pseudepigraphal literature: which of the plan's two numbers governs
+
+**Mark:** on the recheck's open bar 27 finding (what came of the books takes about 40% of the words, against the plan's 22%, because the plan's own reader scenes cannot also fit in three parts): "A: The scenes govern (Recommended)".
+
+The plan's reader scenes stand, the share is settled at about 40%, and the author mends the seven smaller findings and cuts about 60 words (`Tradition-Briefs/apocryphal-and-pseudepigraphal-literature/`).
+
+## 2026-12-09 — Latin apologists: the outside check's standing point
+
+**Mark:** on the one point the outside check left standing (Part 2's sentence made the meetings the bond of one body, where Tertullian names faith, rule of life and hope, Apology 39): "The checker's words (Recommended)".
+
+An Opus hand applies the checker's words to `Tradition-Briefs/latin-apologists/`, then `tally.py settled` is run.
+
+## 2026-12-09 — Greek apologists: the outside check's standing points
+
+**Mark:** on the three points the outside check left standing (the plain word for "informer" in Part 1; naming the Dialogue with Trypho at Part 2's opening; why Lucius was led away in Part 3): "1: Informers, plain word (Recommended)".
+
+Point 1 takes the checker's words; points 2 and 3 stand as written. An Opus hand applies the choice to `Tradition-Briefs/greek-apologists-second-century/`, then `tally.py settled` is run.
+
+## 2026-12-09 — Tertullian's voice and apocryphal literature: the outside checks' standing points
+
+**Mark:** on the two points the outside check left standing for Tertullian's voice (Athens and Jerusalem, Part 2; "ways around what would offend God", Part 3): "1: Greek philosophy (Recommended), 2: Shifts not allowed (Recommended)". Both take the checker's words.
+
+**Mark:** on the three points the outside check left standing for the apocryphal literature brief (Serapion's judgment, Part 1; the Akhmim gospel and Rhossus, Part 3; the order of Peter and Paul at Rome, Part 3): "1: Serapion's judgment (Recommended), 2: Akhmim and Rhossus (Recommended), 3: Peter and Paul order (Recommended)". All three take the checker's words.
+
+An Opus hand applies each choice, then `tally.py settled` is run for each brief.
+
+## 2026-12-09 — Greek apologists card: the map start year
+
+**Mark:** on the card's start year for the entry and Quadratus's people year (the card said 124; no held source gives it; the Chronicle gives about 125 to 126): "125 (Recommended)". Both become 125. Applied at release with the card-check fixes.
+
+## 2026-12-09 — Tertullian's voice card: the map years
+
+**Mark:** on the card's start and active year (197, a modern date; the held evidence says "around the year 200"): "200 for both (Recommended)". Both become 200 and the dates text reads "Around the year 200". The end year 220 has no held source and stays an open item.
+
+## 2026-12-09 — Apocryphal literature card: the map years
+
+**Mark:** on the card's start, end and dates text (map had 100 and 367): "180 to 447 (Recommended)". Start 180, end 447, dates "late 2nd to mid 5th c.". Applied at release with the card-check fixes.
+
+## 2026-12-09 — The Thundering Legion: where the story lives
+
+**Mark:** "Waiting list (Recommended)". The story stays off the Greek apologists card and joins the batch's waiting list for a later entry.
+
+## 2026-12-09 — Latin apologists card: the map years
+
+**Mark:** on the card's start, end and Arnobius's people year (197, 320 and 295; none held): "200, 317, Arnobius 300 (Recommended)". Applied at release with the card-check fixes.
+
+## 2026-12-09 — Latin apologists card: the Gelasian list
+
+**Mark:** on how the card words the Gelasian list (the held list ends by condemning the listed books and their authors under anathema, Mansi 17328-17376, against the research row "not to be received is not condemnation"): "Say it condemns (Recommended)". The card says the list ends by declaring such books condemned with their authors; who made it and when stays disputed. The brief text does not mention the list, so it does not change. The research row's wording is corrected in the build record.
+
+## 2026-12-09 — Era 1 batch 2 (Writers and literature): release
+
+**Mark:** asked whether to release the four briefs (greek-apologists-second-century, latin-apologists, tertullian-s-voice, apocryphal-and-pseudepigraphal-literature): "Approved". Confirmed again in this session: "Approved, release all four". Release runs per `Engine/steps/release.md`; no recording is run, and nothing is promoted to live.
 ## 2026-12-09 — Scattered Households: Mark's wording on the R161 card line
 
 **Mark:** "apply the plainer wording" — the card check's non-blocking note on the R161 fix (`Tradition-Briefs/post-apostolic-house-church/R161-Card-Check.md`) offered "they answered that this had yet to be proved" for "they answered that this was the question".
 
 Applied word for word by a Haiku hand in the card and the census line, under `Engine/steps/changes.md` (Mark's own changes). A fresh source checker found it held (`Tradition-Briefs/post-apostolic-house-church/R161-Wording-Check.md`). Research row R161's rendering, "That is the question", is unchanged.
+
+## 2026-12-09 — Era 1 batch 2: the batch hearing's repeats, and the Nicomedia story
+
+**Mark:** on the 20 repeats the skeptic's seat found when it heard the four briefs in a row: "Fix line repeats only (Recommended)". The line repeats go to the later briefs' authors (Tertullian's voice, apocryphal literature) and only their changed sentences are rechecked. The tics (charged, writing later, the colon, still) go to the Lessons list for his ruling.
+
+**Mark:** on the Latin apologists' documented story "The Morning the Church at Nicomedia Came Down" (claims no held source gives; the card check flagged it without wording a replacement): "Rewrite it first (Recommended)". It was rewritten, checked (`Story_Check.md`) and applied at release.
+
+## 2026-12-10 — The Latin apologists' map years follow the built world
+
+**Mark:** on which years win for the Latin apologists' map entry, after release found the entry is also the built world `latap`, whose record sets its window at 197 to 320 and syncs it to the census: "World's 197 to 320 (Recommended)".
+
+The census start and end go back to 197 and 320 by `python -m engine.m6.cli sync`; the 200 and 317 of 2026-12-09 no longer apply to this entry. Arnobius's people year stays 300.

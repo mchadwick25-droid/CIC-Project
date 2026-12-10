@@ -59,3 +59,16 @@ def test_a_path_that_only_shares_the_moved_prefix_is_not_mapped(tmp_path, monkey
     (tmp_path / "Build" / "worlds" / "alx" / "surface" / "world_front_extra").mkdir(parents=True)
     monkeypatch.setattr(check_paths, "REPO", tmp_path)
     assert not check_paths.resolves("records/alx/world_front_extra")
+
+
+def test_a_derived_file_gitignore_names_exactly_resolves(tmp_path, monkeypatch):
+    (tmp_path / ".gitignore").write_text("cic/texts/INDEX.sqlite\n*.tmp\n", encoding="utf-8")
+    monkeypatch.setattr(check_paths, "REPO", tmp_path)
+    assert check_paths.resolves("cic/texts/INDEX.sqlite")
+
+
+def test_a_path_gitignore_does_not_name_exactly_still_must_resolve(tmp_path, monkeypatch):
+    (tmp_path / ".gitignore").write_text("cic/texts/INDEX.sqlite\n*.tmp\n", encoding="utf-8")
+    monkeypatch.setattr(check_paths, "REPO", tmp_path)
+    assert not check_paths.resolves("cic/texts/INDEX.sqlit")
+    assert not check_paths.resolves("cic/texts/notes.tmp")

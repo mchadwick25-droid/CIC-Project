@@ -2590,58 +2590,6 @@
   },
   {
    "id": "tertullian-s-voice",
-   "quote": "Let the truth reach your ears at least by the hidden road of silent writing.",
-   "original": {
-    "file": "cic/texts/anf03_tertullian.xml",
-    "lines": "1457-1459",
-    "language": "English"
-   },
-   "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/tertullian-s-voice/Final_Check.md",
-    "verdict": "minor"
-   }
-  },
-  {
-   "id": "tertullian-s-voice",
-   "quote": "For now, she longs for one thing: not to be condemned unknown.",
-   "original": {
-    "file": "cic/texts/anf03_tertullian.xml",
-    "lines": "1463-1465",
-    "language": "English"
-   },
-   "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/tertullian-s-voice/Final_Check.md",
-    "verdict": "same"
-   }
-  },
-  {
-   "id": "tertullian-s-voice",
-   "quote": "By what right, Marcion, do you cut my timber? By whose leave, Valentinus, do you turn my springs aside?",
-   "original": {
-    "file": "cic/texts/anf03_tertullian.xml",
-    "lines": "21744-21746",
-    "language": "English"
-   },
-   "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/tertullian-s-voice/Final_Check.md",
-    "verdict": "same"
-   }
-  },
-  {
-   "id": "tertullian-s-voice",
-   "quote": "This property is mine. I have held it long; I held it first.",
-   "original": {
-    "file": "cic/texts/anf03_tertullian.xml",
-    "lines": "21748-21749",
-    "language": "English"
-   },
-   "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/tertullian-s-voice/Final_Check.md",
-    "verdict": "same"
-   }
-  },
-  {
-   "id": "tertullian-s-voice",
    "quote": "I am the heir of the apostles.",
    "original": {
     "file": "cic/texts/anf03_tertullian.xml",
@@ -2655,28 +2603,41 @@
   },
   {
    "id": "tertullian-s-voice",
-   "quote": "The root and the tree are two things, but joined. The spring and the river are two forms, but undivided. The sun and the ray are two forms, but they hold together.",
+   "quote": "We grow more each time you mow us down. The blood of Christians is seed.",
+   "original": {
+    "file": "cic/texts/anf03_tertullian.xml",
+    "lines": "4660-4661",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/tertullian-s-voice/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "tertullian-s-voice",
+   "quote": "The root and the tree are two things, but joined. The spring and the river are two, but undivided. The sun and the ray are two, but they hold together.",
    "original": {
     "file": "cic/texts/anf03_tertullian.xml",
     "lines": "51561-51564",
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/tertullian-s-voice/Final_Check.md",
-    "verdict": "same"
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/tertullian-s-voice/Final_Check.md",
+    "verdict": "minor"
    }
   },
   {
    "id": "tertullian-s-voice",
-   "quote": "The Spirit is third from God and the Son, as the fruit from the tree is third from the root.",
+   "quote": "The church will forgive sins, yes, but the church of the Spirit, through a spiritual man, not the church that is a number of bishops.",
    "original": {
-    "file": "cic/texts/anf03_tertullian.xml",
-    "lines": "51568-51569",
+    "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+    "lines": "9542-9545",
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/tertullian-s-voice/Final_Check.md",
-    "verdict": "same"
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/tertullian-s-voice/Final_Check.md",
+    "verdict": "minor"
    }
   },
   {

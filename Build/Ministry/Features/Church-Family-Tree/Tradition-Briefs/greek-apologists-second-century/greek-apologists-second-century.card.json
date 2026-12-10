@@ -1,0 +1,977 @@
+{
+ "shortDescription": "The Apologists is the tree's own name for the second-century Christians who wrote in Greek, from Athens and Rome to Sardis and Antioch, defending their faith to emperors, and one to a pagan friend. Accused of being godless, of incest and of eating human flesh, they asked to be judged by how they lived.",
+ "briefSources": [
+  {
+   "title": "Church History, Books IV and V, with Quadratus's passage and Melito's petition, in English",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+  },
+  {
+   "title": "Apology, the Syriac version and the Greek as worked into Barlaam and Josaphat, in English",
+   "author": "Aristides of Athens",
+   "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+  },
+  {
+   "title": "First Apology, Second Apology, Dialogue with Trypho, the Martyrdom of Justin and his companions, the Letter to Diognetus and Irenaeus's Against Heresies, in English",
+   "author": "Justin and others",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+  },
+  {
+   "title": "First Apology, in Greek",
+   "author": "Justin",
+   "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt"
+  },
+  {
+   "title": "Second Apology, in Greek",
+   "author": "Justin",
+   "file": "cic/texts/justin-martyr_second-apology-grc_rauschen1911.txt"
+  },
+  {
+   "title": "Address to the Greeks, Plea for the Christians and To Autolycus, in English",
+   "author": "Tatian, Athenagoras of Athens and Theophilus",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+  },
+  {
+   "title": "Plea for the Christians, in Greek",
+   "author": "Athenagoras of Athens",
+   "file": "cic/texts/athenagoras_legatio-grc_otto1857.txt"
+  },
+  {
+   "title": "Fragments under Melito's name, in English",
+   "author": "Melito of Sardis",
+   "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "Under Hadrian",
+   "headline": "Quadratus and Aristides write defenses, and Hadrian writes about the Christians of Asia",
+   "lines": [
+    {
+     "when": "in the reign of Hadrian",
+     "text": "Because certain wicked men are trying to trouble the Christians, Quadratus addresses a defense of the faith to the emperor Hadrian.",
+     "reference": "Eusebius, Church History IV.3.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 20993-20995, 21048-21050",
+     "note": "Eusebius's account. He still had the book in the early 300s."
+    },
+    {
+     "when": "date unknown",
+     "text": "Quadratus argues that Christ's works were real: people he healed or raised from the dead lived on, some of them to Quadratus's own day.",
+     "reference": "Quadratus, in Eusebius, Church History IV.3.2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 21055-21068; Greek, cic/texts/apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt lines 17749-17760",
+     "note": "Quadratus's one surviving passage, as Eusebius copied it."
+    },
+    {
+     "when": "date unknown",
+     "text": "Dionysius of Corinth, writing to the Athenians, says they had almost fallen from the faith since the martyrdom of their leader Publius. He names Quadratus, made their bishop after Publius's martyrdom, and says his zeal brought them together again and revived their faith.",
+     "reference": "Dionysius of Corinth, in Eusebius, Church History IV.23, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 24965-24991",
+     "note": "Eusebius does not say this Quadratus is the writer of the defense."
+    },
+    {
+     "when": "in the reign of Hadrian, by Eusebius's word",
+     "text": "Eusebius says that Aristides, a believer devoted to the faith, also left a defense of it addressed to Hadrian, as Quadratus had.",
+     "reference": "Eusebius, Church History IV.3.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 21073-21075; the Syriac version's short heading, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 19005-19009",
+     "note": "Which emperor Aristides addressed is open. The Syriac version's longer heading is addressed to Caesar Titus Hadrianus Antoninus, the names Justin gives Antoninus Pius.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Aristides writes that the one who moves the world is the God of all, who made all things for the sake of mankind, and that one should fear God and not oppress people.",
+     "reference": "Aristides, Apology, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 19051-19054"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says there are four kinds of people in this world: barbarians and Greeks, Jews and Christians.",
+     "reference": "Aristides, Apology, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 19082-19084"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the Christians trace their beginning to Jesus the Messiah, called the Son of God Most High, and that this is taught in what they call the gospel, preached among them a short time before.",
+     "reference": "Aristides, Apology, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 19095-19101"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the Jewish people imitate God by their kindness: they pity the poor, free captives and bury the dead.",
+     "reference": "Aristides, Apology, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 19554-19556"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the Christians win over those who wrong them and make them their friends, and that they do good to their enemies.",
+     "reference": "Aristides, Apology, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 19584-19586"
+    },
+    {
+     "when": "date unknown",
+     "text": "Aristides writes that Christians who have give to those who have not, and take a stranger under their roof as a brother.",
+     "reference": "Aristides, Apology 15, the Greek and the Syriac, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 18960-18964, 19596-19600",
+     "note": "His Greek survives only reworked inside a later Christian romance."
+    },
+    {
+     "when": "date unknown",
+     "text": "The Syriac version of Aristides adds that Christians fast two or three days to feed the needy, and persuade their slaves to become Christians and then call them brothers.",
+     "reference": "Aristides, Apology 15, the Syriac, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 19589-19592, 19605-19608",
+     "note": "Only the Syriac has these lines.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "The Syriac version also says that when one of their poor dies, each of them sees to his burial as he can. If they hear that one of them is in prison or in distress for the name of their Messiah, they all look after his needs, and if he can be ransomed, they set him free.",
+     "reference": "Aristides, Apology 15, the Syriac, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 19600-19605",
+     "note": "Only the Syriac has these lines; the Greek form has neither (lines 18950-18969).",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "The Syriac version says that when a righteous one among them dies, they rejoice and thank God, and escort his body as if he were going from one place to another nearby. They thank God when a child is born, and grieve bitterly for one who dies in his sins.",
+     "reference": "Aristides, Apology 15, the Syriac, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 19616-19623",
+     "note": "Only the Syriac has these lines; the Greek form has neither (lines 18950-18969).",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Aristides says the Christians do not announce their good deeds to the crowd, and take care that no one notices them. He calls them a new people, and says there is something divine among them.",
+     "reference": "Aristides, Apology, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 19633-19647"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says he has no doubt that the earth stands because the Christians pray for it.",
+     "reference": "Aristides, Apology, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 19653-19655"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the Greeks, who follow base practices with males, and with mother, sister and daughter, lay their own impurity on the Christians.",
+     "reference": "Aristides, Apology, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 19668-19670"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that when the Greeks persecute them, the Christians bear it, and for the most part pity them.",
+     "reference": "Aristides, Apology, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 19673-19675"
+    },
+    {
+     "when": "about 125, in the ninth year of Hadrian",
+     "text": "Eusebius's Chronicle, in Jerome's Latin, says that Hadrian, initiated into the rites of Eleusis, the secret worship of the goddesses near Athens, gave the Athenians many gifts.",
+     "reference": "Eusebius, Chronicle, in Jerome's Latin, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 42526-42530; the year is a conversion, worked out from the Chronicle's own date, the ninth year of Hadrian in the 226th Olympiad, counting his reign from 117",
+     "note": "Written about two centuries later."
+    },
+    {
+     "when": "under Hadrian, by Jerome's word, written about 392",
+     "text": "Jerome writes that when Hadrian spent the winter at Athens to see the Eleusinian mysteries, those who hated the Christians took the chance to harass the believers, without the emperor's orders.",
+     "reference": "Jerome, Lives of Illustrious Men 19, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 39897-39901",
+     "note": "No older held source tells of this."
+    },
+    {
+     "when": "about 125 to 126, in the ninth and tenth years of Hadrian",
+     "text": "Eusebius's Chronicle, in Jerome's Latin, says that Quadratus, a disciple of the apostles, and Aristides of Athens, a philosopher, gave Hadrian books written for the Christian religion.",
+     "reference": "Eusebius, Chronicle, in Jerome's Latin, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 42531-42535; the year is a conversion, worked out from the Chronicle's own date, the ninth and tenth years of Hadrian, counting his reign from 117",
+     "note": "Written about two centuries later. The Chronicle says gave. The works' own headings say addressed. No old source says how they reached the emperor."
+    },
+    {
+     "when": "about 126, in the tenth year of Hadrian",
+     "text": "The Chronicle says that Serenus Granius, a legate of the highest rank, wrote to the emperor that it was unjust to give the blood of innocent people to the shouts of the mob, and to make them guilty, with no crime, for their name and sect alone.",
+     "reference": "Eusebius, Chronicle, in Jerome's Latin, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 42535-42541; the year is a conversion, as above",
+     "note": "Written about two centuries later."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says that Hadrian received a letter for the Christians from Serennius Granianus, a most distinguished governor. It said it was not just to kill Christians without a regular accusation and trial, only to please the outcries of the crowd.",
+     "reference": "Eusebius, Church History IV.8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 21916-21934"
+    },
+    {
+     "when": "about 127, in the eleventh year of Hadrian",
+     "text": "The Chronicle says that, moved by Serenus Granius's letter, Hadrian wrote to Minucius Fundanus, governor of Asia, that Christians were not to be condemned without a charge of crime.",
+     "reference": "Eusebius, Chronicle, in Jerome's Latin, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 42541-42547; the year is a conversion, worked out from the Chronicle's own date, the eleventh year of Hadrian, counting his reign from 117",
+     "note": "Written about two centuries later. It ties Hadrian's letter to the legate's letter, not to the defenses."
+    },
+    {
+     "when": "under Hadrian, as Justin appends the letter",
+     "text": "In the letter to Fundanus, as Justin appends it to his First Apology, Hadrian says he has received the letter of Fundanus's predecessor Serenius Granianus, and will not pass it over, so that innocent people are not troubled and informers are given no chance for villainy. He will not let accusers rely on pleas and shouting. If anyone brings a charge and proves these men broke the law, Fundanus is to punish them as the offense deserves, and if anyone accuses them by mere slander, to punish him more severely.",
+     "reference": "Hadrian to Minucius Fundanus, appended to Justin, First Apology, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16557-16580",
+     "note": "Melito also tells of the letter (below)."
+    }
+   ]
+  },
+  {
+   "when": "Under Antoninus Pius",
+   "headline": "Justin answers the charge that Christians are atheists",
+   "witness": "Justin, in his own First Apology",
+   "lines": [
+    {
+     "when": "in the reign of Antoninus Pius",
+     "text": "Justin, from Flavia Neapolis in Syria Palestine, addresses a petition to the emperor Antoninus Pius and his sons, on behalf of people of every nation who are unjustly hated.",
+     "reference": "Justin, First Apology 1, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 68-75; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 13966-13969",
+     "note": "Justin writes that Christ was born one hundred and fifty years before his own day (First Apology 46, lines 15679-15681)."
+    },
+    {
+     "when": "the fourth year of Antoninus, about 141",
+     "text": "Eusebius's Chronicle, in Jerome's Latin, says that in this year Justin the philosopher handed Antoninus a book written for the Christians' faith.",
+     "reference": "Eusebius, Chronicle, in Jerome's Latin, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 42752-42757; the year is a conversion, worked out from the Chronicle's own date, the fourth year of Antoninus, counting his reign from 138",
+     "note": "Written about two centuries later. The Chronicle says handed. The work's own heading says addressed."
+    },
+    {
+     "when": "date unknown",
+     "text": "You can kill us, Justin tells the emperors, but you cannot harm us.",
+     "reference": "Justin, First Apology 2, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 94-96; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 13992-13994"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin asks that the charges against the Christians be looked into, and that if they are proved, the guilty be punished as they deserve. He says it is the Christians' part to let everyone examine their life and teaching.",
+     "reference": "Justin, First Apology 3, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14003-14021"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the emperors take the name itself as proof against Christians, and punish anyone who admits he is a Christian for admitting it. Justice, he says, requires them to look into the life of the one who confesses and of the one who denies.",
+     "reference": "Justin, First Apology 4, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14061-14069"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin grants that those among the Christians who lead wicked lives likely give a reason to those who rashly accuse all Christians of godlessness and wrongdoing.",
+     "reference": "Justin, First Apology 4, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14072-14074"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that when Socrates tried by true reason to bring the demons to light and free people from them, the demons used wicked men to have him put to death as godless.",
+     "reference": "Justin, First Apology 5, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14104-14107"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin grants that Christians are called atheists, people who refuse the gods of the cities. He says they are atheists of such gods, and worship the most true God.",
+     "reference": "Justin, First Apology 6, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 186-188; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14141-14145"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin says that when the emperors hear that Christians look for a kingdom, they assume without asking that it is a human one. He says it is the kingdom that is with God.",
+     "reference": "Justin, First Apology 11, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14299-14301"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that more than anyone, the Christians are the emperors' helpers and allies in keeping the peace.",
+     "reference": "Justin, First Apology 12, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14317-14318"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin says the Christians worship the Maker of the universe, and were taught that he needs no streams of blood, poured wine or incense. The honor fit for him, he says, is to use what he made for themselves and for those in need.",
+     "reference": "Justin, First Apology 13, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14368-14374"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says others call it madness that the Christians give a crucified man a place next to the unchanging, eternal God, the Maker of all.",
+     "reference": "Justin, First Apology 13, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14394-14396"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin says that those who once delighted in sexual sin now hold to chastity alone, those who once used magic give themselves to the good God, and those who valued wealth above all now bring what they have into a common fund and share with everyone in need.",
+     "reference": "Justin, First Apology 14, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14414-14418"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that those who once hated and killed one another, and would not live with people of another tribe because of their customs, now live alongside them since Christ came, and pray for their enemies.",
+     "reference": "Justin, First Apology 14, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14418-14423"
+    },
+    {
+     "when": "date unknown",
+     "text": "Everywhere, Justin writes, Christians take care to pay their taxes, as Christ taught them. They worship God alone, and gladly serve the emperors in all else.",
+     "reference": "Justin, First Apology 17, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 506-516; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14580-14595"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin names Marcion of Pontus, still teaching that there is another god greater than the Creator. His followers are also called Christians, Justin says, yet they are not persecuted for their teaching.",
+     "reference": "Justin, First Apology 26, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 729-743; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14943-14961"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin says the Christians were taught that leaving newborn children outside to die is what wicked people do. Almost all who are left out, boys as well as girls, he says, are raised for prostitution.",
+     "reference": "Justin, First Apology 27, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14972-14977"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says there were among the Jewish people prophets of God, through whom the prophetic Spirit announced beforehand what was to come.",
+     "reference": "Justin, First Apology 31, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 15086-15089"
+    },
+    {
+     "when": "in the Jewish war, a short time before Justin wrote",
+     "text": "Justin charges that in the Jewish war just past, Bar Kokhba, the leader of the revolt, ordered that Christians alone be led to cruel punishment unless they denied Jesus Christ and spoke blasphemy.",
+     "reference": "Justin, First Apology 31, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 15104-15110",
+     "note": "Justin's charge."
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin says Christ is God's firstborn, the Word in whom every race of people has a share, and that those who lived by reason are Christians, even if they were thought godless, like Socrates and Heraclitus among the Greeks. He counts Christ born a hundred and fifty years before.",
+     "reference": "Justin, First Apology 46, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 15680-15693"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the demons can only make people who live without reason hate and kill the Christians, whom the Christians do not hate, but pity and try to lead to repentance.",
+     "reference": "Justin, First Apology 57, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16104-16111"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Plato took from Moses, the first prophet and older than the Greek writers, his saying that God made the world by shaping formless matter.",
+     "reference": "Justin, First Apology 59, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16156-16159",
+     "note": "Justin's claim."
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin says that among the Christians the truth can be heard and learned from people who cannot even read, unschooled and rough in speech, but wise and faithful in mind.",
+     "reference": "Justin, First Apology 60, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16215-16218"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin closes by asking that people who have done no wrong not be sentenced to death as if they were enemies. He says the appeal rests not on Hadrian's ruling but on what he knows to be just, and appends a copy of Hadrian's letter.",
+     "reference": "Justin, First Apology 68, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16543-16551"
+    },
+    {
+     "when": "in Antoninus's fifteenth year of tribune's power, as the appended copy gives it",
+     "text": "A letter under the name of the emperor Antoninus Pius to the Common Assembly of Asia, the yearly council of the cities of the province, is appended to the First Apology after Hadrian's letter. It says that if anyone brings a charge against a person only for being a Christian, the accused is to be cleared, even if found to be one, and the accuser is to answer to the law.",
+     "reference": "Justin, First Apology, appended letter, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16590-16620; as Eusebius gives it, Church History IV.13, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 22689-22812",
+     "note": "The copy Eusebius gives opens with Marcus Aurelius's name, yet he gives the letter as Antoninus's. No held old source ties it to any defense.",
+     "confidence": "Contested"
+    }
+   ]
+  },
+  {
+   "when": "Date unknown, in Justin's own time",
+   "headline": "In the Xystus, Justin and Trypho, a Jewish man, argue over the law and the prophets, and part as friends",
+   "witness": "Justin, in his own Dialogue with Trypho",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Justin tells that one morning, as he walked in the walks of the Xystus, a colonnade for walking and talking, a man with others in his company met him. The man said he was called Trypho, a Hebrew.",
+     "reference": "Justin, Dialogue with Trypho 1, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 17317-17346",
+     "note": "The Dialogue names no city and no year."
+    },
+    {
+     "when": "in the early 300s",
+     "text": "Eusebius says Justin held the dialogue in the city of Ephesus with Trypho, a leading Hebrew of that day.",
+     "reference": "Eusebius, Church History IV.18, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 24310-24312",
+     "note": "The Dialogue itself names only the Xystus."
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin asks the Jewish men with Trypho whether there is any other matter in which Christians are blamed than this: that they do not live by the law, are not circumcised as their ancestors were, and do not keep the sabbaths.",
+     "reference": "Justin, Dialogue with Trypho 10, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 17944-17947"
+    },
+    {
+     "when": "date unknown",
+     "text": "Trypho answers that what the crowd says of the Christians is not to be believed. He says he has read the commands in what the Christians call the Gospel, and thinks them so wonderful and so great that he doubts anyone can keep them.",
+     "reference": "Justin, Dialogue with Trypho 10, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 17955-17959",
+     "note": "What Justin has Trypho say."
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin says the Christians do not think there is one God for them and another for the Jewish people. He alone is God who led their ancestors out of Egypt, and an eternal and final law, Christ, has been given to the Christians.",
+     "reference": "Justin, Dialogue with Trypho 11, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 17986-18008"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin charges that in their synagogues the Jewish people curse those who believe in Christ. He says they cannot now lay hands on Christians, because others hold power, but did so as often as they could.",
+     "reference": "Justin, Dialogue with Trypho 16, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 18290-18292",
+     "note": "Justin's charge."
+    },
+    {
+     "when": "of the time after the crucifixion",
+     "text": "Justin says the Jewish leaders chose men and sent them out from Jerusalem through all the land, to say that the godless sect of the Christians had arisen.",
+     "reference": "Justin, Dialogue with Trypho 17, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 18320-18322",
+     "note": "Justin's charge."
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin says that a believer who keeps the law of Moses will be saved, if he does not press others to keep it. Some Christians will not mix with such people or welcome them as guests, but Justin disagrees. If they choose to live with the Christians, he says, the Christians should join them and share everything with them as kin and brothers, so long as they do not press the Christians to be circumcised or to keep the Sabbath.",
+     "reference": "Justin, Dialogue with Trypho 47, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 19899-19925"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the gifts of prophecy remain with the Christians to the present time.",
+     "reference": "Justin, Dialogue with Trypho 82, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 22231-22232",
+     "note": "Justin's claim."
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that the Christians, once full of war and killing one another, have all over the earth changed their weapons, their swords into plowshares and their spears into farm tools.",
+     "reference": "Justin, Dialogue with Trypho 110, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 23653-23655",
+     "note": "Justin's claim."
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that though the Christians are beheaded, crucified, thrown to beasts, chained, burned and tortured, they do not give up their confession, and the more this happens, the more others become believers.",
+     "reference": "Justin, Dialogue with Trypho 110, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 23663-23666"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin says the sacrifices the Christians offer in Christ's name, as Jesus Christ told them, in the thanksgiving of the bread and the cup, are offered by Christians in every place in the world.",
+     "reference": "Justin, Dialogue with Trypho 117, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 24020-24022",
+     "note": "Justin's claim."
+    },
+    {
+     "when": "date unknown",
+     "text": "Trypho says he has greatly enjoyed the talk, and asks Justin to remember them as friends when he is gone. They wish Justin a safe voyage and leave, and Justin prays for them.",
+     "reference": "Justin, Dialogue with Trypho 142, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 25311-25328"
+    }
+   ]
+  },
+  {
+   "when": "Under Marcus Aurelius",
+   "headline": "Justin is put to death, and Melito pleads for the Christians of Asia",
+   "lines": [
+    {
+     "when": "date unknown, at Rome under the prefect Urbicus",
+     "text": "Justin writes his Second Apology because of what has just happened at Rome under the prefect Urbicus, and what the governors are doing everywhere without reason.",
+     "reference": "Justin, Second Apology 1, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16739-16743",
+     "note": "Eusebius says Justin addressed this second work to the emperors who followed Antoninus Pius (Church History IV.15.10 and IV.16.1, lines 23032-23036, 23756-23764)."
+    },
+    {
+     "when": "date unknown, at Rome under the prefect Urbicus",
+     "text": "Justin tells how Urbicus, asked about nothing but whether Ptolemaeus, a Christian, was a Christian, ordered him led away to punishment on his confession. Lucius, also a Christian, asked Urbicus why he had punished a man convicted of no crime, who had only confessed that he bore the name of Christian. Urbicus answered only that Lucius seemed to be such a one too, and when Lucius said he was, had him led away. A third man who came forward was condemned.",
+     "reference": "Justin, Second Apology 2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16763-16843; Eusebius, Church History IV.17, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 24177-24181",
+     "note": "The whole case is told in a story on this entry. Lucius tells Urbicus that his judgment does not become the emperor Pius, nor the philosopher, the son of Caesar (lines 16830-16835)."
+    },
+    {
+     "when": "date unknown",
+     "text": "In a second defense, Justin writes that he expects to be plotted against, perhaps by Crescens, a philosopher who publicly calls Christians atheists and impious to please the crowd.",
+     "reference": "Justin, Second Apology 8, cic/texts/justin-martyr_second-apology-grc_rauschen1911.txt lines 273-277; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16849-16859",
+     "note": "Eusebius says Justin addressed this second work to the emperors who followed Antoninus Pius (Church History IV.15.10 and IV.16.1, lines 23032-23036, 23756-23764)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin says that whatever lawgivers or philosophers said well, they worked out by finding and studying some part of the Word. No one trusted Socrates enough to die for his teaching, he says, but in Christ not only philosophers and scholars believed, but craftsmen and people with no schooling at all.",
+     "reference": "Justin, Second Apology 10, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 17092-17118"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin writes that whatever has been well said among all people belongs to the Christians.",
+     "reference": "Justin, Second Apology 13, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 17235-17236; Greek, cic/texts/justin-martyr_second-apology-grc_rauschen1911.txt line 408"
+    },
+    {
+     "when": "date unknown",
+     "text": "He asks the rulers to publish his little book, adding what they think right, so that others may know the Christians' views.",
+     "reference": "Justin, Second Apology 15, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 17252-17253"
+    },
+    {
+     "when": "date unknown",
+     "text": "The record of Justin's trial says that wicked decrees were passed against the Christians in town and country, to force them to pour offerings to idols. The prefect Rusticus tells Justin to obey the gods at once and submit to the kings.",
+     "reference": "The Martyrdom of Justin 1, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29267-29272"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin, who says he is living at Rome for the second time, is tried with his companions before Rusticus, prefect of Rome.",
+     "reference": "The Martyrdom of Justin 2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29307-29311",
+     "note": "From the record of the trial."
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin's companions say, as he has said, that they will do what Rusticus likes, for they are Christians and do not sacrifice to idols.",
+     "reference": "The Martyrdom of Justin 4, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29385-29387"
+    },
+    {
+     "when": "date unknown",
+     "text": "Rusticus sentences them to death for refusing to sacrifice to the gods and obey the emperor's command, and they are beheaded.",
+     "reference": "The Martyrdom of Justin 5, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29396-29404",
+     "note": "From the record of the trial. Eusebius sets Justin's martyrdom in this reign, and puts it down to a plot laid by Crescens (Church History IV.16.1, lines 23749, 23756-23764, 23781-23782)."
+    },
+    {
+     "when": "under Marcus Aurelius, as Eusebius tells it",
+     "text": "Eusebius says that Melito, bishop of Sardis, and Apollinaris, bishop of Hierapolis, were well known, and that each addressed a defense of the faith to the Roman emperor then reigning.",
+     "reference": "Eusebius, Church History IV.26, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 25471-25476"
+    },
+    {
+     "when": "date unknown",
+     "text": "Melito, bishop of Sardis, writes to the emperor that Christians in Asia are driven about by new decrees, and that informers use them to rob the innocent night and day.",
+     "reference": "Melito, in Eusebius, Church History IV.26.1 and IV.26.5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 25325-25326, 25471-25476, 25818-25826",
+     "note": "Melito's words survive as Eusebius copied them."
+    },
+    {
+     "when": "date unknown",
+     "text": "If this is done at the emperor's command, Melito writes, they gladly accept such a death. If the decree is not the emperor's, he begs not to be left to the plundering of the crowd.",
+     "reference": "Melito, in Eusebius, Church History IV.26.5-6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 25826-25829, 25834-25838"
+    },
+    {
+     "when": "date unknown",
+     "text": "Melito asks only that the emperor first look into the people behind the strife himself, and judge fairly whether they deserve death and punishment, or safety and peace.",
+     "reference": "Melito, in Eusebius, Church History IV.26.5-6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 25831-25834"
+    },
+    {
+     "when": "date unknown",
+     "text": "Melito tells the emperor that the Christians' philosophy first flourished among the barbarians, and sprang up among the peoples under his rule in the great reign of his ancestor Augustus, to become a blessing for the empire. He says no evil has happened since Augustus's reign, and that the emperor and his son will keep their power if they guard that philosophy.",
+     "reference": "Melito, in Eusebius, Church History IV.26, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 25852-25867",
+     "note": "Melito's own claim."
+    },
+    {
+     "when": "date unknown",
+     "text": "He says only Nero and Domitian, persuaded by slanderers, wanted to discredit the Christians' teaching. The emperor's father, while the emperor ruled with him, wrote to the cities, to Larissa, Thessalonica, Athens and all the Greeks, forbidding any new measures against them.",
+     "reference": "Melito, in Eusebius, Church History IV.26, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 25869-25899",
+     "note": "Melito's own claim."
+    },
+    {
+     "when": "date unknown",
+     "text": "Melito says that the emperor's grandfather Hadrian appears to have written to many others, and to Fundanus. He says that the emperor's views of the Christians are the same as theirs, and far kinder and wiser, so that he is all the more sure the emperor will do all they ask.",
+     "reference": "Melito, in Eusebius, Church History IV.26, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 25892-25893, 25905-25910",
+     "note": "Melito's own claim."
+    },
+    {
+     "when": "date unknown",
+     "text": "In the preface to his Extracts, made for a fellow believer, Melito says that when he went east, to the place where these things were preached and done, he learned exactly the books of the Old Testament.",
+     "reference": "Melito, in Eusebius, Church History IV.26, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 25954-25956",
+     "note": "This work was not written to outsiders."
+    },
+    {
+     "when": "about 170, in the tenth year of Marcus",
+     "text": "Eusebius's Chronicle, in Jerome's Latin, says that Melito of Asia, bishop of Sardis, handed the emperor Antoninus a defense for the Christians, and that Apollinaris of Hierapolis in Asia was held in honor.",
+     "reference": "Eusebius, Chronicle, in Jerome's Latin, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 43037-43044; the year is a conversion, worked out from the Chronicle's own date, the tenth year of Marcus, counting his reign from 161",
+     "note": "Written about two centuries later. The Chronicle says handed. The work's own words say addressed."
+    },
+    {
+     "when": "under Marcus Antoninus and Commodus, by Jerome's word",
+     "text": "Eusebius says that Miltiades also addressed a defense to the earthly rulers, for the philosophy he had taken up. Jerome says Miltiades wrote books Against the Nations and the Jews, addressed a defense to the emperors then ruling, and flourished under Marcus Antoninus and Commodus.",
+     "reference": "Eusebius, Church History V.17, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30164-30174; Jerome, Lives of Illustrious Men 39, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40289-40292"
+    }
+   ]
+  },
+  {
+   "when": "After Justin's death, date unknown",
+   "headline": "Tatian tells the Greeks that the Christians teach all who come",
+   "witness": "Tatian, a hearer of Justin, in his own Address to the Greeks",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Tatian says the old writings he came upon end the slavery that is in the world, and free people from many rulers and ten thousand tyrants.",
+     "reference": "Tatian, Address to the Greeks 29, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 6993-6994"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that not only the rich among the Christians study their philosophy, but the poor are taught free. They take in all who want to hear, he says, even old women and youths, and people of every age are treated with respect.",
+     "reference": "Tatian, Address to the Greeks 32, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 7076-7082"
+    },
+    {
+     "when": "date unknown",
+     "text": "Tatian answers those who say the Christians talk nonsense among women and boys, girls and old women. He asks them not to scorn the women among the Christians who study philosophy, and says all their women are chaste, and the girls at their spinning sing of divine things.",
+     "reference": "Tatian, Address to the Greeks 33, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 7113-7141"
+    },
+    {
+     "when": "date unknown",
+     "text": "Tatian says he is a follower of the barbarian philosophy, born in the land of the Assyrians and first taught the Greeks' doctrines.",
+     "reference": "Tatian, Address to the Greeks 42, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 7457-7461"
+    }
+   ]
+  },
+  {
+   "when": "Under Marcus Aurelius and his son Commodus, ruling together",
+   "headline": "Athenagoras answers the three charges",
+   "witness": "Athenagoras of Athens, in his own Plea for the Christians",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Athenagoras, an Athenian, addresses his plea to Marcus Aurelius and Commodus, conquerors of Armenia and Sarmatia, and above all philosophers.",
+     "reference": "Athenagoras, Plea, heading, cic/texts/athenagoras_legatio-grc_otto1857.txt lines 72-74; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 11408-11414"
+    },
+    {
+     "when": "date unknown",
+     "text": "He writes that every people may worship its own gods, the Egyptians even cats and crocodiles. Yet Christians, he says, are hunted for their name alone, and slaughtered on the word of false accusers.",
+     "reference": "Athenagoras, Plea 1, cic/texts/athenagoras_legatio-grc_otto1857.txt lines 88-95, 104-111; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 11430-11457"
+    },
+    {
+     "when": "date unknown",
+     "text": "He names the three charges: atheism, eating human flesh at their feasts, and incest. If they are true, he says, let the emperors destroy the Christians root and branch, with their wives and children.",
+     "reference": "Athenagoras, Plea 3, cic/texts/athenagoras_legatio-grc_otto1857.txt lines 179-182; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 11553-11560"
+    },
+    {
+     "when": "date unknown",
+     "text": "If the charges are false, Athenagoras asks the emperors to look into the Christians' life, their teaching, and their loyalty to the emperors and their house.",
+     "reference": "Athenagoras, Plea 3, cic/texts/athenagoras_legatio-grc_otto1857.txt lines 196-198; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 11571-11573"
+    },
+    {
+     "when": "date unknown",
+     "text": "Poets and philosophers, he says, write freely about God, and almost all speak of one God. Yet a law stands against the Christians, who say the same.",
+     "reference": "Athenagoras, Plea 7, cic/texts/athenagoras_legatio-grc_otto1857.txt lines 311-318; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 11728-11735"
+    },
+    {
+     "when": "date unknown",
+     "text": "Athenagoras asks who would not be amazed to hear people called godless who speak of God the Father, God the Son and the Holy Spirit, and declare both their power as one and their distinct order.",
+     "reference": "Athenagoras, Plea 10, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 11872-11877"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that among the Christians you will find ordinary people, craftsmen and old women who, if they cannot prove in words the good their teaching does, show it by deeds. Struck, they do not strike back. Robbed, they do not go to court. They give to those who ask, and love their neighbors as themselves.",
+     "reference": "Athenagoras, Plea 11, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 11921-11927; Greek, cic/texts/athenagoras_legatio-grc_otto1857.txt lines 472-478"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the Christians count some by age as sons and daughters, others as brothers and sisters, and give the old the honor due to fathers and mothers. The kiss, or rather the greeting, must be given with the greatest care.",
+     "reference": "Athenagoras, Plea 32, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 13212-13216, 13230-13231"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says each Christian counts as his wife the woman he married by their laws, and only to have children, and that many of them, men and women, grow old unmarried, hoping to live closer to God. A person should stay as he was born, or be content with one marriage, since a second marriage is adultery in fine dress.",
+     "reference": "Athenagoras, Plea 33, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 13247-13263"
+    },
+    {
+     "when": "date unknown",
+     "text": "Athenagoras says the Christians have slaves, some more and some fewer, who could not help seeing them, and that not one has made up such things against them. No accuser, he says, would dare claim to have seen the eating of human flesh.",
+     "reference": "Athenagoras, Plea 35, cic/texts/athenagoras_legatio-grc_otto1857.txt lines 1534-1542; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 13319-13326"
+    },
+    {
+     "when": "date unknown",
+     "text": "Christians have given up the gladiator shows, fights of armed men and of wild beasts, he says, because to watch a man killed is close to killing him.",
+     "reference": "Athenagoras, Plea 35, cic/texts/athenagoras_legatio-grc_otto1857.txt lines 1543-1550; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 13328-13332"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that women who use drugs to cause abortion commit murder, and that Christians do not leave an infant outside to die, because those who do are guilty of killing a child.",
+     "reference": "Athenagoras, Plea 35, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 13349-13363"
+    },
+    {
+     "when": "date unknown",
+     "text": "He ends by asking the emperors to bend their heads in approval, since Christians pray that the throne pass from father to son.",
+     "reference": "Athenagoras, Plea 37, cic/texts/athenagoras_legatio-grc_otto1857.txt lines 1598-1602; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 13426-13431"
+    }
+   ]
+  },
+  {
+   "when": "After about 180",
+   "headline": "Theophilus writes to a pagan friend about the age of the Christian books",
+   "witness": "Theophilus, in his own three books to Autolycus",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Autolycus, a pagan friend, boasts of his gods of wood and stone, and calls Theophilus a Christian as if it were a damning name. Theophilus answers that he is one.",
+     "reference": "Theophilus, To Autolycus I.1, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 7757-7762"
+    },
+    {
+     "when": "date unknown",
+     "text": "Theophilus says that if his friend asks him to show his God, he will answer, Show me yourself, and I will show you my God.",
+     "reference": "Theophilus, To Autolycus I.2, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 7780-7784"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says he will honor the king, not by worshipping him, but by praying for him, and that the Christians are to honor the king, obey him and pray for him loyally.",
+     "reference": "Theophilus, To Autolycus, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 8071-8083"
+    },
+    {
+     "when": "date unknown",
+     "text": "Theophilus says he too once disbelieved that this would take place, but having thought it through, he now believes. At that time, he says, he met the sacred writings.",
+     "reference": "Theophilus, To Autolycus I.14, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 8170-8173"
+    },
+    {
+     "when": "date unknown",
+     "text": "The two talk about God, and part as friends, each going to his own house, though at first Autolycus had been rather hard on Theophilus. Theophilus says his friend afterward urged him to show more exactly the empty toil and hollow worship that hold him.",
+     "reference": "Theophilus, To Autolycus II.1, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 8241-8246; lines 8244-8249"
+    },
+    {
+     "when": "date unknown",
+     "text": "He calls the three days before the lights in the sky were made types of the Trinity: God, his Word and his Wisdom.",
+     "reference": "Theophilus, To Autolycus II.15, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 8990-8993"
+    },
+    {
+     "when": "date unknown",
+     "text": "The friend believes the rumor that Christians share their wives, commit incest and eat human flesh. He thinks their writings are recent and their teaching an idle tale.",
+     "reference": "Theophilus, To Autolycus III.1 and III.4, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 10155-10157, 10239-10244"
+    },
+    {
+     "when": "date unknown",
+     "text": "Theophilus writes that the holy word teaches the Christians not to sin in act, and not even in thought.",
+     "reference": "Theophilus, To Autolycus, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 10560-10561"
+    },
+    {
+     "when": "date unknown",
+     "text": "He writes that the Christians are to be kind not only to their own people, and that the divine word teaches them to obey the authorities and to pray for them.",
+     "reference": "Theophilus, To Autolycus, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 10585-10598"
+    },
+    {
+     "when": "date unknown",
+     "text": "He writes that Christians are forbidden even to watch the gladiator shows, so as to take no part in murder. Among Christians, he says, self-control lives, restraint is practiced, one marriage is kept and chastity is guarded.",
+     "reference": "Theophilus, To Autolycus III.15, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 10610-10626"
+    },
+    {
+     "when": "date unknown",
+     "text": "Theophilus counts back the years to show that the writings of the law given through Moses are older than the Greeks' lawgivers and the Trojan war.",
+     "reference": "Theophilus, To Autolycus III.1 and III.23, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 10157-10160, 10880-10886"
+    },
+    {
+     "when": "after the death of the emperor he calls Aurelius Verus, so after about 180",
+     "text": "He counts the years of the world from its creation down to the death of the emperor Aurelius Verus: 744 years from the rule of Cyrus to that death, and 5,698 from the creation of the world.",
+     "reference": "Theophilus, To Autolycus III.28, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 11067-11078; the year worked out from Theophilus's own list of reigns, which gives Verus 19 years and 10 days after Antoninus, lines 11055-11057, and from Eusebius, Church History V.9.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28467-28469, where Commodus takes the government after nineteen years"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius calls Theophilus bishop of the church of Antioch, and lists his three books to Autolycus.",
+     "reference": "Eusebius, Church History IV.24, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 25228-25231",
+     "note": "Only Eusebius, and Jerome after him, calls him bishop. His books do not say so."
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "A letter to Diognetus, by an unknown writer, describes Christians as strangers at home",
+   "witness": "The letter to Diognetus, in its own words",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "The writer says Diognetus is eager to learn how the Christians worship God, what love they have for one another, and why this new way of life has come into the world only now.",
+     "reference": "Epistle to Diognetus 1, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 2556-2565"
+    },
+    {
+     "when": "date unknown",
+     "text": "He asks Diognetus whether one of his gods is not a stone like the one we walk on.",
+     "reference": "Epistle to Diognetus 2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 2589-2590"
+    },
+    {
+     "when": "date unknown",
+     "text": "He calls the Jewish people's fancies about fasting and new moons laughable and not worth notice.",
+     "reference": "Epistle to Diognetus 4, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 2678-2679"
+    },
+    {
+     "when": "date unknown",
+     "text": "The writer tells a man named Diognetus that Christians live in their own homelands, but as resident foreigners.",
+     "reference": "Epistle to Diognetus 5, cic/texts/pseudo-justin_epistle-to-diognetus-grc_lake1917.txt lines 312-317; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 2735-2738"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Christians obey the laws, and go beyond the laws in how they live. The Jewish people attack them as foreigners, he says, and the Greeks persecute them.",
+     "reference": "Epistle to Diognetus 5, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 2752-2762"
+    },
+    {
+     "when": "date unknown",
+     "text": "The letter says those who hate Christians cannot give a reason for their hatred.",
+     "reference": "Epistle to Diognetus 5, cic/texts/pseudo-justin_epistle-to-diognetus-grc_lake1917.txt lines 384-386; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 2762-2765"
+    },
+    {
+     "when": "date unknown",
+     "text": "The letter says that what the soul is in the body, Christians are in the world. They are held in the world as in a prison, and yet they hold the world together.",
+     "reference": "Epistle to Diognetus 6, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 2775-2792"
+    },
+    {
+     "when": "date unknown",
+     "text": "It says Christians, punished day by day, grow all the more in number.",
+     "reference": "Epistle to Diognetus 6, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 2796-2799"
+    },
+    {
+     "when": "date unknown",
+     "text": "It says God sent his Son to persuade, not to force, for force is no part of God's nature.",
+     "reference": "Epistle to Diognetus 7, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 2843-2844"
+    },
+    {
+     "when": "date unknown",
+     "text": "It says happiness is not found in ruling one's neighbors, lording it over the weak, or being rich and violent to those below. The one who takes up his neighbor's burden, and gives what he has from God to the needy, becomes like a god to those who receive it.",
+     "reference": "Epistle to Diognetus 10, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 2981-2990"
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "Writings under Melito's name come down through Syriac headings and later collectors",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "A Syriac speech is headed as Melito's, spoken before Antoninus Caesar, in which he urges the Caesar to come to know God, and shows him the way of truth.",
+     "reference": "Syriac speech under Melito's name, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 70192-70206",
+     "note": "None of the passages Eusebius copies from Melito's petition are in it, and no old source ties the two together.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "In it the writer says it is no excuse for going wrong that many go wrong with you.",
+     "reference": "Syriac speech under Melito's name, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 70226-70228"
+    },
+    {
+     "when": "date unknown",
+     "text": "He tells the Caesar to say to his children that there is a God, the Father of all, who never came into being and was never made, by whose will all things hold together.",
+     "reference": "Syriac speech under Melito's name, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 70654-70657"
+    },
+    {
+     "when": "date unknown",
+     "text": "A Syriac piece headed Melito, bishop of Attica, asks where the Lord was put to death. In the middle of Jerusalem, it answers, by Israel, because he healed their lame, cleansed their lepers, gave light to their blind and raised their dead.",
+     "reference": "Syriac Part V under Melito's name, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 70846-70850",
+     "note": "The heading names Attica, not Sardis, and no old source explains it.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "The same piece cries out that God has been put to death, the King of Israel killed by Israel's right hand. A second Syriac piece, headed of the city of Ittica, repeats it.",
+     "reference": "Syriac Parts V and VI under Melito's name, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 70877-70880, 70920-70922",
+     "note": "No old source explains the headings.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Anastasius, a later collector, gives the line God has suffered at the hand of Israel as Melito's, from an oration on the Lord's passion.",
+     "reference": "Anastasius, The Guide, Fragment VIII, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 71216-71217",
+     "note": "Only Anastasius's line comes simply under Melito's name."
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "Two Greek discourses, printed among Justin's doubtful works, argue against the Greeks' gods",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "A writer to the Greeks says he did not leave their customs without reason or thought. He found nothing in them holy or pleasing to God, and invites them to come and learn, and to become as he is, for he too was as they are.",
+     "reference": "Discourse to the Greeks, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 25374-25376, 25540-25541",
+     "note": "Printed among Justin's doubtful works. The text gives no writer, place or date."
+    },
+    {
+     "when": "date unknown",
+     "text": "Another, On the Sole Government of God, says it will argue from proof drawn from the old poetry of the Greeks, with no mere show of words, that there is one God alone.",
+     "reference": "On the Sole Government of God 1, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 27628-27630",
+     "note": "Printed among Justin's doubtful works. The text gives no writer, place or date."
+    }
+   ]
+  },
+  {
+   "when": "Late 2nd to late 4th century",
+   "headline": "Later writers keep, use and answer them",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Irenaeus writes that Tatian was a hearer of Justin's, and after Justin's martyrdom separated from the church, puffed up, Irenaeus says, by the thought of being a teacher.",
+     "reference": "Irenaeus, Against Heresies I.28.1, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 33663-33666"
+    },
+    {
+     "when": "date unknown",
+     "text": "At Alexandria, Clement writes that Tatian, in his book To the Greeks, discussed the age of Moses with accuracy, the argument Theophilus also made.",
+     "reference": "Clement of Alexandria, Stromata I.21, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 29724-29727"
+    },
+    {
+     "when": "date unknown",
+     "text": "At Carthage, Tertullian names Justin first among the earlier writers who had refuted the followers of Valentinus. He scoffs at the heavens they stack one on another for their gods.",
+     "reference": "Tertullian, Against the Valentinians 5 and 7, cic/texts/anf03_tertullian.xml lines 43153-43166, 43233-43237"
+    },
+    {
+     "when": "date unknown",
+     "text": "Tertullian, in his seven books written on behalf of Montanus, says in mockery that many Christians counted Melito a prophet.",
+     "reference": "Jerome, Lives of Illustrious Men 24, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40019-40022",
+     "note": "Known only from Jerome. Tertullian's books are not held."
+    },
+    {
+     "when": "date unknown",
+     "text": "Origen quotes Celsus, a pagan philosopher, who says he knows a work called Controversy between one Papiscus and Jason, and that it deserves pity and hatred rather than laughter. Origen says the book shows a Christian arguing with a Jew from the Jewish scriptures, and that the prophecies about the Christ fit Jesus.",
+     "reference": "Origen, Against Celsus IV.52, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 48757-48760; Origen's description, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 70103-70106",
+     "note": "Celsus's place and year are not given. Origen answers him in the third century."
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome says that in the Dispute between Jason and Papiscus, written in Greek, he found it written that the one who is hanged is cursed by God.",
+     "reference": "Jerome, Commentary on Galatians, on chapter 3, as given among the fragments of Aristo, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 70073-70075"
+    },
+    {
+     "when": "in the early 300s",
+     "text": "Eusebius says that Justin left a great many works of a mind educated and practiced in divine things, and that many of them are still in the hands of many of the believers.",
+     "reference": "Eusebius, Church History IV.18, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 24209-24333"
+    },
+    {
+     "when": "in the early 300s",
+     "text": "Eusebius still has Quadratus's book, and copies passages of Melito's petition into his Church History.",
+     "reference": "Eusebius, Church History IV.3 and IV.26, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 21050-21052, 25818-25829"
+    },
+    {
+     "when": "in the early 300s",
+     "text": "Eusebius lists the works of Melito that have come to his knowledge, among them two books On the Passover, one On Hospitality, and last the book addressed to Antoninus.",
+     "reference": "Eusebius, Church History IV.26, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 25478-25737"
+    },
+    {
+     "when": "in the early 300s",
+     "text": "After copying the letter under Antoninus's name, Eusebius says that Melito, bishop of Sardis, a man well known at that time, is a witness to these things, as is clear from his words in the Apology he addressed to the emperor Verus.",
+     "reference": "Eusebius, Church History IV.13, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 22812-22838",
+     "note": "Melito's own words, as Eusebius copies them elsewhere, tell of letters forbidding new measures, not of acquittal.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "about 392, by Jerome's own date",
+     "text": "Jerome writes that Quadratus, a disciple of the apostles, took the place of Publius, bishop of Athens, after Publius died a martyr. Jerome says Quadratus had seen many whom the Lord healed in Judea, and some raised from the dead.",
+     "reference": "Jerome, Lives of Illustrious Men 19, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 39893-39906; the year is a conversion, worked out from Jerome's preface, which takes the work down to the fourteenth year of the emperor Theodosius, line 38785, counting his reign from 379",
+     "note": "Quadratus's own words say only that some of them lived to his day. Eusebius does not say the bishop of Athens named Quadratus is the apologist.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "about 392, by Jerome's own date",
+     "text": "Jerome writes that Aristides, a most eloquent philosopher of Athens and a follower of Christ who kept his philosopher's cloak, presented a work to Hadrian at the same time as Quadratus.",
+     "reference": "Jerome, Lives of Illustrious Men 20, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 39913-39916"
+    },
+    {
+     "when": "date unknown",
+     "text": "A summary of Methodius's book On the Resurrection says Methodius spoke of the devil as Athenagoras had.",
+     "reference": "Methodius, On the Resurrection, summary, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 35907-35911"
+    }
+   ]
+  },
+  {
+   "when": "1889",
+   "headline": "Aristides's defense is found again",
+   "lines": [
+    {
+     "when": "1889",
+     "text": "J. Rendel Harris finds a Syriac version of the whole of Aristides's defense in the library of the convent of St. Catharine on Mount Sinai.",
+     "reference": "The editor's introduction to Aristides, Ante-Nicene Fathers 9, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 18398-18403"
+    },
+    {
+     "when": "after the Syriac was found",
+     "text": "J. A. Robinson, reading Harris's translation, finds most of the Greek kept, unrecognized, inside a later Christian romance, the Life of Barlaam and Josaphat.",
+     "reference": "The editor's introduction to Aristides, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 18413-18420, 18459-18463"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Which emperor Aristides addressed. Eusebius says Hadrian, and so does the short heading of the Syriac version. Its longer heading names Caesar Titus Hadrianus Antoninus, and Justin addresses Antoninus Pius as Titus Aelius Hadrianus Antoninus.",
+  "What Aristides says of Christian life. His Greek survives only reworked inside a later Christian romance, Barlaam and Josaphat, and his Syriac version differs from it. Both say that Christians who have give to those who have not, and take a stranger under their roof as a brother. Only the Syriac adds that they fast two or three days to feed the needy, that they persuade their slaves to become Christians and then call them brothers, that each sees to the burial of one of their poor, that they all look after a believer held in prison for the Messiah's name and ransom him if they can, and that they rejoice at the death of a righteous man and grieve for one who dies in his sins. It does not say they freed their slaves.",
+  "What Quadratus saw, and whether he was a bishop. Quadratus says that people Christ healed or raised from the dead lived on, some of them to his own day. Jerome, writing much later, says Quadratus had seen many of them, calls him a disciple of the apostles, and says he took the place of Publius, bishop of Athens, after Publius died a martyr. Dionysius of Corinth, as Eusebius reports him, names a Quadratus who became bishop of Athens after Publius's martyrdom. Eusebius does not say this bishop is the writer of the defense, and in his own words on the defense does not call its writer a bishop.",
+  "Whether a plot killed Justin. Justin wrote that he expected to be plotted against, perhaps by Crescens, a philosopher at Rome who publicly called Christians atheists and impious to please the crowd. Tatian says Crescens tried to bring death on Justin, and on Tatian too. Eusebius, writing in the early 300s, says Justin was put to death through a plot laid by Crescens. The record of the trial names no plot.",
+  "Whether the emperors answered. No old source records a reply to any of these defenses. Eusebius's Chronicle, in Jerome's Latin, sets the books of Quadratus and Aristides under Hadrian, then says Hadrian wrote to Minucius Fundanus, moved by a letter from the legate Serenus Granius, not by the defenses. Hadrian's letter to Fundanus is held as Justin appends it. A letter under Antoninus Pius's name to the Common Assembly of Asia is appended after it; the copy Eusebius gives opens with Marcus Aurelius's name, yet he gives it as Antoninus's, and he makes Melito a witness to it, though Melito's own words tell only of letters forbidding new measures. Melito told Marcus Aurelius that Hadrian had written to Fundanus and many others, and that his father, while Marcus ruled with him, wrote to the cities forbidding any new measures against the Christians.",
+  "Theophilus as bishop, and where he wrote. Only Eusebius, and Jerome after him, calls Theophilus bishop of Antioch. His books to Autolycus do not say so, and do not name his city.",
+  "Where Justin's talk with Trypho took place. The Dialogue sets it in the walks of the Xystus, a colonnade, and names no city. Eusebius says it was held at Ephesus.",
+  "How the defenses reached the rulers. Jerome's Chronicle says Quadratus, Aristides, Justin and Melito gave or handed their books to the emperors. The works' own headings say only that they are addressed to them. No old source tells how any of them came into an emperor's hands.",
+  "Hadrian at Athens. Jerome says that while Hadrian spent the winter at Athens, those who hated the Christians took the chance to harass them, without the emperor's orders. No older held source tells of this. The Chronicle says only that Hadrian, initiated into the rites of Eleusis, gave the Athenians many gifts.",
+  "Who wrote the Letter to Diognetus and the two Greek discourses printed under Justin's name. The letter names no writer, place or date. The Discourse to the Greeks and On the Sole Government of God are printed among Justin's doubtful works, and give no writer, place or date either.",
+  "The words under Melito's name. Two Syriac pieces carry a Melito's name, one headed Melito, bishop of Attica, and one headed of the city of Ittica, and no old source explains the headings. The line that God was put to death by Israel also comes down under Melito's name from Anastasius, a later collector. A Syriac speech before Antoninus Caesar is headed with Melito's name too. None of the passages Eusebius copies from Melito's petition are in it, and no old source ties the two together.",
+  "What the writers say of the Jewish people. Justin charges that Trypho's people curse believers in their synagogues, and that they laid hands on Christians whenever they could, and says Bar Kokhba ordered Christians alone punished unless they denied Jesus. The Letter to Diognetus laughs at Jewish fasts and new moons, and the Syriac pieces under Melito's name say Israel put God to death. Aristides praises the Jewish people for pitying the poor, freeing captives and burying the dead, and Justin would share all things as brothers with a believer who keeps the law of Moses, on conditions. Each of these is one writer's word.",
+  "How far these writers speak for ordinary believers. Every defense here is written to outsiders, and shows its own people at their best. Justin grants once that some who bear the name live wickedly. Craftsmen, old women, slaves and girls appear only as the writers describe them. Only a few words of ordinary believers are held: Lucius's question to Urbicus, as Justin reports it, and the answers of Justin's companions in the record of his trial.",
+  "Years from the Chronicle. Jerome's Chronicle sets the books of Quadratus and Aristides in Hadrian's ninth to tenth years, Justin's in Antoninus's fourth, and Melito's in Marcus's tenth. The years on this card are the card's own counting from the start of each reign. The Chronicle was written about two centuries after the events.",
+  "What the card does not hold. Melito's homily On the Passover is not in the Library. The rest of Quadratus's defense, the defenses of Melito, Apollinaris and Miltiades beyond what Eusebius copies, Justin's books against Marcion and against all heresies, and Theophilus's book against Marcion are lost, and known only from Eusebius, Jerome and Irenaeus. No reply from any ruler is held, and nothing in the words of Crescens or Autolycus. No writing of these apologists by a woman is held."
+ ],
+ "quotationOriginals": [
+  {
+   "modern": "We reckon that no one can do us any harm, unless we are shown to be doers of evil, or found to be wicked. You can kill us, but you cannot hurt us.",
+   "printed": "Ἡμεῖς μὲν γὰρ πρὸς οὐδενὸς πείσεσθαί τι κακὸν δύνασθαι λελογίσμεθα, ἢν μὴ κακίας ἐργάται ἐλεγχώμεθα ἢ πονηροὶ διεγνώσμεθα· ὑμεῖς δ᾿ ἀποκτεῖναι μὲν δύνασθε, βλάψαι δ᾿ οὔ.",
+   "work": "Justin, First Apology 2 (ed. G. Rauschen, 1911)",
+   "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt",
+   "lines": "93-96",
+   "englishPrinted": "we reckon that no evil can be done us, unless we be convicted as evil-doers or be proved to be wicked men; and you, you can kill, but not hurt us",
+   "englishFile": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "englishLines": "13992-13994",
+   "secondReading": "minor"
+  },
+  {
+   "modern": "If this is done at your command, well and good. A just king would never plan anything unjust, and we gladly bear the honor of such a death.",
+   "printed": "If these things are done by thy command, well and good. For a just ruler will never take unjust measures; and we indeed gladly accept the honor of such a death.",
+   "work": "Melito of Sardis, petition to Marcus Aurelius, as quoted by Eusebius, Church History IV.26.5 (tr. A. C. McGiffert, Nicene and Post-Nicene Fathers, second series, 1, 1890)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "lines": "25826-25829",
+   "uncertain": "Eusebius's Greek for this book is held only in a damaged scan (Otto's print, cic/texts/apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt lines 21036-21042), so the English stands alone. The Greek word for the ruler there is basileus, a king. Melito's words survive only as Eusebius copied them.",
+   "secondReading": "minor"
+  },
+  {
+   "modern": "Among us you would find ordinary people, craftsmen and old women. If they cannot show in words the good our teaching does, they show by their deeds the good that comes from choosing it.",
+   "printed": "Παρὰ δ᾿ ἡμῖν εὕροιτε ἂν ἰδιώτας καὶ χειροτέχνας καὶ γραΐδια, εἰ λόγῳ τὴν ὠφέλειαν παριστᾶν εἰσιν ἀδύνατοι τὴν παρὰ τοῦ λόγου, ἔργῳ τὴν ἀπὸ τῆς προαιρέσεως ὠφέλειαν ἐπιδεικνυμένους",
+   "work": "Athenagoras, Plea for the Christians 11 (ed. J. C. T. von Otto, 1857)",
+   "file": "cic/texts/athenagoras_legatio-grc_otto1857.txt",
+   "lines": "472-475",
+   "englishPrinted": "But among us you will find uneducated persons, and artisans, and old women, who, if they are unable in words to prove the benefit of our doctrine, yet by their deeds exhibit the benefit arising from their persuasion of its truth",
+   "englishFile": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "englishLines": "11921-11924",
+   "secondReading": "minor"
+  },
+  {
+   "modern": "So whatever has been well said by anyone belongs to us Christians.",
+   "printed": "Whatever things were rightly said among all men, are the property of us Christians.",
+   "work": "Justin, Second Apology 13 (tr. M. Dods and G. Reith, Ante-Nicene Fathers 1)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "17235-17236",
+   "uncertain": "Justin's Greek here is held only in a damaged scan (Rauschen's print, cic/texts/justin-martyr_second-apology-grc_rauschen1911.txt line 408, which leaves out pasi, among all), so the English stands alone.",
+   "secondReading": "same"
+  }
+ ],
+ "modernWorks": [
+  {
+   "title": "The Apology of Aristides on Behalf of the Christians, from a Syriac MS. preserved on Mount Sinai, second edition",
+   "author": "J. Rendel Harris",
+   "year": "1893",
+   "publisher": "Cambridge University Press",
+   "note": "The Syriac Aristides in English, with J. Armitage Robinson's Greek text of the Apology as an appendix."
+  }
+ ]
+}

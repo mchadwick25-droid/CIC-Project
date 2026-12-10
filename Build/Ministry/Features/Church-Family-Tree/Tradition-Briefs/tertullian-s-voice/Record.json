@@ -1,0 +1,92 @@
+{
+  "kind": "tradition",
+  "parts": 3,
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MARK"
+    },
+    {
+      "stage": "recheck",
+      "result": "OPEN"
+    }
+  ],
+  "outcome": "released",
+  "usage": {
+    "research": 310552,
+    "research-check": 190807,
+    "research-mend": 196286,
+    "author": 883514,
+    "seat-seeker-plan": 168566,
+    "seat-skeptic-plan": 163630,
+    "seat-seeker-brief": 86912,
+    "seat-pastor-brief": 87959,
+    "seat-reassessing-brief": 88530,
+    "seat-skeptic-brief": 89559,
+    "seat-teacher-brief": 89321,
+    "seat-scholar-brief": 90078,
+    "claims-check": 124126,
+    "source-check": 209445,
+    "recheck-seat-teacher": 87310,
+    "recheck-seat-reassessing": 87262,
+    "recheck-seat-skeptic": 90054,
+    "recheck-seat-scholar": 91815,
+    "listen": 98195,
+    "recheck": 218186,
+    "ai-skeptic": 84908,
+    "last-check": 157642,
+    "listen-outside-round": 120111,
+    "last-check-outside-round": 137757,
+    "card": 353339,
+    "card-check": 275968,
+    "batch-recheck": 134278,
+    "release-apply": 126245,
+    "release-census": 52944,
+    "release-fix": 283877,
+    "release-notes": 41610
+  },
+  "reported": {
+    "research": 310552,
+    "research-check": 190807,
+    "research-mend": 196286,
+    "author": 537780,
+    "seat-seeker-plan": 87384,
+    "seat-skeptic-plan": 82890,
+    "seat-seeker-brief": 86912,
+    "seat-pastor-brief": 87959,
+    "seat-reassessing-brief": 88530,
+    "seat-skeptic-brief": 89559,
+    "seat-teacher-brief": 89321,
+    "seat-scholar-brief": 90078,
+    "claims-check": 124126,
+    "source-check": 209445,
+    "recheck-seat-teacher": 87310,
+    "recheck-seat-reassessing": 87262,
+    "recheck-seat-skeptic": 90054,
+    "recheck-seat-scholar": 91815,
+    "listen": 98195,
+    "recheck": 218186,
+    "ai-skeptic": 84908,
+    "last-check": 157642,
+    "listen-outside-round": 120111,
+    "last-check-outside-round": 137757,
+    "card": 353339,
+    "card-check": 275968,
+    "batch-recheck": 134278,
+    "release-apply": 126245,
+    "release-census": 52944,
+    "release-fix": 80931,
+    "release-notes": 41610
+  },
+  "settled": [
+    "brief"
+  ]
+}
