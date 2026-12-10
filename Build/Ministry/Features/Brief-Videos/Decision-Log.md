@@ -40,3 +40,9 @@ All six seats (scholar, pastor, teacher, reassessing, seeker, AI skeptic) were r
   - The night amphitheater is brightened.
   - The description has hand-written credits, a content note on torture and execution, and the list of ancient sources.
 - **Approved to proceed (Mark, "1"):** version 2 of the pilot, its renderer and its description go into the repository.
+
+## 2026-12-10: whose name is on the channel (Mark chose B)
+
+- The YouTube channel is **Faithways Studio**. The briefs are one playlist on it, named for the Church Family Tree.
+- The options were: A, a channel named "Church Family Tree" with the studio in the credits; B, a studio channel with the tree as a playlist; C, a series name of its own. I leaned toward A, for one public name across YouTube and the site. Mark chose B, which leaves room for whatever else the studio makes.
+- Still open: how people find the videos, and how they watch them on churchfamilytree.com.
