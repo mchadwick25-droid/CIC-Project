@@ -4,7 +4,7 @@ Kind: story (testimony) · Parts: 1 of a top of 1 · Shape: the arc, closing on 
 
 **Target:** about 1,000 words, one part, never split (Decision-Log, 2026-12-10). A check that would restore card scenes and push it past that is a stop for Mark, not a mend.
 
-**The center:** At Vienne and Lyon, about 177, Christ's servants were shut out, slandered with foul crimes, tortured and killed; by God's grace even the weak held, saying only "I am a Christian", and through those who held, most of those who had denied came back and confessed, so that the church, their mother, received alive the children she had borne as dead.
+**The center:** At Vienne and Lyon, about 177, Christ's servants were barred from every place, falsely accused, tortured and killed; by God's grace even the weak held, saying only "I am a Christian", and through those who held, most of those who had denied Christ said again that they were Christians, so that the church, their mother, received alive the children she had borne as dead.
 
 **The shape.** The arc: trouble rises (shut out, slanders, torture), something breaks (about ten deny), people answer (the weak hold, the prisoners mother the fallen, most confess). No hearing is set down whole, and no one scene holds the record. The ring, because the record gives the image: shut out of every place (R3), swept into the Rhône so no trace is left (R41).
 
@@ -24,13 +24,13 @@ Kind: story (testimony) · Parts: 1 of a top of 1 · Shape: the arc, closing on 
 | Prison; church life in prison | 4% | 0 |
 | What came of them (the account kept) | — | 1% |
 
-Lopsided: one letter, kept in the parts Eusebius chose, nearly all suffering; said once, in the center paragraph. The weights move only where Mark ruled: six people's scenes go to the card.
+Lopsided: one letter, kept in the parts Eusebius chose, nearly all suffering; said once, in the center paragraph. Say "those who had denied", not "the fallen"; Pothinus "led their church". The weights move only where Mark ruled: six people's scenes go to the card.
 
-**Whose record, and where:** the survivors of the two churches, writing to the brothers in Asia and Phrygia, in what is now western Turkey; kept only in the parts Eusebius of Caesarea copied more than a century later, without its list of names (R1, R50, R49, R51). In the center paragraph.
+**Whose record, and where:** the survivors of both churches, writing to the brothers in Asia and Phrygia, in what is now western Turkey; kept only in the parts Eusebius of Caesarea copied more than a century later, without its names (R1, R50, R49, R51). The center paragraph.
 
 ## Part 1: The witnesses of Vienne and Lyon
 
-**Told short:** About 177, at Vienne and Lyon in Gaul, the Christians were shut out of houses, baths and markets, and crowds beat and stoned them. Some were jailed, and pagan household slaves, afraid of torture, accused them of eating children and of incest. About ten denied Christ. Those who held were tortured to make them speak the slanders too. Blandina, whose mistress feared she was too weak, wore out her torturers, saying, "I am a Christian, and nothing wicked is done among us." Sanctus, a deacon, would not give even his name. Pothinus, their overseer, past ninety, was beaten and died in prison. The prisoners accused none of the fallen and wept for them, and when the emperor ruled that deniers would go free, most of the fallen confessed. The dead were burned and swept into the Rhône, so that no trace would be left.
+**Told short:** About 177, at Vienne and Lyon in Gaul, the Christians were barred from houses, baths and markets, and crowds beat and stoned them. Pagan slaves, afraid of torture, falsely said the Christians ate children and committed incest. About ten of them denied Christ. Those who held were tortured to make them repeat the lies. Blandina, whose mistress feared she was too weak, wore out her torturers, saying, "I am a Christian, and nothing wicked is done among us." Sanctus, a deacon, would not give his name. Pothinus, who led their church, over ninety, was beaten and died in prison. The prisoners blamed no one and wept for those who had denied. When the emperor ordered deniers set free, most of them said instead that they were Christians, and the church received them like a mother getting dead children back alive. The bodies were burned and swept into the Rhône.
 
 **Rows** (in telling order): R3, R5, R6, R1, R50, R47, R49, R51, R4, R7, R8, R9, R10, R11, R12, R13, R70, R14, R15, R16, R17, R18, R19, R20, R21, R23, R24, R25, R27, R28, R29, R30, R31, R32, R42, R43, R44, R33, R34, R35, R36, R37, R38, R39, R41.
 
@@ -81,7 +81,7 @@ About 1,040 drafted, 1,000 tightened. A line is one sentence at its place: name,
 | The faces (R26); the stocks (R22); the dogs (R39); R2; the letter's readings (R69, R71, R72); R40; Alcibiades (R45); R73's Greek | the card | not yet |
 | The letter for Irenaeus; his errand and succession (R46, R54, R55, R56, R67, R68) | irenaeus-of-lyon | yes |
 | The judgment on the New Prophecy (R53) | montanism-the-new-prophecy | yes |
-| Later memory: R52, R57, R58, R59, R60, R61, R62, R63, R64, R65, R66 | the card | not yet |
+| Later memory: R52, R57–R66 | the card | not yet |
 | "Myriads" (R48) | nowhere: Inferential-Thin | — |
 
 **To the card:** the year against the Chronicle's (R47, R57); Pothinus's age (R23, R55, R56); Vettius's death not given (R8); ten named against forty-eight (R51, R59, R60); Jerome's "letters" (R56); "and Gaul" on the region line; `blandina-and-the-martyrs-of-lyon`.

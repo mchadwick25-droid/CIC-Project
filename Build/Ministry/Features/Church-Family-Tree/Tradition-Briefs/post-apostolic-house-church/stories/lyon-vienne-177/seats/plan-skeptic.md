@@ -2,11 +2,13 @@ seat: skeptic
 story_or_list: story
 match: yes
 
-1. Whose story: the Christians of Vienne and Lyon in Gaul, about 177, and three named among them: Blandina, Sanctus and Pothinus. It is the people's story, not a writer's.
-2. What they cared about most: not denying Christ, even under torture, and not turning on the ones who had failed. The prisoners wept for the fallen and accused none, and most of the fallen came back and confessed.
-3. Story or list: a story, though packed. People act in nearly every sentence. The one stretch that reads close to a run of items is the middle, where Blandina, Sanctus and Pothinus come one after another, each in a single sentence.
-4. After Center.txt: it matches. My answer to 2 holds the center's two halves, the weak who held and the fallen who returned. The center adds "by God's grace" and the church as mother, which the telling does not say. Those are the center's framing and I did not miss them as plot.
+1. Whose story is this? The Christians of Vienne and Lyon in Gaul, about 177. The named people are Blandina, the deacon Sanctus and the old bishop Pothinus, but the story belongs to the whole church there.
 
-Notes on the telling, not blocking:
-- "so that no trace would be left" gives a purpose for burning the dead with no source named in the telling.
-- The slaves' accusation reads as fact up to "afraid of torture". The cause is given plainly and I heard no flag.
+2. What did they care about most? Holding to the name "Christian" under torture and false charges, and not hating anyone while doing it. They also cared for those who had denied Christ: they wept for them and took them back like a mother. They did not hold the denial against them.
+
+3. Story or list? A story. People act in sequence: the ban, the false charge, the denials, Blandina's answer, the prisoners' weeping, the return of the deniers. It is compressed, and the last sentence on the burned bodies sits a little apart from the arc. It still reads as events, not a list of sources or dated one-liners.
+
+4. Center check. Center.txt says the servants were barred, falsely accused and killed. It says even the weak held, saying "I am a Christian". It says the deniers came back through those who held, and the church, their mother, received them alive. My answers match, with two gaps.
+   - The center names God's grace as the reason the weak held. The telling has no such line, so I did not hear that.
+   - The telling's closing sentence on the burned bodies and the river is not in the center.
+   The core, holding the name and the mother church's welcome, matches.
