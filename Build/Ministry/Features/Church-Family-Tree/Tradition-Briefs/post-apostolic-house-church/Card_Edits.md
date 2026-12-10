@@ -63,3 +63,19 @@ Changes the entry's own fields need. The census is not edited here.
 | entry.summary, first four sentences | "From about 70 to 200 CE, Christians in Antioch, the cities of Asia Minor and Rome gathered in households. No central body ruled them. Letters carried by hand held them together. After the apostles died, these churches had not yet settled who should lead." | "From about 70 to 200 CE, Christians in Antioch, the cities of Asia Minor and Rome formed churches. Letters carried by hand held them together. The old sources name their leaders in different ways." | Source-Check F2; R8, R34, R45, R56, R78 |
 | legacy | "...became an enduring habit, and it was through this regular use in worship—not by an early decree—that these writings came to be heard alongside the ancient Jewish Scriptures." | Cut that sentence (a modern account; "enduring" is a stock word). Also: "shows up earliest here" becomes "shows up here", and cut "The roles of bishop, presbyter, and deacon were already named in the apostolic writings, but trying to live out those instructions under local pressures gave the offices more concrete form." (a modern account). The Eusebius and Athanasius lines stand. | Research, Not for the brief |
 | modernWorks | none | none: the brief and card cite no modern work | |
+
+## The fix to R161 (2026-12-08)
+
+R161 quoted the longer form of Philadelphians 8; it now quotes the shorter form, S3's own text (Open-Gaps, "Scattered Households: the card's line on the old records quotes Ignatius's longer recension", 2026-12-08).
+
+| Field | Old words | New words | Evidence |
+|---|---|---|---|
+| timeline, Ignatius, the Philadelphia quarrel: text | "He has heard some say: if I do not find the Gospel in the old records, I will not believe it. To them he says that his records are Jesus Christ." | "He writes that some said they would not believe the Gospel unless they found it in the old writings. When he told them it is written there, they answered that this was the question. For him, he says, Jesus Christ is in the place of all that is ancient." | R161 |
+| the same line: reference | "lines 7784-7786" | "lines 7763-7770" | R161 |
+| the same line: note | none | "The word is read two ways, ancient writings or archives; the longer form has archives." | R161 |
+
+## Mark's wording on the R161 line (2026-12-09)
+
+| Field | Old words | New words | Evidence |
+|---|---|---|---|
+| timeline, Ignatius, the Philadelphia quarrel: text | "they answered that this was the question." | "they answered that this had yet to be proved." | R161; Mark's change (Decision-Log, "Scattered Households: Mark's wording on the R161 card line", 2026-12-09); `R161-Wording-Check.md` |

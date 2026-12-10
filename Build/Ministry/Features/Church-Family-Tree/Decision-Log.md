@@ -8694,6 +8694,11 @@ The narrow last check (`Last-Check.md`) read only the sentences changed in the r
 
 **Mark:** "bring me the token count for recording now"; then, on 47,790 characters (Valentinian 9,154; Novatianism 11,112; Palestine 9,898; Modalism 7,801; Bardaisan 9,825; Daniel, the approved settings, one attempt each, each run capped at 25,000): "Approve, record all five (Recommended)".
 
+## 2026-12-08 — Scattered Households: R161 moves to Ignatius's shorter recension
+
+**Mark:** "a" — on Open-Gaps, "Scattered Households: the card's line on the old records quotes Ignatius's longer recension" (2026-12-08), option (a): move the row and the card line to the shorter recension, rather than label them as the later text or drop the line.
+
+Applied as a fix to a live text (`Engine/steps/changes.md`). R161 now quotes `anf01_apostolic-fathers-justin-irenaeus.xml` 7763-7770, the shorter form that S3 names, and the card's timeline line follows it, with the note that the word is read two ways. The card check passed (`Tradition-Briefs/post-apostolic-house-church/R161-Card-Check.md`). The census line and the tree page are updated (`Tradition-Briefs/post-apostolic-house-church/Release.md`, The fix to R161). Files: `Research.md`, `post-apostolic-house-church.card.json`, `Card_Edits.md` in that folder.
 ## 2026-12-08 — M24: a whole-text listen after every round of mends (Mark)
 
 **Mark's words.** "Also check the changes fit smoothly in the text, not just the pieces." Shown the change order (one listen after every round, or one listen on the final text): "Yes, every round (Recommended)".
@@ -8826,3 +8831,8 @@ An Opus hand applies each choice, then `tally.py settled` is run for each brief.
 ## 2026-12-09 — Era 1 batch 2 (Writers and literature): release
 
 **Mark:** asked whether to release the four briefs (greek-apologists-second-century, latin-apologists, tertullian-s-voice, apocryphal-and-pseudepigraphal-literature): "Approved". Confirmed again in this session: "Approved, release all four". Release runs per `Engine/steps/release.md`; no recording is run, and nothing is promoted to live.
+## 2026-12-09 — Scattered Households: Mark's wording on the R161 card line
+
+**Mark:** "apply the plainer wording" — the card check's non-blocking note on the R161 fix (`Tradition-Briefs/post-apostolic-house-church/R161-Card-Check.md`) offered "they answered that this had yet to be proved" for "they answered that this was the question".
+
+Applied word for word by a Haiku hand in the card and the census line, under `Engine/steps/changes.md` (Mark's own changes). A fresh source checker found it held (`Tradition-Briefs/post-apostolic-house-church/R161-Wording-Check.md`). Research row R161's rendering, "That is the question", is unchanged.
