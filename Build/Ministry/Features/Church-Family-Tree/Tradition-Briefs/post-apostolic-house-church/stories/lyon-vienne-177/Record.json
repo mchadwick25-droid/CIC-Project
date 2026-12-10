@@ -11,9 +11,9 @@
       "result": "PASS"
     }
   ],
-  "outcome": "",
+  "outcome": "exception",
   "usage": {
-    "author": 350000,
+    "author": 495000,
     "seat-brief-scholar": 84764,
     "seat-brief-pastor": 83707,
     "seat-brief-teacher": 84211,
@@ -22,10 +22,13 @@
     "seat-brief-skeptic": 83654,
     "claims-check": 116695,
     "source-check": 115000,
-    "recheck": 104000
+    "recheck": 104000,
+    "listen": 100000,
+    "ai-skeptic": 83188,
+    "last-check": 29000
   },
   "reported": {
-    "author": 100000,
+    "author": 95000,
     "seat-brief-scholar": 84764,
     "seat-brief-pastor": 83707,
     "seat-brief-teacher": 84211,
@@ -34,6 +37,9 @@
     "seat-brief-skeptic": 83654,
     "claims-check": 116695,
     "source-check": 115000,
-    "recheck": 104000
+    "recheck": 104000,
+    "listen": 100000,
+    "ai-skeptic": 83188,
+    "last-check": 29000
   }
 }
