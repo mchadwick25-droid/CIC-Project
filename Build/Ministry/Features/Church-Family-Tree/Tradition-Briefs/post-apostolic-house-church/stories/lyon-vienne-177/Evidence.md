@@ -8,9 +8,9 @@ One line for each sentence of the brief, in order. Every S1, S2 and S3 line is i
 | 1 | 1 | 2 | Crowds shouted at them, beat them | R5 | R5: S1, 26899-26908 | Vienne and Lyon, before the arrests | no; the letter's own list of six |
 | 1 | 1 | 3 | Then the commander of the garrison | R6, R9 | R6: S1, 26910-26915; R9: S1, 26984-26998 | Lyon | no; "some", since others stayed free |
 | 1 | 1 | 4 | There they said before everyone | R6 | R6: S1, 26910-26915 | Lyon | no |
-| 1 | 2 | 1 | About 177, the crowd and the governor turned | R47, R17, R70, R33, R37 | R47: S3, 26677-26738; R17: S1, 27092-27103; R70: S1, 27041-27043; R33: S1, 27344-27359; R37: S1, 27401-27414 | the empire, by Eusebius's reckoning; Lyon | no; the date worked out (Dates) |
+| 1 | 2 | 1 | About 177, the crowd and the governor turned | R47, R17, R70, R33, R37, R18, R28 | R47: S3, 26677-26738; R17: S1, 27092-27103; R70: S1, 27041-27043; R33: S1, 27344-27359; R37: S1, 27401-27414; R18: S1, 27105-27118; R28: S1, 27256-27287 | the empire, by Eusebius's reckoning; Lyon | no; the date worked out (Dates) |
 | 1 | 2 | 2 | The survivors told what happened | R1, R50 | R1: S1, 26870-26873; R50: S3, 26803-26813 | Gaul, writing to Asia and Phrygia | the survivors: the whole brief rests on their one letter, said once |
-| 1 | 2 | 3 | God's grace, they wrote, set up | R4, R69 | R4: S1, 26890-26892; R69: S1, 26893-26897 | Vienne and Lyon | the letter's own reading, credited |
+| 1 | 2 | 3 | God's grace, the letter says, set up | R4, R69 | R4: S1, 26890-26892; R69: S1, 26893-26897 | Vienne and Lyon | the letter's own reading, credited |
 | 1 | 2 | 4 | Through those who held, most of | R32, R34 | R32: S1, 27328-27342; R34: S1, 27361-27372 | Lyon, in prison and at the festival | no |
 | 1 | 2 | 5 | Their letter survives because Eusebius | R49, R51 | R49: S3, 26739-26766; R51: S3, 27741-27753 | Caesarea, early fourth century | Eusebius: a later writer, for what he did with the text |
 | 1 | 3 | 1 | Before the governor, a young man | R7 | R7: S1, 26917-26959 | Lyon, before the governor | no |
@@ -19,18 +19,18 @@ One line for each sentence of the brief, in order. Every S1, S2 and S3 line is i
 | 1 | 3 | 4 | People called him the Christians | R8 | R8: S1, 26961-26982 | Lyon, before the governor | the letter: its reading of the Spirit |
 | 1 | 4 | 1 | Of those first arrested, about ten | R9 | R9: S1, 26984-26998 | Lyon | the letter: its own image |
 | 1 | 4 | 2 | Their fall grieved the rest | R9 | R9: S1, 26984-26998 | Lyon | no |
-| 1 | 4 | 3 | The letter says they did not fear | R10 | R10: S1, 27000-27003; Greek `acta-martyrum-selecta_gebhardt1902.txt` 1796-1799 | Lyon | the letter: its own claim about its people |
+| 1 | 4 | 3 | The letter says the Christians did not fear | R10 | R10: S1, 27000-27003; Greek `acta-martyrum-selecta_gebhardt1902.txt` 1796-1799 | Lyon | the letter: its own claim about its people |
 | 1 | 4 | 4 | Day by day more were arrested | R11 | R11: S1, 27005-27009 | Vienne and Lyon | no |
 | 1 | 5 | 1 | The governor had ordered that all | R12 | R12: S1, 27011-27031 | Lyon | no |
 | 1 | 5 | 2 | Afraid of the tortures and urged | R12 | R12: S1, 27011-27031 | Lyon | no; the charges are the slaves', told as charges |
-| 1 | 5 | 3 | When that spread, even those who | R13 | R13: S1, 27033-27036; Greek `acta-martyrum-selecta_gebhardt1902.txt` 1820-1822 | Lyon | the letter: its blame, credited |
-| 1 | 5 | 4 | Satan, it says, now wanted | R70 | R70: S1, 27041-27043 | Lyon | the letter: its reading of why they were tortured |
+| 1 | 5 | 3 | When that spread, the letter says, even | R13 | R13: S1, 27033-27036; Greek `acta-martyrum-selecta_gebhardt1902.txt` 1820-1822 | Lyon | the letter: its blame, credited |
+| 1 | 5 | 4 | The Christians saw Satan at work | R70 | R70: S1, 27041-27043 | Lyon | the Christians' own reading, told as their belief |
 | 1 | 6 | 1 | The fury of crowd, governor and | R14 | R14: S1, 27054-27073 | Lyon | no |
 | 1 | 6 | 2 | Sanctus was a deacon from Vienne | R14 | R14: S1, 27054-27073 | Lyon | the letter: its praise of Maturus, credited |
-| 1 | 6 | 3 | Attalus, born at Pergamum in Asia | R14 | R14: S1, 27054-27073 | Lyon | the letter: its praise of Attalus, credited |
+| 1 | 6 | 3 | The letter calls Maturus a brave | R14 | R14: S1, 27054-27073 | Lyon | the letter: its praise of Maturus and Attalus, credited |
 | 1 | 6 | 4 | Blandina was a slave, through whom | R14, R15 | R14: S1, 27054-27073; R15: S1, 27075-27084 | Lyon | the letter: its praise, credited |
 | 1 | 7 | 1 | Blandina's mistress, herself among | R15 | R15: S1, 27075-27084 | Lyon | no |
-| 1 | 7 | 2 | Her torturers took turns on her | R15 | R15: S1, 27075-27084 | Lyon | no |
+| 1 | 7 | 2 | The torturers took turns on Blandina | R15 | R15: S1, 27075-27084 | Lyon | no |
 | 1 | 7 | 3 | Her comfort and her rest, the letter | R16 | R16: S1, 27086-27090 | Lyon | Blandina's own words, with spoken credit |
 | 1 | 8 | 1 | Sanctus would not tell his torturers | R17 | R17: S1, 27092-27103 | Lyon | no |
 | 1 | 8 | 2 | To every question he answered in | R17 | R17: S1, 27092-27103 | Lyon | no |
@@ -69,22 +69,22 @@ One line for each sentence of the brief, in order. Every S1, S2 and S3 line is i
 | 1 | 15 | 1 | The crowd shouted for Attalus | R31 | R31: S1, 27314-27326 | Lyon, the arena | no |
 | 1 | 15 | 2 | But the governor learned that he | R31, R33 | R31: S1, 27323-27326; R33: S1, 27357-27359 | Lyon, the arena | no; citizenship explained by what the governor did with citizens (R33) |
 | 1 | 15 | 3 | The governor sent Attalus back | R31 | R31: S1, 27323-27326 | Lyon | no |
-| 1 | 16 | 1 | That time of waiting, the survivors | R32 | R32: S1, 27328-27342 | Lyon, in prison | the letter's reading, credited |
-| 1 | 16 | 2 | Their church, which the letter pictures | R32 | R32: S1, 27328-27342 | Lyon, in prison | the letter's image, credited |
+| 1 | 16 | 1 | That time of waiting, the letter says | R32 | R32: S1, 27328-27342 | Lyon, in prison | the letter's reading, credited |
+| 1 | 16 | 2 | Their church, a virgin mother | R32 | R32: S1, 27328-27342 | Lyon, in prison | the letter's image, carried by the credit in S1 |
 | 1 | 16 | 3 | The prisoners shared with the fallen | R44 | R44: S1, 27593-27610 | Lyon, in prison | the letter: its praise, credited |
 | 1 | 16 | 4 | They spoke up for everyone and | R43 | R43: S1, 27563-27588 | Lyon, in prison | the letter's words for Stephen, credited |
 | 1 | 17 | 1 | Burned and scarred from the beasts | R42 | R42: S1, 27525-27553 | Lyon, in prison | no; "confessors" given its plain word |
 | 1 | 17 | 2 | Those are witnesses already, they said | R42 | R42: S1, 27545-27547; Greek `apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt` 18738-18745; `acta-martyrum-selecta_gebhardt1902.txt` 2323-2326 | Lyon, in prison | the prisoners' own words, with spoken credit |
 | 1 | 17 | 3 | The letter says they refused the name | R73, R42 | R73: S1, 27555-27561; Greek `acta-martyrum-selecta_gebhardt1902.txt` 2328-2333; R42: S1, 27525-27553 | Lyon, in prison | the letter: its reason, credited; the Greek's reason (Do not say) |
 | 1 | 18 | 1 | In prison Alcibiades kept to the | R45 | R45: S1, 27633-27653 | Lyon, in prison | no |
-| 1 | 18 | 2 | After Attalus's first day in the | R45 | R45: S1, 27633-27653 | Lyon, in prison | a revelation, in the letter's voice |
+| 1 | 18 | 2 | After his first day in the arena | R45 | R45: S1, 27633-27653 | Lyon, in prison | a revelation, in the letter's voice |
 | 1 | 18 | 3 | Alcibiades obeyed, and from then | R45 | R45: S1, 27633-27653 | Lyon, in prison | no |
 | 1 | 19 | 1 | From prison they also sent Irenaeus | R46, R54, R55 | R46: S2, 27733-27739; R54: S3, 27726-27731; R55: S3, 27953-27956 | Gaul, from prison, to Rome; Lyon, after | no; a pointer to Irenaeus |
 | 1 | 20 | 1 | At last the emperor answered that | R33 | R33: S1, 27344-27359 | Lyon, the festival | no |
 | 1 | 20 | 2 | At the start of a public festival | R33 | R33: S1, 27344-27359 | Lyon, the festival | no; no month or season (Do not say) |
 | 1 | 20 | 3 | He beheaded those who seemed to | R33 | R33: S1, 27344-27359 | Lyon, the festival | no |
 | 1 | 20 | 4 | Those who had denied were questioned | R34 | R34: S1, 27361-27372 | Lyon, the festival | no |
-| 1 | 20 | 5 | Only a few stayed outside, the letter | R34 | R34: S1, 27361-27372 | Lyon, the festival | the letter: its judgment, credited |
+| 1 | 20 | 5 | Those who had never had a trace | R34 | R34: S1, 27365-27372; Greek `acta-martyrum-selecta_gebhardt1902.txt` 2147-2151 | Lyon, the festival | the letter: its judgment, credited |
 | 1 | 21 | 1 | As they were questioned, Alexander | R35 | R35: S1, 27372-27386 | Lyon, the festival | no |
 | 1 | 21 | 2 | The crowd blamed him, and when | R35 | R35: S1, 27372-27386 | Lyon, the festival | no |
 | 1 | 22 | 1 | The next day Alexander went into | R36 | R36: S1, 27384-27386 | Lyon, the arena | no |
@@ -95,14 +95,15 @@ One line for each sentence of the brief, in order. Every S1, S2 and S3 line is i
 | 1 | 22 | 6 | Asked what name God has, he answered | R36 | R36: S1, 27398-27399 | Lyon, the arena | Attalus's own words, with spoken credit |
 | 1 | 22 | 7 | After a long struggle, both men | R36 | R36: S1, 27388-27390 | Lyon, the arena | no |
 | 1 | 23 | 1 | On the last day of the games | R37 | R37: S1, 27401-27403 | Lyon, the arena, the last day | no; "about fifteen", the letter's word |
-| 1 | 23 | 2 | Every day both had been made to | R37 | R37: S1, 27403-27407 | Lyon, the arena, the last day | no; the crowd's reason, as the letter gives it |
-| 1 | 23 | 3 | They were taken through the whole | R37 | R37: S1, 27409-27411 | Lyon, the arena, the last day | no |
-| 1 | 23 | 4 | Blandina strengthened Ponticus so | R37 | R37: S1, 27411-27414 | Lyon, the arena, the last day | no |
-| 1 | 23 | 5 | She followed last, the letter says | R38 | R38: S1, 27416-27431 | Lyon, the arena, the last day | the letter's image, credited |
-| 1 | 23 | 6 | After the whips, the beasts and | R38 | R38: S1, 27416-27431 | Lyon, the arena, the last day | no |
-| 1 | 23 | 7 | The pagans themselves said no woman | R38 | R38: S1, 27416-27431 | Lyon, the arena, the last day | the pagans' words, as the letter reports them |
+| 1 | 23 | 2 | Every day both had been made to | R37 | R37: S1, 27403-27405 | Lyon, the arena, the last day | no |
+| 1 | 23 | 3 | Because they stood firm, the furious | R37 | R37: S1, 27405-27407 | Lyon, the arena, the last day | no; the crowd's reason, as the letter gives it |
+| 1 | 23 | 4 | They were taken through the whole | R37 | R37: S1, 27409-27411 | Lyon, the arena, the last day | no |
+| 1 | 23 | 5 | Blandina strengthened Ponticus so | R37 | R37: S1, 27411-27414 | Lyon, the arena, the last day | no |
+| 1 | 23 | 6 | She followed last, the letter says | R38 | R38: S1, 27416-27431 | Lyon, the arena, the last day | the letter's image, credited |
+| 1 | 23 | 7 | After the whips, the beasts and | R38 | R38: S1, 27416-27431 | Lyon, the arena, the last day | no |
+| 1 | 23 | 8 | The pagans themselves said no woman | R38 | R38: S1, 27416-27431 | Lyon, the arena, the last day | the pagans' words, as the letter reports them |
 | 1 | 24 | 1 | Even then the anger went on | R72, R39 | R72: S1, 27433-27449; R39: S1, 27455-27477 | Lyon, after the deaths | no |
-| 1 | 24 | 2 | What the beasts and the fire had | R39 | R39: S1, 27455-27477 | Lyon, after the deaths | no |
+| 1 | 24 | 2 | What the beasts and the fire had | R39, R41 | R39: S1, 27455-27477; R41: S1, 27482-27484 | Lyon, after the deaths | no |
 | 1 | 24 | 3 | Some of the pagans laughed, and | R40 | R40: S1, 27463-27470 | Lyon, after the deaths | the pagans' taunt, reported |
 | 1 | 25 | 1 | Then the bodies were burned to | R41 | R41: S1, 27482-27504 | Lyon, after the deaths | no |
 | 1 | 25 | 2 | Now let us see if they will rise | R41 | R41: S1, 27482-27504 | Lyon, after the deaths | the pagans' own words, with spoken credit |
@@ -164,6 +165,35 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | 1 | 23 | 2 | (added) | Every day both had been made to watch the others suffer and pressed to swear by the gods, and because they stood firm, the furious crowd showed no pity for the boy's youth or respect for the woman. | source check bar 15 (why they were tortured) | R37 |
 | 1 | 23 | 3 | (added) | They were taken through the whole round of torture and urged again and again to swear. | source check bar 15 | R37 |
 | 1 | 23 | 4 | Blandina urged him on so openly that even the pagans could see it, and he bore every torture and died. | Blandina strengthened Ponticus so openly that even the pagans could see it, and he bore it all and died. | follows the added S3 (no phrase used twice) | R37 |
+
+## Changed in the outside mend and the listen
+
+| Part | Paragraph | Sentence | Before | After | Finding it answers, with its bar number | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 1 | 2 | stoned them and shut them up. | stoned them and shut them in. | recheck bar 22; listen 1 | R5 |
+| 1 | 2 | 1 | turned torture, prison and the wild beasts of the arena on them | turned torture, prison, fire and the wild beasts of the arena on them | AI-skeptic bar 17 (three for the letter's more) | R47, R17, R70, R33, R37, R18, R28 |
+| 1 | 2 | 3 | God's grace, they wrote, set up | God's grace, the letter says, set up | recheck bar 17 (credit with "says") | R4, R69 |
+| 1 | 4 | 3 | The letter says they did not fear the punishments; looking to the outcome, they feared that some of them might fall away. | The letter says the Christians did not fear the punishments; looking to the outcome, they feared that some might fall away. | listen 2 | R10 |
+| 1 | 5 | 3 | When that spread, even those who had been mild toward them because they were close to them turned on them like wild beasts, as the letter puts it. | When that spread, the letter says, even those who had once been mild toward the Christians, because they knew them, turned on them like wild beasts. | recheck bar 17 ("as the letter puts it"); listen 3 | R13 |
+| 1 | 5 | 4 | Satan, it says, now wanted the prisoners themselves to speak the slanders. | The Christians saw Satan at work in what followed, wanting the prisoners themselves to speak the slanders. | recheck bar 17 (back-to-back credits); told as their belief | R70 |
+| 1 | 6 | 2 | Sanctus was a deacon from Vienne, and Maturus was newly baptized, a brave fighter in the letter's words. | Sanctus was a deacon from Vienne, and Maturus was newly baptized. | recheck bar 17 (three credits in a row); listen 4 | R14 |
+| 1 | 6 | 3 | Attalus, born at Pergamum in Asia, was a pillar of their church, as the letter calls him. | The letter calls Maturus a brave fighter, and Attalus, born at Pergamum in Asia, a pillar of their church. | recheck bar 17; listen 4 | R14 |
+| 1 | 6 | 4 | Blandina was a slave, through whom, the letter says, Christ | Blandina was a slave, through whom, it says, Christ | listen 4 | R14, R15 |
+| 1 | 7 | 2 | Her torturers took turns on her | The torturers took turns on Blandina | listen 5 | R15 |
+| 1 | 12 | 2 | They were jailed with the rest as murderers and treated twice as harshly. | They were jailed with the rest, but while those who had confessed were held as Christians, with no other charge, they were held as murderers and foul men, and punished twice as hard. | recheck bar 15 (the dispute fell: R25 gives the plain word) | R25 |
+| 1 | 12 | 3 | held up the confessors | held up those who had confessed | recheck bar 21 and note 2 (the plain word at first use); listen 6 | R26 |
+| 1 | 12 | 4 | When the prisoners were led out, it says, the confessors went rejoicing | When the prisoners were led out, those who had confessed went rejoicing | recheck bar 17 (the credit in S3 carries it); listen 6 | R26 |
+| 1 | 14 | 4 | None of the beasts touched her that day, it says, and | None of the beasts touched her that day, and | recheck bar 17 (the credit in S3 carries it) | R30 |
+| 1 | 16 | 1 | That time of waiting, the survivors wrote, was not wasted | That time of waiting, the letter says, was not wasted | recheck bar 17 (credit with "says") | R32 |
+| 1 | 16 | 2 | Their church, which the letter pictures as a virgin mother, had given birth to those who denied as dead children, and now took them back alive. | Their church, a virgin mother, now took back alive those who had denied, whom she had borne dead. | recheck bar 17 (four credits in a row); listen 7 | R32 |
+| 1 | 16 | 3 | the life and grace they had in plenty, with a mother's tenderness, the letter says, and | the life they had in plenty, with a mother's tenderness, and | recheck bar 17; recheck note 1 ("grace" not in R44) | R44 |
+| 1 | 16 | 4 | as Stephen, whom the letter calls the perfect witness, had done | as Stephen, the perfect witness, had done | recheck bar 17 (the credit in S1 carries the run) | R43 |
+| 1 | 17 | 1 | people who had owned Christ before a judge and still lived | people who had said before a judge that they were Christians, and still lived | recheck bar 21 | R42 |
+| 1 | 18 | 2 | After Attalus's first day in the arena | After his first day in the arena | listen 8 | R45 |
+| 1 | 20 | 5 | Only a few stayed outside, the letter says, people who had never had a trace of faith. | Those who had never had a trace of faith stayed outside the church, the letter says. | recheck bar 2; listen 9 | R34 |
+| 1 | 23 | 2 | Every day both had been made to watch the others suffer and pressed to swear by the gods, and because they stood firm, the furious crowd showed no pity for the boy's youth or respect for the woman. | Every day both had been made to watch the others suffer and pressed to swear by the gods. | listen 10 (split) | R37 |
+| 1 | 23 | 3 | (split from S2) | Because they stood firm, the furious crowd showed no pity for the boy's youth or respect for the woman. | listen 10 | R37 |
+| 1 | 24 | 2 | lay in the open for six days under guard, and | lay in the open for six days, and | listen 11; evidence line adds R41 | R39, R41 |
 
 ## Disputed
 
