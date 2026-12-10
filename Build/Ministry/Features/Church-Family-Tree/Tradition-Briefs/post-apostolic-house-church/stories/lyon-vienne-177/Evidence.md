@@ -22,7 +22,7 @@ One line for each sentence of the brief, in order.
 | 1 | 5 | 3 | The whole city then turned on them like wild animals | R13 | R13: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27033-27036 | Lyon | the letter: its blame of the city |
 | 1 | 5 | 4 | The prisoners were tortured beyond telling | R70 | R70: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27041-27043 | Lyon | "as its writers saw it": the letter's reading that Satan sought the slanders from the prisoners |
 | 1 | 6 | 1 | The whole anger of crowd, governor and soldiers | R14 | R14: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27054-27073 | Lyon | no; the four named in the letter's order |
-| 1 | 6 | 2 | Her mistress, herself one of the witnesses | R14, R15 | R14: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27054-27073; R15: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27075-27084 | Lyon | no |
+| 1 | 6 | 2 | Blandina's mistress, herself one of the witnesses | R14, R15 | R14: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27054-27073; R15: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27075-27084 | Lyon | no |
 | 1 | 6 | 3 | But Blandina was filled with such power, the letter says | R15 | R15: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27075-27084 | Lyon | the letter: the power is its praise; the torturers' admission is its report |
 | 1 | 6 | 4 | Her relief from the pain was to say | R16 | R16: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27086-27090 | Lyon | Blandina's own words |
 | 1 | 7 | 1 | Another, Sanctus, a church helper from Vienne, was so set | R14, R17 | R14: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27054-27073; R17: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27092-27103 | Lyon | no |
@@ -47,7 +47,7 @@ One line for each sentence of the brief, in order.
 | 1 | 14 | 2 | The prisoners who had held did not boast | R44 | R44: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27593-27610 | Lyon, in prison | carried by the credit before it: "a mother's tenderness" is the letter's praise |
 | 1 | 14 | 3 | They would not be called witnesses, a name they kept | R42 | R42: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27525-27553 | Lyon, in prison | the prisoners' own words; Christ is the one who takes them up |
 | 1 | 15 | 1 | The churches say of them, "They spoke up for everyone | R43 | R43: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27563-27588 | Lyon, in prison | the letter: its words of the prisoners |
-| 1 | 15 | 2 | Many who had denied learned from them to confess | R32 | R32: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27328-27342 | Lyon, in prison | the letter: "in the letter's picture", the virgin mother |
+| 1 | 15 | 2 | In the letter's picture, the church was a virgin mother | R32 | R32: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27328-27342 | Lyon, in prison | the letter: "in the letter's picture", the virgin mother |
 | 1 | 16 | 1 | Then the emperor's answer came: the Christians were to die | R33 | R33: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27344-27359 | Lyon, the festival | no |
 | 1 | 16 | 2 | At a public festival that drew crowds from every nation | R33, R34 | R33: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27344-27359; R34: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27361-27372 | Lyon, the festival | no |
 | 1 | 16 | 3 | Most of them, against all that the pagans expected | R34 | R34: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27361-27372 | Lyon, the festival | no; "most", since some stayed outside |
@@ -94,6 +94,13 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | 1 | 16 | 3 | "Most of them, against all the pagans expected, said that they were Christians." | "Most of them, against all that the pagans expected, said that they were Christians." | Claims-check note 2 (reads as a slip) | R34 |
 | 1 | 17 | 3 | "At last she was tied in a net…" | "Finally she was tied in a net…" | Claims-check note 3 ("last" in three sentences in a row): the letter's own "finally" | R38 |
 | 1 | 18 | 1 | "The Christians were not allowed to bury their dead. The remains lay in the open under guard for six days, …" | "The remains of the dead lay in the open under guard for six days, …" | Claims check, bar 17 (the first sentence only announces the next, and "bury" twice): cut; "of the dead" carries the subject | R39, R41 |
+
+## Changed in the listen
+
+| Part | Paragraph | Sentence | Before | After | Finding it answers, with its bar number | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 6 | 2 | "Her mistress, herself one of the witnesses, feared she was too weak in body to speak out." | "Blandina's mistress, herself one of the witnesses, feared she was too weak in body to speak out." | Listen, stumble 1 (after a list of four names, "Her" has no clear person): only "Her" changes; 6.3 stays "But Blandina was filled with such power…" | R14, R15 |
+| 1 | 15 | 2 | "Many who had denied learned from them to confess, and the church, in the letter's picture, was a virgin mother overjoyed to be given back alive the children she had borne as dead." | "In the letter's picture, the church was a virgin mother overjoyed to be given back alive the children she had borne as dead." | Listen, stumble 2, and AI-Skeptic's one flag, bar 17 (the first clause tells again what 14.1 has told): the first clause cut. 15.1 and 16.1 join unchanged | R32 |
 
 ## Disputed
 
