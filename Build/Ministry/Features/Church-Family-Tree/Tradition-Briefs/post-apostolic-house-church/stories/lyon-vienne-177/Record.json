@@ -5,11 +5,15 @@
     {
       "stage": "brief",
       "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "PASS"
     }
   ],
   "outcome": "",
   "usage": {
-    "author": 250000,
+    "author": 350000,
     "seat-brief-scholar": 84764,
     "seat-brief-pastor": 83707,
     "seat-brief-teacher": 84211,
@@ -17,10 +21,11 @@
     "seat-brief-seeker": 84037,
     "seat-brief-skeptic": 83654,
     "claims-check": 116695,
-    "source-check": 115000
+    "source-check": 115000,
+    "recheck": 104000
   },
   "reported": {
-    "author": 250000,
+    "author": 100000,
     "seat-brief-scholar": 84764,
     "seat-brief-pastor": 83707,
     "seat-brief-teacher": 84211,
@@ -28,6 +33,7 @@
     "seat-brief-seeker": 84037,
     "seat-brief-skeptic": 83654,
     "claims-check": 116695,
-    "source-check": 115000
+    "source-check": 115000,
+    "recheck": 104000
   }
 }
