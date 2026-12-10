@@ -140,6 +140,82 @@ ol.tl li{margin:0 0 .7rem}
 .cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
 .cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
 </style>
+<style>
+.brief-part-title{display:flex;align-items:center;flex-wrap:wrap}
+.bp{margin:1.5rem 0}
+.bp-label,.bp-inbrief{font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 .6rem}
+.bp-inbrief{margin:1.2rem 0 0}
+.bp-pnow{margin:.15rem 0 0;font-family:var(--sans);font-size:.88rem;color:var(--action)}
+.bp-pnow[hidden]{display:none}
+.bp audio{display:block;width:100%;max-width:28rem}
+.bp audio[hidden]{display:none}
+.bp-card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;font-family:var(--sans)}
+.bp-head{display:flex;align-items:center;gap:.9rem}
+.bp-play,.bp-dplay{width:56px;height:56px;border-radius:50%;border:0;background:var(--action);color:var(--ground);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-play:hover,.bp-dplay:hover{background:var(--action-hover)}
+.bp-play svg{width:20px;height:20px;fill:currentColor}
+.bp-now{min-width:0}
+.bp-sub{margin:0;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-title{margin:.1rem 0 0;font-family:var(--serif);font-size:1.2rem;line-height:1.25}
+.bp-track{display:flex;gap:3px;height:24px;align-items:center;cursor:pointer;touch-action:none}
+.bp-seg{height:6px;min-width:4px;background:rgba(241,233,221,.18);border-radius:3px;overflow:hidden}
+.bp-fill{display:block;height:100%;width:0;background:var(--action)}
+.bp-times{display:flex;justify-content:space-between;margin-top:-.6rem;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.bp-btn{font:inherit;font-size:.92rem;min-height:44px;min-width:44px;padding:0 .75rem;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--text);cursor:pointer;font-variant-numeric:tabular-nums}
+.bp-btn:hover{border-color:var(--action)}
+.bp-speed{font-weight:700;min-width:3.6rem}
+.bp-stop{margin-left:auto}
+.bp-stop[aria-pressed="true"]{border-color:var(--action);background:rgba(207,165,92,.16)}
+.bp-btn[hidden]{display:none}
+.bp-parts{list-style:none;margin:.6rem 0 0;padding:0}
+.bp-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;min-height:52px;padding:.3rem .25rem;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-n{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--muted)}
+.bp-t{font-size:1.05rem;line-height:1.3}
+.bp-len{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-part:hover .bp-t{color:var(--action-hover)}
+.bp-part[aria-current="true"] .bp-n,.bp-part[aria-current="true"] .bp-t{color:var(--action)}
+.bp-p{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:.4rem;margin-left:-.5rem;margin-right:-.5rem;padding:.35rem .5rem;border-radius:8px;cursor:pointer}
+.bp-p.bp-on{background:#2a221b}
+.bp-from{align-self:start;min-height:32px;padding:.25rem 0 0;border:0;background:none;color:var(--muted);font-family:var(--sans);font-size:.8rem;text-align:left;font-variant-numeric:tabular-nums;cursor:pointer}
+.bp-p.bp-on .bp-from,.bp-from:hover{color:var(--action)}
+.bp-hplay{width:40px;height:40px;margin-right:.6rem;border-radius:50%;border:1px solid var(--action);background:none;color:var(--action);display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-hplay svg{width:14px;height:14px;fill:currentColor}
+.bp-hlen{margin-left:.5rem;font-family:var(--sans);font-size:.85rem;font-weight:400;color:var(--muted)}
+.bp-dock{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px));max-width:40rem;margin:0 auto;z-index:50;padding:.6rem .75rem;background:#2a221b;border:1px solid rgba(241,233,221,.22);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--sans)}
+.bp-dock[hidden]{display:none}
+.bp-dline{height:3px;margin-bottom:.5rem;background:rgba(241,233,221,.18);border-radius:2px;overflow:hidden}
+.bp-dline span{display:block;height:100%;width:0;background:var(--action)}
+.bp-drow{display:flex;align-items:center;gap:.6rem}
+.bp-dplay{width:44px;height:44px}
+.bp-dplay svg{width:16px;height:16px;fill:currentColor}
+.bp-dnow{min-width:0;flex:1}
+.bp-dsub,.bp-dtitle{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bp-dsub{font-size:.78rem;color:var(--muted)}
+.bp-dtitle{font-size:.98rem;font-weight:500}
+.bp-icon{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);background:none;color:var(--text);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-icon[hidden]{display:none}
+.bp-line{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+body.bp-docked{padding-bottom:6.5rem}
+@media (prefers-reduced-motion:no-preference){.bp-dock{animation:bp-up .2s ease-out}}
+@keyframes bp-up{from{transform:translateY(1rem);opacity:0}}
+.bp-next{margin:1.2rem 0 0;font-family:var(--sans)}
+.bp-next[hidden]{display:none}
+.bp-next-head{padding:1rem;margin:0 0 .4rem;background:var(--surface);border:1px solid var(--rule);border-radius:16px}
+.bp-next-head p{margin:0}
+.bp-next-sub{font-size:.82rem;color:var(--muted)}
+.bp-next-title{font-family:var(--serif);font-size:1.3rem}
+.bp-group{margin:1rem 0 .2rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.bp-links{list-style:none;margin:0;padding:0}
+.bp-link{display:grid;grid-template-columns:44px minmax(0,1fr);gap:.75rem;align-items:center;min-height:60px;padding:.3rem 0;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-ico{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);display:flex;align-items:center;justify-content:center;color:var(--text)}
+.bp-ico svg{width:16px;height:16px;fill:currentColor}
+.bp-ico svg.bp-line{fill:none}
+.bp-ico-read{border-radius:10px;color:var(--muted)}
+.bp-ln{display:block;font-family:var(--serif);font-size:1.1rem;line-height:1.3}
+.bp-lm{font-size:.85rem;color:var(--muted)}
+.bp-link:hover .bp-ln{color:var(--action-hover)}
+</style>
 <link rel="stylesheet" href="../assets/feedback.css">
 <style>
 .feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
@@ -186,7 +262,12 @@ ol.tl li{margin:0 0 .7rem}
   <section>
     <h2>About This Tradition</h2>
     
-    <div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · Before the judges</h3><p>Around 200, Tertullian, a Christian of Carthage in Roman Africa, addressed the rulers of the Roman Empire as judges on their high seat. His Apology was a defense speech, as in a law court. It asked one thing for the Christians: not to be condemned unheard.</p><p>Their defenders in Africa, at Rome and at Nicomedia made the same plea in Latin. They harmed no one, they said, and they prayed for the emperor. They shared what they had with the poor and loved those who hated them. They would rather die than deny the name of Christian, because no one can force religion.</p><p>These defenders were educated men, some of them lawyers or teachers of public speaking, many of them from Carthage. They wrote chiefly to outsiders, and the women, slaves and ordinary members of their churches are heard only through them.</p><p>The Christians&#039; neighbors charged them with secret crimes and blamed them for war, plague, famine and drought, saying the gods had left the earth since Christians came.</p><p>Jerome, writing long after, says Arnobius was a successful teacher at Sicca, a town of Roman Africa. Arnobius had once worshipped idols: &quot;Whenever I saw a stone made slick and smeared with olive oil, I flattered it as if a power lived in it. I spoke to it, and begged favors from a block that felt nothing.&quot; He counted about three hundred years since Christians began. Lawyers and doctors were coming over, he said. Rather than betray Christ, slaves bore torture from their masters, wives were divorced and children disinherited. In meeting places being torn down, he wrote, Christians prayed for peace and pardon for kings, soldiers, friends and enemies.</p><p>Commodian, a poet whose home and time no one knows, had left the pagan shrines by reading the Scriptures. He told Christian wives who dressed like society ladies to show their wealth by giving. Gifts to the poor from loans at twenty-four per cent, he told one lender, were wrung from tears. When a poor sister lay sick, the married women were to bring her food.</p><p>In 303, on a feast day, guards leveled the church at Nicomedia, the emperor Diocletian&#039;s capital in Bithynia. A Christian book of the time says the day was chosen to end the Christian religion. Lactantius had been called there to teach, and two men in the city, he wrote, mocked the Christians as their church lay overthrown. In his Divine Institutes, a handbook of the faith, he says many Christians wavered, above all the educated, so he set out to join wisdom to religion. He weighed the earlier defenders, Minucius Felix, Tertullian and Cyprian; Tertullian, he said, had answered accusers, but he himself meant to teach.</p><p>Those who gave way and sacrificed came back to God when they could, Lactantius wrote, and faith restored by repentance was stronger. The just, he held, support the poor, buy back captives, protect orphans and widows, care for the sick and, greatest of all, bury strangers. Religion, he wrote, is defended by dying rather than killing, by endurance rather than cruelty, and by faithfulness rather than crime.</p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · Christians to the lion</h3><p>If the Tiber flooded or the Nile failed, if no rain fell, if the earth shook or famine or plague came, the crowd cried for Christians to be thrown to the lion. Tertullian set down that cry at Carthage, in North Africa, around 200, in his Apology, a defense speech for Rome&#039;s judges.</p><p>In court, he said, Christians alone could not speak in their own defense, since only their name mattered. Torture was used on others to make them confess what they had done, and on Christians to make them deny what they were. He challenged the judges to search their lists of the accused for a killer or thief who was a Christian as well.</p><p>Christians prayed for the emperors, he told them, to the living God, hands spread out and heads bare. They asked for long life, a safe empire, brave armies, a faithful senate, a good people and a world at peace.</p><p>One faith, one rule of life and one hope, he wrote, bound them as one body. At their meetings they read their Scriptures, urged one another on, rebuked and judged, and cut off a grave sinner from shared prayer.</p><p>Once a month each who wished gave a small gift, if he could; no one was forced. The gifts fed and buried the poor, kept orphans and the housebound old, and helped the shipwrecked and those in mines, on islands or in prison for the church&#039;s sake. Tertullian wrote of the pagans: &quot;Look,&quot; they say, &quot;how they love one another,&quot; for they themselves hate one another.</p><p>Christians lived among their neighbors and used the same forum, baths, shops and markets. In the Apology he said they served as soldiers beside the pagans, though elsewhere he asked whether war was fitting for Christians at all. Even their untaught neighbors in the street, he held, called on God by habit.</p><p>They were new, he said, yet they filled every place but the temples. Pagans complained, he wrote, that people of every age and rank were going over, and called them a third race, a people of their own. Crowds stoned and burned them and spared not even their dead. One night and a torch or two would be revenge enough, he said, if revenge were allowed them.</p><p>To Scapula, the governor of the province, he wrote out of concern for all their enemies, since Christians alone love those who hate them. It is a human right, he said, for each to worship as he believes, and no part of religion to force religion. Spare Carthage, he begged him, if not yourself.</p><p>The more you cut us down, he told the judges, the more we grow: the blood of Christians is seed.</p><p>Later Cyprian, bishop of Carthage, answered Demetrianus, a pagan who blamed the Christians for wars, plague, famines and long droughts. &quot;Being a Christian is either a crime or it is not. If it is a crime, why not kill the one who confesses it?&quot; Day and night, he said, they prayed for their persecutors&#039; peace and safety. Though they were many, none of them resisted arrest or took revenge.</p><h3 class="brief-part-title" id="part-3" tabindex="-1">3 · The breakwater at Ostia</h3><p>Minucius Felix, a lawyer at Rome, wrote a dialogue that tells how three friends went down to Ostia, Rome&#039;s port, on a holiday when the courts closed for the grape harvest. Caecilius, a pagan, saw an image of Serapis, an Egyptian god. As common people did to their gods, he raised his hand to his mouth and pressed a kiss on it. Octavius, a Christian, rebuked Minucius for letting a friend give himself to carved stones, oiled and garlanded.</p><p>Minucius wrote of that day after Octavius had died, and missed him without end. Octavius had come to Rome leaving home, wife and small children. When Minucius came out of the dark into what he called the light of wisdom and truth, Octavius had not left him behind.</p><p>They sat down on the stone breakwater that guarded the baths, Minucius between the other two. Then Caecilius made the case against the Christians.</p><p>They gathered the least educated, he said, and women who believed anything, and bound them with night meetings, fasts and inhuman food. They scorned the temples as tombs, and called one another brothers and sisters almost before they met. He had heard that they worshipped a donkey&#039;s head, and that a newcomer was set before a baby hidden in flour and struck it without knowing. Most of them were poor, cold, worn with work and hungry, and for them there were threats, punishments, tortures and crosses. They kept away from the shows and the public feasts, and wore no flower crowns.</p><p>Octavius answered that Christians had once been blind like Caecilius and thought the same things. As lawyers, Octavius and his friends had defended temple-robbers and even men who killed their fathers, yet thought Christians should not be heard at all. They had even tortured Christians who confessed, to force a denial. The speech against the Christians by Fronto of Cirta, which Caecilius had cited, gave no evidence, he held, and only threw insults.</p><p>It was pagans, Octavius said, who left their own babies out for beasts and birds. Christians might not even watch a killing, and ate no animal&#039;s blood. They kept to one marriage, and their shared meals were modest and sober. &quot;So we love one another, which galls you, because we do not know how to hate.&quot;</p><p>They had no temples or altars, he went on, because the whole world could not hold God, and whoever saves a person from danger offers the best sacrifice. That many of them were poor was their glory. Among them boys and young women scorned crosses, tortures and wild beasts. In the arena, he told Caecilius, pagans called for real killing, and at the theater they wept at pretend killing. Christians wore flowers round their necks, but they did not crown their dead, and they buried them as calmly as they lived. They did not talk of great things, he said; they lived them.</p><p>As the sun went down, Caecilius gave way. Octavius had beaten him, he said, and so he had beaten his own error. They went home happy, Caecilius glad that he had believed, and Octavius that he had won.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“Whenever I saw a stone made slick and smeared with olive oil, I flattered it as if a power lived in it. I spoke to it, and begged favors from a block that felt nothing.”<br><span class="source-type">As printed</span><br>“si quando conspexeram lubricatum lapidem et ex oliui unguine sordidatum, tamquam inesset uis praesens, adulabar, adfabar et beneficia poscebam nihil sentiente de trunco”<br><span class="source-note">Arnobius, Against the Nations I.39, ed. Reifferscheid</span></li><li><span class="source-type">In our modern English</span><br>“Look, how they love one another”<br><span class="source-type">As printed</span><br>“Vide, inquiunt, ut invicem se diligant”<br><span class="source-note">Tertullian, Apology 39, ed. Oehler</span><br><span class="source-note">Oehler&#039;s scan is poor elsewhere on the page; the words printed here read cleanly. The brief breaks the quotation around they say, and this entry joins its two spans.</span></li><li><span class="source-type">In our modern English</span><br>“Being a Christian is either a crime or it is not. If it is a crime, why not kill the one who confesses it?”<br><span class="source-type">As printed</span><br>“christianum esse aut est crimen aut non est. si crimen est, quid non interficis confitentem”<br><span class="source-note">Cyprian, To Demetrianus 13, ed. Hartel</span></li><li><span class="source-type">In our modern English</span><br>“So we love one another, which galls you, because we do not know how to hate.”<br><span class="source-type">As printed</span><br>“sic nos mutuo, quod doletis, amore diligimus, quoniam odisse non nouimus”<br><span class="source-note">Minucius Felix, Octavius 31, ed. Halm</span></li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Tertullian, The Apology, To the Nations, To Scapula, The Soul&#039;s Testimony and other works, in English</li><li>Tertullian, The Apology, in Latin (a poorly read scan)</li><li>Minucius Felix, Octavius, in Latin</li><li>Minucius Felix, Commodian and Tertullian, The Octavius, Commodian&#039;s Instructions and Tertullian&#039;s On Monogamy, in English</li><li>Cyprian, To Demetrianus, in English</li><li>Cyprian, To Demetrianus, in Latin</li><li>Arnobius of Sicca, Against the Nations, in Latin</li><li>Arnobius of Sicca, Against the Heathen, in English</li><li>Lactantius, Divine Institutes, in Latin</li><li>Lactantius&#039;s Divine Institutes, and On the Deaths of the Persecutors, a book that names no author, in English</li><li>Jerome and Gennadius, Lives of Illustrious Men, with Gennadius&#039;s chapter on Commodian, in English</li></ul></div><p class="notes-link"><a href="notes/latin-apologists.html">Open the sources and notes for this brief</a></p>
+    <div class="bp" data-brief-id="latin-apologists" data-name="The Latin Apologists" data-text-sha256="5d0e65562e9c396ff08f2b8a13fa39ecc47fa06b1c3259a4f2db61d61266eb1b" data-paragraphs="26" data-duration="668">
+      <p class="bp-label">The brief · The Latin Apologists</p>
+      <audio controls preload="none" src="../audio/tree/latin-apologists.mp3"></audio><p class="bp-inbrief">In this brief</p><ol class="bp-parts" aria-label="Parts of the brief"><li><a class="bp-part" href="#part-1" data-para="0"><span class="bp-n">1</span><span class="bp-t">Before the judges</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-2" data-para="8"><span class="bp-n">2</span><span class="bp-t">Christians to the lion</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-3" data-para="18"><span class="bp-n">3</span><span class="bp-t">The breakwater at Ostia</span><span class="bp-len"></span></a></li></ol><div class="bp-next" hidden><div class="bp-next-head"><p class="bp-next-sub">Finished · The Latin Apologists</p><p class="bp-next-title">Keep listening</p></div><p class="bp-group">People</p><ul class="bp-links"><li><a class="bp-link" href="tertullian-s-voice.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Tertullian</span><span class="bp-lm">Person · Around the year 200 · audio brief 10:15</span></span></a></li><li><a class="bp-link" href="lactantius.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Lactantius</span><span class="bp-lm">Person · from 303 · audio brief 4:38</span></span></a></li></ul><p class="bp-group">Stories</p><ul class="bp-links"><li><a class="bp-link" href="#story-1"><span class="bp-ico bp-ico-read"><svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M4 4h9l3 3v9H4z"/><path d="M7 9h6M7 12h6"/></svg></span><span><span class="bp-ln">The Morning the Church at Nicomedia Came Down</span><span class="bp-lm">Story · read on this page</span></span></a></li></ul></div>
+    </div>
+    
+    <details class="read-along"><summary>Read along</summary><div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · Before the judges</h3><p>Around 200, Tertullian, a Christian of Carthage in Roman Africa, addressed the rulers of the Roman Empire as judges on their high seat. His Apology was a defense speech, as in a law court. It asked one thing for the Christians: not to be condemned unheard.</p><p>Their defenders in Africa, at Rome and at Nicomedia made the same plea in Latin. They harmed no one, they said, and they prayed for the emperor. They shared what they had with the poor and loved those who hated them. They would rather die than deny the name of Christian, because no one can force religion.</p><p>These defenders were educated men, some of them lawyers or teachers of public speaking, many of them from Carthage. They wrote chiefly to outsiders, and the women, slaves and ordinary members of their churches are heard only through them.</p><p>The Christians&#039; neighbors charged them with secret crimes and blamed them for war, plague, famine and drought, saying the gods had left the earth since Christians came.</p><p>Jerome, writing long after, says Arnobius was a successful teacher at Sicca, a town of Roman Africa. Arnobius had once worshipped idols: &quot;Whenever I saw a stone made slick and smeared with olive oil, I flattered it as if a power lived in it. I spoke to it, and begged favors from a block that felt nothing.&quot; He counted about three hundred years since Christians began. Lawyers and doctors were coming over, he said. Rather than betray Christ, slaves bore torture from their masters, wives were divorced and children disinherited. In meeting places being torn down, he wrote, Christians prayed for peace and pardon for kings, soldiers, friends and enemies.</p><p>Commodian, a poet whose home and time no one knows, had left the pagan shrines by reading the Scriptures. He told Christian wives who dressed like society ladies to show their wealth by giving. Gifts to the poor from loans at twenty-four per cent, he told one lender, were wrung from tears. When a poor sister lay sick, the married women were to bring her food.</p><p>In 303, on a feast day, guards leveled the church at Nicomedia, the emperor Diocletian&#039;s capital in Bithynia. A Christian book of the time says the day was chosen to end the Christian religion. Lactantius had been called there to teach, and two men in the city, he wrote, mocked the Christians as their church lay overthrown. In his Divine Institutes, a handbook of the faith, he says many Christians wavered, above all the educated, so he set out to join wisdom to religion. He weighed the earlier defenders, Minucius Felix, Tertullian and Cyprian; Tertullian, he said, had answered accusers, but he himself meant to teach.</p><p>Those who gave way and sacrificed came back to God when they could, Lactantius wrote, and faith restored by repentance was stronger. The just, he held, support the poor, buy back captives, protect orphans and widows, care for the sick and, greatest of all, bury strangers. Religion, he wrote, is defended by dying rather than killing, by endurance rather than cruelty, and by faithfulness rather than crime.</p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · Christians to the lion</h3><p>If the Tiber flooded or the Nile failed, if no rain fell, if the earth shook or famine or plague came, the crowd cried for Christians to be thrown to the lion. Tertullian set down that cry at Carthage, in North Africa, around 200, in his Apology, a defense speech for Rome&#039;s judges.</p><p>In court, he said, Christians alone could not speak in their own defense, since only their name mattered. Torture was used on others to make them confess what they had done, and on Christians to make them deny what they were. He challenged the judges to search their lists of the accused for a killer or thief who was a Christian as well.</p><p>Christians prayed for the emperors, he told them, to the living God, hands spread out and heads bare. They asked for long life, a safe empire, brave armies, a faithful senate, a good people and a world at peace.</p><p>One faith, one rule of life and one hope, he wrote, bound them as one body. At their meetings they read their Scriptures, urged one another on, rebuked and judged, and cut off a grave sinner from shared prayer.</p><p>Once a month each who wished gave a small gift, if he could; no one was forced. The gifts fed and buried the poor, kept orphans and the housebound old, and helped the shipwrecked and those in mines, on islands or in prison for the church&#039;s sake. Tertullian wrote of the pagans: &quot;Look,&quot; they say, &quot;how they love one another,&quot; for they themselves hate one another.</p><p>Christians lived among their neighbors and used the same forum, baths, shops and markets. In the Apology he said they served as soldiers beside the pagans, though elsewhere he asked whether war was fitting for Christians at all. Even their untaught neighbors in the street, he held, called on God by habit.</p><p>They were new, he said, yet they filled every place but the temples. Pagans complained, he wrote, that people of every age and rank were going over, and called them a third race, a people of their own. Crowds stoned and burned them and spared not even their dead. One night and a torch or two would be revenge enough, he said, if revenge were allowed them.</p><p>To Scapula, the governor of the province, he wrote out of concern for all their enemies, since Christians alone love those who hate them. It is a human right, he said, for each to worship as he believes, and no part of religion to force religion. Spare Carthage, he begged him, if not yourself.</p><p>The more you cut us down, he told the judges, the more we grow: the blood of Christians is seed.</p><p>Later Cyprian, bishop of Carthage, answered Demetrianus, a pagan who blamed the Christians for wars, plague, famines and long droughts. &quot;Being a Christian is either a crime or it is not. If it is a crime, why not kill the one who confesses it?&quot; Day and night, he said, they prayed for their persecutors&#039; peace and safety. Though they were many, none of them resisted arrest or took revenge.</p><h3 class="brief-part-title" id="part-3" tabindex="-1">3 · The breakwater at Ostia</h3><p>Minucius Felix, a lawyer at Rome, wrote a dialogue that tells how three friends went down to Ostia, Rome&#039;s port, on a holiday when the courts closed for the grape harvest. Caecilius, a pagan, saw an image of Serapis, an Egyptian god. As common people did to their gods, he raised his hand to his mouth and pressed a kiss on it. Octavius, a Christian, rebuked Minucius for letting a friend give himself to carved stones, oiled and garlanded.</p><p>Minucius wrote of that day after Octavius had died, and missed him without end. Octavius had come to Rome leaving home, wife and small children. When Minucius came out of the dark into what he called the light of wisdom and truth, Octavius had not left him behind.</p><p>They sat down on the stone breakwater that guarded the baths, Minucius between the other two. Then Caecilius made the case against the Christians.</p><p>They gathered the least educated, he said, and women who believed anything, and bound them with night meetings, fasts and inhuman food. They scorned the temples as tombs, and called one another brothers and sisters almost before they met. He had heard that they worshipped a donkey&#039;s head, and that a newcomer was set before a baby hidden in flour and struck it without knowing. Most of them were poor, cold, worn with work and hungry, and for them there were threats, punishments, tortures and crosses. They kept away from the shows and the public feasts, and wore no flower crowns.</p><p>Octavius answered that Christians had once been blind like Caecilius and thought the same things. As lawyers, Octavius and his friends had defended temple-robbers and even men who killed their fathers, yet thought Christians should not be heard at all. They had even tortured Christians who confessed, to force a denial. The speech against the Christians by Fronto of Cirta, which Caecilius had cited, gave no evidence, he held, and only threw insults.</p><p>It was pagans, Octavius said, who left their own babies out for beasts and birds. Christians might not even watch a killing, and ate no animal&#039;s blood. They kept to one marriage, and their shared meals were modest and sober. &quot;So we love one another, which galls you, because we do not know how to hate.&quot;</p><p>They had no temples or altars, he went on, because the whole world could not hold God, and whoever saves a person from danger offers the best sacrifice. That many of them were poor was their glory. Among them boys and young women scorned crosses, tortures and wild beasts. In the arena, he told Caecilius, pagans called for real killing, and at the theater they wept at pretend killing. Christians wore flowers round their necks, but they did not crown their dead, and they buried them as calmly as they lived. They did not talk of great things, he said; they lived them.</p><p>As the sun went down, Caecilius gave way. Octavius had beaten him, he said, and so he had beaten his own error. They went home happy, Caecilius glad that he had believed, and Octavius that he had won.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“Whenever I saw a stone made slick and smeared with olive oil, I flattered it as if a power lived in it. I spoke to it, and begged favors from a block that felt nothing.”<br><span class="source-type">As printed</span><br>“si quando conspexeram lubricatum lapidem et ex oliui unguine sordidatum, tamquam inesset uis praesens, adulabar, adfabar et beneficia poscebam nihil sentiente de trunco”<br><span class="source-note">Arnobius, Against the Nations I.39, ed. Reifferscheid</span></li><li><span class="source-type">In our modern English</span><br>“Look, how they love one another”<br><span class="source-type">As printed</span><br>“Vide, inquiunt, ut invicem se diligant”<br><span class="source-note">Tertullian, Apology 39, ed. Oehler</span><br><span class="source-note">Oehler&#039;s scan is poor elsewhere on the page; the words printed here read cleanly. The brief breaks the quotation around they say, and this entry joins its two spans.</span></li><li><span class="source-type">In our modern English</span><br>“Being a Christian is either a crime or it is not. If it is a crime, why not kill the one who confesses it?”<br><span class="source-type">As printed</span><br>“christianum esse aut est crimen aut non est. si crimen est, quid non interficis confitentem”<br><span class="source-note">Cyprian, To Demetrianus 13, ed. Hartel</span></li><li><span class="source-type">In our modern English</span><br>“So we love one another, which galls you, because we do not know how to hate.”<br><span class="source-type">As printed</span><br>“sic nos mutuo, quod doletis, amore diligimus, quoniam odisse non nouimus”<br><span class="source-note">Minucius Felix, Octavius 31, ed. Halm</span></li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Tertullian, The Apology, To the Nations, To Scapula, The Soul&#039;s Testimony and other works, in English</li><li>Tertullian, The Apology, in Latin (a poorly read scan)</li><li>Minucius Felix, Octavius, in Latin</li><li>Minucius Felix, Commodian and Tertullian, The Octavius, Commodian&#039;s Instructions and Tertullian&#039;s On Monogamy, in English</li><li>Cyprian, To Demetrianus, in English</li><li>Cyprian, To Demetrianus, in Latin</li><li>Arnobius of Sicca, Against the Nations, in Latin</li><li>Arnobius of Sicca, Against the Heathen, in English</li><li>Lactantius, Divine Institutes, in Latin</li><li>Lactantius&#039;s Divine Institutes, and On the Deaths of the Persecutors, a book that names no author, in English</li><li>Jerome and Gennadius, Lives of Illustrious Men, with Gennadius&#039;s chapter on Commodian, in English</li></ul></div><p class="notes-link"><a href="notes/latin-apologists.html">Open the sources and notes for this brief</a></p></details>
   </section>
 
   <section id="timeline">
@@ -258,6 +339,300 @@ ol.tl li{margin:0 0 .7rem}
     </nav>
   </div>
 </footer>
+<script>(function () {
+  'use strict';
+  var box = document.querySelector('.bp');
+  if (!box) return;
+  var audio = box.querySelector('audio');
+  var RATE_KEY = 'cic.narration.rate';
+  var RATES = [1, 1.25, 1.5, 2, 0.75];
+  var POS_KEY = 'cft.brief.pos';
+  var PLAY = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg>';
+  var PAUSE = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>';
+  var NEXT = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 4l8 6-8 6z"/><path d="M16 4v12"/></svg>';
+  var UP = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 12l5-5 5 5"/></svg>';
+
+  var name = box.getAttribute('data-name');
+  var guess = +box.getAttribute('data-duration') || 0;
+  var links = [].slice.call(box.querySelectorAll('.bp-part'));
+  var firsts = links.map(function (a) { return +a.getAttribute('data-para'); });
+  var titles = links.map(function (a) { return a.querySelector('.bp-t').textContent; });
+  var heads = [].slice.call(document.querySelectorAll('.brief-part-title'));
+  var paras = [].slice.call(document.querySelectorAll('.read-along > .reading > p'));
+  var after = box.querySelector('.bp-next');
+  var starts = null, stopOn = false, stopAt = Infinity, lastPart = -2, lastPara = -2;
+  var briefId = box.getAttribute('data-brief-id'), briefSha = box.getAttribute('data-text-sha256');
+  var briefFile = (audio.getAttribute('src') || '').split('/').pop();
+  function positions() { try { return JSON.parse(localStorage.getItem(POS_KEY)) || {}; } catch (e) { return {}; } }
+  function savedAt() { var p = positions()[briefId]; return p && p.sha === briefSha && p.file === briefFile && p.t > 0 ? p.t : 0; }
+  function keep(t) {
+    var all = positions();
+    if (t > 5 && !(audio.duration > 0 && audio.duration - t < 10)) all[briefId] = { sha: briefSha, file: briefFile, t: Math.floor(t) };
+    else delete all[briefId];
+    try { localStorage.setItem(POS_KEY, JSON.stringify(all)); } catch (e) {}
+  }
+  var resumeAt = savedAt(), keptAt = -1;
+  function begun() { return !audio.paused || audio.currentTime > 0; }
+  function now() { return begun() ? audio.currentTime : resumeAt; }
+
+  function clock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  function span(s) { return clock(Math.round(s)); }
+  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : guess; }
+  function partStart(i) { return starts[firsts[i]]; }
+  function partEnd(i) { return i + 1 < firsts.length ? partStart(i + 1) : length(); }
+  function partAt(t) { var at = 0; for (var i = 0; i < firsts.length; i++) if (t >= partStart(i)) at = i; return at; }
+  function paraAt(t) { var at = 0; for (var i = 0; i < starts.length; i++) if (t >= starts[i]) at = i; return at; }
+  function timed() { return !!starts && firsts.length > 1; }
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; return e; }
+
+  function rate() {
+    try { var r = parseFloat(localStorage.getItem(RATE_KEY)); return RATES.indexOf(r) >= 0 ? r : 1; } catch (e) { return 1; }
+  }
+  function applyRate() {
+    var r = rate();
+    audio.defaultPlaybackRate = r; audio.playbackRate = r;
+    audio.preservesPitch = true; audio.webkitPreservesPitch = true;
+    speed.textContent = r + '×';
+    speed.setAttribute('aria-label', 'Speed ' + r + ' times. Change speed');
+  }
+
+  function playFrom(at) {
+    if (audio.readyState >= 1) audio.currentTime = at;
+    else audio.addEventListener('loadedmetadata', function () { audio.currentTime = at; aim(); }, { once: true });
+    aim();
+    var p = audio.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function toggle() {
+    if (audio.paused) {
+      if (!begun() && resumeAt > 0) { playFrom(resumeAt); return; }
+      if (audio.ended) audio.currentTime = 0;
+      var p = audio.play(); if (p && p.catch) p.catch(function () {});
+    }
+    else audio.pause();
+  }
+  function skip(by) {
+    if (!begun()) { playFrom(Math.max(0, resumeAt + by)); return; }
+    if (audio.readyState >= 1) audio.currentTime = Math.min(length(), Math.max(0, audio.currentTime + by));
+  }
+  function nextPart() { if (!timed()) return; var i = partAt(audio.currentTime); if (i + 1 < firsts.length) playFrom(partStart(i + 1)); }
+  function prevPart() {
+    if (!timed()) return;
+    var i = partAt(audio.currentTime);
+    playFrom(audio.currentTime - partStart(i) > 3 || i === 0 ? partStart(i) : partStart(i - 1));
+  }
+  function aim() { if (!timed()) return; stopAt = partEnd(partAt(audio.currentTime)); }
+
+  var card = el('div', 'bp-card');
+  card.innerHTML =
+    '<div class="bp-head"><button type="button" class="bp-play"></button>' +
+    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>' +
+    '<div class="bp-track" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>' +
+    '<div class="bp-times" aria-hidden="true"><span></span><span></span></div>' +
+    '<div class="bp-row"><button type="button" class="bp-btn" aria-label="Back 15 seconds">−15s</button>' +
+    '<button type="button" class="bp-btn bp-speed"></button>' +
+    '<button type="button" class="bp-btn" aria-label="Forward 15 seconds">+15s</button>' +
+    '<button type="button" class="bp-btn bp-stop" aria-pressed="false" hidden>Stop after part</button>' +
+    '<button type="button" class="bp-btn bp-over" hidden>Start over</button></div>';
+  audio.insertAdjacentElement('afterend', card);
+  audio.controls = false;
+  audio.hidden = true;
+  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title'), pnow = card.querySelector('.bp-pnow');
+  var track = card.querySelector('.bp-track'), times = card.querySelectorAll('.bp-times span');
+  var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3], over = row[4];
+  var fills = [];
+
+  function buildTrack() {
+    track.innerHTML = '';
+    fills = [];
+    var spans = timed() ? firsts.map(function (f, i) { return [partStart(i), partEnd(i)]; }) : [[0, length() || 1]];
+    spans.forEach(function (s) {
+      var seg = el('span', 'bp-seg'), fill = el('span', 'bp-fill');
+      seg.style.flex = String(Math.max(1, s[1] - s[0]));
+      seg.appendChild(fill); track.appendChild(seg);
+      fills.push([fill, s[0], s[1]]);
+    });
+  }
+
+  var dock = el('div', 'bp-dock');
+  dock.hidden = true;
+  dock.setAttribute('role', 'region');
+  dock.setAttribute('aria-label', 'Audio brief player');
+  dock.innerHTML =
+    '<div class="bp-dline"><span></span></div><div class="bp-drow">' +
+    '<button type="button" class="bp-dplay"></button>' +
+    '<div class="bp-dnow"><p class="bp-dsub"></p><p class="bp-dtitle"></p></div>' +
+    '<button type="button" class="bp-icon" aria-label="Next part" hidden>' + NEXT + '</button>' +
+    '<button type="button" class="bp-icon" aria-label="Back to the full player">' + UP + '</button></div>';
+  document.body.appendChild(dock);
+  var dplay = dock.querySelector('.bp-dplay'), dline = dock.querySelector('.bp-dline span');
+  var dsub = dock.querySelector('.bp-dsub'), dtitle = dock.querySelector('.bp-dtitle');
+  var dicons = dock.querySelectorAll('.bp-icon'), dnext = dicons[0], dup = dicons[1];
+  var cardSeen = true, finished = false;
+
+  function draw() {
+    var t = now(), d = length(), playing = !audio.paused && !audio.ended;
+    var word = playing ? 'Pause' : t > 0 && !audio.ended ? 'Resume' : 'Play';
+    [play, dplay].forEach(function (b) { b.innerHTML = playing ? PAUSE : PLAY; b.setAttribute('aria-label', word + ' the audio brief'); });
+    var i = timed() ? partAt(t) : -1;
+    sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
+    title.textContent = name;
+    pnow.hidden = i < 0;
+    pnow.textContent = i >= 0 ? 'Part ' + (i + 1) + ' of ' + firsts.length + ': ' + titles[i] : '';
+    fills.forEach(function (f) { f[0].style.width = Math.min(100, Math.max(0, (t - f[1]) / (f[2] - f[1]) * 100)) + '%'; });
+    var pct = d > 0 ? Math.min(100, t / d * 100) : 0;
+    track.setAttribute('aria-valuenow', String(Math.round(pct)));
+    track.setAttribute('aria-valuetext', clock(t) + (d ? ' of ' + span(d) : ''));
+    times[0].textContent = clock(t);
+    over.hidden = !(t > 5) || audio.ended;
+    times[1].textContent = d ? span(d) : '';
+    dline.style.width = pct + '%';
+    if (finished) { dsub.textContent = 'Finished · ' + name; dtitle.textContent = after ? 'Keep listening' : name; }
+    else { dsub.textContent = i >= 0 ? name + ' · Part ' + (i + 1) + ' of ' + firsts.length : name; dtitle.textContent = i >= 0 ? titles[i] : 'Audio brief'; }
+    dnext.hidden = !(i >= 0 && i + 1 < firsts.length) || finished;
+    if (i !== lastPart) {
+      lastPart = i;
+      links.forEach(function (a, k) { if (k === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      media();
+    }
+    if (starts && paras.length === starts.length) {
+      var p = t > 0 || playing ? paraAt(t) : -1;
+      if (p !== lastPara) {
+        if (paras[lastPara]) paras[lastPara].classList.remove('bp-on');
+        if (paras[p]) paras[p].classList.add('bp-on');
+        lastPara = p;
+      }
+    }
+    docking();
+  }
+
+  function docking() {
+    var started = !audio.paused || audio.currentTime > 0 || finished;
+    var show = started && !cardSeen;
+    if (dock.hidden === show) { dock.hidden = !show; document.body.classList.toggle('bp-docked', show); }
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { cardSeen = es[0].isIntersecting; docking(); }).observe(card);
+  }
+
+  function media() {
+    if (!('mediaSession' in navigator) || !window.MediaMetadata) return;
+    navigator.mediaSession.metadata = new MediaMetadata({ title: lastPart >= 0 ? titles[lastPart] : name, artist: name, album: 'Church Family Tree' });
+  }
+  if ('mediaSession' in navigator) {
+    var on = function (a, f) { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+    on('play', toggle); on('pause', toggle);
+    on('seekbackward', function () { skip(-15); }); on('seekforward', function () { skip(15); });
+  }
+
+  play.addEventListener('click', toggle);
+  dplay.addEventListener('click', toggle);
+  row[0].addEventListener('click', function () { skip(-15); });
+  row[2].addEventListener('click', function () { skip(15); });
+  speed.addEventListener('click', function () {
+    try { localStorage.setItem(RATE_KEY, String(RATES[(RATES.indexOf(rate()) + 1) % RATES.length])); } catch (e) {}
+    applyRate();
+  });
+  over.addEventListener('click', function () { resumeAt = 0; keep(0); playFrom(0); });
+  stop.addEventListener('click', function () { stopOn = !stopOn; stop.setAttribute('aria-pressed', String(stopOn)); aim(); });
+  dnext.addEventListener('click', nextPart);
+  dup.addEventListener('click', function () {
+    var to = finished && after ? after : box;
+    to.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  function seek(x) {
+    var d = length(); if (!(d > 0)) return;
+    var r = track.getBoundingClientRect();
+    playFrom(Math.min(1, Math.max(0, (x - r.left) / r.width)) * d);
+  }
+  track.addEventListener('pointerdown', function (e) {
+    track.setPointerCapture(e.pointerId); seek(e.clientX);
+    track.onpointermove = function (m) { seek(m.clientX); };
+  });
+  track.addEventListener('pointerup', function () { track.onpointermove = null; });
+  track.addEventListener('keydown', function (e) {
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'ArrowUp') skip(5);
+    else if (k === 'ArrowLeft' || k === 'ArrowDown') skip(-5);
+    else if (k === 'Home') skip(-length());
+    else if (k === 'End') skip(length());
+    else if (k === ' ' || k === 'Enter') toggle();
+    else return;
+    e.preventDefault();
+  });
+
+  function showText(i) {
+    var h = heads[i]; if (!h) return;
+    var d = h.closest('details'); if (d) d.open = true;
+    h.scrollIntoView({ block: 'start' }); h.focus({ preventScroll: true });
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) { e.preventDefault(); if (timed()) playFrom(partStart(i)); else showText(i); });
+  });
+
+  ['play', 'seeked'].forEach(function (t) { audio.addEventListener(t, function () { finished = false; if (after) after.hidden = true; aim(); }); });
+  ['play', 'pause', 'timeupdate', 'loadedmetadata', 'durationchange', 'seeked'].forEach(function (t) { audio.addEventListener(t, draw); });
+  audio.addEventListener('loadedmetadata', function () { applyRate(); buildTrack(); draw(); });
+  audio.addEventListener('timeupdate', function () {
+    if (stopOn && !audio.paused && audio.currentTime >= stopAt) { var end = stopAt; audio.pause(); audio.currentTime = end; }
+  });
+  audio.addEventListener('timeupdate', function () {
+    var k = Math.floor(audio.currentTime / 5);
+    if (begun() && k !== keptAt) { keptAt = k; keep(audio.currentTime); }
+  });
+  audio.addEventListener('pause', function () { if (!audio.ended) keep(audio.currentTime); });
+  audio.addEventListener('ended', function () {
+    resumeAt = 0; keep(0);
+    finished = true;
+    if (after) after.hidden = false;
+    draw();
+  });
+
+  function timesReady() {
+    stop.hidden = !timed();
+    if (timed() && 'mediaSession' in navigator) {
+      try { navigator.mediaSession.setActionHandler('nexttrack', nextPart); navigator.mediaSession.setActionHandler('previoustrack', prevPart); } catch (e) {}
+    }
+    links.forEach(function (a, i) { if (timed()) a.querySelector('.bp-len').textContent = span(partEnd(i) - partStart(i)); });
+    if (timed()) heads.forEach(function (h, i) {
+      var b = el('button', 'bp-hplay', PLAY);
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play part ' + (i + 1) + ': ' + titles[i]);
+      b.addEventListener('click', function () { playFrom(partStart(i)); });
+      h.insertBefore(b, h.firstChild);
+      h.appendChild(el('span', 'bp-hlen', span(partEnd(i) - partStart(i))));
+    });
+    if (paras.length === starts.length) paras.forEach(function (p, k) {
+      var b = el('button', 'bp-from', clock(starts[k]));
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play from here, at ' + clock(starts[k]));
+      b.addEventListener('click', function (e) { e.stopPropagation(); playFrom(starts[k]); });
+      p.insertBefore(b, p.firstChild);
+      p.classList.add('bp-p');
+      p.addEventListener('click', function (e) {
+        var s = window.getSelection && window.getSelection();
+        if (s && !s.isCollapsed) return;
+        if (e.target.closest('a')) return;
+        playFrom(starts[k]);
+      });
+    });
+    lastPart = -2;
+    buildTrack();
+    draw();
+  }
+
+  applyRate();
+  buildTrack();
+  draw();
+  media();
+  fetch('../audio/tree/paragraph-times.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+    var rec = all[box.getAttribute('data-brief-id')];
+    if (!rec || rec.text_sha256 !== box.getAttribute('data-text-sha256') || !rec.starts || rec.starts.length !== +box.getAttribute('data-paragraphs')) return;
+    starts = rec.starts;
+    timesReady();
+  }).catch(function () {});
+})();
+</script>
 <script>document.querySelectorAll('.tl-all').forEach(function(b){var ps=b.parentNode.querySelectorAll('details.tl-period');b.hidden=false;b.addEventListener('click',function(){var open=[].some.call(ps,function(p){return !p.open;});[].forEach.call(ps,function(p){p.open=open;});b.textContent=open?'Close every period':'Open every period';});});</script>
 <script src="../assets/notes-sheet.js" defer></script>
 <script src="../assets/feedback.js" defer></script>

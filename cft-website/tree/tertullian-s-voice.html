@@ -140,6 +140,82 @@ ol.tl li{margin:0 0 .7rem}
 .cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
 .cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
 </style>
+<style>
+.brief-part-title{display:flex;align-items:center;flex-wrap:wrap}
+.bp{margin:1.5rem 0}
+.bp-label,.bp-inbrief{font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 .6rem}
+.bp-inbrief{margin:1.2rem 0 0}
+.bp-pnow{margin:.15rem 0 0;font-family:var(--sans);font-size:.88rem;color:var(--action)}
+.bp-pnow[hidden]{display:none}
+.bp audio{display:block;width:100%;max-width:28rem}
+.bp audio[hidden]{display:none}
+.bp-card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;font-family:var(--sans)}
+.bp-head{display:flex;align-items:center;gap:.9rem}
+.bp-play,.bp-dplay{width:56px;height:56px;border-radius:50%;border:0;background:var(--action);color:var(--ground);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-play:hover,.bp-dplay:hover{background:var(--action-hover)}
+.bp-play svg{width:20px;height:20px;fill:currentColor}
+.bp-now{min-width:0}
+.bp-sub{margin:0;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-title{margin:.1rem 0 0;font-family:var(--serif);font-size:1.2rem;line-height:1.25}
+.bp-track{display:flex;gap:3px;height:24px;align-items:center;cursor:pointer;touch-action:none}
+.bp-seg{height:6px;min-width:4px;background:rgba(241,233,221,.18);border-radius:3px;overflow:hidden}
+.bp-fill{display:block;height:100%;width:0;background:var(--action)}
+.bp-times{display:flex;justify-content:space-between;margin-top:-.6rem;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.bp-btn{font:inherit;font-size:.92rem;min-height:44px;min-width:44px;padding:0 .75rem;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--text);cursor:pointer;font-variant-numeric:tabular-nums}
+.bp-btn:hover{border-color:var(--action)}
+.bp-speed{font-weight:700;min-width:3.6rem}
+.bp-stop{margin-left:auto}
+.bp-stop[aria-pressed="true"]{border-color:var(--action);background:rgba(207,165,92,.16)}
+.bp-btn[hidden]{display:none}
+.bp-parts{list-style:none;margin:.6rem 0 0;padding:0}
+.bp-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;min-height:52px;padding:.3rem .25rem;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-n{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--muted)}
+.bp-t{font-size:1.05rem;line-height:1.3}
+.bp-len{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-part:hover .bp-t{color:var(--action-hover)}
+.bp-part[aria-current="true"] .bp-n,.bp-part[aria-current="true"] .bp-t{color:var(--action)}
+.bp-p{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:.4rem;margin-left:-.5rem;margin-right:-.5rem;padding:.35rem .5rem;border-radius:8px;cursor:pointer}
+.bp-p.bp-on{background:#2a221b}
+.bp-from{align-self:start;min-height:32px;padding:.25rem 0 0;border:0;background:none;color:var(--muted);font-family:var(--sans);font-size:.8rem;text-align:left;font-variant-numeric:tabular-nums;cursor:pointer}
+.bp-p.bp-on .bp-from,.bp-from:hover{color:var(--action)}
+.bp-hplay{width:40px;height:40px;margin-right:.6rem;border-radius:50%;border:1px solid var(--action);background:none;color:var(--action);display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-hplay svg{width:14px;height:14px;fill:currentColor}
+.bp-hlen{margin-left:.5rem;font-family:var(--sans);font-size:.85rem;font-weight:400;color:var(--muted)}
+.bp-dock{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px));max-width:40rem;margin:0 auto;z-index:50;padding:.6rem .75rem;background:#2a221b;border:1px solid rgba(241,233,221,.22);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--sans)}
+.bp-dock[hidden]{display:none}
+.bp-dline{height:3px;margin-bottom:.5rem;background:rgba(241,233,221,.18);border-radius:2px;overflow:hidden}
+.bp-dline span{display:block;height:100%;width:0;background:var(--action)}
+.bp-drow{display:flex;align-items:center;gap:.6rem}
+.bp-dplay{width:44px;height:44px}
+.bp-dplay svg{width:16px;height:16px;fill:currentColor}
+.bp-dnow{min-width:0;flex:1}
+.bp-dsub,.bp-dtitle{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bp-dsub{font-size:.78rem;color:var(--muted)}
+.bp-dtitle{font-size:.98rem;font-weight:500}
+.bp-icon{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);background:none;color:var(--text);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-icon[hidden]{display:none}
+.bp-line{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+body.bp-docked{padding-bottom:6.5rem}
+@media (prefers-reduced-motion:no-preference){.bp-dock{animation:bp-up .2s ease-out}}
+@keyframes bp-up{from{transform:translateY(1rem);opacity:0}}
+.bp-next{margin:1.2rem 0 0;font-family:var(--sans)}
+.bp-next[hidden]{display:none}
+.bp-next-head{padding:1rem;margin:0 0 .4rem;background:var(--surface);border:1px solid var(--rule);border-radius:16px}
+.bp-next-head p{margin:0}
+.bp-next-sub{font-size:.82rem;color:var(--muted)}
+.bp-next-title{font-family:var(--serif);font-size:1.3rem}
+.bp-group{margin:1rem 0 .2rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.bp-links{list-style:none;margin:0;padding:0}
+.bp-link{display:grid;grid-template-columns:44px minmax(0,1fr);gap:.75rem;align-items:center;min-height:60px;padding:.3rem 0;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-ico{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);display:flex;align-items:center;justify-content:center;color:var(--text)}
+.bp-ico svg{width:16px;height:16px;fill:currentColor}
+.bp-ico svg.bp-line{fill:none}
+.bp-ico-read{border-radius:10px;color:var(--muted)}
+.bp-ln{display:block;font-family:var(--serif);font-size:1.1rem;line-height:1.3}
+.bp-lm{font-size:.85rem;color:var(--muted)}
+.bp-link:hover .bp-ln{color:var(--action-hover)}
+</style>
 <link rel="stylesheet" href="../assets/feedback.css">
 <style>
 .feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
@@ -186,7 +262,12 @@ ol.tl li{margin:0 0 .7rem}
   <section>
     <h2>About This Person</h2>
     
-    <div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · Martyrs-to-be</h3><p>Christians sat in prison, waiting to die for their faith. Tertullian, whose home was Carthage in Roman Africa, wrote to them around the year 200 and greeted them as blessed martyrs-to-be. Their church, which he called their lady mother, fed them, and each brother gave from his own purse for their bodily needs.</p><p>He told the pagans that Christians too had once laughed at the faith; Christians are made, not born. He spoke for a people bound to the faith handed down by the churches the apostles founded. In the life he set out for them, they touched nothing that served the gods and would die rather than deny Christ. Other Christians did not always agree with him. In his later books he held one thing more: the Holy Spirit, the Helper Jesus promised, was leading their way of life to its full strength.</p><p>Almost everything known of how Carthage&#039;s Christians lived and quarreled in his day comes from his own books. Jerome, a Christian scholar writing nearly two centuries later, says he was a presbyter, an elder of the church, and the son of a centurion on the governor&#039;s staff.</p><p>As Tertullian described them, Christians met as one body, bound by a shared faith, one discipline and a common hope, to pray and read their sacred writings. In those prayers they remembered the emperors and all in authority.</p><p>By his account, they fed and buried the poor, and kept orphans and old people who could no longer leave the house. The money came from a small gift each made once a month, only if he wished and could.</p><p>New believers were baptized in water, and Tertullian wrote that they and he were little fishes, born there, following Jesus Christ, whom he called their Fish.</p><p>Christians sailed, farmed and served in the army beside the pagans, and shared with them the baths, the inns, the shops, the meat market and the forum. Yet he held that serving idols was the chief crime of humankind, and he warned both those learning the faith and the baptized away from the games and the theater.</p><p>Roman governors sat in judgment on the Christians, and he asked them to hear the accused before they condemned them. In an open letter to Scapula, a governor at Carthage, he pleaded for mercy, for the governor&#039;s own sake and the city&#039;s, if not for the Christians&#039;. The courts that killed them, he answered the governors, proved the Christians innocent by their injustice. &quot;We grow more each time you mow us down. The blood of Christians is seed.&quot;</p><p>His defense of them, the book called the Apology, was put into Greek, and a century later Eusebius of Caesarea quoted it. At Carthage a generation after him, Cyprian, who became the city&#039;s bishop, read him every day, as Jerome was told. Cyprian would ask for Tertullian&#039;s books with the words, give me the master.</p><p>Augustine, a bishop of North Africa, says a small church named after Tertullian lasted at Carthage down to his own time, dwindling. While Augustine was in the city, its last few members crossed into the church he belonged to and handed over their building.</p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · The heir of the apostles</h3><p>Tertullian the African wrote his book against Marcion three times. By his own account, the first was rushed, and he lost the fuller second through the fraud of a fellow Christian who later left the faith. About 207, he wrote it a third time.</p><p>Marcion of Pontus, Tertullian wrote, taught two gods: one a harsh judge, mighty in war, the other mild and only good. Marcion, he said, took a knife to the Scriptures, while Valentinus, another teacher, kept the words and twisted what each one meant.</p><p>He asked what Athens had to do with Jerusalem, Greek philosophy with the faith, and what heretics, as he called those who broke from the church, had to do with Christians.</p><p>Before anyone argued from Scripture, he said, it had to be settled who had legal right to the Scriptures. They belonged to the churches founded by apostles. There, he said, the apostles&#039; teaching chairs still presided in their places, and the letters the apostles wrote were read aloud.</p><p>If you lived near Greece, he told his reader, you had Corinth, Philippi and Thessalonica; if you could cross to the province of Asia, Ephesus. If you were close to Italy, you had Rome, whose church he called happy, because apostles had poured out their teaching there along with their blood.</p><p>These churches, he held, were one church, the first, which came from the apostles. They kept peace with one another, called one another brother, and took in one another&#039;s travelers. He set out the short summary of the faith they held in common, he said, naming one God, the maker of the world, and his Word, called his Son. Born of the Virgin Mary as Jesus Christ, the summary went on, he was crucified, rose on the third day, sent the Holy Spirit, and will come again in glory.</p><p>Speaking for these churches, he asked Marcion by what right he cut down their wood, and Valentinus by whose leave he turned their streams aside. The churches had held this ground long, he said, and held it first. He gave the church these words: &quot;I am the heir of the apostles.&quot;</p><p>That faith held that Christ had real flesh. Against teachers who said Christ&#039;s body only seemed human, Tertullian held to what the world found shameful: he was not ashamed that the Son of God was crucified, because people had to be ashamed of it. Christ died, he wrote, and that is wholly to be believed because it is absurd; he was buried and rose, and that is certain because it is impossible.</p><p>Tertullian wrote that at Rome a teacher named Praxeas said that God the Father himself came down into the Virgin, was born of her, suffered, and was himself Jesus Christ. Tertullian answered that he and those with him, better taught by the Holy Spirit, believed in one God as Father, Son and Spirit: three in order, yet of one being and one power. &quot;The root and the tree are two things, but joined. The spring and the river are two, but undivided. The sun and the ray are two, but they hold together.&quot;</p><h3 class="brief-part-title" id="part-3" tabindex="-1">3 · The crown in his hand</h3><p>The emperors had sent their soldiers a gift, and in a Roman camp the men came up for it, crowned with laurel. One stood bareheaded, the useless crown in his hand, and when asked why, answered: I am a Christian. Tertullian told the story under Severus and Caracalla, while the man waited in prison, his end untold.</p><p>Some called the soldier headstrong and rash, too eager to die. Whether those critics were Christians, Tertullian said he did not know, for their verdict was no different from the pagans&#039;. He blamed those who had rejected the prophecies of the Holy Spirit.</p><p>Those prophecies came from a movement called the New Prophecy, begun in Phrygia, in Asia Minor. Its prophets, Montanus, Priscilla and Maximilla, said the Spirit Jesus had promised as a Helper spoke through them, and Tertullian&#039;s circle held their words to be the Spirit&#039;s own. People could not take in everything at once, he wrote, so the Spirit was sent to lead their rule of life step by step, and now that rule was growing to maturity.</p><p>Defending that soldier, he went on to ask whether Christians should be soldiers at all. A man who came to faith while already serving was a different case, he said. After he believed, he must leave at once, as many had done, or keep finding ways around what would offend God, shifts he said were not allowed even outside the army. Nor, when more persecutions threatened and a brother named Fabius asked whether a Christian might flee, would Tertullian allow it: he must stand.</p><p>His circle kept their fast-days on into the evening and ate dry food, with no meat, no juicy fruit and nothing tasting of wine, and they allowed one marriage only. The others charged them with keeping fasts of their own, and called the one-marriage rule a heresy. The prophets preached no other God, Tertullian answered; their prophecies were rejected because they taught more fasting than marrying.</p><p>Tertullian taught that a Christian who fell into grave sin after baptism could come back once, through a second repentance that God had left waiting at the door. The sinner confessed in public, lying in sackcloth and ashes.</p><p>He wrote that his circle parted from the others because they acknowledged the Spirit and stood by him. Jerome, a scholar writing long after, blamed the envy and insults of the Roman clergy. Augustine of Hippo gave no such reason, and said Tertullian went over to the prophets&#039; people and condemned second marriage.</p><p>A bishop he does not name, whom he mocked as the bishop of bishops, issued an edict forgiving adultery and fornication to those who had done that public penance, and it was read out in church. Tertullian admitted that he had once stood with the bishop&#039;s side.</p><p>He agreed the church had power to forgive sins. Yet he believed the Spirit had said through the new prophets that the church could forgive such sins, but the Spirit himself would not, lest people sin again. &quot;The church will forgive sins, yes, but the church of the Spirit, through a spiritual man, not the church that is a number of bishops.&quot;</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“We grow more each time you mow us down. The blood of Christians is seed.”<br><span class="source-type">As printed</span><br>“The oftener we are mown down by you, the more in number we grow; the blood of Christians is seed.”<br><span class="source-note">Apology 50, tr. S. Thelwall, in Ante-Nicene Fathers, vol. 3</span><br><span class="source-note">The Latin is held only in a damaged scan, so the English stands alone.</span></li><li><span class="source-type">In our modern English</span><br>“I am the heir of the apostles.”<br><span class="source-type">As printed</span><br>“I am the heir of the apostles.”<br><span class="source-note">The Prescription Against Heretics 37, tr. Holmes, in Ante-Nicene Fathers, vol. 3</span></li><li><span class="source-type">In our modern English</span><br>“The root and the tree are two things, but joined. The spring and the river are two, but undivided. The sun and the ray are two, but they hold together.”<br><span class="source-type">As printed</span><br>“For the root and the tree are distinctly two things, but correlatively joined; the fountain and the river are also two forms, but indivisible; so likewise the sun and the ray are two forms, but coherent ones.”<br><span class="source-note">Against Praxeas 8, tr. Holmes, in Ante-Nicene Fathers, vol. 3</span><br><span class="source-note">Holmes&#039;s distinctly and correlatively are his own fullness; the Latin has only two things, but joined. Where the Latin says two forms, of the spring and the river and of the sun and the ray, the brief says two. Oehler&#039;s print agrees with Kroymann&#039;s, with letters damaged in his scan.</span></li><li><span class="source-type">In our modern English</span><br>“The church will forgive sins, yes, but the church of the Spirit, through a spiritual man, not the church that is a number of bishops.”<br><span class="source-type">As printed</span><br>““the Church,” it is true, will forgive sins: but (it will be) the Church of the Spirit, by means of a spiritual man; not the Church which consists of a number of bishops.”<br><span class="source-note">On Modesty 21, tr. S. Thelwall, in Ante-Nicene Fathers, vol. 4</span><br><span class="source-note">The Latin breaks donabit across two lines of the scan, with a hyphen, and is given whole here.</span></li></ul><p class="source-group">References</p><ul class="sources-list"><li>To the Martyrs 1 (Thelwall): the church and each brother feeding the prisoners. Jerome, Lives 53, and Chronicle: Carthage, his father a centurion on the governor&#039;s staff, Severus and Caracalla. The brief puts him around the year 200.</li><li>Apology 18, 39 and 30 (Thelwall): Christians made, not born; one body, prayer for the emperors and the monthly gift. On Baptism 1: little fishes. Apology 42: living beside neighbors. On Idolatry 1 and The Shows 1: idolatry the chief crime, the shows forbidden.</li><li>Apology 1, 50 and To Scapula 5 (Thelwall): not to be condemned unheard, the courts as proof of innocence, the blood of Christians as seed, Spare Carthage. Eusebius, Church History II.2: the Apology put into Greek. Jerome, Lives 53: Cyprian and the master. Augustine, On Heresies 86: the church named for him and its last members.</li><li>Against Marcion I (Holmes; Latin in Kroymann): the three versions, the lost second draft, the year, Marcion&#039;s two gods. The Prescription 7, 13, 19, 20, 36, 37 and 38 (Holmes; Latin in Oehler for the line I am the heir of the apostles): Athens and Jerusalem, the short summary of the faith, whose the Scriptures are, the apostolic churches, the owner&#039;s plea, the knife and the bent meaning.</li><li>On the Flesh of Christ 5 (Holmes): not ashamed of the cross, to be believed because it is absurd. Against Praxeas 1, 2, 8 and 12 (Holmes; Latin in Kroymann and Oehler): Praxeas, one God and the Three, the root and the tree.</li><li>The Chaplet 1 and 11 (Thelwall): the soldier with the crown in his hand, the judgments passed on him, the prophecies of the Holy Spirit, whether warfare is proper for Christians. On the Veiling of Virgins 1: the Paraclete leading the way of life to maturity. Flight in Persecution 1: Fabius.</li><li>On Fasting 1 and On Monogamy 1 and 2 (Thelwall): the fast-days, dry meals and one marriage, and the charge of heresy. On Repentance 7 and 9: the second repentance and public confession in sackcloth and ashes. Against Praxeas 1: his side&#039;s withdrawal. Jerome, Lives 53, and Augustine, On Heresies 86: why he turned.</li><li>On Modesty 1 and 21 (Thelwall; Latin in CSEL 20): the bishop&#039;s edict and the church of the Spirit against a church that is a number of bishops.</li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Tertullian, To the Martyrs, Apology, On Idolatry, The Shows, The Chaplet, To Scapula, The Prescription Against Heretics, Against Marcion, On the Flesh of Christ, Against Praxeas, On Repentance and On Baptism, in Ante-Nicene Fathers, vol. 3</li><li>Tertullian, On the Veiling of Virgins, On Monogamy, On Modesty, On Fasting and Flight in Persecution, in Ante-Nicene Fathers, vol. 4</li><li>Tertullian, The Prescription Against Heretics, Latin (ed. F. Oehler, 1853)</li><li>Tertullian, Against Praxeas and Against Marcion, Latin (ed. A. Kroymann, CSEL 47)</li><li>Tertullian, On Modesty, Latin (ed. Reifferscheid and Wissowa, CSEL 20)</li><li>Jerome, Lives of Illustrious Men, ch. 53, in Nicene and Post-Nicene Fathers, second series, vol. 3</li><li>Jerome, Lives of Illustrious Men, ch. 53, Latin (Migne, Patrologia Latina 23)</li><li>Jerome, Chronicle, Latin (ed. Fotheringham)</li><li>Eusebius of Caesarea, Church History II.2, in Nicene and Post-Nicene Fathers, second series, vol. 1</li><li>Lactantius, Divine Institutes V.4, Latin (ed. Brandt, CSEL 19)</li><li>Augustine of Hippo, On Heresies, no. 86 (Migne, Patrologia Latina 42)</li></ul></div><p class="notes-link"><a href="notes/tertullian-s-voice.html">Open the sources and notes for this brief</a></p>
+    <div class="bp" data-brief-id="tertullian-s-voice" data-name="Tertullian" data-text-sha256="5e54dadfa6204fa19f170e88d25052c9aa5b8f85c1f4778d22b1938f73871130" data-paragraphs="28" data-duration="615">
+      <p class="bp-label">The brief · Tertullian</p>
+      <audio controls preload="none" src="../audio/tree/tertullian-s-voice.mp3"></audio><p class="bp-inbrief">In this brief</p><ol class="bp-parts" aria-label="Parts of the brief"><li><a class="bp-part" href="#part-1" data-para="0"><span class="bp-n">1</span><span class="bp-t">Martyrs-to-be</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-2" data-para="10"><span class="bp-n">2</span><span class="bp-t">The heir of the apostles</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-3" data-para="19"><span class="bp-n">3</span><span class="bp-t">The crown in his hand</span><span class="bp-len"></span></a></li></ol><div class="bp-next" hidden><div class="bp-next-head"><p class="bp-next-sub">Finished · Tertullian</p><p class="bp-next-title">Keep listening</p></div><p class="bp-group">Stories</p><ul class="bp-links"><li><a class="bp-link" href="#story-1"><span class="bp-ico bp-ico-read"><svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M4 4h9l3 3v9H4z"/><path d="M7 9h6M7 12h6"/></svg></span><span><span class="bp-ln">The Soldier Who Would Not Wear the Crown</span><span class="bp-lm">Story · read on this page</span></span></a></li><li><a class="bp-link" href="#story-2"><span class="bp-ico bp-ico-read"><svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M4 4h9l3 3v9H4z"/><path d="M7 9h6M7 12h6"/></svg></span><span><span class="bp-ln">‘You Wretches, If You Want to Die…’</span><span class="bp-lm">Story · read on this page</span></span></a></li></ul><p class="bp-group">Their tradition</p><ul class="bp-links"><li><a class="bp-link" href="latin-apologists.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">The Latin Apologists</span><span class="bp-lm">Tradition · c. 200 to early 4th c. · audio brief 11:08</span></span></a></li></ul></div>
+    </div>
+    
+    <details class="read-along"><summary>Read along</summary><div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · Martyrs-to-be</h3><p>Christians sat in prison, waiting to die for their faith. Tertullian, whose home was Carthage in Roman Africa, wrote to them around the year 200 and greeted them as blessed martyrs-to-be. Their church, which he called their lady mother, fed them, and each brother gave from his own purse for their bodily needs.</p><p>He told the pagans that Christians too had once laughed at the faith; Christians are made, not born. He spoke for a people bound to the faith handed down by the churches the apostles founded. In the life he set out for them, they touched nothing that served the gods and would die rather than deny Christ. Other Christians did not always agree with him. In his later books he held one thing more: the Holy Spirit, the Helper Jesus promised, was leading their way of life to its full strength.</p><p>Almost everything known of how Carthage&#039;s Christians lived and quarreled in his day comes from his own books. Jerome, a Christian scholar writing nearly two centuries later, says he was a presbyter, an elder of the church, and the son of a centurion on the governor&#039;s staff.</p><p>As Tertullian described them, Christians met as one body, bound by a shared faith, one discipline and a common hope, to pray and read their sacred writings. In those prayers they remembered the emperors and all in authority.</p><p>By his account, they fed and buried the poor, and kept orphans and old people who could no longer leave the house. The money came from a small gift each made once a month, only if he wished and could.</p><p>New believers were baptized in water, and Tertullian wrote that they and he were little fishes, born there, following Jesus Christ, whom he called their Fish.</p><p>Christians sailed, farmed and served in the army beside the pagans, and shared with them the baths, the inns, the shops, the meat market and the forum. Yet he held that serving idols was the chief crime of humankind, and he warned both those learning the faith and the baptized away from the games and the theater.</p><p>Roman governors sat in judgment on the Christians, and he asked them to hear the accused before they condemned them. In an open letter to Scapula, a governor at Carthage, he pleaded for mercy, for the governor&#039;s own sake and the city&#039;s, if not for the Christians&#039;. The courts that killed them, he answered the governors, proved the Christians innocent by their injustice. &quot;We grow more each time you mow us down. The blood of Christians is seed.&quot;</p><p>His defense of them, the book called the Apology, was put into Greek, and a century later Eusebius of Caesarea quoted it. At Carthage a generation after him, Cyprian, who became the city&#039;s bishop, read him every day, as Jerome was told. Cyprian would ask for Tertullian&#039;s books with the words, give me the master.</p><p>Augustine, a bishop of North Africa, says a small church named after Tertullian lasted at Carthage down to his own time, dwindling. While Augustine was in the city, its last few members crossed into the church he belonged to and handed over their building.</p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · The heir of the apostles</h3><p>Tertullian the African wrote his book against Marcion three times. By his own account, the first was rushed, and he lost the fuller second through the fraud of a fellow Christian who later left the faith. About 207, he wrote it a third time.</p><p>Marcion of Pontus, Tertullian wrote, taught two gods: one a harsh judge, mighty in war, the other mild and only good. Marcion, he said, took a knife to the Scriptures, while Valentinus, another teacher, kept the words and twisted what each one meant.</p><p>He asked what Athens had to do with Jerusalem, Greek philosophy with the faith, and what heretics, as he called those who broke from the church, had to do with Christians.</p><p>Before anyone argued from Scripture, he said, it had to be settled who had legal right to the Scriptures. They belonged to the churches founded by apostles. There, he said, the apostles&#039; teaching chairs still presided in their places, and the letters the apostles wrote were read aloud.</p><p>If you lived near Greece, he told his reader, you had Corinth, Philippi and Thessalonica; if you could cross to the province of Asia, Ephesus. If you were close to Italy, you had Rome, whose church he called happy, because apostles had poured out their teaching there along with their blood.</p><p>These churches, he held, were one church, the first, which came from the apostles. They kept peace with one another, called one another brother, and took in one another&#039;s travelers. He set out the short summary of the faith they held in common, he said, naming one God, the maker of the world, and his Word, called his Son. Born of the Virgin Mary as Jesus Christ, the summary went on, he was crucified, rose on the third day, sent the Holy Spirit, and will come again in glory.</p><p>Speaking for these churches, he asked Marcion by what right he cut down their wood, and Valentinus by whose leave he turned their streams aside. The churches had held this ground long, he said, and held it first. He gave the church these words: &quot;I am the heir of the apostles.&quot;</p><p>That faith held that Christ had real flesh. Against teachers who said Christ&#039;s body only seemed human, Tertullian held to what the world found shameful: he was not ashamed that the Son of God was crucified, because people had to be ashamed of it. Christ died, he wrote, and that is wholly to be believed because it is absurd; he was buried and rose, and that is certain because it is impossible.</p><p>Tertullian wrote that at Rome a teacher named Praxeas said that God the Father himself came down into the Virgin, was born of her, suffered, and was himself Jesus Christ. Tertullian answered that he and those with him, better taught by the Holy Spirit, believed in one God as Father, Son and Spirit: three in order, yet of one being and one power. &quot;The root and the tree are two things, but joined. The spring and the river are two, but undivided. The sun and the ray are two, but they hold together.&quot;</p><h3 class="brief-part-title" id="part-3" tabindex="-1">3 · The crown in his hand</h3><p>The emperors had sent their soldiers a gift, and in a Roman camp the men came up for it, crowned with laurel. One stood bareheaded, the useless crown in his hand, and when asked why, answered: I am a Christian. Tertullian told the story under Severus and Caracalla, while the man waited in prison, his end untold.</p><p>Some called the soldier headstrong and rash, too eager to die. Whether those critics were Christians, Tertullian said he did not know, for their verdict was no different from the pagans&#039;. He blamed those who had rejected the prophecies of the Holy Spirit.</p><p>Those prophecies came from a movement called the New Prophecy, begun in Phrygia, in Asia Minor. Its prophets, Montanus, Priscilla and Maximilla, said the Spirit Jesus had promised as a Helper spoke through them, and Tertullian&#039;s circle held their words to be the Spirit&#039;s own. People could not take in everything at once, he wrote, so the Spirit was sent to lead their rule of life step by step, and now that rule was growing to maturity.</p><p>Defending that soldier, he went on to ask whether Christians should be soldiers at all. A man who came to faith while already serving was a different case, he said. After he believed, he must leave at once, as many had done, or keep finding ways around what would offend God, shifts he said were not allowed even outside the army. Nor, when more persecutions threatened and a brother named Fabius asked whether a Christian might flee, would Tertullian allow it: he must stand.</p><p>His circle kept their fast-days on into the evening and ate dry food, with no meat, no juicy fruit and nothing tasting of wine, and they allowed one marriage only. The others charged them with keeping fasts of their own, and called the one-marriage rule a heresy. The prophets preached no other God, Tertullian answered; their prophecies were rejected because they taught more fasting than marrying.</p><p>Tertullian taught that a Christian who fell into grave sin after baptism could come back once, through a second repentance that God had left waiting at the door. The sinner confessed in public, lying in sackcloth and ashes.</p><p>He wrote that his circle parted from the others because they acknowledged the Spirit and stood by him. Jerome, a scholar writing long after, blamed the envy and insults of the Roman clergy. Augustine of Hippo gave no such reason, and said Tertullian went over to the prophets&#039; people and condemned second marriage.</p><p>A bishop he does not name, whom he mocked as the bishop of bishops, issued an edict forgiving adultery and fornication to those who had done that public penance, and it was read out in church. Tertullian admitted that he had once stood with the bishop&#039;s side.</p><p>He agreed the church had power to forgive sins. Yet he believed the Spirit had said through the new prophets that the church could forgive such sins, but the Spirit himself would not, lest people sin again. &quot;The church will forgive sins, yes, but the church of the Spirit, through a spiritual man, not the church that is a number of bishops.&quot;</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“We grow more each time you mow us down. The blood of Christians is seed.”<br><span class="source-type">As printed</span><br>“The oftener we are mown down by you, the more in number we grow; the blood of Christians is seed.”<br><span class="source-note">Apology 50, tr. S. Thelwall, in Ante-Nicene Fathers, vol. 3</span><br><span class="source-note">The Latin is held only in a damaged scan, so the English stands alone.</span></li><li><span class="source-type">In our modern English</span><br>“I am the heir of the apostles.”<br><span class="source-type">As printed</span><br>“I am the heir of the apostles.”<br><span class="source-note">The Prescription Against Heretics 37, tr. Holmes, in Ante-Nicene Fathers, vol. 3</span></li><li><span class="source-type">In our modern English</span><br>“The root and the tree are two things, but joined. The spring and the river are two, but undivided. The sun and the ray are two, but they hold together.”<br><span class="source-type">As printed</span><br>“For the root and the tree are distinctly two things, but correlatively joined; the fountain and the river are also two forms, but indivisible; so likewise the sun and the ray are two forms, but coherent ones.”<br><span class="source-note">Against Praxeas 8, tr. Holmes, in Ante-Nicene Fathers, vol. 3</span><br><span class="source-note">Holmes&#039;s distinctly and correlatively are his own fullness; the Latin has only two things, but joined. Where the Latin says two forms, of the spring and the river and of the sun and the ray, the brief says two. Oehler&#039;s print agrees with Kroymann&#039;s, with letters damaged in his scan.</span></li><li><span class="source-type">In our modern English</span><br>“The church will forgive sins, yes, but the church of the Spirit, through a spiritual man, not the church that is a number of bishops.”<br><span class="source-type">As printed</span><br>““the Church,” it is true, will forgive sins: but (it will be) the Church of the Spirit, by means of a spiritual man; not the Church which consists of a number of bishops.”<br><span class="source-note">On Modesty 21, tr. S. Thelwall, in Ante-Nicene Fathers, vol. 4</span><br><span class="source-note">The Latin breaks donabit across two lines of the scan, with a hyphen, and is given whole here.</span></li></ul><p class="source-group">References</p><ul class="sources-list"><li>To the Martyrs 1 (Thelwall): the church and each brother feeding the prisoners. Jerome, Lives 53, and Chronicle: Carthage, his father a centurion on the governor&#039;s staff, Severus and Caracalla. The brief puts him around the year 200.</li><li>Apology 18, 39 and 30 (Thelwall): Christians made, not born; one body, prayer for the emperors and the monthly gift. On Baptism 1: little fishes. Apology 42: living beside neighbors. On Idolatry 1 and The Shows 1: idolatry the chief crime, the shows forbidden.</li><li>Apology 1, 50 and To Scapula 5 (Thelwall): not to be condemned unheard, the courts as proof of innocence, the blood of Christians as seed, Spare Carthage. Eusebius, Church History II.2: the Apology put into Greek. Jerome, Lives 53: Cyprian and the master. Augustine, On Heresies 86: the church named for him and its last members.</li><li>Against Marcion I (Holmes; Latin in Kroymann): the three versions, the lost second draft, the year, Marcion&#039;s two gods. The Prescription 7, 13, 19, 20, 36, 37 and 38 (Holmes; Latin in Oehler for the line I am the heir of the apostles): Athens and Jerusalem, the short summary of the faith, whose the Scriptures are, the apostolic churches, the owner&#039;s plea, the knife and the bent meaning.</li><li>On the Flesh of Christ 5 (Holmes): not ashamed of the cross, to be believed because it is absurd. Against Praxeas 1, 2, 8 and 12 (Holmes; Latin in Kroymann and Oehler): Praxeas, one God and the Three, the root and the tree.</li><li>The Chaplet 1 and 11 (Thelwall): the soldier with the crown in his hand, the judgments passed on him, the prophecies of the Holy Spirit, whether warfare is proper for Christians. On the Veiling of Virgins 1: the Paraclete leading the way of life to maturity. Flight in Persecution 1: Fabius.</li><li>On Fasting 1 and On Monogamy 1 and 2 (Thelwall): the fast-days, dry meals and one marriage, and the charge of heresy. On Repentance 7 and 9: the second repentance and public confession in sackcloth and ashes. Against Praxeas 1: his side&#039;s withdrawal. Jerome, Lives 53, and Augustine, On Heresies 86: why he turned.</li><li>On Modesty 1 and 21 (Thelwall; Latin in CSEL 20): the bishop&#039;s edict and the church of the Spirit against a church that is a number of bishops.</li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Tertullian, To the Martyrs, Apology, On Idolatry, The Shows, The Chaplet, To Scapula, The Prescription Against Heretics, Against Marcion, On the Flesh of Christ, Against Praxeas, On Repentance and On Baptism, in Ante-Nicene Fathers, vol. 3</li><li>Tertullian, On the Veiling of Virgins, On Monogamy, On Modesty, On Fasting and Flight in Persecution, in Ante-Nicene Fathers, vol. 4</li><li>Tertullian, The Prescription Against Heretics, Latin (ed. F. Oehler, 1853)</li><li>Tertullian, Against Praxeas and Against Marcion, Latin (ed. A. Kroymann, CSEL 47)</li><li>Tertullian, On Modesty, Latin (ed. Reifferscheid and Wissowa, CSEL 20)</li><li>Jerome, Lives of Illustrious Men, ch. 53, in Nicene and Post-Nicene Fathers, second series, vol. 3</li><li>Jerome, Lives of Illustrious Men, ch. 53, Latin (Migne, Patrologia Latina 23)</li><li>Jerome, Chronicle, Latin (ed. Fotheringham)</li><li>Eusebius of Caesarea, Church History II.2, in Nicene and Post-Nicene Fathers, second series, vol. 1</li><li>Lactantius, Divine Institutes V.4, Latin (ed. Brandt, CSEL 19)</li><li>Augustine of Hippo, On Heresies, no. 86 (Migne, Patrologia Latina 42)</li></ul></div><p class="notes-link"><a href="notes/tertullian-s-voice.html">Open the sources and notes for this brief</a></p></details>
   </section>
 
   <section id="timeline">
@@ -257,6 +338,300 @@ ol.tl li{margin:0 0 .7rem}
     </nav>
   </div>
 </footer>
+<script>(function () {
+  'use strict';
+  var box = document.querySelector('.bp');
+  if (!box) return;
+  var audio = box.querySelector('audio');
+  var RATE_KEY = 'cic.narration.rate';
+  var RATES = [1, 1.25, 1.5, 2, 0.75];
+  var POS_KEY = 'cft.brief.pos';
+  var PLAY = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg>';
+  var PAUSE = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>';
+  var NEXT = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 4l8 6-8 6z"/><path d="M16 4v12"/></svg>';
+  var UP = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 12l5-5 5 5"/></svg>';
+
+  var name = box.getAttribute('data-name');
+  var guess = +box.getAttribute('data-duration') || 0;
+  var links = [].slice.call(box.querySelectorAll('.bp-part'));
+  var firsts = links.map(function (a) { return +a.getAttribute('data-para'); });
+  var titles = links.map(function (a) { return a.querySelector('.bp-t').textContent; });
+  var heads = [].slice.call(document.querySelectorAll('.brief-part-title'));
+  var paras = [].slice.call(document.querySelectorAll('.read-along > .reading > p'));
+  var after = box.querySelector('.bp-next');
+  var starts = null, stopOn = false, stopAt = Infinity, lastPart = -2, lastPara = -2;
+  var briefId = box.getAttribute('data-brief-id'), briefSha = box.getAttribute('data-text-sha256');
+  var briefFile = (audio.getAttribute('src') || '').split('/').pop();
+  function positions() { try { return JSON.parse(localStorage.getItem(POS_KEY)) || {}; } catch (e) { return {}; } }
+  function savedAt() { var p = positions()[briefId]; return p && p.sha === briefSha && p.file === briefFile && p.t > 0 ? p.t : 0; }
+  function keep(t) {
+    var all = positions();
+    if (t > 5 && !(audio.duration > 0 && audio.duration - t < 10)) all[briefId] = { sha: briefSha, file: briefFile, t: Math.floor(t) };
+    else delete all[briefId];
+    try { localStorage.setItem(POS_KEY, JSON.stringify(all)); } catch (e) {}
+  }
+  var resumeAt = savedAt(), keptAt = -1;
+  function begun() { return !audio.paused || audio.currentTime > 0; }
+  function now() { return begun() ? audio.currentTime : resumeAt; }
+
+  function clock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  function span(s) { return clock(Math.round(s)); }
+  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : guess; }
+  function partStart(i) { return starts[firsts[i]]; }
+  function partEnd(i) { return i + 1 < firsts.length ? partStart(i + 1) : length(); }
+  function partAt(t) { var at = 0; for (var i = 0; i < firsts.length; i++) if (t >= partStart(i)) at = i; return at; }
+  function paraAt(t) { var at = 0; for (var i = 0; i < starts.length; i++) if (t >= starts[i]) at = i; return at; }
+  function timed() { return !!starts && firsts.length > 1; }
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; return e; }
+
+  function rate() {
+    try { var r = parseFloat(localStorage.getItem(RATE_KEY)); return RATES.indexOf(r) >= 0 ? r : 1; } catch (e) { return 1; }
+  }
+  function applyRate() {
+    var r = rate();
+    audio.defaultPlaybackRate = r; audio.playbackRate = r;
+    audio.preservesPitch = true; audio.webkitPreservesPitch = true;
+    speed.textContent = r + '×';
+    speed.setAttribute('aria-label', 'Speed ' + r + ' times. Change speed');
+  }
+
+  function playFrom(at) {
+    if (audio.readyState >= 1) audio.currentTime = at;
+    else audio.addEventListener('loadedmetadata', function () { audio.currentTime = at; aim(); }, { once: true });
+    aim();
+    var p = audio.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function toggle() {
+    if (audio.paused) {
+      if (!begun() && resumeAt > 0) { playFrom(resumeAt); return; }
+      if (audio.ended) audio.currentTime = 0;
+      var p = audio.play(); if (p && p.catch) p.catch(function () {});
+    }
+    else audio.pause();
+  }
+  function skip(by) {
+    if (!begun()) { playFrom(Math.max(0, resumeAt + by)); return; }
+    if (audio.readyState >= 1) audio.currentTime = Math.min(length(), Math.max(0, audio.currentTime + by));
+  }
+  function nextPart() { if (!timed()) return; var i = partAt(audio.currentTime); if (i + 1 < firsts.length) playFrom(partStart(i + 1)); }
+  function prevPart() {
+    if (!timed()) return;
+    var i = partAt(audio.currentTime);
+    playFrom(audio.currentTime - partStart(i) > 3 || i === 0 ? partStart(i) : partStart(i - 1));
+  }
+  function aim() { if (!timed()) return; stopAt = partEnd(partAt(audio.currentTime)); }
+
+  var card = el('div', 'bp-card');
+  card.innerHTML =
+    '<div class="bp-head"><button type="button" class="bp-play"></button>' +
+    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>' +
+    '<div class="bp-track" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>' +
+    '<div class="bp-times" aria-hidden="true"><span></span><span></span></div>' +
+    '<div class="bp-row"><button type="button" class="bp-btn" aria-label="Back 15 seconds">−15s</button>' +
+    '<button type="button" class="bp-btn bp-speed"></button>' +
+    '<button type="button" class="bp-btn" aria-label="Forward 15 seconds">+15s</button>' +
+    '<button type="button" class="bp-btn bp-stop" aria-pressed="false" hidden>Stop after part</button>' +
+    '<button type="button" class="bp-btn bp-over" hidden>Start over</button></div>';
+  audio.insertAdjacentElement('afterend', card);
+  audio.controls = false;
+  audio.hidden = true;
+  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title'), pnow = card.querySelector('.bp-pnow');
+  var track = card.querySelector('.bp-track'), times = card.querySelectorAll('.bp-times span');
+  var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3], over = row[4];
+  var fills = [];
+
+  function buildTrack() {
+    track.innerHTML = '';
+    fills = [];
+    var spans = timed() ? firsts.map(function (f, i) { return [partStart(i), partEnd(i)]; }) : [[0, length() || 1]];
+    spans.forEach(function (s) {
+      var seg = el('span', 'bp-seg'), fill = el('span', 'bp-fill');
+      seg.style.flex = String(Math.max(1, s[1] - s[0]));
+      seg.appendChild(fill); track.appendChild(seg);
+      fills.push([fill, s[0], s[1]]);
+    });
+  }
+
+  var dock = el('div', 'bp-dock');
+  dock.hidden = true;
+  dock.setAttribute('role', 'region');
+  dock.setAttribute('aria-label', 'Audio brief player');
+  dock.innerHTML =
+    '<div class="bp-dline"><span></span></div><div class="bp-drow">' +
+    '<button type="button" class="bp-dplay"></button>' +
+    '<div class="bp-dnow"><p class="bp-dsub"></p><p class="bp-dtitle"></p></div>' +
+    '<button type="button" class="bp-icon" aria-label="Next part" hidden>' + NEXT + '</button>' +
+    '<button type="button" class="bp-icon" aria-label="Back to the full player">' + UP + '</button></div>';
+  document.body.appendChild(dock);
+  var dplay = dock.querySelector('.bp-dplay'), dline = dock.querySelector('.bp-dline span');
+  var dsub = dock.querySelector('.bp-dsub'), dtitle = dock.querySelector('.bp-dtitle');
+  var dicons = dock.querySelectorAll('.bp-icon'), dnext = dicons[0], dup = dicons[1];
+  var cardSeen = true, finished = false;
+
+  function draw() {
+    var t = now(), d = length(), playing = !audio.paused && !audio.ended;
+    var word = playing ? 'Pause' : t > 0 && !audio.ended ? 'Resume' : 'Play';
+    [play, dplay].forEach(function (b) { b.innerHTML = playing ? PAUSE : PLAY; b.setAttribute('aria-label', word + ' the audio brief'); });
+    var i = timed() ? partAt(t) : -1;
+    sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
+    title.textContent = name;
+    pnow.hidden = i < 0;
+    pnow.textContent = i >= 0 ? 'Part ' + (i + 1) + ' of ' + firsts.length + ': ' + titles[i] : '';
+    fills.forEach(function (f) { f[0].style.width = Math.min(100, Math.max(0, (t - f[1]) / (f[2] - f[1]) * 100)) + '%'; });
+    var pct = d > 0 ? Math.min(100, t / d * 100) : 0;
+    track.setAttribute('aria-valuenow', String(Math.round(pct)));
+    track.setAttribute('aria-valuetext', clock(t) + (d ? ' of ' + span(d) : ''));
+    times[0].textContent = clock(t);
+    over.hidden = !(t > 5) || audio.ended;
+    times[1].textContent = d ? span(d) : '';
+    dline.style.width = pct + '%';
+    if (finished) { dsub.textContent = 'Finished · ' + name; dtitle.textContent = after ? 'Keep listening' : name; }
+    else { dsub.textContent = i >= 0 ? name + ' · Part ' + (i + 1) + ' of ' + firsts.length : name; dtitle.textContent = i >= 0 ? titles[i] : 'Audio brief'; }
+    dnext.hidden = !(i >= 0 && i + 1 < firsts.length) || finished;
+    if (i !== lastPart) {
+      lastPart = i;
+      links.forEach(function (a, k) { if (k === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      media();
+    }
+    if (starts && paras.length === starts.length) {
+      var p = t > 0 || playing ? paraAt(t) : -1;
+      if (p !== lastPara) {
+        if (paras[lastPara]) paras[lastPara].classList.remove('bp-on');
+        if (paras[p]) paras[p].classList.add('bp-on');
+        lastPara = p;
+      }
+    }
+    docking();
+  }
+
+  function docking() {
+    var started = !audio.paused || audio.currentTime > 0 || finished;
+    var show = started && !cardSeen;
+    if (dock.hidden === show) { dock.hidden = !show; document.body.classList.toggle('bp-docked', show); }
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { cardSeen = es[0].isIntersecting; docking(); }).observe(card);
+  }
+
+  function media() {
+    if (!('mediaSession' in navigator) || !window.MediaMetadata) return;
+    navigator.mediaSession.metadata = new MediaMetadata({ title: lastPart >= 0 ? titles[lastPart] : name, artist: name, album: 'Church Family Tree' });
+  }
+  if ('mediaSession' in navigator) {
+    var on = function (a, f) { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+    on('play', toggle); on('pause', toggle);
+    on('seekbackward', function () { skip(-15); }); on('seekforward', function () { skip(15); });
+  }
+
+  play.addEventListener('click', toggle);
+  dplay.addEventListener('click', toggle);
+  row[0].addEventListener('click', function () { skip(-15); });
+  row[2].addEventListener('click', function () { skip(15); });
+  speed.addEventListener('click', function () {
+    try { localStorage.setItem(RATE_KEY, String(RATES[(RATES.indexOf(rate()) + 1) % RATES.length])); } catch (e) {}
+    applyRate();
+  });
+  over.addEventListener('click', function () { resumeAt = 0; keep(0); playFrom(0); });
+  stop.addEventListener('click', function () { stopOn = !stopOn; stop.setAttribute('aria-pressed', String(stopOn)); aim(); });
+  dnext.addEventListener('click', nextPart);
+  dup.addEventListener('click', function () {
+    var to = finished && after ? after : box;
+    to.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  function seek(x) {
+    var d = length(); if (!(d > 0)) return;
+    var r = track.getBoundingClientRect();
+    playFrom(Math.min(1, Math.max(0, (x - r.left) / r.width)) * d);
+  }
+  track.addEventListener('pointerdown', function (e) {
+    track.setPointerCapture(e.pointerId); seek(e.clientX);
+    track.onpointermove = function (m) { seek(m.clientX); };
+  });
+  track.addEventListener('pointerup', function () { track.onpointermove = null; });
+  track.addEventListener('keydown', function (e) {
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'ArrowUp') skip(5);
+    else if (k === 'ArrowLeft' || k === 'ArrowDown') skip(-5);
+    else if (k === 'Home') skip(-length());
+    else if (k === 'End') skip(length());
+    else if (k === ' ' || k === 'Enter') toggle();
+    else return;
+    e.preventDefault();
+  });
+
+  function showText(i) {
+    var h = heads[i]; if (!h) return;
+    var d = h.closest('details'); if (d) d.open = true;
+    h.scrollIntoView({ block: 'start' }); h.focus({ preventScroll: true });
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) { e.preventDefault(); if (timed()) playFrom(partStart(i)); else showText(i); });
+  });
+
+  ['play', 'seeked'].forEach(function (t) { audio.addEventListener(t, function () { finished = false; if (after) after.hidden = true; aim(); }); });
+  ['play', 'pause', 'timeupdate', 'loadedmetadata', 'durationchange', 'seeked'].forEach(function (t) { audio.addEventListener(t, draw); });
+  audio.addEventListener('loadedmetadata', function () { applyRate(); buildTrack(); draw(); });
+  audio.addEventListener('timeupdate', function () {
+    if (stopOn && !audio.paused && audio.currentTime >= stopAt) { var end = stopAt; audio.pause(); audio.currentTime = end; }
+  });
+  audio.addEventListener('timeupdate', function () {
+    var k = Math.floor(audio.currentTime / 5);
+    if (begun() && k !== keptAt) { keptAt = k; keep(audio.currentTime); }
+  });
+  audio.addEventListener('pause', function () { if (!audio.ended) keep(audio.currentTime); });
+  audio.addEventListener('ended', function () {
+    resumeAt = 0; keep(0);
+    finished = true;
+    if (after) after.hidden = false;
+    draw();
+  });
+
+  function timesReady() {
+    stop.hidden = !timed();
+    if (timed() && 'mediaSession' in navigator) {
+      try { navigator.mediaSession.setActionHandler('nexttrack', nextPart); navigator.mediaSession.setActionHandler('previoustrack', prevPart); } catch (e) {}
+    }
+    links.forEach(function (a, i) { if (timed()) a.querySelector('.bp-len').textContent = span(partEnd(i) - partStart(i)); });
+    if (timed()) heads.forEach(function (h, i) {
+      var b = el('button', 'bp-hplay', PLAY);
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play part ' + (i + 1) + ': ' + titles[i]);
+      b.addEventListener('click', function () { playFrom(partStart(i)); });
+      h.insertBefore(b, h.firstChild);
+      h.appendChild(el('span', 'bp-hlen', span(partEnd(i) - partStart(i))));
+    });
+    if (paras.length === starts.length) paras.forEach(function (p, k) {
+      var b = el('button', 'bp-from', clock(starts[k]));
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play from here, at ' + clock(starts[k]));
+      b.addEventListener('click', function (e) { e.stopPropagation(); playFrom(starts[k]); });
+      p.insertBefore(b, p.firstChild);
+      p.classList.add('bp-p');
+      p.addEventListener('click', function (e) {
+        var s = window.getSelection && window.getSelection();
+        if (s && !s.isCollapsed) return;
+        if (e.target.closest('a')) return;
+        playFrom(starts[k]);
+      });
+    });
+    lastPart = -2;
+    buildTrack();
+    draw();
+  }
+
+  applyRate();
+  buildTrack();
+  draw();
+  media();
+  fetch('../audio/tree/paragraph-times.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+    var rec = all[box.getAttribute('data-brief-id')];
+    if (!rec || rec.text_sha256 !== box.getAttribute('data-text-sha256') || !rec.starts || rec.starts.length !== +box.getAttribute('data-paragraphs')) return;
+    starts = rec.starts;
+    timesReady();
+  }).catch(function () {});
+})();
+</script>
 <script>document.querySelectorAll('.tl-all').forEach(function(b){var ps=b.parentNode.querySelectorAll('details.tl-period');b.hidden=false;b.addEventListener('click',function(){var open=[].some.call(ps,function(p){return !p.open;});[].forEach.call(ps,function(p){p.open=open;});b.textContent=open?'Close every period':'Open every period';});});</script>
 <script src="../assets/notes-sheet.js" defer></script>
 <script src="../assets/feedback.js" defer></script>
