@@ -1,6 +1,6 @@
 # Batch header: short descriptions for the 12 built worlds, round v2 (2026-11-26)
 
-**Kind:** tradition (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/kinds/tradition.md`). **Step:** card (`roles/card.md`), the `shortDescription` field only, as `Build/Ministry/Features/Church-Family-Tree/Stage-Two-Kit/Kit.md` section 1 defines it: "one or two sentences, written fresh at the card step and checked like the brief." It sits on the card's screen under the name and a "dates · place" line, above the player. **Folder:** `Build/Ministry/Features/Church-Family-Tree/Short-Descriptions/2026-11-26_built-worlds-v2/`. **Census:** `cic-website/data/world-census.json` (`movements`, by `id`).
+**Kind:** tradition (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/kinds/tradition.md`). **Step:** card (`roles/card.md`), the `shortDescription` field only, as `Archive/Church-Family-Tree-Retired-Homes-2026-12-11/Stage-Two-Kit/Kit.md` section 1 defines it: "one or two sentences, written fresh at the card step and checked like the brief." It sits on the card's screen under the name and a "dates · place" line, above the player. **Folder:** `Build/Ministry/Features/Church-Family-Tree/Short-Descriptions/2026-11-26_built-worlds-v2/`. **Census:** `cic-website/data/world-census.json` (`movements`, by `id`).
 
 ## The twelve (slug — world folder)
 

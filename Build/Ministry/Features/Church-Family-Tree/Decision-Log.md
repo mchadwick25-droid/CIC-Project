@@ -8913,3 +8913,13 @@ An agent read six published pieces (National Geographic twice, Smithsonian twice
 **What changed.** `Engine/steps/write.md`: the writer of a story is a fresh Fable hand; the plan and the mend stay with the Opus author who planned it (`steps/coordinator.md`, items 4 and 6). `CLAUDE.md`, Usage/credit discipline: Fable also writes the Church Family Tree's story briefs, with Opus planning and mending them. Each draft cost about 185,000 tokens on either model in the test.
 
 **Checks.** Rulings 140/140, 124 locked files match, both standards replay as locked, 66 tests pass, no page over its limit.
+
+## 2026-12-11 — The folder's retired homes go to the archive (Mark)
+
+**What came to Mark.** The project manager's clean-up plan on one page (https://claude.ai/artifact/RbVBW3ZDhjuvV6e82jBuzS): move `Kit-3/`, `Brief-Engine/`, `Stage-Two-Kit/` and `Launch-Prompts/` (51 files) to the archive, keep the Brief Kit and every working folder where they are, and rewrite the README as a map of the folder today.
+
+**Decided (Mark).** "Can we clean up and get organized"; on which clean-up goes first: "The folder (Recommended)"; on the plan: "Yes".
+
+**What changed.** The four folders moved by `git mv` to `Archive/Church-Family-Tree-Retired-Homes-2026-12-11/`. Their old paths are in `tools/retired_paths.txt`. Two citations the path check reads were re-pointed: one Open-Gaps entry (the batch 10 launch prompt) and `Short-Descriptions/2026-11-26_built-worlds-v2/Header.md`. Dated audit records and this log keep the paths they cited at the time. `tools/check_standard_lock.py` no longer locks `Stage-Two-Kit/`, which has left the folder; the Brief Kit and `Who-Profiles/bar/` stay locked. `README.md` is rewritten as a map of the folder as it is now.
+
+**Not changed.** The Brief Kit, its lock and its standing in `CLAUDE.md`; every working folder and log; `Code-Notes_2026-11-06.md` and `Handover_era1_2026-11-28.md`.
