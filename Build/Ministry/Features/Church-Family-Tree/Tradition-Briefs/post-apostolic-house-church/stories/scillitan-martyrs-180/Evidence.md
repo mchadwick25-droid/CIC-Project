@@ -99,7 +99,7 @@ The first three columns are printed on the visitor's notes page as written. Unde
 
 | Finding, with its bar number | Why you think it wrong |
 |---|---|
-| AI-Skeptic (bar 17): the old P2 S1 summed up the hearing before it was told | Mark's call: it conflicts with `standard/telling.md` and bar 11, which require the center told plainly within the first minute. The last check restored the center (Changed in the last check, P2 S1-S3); the two rules pull against each other here |
+| AI-Skeptic (bar 17): the old P2 S1 summed up the hearing before it was told | Mark's call: it conflicts with `standard/telling.md` and bar 11, which require the center told plainly within the first minute. The last check restored the center (Changed in the last check, P2 S1-S3); the two rules pull against each other here. Mark ruled "A" on 2026-12-11: the opening stands, with the center in the first minute |
 
 ## The outside review
 

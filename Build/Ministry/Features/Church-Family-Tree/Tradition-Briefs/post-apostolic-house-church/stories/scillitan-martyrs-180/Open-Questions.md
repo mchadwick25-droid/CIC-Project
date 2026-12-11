@@ -27,3 +27,7 @@ The AI-skeptic flagged the opening line "It was 17 July 180, and this one hearin
 ## 6. For the card and the waiting list, after approval
 
 `Card-Handover.md` lists what goes on this story's `documentedStories` item: the Greek version's differences, the Latin manuscripts' differences, the later retellings and the Mozarabic hymn, the three Augustine sermons and Victor of Vita (the church named for them). The census story `scillitan-martyrs` carries unsupported claims (Publius, Marcus Aurelius, Scillium): whether this story replaces it or feeds it is for you. The census region line for the home may want "and Africa". The waiting list has no line for this story.
+
+## Mark's ruling on the bar 11 against bar 17 conflict (2026-12-11)
+
+Mark ruled "A" on the conflict in item 3: the opening stands as it is, with the center in the first minute ("It was 17 July 180. They answered that they were Christians, and when Saturninus sentenced them to the sword, they thanked God. This one hearing is all the record tells of them."). He knows the grade is now 6.4. Relayed by the production coordinator. Approving the brief as a story model is still open with him.
