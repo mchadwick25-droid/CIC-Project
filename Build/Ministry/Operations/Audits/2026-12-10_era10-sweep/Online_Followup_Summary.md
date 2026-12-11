@@ -61,6 +61,27 @@ The counts are each agent's own. They count items in slightly different ways, so
 2. Should WE-20 move to the bishops' 1941 pastoral, which is opened, or stay kind 6 on *Kirkens Grunn* (1942)?
 3. Run one person-borrowing pass for the loan-only studies? This covers Carpenter, Ojo, Kalu, Tisserant, Whyte, Němec, Fabian and the Pakistan Plan of Union. It is the only route to V-s for most of them.
 
+## Recommendations on the three questions (Mark, 2026-12-11: "Follow your recomondations")
+
+The merged record carries these as the follow-up's recommendations. Mark rules at the gate, as he decided on 2026-12-10.
+
+1. **Translations and reprints of a text from the era count. A text from after the era does not count by itself.** This applies Mark's direction of 2026-12-04, "an open source in any language is a primary source". It adds no new rule. Effect:
+   - **AF-03 is met.** The preachers' letter of 1901 is printed in German in 1904. The Tananarive pastors' address of 1913 is in English in IRM 1920. Both are texts of the era.
+   - **EM-16 is met.** The synod texts of 2003 to 2006 fall inside the era, which ends about 2010. Their English is the synod's own published text.
+   - **LA-02 is met, as cite-and-link.** The articles of 1925 and 1926 are read in a 2004 reprint.
+   - **LA-01 is still not met.** The 2016 *Declaração* is the church's own account, and it confirms the dates. But the condition wants a dated statement from inside the era. The statement names the texts that would meet it: Vingren's "O que nós cremos" (*Boa Semente*, 16 April 1919, inside reach), the 1930 reissue in *O Som Alegre*, and the "Cremos" of 1969. These become LA-01's wanted items.
+2. **WE-20 goes with what the sources say.** Its opened source is the Norwegian bishops' pastoral letter of 1941, in *Norway's Fighting Church* (Washington, 1941). The Stanford database shows no renewal, but the NYPL check is still needed. Effect:
+   - WE-20 becomes a story on the 1941 letter.
+   - *Kirkens Grunn* (1942) stays named as its wanted source. It is not digital at the Nasjonalbiblioteket.
+   - The story's sentences rest only on the 1941 text.
+3. **Borrow only the studies that decide a condition.** Four do:
+   - Carpenter, *Revive Us Again* (`reviveusagain00joel`), for NA-02.
+   - Ojo, *The End-Time Army* (`endtimearmychari0000ojom`), for AF-01.
+   - Kalu, *African Pentecostalism* (`africanpentecost0000kalu`), for AF-01.
+   - *Plan of Church Union* (`planofchurchunio0000nego`), for AP-10.
+
+   Tisserant, Whyte, Němec and Fabian would only add weight: AP-02, WE-03 and EM-01 are already met without them. A person borrows each book on archive.org (logged in, "Borrow"), reads the pages named in the region's follow-up file, and logs page and quote. A script cannot do this.
+
 ## Limits
 
 - The NYPL cce-renewals check was not run in any region. raw.githubusercontent.com and api.github.com refused the request (404 or 403). Every R7 result above comes from the Stanford database only, and Stanford covers books only, not periodicals. AF's Stanford search also hit a bot check (Burgess 1932). An R7 "not renewed" here means "not found in Stanford". A second check is needed before intake.
