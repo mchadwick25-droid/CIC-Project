@@ -1,7 +1,23 @@
 {
   "kind": "story",
   "parts": null,
-  "rounds": [],
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PASS"
+    }
+  ],
   "outcome": "",
-  "usage": {}
+  "usage": {
+    "author": 20000,
+    "seat-plan-seeker": 79101,
+    "seat-plan-skeptic": 78965,
+    "author-fable": 120000
+  },
+  "reported": {
+    "author": 20000,
+    "seat-plan-seeker": 79101,
+    "seat-plan-skeptic": 78965,
+    "author-fable": 120000
+  }
 }
