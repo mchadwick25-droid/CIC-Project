@@ -8,9 +8,9 @@
 1. **Research** (`steps/research.md`), then the **research check** (`steps/research-check.md`).
 2. **Plan** (`steps/plan.md`).
 3. **Plan test:** the seeker and the skeptic hear the short telling (`steps/seats.md`). Then `python checks/tally.py <folder> plan`, which counts the fit.
-4. **Write** (`steps/write.md`), by the author who planned it.
+4. **Write** (`steps/write.md`).
 5. **Check,** side by side: the source check (`steps/source-check.md`), the claims check (`steps/claims-check.md`), the six seats, and `python tools/check_tree_overlap.py <the brief>`, whose findings go to the author as bar 8 and bar 18. Then `python checks/tally.py <folder> brief`. Give each checking hand, here and later, the `look` lines of `python checks/check_record.py <folder>`.
-6. **Mend,** once, by the same author.
+6. **Mend,** once, by the author who planned it.
 7. **Recheck** (`steps/recheck.md`), then the **listen** (`steps/listen.md`), which follows every round of mends.
 8. **AI-skeptic reading** (`steps/ai-skeptic.md`), then the **outside review** (`steps/outside-review.md`).
 9. **Notes page:** `python checks/build_notes.py <out.html> <folder>`. Then the **card** (`steps/card.md`) and the **card check** (`steps/card-check.md`).
