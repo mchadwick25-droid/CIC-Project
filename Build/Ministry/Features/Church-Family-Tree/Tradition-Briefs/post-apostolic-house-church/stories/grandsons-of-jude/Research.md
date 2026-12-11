@@ -217,6 +217,7 @@ Later retellings named in Routh's notes and not held: Rufinus's Latin (about 402
 | words given to them as direct speech | only "they confessed that they were" and their answer on the kingdom, told in report; no words of theirs survive as their own. Michael the Syrian's direct speech, a thousand years later, stays his | R4, R8, R25 |
 | "they died as martyrs under Trajan" | the record says only that they lived until Trajan's time; Symeon was the one accused then | R10, R11, R12 |
 | a year for the hearing | "in Domitian's reign" | R2 |
+| "his books are lost apart from what Eusebius copied", "only Eusebius keeps Hegesippus" | "of this story, only what Eusebius copied survives"; one other passage of Hegesippus survives in Photius | Not held |
 
 ## Not for the brief
 
