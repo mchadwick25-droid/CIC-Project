@@ -1,14 +1,27 @@
 {
   "kind": "story",
   "parts": null,
-  "rounds": [],
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    }
+  ],
   "outcome": "",
   "usage": {
     "research": 150000,
-    "research-check": 129000
+    "research-check": 129000,
+    "research-mend": 168000,
+    "author": 140000,
+    "seat-plan-seeker": 79649,
+    "seat-plan-skeptic": 79500
   },
   "reported": {
     "research": 150000,
-    "research-check": 129000
+    "research-check": 129000,
+    "research-mend": 168000,
+    "author": 140000,
+    "seat-plan-seeker": 79649,
+    "seat-plan-skeptic": 79500
   }
 }
