@@ -296,6 +296,8 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | "Thanks be to God" said by the narrator | the martyrs say it, all together, after the sentence | R15, R16 |
 | "They reign with God" or "crowned with martyrdom" (as the narrator's fact) | the record's own closing words, in its voice; another Latin ending says only that they were beheaded at once | R17, R19 |
 | "The Vandals destroyed the basilica" | Victor says they took it over for their own religion, among churches they had not destroyed | R47 |
+| "Saturninus would not listen, because Speratus was beginning to speak evil of the Roman rites" (in the narrator's voice) | Saturninus said Speratus was starting to speak evil of "our sacred rites", and would not hear him; the charge is his | R4 |
+| "He wanted no time to think" (the refusal without its reason) | in every copy he gives a reason: the matter is so just (A, the printed text), good (B, C) or clearly right (the Greek); tell the sense, or quote A, "In a matter so just, there is no changing" | R11, R30, R54 |
 
 ## Not for the brief
 
