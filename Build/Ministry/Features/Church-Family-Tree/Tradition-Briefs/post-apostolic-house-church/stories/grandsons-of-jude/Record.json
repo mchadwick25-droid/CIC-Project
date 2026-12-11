@@ -18,7 +18,8 @@
     "research-mend": 168000,
     "author": 160000,
     "seat-plan-seeker": 159346,
-    "seat-plan-skeptic": 159500
+    "seat-plan-skeptic": 159500,
+    "author-fable": 200000
   },
   "reported": {
     "research": 150000,
@@ -26,6 +27,7 @@
     "research-mend": 168000,
     "author": 20000,
     "seat-plan-seeker": 79697,
-    "seat-plan-skeptic": 80000
+    "seat-plan-skeptic": 80000,
+    "author-fable": 200000
   }
 }
