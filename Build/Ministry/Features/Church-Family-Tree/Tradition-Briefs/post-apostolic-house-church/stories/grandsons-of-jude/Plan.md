@@ -8,24 +8,25 @@ Kind: story (testimony) · Parts: 1 of a top of 1 · Shape: the trial, with a sh
 
 **The shape.** The trial: the record is one hearing, question by question (descent, property, hands, kingdom), ending on the release (R2-R9). The record goes on past the verdict (R10, R11), so one short scene follows. Not the moment then back: the hands are the vivid moment, but turning back from them adds structure the short record does not need. No ring: nothing returns.
 
-**The weights** (own source S1: R1-R12, R18, R30)
+**The weights** (own source S1: R1-R12, R18, R30), heaviest first
 
 | What their own record dwells on | Record (rows) | Brief |
 |---|---|---|
-| The hearing: informed, brought, questioned, let go | 29% | 34% (with a line each from R13, R19) |
+| The hearing: informed, brought, questioned, let go | 29% | 32% (with R13's line) |
+| What came after: they led the churches in peace into Trajan's reign | 29% | 10% |
 | Their land and labor | 21% | 21% |
-| What came after | 29% | 10% |
 | The Lord's family | 14% | 5% |
 | Their faith confessed | 7% | 12% |
-| The center and the teller | — | 18% |
+| The center and the teller | — | 15% |
+| What came of them: the account kept and retold by Eusebius, with Tertullian's other reason set beside it (R1-R11, R14, R19, R24); later memory (R13, R20, R25-R29) | — | 5% (Eusebius as keeper; R19's line) |
 
-Lopsided, said once in the center paragraph: one teller, about eighty years after, kept only by Eusebius; no names, place or year; no Roman record. Two shifts: R8 is one row but the account's longest line; "after" falls because R12 and R30 are Symeon's and the whole church's (sent home), and R10 and R11 are one matter, told once.
+Lopsided, said once in the center paragraph: one teller, about eighty years after, kept only by Eusebius; no names, place or year; no Roman record. Two shifts: R8 is one row but the account's longest line; "after" falls because R12 and R30 are Symeon's and the whole church's (sent home), and R10 and R11 are one matter, told once. Of what came of them, the heaviest (the account kept, R1-R11, R14) is the story itself; the later chronicles and Michael go home.
 
 **Whose record, and where:** Hegesippus's Memoirs (S1), kept only in Eusebius's Church History; the center paragraph, inside the sentence that names Hegesippus.
 
 ## Part 1: Before the emperor
 
-**Told short:** `Short-Telling.txt` (151 words).
+**Told short:** `Short-Telling.txt` (147 words).
 
 **Rows** (in telling order): R1, R2, R3, R13, R4, R5, R6, R7, R8, R9, R19, R11, R10, R14.
 
@@ -44,7 +45,7 @@ Lopsided, said once in the center paragraph: one teller, about eighty years afte
 
 ## Across the brief
 
-**Opening** (R1, R2): "Of the Lord's family, there were still living the grandsons of Jude," in Hegesippus's voice, the qualifier "said to have been the Lord's brother" in the same sentence; informed against as David's line; a soldier (the evocatus, unnamed) brings them before Domitian. Where is "before the emperor"; the missing place is said once, in the teller's sentence.
+**Opening** (R1, R2): "Of the Lord's family, there were still living the grandsons of Jude," in Hegesippus's voice, the qualifier "said to have been the Lord's brother" in the same sentence; informed against as David's line; a soldier (the evocatus, unnamed) brings them before Domitian. Where is "before the emperor"; the missing place is said once, in the teller's sentence. Note for the brief (plan test, skeptic): the sourcing sentence comes after the action of the opening, never ahead of it.
 
 **Hegesippus's words and Eusebius's (settled).** Hegesippus's own copied words: R1-R6, R11 (R12, R18 out). Eusebius's indirect retelling: R7-R10. Spoken once, as a turn inside the hearing at the hands: Hegesippus's copied words stop at the land; from there Eusebius tells the rest in his own words, close to Hegesippus's. That sentence is the thin-record scene; no how-we-know paragraph. R11 is told from its direct words; R10 is not told again.
 
