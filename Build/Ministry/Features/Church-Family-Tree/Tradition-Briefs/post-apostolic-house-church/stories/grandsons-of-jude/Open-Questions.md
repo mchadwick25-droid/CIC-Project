@@ -19,3 +19,7 @@ The brief is homed on **post-apostolic-house-church** (census window 70 to 200; 
 ## 5. For the card and the waiting list, after approval
 
 `Card-Handover.md` lists what goes on this story's `documentedStories` item: Michael the Syrian's different telling (a Contested row), the "pure virgin" church (R30), the desposyni and the dispute over "brother", the hunt for David's line (era), and the Symeon story and the Lord's family as first leaders (waiting list). The census region line is unaffected. The waiting list has no line for this story or for the two pieces the research names.
+
+## Mark's answer (2026-12-11)
+
+Mark answered "A" on the first version of this page (grade 9.1, 572 words): one Opus pass to split the long sentences, then it becomes the third story model, with nothing added or dropped. Two sentences were split, the 41-word one in paragraph 2 and the 39-word one in paragraph 6; the 33-, 31- and 30-word ones were left whole because a split would not read better. The brief is now 571 words, grade 8.4, ease 72.4. The recheck covers only the changed sentences. It goes back to him for the final yes. Relayed by the production coordinator.
