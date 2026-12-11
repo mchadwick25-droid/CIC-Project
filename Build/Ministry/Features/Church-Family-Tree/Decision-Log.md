@@ -8942,3 +8942,11 @@ Its brief, `Plan.md` and `Evidence.md` are copied to `Engine/models/story/lyon-v
 **Mark:** on the Scillitan martyrs of Carthage (the Fable author's telling A, 707 words, grade 6.4, ease 80.4): ruling "A" on the conflict between bar 11 and bar 17 (the opening stands, with the center in the first minute), knowing the grade; then, asked to approve it as a story model: "Yes" (2026-12-11).
 
 Its brief, `Plan.md` and `Evidence.md` are copied to `Engine/models/story/scillitan-martyrs-180/` (`Engine/steps/batch.md`). The story models are now Lyon and Vienne (the arc) and the Scillitan martyrs (the trial). No rule changed: the 8.0 grade alarm stays for every other story. These words reached this thread through the production coordinator.
+
+## 2026-12-11 — The grandsons of Jude is the third story model, told short
+
+**Mark:** on the first telling of the grandsons of Jude (572 words, then 571): "This is way to name calling, every sentence refers to an author, so and so says tskesmore space than the story, it was a better just to tell a short story than fill it". He chose A: retell it short, about 300 words, the source named once and no credit after it. The first telling is kept as a record (`Tradition-Briefs/post-apostolic-house-church/stories/grandsons-of-jude-first-telling/`).
+
+On the short telling (326 words, grade 8.3): "Yes" (2026-12-11), with the one source line reworded to cover both quotes ("Hegesippus, a Christian writing about eighty years later, is our only source, and his account reaches us through Eusebius of Caesarea, who quotes it and retells it."). He left the other conflicts with his ruling as the cost of it: "despised" told as fact, the decree and the order against David's line on the card, and no separate center in the first minute.
+
+The brief (332 words, grade 8.6, ease 70.7), `Plan.md` and `Evidence.md` are copied to `Engine/models/story/grandsons-of-jude/` (`Engine/steps/batch.md`). The story models are now Lyon and Vienne (the arc), the Scillitan martyrs (the trial) and the grandsons of Jude (the thin record, told straight). These words reached this thread through the production coordinator.

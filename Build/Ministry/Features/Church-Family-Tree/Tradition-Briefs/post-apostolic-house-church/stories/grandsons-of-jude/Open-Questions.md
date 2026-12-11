@@ -34,3 +34,14 @@ Home: post-apostolic-house-church (window 70 to 200), not the Palestinian church
 ## 5. For the card and the waiting list, after approval
 
 `Card-Handover.md` lists what goes on the story's `documentedStories` item: Eusebius's order and the Chronicle's reason, Jerome, the Herod comparison, the heretics as accusers, Tertullian's different reason, the lost Memoirs, Michael the Syrian's telling, the "pure virgin" church, the dispute over "brother", Symeon and the Lord's family (waiting list).
+
+## Mark's answer (2026-12-11)
+
+He said "Yes" to the short telling.
+
+- The other conflicts stand as they are, as the cost of his ruling: "despised" told as fact, the decree and the order on the card, and no separate center in the first minute.
+- The two-quotes conflict is settled by the reworded source line: "Hegesippus, a Christian writing about eighty years later, is our only source, and his account reaches us through Eusebius of Caesarea, who quotes it and retells it."
+
+## Mark's approval (2026-12-11)
+
+Mark approved the brief as the third story model and the thin-record one: "Yes" (2026-12-11), relayed by the production coordinator, after the source line was reworded to cover both quotes (332 words, grade 8.6, ease 70.7; recheck of that sentence: 0 findings). The brief, `Plan.md` and `Evidence.md` are copied to `Engine/models/story/grandsons-of-jude/`.

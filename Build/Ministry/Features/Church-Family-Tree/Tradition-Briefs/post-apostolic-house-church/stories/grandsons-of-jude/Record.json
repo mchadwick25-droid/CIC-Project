@@ -17,7 +17,7 @@
   ],
   "outcome": "exception",
   "usage": {
-    "author": 56000,
+    "author": 66000,
     "seat-plan-seeker": 79101,
     "seat-plan-skeptic": 78965,
     "author-fable": 120000,
@@ -32,10 +32,11 @@
     "recheck": 81000,
     "listen": 92000,
     "ai-skeptic": 79294,
-    "last-check": 85000
+    "last-check": 85000,
+    "recheck-reword": 66000
   },
   "reported": {
-    "author": 6000,
+    "author": 10000,
     "seat-plan-seeker": 79101,
     "seat-plan-skeptic": 78965,
     "author-fable": 120000,
@@ -50,6 +51,7 @@
     "recheck": 81000,
     "listen": 92000,
     "ai-skeptic": 79294,
-    "last-check": 85000
+    "last-check": 85000,
+    "recheck-reword": 66000
   }
 }
