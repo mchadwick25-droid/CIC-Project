@@ -8934,3 +8934,9 @@ Its brief, `Plan.md` and `Evidence.md` are copied to `Engine/models/story/lyon-v
 **Mark:** "Can opus reach this level with the example, or will fable be that much better". The answer given: it cannot be told, because the flat Opus versions had no storytelling brief and no example, so the gain may be the author, the brief or the example. Offered: a blind test at the write step only, on the Scillitan martyrs of Carthage, 180 (a trial transcript: short, full of voice). Mark: "Yes".
 
 The Scillitan martyrs come next, before the grandsons of Jude. Research, research check and plan run as usual. Two fresh authors then write from the same plan, research, storyteller's brief and the Lyon model (`Engine/models/story/lyon-vienne-177/`): one on Opus, one on Fable, neither seeing the other's text. One blind page goes to Mark: the two texts labelled A and B by a coin flip, with no model names, counts or check output, and a line asking which reads better as a story, or no real difference. The key is kept in the folder, off the page, and told only after Mark answers. Only the text Mark picks goes on through the checks. These words reached this thread through the parent coordinator.
+
+## 2026-12-10 — The blind test on the Scillitan martyrs: telling A
+
+**Mark:** on the two blind tellings of the Scillitan martyrs, labelled A and B: "A reads smoother". The key (`Tradition-Briefs/post-apostolic-house-church/stories/scillitan-martyrs-180/blind-test/KEY.md`): A was written by the Fable author and B by the Opus author, both from the same plan, research, storyteller's brief and the Lyon model. The grade of each text was kept off the page: A scored 7.2 and B 6.9 (`checks/check_brief.py`).
+
+Telling A goes on through every step after the write. The grade alarm is a stop: if A is still under 8.0 after the mend round, it goes to the coordinator and the grade is not pushed up by hand. These words reached this thread through the parent coordinator.
