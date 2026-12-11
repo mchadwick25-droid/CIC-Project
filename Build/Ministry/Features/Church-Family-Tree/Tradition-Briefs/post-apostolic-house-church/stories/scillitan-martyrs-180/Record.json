@@ -14,7 +14,9 @@
     "research-mend": 192000,
     "author": 184000,
     "seat-plan-seeker": 79728,
-    "seat-plan-skeptic": 79813
+    "seat-plan-skeptic": 79813,
+    "author-blind-1": 185000,
+    "author-blind-2": 0
   },
   "reported": {
     "research": 275000,
@@ -22,6 +24,8 @@
     "research-mend": 192000,
     "author": 184000,
     "seat-plan-seeker": 79728,
-    "seat-plan-skeptic": 79813
+    "seat-plan-skeptic": 79813,
+    "author-blind-1": 185000,
+    "author-blind-2": 0
   }
 }
