@@ -1,0 +1,12 @@
+# Listen: the Scillitan martyrs of Carthage, 180
+
+Part 1 heard once, whole and straight through. Four stumbles.
+
+| Part | Paragraph | Sentence | Stumble, with its bar number | Now | Settle it with | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 2 | 5 | The split lost the join between Scilli and Ischle. The paragraph now reads as three flat statements about the record in a row (sentences 3 to 5), and the Greek sounds like a new topic, not the other side of the same question (bar 23, C02; bar 14, C01) | A Greek version says they came from Ischle in Numidia, west of Carthage. | A Greek version, though, says they came from Ischle in Numidia, west of Carthage. | R18, R37 |
+| 1 | 3 | 3 | "His people" heard twice close by: in the sentence before last it means Augustine's congregation, and here it means the Romans (bar 17, a phrase used again; bar 18) | Saturninus replied that his people were religious too, | Saturninus replied that the Romans were religious too, | R3 ("nos", rendered as "Rome's" for "sacris nostris" at R4, paragraph 4) |
+| 1 | 4 | 2 | "And he would not hear him": the "he" could be either man, and "and ... but" strings three clauses on one breath (bar 20) | Saturninus answered that Speratus was starting to speak evil of Rome's sacred rites, and he would not hear him, but told him to swear instead by the emperor's genius. | Saturninus answered that he would not hear Speratus, who was starting to speak evil of Rome's sacred rites, and told him to swear instead by the emperor's genius. | R4 (the charge stays in Saturninus's words, after "answered that"; Do not say) |
+| 1 | 5 | 4 | "His Lord, the Emperor" sounds aloud just like "his lord the emperor" in paragraph 1, which is Saturninus's emperor. A listener can hear Speratus paying his tax to the Roman emperor (bar 22; bar 18, two heard as one) | because he knew his Lord, the Emperor over the kings of all nations. | because he knew his Lord God, the Emperor over the kings of all nations. | R5, R20 (manuscript B reads "domnum deum", Robinson's apparatus, 7493-7497) |
+
+Heard and left alone: paragraph 2 is still a stretch about the record, not the hearing. It is there because the plan puts it there: the date, the center, the one witness, the title, the Greek and Augustine. With the "though" restored, it reads as one train of thought. The rest of the part keeps the storyteller's rhythm, and the end has no flat run: the last two short sentences close the story, which is their job.
