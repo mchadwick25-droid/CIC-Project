@@ -9,7 +9,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `Foundation.md` | 23724b7ed6cf7fa6 | V1 |
 | `Length.md` | d3a9276cbb425a7d | M15 |
 | `README.md` | a2860a80aca29a91 | M29 |
-| `Rulings.md` | ed7f321509325e67 | M31 |
+| `Rulings.md` | 500a336926f30d7a | M32 |
 | `checks/build_notes.py` | 35ace11bef6dc01c | M23 |
 | `checks/build_page.py` | 34b42a1ddfeb2a3c | M12 |
 | `checks/check_batch.py` | 161094fa38f04cc9 | M26 |
@@ -111,7 +111,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `steps/card.md` | 0bf8bda2a19c8813 | V1 |
 | `steps/changes.md` | 632390cb37817f31 | M25 |
 | `steps/claims-check.md` | 26c902c721395922 | M12 |
-| `steps/coordinator.md` | dd4da26cf18b2307 | M25 |
+| `steps/coordinator.md` | ef12e4c833d27772 | M32 |
 | `steps/judged-set.md` | f00e1954b785eff7 | V1 |
 | `steps/listen.md` | ca756b50bed4a950 | M24 |
 | `steps/outside-review.md` | 5c5d39f210ba3d54 | M25 |
@@ -123,7 +123,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `steps/seats.md` | dbbe253df64dbb75 | M12 |
 | `steps/source-check.md` | b15381524c6e0e5b | M14 |
 | `steps/thread.md` | d7a542f2cb7b56de | M12 |
-| `steps/write.md` | bc69ba0eb61141cb | M15 |
+| `steps/write.md` | 2274841fa07a6128 | M32 |
 | `templates/Card-Handover.md` | ab6f35d507d8c863 | M19 |
 | `templates/Evidence.md` | b21ae0c85d1e16a5 | V1 |
 | `templates/Plan.md` | fd21eab5218939e6 | M15 |

@@ -8905,3 +8905,11 @@ An agent read six published pieces (National Geographic twice, Smithsonian twice
 **What follows.** The flood is no longer a story brief and is not a story model; it stays a line on the Syriac card's timeline, and the story coordinator (claude/story-batch-1) takes the brief off the tree at its next pull request. The cut to paragraph 2 is not applied, since the brief is withdrawn. The first story model is the witnesses of Lyon and Vienne, about 177.
 
 **Change order M31.** `Engine/kinds/home.md` gains: "A story is about the Christians in it: they act, speak or suffer at its center. A happening that only mentions them is not a story; it may be a line on a card." Rulings 139/139, 124 locked files match, both standards replay as locked, 66 tests pass.
+
+## 2026-12-11 — Brief engine change order M32: Fable writes the story briefs
+
+**Mark's words.** After Lyon and Vienne, rewritten by a Fable author, was approved as the first story model ("This reads much better"): "Can opus reach this level with the example, or will fable be that much better". The coordinator said the earlier versions differed in author, brief and example at once, and proposed a blind test at the write step on the Scillitan martyrs: "Yes". Two fresh authors, one Opus and one Fable, wrote from the same plan, research, storyteller's brief and the Lyon model, shown to Mark as A and B by a coin flip: "A reads smoother". The key (`Tradition-Briefs/post-apostolic-house-church/stories/scillitan-martyrs-180/blind-test/KEY.md`): A was Fable. Then, asked whether Fable writes the rest of the stories with Opus doing the fixes: "Yes".
+
+**What changed.** `Engine/steps/write.md`: the writer of a story is a fresh Fable hand; the plan and the mend stay with the Opus author who planned it (`steps/coordinator.md`, items 4 and 6). `CLAUDE.md`, Usage/credit discipline: Fable also writes the Church Family Tree's story briefs, with Opus planning and mending them. Each draft cost about 185,000 tokens on either model in the test.
+
+**Checks.** Rulings 140/140, 124 locked files match, both standards replay as locked, 66 tests pass, no page over its limit.
