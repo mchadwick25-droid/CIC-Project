@@ -8931,3 +8931,13 @@ An agent read six published pieces (National Geographic twice, Smithsonian twice
 - LA-01 (Brazilian Pentecostals) is not met on the 2016 *Declaração*. Its wanted items are Vingren's "O que nós cremos" (*Boa Semente*, 16 April 1919), the 1930 reissue in *O Som Alegre*, and the "Cremos" of 1969.
 
 **Not ruled here.** Recommendations 2 (WE-20 told from the 1941 pastoral letter) and 3 (borrow the four loan-only studies that decide a condition) go to the gate with the merged record. The record of the follow-up is `Build/Ministry/Operations/Audits/2026-12-10_era10-sweep/Online_Followup_Summary.md`.
+
+## 2026-12-11 — The era 10 sweep at Mark's gate
+
+**Done.** Six regional passes on Fable (NA and WE full; AF, LA, AP and EM complementary), run in a session whose network refused archive.org and other hosts; an Opus quality check of the passes; an online follow-up on Opus from the CiC-Project environment (Mark: "Can we run them on opus"); one merged record. The independent review read it in two rounds (round 1 full, round 2 targeted). Round 2 approved it to proceed with no blocking findings. Files: `Build/Ministry/Operations/Audits/2026-12-10_era10-sweep/`.
+
+**Found.** 157 candidates: traditions 35, stories inside a tradition 35 (four of them lines), gap stories 8, Who 10, labels and search names 3, named with no source held yet 66. Twelve cross-cutting questions; Q5 is already ruled ("1 yes", 2026-12-11).
+
+**At the gate.** https://claude.ai/artifact/5LV4zHnQ8d4Pf5zNNTMDjj — the twelve questions, then each candidate (E-01 to E-157) with options and a recommendation.
+
+**Not changed.** The census, the map and the search names. Era 10 is frozen, so every item Mark admits is a change order, drafted and reviewed after his ruling.
