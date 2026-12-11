@@ -94,3 +94,8 @@ Build/Ministry/Features/Funding-Strategy
 Archive/Ministry-Early-Days-2026-07/Funding
 Archive/Ministry-Early-Days-2026-07/Features/Funding-Strategy
 Archive/Ministry-Early-Days-2026-07/Organization
+# Church Family Tree retired homes (2026-12-11): moved to Archive/Church-Family-Tree-Retired-Homes-2026-12-11/
+Build/Ministry/Features/Church-Family-Tree/Kit-3
+Build/Ministry/Features/Church-Family-Tree/Brief-Engine
+Build/Ministry/Features/Church-Family-Tree/Stage-Two-Kit
+Build/Ministry/Features/Church-Family-Tree/Launch-Prompts

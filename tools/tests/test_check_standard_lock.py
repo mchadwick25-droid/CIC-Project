@@ -61,5 +61,5 @@ def test_fails_without_a_new_entry_quoting_mark(tmp_path):
     assert check_in(repo) == 1
 
 
-def test_the_stage_two_kit_is_locked():
-    assert lock.locked([lock.FOLDER + "Stage-Two-Kit/Kit.md", lock.FOLDER + "Decision-Log.md"]) == [lock.FOLDER + "Stage-Two-Kit/Kit.md"]
+def test_the_who_profiles_bar_is_locked():
+    assert lock.locked([lock.FOLDER + "Who-Profiles/bar/Bar.md", lock.FOLDER + "Decision-Log.md"]) == [lock.FOLDER + "Who-Profiles/bar/Bar.md"]
