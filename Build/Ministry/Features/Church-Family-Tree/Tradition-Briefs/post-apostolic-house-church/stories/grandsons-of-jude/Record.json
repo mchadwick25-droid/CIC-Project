@@ -15,7 +15,7 @@
       "result": "PASS"
     }
   ],
-  "outcome": "",
+  "outcome": "exception",
   "usage": {
     "author": 56000,
     "seat-plan-seeker": 79101,
@@ -31,7 +31,8 @@
     "source-check": 85000,
     "recheck": 81000,
     "listen": 92000,
-    "ai-skeptic": 79294
+    "ai-skeptic": 79294,
+    "last-check": 85000
   },
   "reported": {
     "author": 6000,
@@ -48,6 +49,7 @@
     "source-check": 85000,
     "recheck": 81000,
     "listen": 92000,
-    "ai-skeptic": 79294
+    "ai-skeptic": 79294,
+    "last-check": 85000
   }
 }
