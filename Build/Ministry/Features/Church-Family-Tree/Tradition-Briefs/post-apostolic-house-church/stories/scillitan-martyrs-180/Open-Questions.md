@@ -6,7 +6,7 @@ The trial shape, one part, told from the Latin Acts; the Greek is spoken once, f
 
 ## 2. The grade stop, and your answer
 
-**The brief reads at grade 6.4, ease 80.4 (706 words).** Its grade alarm ("under 8.0: ask whether it talks down") is a stop. The reason it sits low: a trial transcript is short quoted answers ("I am a Christian", "Honor to Caesar as Caesar, but fear to God"), and the check counts each as a sentence. The mean sentence is 19 words; the claims check, source check and recheck found no run of one-act sentences.
+**The brief reads at grade 6.4, ease 80.4 (707 words).** Its grade alarm ("under 8.0: ask whether it talks down") is a stop. The reason it sits low: a trial transcript is short quoted answers ("I am a Christian", "Honor to Caesar as Caesar, but fear to God"), and the check counts each as a sentence. The mean sentence is 19 words; the claims check, source check and recheck found no run of one-act sentences.
 
 Your answer, relayed by the production coordinator on 2026-12-11: **"A"** (take it through the recheck and listen as it stands, no padding and no chopping). That answer was given when the grade stood at 7.1. The listen and last check have since lowered it to 6.4: the AI-skeptic's flag cut a summing-up clause, the last check's wordings (the date, the answer and the thanks in the first minute; the charge in Saturninus's own words) are short plain sentences, and nothing was added to raise the grade. This is no rule change: the 8.0 alarm stays for every other story.
 
@@ -18,7 +18,7 @@ The AI-skeptic flagged the opening line "It was 17 July 180, and this one hearin
 
 ## 4. Length and names
 
-706 words, 6 past the flag of about 700 (a note, not a stop). Twelve names are in the herald's list and six of them speak; the brief names all twelve once, in the herald's own sentence.
+707 words, 7 past the flag of about 700 (a note, not a stop). Twelve names are in the herald's list and six of them speak; the brief names all twelve once, in the herald's own sentence.
 
 ## 5. The outside review was not run
 
