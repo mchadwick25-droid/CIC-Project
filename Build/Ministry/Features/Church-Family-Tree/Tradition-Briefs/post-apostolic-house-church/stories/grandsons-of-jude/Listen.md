@@ -1,0 +1,15 @@
+# Listen: the grandsons of Jude before Domitian
+
+Part 1, heard once, whole, straight through. Four stumbles.
+
+| Paragraph | Sentence | As it stands | The words that settle it | Rows |
+|---|---|---|---|---|
+| 3 | 1–3 | "\"For Domitian feared the coming of Christ,\" Hegesippus says, … Eusebius writes that Domitian had ordered the descendants of David killed. His Chronicle, a record of events year by year that Jerome carried into Latin, gives the reason: …" | Two stumbles. First, the paragraph opens on "For" straight after the paragraph about the lost Memoirs, so the listener hears "because" with nothing to hang it on. Second, "His Chronicle" follows a sentence whose last-named man is Domitian, so it is heard as Domitian's. Move sentence 1 to follow the Chronicle sentence, and name Eusebius in the Chronicle sentence: "Eusebius writes that Domitian had ordered the descendants of David killed. Eusebius's Chronicle, a record of events year by year that Jerome carried into Latin, gives the reason: so that no one of the Jewish royal line would be left. \"For Domitian feared the coming of Christ,\" Hegesippus says, \"as Herod had,\" the king who in the Gospel feared the child Jesus." Sentence 4 stays as it is. "For" now follows the order and the Chronicle's reason, so it reads as Hegesippus's own because. No word is added except the possessive. | R13; R20; R3; R13 (sentence 4, unchanged) |
+| 7 | 4 | "…and soon checked what he had begun, even bringing back those he had banished." | "Checked" can be heard as "examined". Use "…and soon held back what he had begun, even…" This still renders *repressit*, and it does not tell the stop a second time. | R19 |
+| 8 | 1 | "From then on, and here Hegesippus's words return, \"they came and led every church…\"" | "From then on" now points back to Tertullian's recall of the banished, not to the two men. Use "As for the two men, and here Hegesippus's words return, \"they came and led every church…\"" This puts the subject back on the grandsons without telling the release again. | R10, R11 |
+
+## Heard and left
+
+- **The outcome, in the center and at the end** (paragraph 2 sentence 1; paragraphs 7–8). The center has to be told plainly within the first minute (bar 11). In the story itself the release is told once, in paragraph 7, and the leading and the peace once, in paragraph 8. With the paragraph 8 change above, the end no longer tells the release again. No change.
+- **Paragraphs 2 and 3 lean toward report** (C01, C02). This is the brief's one stretch on how we know. It names Hegesippus with his aim, Eusebius for what he did with the text, and the Chronicle for the reason, because the rows hold each of them aloud (witness-aloud; bars 6 and 15). The paragraph 3 reorder above makes the paragraph's middle run order, reason, fear, accusers, which tells it more than it lists. Cutting more would drop credits the rows require. No change.
+- **C02.** No run of flat one-act sentences anywhere in the part. The short line in paragraph 4 ("They did not hold it in silver, they said.") sits between two longer joined sentences and keeps the men's own answer. No change.
