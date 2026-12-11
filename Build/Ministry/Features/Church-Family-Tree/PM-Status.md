@@ -1,8 +1,20 @@
-# Church Family Tree: project manager status, 2026-12-04
+# Church Family Tree: project manager status, 2026-12-11
 
 Facts only. Rulings are in `Decision-Log.md`; open gaps in `Open-Gaps.md`.
 
-## Now
+## Now (2026-12-11)
+
+- **Briefs run on the one brief engine** (`Engine/`), with change orders M1 to M32 on `main`. The latest: M29 portrait or story; M30 story shapes; M31 a story is about the Christians in it; M32 Fable writes the story briefs, Opus plans and mends them (PR #1973 to #1976).
+- **Released and recorded on the engine:** Ignatius of Antioch (#1956); Syriac, Scattered Households, Alexandria, Montanism and Polycarp (#1945, #1950); five era 1 briefs (#1965); era 1 batch 2, writers and literature: Greek apologists, Latin apologists, Tertullian's voice, the apocrypha (#1971, recordings #1972; 17,387 credits).
+- **Running: story batch 1,** branch `claude/story-batch-1` (77 commits ahead of `main`, none behind, no pull request yet, at 2026-12-11 15:23 UTC). Three story models approved by Mark: the witnesses of Lyon and Vienne, the Scillitan martyrs, the grandsons of Jude (`Engine/models/story/`). Their Decision-Log and Open-Gaps entries are on that branch, not on `main`.
+- **The Edessa flood** is a line on the Syriac card, not a story brief (Decision-Log, 2026-12-10). The story coordinator takes the brief off the tree at its next pull request.
+- **The Easter quarrel under Victor** is its own story brief (Decision-Log, 2026-12-10).
+- **The eras 7 to 9 sweep:** E79-1, E79-3 (#1931) and E79-4 are done; E79-2, E79-5 and E79-6 are not started. Branch `claude/compassionate-gauss-ew1ora` holds 5 commits not on `main` and is 897 behind; untouched since 2026-12-05.
+- **The era 1 finish plan page** of 2026-11-29 (https://claude.ai/artifact/VTgkTRdEJ2LZFXxcmcqqib) predates the engine and no longer describes the work.
+- **Open with Mark** (Open-Gaps): "Syriac Christianity of Edessa and Nisibis: the mended card-back summary waits on Mark", 2026-12-07; "Engine M24 to M28: the judged set waits", 2026-12-08; "M29: watching its effect on quality", 2026-12-10; "Scattered Households: five story pieces never reached the waiting list", 2026-12-10.
+- **This project manager** (https://claude.ai/code/session_01JMNsS9jTtAHdLFXN6JbHeJ) has no `get_session` tool. It follows sessions by their branches and pull requests, not by cost or context.
+
+## Earlier status, 2026-12-04
 
 - **The eras 7 to 9 completeness sweep is ruled** (Mark, 2026-12-04, "all recommended"; Decision-Log, "The eras 7 to 9 sweep ruled"). 123 candidates; outcomes in `Build/Ministry/Operations/Audits/2026-12-04_eras7-9-sweep/Outcomes.json`. Carried out as chunks E79-1 to E79-6 in `Build-Plan.md`; none started. Open items: Open-Gaps 495. The records are on branch `claude/compassionate-gauss-ew1ora`, not yet on `main`.
 - **The Brief Kit's focus is changed, traditions first** (Decision-Log, "Brief kit change order: the focus, traditions first", 2026-12-04). Its other parts are kept as they are. The changes are in `Brief-Kit/Kit.md` (Part 1, Part 2, bar lines 28 to 31) and `Brief-Kit/kinds/tradition.md`.
