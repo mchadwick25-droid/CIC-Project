@@ -1,11 +1,38 @@
 # Merged record: era 10 completeness sweep (1906 to c. 2010), 2026-12-11
 
-Read-only merge of six regional passes, the online follow-up and the quality check. Nothing on the tree changed. Era 10 is frozen, so every item is a change order for Mark. Pass codes: NA = North America, WE = Western, Southern and Northern Europe (both full passes); AF = Africa, LA = Latin America and the Caribbean, AP = Asia and the Pacific, EM = Eastern Europe, the former Soviet world and the Middle East (complementary passes). Merged ids run E-01 to E-156. The structured copy is `Merged_Record.json`.
+Read-only merge of six regional passes, the online follow-up and the quality check. Nothing on the tree changed. Era 10 is frozen, so every item is a change order for Mark. Pass codes: NA = North America, WE = Western, Southern and Northern Europe (both full passes); AF = Africa, LA = Latin America and the Caribbean, AP = Asia and the Pacific, EM = Eastern Europe, the former Soviet world and the Middle East (complementary passes). Merged ids run E-01 to E-157; ids are stable across review rounds. The structured copy is `Merged_Record.json`.
+
+## Changes after review round 1
+
+Review: `Review_Round1.md` (verdict Revise; nine blocking findings, ten notes), and the online follow-up's "Recommendations on the three questions" (`Online_Followup_Summary.md`). The record was regenerated from corrected data and every count recomputed from the list. Ids are stable: a moved item keeps its number. One line each.
+- Finding 1 (E-09, "como a perros"): applied. The Spanish says "como a perros" (like dogs); the English renders it "hunted with dogs". Section 5 and the JSON match.
+- Finding 2 (E-69, the Patriarch's encyclical): applied. The encyclical is at lines 1313-1351 and objects only to the place; lines 1262-1311 are the Egyptian Gazette's leader. The pass's "against the Congress" line is dropped from the evidence, and the entry says why.
+- Finding 3 (E-17): applied. Condition met for option (a), partly for the earlier ruling; only the Melanesian canons (1926) are a member church's own text.
+- Finding 4 (E-22, four marks): applied. LA-02's four marks are restored with their states; mark 4 (Meyer) is labelled as the earlier record's state.
+- Finding 5 (source-less traditions): applied. E-37, E-38, E-40, E-41, E-42, E-43, E-44, E-45 and E-46 move to kind 6, each with its earlier ruling and condition as context; no in-span source was found for E-44 to E-46.
+- Finding 6 (other kinds): applied. E-24 is the schools gap story (kind 3), with the row named as E-157. E-26 is a named line in IX.47 (kind 2), the review's first option, because the held AAS letters carry a line. E-86 and E-79 (the Curaray story) move to kind 6.
+- Finding 7 (E-03): applied. The recommendation is now "enter once one study's details are confirmed", matching E-07; option (b) puts the other reading to Mark.
+- Finding 8 (Q2): applied. Rewritten from `Outcomes.json`: five era 9 items were ruled as rows (S-02, S-11, S-13, S-14, S-20), S-23 is an era 8 row, and the rest were held, wanted or named. The options now cover only the five rows.
+- Finding 9 (stale questions): applied. New questions for E-62 (add now), E-30 (tell Gerardi now), E-41, E-45 and E-46 (full questions). E-59 now follows WE's Rec. (b): one gap story for the whole crisis, kind 3.
+- Note 1 (Old Catholics): applied to E-55, section 4, Q11 and the names table. VIII.33 names the 1931 Bonn Agreement in one sentence (my check of the census).
+- Note 2 (Q4): applied. The register-cap convention (D-P4) is named beside the lack of a source.
+- Note 3 (placeholder fields): applied to E-67, E-84 and E-97.
+- Note 4 (E-91): applied. Its holdings are Meletios's own, not the group's.
+- Note 5 (M31): applied. E-77, E-78 and E-82 each say why they are card lines, not stories.
+- Note 6 (E-61): applied. The earlier ruling is V2.0 section 1C, as the pass's candidates file gives it.
+- Note 7 (E-01, E-57): applied. Each has a one-line pointer to the other.
+- Note 8 (D10): applied. The 1929 date is a witness that the Convention existed, not a founding date.
+- Note 9 (E-87): applied. Its state line says the earlier record's V is not this sweep's.
+- Note 10 (E-154): applied by explanation, not by a move. It stays in group F because the item is the Chaldean line, which has no source; Baghdad is V, but its own home has no row. The entry says so.
+- Follow-up recommendation 1 (Q5): carried as Q5's recommended option and on E-21 (met), E-34 (met), E-22 (met, cite-and-link) and E-04 (not met; three wanted texts named).
+- Follow-up recommendation 2 (Q7): carried. WE-20 is a gap story on the 1941 letter (E-102, kind 3, moved from group F); Kirkens Grunn stays wanted; Stanford no renewal, NYPL pending.
+- Follow-up recommendation 3 (Q8): carried. Borrow the four named studies only (E-07, E-128, E-32); the others are optional.
+- Counts now: 157 candidates; traditions 35, stories inside a tradition 35, gap stories 8, Who 10, labels and search names 3, named with no source held yet 66.
 
 ## Quality_Check fixes applied
 
 `Quality_Check.md` asked for six fixes before the merge. One line each.
-- Fix 1 (WE stories with no source): WE-10, 11, 12, 14, 16, 24 and 29 stay stories, because the follow-up opened a source for each (WE-14 and WE-16 on the act alone; WE-29 on the 1933 declaration). WE-20, 22, 23 and 25 had nothing opened and move to group F (E-102 to E-105). Their wording "add" becomes "add once opened".
+- Fix 1 (WE stories with no source): WE-10, 11, 12, 14, 16, 24 and 29 stay stories, because the follow-up opened a source for each (WE-14 and WE-16 on the act alone; WE-29 on the 1933 declaration). WE-20, 22, 23 and 25 had nothing opened by the pass and moved to group F (E-102 to E-105); after review round 1, E-102 is a gap story on the 1941 letter the follow-up opened. Their wording "add" becomes "add once opened".
 - Fix 2 (V on a file's header alone): every evidence line whose V rests on a header, a title page or a file name now reads "[S] for content". This is applied to every pass, not only AF and AP. Where the follow-up then read the body (Le Zoute, Mikhail's address and the encyclical, Cheng Jingyi, Kil, Ramabai, Schweitzer's title pages), the follow-up's line follows it. Manassa Yuhanna (1924) stays [S] for content.
 - Fix 3 (missing lines): every entry has a "Library holds", "Library lacks", "Reach" and "Earlier ruling on this ground" line, taken from the pass's JSON. Where the pass left one empty, the line says so in words ("nothing (the pass names no held file)", "not stated by the pass", "none found by the pass").
 - Fix 4 (the 2026-11-09 record's "verified" studies): one rule, AP's form. Such an item is shown as "earlier record's state, not this sweep's ... not reopened". It never counts as V of this sweep. AF's lowering to [S] is kept beside it.
@@ -23,7 +50,8 @@ Read-only merge of six regional passes, the online follow-up and the quality che
 - Pass ids are cited with their pass code. Each pass's ids are its own: "NA H-1" is not "WE H-1".
 - "My check" marks what I verified myself: against `cic-website/data/world-census.json` (era 10 rows, lanes, regions, country lists, people and timeline fields, the IX.63 Panama text, Merton in IX.8); against the Atlas Decision-Log of 2026-11-08 and `CiC_Step0_Era10_Movements_V1_0.md` section 4 (gate ids G-62, G-69, G-71, G-72, G-79). I did not re-open any online source and did not open `cic/texts/` files beyond what the passes cite. I did not re-run the Who scan.
 - Earlier rulings are shown on every entry as context, never as a bar (Decision-Log, 2026-12-04). An item with no opened source is still named, in group F (Decision-Log, 2026-12-04).
-- The kinds: 1 Tradition; 2 Story inside a tradition; 3 Gap story; 4 Who; 5 Label or search name; 6 Named, no source held yet. Where the follow-up opened a source for an item a pass had placed at kind 6, the item moves to the kind the pass said it would be once sourced (E-06, E-24, E-67, E-83, E-84). Each such move is stated on the entry.
+- The kinds: 1 Tradition; 2 Story inside a tradition; 3 Gap story; 4 Who; 5 Label or search name; 6 Named, no source held yet. Where the follow-up opened a source for an item a pass had placed at kind 6, the item moves to the kind the pass said it would be once sourced (E-06, E-24, E-67, E-83, E-84, E-102). Where no source of this sweep stands under an item, it is kind 6 whatever the pass called it: an earlier record's V, or a V line from before the item's span, is context, not a source (review round 1, findings 5 and 6). Each move is stated on the entry.
+- The online follow-up's "Recommendations on the three questions" (`Online_Followup_Summary.md`, Mark 2026-12-11: "Follow your recomondations") are carried as the recommended options on Q5, Q7 and Q8 and on the entries they name. Mark still rules at the gate.
 - "Section A, B1-B5, tier, four marks" lines are the pass's own wording, quoted from its candidates file. Where a pass gave none, the entry says so.
 - No census copy is drafted. No model call was made. Nothing was committed.
 
@@ -38,7 +66,7 @@ Read-only merge of six regional passes, the online follow-up and the quality che
 | Latin West & Catholicism | IX.7 Catholic Renewal | The Catholic Church in the United States, 1906 to c. 2010; The Catholic Church in Quebec and Canada, 1906 to c. 2010; Latino Christians in the United States; Chávez at Forty Acres; The Council in America; the abuse crisis of 2002 | E-01, E-14, E-117, E-126 |
 | Greek East & Orthodoxy | IX.48 American Orthodoxy | none found | - |
 | Syriac East & Asia | none | Oriental Orthodox and Syriac immigrant churches in North America | E-120 |
-| Protestant & Evangelical | IX.28 Emerging Church; IX.29 Prophecy Culture; IX.30 Megachurches; IX.32 Narrative Kingdom; IX.33 Fundamentalism; IX.34 Social Gospel; IX.35 Mainline Century; IX.36 New Calvinism; IX.41 Churches of Christ; IX.42 Disciples of Christ; IX.43 Black Church 20th c.; IX.44 Adventism 20th c.; IX.50 Christian Right; IX.54 Rescue Missions; IX.55 Christian Homeschool; IX.58 Promise Keepers | The new evangelicals: the NAE, Billy Graham, Fuller Seminary and Christianity Today, 1942 to 1974; Mennonites, Amish and Hutterites in North America, 1890 to c. 2010 (with the colonies of Paraguay and Mexico); The United Church of Canada, 1925 to c. 2010; Native American and First Nations Christians and the church-run schools; Montgomery, 1955 to 1956; The Protestant church families after 1906 (Baptists, Methodists, Lutherans, Presbyterians, Episcopalians); Asian American churches; Women ordained in the Protestant churches, 1956 to 1976; The churches and Prohibition; The Friends after 1906; Greenland's Lutheran church; Inuit and Alaska Native churches; Japanese American churches in the camps, 1942-1945 | E-07, E-10, E-13, E-24, E-62, E-116, E-118, E-119, E-122, E-123, E-125, E-127 |
+| Protestant & Evangelical | IX.28 Emerging Church; IX.29 Prophecy Culture; IX.30 Megachurches; IX.32 Narrative Kingdom; IX.33 Fundamentalism; IX.34 Social Gospel; IX.35 Mainline Century; IX.36 New Calvinism; IX.41 Churches of Christ; IX.42 Disciples of Christ; IX.43 Black Church 20th c.; IX.44 Adventism 20th c.; IX.50 Christian Right; IX.54 Rescue Missions; IX.55 Christian Homeschool; IX.58 Promise Keepers | The new evangelicals: the NAE, Billy Graham, Fuller Seminary and Christianity Today, 1942 to 1974; Mennonites, Amish and Hutterites in North America, 1890 to c. 2010 (with the colonies of Paraguay and Mexico); The United Church of Canada, 1925 to c. 2010; The church-run schools for Native and First Nations children (Bryce 1922; Meriam 1928); Montgomery, 1955 to 1956; Native American and First Nations Christians, 1906 to c. 2010 (the row); The Protestant church families after 1906 (Baptists, Methodists, Lutherans, Presbyterians, Episcopalians); Asian American churches; Women ordained in the Protestant churches, 1956 to 1976; The churches and Prohibition; The Friends after 1906; Greenland's Lutheran church; Inuit and Alaska Native churches; Japanese American churches in the camps, 1942-1945 | E-07, E-10, E-13, E-24, E-62, E-157, E-116, E-118, E-119, E-122, E-123, E-125, E-127 |
 | Global Revival & Pentecostal | IX.1 Azusa Street; IX.13 Messianic Jews; IX.24 Lausanne; IX.45 Charismatic Renewal; IX.49 Hebrew Roots; IX.57 Third Wave | The Pentecostal churches of North America after Azusa, c. 1907 to c. 2010 | E-02 |
 | Non-Nicene Traditions | IX.15 Oneness Pentecostals; IX.16 The Way & Others; IX.17 Branch Davidians | Latter-day Saints, Jehovah's Witnesses and Christian Science after 1906; Father Divine's Peace Mission; Unity and New Thought after 1906; the Unitarian Universalist Association (1961) | E-23, E-124 |
 | bridge lanes | IX.56 Liturgical Movement | Greek Catholics in North America (Ruthenians and Ukrainians), 1884 to c. 2010; The Polish National Catholic Church | E-11, E-121 |
@@ -48,9 +76,9 @@ Read-only merge of six regional passes, the online follow-up and the quality che
 
 | River (census lane) | Roster has (era 10) | Gap (merged candidates) | Merged ids |
 |---|---|---|---|
-| Latin West & Catholicism | IX.7 Catholic Renewal; IX.23 Vatican II Parish; IX.47 Pius X to Council | Catholic Ireland in the twentieth century; Catholic Spain: the Republic, the civil war, Franco and the transition; Catholic Action and the Young Christian Workers; The Lateran Treaty, 1929; 'With burning concern', 1937, and Bishop von Galen's sermons, 1941; Fátima, 1917; Rome condemns the Sillon (1910) and the Action française (1926); Humanae vitae, 1968; The Irish abuse reports, 2009; The Dutch Catechism (1966) and the Pastoral Council; The newer Catholic movements (WE-31's seven: Schoenstatt, Legion of Mary, Opus Dei, Cursillo, Communion and Liberation, Neocatechumenal Way, Sant'Egidio; with LA-19's Legionaries and Sodalitium) | E-05, E-09, E-26, E-48, E-49, E-52, E-53, E-57, E-59, E-105, E-107 |
+| Latin West & Catholicism | IX.7 Catholic Renewal; IX.23 Vatican II Parish; IX.47 Pius X to Council | Catholic Ireland in the twentieth century; Catholic Spain: the Republic, the civil war, Franco and the transition; Catholic Action and the Young Christian Workers; The Lateran Treaty, 1929; 'With burning concern', 1937, and Bishop von Galen's sermons, 1941; Fátima, 1917; Rome condemns the Sillon (1910) and the Action française (1926); Humanae vitae, 1968; The abuse reports: Ireland, 2005-2010, with the United States, 2002; The Dutch Catechism (1966) and the Pastoral Council; The newer Catholic movements (WE-31's seven: Schoenstatt, Legion of Mary, Opus Dei, Cursillo, Communion and Liberation, Neocatechumenal Way, Sant'Egidio; with LA-19's Legionaries and Sodalitium) | E-05, E-09, E-26, E-48, E-49, E-52, E-53, E-57, E-59, E-105, E-107 |
 | Greek East & Orthodoxy | IX.9 Paris School | The Fellowship of St Alban and St Sergius, 1927-28; Orthodox and Oriental churches in Western Europe beyond Paris (Sourozh, the Syriac diaspora) | E-56, E-110 |
-| Protestant & Evangelical | IX.6 Confessing Church; IX.28 Emerging Church; IX.32 Narrative Kingdom; IX.35 Mainline Century; IX.46 Ecumenical Movement; IX.52 Anglican Communion | The Church of Scotland, 1906 to the union of 1929 and after; The Protestant churches in East Germany, 1945 to 1991 (with Leipzig, 9 October 1989); The Nordic folk churches in the twentieth century; The Dutch Reformed and Neo-Calvinist churches after 1906; Bishop Bell against area bombing, 1944; The Prayer Book rejected by Parliament, 1927 and 1928; Women ordained priests in the Church of England, 1992 to 1994; The Church in Wales disestablished, 1920; Norway, 1942: the bishops and pastors lay down their state offices; The British Free Churches in the twentieth century; The evangelical student movement (Inter-Varsity Fellowship, 1928); L'Abri; Era 9 rows with no era 10 successor, not reached: Anglo-Catholics, Salvation Army, Brethren, Moravians, Waldensians, confessional Lutheran free churches, Christadelphians | E-15, E-25, E-27, E-28, E-50, E-51, E-58, E-60, E-102, E-106, E-112, E-113, E-115 |
+| Protestant & Evangelical | IX.6 Confessing Church; IX.28 Emerging Church; IX.32 Narrative Kingdom; IX.35 Mainline Century; IX.46 Ecumenical Movement; IX.52 Anglican Communion | The Church of Scotland, 1906 to the union of 1929 and after; The Protestant churches in East Germany, 1945 to 1991 (with Leipzig, 9 October 1989); The Nordic folk churches in the twentieth century; The Dutch Reformed and Neo-Calvinist churches after 1906; Bishop Bell against area bombing, 1944; The Prayer Book rejected by Parliament, 1927 and 1928; Women ordained priests in the Church of England, 1992 to 1994; The Church in Wales disestablished, 1920; Norway: the bishops' pastoral letter of 1941, and the laying down of state offices in 1942; The British Free Churches in the twentieth century; The evangelical student movement (Inter-Varsity Fellowship, 1928); L'Abri; Era 9 rows with no era 10 successor, not reached: Anglo-Catholics, Salvation Army, Brethren, Moravians, Waldensians, confessional Lutheran free churches, Christadelphians | E-15, E-25, E-27, E-28, E-50, E-51, E-58, E-60, E-102, E-106, E-112, E-113, E-115 |
 | Global Revival & Pentecostal | IX.2 1904 Revivals; IX.24 Lausanne; IX.45 Charismatic Renewal | The European Pentecostal churches, 1906 to c. 2010; The Romani (Gypsy) Pentecostal revival, from the 1950s; The British house churches and the Alpha course | E-03, E-109, E-114 |
 | Africa | IX.25 Reverse Mission | Black-majority churches in Britain before the 'reverse mission' | E-108 |
 | Non-Nicene Traditions | none | The Bible Students under National Socialism | E-61 |
@@ -73,9 +101,9 @@ Read-only merge of six regional passes, the online follow-up and the quality che
 
 | River (census lane) | Roster has (era 10) | Gap (merged candidates) | Merged ids |
 |---|---|---|---|
-| Latin West & Catholicism | IX.7 Catholic Renewal; IX.8 Base Communities; IX.62 Latin Am. Catholic | The Cristero War, 1926-1929 (retest of the earlier LA-4); The churches in revolutionary Cuba (retest of SUP-3); Maya Christianity, with Maya-language own texts (retest of SUP-1); Haiti, 1906-2010 (retest of the earlier LA-11); Guadalajara, 1 April 1927: Anacleto González Flores, Luis Padilla and others; Amazonian Catholic missions; Andean and Amazonian indigenous Christianity (retest of SUP-7); The churches under the military governments (Vicaría de la Solidaridad and others); Teología india | E-22, E-29, E-30, E-40, E-75, E-78, E-79, E-138, E-139 |
+| Latin West & Catholicism | IX.7 Catholic Renewal; IX.8 Base Communities; IX.62 Latin Am. Catholic | The Cristero War, 1926-1929 (retest of the earlier LA-4); The churches in revolutionary Cuba (retest of SUP-3); Maya Christianity, with Maya-language own texts (retest of SUP-1); Guadalajara, 1 April 1927: Anacleto González Flores, Luis Padilla and others; Amazonian Catholic missions; Haiti, 1906-2010 (retest of the earlier LA-11); The Curaray killings, January 1956 (inside the Andean and Amazonian ground, SUP-7); The churches under the military governments (Vicaría de la Solidaridad and others); Teología india | E-22, E-29, E-30, E-75, E-78, E-40, E-79, E-138, E-139 |
 | Greek East & Orthodoxy | none | Eastern churches in Latin America | E-140 |
-| Protestant & Evangelical | IX.63 Latin Am. Protestant | The Caribbean churches after 1906 (retest of the earlier LA-7); Montevideo, April 1925: the congress changes language; Puerto Rico's Protestants: comity and the Federation of 1908; The Dominican Republic's Protestants: Samaná and the union board | E-38, E-74, E-76, E-77 |
+| Protestant & Evangelical | IX.63 Latin Am. Protestant | Montevideo, April 1925: the congress changes language; Puerto Rico's Protestants: comity and the Federation of 1908; The Dominican Republic's Protestants: Samaná and the union board; The Caribbean churches after 1906 (retest of the earlier LA-7) | E-74, E-76, E-77, E-38 |
 | Global Revival & Pentecostal | IX.11 Global Pentecostal; IX.24 Lausanne | Brazilian Pentecostalism (retest of the earlier LA-2) | E-04 |
 | Africa | IX.20 Ethiopia & Eritrea | Spiritual Baptists and Jamaican Revival (retest of the earlier LA-8) | E-39 |
 | Non-Nicene Traditions | IX.15 Oneness Pentecostals | Mita; the Israelites of the New Universal Covenant; ICAB; Padre Cícero | E-141 |
@@ -86,7 +114,7 @@ Read-only merge of six regional passes, the online follow-up and the quality che
 |---|---|---|---|
 | Latin West & Catholicism | IX.65 Chinese Catholics; IX.66 Philippine Catholics | Vietnamese Christianity after 1906; The seven of Songkhon, 1940; Catholics of Malaysia and Singapore; Peter To Rot and the catechists of the war years; East Timor's church under occupation, 1975 to 1999 | E-08, E-87, E-143, E-146, E-147 |
 | Syriac East & Asia | IX.39 Malankara Churches | The Syro-Malabar and Syro-Malankara Catholic Churches | E-16 |
-| Protestant & Evangelical | IX.28 Emerging Church; IX.37 Indonesia 20th c.; IX.64 Korean Protestants; IX.68 Japanese Christians | Myanmar's Baptist peoples: Karen, Kachin, Chin; The Christians of Pakistan; Protestants of Malaysia and Singapore; Churches of Australia and Aotearoa New Zealand; Sri Lankan Christianity; The Nepali church; Cambodia and Laos; Mongolia; The Korean churches and the Independence Movement of 1919; Tranquebar, 1919: the call to unite the churches of South India; Koryo-saram Protestants; The Presbyterian Church in Taiwan speaks, 1971 to 1977; The seven Melanesian Brothers, 2003; Graham Staines and his sons, 1999; Afghanistan, Brunei, Bhutan and the Maldives | E-31, E-32, E-41, E-42, E-43, E-44, E-45, E-46, E-80, E-81, E-82, E-83, E-142, E-145, E-148 |
+| Protestant & Evangelical | IX.28 Emerging Church; IX.37 Indonesia 20th c.; IX.64 Korean Protestants; IX.68 Japanese Christians | Myanmar's Baptist peoples: Karen, Kachin, Chin; The Christians of Pakistan; The Korean churches and the Independence Movement of 1919; Tranquebar, 1919: the call to unite the churches of South India; Koryo-saram Protestants; The Presbyterian Church in Taiwan speaks, 1971 to 1977; Protestants of Malaysia and Singapore; Churches of Australia and Aotearoa New Zealand; Sri Lankan Christianity; The Nepali church; Cambodia and Laos; Mongolia; The seven Melanesian Brothers, 2003; Graham Staines and his sons, 1999; Afghanistan, Brunei, Bhutan and the Maldives | E-31, E-32, E-80, E-81, E-82, E-83, E-41, E-42, E-43, E-44, E-45, E-46, E-142, E-145, E-148 |
 | Global Revival & Pentecostal | IX.2 1904 Revivals; IX.5 Chinese Church; IX.11 Global Pentecostal; IX.24 Lausanne; IX.26 Rātana & Pacific | Pacific Island churches in the twentieth century; The Singapore charismatic renewal | E-17, E-144 |
 | Non-Nicene Traditions | IX.16 The Way & Others; IX.51 Iglesia ni Cristo | none found | - |
 | bridge lanes | IX.38 NE India 20th c.; IX.67 IFI (Philippines) | none found | - |
@@ -96,7 +124,7 @@ Read-only merge of six regional passes, the online follow-up and the quality che
 | River (census lane) | Roster has (era 10) | Gap (merged candidates) | Merged ids |
 |---|---|---|---|
 | Latin West & Catholicism | IX.70 Polish Catholicism | Catholics under communism in Hungary, Czechoslovakia and Yugoslavia, 1945 to 1989; The Moscow trial of Archbishop Cieplak and Monsignor Budkiewicz, 1923; Kolbe, Popiełuszko and Faustina; Medjugorje, 1981 | E-06, E-85, E-151, E-152 |
-| Greek East & Orthodoxy | IX.22 New Martyrs; IX.69 Russian Orthodoxy; IX.71 Balkan Orthodoxy; IX.72 Greek Orthodoxy | The Old Believers after 1906; The Antiochian Orthodox Youth Movement (E5, re-test); Palestinian Christians (E7): status; The Phanar, 1922 to 1925: lines for IX.72; The Petrograd trial and Metropolitan Benjamin, 1922; The Living Church (Renovationists), 1922; The new Orthodox churches of Poland, Estonia and Finland, 1922 to 1927; Ukrainian autocephaly (E9's ruled line): status; The Chambésy agreement of Eastern and Oriental Orthodox, 1989-90; Four gap stories: Gorazd and the paratroopers (1942); the Bulgarian Synod and the Jews (1943); Brother Daniel (1962); Tőkés at Timișoara (1989) | E-12, E-36, E-37, E-47, E-63, E-64, E-65, E-66, E-84, E-155 |
+| Greek East & Orthodoxy | IX.22 New Martyrs; IX.69 Russian Orthodoxy; IX.71 Balkan Orthodoxy; IX.72 Greek Orthodoxy | The Old Believers after 1906; The Antiochian Orthodox Youth Movement (E5, re-test); The Phanar, 1922 to 1925: lines for IX.72; The Petrograd trial and Metropolitan Benjamin, 1922; The Living Church (Renovationists), 1922; The new Orthodox churches of Poland, Estonia and Finland, 1922 to 1927; Ukrainian autocephaly (E9's ruled line): status; The Chambésy agreement of Eastern and Oriental Orthodox, 1989-90; Palestinian Christians (E7): status; Four gap stories: Gorazd and the paratroopers (1942); the Bulgarian Synod and the Jews (1943); Brother Daniel (1962); Tőkés at Timișoara (1989) | E-12, E-36, E-47, E-63, E-64, E-65, E-66, E-84, E-37, E-155 |
 | Caucasus | IX.27 Armenian Diaspora; IX.40 Georgian Orthodoxy | Musa Dagh and Pastor Dikran Andreasian, 1915; The Armenian Evangelical churches of the Near East | E-67, E-149 |
 | Syriac East & Asia | IX.19 Sayfo & Diaspora | The Chaldean Church after 1906; Baghdad, 31 October 2010 | E-154 |
 | Protestant & Evangelical | none | The Persian-speaking church of Iran (SUP-2, re-test); Soviet and post-Soviet evangelicals (E4): status; The Arab Evangelical churches after 1906, with Iraq, Jordan and Turkey (SUP-6); The Brousa school trial, 1928; Protestants under communism outside the Soviet Union | E-20, E-33, E-35, E-88, E-153 |
@@ -106,21 +134,21 @@ Read-only merge of six regional passes, the online follow-up and the quality che
 
 ## 3. Merged candidate list
 
-Counts by kind, computed from the list: tradition 46; story inside a tradition 36; gap story 6; who 10; label or search name 3; named, no source held yet 55. Total 156.
+Counts by kind, computed from the list: tradition 35; story inside a tradition 35; gap story 8; who 10; label or search name 3; named, no source held yet 66. Total 157.
 
-Ranking inside each group: items raised by more than one pass, or whose condition the follow-up met, come first; then the passes' own weight. It is an editorial order.
+Ids are stable across review rounds: an item moved to another kind keeps its number, so each group is listed in id order. The first version ranked items by weight (items raised by more than one pass, or whose condition the follow-up met, first); that order survives inside each group except where an item was moved in.
 
-### A. Traditions (46)
+### A. Traditions (35)
 
 | Id | Candidate | Passes | Rec. |
 |---|---|---|---|
-| E-01 | The Catholic Church in the United States, 1906 to c. 2010 | NA-01, WE-14 (merged in), NA H-9 (merged in) | Enter as a Tier 1 row once one study is opened; name it now. Humanae vitae (E-57) and the Council in America a... |
+| E-01 | The Catholic Church in the United States, 1906 to c. 2010 | NA-01, WE-14 (merged in), NA H-9 (merged in) | (Humanae vitae is told in E-57, owned by WE; this row keeps the American response.) Enter as a Tier 1 row once... |
 | E-02 | The Pentecostal churches of North America after Azusa, c. 1907 to c. 2010 | NA-03, NA H-4 (merged in) | Enter one family row, Tier 1 as NA proposes, once the 1916 minutes are vendored. The healing revival and the L... |
-| E-03 | The European Pentecostal churches, 1906 to c. 2010 | WE-01 | Enter as a Tier 2 row on Barratt and Confidence; Tier 1 once one German or Swedish own text is vendored. The S... |
-| E-04 | Brazilian Pentecostalism (retest of the earlier LA-2) | LA-01 | Stays 'enter once' unless Mark accepts a later own text for Section A. Give the search names now. |
+| E-03 | The European Pentecostal churches, 1906 to c. 2010 | WE-01 | Enter once one study's bibliographic details are confirmed, as for E-07: the evidence rule (Atlas Decision-Log... |
+| E-04 | Brazilian Pentecostalism (retest of the earlier LA-2) | LA-01 | Stays 'enter once'. The follow-up's recommendation: a text from after the era does not count by itself. The 20... |
 | E-05 | Catholic Ireland in the twentieth century | WE-03 | Enter as the era 10 row of the Irish Catholic line, Tier 1, as the successor of S-14. The abuse reports (E-59)... |
 | E-06 | Catholics under communism in Hungary, Czechoslovakia and Yugoslavia, 1945 to 1989 | EM-01, EM-21 (merged in) | Enter as one row, Tier 2, all cite-and-link. Build the contested_claim record on Stepinac (and on Tiso) before... |
-| E-07 | The new evangelicals: the NAE, Billy Graham, Fuller Seminary and Christianity Today, 1942 to 1974 | NA-02 | Enter as a cross-church movement row once one study (Marsden or Carpenter) is opened. Carpenter goes to the bo... |
+| E-07 | The new evangelicals: the NAE, Billy Graham, Fuller Seminary and Christianity Today, 1942 to 1974 | NA-02 | Enter as a cross-church movement row once one study is opened. Carpenter, Revive Us Again (archive.org reviveu... |
 | E-08 | Vietnamese Christianity after 1906 | AP-01 | AP: enter the Catholic row now as the successor of the two Vietnamese rows; the Evangelical Church and the res... |
 | E-09 | Catholic Spain: the Republic, the civil war, Franco and the transition | WE-04 | Enter once a voice from the other side is opened (a Basque priest's or a Republican Catholic's text). Until th... |
 | E-10 | Mennonites, Amish and Hutterites in North America, 1890 to c. 2010 (with the colonies of Paraguay and Mexico) | NA-11, LA-18 (merged in) | Enter one row, Tier 2. The colonies of Paraguay and Mexico (LA-18) are a named gap story inside it (Quality_Ch... |
@@ -134,32 +162,21 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 | E-18 | The Mariavites, 1906 | EM-04 | Enter as a region-born tradition once vendored; score the tier then. Section A is read on the vendored text. |
 | E-19 | The Czechoslovak (Hussite) Church, 1920 | EM-03 | Hold until the 1922 catechism is read and Section A assessed; name it meanwhile. |
 | E-20 | The Persian-speaking church of Iran (SUP-2, re-test) | EM-05 | Put the condition back to Mark (EM's lean (a)). |
-| E-21 | Malagasy Christianity after 1895: the Fifohazana revival and the united church | AF-03 | AF: keep waiting for a Malagasy-language source. The merge puts the translation question to Mark. |
-| E-22 | The Cristero War, 1926-1929 (retest of the earlier LA-4) | LA-02 | LA: keep the war inside IX.62, with Guadalajara 1927 (E-75) as its story, rather than its own row. |
+| E-21 | Malagasy Christianity after 1895: the Fifohazana revival and the united church | AF-03 | The follow-up's recommendation: AF-03 is met. The preachers' letter of 1901, printed in German in 1904, and th... |
+| E-22 | The Cristero War, 1926-1929 (retest of the earlier LA-4) | LA-02 | The follow-up's recommendation (Online_Followup_Summary, 'Recommendations on the three questions'): LA-02 is m... |
 | E-23 | Latter-day Saints, Jehovah's Witnesses and Christian Science after 1906 | NA-12, WE-29 (merged in) | Mark's choice (Q4). NA leans (b): era 10 register rows for the Latter-day Saints and the Witnesses; Christian ... |
-| E-24 | Native American and First Nations Christians and the church-run schools | NA-06 | Enter the schools as a gap story told from Bryce and Meriam now; hold the row until one Native Christian's own... |
 | E-25 | The Protestant churches in East Germany, 1945 to 1991 (with Leipzig, 9 October 1989) | WE-02 | Name now; enter once one German own text and one study are opened. |
-| E-26 | Catholic Action and the Young Christian Workers | WE-05 | A named line in the Pius X row (IX.47) now, on the held letters; decide on a row once Cardijn is read. |
 | E-27 | The Nordic folk churches in the twentieth century | WE-06 | Hold with S-19 and rule the two together (Q2). |
 | E-28 | The Dutch Reformed and Neo-Calvinist churches after 1906 | WE-08 | Hold with S-100; name the want (Q2). |
 | E-29 | The churches in revolutionary Cuba (retest of SUP-3) | LA-05 | Stays 'enter once'. |
-| E-30 | Maya Christianity, with Maya-language own texts (retest of SUP-1) | LA-04 | Stays 'enter once'. The contested_claim record is still to be built first. |
+| E-30 | Maya Christianity, with Maya-language own texts (retest of SUP-1) | LA-04 | The row stays 'enter once'. The Gerardi story is now sourced (REMHI, V); the contested_claim record on the wor... |
 | E-31 | Myanmar's Baptist peoples: Karen, Kachin, Chin | AP-09 | Hold; the Karen study is met inside reach by Marshall 1922; the statement of faith is still wanted. |
-| E-32 | The Christians of Pakistan | AP-10 | Stays 'enter once'. |
+| E-32 | The Christians of Pakistan | AP-10 | Stays 'enter once'. The Plan of Church Union (archive.org planofchurchunio0000nego) is one of the four studies... |
 | E-33 | Soviet and post-Soviet evangelicals (E4): status | EM-14 | Still 'enter once'; EM recommends assessing Section A on a pre-1931 confession. |
-| E-34 | The Maronite Church after 1906 (E6, re-test), and the Melkites after 1911 | EM-16 | Put to Mark whether the English synod texts meet the 'synod texts' half (Q5). Name the Melkites after 1911 so ... |
+| E-34 | The Maronite Church after 1906 (E6, re-test), and the Melkites after 1911 | EM-16 | The follow-up's recommendation: EM-16 is met. The synod texts of 2003 to 2006 fall inside the era, and their E... |
 | E-35 | The Arab Evangelical churches after 1906, with Iraq, Jordan and Turkey (SUP-6) | EM-06 | The hold stays; Iraq, Jordan and Syria are lines when it enters. |
 | E-36 | The Antiochian Orthodox Youth Movement (E5, re-test) | EM-17 | The hold stays. |
-| E-37 | Palestinian Christians (E7): status | EM-23 | Still 'enter once' (G-126 a: Sabeel and Kairos as named lines, a contested_claim record built before entry). N... |
-| E-38 | The Caribbean churches after 1906 (retest of the earlier LA-7) | LA-11 | The hold stays; name it as VIII.54's successor with no source held. |
 | E-39 | Spiritual Baptists and Jamaican Revival (retest of the earlier LA-8) | LA-12 | Hold the row; the Bedward episode may be told as a gap story on Beckwith 1929. |
-| E-40 | Haiti, 1906-2010 (retest of the earlier LA-11) | LA-13 | The hold stays. |
-| E-41 | Protestants of Malaysia and Singapore | AP-15 | Hold; one regional row with the Catholics (AP-14, group F) when sourced. |
-| E-42 | Churches of Australia and Aotearoa New Zealand | AP-18 | Hold; two search names now. |
-| E-43 | Sri Lankan Christianity | AP-19 | Hold. |
-| E-44 | The Nepali church | AP-20 | Hold. |
-| E-45 | Cambodia and Laos | AP-23 | Hold. |
-| E-46 | Mongolia | AP-24 | Hold. |
 
 #### E-01. The Catholic Church in the United States, 1906 to c. 2010
 
@@ -184,7 +201,7 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 - **Reach:** In reach to 1930 (Guilday 1923, the 1919 texts); R7 book by book for 1931-1963; cite-and-link from the Council on
 - **Earlier ruling on this ground (context, never a bar):** None for the United States in era 10. LA-1 (G-LA1) ruled the same gap in for Latin America. S-11 (a), 2026-12-04, ruled the era 9 row in (to 1906).
 - **Online follow-up:** First half of the condition met: own texts of the era are opened online and in reach (Guilday 1923 with the 1919 Pastoral; Sapienti consilio). No study (Dolan, Hennesey) was opened, so the second half is not met.
-- **Recommendation:** Enter as a Tier 1 row once one study is opened; name it now. Humanae vitae (E-57) and the Council in America and the 2002 abuse crisis (NA H-9, group F) are its stories, not rows.
+- **Recommendation:** (Humanae vitae is told in E-57, owned by WE; this row keeps the American response.) Enter as a Tier 1 row once one study is opened; name it now. Humanae vitae (E-57) and the Council in America and the 2002 abuse crisis (NA H-9, group F) are its stories, not rows.
 - **Question for Mark:** How should the American Catholic church of 1906 to 2010 enter?
   - (a) One row, 1906 to c. 2010, entered once one study is opened.
   - (b) Two rows split at the Council.
@@ -235,12 +252,12 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 - **Reach:** inside reach to 1930; cite and link after
 - **Earlier ruling on this ground (context, never a bar):** none found by the pass
 - **Online follow-up:** Condition met in substance: Confidence and Barratt's own later account are opened. The Berlin Declaration is read in translation only (see Q5).
-- **Recommendation:** Enter as a Tier 2 row on Barratt and Confidence; Tier 1 once one German or Swedish own text is vendored. The Swedish Pentecostals' mission to Pará stays in IX.11 (LA note) and is linked, not moved.
+- **Recommendation:** Enter once one study's bibliographic details are confirmed, as for E-07: the evidence rule (Atlas Decision-Log, 2026-11-08) wants both the movement's own dated texts and a standard reference work, and every study here (Kay and Dyer, Hollenweger, Bundy, Wakefield) is [S]. Tier 2 then; Tier 1 once one German or Swedish own text is vendored. The Swedish Pentecostals' mission to Pará stays in IX.11 (LA note) and is linked, not moved.
 - **Question for Mark:** Enter the European Pentecostal churches as an era 10 row?
-  - (a) Enter now, Tier 2, on Barratt and Confidence.
-  - (b) Wait for a German or Swedish original.
+  - (a) Enter once one study's details are confirmed, Tier 2, on Barratt and Confidence.
+  - (b) Enter now, taking a study of the wider Pentecostal movement as mark 4 for Europe too.
   - (c) Lines in IX.11 only.
-  - **Rec.:** (a). Two own voices of the era are opened and one is held.
+  - **Rec.:** (a). The own-text half is met; the study half is not, and E-07 is held for the same lack.
 
 #### E-04. Brazilian Pentecostalism (retest of the earlier LA-2)
 
@@ -262,12 +279,12 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 - **Reach:** papers of 1919-1930 inside the date rule if scans exist [S]; the rest cite-and-link
 - **Earlier ruling on this ground (context, never a bar):** G-LA2 (a), 2026-11-09: own row once Section A is settled on a dated statement; Pará story moves from IX.11 then
 - **Online follow-up:** The only own statement of faith opened is dated 2016, after the era. Whether that settles Section A is Mark's call (Q5).
-- **Recommendation:** Stays 'enter once' unless Mark accepts a later own text for Section A. Give the search names now.
+- **Recommendation:** Stays 'enter once'. The follow-up's recommendation: a text from after the era does not count by itself. The 2016 Declaração names the texts that would meet the condition, now LA-01's wanted items: Vingren's 'O que nós cremos' (Boa Semente, 16 April 1919, inside reach), its 1930 reissue in O Som Alegre, and the 'Cremos' of 1969. Give the search names now.
 - **Question for Mark:** Can a 2016 statement of faith settle Section A for a church of 1911 to 2010?
   - (a) Yes: enter now, stating the text's date plainly.
   - (b) No: wait for a dated statement from before 2010.
   - (c) Enter with the floor note 'assessed on a later own text'.
-  - **Rec.:** (b), with Q5 deciding the rule for every such case. The 2016 text is the church's own, but it speaks for the church after the era.
+  - **Rec.:** (b), the follow-up's recommendation under Q5. The 2016 text is the church's own, but it speaks for the church after the era; the 1919 and 1969 texts it names are the way to meet the condition.
 
 #### E-05. Catholic Ireland in the twentieth century
 
@@ -346,7 +363,7 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 - **Reach:** R7 question for the 1942 report and Henry 1947; otherwise cite-and-link
 - **Earlier ruling on this ground (context, never a bar):** G-34: mass evangelism folded as named lines. G-62: student movement held. G-66: L'Abri left out. The new evangelicalism itself was never tested.
 - **Online follow-up:** Half met: the founding text is opened (1942, not 1943). No study is opened.
-- **Recommendation:** Enter as a cross-church movement row once one study (Marsden or Carpenter) is opened. Carpenter goes to the borrowing pass (Q8).
+- **Recommendation:** Enter as a cross-church movement row once one study is opened. Carpenter, Revive Us Again (archive.org reviveusagain00joel), is one of the four studies the follow-up recommends borrowing (Q8).
 - **Question for Mark:** Enter the new evangelicals as a cross-church movement row?
   - (a) Enter once one study is opened.
   - (b) Enter now on the 1942 founding text.
@@ -387,7 +404,7 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
   - [S] (WE-04). Joint letter of the Spanish bishops, 1 July 1937; Dilectissima Nobis (1933); Concordat of 1953; Joint Assembly 1971
   - [S] (WE-04). Montero Moreno (1961); Lannon (OUP, 1987); Callahan (CUA, 2000); Raguer (2001)
   - V (follow-up WE). Carta colectiva of the Spanish bishops, 1937.
-  - V (follow-up WE). The America Press English translation of 1937. It renders a phrase as 'como a perros', which the follow-up marks as a mistranslation.
+  - V (follow-up WE). The America Press English translation of 1937. Where the Spanish says the victims were killed 'como a perros' (like dogs), the English renders it 'hunted with dogs'; the follow-up marks this as a mistranslation.
   - V-s (follow-up WE). Fernández García (1985).
   - [S] (follow-up WE). No Basque or Republican Catholic voice was opened.
 - **Library holds:** nothing for Spain after 1906
@@ -597,7 +614,7 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 - **Library lacks:** Steward 1928; any island church constitution; Pacific Conference of Churches founding record
 - **Reach:** Steward 1928 inside reach; the rest cite-and-link
 - **Earlier ruling on this ground (context, never a bar):** GS-A11: enter once Section A is settled on member churches' dated statements (G-146). Not met.
-- **Online follow-up:** Condition met: member churches' dated statements are opened.
+- **Online follow-up:** Condition met for option (a); partly met for the earlier ruling. One member church's own text is opened (the Melanesian canons, 1926); the others are dated witnesses about the churches.
 - **Recommendation:** Enter once Steward 1928 is vendored. The Melanesian Brothers of 2003 (AP-12) stay named.
 - **Question for Mark:** May the row enter on the Brotherhood's founding text and Burton, member churches marked not yet assessed?
   - (a) yes, once Steward 1928 is held
@@ -702,19 +719,19 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 - **Reach:** Part inside reach: Malagasy mission-press prints and French Protestant mission reports to 1930. The revival's later waves and the 1968 union are cite-and-link.
 - **Earlier ruling on this ground (context, never a bar):** C6, 2026-11-09: 'hold for a Malagasy own-voice source, then enter Tier 2 as VIII.42's successor'. Not met: no Malagasy text has been vendored. New since then: the 1929 notice of Ravelonjanahary is held.
 - **Online follow-up:** A Malagasy pastors' own address is held, in English translation. Whether a translated own text meets the condition is Mark's call (Q5).
-- **Recommendation:** AF: keep waiting for a Malagasy-language source. The merge puts the translation question to Mark.
+- **Recommendation:** The follow-up's recommendation: AF-03 is met. The preachers' letter of 1901, printed in German in 1904, and the Tananarive pastors' address of 1913, in English in IRM 1920, are both texts of the era. AF's own lean was to wait for a Malagasy-language source.
 - **Question for Mark:** Does the Tananarive pastors' address of 1913, held in English, meet the condition for a Malagasy own-voice source?
   - (a) Yes: enter Tier 2 as VIII.42's successor, stating that the text is a translation.
   - (b) No: wait for a Malagasy-language text.
   - (c) Name it now; decide when Q5 is ruled.
-  - **Rec.:** (c), so the rule is made once for every translated text (Q5).
+  - **Rec.:** (a), the follow-up's recommendation under Q5: a translation of a text of the era counts.
 
 #### E-22. The Cristero War, 1926-1929 (retest of the earlier LA-4)
 
 - **Passes:** LA:LA-02
-- **Kind:** 1 Tradition (a movement with four marks); LA recommends it stay inside IX.62
+- **Kind:** 1 Tradition (a movement with four marks). Marks 1 to 3 are V on held texts; mark 4 (Meyer) is the earlier record's state only, not this sweep's V. LA recommended the war stay inside IX.62; the follow-up's Q5 recommendation meets the row's condition.
 - **Span:** 1926-1929. **Region:** Latin America. **Countries:** Mexico. **River:** Catholic.
-- **Section A, B1-B5, tier, four marks (as the pass gives them):** **Section A:** no question (Catholic). **Four marks, on what is now held:** **B1:** moderate on what is held, rich beyond it. **B2:** full. **B3:** high. **B4, B5:** as the earlier record. **Tier:** 2.
+- **Section A, B1-B5, tier, four marks (as the pass gives them):** **Section A:** no question (Catholic). **Four marks, on what is now held:** 1. *A beginning.* Pius XI's encyclical on Mexico, *Iniquis afflictisque*, dated 18 November 1926 (AAS18 26261-26811; the date at 26807). V. The suspension of worship on 31 July 1926 is in the earlier record (verified, secondary). 2. *Carriers.* The encyclical names the League for the defense of religious liberty ("Foederis libertati religiosae vindicandae", AAS18 about 26606 and 26705) and the Knights of Columbus (about 26680). V. The 1929 pamphlet says Luis Padilla was a founding member and president of the Catholic youth association (A. C. J. M.) in Guadalajara (PAD 2419-2420) and secretary of the Unión Popular, "que así se llamó en Jalisco a la Liga de Defensa de la Libertad Religiosa" (PAD 2670-2672). V. 3. *A name.* The crowd at the funeral cried "¡Viva Cristo Rey! ¡Viva Nuestra Señora de Guadalupe! ¡Vivan nuestros Mártires!" (PAD 3397-3398). V. A United States Catholic review of 1928 speaks of "the Mexican children who died singing 'Viva Cristo Rey!'" (OF2 23430). V. The word "cristero" itself was not found in a held text. 4. *Recognition in a study.* Jean Meyer, *La Cristiada* (3 vols., 1973-74): earlier record, verified there; not held. **B1:** moderate on what is held, rich beyond it. **B2:** full. **B3:** high. **B4, B5:** as the earlier record. **Tier:** 2.
 - **Existing row and overlaps:** IX.62 `latin-american-catholicism-twentieth-century`
 - **Evidence (states as the passes and the follow-up give them):**
   - V (LA-02). Pius XI, Iniquis afflictisque, 18 Nov 1926, AAS 18, lines 26261-26811; names the League and the Knights of Columbus
@@ -728,12 +745,12 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 - **Reach:** 1925-1926 Mexican prints inside; Meyer cite-and-link
 - **Earlier ruling on this ground (context, never a bar):** G-LA4 (a), 2026-11-09: own row once one dated own text of the movement is staged; until then a named line in LA-1 (entered with IX.62)
 - **Online follow-up:** The condition was met in the letter by the pass (PAD 1929). The follow-up adds a second own text, in a 2004 reprint (Q5).
-- **Recommendation:** LA: keep the war inside IX.62, with Guadalajara 1927 (E-75) as its story, rather than its own row.
-- **Question for Mark:** The 2026-11-09 condition is met by a held 1929 pamphlet. Own row now?
-  - a: own row now, child of IX.62
-  - b: stay inside IX.62, add the Guadalajara story, hold the row for a second own text
-  - c: no further step
-  - **Rec.:** b
+- **Recommendation:** The follow-up's recommendation (Online_Followup_Summary, 'Recommendations on the three questions'): LA-02 is met, as cite-and-link, because the articles of 1925 and 1926 read in the 2004 reprint are texts of the era. LA's own lean was to keep the war inside IX.62 with Guadalajara 1927 (E-75) as its story until a second own text is held; that text is now opened online.
+- **Question for Mark:** The 2026-11-09 condition is met by a held 1929 pamphlet, and a second own text of 1925-26 is opened in a 2004 reprint. Own row now?
+  - (a) Own row now, child of IX.62; the reprinted articles cite-and-link.
+  - (b) Stay inside IX.62, add the Guadalajara story, hold the row for a second own text in the Library.
+  - (c) No further step.
+  - **Rec.:** (a), the follow-up's recommendation under Q5. LA recommended (b) before the reprint was opened.
 
 #### E-23. Latter-day Saints, Jehovah's Witnesses and Christian Science after 1906
 
@@ -758,31 +775,6 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
   - (c) One register row for all three
   - **Rec.:** (b)
 
-#### E-24. Native American and First Nations Christians and the church-run schools
-
-- **Passes:** NA:NA-06
-- **Kind:** 1 Tradition and a gap story. The pass placed it at kind 6. The follow-up opened Bryce and Meriam, the sources the pass named first, so it moves out of group F.
-- **Span:** 1906-c. 2010. **Region:** North America. **Countries:** United States; Canada. **River:** Independent, indigenous; cross-church.
-- **Section A, B1-B5, tier, four marks (as the pass gives them):** the pass gives no Section A, B1-B5, tier or four-marks line for this item
-- **Existing row and overlaps:** none named by the pass
-- **Evidence (states as the passes and the follow-up give them):**
-  - [S] (NA-06). Bryce, The Story of a National Crime (1922); Meriam Report (1928)
-  - [S] (NA-06). United Church apology (1986); TRC final report (2015, a later inquiry)
-  - [S] (NA-06). Miller, Shingwauk's Vision (Toronto, 1996); Milloy, A National Crime (Manitoba, 1999); Treat (ed.), Native and Christian (Routledge, 1996)
-  - V (follow-up NA). Bryce, The Story of a National Crime (1922); in reach.
-  - V (follow-up NA). The Meriam Report (1928); in reach.
-- **Library holds:** Nothing after 1836 on Native Christians
-- **Library lacks:** Everything for era 10
-- **Reach:** Bryce 1922 and the Meriam Report are in reach; the rest cite-and-link
-- **Earlier ruling on this ground (context, never a bar):** S-23 (a), 2026-12-04: one regional row to c. 1830.
-- **Online follow-up:** The pass's first sources are opened and in reach. No Native church's own text of the era is opened.
-- **Recommendation:** Enter the schools as a gap story told from Bryce and Meriam now; hold the row until one Native Christian's own text is opened. Successor ground of S-23.
-- **Question for Mark:** How should Native and First Nations Christians enter era 10?
-  - (a) A gap story on the schools now; a row once a Native own text is opened.
-  - (b) A row now on Bryce and Meriam.
-  - (c) Stay named only.
-  - **Rec.:** (a). Bryce and Meriam are outside witnesses; a row should carry the people's own voice.
-
 #### E-25. The Protestant churches in East Germany, 1945 to 1991 (with Leipzig, 9 October 1989)
 
 - **Passes:** WE:WE-02
@@ -804,29 +796,6 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
   - (a) One row for the East German churches, 1945-1991
   - (b) One row for German Protestantism after 1945, east and west
   - (c) A gap story only (Leipzig, 1989)
-  - **Rec.:** a
-
-#### E-26. Catholic Action and the Young Christian Workers
-
-- **Passes:** WE:WE-05
-- **Kind:** 1 Tradition (movement), or a named line
-- **Span:** c.1905-1960s. **Region:** Italy, Belgium, France, Germany, Spain. **Countries:** Italy; Belgium; France; Germany; Spain. **River:** Latin West & Catholicism.
-- **Section A, B1-B5, tier, four marks (as the pass gives them):** **Section A:** clear by precedent (Catholic). **Four marks:** a beginning ([S]: Pius X's letter of 1905 on Catholic Action in Italy; Cardijn's JOC in Brussels, 1924-25); carriers (V: Belgian Catholic youth and their congress, in the letter below); a name (V: "Actio Catholica", defined by the pope in the held letters); recognition in a study ([S]: Gerd-Rainer Horn, *Western European Liberation Theology: The First Wave (1924-1959)*, OUP, 2008). **B1:** fair for the papal side (held), nothing for the lay side. **B2:** good [S]. **B3:** moderate: it is the same church as the Pius X row; under Mark's uniqueness test ("a single movement") it may be a line there. **B4:** Catholics; labor historians; Latin American readers (the base communities' "see, judge, act" method came from it [S]). **B5:** large. **Tier:** 2.
-- **Existing row and overlaps:** IX.47 `the-catholic-church-pius-x-to-the-council`; IX.7 `catholic-lay-renewal-worlds-catholic-worker-foco`; IX.56 `the-liturgical-movement`; IX.8 `latin-american-base-communities`
-- **Evidence (states as the passes and the follow-up give them):**
-  - V (WE-05). Acta Apostolicae Sedis 20 (1928), cic/texts/acta-apostolicae-sedis_v20-lat_1928.txt lines 17550-17636 (letter to Cardinal Van Roey, 15 August), 22453-22513, 15486-15529
-  - [S] (WE-05). Cardijn's writings; the JOC manual of 1925
-  - [S] (WE-05). Horn, Western European Liberation Theology: The First Wave (OUP, 2008)
-- **Library holds:** acta-apostolicae-sedis_v2-lat_1910.txt; acta-apostolicae-sedis_v18-lat_1926.txt; acta-apostolicae-sedis_v20-lat_1928.txt
-- **Library lacks:** Acta of 1905, 1922, 1931; Cardijn and JOC prints; Horn
-- **Reach:** inside reach to 1930; cite and link after
-- **Earlier ruling on this ground (context, never a bar):** V2.0 section 1B: new ecclesial movements kept as lines; Catholic Action not tested
-- **Online follow-up:** Not reached by the follow-up.
-- **Recommendation:** A named line in the Pius X row (IX.47) now, on the held letters; decide on a row once Cardijn is read.
-- **Question for Mark:** Where does it sit?
-  - (a) A named line in the Pius X row
-  - (b) Its own row as a movement
-  - (c) A fifth name in the Catholic Lay Renewal row
   - **Rec.:** a
 
 #### E-27. The Nordic folk churches in the twentieth century
@@ -919,11 +888,11 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 - **Reach:** the 1931 New Testament possibly inside under R7 [S]; the rest cite-and-link
 - **Earlier ruling on this ground (context, never a bar):** SUP-1 (a), 2026-11-09: regional row once a dated own text is staged and the contested_claim record is built
 - **Online follow-up:** Not met: no dated Maya own text. The Gerardi story is now sourced through REMHI.
-- **Recommendation:** Stays 'enter once'. The contested_claim record is still to be built first.
-- **Question for Mark:** Name Gerardi and the 1998 report under IX.62 as no source held yet, or wait for the Maya row?
-  - a: name now under IX.62
-  - b: wait for the Maya row
-  - **Rec.:** a
+- **Recommendation:** The row stays 'enter once'. The Gerardi story is now sourced (REMHI, V); the contested_claim record on the word 'genocide' comes before any sentence.
+- **Question for Mark:** Tell Gerardi and the 1998 REMHI report now, under IX.62, or wait for the Maya row?
+  - (a) A story under IX.62 now, cite-and-link, once the contested_claim record is built.
+  - (b) Wait for the Maya row.
+  - **Rec.:** (a). The report is opened; the row's own condition is a separate matter.
 
 #### E-31. Myanmar's Baptist peoples: Karen, Kachin, Chin
 
@@ -971,7 +940,7 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 - **Reach:** Zabur 1908 inside reach if found; the rest cite-and-link
 - **Earlier ruling on this ground (context, never a bar):** SUP-4: enter once the Basis of Union is opened. Not met.
 - **Online follow-up:** Not met: the Basis of Union is lending-only (Q8).
-- **Recommendation:** Stays 'enter once'.
+- **Recommendation:** Stays 'enter once'. The Plan of Church Union (archive.org planofchurchunio0000nego) is one of the four studies the follow-up recommends borrowing (Q8).
 - **Question for Mark:** Where do Pakistan's Christians go?
   - (a) own row once the Plan of Union is opened
   - (b) lines in GS-A2
@@ -1021,12 +990,12 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 - **Reach:** 1906-30 inside reach; later cite-and-link
 - **Earlier ruling on this ground (context, never a bar):** E6 hold (G-128 b): the synod's Arabic texts and a 20th-century Maronite history.
 - **Online follow-up:** Half met: the synod's texts read in English, not the Arabic. Hoyek's 1919 letter is in a 1931 Beirut print, outside reach.
-- **Recommendation:** Put to Mark whether the English synod texts meet the 'synod texts' half (Q5). Name the Melkites after 1911 so VIII.52 has a named successor.
-- **Question for Mark:** Next step?
-  - (a) keep the hold, hand-fetch the synod texts
-  - (b) name the Melkites after 1911
-  - (c) both
-  - **Rec.:** c
+- **Recommendation:** The follow-up's recommendation: EM-16 is met. The synod texts of 2003 to 2006 fall inside the era, and their English is the synod's own published text. Enter the Maronite Church after 1906; name the Melkites after 1911 so VIII.52 has a named successor.
+- **Question for Mark:** Enter the Maronite Church after 1906 on the synod texts?
+  - (a) Enter now, with the Melkites after 1911 named.
+  - (b) Keep the hold until the Arabic is opened.
+  - (c) Name the Melkites only.
+  - **Rec.:** (a), the follow-up's recommendation under Q5.
 
 #### E-35. The Arab Evangelical churches after 1906, with Iraq, Jordan and Turkey (SUP-6)
 
@@ -1076,48 +1045,6 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
   - (c) a wider Antiochian Orthodox row
   - **Rec.:** a
 
-#### E-37. Palestinian Christians (E7): status
-
-- **Passes:** EM:EM-23
-- **Kind:** 1 Tradition (EM-23: tradition)
-- **Span:** 1948-c. 2010. **Region:** Israel-Palestine. **Countries:** Israel; Palestine. **River:** Orthodox / Catholic / Protestant.
-- **Section A, B1-B5, tier, four marks (as the pass gives them):** the pass gives no Section A, B1-B5, tier or four-marks line for this item
-- **Existing row and overlaps:** none named by the pass
-- **Evidence (states as the passes and the follow-up give them):**
-  - [S] (EM-23). nothing new
-- **Library holds:** Jerusalem 1928 volumes (background)
-- **Library lacks:** Kairos Palestine 2009; Ateek 1989
-- **Reach:** cite-and-link
-- **Earlier ruling on this ground (context, never a bar):** E7 'enter once' (G-126 a), with a contested_claim record first.
-- **Online follow-up:** Not reached by the follow-up.
-- **Recommendation:** Still 'enter once' (G-126 a: Sabeel and Kairos as named lines, a contested_claim record built before entry). Nothing new was opened; the Library lacks Kairos Palestine (2009) and Ateek (1989).
-- **Question for Mark:** The pass put no question. Quality_Check asks for one: should the source thread be asked now for Kairos Palestine (2009) and Ateek (1989), so the condition can be tested?
-  - (a) Yes: put both on the source thread's list now.
-  - (b) Keep the condition and wait for the next era 10 pass.
-  - (c) Change the condition.
-  - **Rec.:** (a). The texts are public and the record is waiting only on them; no change to the ruling is needed.
-
-#### E-38. The Caribbean churches after 1906 (retest of the earlier LA-7)
-
-- **Passes:** LA:LA-11
-- **Kind:** 1 Tradition (LA-11: tradition (held))
-- **Span:** 1906-c.2010. **Region:** Latin America (Caribbean). **Countries:** Jamaica; Trinidad and Tobago; Barbados; Antigua and Barbuda; Guyana. **River:** Protestant and Evangelical.
-- **Section A, B1-B5, tier, four marks (as the pass gives them):** **Section A:** no question (historic confessions). **B1:** still thin after 1962. **Tier:** 3 now; 2 if sourced.
-- **Existing row and overlaps:** VIII.54 `caribbean-churches-of-slavery-and-emancipation`; VIII.56 `moravian-church-after-1815`; IX.52 `the-anglican-communion-twentieth-century`
-- **Evidence (states as the passes and the follow-up give them):**
-  - earlier record's state, not this sweep's (earlier record states); not reopened (LA-11). Earlier record: MCCA 1967, CCC 1973, Dayfoot 1999 (verified there); Davis 1990 (S)
-  - V (LA-11). IRM v19 (1930) lines 12240-12245
-- **Library holds:** IRM v19
-- **Library lacks:** any West Indian church's own text after 1906; a study after 1962
-- **Reach:** minutes to 1930 inside; 1962-1973 cite-and-link
-- **Earlier ruling on this ground (context, never a bar):** G-LA7 (b): hold until a post-1962 study is verified
-- **Online follow-up:** Not reached by the follow-up.
-- **Recommendation:** The hold stays; name it as VIII.54's successor with no source held.
-- **Question for Mark:** Name it now so the break after 1906 shows?
-  - a: name now
-  - b: leave to VIII.54's closing line
-  - **Rec.:** a
-
 #### E-39. Spiritual Baptists and Jamaican Revival (retest of the earlier LA-8)
 
 - **Passes:** LA:LA-12
@@ -1141,161 +1068,11 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
   - (c) Name it only.
   - **Rec.:** (a).
 
-#### E-40. Haiti, 1906-2010 (retest of the earlier LA-11)
-
-- **Passes:** LA:LA-13
-- **Kind:** 1 Tradition (LA-13: tradition (held))
-- **Span:** 1906-2010. **Region:** Latin America (Caribbean). **Countries:** Haiti. **River:** Catholic with Protestants.
-- **Section A, B1-B5, tier, four marks (as the pass gives them):** the pass gives no Section A, B1-B5, tier or four-marks line for this item
-- **Existing row and overlaps:** VIII.46 `haitian-church-rupture-to-concordat`
-- **Evidence (states as the passes and the follow-up give them):**
-  - V (LA-13). cic/texts/leger_haiti-her-history-and-her-detractors_1907.txt lines 11888-11933
-  - [S] (LA-13). Campaign of 1941-42; Duvalier; Ti Legliz; Greene 1993; Hurbon
-- **Library holds:** Leger 1907; Mercati 1919 (the 1860 concordat)
-- **Library lacks:** everything after 1907
-- **Reach:** prints to 1930 inside; the rest cite-and-link
-- **Earlier ruling on this ground (context, never a bar):** G-LA11 (a): hold
-- **Online follow-up:** Not reached by the follow-up.
-- **Recommendation:** The hold stays.
-- **Question for Mark:** Name Haiti's twentieth-century church now as no source held yet?
-  - a: name now
-  - b: leave unnamed
-  - **Rec.:** a
-
-#### E-41. Protestants of Malaysia and Singapore
-
-- **Passes:** AP:AP-15
-- **Kind:** 1 Tradition (AP-15: tradition)
-- **Span:** 1906-c.2010. **Region:** Greater Asia. **Countries:** Malaysia; Singapore. **River:** Protestant & Evangelical.
-- **Section A, B1-B5, tier, four marks (as the pass gives them):** the pass gives no Section A, B1-B5, tier or four-marks line for this item
-- **Existing row and overlaps:** none named by the pass
-- **Evidence (states as the passes and the follow-up give them):**
-  - V (AP-15). cic/texts/international-review-of-missions_v16_1927.txt from line 6202 (Moore Anderson, The Chinese Church of Malaya)
-  - [S] (AP-15). SIB statement of faith; constitution in Tan's thesis
-  - earlier record's state, not this sweep's (earlier-verified); not reopened (AP-15). Tan 2011 (earlier sweep: V)
-- **Library holds:** IRM 1927 article
-- **Library lacks:** SIB constitution; a Malay-language source
-- **Reach:** cite-and-link after 1930
-- **Earlier ruling on this ground (context, never a bar):** SUP-9: hold for a dated SIB statement and a Malay-language source
-- **Online follow-up:** Not reached by the follow-up.
-- **Recommendation:** Hold; one regional row with the Catholics (AP-14, group F) when sourced.
-- **Question for Mark:** With AP-14
-  - (a) one regional row
-  - (b) two rows
-  - (c) stories only
-  - **Rec.:** a
-
-#### E-42. Churches of Australia and Aotearoa New Zealand
-
-- **Passes:** AP:AP-18
-- **Kind:** 1 Tradition (AP-18: tradition)
-- **Span:** 1906-c.2010. **Region:** Pacific. **Countries:** Australia; New Zealand. **River:** Protestant & Evangelical.
-- **Section A, B1-B5, tier, four marks (as the pass gives them):** the pass gives no Section A, B1-B5, tier or four-marks line for this item
-- **Existing row and overlaps:** IX.30 `the-megachurch-and-seeker-movement`; IX.26 `ratana-church-and-pacific-adjustment-movements`; gap story: The Fire at Galiwin'ku
-- **Evidence (states as the passes and the follow-up give them):**
-  - [S] (AP-18). Uniting Church Basis of Union (host refused); state acts of 1977
-  - [S] (AP-18). Geering 1967; first Māori bishop 1928 (background only)
-- **Library holds:** Te Karere 1930 (a Latter-day Saint paper)
-- **Library lacks:** everything else
-- **Reach:** before 1931 inside reach; rest cite-and-link
-- **Earlier ruling on this ground (context, never a bar):** GS-A15: hold for sources (G-147)
-- **Online follow-up:** Not reached by the follow-up.
-- **Recommendation:** Hold; two search names now.
-- **Question for Mark:** What happens to Australasia now?
-  - (a) keep the hold, add two search names
-  - (b) draft on the survey alone
-  - (c) leave out
-  - **Rec.:** a
-
-#### E-43. Sri Lankan Christianity
-
-- **Passes:** AP:AP-19
-- **Kind:** 1 Tradition (AP-19: tradition)
-- **Span:** 1948-c.2010. **Region:** Greater Asia. **Countries:** Sri Lanka. **River:** Latin West & Catholicism.
-- **Section A, B1-B5, tier, four marks (as the pass gives them):** the pass gives no Section A, B1-B5, tier or four-marks line for this item
-- **Existing row and overlaps:** VII.47 `catholics-of-dutch-ceylon`
-- **Evidence (states as the passes and the follow-up give them):**
-  - [S] (AP-19). Schools takeover 1960-61; Jayaweera 1982 named
-  - earlier record's state, not this sweep's (earlier-verified); not reopened (AP-19). Stirrat 1992 (earlier sweep: V)
-- **Library holds:** IRM names Ceylon 409 times (not read)
-- **Library lacks:** everything after 1930
-- **Reach:** cite-and-link
-- **Earlier ruling on this ground (context, never a bar):** SUP-11: hold
-- **Online follow-up:** Not reached by the follow-up.
-- **Recommendation:** Hold.
-- **Question for Mark:** What happens to Sri Lanka now?
-  - (a) keep the hold, name the schools story
-  - (b) enter on one study
-  - (c) leave out
-  - **Rec.:** a
-
-#### E-44. The Nepali church
-
-- **Passes:** AP:AP-20
-- **Kind:** 1 Tradition (AP-20: tradition)
-- **Span:** 1951-c.2010. **Region:** Greater Asia. **Countries:** Nepal. **River:** Protestant & Evangelical.
-- **Section A, B1-B5, tier, four marks (as the pass gives them):** the pass gives no Section A, B1-B5, tier or four-marks line for this item
-- **Existing row and overlaps:** none named by the pass
-- **Evidence (states as the passes and the follow-up give them):**
-  - V (AP-20). cic/texts/international-review-of-missions_v19_1930.txt lines 1588-1592 (Nepal hitherto a sealed country)
-  - [S] (AP-20). Gibson (Oxford thesis); Perry (Edinburgh 1994); EUP 2019 chapter
-- **Library holds:** IRM 1930 line
-- **Library lacks:** a statement of faith; any study read
-- **Reach:** cite-and-link
-- **Earlier ruling on this ground (context, never a bar):** SUP-5: hold for one independent study and one dated statement
-- **Online follow-up:** Not reached by the follow-up.
-- **Recommendation:** Hold.
-- **Question for Mark:** What happens to Nepal now?
-  - (a) keep the hold, send Gibson and Perry to source research
-  - (b) Tier 3 row now
-  - **Rec.:** a
-
-#### E-45. Cambodia and Laos
-
-- **Passes:** AP:AP-23
-- **Kind:** 1 Tradition (AP-23: tradition)
-- **Span:** 1950-c.2010. **Region:** Greater Asia. **Countries:** Cambodia; Laos. **River:** Catholic / Protestant.
-- **Section A, B1-B5, tier, four marks (as the pass gives them):** the pass gives no Section A, B1-B5, tier or four-marks line for this item
-- **Existing row and overlaps:** none named by the pass
-- **Evidence (states as the passes and the follow-up give them):**
-  - V (AP-23). cic/texts/international-review-of-missions_v12_1923.txt lines 16103-16110 (Alliance stations reaching Cambodians)
-- **Library holds:** that line
-- **Library lacks:** everything else
-- **Reach:** cite-and-link
-- **Earlier ruling on this ground (context, never a bar):** SUP-14: hold
-- **Online follow-up:** Not reached by the follow-up.
-- **Recommendation:** Hold.
-- **Question for Mark:** As SUP-14
-  - (a) hold both
-  - (b) Cambodia as a line elsewhere
-  - (c) leave out
-  - **Rec.:** a
-
-#### E-46. Mongolia
-
-- **Passes:** AP:AP-24
-- **Kind:** 1 Tradition (AP-24: tradition)
-- **Span:** 1990-c.2010. **Region:** Greater Asia. **Countries:** Mongolia. **River:** Catholic / Protestant.
-- **Section A, B1-B5, tier, four marks (as the pass gives them):** the pass gives no Section A, B1-B5, tier or four-marks line for this item
-- **Existing row and overlaps:** none named by the pass
-- **Evidence (states as the passes and the follow-up give them):**
-  - V (AP-24). cic/texts/international-review-of-missions_v12_1923.txt line 13553 (Swedish Mission in the north of Mongolia)
-- **Library holds:** that line
-- **Library lacks:** everything else
-- **Reach:** cite-and-link
-- **Earlier ruling on this ground (context, never a bar):** SUP-15: hold
-- **Online follow-up:** Not reached by the follow-up.
-- **Recommendation:** Hold.
-- **Question for Mark:** As SUP-15
-  - (a) hold
-  - (b) a line elsewhere
-  - (c) leave out
-  - **Rec.:** a
-
-### B. Stories inside a tradition (36)
+### B. Stories inside a tradition (35)
 
 | Id | Candidate | Passes | Rec. |
 |---|---|---|---|
+| E-26 | Catholic Action and the Young Christian Workers | WE-05 | A named line in the Pius X row (IX.47) now, on the held letters; decide on a row once Cardijn is read. |
 | E-47 | The Phanar, 1922 to 1925: lines for IX.72 | EM-08 | Add the 1922-25 lines and the two stories (Smyrna; the train of 30 January 1925) to IX.72; keep 1955 and 1971 ... |
 | E-48 | The Lateran Treaty, 1929 | WE-11 | Add as a story in IX.47; put AAS 21 on the wants list. |
 | E-49 | 'With burning concern', 1937, and Bishop von Galen's sermons, 1941 | WE-12 | Add as one story, cite-and-link, with the limits said (one sermon's date unsettled; one text in wartime transl... |
@@ -1304,21 +1081,20 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 | E-52 | Fátima, 1917 | WE-10 | Add, tagged Contested, carried as reported and not as settled. |
 | E-53 | Rome condemns the Sillon (1910) and the Action française (1926) | WE-13 | Add now from the held Acta, saying plainly the sourcing is one-sided. |
 | E-54 | The Malines Conversations, 1921 to 1925 | WE-17 | Add now. |
-| E-55 | The Bonn Agreement, 1931 | WE-18 | Add as a story; link from the Old Catholic row. |
+| E-55 | The Bonn Agreement, 1931 | WE-18 | Add as a story; link from the Old Catholic row. VIII.33's text already names the 1931 Bonn Agreement in one se... |
 | E-56 | The Fellowship of St Alban and St Sergius, 1927-28 | WE-19 | Add now. |
-| E-57 | Humanae vitae, 1968 | WE-14, NA-01 (merged in) | Add as cite-and-link to IX.23 (the pass's row); the American response belongs to E-01. One owner: WE. |
+| E-57 | Humanae vitae, 1968 | WE-14, NA-01 (merged in) | (The American response sits in E-01; section 4.) Add as cite-and-link to IX.23 (the pass's row); the American ... |
 | E-58 | Women ordained priests in the Church of England, 1992 to 1994 | WE-16, NA-16 (merged in) | Add as cite-and-link to IX.52. Women's ordination has three entries across passes (NA-16 1956-76; this; AP's 1... |
-| E-59 | The Irish abuse reports, 2009 | WE-24, NA H-9 (merged in) | Add as cite-and-link, from the inquiries' findings: in E-05 if it enters, otherwise in IX.23. The 2002 America... |
 | E-60 | The Church in Wales disestablished, 1920 | WE-28 | Add once one Welsh chapel voice is opened. |
 | E-61 | The Bible Students under National Socialism | WE-29 | Add across the era line once the register question (Q4) is ruled. |
-| E-62 | Montgomery, 1955 to 1956 | NA-07 | Add as a third story in IX.43; add the search names now. |
+| E-62 | Montgomery, 1955 to 1956 | NA-07 | Add as a third story in IX.43, cite-and-link; add the search names now. |
 | E-63 | The Petrograd trial and Metropolitan Benjamin, 1922 | EM-09 | Add as a documented story in IX.22. |
 | E-64 | The Living Church (Renovationists), 1922 | EM-10 | Add as a story in IX.69. Vvedensky's book is held but not read through. |
 | E-65 | The new Orthodox churches of Poland, Estonia and Finland, 1922 to 1927 | EM-11, WE-34 (merged in) | Add as lines in IX.72, Finland among them. |
 | E-66 | Ukrainian autocephaly (E9's ruled line): status | EM-13 | The line still waits for a 1921 text; the 1925 church in the held files must not be confused with it. |
 | E-67 | Musa Dagh and Pastor Dikran Andreasian, 1915 | EM-27 | Vendor and tell as a story in IX.27 (or with the Armenian Evangelicals, E-149, if they get a home). |
 | E-68 | Garrick Sokari Braid, 'Elijah II', and the Niger Delta movement of 1915-16 | AF-06 | Propose as a story inside IX.4. |
-| E-69 | The Coptic Congress of Assiut, March 1911 | AF-07 | Propose as a story inside IX.10, saying whose voice each text is. |
+| E-69 | The Coptic Congress of Assiut, March 1911 | AF-07 | Propose as a story inside IX.10, saying whose voice each text is. The pass's line reading lines 1262-1352 as a... |
 | E-70 | The Kikuyu conference of June 1913 and the controversy that followed | AF-09 | Propose as a story inside IX.46, with the way-in name 'Kikuyu controversy'. |
 | E-71 | The Le Zoute conference on the Christian mission in Africa, September 1926 | AF-16 | Propose as a story inside IX.46, from the resolutions and Dube's words. |
 | E-72 | The Nyasaland rising of January 1915 and the churches (John Chilembwe) | AF-10 | Tell inside IX.4 once the Commission's report is held; carry the ruled Chilembwe line. |
@@ -1328,10 +1104,31 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 | E-76 | Puerto Rico's Protestants: comity and the Federation of 1908 | LA-07 | Add to IX.63 from Drury's report with its limit stated; name the Pentecostal wing. |
 | E-77 | The Dominican Republic's Protestants: Samaná and the union board | LA-08 | One named line in IX.63; no story until a Dominican voice is held. |
 | E-78 | Amazonian Catholic missions | LA-10 | One line in IX.62 now; the story from the 1912 encyclical. |
-| E-79 | Andean and Amazonian indigenous Christianity (retest of SUP-7) | LA-16 | No change; name the Curaray story. |
 | E-80 | The Korean churches and the Independence Movement of 1919 | AP-07 | Add as IX.64's first documented story after the whole article is read. |
 | E-81 | Tranquebar, 1919: the call to unite the churches of South India | AP-08 | Add as a documented story; it moves to the Church of South India row when GS-A2 enters. |
 | E-82 | Koryo-saram Protestants | AP-17 | One line on the Korean row now; the rest named; no row. |
+
+#### E-26. Catholic Action and the Young Christian Workers
+
+- **Passes:** WE:WE-05
+- **Kind:** 2 Story inside a tradition, as a named line in IX.47 on the held letters (AAS 20, 1928, V). Marks 1 and 4 of a movement are only [S], so it is not kind 1; the movement test can be run again once Cardijn is read.
+- **Span:** c.1905-1960s. **Region:** Italy, Belgium, France, Germany, Spain. **Countries:** Italy; Belgium; France; Germany; Spain. **River:** Latin West & Catholicism.
+- **Existing row and overlaps:** IX.47 `the-catholic-church-pius-x-to-the-council`; IX.7 `catholic-lay-renewal-worlds-catholic-worker-foco`; IX.56 `the-liturgical-movement`; IX.8 `latin-american-base-communities`
+- **Evidence (states as the passes and the follow-up give them):**
+  - V (WE-05). Acta Apostolicae Sedis 20 (1928), cic/texts/acta-apostolicae-sedis_v20-lat_1928.txt lines 17550-17636 (letter to Cardinal Van Roey, 15 August), 22453-22513, 15486-15529
+  - [S] (WE-05). Cardijn's writings; the JOC manual of 1925
+  - [S] (WE-05). Horn, Western European Liberation Theology: The First Wave (OUP, 2008)
+- **Library holds:** acta-apostolicae-sedis_v2-lat_1910.txt; acta-apostolicae-sedis_v18-lat_1926.txt; acta-apostolicae-sedis_v20-lat_1928.txt
+- **Library lacks:** Acta of 1905, 1922, 1931; Cardijn and JOC prints; Horn
+- **Reach:** inside reach to 1930; cite and link after
+- **Earlier ruling on this ground (context, never a bar):** V2.0 section 1B: new ecclesial movements kept as lines; Catholic Action not tested
+- **Online follow-up:** Not reached by the follow-up.
+- **Recommendation:** A named line in the Pius X row (IX.47) now, on the held letters; decide on a row once Cardijn is read.
+- **Question for Mark:** Where does it sit?
+  - (a) A named line in the Pius X row
+  - (b) Its own row as a movement
+  - (c) A fifth name in the Catholic Lay Renewal row
+  - **Rec.:** a
 
 #### E-47. The Phanar, 1922 to 1925: lines for IX.72
 
@@ -1525,7 +1322,7 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 - **Reach:** inside reach for the road to it; the agreement is 1931
 - **Earlier ruling on this ground (context, never a bar):** V2.0 1A lists the Old Catholics among era 9 rows with no pick-up
 - **Online follow-up:** Not reached by the follow-up.
-- **Recommendation:** Add as a story; link from the Old Catholic row.
+- **Recommendation:** Add as a story; link from the Old Catholic row. VIII.33's text already names the 1931 Bonn Agreement in one sentence (review note; my check of the census), so the story deepens a told fact.
 - **Question for Mark:** Shape?
   - (a) A story in the Anglican row with a link
   - (b) Extend the Old Catholic row to 1931
@@ -1566,7 +1363,7 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 - **Reach:** cite and link (R1)
 - **Earlier ruling on this ground (context, never a bar):** none found by the pass
 - **Online follow-up:** Sourced on the act; the response is not.
-- **Recommendation:** Add as cite-and-link to IX.23 (the pass's row); the American response belongs to E-01. One owner: WE.
+- **Recommendation:** (The American response sits in E-01; section 4.) Add as cite-and-link to IX.23 (the pass's row); the American response belongs to E-01. One owner: WE.
 - **Question for Mark:** Story or line?
   - (a) A story in the Post-Vatican-II row
   - (b) A line only
@@ -1591,26 +1388,6 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
   - (a) A story inside the Anglican row
   - (b) A gap story across churches
   - **Rec.:** a
-
-#### E-59. The Irish abuse reports, 2009
-
-- **Passes:** WE:WE-24, NA:NA H-9 (merged in)
-- **Kind:** 2 Story inside a tradition. Sourced by the follow-up.
-- **Span:** 2005-2010. **Region:** Ireland. **Countries:** Ireland. **River:** Latin West & Catholicism.
-- **Existing row and overlaps:** IX.23 `the-post-vatican-ii-parish-world`; IX.7 `catholic-lay-renewal-worlds-catholic-worker-foco`
-- **Evidence (states as the passes and the follow-up give them):**
-  - [S] (WE-24). Ferns Report (2005); Ryan Report (May 2009); Murphy Report (November 2009); Benedict XVI, letter of 19 March 2010
-  - V (follow-up WE). Murphy Report, overview (a mirror copy).
-- **Library holds:** nothing (the pass names no held file)
-- **Library lacks:** all
-- **Reach:** government reports (terms to check); the letter cite and link
-- **Earlier ruling on this ground (context, never a bar):** none found by the pass
-- **Online follow-up:** Sourced.
-- **Recommendation:** Add as cite-and-link, from the inquiries' findings: in E-05 if it enters, otherwise in IX.23. The 2002 American crisis (NA H-9) stays named under E-01.
-- **Question for Mark:** Shape?
-  - (a) A story inside the Irish or Post-Vatican-II row
-  - (b) One gap story for the whole crisis, with the NA pass
-  - **Rec.:** b
 
 #### E-60. The Church in Wales disestablished, 1920
 
@@ -1645,7 +1422,7 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 - **Library holds:** nothing (the pass names no held file)
 - **Library lacks:** all
 - **Reach:** cite and link
-- **Earlier ruling on this ground (context, never a bar):** V2.0 1A and 1C: a register row with no era 10 pick-up
+- **Earlier ruling on this ground (context, never a bar):** V2.0 section 1C treats the Witnesses as a register row with no era 10 pick-up (the pass's candidates.md; its JSON says 1A and 1C).
 - **Online follow-up:** Sourced on the declaration; Garbe not opened.
 - **Recommendation:** Add across the era line once the register question (Q4) is ruled.
 - **Question for Mark:** Where?
@@ -1670,11 +1447,12 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 - **Reach:** Cite-and-link (ruling R10 on King's works)
 - **Earlier ruling on this ground (context, never a bar):** none found by the pass
 - **Online follow-up:** Condition met (cite-and-link).
-- **Recommendation:** Add as a third story in IX.43; add the search names now.
-- **Question for Mark:** Wait, or add names now?
-  - (a) Wait for an opened source
-  - (b) Add 'Montgomery', 'Selma' and 'bus boycott' as search names now, the story later
-  - **Rec.:** (b)
+- **Recommendation:** Add as a third story in IX.43, cite-and-link; add the search names now.
+- **Question for Mark:** Add the Montgomery story to IX.43 now, cite-and-link?
+  - (a) Add the story now, cite-and-link, with 'Montgomery', 'Selma' and 'bus boycott' as search names.
+  - (b) Search names now; the story once a held source is vendored.
+  - (c) Wait.
+  - **Rec.:** (a). The pass's condition (an opened source) is met; King's book is renewed, so the story links rather than quotes at length.
 
 #### E-63. The Petrograd trial and Metropolitan Benjamin, 1922
 
@@ -1766,7 +1544,7 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 
 - **Passes:** EM:EM-27
 - **Kind:** 2 Story inside a tradition (IX.27). The pass placed it at kind 6; the follow-up opened the narrative, in reach.
-- **Span:** era 10. **Region:** the region. **Countries:** not stated by the pass. **River:** see candidates.md.
+- **Span:** era 10. **Region:** Musa Dagh ('Mousa Dagh' in the 1916 narrative). **Countries:** not stated by the pass. **River:** IX.27's lane (Caucasus); the pastor was Armenian Protestant.
 - **Existing row and overlaps:** IX.27
 - **Evidence (states as the passes and the follow-up give them):**
   - [S] (EM-27). search summary naming him a leader of the resistance
@@ -1814,19 +1592,18 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 - **Existing row and overlaps:** coptic-revival-under-cyril-iv (era 9, ends 1906); the-coptic-monastic-and-sunday-school-revival (IX.10, dated 1940s to c. 2010)
 - **Evidence (states as the passes and the follow-up give them):**
   - V (AF-07). Kyriakos Mikhail, Copts and Moslems under British Control (1911), mikhail_copts-and-moslems-under-british-control_1911.txt, lines 1156-1186: 'it was at length decided to hold an assembly at Assiout'; 'despite determined opposition on the part of the Government, it met at Assiout in March of this year'; its announced aim 'was entirely pacific'
-  - V (header; those lines not opened by this pass); [S] for content (Quality_Check fix 2) (AF-07). the same file: the Bishop of Assiout's opening address at lines 1186-1215 and the Patriarch's encyclical against the Congress at lines 1262-1352, by the Library header
   - V (heading only); [S] for content (Quality_Check fix 2) (AF-07). International Review of Missions 8 (1919), 'The Copts in Egypt', from line 6974
   - V (held, by CFT-Wants; not opened) (AF-07). Manassa Yuhanna, Tarikh al-Kanisa al-Qibtiyya (1924, Arabic)
   - [S] (AF-07). Copts in the 1919 revolution
-  - V (follow-up AF). The Bishop of Assiut's opening address and the Patriarch's encyclical (lines 1313-1351); the Library header's line range for the file is wrong (flag).
+  - V (follow-up AF). The Bishop of Assiut's opening address. The Patriarch's encyclical, lines 1313-1351: it objects only to holding the Congress at Assiut and blesses its promoters; lines 1262-1311 are the Egyptian Gazette's leader. The Library header's line range for the file is wrong (flag).
   - [S] (follow-up AF). Manassa Yuhanna (1924): content not opened.
   - Correction (follow-up AF): the IRM 1919 Copts item is a book review.
 - **Library holds:** An advocacy book by a Coptic press writer with the Congress, the bishop's address and the Patriarch's encyclical in English; an Arabic church history of 1924.
 - **Library lacks:** The Congress's own printed proceedings; anything on 1919.
 - **Reach:** Held, and the proceedings (1911) are inside reach.
 - **Earlier ruling on this ground (context, never a bar):** 2026-11-09 Africa notes: IX.10 'well covered'; Arabic own-voice texts wanted. Shown as context.
-- **Online follow-up:** Both voices opened (the Congress and the Patriarch who objected).
-- **Recommendation:** Propose as a story inside IX.10, saying whose voice each text is.
+- **Online follow-up:** Both voices opened: the Congress, and the Patriarch's objection to its place.
+- **Recommendation:** Propose as a story inside IX.10, saying whose voice each text is. The pass's line reading lines 1262-1352 as an encyclical 'against the Congress' is superseded by the follow-up.
 - **Question for Mark:** Where should the 1911 Congress be told?
   - (a) A story inside IX.10, with the row's start left as it is
   - (b) Move IX.10's start back to 1906 by change order and tell it in the row
@@ -1986,7 +1763,7 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 #### E-77. The Dominican Republic's Protestants: Samaná and the union board
 
 - **Passes:** LA:LA-08
-- **Kind:** 2 Story inside a tradition (LA-08: story inside a tradition (thin; a named line for now))
+- **Kind:** 2 Story inside a tradition, as a named line. By M31 this reads as a card line, not a story: the union board is church policy, with no Dominican Christian acting or speaking at its centre in a held text.
 - **Span:** 1830-1925. **Region:** Latin America (Caribbean). **Countries:** Dominican Republic. **River:** Protestant and Evangelical.
 - **Existing row and overlaps:** IX.63 `protestantism-in-latin-america`; VIII.1 `the-black-church-in-america`
 - **Evidence (states as the passes and the follow-up give them):**
@@ -2008,7 +1785,7 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 #### E-78. Amazonian Catholic missions
 
 - **Passes:** LA:LA-10
-- **Kind:** 2 Story inside a tradition (LA-10: story inside a tradition (tradition test failed on uniqueness); later episodes named, no source held)
+- **Kind:** 2 Story inside a tradition, as a line. By M31 the 1912 encyclical reads as a card line, not a story: it is Rome's letter on what was done to the Indians, not Christians of the Amazon acting at its centre.
 - **Span:** 1909-2005. **Region:** Latin America. **Countries:** Peru; Colombia; Ecuador; Brazil. **River:** Catholic.
 - **Existing row and overlaps:** IX.62 `latin-american-catholicism-twentieth-century`
 - **Evidence (states as the passes and the follow-up give them):**
@@ -2026,27 +1803,6 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 - **Question for Mark:** A line now and the story later, or nothing until a Catholic or Indigenous voice is held?
   - a: line now, story when the encyclical is held
   - b: nothing yet
-  - **Rec.:** a
-
-#### E-79. Andean and Amazonian indigenous Christianity (retest of SUP-7)
-
-- **Passes:** LA:LA-16
-- **Kind:** 2 Story inside a tradition (LA-16: lines already entered; SIL line still held; Curaray story named, no source held)
-- **Span:** 1911-c.2010. **Region:** Latin America. **Countries:** Ecuador; Peru; Bolivia. **River:** Protestant and Evangelical; Catholic.
-- **Existing row and overlaps:** IX.63 `protestantism-in-latin-america`; IX.62 `latin-american-catholicism-twentieth-century`; IX.44 `seventh-day-adventist-church-twentieth-century`
-- **Evidence (states as the passes and the follow-up give them):**
-  - V (LA-16). Montevideo v1 9340-9382; Panama v1 8153-8161
-  - [S] (LA-16). The Curaray killings, January 1956
-  - Note (follow-up LA): Through Gates of Splendor is renewed (RE263589); cite-and-link.
-- **Library holds:** Montevideo v1; Panama v1
-- **Library lacks:** the SIL's own account; Stoll; a study of the Andes as one subject
-- **Reach:** cite-and-link, unless a 1957 US book is unrenewed (R7) [S]
-- **Earlier ruling on this ground (context, never a bar):** SUP-7 (a): four named lines, no row; SIL line held (Open-Gaps 139)
-- **Online follow-up:** The Curaray source is renewed, so cite-and-link only.
-- **Recommendation:** No change; name the Curaray story.
-- **Question for Mark:** Name the Curaray story now, or wait for the SIL line?
-  - a: name now
-  - b: wait
   - **Rec.:** a
 
 #### E-80. The Korean churches and the Independence Movement of 1919
@@ -2090,7 +1846,7 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 #### E-82. Koryo-saram Protestants
 
 - **Passes:** AP:AP-17
-- **Kind:** 2 Story inside a tradition (AP-17: story inside a tradition (card line) / named, no source held after 1990)
+- **Kind:** 2 Story inside a tradition, as a card line. By M31 it is not a story: the held line tells what was done to the Koryo-saram, not Christians acting or speaking at its centre.
 - **Span:** c.1910-c.2010. **Region:** Greater Asia. **Countries:** Russia; Kazakhstan; Uzbekistan. **River:** Protestant & Evangelical.
 - **Existing row and overlaps:** IX.64 `korean-protestantism-twentieth-century`
 - **Evidence (states as the passes and the follow-up give them):**
@@ -2107,16 +1863,62 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
   - (b) nothing until a study is read
   - **Rec.:** a
 
-### C. Gap stories (6)
+### C. Gap stories (8)
 
 | Id | Candidate | Passes | Rec. |
 |---|---|---|---|
+| E-24 | The church-run schools for Native and First Nations children (Bryce 1922; Meriam 1928) | NA-06 | Tell the schools as a gap story from Bryce and Meriam now, saying both are outside witnesses. The row (success... |
+| E-59 | The abuse reports: Ireland, 2005-2010, with the United States, 2002 | WE-24, NA H-9 (merged in) | One gap story, cite-and-link, told from the Irish inquiries' findings now; the 2002 American part added once a... |
 | E-83 | The Presbyterian Church in Taiwan speaks, 1971 to 1977 | AP-13 | Add as a gap story (GS-A18's ground), cite-and-link. |
 | E-84 | The Chambésy agreement of Eastern and Oriental Orthodox, 1989-90 | EM-24 | Add as a gap story, cite-and-link. |
 | E-85 | The Moscow trial of Archbishop Cieplak and Monsignor Budkiewicz, 1923 | EM-12 | Add as a gap story, with the source's limit stated. |
-| E-86 | The Dutch churches' protest of July 1942 and the arrest of the Catholic Jews | WE-21 | Add once the pastoral letter is opened. |
 | E-87 | The seven of Songkhon, 1940 | AP-11 | A gap story once Strate is read; the Thai church as a tradition stays held. |
 | E-88 | The Brousa school trial, 1928 | EM-28 | Hold with E-35 (Arab Evangelicals). |
+| E-102 | Norway: the bishops' pastoral letter of 1941, and the laying down of state offices in 1942 | WE-20 | The follow-up's recommendation: tell the story on the 1941 letter; its sentences rest only on that text. Kirke... |
+
+#### E-24. The church-run schools for Native and First Nations children (Bryce 1922; Meriam 1928)
+
+- **Passes:** NA:NA-06
+- **Kind:** 3 Gap story. The pass placed the whole ground at kind 6. The follow-up opened Bryce and Meriam, which source the schools story; the row waits for a Native own text and is named in group F (E-157).
+- **Span:** 1906-c. 2010. **Region:** North America. **Countries:** United States; Canada. **River:** Independent, indigenous; cross-church.
+- **Existing row and overlaps:** none named by the pass
+- **Evidence (states as the passes and the follow-up give them):**
+  - [S] (NA-06). Bryce, The Story of a National Crime (1922); Meriam Report (1928)
+  - [S] (NA-06). United Church apology (1986); TRC final report (2015, a later inquiry)
+  - [S] (NA-06). Miller, Shingwauk's Vision (Toronto, 1996); Milloy, A National Crime (Manitoba, 1999); Treat (ed.), Native and Christian (Routledge, 1996)
+  - V (follow-up NA). Bryce, The Story of a National Crime (1922); in reach.
+  - V (follow-up NA). The Meriam Report (1928); in reach.
+- **Library holds:** Nothing after 1836 on Native Christians
+- **Library lacks:** Everything for era 10
+- **Reach:** Bryce 1922 and the Meriam Report are in reach; the rest cite-and-link
+- **Earlier ruling on this ground (context, never a bar):** S-23 (a), 2026-12-04: one regional row to c. 1830.
+- **Online follow-up:** The pass's first sources are opened and in reach. No Native church's own text of the era is opened.
+- **Recommendation:** Tell the schools as a gap story from Bryce and Meriam now, saying both are outside witnesses. The row (successor ground of S-23) stays named, E-157.
+- **Question for Mark:** Tell the schools story now?
+  - (a) A gap story on the schools now; the row once a Native own text is opened (E-157).
+  - (b) A row now on Bryce and Meriam.
+  - (c) Stay named only.
+  - **Rec.:** (a). Bryce and Meriam are outside witnesses; a row should carry the people's own voice.
+
+#### E-59. The abuse reports: Ireland, 2005-2010, with the United States, 2002
+
+- **Passes:** WE:WE-24, NA:NA H-9 (merged in)
+- **Kind:** 3 Gap story, as WE recommends (one gap story for the whole crisis). The Irish part is sourced by the follow-up; the American part (NA H-9, E-126) is not.
+- **Span:** 2005-2010. **Region:** Ireland. **Countries:** Ireland. **River:** Latin West & Catholicism.
+- **Existing row and overlaps:** IX.23 `the-post-vatican-ii-parish-world`; IX.7 `catholic-lay-renewal-worlds-catholic-worker-foco`
+- **Evidence (states as the passes and the follow-up give them):**
+  - [S] (WE-24). Ferns Report (2005); Ryan Report (May 2009); Murphy Report (November 2009); Benedict XVI, letter of 19 March 2010
+  - V (follow-up WE). Murphy Report, overview (a mirror copy).
+- **Library holds:** nothing (the pass names no held file)
+- **Library lacks:** all
+- **Reach:** government reports (terms to check); the letter cite and link
+- **Earlier ruling on this ground (context, never a bar):** none found by the pass
+- **Online follow-up:** Sourced.
+- **Recommendation:** One gap story, cite-and-link, told from the Irish inquiries' findings now; the 2002 American part added once a source is opened (E-126 stays named until then).
+- **Question for Mark:** Shape?
+  - (a) A story inside the Irish (E-05) or Post-Vatican-II row.
+  - (b) One gap story for the whole crisis, with the NA pass.
+  - **Rec.:** (b), WE's recommendation: the crisis crosses countries, and no one row holds it.
 
 #### E-83. The Presbyterian Church in Taiwan speaks, 1971 to 1977
 
@@ -2146,7 +1948,7 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 
 - **Passes:** EM:EM-24
 - **Kind:** 3 Gap story. The pass placed it at kind 6; the follow-up opened the 1990 text.
-- **Span:** era 10. **Region:** the region. **Countries:** not stated by the pass. **River:** see candidates.md.
+- **Span:** era 10. **Region:** Chambésy (as the 1990 text places the meeting). **Countries:** not stated by the pass. **River:** Eastern and Oriental Orthodox.
 - **Existing row and overlaps:** IX.72; IX.10; IX.19; IX.27; IX.39
 - **Evidence (states as the passes and the follow-up give them):**
   - [S] (EM-24). background knowledge
@@ -2184,27 +1986,6 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
   - (c) wait for a Catholic source
   - **Rec.:** a
 
-#### E-86. The Dutch churches' protest of July 1942 and the arrest of the Catholic Jews
-
-- **Passes:** WE:WE-21
-- **Kind:** 3 Gap story (WE-21: gap story)
-- **Span:** 1942. **Region:** Netherlands. **Countries:** Netherlands. **River:** cross-church.
-- **Existing row and overlaps:** IX.47 `the-catholic-church-pius-x-to-the-council`
-- **Evidence (states as the passes and the follow-up give them):**
-  - [S] (WE-21). Telegram of 11 July 1942; pastoral letter of 26 July 1942; Snoek, The Grey Book (1969)
-  - V (WE-21). Acta Apostolicae Sedis 20 (1928), lines 5906-5945: the Amici Israel decree (background)
-- **Library holds:** acta-apostolicae-sedis_v20-lat_1928.txt (background only)
-- **Library lacks:** the 1942 texts
-- **Reach:** cite and link
-- **Earlier ruling on this ground (context, never a bar):** none found by the pass
-- **Online follow-up:** Not reached by the follow-up.
-- **Recommendation:** Add once the pastoral letter is opened.
-- **Question for Mark:** Story, Who, or both?
-  - (a) A gap story
-  - (b) A Who for Edith Stein instead
-  - (c) Both
-  - **Rec.:** a
-
 #### E-87. The seven of Songkhon, 1940
 
 - **Passes:** AP:AP-11
@@ -2219,7 +2000,7 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 - **Library lacks:** every Songkhon source
 - **Reach:** cite-and-link
 - **Earlier ruling on this ground (context, never a bar):** SUP-10: hold; Songkhon kept ready for a future Thai row
-- **Online follow-up:** Not reached by the follow-up.
+- **Online follow-up:** Not reached by the follow-up. Its only V-level item is the earlier record's (John Paul II, 1989), which by Quality_Check fix 4 is not this sweep's V; the one V of this sweep is a 1930 background line.
 - **Recommendation:** A gap story once Strate is read; the Thai church as a tradition stays held.
 - **Question for Mark:** Tell Songkhon now?
   - (a) gap story after one study
@@ -2244,6 +2025,28 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
   - (a) hold with EM-06
   - (b) gap story now
   - **Rec.:** a
+
+#### E-102. Norway: the bishops' pastoral letter of 1941, and the laying down of state offices in 1942
+
+- **Passes:** WE:WE-20
+- **Kind:** 3 Gap story (a story inside the Nordic row, E-27, if it enters). Quality_Check moved it to kind 6; the follow-up's recommendation (Q7) makes it a story on the 1941 letter.
+- **Span:** 1941-1942. **Region:** Norway. **Countries:** Norway. **River:** Protestant & Evangelical.
+- **Existing row and overlaps:** IX.6 `the-confessing-church`
+- **Evidence (states as the passes and the follow-up give them):**
+  - [S] (WE-20). Kirkens Grunn (1942); Austad (1974); Hassing (2014)
+  - V (follow-up WE). The Norwegian bishops' pastoral letter of 1941, in Norway's Fighting Church (Washington, 1941). R7: no renewal in the Stanford database; the NYPL check is still to be run.
+  - [S] (follow-up WE). Kirkens Grunn (1942): not digital at the Nasjonalbiblioteket.
+- **Library holds:** nothing (the pass names no held file)
+- **Library lacks:** all
+- **Reach:** cite and link (R4)
+- **Earlier ruling on this ground (context, never a bar):** none found by the pass
+- **Online follow-up:** The 1941 letter is opened. Kirkens Grunn (1942) is not. Stanford shows no renewal for the 1941 print; NYPL pending.
+- **Recommendation:** The follow-up's recommendation: tell the story on the 1941 letter; its sentences rest only on that text. Kirkens Grunn (1942) stays named as its wanted source. Run the NYPL check before intake.
+- **Question for Mark:** Tell the Norwegian church's stand on the 1941 pastoral letter now?
+  - (a) A story on the 1941 letter now, with Kirkens Grunn named as wanted.
+  - (b) Keep it named until Kirkens Grunn is opened.
+  - (c) Tell 1941 now and add 1942 when opened.
+  - **Rec.:** (a), the follow-up's recommendation; once Kirkens Grunn is opened, 1942 can be added (as in c).
 
 ### D. Who (10)
 
@@ -2328,7 +2131,7 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
   - V (AF-15). The Christian East 7, no. 3 (September 1926), lines 408-416: Patriarch Meletios II of Alexandria, 'formerly Meletios IV. of Constantinople', sent a letter of accession to the Archbishop of Canterbury; the journal says no precedent existed for it; he signs as 'Pope and Patriarch of Alexandria and of all Africa'
   - V (census read) (AF-15). IX.72 longDescription: does not name Alexandria or Meletios
   - V (EM-08). Meletios IV on the loss of Asia Minor and Chrysostom of Smyrna: christian-east_v3-no4-december-1922.txt lines 300-322
-- **Library holds:** all six people's own words; (for Meletios: The Christian East, 1922, 1926 and 1929 numbers, as cited)
+- **Library holds:** The Christian East, 1922, 1926 and 1929 numbers (his speech of 1922, his letter of 1926, the calendar)
 - **Library lacks:** later lives
 - **Reach:** held
 - **Earlier ruling on this ground (context, never a bar):** Not in the Who scan of 2026-11-12 (files vendored 2026-11-15).
@@ -2456,7 +2259,7 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 
 - **Passes:** WE:WE-30
 - **Kind:** 4 Who (new). Söderblom and Temple are held under a title only (the name is [S]). Schweitzer is E-90.
-- **Span:** era 10. **Region:** the region. **Countries:** not stated by the pass. **River:** several.
+- **Span:** era 10. **Region:** Western Europe. **Countries:** several. **River:** several.
 - **Existing row and overlaps:** IX.35 `the-mainline-century-liberal-and-neo-orthodox`; IX.47 `the-catholic-church-pius-x-to-the-council`; IX.56 `the-liturgical-movement`; IX.46 `the-ecumenical-movement-and-the-wcc`; IX.9 `emigre-orthodoxy-and-the-paris-school`
 - **Evidence (states as the passes and the follow-up give them):**
   - V (WE-30). New, held: Barratt (own book); Mercier (pastoral of 1908 inside Tyrrell 1908; letter of 1924 in Bell)
@@ -2564,13 +2367,23 @@ Ranking inside each group: items raised by more than one pass, or whose conditio
 - **Recommendation:** Add the batch at once, each name's basis in the row's own words (Q9). Names that point to an item not yet told stay out until it is told.
 - **Question for Mark:** See Q9.
 
-### F. Named, no source held yet (55)
+### F. Named, no source held yet (66)
 
 Each item is named. Nothing is told until a source is opened. One question covers the group: Q10. Two items carry their own question (Quality_Check fix 5): E-140 below, and LA-18, which is inside E-10.
 
 | Id | Name | Kind once sourced | Where it would sit | How far the evidence goes | Source wanted | Passes |
 |---|---|---|---|---|---|---|
-| E-102 | Norway, 1942: the bishops and pastors lay down their state offices | 3 gap story (later a story inside a Nordic row) | a gap story; inside E-27 if the Nordic row enters | Kirkens Grunn (1942) is not digital. The bishops' 1941 pastoral is V online (Norway's Fighting Church); its US status (R7) is unchecked. | Kirkens Grunn (1942), the bishops' text itself; the pass: "all" | WE-20 |
+| E-37 | Palestinian Christians (E7): status | 1 tradition (E7, 'enter once', G-126 a) | its own row, with Sabeel and Kairos as named lines | Nothing opened in this sweep. The Library holds the Jerusalem 1928 volumes as background only. | Kairos Palestine 2009; Ateek 1989 | EM-23 |
+| E-38 | The Caribbean churches after 1906 (retest of the earlier LA-7) | 1 tradition (G-LA7 b: hold until a post-1962 study is verified) | VIII.54's successor | One V line of this sweep, IRM 19 (1930), lines 12240-12245, as background. The studies are the earlier record's (verified there; not reopened). | any West Indian church's own text after 1906; a study after 1962 | LA-11 |
+| E-40 | Haiti, 1906-2010 (retest of the earlier LA-11) | 1 tradition (G-LA11 a: hold) | its own row | Léger (1907), V, stands at the era's opening edge; everything after 1907 is [S]. | everything after 1907 | LA-13 |
+| E-41 | Protestants of Malaysia and Singapore | 1 tradition (SUP-9: hold for a dated SIB statement and a Malay-language source) | one regional row with the Catholics (E-143) | One V background item (IRM 16, 1927, Moore Anderson on the Chinese church of Malaya). The study is the earlier record's (Tan 2011, not reopened). | SIB constitution; a Malay-language source | AP-15 |
+| E-42 | Churches of Australia and Aotearoa New Zealand | 1 tradition (GS-A15, G-147: hold) | its own row | Nothing opened: the Uniting Church Basis of Union was refused by its host; the rest is [S]. | everything else | AP-18 |
+| E-43 | Sri Lankan Christianity | 1 tradition (SUP-11: hold) | its own row; the schools takeover a story inside it | Nothing opened in this sweep; Stirrat (1992) is the earlier record's V, not reopened. | everything after 1930 | AP-19 |
+| E-44 | The Nepali church | 1 tradition (SUP-5: hold for one independent study and one dated statement) | its own row | IRM 19 (1930), lines 1588-1592 (Nepal closed), V, is background before the span (1951 on). Nothing in-span is opened. | a statement of faith; any study read | AP-20 |
+| E-45 | Cambodia and Laos | 1 tradition (SUP-14: hold) | a row, or Cambodia as a line elsewhere | IRM 12 (1923), lines 16103-16110 (Alliance stations reaching Cambodians), V, is background before the span (1950 on). | everything else | AP-23 |
+| E-46 | Mongolia | 1 tradition (SUP-15: hold) | a row, or a line elsewhere | IRM 12 (1923), line 13553 (a Swedish Mission in the north), V, is background before the span (1990 on). | everything else | AP-24 |
+| E-79 | The Curaray killings, January 1956 (inside the Andean and Amazonian ground, SUP-7) | 2 story inside a tradition | with SUP-7's named lines (no row); the SIL line is still held (Open-Gaps 139) | The story is [S]. Through Gates of Splendor is renewed (RE263589), so it can only be linked. The V lines of LA-16 (Montevideo, Panama) are background for the lines already entered. | the SIL's own account; Stoll; a study of the Andes as one subject | LA-16 |
+| E-86 | The Dutch churches' protest of July 1942 and the arrest of the Catholic Jews | 3 gap story | a gap story | Every 1942 item is [S]; only a 1928 background decree (AAS 20, Amici Israel) is V. | the 1942 texts | WE-21 |
 | E-103 | The Kreisau Circle | 3 gap story | a gap story | Every item is [S]; the studies are lending-only. | one Kreisau own text; a study (borrowing pass, Q8); the pass: "all" | WE-22 |
 | E-104 | Northern Ireland: the churches in the Troubles | 3 gap story | a gap story; Mark picks the episode | Every item is [S]. | one church statement of the Troubles; a study; the pass: "all" | WE-23 |
 | E-105 | The Dutch Catechism (1966) and the Pastoral Council | 2 story inside a tradition | IX.23 | Every item is [S]; the catechism is lending-only. | the 1966 catechism or its English edition (borrowing pass, Q8); the pass: "all" | WE-25 |
@@ -2625,11 +2438,48 @@ Each item is named. Nothing is told until a source is opened. One question cover
 | E-154 | The Chaldean Church after 1906; Baghdad, 31 October 2010 | a line in IX.19 (G-131 a); Baghdad a story | IX.19 | Baghdad 2010 is now V (Benedict XVI, Angelus of 1 November 2010: 'cattedrale siro-cattolica'). It is a Syriac Catholic story, not a Chaldean one. The Chaldean line has no source. | a history of the Chaldean church; the pass: "any source" | EM-25 |
 | E-155 | Four gap stories: Gorazd and the paratroopers (1942); the Bulgarian Synod and the Jews (1943); Brother Daniel (1962); Tőkés at Timișoara (1989) | 3 gap stories (or stories in E-19 and IX.71) | as named | [S]. | one source each; the pass: "any source" | EM-26 |
 | E-156 | People wanted for the Who list, no source held | 4 Who | the next Who-scan supplement (Q1) | All [S]. AF-02: the apartheid struggle's people (Tutu, Naudé, Luthuli and others). AF-13: seven theologians (Mbiti, Idowu, Kato and others). AP-29: Mother Teresa, Kim Sou-hwan, Jaime Sin, Nguyễn Văn Thuận, Ini Kopuria, Mar Ivanios, D. T. Niles, Shoki Coe. EM-18: Mindszenty, Stepinac, Kolbe, Popiełuszko, Faustina, Florensky, Men, Stăniloae, Popović, Khodr, Ignatius IV, Maximos IV, Barsoum, Dehqani-Tafti, Wurmbrand and others. WE-30 table C: Lewis, Stein, Chesterton, Cardijn, Escrivá, Congar, de Lubac, Rahner and others. LA-14: the wanted list. NA-15: Mason, McPherson, Merton, Sheen, Henry, Black Elk. | AF-02: Luthuli, Let My People Go (1962); Huddleston, Naught for Your Comfort (1956); Naudé's and Tutu's sermons and statements; the Kairos Document's signatory lists.; AF-13: Mbiti, African Religions and Philosophy (1969); Idowu, Towards an Indigenous Church (1965); Kato, Theological Pitfalls in Africa (1975); Bediako, Theology and Identity (1992); Ela, Le cri de l'homme africain (1980). Titles and years are [S].; AP-29: a source for each; EM-18: later lives; WE-30: own texts for every person in list C; LA-14: a life of Braga; sources for the 17 people listed as wanted; NA-15: A re-score | AF-02, AF-13, AP-29, EM-18, WE-30, LA-14, NA-15 |
+| E-157 | Native American and First Nations Christians, 1906 to c. 2010 (the row) | 1 tradition | a row, successor ground of S-23 | Bryce (1922) and Meriam (1928) are V, outside witnesses; they source the schools story (E-24). No Native Christian's own text of the era is opened. | Everything for era 10 | NA-06 |
 
 Brief entries:
 
-- **E-102. Norway, 1942: the bishops and pastors lay down their state offices.** Earlier ruling: none found by the pass. Library holds: nothing (the pass names no held file). Library lacks: all. Reach: cite and link (R4). Follow-up: Kirkens Grunn not found online; the 1941 pastoral is V. See Q7.
-  - Pass question: Now or with the row? (a) A gap story now (b) Hold for the Nordic row Rec.: a
+- **E-37. Palestinian Christians (E7): status.** Kind: 6 Named, no source held yet. Moved from kind 1 (review round 1, finding 5): no source of this sweep stands under it. Would be: 1 tradition (E7, 'enter once', G-126 a). Earlier ruling: E7 'enter once' (G-126 a), with a contested_claim record first.. Library holds: Jerusalem 1928 volumes (background). Library lacks: Kairos Palestine 2009; Ateek 1989. Reach: cite-and-link. Follow-up: Not reached by the follow-up.
+  - **Question for Mark:** The pass put no question. Quality_Check asks for one: should the source thread be asked now for Kairos Palestine (2009) and Ateek (1989), so the condition can be tested?
+    - (a) Yes: put both on the source thread's list now.
+    - (b) Keep the condition and wait for the next era 10 pass.
+    - (c) Change the condition.
+    - **Rec.:** (a). The texts are public and the record waits only on them; no change to the ruling is needed.
+- **E-38. The Caribbean churches after 1906 (retest of the earlier LA-7).** Kind: 6 Named, no source held yet. Moved from kind 1 (review round 1, finding 5): the pass itself names it as having no source held. Would be: 1 tradition (G-LA7 b: hold until a post-1962 study is verified). Earlier ruling: G-LA7 (b): hold until a post-1962 study is verified. Library holds: IRM v19. Library lacks: any West Indian church's own text after 1906; a study after 1962. Reach: minutes to 1930 inside; 1962-1973 cite-and-link. Follow-up: Not reached by the follow-up.
+  - Pass question: Name it now so the break after 1906 shows? a: name now b: leave to VIII.54's closing line Rec.: a
+- **E-40. Haiti, 1906-2010 (retest of the earlier LA-11).** Kind: 6 Named, no source held yet. Moved from kind 1 (review round 1, finding 5): the pass's own question names it as no source held yet. Would be: 1 tradition (G-LA11 a: hold). Earlier ruling: G-LA11 (a): hold. Library holds: Leger 1907; Mercati 1919 (the 1860 concordat). Library lacks: everything after 1907. Reach: prints to 1930 inside; the rest cite-and-link. Follow-up: Not reached by the follow-up.
+  - Pass question: Name Haiti's twentieth-century church now as no source held yet? a: name now b: leave unnamed Rec.: a
+- **E-41. Protestants of Malaysia and Singapore.** Kind: 6 Named, no source held yet. Moved from kind 1 (review round 1, finding 5): it stands on the same footing as its pair E-143. Would be: 1 tradition (SUP-9: hold for a dated SIB statement and a Malay-language source). Earlier ruling: SUP-9: hold for a dated SIB statement and a Malay-language source. Library holds: IRM 1927 article. Library lacks: SIB constitution; a Malay-language source. Reach: cite-and-link after 1930. Follow-up: Not reached by the follow-up.
+  - **Question for Mark:** When the Protestants and Catholics of Malaysia and Singapore are sourced, how should they enter?
+    - (a) One regional row for both (with E-143).
+    - (b) Two rows.
+    - (c) Stories only.
+    - **Rec.:** (a), as AP recommends.
+- **E-42. Churches of Australia and Aotearoa New Zealand.** Kind: 6 Named, no source held yet. Moved from kind 1 (review round 1, finding 5). Would be: 1 tradition (GS-A15, G-147: hold). Earlier ruling: GS-A15: hold for sources (G-147). Library holds: Te Karere 1930 (a Latter-day Saint paper). Library lacks: everything else. Reach: before 1931 inside reach; rest cite-and-link. Follow-up: Not reached by the follow-up.
+  - Pass question: What happens to Australasia now? (a) keep the hold, add two search names (b) draft on the survey alone (c) leave out Rec.: a
+- **E-43. Sri Lankan Christianity.** Kind: 6 Named, no source held yet. Moved from kind 1 (review round 1, finding 5): its only V is the earlier record's. Would be: 1 tradition (SUP-11: hold). Earlier ruling: SUP-11: hold. Library holds: IRM names Ceylon 409 times (not read). Library lacks: everything after 1930. Reach: cite-and-link. Follow-up: Not reached by the follow-up.
+  - Pass question: What happens to Sri Lanka now? (a) keep the hold, name the schools story (b) enter on one study (c) leave out Rec.: a
+- **E-44. The Nepali church.** Kind: 6 Named, no source held yet. Moved from kind 1 (review round 1, finding 5): its one V line is from before its span. Would be: 1 tradition (SUP-5: hold for one independent study and one dated statement). Earlier ruling: SUP-5: hold for one independent study and one dated statement. Library holds: IRM 1930 line. Library lacks: a statement of faith; any study read. Reach: cite-and-link. Follow-up: Not reached by the follow-up.
+  - Pass question: What happens to Nepal now? (a) keep the hold, send Gibson and Perry to source research (b) Tier 3 row now Rec.: a
+- **E-45. Cambodia and Laos.** Kind: 6 Named, no source held yet. Moved from kind 1 (review round 1, finding 5): its one V line is from before its span. Would be: 1 tradition (SUP-14: hold). Earlier ruling: SUP-14: hold. Library holds: that line. Library lacks: everything else. Reach: cite-and-link. Follow-up: Not reached by the follow-up.
+  - **Question for Mark:** Hold Cambodia and Laos, as SUP-14 ruled, or place them elsewhere?
+    - (a) Hold both as named, no source held.
+    - (b) Cambodia as a line in another row.
+    - (c) Leave out.
+    - **Rec.:** (a), as AP recommends.
+- **E-46. Mongolia.** Kind: 6 Named, no source held yet. Moved from kind 1 (review round 1, finding 5): its one V line is from before its span. Would be: 1 tradition (SUP-15: hold). Earlier ruling: SUP-15: hold. Library holds: that line. Library lacks: everything else. Reach: cite-and-link. Follow-up: Not reached by the follow-up.
+  - **Question for Mark:** Hold Mongolia, as SUP-15 ruled, or place it elsewhere?
+    - (a) Hold as named, no source held.
+    - (b) A line in another row.
+    - (c) Leave out.
+    - **Rec.:** (a), as AP recommends.
+- **E-79. The Curaray killings, January 1956 (inside the Andean and Amazonian ground, SUP-7).** Kind: 6 Named, no source held yet. Moved from kind 2 (review round 1, finding 6): the Curaray story has no opened source. Would be: 2 story inside a tradition. Earlier ruling: SUP-7 (a): four named lines, no row; SIL line held (Open-Gaps 139). Library holds: Montevideo v1; Panama v1. Library lacks: the SIL's own account; Stoll; a study of the Andes as one subject. Reach: cite-and-link, unless a 1957 US book is unrenewed (R7) [S]. Follow-up: Not reached by the follow-up.
+  - Pass question: Name the Curaray story now, or wait for the SIL line? a: name now b: wait Rec.: a
+- **E-86. The Dutch churches' protest of July 1942 and the arrest of the Catholic Jews.** Kind: 6 Named, no source held yet. Moved from kind 3 (review round 1, finding 6; Quality_Check fix 1's rule): the pastoral letter is not opened. Would be: 3 gap story. Earlier ruling: none found by the pass. Library holds: acta-apostolicae-sedis_v20-lat_1928.txt (background only). Library lacks: the 1942 texts. Reach: cite and link. Follow-up: Not reached by the follow-up.
+  - Pass question: Story, Who, or both? (a) A gap story (b) A Who for Edith Stein instead (c) Both Rec.: a
 - **E-103. The Kreisau Circle.** Earlier ruling: none found by the pass. Library holds: nothing (the pass names no held file). Library lacks: all. Reach: cite and link. Follow-up: Lending-only; still kind 6.
   - Pass question: Shape? (a) A gap story on Moltke's last letters (b) A line in the Confessing Church row (c) A search name only Rec.: a
 - **E-104. Northern Ireland: the churches in the Troubles.** Earlier ruling: none found by the pass. Library holds: nothing (the pass names no held file). Library lacks: all. Reach: cite and link. Follow-up: Not opened; still kind 6.
@@ -2722,11 +2572,13 @@ Brief entries:
   - Pass question: Name it? (a) name and wait (b) leave out Rec.: a
 - **E-153. Protestants under communism outside the Soviet Union.** Earlier ruling: Christian Peace Conference ruled a line in IX.46; not yet carried.. Library holds: nothing (the pass names no held file). Library lacks: any source. Reach: cite-and-link. Follow-up: Not reached by the follow-up.
   - Pass question: Shape? (a) name and hold (b) widen IX.12 when sourced Rec.: a
-- **E-154. The Chaldean Church after 1906; Baghdad, 31 October 2010.** Earlier ruling: G-131 (a): a line in IX.19; held in Open-Gaps 139.. Library holds: nothing (the pass names no held file). Library lacks: any source. Reach: cite-and-link. Follow-up: Baghdad V; the Chaldean line still waits.
+- **E-154. The Chaldean Church after 1906; Baghdad, 31 October 2010.** Kind: 6 Named, no source held yet. It stays in group F although Baghdad 2010 is V (review note 10): the Chaldean line, which is this item, has no source; and Baghdad's own home, a Syriac Catholic line, has no row to hold the story. Where Baghdad sits is the open question. Would be: a line in IX.19 (G-131 a); Baghdad a story. Earlier ruling: G-131 (a): a line in IX.19; held in Open-Gaps 139.. Library holds: nothing (the pass names no held file). Library lacks: any source. Reach: cite-and-link. Follow-up: Baghdad V; the Chaldean line still waits.
   - Pass question: Name it? (a) keep waiting (b) name it Rec.: b
 - **E-155. Four gap stories: Gorazd and the paratroopers (1942); the Bulgarian Synod and the Jews (1943); Brother Daniel (1962); Tőkés at Timișoara (1989).** Earlier ruling: none found by the pass. Library holds: nothing (the pass names no held file). Library lacks: any source. Reach: cite-and-link. Follow-up: Not reached by the follow-up.
   - Pass question: Name all four? yes no Rec.: yes
 - **E-156. People wanted for the Who list, no source held.** Earlier ruling: AF-02: C2, 2026-11-09: 'enter, Tier 1'; it entered as IX.60. The people were not tested then.; AF-13: C9, 2026-11-09: 'named lines in IX.46, IX.24 and C1'; ruled named lines. The Gatu lines were drafted; no theologian is named in a row.; AP-29: none; none is in the Who scan; EM-18: Not in the Who scan of 2026-11-12 (files vendored 2026-11-15).; WE-30: Who scan 2026-11-12 (run before the Library batches of 2026-11-15); LA-14: Who scan 2026-11-12: none of the first-table people is in it; NA-15: The era 10 Who scan (2026-11-12) scored each WANTED for lack of the file now held.. Library holds: Nothing on the people. The Library's South African books of this era are Jabavu 1921 and Molema 1920; its periodicals end in 1930.; all six people's own words; files named in the section; Braga 1916 (por, spa); Panama v3; Montevideo v1; IRM v18, v19; cic/texts/padilla_esbozo-de-una-biografia-del-martir-luis-padilla-spa_1929.txt; The named files. Library lacks: AF-02: Luthuli, Let My People Go (1962); Huddleston, Naught for Your Comfort (1956); Naudé's and Tutu's sermons and statements; the Kairos Document's signatory lists.; AF-13: Mbiti, African Religions and Philosophy (1969); Idowu, Towards an Indigenous Church (1965); Kato, Theological Pitfalls in Africa (1975); Bediako, Theology and Identity (1992); Ela, Le cri de l'homme africain (1980). Titles and years are [S].; AP-29: a source for each; EM-18: later lives; WE-30: own texts for every person in list C; LA-14: a life of Braga; sources for the 17 people listed as wanted; NA-15: A re-score. Reach: Cite-and-link only (all after 1930; none is an unrenewed American book as far as this pass can tell).; Cite-and-link only.; cite-and-link; Steward 1928 (Kopuria) inside reach; held; mixed: inside reach for Chesterton, Underhill, von Hugel, Pethrus; cite and link for the rest; Braga inside; most others cite-and-link; Held. Follow-up: Not reached by the follow-up.
+- **E-157. Native American and First Nations Christians, 1906 to c. 2010 (the row).** Kind: 6 Named, no source held yet. Split from E-24 (review round 1, finding 6): the row waits for a Native own text. Would be: 1 tradition. Earlier ruling: S-23 (a), 2026-12-04: one regional row to c. 1830.. Library holds: Nothing after 1836 on Native Christians. Library lacks: Everything for era 10. Reach: Bryce 1922 and the Meriam Report are in reach; the rest cite-and-link. Follow-up: Not reached by the follow-up.
+  - Pass question: Once sourced, what shape? (a) A gap story of the schools first, a tradition row later (b) One regional row carrying the schools (c) Lines in NA-04 and NA-05 Rec.: (a)
 
 ## 4. Overlaps between passes and how each was resolved
 
@@ -2737,7 +2589,9 @@ Brief entries:
 - **Mennonite colonies of Paraguay and Mexico** (LA-18; NA-11; the 2026-11-09 flag for the Anabaptist river). Resolved: inside E-10, as Quality_Check proposes.
 - **Women's ordination** (NA-16, 1956-76; WE-16, 1992-94; an AP note on 1944 named by Quality_Check). Resolved: one owner per row. WE-16 is E-58 (IX.52); NA-16 is E-119, linked to it.
 - **Humanae vitae** (WE-14; NA-01). Resolved: WE owns the story (E-57); the American response stays under E-01.
-- **The abuse reports** (WE-24, Ireland 2009; NA H-9, the United States 2002). Resolved: E-59 for Ireland; E-126 for the United States, named under E-01.
+- **The abuse reports** (WE-24, Ireland 2009; NA H-9, the United States 2002). Resolved: one gap story, E-59, as WE recommends; the American part stays named in E-126 until sourced.
+- **Native and First Nations Christians** (NA-06). Split in two: the schools gap story, sourced (E-24), and the row, named (E-157).
+- **The Old Catholics** (WE-18; NA H-2). VIII.33's text already names the 1931 Bonn Agreement in one sentence (my check); E-55 deepens it.
 - **Sant'Egidio** (AF-14, the Mozambique peace of 1992; WE-31, the movement). Resolved: the movement is named in E-107; the Mozambique peace is in E-131, where C1 already ruled a line for IX.59.
 - **Schoenstatt, the Legionaries and Sodalitium** (WE-31; LA-19). Resolved: one item, E-107.
 - **The Swedish Pentecostals** (WE-01; LA's Pará story in IX.11). Resolved: E-03 links to IX.11's story and does not move it.
@@ -2779,7 +2633,7 @@ Brief entries:
 - The 2026-11-09 condition asked to "settle Burger's title and year". The follow-up confirms the conflict and does not settle it. Not resolved.
 
 ### D10. The founding of the Karen Baptist Convention.
-- AP-09 gives 1913. The follow-up finds no support for 1913; the earliest date it found is 1929. Not resolved; 1913 is not to be used.
+- AP-09 gives 1913. The follow-up finds no support for 1913. The earliest witness it found is from 1929, which shows the Convention existed then; it is not a founding date. Not resolved; 1913 is not to be used.
 
 ### D11. The year of the calendar conference.
 - The Christian East (1929) prints 1922; EM notes that other accounts give 1923 [S]. Not resolved.
@@ -2791,7 +2645,7 @@ Brief entries:
 - The Bishops' Program of 1919: the copy opened is a 1939 edition (E-01).
 - The Ireland constitution file the pass cited is a post-1972 text (E-05).
 - Hansard of 9 February 1944 names "the Bishop of Chichester", not Bell (E-50).
-- The America Press translation of the 1937 Spanish letter mistranslates "como a perros" (E-09).
+- The 1937 Spanish letter says the victims were killed "como a perros" (like dogs); the America Press English renders it "hunted with dogs", which the follow-up marks as a mistranslation (E-09).
 - AF-03's article is IRM 9 (1920) at line 36225; the IRM 10 item is an index entry (E-21).
 - AF-07's encyclical is at lines 1313-1351; the Library header's line range is wrong (E-69).
 - AF-06's "Braid" hits in The Christian East are "upbraid" (E-68). The IRM 1919 Copts item is a book review (E-69).
@@ -2808,11 +2662,14 @@ Brief entries:
 Recommended: (a). One run serves every pass; the files were vendored after the scan, so the scan is out of date, not wrong. Kil is expected to stay WANTED (AP).
 
 ### Q2. Era 10 chapters of rows ruled on 2026-12-04.
-The eras 7 to 9 sweep ruled era 9 rows in. Several passes now propose their era 10 chapter: S-02 Scotland (E-15), S-14 Ireland (E-05), S-19 the Nordic churches (E-27), S-20 Wales (E-60), S-99 Spain (E-09), S-100 the Dutch Reformed (E-28), S-11 the US Catholic Church (E-01), S-13 Canada's Catholics (E-14), S-23 Native peoples (E-24), S-93 Eastern Christians in North America (E-11), S-97 British North America (E-13), S-57 Greenland (E-125).
-- (a) Each gets an era 10 successor once its own condition is met, ruled one by one on its entry.
-- (b) Extend each era 9 row to c. 2010 instead.
-- (c) Rule them all together after one source pass.
-Recommended: (a). The era line at 1906 is a real break for most of them (union, disestablishment, civil war, the Council); (b) would reopen a frozen era for each.
+The eras 7 to 9 ruling (`2026-12-04_eras7-9-sweep/Outcomes.json`) did different things with the twelve items the passes now carry into era 10.
+- Ruled as rows: S-02 (one row per era for the Presbyterian story), S-11 (the US Catholic Church to the Baltimore councils), S-13 (the Catholic Church in Canada after 1650), S-14 (Catholic Ireland rows), S-20 (Welsh nonconformity, the 1904-05 revival inside). S-23 was ruled a row too, but it is an era 8 row to c. 1830.
+- Not rows: S-19 (hold until a Nordic own text is vendored); S-57 (a gap story waiting for S-19); S-93 and S-97 (hold); S-99 (on the wants list); S-100 (no question put; named).
+For the five era 9 rows, the passes propose an era 10 chapter: E-15 (S-02), E-01 (S-11), E-14 (S-13), E-05 (S-14), E-60 (S-20). The others follow their own era 10 entries: E-27 (S-19), E-125 (S-57), E-11 (S-93), E-13 (S-97), E-09 (S-99), E-28 (S-100), E-157 (S-23).
+- (a) Each of the five gets an era 10 successor row (or, for Wales, a story) once its own condition is met, ruled on its entry.
+- (b) Extend each of the five era 9 rows to c. 2010 instead.
+- (c) Rule the five together after one source pass.
+Recommended: (a). The era line at 1906 is a real break for most of them (union, disestablishment, the Council); (b) would reopen a frozen era for each.
 
 ### Q3. National Catholic rows beside the Rome rows.
 The tree has national Catholic rows (Poland IX.70, China IX.65, the Philippines IX.66, Latin America IX.62, Africa IX.59) beside the Rome rows (IX.47, IX.23). The passes propose more: the United States (E-01), Ireland (E-05), Central Europe (E-06), Vietnam (E-08), Spain (E-09), Canada (E-14), Malaysia and Singapore (E-143).
@@ -2826,14 +2683,14 @@ G-17 (a) gave them one-line disclosures on the era 9 rows and no era 10 rows. NA
 - (a) Keep G-17: disclosure lines only; E-61 told as a gap story.
 - (b) Era 10 register rows for the Latter-day Saints and the Witnesses, beyond the floor; Christian Science stays a line (NA's option b).
 - (c) One register row for all three, with NA H-6 as lines.
-Recommended: (b), as NA recommends. G-17's reason was the lack of a source, not a judgment of weight, and both now have opened texts of 1909-1920.
+Recommended: (b), as NA recommends. G-17 rested on two things: the lack of a source, and the register-cap convention of D-P4 (`CiC_Step0_Era10_V2_0.md`), under which these rows are capped at 1906 and only Adventism has an era 10 successor. Both now have opened texts of 1909-1920, which answers the first; (b) would set aside the cap for two bodies, which is Mark's to decide.
 
 ### Q5. An own text that is later than the era, translated, or reprinted.
-Cases: LA-01's statement of faith of 2016 (E-04); the Tananarive pastors' address, held in English (E-21); the Maronite synod texts read in English (E-34); the Berlin Declaration read in translation (E-03); the Persian converts' answers in English (E-20); González Flores in a 2004 reprint (E-22).
+Cases: LA-01's statement of faith of 2016 (E-04); AF-03's preachers' letter of 1901 (German print, 1904) and the Tananarive pastors' address of 1913 (English, 1920) (E-21); the Maronite synod texts of 2003-06 read in English (E-34); González Flores's articles of 1925-26 in a 2004 reprint (E-22); the Berlin Declaration read in translation (E-03); the Persian converts' answers in English (E-20).
 - (a) Accept all of them, each stated plainly.
 - (b) Only era-dated texts in the original language.
-- (c) Accept a translation or a reprint of an era-dated own text; do not accept a text dated after the era for the era's floor.
-Recommended: (c). A translation keeps the church's own words and date; a 2016 text speaks for the church after the era. Under (c), E-21, E-22 and E-03 meet their conditions; E-04 does not; E-34 and E-20 then need Mark's word on "Arabic" and "Persian-language" as written in G-128 and G-137.
+- (c) A translation or a reprint of a text of the era counts; a text from after the era does not count by itself.
+Recommended: (c), the online follow-up's recommendation (`Online_Followup_Summary.md`, "Recommendations on the three questions"). It applies Mark's direction of 2026-12-04, "an open source in any language is a primary source", and adds no new rule. Its effect, as the follow-up records it: AF-03 is met (E-21); EM-16 is met, the synod falling inside the era and its English being the synod's own published text (E-34); LA-02 is met, as cite-and-link (E-22); LA-01 is still not met, and the texts the 2016 statement names (Vingren's "O que nós cremos", Boa Semente, 16 April 1919; its 1930 reissue in O Som Alegre; the "Cremos" of 1969) become its wanted items (E-04). The follow-up does not name E-03 or E-20; under (c) the Berlin Declaration would count, and E-20 stays Mark's call on G-137's "Persian-language" wording.
 
 ### Q6. Conditions met only once vendored.
 The follow-up opened many items online, not in the Library: E-02, E-11, E-12, E-14, E-16, E-17, E-18, E-67, E-95 and others.
@@ -2841,18 +2698,19 @@ The follow-up opened many items online, not in the Library: E-02, E-11, E-12, E-
 - (b) Vendor first, then enter; send the list to the source thread now.
 Recommended: (b). Every quotation must be re-checked against the vendored file before a record passes review; vendoring first keeps that step whole.
 
-### Q7. Norway, 1942 (E-102).
-Kirkens Grunn (1942) is not digital. The bishops' 1941 pastoral is opened (V).
-- (a) Move the story to the 1941 pastoral and tell it now.
+### Q7. Norway, 1941 and 1942 (E-102).
+Kirkens Grunn (1942) is not digital at the Nasjonalbiblioteket. The bishops' pastoral letter of 1941, in Norway's Fighting Church (Washington, 1941), is opened (V). The Stanford database shows no renewal; the NYPL check is still to be run.
+- (a) A story on the 1941 letter now; Kirkens Grunn stays named as its wanted source.
 - (b) Keep it named until Kirkens Grunn is opened.
 - (c) Tell 1941 now and add 1942 when opened.
-Recommended: (c). It tells what is sourced and does not drop the event visitors know. The 1941 pastoral's US status (R7) is to be checked first.
+Recommended: (a), the online follow-up's recommendation. The story's sentences rest only on the 1941 text; 1942 is added if Kirkens Grunn is opened. The NYPL check comes before intake.
 
-### Q8. A borrowing pass for loan-only studies.
-Several conditions wait on studies that exist only as library loans: Carpenter (E-07), Ojo and Kalu (E-128), Němec (1953) and Fabian (1949) (E-06), the Pakistan Plan of Union (E-32), the Kreisau and Dutch Catechism items (E-103, E-105), Evangelical Action! (E-07), and others named by the follow-up (Tisserant, Whyte).
-- (a) A person borrows them in a browser and logs what each says, one batch.
-- (b) Leave them until each item comes up.
-Recommended: (a). One batch serves many items; the R7 check (NYPL) can be run in the same session.
+### Q8. Borrowing loan-only studies.
+Some conditions wait on studies that exist only as library loans on archive.org.
+- (a) Borrow only the studies that decide a condition. The follow-up names four: Carpenter, Revive Us Again (`reviveusagain00joel`), for NA-02 (E-07); Ojo, The End-Time Army (`endtimearmychari0000ojom`), and Kalu, African Pentecostalism (`africanpentecost0000kalu`), for AF-01 (E-128); the Plan of Church Union (`planofchurchunio0000nego`), for AP-10 (E-32). Tisserant, Whyte, Němec and Fabian are optional: AP-02, WE-03 and EM-01 are met without them.
+- (b) Borrow every loan-only study the passes name, the Kreisau and Dutch Catechism items (E-103, E-105) and Evangelical Action! (E-07) included.
+- (c) Leave them until each item comes up.
+Recommended: (a), the online follow-up's recommendation. A person borrows each book on archive.org (logged in, "Borrow"), reads the pages named in the region's follow-up file, and logs page and quote; a script cannot do this. The NYPL renewal check can be run in the same session.
 
 ### Q9. One batch of era 10 search names.
 E-101 joins NA-17, WE-35, LA-19, LA-20, AP-30 and EM-19; E-100 and the label parts of other entries add more. `search-names.json` holds no era 10 name from most regions.
@@ -2862,14 +2720,14 @@ E-101 joins NA-17, WE-35, LA-19, LA-20, AP-30 and EM-19; E-100 and the label par
 Recommended: (a). Every name in the batch points to a row that already tells it; names for untold items are not in it.
 
 ### Q10. How the tree shows the items named with no source (group F).
-Group F names 55 items. The question is only where they appear and how. No public wording is drafted.
+Group F names 66 items. The question is only where they appear and how. No public wording is drafted.
 - (a) A marked placeholder on the map.
 - (b) A list per era on the method or data page.
 - (c) In search only.
 Recommended: (b), as recommended for eras 7 to 9 (that record's Q9). It names every item and says plainly that no source is held.
 
 ### Q11. Era 9 rows with no era 10 successor.
-VIII.52 (Melkites), VIII.55 (Maronites), VIII.57 (Old Believers), VIII.61 (Arab Evangelicals), VIII.40's Chaldean side, VIII.54 (the Caribbean), VIII.33 (the Old Catholics), the era 9 Quaker row, and the WE H-5 list (Anglo-Catholics, Salvation Army, Brethren, Moravians, Waldensians, confessional Lutheran free churches, Christadelphians) stop at 1906 with nothing after.
+VIII.52 (Melkites), VIII.55 (Maronites), VIII.57 (Old Believers), VIII.61 (Arab Evangelicals), VIII.40's Chaldean side, VIII.54 (the Caribbean), the era 9 Quaker row, and the WE H-5 list (Anglo-Catholics, Salvation Army, Brethren, Moravians, Waldensians, confessional Lutheran free churches, Christadelphians) stop at 1906 with nothing after. VIII.33 (the Old Catholics) has one later sentence, the 1931 Bonn Agreement (my check), and no era 10 row.
 - (a) Each gets a named successor (in group F if nothing is held), so no line ends in mid-story without a word.
 - (b) A note on each era 9 row that its story continues but is not told.
 - (c) Leave as is.
@@ -2911,8 +2769,8 @@ From the six `names.md` files. Where two passes list one name, the rows are join
 | Our Lady of Guadalupe in the United States | era 8 row `colonial-latin-american-devotional-catholicism` only | NA: NA-13 | E-117 |
 | United Church of Canada | not told | NA: NA-04 | E-13 |
 | Quebec; Quiet Revolution | not told | NA: NA-05 | E-14 |
-| Residential schools; Indian boarding schools | not told | NA: NA-06 | E-24 |
-| Native American Christians; Black Elk | not told | NA: NA-06 | E-24 |
+| Residential schools; Indian boarding schools | not told | NA: NA-06 | E-24, E-157 |
+| Native American Christians; Black Elk | not told | NA: NA-06 | E-24, E-157 |
 | Southern Baptist Convention | Passing mentions only | NA: NA-10 | E-116 |
 | United Methodist Church | not told after 1906 | NA: NA-10 | E-116 |
 | Lutherans in America; Missouri Synod; ELCA | era 9 row `confessional-lutheran-revival-emigrations` to 1906 | NA: NA-10 | E-116 |
@@ -3002,7 +2860,7 @@ From the six `names.md` files. Where two passes list one name, the rows are join
 | Bishop Berggrav; Kirkens Grunn; Kaj Munk | not told | WE: WE-20 | E-102 |
 | Laestadians today | `laestadianism-and-the-nordic-revivals` (era 9, ends 1906) | WE: WE-06; H-5 | E-27 |
 | Dutch Reformed Church; Abraham Kuyper; Protestant Church in the Netherlands | `dutch-neo-calvinism-secession-churches` (era 9, ends 1906) | WE: WE-08 | E-28 |
-| Old Catholics; Union of Utrecht | `old-catholic-churches-union-of-utrecht` (era 9, ends 1906) | WE: WE-18 | E-55 |
+| Old Catholics; Union of Utrecht | `old-catholic-churches-union-of-utrecht` (era 9, ends 1906); its text names the 1931 Bonn Agreement in one sentence (my check) | WE: WE-18 | E-55 |
 | Russian Orthodox in Paris; St Sergius; Mother Maria | `emigre-orthodoxy-and-the-paris-school` | WE: told | - |
 | Metropolitan Anthony Bloom; Orthodox Church in Britain; Fellowship of St Alban and St Sergius | not told | WE: WE-19, WE-34 | E-56, E-110 |
 | Finnish Orthodox Church; New Valamo | not told (Valaam is told in eras 8 and 9 only) | WE: WE-34 | E-110 |
@@ -3222,7 +3080,7 @@ From the six `names.md` files. Where two passes list one name, the rows are join
 
 ## 8. Not covered or not opened
 
-- **The follow-up did not reach** (computed from the list; 89 entries): E-08 (AP-01); E-13 (NA-04); E-15 (WE-07); E-25 (WE-02); E-26 (WE-05); E-27 (WE-06); E-28 (WE-08); E-35 (EM-06); E-37 (EM-23); E-38 (LA-11); E-40 (LA-13); E-41 (AP-15); E-42 (AP-18); E-43 (AP-19); E-44 (AP-20); E-45 (AP-23); E-46 (AP-24); E-47 (EM-08); E-53 (WE-13); E-54 (WE-17); E-55 (WE-18); E-56 (WE-19); E-63 (EM-09); E-64 (EM-10); E-65 (EM-11, WE-34 (merged in)); E-70 (AF-09); E-72 (AF-10); E-74 (LA-06); E-75 (LA-09); E-77 (LA-08); E-80 (AP-07); E-81 (AP-08); E-82 (AP-17); E-85 (EM-12); E-86 (WE-21); E-87 (AP-11); E-88 (EM-28); E-91 (EM-18, AF-15 (merged in), WE-34 (merged in), EM-08 (merged in)); E-92 (AP-04); E-93 (AP-05); E-96 (LA-14); E-97 (WE-30); E-98 (EM-18); E-99 (NA-09); E-100 (AF-15); E-101 (NA-17, WE-35, LA-20, LA-19, AP-30, EM-19); E-106 (WE-09); E-107 (WE-31, LA-19 (merged in), AF-14 (merged in)); E-108 (WE-32); E-109 (WE-33); E-110 (WE-34); E-111 (WE H-1); E-112 (WE H-2, NA H-7); E-113 (WE H-3); E-114 (WE H-4); E-115 (WE H-5); E-117 (NA-13); E-118 (NA-14); E-119 (NA-16); E-120 (NA H-1); E-121 (NA H-2); E-122 (NA H-3); E-123 (NA H-5); E-124 (NA H-6); E-125 (NA H-8); E-126 (NA H-9); E-127 (NA H-10); E-131 (AF-14); E-132 (AF-15); E-133 (AF-18); E-134 (AF-19); E-136 (AF-22); E-137 (AF-04); E-139 (LA-15); E-140 (LA-17); E-141 (LA-21); E-142 (AP-12); E-143 (AP-14); E-144 (AP-16); E-145 (AP-21); E-146 (AP-22); E-147 (AP-31); E-148 (AP-25, AP-26, AP-27, AP-28); E-150 (EM-15); E-151 (EM-20); E-152 (EM-21); E-153 (EM-22); E-155 (EM-26); E-156 (AF-02, AF-13, AP-29, EM-18, WE-30, LA-14, NA-15).
+- **The follow-up did not reach** (computed from the list; 91 entries): E-08 (AP-01); E-13 (NA-04); E-15 (WE-07); E-25 (WE-02); E-26 (WE-05); E-27 (WE-06); E-28 (WE-08); E-35 (EM-06); E-47 (EM-08); E-53 (WE-13); E-54 (WE-17); E-55 (WE-18); E-56 (WE-19); E-63 (EM-09); E-64 (EM-10); E-65 (EM-11, WE-34 (merged in)); E-70 (AF-09); E-72 (AF-10); E-74 (LA-06); E-75 (LA-09); E-77 (LA-08); E-80 (AP-07); E-81 (AP-08); E-82 (AP-17); E-85 (EM-12); E-87 (AP-11); E-88 (EM-28); E-91 (EM-18, AF-15 (merged in), WE-34 (merged in), EM-08 (merged in)); E-92 (AP-04); E-93 (AP-05); E-96 (LA-14); E-97 (WE-30); E-98 (EM-18); E-99 (NA-09); E-100 (AF-15); E-101 (NA-17, WE-35, LA-20, LA-19, AP-30, EM-19); E-37 (EM-23); E-38 (LA-11); E-40 (LA-13); E-41 (AP-15); E-42 (AP-18); E-43 (AP-19); E-44 (AP-20); E-45 (AP-23); E-46 (AP-24); E-86 (WE-21); E-79 (LA-16); E-157 (NA-06); E-106 (WE-09); E-107 (WE-31, LA-19 (merged in), AF-14 (merged in)); E-108 (WE-32); E-109 (WE-33); E-110 (WE-34); E-111 (WE H-1); E-112 (WE H-2, NA H-7); E-113 (WE H-3); E-114 (WE H-4); E-115 (WE H-5); E-117 (NA-13); E-118 (NA-14); E-119 (NA-16); E-120 (NA H-1); E-121 (NA H-2); E-122 (NA H-3); E-123 (NA H-5); E-124 (NA H-6); E-125 (NA H-8); E-126 (NA H-9); E-127 (NA H-10); E-131 (AF-14); E-132 (AF-15); E-133 (AF-18); E-134 (AF-19); E-136 (AF-22); E-137 (AF-04); E-139 (LA-15); E-140 (LA-17); E-141 (LA-21); E-142 (AP-12); E-143 (AP-14); E-144 (AP-16); E-145 (AP-21); E-146 (AP-22); E-147 (AP-31); E-148 (AP-25, AP-26, AP-27, AP-28); E-150 (EM-15); E-151 (EM-20); E-152 (EM-21); E-153 (EM-22); E-155 (EM-26); E-156 (AF-02, AF-13, AP-29, EM-18, WE-30, LA-14, NA-15).
 - **EM, not reached**: the Armenian-language and Syriac-language searches (Syriac was not run at all); Balogh, Alexander, Robson, Roslof and Tootikian (not found as open texts); the 1989 Chambésy statement; Jehovah's Witnesses in the Soviet Union.
 - **AF, areas with no coverage** (the pass's own headings): North Africa; the Sahel and the far west; the Horn beyond Ethiopia and Eritrea; Portuguese-speaking Africa; Southern Africa beyond South Africa; the islands.
 - **WE**: the era 9 rows with no successor (WE H-5); the East German church (left by EM to this region, and not reached by the follow-up).

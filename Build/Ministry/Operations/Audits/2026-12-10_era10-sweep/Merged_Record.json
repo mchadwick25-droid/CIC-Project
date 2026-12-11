@@ -11,14 +11,14 @@
   "EM": "Eastern Europe, the former Soviet world and the Middle East (complementary)"
  },
  "counts_by_kind": {
-  "Tradition": 46,
-  "Story inside a tradition": 36,
-  "Gap story": 6,
+  "Tradition": 35,
+  "Story inside a tradition": 35,
+  "Gap story": 8,
   "Who": 10,
   "Label or search name": 3,
-  "Named, no source held yet": 55
+  "Named, no source held yet": 66
  },
- "total": 156,
+ "total": 157,
  "cross_cutting_questions": [
   "Q1 One Who-scan supplement for era 10.",
   "Q2 Era 10 chapters of rows ruled on 2026-12-04.",
@@ -26,8 +26,8 @@
   "Q4 Register rows for the Latter-day Saints and the Witnesses in era 10.",
   "Q5 An own text that is later than the era, translated, or reprinted.",
   "Q6 Conditions met only once vendored.",
-  "Q7 Norway, 1942 (E-102).",
-  "Q8 A borrowing pass for loan-only studies.",
+  "Q7 Norway, 1941 and 1942 (E-102).",
+  "Q8 Borrowing loan-only studies.",
   "Q9 One batch of era 10 search names.",
   "Q10 How the tree shows the items named with no source (group F).",
   "Q11 Era 9 rows with no era 10 successor.",
@@ -69,7 +69,7 @@
    "earlier_ruling_on_this_ground": "None for the United States in era 10. LA-1 (G-LA1) ruled the same gap in for Latin America. S-11 (a), 2026-12-04, ruled the era 9 row in (to 1906).",
    "online_followup": "First half of the condition met: own texts of the era are opened online and in reach (Guilday 1923 with the 1919 Pastoral; Sapienti consilio). No study (Dolan, Hennesey) was opened, so the second half is not met.",
    "named_no_source_held_yet": null,
-   "recommendation": "Enter as a Tier 1 row once one study is opened; name it now. Humanae vitae (E-57) and the Council in America and the 2002 abuse crisis (NA H-9, group F) are its stories, not rows.",
+   "recommendation": "(Humanae vitae is told in E-57, owned by WE; this row keeps the American response.) Enter as a Tier 1 row once one study is opened; name it now. Humanae vitae (E-57) and the Council in America and the 2002 abuse crisis (NA H-9, group F) are its stories, not rows.",
    "question": "How should the American Catholic church of 1906 to 2010 enter?",
    "options": [
     "(a) One row, 1906 to c. 2010, entered once one study is opened.",
@@ -153,14 +153,14 @@
    "earlier_ruling_on_this_ground": "none found by the pass",
    "online_followup": "Condition met in substance: Confidence and Barratt's own later account are opened. The Berlin Declaration is read in translation only (see Q5).",
    "named_no_source_held_yet": null,
-   "recommendation": "Enter as a Tier 2 row on Barratt and Confidence; Tier 1 once one German or Swedish own text is vendored. The Swedish Pentecostals' mission to Pará stays in IX.11 (LA note) and is linked, not moved.",
+   "recommendation": "Enter once one study's bibliographic details are confirmed, as for E-07: the evidence rule (Atlas Decision-Log, 2026-11-08) wants both the movement's own dated texts and a standard reference work, and every study here (Kay and Dyer, Hollenweger, Bundy, Wakefield) is [S]. Tier 2 then; Tier 1 once one German or Swedish own text is vendored. The Swedish Pentecostals' mission to Pará stays in IX.11 (LA note) and is linked, not moved.",
    "question": "Enter the European Pentecostal churches as an era 10 row?",
    "options": [
-    "(a) Enter now, Tier 2, on Barratt and Confidence.",
-    "(b) Wait for a German or Swedish original.",
+    "(a) Enter once one study's details are confirmed, Tier 2, on Barratt and Confidence.",
+    "(b) Enter now, taking a study of the wider Pentecostal movement as mark 4 for Europe too.",
     "(c) Lines in IX.11 only."
    ],
-   "recommended_option": "(a). Two own voices of the era are opened and one is held.",
+   "recommended_option": "(a). The own-text half is met; the study half is not, and E-07 is held for the same lack.",
    "merged_lane": "R",
    "region_group": "WE",
    "readings": [],
@@ -196,14 +196,14 @@
    "earlier_ruling_on_this_ground": "G-LA2 (a), 2026-11-09: own row once Section A is settled on a dated statement; Pará story moves from IX.11 then",
    "online_followup": "The only own statement of faith opened is dated 2016, after the era. Whether that settles Section A is Mark's call (Q5).",
    "named_no_source_held_yet": null,
-   "recommendation": "Stays 'enter once' unless Mark accepts a later own text for Section A. Give the search names now.",
+   "recommendation": "Stays 'enter once'. The follow-up's recommendation: a text from after the era does not count by itself. The 2016 Declaração names the texts that would meet the condition, now LA-01's wanted items: Vingren's 'O que nós cremos' (Boa Semente, 16 April 1919, inside reach), its 1930 reissue in O Som Alegre, and the 'Cremos' of 1969. Give the search names now.",
    "question": "Can a 2016 statement of faith settle Section A for a church of 1911 to 2010?",
    "options": [
     "(a) Yes: enter now, stating the text's date plainly.",
     "(b) No: wait for a dated statement from before 2010.",
     "(c) Enter with the floor note 'assessed on a later own text'."
    ],
-   "recommended_option": "(b), with Q5 deciding the rule for every such case. The 2016 text is the church's own, but it speaks for the church after the era.",
+   "recommended_option": "(b), the follow-up's recommendation under Q5. The 2016 text is the church's own, but it speaks for the church after the era; the 1919 and 1969 texts it names are the way to meet the condition.",
    "merged_lane": "R",
    "region_group": "LA",
    "readings": [],
@@ -329,7 +329,7 @@
    "earlier_ruling_on_this_ground": "G-34: mass evangelism folded as named lines. G-62: student movement held. G-66: L'Abri left out. The new evangelicalism itself was never tested.",
    "online_followup": "Half met: the founding text is opened (1942, not 1943). No study is opened.",
    "named_no_source_held_yet": null,
-   "recommendation": "Enter as a cross-church movement row once one study (Marsden or Carpenter) is opened. Carpenter goes to the borrowing pass (Q8).",
+   "recommendation": "Enter as a cross-church movement row once one study is opened. Carpenter, Revive Us Again (archive.org reviveusagain00joel), is one of the four studies the follow-up recommends borrowing (Q8).",
    "question": "Enter the new evangelicals as a cross-church movement row?",
    "options": [
     "(a) Enter once one study is opened.",
@@ -400,7 +400,7 @@
     "[S] (WE-04). Joint letter of the Spanish bishops, 1 July 1937; Dilectissima Nobis (1933); Concordat of 1953; Joint Assembly 1971",
     "[S] (WE-04). Montero Moreno (1961); Lannon (OUP, 1987); Callahan (CUA, 2000); Raguer (2001)",
     "V (follow-up WE). Carta colectiva of the Spanish bishops, 1937.",
-    "V (follow-up WE). The America Press English translation of 1937. It renders a phrase as 'como a perros', which the follow-up marks as a mistranslation.",
+    "V (follow-up WE). The America Press English translation of 1937. Where the Spanish says the victims were killed 'como a perros' (like dogs), the English renders it 'hunted with dogs'; the follow-up marks this as a mistranslation.",
     "V-s (follow-up WE). Fernández García (1985).",
     "[S] (follow-up WE). No Basque or Republican Catholic voice was opened."
    ],
@@ -740,7 +740,7 @@
    "library_lacks": "Steward 1928; any island church constitution; Pacific Conference of Churches founding record",
    "reach": "Steward 1928 inside reach; the rest cite-and-link",
    "earlier_ruling_on_this_ground": "GS-A11: enter once Section A is settled on member churches' dated statements (G-146). Not met.",
-   "online_followup": "Condition met: member churches' dated statements are opened.",
+   "online_followup": "Condition met for option (a); partly met for the earlier ruling. One member church's own text is opened (the Melanesian canons, 1926); the others are dated witnesses about the churches.",
    "named_no_source_held_yet": null,
    "recommendation": "Enter once Steward 1928 is vendored. The Melanesian Brothers of 2003 (AP-12) stay named.",
    "question": "May the row enter on the Brotherhood's founding text and Burton, member churches marked not yet assessed?",
@@ -910,14 +910,14 @@
    "earlier_ruling_on_this_ground": "C6, 2026-11-09: 'hold for a Malagasy own-voice source, then enter Tier 2 as VIII.42's successor'. Not met: no Malagasy text has been vendored. New since then: the 1929 notice of Ravelonjanahary is held.",
    "online_followup": "A Malagasy pastors' own address is held, in English translation. Whether a translated own text meets the condition is Mark's call (Q5).",
    "named_no_source_held_yet": null,
-   "recommendation": "AF: keep waiting for a Malagasy-language source. The merge puts the translation question to Mark.",
+   "recommendation": "The follow-up's recommendation: AF-03 is met. The preachers' letter of 1901, printed in German in 1904, and the Tananarive pastors' address of 1913, in English in IRM 1920, are both texts of the era. AF's own lean was to wait for a Malagasy-language source.",
    "question": "Does the Tananarive pastors' address of 1913, held in English, meet the condition for a Malagasy own-voice source?",
    "options": [
     "(a) Yes: enter Tier 2 as VIII.42's successor, stating that the text is a translation.",
     "(b) No: wait for a Malagasy-language text.",
     "(c) Name it now; decide when Q5 is ruled."
    ],
-   "recommended_option": "(c), so the rule is made once for every translated text (Q5).",
+   "recommended_option": "(a), the follow-up's recommendation under Q5: a translation of a text of the era counts.",
    "merged_lane": "A",
    "region_group": "AF",
    "readings": [],
@@ -931,12 +931,12 @@
    "name": "The Cristero War, 1926-1929 (retest of the earlier LA-4)",
    "kind": "Tradition",
    "kind_no": 1,
-   "kind_note": "1 Tradition (a movement with four marks); LA recommends it stay inside IX.62",
+   "kind_note": "1 Tradition (a movement with four marks). Marks 1 to 3 are V on held texts; mark 4 (Meyer) is the earlier record's state only, not this sweep's V. LA recommended the war stay inside IX.62; the follow-up's Q5 recommendation meets the row's condition.",
    "span": "1926-1929",
    "region": "Latin America",
    "countries": "Mexico",
    "river": "Catholic",
-   "step0_standard": "**Section A:** no question (Catholic). **Four marks, on what is now held:** **B1:** moderate on what is held, rich beyond it. **B2:** full. **B3:** high. **B4, B5:** as the earlier record. **Tier:** 2.",
+   "step0_standard": "**Section A:** no question (Catholic). **Four marks, on what is now held:** 1. *A beginning.* Pius XI's encyclical on Mexico, *Iniquis afflictisque*, dated 18 November 1926 (AAS18 26261-26811; the date at 26807). V. The suspension of worship on 31 July 1926 is in the earlier record (verified, secondary). 2. *Carriers.* The encyclical names the League for the defense of religious liberty (\"Foederis libertati religiosae vindicandae\", AAS18 about 26606 and 26705) and the Knights of Columbus (about 26680). V. The 1929 pamphlet says Luis Padilla was a founding member and president of the Catholic youth association (A. C. J. M.) in Guadalajara (PAD 2419-2420) and secretary of the Unión Popular, \"que así se llamó en Jalisco a la Liga de Defensa de la Libertad Religiosa\" (PAD 2670-2672). V. 3. *A name.* The crowd at the funeral cried \"¡Viva Cristo Rey! ¡Viva Nuestra Señora de Guadalupe! ¡Vivan nuestros Mártires!\" (PAD 3397-3398). V. A United States Catholic review of 1928 speaks of \"the Mexican children who died singing 'Viva Cristo Rey!'\" (OF2 23430). V. The word \"cristero\" itself was not found in a held text. 4. *Recognition in a study.* Jean Meyer, *La Cristiada* (3 vols., 1973-74): earlier record, verified there; not held. **B1:** moderate on what is held, rich beyond it. **B2:** full. **B3:** high. **B4, B5:** as the earlier record. **Tier:** 2.",
    "row": "IX.62 `latin-american-catholicism-twentieth-century`",
    "evidence": [
     "V (LA-02). Pius XI, Iniquis afflictisque, 18 Nov 1926, AAS 18, lines 26261-26811; names the League and the Knights of Columbus",
@@ -952,14 +952,14 @@
    "earlier_ruling_on_this_ground": "G-LA4 (a), 2026-11-09: own row once one dated own text of the movement is staged; until then a named line in LA-1 (entered with IX.62)",
    "online_followup": "The condition was met in the letter by the pass (PAD 1929). The follow-up adds a second own text, in a 2004 reprint (Q5).",
    "named_no_source_held_yet": null,
-   "recommendation": "LA: keep the war inside IX.62, with Guadalajara 1927 (E-75) as its story, rather than its own row.",
-   "question": "The 2026-11-09 condition is met by a held 1929 pamphlet. Own row now?",
+   "recommendation": "The follow-up's recommendation (Online_Followup_Summary, 'Recommendations on the three questions'): LA-02 is met, as cite-and-link, because the articles of 1925 and 1926 read in the 2004 reprint are texts of the era. LA's own lean was to keep the war inside IX.62 with Guadalajara 1927 (E-75) as its story until a second own text is held; that text is now opened online.",
+   "question": "The 2026-11-09 condition is met by a held 1929 pamphlet, and a second own text of 1925-26 is opened in a 2004 reprint. Own row now?",
    "options": [
-    "a: own row now, child of IX.62",
-    "b: stay inside IX.62, add the Guadalajara story, hold the row for a second own text",
-    "c: no further step"
+    "(a) Own row now, child of IX.62; the reprinted articles cite-and-link.",
+    "(b) Stay inside IX.62, add the Guadalajara story, hold the row for a second own text in the Library.",
+    "(c) No further step."
    ],
-   "recommended_option": "b",
+   "recommended_option": "(a), the follow-up's recommendation under Q5. LA recommended (b) before the reprint was opened.",
    "merged_lane": "C",
    "region_group": "LA",
    "readings": [],
@@ -1010,15 +1010,15 @@
    "pass_ids": [
     "NA:NA-06"
    ],
-   "name": "Native American and First Nations Christians and the church-run schools",
-   "kind": "Tradition",
-   "kind_no": 1,
-   "kind_note": "1 Tradition and a gap story. The pass placed it at kind 6. The follow-up opened Bryce and Meriam, the sources the pass named first, so it moves out of group F.",
+   "name": "The church-run schools for Native and First Nations children (Bryce 1922; Meriam 1928)",
+   "kind": "Gap story",
+   "kind_no": 3,
+   "kind_note": "3 Gap story. The pass placed the whole ground at kind 6. The follow-up opened Bryce and Meriam, which source the schools story; the row waits for a Native own text and is named in group F (E-157).",
    "span": "1906-c. 2010",
    "region": "North America",
    "countries": "United States; Canada",
    "river": "Independent, indigenous; cross-church",
-   "step0_standard": "the pass gives no Section A, B1-B5, tier or four-marks line for this item",
+   "step0_standard": null,
    "row": "none named by the pass",
    "evidence": [
     "[S] (NA-06). Bryce, The Story of a National Crime (1922); Meriam Report (1928)",
@@ -1033,10 +1033,10 @@
    "earlier_ruling_on_this_ground": "S-23 (a), 2026-12-04: one regional row to c. 1830.",
    "online_followup": "The pass's first sources are opened and in reach. No Native church's own text of the era is opened.",
    "named_no_source_held_yet": null,
-   "recommendation": "Enter the schools as a gap story told from Bryce and Meriam now; hold the row until one Native Christian's own text is opened. Successor ground of S-23.",
-   "question": "How should Native and First Nations Christians enter era 10?",
+   "recommendation": "Tell the schools as a gap story from Bryce and Meriam now, saying both are outside witnesses. The row (successor ground of S-23) stays named, E-157.",
+   "question": "Tell the schools story now?",
    "options": [
-    "(a) A gap story on the schools now; a row once a Native own text is opened.",
+    "(a) A gap story on the schools now; the row once a Native own text is opened (E-157).",
     "(b) A row now on Bryce and Meriam.",
     "(c) Stay named only."
    ],
@@ -1091,14 +1091,14 @@
     "WE:WE-05"
    ],
    "name": "Catholic Action and the Young Christian Workers",
-   "kind": "Tradition",
-   "kind_no": 1,
-   "kind_note": "1 Tradition (movement), or a named line",
+   "kind": "Story inside a tradition",
+   "kind_no": 2,
+   "kind_note": "2 Story inside a tradition, as a named line in IX.47 on the held letters (AAS 20, 1928, V). Marks 1 and 4 of a movement are only [S], so it is not kind 1; the movement test can be run again once Cardijn is read.",
    "span": "c.1905-1960s",
    "region": "Italy, Belgium, France, Germany, Spain",
    "countries": "Italy; Belgium; France; Germany; Spain",
    "river": "Latin West & Catholicism",
-   "step0_standard": "**Section A:** clear by precedent (Catholic). **Four marks:** a beginning ([S]: Pius X's letter of 1905 on Catholic Action in Italy; Cardijn's JOC in Brussels, 1924-25); carriers (V: Belgian Catholic youth and their congress, in the letter below); a name (V: \"Actio Catholica\", defined by the pope in the held letters); recognition in a study ([S]: Gerd-Rainer Horn, *Western European Liberation Theology: The First Wave (1924-1959)*, OUP, 2008). **B1:** fair for the papal side (held), nothing for the lay side. **B2:** good [S]. **B3:** moderate: it is the same church as the Pius X row; under Mark's uniqueness test (\"a single movement\") it may be a line there. **B4:** Catholics; labor historians; Latin American readers (the base communities' \"see, judge, act\" method came from it [S]). **B5:** large. **Tier:** 2.",
+   "step0_standard": null,
    "row": "IX.47 `the-catholic-church-pius-x-to-the-council`; IX.7 `catholic-lay-renewal-worlds-catholic-worker-foco`; IX.56 `the-liturgical-movement`; IX.8 `latin-american-base-communities`",
    "evidence": [
     "V (WE-05). Acta Apostolicae Sedis 20 (1928), cic/texts/acta-apostolicae-sedis_v20-lat_1928.txt lines 17550-17636 (letter to Cardinal Van Roey, 15 August), 22453-22513, 15486-15529",
@@ -1272,13 +1272,13 @@
    "earlier_ruling_on_this_ground": "SUP-1 (a), 2026-11-09: regional row once a dated own text is staged and the contested_claim record is built",
    "online_followup": "Not met: no dated Maya own text. The Gerardi story is now sourced through REMHI.",
    "named_no_source_held_yet": null,
-   "recommendation": "Stays 'enter once'. The contested_claim record is still to be built first.",
-   "question": "Name Gerardi and the 1998 report under IX.62 as no source held yet, or wait for the Maya row?",
+   "recommendation": "The row stays 'enter once'. The Gerardi story is now sourced (REMHI, V); the contested_claim record on the word 'genocide' comes before any sentence.",
+   "question": "Tell Gerardi and the 1998 REMHI report now, under IX.62, or wait for the Maya row?",
    "options": [
-    "a: name now under IX.62",
-    "b: wait for the Maya row"
+    "(a) A story under IX.62 now, cite-and-link, once the contested_claim record is built.",
+    "(b) Wait for the Maya row."
    ],
-   "recommended_option": "a",
+   "recommended_option": "(a). The report is opened; the row's own condition is a separate matter.",
    "merged_lane": "C",
    "region_group": "LA",
    "readings": [],
@@ -1356,7 +1356,7 @@
    "earlier_ruling_on_this_ground": "SUP-4: enter once the Basis of Union is opened. Not met.",
    "online_followup": "Not met: the Basis of Union is lending-only (Q8).",
    "named_no_source_held_yet": null,
-   "recommendation": "Stays 'enter once'.",
+   "recommendation": "Stays 'enter once'. The Plan of Church Union (archive.org planofchurchunio0000nego) is one of the four studies the follow-up recommends borrowing (Q8).",
    "question": "Where do Pakistan's Christians go?",
    "options": [
     "(a) own row once the Plan of Union is opened",
@@ -1438,14 +1438,14 @@
    "earlier_ruling_on_this_ground": "E6 hold (G-128 b): the synod's Arabic texts and a 20th-century Maronite history.",
    "online_followup": "Half met: the synod's texts read in English, not the Arabic. Hoyek's 1919 letter is in a 1931 Beirut print, outside reach.",
    "named_no_source_held_yet": null,
-   "recommendation": "Put to Mark whether the English synod texts meet the 'synod texts' half (Q5). Name the Melkites after 1911 so VIII.52 has a named successor.",
-   "question": "Next step?",
+   "recommendation": "The follow-up's recommendation: EM-16 is met. The synod texts of 2003 to 2006 fall inside the era, and their English is the synod's own published text. Enter the Maronite Church after 1906; name the Melkites after 1911 so VIII.52 has a named successor.",
+   "question": "Enter the Maronite Church after 1906 on the synod texts?",
    "options": [
-    "(a) keep the hold, hand-fetch the synod texts",
-    "(b) name the Melkites after 1911",
-    "(c) both"
+    "(a) Enter now, with the Melkites after 1911 named.",
+    "(b) Keep the hold until the Arabic is opened.",
+    "(c) Name the Melkites only."
    ],
-   "recommended_option": "c",
+   "recommended_option": "(a), the follow-up's recommendation under Q5.",
    "merged_lane": "B",
    "region_group": "EM",
    "readings": [],
@@ -1532,80 +1532,6 @@
    "source_limits": null
   },
   {
-   "id": "E-37",
-   "pass_ids": [
-    "EM:EM-23"
-   ],
-   "name": "Palestinian Christians (E7): status",
-   "kind": "Tradition",
-   "kind_no": 1,
-   "kind_note": "1 Tradition (EM-23: tradition)",
-   "span": "1948-c. 2010",
-   "region": "Israel-Palestine",
-   "countries": "Israel; Palestine",
-   "river": "Orthodox / Catholic / Protestant",
-   "step0_standard": "the pass gives no Section A, B1-B5, tier or four-marks line for this item",
-   "row": "none named by the pass",
-   "evidence": [
-    "[S] (EM-23). nothing new"
-   ],
-   "library_holds": "Jerusalem 1928 volumes (background)",
-   "library_lacks": "Kairos Palestine 2009; Ateek 1989",
-   "reach": "cite-and-link",
-   "earlier_ruling_on_this_ground": "E7 'enter once' (G-126 a), with a contested_claim record first.",
-   "online_followup": "Not reached by the follow-up.",
-   "named_no_source_held_yet": null,
-   "recommendation": "Still 'enter once' (G-126 a: Sabeel and Kairos as named lines, a contested_claim record built before entry). Nothing new was opened; the Library lacks Kairos Palestine (2009) and Ateek (1989).",
-   "question": "The pass put no question. Quality_Check asks for one: should the source thread be asked now for Kairos Palestine (2009) and Ateek (1989), so the condition can be tested?",
-   "options": [
-    "(a) Yes: put both on the source thread's list now.",
-    "(b) Keep the condition and wait for the next era 10 pass.",
-    "(c) Change the condition."
-   ],
-   "recommended_option": "(a). The texts are public and the record is waiting only on them; no change to the ruling is needed.",
-   "merged_lane": "O",
-   "region_group": "EM",
-   "readings": [],
-   "source_limits": null
-  },
-  {
-   "id": "E-38",
-   "pass_ids": [
-    "LA:LA-11"
-   ],
-   "name": "The Caribbean churches after 1906 (retest of the earlier LA-7)",
-   "kind": "Tradition",
-   "kind_no": 1,
-   "kind_note": "1 Tradition (LA-11: tradition (held))",
-   "span": "1906-c.2010",
-   "region": "Latin America (Caribbean)",
-   "countries": "Jamaica; Trinidad and Tobago; Barbados; Antigua and Barbuda; Guyana",
-   "river": "Protestant and Evangelical",
-   "step0_standard": "**Section A:** no question (historic confessions). **B1:** still thin after 1962. **Tier:** 3 now; 2 if sourced.",
-   "row": "VIII.54 `caribbean-churches-of-slavery-and-emancipation`; VIII.56 `moravian-church-after-1815`; IX.52 `the-anglican-communion-twentieth-century`",
-   "evidence": [
-    "earlier record's state, not this sweep's (earlier record states); not reopened (LA-11). Earlier record: MCCA 1967, CCC 1973, Dayfoot 1999 (verified there); Davis 1990 (S)",
-    "V (LA-11). IRM v19 (1930) lines 12240-12245"
-   ],
-   "library_holds": "IRM v19",
-   "library_lacks": "any West Indian church's own text after 1906; a study after 1962",
-   "reach": "minutes to 1930 inside; 1962-1973 cite-and-link",
-   "earlier_ruling_on_this_ground": "G-LA7 (b): hold until a post-1962 study is verified",
-   "online_followup": "Not reached by the follow-up.",
-   "named_no_source_held_yet": null,
-   "recommendation": "The hold stays; name it as VIII.54's successor with no source held.",
-   "question": "Name it now so the break after 1906 shows?",
-   "options": [
-    "a: name now",
-    "b: leave to VIII.54's closing line"
-   ],
-   "recommended_option": "a",
-   "merged_lane": "P",
-   "region_group": "LA",
-   "readings": [],
-   "source_limits": null
-  },
-  {
    "id": "E-39",
    "pass_ids": [
     "LA:LA-12"
@@ -1641,269 +1567,6 @@
    "recommended_option": "(a).",
    "merged_lane": "A",
    "region_group": "LA",
-   "readings": [],
-   "source_limits": null
-  },
-  {
-   "id": "E-40",
-   "pass_ids": [
-    "LA:LA-13"
-   ],
-   "name": "Haiti, 1906-2010 (retest of the earlier LA-11)",
-   "kind": "Tradition",
-   "kind_no": 1,
-   "kind_note": "1 Tradition (LA-13: tradition (held))",
-   "span": "1906-2010",
-   "region": "Latin America (Caribbean)",
-   "countries": "Haiti",
-   "river": "Catholic with Protestants",
-   "step0_standard": "the pass gives no Section A, B1-B5, tier or four-marks line for this item",
-   "row": "VIII.46 `haitian-church-rupture-to-concordat`",
-   "evidence": [
-    "V (LA-13). cic/texts/leger_haiti-her-history-and-her-detractors_1907.txt lines 11888-11933",
-    "[S] (LA-13). Campaign of 1941-42; Duvalier; Ti Legliz; Greene 1993; Hurbon"
-   ],
-   "library_holds": "Leger 1907; Mercati 1919 (the 1860 concordat)",
-   "library_lacks": "everything after 1907",
-   "reach": "prints to 1930 inside; the rest cite-and-link",
-   "earlier_ruling_on_this_ground": "G-LA11 (a): hold",
-   "online_followup": "Not reached by the follow-up.",
-   "named_no_source_held_yet": null,
-   "recommendation": "The hold stays.",
-   "question": "Name Haiti's twentieth-century church now as no source held yet?",
-   "options": [
-    "a: name now",
-    "b: leave unnamed"
-   ],
-   "recommended_option": "a",
-   "merged_lane": "C",
-   "region_group": "LA",
-   "readings": [],
-   "source_limits": null
-  },
-  {
-   "id": "E-41",
-   "pass_ids": [
-    "AP:AP-15"
-   ],
-   "name": "Protestants of Malaysia and Singapore",
-   "kind": "Tradition",
-   "kind_no": 1,
-   "kind_note": "1 Tradition (AP-15: tradition)",
-   "span": "1906-c.2010",
-   "region": "Greater Asia",
-   "countries": "Malaysia; Singapore",
-   "river": "Protestant & Evangelical",
-   "step0_standard": "the pass gives no Section A, B1-B5, tier or four-marks line for this item",
-   "row": "none named by the pass",
-   "evidence": [
-    "V (AP-15). cic/texts/international-review-of-missions_v16_1927.txt from line 6202 (Moore Anderson, The Chinese Church of Malaya)",
-    "[S] (AP-15). SIB statement of faith; constitution in Tan's thesis",
-    "earlier record's state, not this sweep's (earlier-verified); not reopened (AP-15). Tan 2011 (earlier sweep: V)"
-   ],
-   "library_holds": "IRM 1927 article",
-   "library_lacks": "SIB constitution; a Malay-language source",
-   "reach": "cite-and-link after 1930",
-   "earlier_ruling_on_this_ground": "SUP-9: hold for a dated SIB statement and a Malay-language source",
-   "online_followup": "Not reached by the follow-up.",
-   "named_no_source_held_yet": null,
-   "recommendation": "Hold; one regional row with the Catholics (AP-14, group F) when sourced.",
-   "question": "With AP-14",
-   "options": [
-    "(a) one regional row",
-    "(b) two rows",
-    "(c) stories only"
-   ],
-   "recommended_option": "a",
-   "merged_lane": "P",
-   "region_group": "AP",
-   "readings": [],
-   "source_limits": null
-  },
-  {
-   "id": "E-42",
-   "pass_ids": [
-    "AP:AP-18"
-   ],
-   "name": "Churches of Australia and Aotearoa New Zealand",
-   "kind": "Tradition",
-   "kind_no": 1,
-   "kind_note": "1 Tradition (AP-18: tradition)",
-   "span": "1906-c.2010",
-   "region": "Pacific",
-   "countries": "Australia; New Zealand",
-   "river": "Protestant & Evangelical",
-   "step0_standard": "the pass gives no Section A, B1-B5, tier or four-marks line for this item",
-   "row": "IX.30 `the-megachurch-and-seeker-movement`; IX.26 `ratana-church-and-pacific-adjustment-movements`; gap story: The Fire at Galiwin'ku",
-   "evidence": [
-    "[S] (AP-18). Uniting Church Basis of Union (host refused); state acts of 1977",
-    "[S] (AP-18). Geering 1967; first Māori bishop 1928 (background only)"
-   ],
-   "library_holds": "Te Karere 1930 (a Latter-day Saint paper)",
-   "library_lacks": "everything else",
-   "reach": "before 1931 inside reach; rest cite-and-link",
-   "earlier_ruling_on_this_ground": "GS-A15: hold for sources (G-147)",
-   "online_followup": "Not reached by the follow-up.",
-   "named_no_source_held_yet": null,
-   "recommendation": "Hold; two search names now.",
-   "question": "What happens to Australasia now?",
-   "options": [
-    "(a) keep the hold, add two search names",
-    "(b) draft on the survey alone",
-    "(c) leave out"
-   ],
-   "recommended_option": "a",
-   "merged_lane": "P",
-   "region_group": "AP",
-   "readings": [],
-   "source_limits": null
-  },
-  {
-   "id": "E-43",
-   "pass_ids": [
-    "AP:AP-19"
-   ],
-   "name": "Sri Lankan Christianity",
-   "kind": "Tradition",
-   "kind_no": 1,
-   "kind_note": "1 Tradition (AP-19: tradition)",
-   "span": "1948-c.2010",
-   "region": "Greater Asia",
-   "countries": "Sri Lanka",
-   "river": "Latin West & Catholicism",
-   "step0_standard": "the pass gives no Section A, B1-B5, tier or four-marks line for this item",
-   "row": "VII.47 `catholics-of-dutch-ceylon`",
-   "evidence": [
-    "[S] (AP-19). Schools takeover 1960-61; Jayaweera 1982 named",
-    "earlier record's state, not this sweep's (earlier-verified); not reopened (AP-19). Stirrat 1992 (earlier sweep: V)"
-   ],
-   "library_holds": "IRM names Ceylon 409 times (not read)",
-   "library_lacks": "everything after 1930",
-   "reach": "cite-and-link",
-   "earlier_ruling_on_this_ground": "SUP-11: hold",
-   "online_followup": "Not reached by the follow-up.",
-   "named_no_source_held_yet": null,
-   "recommendation": "Hold.",
-   "question": "What happens to Sri Lanka now?",
-   "options": [
-    "(a) keep the hold, name the schools story",
-    "(b) enter on one study",
-    "(c) leave out"
-   ],
-   "recommended_option": "a",
-   "merged_lane": "P",
-   "region_group": "AP",
-   "readings": [],
-   "source_limits": null
-  },
-  {
-   "id": "E-44",
-   "pass_ids": [
-    "AP:AP-20"
-   ],
-   "name": "The Nepali church",
-   "kind": "Tradition",
-   "kind_no": 1,
-   "kind_note": "1 Tradition (AP-20: tradition)",
-   "span": "1951-c.2010",
-   "region": "Greater Asia",
-   "countries": "Nepal",
-   "river": "Protestant & Evangelical",
-   "step0_standard": "the pass gives no Section A, B1-B5, tier or four-marks line for this item",
-   "row": "none named by the pass",
-   "evidence": [
-    "V (AP-20). cic/texts/international-review-of-missions_v19_1930.txt lines 1588-1592 (Nepal hitherto a sealed country)",
-    "[S] (AP-20). Gibson (Oxford thesis); Perry (Edinburgh 1994); EUP 2019 chapter"
-   ],
-   "library_holds": "IRM 1930 line",
-   "library_lacks": "a statement of faith; any study read",
-   "reach": "cite-and-link",
-   "earlier_ruling_on_this_ground": "SUP-5: hold for one independent study and one dated statement",
-   "online_followup": "Not reached by the follow-up.",
-   "named_no_source_held_yet": null,
-   "recommendation": "Hold.",
-   "question": "What happens to Nepal now?",
-   "options": [
-    "(a) keep the hold, send Gibson and Perry to source research",
-    "(b) Tier 3 row now"
-   ],
-   "recommended_option": "a",
-   "merged_lane": "P",
-   "region_group": "AP",
-   "readings": [],
-   "source_limits": null
-  },
-  {
-   "id": "E-45",
-   "pass_ids": [
-    "AP:AP-23"
-   ],
-   "name": "Cambodia and Laos",
-   "kind": "Tradition",
-   "kind_no": 1,
-   "kind_note": "1 Tradition (AP-23: tradition)",
-   "span": "1950-c.2010",
-   "region": "Greater Asia",
-   "countries": "Cambodia; Laos",
-   "river": "Catholic / Protestant",
-   "step0_standard": "the pass gives no Section A, B1-B5, tier or four-marks line for this item",
-   "row": "none named by the pass",
-   "evidence": [
-    "V (AP-23). cic/texts/international-review-of-missions_v12_1923.txt lines 16103-16110 (Alliance stations reaching Cambodians)"
-   ],
-   "library_holds": "that line",
-   "library_lacks": "everything else",
-   "reach": "cite-and-link",
-   "earlier_ruling_on_this_ground": "SUP-14: hold",
-   "online_followup": "Not reached by the follow-up.",
-   "named_no_source_held_yet": null,
-   "recommendation": "Hold.",
-   "question": "As SUP-14",
-   "options": [
-    "(a) hold both",
-    "(b) Cambodia as a line elsewhere",
-    "(c) leave out"
-   ],
-   "recommended_option": "a",
-   "merged_lane": "P",
-   "region_group": "AP",
-   "readings": [],
-   "source_limits": null
-  },
-  {
-   "id": "E-46",
-   "pass_ids": [
-    "AP:AP-24"
-   ],
-   "name": "Mongolia",
-   "kind": "Tradition",
-   "kind_no": 1,
-   "kind_note": "1 Tradition (AP-24: tradition)",
-   "span": "1990-c.2010",
-   "region": "Greater Asia",
-   "countries": "Mongolia",
-   "river": "Catholic / Protestant",
-   "step0_standard": "the pass gives no Section A, B1-B5, tier or four-marks line for this item",
-   "row": "none named by the pass",
-   "evidence": [
-    "V (AP-24). cic/texts/international-review-of-missions_v12_1923.txt line 13553 (Swedish Mission in the north of Mongolia)"
-   ],
-   "library_holds": "that line",
-   "library_lacks": "everything else",
-   "reach": "cite-and-link",
-   "earlier_ruling_on_this_ground": "SUP-15: hold",
-   "online_followup": "Not reached by the follow-up.",
-   "named_no_source_held_yet": null,
-   "recommendation": "Hold.",
-   "question": "As SUP-15",
-   "options": [
-    "(a) hold",
-    "(b) a line elsewhere",
-    "(c) leave out"
-   ],
-   "recommended_option": "a",
-   "merged_lane": "P",
-   "region_group": "AP",
    "readings": [],
    "source_limits": null
   },
@@ -2246,7 +1909,7 @@
    "earlier_ruling_on_this_ground": "V2.0 1A lists the Old Catholics among era 9 rows with no pick-up",
    "online_followup": "Not reached by the follow-up.",
    "named_no_source_held_yet": null,
-   "recommendation": "Add as a story; link from the Old Catholic row.",
+   "recommendation": "Add as a story; link from the Old Catholic row. VIII.33's text already names the 1931 Bonn Agreement in one sentence (review note; my check of the census), so the story deepens a told fact.",
    "question": "Shape?",
    "options": [
     "(a) A story in the Anglican row with a link",
@@ -2322,7 +1985,7 @@
    "earlier_ruling_on_this_ground": "none found by the pass",
    "online_followup": "Sourced on the act; the response is not.",
    "named_no_source_held_yet": null,
-   "recommendation": "Add as cite-and-link to IX.23 (the pass's row); the American response belongs to E-01. One owner: WE.",
+   "recommendation": "(The American response sits in E-01; section 4.) Add as cite-and-link to IX.23 (the pass's row); the American response belongs to E-01. One owner: WE.",
    "question": "Story or line?",
    "options": [
     "(a) A story in the Post-Vatican-II row",
@@ -2378,10 +2041,10 @@
     "WE:WE-24",
     "NA:NA H-9 (merged in)"
    ],
-   "name": "The Irish abuse reports, 2009",
-   "kind": "Story inside a tradition",
-   "kind_no": 2,
-   "kind_note": "2 Story inside a tradition. Sourced by the follow-up.",
+   "name": "The abuse reports: Ireland, 2005-2010, with the United States, 2002",
+   "kind": "Gap story",
+   "kind_no": 3,
+   "kind_note": "3 Gap story, as WE recommends (one gap story for the whole crisis). The Irish part is sourced by the follow-up; the American part (NA H-9, E-126) is not.",
    "span": "2005-2010",
    "region": "Ireland",
    "countries": "Ireland",
@@ -2398,13 +2061,13 @@
    "earlier_ruling_on_this_ground": "none found by the pass",
    "online_followup": "Sourced.",
    "named_no_source_held_yet": null,
-   "recommendation": "Add as cite-and-link, from the inquiries' findings: in E-05 if it enters, otherwise in IX.23. The 2002 American crisis (NA H-9) stays named under E-01.",
+   "recommendation": "One gap story, cite-and-link, told from the Irish inquiries' findings now; the 2002 American part added once a source is opened (E-126 stays named until then).",
    "question": "Shape?",
    "options": [
-    "(a) A story inside the Irish or Post-Vatican-II row",
-    "(b) One gap story for the whole crisis, with the NA pass"
+    "(a) A story inside the Irish (E-05) or Post-Vatican-II row.",
+    "(b) One gap story for the whole crisis, with the NA pass."
    ],
-   "recommended_option": "b",
+   "recommended_option": "(b), WE's recommendation: the crisis crosses countries, and no one row holds it.",
    "merged_lane": "C",
    "region_group": "WE",
    "readings": [],
@@ -2470,7 +2133,7 @@
    "library_holds": "nothing (the pass names no held file)",
    "library_lacks": "all",
    "reach": "cite and link",
-   "earlier_ruling_on_this_ground": "V2.0 1A and 1C: a register row with no era 10 pick-up",
+   "earlier_ruling_on_this_ground": "V2.0 section 1C treats the Witnesses as a register row with no era 10 pick-up (the pass's candidates.md; its JSON says 1A and 1C).",
    "online_followup": "Sourced on the declaration; Garbe not opened.",
    "named_no_source_held_yet": null,
    "recommendation": "Add across the era line once the register question (Q4) is ruled.",
@@ -2513,13 +2176,14 @@
    "earlier_ruling_on_this_ground": "none found by the pass",
    "online_followup": "Condition met (cite-and-link).",
    "named_no_source_held_yet": null,
-   "recommendation": "Add as a third story in IX.43; add the search names now.",
-   "question": "Wait, or add names now?",
+   "recommendation": "Add as a third story in IX.43, cite-and-link; add the search names now.",
+   "question": "Add the Montgomery story to IX.43 now, cite-and-link?",
    "options": [
-    "(a) Wait for an opened source",
-    "(b) Add 'Montgomery', 'Selma' and 'bus boycott' as search names now, the story later"
+    "(a) Add the story now, cite-and-link, with 'Montgomery', 'Selma' and 'bus boycott' as search names.",
+    "(b) Search names now; the story once a held source is vendored.",
+    "(c) Wait."
    ],
-   "recommended_option": "(b)",
+   "recommended_option": "(a). The pass's condition (an opened source) is met; King's book is renewed, so the story links rather than quotes at length.",
    "merged_lane": "P",
    "region_group": "NA",
    "readings": [],
@@ -2690,9 +2354,9 @@
    "kind_no": 2,
    "kind_note": "2 Story inside a tradition (IX.27). The pass placed it at kind 6; the follow-up opened the narrative, in reach.",
    "span": "era 10",
-   "region": "the region",
+   "region": "Musa Dagh ('Mousa Dagh' in the 1916 narrative)",
    "countries": "not stated by the pass",
-   "river": "see candidates.md",
+   "river": "IX.27's lane (Caucasus); the pastor was Armenian Protestant",
    "step0_standard": null,
    "row": "IX.27",
    "evidence": [
@@ -2775,11 +2439,10 @@
    "row": "coptic-revival-under-cyril-iv (era 9, ends 1906); the-coptic-monastic-and-sunday-school-revival (IX.10, dated 1940s to c. 2010)",
    "evidence": [
     "V (AF-07). Kyriakos Mikhail, Copts and Moslems under British Control (1911), mikhail_copts-and-moslems-under-british-control_1911.txt, lines 1156-1186: 'it was at length decided to hold an assembly at Assiout'; 'despite determined opposition on the part of the Government, it met at Assiout in March of this year'; its announced aim 'was entirely pacific'",
-    "V (header; those lines not opened by this pass); [S] for content (Quality_Check fix 2) (AF-07). the same file: the Bishop of Assiout's opening address at lines 1186-1215 and the Patriarch's encyclical against the Congress at lines 1262-1352, by the Library header",
     "V (heading only); [S] for content (Quality_Check fix 2) (AF-07). International Review of Missions 8 (1919), 'The Copts in Egypt', from line 6974",
     "V (held, by CFT-Wants; not opened) (AF-07). Manassa Yuhanna, Tarikh al-Kanisa al-Qibtiyya (1924, Arabic)",
     "[S] (AF-07). Copts in the 1919 revolution",
-    "V (follow-up AF). The Bishop of Assiut's opening address and the Patriarch's encyclical (lines 1313-1351); the Library header's line range for the file is wrong (flag).",
+    "V (follow-up AF). The Bishop of Assiut's opening address. The Patriarch's encyclical, lines 1313-1351: it objects only to holding the Congress at Assiut and blesses its promoters; lines 1262-1311 are the Egyptian Gazette's leader. The Library header's line range for the file is wrong (flag).",
     "[S] (follow-up AF). Manassa Yuhanna (1924): content not opened.",
     "Correction (follow-up AF): the IRM 1919 Copts item is a book review."
    ],
@@ -2787,9 +2450,9 @@
    "library_lacks": "The Congress's own printed proceedings; anything on 1919.",
    "reach": "Held, and the proceedings (1911) are inside reach.",
    "earlier_ruling_on_this_ground": "2026-11-09 Africa notes: IX.10 'well covered'; Arabic own-voice texts wanted. Shown as context.",
-   "online_followup": "Both voices opened (the Congress and the Patriarch who objected).",
+   "online_followup": "Both voices opened: the Congress, and the Patriarch's objection to its place.",
    "named_no_source_held_yet": null,
-   "recommendation": "Propose as a story inside IX.10, saying whose voice each text is.",
+   "recommendation": "Propose as a story inside IX.10, saying whose voice each text is. The pass's line reading lines 1262-1352 as an encyclical 'against the Congress' is superseded by the follow-up.",
    "question": "Where should the 1911 Congress be told?",
    "options": [
     "(a) A story inside IX.10, with the row's start left as it is",
@@ -3079,7 +2742,7 @@
    "name": "The Dominican Republic's Protestants: Samaná and the union board",
    "kind": "Story inside a tradition",
    "kind_no": 2,
-   "kind_note": "2 Story inside a tradition (LA-08: story inside a tradition (thin; a named line for now))",
+   "kind_note": "2 Story inside a tradition, as a named line. By M31 this reads as a card line, not a story: the union board is church policy, with no Dominican Christian acting or speaking at its centre in a held text.",
    "span": "1830-1925",
    "region": "Latin America (Caribbean)",
    "countries": "Dominican Republic",
@@ -3118,7 +2781,7 @@
    "name": "Amazonian Catholic missions",
    "kind": "Story inside a tradition",
    "kind_no": 2,
-   "kind_note": "2 Story inside a tradition (LA-10: story inside a tradition (tradition test failed on uniqueness); later episodes named, no source held)",
+   "kind_note": "2 Story inside a tradition, as a line. By M31 the 1912 encyclical reads as a card line, not a story: it is Rome's letter on what was done to the Indians, not Christians of the Amazon acting at its centre.",
    "span": "1909-2005",
    "region": "Latin America",
    "countries": "Peru; Colombia; Ecuador; Brazil",
@@ -3143,44 +2806,6 @@
    "options": [
     "a: line now, story when the encyclical is held",
     "b: nothing yet"
-   ],
-   "recommended_option": "a",
-   "merged_lane": "C",
-   "region_group": "LA",
-   "readings": [],
-   "source_limits": null
-  },
-  {
-   "id": "E-79",
-   "pass_ids": [
-    "LA:LA-16"
-   ],
-   "name": "Andean and Amazonian indigenous Christianity (retest of SUP-7)",
-   "kind": "Story inside a tradition",
-   "kind_no": 2,
-   "kind_note": "2 Story inside a tradition (LA-16: lines already entered; SIL line still held; Curaray story named, no source held)",
-   "span": "1911-c.2010",
-   "region": "Latin America",
-   "countries": "Ecuador; Peru; Bolivia",
-   "river": "Protestant and Evangelical; Catholic",
-   "step0_standard": null,
-   "row": "IX.63 `protestantism-in-latin-america`; IX.62 `latin-american-catholicism-twentieth-century`; IX.44 `seventh-day-adventist-church-twentieth-century`",
-   "evidence": [
-    "V (LA-16). Montevideo v1 9340-9382; Panama v1 8153-8161",
-    "[S] (LA-16). The Curaray killings, January 1956",
-    "Note (follow-up LA): Through Gates of Splendor is renewed (RE263589); cite-and-link."
-   ],
-   "library_holds": "Montevideo v1; Panama v1",
-   "library_lacks": "the SIL's own account; Stoll; a study of the Andes as one subject",
-   "reach": "cite-and-link, unless a 1957 US book is unrenewed (R7) [S]",
-   "earlier_ruling_on_this_ground": "SUP-7 (a): four named lines, no row; SIL line held (Open-Gaps 139)",
-   "online_followup": "The Curaray source is renewed, so cite-and-link only.",
-   "named_no_source_held_yet": null,
-   "recommendation": "No change; name the Curaray story.",
-   "question": "Name the Curaray story now, or wait for the SIL line?",
-   "options": [
-    "a: name now",
-    "b: wait"
    ],
    "recommended_option": "a",
    "merged_lane": "C",
@@ -3268,7 +2893,7 @@
    "name": "Koryo-saram Protestants",
    "kind": "Story inside a tradition",
    "kind_no": 2,
-   "kind_note": "2 Story inside a tradition (AP-17: story inside a tradition (card line) / named, no source held after 1990)",
+   "kind_note": "2 Story inside a tradition, as a card line. By M31 it is not a story: the held line tells what was done to the Koryo-saram, not Christians acting or speaking at its centre.",
    "span": "c.1910-c.2010",
    "region": "Greater Asia",
    "countries": "Russia; Kazakhstan; Uzbekistan",
@@ -3294,6 +2919,45 @@
    "recommended_option": "a",
    "merged_lane": "P",
    "region_group": "AP",
+   "readings": [],
+   "source_limits": null
+  },
+  {
+   "id": "E-102",
+   "pass_ids": [
+    "WE:WE-20"
+   ],
+   "name": "Norway: the bishops' pastoral letter of 1941, and the laying down of state offices in 1942",
+   "kind": "Gap story",
+   "kind_no": 3,
+   "kind_note": "3 Gap story (a story inside the Nordic row, E-27, if it enters). Quality_Check moved it to kind 6; the follow-up's recommendation (Q7) makes it a story on the 1941 letter.",
+   "span": "1941-1942",
+   "region": "Norway",
+   "countries": "Norway",
+   "river": "Protestant & Evangelical",
+   "step0_standard": null,
+   "row": "IX.6 `the-confessing-church`",
+   "evidence": [
+    "[S] (WE-20). Kirkens Grunn (1942); Austad (1974); Hassing (2014)",
+    "V (follow-up WE). The Norwegian bishops' pastoral letter of 1941, in Norway's Fighting Church (Washington, 1941). R7: no renewal in the Stanford database; the NYPL check is still to be run.",
+    "[S] (follow-up WE). Kirkens Grunn (1942): not digital at the Nasjonalbiblioteket."
+   ],
+   "library_holds": "nothing (the pass names no held file)",
+   "library_lacks": "all",
+   "reach": "cite and link (R4)",
+   "earlier_ruling_on_this_ground": "none found by the pass",
+   "online_followup": "The 1941 letter is opened. Kirkens Grunn (1942) is not. Stanford shows no renewal for the 1941 print; NYPL pending.",
+   "named_no_source_held_yet": null,
+   "recommendation": "The follow-up's recommendation: tell the story on the 1941 letter; its sentences rest only on that text. Kirkens Grunn (1942) stays named as its wanted source. Run the NYPL check before intake.",
+   "question": "Tell the Norwegian church's stand on the 1941 pastoral letter now?",
+   "options": [
+    "(a) A story on the 1941 letter now, with Kirkens Grunn named as wanted.",
+    "(b) Keep it named until Kirkens Grunn is opened.",
+    "(c) Tell 1941 now and add 1942 when opened."
+   ],
+   "recommended_option": "(a), the follow-up's recommendation; once Kirkens Grunn is opened, 1942 can be added (as in c).",
+   "merged_lane": "P",
+   "region_group": "WE",
    "readings": [],
    "source_limits": null
   },
@@ -3348,9 +3012,9 @@
    "kind_no": 3,
    "kind_note": "3 Gap story. The pass placed it at kind 6; the follow-up opened the 1990 text.",
    "span": "era 10",
-   "region": "the region",
+   "region": "Chambésy (as the 1990 text places the meeting)",
    "countries": "not stated by the pass",
-   "river": "see candidates.md",
+   "river": "Eastern and Oriental Orthodox",
    "step0_standard": null,
    "row": "IX.72; IX.10; IX.19; IX.27; IX.39",
    "evidence": [
@@ -3415,44 +3079,6 @@
    "source_limits": null
   },
   {
-   "id": "E-86",
-   "pass_ids": [
-    "WE:WE-21"
-   ],
-   "name": "The Dutch churches' protest of July 1942 and the arrest of the Catholic Jews",
-   "kind": "Gap story",
-   "kind_no": 3,
-   "kind_note": "3 Gap story (WE-21: gap story)",
-   "span": "1942",
-   "region": "Netherlands",
-   "countries": "Netherlands",
-   "river": "cross-church",
-   "step0_standard": null,
-   "row": "IX.47 `the-catholic-church-pius-x-to-the-council`",
-   "evidence": [
-    "[S] (WE-21). Telegram of 11 July 1942; pastoral letter of 26 July 1942; Snoek, The Grey Book (1969)",
-    "V (WE-21). Acta Apostolicae Sedis 20 (1928), lines 5906-5945: the Amici Israel decree (background)"
-   ],
-   "library_holds": "acta-apostolicae-sedis_v20-lat_1928.txt (background only)",
-   "library_lacks": "the 1942 texts",
-   "reach": "cite and link",
-   "earlier_ruling_on_this_ground": "none found by the pass",
-   "online_followup": "Not reached by the follow-up.",
-   "named_no_source_held_yet": null,
-   "recommendation": "Add once the pastoral letter is opened.",
-   "question": "Story, Who, or both?",
-   "options": [
-    "(a) A gap story",
-    "(b) A Who for Edith Stein instead",
-    "(c) Both"
-   ],
-   "recommended_option": "a",
-   "merged_lane": "B",
-   "region_group": "WE",
-   "readings": [],
-   "source_limits": null
-  },
-  {
    "id": "E-87",
    "pass_ids": [
     "AP:AP-11"
@@ -3476,7 +3102,7 @@
    "library_lacks": "every Songkhon source",
    "reach": "cite-and-link",
    "earlier_ruling_on_this_ground": "SUP-10: hold; Songkhon kept ready for a future Thai row",
-   "online_followup": "Not reached by the follow-up.",
+   "online_followup": "Not reached by the follow-up. Its only V-level item is the earlier record's (John Paul II, 1989), which by Quality_Check fix 4 is not this sweep's V; the one V of this sweep is a 1930 background line.",
    "named_no_source_held_yet": null,
    "recommendation": "A gap story once Strate is read; the Thai church as a tradition stays held.",
    "question": "Tell Songkhon now?",
@@ -3645,7 +3271,7 @@
     "V (census read) (AF-15). IX.72 longDescription: does not name Alexandria or Meletios",
     "V (EM-08). Meletios IV on the loss of Asia Minor and Chrysostom of Smyrna: christian-east_v3-no4-december-1922.txt lines 300-322"
    ],
-   "library_holds": "all six people's own words; (for Meletios: The Christian East, 1922, 1926 and 1929 numbers, as cited)",
+   "library_holds": "The Christian East, 1922, 1926 and 1929 numbers (his speech of 1922, his letter of 1926, the calendar)",
    "library_lacks": "later lives",
    "reach": "held",
    "earlier_ruling_on_this_ground": "Not in the Who scan of 2026-11-12 (files vendored 2026-11-15).",
@@ -3871,8 +3497,8 @@
    "kind_no": 4,
    "kind_note": "4 Who (new). Söderblom and Temple are held under a title only (the name is [S]). Schweitzer is E-90.",
    "span": "era 10",
-   "region": "the region",
-   "countries": "not stated by the pass",
+   "region": "Western Europe",
+   "countries": "several",
    "river": "several",
    "step0_standard": null,
    "row": "IX.35 `the-mainline-century-liberal-and-neo-orthodox`; IX.47 `the-catholic-church-pius-x-to-the-council`; IX.56 `the-liturgical-movement`; IX.46 `the-ecumenical-movement-and-the-wcc`; IX.9 `emigre-orthodoxy-and-the-paris-school`",
@@ -4056,44 +3682,537 @@
    "source_limits": null
   },
   {
-   "id": "E-102",
+   "id": "E-37",
    "pass_ids": [
-    "WE:WE-20"
+    "EM:EM-23"
    ],
-   "name": "Norway, 1942: the bishops and pastors lay down their state offices",
+   "name": "Palestinian Christians (E7): status",
    "kind": "Named, no source held yet",
    "kind_no": 6,
-   "kind_note": "6 Named, no source held yet (would be: 3 gap story (later a story inside a Nordic row))",
-   "span": "1942",
-   "region": "Norway",
-   "countries": "Norway",
-   "river": "Protestant & Evangelical",
+   "kind_note": "6 Named, no source held yet. Moved from kind 1 (review round 1, finding 5): no source of this sweep stands under it. Would be: 1 tradition (E7, 'enter once', G-126 a).",
+   "span": "1948-c. 2010",
+   "region": "Israel-Palestine",
+   "countries": "Israel; Palestine",
+   "river": "Orthodox / Catholic / Protestant",
    "step0_standard": null,
-   "row": "IX.6 `the-confessing-church`",
+   "row": "none named by the pass",
    "evidence": [
-    "[S] (WE-20). Kirkens Grunn (1942); Austad (1974); Hassing (2014)"
+    "[S] (EM-23). nothing new"
    ],
-   "library_holds": "nothing (the pass names no held file)",
-   "library_lacks": "all",
-   "reach": "cite and link (R4)",
-   "earlier_ruling_on_this_ground": "none found by the pass",
-   "online_followup": "Kirkens Grunn not found online; the 1941 pastoral is V. See Q7.",
+   "library_holds": "Jerusalem 1928 volumes (background)",
+   "library_lacks": "Kairos Palestine 2009; Ateek 1989",
+   "reach": "cite-and-link",
+   "earlier_ruling_on_this_ground": "E7 'enter once' (G-126 a), with a contested_claim record first.",
+   "online_followup": "Not reached by the follow-up.",
    "named_no_source_held_yet": {
-    "kind_once_sourced": "3 gap story (later a story inside a Nordic row)",
-    "where_it_would_sit": "a gap story; inside E-27 if the Nordic row enters",
-    "how_far_the_evidence_goes": "Kirkens Grunn (1942) is not digital. The bishops' 1941 pastoral is V online (Norway's Fighting Church); its US status (R7) is unchecked.",
-    "source_wanted": "Kirkens Grunn (1942), the bishops' text itself; the pass: \"all\"",
+    "kind_once_sourced": "1 tradition (E7, 'enter once', G-126 a)",
+    "where_it_would_sit": "its own row, with Sabeel and Kairos as named lines",
+    "how_far_the_evidence_goes": "Nothing opened in this sweep. The Library holds the Jerusalem 1928 volumes as background only.",
+    "source_wanted": "Kairos Palestine 2009; Ateek 1989",
     "brief_entry": true
    },
-   "recommendation": "Pass: Add once the Norwegian text is opened. Merge: name it now (Q10).",
-   "question": "Now or with the row?",
+   "recommendation": "Still 'enter once' (G-126 a: Sabeel and Kairos as named lines, a contested_claim record built before entry). Nothing new was opened.",
+   "question": "The pass put no question. Quality_Check asks for one: should the source thread be asked now for Kairos Palestine (2009) and Ateek (1989), so the condition can be tested?",
    "options": [
-    "(a) A gap story now",
-    "(b) Hold for the Nordic row"
+    "(a) Yes: put both on the source thread's list now.",
+    "(b) Keep the condition and wait for the next era 10 pass.",
+    "(c) Change the condition."
+   ],
+   "recommended_option": "(a). The texts are public and the record waits only on them; no change to the ruling is needed.",
+   "merged_lane": "O",
+   "region_group": "EM",
+   "own_q": true,
+   "readings": [],
+   "source_limits": null
+  },
+  {
+   "id": "E-38",
+   "pass_ids": [
+    "LA:LA-11"
+   ],
+   "name": "The Caribbean churches after 1906 (retest of the earlier LA-7)",
+   "kind": "Named, no source held yet",
+   "kind_no": 6,
+   "kind_note": "6 Named, no source held yet. Moved from kind 1 (review round 1, finding 5): the pass itself names it as having no source held. Would be: 1 tradition (G-LA7 b: hold until a post-1962 study is verified).",
+   "span": "1906-c.2010",
+   "region": "Latin America (Caribbean)",
+   "countries": "Jamaica; Trinidad and Tobago; Barbados; Antigua and Barbuda; Guyana",
+   "river": "Protestant and Evangelical",
+   "step0_standard": null,
+   "row": "VIII.54 `caribbean-churches-of-slavery-and-emancipation`; VIII.56 `moravian-church-after-1815`; IX.52 `the-anglican-communion-twentieth-century`",
+   "evidence": [
+    "earlier record's state, not this sweep's (earlier record states); not reopened (LA-11). Earlier record: MCCA 1967, CCC 1973, Dayfoot 1999 (verified there); Davis 1990 (S)",
+    "V (LA-11). IRM v19 (1930) lines 12240-12245"
+   ],
+   "library_holds": "IRM v19",
+   "library_lacks": "any West Indian church's own text after 1906; a study after 1962",
+   "reach": "minutes to 1930 inside; 1962-1973 cite-and-link",
+   "earlier_ruling_on_this_ground": "G-LA7 (b): hold until a post-1962 study is verified",
+   "online_followup": "Not reached by the follow-up.",
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "1 tradition (G-LA7 b: hold until a post-1962 study is verified)",
+    "where_it_would_sit": "VIII.54's successor",
+    "how_far_the_evidence_goes": "One V line of this sweep, IRM 19 (1930), lines 12240-12245, as background. The studies are the earlier record's (verified there; not reopened).",
+    "source_wanted": "any West Indian church's own text after 1906; a study after 1962",
+    "brief_entry": true
+   },
+   "recommendation": "Pass: hold stays; name as VIII.54's successor with no source held. Merge: name it now (Q10).",
+   "question": "Name it now so the break after 1906 shows?",
+   "options": [
+    "a: name now",
+    "b: leave to VIII.54's closing line"
    ],
    "recommended_option": "a",
    "merged_lane": "P",
+   "region_group": "LA",
+   "own_q": false,
+   "readings": [],
+   "source_limits": null
+  },
+  {
+   "id": "E-40",
+   "pass_ids": [
+    "LA:LA-13"
+   ],
+   "name": "Haiti, 1906-2010 (retest of the earlier LA-11)",
+   "kind": "Named, no source held yet",
+   "kind_no": 6,
+   "kind_note": "6 Named, no source held yet. Moved from kind 1 (review round 1, finding 5): the pass's own question names it as no source held yet. Would be: 1 tradition (G-LA11 a: hold).",
+   "span": "1906-2010",
+   "region": "Latin America (Caribbean)",
+   "countries": "Haiti",
+   "river": "Catholic with Protestants",
+   "step0_standard": null,
+   "row": "VIII.46 `haitian-church-rupture-to-concordat`",
+   "evidence": [
+    "V (LA-13). cic/texts/leger_haiti-her-history-and-her-detractors_1907.txt lines 11888-11933",
+    "[S] (LA-13). Campaign of 1941-42; Duvalier; Ti Legliz; Greene 1993; Hurbon"
+   ],
+   "library_holds": "Leger 1907; Mercati 1919 (the 1860 concordat)",
+   "library_lacks": "everything after 1907",
+   "reach": "prints to 1930 inside; the rest cite-and-link",
+   "earlier_ruling_on_this_ground": "G-LA11 (a): hold",
+   "online_followup": "Not reached by the follow-up.",
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "1 tradition (G-LA11 a: hold)",
+    "where_it_would_sit": "its own row",
+    "how_far_the_evidence_goes": "Léger (1907), V, stands at the era's opening edge; everything after 1907 is [S].",
+    "source_wanted": "everything after 1907",
+    "brief_entry": true
+   },
+   "recommendation": "Pass: hold stays. Merge: name it now (Q10).",
+   "question": "Name Haiti's twentieth-century church now as no source held yet?",
+   "options": [
+    "a: name now",
+    "b: leave unnamed"
+   ],
+   "recommended_option": "a",
+   "merged_lane": "C",
+   "region_group": "LA",
+   "own_q": false,
+   "readings": [],
+   "source_limits": null
+  },
+  {
+   "id": "E-41",
+   "pass_ids": [
+    "AP:AP-15"
+   ],
+   "name": "Protestants of Malaysia and Singapore",
+   "kind": "Named, no source held yet",
+   "kind_no": 6,
+   "kind_note": "6 Named, no source held yet. Moved from kind 1 (review round 1, finding 5): it stands on the same footing as its pair E-143. Would be: 1 tradition (SUP-9: hold for a dated SIB statement and a Malay-language source).",
+   "span": "1906-c.2010",
+   "region": "Greater Asia",
+   "countries": "Malaysia; Singapore",
+   "river": "Protestant & Evangelical",
+   "step0_standard": null,
+   "row": "none named by the pass",
+   "evidence": [
+    "V (AP-15). cic/texts/international-review-of-missions_v16_1927.txt from line 6202 (Moore Anderson, The Chinese Church of Malaya)",
+    "[S] (AP-15). SIB statement of faith; constitution in Tan's thesis",
+    "earlier record's state, not this sweep's (earlier-verified); not reopened (AP-15). Tan 2011 (earlier sweep: V)"
+   ],
+   "library_holds": "IRM 1927 article",
+   "library_lacks": "SIB constitution; a Malay-language source",
+   "reach": "cite-and-link after 1930",
+   "earlier_ruling_on_this_ground": "SUP-9: hold for a dated SIB statement and a Malay-language source",
+   "online_followup": "Not reached by the follow-up.",
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "1 tradition (SUP-9: hold for a dated SIB statement and a Malay-language source)",
+    "where_it_would_sit": "one regional row with the Catholics (E-143)",
+    "how_far_the_evidence_goes": "One V background item (IRM 16, 1927, Moore Anderson on the Chinese church of Malaya). The study is the earlier record's (Tan 2011, not reopened).",
+    "source_wanted": "SIB constitution; a Malay-language source",
+    "brief_entry": true
+   },
+   "recommendation": "Pass: Hold. Merge: name it now (Q10).",
+   "question": "When the Protestants and Catholics of Malaysia and Singapore are sourced, how should they enter?",
+   "options": [
+    "(a) One regional row for both (with E-143).",
+    "(b) Two rows.",
+    "(c) Stories only."
+   ],
+   "recommended_option": "(a), as AP recommends.",
+   "merged_lane": "P",
+   "region_group": "AP",
+   "own_q": true,
+   "readings": [],
+   "source_limits": null
+  },
+  {
+   "id": "E-42",
+   "pass_ids": [
+    "AP:AP-18"
+   ],
+   "name": "Churches of Australia and Aotearoa New Zealand",
+   "kind": "Named, no source held yet",
+   "kind_no": 6,
+   "kind_note": "6 Named, no source held yet. Moved from kind 1 (review round 1, finding 5). Would be: 1 tradition (GS-A15, G-147: hold).",
+   "span": "1906-c.2010",
+   "region": "Pacific",
+   "countries": "Australia; New Zealand",
+   "river": "Protestant & Evangelical",
+   "step0_standard": null,
+   "row": "IX.30 `the-megachurch-and-seeker-movement`; IX.26 `ratana-church-and-pacific-adjustment-movements`; gap story: The Fire at Galiwin'ku",
+   "evidence": [
+    "[S] (AP-18). Uniting Church Basis of Union (host refused); state acts of 1977",
+    "[S] (AP-18). Geering 1967; first Māori bishop 1928 (background only)"
+   ],
+   "library_holds": "Te Karere 1930 (a Latter-day Saint paper)",
+   "library_lacks": "everything else",
+   "reach": "before 1931 inside reach; rest cite-and-link",
+   "earlier_ruling_on_this_ground": "GS-A15: hold for sources (G-147)",
+   "online_followup": "Not reached by the follow-up.",
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "1 tradition (GS-A15, G-147: hold)",
+    "where_it_would_sit": "its own row",
+    "how_far_the_evidence_goes": "Nothing opened: the Uniting Church Basis of Union was refused by its host; the rest is [S].",
+    "source_wanted": "everything else",
+    "brief_entry": true
+   },
+   "recommendation": "Pass: Hold; two search names now. Merge: name it now (Q10).",
+   "question": "What happens to Australasia now?",
+   "options": [
+    "(a) keep the hold, add two search names",
+    "(b) draft on the survey alone",
+    "(c) leave out"
+   ],
+   "recommended_option": "a",
+   "merged_lane": "P",
+   "region_group": "AP",
+   "own_q": false,
+   "readings": [],
+   "source_limits": null
+  },
+  {
+   "id": "E-43",
+   "pass_ids": [
+    "AP:AP-19"
+   ],
+   "name": "Sri Lankan Christianity",
+   "kind": "Named, no source held yet",
+   "kind_no": 6,
+   "kind_note": "6 Named, no source held yet. Moved from kind 1 (review round 1, finding 5): its only V is the earlier record's. Would be: 1 tradition (SUP-11: hold).",
+   "span": "1948-c.2010",
+   "region": "Greater Asia",
+   "countries": "Sri Lanka",
+   "river": "Latin West & Catholicism",
+   "step0_standard": null,
+   "row": "VII.47 `catholics-of-dutch-ceylon`",
+   "evidence": [
+    "[S] (AP-19). Schools takeover 1960-61; Jayaweera 1982 named",
+    "earlier record's state, not this sweep's (earlier-verified); not reopened (AP-19). Stirrat 1992 (earlier sweep: V)"
+   ],
+   "library_holds": "IRM names Ceylon 409 times (not read)",
+   "library_lacks": "everything after 1930",
+   "reach": "cite-and-link",
+   "earlier_ruling_on_this_ground": "SUP-11: hold",
+   "online_followup": "Not reached by the follow-up.",
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "1 tradition (SUP-11: hold)",
+    "where_it_would_sit": "its own row; the schools takeover a story inside it",
+    "how_far_the_evidence_goes": "Nothing opened in this sweep; Stirrat (1992) is the earlier record's V, not reopened.",
+    "source_wanted": "everything after 1930",
+    "brief_entry": true
+   },
+   "recommendation": "Pass: Hold. Merge: name it now (Q10).",
+   "question": "What happens to Sri Lanka now?",
+   "options": [
+    "(a) keep the hold, name the schools story",
+    "(b) enter on one study",
+    "(c) leave out"
+   ],
+   "recommended_option": "a",
+   "merged_lane": "P",
+   "region_group": "AP",
+   "own_q": false,
+   "readings": [],
+   "source_limits": null
+  },
+  {
+   "id": "E-44",
+   "pass_ids": [
+    "AP:AP-20"
+   ],
+   "name": "The Nepali church",
+   "kind": "Named, no source held yet",
+   "kind_no": 6,
+   "kind_note": "6 Named, no source held yet. Moved from kind 1 (review round 1, finding 5): its one V line is from before its span. Would be: 1 tradition (SUP-5: hold for one independent study and one dated statement).",
+   "span": "1951-c.2010",
+   "region": "Greater Asia",
+   "countries": "Nepal",
+   "river": "Protestant & Evangelical",
+   "step0_standard": null,
+   "row": "none named by the pass",
+   "evidence": [
+    "V (AP-20). cic/texts/international-review-of-missions_v19_1930.txt lines 1588-1592 (Nepal hitherto a sealed country)",
+    "[S] (AP-20). Gibson (Oxford thesis); Perry (Edinburgh 1994); EUP 2019 chapter"
+   ],
+   "library_holds": "IRM 1930 line",
+   "library_lacks": "a statement of faith; any study read",
+   "reach": "cite-and-link",
+   "earlier_ruling_on_this_ground": "SUP-5: hold for one independent study and one dated statement",
+   "online_followup": "Not reached by the follow-up.",
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "1 tradition (SUP-5: hold for one independent study and one dated statement)",
+    "where_it_would_sit": "its own row",
+    "how_far_the_evidence_goes": "IRM 19 (1930), lines 1588-1592 (Nepal closed), V, is background before the span (1951 on). Nothing in-span is opened.",
+    "source_wanted": "a statement of faith; any study read",
+    "brief_entry": true
+   },
+   "recommendation": "Pass: Hold. Merge: name it now (Q10).",
+   "question": "What happens to Nepal now?",
+   "options": [
+    "(a) keep the hold, send Gibson and Perry to source research",
+    "(b) Tier 3 row now"
+   ],
+   "recommended_option": "a",
+   "merged_lane": "P",
+   "region_group": "AP",
+   "own_q": false,
+   "readings": [],
+   "source_limits": null
+  },
+  {
+   "id": "E-45",
+   "pass_ids": [
+    "AP:AP-23"
+   ],
+   "name": "Cambodia and Laos",
+   "kind": "Named, no source held yet",
+   "kind_no": 6,
+   "kind_note": "6 Named, no source held yet. Moved from kind 1 (review round 1, finding 5): its one V line is from before its span. Would be: 1 tradition (SUP-14: hold).",
+   "span": "1950-c.2010",
+   "region": "Greater Asia",
+   "countries": "Cambodia; Laos",
+   "river": "Catholic / Protestant",
+   "step0_standard": null,
+   "row": "none named by the pass",
+   "evidence": [
+    "V (AP-23). cic/texts/international-review-of-missions_v12_1923.txt lines 16103-16110 (Alliance stations reaching Cambodians)"
+   ],
+   "library_holds": "that line",
+   "library_lacks": "everything else",
+   "reach": "cite-and-link",
+   "earlier_ruling_on_this_ground": "SUP-14: hold",
+   "online_followup": "Not reached by the follow-up.",
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "1 tradition (SUP-14: hold)",
+    "where_it_would_sit": "a row, or Cambodia as a line elsewhere",
+    "how_far_the_evidence_goes": "IRM 12 (1923), lines 16103-16110 (Alliance stations reaching Cambodians), V, is background before the span (1950 on).",
+    "source_wanted": "everything else",
+    "brief_entry": true
+   },
+   "recommendation": "Pass: Hold. Merge: name it now (Q10).",
+   "question": "Hold Cambodia and Laos, as SUP-14 ruled, or place them elsewhere?",
+   "options": [
+    "(a) Hold both as named, no source held.",
+    "(b) Cambodia as a line in another row.",
+    "(c) Leave out."
+   ],
+   "recommended_option": "(a), as AP recommends.",
+   "merged_lane": "P",
+   "region_group": "AP",
+   "own_q": true,
+   "readings": [],
+   "source_limits": null
+  },
+  {
+   "id": "E-46",
+   "pass_ids": [
+    "AP:AP-24"
+   ],
+   "name": "Mongolia",
+   "kind": "Named, no source held yet",
+   "kind_no": 6,
+   "kind_note": "6 Named, no source held yet. Moved from kind 1 (review round 1, finding 5): its one V line is from before its span. Would be: 1 tradition (SUP-15: hold).",
+   "span": "1990-c.2010",
+   "region": "Greater Asia",
+   "countries": "Mongolia",
+   "river": "Catholic / Protestant",
+   "step0_standard": null,
+   "row": "none named by the pass",
+   "evidence": [
+    "V (AP-24). cic/texts/international-review-of-missions_v12_1923.txt line 13553 (Swedish Mission in the north of Mongolia)"
+   ],
+   "library_holds": "that line",
+   "library_lacks": "everything else",
+   "reach": "cite-and-link",
+   "earlier_ruling_on_this_ground": "SUP-15: hold",
+   "online_followup": "Not reached by the follow-up.",
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "1 tradition (SUP-15: hold)",
+    "where_it_would_sit": "a row, or a line elsewhere",
+    "how_far_the_evidence_goes": "IRM 12 (1923), line 13553 (a Swedish Mission in the north), V, is background before the span (1990 on).",
+    "source_wanted": "everything else",
+    "brief_entry": true
+   },
+   "recommendation": "Pass: Hold. Merge: name it now (Q10).",
+   "question": "Hold Mongolia, as SUP-15 ruled, or place it elsewhere?",
+   "options": [
+    "(a) Hold as named, no source held.",
+    "(b) A line in another row.",
+    "(c) Leave out."
+   ],
+   "recommended_option": "(a), as AP recommends.",
+   "merged_lane": "P",
+   "region_group": "AP",
+   "own_q": true,
+   "readings": [],
+   "source_limits": null
+  },
+  {
+   "id": "E-86",
+   "pass_ids": [
+    "WE:WE-21"
+   ],
+   "name": "The Dutch churches' protest of July 1942 and the arrest of the Catholic Jews",
+   "kind": "Named, no source held yet",
+   "kind_no": 6,
+   "kind_note": "6 Named, no source held yet. Moved from kind 3 (review round 1, finding 6; Quality_Check fix 1's rule): the pastoral letter is not opened. Would be: 3 gap story.",
+   "span": "1942",
+   "region": "Netherlands",
+   "countries": "Netherlands",
+   "river": "cross-church",
+   "step0_standard": null,
+   "row": "IX.47 `the-catholic-church-pius-x-to-the-council`",
+   "evidence": [
+    "[S] (WE-21). Telegram of 11 July 1942; pastoral letter of 26 July 1942; Snoek, The Grey Book (1969)",
+    "V (WE-21). Acta Apostolicae Sedis 20 (1928), lines 5906-5945: the Amici Israel decree (background)"
+   ],
+   "library_holds": "acta-apostolicae-sedis_v20-lat_1928.txt (background only)",
+   "library_lacks": "the 1942 texts",
+   "reach": "cite and link",
+   "earlier_ruling_on_this_ground": "none found by the pass",
+   "online_followup": "Not reached by the follow-up.",
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "3 gap story",
+    "where_it_would_sit": "a gap story",
+    "how_far_the_evidence_goes": "Every 1942 item is [S]; only a 1928 background decree (AAS 20, Amici Israel) is V.",
+    "source_wanted": "the 1942 texts",
+    "brief_entry": true
+   },
+   "recommendation": "Pass: Add once the pastoral letter is opened. Merge: name it now (Q10).",
+   "question": "Story, Who, or both?",
+   "options": [
+    "(a) A gap story",
+    "(b) A Who for Edith Stein instead",
+    "(c) Both"
+   ],
+   "recommended_option": "a",
+   "merged_lane": "B",
    "region_group": "WE",
+   "own_q": false,
+   "readings": [],
+   "source_limits": null
+  },
+  {
+   "id": "E-79",
+   "pass_ids": [
+    "LA:LA-16"
+   ],
+   "name": "The Curaray killings, January 1956 (inside the Andean and Amazonian ground, SUP-7)",
+   "kind": "Named, no source held yet",
+   "kind_no": 6,
+   "kind_note": "6 Named, no source held yet. Moved from kind 2 (review round 1, finding 6): the Curaray story has no opened source. Would be: 2 story inside a tradition.",
+   "span": "1911-c.2010",
+   "region": "Latin America",
+   "countries": "Ecuador; Peru; Bolivia",
+   "river": "Protestant and Evangelical; Catholic",
+   "step0_standard": null,
+   "row": "IX.63 `protestantism-in-latin-america`; IX.62 `latin-american-catholicism-twentieth-century`; IX.44 `seventh-day-adventist-church-twentieth-century`",
+   "evidence": [
+    "V (LA-16). Montevideo v1 9340-9382; Panama v1 8153-8161",
+    "[S] (LA-16). The Curaray killings, January 1956"
+   ],
+   "library_holds": "Montevideo v1; Panama v1",
+   "library_lacks": "the SIL's own account; Stoll; a study of the Andes as one subject",
+   "reach": "cite-and-link, unless a 1957 US book is unrenewed (R7) [S]",
+   "earlier_ruling_on_this_ground": "SUP-7 (a): four named lines, no row; SIL line held (Open-Gaps 139)",
+   "online_followup": "Not reached by the follow-up.",
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "2 story inside a tradition",
+    "where_it_would_sit": "with SUP-7's named lines (no row); the SIL line is still held (Open-Gaps 139)",
+    "how_far_the_evidence_goes": "The story is [S]. Through Gates of Splendor is renewed (RE263589), so it can only be linked. The V lines of LA-16 (Montevideo, Panama) are background for the lines already entered.",
+    "source_wanted": "the SIL's own account; Stoll; a study of the Andes as one subject",
+    "brief_entry": true
+   },
+   "recommendation": "Pass: no change; name the Curaray story. Merge: name it now (Q10).",
+   "question": "Name the Curaray story now, or wait for the SIL line?",
+   "options": [
+    "a: name now",
+    "b: wait"
+   ],
+   "recommended_option": "a",
+   "merged_lane": "C",
+   "region_group": "LA",
+   "own_q": false,
+   "readings": [],
+   "source_limits": null
+  },
+  {
+   "id": "E-157",
+   "pass_ids": [
+    "NA:NA-06"
+   ],
+   "name": "Native American and First Nations Christians, 1906 to c. 2010 (the row)",
+   "kind": "Named, no source held yet",
+   "kind_no": 6,
+   "kind_note": "6 Named, no source held yet. Split from E-24 (review round 1, finding 6): the row waits for a Native own text. Would be: 1 tradition.",
+   "span": "1906-c. 2010",
+   "region": "North America",
+   "countries": "United States; Canada",
+   "river": "Independent, indigenous; cross-church",
+   "step0_standard": null,
+   "row": "none named by the pass",
+   "evidence": [
+    "[S] (NA-06). Bryce, The Story of a National Crime (1922); Meriam Report (1928)",
+    "[S] (NA-06). United Church apology (1986); TRC final report (2015, a later inquiry)",
+    "[S] (NA-06). Miller, Shingwauk's Vision (Toronto, 1996); Milloy, A National Crime (Manitoba, 1999); Treat (ed.), Native and Christian (Routledge, 1996)"
+   ],
+   "library_holds": "Nothing after 1836 on Native Christians",
+   "library_lacks": "Everything for era 10",
+   "reach": "Bryce 1922 and the Meriam Report are in reach; the rest cite-and-link",
+   "earlier_ruling_on_this_ground": "S-23 (a), 2026-12-04: one regional row to c. 1830.",
+   "online_followup": "Not reached by the follow-up.",
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "1 tradition",
+    "where_it_would_sit": "a row, successor ground of S-23",
+    "how_far_the_evidence_goes": "Bryce (1922) and Meriam (1928) are V, outside witnesses; they source the schools story (E-24). No Native Christian's own text of the era is opened.",
+    "source_wanted": "Everything for era 10",
+    "brief_entry": true
+   },
+   "recommendation": "Pass: Name it; source Bryce and the Meriam Report first.. Merge: name it now (Q10).",
+   "question": "Once sourced, what shape?",
+   "options": [
+    "(a) A gap story of the schools first, a tradition row later",
+    "(b) One regional row carrying the schools",
+    "(c) Lines in NA-04 and NA-05"
+   ],
+   "recommended_option": "(a)",
+   "merged_lane": "P",
+   "region_group": "NA",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4137,6 +4256,7 @@
    "recommended_option": "a",
    "merged_lane": "B",
    "region_group": "WE",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4180,6 +4300,7 @@
    "recommended_option": "a",
    "merged_lane": "B",
    "region_group": "WE",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4222,6 +4343,7 @@
    "recommended_option": "b",
    "merged_lane": "C",
    "region_group": "WE",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4265,6 +4387,7 @@
    "recommended_option": "a",
    "merged_lane": "P",
    "region_group": "WE",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4314,6 +4437,7 @@
    "recommended_option": "a",
    "merged_lane": "C",
    "region_group": "WE",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4356,6 +4480,7 @@
    "recommended_option": "a",
    "merged_lane": "A",
    "region_group": "WE",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4398,6 +4523,7 @@
    "recommended_option": "a",
    "merged_lane": "R",
    "region_group": "WE",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4442,6 +4568,7 @@
    "recommended_option": "a",
    "merged_lane": "O",
    "region_group": "WE",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4479,6 +4606,7 @@
    "recommended_option": "",
    "merged_lane": "X",
    "region_group": "WE",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4517,6 +4645,7 @@
    "recommended_option": "",
    "merged_lane": "P",
    "region_group": "WE",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4554,6 +4683,7 @@
    "recommended_option": "",
    "merged_lane": "P",
    "region_group": "WE",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4591,6 +4721,7 @@
    "recommended_option": "",
    "merged_lane": "R",
    "region_group": "WE",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4628,6 +4759,7 @@
    "recommended_option": "",
    "merged_lane": "P",
    "region_group": "WE",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4673,6 +4805,7 @@
    "recommended_option": "(a)",
    "merged_lane": "P",
    "region_group": "NA",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4717,6 +4850,7 @@
    "recommended_option": "(a)",
    "merged_lane": "C",
    "region_group": "NA",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4761,6 +4895,7 @@
    "recommended_option": "(a)",
    "merged_lane": "P",
    "region_group": "NA",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4804,6 +4939,7 @@
    "recommended_option": "(a)",
    "merged_lane": "P",
    "region_group": "NA",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4841,6 +4977,7 @@
    "recommended_option": "",
    "merged_lane": "S",
    "region_group": "NA",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4878,6 +5015,7 @@
    "recommended_option": "",
    "merged_lane": "B",
    "region_group": "NA",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4915,6 +5053,7 @@
    "recommended_option": "",
    "merged_lane": "P",
    "region_group": "NA",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4952,6 +5091,7 @@
    "recommended_option": "",
    "merged_lane": "P",
    "region_group": "NA",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -4989,6 +5129,7 @@
    "recommended_option": "",
    "merged_lane": "N",
    "region_group": "NA",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5026,6 +5167,7 @@
    "recommended_option": "",
    "merged_lane": "P",
    "region_group": "NA",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5063,6 +5205,7 @@
    "recommended_option": "",
    "merged_lane": "C",
    "region_group": "NA",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5100,6 +5243,7 @@
    "recommended_option": "",
    "merged_lane": "P",
    "region_group": "NA",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5135,7 +5279,7 @@
     "source_wanted": "Any own dated founding text (a Deeper Life founding document, a campus-fellowship constitution, a first magazine issue); all four studies.",
     "brief_entry": true
    },
-   "recommendation": "Pass: Keep it waiting as a tradition. Meanwhile add it to the named-with-no-source list, and give IX.11 the search names Deeper Life, Winners' Chapel and Benson Idahosa once a study is opened to stand behind them.. Merge: name it now (Q10).",
+   "recommendation": "Name it now. Ojo, The End-Time Army (endtimearmychari0000ojom), and Kalu, African Pentecostalism (africanpentecost0000kalu), are two of the four studies the follow-up recommends borrowing (Q8).",
    "question": "How should the African charismatic wave stand while its founding texts are unfound?",
    "options": [
     "(a) Name it on the named-with-no-source list now, and keep the row waiting for two founding texts",
@@ -5145,6 +5289,7 @@
    "recommended_option": "(a)",
    "merged_lane": "R",
    "region_group": "AF",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5191,6 +5336,7 @@
    "recommended_option": "(a)",
    "merged_lane": "R",
    "region_group": "AF",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5238,6 +5384,7 @@
    "recommended_option": "(a)",
    "merged_lane": "P",
    "region_group": "AF",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5283,6 +5430,7 @@
    "recommended_option": "(a)",
    "merged_lane": "C",
    "region_group": "AF",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5329,6 +5477,7 @@
    "recommended_option": "(a)",
    "merged_lane": "O",
    "region_group": "AF",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5372,6 +5521,7 @@
    "recommended_option": "(a)",
    "merged_lane": "X",
    "region_group": "AF",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5417,6 +5567,7 @@
    "recommended_option": "(a)",
    "merged_lane": "B",
    "region_group": "AF",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5460,6 +5611,7 @@
    "recommended_option": "(a)",
    "merged_lane": "P",
    "region_group": "AF",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5504,6 +5656,7 @@
    "recommended_option": "(a)",
    "merged_lane": "A",
    "region_group": "AF",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5551,6 +5704,7 @@
    "recommended_option": "(a)",
    "merged_lane": "C",
    "region_group": "AF",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5593,6 +5747,7 @@
    "recommended_option": "a",
    "merged_lane": "C",
    "region_group": "LA",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5635,6 +5790,7 @@
    "recommended_option": "a",
    "merged_lane": "C",
    "region_group": "LA",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5679,6 +5835,7 @@
    "recommended_option": "(a). They are diaspora parts of churches the tree carries.",
    "merged_lane": "O",
    "region_group": "LA",
+   "own_q": true,
    "readings": [],
    "source_limits": null
   },
@@ -5721,6 +5878,7 @@
    "recommended_option": "a",
    "merged_lane": "N",
    "region_group": "LA",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5763,6 +5921,7 @@
    "recommended_option": "a",
    "merged_lane": "P",
    "region_group": "AP",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5806,6 +5965,7 @@
    "recommended_option": "a",
    "merged_lane": "C",
    "region_group": "AP",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5848,6 +6008,7 @@
    "recommended_option": "a",
    "merged_lane": "R",
    "region_group": "AP",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5890,6 +6051,7 @@
    "recommended_option": "a",
    "merged_lane": "P",
    "region_group": "AP",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5932,6 +6094,7 @@
    "recommended_option": "a",
    "merged_lane": "C",
    "region_group": "AP",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -5974,6 +6137,7 @@
    "recommended_option": "a",
    "merged_lane": "C",
    "region_group": "AP",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -6019,6 +6183,7 @@
    "recommended_option": "",
    "merged_lane": "P",
    "region_group": "AP",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -6065,6 +6230,7 @@
    "recommended_option": "a",
    "merged_lane": "K",
    "region_group": "EM",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -6111,6 +6277,7 @@
    "recommended_option": "a",
    "merged_lane": "X",
    "region_group": "EM",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -6153,6 +6320,7 @@
    "recommended_option": "a",
    "merged_lane": "C",
    "region_group": "EM",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -6195,6 +6363,7 @@
    "recommended_option": "a",
    "merged_lane": "C",
    "region_group": "EM",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -6237,6 +6406,7 @@
    "recommended_option": "a",
    "merged_lane": "P",
    "region_group": "EM",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -6248,7 +6418,7 @@
    "name": "The Chaldean Church after 1906; Baghdad, 31 October 2010",
    "kind": "Named, no source held yet",
    "kind_no": 6,
-   "kind_note": "6 Named, no source held yet (would be: a line in IX.19 (G-131 a); Baghdad a story)",
+   "kind_note": "6 Named, no source held yet. It stays in group F although Baghdad 2010 is V (review note 10): the Chaldean line, which is this item, has no source; and Baghdad's own home, a Syriac Catholic line, has no row to hold the story. Where Baghdad sits is the open question. Would be: a line in IX.19 (G-131 a); Baghdad a story.",
    "span": "era 10",
    "region": "the region",
    "countries": "not stated by the pass",
@@ -6279,6 +6449,7 @@
    "recommended_option": "b",
    "merged_lane": "S",
    "region_group": "EM",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -6322,6 +6493,7 @@
    "recommended_option": "yes",
    "merged_lane": "O",
    "region_group": "EM",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   },
@@ -6391,6 +6563,7 @@
    "recommended_option": "",
    "merged_lane": null,
    "region_group": "AF",
+   "own_q": false,
    "readings": [],
    "source_limits": null
   }
