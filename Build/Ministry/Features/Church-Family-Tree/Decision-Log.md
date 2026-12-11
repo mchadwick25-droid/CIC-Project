@@ -8936,3 +8936,9 @@ Its brief, `Plan.md` and `Evidence.md` are copied to `Engine/models/story/lyon-v
 **What changed.** `Engine/steps/write.md`: the writer of a story is a fresh Fable hand; the plan and the mend stay with the Opus author who planned it (`steps/coordinator.md`, items 4 and 6). `CLAUDE.md`, Usage/credit discipline: Fable also writes the Church Family Tree's story briefs, with Opus planning and mending them. Each draft cost about 185,000 tokens on either model in the test.
 
 **Checks.** Rulings 140/140, 124 locked files match, both standards replay as locked, 66 tests pass, no page over its limit.
+
+## 2026-12-11 — The Scillitan martyrs is the second story model
+
+**Mark:** on the Scillitan martyrs of Carthage (the Fable author's telling A, 707 words, grade 6.4, ease 80.4): ruling "A" on the conflict between bar 11 and bar 17 (the opening stands, with the center in the first minute), knowing the grade; then, asked to approve it as a story model: "Yes" (2026-12-11).
+
+Its brief, `Plan.md` and `Evidence.md` are copied to `Engine/models/story/scillitan-martyrs-180/` (`Engine/steps/batch.md`). The story models are now Lyon and Vienne (the arc) and the Scillitan martyrs (the trial). No rule changed: the 8.0 grade alarm stays for every other story. These words reached this thread through the production coordinator.

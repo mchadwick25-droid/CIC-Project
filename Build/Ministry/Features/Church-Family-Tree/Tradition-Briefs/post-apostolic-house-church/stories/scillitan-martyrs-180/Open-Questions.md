@@ -31,3 +31,7 @@ The AI-skeptic flagged the opening line "It was 17 July 180, and this one hearin
 ## Mark's ruling on the bar 11 against bar 17 conflict (2026-12-11)
 
 Mark ruled "A" on the conflict in item 3: the opening stands as it is, with the center in the first minute ("It was 17 July 180. They answered that they were Christians, and when Saturninus sentenced them to the sword, they thanked God. This one hearing is all the record tells of them."). He knows the grade is now 6.4. Relayed by the production coordinator. Approving the brief as a story model is still open with him.
+
+## Mark's approval (2026-12-11)
+
+Mark approved the brief as the second story model: "Yes" (2026-12-11), relayed by the production coordinator. The brief, `Plan.md` and `Evidence.md` are copied to `Engine/models/story/scillitan-martyrs-180/`.
