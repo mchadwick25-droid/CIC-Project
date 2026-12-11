@@ -17,7 +17,7 @@
   ],
   "outcome": "",
   "usage": {
-    "author": 50000,
+    "author": 56000,
     "seat-plan-seeker": 79101,
     "seat-plan-skeptic": 78965,
     "author-fable": 120000,
@@ -29,10 +29,12 @@
     "seat-brief-skeptic": 80207,
     "claims-check": 122489,
     "source-check": 85000,
-    "recheck": 81000
+    "recheck": 81000,
+    "listen": 92000,
+    "ai-skeptic": 79294
   },
   "reported": {
-    "author": 30000,
+    "author": 6000,
     "seat-plan-seeker": 79101,
     "seat-plan-skeptic": 78965,
     "author-fable": 120000,
@@ -44,6 +46,8 @@
     "seat-brief-skeptic": 80207,
     "claims-check": 122489,
     "source-check": 85000,
-    "recheck": 81000
+    "recheck": 81000,
+    "listen": 92000,
+    "ai-skeptic": 79294
   }
 }

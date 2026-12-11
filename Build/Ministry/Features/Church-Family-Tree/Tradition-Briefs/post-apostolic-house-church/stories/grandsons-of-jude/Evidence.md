@@ -14,7 +14,7 @@ One line for each sentence of the brief, in order.
 | 1 | 4 | 1 | "Then they showed their own hands. | R7 | R7: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 16919-16922; Greek, `apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt` 11900-11917 | Before the emperor | no; a quote, standing uncredited under the ruling (see Disputed) |
 | 1 | 5 | 1 | Asked about Christ and his kingdom, what kind it was | R8 | R8: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 16924-16930 | Before the emperor | no; told in report, never as their direct speech; passive, as the record names no asker |
 | 1 | 5 | 2 | It was heavenly, a kingdom of angels, and it would appear | R8 | R8: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 16924-16930 | Before the emperor | no; their belief, told as what they answered; one sentence, as the record's own runs on its "when" (split tried in the mend: grade fell to 7.8, so the join is kept and only the tense mended) |
-| 1 | 6 | 1 | Domitian heard them out and passed no sentence on them | R9 | R9: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 16932-16935 | Before the emperor; Domitian's reign | no |
+| 1 | 6 | 1 | Domitian heard them out and passed no sentence. | R9 | R9: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 16932-16935 | Before the emperor; Domitian's reign | no |
 | 1 | 6 | 2 | He despised them as men of no account, and he let them go | R9 | R9: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 16932-16935 | Before the emperor; Domitian's reign | no (see Disputed); the decree is not told |
 | 1 | 7 | 1 | Once released, "they came and led every church | R10, R11 | R10: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 16937-16940; R11: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 19380-19394 | The churches, from Domitian's reign into Trajan's; place not given | no; a quote, standing uncredited under the ruling (see Disputed) |
 | 1 | 7 | 2 | They counted as witnesses because they had spoken | R10, R14 | R10: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 16937-16940; R14: S2, `npnf201_eusebius-church-history-life-of-constantine.xml` 19374-19377 | Domitian's reign to Trajan's | no; the plain word for "witnesses" (Words to explain) |
@@ -41,6 +41,13 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | 1 | 3 | 4 | "It was the value of their land, a small farm of thirty-nine plethra by the Greek measure, which they worked themselves…" | "It was the value of their land, just thirty-nine plethra by the Greek measure, a small farm that they worked themselves…" | Seats (bar 21): plethra given its sense of size after the number ("just" for μόνων); no modern measure (Do not say) | R6 |
 | 1 | 5 | 2 | "…when Christ came in glory…" | "…when Christ would come in glory…" | Source check F3 (bar 20): tense. The split was tried and took the grade to 7.8, so the join is kept, per the coordinator | R8 |
 | 1 | 7 | 3 | "A deep peace settled on every church, and the two men lived on…" | "Peace followed, and the two men lived on…" | Claims check (bar 25): stands on R10's wording; "every church" left to the quote | R10, R11 |
+
+## Changed in the listen
+
+| Part | Paragraph | Sentence | Before | After | Fix it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 3 | 1 | "Domitian, who was persecuting the church, asked whether they were descended from David…" | "Domitian, who was persecuting the church, asked the grandsons whether they were descended from David…" | Listen fix, P3 S1, as worded | R4, R9 |
+| 1 | 6 | 1 | "Domitian heard them out and passed no sentence on them." | "Domitian heard them out and passed no sentence." | Listen fix, P6 S1, as worded | R9 |
 
 ## Disputed
 
