@@ -15,7 +15,7 @@
       "result": "PASS"
     }
   ],
-  "outcome": "",
+  "outcome": "exception",
   "usage": {
     "research": 275000,
     "research-check": 149000,
@@ -34,14 +34,15 @@
     "claims-check": 110562,
     "source-check": 110000,
     "recheck": 128000,
-    "listen": 100000,
-    "ai-skeptic": 79570
+    "listen": 145000,
+    "ai-skeptic": 79570,
+    "last-check": 75000
   },
   "reported": {
     "research": 275000,
     "research-check": 149000,
     "research-mend": 192000,
-    "author": 190000,
+    "author": 30000,
     "seat-plan-seeker": 79728,
     "seat-plan-skeptic": 79813,
     "author-blind-1": 185000,
@@ -55,7 +56,8 @@
     "claims-check": 110562,
     "source-check": 110000,
     "recheck": 128000,
-    "listen": 100000,
-    "ai-skeptic": 79570
+    "listen": 45000,
+    "ai-skeptic": 79570,
+    "last-check": 75000
   }
 }
