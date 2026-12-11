@@ -1,10 +1,14 @@
 {
   "kind": "story",
-  "parts": null,
+  "parts": 1,
   "rounds": [
     {
       "stage": "plan",
       "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MEND"
     }
   ],
   "outcome": "",
@@ -16,7 +20,15 @@
     "seat-plan-seeker": 79728,
     "seat-plan-skeptic": 79813,
     "author-blind-1": 185000,
-    "author-blind-2": 0
+    "author-blind-2": 0,
+    "seat-brief-scholar": 84078,
+    "seat-brief-pastor": 83120,
+    "seat-brief-teacher": 83171,
+    "seat-brief-reassessing": 82905,
+    "seat-brief-seeker": 82475,
+    "seat-brief-skeptic": 83791,
+    "claims-check": 110562,
+    "source-check": 110000
   },
   "reported": {
     "research": 275000,
@@ -26,6 +38,14 @@
     "seat-plan-seeker": 79728,
     "seat-plan-skeptic": 79813,
     "author-blind-1": 185000,
-    "author-blind-2": 0
+    "author-blind-2": 0,
+    "seat-brief-scholar": 84078,
+    "seat-brief-pastor": 83120,
+    "seat-brief-teacher": 83171,
+    "seat-brief-reassessing": 82905,
+    "seat-brief-seeker": 82475,
+    "seat-brief-skeptic": 83791,
+    "claims-check": 110562,
+    "source-check": 110000
   }
 }
