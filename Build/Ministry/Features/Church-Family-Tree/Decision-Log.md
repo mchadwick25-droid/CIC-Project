@@ -8917,3 +8917,17 @@ An agent read six published pieces (National Geographic twice, Smithsonian twice
 **Method.** That of the eras 7 to 9 sweep and its brief, with Mark's directions of 2026-12-04: the sources decide the story; earlier rulings are context, not a bar; what has no opened source is still named; an open source in any language is a primary source. One merged record, an independent review capped at three rounds, then Mark's gate. Passes drafted on Fable, as the earlier sweeps were (Mark, 2026-12-10: "Scan on fable I thought. Do what the other scans did"); the review on Opus; no metered model calls.
 
 **Not changed.** The census and the map. Era 10 is frozen (2026-08-14), so every addition Mark admits is a change order. Library batches follow the gate. The brief and the passes are in `Build/Ministry/Operations/Audits/2026-12-10_era10-sweep/`.
+
+## 2026-12-11 — Era 10 sweep: a translated or reprinted text of the era counts as its own text; a later text does not (Mark)
+
+**Mark's words.** Shown the online follow-up's recommendations: "Follow your recomondations". Then, asked whether recommendation 1 stands as his gate ruling: "1 yes".
+
+**The ruling.** A text from the era counts toward an "own text" or "dated statement" condition when it is read in translation or in a later reprint. A text written after the era does not meet the condition by itself. It may confirm dates, and it may name the era texts that are wanted. The first half applies the direction of 2026-12-04, "an open source in any language is a primary source".
+
+**What it settles in the era 10 sweep.**
+- AF-03 (Madagascar) is met: the preachers' letter of 1901 in its German printing of 1904, and the Tananarive pastors' address of 1913 in English (IRM 1920).
+- EM-16 (Maronites) is met: the synod texts of 2003 to 2006 fall inside the era.
+- LA-02 (Cristero War) is met, cite-and-link, on the 2004 reprint of the 1925 and 1926 articles.
+- LA-01 (Brazilian Pentecostals) is not met on the 2016 *Declaração*. Its wanted items are Vingren's "O que nós cremos" (*Boa Semente*, 16 April 1919), the 1930 reissue in *O Som Alegre*, and the "Cremos" of 1969.
+
+**Not ruled here.** Recommendations 2 (WE-20 told from the 1941 pastoral letter) and 3 (borrow the four loan-only studies that decide a condition) go to the gate with the merged record. The record of the follow-up is `Build/Ministry/Operations/Audits/2026-12-10_era10-sweep/Online_Followup_Summary.md`.
