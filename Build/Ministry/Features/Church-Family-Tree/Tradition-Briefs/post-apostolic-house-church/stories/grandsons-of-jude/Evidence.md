@@ -11,7 +11,7 @@ One line for each sentence of the brief, in order.
 | 1 | 2 | 3 | His five books, called the Memoirs, are lost, | R10, R13 | Research.md, Sources held, S1 and S2, and Not held; R10: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 16937-16940 ("These things are related by Hegesippus"); R13: S2, same file 16845-16857 | Caesarea in Palestine, early fourth century | Eusebius named: a later writer, for what he did with the text |
 | 1 | 3 | 1 | Eusebius writes that Domitian had ordered the descendants of | R13 | R13: S2, `npnf201_eusebius-church-history-life-of-constantine.xml` 16845-16857 | Domitian's reign, as Eusebius tells it | Eusebius named: the order is his own statement, not in Hegesippus's quoted words |
 | 1 | 3 | 2 | Eusebius's Chronicle, a record of events year by year that | R20 | R20: S4, `jerome_eusebii-chronici-canones-lat_fotheringham1923.txt` 42041-42045 | Domitian's reign, near its end, as the Chronicle places it | Eusebius's Chronicle named, and Jerome for what he did with the text (carried it into Latin): the reason is the Chronicle's, not Church History III.19 |
-| 1 | 3 | 3 | "For Domitian feared the coming of Christ," Hegesippus says, | R3 | R3: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 16895-16896 | before the emperor | Hegesippus named: the emperor's motive is his reading, kept in his voice |
+| 1 | 3 | 3 | Hegesippus tells why the two men were taken to the | R2, R3 | R2: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 16881-16883; R3: S1, same file 16895-16896 (Greek "γάρ": the fear is the reason for the bringing) | before the emperor | Hegesippus named: the emperor's motive is his reading, kept in his voice |
 | 1 | 3 | 4 | The men who accused Jude's grandsons, by an old | R13 | R13: S2, `npnf201_eusebius-church-history-life-of-constantine.xml` 16845-16857 | Domitian's reign, as Eusebius tells it | Eusebius named: a charge against opponents, kept in his voice as a report |
 | 1 | 4 | 1 | The emperor asked first whether they were descended | R4 | R4: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 16896-16897 | before the emperor | no |
 | 1 | 4 | 2 | Asked next how much property or money they | R5 | R5: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 16897-16902 | before the emperor | no |
@@ -68,6 +68,14 @@ Told in report, without quote marks, and rendered from the same Greek (Research.
 | 1 | 3 | 1-3 | Fear (sentence 1), order (2), "His Chronicle…" (3) | Order (1), "Eusebius's Chronicle…" (2), fear (3) | Listen fix, paragraph 3, as worded | R13, R20, R3 |
 | 1 | 7 | 4 | "…and soon checked what he had begun…" | "…and soon held back what he had begun…" | Listen fix, paragraph 7, as worded | R19 |
 | 1 | 8 | 1 | "From then on, and here Hegesippus's words return, …" | "As for the two men, and here Hegesippus's words return, …" | Listen fix, paragraph 8, as worded | R10, R11 |
+
+## Changed in the last check
+
+| Part | Paragraph | Sentence | Before | After | Break it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 2 | 1 | "…the two men showed him hands hardened by farm work…" | "…the two men showed the emperor hands hardened by farm work…" | Last check, P2 S1, as worded | R7, R8, R9, R11 |
+| 1 | 3 | 3 | "\"For Domitian feared the coming of Christ,\" Hegesippus says, \"as Herod had,\" …" | "Hegesippus tells why the two men were taken to the emperor: \"For Domitian feared the coming of Christ,\" he says, \"as Herod had,\" …" | Last check, P3 S3, as worded | R2, R3 |
+| 1 | 7 | 4 | "…and soon held back what he had begun…" | "…and soon curbed what he had begun…" | Last check, P7 S4, as worded | R19 |
 
 ## Disputed
 

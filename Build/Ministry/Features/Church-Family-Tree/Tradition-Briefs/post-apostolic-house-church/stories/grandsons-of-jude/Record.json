@@ -19,12 +19,12 @@
       "result": "PASS"
     }
   ],
-  "outcome": "",
+  "outcome": "exception",
   "usage": {
     "research": 150000,
     "research-check": 129000,
     "research-mend": 168000,
-    "author": 230000,
+    "author": 238000,
     "seat-plan-seeker": 159346,
     "seat-plan-skeptic": 159500,
     "author-fable": 200000,
@@ -38,13 +38,14 @@
     "source-check": 104000,
     "recheck": 70000,
     "listen": 93000,
-    "ai-skeptic": 81496
+    "ai-skeptic": 81496,
+    "last-check": 50000
   },
   "reported": {
     "research": 150000,
     "research-check": 129000,
     "research-mend": 168000,
-    "author": 25000,
+    "author": 8000,
     "seat-plan-seeker": 79697,
     "seat-plan-skeptic": 80000,
     "author-fable": 200000,
@@ -58,6 +59,7 @@
     "source-check": 104000,
     "recheck": 70000,
     "listen": 93000,
-    "ai-skeptic": 81496
+    "ai-skeptic": 81496,
+    "last-check": 50000
   }
 }
