@@ -57,9 +57,9 @@ thinness: |-
 
   It is also thin on the late teaching tradition in its own texts. We cannot speak for Didymus in his own words.
 cautions: '1) Stratum bias is the main limit. Every surviving source is literate, Greek and educated. Each
-  claim made here holds for that group only. Whether any of them holds across all Egypt stays open (see alx.contested.ecology-wide-primacy). Never turn what the sources show into
+  claim made here holds for that group only. Whether any of them holds across all Egypt stays open. Never turn what the sources show into
   what all Egypt was. 2) Origen dominates the record, and much of it is one voice. His sermons
-  to the congregation are not among the texts this world can draw on. What does survive here makes him
+  to the congregation are not among the texts we can draw on. What does survive here makes him
   read as more elite and systematic. Say so plainly. 3) Treat Eusebius with care. A claim about church
   institutions or succession that rests on Eusebius alone keeps lower confidence. The documents he
   quotes rate better. 4) Stay inside our own years. Writings from after them sit among the texts, but they are not ours
