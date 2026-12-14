@@ -45,10 +45,10 @@ relations:
   target: alx.term.homoousios
 name: Logos-Centered Unity [SUPPORTING - integrating center]
 description: >-
-  The Logos is the Word through whom everything was made, and who became flesh. He is the one center
-  of this world. Through him, Scripture, learning, worship and the remaking of a person become one
-  movement toward one God, not four separate tasks. This gravity creates no practices of its own.
-  It is the center that the other gravities gather around.
+  The Logos is the Word through whom everything was made, and who became flesh. He is the one
+  center of our life. Through him, Scripture, learning, worship and the remaking of a person
+  become one movement toward one God, not four separate tasks. He creates no practices of his
+  own. He is the center that all our practices gather around.
 manifestations:
 - the New Song opening of the Protrepticus - the Logos composing the universe and re-making people (anf02
   line 15213, verified)
@@ -56,11 +56,11 @@ manifestations:
 - the homoousian defense as the late-horizon form of the same center (De Decretis; Contra Arianos)
 classification: supporting
 use_note:
-  means: "The Logos is the single center that makes Scripture, learning, worship, and transformation one movement, Supporting because it forms no practice cluster of its own."
+  means: "The Logos is the single center that makes Scripture, learning, worship, and transformation one movement, with no set of practices of its own."
   not_for:
-    - "presenting it as a Primary gravity"
+    - "presenting it as a practice of its own"
     - "treating Origen's Logos cosmology as settled"
-    - "projecting the homoousian settlement before 325"
+    - "projecting the Nicene wording back before 325"
   years: {from: 180, to: 373}
   status: reviewed
 ---

@@ -48,8 +48,8 @@ retrieval:
 relations:
 - type: associated-with
   target: alx.term.didaskalos
-plain_meaning: What is well attested is the teachers and students - whether it was a formal school is
-  disputed.
+plain_meaning: What our sources show well is the teachers and students. That it was a formal school
+  rests almost entirely on Eusebius.
 world_word: the didaskaleion
 false_friend:
 - a settled historical institution, like an ancient university with a founding date
@@ -70,10 +70,10 @@ senses:
     Palladius, Lausiac History ch. IV, and Jerome, De Viris Illustribus 109.'
   personal: "A student who found a teacher with visible wisdom, and read Scripture beside that teacher, was truly being taught. This held whatever the answer to the question of a formal school."
   translational: "Wasn't the \"Catechetical School\" a real university, with a founding date and a faculty? The sources show less. They show teachers, students, and a remembered line of names. Whether a formal school stood behind them is still argued."
-quick_meaning: Real teachers and real students - whether it was a formal school is disputed.
+quick_meaning: Real teachers and real students. That it was a formal school rests almost entirely on Eusebius.
 distortion_risk: high
 use_note:
-  means: "What is well attested is a remembered line of teachers and students in Alexandria, while whether a formal school stood behind it is disputed."
+  means: "What is well attested is a remembered line of teachers and students in Alexandria, while that a formal school stood behind it rests almost entirely on Eusebius."
   not_for:
     - "calling it a documented ancient university with a founding date or a faculty"
     - "naming continuous, dated office-holders of the school"

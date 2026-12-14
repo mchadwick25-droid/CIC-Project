@@ -50,7 +50,7 @@ use_note:
     - "describing it as reading a later meaning into a text where it is not present"
     - "claiming it erases the historical sense of the text"
     - "limiting it to passages that seem to be about Christ"
-    - "a claim that Jewish reading of the same Scriptures is wrong or finished, or a claim about Jewish readers today"
+    - "a claim that Jewish reading of the same Scriptures is wrong or finished, or a verdict on Jewish readers"
   years: {from: 180, to: 254}
   status: reviewed
 ---

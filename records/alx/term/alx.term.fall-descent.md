@@ -60,7 +60,7 @@ use_note:
   means: "We confessed that people had fallen, but it stayed open whether Origen taught a fall before the world as his own view."
   not_for:
     - "presenting the pre-cosmic descent as settled or as Origen's certain position"
-    - "calling it a heresy already condemned within this world's horizon"
+    - "calling it a heresy already condemned in this world"
     - "reducing the fall to the Eden narrative alone"
   years: {from: 203, to: 254}
   status: reviewed

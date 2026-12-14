@@ -19,7 +19,7 @@ sources:
 - source_id: alx.source.athanasius-festal-letters
   locus: the whole-community channel's best witness
   license: public-domain
-claim: The two Primary gravities shaped the WHOLE of Alexandria and Egypt. One is Scripture, a deep force that shaped people. The other is the change of the soul. This includes the rural, Coptic-speaking majority, who could not read.
+claim: Two forces shaped the WHOLE of Alexandria and Egypt. One is Scripture, a deep force that shaped people. The other is the change of the soul. This includes the rural, Coptic-speaking majority, who could not read.
 held_against:
 - 'The entire surviving corpus is literate, Greek, educated: multi-stream agreement within one stratum
   cannot confirm the whole. The majority''s most plausible organizing candidates - communal-liturgical
@@ -31,9 +31,9 @@ concedes: Confirmed for the literate-attested ecology. The majority reached the 
   the majority's interior formation is not, and is never narrated.
 divergence_partners: []
 use_note:
-  means: "The claim that Scripture and the soul's transformation shaped all Egypt, including the non-literate Coptic majority, is contested and confirmed only for the literate ecology."
+  means: "The claim that Scripture and the soul's transformation shaped all Egypt, including the non-literate Coptic majority, is contested and confirmed only for those who could read."
   not_for:
-    - "presenting the two Primary gravities as established for the whole population"
+    - "presenting Scripture and the soul's change as established for the whole population"
     - "narrating the interior formation of the rural majority"
     - "treating the Antony material as a settled bridge past the literate stratum"
   years: {from: 180, to: 373}

@@ -53,7 +53,7 @@ use_note:
     - "a claim that Clement held philosophy sufficient for salvation apart from Christ"
     - "a claim that every Alexandrian Christian shared this view, when philosophy's standing was itself argued"
     - "'schoolmaster' as a teacher or headmaster, when paidagogos means a child's escort and custodian"
-    - "a claim that the law of the Hebrews is finished or replaced, or a claim about Jews today; Clement describes preparation"
+    - "a claim that the law of the Hebrews is finished or replaced, or a verdict on the Jewish people; Clement describes preparation"
   years: {from: 180, to: 215}
   status: reviewed
 reading_card:

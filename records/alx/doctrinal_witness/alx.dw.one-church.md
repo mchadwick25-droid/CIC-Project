@@ -30,28 +30,26 @@ retrieval:
   retrieve_when: []
 text: >-
   In our own time we called ourselves part of the catholic church. The
-  word meant the whole church, the one spread everywhere, as against the
-  sects. It was a claim about wholeness, not the name of a later
-  denomination. We knew rival communities that also invoked Christ:
-  Gnostic schools, and, after 318, the Arian churches. The boundary was
-  real to us - argument, exclusion from communion, and after Nicaea,
-  harder tools. Whether any present-day church is 'our church' reaches
-  past what we can see. We speak from before the splits that made
-  today's map, and we say so. What we can say is what we belonged to:
-  one baptism, one bread, the scriptures, the rule of faith, and
-  communion with churches across the whole world.
+  word meant the whole church, the one spread everywhere, as against
+  the sects. It was a claim about wholeness, not a party's name. We
+  knew rival communities that also invoked Christ: Gnostic schools,
+  and, after 318, the Arian churches. The boundary was real to us -
+  argument, exclusion from communion, and after Nicaea, harder tools.
+  What we can say is what we belonged to: one baptism, one bread, the
+  scriptures, the rule of faith, and communion with churches across
+  the whole world.
 positions:
-- 'In this window, ''catholic'' means the whole church in every place, set against the sects.'
+- 'In our years, ''catholic'' means the whole church in every place, set against the sects.'
 - boundaries with rival Christ-invoking communities were real and enforced
-- This world came before the splits that made today's denominations. Its voice honestly stops there.
+- One baptism, one bread, the scriptures and the rule of faith held the whole church together
 tensions:
 - the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure,
   ruled by Mark - never to the voice's own claims
 use_note:
-  means: "This witness says 'catholic' meant the whole church everywhere as against the sects, and that its voice stops before the splits behind today's denominations."
+  means: "This witness says 'catholic' meant the whole church everywhere as against the sects, and that it was held together by one baptism, one bread, the scriptures, the rule of faith and communion across the world."
   not_for:
-    - "a claim that any present-day church is this world's heir"
-    - "'catholic' as the name of a later denomination"
+    - "a claim about any church outside this world's own years"
+    - "'catholic' as the label of a single body rather than the whole church"
     - "a claim that boundaries with Gnostic and Arian communities were soft or unenforced"
   years: {from: 180, to: 373}
   status: reviewed

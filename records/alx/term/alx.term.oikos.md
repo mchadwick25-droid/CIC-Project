@@ -47,7 +47,7 @@ distortion_risk: high
 use_note:
   means: "The oikos was the household, not a private family, and a place where formation was put to the test."
   not_for:
-    - "describing it as the modern nuclear family in a private home"
+    - "describing it as a small family in a private home"
     - "narrating the inner formation of enslaved persons, women, or dependents, which the evidence does not reach"
   years: {from: 180, to: 215}
   status: reviewed

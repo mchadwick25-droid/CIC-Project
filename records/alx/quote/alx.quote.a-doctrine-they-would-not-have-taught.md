@@ -45,7 +45,7 @@ use_note:
   not_for:
     - "a claim that Origen offers eyewitness or independent testimony to the resurrection rather than an inference from the disciples' conduct"
     - "a claim that the argument proves the resurrection happened, rather than that the disciples sincerely believed it"
-    - "Athanasius's later argument from Christians' present fearlessness of death, which sits in alx.quote.athanasius-death-trampled-down"
+    - "Athanasius's argument from Christians' fearlessness of death, which sits in alx.quote.athanasius-death-trampled-down"
   years: {from: 248, to: 248}
   status: reviewed
 reading_card:

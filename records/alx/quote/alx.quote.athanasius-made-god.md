@@ -37,7 +37,7 @@ modern_lens_note: >
   shorthand for participation in God's life, not becoming a separate deity -
   see alx.term.theosis for the fuller sense this phrase compresses.
 use_note:
-  means: "Athanasius, in On the Incarnation 54, states that the Word was made man so that humans might be made God, his charter line for theosis."
+  means: "Athanasius, in On the Incarnation 54, states that the Word was made man so that humans might be made God."
   not_for:
     - "a claim that humans become separate gods or divine in substance, rather than sharing in God's life"
     - "the full sentence, whose clauses on the unseen Father and inheriting immortality the record's ellipsis drops"

@@ -55,7 +55,7 @@ distortion_risk: high
 use_note:
   means: "Oikonomia meant God's whole plan for saving creation, unfolding through graduated teaching and centered on the Incarnation, not an improvised rescue."
   not_for:
-    - "using the modern financial sense of economy"
+    - "using the financial sense of economy"
     - "describing it as a rescue made up after something went wrong"
   years: {from: 180, to: 373}
   status: reviewed

@@ -35,11 +35,11 @@ relations:
 - type: illustrated-by
   target: alx.story.origen-daring-deed
 name: Teacher-Bishop Authority Tension [TENSIONAL]
-description: 'Two real authorities, never made one: the teacher''s (grounded in demonstrated wisdom, recognized
-  by those who saw that he saw) and the bishop''s (grounded in the office handed down). Institutionally
-  separate poles across the whole horizon - Pantaenus/Clement teaching alongside the episcopate; Didymus
-  alongside Athanasius. At Nicaea the tension grows asymmetric toward the office pole. A reconstruction
-  that resolves this tension has failed the world.'
+description: >-
+  Two real authorities, never made one. The teacher's rests on demonstrated wisdom, which those
+  who saw that he saw recognized. The bishop's rests on the office handed down. The two stood
+  apart through all our years. Pantaenus and Clement taught alongside the episcopate. Didymus
+  taught alongside Athanasius. At Nicaea the tension tilts toward the office.
 manifestations:
 - the school head and the bishop as distinct standing offices across four generations
 - the Origen-Demetrius rupture as the tension's acute expression (illustration, NOT foundation - Eusebius

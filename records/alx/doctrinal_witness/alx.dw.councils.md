@@ -47,7 +47,7 @@ text: >-
   truth more. Our harder picture is the same power with an empire behind
   it.
 positions:
-- 'decision migrated across the window: teacher''s argument, bishop''s judgment, council''s ruling'
+- 'decision migrated across our years: teacher''s argument, bishop''s judgment, council''s ruling'
 - 'The tradition praised an open search, persuasion, and love that put truth first.'
 - The churches took Nicaea's authority as their own shared mind. It was not a new invention.
 tensions:

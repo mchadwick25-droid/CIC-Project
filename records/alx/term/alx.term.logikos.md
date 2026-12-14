@@ -64,7 +64,7 @@ use_note:
   not_for:
     - "describing it as cleverness or raw intelligence"
     - "presenting Origen's rational-natures cosmology as settled or shared by all Alexandrian teachers"
-    - "treating the link to later condemned propositions as established"
+    - "treating the link to propositions his critics condemned as established"
   years: {from: 180, to: 254}
   status: reviewed
 ---

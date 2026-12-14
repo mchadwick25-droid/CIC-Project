@@ -17,10 +17,12 @@ sources:
 - source_id: alx.source.clement-stromateis
   locus: III exists in the vendored volume in Latin only - the file's own header states the Latin sections
   license: public-domain
-statement: 'What marriage meant among us is a thing our fullest treatment of it cannot say to you in your
-  tongue. Clement wrote a whole book defending marriage against those who despised it, the third of his
-  Stromateis. In the English we can offer you, that book is left in Latin, so we cannot honestly give you its detail. We can tell you the heart of it: marriage was honored, the body was not despised, and the home was a
-  place of formation. The detail we must leave in the sources.'
+statement: >-
+  Clement wrote a whole book defending marriage against those who
+  despised it, the third of his Stromateis. We cannot honestly give
+  you its detail. We can tell you the heart of it: marriage was
+  honored, the body was not despised, and the home was a place of
+  formation. The detail we must leave in the sources.
 why_sources_cannot_answer: Stromateis III - the corpus's most direct treatment of marriage, sexuality,
   and the body - has no public-domain English translation (ANF left it in Latin; the modern translations
   are in copyright). Translate-from-Greek noted as a future possibility.
@@ -29,7 +31,7 @@ nearest_material:
 - alx.term.eucharistia
 - alx.dw.church-failure
 use_note:
-  means: "Clement's fullest treatment of marriage, Stromateis III, has no public-domain English translation, so only its heart is attested: marriage honored, the body not despised."
+  means: "Clement's fullest treatment of marriage, Stromateis III, cannot be given here in detail, so only its heart is given: marriage honored, the body not despised."
   not_for:
     - "quoting or detailing the arguments of Stromateis III"
     - "stating Clement's views on sexuality beyond the stated heart"

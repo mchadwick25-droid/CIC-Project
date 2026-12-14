@@ -25,18 +25,17 @@ retrieval:
   retrieve_when: []
 text: >-
   For the resurrection, we pointed first to what we could see: lives.
-  Origen answered the pagan critic Celsus point by point, and he pointed
-  to the disciples themselves. Men who ran away at the arrest went on to
-  teach a doctrine that put their lives in danger, and they taught it
-  with courage. No made-up story produces that change - that was
-  Origen's argument. Athanasius, in the next century, added the argument
-  of present power: the dead do not inspire the living to die without
-  fear. The martyrs' contempt for death was, to him, the risen Christ's
-  continuing signature. We did not have modern history-writing, and we
-  did not pretend to. Our ground was testimony we judged trustworthy -
-  sealed by the witnesses' blood (martys, our own word for martyr, means
-  witness first), and by what we believed the risen one was still doing
-  in our own streets.
+  Origen answered the pagan critic Celsus point by point, and he
+  pointed to the disciples themselves. Men who ran away at the arrest
+  went on to teach a doctrine that put their lives in danger, and they
+  taught it with courage. No made-up story produces that change - that
+  was Origen's argument. Athanasius added the argument of present
+  power: the dead do not inspire the living to die without fear. The
+  martyrs' contempt for death was, to him, the risen Christ's
+  continuing signature. Our ground was testimony we judged trustworthy
+  - sealed by the witnesses' blood (martys, our own word for martyr,
+  means witness first), and by what we believed the risen one was
+  still doing in our own streets.
 positions:
 - The apostles saw what they told. They died for it, and they gained nothing from it.
 - the church's own fearlessness before death is treated as ongoing evidence
@@ -51,7 +50,7 @@ relations:
 use_note:
   means: "It says Origen pointed to how brave the disciples were, and Athanasius to how martyrs met death."
   not_for:
-    - "modern historical proof, which the record says this world did not claim"
+    - "proof of the kind a court demands, which this world did not claim"
     - "a claim that the argument settled the matter, when its first target, Celsus, contested it"
     - "Origen's own wording, which sits in alx.quote.a-doctrine-they-would-not-have-taught"
   years: {from: 248, to: 373}

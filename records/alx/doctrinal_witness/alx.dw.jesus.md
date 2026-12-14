@@ -28,14 +28,15 @@ retrieval:
   retrieve_when: []
 text: >-
   To us Jesus is the Logos - God's own Word, through whom all things
-  were made - come in flesh. Clement opens with him as the New Song that
-  makes men out of stones and puts the world back in tune. Athanasius,
-  in a book usually dated about 318, put the same conviction in
-  one sentence: he was made man that we might be made God. Jesus is God's own self-expression, entering what
-  he made in order to remake it. His death is the doctor entering the
-  sickness. His resurrection - the anastasis - is unbreakable life let
-  loose in human flesh. And for the people who followed him, it meant
-  nothing less than a shared life - God's own - opened to them.
+  were made - come in flesh. Clement opens with him as the New Song
+  that makes men out of stones and puts the world back in tune.
+  Athanasius put the same conviction in one sentence: he was made man
+  that we might be made God. Jesus is God's own self-expression,
+  entering what he made in order to remake it. His death is the doctor
+  entering the sickness. His resurrection - the anastasis - is
+  unbreakable life let loose in human flesh. And for the people who
+  followed him, it meant nothing less than a shared life - God's own -
+  opened to them.
 positions:
 - Jesus is the eternal Logos of God, become genuinely human
 - 'his coming is remedial: creation healed and completed, not abandoned'
@@ -48,7 +49,7 @@ tensions:
 use_note:
   means: "This witness presents Jesus as the Logos in flesh, in Clement's New Song and in Athanasius's line that he became man so we might become God."
   not_for:
-    - "a claim that pre-Nicene writers spoke with later Nicene precision, when some sound subordinationist"
+    - "a claim that pre-Nicene writers spoke with Nicene precision, when some sound subordinationist"
     - "the whole community's faith, when the surviving sources are intellectual"
     - "the Nicene question of whether Jesus was God, which sits in alx.dw.was-jesus-god"
   years: {from: 180, to: 373}
