@@ -41,7 +41,7 @@ use_note:
   not_for:
     - "a claim resting on a secure text, when the key clause is much controverted and possibly corrupt"
     - "a neutral account rather than advocacy for one side of the Corinthian dispute"
-    - "a claim that a developed doctrine of apostolic succession existed"
+    - "a claim that a settled rule of succession existed"
   years: {from: 80, to: 140}
   status: reviewed
 ---

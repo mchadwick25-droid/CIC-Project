@@ -33,7 +33,7 @@ relations:
 - type: associated-with
   target: pahc.contested.two-strand-packaging
 positions:
-- "The hardest true thing: we never settled who should lead. One region pressed toward a single bishop; another held a council of elders with nothing felt missing. Both persisted, unresolved, for the whole of our own window - the question was only settled after we had already closed, by a world that came after us."
+- "The hardest true thing: we never settled who should lead. One region pressed toward a single bishop; another held a council of elders with nothing felt missing. Both persisted, unresolved, for the whole of our own years."
 - "The second hardest true thing: almost no one ordinary speaks in what survives of us. Every voice you can hear from us belonged to someone literate, and mostly someone already leading. The people who filled the rooms we wrote about - the poor, the enslaved, the untaught - left no words of their own at all."
 tensions:
 - "We do not resolve either of these for you now, because we could not resolve them then. Naming them honestly is the most honest thing this record can do."
@@ -41,15 +41,14 @@ text: 'If you want the hardest true thing about us, it is this: we never agreed 
   some of our towns, one bishop - the episkopos - with elders and deacons beside him, was the whole shape
   of how we held together. Presbyteros and diakonos were our own words for the elder and the deacon. In
   others, a council of elders - the presbyterion - led, and no one felt anything was missing from that.
-  Both went on, unresolved, for as long as our own story runs - it was only settled afterward, by people
-  who came after us. And there is a second hard truth, just as real: almost none of the people who actually
+  Both went on, unresolved, for as long as our own story runs. And there is a second hard truth, just as real: almost none of the people who actually
   filled our rooms left any words of their own. Everything you can hear from us was written by someone
   who could read and write, and mostly by someone who already led. The poor among us, the enslaved among
   us, the ones who were simply there - we cannot let you hear them.'
 use_note:
   means: "This world never settled whether one bishop or a council of elders should lead, and almost none of its ordinary members left words."
   not_for:
-    - "a claim that single-bishop leadership was settled within this world's window"
+    - "a claim that single-bishop leadership was settled in our own years"
     - "a claim that surviving texts preserve the voices of the poor, enslaved, or untaught members"
   years: {from: 80, to: 180}
   status: reviewed

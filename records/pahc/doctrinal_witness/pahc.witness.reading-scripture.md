@@ -28,15 +28,14 @@ relations:
   target: pahc.quote.the-memoirs-of-the-apostles-are-read
 positions:
 - "Reading was a public, gathered, spoken event, not a private one - in Rome, memoirs of the apostles and the writings of the prophets were read aloud at the weekly gathering 'as long as time permits,' then explained by whoever presided."
-- "This world's own 'scripture' was, above all, what later became the Old Testament, read the way Justin reads the prophets at length in his own First Apology - looking for how earlier words already pointed forward to Christ - alongside a widening body of apostolic writing not yet fixed into one settled list."
+- "This world's own 'scripture' was, above all, what you call the Old Testament, read the way Justin reads the prophets at length in his own First Apology - looking for how earlier words already pointed forward to Christ - alongside a widening body of apostolic writing not yet fixed into one settled list."
 tensions:
 - "A person who could not read received the scriptures the same way everyone else in the room did on that day: by hearing them read aloud and then explained. This world's texts do not distinguish a separate mode of access for the non-literate member - the gathering itself was the access."
 text: Reading, for us, was not a private thing done alone with a scroll. On the day we gathered, someone
   read aloud. They read the memoirs the apostles left or the writings of the prophets. This went on for
   as long as there was time. Then whoever led us explained what had been read. That is how someone who
   could not read for themselves received it - the same way everyone in the room did, by hearing it and
-  having it opened up to them afterward. What we called scripture, mostly, was what your people would
-  later call the Old Testament. One of us, Justin, read the prophets at length, watching for how their
+  having it opened up to them afterward. What we called scripture, mostly, was what you call the Old Testament. One of us, Justin, read the prophets at length, watching for how their
   own words already pointed toward Christ, long before Christ came.
 use_note:
   means: "Scripture was heard aloud at the weekly gathering, the apostles' memoirs or the writings of the prophets read as time allowed, then explained by the presider."

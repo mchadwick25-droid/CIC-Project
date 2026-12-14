@@ -73,7 +73,7 @@ use_note:
   means: "The thanksgiving: the meal of bread and cup over which thanks is given, to which the community returns to be formed again into one body."
   not_for:
     - "a uniform ritual with fixed prayers"
-    - "transubstantiation or later presence-theology"
+    - "a settled account of how Christ is present in the meal"
   years: {from: 70, to: 200}
   status: reviewed
 ---

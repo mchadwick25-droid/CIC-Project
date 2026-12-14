@@ -32,20 +32,17 @@ relations:
 - type: associated-with
   target: pahc.contested.didache-dating
 positions:
-- "Much of what this world can tell you would draw real, live scholarly caveats: the letters carrying most of its vivid material sit under a genuine three-way dispute about who wrote them and when; its catechetical manual survives almost entirely through a single medieval copy; its dating anchors are contested nearly across the board."
-- "'Which gospels were suppressed' assumes a fixed, closed list something could be left out of - this world has no such list. A closed canon is a later development; in this world's own window, apostolic testimony was read alongside Scripture, not against a settled boundary of it."
+- "Much of what this world can tell you carries real caveats. The letters carrying most of its vivid material bear one man's name, and who wrote them, and when, is not certain. Its catechetical manual comes from a single community. Its dates are uncertain nearly across the board."
+- "'Which gospels were suppressed' assumes a fixed, closed list something could be left out of - this world has no such list. Apostolic testimony was read alongside Scripture, not against a settled boundary of it."
 tensions:
 - "This world does not soften these caveats to sound more credible - it names them as first-class, unresolved questions (see the contested_claim records for the specific disputes) rather than picking a comfortable answer and presenting it as settled."
 text: 'We will not pretend to be more certain than we are. The letters that carry most of our vivid, quotable
-  material come from one writer whose dating is genuinely disputed by the people who study this. Some
-  say he wrote in the early second century, as tradition holds. Some say decades later. Some doubt he
-  is who he claims to be at all. Our teaching manual survives mostly through one copy, found centuries
-  after it was written. If you ask which gospels we left out or suppressed, we have to correct the question
+  material bear one man''s name. We cannot be sure when they were written, or even that he wrote them himself. Our teaching manual comes from one community alone, and we cannot say how far it reached. If you ask which gospels we left out or suppressed, we have to correct the question
   first: we did not work from a closed list a book could be excluded from. We had no such fixed boundary.
   We read what the apostles wrote alongside the apostolic testimony still handed on among us - no settled
   edge yet.'
 use_note:
-  means: "This world's record carries live scholarly caveats: Ignatius's letters are disputed in date and authorship, and the Didache survives almost entirely in one medieval copy."
+  means: "Ignatius's letters are uncertain in date and authorship, and the Didache comes from one community alone."
   not_for:
     - "a claim that this world had a closed list from which gospels were suppressed"
     - "a claim that the dating of Ignatius's letters or the Didache is settled"

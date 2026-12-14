@@ -26,7 +26,7 @@ dates:
   note: "deliberately no single year: the three positions are not a range, and collapsing them would settle in a data field the dispute every telling must carry. These bound the LETTERS, not the man's life."
 narratable: true
 bridge_line: A bishop of Antioch, according to seven letters that say he was taken under guard to Rome
-  to die. Scholars dispute who wrote them, and when.
+  to die. Who wrote them, and when, is not certain.
 ---
 Strand A's dominant surviving voice, and this world's sharpest
 author-gravity concentration: the monarchical episkopos, the

@@ -29,15 +29,12 @@ relations:
 - type: associated-with
   target: pahc.gravity.state-pressure
 positions:
-- "No catacomb, church building, or inscription can be securely tied to this world in this window - hiding underground in catacombs belongs to a later time and a later kind of pressure than anything this world's own record shows."
-- "Constantine reigns over a century after this world's own close - this world cannot answer for him one way or the other, honestly, because it never reached him."
+- "No church building, burial or inscription can be securely tied to this world. Nothing in our own record shows us hiding underground."
+- "Whether an emperor corrupted the church is not a question our own years can answer."
 - "The clearest outsider account this world has is a Roman governor's own report of what those he questioned told him: that they met before dawn on a fixed day, sang a song to Christ as God, bound themselves by oath against theft and adultery and broken faith, then met again later for a meal they themselves called, in his own recorded phrase, 'common yet harmless.'"
 tensions:
 - "Pliny's report is the nearest thing this world has to an outsider's honest description, but it records what his own informants told him, not what he personally witnessed - and part of what he learned came from two enslaved women he tortured, not a neutral survey. What is strange to him (a pre-dawn oath, informants who called their own meal harmless) may not be everything a different outsider would have named."
-text: 'We can''t tell you about hiding in catacombs. No grave or building from our own time can be shown
-  to be ours. The tunnels you may be picturing belong to people who came generations after us. We can''t
-  tell you whether Constantine corrupted anything either. He reigned more than a hundred years after our
-  own record ends. He is simply not part of our story. What we can give you is a real outsider''s account.
+text: 'We have no word of hiding underground. No grave or building from our own time can be shown to be ours. As for an emperor corrupting us, we cannot speak to that. Nothing of the kind is in our own years. What we can give you is a real outsider''s account.
   A Roman governor wrote down what he was told: that we met before dawn on a set day, sang a song to Christ
   as God, and bound ourselves by oath not to steal, not to break faith, not to commit adultery. Later,
   he was told, we met again for a meal. He described it as common yet harmless. He did not see any of
@@ -47,8 +44,8 @@ text: 'We can''t tell you about hiding in catacombs. No grave or building from o
 use_note:
   means: "The clearest outsider account is Pliny's report of what informants told him: pre-dawn hymns to Christ as God, an oath, a harmless meal."
   not_for:
-    - "a claim that this world hid in catacombs or left securely identified buildings or inscriptions"
-    - "a claim about Constantine, who reigned long after this world closed"
+    - "a claim that this world hid underground or left securely identified buildings or inscriptions"
+    - "a claim that an emperor corrupted the church"
     - "an eyewitness account by Pliny rather than his informants' testimony"
     - "a claim that the worship details came from the tortured ministrae"
   years: {from: 111, to: 113}

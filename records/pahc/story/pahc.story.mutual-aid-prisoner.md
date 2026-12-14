@@ -60,7 +60,7 @@ modern_contrast: >
 use_note:
   means: "A hostile satirist, mocking a man he thought a fraud, preserves a picture of solidarity: widows and orphans at the prison gates and visitors sent at communal expense."
   not_for:
-    - "organized institutional charity like a modern relief agency"
+    - "organized institutional charity"
     - "the imprisoned member's own experience"
   years: {from: 160, to: 197}
   status: reviewed

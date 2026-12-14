@@ -61,9 +61,8 @@ description: 'Refusing those who say the Lord''s flesh was only appearance. The 
   This refusal connects with leadership, the meaning of martyrdom, and shared worship. But each of those
   links rests on a single Ignatius passage doing double duty, not on independent support. No text links
   it directly to the letter network. No text links it directly to state pressure at the level of the broad
-  pattern either. A separate, later reading suggests something narrower. For a member in Antioch or Asia
-  Minor, legal danger and the refusal of rivals may have taught the same lesson. That is an interpretation
-  offered here, not something the sources say. It describes what a member lived through, not the broad
+  pattern either. A narrower reading is possible. For a member in Antioch or Asia
+  Minor, legal danger and the refusal of rivals may have taught the same lesson. That is an interpretation, not something the sources say. It describes what a member lived through, not the broad
   pattern, so the two statements do not clash.
 
   Because one voice carries this, the risk that it reflects one man''s concerns rather than common practice
@@ -72,10 +71,7 @@ description: 'Refusing those who say the Lord''s flesh was only appearance. The 
   third witness from Asia Minor could strengthen the case. None has been found, and none is assumed.
 
   Two further sources have been checked against this gap. Melito of Sardis, in a fragment called ''On
-  the Nature of Christ,'' makes much the same argument against a phantom Christ as Ignatius does. But
-  that fragment survives only because Anastasius of Sinai quoted it in the seventh century. Most of this
-  world''s other fragments come down through Eusebius instead. The gap between Melito''s death and that
-  quotation is about five centuries. That makes it much weaker evidence than Ignatius''s letters. It stands
+  the Nature of Christ,'' makes much the same argument against a phantom Christ as Ignatius does. But we cannot be sure the fragment is his. That makes it much weaker evidence than Ignatius''s letters. It stands
   as a possible second voice, not a confirmed one. On secure evidence, the case still rests essentially
   on one writer.
 

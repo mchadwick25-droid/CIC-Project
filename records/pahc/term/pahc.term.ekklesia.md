@@ -69,7 +69,7 @@ use_note:
   means: "The assembly: a called-out gathering of people, joined by letters and a shared table to every other such gathering."
   not_for:
     - "a church building"
-    - "a denomination or legal institution"
+    - "an institution with legal standing"
   years: {from: 70, to: 200}
   status: reviewed
 ---

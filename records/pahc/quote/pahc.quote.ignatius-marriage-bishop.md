@@ -39,7 +39,7 @@ use_note:
   means: "Ignatius tells Polycarp that people who marry should do so with the bishop's approval, so the marriage is according to God, not lust."
   not_for:
     - "a claim that a bishop or presbyter performed a marriage rite"
-    - "evidence of a developed sacramental theology of marriage"
+    - "evidence of a settled theology of marriage"
     - "a claim that every household actually sought the bishop's approval before marrying"
   years: {from: 107, to: 180}
   status: reviewed

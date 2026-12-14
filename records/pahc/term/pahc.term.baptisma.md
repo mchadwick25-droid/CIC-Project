@@ -70,7 +70,7 @@ use_note:
   means: "The washing in water that marks entry into the community, given after teaching and fasting and before a person may come to the table."
   not_for:
     - "a uniform rite with one fixed mode"
-    - "later debates over mode and timing"
+    - "a settled rule for how and when to baptize"
   years: {from: 70, to: 200}
   status: reviewed
 ---

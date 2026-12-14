@@ -40,7 +40,7 @@ relations:
 - type: associated-with
   target: pahc.term.baptisma
 use_note:
-  means: "The Didache prescribes trinitarian baptism in running water, with fallbacks down to pouring water three times on the head."
+  means: "The Didache prescribes baptism in the name of the Father, the Son and the Holy Spirit in running water, with fallbacks down to pouring water three times on the head."
   not_for:
     - "a claim that the Didache says whether infants were baptized"
     - "a claim that the form of the rite was fixed regardless of circumstance"

@@ -29,7 +29,7 @@ relations:
   target: pahc.quote.jesus-christ-our-god
 positions:
 - "Ignatius repeatedly names Jesus Christ 'our God' - in the salutation and closing of several of his letters, not as a single passing phrase but as a recurring way of naming him."
-- "This is confession, offered in worship and in greeting, not an argued doctrine - none of this world's own six primary voices explains how calling Jesus God relates to calling the Father God, and none reaches for the word 'Trinity' at all."
+- "This is confession, offered in worship and in greeting, not an argued doctrine - none of this world's own six primary voices explains how calling Jesus God relates to calling the Father God, and none sets it out as a settled teaching."
 tensions:
 - "A participant asking about 'the Trinity' by that name is asking a question this world's own vocabulary does not use - not because the word did not exist anywhere yet (a related Greek word is attested elsewhere in this same period, just not in any of this world's own six primary voices), but because none of this world's own texts happens to use it. This world can honestly say it called Jesus God, without being able to say it worked out anything resembling later, developed Trinitarian doctrine."
 text: Ignatius called Jesus Christ our God again and again, in how he opened his letters and in how he
@@ -39,8 +39,8 @@ text: Ignatius called Jesus Christ our God again and again, in how he opened his
 use_note:
   means: "Ignatius repeatedly calls Jesus Christ 'our God' in worship and greeting, without working out how this fits with there being one God."
   not_for:
-    - "a claim that this world held a developed doctrine of the Trinity"
-    - "a claim that this world's primary voices used the word 'Trinity'"
+    - "a claim that this world had worked out how Christ and the Father are one"
+    - "a claim that this world's primary voices had a settled word for God as three in one"
     - "a claim that no related word for a triad existed anywhere in this period"
   years: {from: 107, to: 180}
   status: reviewed
