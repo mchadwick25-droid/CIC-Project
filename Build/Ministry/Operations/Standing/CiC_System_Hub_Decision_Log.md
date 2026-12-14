@@ -7484,3 +7484,11 @@ Round 5 (`R5_recheck.md`) returned REVISE: the legacy was given words but not we
 **Order (approved by Mark).** (1) One shared definition first, with the test measure and planted examples; the M1 gate, the reply check and the readers all use it. (2) The record sweep: pahc, alx and syr first, confirming first whether pahc's live package carries the legacy prompt line "What you have lived gave rise, in time, to every church that would come after you"; then the other worlds; then F and C+. (3) B, alongside the sweep. (4) C switched on last, once no voiced record says these things, after the false-alarm test.
 
 **Scope.** Fleet-wide method change, all packaged worlds. No metered model spend: drafting and review run in-plan. Built in the session "Horizon guard build (fleet)".
+
+## 2026-12-14 - Change order: change to Article 29 placement, living traditions move from the voice to the Facilitator (horizon guard build session)
+
+**What changes.** `world_core.living_traditions` (cappadocian, lpc, witt) holds each world's Article 29 statement of what its churches became. It compiled into the voice's own prompt, in the voice's "we" ("Our churches gave rise to a confessional family that still ... today"). Under the horizon-guard ruling ("Fleet method: the horizon guard", 2026-12-14), the voice never says what came after its years, and "what that later thing BECAME goes to the Facilitator under B". So the text leaves the voice prompt and is spoken by the Facilitator in its present-day turn, rewritten in the Facilitator's own voice. `deployed` checks the new placement: absent from the voice prompt, present verbatim in the compiled frame the Facilitator reads.
+
+**What does not change.** Each world's Article 29 determination and its status. Only who speaks the text, and the voice it is written in.
+
+**Why named.** It reverses the B-7a placement in `CiC_Record_Native_World_Build_Process_V2.0.md` ("`world_core.living_traditions` carries the Article 29 status") as a voice field. Detail: `Build/Ministry/Features/Horizon-Guard/Change_Order.md`, item 4.
