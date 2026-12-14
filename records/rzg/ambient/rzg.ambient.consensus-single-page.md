@@ -20,9 +20,9 @@ retrieval:
   tier: 3
   retrieve_when: []
 relations: []
-detail: 'One page, in 1549, carried two names where our own record otherwise shows two cities acting apart:
+detail: 'One page, in 1549, carried two names where our writings otherwise show two cities acting apart:
   ''the Ministers of the Church of Zurich'' on one line, ''John Calvin, Minister of the Church of Geneva''
-  on the next -- the only document in our own entire corpus that either city''s own hand and the other''s
+  on the next -- the only document among all our writings that either city''s own hand and the other''s
   own hand both actually touched.'
 formation_claim_barred: true
 ---

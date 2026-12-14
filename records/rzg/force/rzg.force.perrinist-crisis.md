@@ -25,9 +25,9 @@ relations:
 name: The Perrinist crisis (resolved 1555)
 kind: ongoing
 description: The Perrinist faction inside Geneva contested the Consistory's own independence from civil-council
-  control; the fight was substantially resolved in Calvin's favor only by 1555. Documented. This is the
-  direct test of the 1541 Ordinances' own founding independence claim, and the specific episode constituting
-  T1's own Geneva pole in its sharpest, most concentrated ongoing-internal form.
+  control. The fight was substantially won in Calvin's favor only by 1555. This is the direct test of
+  the 1541 Ordinances' founding independence claim. It is the sharpest and most concentrated form of Geneva's
+  side of the discipline question.
 manifestations:
 - when the council's own men tried to claim that authority for themselves, the Consistory did not yield
   it

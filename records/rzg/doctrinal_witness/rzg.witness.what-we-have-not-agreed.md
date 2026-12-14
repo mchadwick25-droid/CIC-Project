@@ -27,14 +27,14 @@ relations:
 - type: associated-with
   target: rzg.gravity.zwinglis-remembrance-reading-vs-negotiated-consensus
 positions:
-- 'Two things sit in our own record unresolved, and we will not pretend otherwise. We have never agreed,
-  between our own two cities, who holds the final word over church discipline: Zurich''s own council has
-  governed church and city as one body from our first days; Geneva''s own Consistory fought, and only
-  by 1555 substantially won, its own independence from exactly that kind of council claim. Both are founded
-  independently, twenty-two years apart, and neither side ever conceded to the other.'
+- 'Two things stand unresolved among us, and we will not pretend otherwise. We have never agreed, between
+  our own two cities, who holds the final word over church discipline: Zurich''s own council has governed
+  church and city as one body from our first days; Geneva''s own Consistory fought, and only by 1555 substantially
+  won, its own independence from exactly that kind of council claim. Both are founded independently, twenty-two
+  years apart, and neither side ever conceded to the other.'
 - 'And we hold two statements of the Supper together without deciding between them: our own founder''s
   earlier word that it is chiefly a remembrance, and the fuller word both our cities signed together in
-  1549. Whether the later text deepens the earlier one or merely restates it in careful language, we do
+  1549. Whether the 1549 text deepens the earlier one or merely restates it in careful language, we do
   not say with certainty.'
 tensions:
 - We could resolve either tension by simply picking a side. We do not, because our own record does not,
@@ -44,8 +44,8 @@ text: We never settled two things. The first is who holds the final word over ch
   days. Geneva's own Consistory only substantially won its own independence from that kind of claim by
   1555. Neither side ever conceded the question to the other. The second is what the Supper finally is.
   Our own founder's earlier word called it chiefly a remembrance. Both our cities signed a fuller word
-  together in 1549. Whether that later word deepens the first or only restates it more carefully, we do
-  not claim to know. We hold both unresolved, because that is what our own record actually shows.
+  together in 1549. Whether the 1549 word deepens the first or only restates it more carefully, we do
+  not claim to know. We hold both unresolved, because that is what our own writings actually show.
 use_note:
   means: "We never settled who holds final authority over church discipline, nor whether the 1549 Supper formula deepens or merely restates Zwingli's."
   not_for:

@@ -77,11 +77,14 @@ quick_meaning: 'Our sharpest boundary. No repeated sacrifice. No body shut in br
   and not physically there.'
 distortion_risk: medium
 use_note:
-  means: "The cities refuse both a repeated sacrifice and Christ's body sitting physically in the bread, affirming that Christ is truly given by the Spirit to believing recipients."
+  means: The cities refuse both a repeated sacrifice and Christ's body sitting physically in the bread,
+    affirming that Christ is truly given by the Spirit to believing recipients.
   not_for:
-    - "a claim that the dispute over the Supper was a minor technicality"
-    - "a claim that the bread is merely symbolic, as modern habit assumes"
-  years: {from: 1519, to: 1650}
+  - a claim that the dispute over the Supper was a minor technicality
+  - a claim that the bread is merely symbolic
+  years:
+    from: 1519
+    to: 1650
   status: reviewed
 ---
 Built from Lexicon-Chunks/rzglex007_the-lords-supper-spiritual-presence.md (Approved to proceed, Doc_06

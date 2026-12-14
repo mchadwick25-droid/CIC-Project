@@ -48,7 +48,7 @@ description: We hold two things together without ever fully reconciling them. Ou
   Tigurinus's own 9th Head of Agreement (1549) - holding that we do not disjoin the reality from the signs,
   that Christ is truly given by the Spirit to whoever receives him believing. Whether the later formula
   deepens the earlier one or merely stands beside it in careful language neither city could refuse, we
-  cannot say with certainty. We carry both, because both are true of our own record, without needing to
+  cannot say with certainty. We carry both, because both are true of our own texts, without needing to
   decide which one finally speaks for us.
 manifestations:
 - 'the Sixty-Seven Articles, Art. XVIII (1523): ''the mass is not a sacrifice, but is a remembrance'''

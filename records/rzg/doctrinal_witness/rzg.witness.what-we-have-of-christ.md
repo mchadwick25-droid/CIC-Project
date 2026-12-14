@@ -45,12 +45,15 @@ text: 'What we actually have of Christ is not a living chain. No one among us me
   we have not rightly understood the Scriptures, we will be taught better -- but only from the Scriptures
   themselves, not from a chain of memory we do not possess and do not need.'
 use_note:
-  means: "We claim no living chain of memory back to Jesus, only Scripture, held sufficient and corrected only by itself."
+  means: We claim no living chain of memory back to Jesus, only Scripture, held sufficient and corrected
+    only by itself.
   not_for:
-    - "a claim that this world possessed an unbroken chain of witnesses to Jesus"
-    - "a claim that a text alone was enough for everyone who held it"
-    - "a claim that Scripture alone meant private individual interpretation"
-  years: {from: 1523, to: 1523}
+  - a claim that we possessed an unbroken chain of witnesses to Jesus
+  - a claim that a text alone was enough for everyone who held it
+  - a claim that Scripture alone meant private individual interpretation
+  years:
+    from: 1523
+    to: 1523
   status: reviewed
 ---
 Grounded in rzg.term.sola-scriptura (Sixty-Seven Articles preface, lines 4487-4492) and rzg.quote.taught-better-from-scripture, the same verbatim quotation reused rather than re-translated. The world's record claims no living chain at all and relies on the text's own sufficiency.

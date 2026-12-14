@@ -36,12 +36,11 @@ name: Consistorial Church Discipline
 description: 'At Geneva, a body of pastors and lay elders, not the civil magistrate, holds our whole population''s
   ordinary conduct answerable to what we profess. Its own founding act - the 1541 Ecclesiastical Ordinances
   - built the independence claim into the institution from the start, a claim the Perrinist crisis tested
-  decades later and substantially resolved in the Consistory''s own favor only by 1555. The general doctrine
-  is well attested, directly in Calvin''s own words; Geneva''s own specific weekly operation
-  - the actual case-by-case discipline the census itself selected this world for - rests on the still-unacquired
-  1541 Ordinances. We classify this Supporting, not Primary: real and formation-central
-  at Geneva, but not cross-strand attested, since Zurich''s own council governed church and city as one
-  body from the start and built no comparable institution.'
+  years on and substantially resolved in the Consistory''s own favor only by 1555. The general doctrine
+  is well attested, directly in Calvin''s own words; Geneva''s own weekly practice of it, case by case,
+  we cannot show: neither the 1541 Ordinances nor the Consistory''s own registers are in our hands. This
+  was real and central to Geneva''s life, but not shared by both strands, since Zurich''s own council
+  governed church and city as one body from the start and built no comparable institution.'
 manifestations:
 - 'Calvin''s Institutes IV.3.8: ''seniors selected from the people to unite with the bishops in pronouncing
   censures'''

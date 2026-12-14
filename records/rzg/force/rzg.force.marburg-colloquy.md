@@ -24,10 +24,10 @@ relations:
 name: The Marburg Colloquy (1529)
 kind: ongoing
 description: At Marburg (1-4 October 1529), Zwingli and Oecolampadius stood against Luther and Melanchthon
-  over whether Christ's body is locally or corporeally present in the Supper; Calvin, then about twenty
-  and a law student, was not present, and Geneva was not yet reformed. Documented. This is the specific
-  rupture separating G2's own refusal of Wittenberg from its own earlier, shared refusal of Rome, and
-  the direct trigger, twenty years on, for the Consensus Tigurinus.
+  over whether Christ's body is locally or corporeally present in the Supper. Calvin, then about twenty
+  and a law student, was not present, and Geneva was not yet reformed. This is the specific rupture separating
+  our refusal of Wittenberg from our earlier, shared refusal of Rome. It is also the direct trigger, twenty
+  years on, for the Consensus Tigurinus.
 manifestations:
 - the bread is bread, and the body is in heaven
 - what happens at this table is remembrance and thanksgiving, not another sacrifice repeated

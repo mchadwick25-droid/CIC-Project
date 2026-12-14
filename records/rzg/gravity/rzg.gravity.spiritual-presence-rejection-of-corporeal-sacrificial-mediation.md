@@ -51,9 +51,8 @@ description: We refuse Rome's claim that the Mass repeats Christ's own sacrifice
   the Spirit, to whoever receives him believing - took both cities and a 1549 agreement to state together.
   Zurich's own founding refusal of the Mass (1523) matured, at Marburg (1529), into a further refusal
   of corporeal presence specifically aimed at Wittenberg, not Rome; the Consensus Tigurinus (1549) then
-  supplies this doctrine's own strand-bridging positive formula, resolving our own internal tension (T2)
-  in text without settling, in our own words, whether that resolution is genuine synthesis or diplomatic
-  elasticity.
+  supplies the positive formula that bridges the two strands. It settles our own internal difference in
+  words, without settling whether that is a genuine synthesis or diplomatic elasticity.
 manifestations:
 - 'the Sixty-Seven Articles, Art. XVIII: ''the mass is not a sacrifice, but is a remembrance of the sacrifice'''
 - the refusal pressed further at Marburg (1529) against Wittenberg's own corporeal presence

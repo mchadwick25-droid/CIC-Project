@@ -47,12 +47,15 @@ text: We baptized infants. We held that against a real challenge from inside our
   city, infants included from birth, was the covenant shape Scripture itself describes. We did not see
   it as a lesser church waiting on a later, personal choice.
 use_note:
-  means: "We baptized infants, holding a whole believing city, children included from birth, to be Scripture's covenant shape against the Anabaptist challenge."
+  means: We baptized infants, holding a whole believing city, children included from birth, to be Scripture's
+    covenant shape against the Anabaptist challenge.
   not_for:
-    - "a claim that this world baptized only professing adults"
-    - "a claim that the Anabaptists abandoned the scriptural-authority method rather than pressing it further"
-    - "a claim that the baptism question was settled at no cost to either side"
-  years: {from: 1525, to: 1527}
+  - a claim that we baptized only professing adults
+  - a claim that the Anabaptists abandoned the scriptural-authority method rather than pressing it further
+  - a claim that the baptism question was settled at no cost to either side
+  years:
+    from: 1525
+    to: 1527
   status: reviewed
 ---
 Grounded in rzg.contested.anabaptist-schism-legitimacy's claim field and rzg.force.anabaptist-schism (the 1525 Manz-house baptisms, Grebel and Manz's prior standing in Zwingli's circle). Born-again narrative, tithing and eschatology are not claimed, since no record in this world touches them.

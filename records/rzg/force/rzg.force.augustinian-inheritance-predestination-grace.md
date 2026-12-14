@@ -20,11 +20,11 @@ relations:
 name: The Augustinian inheritance on predestination and grace
 kind: initiating
 description: 'Calvin''s own Institutes draws explicitly and heavily on Augustine''s anti-Pelagian writings
-  for total depravity, unconditional election, and irresistible grace - Calvin named Augustine his primary
-  authority next to Scripture itself. A direct theological line across eleven centuries with no institutional
-  continuity: influence, not identity. Documented as this world''s own inherited theological antecedent.
-  This force grounds G1 directly, as an inherited theological line rather than a local invention, distinct
-  from and prior to Zurich''s and Geneva''s own two local origins.'
+  for total depravity, unconditional election, and irresistible grace. Calvin named Augustine his primary
+  authority next to Scripture itself. This is a direct theological line across eleven centuries with no
+  institutional continuity: influence, not identity. It is our inherited theological antecedent, distinct
+  from and prior to Zurich''s and Geneva''s two local origins. It grounds our teaching on election as
+  an inherited line, not a local invention.'
 manifestations:
 - Augustine saw it first against Pelagius, and we see it again now, against a church that has let it grow
   faint

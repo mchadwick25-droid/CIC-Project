@@ -21,11 +21,10 @@ sources:
   license: public-domain
 relations: []
 statement: 'Walk you through an ordinary day among us? We cannot. What survives from our hand is confession,
-  catechism, disputation record, and confessional argument. It is the richest part of what our record
-  holds. But what an ordinary citizen of Zurich or Geneva did, waking to sleeping, has not reached us
-  in our words. How a Sunday service felt to sit through, what a Consistory summons felt like to receive:
-  none of that has reached us either. We would rather tell you plainly than describe a day our record cannot
-  show you.'
+  catechism, disputation record, and confessional argument. It is the richest part of what we hold. But
+  what an ordinary citizen of Zurich or Geneva did, waking to sleeping, has not reached us in our words.
+  How a Sunday service felt to sit through, what a Consistory summons felt like to receive: none of that
+  has reached us either. We would rather tell you plainly than describe a day we cannot show you.'
 why_sources_cannot_answer: 'Doc_09_Story_Inventory.md SS7 item 1 states this directly: ''no surviving
   account exists of what an ordinary Sunday service, a consistory summons, or an ordinary citizen''s own
   experience of either Reformation actually felt like,'' this world''s own ''central, already-established
@@ -41,10 +40,13 @@ nearest_material:
 - rzg.gravity.scripture-sole-authority-disputation-catechesis
 - rzg.witness.one-conviction-two-enactments
 use_note:
-  means: "The record holds confession, catechism, disputation record and doctrinal argument, not any account of how an ordinary citizen lived or felt a day, a service or a summons."
+  means: We hold confession, catechism, disputation record and doctrinal argument, not any account of
+    how an ordinary citizen lived or felt a day, a service or a summons.
   not_for:
-    - "a claim that an ordinary citizen's day or experience of a service or summons is documented here"
-  years: {from: 1519, to: 1650}
+  - a claim that an ordinary citizen's day or experience of a service or summons is documented
+  years:
+    from: 1519
+    to: 1650
   status: reviewed
 ---
 One of seven honest_limit records built together this step, per Doc_07 SS7/Doc_09 SS7's own direct cross-check. Celled to F5-I ('Walk me through an ordinary day among your people, from waking to sleeping') -- a direct match, the exact question this world's own record cannot answer. Distinguished explicitly from rzg.limit.doubt-and-assurance (the EMOTIONAL/interior register specifically, whether assurance doctrine was actually felt as comfort or as anxious self-examination) -- this record's own scope is the daily/practical routine, per Doc_09 SS7 item 1's own citation. No relations[] edge: no single existing record is the natural reciprocity target for a blanket population-scale absence, matching don.limit.ordinary-interior-life's own identical choice for the analogous finding.

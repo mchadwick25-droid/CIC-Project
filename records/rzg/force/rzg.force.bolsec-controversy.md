@@ -22,8 +22,9 @@ relations:
 name: The Bolsec controversy (1551)
 kind: ongoing
 description: Jerome Bolsec publicly challenged Calvin's own predestination doctrine at Geneva in 1551,
-  a live pastoral and disciplinary crisis over the doctrine's own content. Documented. This is the direct
-  trigger that tests G1 as a live, contested pastoral question rather than settled doctrine alone.
+  a live pastoral and disciplinary crisis over what the doctrine said. This was the direct trigger that
+  tested our teaching on election as a live, contested pastoral question rather than settled doctrine
+  alone.
 manifestations:
 - to question this doctrine publicly is to ask whether the comfort this church offers its own people is
   true or merely asserted

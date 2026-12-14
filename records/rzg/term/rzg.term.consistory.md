@@ -39,7 +39,7 @@ relations:
 - type: tension-with
   target: rzg.gravity.council-led-authority-vs-consistorial-independence
 plain_meaning: At Geneva, the Consistory was our body of pastors and lay elders. It held everyone to account
-  for how they lived each day. Our record shows no such body at Zurich. There the council ruled church
+  for how they lived each day. What we hold shows no such body at Zurich. There the council ruled church
   and city directly.
 world_word: Consistory
 false_friend:

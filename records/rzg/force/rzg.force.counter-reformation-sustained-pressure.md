@@ -19,12 +19,10 @@ relations:
   target: rzg.witness.what-a-stranger-would-notice
 name: The Counter-Reformation as sustained external pressure
 kind: ongoing
-description: 'Catholic pressure was sustained across the whole window: the Jesuits, founded 1540, established
+description: 'Catholic pressure was sustained across all these years: the Jesuits, founded 1540, established
   at Fribourg from 1580, directly facing Reformed Bern and Geneva; the 1590s Catholic reconquest of the
-  Chablais was fought on Geneva''s own doorstep. Documented as to its own named episodes. (Michael Servetus''s
-  1553 execution is a separate, sharper episode scoped to a different registered world and not treated
-  here.) This force sustains the Rome-facing refusal across the entire window without ever converting
-  into a world-ending event.'
+  Chablais was fought on Geneva''s own doorstep. This pressure sustains our refusal of Rome through all
+  these years without ever ending our life.'
 manifestations:
 - Rome did not simply lose this ground once and withdraw; it kept pressing at the edge of what we had
   won
