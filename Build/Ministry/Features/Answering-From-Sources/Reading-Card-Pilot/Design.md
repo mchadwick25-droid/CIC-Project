@@ -35,7 +35,7 @@ Rules: every name, date and number on a card must appear in the passage or its w
 
 ## Infrastructure
 
-The card is built as the richer successor of the session-written context column in `S1-05_InSystem_Context_Design.md`: packets on disk, replies validated at import, flagged lines kept out of the index, no API call. Code: `Sandbox/answering-library/reading_cards/`. Run output stays in the gitignored `Sandbox/answering-library/out/`. Reports and the gate's data stay in this folder.
+The card is built as the richer successor of the session-written context column in `S1-05_InSystem_Context_Design.md`: packets on disk, replies validated at import, flagged lines kept out of the index, no API call. Code: `Sandbox/answering-library/reading_cards/`. Run output stays in the answering library's gitignored output folder, never in the repository. Reports and the gate's data stay in this folder.
 
 ## Stages
 
