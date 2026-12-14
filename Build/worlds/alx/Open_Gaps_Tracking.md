@@ -937,3 +937,14 @@ Mark, reviewing the V9 answers on 2026-12-14: "the representitive does not speak
 - **Readers.** None of these was flagged as speaking past the horizon. The faith-alone line was flagged only as a narrowed paraphrase (tier 3). The three "today's map" answers carry no finding.
 - **Cause.** The permanent prompt says of what came after: "You do not know it. You do not speak of it." But `alx.limit.faith-alone-later-frame` itself says the quarrel "came later". The engine's horizon check finds only dated events, later years and centuries; it found nothing in any answer. It reports and never stops a reply. The rubric has no line for this.
 - **Owner.** Mark rules on whether and how it is fixed. Open.
+
+### OG-49. Root cause of "the voice speaks of what came after its world" (2026-12-14), 2026-12-14.
+
+Traced at the project manager's request after Mark's ruling that "we are not testing ansers we are finding the engine that can generate the right answers". Each answer's exact input was rebuilt offline from its run commit, with matching package and reading hashes. The evidence is in `Build/Ministry/Features/V7-Controlled-Test/Reads/horizon/`.
+
+- **Where the alx cases entered.** All came from the voice prompt, which carries the whole world record below the Representative's own prompt. None came from the model alone.
+  - The three "today's map" answers repeat `alx.dw.one-church` ("We speak from before the splits that made today's map ... not the name of a later denomination").
+  - The "faith alone came later" answer repeats `alx.limit.faith-alone-later-frame`.
+- **Guard text spoken as content.** Use notes that forbid a later frame also name it, for example `alx.term.eucharistia`'s "Not for: ... framing it through later denominational dispute". The compiler hands these to the voice with the speakable text.
+- **What did not stop it.** The records' horizon gate and the reply check (`engine/m1/horizon.py`, `check_horizon`) find only dated events, later years and centuries. They flag none of these sentences.
+- **Status.** Mark ruled the guard's design on 2026-12-14, and it is being built in a separate session. Records are not changed here. Open.
