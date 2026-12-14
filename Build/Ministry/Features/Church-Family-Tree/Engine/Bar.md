@@ -52,4 +52,4 @@ The one list of what blocks. A rule not on the list is not a finding. Only Mark 
 
 ## How findings are given
 
-A brief is judged against its kind's models. A check gives up to three notes, never blocking: "could be stronger"; a preferred wording or order; an accurate citation that could be dropped. At the outside review, every point is evaluated and mended where it is right. "No bar" is no reason to leave one.
+A brief is judged against its kind's models. A scene or row the plan sent to the card is no finding. A check that holds a listener would be misled without it gives it as a stop, for Mark to rule. A check gives up to three notes, never blocking: "could be stronger"; a preferred wording or order; an accurate citation that could be dropped. At the outside review, every point is evaluated and mended where it is right. "No bar" is no reason to leave one.

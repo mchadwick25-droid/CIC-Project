@@ -8976,3 +8976,17 @@ So he can judge each story, each story's `Open-Questions.md` carries a short lis
 - **Outside reviews for all three models** (Lyon, Scillitan, Jude), as `steps/outside-review.md` sets out. The three paste-ready texts go to Mark through the production coordinator.
 
 The other two rulings are the production coordinator's engine work (change orders 530 and 531, and the "Who runs what" line for M32).
+## 2026-12-14 — Brief engine change orders M33 and M34: the plan binds the checks; a chain blocks (Mark)
+
+**What came to Mark.** Open-Gaps 530 and 531, through the project manager's thread, then the wording on one page (https://claude.ai/artifact/Gtv2DgADDQvLGjXwagAhvC).
+
+**Decided (Mark).** "All six recommended" (items 5 and 6, relayed by the project manager's thread); on the wording and the two limits: "Approve both".
+
+**What changed.**
+- M33: `Bar.md`, How findings are given: "A scene or row the plan sent to the card is no finding. A check that holds a listener would be misled without it gives it as a stop, for Mark to rule." The source and claims reports gain a `stops: <n>` line, and `checks/tally.py` sends any stop at the full check, the recheck or the outside check to Mark. Two new tests. `Bar.md`'s limit goes from 1,100 to 1,140 words.
+- M34: `steps/claims-check.md` gains question 8, a chain of three sentences or more that each tell the next act with nothing to join them, which blocks as bar 23; `steps/listen.md` treats a chain as a break for the last check, or for Mark. The claims check's limit goes to 460 words. A grade under 8.0 stays an alarm.
+- M32, completed: `steps/coordinator.md`, Who runs what, gains "A story's writing: Fable".
+
+**Why a reader and not a script.** Sentence length, linking words and runs of short sentences did not separate the flat second Lyon draft from the three models. A fresh Opus reader, given the question blind, blocked only the flat draft and passed the Lyon, Scillitan and Jude models and the Opus Scillitan telling.
+
+**Checks.** Rulings 142/142, 124 locked files match, both standards replay as locked, 68 tests pass, no page over its limit.

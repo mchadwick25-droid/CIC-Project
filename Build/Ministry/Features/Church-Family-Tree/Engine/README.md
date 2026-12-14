@@ -48,4 +48,4 @@ A path that begins `cic/`, `cic-website/`, `cft-website/`, `tools/`, `engine/` o
 
 ## Limits
 
-`README.md` 400 words; `Foundation.md`, `Length.md`, `standard/` 600; `Focus.md` 610; steps 400; `kinds/` 500; `Bar.md` 1,100. Page exceptions: `checks/check_pages.py`. Only Mark changes a limit.
+`README.md` 400 words; `Foundation.md`, `Length.md`, `standard/` 600; `Focus.md` 610; steps 400; `kinds/` 500; `Bar.md` 1,140. Page exceptions: `checks/check_pages.py`. Only Mark changes a limit.

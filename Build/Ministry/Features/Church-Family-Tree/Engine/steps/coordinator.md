@@ -21,6 +21,7 @@
 | Work | Model |
 |---|---|
 | Research, every rendering, the author, every check but the seats, every edit and every applied choice | Opus |
+| A story's writing (`steps/write.md`) | Fable |
 | The seats | Sonnet or Opus, as `steps/judged-set.md` settles |
 | The card, release, this thread | Sonnet |
 | Counting, limits, Mark's pages | Scripts |
