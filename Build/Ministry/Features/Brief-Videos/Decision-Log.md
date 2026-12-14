@@ -46,3 +46,13 @@ All six seats (scholar, pastor, teacher, reassessing, seeker, AI skeptic) were r
 - The YouTube channel is **Faithways Studio**. The briefs are one playlist on it, named for the Church Family Tree.
 - The options were: A, a channel named "Church Family Tree" with the studio in the credits; B, a studio channel with the tree as a playlist; C, a series name of its own. I leaned toward A, for one public name across YouTube and the site. Mark chose B, which leaves room for whatever else the studio makes.
 - Still open: how people find the videos, and how they watch them on churchfamilytree.com.
+
+## 2026-12-14: how the video plays on churchfamilytree.com (Mark chose A)
+
+- Mark's words, given in the project manager thread: "YouTube player option A, the one that loads when clicked".
+- The options were: A, a YouTube player that loads only when clicked; B, the site plays the video itself from Cloudflare storage; C, a "Watch on YouTube" link only. I leaned toward A. Cloudflare build charges had just gone over budget (2026-12-10), which ruled out adding a hosting cost for B.
+- Built:
+  - The tree page shows a still from the video, with a play button, above the audio brief. It loads nothing from YouTube until the button is pressed; then YouTube's privacy-enhanced player (`youtube-nocookie.com`) plays the video on the page and pauses the audio.
+  - The privacy page's "Other services" section says so.
+  - `cft-website/video/manifest.json` holds each video's YouTube id, its still, its length, and the text hash and file size of the recording it was made from. The video shows only once it has a YouTube id, and only while the page plays that same recording: if the brief is recorded again, the video drops off until it is remade.
+- Still open: how people find the videos from elsewhere (the home page, and each video's description and end card pointing back to its tree page), and the video's licence line.

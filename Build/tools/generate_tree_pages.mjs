@@ -34,6 +34,9 @@ const websiteDir = path.join(outRoot, 'cic-website');
 const audioDir = argAt('--audio') || path.join(rootDir, 'cft-website/audio/tree');
 const docStoryManifestPath = path.join(path.dirname(audioDir), 'docstories', 'manifest.json');
 const docStoryManifest = fs.existsSync(docStoryManifestPath) ? JSON.parse(fs.readFileSync(docStoryManifestPath, 'utf-8')) : {};
+const videoDir = argAt('--video') || path.join(rootDir, 'cft-website/video');
+const videoManifestPath = path.join(videoDir, 'manifest.json');
+const videoManifest = fs.existsSync(videoManifestPath) ? JSON.parse(fs.readFileSync(videoManifestPath, 'utf-8')) : {};
 
 // Read census data
 const census = JSON.parse(fs.readFileSync(censusPath, 'utf-8'));
@@ -337,6 +340,32 @@ function hasNarration(movement) {
   if (hasOwnWorldStory(movement.id)) return false;
   return recordingMatchesText(treeAudioManifest[movement.id], narrationTextFor(movement, { dataDir: worldsDataDir }));
 }
+
+// A brief's video shows only once it is on YouTube, and only while it was made from the recording the page
+// plays: the same text and the same audio file. Nothing loads from YouTube until the play button is pressed.
+const YOUTUBE_ID = /^[A-Za-z0-9_-]{11}$/;
+export function briefVideo(id, video, rec) {
+  if (!video || !video.youtube) return null;
+  if (!YOUTUBE_ID.test(video.youtube)) throw new Error(`${id}: video youtube id ${JSON.stringify(video.youtube)} is not a YouTube id`);
+  if (!rec || video.text_sha256 !== rec.text_sha256 || video.audio_bytes !== rec.bytes) return null;
+  if (!fs.existsSync(path.join(videoDir, video.poster))) throw new Error(`${id}: video poster ${video.poster} is missing`);
+  return video;
+}
+function videoHtml(movement, video) {
+  const clock = `${Math.floor(video.seconds / 60)}:${String(video.seconds % 60).padStart(2, '0')}`;
+  return `<div class="bv"><p class="bp-label">The video · ${clock}</p><button type="button" class="bv-play" data-youtube="${escapeHtml(video.youtube)}" aria-label="Play the video: ${escapeHtml(movement.name)}"><img src="../video/${escapeHtml(video.poster)}" alt="" width="1280" height="720" loading="lazy"><span class="bv-icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6 3l11 7-11 7z"/></svg></span></button><p class="bv-note">Plays from YouTube. Nothing loads from YouTube until you press play. <a href="../privacy.html#other-services">Privacy</a></p></div>`;
+}
+const VIDEO_STYLE = `<style>
+.bv{margin:1.5rem 0}
+.bv-play{display:block;position:relative;width:100%;max-width:40rem;aspect-ratio:16/9;padding:0;border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:#111;cursor:pointer}
+.bv-play img{display:block;width:100%;height:100%;object-fit:cover}
+.bv-icon{position:absolute;left:50%;top:50%;width:4.5rem;height:4.5rem;margin:-2.25rem 0 0 -2.25rem;border-radius:50%;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center}
+.bv-icon svg{width:2rem;height:2rem;fill:#fff;margin-left:.25rem}
+.bv-play:hover .bv-icon,.bv-play:focus-visible .bv-icon{background:var(--action)}
+.bv iframe{display:block;width:100%;max-width:40rem;aspect-ratio:16/9;border:0;border-radius:16px}
+.bv-note{font-family:var(--sans);font-size:.82rem;color:var(--muted);margin:.5rem 0 0}
+</style>`;
+const VIDEO_SCRIPT = "document.querySelectorAll('.bv-play').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('audio').forEach(function(a){a.pause();});var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-youtube')+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label').replace('Play the video: ','');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.parentNode.replaceChild(f,b);});});";
 
 // Review status (Decision-Log 2026-11-06, ruling 18), in plain words on every page.
 const REVIEW_WORDS = {
@@ -689,6 +718,7 @@ function generatePageHtml(movement) {
   const isCouncil = movement.kind === 'major-council';
   const parts = cardParts(movement);
   const narrated = hasNarration(movement);
+  const video = narrated ? briefVideo(movement.id, videoManifest[movement.id], treeAudioManifest[movement.id]) : null;
   const paras = movement.longDescription ? briefParagraphs(movement.longDescription) : [];
   const briefParts = movement.longDescription ? briefPartsOf(movement, paras.length) : null;
 
@@ -719,7 +749,7 @@ function generatePageHtml(movement) {
 <meta name="twitter:card" content="summary_large_image">
 ${siteHead('../')}
 ${PAGE_STYLE}
-${narrated ? BRIEF_PLAYER_STYLE + '\n' : ''}<link rel="stylesheet" href="../assets/feedback.css">
+${narrated ? BRIEF_PLAYER_STYLE + '\n' : ''}${video ? VIDEO_STYLE + '\n' : ''}<link rel="stylesheet" href="../assets/feedback.css">
 ${FEEDBACK_GOLD}
 ${analyticsTag}</head>
 <body>
@@ -741,7 +771,7 @@ ${siteHeader('../')}
 
   <section>
     <h2>About This ${isCouncil ? 'Council' : isPerson ? 'Person' : 'Tradition'}</h2>
-    ${narrated ? `
+    ${video ? videoHtml(movement, video) + '\n    ' : ''}${narrated ? `
     <div class="bp" data-brief-id="${movement.id}" data-name="${escapeHtml(movement.name)}" data-text-sha256="${escapeHtml(treeAudioManifest[movement.id].text_sha256)}" data-paragraphs="${paras.length}" data-duration="${briefSeconds(treeAudioManifest[movement.id])}">
       <p class="bp-label">The brief · ${escapeHtml(movement.name)}</p>
       <audio controls preload="none" src="../audio/tree/${movement.id}.mp3"></audio>${briefParts ? partListHtml(briefParts) : ''}${keepListeningHtml(movement, movement.name)}
@@ -762,7 +792,7 @@ ${siteHeader('../')}
 </main>
 
 ${siteFooter('../')}
-${parts.people.includes('class="narration"') ? '<script src="../assets/narration-player.js" defer></script>\n' : ''}${narrated ? `<script>${BRIEF_PLAYER_SCRIPT}</script>\n` : ''}${(parts.card.timeline || []).length > 1 ? `<script>${TIMELINE_SCRIPT}</script>\n` : ''}${notesLinkHtml(movement) ? '<script src="../assets/notes-sheet.js" defer></script>\n' : ''}<script src="../assets/feedback.js" defer></script>
+${parts.people.includes('class="narration"') ? '<script src="../assets/narration-player.js" defer></script>\n' : ''}${narrated ? `<script>${BRIEF_PLAYER_SCRIPT}</script>\n` : ''}${video ? `<script>${VIDEO_SCRIPT}</script>\n` : ''}${(parts.card.timeline || []).length > 1 ? `<script>${TIMELINE_SCRIPT}</script>\n` : ''}${notesLinkHtml(movement) ? '<script src="../assets/notes-sheet.js" defer></script>\n' : ''}<script src="../assets/feedback.js" defer></script>
 </body>
 </html>`;
 

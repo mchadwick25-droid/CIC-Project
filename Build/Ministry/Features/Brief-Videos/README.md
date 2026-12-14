@@ -2,7 +2,7 @@
 
 Videos of the Church Family Tree audio briefs, for a YouTube channel of their own. Each episode is one brief: its recorded narration, with real pictures, maps and text cards timed to the spoken words.
 
-**Status, 2026-12-10:** the pilot episode, Scattered Households (`post-apostolic-house-church`, 13:10), is approved to proceed. Mark uploads it himself. No other episode has been started.
+**Status, 2026-12-14:** the pilot episode, Scattered Households (`post-apostolic-house-church`, 13:10), is approved to proceed. Mark uploads it to the Faithways Studio channel himself. Its tree page plays it with a YouTube player that loads only when clicked, once its YouTube id is entered. No other episode has been started.
 
 ## Where things are
 
@@ -17,6 +17,7 @@ Videos of the Church Family Tree audio briefs, for a YouTube channel of their ow
     - `words.json`, the word timings;
     - `pictures/` and `pictures.json`, the pictures with their source, credit and licence, and any change made to them;
     - `description.txt`, the YouTube description.
+- On the tree: `cft-website/video/manifest.json` and each video's still beside it. `Build/tools/generate_tree_pages.mjs` adds the player to the page.
 - Decisions: `Decision-Log.md`.
 - Open gaps: `Open-Gaps.md`.
 - Reviews: `Reviews/`.
