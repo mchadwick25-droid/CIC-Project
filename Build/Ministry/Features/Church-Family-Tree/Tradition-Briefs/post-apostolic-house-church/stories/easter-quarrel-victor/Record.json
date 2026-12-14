@@ -1,10 +1,14 @@
 {
   "kind": "story",
-  "parts": null,
+  "parts": 1,
   "rounds": [
     {
       "stage": "plan",
       "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MARK"
     }
   ],
   "outcome": "",
