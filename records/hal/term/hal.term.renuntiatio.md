@@ -57,7 +57,7 @@ use_note:
   means: "The deliberate, public giving-up of wealth, marriage, and rank for Christ, attested for Paula, Eustochium, and Fabiola through one author's idealizing genre."
   not_for:
     - "asserting Paula's self-impoverishment was literally total"
-    - "reading it as private modern voluntary simplicity"
+    - "reading it as private, voluntary simplicity"
     - "counting three letters as three independent witnesses"
   years: {from: 382, to: 404}
   status: reviewed

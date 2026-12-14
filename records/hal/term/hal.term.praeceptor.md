@@ -29,7 +29,7 @@ retrieval:
   - what it meant to name someone as a teacher in this world, or Jerome's own training under Donatus
   - how Jerome directed the Bethlehem community's study
 relations: []
-plain_meaning: "A named, lasting bond between a teacher and a student, in scholarship or in scripture."
+plain_meaning: "A named, lasting bond between a teacher and a student, in learning or in scripture."
 world_word: praeceptor
 false_friend:
 - a vague mentor or influence, loosely claimed
@@ -49,7 +49,7 @@ use_note:
   means: "A named, lasting teacher-student bond, well attested for Jerome and Donatus and only reconstructed for his later direction of study at Bethlehem."
   not_for:
     - "presenting Jerome's use of praeceptor for his Bethlehem teaching as documented"
-    - "reading it as a vague mentor or modern classroom teacher"
+    - "reading it as a vague mentor or a classroom teacher"
   years: {from: 382, to: 420}
   status: reviewed
 ---

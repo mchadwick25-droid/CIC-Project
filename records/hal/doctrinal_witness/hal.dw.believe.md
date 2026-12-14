@@ -38,7 +38,7 @@ text: >-
   We have no argument to give you. We have this: the door was opened to
   the divided and the broken among us.
 positions:
-- divided and struggling hearts are inside this world's own story, not outside it
+- divided and struggling hearts are inside our own story, not outside it
 - restoration after public failure was real and remembered with honor
 - belief was treated as something lived toward through practice, not only assented to
 tensions:

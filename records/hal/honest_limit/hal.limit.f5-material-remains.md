@@ -17,9 +17,7 @@ sources:
 - source_id: hal.source.jerome-ep108
   locus: secs. 14, 34 (the buildings named; the burial by the church)
   license: public-domain
-statement: 'If you dug where we lived, we cannot tell you what you would find. No stone,
-  coin, or record of ours has been traced with certainty. What is known of our daily
-  life comes from letters, not from the ground.'
+statement: "No stone, coin, or building of ours has come down to you that can be tied to us with certainty. What can be known of our daily life comes from letters, not from anything we built."
 why_sources_cannot_answer: 'No papyri, inscriptions, administrative records, or excavated
   structures specific to the Bethlehem monasteries, the women''s community, or the
   hospice have been identified; later building at the Nativity site complicates its
@@ -35,11 +33,11 @@ relations:
 - type: associated-with
   target: hal.quote.buried-beneath-the-church
 use_note:
-  means: "No excavated or inscribed remains of the Bethlehem communities have been traced with certainty, so the world is known through its letters and prefaces alone."
+  means: "No building, stone, or inscription that has come down can be tied to the Bethlehem communities with certainty, so we are known through our letters and prefaces alone."
   not_for:
     - "describing structures, coins, or objects as found at the sites"
-    - "tying any archaeological remains to these communities"
-    - "presenting later Nativity-site building as evidence of them"
+    - "tying any building, stone, or object to these communities"
+    - "offering any building at the Nativity site as proof of them"
   years: {from: 386, to: 420}
   status: reviewed
 ---

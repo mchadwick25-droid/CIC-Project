@@ -55,9 +55,7 @@ absent_detail: 'The consultations, their frequency, the clergy''s deference, her
   against the heretics - all rest on Ep. 127 alone, post-mortem, in a letter partly
   serving its author''s own vindication; her deference-form (opinions given as from a
   teacher) may be her prudence, the age''s constraint on women teaching, or his framing.
-  Her own letters and her own exegesis were not kept. This story must never be told as
-  documented fact about the extent of her authority - only as the world''s own
-  remembered account of it, with the frame named.'
+  Her own letters and her own exegesis were not kept. We tell this only as our remembered account of her, with its frame named, and never as documented fact about the extent of her authority.'
 modern_contrast: 'A modern reader often hears "clergy brought her their disputes" as documented institutional authority close to an ordained role. This world''s own record frames it differently: it is one man''s post-mortem memorial, and in his own account she gave her opinions "not as her own but as from me or some one else" - real standing, exercised inside a deference-form this telling does not resolve as her own choice, the age''s constraint, or his framing.'
 use_note:
   means: "Marcella's reported standing as an arbiter of scriptural disputes in Rome, a contested claim resting on Jerome's post-mortem memorial alone."

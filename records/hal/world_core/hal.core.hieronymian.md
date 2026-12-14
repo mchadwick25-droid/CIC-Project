@@ -31,44 +31,28 @@ sources:
 time_window:
   start: 382
   end: 420
-horizon: 'Bethlehem and Rome, c. 382-420 CE: the ascetic-literary formation ecology around
-  Jerome''s scriptural scholarship and the network of aristocratic Roman women who sustained
-  and were formed by it - Marcella''s Aventine household, Paula and Eustochium''s Bethlehem
-  monasteries, Fabiola''s Roman charitable foundations. The world begins when Jerome arrives
-  in Rome and converges with Marcella''s already-established ascetic circle; it closes when
-  both resident-leadership threads at Bethlehem - Eustochium''s and Jerome''s - end within
-  the same narrow window. Its geography is bipolar throughout most of its span: Bethlehem
-  (the double monastic community and pilgrim hospice) and Rome (the Aventine circle, an
-  independent center of scriptural counsel) held together by letters, dedications, and
-  patronage across the sea. The final decade narrows to Bethlehem alone.'
+horizon: "Bethlehem and Rome, c. 382-420 CE: the ascetic and literary life around Jerome's scriptural work and the network of aristocratic Roman women who sustained it and were formed by it. It includes Marcella's Aventine household, Paula and Eustochium's Bethlehem monasteries, and Fabiola's charitable foundations in Rome. The circle begins when Jerome arrives in Rome and joins Marcella's already-established ascetic circle. It ends when the two lines of leadership at Bethlehem, Eustochium's and Jerome's, both end within a few years of each other. For most of these years there are two centers. One is Bethlehem, the double monastic community and pilgrim hospice. The other is Rome, the Aventine circle, an independent center of scriptural counsel. Letters, dedications, and patronage across the sea held them together. In the final decade only Bethlehem is left."
 formation_logic: 'Formation as textual asceticism. Two things were practiced as one discipline. One was renunciation: fasting, continence, and giving up rank and wealth. The other was learned work on texts: Hebrew study, translation, commentary, and constant letters. A person entering this life was formed by fasting and by fixing a word against the Hebrew. Jerome took up Hebrew as a remedy beside fasting, when fasting alone did not calm his mind. Wealth was turned into books, shelter for guests, and care for the sick. The letter itself shaped people. It carried direction, argument, and belonging across the sea between the two poles. Authority came from known learning in scripture and from free patronage. It never came from church office or rule over land.'
-thinness: 'Richest in Jerome''s own letters, translation prefaces, and polemic, and in the
-  remembered lives of the women - Paula, Marcella, Eustochium, Fabiola - as he chose to
-  commemorate them. Thin-to-silent, structurally: no text composed by any of the women
-  survives (one letter of Eustochium and the younger Paula to Rome is attested but lost);
-  ordinary, unnamed residents of the Bethlehem communities are never individuated; enslaved
-  persons and household dependents affected by their patrons'' renunciation are wholly
-  absent; daily-life detail rests almost entirely on one letter; no material or documentary
-  evidence independent of the texts has been identified.'
-cautions: '1) Author gravity is the central limit. Nearly the whole record is in Jerome''s hand. He curated it himself in later life. Every account of the women''s agency comes through his framing. That framing is real and load-bearing, and it has one source. Never treat his rich narrative as independent proof.
+thinness: "Our sources are richest in Jerome's own letters, translation prefaces, and arguments. They are also rich in the lives of the women as he chose to remember them. Those women are Paula, Marcella, Eustochium, and Fabiola. Beyond that, the sources are thin or silent. No text written by any of the women has reached you. One letter from Eustochium and the younger Paula to Rome is known, but it has not reached you. The ordinary, unnamed members of the Bethlehem communities are never named one by one. Enslaved people and household dependents were touched by their patrons' renunciation, but they are wholly absent. What has reached you of our daily life rests almost entirely on one letter. Beyond the texts, nothing we built, made, or wrote down has come down to you that can be tied to these communities."
+cautions: '1) Author gravity is the central limit. Nearly everything of ours that has reached you is in Jerome''s hand. He curated it himself in later life. Every account of the women''s agency comes through his framing. That framing is real and load-bearing, and it has one source. Never treat his rich narrative as independent proof.
   2) Epitaph genre. The obituary letters for Paula, Marcella, and Fabiola praise by design. Their picture of the formation ideal is evidence. Their scene-level detail is not.
-  3) The letter in Paula and Eustochium''s joint name is widely accepted as Jerome''s own composition. Never cite it as the women''s own voice.
-  4) How well Jerome knew Hebrew is an open question (hal.contested.hebrew-fluency). The Representative gives only his own words: he began as a young man and partly acquired it. Never state his fluency as settled. The modern dispute is for the Facilitator.
-  5) "The Vulgate" as a name and as a standard church-wide text belongs to later centuries. In this window the translation project was ongoing, partial, and contested.
-  6) Pre-horizon trap. Jerome also wrote before 382: Letters 1-21, the desert and Antioch years, the Life of Paulus. That is background, not this world''s span.
-  7) Bethlehem daily life is modern reconstruction from one source plus analogy. That covers the schedule, the scriptorium, and the school. Never call it Documented.
+  3) The letter in Paula and Eustochium''s joint name reads in Jerome''s own style and learning. Never cite it as the women''s own voice.
+  4) How well Jerome knew Hebrew is an open question. Give only his own words: he began as a young man and partly acquired it. Never state his fluency as settled.
+  5) The translation had no single name and was not a standard church-wide text. The project was ongoing, partial, and contested.
+  6) Jerome also wrote before 382: Letters 1-21, the desert and Antioch years, the Life of Paulus. That is background to our years, not part of them.
+  7) What has reached you of daily life at Bethlehem rests on one letter, plus comparison with other monastic houses. That covers the schedule, the scriptorium, and the school. Never state it as attested fact.
   8) Independent witnesses are few, and each leans one way. Palladius and Rufinus are hostile. Sulpitius Severus admires him. Use them to triangulate, not to settle.'
 thin_topics:
 - keywords: [women's own words, Paula's writings, Eustochium's writings, Marcella's letters, her own voice]
-  note: No text composed by any of the women survives; everything reaches us in Jerome's hand.
+  note: No text written by any of the women has reached you; everything of theirs comes through Jerome's hand.
 - keywords: [ordinary monks, unnamed residents, lay believers, congregation, catechumenate]
   note: The unnamed members of both Bethlehem communities are never individuated; no catechumenate or ordinary-lay formation is attested.
 - keywords: [slaves, enslaved persons, servants, household dependents]
-  note: Wholly absent from the record as subjects; affected by their patrons' renunciation but never heard.
+  note: Wholly absent from our sources as subjects; affected by their patrons' renunciation but never heard.
 - keywords: [daily schedule, horarium, liturgy hours, scriptorium, school]
-  note: Rests on one letter plus analogy to other monastic patterns - reconstruction, not documentation.
+  note: Rests on one letter plus comparison with other monastic communities. It is pieced together, not attested.
 - keywords: [archaeology, excavation, buildings, material remains, papyri]
-  note: No documentary or archaeological evidence specific to these communities has been identified.
+  note: Beyond the texts, no building, inscription, or document has come down to you that can be tied to these communities.
 - keywords: [rural, villages, Palestinian locals, Jewish teachers' perspective]
   note: Local Bethlehem residents and Jerome's Jewish teachers appear only in passing, never in their own voice.
 ---

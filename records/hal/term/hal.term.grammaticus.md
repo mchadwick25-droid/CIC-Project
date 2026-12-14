@@ -51,7 +51,7 @@ use_note:
   not_for:
     - "inferring Jerome's later Hebrew fluency from his grammar training"
     - "crediting Donatus with Jerome's rhetorical training"
-    - "using the modern sense of a grammar teacher"
+    - "reading it as no more than a teacher of grammar rules"
   years: {from: 382, to: 420}
   status: reviewed
 ---

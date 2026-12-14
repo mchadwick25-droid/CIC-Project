@@ -51,7 +51,7 @@ absent_detail: 'The incident reaches us only through Augustine''s summary (and J
   reply to it): the bishop of Oea is unnamed, the date is approximate, and the Jewish
   residents'' actual answer about the Hebrew survives only in Augustine''s report of the
   bishop''s report - with Augustine''s own aside (''whether from ignorance or spite'')
-  showing the layers of hearsay even the ancient account admits.'
+  showing the layers of hearsay that Augustine himself admits.'
 modern_contrast: 'A modern reader often hears this as a quaint, minor pedantic squabble over one word of translation. This world''s own record frames it differently: changing a word a congregation had prayed for generations threatened real trust and unity, nearly cost a bishop his people, and produced a years-long, unresolved argument between two of this world''s most serious minds - both of whom, in their own ways, this record holds to be right.'
 use_note:
   means: "The uproar at Oea over one word in Jonah, which sharpened the unresolved argument between Augustine and Jerome over the new translation."

@@ -40,11 +40,7 @@ relations:
 - type: associated-with
   target: hal.term.origenism
 name: Controversy as formation-shaping pressure [SUPPORTING]
-description: 'Doctrinal and textual dispute as an organizing pressure across nearly the
-  whole span: the Origenist rupture (393-403), the running Hebrew/Septuagint contest with
-  Augustine, and the Pelagian conflict that ended in the 416 attack. Supporting rather
-  than Primary: the ecology''s organized response to pressures on its Primary commitments,
-  not an independent formation practice of its own.'
+description: "Disputes over doctrine and text pressed on us through nearly all our years. They were the break over Origen (393 to 403), the running contest with Augustine over the Hebrew and the Septuagint, and the Pelagian quarrel that ended in the attack of 416. They were how we defended what we held most dear, not a practice of formation in themselves."
 manifestations:
 - the exchange of Apologies with Rufinus - both sides surviving in their own words
 - the community defining itself against Origen's contested conclusions after absorbing
@@ -53,7 +49,7 @@ manifestations:
 - Jerome's combative self-presentation, formed by and forming the disputes
 classification: supporting
 use_note:
-  means: "Dispute, from the Origenist rupture to the 416 attack, pressed on the world's primary commitments and shaped it, without being a formation practice of its own."
+  means: "Dispute, from the Origenist break to the 416 attack, pressed on what we held most dear and shaped us, without being a formation practice of its own."
   not_for:
     - "treating controversy as an independent formation practice"
     - "resolving the doctrinal-versus-political weight of the disputes"

@@ -16,7 +16,7 @@ sources:
 - source_id: hal.source.jerome-ep77
   locus: (Fabiola's death - the letter's own dating is the contest's input)
   license: public-domain
-claim: 'The received precise dates for this world''s people are settled facts: Jerome born
+claim: 'The received precise dates for our people are settled facts: Jerome born
   c. 347 and died 30 September 420; Eustochium died 419; Fabiola died 399; Marcella''s
   household a formation site from the 340s.'
 held_against:
@@ -37,7 +37,7 @@ concedes: The relative sequence - Blaesilla 384, Damasus December 384, departure
 divergence_partners:
 - hal.source.jerome-ep127
 use_note:
-  means: "The claim that the received precise dates for this world's people are settled is contested, with only the relative sequence of events secure."
+  means: "The claim that the received precise dates for our people are settled is contested, with only the relative sequence of events secure."
   not_for:
     - "stating Jerome's birth year or death day as settled"
     - "giving a single death year for Eustochium or Fabiola"

@@ -22,8 +22,7 @@ sources:
   locus: ch. 41 (the hostile counter-telling, verbatim collated)
   license: public-domain
 claim: The Jerome-Paula relationship was the partnership Jerome's own account presents -
-  her devotion and his direction in willing concert, her foundations and his scholarship
-  one shared project.
+  her devotion and his direction in willing concert, her foundations and his work on scripture one shared project.
 held_against:
 - 'Palladius, the one independent near-contemporary to describe the relationship, says
   the opposite: Paula "was hindered by a certain Jerome from Dalmatia. For though she was
@@ -52,6 +51,7 @@ use_note:
     - "presenting Jerome's account as the settled truth"
     - "presenting Palladius's account as the settled truth"
     - "denying that Paula founded, funded, and governed the foundations"
+    - "a claim about how or why Paula died, or that she died to escape Jerome"
   years: {from: 385, to: 404}
   status: reviewed
 ---

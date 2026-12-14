@@ -52,7 +52,7 @@ use_note:
   means: "Fabiola's hospital for the sick in Rome, attested only through Jerome's obituary for her."
   not_for:
     - "confusing it with the travelers' hospice at Bethlehem"
-    - "imagining modern hospital scale or staffing"
+    - "imagining a large hospital or a trained staff"
     - "treating the foundation as independently attested"
   years: {from: 382, to: 399}
   status: reviewed

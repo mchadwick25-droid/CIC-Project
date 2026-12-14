@@ -36,7 +36,7 @@ exchange:
     he left Rome, disputed questions went to her to be settled. Paula set out to
     learn Hebrew, and she succeeded so well that she could chant the psalms in
     it and speak it without a trace of a Latin accent. Her daughter learned it
-    after her. We still have a full telling of Paula's life, and we tell you
+    after her. We have a full telling of Paula's life, and we tell you
     plainly what it is: a memorial, written to teach an ideal, not a recording
     of her voice. If you want the women of our circle in their own words, we do
     not have them to give. That absence is part of what is true about us, and we

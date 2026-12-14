@@ -35,12 +35,7 @@ relations:
   target: hal.story.rome-crisis
 name: Clerical-reputational precarity of Rome standing - the 384-385 crisis [2A - ongoing/external]
 kind: ongoing
-description: 'An ongoing structural exposure: Jerome''s Rome-period standing depended on the continued
-  personal favor of one man - Pope Damasus''s clerical protection, a different kind of patronage
-  than Paula''s material funding. The exposure became acute in 384: Blaesilla''s death from ascetic
-  excess brought public accusation against Jerome specifically; Damasus''s death that December removed
-  the shield; the resulting clerical hostility drove the August 385 departure. Favor held at one
-  man''s pleasure, and gone the moment that man was gone.'
+description: "A standing danger. In Rome, Jerome's standing depended on the favor of one man, Pope Damasus. His protection was a different kind of patronage from Paula's money. The danger became sharp in 384. Blaesilla died after severe fasting, and her death brought public accusation against Jerome. Damasus died that December, and the shield was gone. Hostility among the clergy then drove Jerome out in August 385. His favor lasted only as long as that one man lived."
 manifestations:
 - the accusation and slander after Blaesilla's death, in Jerome's own reports
 - the December 384 loss of Damasus - protection, not funding, was what failed

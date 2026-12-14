@@ -47,10 +47,10 @@ quick_meaning: The books Jerome gathered and worked from, which his standing as 
   on.
 distortion_risk: medium
 use_note:
-  means: "The books Jerome gathered and worked from, which his scholarly reputation visibly rested on, though his own use of this word for his collection is unconfirmed."
+  means: "The books Jerome gathered and worked from, which his reputation as a learned man visibly rested on, though his own use of this word for his collection is unconfirmed."
   not_for:
     - "presenting bibliotheca as Jerome's own attested word for his Bethlehem collection"
-    - "picturing a large modern library or public institution"
+    - "picturing a large library or public institution"
     - "stating the collection's size or holdings"
   years: {from: 386, to: 420}
   status: reviewed

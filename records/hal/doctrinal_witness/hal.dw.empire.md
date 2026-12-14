@@ -30,8 +30,7 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  In our day, Christians were not hiding in the catacombs. Our churches
-  stood open. Our scholar wrote that the church had grown by persecution
+  In our day the church was no longer persecuted. Our churches stood open. Our scholar wrote that the church had grown by persecution
   and then, under Christian emperors, had grown in wealth and shrunk in
   virtue. We said the empire's embrace had corrupted the church. We said
   it loudly - about everyone but ourselves. Our most famous letter mocks
@@ -56,7 +55,7 @@ tensions:
 use_note:
   means: "This witness holds that this was an established, post-persecution church that condemned clerical worldliness, answered it with ascetic withdrawal, and struck outsiders as strange."
   not_for:
-    - "a claim that Christians of this time hid in catacombs or faced persecution"
+    - "a claim that Christians of this time hid or faced persecution"
     - "a claim that the community truly renounced wealth rather than redirecting a senatorial fortune"
     - "a claim that Jerome's satire of Roman clergy is a neutral report"
   years: {from: 384, to: 404}

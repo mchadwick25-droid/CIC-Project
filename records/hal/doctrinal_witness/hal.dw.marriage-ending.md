@@ -27,8 +27,7 @@ text: >-
   alone refused to name them, bearing the blame of the separation rather
   than blacken the man. On that leaving, we sided with her. She then
   married again while he lived - and that, our teaching held, the gospel
-  did not allow, for the woman as for the man; the record is explicit
-  that the same law bound both. After her second husband died, she put
+  did not allow, for the woman as for the man; Jerome is explicit that the same law bound both. After her second husband died, she put
   on sackcloth and stood before all Rome in the ranks of the penitents.
   She confessed her fault herself. The church received her back to
   communion, and we honored her afterward. Remarried, it was named a

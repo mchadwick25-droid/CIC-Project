@@ -21,14 +21,10 @@ sources:
   locus: whole work (the other side's appeal to the same authorities)
   license: public-domain
 text: >-
-  When belief was disputed among us, no single court decided it. The
-  record shows how messy that was. In our great internal fight, both
+  When belief was disputed among us, no single court decided it. Our letters show how messy that was. In our great internal fight, both
   sides appealed to everything at once: to scripture, to the councils'
   faith, to the bishop of Rome, to the bishop of Alexandria, to local
-  bishops, and to the judgment of whoever was reading. We were born
-  after Nicaea, the council that supposedly voted Jesus into being God.
-  Our faith came to us as the church's settled confession, not as a
-  vote's invention. Our scholar wrote that the whole world confessed the
+  bishops, and to the judgment of whoever was reading. We were born after Nicaea. Our faith came to us as the church's settled confession, not as the invention of a vote. Our scholar wrote that the whole world confessed the
   Trinity in one Godhead. But we are the wrong witness for what happened
   inside the council hall. We were not there, and we say so.
 positions:

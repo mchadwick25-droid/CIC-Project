@@ -45,10 +45,7 @@ relations:
 - type: illustrated-by
   target: hal.story.desert-romances
 name: Voluntary ascetic self-impoverishment [PRIMARY]
-description: 'Wealth, marriage prospects, and social rank deliberately unmade as Christian formation
-  - the central content of the women''s own asceticism and the material source of everything the
-  world built. The strongest Formation-test result of any candidate for the women''s half of the
-  ecology: renunciation was not preparation for formation, it WAS the formation.'
+description: "Wealth, marriage prospects, and social rank were deliberately given up as part of Christian formation. This was the heart of the women's own ascetic life. It was also the money behind everything we built. For the women, renunciation was not preparation for formation. It was the formation itself."
 manifestations:
 - Paula's divestment and her funding of the Bethlehem monasteries and hospice
 - Fabiola's fortune spent on the sick (the Roman hospital) and on the harbor hospice
@@ -57,7 +54,7 @@ manifestations:
   most terrible cost
 classification: primary
 use_note:
-  means: "Deliberately unmaking wealth, marriage, and rank was itself the women's formation, yet that same unmade wealth was the material source of everything the world built."
+  means: "Deliberately unmaking wealth, marriage, and rank was itself the women's formation, yet that same unmade wealth was the material source of everything we built."
   not_for:
     - "treating three letters by one author as independent attestation"
     - "asserting Paula's total impoverishment as fact"

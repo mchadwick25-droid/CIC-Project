@@ -36,7 +36,7 @@ retrieval:
 use_note:
   means: "Jerome's preface to Samuel and Kings declares that books not found in his Hebrew list must be placed among the Apocrypha."
   not_for:
-    - "a claim that the church of his day, or the later Latin church, accepted Jerome's canon"
+    - "a claim that the church of his day accepted Jerome's canon"
     - "a claim that the disputed books were left out of Jerome's translation as it came to be used"
   years: {from: 391, to: 392}
   status: reviewed

@@ -20,7 +20,7 @@ sources:
 - source_id: hal.source.jerome-apology-rufinus
   locus: whole work
   license: public-domain
-claim: The Origenist controversy that ruptured this world was, in substance, a serious
+claim: The Origenist controversy that broke our community was, in substance, a serious
   doctrinal dispute about Origen's contested teachings (the pre-existence of souls, the
   nature of the resurrection body, universal restoration).
 held_against:
@@ -41,7 +41,7 @@ relations:
 - type: associated-with
   target: hal.source.origen-philocalia
 use_note:
-  means: "The claim that the Origenist controversy was in substance a serious doctrinal dispute is contested by readings that see personal and political conflict."
+  means: "The claim that the Origenist controversy was in substance a serious doctrinal dispute is contested, since the quarrel can also be read as personal and political."
   not_for:
     - "resolving the quarrel as doctrinal or as merely political"
     - "treating either man's account as neutral"
