@@ -44102,12 +44102,36 @@
       "status": "Pre-Survey Candidate",
       "works": [
         {
+          "work": "Minutes of the General Council of the Assemblies of God",
+          "author": "assemblies-of-god",
+          "role": "tradition",
+          "confidence": "assigned",
+          "source_file": "assemblies-of-god_minutes-of-the-general-council-st-louis_1916.txt",
+          "rights": "Public Domain (pd-us-by-date: printed 1916; the council dates printed in the text: \"PROCEEDINGS OF ST. LOUIS COUNCIL, OCT. 1-7, 1916\"; the host (iFPHC) is a library and archive; no reuse statement was found on its front page, and the era 10 follow-up noted \"personal research only\" for the host's scans, which is a request about the scan, not a claim over a 1916 text)"
+        },
+        {
           "work": "Barratt, In the Days of the Latter Rain",
           "author": "barratt",
           "role": "tradition",
           "confidence": "assigned",
           "source_file": "barratt_in-the-days-of-the-latter-rain_1909.txt",
           "rights": "Public Domain (pd-us-by-date: printed 1909; the title-page year; the archive.org record carries no rights field)"
+        },
+        {
+          "work": "Confidence",
+          "author": "confidence",
+          "role": "context",
+          "confidence": "assigned",
+          "source_file": "confidence_january-1909.txt",
+          "rights": "Public Domain (pd-us-by-date: printed 1909; the issue date, \"ALL SAINTS', SUNDERLAND ... January, 1909\"; the paper's own notice lets \"Any matter in this Paper ... be reprinted on condition that full acknowledgment is made\"; the follow-up noted \"personal research only\" for the host's scans, which is a request about the scan, not a claim over a 1909 paper)"
+        },
+        {
+          "work": "Confidence",
+          "author": "confidence",
+          "role": "context",
+          "confidence": "assigned",
+          "source_file": "confidence_no-1-april-1908.txt",
+          "rights": "Public Domain (pd-us-by-date: printed 1908; the issue date on the masthead, \"April, 1908\"; the host's own notice in the January 1909 issue lets any matter be reprinted \"on condition that full acknowledgment is made\"; the follow-up noted \"personal research only\" for the host's scans, which is a request about the scan, not a claim over a 1908 paper)"
         }
       ]
     },
@@ -45710,6 +45734,30 @@
       "status": "Pre-Survey Candidate",
       "works": [
         {
+          "work": "Acta Apostolicae Sedis",
+          "author": "acta-apostolicae-sedis",
+          "role": "tradition",
+          "confidence": "assigned",
+          "source_file": "acta-apostolicae-sedis_v16-lat_1924.txt",
+          "rights": "Public Domain (pd-us-by-date: printed 1924; the volume year in the Vatican's archive; the Latin of the Acta printed by 1930 is held under the date rule; the host is the Holy See's own archive, which publishes the volume as a searchable PDF)"
+        },
+        {
+          "work": "Acta Apostolicae Sedis",
+          "author": "acta-apostolicae-sedis",
+          "role": "tradition",
+          "confidence": "assigned",
+          "source_file": "acta-apostolicae-sedis_v21-lat_1929.txt",
+          "rights": "Public Domain (pd-us-by-date: printed 1929; the volume year in the Vatican's archive; the Latin of the Acta printed by 1930 is held under the date rule; the host is the Holy See's own archive, which publishes the volume as a searchable PDF)"
+        },
+        {
+          "work": "Acta Apostolicae Sedis",
+          "author": "acta-apostolicae-sedis",
+          "role": "tradition",
+          "confidence": "assigned",
+          "source_file": "acta-apostolicae-sedis_v4-lat_1912.txt",
+          "rights": "Public Domain (pd-us-by-date: printed 1912; the host's year; the Latin of the Acta printed by 1930 is held under the date rule; the archive.org record carries a Public Domain Mark (creativecommons.org/publicdomain/mark/1.0))"
+        },
+        {
           "work": "Acta Apostolicae Sedis, volume 18 (1926): Pius XI to the Chinese bishops; Rerum Ecclesiae; Ab ipsis",
           "author": "acta-apostolicae-sedis",
           "role": "tradition",
@@ -45740,6 +45788,22 @@
           "confidence": "assigned",
           "source_file": "acta-sanctae-sedis_v40-lat_1907.txt",
           "rights": "Public Domain (pd-us-by-date: printed 1907; the title-page year; the archive.org record says possible-copyright-status NOT_IN_COPYRIGHT)"
+        },
+        {
+          "work": "Acta Sanctae Sedis; volume 41",
+          "author": "acta-sanctae-sedis",
+          "role": "tradition",
+          "confidence": "assigned",
+          "source_file": "acta-sanctae-sedis_v41-lat_1908.txt",
+          "rights": "Public Domain (pd-us-by-date: printed 1908; the host's volume date; the Latin of the Acta printed by 1930 is held under the date rule; the archive.org record names no rights holder and marks the volume \"Out-of-copyright\")"
+        },
+        {
+          "work": "The National Pastorals of the American Hierarchy (1792-1919), with a Foreword, Notes, and Index",
+          "author": "guilday",
+          "role": "context",
+          "confidence": "assigned",
+          "source_file": "guilday_national-pastorals-of-the-american-hierarchy_1923.txt",
+          "rights": "Public Domain (pd-us-by-date: printed 1923; the imprimatur page is dated \"Washington, May 6th, 1923\", read on the page image (archive.org page n8), where the OCR does not carry it; the host record also dates the book 1923; the archive.org record carries no rights field)"
         },
         {
           "work": "Loisy, Autour d'un petit livre (1903)",
@@ -45780,6 +45844,22 @@
           "confidence": "assigned",
           "source_file": "modernists_programme-of-modernism-with-pascendi_tyrrell1908.txt",
           "rights": "Public Domain (pd-us-by-date: printed 1908; the title-page year; the archive.org record carries no rights field)"
+        },
+        {
+          "work": "Bishops' Program of Social Reconstruction",
+          "author": "national-catholic-welfare-conference",
+          "role": "context",
+          "confidence": "assigned",
+          "source_file": "national-catholic-welfare-conference_bishops-program-of-social-reconstruction-20th-anniversary-edition_1939.txt",
+          "rights": "Public Domain (free in the United States: printed 1939; the foreword is dated April 14th, 1939 (line 336 of the host text) and the 1919 Program is dated February 12, 1919 (line 74); no renewal found. NYPL cce-renewals tab-delimited files (data/1950-1977 and data/1978-1991 from-db), searched 2026-12-14 for \"bishops program\", \"reconstruction\", \"National Catholic Welfare\"; the 1919 text is also public domain by date: no renewal found)"
+        },
+        {
+          "work": "Joint Letter of the Spanish Bishops to the Bishops of the Whole World",
+          "author": "spanish-bishops",
+          "role": "context",
+          "confidence": "assigned",
+          "source_file": "spanish-bishops_joint-letter-to-the-bishops-of-the-whole-world_1937.txt",
+          "rights": "Public Domain (free in the United States: printed 1937; the notice \"Copyright, 1937, The America Press\" stands at line 86 of the host text; no renewal found. NYPL cce-renewals tab-delimited files (data/1950-1977 and data/1978-1991 from-db), searched 2026-12-14 for \"joint letter\", \"Spanish bishops\", \"bishops of the whole world\", \"America Press\", \"Montavon\"; the Stanford database showed no result in the era 10 follow-up of 2026-12-11: no renewal found)"
         },
         {
           "work": "Tyrrell, A Much-Abused Letter",
@@ -46184,6 +46264,22 @@
           "rights": "Public Domain (pd-us-by-date: published 1930); the archive.org record carries no rights field, so the printed date is the basis"
         },
         {
+          "work": "Prayer Book Measure, 1927",
+          "author": "hansard",
+          "role": "tradition",
+          "confidence": "assigned",
+          "source_file": "hansard_commons-prayer-book-measure_1927.txt",
+          "rights": "Public Domain (pd-us-by-date: printed 1927; the sitting date, 15 December 1927; a printed record counts by its imprint date; the host's footer reads \"© UK Parliament\"; the debate was printed in 1927)"
+        },
+        {
+          "work": "Prayer Book Measure, 1928",
+          "author": "hansard",
+          "role": "tradition",
+          "confidence": "assigned",
+          "source_file": "hansard_commons-prayer-book-measure_1928.txt",
+          "rights": "Public Domain (pd-us-by-date: printed 1928; the sitting date, 14 June 1928; a printed record counts by its imprint date; the host's footer reads \"© UK Parliament\"; the debate was printed in 1928)"
+        },
+        {
           "work": "J. J. Willis, 'The Organization of the Anglican Church in Uganda' (International Review of Missions, 1918)",
           "author": "international-review-of-missions",
           "role": "tradition",
@@ -46222,6 +46318,14 @@
           "confidence": "assigned",
           "source_file": "lambeth-conference_1930-encyclical-letter-resolutions-and-reports_spck1930.txt",
           "rights": "Public Domain (pd-us-by-date: printed 1930; the title page prints the year only in the work's own title and carries no separate imprint year or copyright notice; the publishers on the title page are the Society for Promoting Christian Knowledge and the Macmillan Company, nothing in the scan names a later printing, the scanned copy carries a library receipt stamp \"NOV 25 1930\", and the library catalog date is 1930; the archive.org record carries no rights field)"
+        },
+        {
+          "work": "Welsh Church Act 1914 (4 & 5 Geo. 5, c. 91), as originally enacted",
+          "author": "uk-parliament",
+          "role": "context",
+          "confidence": "assigned",
+          "source_file": "uk-parliament_welsh-church-act_1914.txt",
+          "rights": "Public Domain (pd-us-by-date: printed 1914; the date of the Act, [18th September 1914]; the host publishes Acts under the Open Government Licence v3.0)"
         }
       ]
     },

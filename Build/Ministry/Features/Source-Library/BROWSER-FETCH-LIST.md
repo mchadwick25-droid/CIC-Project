@@ -36,3 +36,13 @@ A person with a browser may also look for an unrestricted scan of the same editi
 - **Trubar, 1575 catechism:** the Austrian National Library copy is non-commercial only. Try Tübingen OpenDigi, MDZ and Google Books.
 - **Cardim, 1881 and 1925:** the Brasiliana notice. Try the Biblioteca Nacional do Brasil.
 - **Molina, 1916 Spanish:** a Larramendi upload under CC BY-NC-ND. Try Thayer Ojeda's 1913 Santiago edition and HathiTrust.
+
+## Era 10 sweep, E10S-1 (2026-12-14)
+
+Source: `Build/Ministry/Operations/Audits/2026-12-10_era10-sweep/E10S-1_Intake_Record.md`.
+
+- **SBC, *Report of a Committee on Baptist Faith and Message*, Memphis, 14 May 1925** (NA-10). Boyce Digital Repository, `repository.sbts.edu/handle/10392/5380`, answers 403 to automated clients. Read its licence and write it down.
+- ***Ilustração Portuguesa* no. 610, 29 October 1917** (WE-10). Hemeroteca Digital de Lisboa, "Acesso bloqueado".
+- **The 1985 AUCECB confession** (EM-14). Held by the USC Pentecostal and Charismatic Research Archive (the congress papers) and the Ukrainian Evangelical Theological Seminary library in Kyiv; a person opens it by hand or writes to the library.
+- ***Starovertsy* 1907 no. 3** (EM-02). Wikimedia Commons, public domain; the download returned 429.
+- ***Boa Semente*, *O Som Alegre*, *Mensageiro da Paz*** (LA-01). The Brazilian national library's Hemeroteca (memoria.bn.br) is unreachable through the proxy; the 1919 and 1930 issues are the wants.

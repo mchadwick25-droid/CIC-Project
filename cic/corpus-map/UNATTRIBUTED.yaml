@@ -418,6 +418,10 @@ authors:
 
       '
     from_file: assemani_bibliotheca-orientalis-tomus3-pars1-de-scriptoribus-syris-nestorianis-lat_1725.txt
+  assemblies-of-god:
+    kind: anonymous
+    evidence: The minutes of the General Council, issued by the Council as a body.
+    from_file: assemblies-of-god_minutes-of-the-general-council-st-louis_1916.txt
   avdall:
     kind: metadata-omission
     evidence: 'The title page names Johannes Avdall as translator and continuer of the narrative;
@@ -1041,6 +1045,11 @@ authors:
 
       '
     from_file: court-antoine_sermons-fra_combe1896.txt
+  confidence:
+    kind: anonymous
+    evidence: A periodical edited and issued from Sunderland; the masthead names the paper,
+      not one author.
+    from_file: confidence_january-1909.txt
   consett:
     kind: metadata-omission
     evidence: The title page reads 'by Tho. Consett, Late Chaplain to the British Factory
@@ -1837,6 +1846,10 @@ authors:
       has its own title, 'by J. Taylor Hamilton, Professor of Church History in the Moravian
       Theological Seminary at Bethlehem, Pa.' (file lines 17827-17841).
     from_file: corwin-dubbs-hamilton_american-church-history-v8-reformed-and-moravian_1895.txt
+  hansard:
+    kind: anonymous
+    evidence: The official report of the House of Commons, issued as a body.
+    from_file: hansard_commons-prayer-book-measure_1927.txt
   hargrove:
     kind: metadata-omission
     evidence: 'The title page reads ''By John Hargrove, Minister of the New Jerusalem Church,
@@ -2857,6 +2870,12 @@ authors:
 
       '
     from_file: narsai_liturgical-homilies_connolly1909.txt
+  national-catholic-welfare-conference:
+    kind: anonymous
+    evidence: The Program was issued by the Administrative Committee of the National Catholic
+      War Council as a body, and the 1939 edition by the National Catholic Welfare Conference;
+      no one person is named as its author on the cover.
+    from_file: national-catholic-welfare-conference_bishops-program-of-social-reconstruction-20th-anniversary-edition_1939.txt
   nennius:
     kind: pseudonymous
     evidence: 'The Historia Brittonum is traditionally ascribed to Nennius; the attribution
@@ -3458,6 +3477,11 @@ authors:
 
       '
     from_file: john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3.txt
+  spanish-bishops:
+    kind: anonymous
+    evidence: A collective letter of the Spanish episcopate; the title page names the bishops
+      as a body.
+    from_file: spanish-bishops_joint-letter-to-the-bishops-of-the-whole-world_1937.txt
   spanish-councils-outside-toledo:
     kind: anonymous
     evidence: 'Conciliar acts of the Spanish church (Braga, Seville, Saragossa and others);
@@ -3754,6 +3778,10 @@ authors:
 
       '
     from_file: morris-john_troubles-of-our-catholic-forefathers-ser2_1875.txt
+  uk-parliament:
+    kind: anonymous
+    evidence: An Act of Parliament, issued by the legislature as a body.
+    from_file: uk-parliament_welsh-church-act_1914.txt
   underhill:
     kind: metadata-omission
     evidence: Plain-text vendored file. The author is named on the title page printed in the

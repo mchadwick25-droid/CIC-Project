@@ -42028,3 +42028,531 @@ queue:
     verified_by: 'Library thread, Marillac follow-up to the eras 7 to 9 sweep batch 4, 2026-12-05: archive.org metadata read, title page and last pages read on the page images, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: lovat_life-of-the-venerable-louise-de-marillac_longmans1917.txt
+  - title: 'The Story of a National Crime: being an appeal for justice to the Indians of Canada; the wards of the nation, our allies in the Revolutionary War, our brothers-in-arms in the Great War'
+    author: P. H. Bryce
+    translator: ''
+    year: '1922'
+    world: no entry yet (NA-06, the residential schools of Canada)
+    why: 'Era 10 sweep, NA-06: the source the pass ranked first for the residential-schools gap story.'
+    url: https://archive.org/details/storyofnationalc00brycuoft
+    rights_basis: 'pd-us-by-date: printed 1922'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: bryce_story-of-a-national-crime_1922.txt
+  - title: 'The Problem of Indian Administration: report of a survey made at the request of Honorable Hubert Work, Secretary of the Interior, and submitted to him, February 21, 1928'
+    author: The Institute for Government Research (Lewis Meriam and others)
+    translator: ''
+    year: '1928'
+    world: no entry yet (NA-06)
+    why: 'Era 10 sweep, NA-06: the second source for the boarding schools of the United States, with a chapter on the missions.'
+    url: https://archive.org/details/problemofindiana0000broo
+    rights_basis: 'pd-us-by-date: printed 1928'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: institute-for-government-research_problem-of-indian-administration_1928.txt
+  - title: Mennonites in the World War, or Nonresistance Under Test
+    author: J. S. Hartzler
+    translator: ''
+    year: '1921'
+    world: no entry yet (NA-11)
+    why: 'Era 10 sweep, NA-11: the Mennonite and Hutterite objectors of the Great War, in a Mennonite print of 1921.'
+    url: https://archive.org/details/mennonitesinworl00hartuoft
+    rights_basis: 'pd-us-by-date: printed 1921'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: hartzler_mennonites-in-the-world-war_1921.txt
+  - title: The National Pastorals of the American Hierarchy (1792-1919), with a Foreword, Notes, and Index
+    author: Peter Guilday (ed.), American hierarchy
+    translator: ''
+    year: '1923'
+    world: the-catholic-church-pius-x-to-the-council
+    why: 'Era 10 sweep, NA-01: the American church''s own dated statement of 1919.'
+    url: https://archive.org/details/nationalpastoral00cath
+    rights_basis: 'pd-us-by-date: printed 1923'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: guilday_national-pastorals-of-the-american-hierarchy_1923.txt
+  - title: 'Bishops'' Program of Social Reconstruction: a general review of the problems and survey of remedies; 20th anniversary edition with a new foreword by Archbishop Mooney and a study outline'
+    author: Administrative Committee of the National Catholic War Council; foreword by Archbishop Mooney
+    translator: ''
+    year: '1939'
+    world: the-catholic-church-pius-x-to-the-council
+    why: 'Era 10 sweep, NA-01: the Program of 1919, in the 1939 reprint, the only open print found.'
+    url: https://archive.org/details/bishopsprogramof0000unse
+    rights_basis: 'free in the United States: printed 1939'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read; NYPL renewal check run'
+    status: downloaded
+    vendored_as: national-catholic-welfare-conference_bishops-program-of-social-reconstruction-20th-anniversary-edition_1939.txt
+  - title: Acta Sanctae Sedis; volume 41
+    author: Holy See
+    translator: ''
+    year: '1908'
+    world: the-catholic-church-pius-x-to-the-council
+    why: 'Era 10 sweep, NA-08 and NA-05: Ea semper and Sapienti consilio.'
+    url: https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1908_41
+    rights_basis: 'pd-us-by-date: printed 1908'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: acta-sanctae-sedis_v41-lat_1908.txt
+  - title: 'Acta Apostolicae Sedis: commentarium officiale; annus IV, volumen IV'
+    author: Holy See
+    translator: ''
+    year: '1912'
+    world: the-catholic-church-pius-x-to-the-council
+    why: 'Era 10 sweep, LA-10: Lacrimabili statu.'
+    url: https://archive.org/details/aas041912ocr
+    rights_basis: 'pd-us-by-date: printed 1912'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: acta-apostolicae-sedis_v4-lat_1912.txt
+  - title: 'Acta Apostolicae Sedis: commentarium officiale; annus XVI, volumen XVI'
+    author: Holy See
+    translator: ''
+    year: '1924'
+    world: the-catholic-church-pius-x-to-the-council
+    why: 'Era 10 sweep, AP-02: Romani Pontifices (1923), the Syro-Malabar hierarchy.'
+    url: https://www.vatican.va/archive/aas/documents/AAS-16-1924-ocr.pdf
+    rights_basis: 'pd-us-by-date: printed 1924'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: acta-apostolicae-sedis_v16-lat_1924.txt
+  - title: 'Acta Apostolicae Sedis: commentarium officiale; annus XXI, volumen XXI'
+    author: Holy See
+    translator: ''
+    year: '1929'
+    world: the-catholic-church-pius-x-to-the-council
+    why: 'Era 10 sweep, WE-11 and NA-08: the Lateran Treaty and Cum data fuerit.'
+    url: https://www.vatican.va/archive/aas/documents/AAS-21-1929-ocr.pdf
+    rights_basis: 'pd-us-by-date: printed 1929'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: acta-apostolicae-sedis_v21-lat_1929.txt
+  - title: 'Minutes of the General Council of the Assemblies of God: proceedings of the St. Louis Council, October 1-7, 1916, with the Statement of Fundamental Truths'
+    author: General Council of the Assemblies of God
+    translator: ''
+    year: '1916'
+    world: azusa-street-and-early-pentecostalism
+    why: 'Era 10 sweep, NA-03: the Statement of Fundamental Truths (1916).'
+    url: https://archives.ifphc.org/DigitalPublications/USA/Assemblies%20of%20God%20USA/Minutes%20General%20Council/Unregistered/1916/FPHC/1916.pdf
+    rights_basis: 'pd-us-by-date: printed 1916'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: assemblies-of-god_minutes-of-the-general-council-st-louis_1916.txt
+  - title: United Evangelical Action, vol. 1, no. 1 (1 August 1942)
+    author: National Association of Evangelicals
+    translator: ''
+    year: '1942'
+    world: no entry yet (NA-02)
+    why: 'Era 10 sweep, NA-02: the dated founding Doctrinal Basis of the NAE.'
+    url: https://archive.org/details/sim_united-evangelical-action_united-evangelical-action_1942-08-01_1_1
+    rights_basis: 'free in the United States: printed 1942'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read; NYPL renewal check run'
+    status: downloaded
+    vendored_as: national-association-of-evangelicals_united-evangelical-action-v1-n1_1942.txt
+  - title: United Evangelical Action, vol. 2, no. 2 (1 June 1943)
+    author: National Association of Evangelicals
+    translator: ''
+    year: '1943'
+    world: no entry yet (NA-02)
+    why: 'Era 10 sweep, NA-02: the Chicago convention of 1943, confirming the dates.'
+    url: https://archive.org/details/sim_united-evangelical-action_united-evangelical-action_1943-06-01_2_2
+    rights_basis: 'free in the United States: printed 1943'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read; NYPL renewal check run'
+    status: downloaded
+    vendored_as: national-association-of-evangelicals_united-evangelical-action-v2-n2_1943.txt
+  - title: Lettres pastorales, mandements et circulaires de Mgr J. A. Archambeault, 1er évêque de Joliette, tome 1
+    author: Joseph-Alfred Archambeault
+    translator: ''
+    year: '1913'
+    world: no entry yet (NA-05, Quebec)
+    why: 'Era 10 sweep, NA-05: a Quebec Catholic text of the era.'
+    url: https://archive.org/details/cihm_79575
+    rights_basis: 'pd-us-by-date: printed 1913'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: archambeault_lettres-pastorales-mandements-et-circulaires-fra_1913.txt
+  - title: Millions Now Living Will Never Die!
+    author: Joseph Franklin Rutherford
+    translator: ''
+    year: '1920'
+    world: no entry yet (NA-12, the Bible Students)
+    why: 'Era 10 sweep, NA-12: one Bible Student text of the window.'
+    url: https://archive.org/details/millionsnowlivi00ruthgoog
+    rights_basis: 'pd-us-by-date: printed 1920'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: rutherford_millions-now-living-will-never-die_1920.txt
+  - title: The Improvement Era, vol. XIII, no. 1 (November 1909)
+    author: The First Presidency of the Church of Jesus Christ of Latter-day Saints
+    translator: ''
+    year: '1909'
+    world: no entry yet (NA-12, the Latter-day Saints)
+    why: 'Era 10 sweep, NA-12: one Latter-day Saint text of the window.'
+    url: https://archive.org/details/improvementera1301unse
+    rights_basis: 'pd-us-by-date: printed 1909'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: improvement-era_v13-n1-nov-1909.txt
+  - title: 'Confidence: a Pentecostal paper for the nations, no. 1 (Sunderland, April 1908)'
+    author: Alexander A. Boddy (ed.)
+    translator: ''
+    year: '1908'
+    world: azusa-street-and-early-pentecostalism
+    why: 'Era 10 sweep, WE-01: the first own-voice paper of the European Pentecostals beyond Barratt.'
+    url: https://archives.ifphc.org/pdf/Confidence/04-1908.pdf
+    rights_basis: 'pd-us-by-date: printed 1908'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: confidence_no-1-april-1908.txt
+  - title: 'Confidence: a Pentecostal paper for the nations (Sunderland, January 1909)'
+    author: Alexander A. Boddy (ed.)
+    translator: ''
+    year: '1909'
+    world: azusa-street-and-early-pentecostalism
+    why: 'Era 10 sweep, WE-01: the paper''s reprint terms and a second number.'
+    url: https://archives.ifphc.org/pdf/Confidence/01-1909.pdf
+    rights_basis: 'pd-us-by-date: printed 1909'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: confidence_january-1909.txt
+  - title: Voz da Fátima, no. 1 (Leiria, 13 October 1922)
+    author: Voz da Fátima
+    translator: ''
+    year: '1922'
+    world: no entry yet (WE-10, Fátima)
+    why: 'Era 10 sweep, WE-10: a Portuguese text of 1922 on the apparitions of 1917.'
+    url: https://fatima.pt/files/upload/voz_da_fatima/VF0001_1922-10-13.pdf
+    rights_basis: 'pd-us-by-date: printed 1922'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: voz-da-fatima_no-1-por_1922.txt
+  - title: Voz da Fátima, no. 97 (Leiria, 13 October 1930)
+    author: José Alves Correia da Silva, bishop of Leiria (pastoral letter), in Voz da Fátima
+    translator: ''
+    year: '1930'
+    world: no entry yet (WE-10, Fátima)
+    why: 'Era 10 sweep, WE-10: the bishop''s approval of 1930, as printed that month.'
+    url: https://fatima.pt/files/upload/voz_da_fatima/VF0097_1930-10-13.pdf
+    rights_basis: 'pd-us-by-date: printed 1930'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: voz-da-fatima_no-97-por_1930.txt
+  - title: 'OSS file: public letters from German Bishop von Galen protesting the forced euthanasia policy of the Third Reich, 1942; situation reports on Greece, Turkey and the Balkans, 1944 (CIA Reading Room document CIA-RDP13X00001R000100010005-8)'
+    author: Office of Strategic Services (translation of Clemens August von Galen)
+    translator: ''
+    year: '1941'
+    world: the-catholic-church-pius-x-to-the-council
+    why: 'Era 10 sweep, WE-12: the sermon of 3 August 1941 against the killing of the sick, in a wartime US translation.'
+    url: https://archive.org/details/cia-readingroom-document-cia-rdp13x00001r000100010005-8
+    rights_basis: a work of the United States government
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: galen_oss-file-on-the-bishops-protests-and-balkan-reports_1941-1944.txt
+  - title: 'Norway''s Fighting Church: the pastoral letter of the Norwegian bishops with all annexures'
+    author: The bishops of the Church of Norway
+    translator: ''
+    year: '1941'
+    world: no entry yet (WE-20, Norway 1941)
+    why: 'Era 10 sweep, WE-20: the only opened text of the Norwegian church struggle.'
+    url: https://archive.org/details/norways-fighting-church
+    rights_basis: 'free in the United States: printed 1941'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read; NYPL renewal check run'
+    status: downloaded
+    vendored_as: norway-bishops_norways-fighting-church_1941.txt
+  - title: The Catholic Church and the Irish State, 1916-1973 (chapter 9 of The Oxford Handbook of Religion in Modern Ireland), uncorrected proof
+    author: Daithí Ó Corráin
+    translator: ''
+    year: '2023'
+    world: no entry yet (WE-03, Catholic Ireland)
+    why: 'Era 10 sweep, WE-03: the study opened for the Irish church and the state.'
+    url: https://doras.dcu.ie/30375/
+    rights_basis: CC BY 4.0
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: ocorrain_catholic-church-and-the-irish-state-1916-1973_2023.txt
+  - title: 'Joint Letter of the Spanish Bishops to the Bishops of the Whole World: the war in Spain'
+    author: The Spanish episcopate
+    translator: ''
+    year: '1937'
+    world: the-catholic-church-pius-x-to-the-council
+    why: 'Era 10 sweep, WE-04: the collective letter of the Spanish bishops, in the English of 1937.'
+    url: https://archive.org/details/jointletterofspa00unse
+    rights_basis: 'free in the United States: printed 1937'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read; NYPL renewal check run'
+    status: downloaded
+    vendored_as: spanish-bishops_joint-letter-to-the-bishops-of-the-whole-world_1937.txt
+  - title: 'Prayer Book Measure, 1927: House of Commons debate of 15 December 1927 (HC Deb vol 211 cc2531-655)'
+    author: House of Commons
+    translator: ''
+    year: '1927'
+    world: the-anglican-communion-twentieth-century
+    why: 'Era 10 sweep, WE-15: the Commons division of 15 December 1927.'
+    url: https://api.parliament.uk/historic-hansard/commons/1927/dec/15/prayer-book-measure-1927
+    rights_basis: 'pd-us-by-date: printed 1927'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: hansard_commons-prayer-book-measure_1927.txt
+  - title: 'Prayer Book Measure, 1928: House of Commons debate of 14 June 1928'
+    author: House of Commons
+    translator: ''
+    year: '1928'
+    world: the-anglican-communion-twentieth-century
+    why: 'Era 10 sweep, WE-15: the Commons division of 14 June 1928.'
+    url: https://api.parliament.uk/historic-hansard/commons/1928/jun/14/prayer-book-measure-1928
+    rights_basis: 'pd-us-by-date: printed 1928'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: hansard_commons-prayer-book-measure_1928.txt
+  - title: Welsh Church Act 1914 (4 & 5 Geo. 5, c. 91), as originally enacted
+    author: Parliament of the United Kingdom
+    translator: ''
+    year: '1914'
+    world: the-anglican-communion-twentieth-century
+    why: 'Era 10 sweep, WE-28: the Act of 1914.'
+    url: https://www.legislation.gov.uk/ukpga/Geo5/4-5/91/enacted
+    rights_basis: 'pd-us-by-date: printed 1914'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: uk-parliament_welsh-church-act_1914.txt
+  - title: 1934 Year Book (report of the year 1933), Watch Tower Bible and Tract Society
+    author: Watch Tower Bible and Tract Society
+    translator: ''
+    year: '1934'
+    world: no entry yet (WE-29, the Bible Students in Germany)
+    why: 'Era 10 sweep, WE-29: the Declaration of Facts of 25 June 1933 in the society''s own English.'
+    url: https://archive.org/details/1934-JwYearbook
+    rights_basis: 'free in the United States: printed 1933'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read; NYPL renewal check run'
+    status: downloaded
+    vendored_as: watch-tower_1934-year-book-of-jehovahs-witnesses_1934.txt
+  - title: Charles de Foucauld, explorateur du Maroc, ermite au Sahara, avec un portrait, un fac-similé d'autographe et une carte-itinéraire
+    author: René Bazin
+    translator: ''
+    year: '1921'
+    world: no entry yet (AF-04, Charles de Foucauld)
+    why: 'Era 10 sweep, AF-04: the first life of Foucauld, in French.'
+    url: https://archive.org/details/charlesdefoucau00bazi
+    rights_basis: 'pd-us-by-date: printed 1921'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: bazin_charles-de-foucauld-fra_1921.txt
+  - title: 'Charles de Foucauld: hermit and explorer'
+    author: René Bazin; Peter Keelan (translator)
+    translator: ''
+    year: '1923'
+    world: no entry yet (AF-04, Charles de Foucauld)
+    why: 'Era 10 sweep, AF-04: Bazin in the English of 1923.'
+    url: https://archive.org/details/charlesdefoucaul00bazi
+    rights_basis: 'pd-us-by-date: printed 1923'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: bazin_charles-de-foucauld-hermit-and-explorer_keelan1923.txt
+  - title: Allgemeine Missions-Zeitschrift, 31. Jahrgang (1904)
+    author: Kopp, in Allgemeine Missions-Zeitschrift
+    translator: ''
+    year: '1904'
+    world: no entry yet (AF-03, Madagascar)
+    why: 'Era 10 sweep, AF-03: a letter of the Fifohazana''s own preachers, in German.'
+    url: https://archive.org/details/allgemeinemissio0031unse
+    rights_basis: 'pd-us-by-date: printed 1904'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: allgemeine-missions-zeitschrift_jg31-deu_berlin1904.txt
+  - title: Den norska Madagaskar-missionen (Missionslitteratur utgifven af Upsala kristliga studentförbund, I)
+    author: Maj Lagerheim-Björck
+    translator: ''
+    year: '1905'
+    world: no entry yet (AF-03, Madagascar)
+    why: 'Era 10 sweep, AF-03: an outside witness to the beginning of the revival.'
+    url: https://archive.org/details/dennorskamadagas00lage
+    rights_basis: 'pd-us-by-date: printed 1905'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: lagerheim-bjorck_den-norska-madagaskarmissionen-swe_1905.txt
+  - title: Zanahary in South Madagascar
+    author: Andrew S. Burgess
+    translator: ''
+    year: '1932'
+    world: no entry yet (AF-03, Madagascar)
+    why: 'Era 10 sweep, AF-03: an outside witness to the first meeting of the revival.'
+    url: https://archive.org/details/zanaharyinsouthm00burg
+    rights_basis: 'free in the United States: printed 1932'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read; NYPL renewal check run'
+    status: downloaded
+    vendored_as: burgess_zanahary-in-south-madagascar_1932.txt
+  - title: 'Fifty Years in Madagascar: personal experiences of mission life and work'
+    author: James Sibree
+    translator: ''
+    year: '1924'
+    world: no entry yet (AF-03, Madagascar)
+    why: 'Era 10 sweep, AF-03: a second own-voice Malagasy text, in English.'
+    url: https://archive.org/details/fiftyyearsinmada00sibr
+    rights_basis: 'pd-us-by-date: printed 1924'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: sibree_fifty-years-in-madagascar_1924.txt
+  - title: 'Aggrey of Africa: a study in black and white'
+    author: Edwin W. Smith
+    translator: ''
+    year: '1929'
+    world: no entry yet (AF-17, Aggrey)
+    why: 'Era 10 sweep, AF-17: the source the Who scan waits on.'
+    url: https://archive.org/details/aggreyofafricast0000edwi
+    rights_basis: 'pd-us-by-date: printed 1929'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: smith_aggrey-of-africa_1929.txt
+  - title: 'On the Edge of the Primeval Forest: experiences and observations of a doctor in equatorial Africa'
+    author: Albert Schweitzer; C. T. Campion (translator)
+    translator: ''
+    year: '1922'
+    world: no entry yet (AF-20, Schweitzer)
+    why: 'Era 10 sweep, AF-20: Schweitzer''s own account of Lambaréné.'
+    url: https://archive.org/details/cu31924029349788
+    rights_basis: 'pd-us-by-date: printed 1922'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: schweitzer_on-the-edge-of-the-primeval-forest_campion1922.txt
+  - title: 'The Round Table: a quarterly review of the politics of the British Commonwealth, vol. 11, issue 44 (September 1921)'
+    author: The Round Table
+    translator: ''
+    year: '1921'
+    world: no entry yet (AF-11, Bulhoek)
+    why: 'Era 10 sweep, AF-11: an outside witness to Bulhoek.'
+    url: https://archive.org/details/sim_round-table_1921-09_11_44
+    rights_basis: 'pd-us-by-date: printed 1921'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: round-table_v11-n44-sept-1921.txt
+  - title: 'The Gospel in Many Tongues: specimens of 630 languages in which the British and Foreign Bible Society has published or circulated some portion of the Word of God'
+    author: The British and Foreign Bible Society
+    translator: ''
+    year: '1930'
+    world: no entry yet (LA-04, Maya Christianity)
+    why: 'Era 10 sweep, LA-04: the first Maya-language Christian text of the era opened.'
+    url: https://archive.org/details/gospelinmanytong00brit_0
+    rights_basis: 'pd-us-by-date: printed 1930'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: british-and-foreign-bible-society_gospel-in-many-tongues_1930.txt
+  - title: 'Black Roadways: a study of Jamaican folk life'
+    author: Martha Warren Beckwith
+    translator: ''
+    year: '1929'
+    world: no entry yet (LA-12, Bedward)
+    why: 'Era 10 sweep, LA-12: an outside eyewitness to Bedward.'
+    url: https://archive.org/details/blackroadwaysstu03beck
+    rights_basis: 'pd-us-by-date: printed 1929'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: beckwith_black-roadways_1929.txt
+  - title: '"The Brothers", from the Southern Cross Log (English edition), 1 October 1926, pages 8-12'
+    author: John Manwaring Steward
+    translator: ''
+    year: '1926'
+    world: no entry yet (AP-03, the Melanesian Brotherhood)
+    why: 'Era 10 sweep, AP-03: the dated formal constitution of the Brotherhood.'
+    url: https://anglicanhistory.org/oceania/brotherhood/steward_brothers1926.html
+    rights_basis: 'pd-us-by-date: printed 1926'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: steward_the-brothers-southern-cross-log_1926.txt
+  - title: '"The Brothers"'
+    author: John Manwaring Steward
+    translator: ''
+    year: '1928'
+    world: no entry yet (AP-03, the Melanesian Brotherhood)
+    why: 'Era 10 sweep, AP-03: the Brotherhood''s dated founding text, Ini Kopuria''s own words in translation.'
+    url: https://anglicanhistory.org/oceania/jmsteward/brothers1928/
+    rights_basis: 'pd-us-by-date: printed 1928'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: steward_the-brothers_1928.txt
+  - title: The Constitutions, Canons and Regulations of the Missionary Diocese of Melanesia, together with such Canons and other Proceedings
+    author: The Missionary Diocese of Melanesia
+    translator: ''
+    year: '1926'
+    world: no entry yet (AP-03, the Pacific churches)
+    why: 'Era 10 sweep, AP-03: a member church''s dated constitution.'
+    url: https://anglicanhistory.org/oceania/jmsteward/canons1926.html
+    rights_basis: 'pd-us-by-date: printed 1926'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: melanesia_constitutions-canons-and-regulations-of-the-missionary-diocese_1926.txt
+  - title: 'The Karen People of Burma: a study in anthropology and ethnology (Ohio State University Bulletin, vol. 26, no. 13, 29 April 1922)'
+    author: Harry Ignatius Marshall
+    translator: ''
+    year: '1922'
+    world: no entry yet (AP-09, the Karen Baptists)
+    why: 'Era 10 sweep, AP-09: the Karen study opened, in a university bulletin.'
+    url: https://archive.org/details/karenpeopleofbur00mars
+    rights_basis: 'pd-us-by-date: printed 1922'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: marshall_karen-people-of-burma_1922.txt
+  - title: 'On the Threshold of the Century: an historical sketch of the Karen Mission, 1828-1928, and the Burma Annual for 1928'
+    author: Larry J. Marshall and Emma W. Marshall
+    translator: ''
+    year: '1929'
+    world: no entry yet (AP-09, the Karen Baptists)
+    why: 'Era 10 sweep, AP-09: a dated witness (1929) of the Convention.'
+    url: https://archive.org/details/onthresholdofcen0000larr
+    rights_basis: 'pd-us-by-date: printed 1929'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: marshall_on-the-threshold-of-the-century_1929.txt
+  - title: 'Maryawita: czciciel Przenajświętszego Sakramentu, R. 1, no. 41 (10 października 1907)'
+    author: Jan Kowalski (ed.)
+    translator: ''
+    year: '1907'
+    world: no entry yet (EM-04, the Mariavites)
+    why: 'Era 10 sweep, EM-04: the church''s own text, public domain.'
+    url: https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018613_66376042
+    rights_basis: 'pd-us-by-date: printed 1907'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: maryawita_czciciel-przenajswietszego-sakramentu-r1-n41-pol_1907.txt
+  - title: Církev československá (Časových úvah, svazek 204; the cover prints 264)
+    author: V. Skála
+    translator: ''
+    year: '1920'
+    world: no entry yet (EM-03, the Czechoslovak Church)
+    why: 'Era 10 sweep, EM-03: the founding date, from a hostile print of 1920.'
+    url: https://archive.org/details/cirkev_ceskoslovenska
+    rights_basis: 'pd-us-by-date: printed 1920'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: skala_cirkev-ceskoslovenska-ces_1920.txt
+  - title: Очередной епархиальный съезд старообрядческой Нижегородско-Костромской епархии, 21-22 сентября 1910 года
+    author: Old Believer diocese of Nizhny Novgorod and Kostroma
+    translator: ''
+    year: '1910'
+    world: no entry yet (EM-02, the Old Believers)
+    why: 'Era 10 sweep, EM-02: an Old Believer own text of 1905-1917.'
+    url: https://archive.org/details/nizhegorodskokostromskojeparhialnyjsta18
+    rights_basis: 'pd-us-by-date: printed 1910'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: old-believers_nizhny-novgorod-kostroma-diocesan-congress-rus_1910.txt
+  - title: A Red Cross Flag That Saved Four Thousand
+    author: Dikran Andreasian; Stephen Trowbridge (translator)
+    translator: ''
+    year: '1916'
+    world: no entry yet (EM-27, EM-07)
+    why: 'Era 10 sweep, EM-27: an Armenian Protestant pastor''s own narrative.'
+    url: https://archive.org/details/ldpd_10987318_000
+    rights_basis: 'pd-us-by-date: printed 1916'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: andreasian_red-cross-flag-that-saved-four-thousand_trowbridge1916.txt
+  - title: Report on India and Persia of the deputation sent by the Board of Foreign Missions of the Presbyterian Church in the U.S.A. to visit these fields in 1921-22
+    author: Robert E. Speer and Russell Carter
+    translator: ''
+    year: '1922'
+    world: no entry yet (EM-05, Persia)
+    why: 'Era 10 sweep, EM-05: the Persian converts'' own answers, in English.'
+    url: https://archive.org/details/reportonindiaper00pres
+    rights_basis: 'pd-us-by-date: printed 1922'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    status: downloaded
+    vendored_as: speer_report-on-india-and-persia-of-the-presbyterian-deputation_1922.txt

@@ -3,6 +3,30 @@
 # overwrites it. The filename is the census movement id; that is the join.
 atlas_id: the-catholic-church-pius-x-to-the-council
 works:
+- row_id: acta-apostolicae-sedis_v16-lat_1924--acta-apostolicae-sedis
+  work: Acta Apostolicae Sedis
+  author: acta-apostolicae-sedis
+  locus: whole
+  role: tradition
+  confidence: assigned
+  note: 'Era 10 sweep (AP-02): the text as first printed, vendored whole.'
+  source_file: acta-apostolicae-sedis_v16-lat_1924.txt
+- row_id: acta-apostolicae-sedis_v21-lat_1929--acta-apostolicae-sedis
+  work: Acta Apostolicae Sedis
+  author: acta-apostolicae-sedis
+  locus: whole
+  role: tradition
+  confidence: assigned
+  note: 'Era 10 sweep (WE-11): the text as first printed, vendored whole.'
+  source_file: acta-apostolicae-sedis_v21-lat_1929.txt
+- row_id: acta-apostolicae-sedis_v4-lat_1912--acta-apostolicae-sedis
+  work: Acta Apostolicae Sedis
+  author: acta-apostolicae-sedis
+  locus: whole
+  role: tradition
+  confidence: assigned
+  note: 'Era 10 sweep (LA-10): the text as first printed, vendored whole.'
+  source_file: acta-apostolicae-sedis_v4-lat_1912.txt
 - row_id: acta-apostolicae-sedis_v18-lat_1926--acta-apostolicae-sedis-volume-18-1926-pius-xi-to-the-chinese
   work: 'Acta Apostolicae Sedis, volume 18 (1926): Pius XI to the Chinese bishops; Rerum Ecclesiae;
     Ab ipsis'
@@ -39,6 +63,23 @@ works:
   confidence: assigned
   note: Rome's own Latin texts as first printed in 1907.
   source_file: acta-sanctae-sedis_v40-lat_1907.txt
+- row_id: acta-sanctae-sedis_v41-lat_1908--acta-sanctae-sedis-volume-41
+  work: Acta Sanctae Sedis; volume 41
+  author: acta-sanctae-sedis
+  locus: whole
+  role: tradition
+  confidence: assigned
+  note: 'Era 10 sweep (NA-08): the text as first printed, vendored whole.'
+  source_file: acta-sanctae-sedis_v41-lat_1908.txt
+- row_id: guilday_national-pastorals-of-the-american-hierarchy_1923--the-national-pastorals-of-the-american-hierarchy-1792-1919
+  work: The National Pastorals of the American Hierarchy (1792-1919), with a Foreword, Notes,
+    and Index
+  author: guilday
+  locus: whole
+  role: context
+  confidence: assigned
+  note: 'Era 10 sweep (NA-01): the text as first printed, vendored whole.'
+  source_file: guilday_national-pastorals-of-the-american-hierarchy_1923.txt
 - row_id: loisy_autour-d-un-petit-livre-2e-ed-fra_1903--loisy-autour-d-un-petit-livre-1903
   work: Loisy, Autour d'un petit livre (1903)
   author: loisy
@@ -82,6 +123,22 @@ works:
   confidence: assigned
   note: The modernists' own reply and the encyclical it answers, both in an English of 1908.
   source_file: modernists_programme-of-modernism-with-pascendi_tyrrell1908.txt
+- row_id: national-catholic-welfare-conference_bishops-program-of-social-reconstruction-20th-anniversary-edition_1939--bishops-program-of-social-reconstruction
+  work: Bishops' Program of Social Reconstruction
+  author: national-catholic-welfare-conference
+  locus: whole
+  role: context
+  confidence: assigned
+  note: 'Era 10 sweep (NA-01): the text as first printed, vendored whole.'
+  source_file: national-catholic-welfare-conference_bishops-program-of-social-reconstruction-20th-anniversary-edition_1939.txt
+- row_id: spanish-bishops_joint-letter-to-the-bishops-of-the-whole-world_1937--joint-letter-of-the-spanish-bishops-to-the-bishops-of-the
+  work: Joint Letter of the Spanish Bishops to the Bishops of the Whole World
+  author: spanish-bishops
+  locus: whole
+  role: context
+  confidence: assigned
+  note: 'Era 10 sweep (WE-04): the text as first printed, vendored whole.'
+  source_file: spanish-bishops_joint-letter-to-the-bishops-of-the-whole-world_1937.txt
 - row_id: tyrrell_much-abused-letter_1907--tyrrell-a-much-abused-letter
   work: Tyrrell, A Much-Abused Letter
   author: tyrrell
