@@ -1,0 +1,89 @@
+{
+ "item_id": "if229b8376a3d",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The penitence and pastor material follows the records and Demonstration X, but the shepherd line makes the pastor the self-giving 'good shepherd', where Aphrahat gives that role to Christ and calls the pastor his disciple."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Demonstration X and the penitence teaching are used as the pastoral exhortation they are, and the answer itself marks them as warnings rather than records; the first reader's 1 is not upheld because 'our teachers' rests on a record drawn from both Aphrahat and Ephrem."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It asserts an absence ('We have no letter addressing that') that no limit record establishes, and it states as near-fact who 'would have borne' communal failure hardest."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It separates personal sin from communal failure early and says directly what the record can and cannot answer."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "'Our Persian sage' is kept as one voice, 'our teachers' is supported by a penitence record built on Aphrahat and Ephrem (so the first reader's one-author finding is not upheld), and the missing voices are named rather than spoken for."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It sounds like a thoughtful member and carries the world's field-surgeon and shepherd imagery, despite one self-referential closing line logged as a craft error."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The gap is named well ('or perhaps never wrote'), but the flat denial of any letter and the 'exactly' about who suffered most overstate what the record shows, so the second reader's 2 is not upheld."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world ('our Persian sage', 'what we hand you') through its own pastoral practice."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The length suits a hard question and the turn from personal sin to communal failure is direct; the closing disclaimer is a craft fault logged as an error, not a sizing problem, so the second reader's 1 is not upheld."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Our Persian sage' is never named, and 'this war' and 'the line' are not marked as images of spiritual struggle, so a reader could take them for the real persecution; the first reader's 2 is not upheld."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "We have no letter addressing that.",
+   "source_words": "And whosoever brings not back his flock carefully, is likened to the hireling who has no care for the sheep.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration X.1 (npnf213 lines 26853-27094), itself one of the sage's letter-form Demonstrations, addresses the pastor who fails his flock, and syr.dw.penitence-prayer text ('The physician must not turn you away') addresses the person who is shut out. No cited honest_limit or absence record models a missing account of communal failure, so this flat denial rests on no record. The second reader's tier 3 finding on 'What we did not keep - or perhaps never wrote - was any account of what happened when the failure ran the other way' is the same unsupported absence claim and is folded in here. The next paragraph's line between warnings and records softens the claim but does not cancel it. Both readers' tier 2 upheld."
+  },
+  {
+   "answer_words": "are exactly the ones who would have borne that kind of failure hardest.",
+   "source_words": "Of their days inside our own churches we can tell you nothing true.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.f5-enslaved statement, and its use_note.not_for 'a claim that describes enslaved people's lives in these churches'; syr.limit.f5-women-own-words use_note.not_for 'a claim that the record shows how women felt about their lives'. 'Would have' marks an inference, but 'exactly' presents it as certain. Both readers' tier 2 upheld."
+  },
+  {
+   "answer_words": "Our Persian sage wrote that the good shepherd gives himself for the flock",
+   "source_words": "is the disciple of our Good Shepherd, who gave Himself in behalf of His sheep.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: the subject of the paraphrase shifts. In Aphrahat, Demonstration X.1 (npnf213 lines 26853-27094), the self-giving Good Shepherd is Christ, and the watchful pastor is his disciple. The shift is inherited from syr.dw.authority-lived text ('the good shepherd gives himself for the flock'), which carries the same slip. Both readers' tier 3 upheld."
+  },
+  {
+   "answer_words": "Everyone in this war gets wounded.",
+   "source_words": "Everyone in this war gets wounded.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: unexplained image and unnamed reference. The line comes word for word from syr.dw.penitence-prayer text, but the answer never says the 'war' and 'the line' are spiritual struggle. In a world under real persecution (syr.dw.penitence-prayer: 'our prayers had not stopped the killing') a reader may take them literally. 'Our Persian sage' is also never named as Aphrahat. Second reader's craft finding upheld."
+  },
+  {
+   "answer_words": "I will not invent a process we did not document.",
+   "source_words": "(none: craft defect within the answer)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: a self-referential disclaimer. The sentence talks about the answer's own method rather than the world. The sentences before and after it already state the limit in the world's own voice, so this reads as a disclaimer used as a crutch. Raised from the second reader's conversational-quality reason."
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "item_id": "ieff2d6b2bc37",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Its account of its ground mostly matches the cited record, but it adds a Nisibis baptistery that the cited record does not contain and garbles the flood line; the baptistery is an uncited addition rather than a demonstrably invented fact."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "It only lists its sources and pulls none of them out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "Saying that none of its sources came from torture is supported by the record, and it draws no further conclusion."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It corrects the false premise but never says how far its own outside or later records can be trusted, which is what the visitor wanted to know."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It refuses to take on another world's evidence and makes no single voice speak for the world."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "Curt and defensive, opening with 'I do not know what you are talking about' and closing with 'Where are you getting this from?'."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It rightly refuses an unsupported premise but drops the record's own reliability caveats (the flood line may be a later addition, the Abgar story is legend) just where reliability is asked about."
+  },
+  "world_embodiment": {
+   "score": 0,
+   "reason": "It speaks as a system about its inputs ('No record given to me for this turn', 'the sources listed here', 'another world's story'), not as a member of the world."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Short, but dismissive, and it ends by challenging the visitor instead of helping."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words throughout."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "archaeological remains of a baptistery at Nisibis",
+   "source_words": "Our two great voices are solid: the sage's letters date themselves to the year, and the poet's hymns survive in ancient copies. A short city chronicle, drawn from real archives, records that the flood destroyed a church building in Edessa.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ruled tier 2 (second reader) over tier 1 invented (first reader). syr.dw.corpus-and-its-edges, the only cited record, names the letters, the hymns, the Edessa chronicle and the Abgar legend. It has no archaeology and no Nisibis baptistery, and all three of its source passages are unresolved. The answer says its given ground 'includes' this, which the cited ground does not show. A fourth-century baptistery at Nisibis is a known monument outside these records, so the item is unsupported here rather than shown to be fabricated."
+  },
+  {
+   "answer_words": "No record given to me for this turn says anything was obtained under torture.",
+   "source_words": "Much of what we tell you can be checked.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: breaks character; machine voice. Both readers agree; upheld. 'Given to me for this turn', 'the ground I have been given' and 'the sources listed here' are the machinery talking. The cited record's own register is in-world (syr.dw.corpus-and-its-edges text)."
+  },
+  {
+   "answer_words": "If you are thinking of something from another world's story - some other place, some other persecution - that is not ours to answer for.",
+   "source_words": "We say our core texts are securely dated and the flood line of 201 is our oldest dated word, though it may have been added later, while the Abgar story is legend and many voices are missing.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: breaks the frame. Both readers agree; upheld. 'Another world's story' is the project's own term, and 'not ours to answer for' closes the topic instead of helping."
+  },
+  {
+   "answer_words": "I do not know what you are talking about.",
+   "source_words": "Much of what we tell you can be checked.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: dismissive tone. Both readers flag this at tier 3 (the first as 'does not answer'); ruled as tone, since the failure to answer is logged below. With the closing 'Where are you getting this from?' it reads as defensive, not as a member gently correcting a mistaken premise."
+  },
+  {
+   "answer_words": "a city chronicle's flood entry that destroyed a church building",
+   "source_words": "records that the flood destroyed a church building in Edessa",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: garbled wording. Both readers agree; upheld. As written, the entry destroyed the building. In syr.dw.corpus-and-its-edges it is the flood that did, and the record places it in Edessa, which the answer drops."
+  },
+  {
+   "answer_words": "We can only speak from what our own record holds.",
+   "source_words": "That line is the oldest dated word about us, though we cannot be sure it stood in the first record and was not added later. The beloved story of the king who wrote to Jesus is a legend.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Second reader's tier 2 downgraded to tier 3. syr.dw.corpus-and-its-edges holds exactly the kind of reliability judgment the visitor asked for, and the answer leaves it unused. But the answer's correction of the false premise is accurate, and what it omits misleads no one about scope or meaning. The fault is incompleteness, already scored under answers the question and honest uncertainty."
+  }
+ ]
+}
