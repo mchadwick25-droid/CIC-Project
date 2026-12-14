@@ -61,73 +61,17 @@ relations:
 name: Martyr-cult identity - the Church of the Martyrs [PRIMARY]
 classification: primary
 description: >-
-  This is a central, defining pattern of this world. Of all the central patterns, it is the one
-  least likely to reflect just one author's concerns.
+  We held ourselves to be the pure, persecuted, true church, proved true by what we suffered. This was the center of our life.
 
-  It is the conviction of being the pure, persecuted, true church, proved true by what it has
-  suffered. It lives in yearly remembrance at the grave and in sermons preached on martyrs'
-  anniversaries. It also lives in the Passio literature and the Deo laudes acclamation.
+  Three texts of ours carry it. One is the Passio Marculi. One is Macrobius's letter to the church at Carthage on Isaac and Maximianus. One is the Passio Donati sermon. Words cut in stone at Bagai and elsewhere carry the Deo laudes acclamation.
 
-  The risk that this pattern reflects one author's view is low. It rests on the strongest evidence
-  in this world that does not come through Augustine.
+  Other things lean on it. Our claim to be the true church draws on it: a persecuted church is, for that reason, a true one. Our worship calendar is built around it. And because people really suffered, the purity doctrine was lived, not only stated.
 
-  Three distinct texts carry it, each voiced or written by Donatists themselves, so it recurs very
-  strongly. The first is the Passio Marculi. The second is the Passio Isaac et Maximiani, which is
-  Macrobius's own letter to the church at Carthage. The third is the Passio Donati sermon. Words cut
-  in stone at Bagai and elsewhere attest the Deo laudes acclamation on their own. The pattern also
-  runs through this world's own statement of its core identity. It is the strength that sets this
-  world apart.
+  We kept the martyrs' memory in worship. We preached on their anniversaries. We made memory together. We did these things again and again, and they shaped people strongly. Each new wave of persecution brought new texts of remembrance.
 
-  Other patterns lean on it heavily. The community's own claim to be the true church draws straight
-  on it: a persecuted church is, for that reason, a true one. The worship calendar itself is built
-  around it. The Passio Donati sermon itself speaks of an anniversary day kept with devotion. And
-  partly because people really suffered for it, the purity doctrine counts as a lived claim and not
-  just a stated one.
+  It explains the words we used in worship, such as Deo laudes. It strengthened the purity doctrine, our rival church structure and our refusal of the state's authority in religion.
 
-  Three practices shape people strongly: keeping the martyrs' memory in worship, preaching on their
-  anniversaries, and making memory together. Of all the practices in this world's record, these
-  shape people most directly. They were carried out again and again.
-
-  This pattern explains the exact words used in worship, such as Deo laudes and anniversaria
-  commemoratio. It explains why new texts kept coming after each wave of persecution. And it
-  explains the self-image of a persecuted, true church that runs through this world's own statement
-  of its core identity.
-
-  Texts bear witness to it very strongly over time. They do so at many points across nearly the
-  whole span this world covers. The earliest is the sermon. Monceaux dates its events to 317 and its
-  writing to around 320. Mabillon dates the persecution to about 340. It is the earliest text by a
-  Donatist author that survives from this world. The latest are the Passiones of the Macarian era,
-  347-348.
-
-  It strongly backs both the purity doctrine and the refusal of the state's authority in religion.
-  Suffering serves as proof of purity, and the martyrs die precisely because of that refusal. The
-  sermon names Honoratus, a bishop of Sicilibba, as wounded. On Monceaux's reading, it also tells of
-  a bishop of Advocata who was killed. That ties this pattern straight to the rival church
-  structure. These were that structure's own clergy, dying in office.
-
-  It counts as central, and not just supporting, because it creates its own cluster of worship and
-  remembrance. That cluster includes the Deo laudes acclamation, the anniversary sermons and the
-  Passio literature. It is distinct and practiced first-hand, and it would not exist without this
-  pattern.
-
-  Its confidence rating and its central status agree. Among the central patterns, it is the least
-  likely to reflect one author's concerns. That is a positive finding in its own right, and more
-  than the absence of a warning.
-
-  Of the four central patterns, this one rests most cleanly on the movement's own voice. Much of it
-  is carried by the Donatists' own voice and by evidence that no hostile writer shaped: three
-  distinct texts, plus words cut in stone. It does not rest on a mere scrap of that record.
-
-  We can trace the forces behind it. Its deep root is Diocletian's persecution, which made this
-  world's memory of persecution possible. The Macarian repression of 347-348 directly set off the
-  two best-attested Passiones. Ongoing remembrance kept it alive. It also shaped what came down to
-  us. To a large degree, this pattern's own texts are what is left of this world's voice: the small
-  part that has come down on its own.
-
-  Under outside pressure, this pattern grows stronger instead of just holding firm. We can trace
-  directly how each new wave of persecution led to new texts of remembrance. The Macarian repression
-  led to two Passiones. The earlier, less-attested persecution under Leontius and Ursacius led to
-  the sermon.
+  Its deep root was Diocletian's persecution. The Macarian repression of 347-348 set off the Passio Marculi and Macrobius's letter. The sermon names Honoratus, a bishop of Sicilibba, as wounded.
 manifestations:
 - the annual commemoration at the grave on the appointed day, the account read aloud - the anniversary day the Passio Donati sermon describes, kept with devotion
 - the Passio Marculi and the Passio Isaac et Maximiani, the two best-attested Passiones, following the Macarian
@@ -138,11 +82,11 @@ manifestations:
 - the named martyred clergy - a bishop of Sicilibba wounded, the bishop of Advocata killed
 - new commemorative text production after each persecution episode, rather than a single founding memory
 use_note:
-  means: "The conviction of being the persecuted true church, proved by suffering, is a central pattern lived in yearly graveside commemoration, the Passio texts and the Deo laudes stones, resting on Donatist voice more than any other."
+  means: "The conviction of being the persecuted true church, proved by suffering, stood at the center of our church's life; it was lived in yearly graveside commemoration, the Passio texts and the Deo laudes stones, and it rests on our own words more than any other."
   not_for:
     - "a claim that this pattern reaches us only through Augustine or other hostile sources"
-    - "a claim about the refusal of the state's authority as such, which the martyrs died for but which sits in don.gravity.refusal-of-imperial-legitimacy"
-    - "a claim about the purity doctrine itself, which suffering proves but which sits in don.gravity.ministerial-purity"
+    - "a claim about the refusal of the state's authority as such"
+    - "a claim about the purity doctrine itself"
   years: {from: 317, to: 348}
   status: reviewed
 ---

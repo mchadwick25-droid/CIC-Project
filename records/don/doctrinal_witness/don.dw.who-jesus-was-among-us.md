@@ -73,8 +73,7 @@ text: >-
   Constantina thanked him and refused. We do not blush, he said, we do
   not fear, we do not avoid standing while you sit - and since Christ
   our Lord did not avoid it, when he deigned to stand before the
-  governor, how much less may we. Our bishops came in great numbers - 279
-  by the later editors' count. The larger
+  governor, how much less may we. Our bishops came in great numbers - 279 by one count. The larger
   body was sent out, and seven of ours pleaded for all.
   That is the Christ we carried: the one who was tried by lawful
   authority and lost the case, and was right.
@@ -118,7 +117,7 @@ use_note:
     - "a claim that a Donatist christological or soteriological treatise survives"
     - "a claim resting on the exact wording of Donatist bishops at the 411 conference"
     - "a claim that the Donatists held a distinct doctrine of Christ"
-    - "a claim about the shared Trinitarian creed or atonement, which sit in don.dw.the-creed-we-shared"
+    - "a claim about the shared Trinitarian creed or atonement"
   years: {from: 347, to: 411}
   status: reviewed
 ---

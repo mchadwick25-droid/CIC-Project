@@ -46,48 +46,15 @@ relations:
 name: Principled refusal against pragmatic recourse to imperial power [TENSIONAL]
 classification: tensional
 description: >-
-  This is confirmed as a real, unresolved tension. Such a tension needs two truly distinct poles,
-  separated in actual institutions or practice. A clash inside one person's thinking is not
-  enough. This one meets that bar.
+  This is an unresolved tension in our own life, between a principle and what we did.
 
-  The first pole is the movement's own stance: the state has no standing to judge who the true
-  church is. Donatus voiced it directly in his reported retort: Quid est imperatori cum ecclesia?
-  What has the emperor to do with the church? Optatus reports the words in Against the
-  Donatists, Book III.
+  The principle is that the state has no standing to judge who the true church is. Donatus voiced it in his reported retort: Quid est imperatori cum ecclesia? Optatus reports the words in Against the Donatists, Book III.
 
-  The second pole is the movement's own turn to that same imperial machinery for its own
-  advantage. It happened repeatedly, at three named points across the period. In 313 the movement
-  petitioned Constantine, through Anulinus's report, known as a relatio. In 361 it petitioned
-  Julian to restore basilicas that had been seized. In the 390s it used existing imperial and
-  proconsular laws against heretics against its own Maximianist dissidents.
+  Yet we also turned to that same imperial machinery for our own advantage, at three points. In 313 we petitioned Constantine, through Anulinus's report, known as a relatio. In 361 we petitioned Julian to restore basilicas that had been seized. In the 390s we used existing imperial and proconsular laws against heretics on our own Maximianist dissidents.
 
-  The separation is real. These are three distinct, documented acts at three distinct moments.
-  This is not an abstract inconsistency.
+  These are three separate, documented acts at three separate moments. Anulinus's report is part of the Appendix of Documents in Optatus's work. Augustine's own writing confirms the legal moves of the Maximianist years.
 
-  The pattern recurs, in three separate cases. It lasts the whole period, from 313 to the 390s.
-  And it directly qualifies the movement's refusal of imperial legitimacy. That refusal's claim to
-  last unbroken is qualified by exactly this tension. It is not smoothed over.
-
-  Each of the three cases is independently documented. Describing the whole as one tension is our
-  own reading of those cases.
-
-  The evidence does not rest on hostile opinion alone. Each case is a specific, dated episode with
-  its own documentary trace. Anulinus's report, for one, survives in the Appendix of Documents to
-  Optatus's work. None of the cases rests purely on a hostile writer's interpretation.
-
-  The tension does not sit in one moment. Of all the patterns in this world, it is the clearest
-  case of one shaped by forces across several periods.
-
-  The 313 report came at the founding dispute, alongside the rigorist break itself. It was the
-  movement's earliest documented turn to the state for judgment. It arose with the break, not
-  decades after it.
-
-  The 361 petition to Julian belongs to the long middle period. It came under the ongoing outside
-  pressure of shifting imperial policy. The Maximianist-era legal moves of the 390s came from
-  inside, in that same ongoing period.
-
-  This span across two periods is itself part of what makes this a genuine tension. It is not a
-  one-time lapse.
+  No text of ours describes these three acts as a tension. They look more like refusal under pressure than a refusal held without exception.
 manifestations:
 - Donatus's retort, Quid est imperatori cum ecclesia? - the pole of principled refusal
 - the 313 petition to Constantine forwarded through the governor Anulinus's relatio
@@ -96,9 +63,9 @@ manifestations:
 - three dated acts at three distinct moments, held in the same conviction as the refusal itself and never
   thought to require closing
 use_note:
-  means: "The movement denied the state could judge the true church yet turned to imperial machinery at three dated points, 313, 361 and the 390s, a tension this record reads from three documented acts."
+  means: "The movement denied the state could judge the true church yet turned to imperial machinery at three dated points, 313, 361 and the 390s, a tension read from three documented acts."
   not_for:
-    - "a claim about the standing refusal on its own, such as the rejection of the Rome and Arles rulings, which sits in don.gravity.refusal-of-imperial-legitimacy"
+    - "a claim about the standing refusal on its own, such as the rejection of the Rome and Arles rulings"
     - "a claim that the Donatists themselves described this as a tension"
     - "a claim that the pattern shows simple incoherence rather than refusal under pressure"
     - "a claim that the refusal held absolutely at every point"

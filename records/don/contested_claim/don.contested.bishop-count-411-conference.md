@@ -51,7 +51,7 @@ divergence_partners:
 - don.source.migne-pl11-collatio-carthaginiensis
 - don.source.gesta-collationis-carthaginiensis
 use_note:
-  means: "The best-attested reading seats 279 Donatist and 286 Catholic bishops at the 411 Conference, but rests on one editorial tally from a poor scan."
+  means: "The best-attested reading seats 279 Donatist and 286 Catholic bishops at the 411 Conference, but rests on one tally."
   not_for:
     - "a claim that the earlier 284 Donatist figure is correct"
     - "a claim that the figure is cross-checked or independently corroborated"

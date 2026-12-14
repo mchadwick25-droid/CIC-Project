@@ -138,7 +138,7 @@ use_note:
     - "a claim about the Donatists' own reasoning for the Bagai reception or the appeal to anti-heretical law"
     - "a claim that the polemical portrait of Circumcellion conduct is established fact"
     - "a claim about the baker's name, motive or fate, or about what the Donatists did to pagan temples"
-    - "a claim about the stance of refusing imperial judgment and its three recourses as a whole, which sits in don.witness.refusal-and-recourse"
+    - "a claim about the stance of refusing imperial judgment and its three recourses as a whole"
   years: {from: 320, to: 403}
   status: reviewed
 ---

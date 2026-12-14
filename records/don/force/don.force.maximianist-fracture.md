@@ -50,39 +50,13 @@ name: The internal Maximianist fracture (393-398) [2B - ongoing/internal]
 kind: ongoing
 matrix_cell: 2B
 description: >-
-  In 393 the deacon Maximian broke away from the mainstream Donatist hierarchy. His grievances
-  concerned discipline and procedure, and they were aimed at Primian, bishop of Carthage. A
-  council at Cebarsussi then elected Maximian as a rival primate.
+  In 393 the deacon Maximian broke from our main body. His complaints concerned discipline and procedure, and they were aimed at Primian, bishop of Carthage. A council at Cebarsussi elected Maximian as a rival primate. In 394 our party held its own, much larger council at Bagai and condemned the Maximianists. From 394 to 398 we put them down. To do it, we turned the emperor's and the proconsul's laws against heretics on our own dissidents.
 
-  In 394 the mainstream party held its own, much larger council at Bagai. That council condemned
-  the Maximianists. Over 394-398 the party suppressed them. To do it, the party turned existing
-  imperial and proconsular laws against heretics on its own dissidents.
+  Afterward we received the Maximianist clergy back, and we repeated neither their ordination nor their baptism.
 
-  Afterward the mainstream party received the Maximianist clergy back. It repeated neither their
-  ordination nor their baptism.
+  Our own councils judged our own dissidents, with the same authority that governed the rest of our life. Yet in taking those clergy back, they did not repeat the rebaptism we otherwise insisted on. The texts state this plainly, the same texts that state the doctrine at its most absolute. They do not treat the two as canceling each other out. Augustine quotes the sentences of Cebarsussi and Bagai again and again.
 
-  The consequences were still live in Augustine's own writing as late as about 405-406, and they
-  were pressed again at the 411 Conference. This is attested directly in Augustine's own quotation
-  of the sentences passed at Cebarsussi and at Bagai.
-
-  This world's own councils judged its own dissidents. They used the same conciliar authority that
-  governed everything else in its institutional life. Yet when those councils took the Maximianist
-  clergy back, they did not repeat the rebaptism this world otherwise insists on.
-
-  The record states this plainly. It does so in the same texts that state the doctrine at its most
-  absolute. And it does not treat the two facts as canceling each other out.
-
-  This affair is the direct engine of one of this world's central tensions. On one side stands
-  strict purity. On the other stands receiving people back into the institution. Of every internal
-  tension in this world's record, none is quoted directly so rigorously, or so often.
-
-  The affair reshapes how the doctrine of ministerial purity holds together. But it does not break
-  that doctrine apart.
-
-  It also supplies the third qualifying case of another tension. This world refuses state
-  authority on principle, yet turns to it in practice. Here the turn was the use of imperial law
-  against its own dissidents in the 390s. And this is the specific event the 411 Conference
-  presses again.
+  This affair is one of the deep strains in our life, between strict purity and taking people back. It bent the purity doctrine but did not break it, and it was also one of the three times we turned to the state's power, this time against our own. The conference of 411 pressed the affair against us once more.
 manifestations:
 - the deacon Maximian's break from Primian of Carthage in 393 over disciplinary and procedural grievances
 - the council at Cebarsussi electing Maximian a rival primate, and the much larger council at Bagai (394)

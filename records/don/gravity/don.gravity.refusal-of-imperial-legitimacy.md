@@ -61,93 +61,15 @@ relations:
 name: Refusal of imperial and state religious legitimacy [PRIMARY]
 classification: primary
 description: >-
-  This is a central, defining pattern of this world. It is not a policy. It is a stance the whole
-  community lived. The state has no standing to judge who the true church is. A verdict reached
-  through a process aligned with the state is not, for that reason, a verdict of the church. This
-  movement held that conviction across generations, under repeated threat from the law.
+  The state has no standing to judge who the true church is. We lived by that conviction across generations, under the repeated threat of the law. A verdict reached through the emperor's process is not, for that reason, a verdict of the church.
 
-  One tension limits this refusal from within. The movement refused the state's authority, yet
-  turned to it for help at three points. That tension is a separate pattern; this refusal is not
-  itself a tension.
+  Donatus put it in one question, as Optatus reports it: What has the emperor to do with the church?
 
-  The risk that this pattern reflects one author's view is moderate. The repeated historical
-  episodes are confirmed from several sides. Even hostile sources report them, describing what
-  their own side did. But the frame that ties them together rests partly on our own synthesis of
-  the pressures and turning points in this world's history. One directly quoted retort by Donatus
-  anchors that frame.
+  So we rejected the rulings against us at Rome in 313 and at Arles in 314, and did not take them as verdicts of the church. The emperor's favor swung across our years. Constantine used force against us from 316 to 321. Julian granted us toleration in 361 and gave back our basilicas. After the Edict of Unity in 405 the laws pressed us again, up to the conference of 411.
 
-  The pattern recurs strongly. It is resistance to state-backed religious force, lived again and
-  again, not suffered once. The pressures run through the whole period. Constantine applied
-  coercive measures from 316 to 321. Julian granted toleration in 361 and restored the basilicas.
-  Sustained legal suppression followed the Edict of Unity in 405.
+  Our martyrs died for this refusal, and the Macarian repression was force used against it. Our bishops lived in constant legal danger over their churches and their standing because of it.
 
-  The turning points tell the same story. The Council of Rome in 313 and the Council of Arles in
-  314 both ruled against the Donatist party. The movement rejected both, refusing to accept them
-  as legitimate verdicts. Then came the Conference of 411. Our map of this world's forces points
-  the same way. It shows the shifting imperial religious policy of the whole period. It also shows
-  the forces that ended the period: the verdict of 411, the penal laws that followed, and the
-  Vandal capture of Carthage.
-
-  Other parts of this world depend strongly on this refusal. The martyrs die precisely because of
-  it. The Macarian repression was a direct act of enforcement against it. This world's closing
-  date of 439 is defined by the removal of what the movement refused. That was the Roman imperial
-  power, aligned with the Catholic party, that claimed to judge the church. The rival hierarchy's
-  constant legal danger over property and recognition flows from the same refusal.
-
-  This stance strongly shaped the community over time. Its people lived under repeated legal
-  threat and still refused to grant the state authority over who was the true church. That was a
-  stance held across generations. It was not a position leaders declared once.
-
-  The refusal explains why the rulings of Rome in 313 and Arles in 314
-  were rejected, not accepted as true church verdicts. Accepting them would have granted authority
-  to a process aligned with the state. It explains the exact reasoning behind where this world's
-  time period ends. It also explains the repeated attention imperial lawmakers gave this movement,
-  as this world's record shows.
-
-  The pattern lasts, but with a qualification. Our account of this world's history finds that it
-  remains refusal under pressure on balance. It was not an absolute refusal at every moment or against
-  every target. Three documented turns to the same imperial machinery qualify an otherwise
-  dominant, lasting pattern. They came in 313, in 361, and in the 390s.
-
-  We do not count this as a failure to last. The dominant pattern holds across the whole period.
-  But we will not smooth it into an unqualified success either. Instead, a separate, related
-  tension captures exactly this qualification, as a pattern in its own right.
-
-  This refusal works strongly with the other patterns of this world. It reinforces the cult of the
-  martyrs, who die from this refusal and bear witness to it. It reinforces rebaptism, since the
-  rebaptism of Catholics is the exact practice imperial edicts target. It connects with the rival
-  hierarchy, whose clergy and property imperial legal action targets.
-
-  The separate, related tension directly limits this refusal. That tension is kept as its own,
-  separate pattern. The refusal also touches, narrowly, the Circumcellions, a
-  group that was the direct target of the imperial law Codex Theodosianus 16.5.52.
-
-  Why does this count as central, rather than as a supporting pattern? Because this refusal
-  generates its own lived, recurring pattern of legal danger and non-compliance. That pattern
-  would not exist without it. It forms a distinct cluster of practice, which is exactly what a
-  central pattern requires.
-
-  Our confidence matches the weight we give this pattern, with one flagged gap. That gap mirrors
-  the one in the pattern of ministerial purity. The episodes are documented. The frame that joins
-  them is partly our own reading.
-
-  Does the pattern hold up in a Donatist voice, not only in hostile ones? Yes, with the same
-  qualification that applies to purity and to rebaptism. Donatus's quoted retort is a direct
-  utterance attributed to a Donatist. It is not just an enemy's account of Donatist motives. But
-  it reaches us inside Optatus's hostile narrative. It does not come to us through a text a
-  Donatist wrote directly.
-
-  Two sets of historical forces bear on this refusal. The first is shifting imperial religious
-  policy. That policy is the direct target of the refusal, and it runs across the whole period.
-  Our analysis names this second set the most direct link between a force and a pattern anywhere
-  in this world's history. The verdict of the 411 Conference and the penal laws that followed acted
-  together with the Vandal capture of Carthage in 439. Together, the two remove the very power
-  this refusal is defined against.
-
-  Our account of this world states it plainly. The year 439 marks the removal of the Roman
-  imperial, Catholic-aligned power that claimed to judge the church. The movement's entire pattern
-  of refusal is defined against that power. So the end of what this pattern resists is what closes
-  this world's period.
+  We did not hold it without exception. Three times we turned to the same imperial power: in 313, in 361 and in the 390s. It was refusal under pressure, not refusal at every moment, and even our opponents report what we did. To see it all as one stance is a reading of those acts, anchored in Donatus's question.
 manifestations:
 - Donatus's reported retort - Quid est imperatori cum ecclesia? - reaching this record inside Optatus's own
   hostile narrative
@@ -158,11 +80,11 @@ manifestations:
 - the 405 Edict of Unity and the sustained legal suppression that followed it
 - the 411 Conference of Carthage and the penal legislation issuing from its verdict
 use_note:
-  means: "The lived stance that the state cannot judge the true church, shown in rejecting the Rome and Arles rulings of 313 and 314 and holding out under law through 411, is a central pattern whose unifying frame is partly the record's synthesis."
+  means: "The lived stance that the state cannot judge the true church, shown in rejecting the Rome and Arles rulings of 313 and 314 and holding out under law through 411, stood at the center of our church's life; to see it as one stance is partly a reading of those acts."
   not_for:
-    - "a claim that this refusal is itself a tension; the three turns to imperial power in 313, 361 and the 390s sit in don.gravity.refusal-against-recourse"
-    - "a claim about the martyr commemorations and Passio texts themselves, which sit in don.gravity.church-of-the-martyrs"
-    - "a claim that the unifying frame is free of the compilers' own synthesis"
+    - "a claim that this refusal is itself a tension; our three turns to the emperor, in 313, 361 and the 390s, are another matter"
+    - "a claim about the martyr commemorations and Passio texts themselves"
+    - "a claim that seeing all these acts as one stance comes wholly from our own words"
   years: {from: 311, to: 439}
   status: reviewed
 ---

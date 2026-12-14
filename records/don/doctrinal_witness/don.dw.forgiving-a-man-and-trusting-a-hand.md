@@ -52,8 +52,7 @@ text: >-
   could still give what he claimed to give. So a man might be forgiven,
   by God or by the people he had failed, and still be a man who could no
   longer ordain, because those are two different questions and our
-  doctrine only ever answered the second. A modern hearer asks why we
-  did not simply forgive him and move on. Forgiving him was never what
+  doctrine only ever answered the second. You may ask why we did not simply forgive him and move on. Forgiving him was never what
   was being refused.
 
 
@@ -97,7 +96,7 @@ use_note:
     - "a claim that a Donatist pastoral saying distinguished pardon from trust"
     - "a claim about Donatist teaching on interior struggle or unanswered prayer"
     - "a claim that the Donatists had a rule for when a charge should stop being pressed"
-    - "a claim about the Bagai and Cirta episodes as the movement's unresolved contradiction, which sits in don.dw.what-we-never-settled"
+    - "a claim about the Bagai and Cirta episodes as the movement's unresolved contradiction"
   years: {from: 311, to: 411}
   status: reviewed
 ---

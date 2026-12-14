@@ -47,55 +47,15 @@ relations:
 name: Purity-rigor against institutional reception - the Maximianist precedent [TENSIONAL]
 classification: tensional
 description: >-
-  This is confirmed as a real, unresolved tension. Such a tension needs two truly distinct poles,
-  separated in actual institutions or practice. This one meets that bar through a specific, dated
-  episode with clear limits.
+  This is an unresolved tension in our own life, between a stated rule and what our party did.
 
-  The first pole is the stated, absolute rule. Clergy who were schismatic or invalidly ordained
-  must be rebaptized and reordained. Here the purity doctrine and rebaptism stand at their most
-  unqualified.
+  The rule is absolute. Clergy who were schismatic or invalidly ordained must be rebaptized and reordained. It comes from the purity doctrine and from rebaptism as the rite that marks our boundary.
 
-  The second pole is what the main Donatist party actually did. When the Maximianist clergy
-  returned, the party received them back into office and communion. It did not repeat their
-  ordination or their baptism.
+  What our main party actually did is different. When the Maximianist clergy returned, it received them back into office and communion. It repeated neither their ordination nor their baptism.
 
-  Augustine quotes this fact directly and repeatedly, from primary material close to the
-  Donatists. He turns it into his single central argument against their logic of rebaptism.
+  Augustine quotes this fact directly and often, from material close to us. He makes it his central argument against our rebaptism.
 
-  The separation is real. This is a specific, named episode with limits in time. It covers the
-  Maximianist schism of 393, its condemnation at Bagai in 394, and the reception that followed. It
-  has its own documents: the sentences of Bagai and Cebarsussi. It is not an abstract
-  inconsistency.
-
-  The pattern recurs in the record. What it tests, specifically, is the inner coherence of the
-  purity doctrine. And it directly reshapes that doctrine. Augustine turns that very reshaping
-  into his central argument.
-
-  Confidence is high, at this world's top evidentiary tier. Of all the tensions inside this world, this one is quoted directly
-  most rigorously and most often across the texts we hold.
-
-  The evidence does not rest on hostile opinion alone. The episode is a specific, dated event with
-  its own documentary trace. Augustine's own writing quotes the sentences of Bagai and Cebarsussi
-  directly. So it does not rest purely on a hostile writer's interpretation.
-
-  The risk that it reflects one author's view is low. It is the most directly and repeatedly
-  quoted internal tension in the texts we hold. It does not rest on a single voice or a thin
-  stream of evidence.
-
-  We do not treat the Maximianists as a second tradition within this world. Theirs was a dispute
-  over who should hold a bishop's see, not a distinct pattern of communal life. So this is a
-  tension inside the movement.
-
-  The pressure came from inside, not from any outside force. The Maximianist split (393-398) was
-  an ongoing strain within the councils of the movement's own parallel hierarchy.
-
-  That split is the only force this tension connects to. It is the narrowest link of any
-  pattern in this world's account. It is narrower even than the Circumcellions, who connect to
-  two.
-
-  That narrowness is exactly what a tightly scoped, single-episode tension should show. It is not
-  a gap. It is not a sign of doubt about our confidence either. No extra links have been invented
-  to bring it in line with the others.
+  It was one dated episode: the Maximianist schism of 393, its condemnation at Bagai in 394, and the reception that followed. It has its own documents, the sentences of Bagai and Cebarsussi. The strain came from inside our councils, not from any outside force.
 manifestations:
 - the deacon Maximian's break from Primian of Carthage in 393 and the Cebarsussi council that elected him
   a rival primate
@@ -107,8 +67,8 @@ manifestations:
 use_note:
   means: "In one dated episode of 393 to 398, the stated rule that schismatic clergy be rebaptized and reordained stood against the mainstream's reception of returning Maximianist clergy without either, a tension internal to the movement."
   not_for:
-    - "a claim about the purity doctrine or the rebaptism rite as standing patterns, which sit in don.gravity.ministerial-purity and don.gravity.rebaptism-boundary"
-    - "a claim about the appeal to imperial anti-heretical law against the Maximianists, which sits in don.gravity.refusal-against-recourse"
+    - "a claim about the purity doctrine or the rebaptism rite as standing patterns"
+    - "a claim about the appeal to imperial anti-heretical law against the Maximianists"
     - "a claim that the tension is an abstract inconsistency rather than a specific dated episode"
     - "a claim that the tension was driven by an outside imperial force"
   years: {from: 393, to: 398}

@@ -37,9 +37,7 @@ sources:
   locus: the physical rooms - Numidian basilica archaeology remains undone, so we know our own acclamation
     far better than the room it was spoken in
   license: public-domain
-statement: 'If you dug where we met, we could not tell you what you would find. No one has dug it and
-  told us. Not one report of a Numidian church building is named anywhere in our own list of sources.
-  There is no excavator, no site, no plan, no floor. What we do have is four inscriptions. One is on two
+statement: 'We cannot show you the room where we met. Nothing we hold describes a church building of ours in Numidia: no site, no plan, no floor. What we do have is four inscriptions. One is on two
   pillars near Bagai, where someone cut two words twice over: Deo laudes. Praise to God. Three more inscriptions
   elsewhere carry those words too. That is the whole of what survives that you could touch. It is enough
   to prove we were there and what we shouted. It is not enough to show you a font, an altar, a doorway,
@@ -77,9 +75,9 @@ nearest_material:
 - don.source.numidian-basilica-archaeology
 - don.source.duval-loca-sanctorum-africae
 use_note:
-  means: "No excavation report of a Numidian church is in this record's sources; its touchable evidence is a few Deo laudes stones, showing presence, not rooms."
+  means: "Nothing we hold describes a Numidian church of ours; the touchable evidence is a few Deo laudes stones, showing presence, not rooms."
   not_for:
-    - "a claim that the layout of a Donatist church building is known from excavation"
+    - "a claim that the layout of a Donatist church building is known"
     - "a claim that the Deo laudes stones show a font, an altar or a doorway"
   years: {from: 311, to: 439}
   status: reviewed

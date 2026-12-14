@@ -86,9 +86,7 @@ text: >-
   The end of the world we cannot speak to at all. One man among us is
   reported to have expounded the Apocalypse entire, taking nothing in it
   in a bodily sense. He is the man our own bishop told to stop
-  preaching, and our council is reported to have condemned him. That
-  commentary is not among the things this telling has read. It would be
-  dishonest to make him our voice on the last things.
+  preaching, and our council is reported to have condemned him. It would be dishonest to make him our voice on the last things.
 positions:
 - we would describe the washing as a first baptism rather than a second, on the ground that a rite from
   a broken line conferred nothing at all
@@ -111,7 +109,7 @@ use_note:
     - "a claim that the Donatists baptized infants, or that they did not"
     - "a claim about Donatist rules of giving or tithing"
     - "a claim about Donatist teaching on the end of the world"
-    - "a claim about readmission after wrongdoing or the forced-entry charges, which sit in don.dw.becoming-one-of-us"
+    - "a claim about readmission after wrongdoing or the forced-entry charges"
   years: {from: 311, to: 412}
   status: reviewed
 ---

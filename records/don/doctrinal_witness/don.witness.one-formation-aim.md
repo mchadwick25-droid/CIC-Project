@@ -60,8 +60,7 @@ tensions:
   either fact as proof the doctrine was hollow, and we do not smooth it away. It is held, openly, inside
   the same conviction that states its own rule at full strength.
 text: >-
-  A modern reading of our record sees one conviction here, seen from
-  four sides, and not four separate beliefs. Nothing we wrote that
+  You could read our life as one conviction seen from four sides, and not four separate beliefs. Nothing we wrote that
   survives puts it that way. A tainted hand gave nothing, so we were
   washed again, and that washing was our true entry, not a second
   attempt at something that had already worked. We remembered our dead
@@ -79,8 +78,8 @@ use_note:
   not_for:
     - "a claim that the Donatists themselves described these as one conviction"
     - "a claim that the Donatists kept their rule and their refusal without exception"
-    - "a claim about any one of the four on its own, each of which sits in don.gravity.ministerial-purity, don.gravity.rebaptism-boundary, don.gravity.church-of-the-martyrs or don.gravity.refusal-of-imperial-legitimacy"
-    - "a claim about the particulars of the two strains, which sit in don.gravity.rigor-against-reception and don.gravity.refusal-against-recourse"
+    - "a claim about any one of the four on its own"
+    - "a claim about the particulars of the two strains"
   years: {from: 311, to: 411}
   status: reviewed
 ---

@@ -58,62 +58,19 @@ relations:
 name: Rebaptism as boundary-marking practice [PRIMARY]
 classification: primary
 description: >-
-  Rebaptism is confirmed as a central, defining pattern of this world. It is the rite by which a
-  person crosses into this church, and by which membership is marked. Baptism given outside the true
-  church is no baptism. So the one who comes over is not baptized again but baptized for the first
-  time, and truly.
+  Rebaptism was the rite by which a person crossed into our church. It marked who belonged. It was central to our life. Baptism given outside the true church is no baptism. So the one who came over was not baptized again, but baptized for the first time, and truly.
 
-  The risk that this reflects one author's view is low. Augustine's own writing bears witness to the
-  bare practice directly and many times over. Petilian's own argument, as quoted, supports it.
+  Two works, On Baptism and Answer to the Letters of Petilian, are given largely to this practice.
 
-  Two works, On Baptism and Answer to the Letters of Petilian, are both given over largely to this
-  practice, so it recurs strongly. Our account of this world names rebaptism as the rite that marks
-  who truly belongs. It also calls it the formative material that recurs most in this world.
+  Much depended on it. A person's membership depended on it. So did the canons of the Council of Carthage in 419 on receiving Donatist clergy. So did the Maximianist precedent, when clergy were received back without rebaptism. That precedent matters only because rebaptism was the normal rule.
 
-  Much depends on it, and strongly. Who counts as a member hangs on it. So does the exact content of
-  the 419 canons of the Council of Carthage on taking in Donatist clergy. The whole meaning of the
-  Maximianist precedent rests on it too. Those clergy were taken back without rebaptism. That
-  matters only because rebaptism was the normal rule.
+  It was an act of worship by which a person entered our church. It formed people directly and strongly. Of all our marks of belonging, it was the most acted out and the most personally felt.
 
-  It is the literal act of worship by which a person comes in, or comes back in, so it shapes people
-  directly and strongly. Of all the marks of belonging in this world's record, it is the one most
-  concretely acted out and the one most personally felt.
+  Imperial law paid it sustained attention. Rebaptizing Catholics was itself a targeted offense. It also shaped the concerns of the 411 Conference. It held from our beginning through that conference.
 
-  This practice explains why the movement drew the direct and lasting attention of imperial law.
-  Under edict after edict, the law singled out the rebaptism of Catholics as an offense in itself.
-  It also explains the specific concerns of the 411 Conference.
+  Petilian argues for the practice in his own words, as Augustine quotes them. His words reach us inside a hostile text. Augustine attests the practice directly and often.
 
-  It held on strongly, and it is attested from the movement's start through the 411 Conference.
-  Gregory the Great's own letters that survive confirm it as a live, named practice in Africa as
-  late as the 590s. One of them is addressed to a bishop in Numidia. But on its scale or character
-  at that date, nothing goes beyond what those letters themselves say.
-
-  It works closely with the patterns around it. It strengthens the purity doctrine, which is its
-  doctrinal ground. The Maximianist exception directly reshapes it. And it was the specific target
-  of imperial law, since the edicts of Constantine and those who came after him name rebaptism
-  outright.
-
-  Why is it central rather than supporting? Together with the purity doctrine, this rite creates the
-  practice of crossing the boundary. That practice gives membership itself its shape. It is a
-  distinct cluster of lived practice that would not exist without the rite.
-
-  That is just what sets a central pattern apart from a supporting one. The supporting patterns are
-  either the institutional container or patterns of narrow scope.
-
-  Our confidence matches the weight this pattern carries, with no gap that matters.
-
-  On this point, the Donatist voice itself survives. Hostile opponents do not only describe the
-  practice. Petilian argues for it in his own words, as they quote them.
-
-  The limit here is exact. This support comes from a Donatist voice quoted inside the hostile text.
-  It does not come from a source wholly outside the writings of Optatus and Augustine. The purity
-  doctrine carries the same limit, to the same degree.
-
-  Its roots lie in the rigorist legacy of the rebaptism theology of Cyprian of Carthage. That legacy
-  made the rite possible. The charge against Felix of Aptungi did not. That charge grounds the rival
-  church's institutional form instead. The ongoing practice of purity and rebaptism is this rite's
-  own lived, continuing form. And shifting imperial policy met it head-on. One edict after another
-  named this practice outright as an offense in law.
+  Its roots lie in the rebaptism theology of Cyprian.
 manifestations:
 - the enacted threshold crossed once and bodily - baptism given by a hand of unbroken standing, held to be
   the first true baptism a person ever received
@@ -125,10 +82,10 @@ manifestations:
 use_note:
   means: "Rebaptism is the enacted rite by which a person crossed into the communion, counted as a first true baptism and named as an offense in imperial edicts, a central practice Augustine attests directly."
   not_for:
-    - "a claim about the doctrine that a tainted hand confers nothing, the rite's doctrinal ground, which sits in don.gravity.ministerial-purity"
-    - "a claim about the Maximianist clergy received back without rebaptism, the exception that sits in don.gravity.rigor-against-reception"
+    - "a claim about the doctrine that a tainted hand confers nothing, the rite's doctrinal ground"
+    - "a claim about the Maximianist clergy received back without rebaptism"
     - "a claim that the practice reflects only one author's view"
-    - "a claim that Gregory's letters of 592 to 594 show its scale or character at that date"
+    - "a claim about the scale or character of the practice after 411"
   years: {from: 311, to: 439}
   status: reviewed
 ---

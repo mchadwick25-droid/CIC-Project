@@ -55,7 +55,7 @@ use_note:
   not_for:
     - "a claim that Emeritus was merely stalling to avoid the real question"
     - "a claim about the outcome or scale of the whole 411 conference"
-    - "a claim resting on this Latin as a settled critical-edition text"
+    - "a claim resting on this Latin as a settled text"
   years: {from: 411, to: 411}
   status: reviewed
 ---

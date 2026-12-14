@@ -57,67 +57,13 @@ relations:
 name: Circumcellion / agonistici [SUPPORTING - scope-qualified to the Numidian regional sub-ecology]
 classification: supporting
 description: >-
-  This is a supporting pattern, but only within the regional world of Numidia. It is not a
-  supporting pattern for this world as a whole. That limit on its reach is part of the
-  classification itself. It is not a caveat added afterwards.
+  In Numidia there were the Circumcellions, and Augustine reports that they called themselves agonistici, the contestants. Imperial law shows that they existed: it fined them ten pounds of silver.
 
-  Three kinds of evidence are kept apart here, not blurred together. The group's bare existence
-  carries low risk, because independent imperial laws attest it. The name its members used for
-  themselves, agonistici, reaches us only through Augustine's report. He is treated as a reliable
-  reporter of that specific fact. Even so, his report is not equal to a source that no hostile
-  writer passed on. Claims about the group's character are a third matter, contested and coming
-  largely through hostile sources. On the group's character and scale specifically, the risk of
-  reflecting its sources' own concerns is high.
+  Beyond that bare fact and their own name, all we have comes from those who wrote against us, Optatus and Augustine, and from the laws. Their portrait of what the Circumcellions were like, and how many they were, is contested, and no writing we hold confirms it.
 
-  The group does recur. Optatus, Augustine, Boyd's corroborating history and imperial laws all
-  mention it. But beyond its bare existence and its own name, all the weight of evidence comes
-  through hostile sources. Even the name agonistici reaches us only through Augustine's report.
+  They began in Numidia, and that is where they mattered. Nothing we hold carries them to Carthage, Cirta or Hippo. The purity doctrine, rebaptism, the memory of the martyrs and our line of bishops all stand without them. Our opponents report that they took part in putting down the Maximianists, but nothing else confirms it.
 
-  Across this world as a whole, other patterns do not depend on it. The purity doctrine,
-  rebaptism, the martyr cult and the rival church structure all work without it. It is something
-  that happens inside this world, not a force the wider world organizes itself around. Within
-  Numidia, a narrower dependency does exist. The Circumcellions reportedly took part in the
-  suppression of the Maximianists, and that runs through this same channel. But that too comes
-  through hostile sources, and nothing independent confirms it.
-
-  It does not shape people across this world as a whole, but it does within Numidia. Our account
-  of this world's main centers names Numidia as the group's origin and home region. There, it
-  plausibly shaped a rural, wandering way of life. But nothing in the sources this world draws on carries
-  that influence to Carthage, Cirta or Hippo.
-
-  It explains little for the whole world, but some things regionally. It explains some specific
-  attention from imperial law (Codex Theodosianus 16.5.52). It explains some details of the
-  Maximianist affair. Both are narrowly regional or tied to one episode. It does not explain the
-  movement's central self-understanding or its basic institutional shape. No claim is made that it
-  does.
-
-  It does not persist across the whole world, but it does within Numidia. Numidia is named as the
-  region where the phenomenon began. By our account of this world, it was concentrated in that
-  region. The sources do not attest it evenly across Carthage, Cirta and Hippo.
-
-  It does interact with other patterns. It meets the refusal of the state's religious authority,
-  because it was the direct target of specific imperial laws. It meets the unresolved tension of
-  the Maximianist affair, through its reported part in that suppression.
-
-  Why is it a regional supporting pattern, and not central or supporting for the whole world?
-  Because the evidence is sharply divided. The bare fact is well attested. The group's own name
-  comes through Augustine, but reliably. The claims about its character are contested and come
-  largely through hostile sources. Evidence this divided should not rank as central, or as
-  supporting for the whole world. That holds however vividly hostile sources describe the group.
-
-  Of everything in this account, this pattern relies least on the movement's own voice. That gap
-  covers everything beyond its bare existence and its own name. No text this world draws on, whether in a
-  Donatist voice or free of hostile shaping, backs up the group's
-  character, scale or typical conduct. That gap is exactly why the group's character and scale
-  cannot be trusted as confirmed: they look confirmed only because hostile sources repeat them. It
-  is also the direct reason this pattern is not treated as central or supporting for the whole
-  world.
-
-  Two forces touch it. Imperial laws swung back and forth, and they named the group directly and
-  targeted it. And hostile sources report that Circumcellions took part in suppressing the
-  Maximianists. Our own analysis states plainly that no clean link to wider forces can be claimed
-  beyond what the hostile record itself supplies. That analysis does not treat the hostile record
-  as settled, and this account does not extend it either.
+  The emperor's laws named them and struck at them. That ties them to our refusal of the emperor's standing in the church, but only narrowly.
 manifestations:
 - CTh 16.5.52 fining circumcelliones ten pounds of silver - the only rank of ten fined in silver rather than
   gold
@@ -129,12 +75,12 @@ manifestations:
   confirming character
 - the character-and-conduct portrait itself, which survives only in hostile polemic and is left contested
 use_note:
-  means: "Within Numidia only, the agonistici are a supporting pattern whose bare existence imperial law attests, whose name comes only through Augustine, and whose character and scale come through hostile sources."
+  means: "Within Numidia only, the agonistici matter: imperial law attests their bare existence, their name comes only through Augustine, and their character and scale come through hostile sources."
   not_for:
-    - "a claim that the agonistici are a supporting pattern for the Donatist world as a whole"
+    - "a claim that the agonistici shaped our whole church, beyond Numidia"
     - "a claim that the group's character and scale are established by independent evidence"
     - "a claim that the name agonistici is independently attested rather than reported by Augustine"
-    - "a claim about the Maximianist reception itself, which sits in don.gravity.rigor-against-reception; only the group's reported part in the suppression belongs here"
+    - "a claim about the Maximianist reception itself"
   years: {from: 311, to: 439}
   status: reviewed
 ---

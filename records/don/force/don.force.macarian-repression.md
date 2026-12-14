@@ -40,37 +40,13 @@ name: The Macarian repression (347-348) [2A - ongoing/external]
 kind: ongoing
 matrix_cell: 2A
 description: >-
-  In 347-348, the imperial commissioners Paul and Macarius forced union on this world. The record
-  documents their direct coercion. It documents that at times the coercion killed.
+  In 347 and 348 the emperor's commissioners, Paul and Macarius, forced union on us, using force that at times killed.
 
-  Unusually, this world's own surviving voice also confirms the repression. Two texts witness it.
-  One is the Passio Marculi. The other is Macrobius's own letter. He wrote it to the Carthage
-  congregation on the deaths of Isaac and Maximianus.
+  Two of our own writings bear witness to it: the Passio Marculi, and Macrobius's letter to the church at Carthage on the deaths of Isaac and Maximianus.
 
-  This was not persecution suffered side by side with the rival church. That had been true of the
-  Diocletianic terror. This time the suffering came at the urging of that same rival, through the
-  emperor's own commissioners.
+  This was not persecution suffered side by side with the rival church, as under Diocletian. This time the suffering came at the rival's urging, through the emperor's commissioners. So its dead are not remembered as victims of a general disaster. They are our martyrs, and what the rival's favored power did to them proved them true.
 
-  The dead of this repression are not remembered as casualties of a general disaster. They are
-  remembered as this world's own martyrs. What the rival's favored power did to them proved them
-  true.
-
-  This repression directly triggered the two best-attested Passiones. Those two texts are the core
-  written evidence for this world's identity as the church of the martyrs, as modern scholars call
-  it. The repression did not merely test that identity. It made it stronger.
-
-  Each new persecution brought new texts of remembrance. We can trace that pattern directly. This
-  repression brought two texts, close together. An earlier persecution came under Leontius and
-  Ursacius. It is less well attested. It brought the commemorative sermon.
-
-  Of every link between this world's forces and its core convictions, this one is named the single
-  strongest. We cannot explain this repression without the church of the martyrs, as modern
-  scholars call it. We cannot explain that church without the repression.
-
-  The repression explains the form that remembrance takes. That form is specific, dated, and rich
-  in texts. The practice of remembrance explains why the repression never faded. It did not sink
-  into the general memory of ancient persecution. It remains this world's most vivid historical
-  force. It is also the one retold most often.
+  This repression set off those two writings, the heart of what we wrote as the church of the martyrs. It did not only test that identity but made it stronger. Each persecution brought new texts of remembrance. An earlier one, under Leontius and Ursacius, brought the sermon on the Passio Donati. Remembrance kept this repression from fading into the general memory of persecution. It stayed our most vivid memory, and the one told most often.
 manifestations:
 - the imperial commissioners Paul and Macarius enforcing unification by direct, sometimes lethal coercion
 - the Passio Marculi and the Passio Isaac et Maximiani, produced in close succession after it

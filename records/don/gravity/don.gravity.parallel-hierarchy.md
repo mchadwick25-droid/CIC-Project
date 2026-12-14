@@ -61,74 +61,15 @@ relations:
 name: The parallel institutional hierarchy [SUPPORTING - integrating/institutional center]
 classification: supporting
 description: >-
-  This is a supporting pattern, and it is the institutional center that holds this world together.
-  Two complete rival churches stood side by side. Each had its own bishops, basilicas, councils
-  and line of ordination. They fought over the same sees, town by town, across Africa
-  Proconsularis, Numidia, Byzacena and Mauretania.
+  We built a complete rival church, with our own bishops, basilicas and councils. It was the structure within which our central practices worked.
 
-  On the structure's bare existence, the risk of reflecting its sources' own concerns is low. Even
-  hostile sources and the imperial records do not dispute it. But what we know of individual
-  bishops' conduct and motives comes through hostile sources.
+  From the outset there were two rival bishoprics, and the contest was repeated town for town. Much depended on it. The Maximianist split inside our communion was possible only because a complex hierarchy already stood, with its own councils and means of discipline. The 411 Conference took its shape from it: 279 bishops seated against 286. So did the disputes over property and basilicas.
 
-  There were two rival bishoprics from the start, and the contest repeated itself town by town, so
-  it recurs strongly. The rival hierarchy of bishops is among the most recurring formative
-  material in this world. The Maximianist schism assumes a system of councils that was already
-  elaborate.
+  It shaped people only moderately. It decided which bishop a person answered to and which basilica they attended. The purity doctrine, rebaptism and the memory of the martyrs formed people more deeply, and the hierarchy was the structure around them.
 
-  Other things depend on it strongly. But that dependency is exactly what shows it to be
-  supporting rather than central. The Maximianist split from within was possible only because a complex
-  hierarchy already existed, with its own councils and disciplinary machinery. The 411 Conference
-  and the fights over property and basilicas took their specific shape because there were two
-  complete rival institutions. But take away the purity doctrine, rebaptism and the martyr cult,
-  and the hierarchy has nothing formative of its own. It is the structure within which purity,
-  rebaptism and the commemoration of martyrs operate. People are not formed through it the way
-  they are formed through rebaptism or the martyrs' liturgy.
+  Even our opponents report that this hierarchy existed. What they say of individual bishops, and why those bishops acted, comes through hostile hands.
 
-  It shapes people only moderately. It decides which bishop one answers to and which basilica one
-  attends. But it creates no distinct formative practice of its own beyond what the three central
-  patterns already supply.
-
-  This pattern explains exactly how the Maximianist affair worked, with rival
-  councils and rival consecrations. It explains why imperial laws targeted an organized rival
-  clergy and its property. And it explains the exact bishop counts in the 411 Conference's own
-  record.
-
-  The rivalry persisted strongly, running town by town from 311/312 through 439 and beyond. What
-  followed was institutional wearing-away, not extinction.
-
-  It interacts strongly as the institutional condition that lets purity and rebaptism be enforced.
-  It also lets the commemoration of martyrs work at the scale of a whole rival church, not just a
-  scattered feeling. The Maximianist split grew from within it. Imperial laws targeted its clergy
-  and property specifically.
-
-  That same dependence marks it as supporting rather than central. Its own power to form people is
-  only moderate.
-
-  Why supporting rather than central? The rule is this. A central pattern produces its own
-  distinct cluster of practice that people directly carry out. That cluster would not exist
-  without it. A supporting pattern gives the institutional, unifying structure within which the
-  central patterns operate. That is exactly this pattern. It is best understood as the container
-  the central patterns work within. It is not a fourth, independent formative experience.
-
-  Its confidence rating and its supporting status agree. The difference between the bare fact and
-  individual conduct is kept in the record.
-
-  On the bare institutional fact, this pattern rests on the movement's own voice, not only a
-  hostile source's. Even hostile sources report that fact without disputing it. Portraits of
-  individual bishops still come through hostile sources and are treated with that in mind.
-
-  More forces act on this pattern than on any other in this world. Early on, the rival
-  consecration of Majorinus, whom Donatus succeeded, made it possible. That consecration put the
-  purity doctrine's founding logic into institutional form. Throughout the period, the Maximianist
-  split worked from within, testing this structure's own machinery of councils.
-
-  As the period closes, the 411 Conference's verdict and the penal laws that followed struck the
-  hierarchy directly as a legal target. The Vandal capture of Carthage then removed the
-  imperial-Catholic power it had been challenging for legal recognition. Its institutions wore
-  away under sustained legal pressure, and that limits what we can claim about its later life.
-
-  It holds throughout the period under sustained outside pressure. Afterwards it wears away,
-  without breaking apart from within.
+  It held town for town from 311/312 to 439. The verdict of the 411 Conference and the penal laws that followed struck it as a legal target. The Vandal capture of Carthage in 439 removed the imperial power it had been contesting.
 manifestations:
 - two rival bishoprics at Carthage from the outset, the contest replicated town for town across Africa Proconsularis,
   Numidia, Byzacena and Mauretania
@@ -139,11 +80,11 @@ manifestations:
 - the property and basilica disputes that presuppose two complete rival institutional claimants
 - imperial legislation targeting an organized rival clergy and its property specifically
 use_note:
-  means: "Two complete rival churches, each with bishops, basilicas, councils and an ordination line, contested the same sees, a supporting institutional container that forms people only through the central patterns it holds."
+  means: "Two complete rival churches, each with bishops, basilicas, councils and an ordination line, contested the same sees, the structure around the central practices, which formed people only through them."
   not_for:
-    - "a claim that the hierarchy was a central formative pattern equal to purity, rebaptism and the martyr cult"
+    - "a claim that the hierarchy formed people as directly as purity, rebaptism and the martyr cult did"
     - "a claim that individual bishops' conduct and motives are known beyond hostile sources"
-    - "a claim about the Maximianist reception decision itself, which this hierarchy's councils made but which sits in don.gravity.rigor-against-reception"
+    - "a claim about the Maximianist reception decision itself"
   years: {from: 311, to: 439}
   status: reviewed
 ---

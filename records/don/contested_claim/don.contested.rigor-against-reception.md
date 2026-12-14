@@ -76,7 +76,7 @@ relations:
 - type: associated-with
   target: don.gravity.rigor-against-reception
 use_note:
-  means: "On this record's contested reading, receiving Felicianus and Praetextatus back unrepeated did not overturn the purity doctrine, since the exception was never hidden."
+  means: "On a contested reading, receiving Felicianus and Praetextatus back unrepeated did not overturn the purity doctrine, since the exception was never hidden."
   not_for:
     - "a claim that the open statement of the exception shows the doctrine survives it"
     - "a claim that the Bagai council's own reasoning for the reception survives"

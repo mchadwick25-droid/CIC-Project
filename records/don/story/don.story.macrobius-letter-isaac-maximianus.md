@@ -83,11 +83,7 @@ text: >-
   Macrobius closes his letter by turning to his readers directly. The two
   martyrs, he tells them, are waiting with their arms stretched out from
   heaven, and he urges the living to hurry after them.
-absent_detail: 'The wine-cup omen and Maximianus''s combat-vision are Macrobius''s own reported interpretation
-  of these events, not independently verified occurrences. Isaac''s own cry to his tormentors is rendered
-  here as reported speech, not verbatim quotation: no established published English translation of this
-  letter exists (it survives only in raw, uncorrected Latin OCR), and this record does not present an
-  improvised rendering as a certified verbatim quotation.'
+absent_detail: 'The wine-cup omen and Maximianus''s combat-vision are Macrobius''s own reported interpretation of these events, not independently verified occurrences. Isaac''s own cry to his tormentors is given as reported speech, not as his exact words.'
 modern_contrast: 'A modern reader may assume a bishop writing to comfort a grieving congregation would
   soften what happened. Macrobius''s letter does the opposite: it closes by telling the living that the
   two are waiting for them and that they should hurry after them -- using a specific, recent death as a direct formation instrument

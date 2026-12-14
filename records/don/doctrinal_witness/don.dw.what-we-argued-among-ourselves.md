@@ -64,9 +64,7 @@ text: >-
   exactly where that led, wrote to him, and told him never to preach it
   again. Tyconius did not recant and did not leave. He went on saying it
   from inside the party that had told him to stop. It is reported that
-  he was cut off, and he was never taken back. His book outlived the
-  church that condemned him, in the hands of the church that defeated
-  us.
+  he was cut off, and he was never taken back. 
 
 
   On what we believed about God, we are poorer than you would expect. We
@@ -105,7 +103,7 @@ use_note:
     - "a claim that a Donatist account of either internal quarrel survives"
     - "a claim that the Donatists defined conscientia as the heart"
     - "a claim that the Donatists produced a school of theology"
-    - "a claim that these quarrels left the purity rule unreconciled with practice, the contradiction set out in don.dw.what-we-never-settled"
+    - "a claim that these quarrels left the purity rule unreconciled with practice"
   years: {from: 311, to: 411}
   status: reviewed
 ---

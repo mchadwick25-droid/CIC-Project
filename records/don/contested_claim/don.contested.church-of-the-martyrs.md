@@ -91,7 +91,7 @@ relations:
 - type: associated-with
   target: don.gravity.church-of-the-martyrs
 use_note:
-  means: "Donatists claimed to be the pure, persecuted true church, their suffering proving sincerity; rivals conceded the killings but denied their meaning, so 'martyr' stays contested."
+  means: "Donatists claimed to be the pure, persecuted true church, their suffering proving sincerity; Optatus, our opponent, accepted the killings but denied they made martyrs, so 'martyr' stays contested."
   not_for:
     - "a claim that the surviving texts establish verified events rather than a formation ideal"
     - "a claim that suffering under persecution alone distinguishes the Donatists from their rivals"

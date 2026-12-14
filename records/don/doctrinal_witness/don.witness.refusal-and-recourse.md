@@ -78,7 +78,7 @@ use_note:
     - "a claim that the Donatists described their own stance as principled refusal with pragmatic exceptions"
     - "a claim that the Donatists never sought imperial rulings"
     - "a claim that Donatus's retort survives other than in Optatus's report"
-    - "a claim about the rejected Rome and Arles rulings or the daylight seizures of basilicas, which sit in don.dw.the-emperor-and-the-church"
+    - "a claim about the rejected Rome and Arles rulings or the daylight seizures of basilicas"
   years: {from: 313, to: 411}
   status: reviewed
 ---
