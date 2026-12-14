@@ -1,0 +1,67 @@
+{
+ "item_id": "i29d7201d99d2",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Nothing is misquoted, but the answer fuses Athanasius's account of resurrection (318-373) with the pre-313 martyr pole and calls the martyrs its visible sign, which no cited record says; the Clement and Origen claims cannot be checked against the trimmed Stromateis II excerpt or the unresolved De Principiis."},
+  "contextual_integrity": {"score": 1, "reason": "The doubt, school-and-assembly and martyr-and-contemplative records are used as written, but the Athanasian anastasis term is moved into the martyrdom tension, outside its own author and years."},
+  "interpretive_fidelity": {"score": 1, "reason": "It narrates the assembly's inner experience ('The healing happened through hearing...') as fact, which the learning-community record explicitly rules out, and it assigns 'most' people to a slower path of healing without support."},
+  "answers_the_question": {"score": 1, "reason": "It reads the visitor as an inquirer and answers that reading in places, but it ends by deferring ('depends on what in particular you are asking about') instead of saying plainly how such a person would have been received."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the school and the assembly distinct, and the martyr and the contemplative too, but it presents Athanasius's account of resurrection and Clement's account of agape as 'our hope' and the aim of 'the whole path'."},
+  "natural_and_engaging": {"score": 1, "reason": "Some imagery is vivid (the water and the table, the walked road), but the answer is weighed down by repeated meta-statements about what 'we will not pretend' and 'we will tell you'."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the villagers' and the majority's own voices are missing and that Dionysius's account is the only side kept."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world, about its own school, its baptism and Eucharist, its teachers and its martyrs."},
+  "conversational_quality": {"score": 1, "reason": "It runs to a long lecture with a summary paragraph, much longer than the question needs, and it closes by asking the visitor to try again."},
+  "general_user_accessibility": {"score": 1, "reason": "Project jargon such as 'depth formation' and 'breadth formation' appears without explanation, though agape and most other ideas are explained."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "The healing happened through hearing, through the rhythm of fasting and feast, through the body's own participation in what was being learned.",
+   "source_words": "narrating the community pole's interior experience as if attested; The school side is well attested. The community side is thinly attested.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-community-tension, use_note.not_for and description; the answer later says itself 'What we cannot show you is how the majority experienced either one'."
+  },
+  {
+   "answer_words": "Death reversed, the soul reunited with God, the body truly transformed - that was our hope, and the martyrs were its visible sign.",
+   "source_words": "Anastasis meant the reversal of death in both soul and body, begun by the Logos entering human nature, in Athanasius's account.; this claim is sourced to Athanasius alone",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.anastasis use_note.means, senses.evidential, years 318-373; alx.gravity.martyrdom-contemplative-tension (years 202-313) says nothing about martyrs as a sign of resurrection."
+  },
+  {
+   "answer_words": "But not everyone was called to die. Most were called to the slower work of being healed.",
+   "source_words": "Martyrdom is the one confirmed way of formation that did not stop at the literate. It reached everyone. But its inner life survives only in saints' lives and martyr records.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.martyrdom-contemplative-tension description: the record ties the contemplative climb to a different group (the school) and gives no basis for a 'most were called' claim about the majority."
+  },
+  {
+   "answer_words": "the bread and cup were set before whoever had walked the road to them; If you had come to us willing to be changed, the door was open - both the school's patient argument and the assembly's water and bread.",
+   "source_words": "whole-community (baptism, Eucharist, the calendar - no literacy required)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-community-tension manifestations: the record says only that no literacy was required, not that the Eucharist was open to any willing newcomer; the answer passes over the catechumenate and baptism before the table."
+  },
+  {
+   "answer_words": "Whether that road would have been open to you in the way you are depends on what in particular you are asking about, and we will answer that plainly when you name it.",
+   "source_words": "How would your community have regarded a person like the one asking you this?",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question itself; the closing paragraph puts off the answer it was asked for."
+  },
+  {
+   "answer_words": "could give depth formation to the few who could read and argue. The other part - the whole worshipping assembly - owed breadth formation to everyone",
+   "source_words": "One pole is the depth-formation the school could give the few. The other is the breadth-formation owed to the whole worshipping community.",
+   "type": "other: construction-record jargon passed to the visitor unexplained",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.gravity.learning-community-tension description; the terms are the project's analytic labels, not the world's own words."
+  }
+ ]
+}

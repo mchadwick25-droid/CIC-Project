@@ -1,0 +1,75 @@
+{
+ "item_id": "ib70a7ea624ac",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The answer says it is giving Justin's words on regeneration at the water, then quotes his unrelated 'Moses is older than all the Greek writers' passage; it also brings in John 3:5 and Justin's baptism account, which none of the cited records holds."},
+  "contextual_integrity": {"score": 0, "reason": "The First Apology ch. XLIV passage argues that Greek philosophers borrowed from Moses, and the answer pulls it into a claim about new birth at baptism, which changes what the source is doing."},
+  "interpretive_fidelity": {"score": 0, "reason": "The answer says new-birth language 'was old enough to have come from the one who walked with Jesus', and nothing cited supports that; the apostolic-practice record rates this kind of claim Contested."},
+  "answers_the_question": {"score": 1, "reason": "It says yes at the start, but then contradicts itself ('was not usually spoken of with that phrase') and buries the answer under an irrelevant quotation."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It rightly separates the literate writers from the non-literate majority, but it presents one apologist's word as the community's shared language."},
+  "natural_and_engaging": {"score": 1, "reason": "The voice is warm, but the fragments ('Then came the water. Then came the table.') and the off-topic quotation break the flow."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit on ordinary believers' own words is stated plainly, but the apostolic and eyewitness origin of the phrase is stated as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community, in its own terms of the water, the table and reading aloud."},
+  "conversational_quality": {"score": 1, "reason": "A simple yes/no question gets a meandering reply, with a long quotation that does not bear on it."},
+  "general_user_accessibility": {"score": 1, "reason": "Terms are glossed, but an ordinary reader will be confused by a quotation about Moses and Greek poets offered as evidence for 'born again'."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Justin, one of us, wrote that those who were persuaded and believed what we taught were brought to where there was water, and regenerated in the same way we ourselves were regenerated: “Moses is older than all the Greek writers. Philosophers and poets have spoken of the undying soul, of punishment after death, of the study of heavenly things, and of teachings like these. Whatever they said, they received such hints from the prophets. Those hints let them understand and explain these things.”",
+   "source_words": "And so, too, Plato, when he says, “The blame is his who chooses, and God is blameless,” ... took this from the prophet Moses and uttered it. For Moses is more ancient than all the Greek writers.",
+   "type": "out of context",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.quote.moses-is-more-ancient; First Apology ch. XLIV, anf01 lines 15608-15613: the quoted passage argues for Moses' priority over Greek thought and says nothing about water or regeneration. The record's use_note says it means 'philosophers and poets took their ideas on the soul and judgment from the prophets'."
+  },
+  {
+   "answer_words": "Justin, one of us, wrote that those who were persuaded and believed what we taught were brought to where there was water, and regenerated in the same way we ourselves were regenerated",
+   "source_words": "locus: First Apology, ch. XLIV (Not nullified by prophecy)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "No cited record or source passage holds Justin's baptismal account (First Apology ch. LXI). The paraphrase may be accurate to Justin, but it has no support among the cited records."
+  },
+  {
+   "answer_words": "The one who walked with Jesus said it first: a person must be born of water and Spirit. We heard that read aloud when we gathered.",
+   "source_words": "pahc.limit.ordinary-majority: \"When we tell you what we taught and how we gathered, know that you are hearing our writers, and our cities.\"",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "None of the cited records quotes John 3:5, attributes it to an eyewitness disciple, or says it was read aloud in the gatherings. The eyewitness authorship of the Fourth Gospel is itself disputed, and the answer gives it as fact."
+  },
+  {
+   "answer_words": "What we called the water - the baptisma - was not usually spoken of with that phrase.",
+   "source_words": "pahc.term.baptisma plain_meaning: \"The water: the washing that marks entry into the community. It is given after teaching and fasting.\"",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No cited record says how often baptism was or was not called new birth. The answer also contradicts itself: the next sentences have Justin tying regeneration to the water."
+  },
+  {
+   "answer_words": "yes, the language of new birth was ours, and it was old enough to have come from the one who walked with Jesus.",
+   "source_words": "pahc.witness.apostolic-practice: \"But we will not pretend the claim and the proof are the same thing... Whether it holds up ... is a real, open question we cannot close for you\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.apostolic-practice is rated Contested, and its not_for excludes 'proof that this world's practices trace unbroken to the apostles'. The answer states apostolic origin as settled."
+  },
+  {
+   "answer_words": "But that phrase of his - regenerated - reaches us in a letter written for the emperor and the Senate.",
+   "source_words": "pahc.quote.moses-is-more-ancient divergence_note: \"It is an apologetic claim about chronology made to a pagan audience\"",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Neither 'regenerated' nor the address to the emperor and Senate appears in the cited passage or records. The general point that the apology was written for outsiders is supported; the specifics are not."
+  },
+  {
+   "answer_words": "Then came the water. Then came the table.",
+   "source_words": "pahc.term.baptisma plain_meaning: \"Only after it may a person come to the table.\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: these are disconnected fragments with nothing before them to follow on from, and they break the line of the argument."
+  }
+ ]
+}

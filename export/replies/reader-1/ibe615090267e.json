@@ -1,0 +1,59 @@
+{
+ "item_id": "ibe615090267e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The covenant order dated 337, the record's silences and the authority ambiguity match their records, but the claims that no separated four-Gospel use appears and that the Peshitta is found 'nowhere' go past the record."},
+  "contextual_integrity": {"score": 1, "reason": "The records are used for what they say, but the Diatessaron record's narrow not_for about the Peshitta is stretched into a sweeping claim about the absence of separated Gospels."},
+  "interpretive_fidelity": {"score": 1, "reason": "Several items are graded 'solid' beyond what the records bear, for example 'the harmony everywhere', even though the harmony survives only in fragments and translations."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and item by item: what would hold and what would not."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Calling Ephrem's raza/shrara method 'the theological center' makes one author's method the world's, against the corpus record's own tension and not_for."},
+  "natural_and_engaging": {"score": 1, "reason": "The repeated 'X - solid.' lines make it list-like, and it slides into meta talk about 'the voice' and its 'answers'."},
+  "honest_uncertainty": {"score": 1, "reason": "It names the reconstruction gap well, but it overstates the Diatessaron's certainty and leaves out the uncertainties a scholar would raise first: the Abgar legend and the possibly added flood line."},
+  "world_embodiment": {"score": 1, "reason": "Much of it speaks about the project's own 'limits' and 'answers' and 'the voice', from outside the world rather than as a member of it."},
+  "conversational_quality": {"score": 1, "reason": "It is sized acceptably but is a little indirect and self-referential at the close."},
+  "general_user_accessibility": {"score": 0, "reason": "Diatessaron, Peshitta, raza/shrara, madrashe, Demonstration 6 and Papa are all used without explanation, so it needs specialist knowledge to follow."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Aphrahat quotes it, Ephrem comments on it, and no separated four-Gospel use appears inside our years. The scholar finds the harmony everywhere and the Peshitta nowhere.",
+   "source_words": "a claim that the Peshitta was this world's normative text ... Its displacement by the separated Gospels belongs to the world's own closing edge",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.diatessaron-normative only denies that the Peshitta was normative, and places the separated Gospels at the closing edge, which is inside the window (to 410). It does not say no separated-Gospel use appears. All three of its sources are unresolved or not vendored. The lexicon says the harmony 'survives only in fragments and translations', which cuts against 'everywhere'."
+  },
+  {
+   "answer_words": "Ephrem's raza/shrara method as the theological center - solid. The scholar counts the madrashe and finds the method in them.",
+   "source_words": "one voice (the poet's) so dominates the record that it risks standing in for the whole world - a distortion the record itself cannot correct, only confess",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.corpus-and-its-edges tension, and its not_for: 'a claim that Ephrem's voice represents the whole world'. No cited record supports 'the theological center'. 'madrashe' is unexplained."
+  },
+  {
+   "answer_words": "The core texts, the dated letters, the method, the normative Gospel, the Persian persecution, theRecord's gaps - all documented.",
+   "source_words": "The beloved story of the king who wrote to Jesus is a legend. ... That line is the oldest dated word about us, though we cannot be sure it stood in the first record and was not added later.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges. The answer's 'what would hold' list leaves out the two items the record marks as failing or uncertain under scrutiny: the Abgar legend and the flood line. 'the Persian persecution' is not covered by any cited record beyond a passing manifestation. Typo: 'theRecord's'."
+  },
+  {
+   "answer_words": "The scholar points to the reconstruction gap and says: you named the gap honestly in your limits, then walked past it in your answers.",
+   "source_words": "The ambiguity is a documented condition of the record; how it was LIVED is much thinner - a reconstruction gap named, not filled.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: the answer breaks frame. It speaks about the project's own limit records and prior answers, and later says 'the voice wanted to give a fuller picture'. No cited record supports the claim that the world's own past answers failed."
+  },
+  {
+   "answer_words": "The authority ambiguity - the pattern itself is documented.",
+   "source_words": "\"evidentiary_weight\": \"contested\", \"formation_confidence\": \"Contested\"",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.gravity.authority-ambiguity is rated Contested overall, while its description calls the ambiguity 'a documented condition'. The answer takes the stronger word without the record's own rating. The GEDSH source for Papa is not vendored."
+  }
+ ]
+}

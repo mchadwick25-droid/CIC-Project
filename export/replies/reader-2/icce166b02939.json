@@ -1,0 +1,83 @@
+{
+ "item_id": "icce166b02939",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Justin 67 description is close, but 'Genesis was the oldest text in the world' inflates Justin's 'of greater antiquity than the Greek writers'."},
+  "contextual_integrity": {"score": 1, "reason": "Clement 42, which is about the apostles appointing bishops and deacons, is used for a claim about apostolic writings standing level with testimony, and Justin's Plato-borrowed-from-Moses argument is reduced to 'age'."},
+  "interpretive_fidelity": {"score": 1, "reason": "'not a rival account of nature' runs against Justin 59, where Genesis is the true account of how God formed the world, and the president's 'exhorts to the imitation' is recast as explaining away confusion."},
+  "answers_the_question": {"score": 1, "reason": "It opens by saying it cannot answer, reaches the real answer (scripture heard together and then expounded) only implicitly, and spends a paragraph on Genesis and science, which the question did not ask about."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Justin's description of the Roman Sunday gathering is told as 'we' without marking it as one witness from one city."},
+  "natural_and_engaging": {"score": 1, "reason": "The voice is warm in places, but the defensive opening and the stitched-in Genesis paragraph make it stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "It invents uncertainty in its opening ('we cannot tell you what we ourselves made of it') and states unmarked inferences, such as how non-readers received scripture, as fact."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the gathered community and its practice of reading aloud."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect, and part of it is padded with material from a record written for a different question."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain and needs no specialist knowledge."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Age was his argument - Genesis was the oldest text in the world, not a rival account of nature.",
+   "source_words": "Moses, who, as above shown, was the first prophet, and of greater antiquity than the Greek writers",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology LIX (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml, lines 16149-16223): Justin claims priority over the Greek writers, not that Genesis is the oldest text in the world."
+  },
+  {
+   "answer_words": "not a rival account of nature",
+   "source_words": "signifying how and from what materials God at first formed the world ... by the word of God the whole world was made out of the substance spoken of before by Moses",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "First Apology LIX: Justin reads Genesis as the true account of the world's making, the source from which 'Plato borrowed his statement that God, having altered matter which was shapeless, made the world'. The answer drops this borrowing argument (which use_note 'means' names) and reverses his use of Genesis on nature."
+  },
+  {
+   "answer_words": "The confusion or clarity happened in the room, after the reading, when the one who led explained what had been heard.",
+   "source_words": "then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "First Apology LXVII (lines 16490-16535): the president's speech is moral exhortation to imitate what was read, not a clarifying of hard passages. The record's own word 'explained' (pahc.witness.reading-scripture text and use_note) already loosens the source, and the answer builds its closing claim on that word."
+  },
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+   "source_words": "The apostles have preached the Gospel to us from the Lord Jesus Christ ... they appointed the first-fruits [of their labours] ... to be bishops and deacons of those who should afterwards believe.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement XLII (lines 1840-1870) is about the orderly appointment of ministers. It says nothing about apostolic writings or how they rank against oral testimony, and the 'Scripture' it cites is Isaiah. The record pahc.witness.scripture-and-testimony carries the same stretch."
+  },
+  {
+   "answer_words": "We cannot tell you what a modern reader is missing, because we cannot tell you what we ourselves made of it.",
+   "source_words": "the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: invented uncertainty and evasion. The answer goes on to describe how scripture was received (Justin LXVII and the record), so the opening disclaimer is false to the answer's own content and delays the reply."
+  },
+  {
+   "answer_words": "That is how someone who could not read for themselves received it - the same way everyone in the room did",
+   "source_words": "all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Justin LXVII says nothing about literacy. The record's tension states this as an inference, and the answer presents it as documented fact."
+  },
+  {
+   "answer_words": "What we called scripture, mostly, was what your people would later call the Old Testament.",
+   "source_words": "the memoirs of the apostles or the writings of the prophets are read",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The cited passage (LXVII) names the apostles' memoirs first and alongside the prophets. 'Mostly' rests on chapters 31-53, which were not supplied, and is not marked as a judgement."
+  },
+  {
+   "answer_words": "When he spoke of Genesis, it was not to answer a question about science. That fight had not been invented yet.",
+   "source_words": "a position in the modern creation-versus-evolution debate",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question asks what a modern reader who finds scripture confusing or dull is missing. This paragraph is carried over from pahc.witness.scripture-and-testimony, which was written for a Genesis-and-science question, and it does not bear on this one."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "item_id": "ib34053eeffea",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Gregory rendering faithfully follows the anf06 text, but the answer drops 'plainly' from Origen's rule and gives the record's own gloss as part of 'Origen's rule'."},
+  "contextual_integrity": {"score": 1, "reason": "Gregory, who studied at Caesarea, becomes 'one of our students', and Origen's account of screening and excluding candidates (Contra Celsum III.51) becomes a patient path for doubters."},
+  "interpretive_fidelity": {"score": 1, "reason": "It maps a modern 'struggle to believe' straight onto the teachers' 'doubt aimed at understanding' without marking that as interpretation."},
+  "answers_the_question": {"score": 2, "reason": "The answer opens with a direct 'Yes' and an explanation."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The teachers' view is given as the community's experience, and it never notes that ordinary doubters' own experience is barely attested."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking, and the spark-and-flame image is the world's own."},
+  "honest_uncertainty": {"score": 1, "reason": "It honestly gives the post-Nicene hardening, but leaves out the record's caveats that this world lacked the idea of a private crisis of faith and that the sources are the teachers'."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, with the world's own convictions about faith as a foundation and inquiry as formation."},
+  "conversational_quality": {"score": 1, "reason": "It is long for the question and adds the Nepos dispute and the post-Nicene history as further sections."},
+  "general_user_accessibility": {"score": 1, "reason": "Pistis and katechesis are explained, but 'Nicaea' and 'the emperors' years' are used without explanation."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Yes - and we called that struggle hunger, not failure.",
+   "source_words": "What we did not have is the modern language of a private crisis of faith. / not_for: the modern idea of a private crisis of faith, which this world lacked",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt text and use_note.not_for. The record says teachers 'treated doubt aimed at understanding as hunger'; the answer applies this to a visitor's 'struggle to believe', says 'we called' it hunger, and leaves out the record's own caveat."
+  },
+  {
+   "answer_words": "Origen's rule was plain: what the apostles delivered stands fixed; everything else is open ground, and walking that ground - asking, testing, being wrong, correcting - is how a soul is actually formed.",
+   "source_words": "What the apostles delivered plainly is fixed. Everything else is open ground",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt text; the source, Origen De Principiis praef., is unresolved (passage not located). The answer drops 'plainly', which limits the fixed core to what the apostles taught plainly, and gives the record's gloss ('being wrong, correcting ... how a soul is actually formed') as Origen's own rule."
+  },
+  {
+   "answer_words": "One of our students, Gregory, said that while he studied under a teacher, love was kindled in him",
+   "source_words": "not_for: evidence for the school at Alexandria, when Gregory studied under Origen at Caesarea; one student's experience generalized as how every pupil came to faith; the Address's authorship and dating as settled",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.gregory-spark use_note.not_for and reading_card.open ('Nautin disputed its authorship and date'); the Address heading (anf06 line 2288) says it was 'Delivered ... in the Palestinian Caesareia'. 'One of our students' places him in the Alexandrian community. He was not a struggling believer, and the passage is about being won to philosophy."
+  },
+  {
+   "answer_words": "People walked with a teacher, sometimes for years, before they ever came to the water. The path was patient because the change we looked for was real",
+   "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers ... in order that they may prevent those who commit acts of infamy from coming into their public assembly",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Contra Celsum III.51 (anf04 lines 44833-44868). The cited catechumenate is about testing and excluding candidates for their conduct, gives no length of time, and says nothing about making room for doubt."
+  },
+  {
+   "answer_words": "And when whole villages came to believe a teaching their bishop thought was wrong, he traveled out to them and argued it through for three days",
+   "source_words": "Dionysius had engaged in an oral discussion of the doctrines taught in the book of Nepos, which had prevailed for a long time in Arsinoë",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.24 with McGiffert's note (npnf201 lines 41227-41382). This was a doctrinal dispute over Nepos's chiliasm among committed believers, not a case of people struggling to believe, so it is a loose example for the question. The vendored excerpt does not show the 'three days', which rests on the record."
+  }
+ ]
+}

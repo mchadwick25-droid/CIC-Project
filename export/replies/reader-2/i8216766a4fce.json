@@ -1,0 +1,59 @@
+{
+ "item_id": "i8216766a4fce",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The named facts match the cited records: Tatian's woven Gospel, the font as womb, the sealing, the covenant vow before the water, and the qyama's celibate town life."},
+  "contextual_integrity": {"score": 1, "reason": "Two sources are used loosely: the Diatessaron as worship text is turned into pre-baptismal teaching, and Aphrahat's foundation-and-house image becomes a stage that comes 'after baptism'."},
+  "interpretive_fidelity": {"score": 1, "reason": "It quietly assigns sequence ('before the water', 'after baptism', 'the rest came after') that the limit record says the sources never give."},
+  "answers_the_question": {"score": 2, "reason": "It says at once why a step-by-step order cannot be given, then gives the attested pieces."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the covenanters as 'some among those baptized', not everyone, and leaves where the bread and cup fell open."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images: the womb of the font, the king's dwelling."},
+  "honest_uncertainty": {"score": 2, "reason": "The missing order of worship is stated plainly and kept in view."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, with 'our teacher' and 'our poet'."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, and it repeats its opening disclaimer almost word for word at the close."},
+  "general_user_accessibility": {"score": 2, "reason": "Most terms are glossed (qyama, ihidaye, sealing), and an ordinary adult can follow it."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The one coming to baptism was taught the Gospel. For us that meant one continuous story, not four separate books.",
+   "source_words": "Tatian's harmony is the lectionary text both anchor voices know - Aphrahat quotes it, Ephrem comments on it",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.gravity.diatessaron-normative and syr.term.ewangeliyon-da-mhallete describe the harmony as the worship text. No record says candidates for baptism were taught it, and syr.limit.ritual-sequence says the record 'never wrote down how they fit together'."
+  },
+  {
+   "answer_words": "That story was what shaped a believer before the water.",
+   "source_words": "Our record never wrote down how they fit together on an actual morning: who stood where, and what was said in what order.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.limit.ritual-sequence statement. The answer gives Gospel-hearing a place in the sequence that no cited source supplies."
+  },
+  {
+   "answer_words": "And after baptism the believer became a dwelling-place for Christ.",
+   "source_words": "On faith the whole house was raised: fasting, prayer, love, almsgiving, meekness. And a house is built FOR someone. The believer becomes a dwelling-place for Christ",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "In syr.dw.adam-grace (Aphrahat, Demonstration I) the dwelling image belongs to faith and its works, not to a moment after baptism. Tying it to 'after baptism' adds a sequence the sources do not give."
+  },
+  {
+   "answer_words": "Faith was first, and the rest came after, built on it.",
+   "source_words": "faith is the one foundation, and the works are the house built on it - neither without the other",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: a structural image turned into a time sequence. syr.dw.adam-grace positions present foundation and house as held together, not as earlier and later steps in joining."
+  },
+  {
+   "answer_words": "We would rather hand you the pieces honestly than pretend to a morning service we cannot reconstruct.",
+   "source_words": "We would rather hand you the pieces honestly than arrange them into a service we cannot show you.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: repetition. The answer opens and closes with near-verbatim forms of the syr.limit.ritual-sequence statement, which adds length without content."
+  }
+ ]
+}

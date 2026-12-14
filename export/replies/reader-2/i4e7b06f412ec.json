@@ -1,0 +1,43 @@
+{
+ "item_id": "i4e7b06f412ec",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The wording follows alx.dw.one-church, alx.dw.god and alx.dw.church-failure closely, and no fact is invented."},
+  "contextual_integrity": {"score": 2, "reason": "The one-church witness is used for what it is for: a voice that stops before the later splits and will not name an heir."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing summary drops two limits the records set: the pre-Nicene caveat on the Word and Spirit, and that soul-transformation is attested only for the literate part of the community."},
+  "answers_the_question": {"score": 2, "reason": "The first line answers directly: we speak from before the splits and cannot say."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It presents the school-attested ideal of the soul's transformation as what the whole community held."},
+  "natural_and_engaging": {"score": 1, "reason": "The first paragraphs read well, but the last paragraph is a list of fragments that reads like a creed summary."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit on present-day heirs is plain, but the caveat that full clarity on the Word and Spirit came only after Nicaea is silently dropped."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, of 'one baptism, one bread' and the churches in communion."},
+  "conversational_quality": {"score": 1, "reason": "The final doctrinal list goes past what was asked, and the repeated 'cannot say' disclaimers add length."},
+  "general_user_accessibility": {"score": 1, "reason": "'Logos', 'rule of faith', 'Arian' and 'Nicaea' are used without explanation."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "one God, maker of all things, whose Word and Spirit are his own.",
+   "source_words": "alx.dw.god text: \"his Word and his Spirit are his own - not lesser gods, and not created things. (Only after Nicaea was that last part said with full clarity.)\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The alx.dw.god not_for excludes 'a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea'. The answer keeps the claim and drops the caveat."
+  },
+  {
+   "answer_words": "The soul's transformation toward a share in the divine life.",
+   "source_words": "alx.gravity.soul-transformation description: \"This is the primary gravity only for the part of the community that literate sources attest. Whether it is primary for the whole community is left open.\"",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The record's not_for excludes 'claiming it is Primary for the whole community'. The answer lists it under 'what we held' with no qualifier."
+  },
+  {
+   "answer_words": "The Logos made flesh in Jesus.",
+   "source_words": "alx.term.logos plain_meaning: \"The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus.\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft, unexplained term: 'Logos' is not glossed, and the earlier 'Word' is not linked to it. 'Arian' and 'Nicaea' are also left unexplained."
+  }
+ ]
+}

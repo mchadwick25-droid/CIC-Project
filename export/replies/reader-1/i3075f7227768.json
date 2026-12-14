@@ -1,0 +1,59 @@
+{
+ "item_id": "i3075f7227768",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Clement, Polycarp and Ignatius paraphrases match their passages, but the Justin sentence stretches his chapter from those born before Christ to anyone who had never heard his name."},
+  "contextual_integrity": {"score": 1, "reason": "The Didache's Two Ways, a moral catechesis about how to live, is set up as the community's answer on the eternal fate of outsiders, which is not how it works in its own text."},
+  "interpretive_fidelity": {"score": 1, "reason": "The contrast between a wide Justin and a stark Didache is overdrawn, because Justin's same chapter also splits people into those who lived with reason and those who lived without it and were hostile to Christ."},
+  "answers_the_question": {"score": 1, "reason": "The first two paragraphs address outsiders, but the third turns to the faithful dead, which is a different question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Justin is kept as one voice and the Two Ways as one community's teaching, and the tension between them is shown rather than resolved."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear and spoken, but stiff in places, with repeated formulas such as 'We are not going to pretend' and 'They are both truly ours'."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly what the writers hoped rather than settled, and does not invent a reconciliation."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member who counts Justin and the catechesis as 'ours'."},
+  "conversational_quality": {"score": 1, "reason": "The third paragraph on the faithful dead makes the reply longer than the question needs and moves it off topic."},
+  "general_user_accessibility": {"score": 2, "reason": "The sentences are plain, and no specialist term is used without explanation."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "was already, in a real sense, a Christian, whether they lived before Christ came or had never heard his name",
+   "source_words": "and should cry out against us as though all men who were born before Him were irresponsible--let let us anticipate and solve the difficulty",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706): the chapter answers an objection about people born before Christ, and its examples are all pre-Christian. It does not speak of people after Christ who never heard of him. The witness record's own text ('born before Christ or not') makes the same extension."
+  },
+  {
+   "answer_words": "That is one of our own voices, and it reaches wide.",
+   "source_words": "So that even they who lived before Christ, and lived without reason, were wicked and hostile to Christ, and slew those who lived reasonably.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706): the same chapter that counts the reasonable as Christians also sets out a two-sided division. Presenting Justin only as the wide reach, against a stark Didache, overstates the contrast."
+  },
+  {
+   "answer_words": "the way a new member was taught was stark: two roads, a way of life and a way of death, nothing in between named",
+   "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways. 2. The way of life, then, is this: First, thou shalt love God who made thee; second, thy neighbour as thyself",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 1 (anf07 lines 12696-12904): the Two Ways teaches conduct to those being instructed and says nothing about the fate of outsiders. When it is offered as an answer about the eternal fate of those outside, it reads as an afterlife verdict. The limit record's not_for bars 'an afterlife threat drawn from the two ways', and the term record says it is 'a moral teaching method, not a cosmology'."
+  },
+  {
+   "answer_words": "We do not know how far beyond that one community the teaching reached.",
+   "source_words": "This phrase connects the book with the Duæ Viæ ; see Introductory Notice. Barnabas has “light” and “darkness” for “life” and “death.”",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Didache 1 note (anf07 lines 12696-12904): the edition's own note ties the Two Ways to Barnabas and the Duae Viae. The teaching is attested beyond one manual, so the hedge understates the evidence (other: understated attestation)."
+  },
+  {
+   "answer_words": "On what happens after death, we can tell you what our own writers hoped, not what they settled. Clement of Rome wrote that those whom God's grace has made perfect in love now have a place among the godly",
+   "source_words": "but those who, through the grace of God, have been made perfect in love, now possess a place among the godly",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "1 Clement 50 (anf01 lines 2124-2127), Polycarp Phil. 9 (lines 3489-3492) and Ignatius Trall. 9 (lines 6618-6623) all concern the faithful dead and believers. None of them addresses those outside the community, which is what the visitor asked about."
+  }
+ ]
+}

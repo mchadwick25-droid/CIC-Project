@@ -1,0 +1,67 @@
+{
+ "item_id": "id62f17428a1b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Abgar and Addai details match the Doctrine of Addai and Eusebius I.13, but 'a century and more' greatly understates the gap for writers of 337-373, and the remains passages could not be located."},
+  "contextual_integrity": {"score": 1, "reason": "The remains record, which says how modern people know about the community (its hymns, letters and chronicle), is used as if those were sources that linked the community to Jesus."},
+  "interpretive_fidelity": {"score": 1, "reason": "'It is not history' and 'The story shows what we longed for' put the scholars' verdict in the community's mouth as settled fact."},
+  "answers_the_question": {"score": 1, "reason": "It names the harmony, the Law and the Prophets and the legend, but the path by which these arrived stays vague, and part of the list is not sources about Jesus at all."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The Edessene founding legend is presented as 'our' story with no note that it belongs to Edessa rather than the whole Syriac world, including the Persian side."},
+  "natural_and_engaging": {"score": 1, "reason": "It is mostly natural, but there is a garbled fragment ('practice older than proof. - the practices are already there')."},
+  "honest_uncertainty": {"score": 1, "reason": "The legend is rightly marked as legend, but 'It is not history' flattens a record whose formation_confidence is Contested."},
+  "world_embodiment": {"score": 1, "reason": "A member of the fourth-century community would not call its own founding story 'not history' and 'written down late'; that is the modern scholar speaking."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits the question, and the opening sentence frames the answer clearly."},
+  "general_user_accessibility": {"score": 2, "reason": "The harmony is explained, and the story of Abgar and Addai is easy to follow."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our hymns were copied by later hands into books that still exist. Our letters date themselves to the year. A short city chronicle was drawn out of real archives.",
+   "source_words": "What is known of us comes from a few things. Our letters date themselves to the year. Our hymns were copied by later hands into books that still exist.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.remains text and use_note: the record lists what survives for modern knowledge of the community. These are the community's own productions, not sources that linked it to Jesus, which is what the visitor asked about."
+  },
+  {
+   "answer_words": "It is not history.",
+   "source_words": "\"formation_confidence\": \"Contested\" ... \"tellable_as\": \"our own cherished story of our founding - told as our story, never as history\"",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.abgar-addai-legend confidence and modern_contrast ('told as its own story rather than offered as verified history'). The record asks that the story not be told as history; the answer instead has the community itself issue a flat modern verdict against its own legend, and drops the Contested rating."
+  },
+  {
+   "answer_words": "What the record actually shows is practice older than proof. - the practices are already there.",
+   "source_words": "That text treats the order as already set up.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Garbled or truncated sentence: a fragment starting with a dash follows a full stop, and some text has been lost."
+  },
+  {
+   "answer_words": "A century and more stood between us and the events.",
+   "source_words": "\"years\": {\"from\": 337, \"to\": 373}",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.jesus use_note years. Aphrahat and Ephrem wrote some three centuries after the events, so 'a century and more' is literally true but misleading. Understated time span."
+  },
+  {
+   "answer_words": "We did not claim living eyewitnesses.",
+   "source_words": "And Hannan, the keeper of the archives, wrote down everything which he saw that Christ did",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "addai_doctrine-of-addai.txt lines 18-274: the community's own legend does claim an eyewitness written record and an envoy from the Seventy. The answer's line holds only if 'living' is read strictly, and it hides that claim of the legend."
+  },
+  {
+   "answer_words": "The covenant was already established enough to need correcting.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "None of the three records cited for this answer makes this claim; it comes from an uncited record (the covenant-commitment force). Claim not supported by the cited records."
+  }
+ ]
+}

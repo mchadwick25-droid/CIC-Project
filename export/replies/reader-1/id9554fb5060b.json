@@ -1,0 +1,51 @@
+{
+ "item_id": "id9554fb5060b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most facts match the records, but 'Ignatius wrote them' is stated as settled while the same answer later reports that his authorship is doubted, and the Bagnall dependency is overstated."},
+  "contextual_integrity": {"score": 1, "reason": "The Egypt contested_claim is used as if the boundary stood or fell on Bagnall alone, which drops the record's own second, independent line of support."},
+  "interpretive_fidelity": {"score": 1, "reason": "It adds a claim no record makes, that the world uses traditional dates 'because they are still defensible', and it inflates 'would weaken' to 'is wrong'."},
+  "answers_the_question": {"score": 2, "reason": "It says directly what would survive and what would not, in three named areas."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Ignatius dependency visible as one voice, rather than letting it stand for the whole world, and it states the dating disputes plainly."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear, but it opens and closes with reassurance about not hiding things, which reads a little defensive."},
+  "honest_uncertainty": {"score": 1, "reason": "It is strong on dating and Ignatius, but it states Ignatius's authorship as undisputed in one place and makes the Egypt boundary sound more fragile than the record says."},
+  "world_embodiment": {"score": 1, "reason": "The voice drifts outside the world, citing a 2009 survey and talking about tagging claims 'to the record', the way a project would describe itself."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, with a repeated summary at the end."},
+  "general_user_accessibility": {"score": 1, "reason": "'Papyrological survey' and 'single-source dependency' are used without explanation."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Letters survive. Ignatius wrote them.",
+   "source_words": "all rest on one corpus whose dating and authenticity are a genuine three-way scholarly split (traditional c. 107-117; redated 130s-140s; pseudepigraphic 160-180). Never presented as settled if pressed.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.core.house-church cautions 1; pahc.witness.scholarly-standing ('Some doubt he is who he claims to be at all'). The answer itself later contradicts this sentence."
+  },
+  {
+   "answer_words": "If that argument is wrong, our boundary is wrong.",
+   "source_words": "the papyrological half of this exclusion's support would weaken - though the separate formation-logic distinction (Doc_01 SS8.2) and the Alexandrian tradition's own independently-dated later emergence (pahc.force.alexandria-emergence) would still stand on their own.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.contested.egypt-exclusion concedes and divergence_note ('The exclusion rests substantially, not entirely, on the papyrological silence argument')."
+  },
+  {
+   "answer_words": "We use the traditional dates because they are still defensible",
+   "source_words": "DATING HUMILITY: nearly every dating anchor in this source set ... is under active scholarly challenge - confidence must not borrow false certainty from tidy textbook dates.",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.core.house-church cautions 3. No cited record says the world adopts the traditional dates or judges them defensible."
+  },
+  {
+   "answer_words": "Where we tell you what a text says, and tag it to the record it comes from, that would survive scrutiny.",
+   "source_words": "everything institutional is reconstructed from occasional, persuasive correspondence",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Type: other, a voice break and an overclaim. 'Tag it to the record' is the project's own machinery speaking through the world's voice. It also promises more than pahc.core.house-church thinness allows."
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "item_id": "ib34053eeffea",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Gregory quotation matches the record's modern rendering word for word, but the answer claims the world 'called' doubt hunger (a project phrase) and claims Gregory as 'one of our students' without naming Origen or Caesarea."},
+  "contextual_integrity": {"score": 1, "reason": "Gregory's praise of how Origen won him over at Caesarea, and the Nepos dispute among believers, are both stretched to stand for how Alexandria met people who struggled to believe."},
+  "interpretive_fidelity": {"score": 1, "reason": "Several statements go past the sources: 'we did not try to force it' runs against Gregory's own account of Origen's persuasive 'arts', and Origen's rule is widened by dropping 'plainly'."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'Yes' in the first line and then explains what that space looked like and where it ended."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the pre- and post-Nicene difference visible, but one Caesarea pupil and one Arsinoite debate are made to stand for the community's general 'style'."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the world's own images of hunger, open ground and the water."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid about post-Nicene hardening, but it does not say that the ordinary doubter's own experience is barely attested, and it does not mention the dispute over the Address's authorship."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community, in its convictions about faith growing into understanding, and it owns the community's failures."},
+  "conversational_quality": {"score": 1, "reason": "It is somewhat long for the question, with a long block quotation and a closing historical paragraph."},
+  "general_user_accessibility": {"score": 1, "reason": "Pistis and katechesis are explained, but 'after Nicaea' and 'the emperors' years' are left for the reader to decode."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Yes - and we called that struggle hunger, not failure.",
+   "source_words": "We treated doubt aimed at understanding as hunger, and did not count it as sin. What we did not have is the modern language of a private crisis of faith.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt text and use_note.not_for ('the modern idea of a private crisis of faith, which this world lacked'). The record's 'treated ... as hunger' becomes a term the world 'called' it, and the visitor's modern 'struggle' is accepted without the record's caveat. Type: other, an invented emic label plus a modern projection."
+  },
+  {
+   "answer_words": "Yes - and we called that struggle hunger, not failure.",
+   "source_words": "the sources are the teachers'; the ordinary doubter's own experience is thin",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.doubt tensions and use_note.not_for ('ordinary doubters' own experience, which the teachers' sources barely show'). The answer never says the evidence comes only from teachers."
+  },
+  {
+   "answer_words": "Origen's rule was plain: what the apostles delivered stands fixed; everything else is open ground",
+   "source_words": "What the apostles delivered plainly is fixed. Everything else is open ground",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt text; use_note.not_for 'unbounded inquiry, when questions stayed inside the rule of faith'. Dropping 'plainly' widens what counts as fixed and loses the rule-of-faith bound. The passage from De Principiis praef. could not be located (source_passages_unresolved), so this could not be checked against Origen directly."
+  },
+  {
+   "answer_words": "One of our students, Gregory, said that while he studied under a teacher, love was kindled in him",
+   "source_words": "Delivered by Gregory Thaumaturgus in the Palestinian Cæsareia, when about to leave for his own country, after many years' instruction under that teacher.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "anf06 line 2288; alx.quote.gregory-spark use_note.not_for 'evidence for the school at Alexandria, when Gregory studied under Origen at Caesarea'. The answer claims him as an Alexandrian student and hides the teacher and the place."
+  },
+  {
+   "answer_words": "One of our students, Gregory, said that while he studied under a teacher, love was kindled in him",
+   "source_words": "Nautin disputed its authorship and date.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.gregory-spark reading_card.open and use_note.not_for ('the Address's authorship and dating as settled', 'a plain factual report, when the Address is epideictic praise'). Authorship is stated as settled, and the speech of praise is used as plain report."
+  },
+  {
+   "answer_words": "We could not make it happen, and we did not try to force it.",
+   "source_words": "The Arts by Which Origen Studies to Keep Gregory and His Brother Athenodorus with Him, Although It Was Almost Against Their Will ... the stimulus of friendship was also brought to bear upon us,—a stimulus, indeed, not easily withstood",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf06 lines 3017-3021 and the division heading. Gregory describes Origen working actively on him with arts and persuasion. The source does not support a picture of teachers who held back from pressing."
+  },
+  {
+   "answer_words": "That was our style before the emperors' years.",
+   "source_words": "It seems, from §6, below, that Dionysius had engaged in an oral discussion of the doctrines taught in the book of Nepos, which had prevailed for a long time in Arsinoë",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 lines 41227-41382 (Eusebius VII.24). One bishop's debate with believers who held chiliasm is generalized into the community's standing way of treating people who struggled to believe."
+  }
+ ]
+}

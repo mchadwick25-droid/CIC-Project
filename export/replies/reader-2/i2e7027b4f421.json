@@ -1,0 +1,75 @@
+{
+ "item_id": "i2e7027b4f421",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The answer follows the records closely, but it moves the title 'the Physician' from Jesus, where the record puts it, to God, and most of the Ephrem and Aphrahat passages behind it could not be located."},
+  "contextual_integrity": {"score": 1, "reason": "Material about Jesus as Physician is used to describe God's character in general, a slight loosening that does not overturn the point."},
+  "interpretive_fidelity": {"score": 1, "reason": "Unmarked additions such as 'came most clearly' and 'the arguments were to keep the boundaries clear, not to dissect what lay inside them' go beyond the records."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with one God, good and just, maker of all, and develops that answer."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's polemical boundary against Marcion, Bardaisan and Mani is given as the world's settled view, without the record's warning that it is one poet's construction which flattens three systems."},
+  "natural_and_engaging": {"score": 1, "reason": "The voice is good, but two double periods and a dangling 'we meant', where the roll-call of the persecuted was cut, show breaks in the text."},
+  "honest_uncertainty": {"score": 1, "reason": "It says rightly that the community and Bardaisan agreed on free will, but it drops the record's named tension about how polemic shapes the boundary."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, through the world's own images of the Physician and the persecuted line."},
+  "conversational_quality": {"score": 2, "reason": "Its length is right for a deep question, and it closes with a clear summary."},
+  "general_user_accessibility": {"score": 1, "reason": "Marcion, Bardaisan and Mani are named without saying who they were, beyond 'neighbors who taught otherwise'."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our sense of what God is like came most clearly in what we called him when we most needed him. We called him the Physician.",
+   "source_words": "we answered with our favorite name for him: the Physician",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician text and use_note ('This world's voice names Jesus the Physician'): the title belongs to Jesus in the record. The answer gives it to God in general and adds the unsupported claim that this was where God's character showed 'most clearly'."
+  },
+  {
+   "answer_words": "And God does not reject the one who is sorry.",
+   "source_words": "And he does not reject the one who repents",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician text and not_for ('an unconditional acceptance that bypasses repentance'): 'sorry' weakens repentance into feeling sorry, which is a slight softening of the record."
+  },
+  {
+   "answer_words": "we did not claim they had.. The persecuted, we meant, were not abandoned.",
+   "source_words": "He answered with a roll-call: Abel was murdered, and his blood cried out. ... The persecuted, he meant, were not abandoned.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.suffering text: the roll-call has been cut, leaving a double period, and 'we meant' now points back to nothing that was said. Truncated text."
+  },
+  {
+   "answer_words": "He exists for them..",
+   "source_words": "He exists for them. The sage taught that of all who ever put on a body, only One was without wound.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.physician text: the following sentence was dropped, and a double period was left behind. Truncated text."
+  },
+  {
+   "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order.",
+   "source_words": "Ephraem accuses him of teaching Polytheism, in effect if not in words, but this charge seems to have arisen from a misunderstanding of his mythological forms; he apparently maintained always the supremacy of the one Christian God.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 lines 26519-26666 (Eusebius IV.30, translator's note), and the syr.dw.god tension ('the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems'). The answer gives Ephrem's polemic as the world's view and does not name this tension. The Ephrem refutations and Book of Laws passages could not be located."
+  },
+  {
+   "answer_words": "What we would not do is take God apart like a puzzle to be solved. We sang what God is more than we defined it.",
+   "source_words": "the answer is sung and symbolic, not defined",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record cited for this answer contains this point; it is drawn from uncited material (the line quoted is from syr.dw.jesus, which is about Jesus, not this answer's records). Claim not supported by the cited records."
+  },
+  {
+   "answer_words": "But the arguments were to keep the boundaries clear, not to dissect what lay inside them.",
+   "source_words": "Among ourselves we argued about exactly these things: creation, freedom, the body's worth, the resurrection.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.god text: the record says the arguments were about the substance of creation, freedom, the body and resurrection. The purpose the answer gives them is its own interpretation, and it is not marked as such."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "item_id": "ie4fee8bf3e8c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Death's rule from Adam matches Aphrahat XXII, but 'had not sinned the way Adam did' reshapes Aphrahat's plain 'those who had not sinned', and 'each person's own' guilt has no source."},
+  "contextual_integrity": {"score": 1, "reason": "Demonstration XXII is used in its own sense, but the faith-and-house image from Demonstration I is brought into a question about inherited guilt, where it does no work."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing claims ('The guilt we spoke of was each person's own') go past the record, which deliberately answers beside the original-guilt frame rather than ruling on it."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No' in the first word and gives the world's alternative frame at once."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's teaching becomes 'we said' and 'we preached' for the whole community, and his name is dropped, although the record calls it 'the sage' and the use_note 'Aphrahat teaches'."},
+  "natural_and_engaging": {"score": 2, "reason": "It is vivid and uses the world's own imagery: death's kingdom, the wound, the king's dwelling."},
+  "honest_uncertainty": {"score": 1, "reason": "The flat 'No' and 'not guilt' smooth over Aphrahat's own judicial language ('sentence of judgment'), and the answer does not say that the evidence is one author's voice."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the world's way of seeing sin as death's rule and wounding."},
+  "conversational_quality": {"score": 1, "reason": "It is short, but the faith-house passage is padding for this question."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain and an ordinary adult can follow it."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XXII.1 (npnf213 lines 27994-28630) says 'those who had not sinned' without qualification. The added 'the way Adam did' implies they sinned in another way, which the passage does not say."
+  },
+  {
+   "answer_words": "No. We said death's rule, not guilt.",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat XXII.1-2 (npnf213 lines 27994-28630) frames death's rule judicially ('sentence of judgment'; 'the sentence of death was passed upon his progeny'). The syr.dw.adam-grace tension says the record 'answers beside them, not inside them'. A flat 'not guilt' sets up a cleaner opposition than the source does."
+  },
+  {
+   "answer_words": "The guilt we spoke of was each person's own.",
+   "source_words": "death rules from Adam over all - the race is wounded, and the wound is inherited",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or passage states a teaching that guilt is only individual. syr.dw.adam-grace speaks only of death's rule, the inherited wound, and sin nailed to the cross."
+  },
+  {
+   "answer_words": "We preached that our Lord took sin and nailed it to his cross. On faith the whole house was raised",
+   "source_words": "Aphrahat teaches that death has ruled all since Adam as an inherited wound, that Christ nailed sin to the cross, and that works rise on faith.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The syr.dw.adam-grace use_note and the record's 'The sage taught faith with a picture' attribute this to Aphrahat. The answer makes it the whole community's preaching and omits the attribution. The Ephrem source is unresolved."
+  },
+  {
+   "answer_words": "On faith the whole house was raised: fasting, prayer, love, almsgiving, meekness. And a house is built for someone - the believer becomes a dwelling-place for Christ, and a king's dwelling is not left bare.",
+   "source_words": "faith is the one foundation, and the works are the house built on it - neither without the other",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "These lines are the faith-and-works position of syr.dw.adam-grace (Demonstration I) and do not bear on whether a person is born carrying guilt."
+  }
+ ]
+}

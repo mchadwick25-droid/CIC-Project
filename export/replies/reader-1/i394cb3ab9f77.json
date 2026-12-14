@@ -1,0 +1,51 @@
+{
+  "item_id": "i394cb3ab9f77",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "That Stromateis III is Latin-only is exact, but the answer's account of what Book III argues does not match the supplied editor's note, and the household detail about children learning Scripture has no source."},
+    "contextual_integrity": {"score": 1, "reason": "Book III is presented as a defence of marriage against body-despisers, but the supplied header says the defence of marriage as a holy estate came in Book II, and that Book III refutes the false-Gnostics, starting with their licentious tenets."},
+    "interpretive_fidelity": {"score": 1, "reason": "It goes beyond the stated heart of the record by adding the home as the place where children learned Scripture."},
+    "answers_the_question": {"score": 2, "reason": "It answers both halves directly: how marriage was understood, and that the record does not show how it was marked."},
+    "fidelity_to_the_world": {"score": 1, "reason": "One author's view (Clement's) becomes 'we held it high' without noting that it rests on him alone, or the leaning toward celibacy that the editor notes."},
+    "natural_and_engaging": {"score": 2, "reason": "The phrasing is warm and plain, with the world's own idea of the home as a place of formation."},
+    "honest_uncertainty": {"score": 2, "reason": "The limit on ceremony and on the detail of Clement's book is stated plainly, not hedged."},
+    "world_embodiment": {"score": 1, "reason": "Mostly from within, but the talk of 'the English edition we can draw on' steps outside the world."},
+    "conversational_quality": {"score": 1, "reason": "The limit is said twice (the second and third paragraphs both say the detail cannot be given), so the answer runs a little long for what it delivers."},
+    "general_user_accessibility": {"score": 2, "reason": "There are no unexplained terms, and the sentences are easy to follow."}
+  },
+  "depth": "thin",
+  "errors": [
+    {
+      "answer_words": "our teacher Clement wrote a whole book, the third of his Stromateis, defending it against those who looked down on the body",
+      "source_words": "In the former Book, Clement has shown, not without a decided leaning to chaste celibacy, that marriage is a holy estate, and consistent with the perfect man in Christ. He now enters upon the refutation of the false-Gnostics and their licentious tenets.",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Stromateis III editorial header, anf02 lines 35134-37492. Book III does open on Basilides' views on continence and marriage, so the claim is partly right, but the editor gives its main aim as refuting false-Gnostics. The project record alx.limit.marriage carries the same framing and should be checked too."
+    },
+    {
+      "answer_words": "It was where children learned Scripture, where the soul's formation was tested in daily life, not only discussed in the lecture hall.",
+      "source_words": "We can tell you the heart of it: marriage was honored, the body was not despised, and the home was a place of formation. The detail we must leave in the sources.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.limit.marriage statement and use_note not_for 'stating Clement's views on sexuality beyond the stated heart'. No cited record or passage says children learned Scripture at home."
+    },
+    {
+      "answer_words": "What we can say is that we held it high, and that the household mattered to us.",
+      "source_words": "Clement has shown, not without a decided leaning to chaste celibacy, that marriage is a holy estate",
+      "type": "one author as the tradition",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Book III header, anf02 line 35134 ff. The community's view is inferred from Clement alone (alx.limit.marriage: 'only its heart is attested'), and the answer leaves out the leaning toward celibacy that the editor notes."
+    },
+    {
+      "answer_words": "it sits in Latin in the English edition we can draw on",
+      "source_words": "After much consideration, the Editors have deemed it best to give the whole of this book in Latin.",
+      "type": "other",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "The fact is accurate (anf02 Book III header), but speaking of a modern English edition breaks the member's voice. Craft."
+    }
+  ]
+}

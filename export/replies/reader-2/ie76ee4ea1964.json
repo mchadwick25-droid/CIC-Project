@@ -1,0 +1,67 @@
+{
+ "item_id": "ie76ee4ea1964",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Clement and Didache paraphrases match the passages, but the Polycarp words are given as his own when he is quoting Ephesians 2:8-9, and the claim that 'our own texts do not say' rests on no search that the cited record reports."},
+  "contextual_integrity": {"score": 1, "reason": "A record and passages about justification and the later faith-alone dispute are reused to answer a question about guilt at birth, so most of the first paragraph is out of its argument, though no passage is actually distorted."},
+  "interpretive_fidelity": {"score": 0, "reason": "The answer says the world's texts are silent on inherited guilt and that it was 'a debate we did not have', but the cited record searched only for 'faith alone' phrases and says plainly that nothing in it tells what these writers would have answered."},
+  "answers_the_question": {"score": 1, "reason": "The direct answer comes only in the second paragraph, after a first paragraph on faith, grace and works that the visitor did not ask about."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The authors are named separately, but 'what we taught before the water' and 'our own texts do not say' speak for the whole world from one church order and one unrelated search."},
+  "natural_and_engaging": {"score": 1, "reason": "The first paragraph reads as a string of citations, and only the two-roads image carries the world's own voice."},
+  "honest_uncertainty": {"score": 1, "reason": "The answer states a limit plainly, but it presents as settled a silence in the sources that nobody checked for this question."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, in 'we', using the world's own teaching of the two ways before baptism."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect: the visitor's question is reached only after a paragraph on another subject."},
+  "general_user_accessibility": {"score": 1, "reason": "'Before the water' is never explained as baptism, and the ordinary reader is given no help with it."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Whether an infant carried guilt from birth before any choice was made - our own texts do not say.",
+   "source_words": "Searched: the vendored ANF volumes 1, 7 and 8 ... for 'faith alone', 'faith only' and 'only by faith'. ... Nothing here says what these writers would have answered to it.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.faith-alone-later-frame, why_sources_cannot_answer: the record's search covers faith-alone wording, not Adam, birth, infants or inherited sin, so the cited material cannot establish that the world's texts are silent here (Justin and Irenaeus, in the same ANF 1 volume, do discuss Adam's fall)."
+  },
+  {
+   "answer_words": "The question you are asking belongs to a debate we did not have.",
+   "source_words": "So the record states what these writers held and says plainly that the later framing, faith set against works as a contest, is not in the texts read. Nothing here says what these writers would have answered to it.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.faith-alone-later-frame, statement and why_sources_cannot_answer: the record's 'later argument' is the faith-versus-works dispute, and the answer carries that over to original guilt, which the record does not address. The use_note not_for also bars 'a claim that these writers would accept or reject the later doctrine'."
+  },
+  {
+   "answer_words": "We did not talk about it that way. Here is what we said. First Clement wrote that we are justified not by our own wisdom or works ... The later argument that sets one against another came after us.",
+   "source_words": "We did not use the words \"faith alone.\" ... The later argument that sets one against another came after us.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.limit.faith-alone-later-frame, statement: the answer copies the record but drops its opening clause about 'faith alone', so 'one against another' no longer has a referent. The whole paragraph answers a faith-versus-works question, not a question about guilt at birth."
+  },
+  {
+   "answer_words": "Polycarp wrote that you are saved by grace, not by works, but by the will of God through Jesus Christ.",
+   "source_words": "knowing that “by grace ye are saved, not of works,” Eph. ii. 8, 9 . but by the will of God through Jesus Christ.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf01 lines 3256-3258 (Polycarp, Philippians 1): the words are Paul's, which Polycarp is quoting. The record's own statement keeps this ('Polycarp, taking up Paul's words from Ephesians'), and the answer drops it. Attribution slip."
+  },
+  {
+   "answer_words": "That teaching assumed you could walk one or the other.",
+   "source_words": "There are two ways, one of life and one of death; ... but a great difference between the two ways.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "anf07 lines 12696-12743 (Didache 1): the text sets out the two ways but says nothing about human capacity to choose. This is an inference, and the answer does not mark it as one."
+  },
+  {
+   "answer_words": "What we taught before the water was a choice set before you: two roads, with a great difference between them.",
+   "source_words": "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "lexicon pahc.term.baptisma false_friend: the Didache's pre-baptismal teaching is given as what the whole world taught before baptism."
+  }
+ ]
+}

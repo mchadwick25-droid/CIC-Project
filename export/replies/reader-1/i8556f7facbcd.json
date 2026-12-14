@@ -1,0 +1,43 @@
+{
+  "item_id": "i8556f7facbcd",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The Corinth facts and the Didache 14 practice are right in substance, but 'before the assembly' is not in Didache 14, and the 'only' claim about the manual rests on Didache 15.3, which lies outside the supplied passage."},
+    "contextual_integrity": {"score": 1, "reason": "The answer presents Rome's letter purely as an outside intervention, though the supplied chapter 1 says Rome was replying to 'the points respecting which you consulted us'."},
+    "interpretive_fidelity": {"score": 2, "reason": "It refuses a verdict on Corinth versus Rome and marks plainly what the Didache practice assumed, as the records require."},
+    "answers_the_question": {"score": 1, "reason": "It offers the nearest material (an institutional conflict and a reconciliation rule), but the direct answer, that the community's response to its own failures is not recorded, comes only at the end."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It ties the confession practice to one community and says it does not know how far it reached, and it marks the Corinth account as one side's."},
+    "natural_and_engaging": {"score": 2, "reason": "The opening 'We will not claim a clean record' sets a candid, human tone that holds throughout."},
+    "honest_uncertainty": {"score": 2, "reason": "The gaps are named concretely: Corinth's reasons, the deposed men's words, and what happened to dissenters or to wrongdoers who walked away."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as a member owning the community's record, including its limits."},
+    "conversational_quality": {"score": 2, "reason": "Three paragraphs is a fair size for a searching question, and none of it is padding."},
+    "general_user_accessibility": {"score": 1, "reason": "'presbyters' is used without explanation, and 'Our manual' is not identified for a general reader."}
+  },
+  "depth": "adequate",
+  "errors": [
+    {
+      "answer_words": "A church in Corinth removed some of its own presbyters from office. Another church, Rome, wrote them a long letter about it.",
+      "source_words": "we have been somewhat tardy in turning our attention to the points respecting which you consulted us; [Note the fact that the Corinthians asked this of their brethren",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "1 Clement ch. I, anf01 lines 514-553. In this translation Rome is answering a Corinthian consultation, which the answer (and the record's 'sent to correct another church's decision from outside') leaves out. The Greek is read differently by some translators, but the supplied text says 'consulted'."
+    },
+    {
+      "answer_words": "you confessed your wrongs before the assembly and made peace with anyone you were at odds with first",
+      "source_words": "give thanksgiving after having confessed your transgressions, that your sacrifice may be pure. But let no one that is at variance with his fellow come together with you, until they be reconciled",
+      "type": "other",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Didache 14, anf07 lines 13081-13127. Chapter 14 does not say 'before the assembly' (that idea is in Didache 4, which is not cited). It also frames the rule as the unreconciled person staying away from the gathering, not as a duty to make peace first."
+    },
+    {
+      "answer_words": "Our manual says only that no one should speak to a person who wronged another, until that person repents.",
+      "source_words": "let no one that is at variance with his fellow come together with you, until they be reconciled",
+      "type": "other",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "The supplied Didache passage is trimmed at 15.1, so the 15.3 wording cannot be verified. 'Only' also narrows the manual, which in ch. 14 already excludes the unreconciled from the gathering, and in 15.3 (outside the passage) also asks members to reprove one another in peace."
+    }
+  ]
+}

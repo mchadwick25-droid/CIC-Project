@@ -1,0 +1,67 @@
+{
+ "item_id": "i5babf6d9e4af",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "It mostly follows the force and gravity records, but it reverses their order of events and adds 'most of whom could not read', which no cited record says."},
+  "contextual_integrity": {"score": 1, "reason": "A fourth-century picture of the bishop governing everyone's formation, drawn from Athanasius's Festal Letters, is set in the Clement and Origen period."},
+  "interpretive_fidelity": {"score": 1, "reason": "'It broke us' stretches the force record's 'The school tradition's most fruitful period was broken' into a break in the whole community."},
+  "answers_the_question": {"score": 2, "reason": "It names the unsettling thing in its first words and stays on it."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The two poles are held well and left unresolved, but 'the school' is treated as a settled institution, which the world's own term record says is disputed."},
+  "natural_and_engaging": {"score": 2, "reason": "It is vivid and uses the world's own images: soul to soul, the water and the table, a wound within the household."},
+  "honest_uncertainty": {"score": 1, "reason": "It says the community side is hard to see, but it drops the warning that the rupture's details rest on Eusebius and that whether there was a formal school is disputed."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, owning the wound as 'ours'."},
+  "conversational_quality": {"score": 1, "reason": "A little long, and the middle paragraph lists term definitions rather than continuing the story."},
+  "general_user_accessibility": {"score": 1, "reason": "'Logos' and 'irregular ordination' are not explained."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "The school. It unsettled us, and it broke us.",
+   "source_words": "alx.force.origen-demetrius-conflict: \"The school tradition's most fruitful period was broken.\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The force record says the school tradition's best period was broken, not the community. 'Broke us' extends the damage to the whole world."
+  },
+  {
+   "answer_words": "The school reached the few who could read and argue.",
+   "source_words": "alx.term.catechetical-school plain_meaning: \"What is well attested is the teachers and students - whether it was a formal school is disputed.\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The lexicon flag lists 'a settled historical institution' as a false friend. Throughout, the answer speaks of 'the school' as an institution and never mentions the dispute."
+  },
+  {
+   "answer_words": "Demetrius condemned Origen's irregular ordination, and Origen left for Caesarea.",
+   "source_words": "alx.force.origen-demetrius-conflict: \"Origen left for Caesarea (c. 231-234). Demetrius condemned the irregular ordination... The structure is well attested. The details rest on Eusebius.\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The record gives the departure first and marks the source as HIGH-risk ('doubly interested transmission', VI.8, VI.23-26). The answer reverses the order into condemnation-then-departure and drops the caveat that the details depend on Eusebius."
+  },
+  {
+   "answer_words": "The bishop governed the formation of everyone.",
+   "source_words": "alx.term.episkopos not_for: \"projecting Athanasius's fourth-century episcopal role back onto Clement's time\"",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The episkopos record's evidence for whole-community formation governance is Athanasius's Festal Letters. Here it is set beside the c. 230 teacher-bishop conflict as if it held in that period too. (Strictly an anachronism, not a modern projection.)"
+  },
+  {
+   "answer_words": "the whole assembly, most of whom could not read, who came to the water and the table and heard Scripture read aloud.",
+   "source_words": "alx.gravity.learning-community-tension: \"whole-community (baptism, Eucharist, the calendar - no literacy required)\"",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The gravity record says the community channel needed no literacy, not that most could not read; no cited record gives the literacy rate or mentions public reading. The claim is plausible but unsupported here."
+  },
+  {
+   "answer_words": "but everyone gathered around the Logos.",
+   "source_words": "alx.term.logos plain_meaning: \"The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus.\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft, unexplained term: 'Logos' is never glossed in the answer. 'Irregular ordination' is likewise unexplained."
+  }
+ ]
+}

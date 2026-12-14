@@ -1,0 +1,59 @@
+{
+ "item_id": "ib2140085cd65",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The first and last paragraphs follow syr.dw.god and syr.dw.physician closely, but the baptism and Godhead-not-dissected claims rest on no cited record or passage."},
+  "contextual_integrity": {"score": 1, "reason": "The anti-Bardaisan line is given as plain fact, though the Eusebius passage's note says Ephrem's charge against him 'seems to have arisen from a misunderstanding', and the Physician's welcome is cut loose from the repentance it depends on."},
+  "interpretive_fidelity": {"score": 1, "reason": "Several statements go past the cited records (baptism, refusing to dissect the Godhead, God as 'not a judge'), and none is marked as interpretation."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once: one God, good and just, maker of all, and then describes his character."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's raza/shrara method and his refusal to probe the Godhead are given as the whole community's way, and the record's tension (the boundary as 'one poet's rhetorical achievement') is dropped."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, using the world's own images: the Physician, the woman in tears, the open door."},
+  "honest_uncertainty": {"score": 1, "reason": "It leaves out the record's own warning that Ephrem's polemic flattens three distinct systems, and its statement that the community argued about these things among itself."},
+  "world_embodiment": {"score": 2, "reason": "It speaks throughout as a member of the world ('we sang', 'our sage')."},
+  "conversational_quality": {"score": 2, "reason": "A broad question gets a three-part answer of fitting length."},
+  "general_user_accessibility": {"score": 1, "reason": "Marcion, Bardaisan and Mani appear with no introduction, and 'raza' and 'shrara' are named before they are explained."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "We sang of the Father rejoicing with his Son and the Spirit over the one who came up from the water. Our teachers held that in baptism's second birth the believer received the Holy Spirit.",
+   "source_words": "syr.dw.god positions: \"one God, maker of all things visible and invisible, both good and just\"; \"creation from nothing\"; \"free will is real\"; \"the body is God's work and will rise\" (none of the cited records or passages mentions baptism, second birth or receiving the Spirit)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.god, syr.dw.physician and syr.term.raza-shrara (texts and positions); the Aphrahat Dem. I and Ephrem Nativity Hymn I passages"
+  },
+  {
+   "answer_words": "We warned against taking the Godhead apart like a problem to be solved, because we held that what God is, is better sung than dissected.",
+   "source_words": "No cited record states this; syr.term.raza-shrara not_for: \"a claim that Aphrahat's plainer typology equals Ephrem's theory\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Cited records syr.dw.god and syr.term.raza-shrara; this is Ephrem's own position (Hymns on Faith), given here as 'we' with no record to support it"
+  },
+  {
+   "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order.",
+   "source_words": "syr.dw.god tensions: \"the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems\"; Eusebius HE IV.30 note: \"Ephraem accuses him of teaching Polytheism ... this charge seems to have arisen from a misunderstanding of his mythological forms; he apparently maintained always the supremacy of the one Christian God.\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.god tensions; npnf201 lines 26519-26666"
+  },
+  {
+   "answer_words": "We knew him as the one who made the symbol and the truth it shows - the raza and the shrara.",
+   "source_words": "syr.term.raza-shrara: \"the pair at the center of Ephrem's method of reading\"; not_for: \"a claim that Aphrahat's plainer typology equals Ephrem's theory\"",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara use_note and evidential sense"
+  },
+  {
+   "answer_words": "He does not turn away the one who is sorry. ... That was our experience of God: not a judge waiting to turn people away, but the one who made healing his own work.",
+   "source_words": "syr.dw.physician: \"he does not reject the one who repents - the only thing that keeps a wound from healing is the shame that hides it\"; tensions: \"the world's welcome runs through repentance - it will not be flattened into an unconditioned modern acceptance\"",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician text, not_for and tensions; the record says 'our experience of him' (Jesus), and the answer turns it into a contrast between God and a judge"
+  }
+ ]
+}

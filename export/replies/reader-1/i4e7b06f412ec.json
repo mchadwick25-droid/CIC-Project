@@ -1,0 +1,43 @@
+{
+ "item_id": "i4e7b06f412ec",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The claims follow the cited records, and the resolved Stromateis II passage does show Clement answering the followers of Basilides and Valentinus. Nothing is misquoted."},
+  "contextual_integrity": {"score": 2, "reason": "The one-church record is used for exactly its purpose, and the voice refuses to name an heir, as the record's not_for requires."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing summary presents the soul's transformation as what 'we held' across the board, although the gravity record limits it to the literate-attested ecology."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers: it speaks from before the splits and cannot say."},
+  "fidelity_to_the_world": {"score": 1, "reason": "One blurring: the school-attested soul-transformation gravity is listed as the community's shared conviction."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear, but the final paragraph is a list of sentence fragments."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that it cannot trace the thread forward and will not claim an heir."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside its own time and its own sense of 'catholic'."},
+  "conversational_quality": {"score": 2, "reason": "Direct and roughly sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "Logos, rule of faith, Arian and Gnostic are used without explanation."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The soul's transformation toward a share in the divine life.",
+   "source_words": "This is the primary gravity only for the part of the community that literate sources attest. Whether it is primary for the whole community is left open.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.soul-transformation description, and its not_for: 'claiming it is Primary for the whole community'. The answer lists it among 'what we held' with no scope."
+  },
+  {
+   "answer_words": "We called ourselves part of the catholic church - the word meant the whole church, the one spread everywhere, as against the sects.",
+   "source_words": "Now the followers of Basilides regard faith as natural ... while the followers of Valentinus assign faith to us, the simple",
+   "type": "other",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Other: not established by the resolved passages. The only resolved source for alx.dw.one-church (Stromateis II, anf02 32104-32722) supports 'Gnostic schools' but does not contain the word 'catholic'. The Athanasius and Dionysius sources are unresolved, so the self-designation rests on the record alone."
+  },
+  {
+   "answer_words": "What we can say is what we held: one God, maker of all things, whose Word and Spirit are his own. The Logos made flesh in Jesus.",
+   "source_words": "a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: lost caveat. alx.dw.god carries the caveat '(Only after Nicaea was that last part said with full clarity.)', which the answer drops. Its resolved passages (De Principiis I.1, Stromateis V.1) speak of the Son as light and teacher with the Father, not of the Spirit's status. 'Logos' is also unexplained."
+  }
+ ]
+}

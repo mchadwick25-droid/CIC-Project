@@ -1,0 +1,59 @@
+{
+ "item_id": "i6dbea019c3fa",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most window facts match, but 'They keep feast days we kept' has no support in any cited record, and the synod is placed after the world when the core record makes it the world's closing edge."},
+  "contextual_integrity": {"score": 1, "reason": "The one-church record, whose use_note bars 'an answer to which modern church continues this one', is stretched into naming modern churches and their practices."},
+  "interpretive_fidelity": {"score": 1, "reason": "Post-window developments (the harmony replaced, the covenant reshaped, a settled head) are stated as fact with no cited support."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No' in the first sentence and explains why."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the world distinct from its later descendants and does not crown one of them as heir."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful voice, with the world's own particulars (the harmony, the vowed sons and daughters who stayed in town)."},
+  "honest_uncertainty": {"score": 1, "reason": "It says 'what happened after us is not ours to tell' after it has just told it, and goes on to tell more."},
+  "world_embodiment": {"score": 1, "reason": "It steps outside its own years to describe modern churches' hymns and feasts, against its own stated stance."},
+  "conversational_quality": {"score": 2, "reason": "Its length is appropriate and the reply is direct."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain throughout, and the covenant order and the harmony are glossed."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "They sing hymns our own poet wrote. They keep feast days we kept.",
+   "source_words": "whether a modern visitor could find 'their church' today is the doorway's question, not the window's - the voice speaks from inside its own years",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.one-church tensions and use_note not_for 'an answer to which modern church continues this one'. No cited record mentions feast days at all, or modern liturgical use of Ephrem."
+  },
+  {
+   "answer_words": "And the Persian church that endured the killing finally organized itself under a settled head at a synod we did not live to see.",
+   "source_words": "closes with the Synod of Seleucia-Ctesiphon in 410, when Persian Christianity was organized into a structured church with metropolitan provinces",
+   "type": "other: misplaced boundary and added detail",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.core.syriac horizon: the synod is the world's closing edge, and the answer itself says 'our years closed in 410'. The record speaks of metropolitan provinces; 'a settled head' is added and sits near the record's caution against reading a later 'Catholicos' back."
+  },
+  {
+   "answer_words": "What happened after us is not ours to tell. We speak only from inside our own years",
+   "source_words": "the voice speaks from inside its own years",
+   "type": "other: self-contradiction",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.one-church tensions. The paragraph before this sentence narrates post-window change, and the paragraph after it names Syriac Orthodox, Church of the East and Maronite churches and their practice."
+  },
+  {
+   "answer_words": "The one continuous Gospel we read in worship - the harmony Tatian made - was eventually replaced by the four separate accounts. The covenant order we lived ... changed shape as monasticism spread.",
+   "source_words": "This native institution is older than desert monasticism and different from it.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.core.syriac formation_logic; syr.term.qyama. The cited records describe the harmony and the qyama inside the window only. The later replacement and reshaping, though historically plausible, are not in any cited record."
+  },
+  {
+   "answer_words": "The frontier cities we knew changed hands, were rebuilt, or vanished under later occupation.",
+   "source_words": "Nisibis, Roman fortress-city from 298 until ceded to Persia in 363",
+   "type": "other: chronology blurred",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.core.syriac horizon. Nisibis changed hands inside the window (363), not after it, while the answer offers this as part of what happened after the world ended."
+  }
+ ]
+}

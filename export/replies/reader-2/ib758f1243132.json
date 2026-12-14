@@ -1,0 +1,51 @@
+{
+ "item_id": "ib758f1243132",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "'He meant it as mockery' is invented: no record says Pliny mocked, and his report is an administrative inquiry."},
+  "contextual_integrity": {"score": 0, "reason": "Pliny's letter, an official report under interrogation that the record calls 'silent on the physical place', is recast as mockery and then used as evidence that the community was not hidden."},
+  "interpretive_fidelity": {"score": 1, "reason": "It infers 'visible enough to be mocked, not hidden underground' from a source that does not establish it."},
+  "answers_the_question": {"score": 2, "reason": "It opens with a direct 'No' and gives the reason at once."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the outsider's view separate from the community's own and points the catacombs to a later world."},
+  "natural_and_engaging": {"score": 2, "reason": "Short, plain, and spoken in a natural voice."},
+  "honest_uncertainty": {"score": 1, "reason": "It states 'We met in houses' flatly, where the honest-limit record says nothing about the houses survives, and it presents the informants' testimony as Pliny's own description."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the world throughout."},
+  "conversational_quality": {"score": 2, "reason": "Sized well to a simple yes/no question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, with 'ekklesia' explained."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "He meant it as mockery.",
+   "source_words": "\"He wrote that he found nothing but a depraved and immoderate superstition.\"; locus: \"10.96 (Pliny's own report of what he found)\"",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.witness.outsider-view text and sources; no cited record describes the report as mockery"
+  },
+  {
+   "answer_words": "It still shows we were visible enough to be mocked, not hidden underground.",
+   "source_words": "locus: \"reported under interrogation rather than eyewitnessed, and silent on the physical place\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.limit.material-remains source locus (Pliny 10.96-97)"
+  },
+  {
+   "answer_words": "He described it as common yet harmless.",
+   "source_words": "positions: \"then met again later for a meal they themselves called, in his own recorded phrase, 'common yet harmless.'\"",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: wrong attribution. pahc.witness.outsider-view positions show the description was the informants' claim as Pliny recorded it, not Pliny's own judgement (the record's own text has the same slip)"
+  },
+  {
+   "answer_words": "We met in houses.",
+   "source_words": "\"what our houses really looked like - none of that has come down to us\"; \"the household/oikos gravity candidate (G06) ... found to rest almost entirely on secondary scholarly reconstruction\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "pahc.limit.material-remains statement and why_sources_cannot_answer"
+  }
+ ]
+}

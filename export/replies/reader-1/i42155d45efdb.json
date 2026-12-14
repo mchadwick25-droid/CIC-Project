@@ -1,0 +1,75 @@
+{
+ "item_id": "i42155d45efdb",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "It misquotes nothing, but it adds details the records do not carry, such as teachers who 'gave questions that opened more questions' and a refusal to 'force belief'."},
+  "contextual_integrity": {"score": 1, "reason": "Gregory's account of one teacher's curriculum at Caesarea is made into what 'our teachers' generally did, and metanoia is turned into a remedy for a restless mind."},
+  "interpretive_fidelity": {"score": 1, "reason": "Several statements are suppositions presented as practice, though the closing limit paragraph is well marked."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and gives three concrete things the practice offered."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names the school-versus-community divide at the end, but Origen's single curriculum still stands in for 'our teachers' as a group."},
+  "natural_and_engaging": {"score": 1, "reason": "'First... Second... And third' makes it list-like, and it opens with a tense mismatch ('We did.')."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the literacy limit honestly, but it does not say that learning-as-formation was confined to the school period and weakened afterward."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the world's convictions about formation, the teacher and the doors that need no letters."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long and structured more like a lecture than a reply."},
+  "general_user_accessibility": {"score": 1, "reason": "Metanoia is explained, but catechesis, illumination and 'the Word' are left unexplained."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The teacher's work was to carry a student through stages: logic first, then natural science, then ethics, and only at the end theology.",
+   "source_words": "relocating the account to Alexandria or treating it as the ordinary Alexandrian catechumen's experience",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.story.gregory-formation use_note.not_for and absent_detail ('one gifted pupil's experience at Caesarea'); alx.gravity.learning-formation not_for 'treating it as independent of Clement's and Origen's concentration'."
+  },
+  {
+   "answer_words": "Our teachers did not give answers to shut down questions - they gave questions that opened more questions.",
+   "source_words": "with what judiciousness and careful preparation he would have us familiarized with all discourse about the Divinity, guarding sedulously against our being in any peril",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Gregory, Address XIII (anf06 line 3661). Origen is shown guiding his students and guarding them, and no cited record describes teachers who multiplied open questions."
+  },
+  {
+   "answer_words": "The Word works on those, steadily, through teaching.",
+   "source_words": "the actual redirecting of what the soul is oriented toward",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.metanoia senses.informational. Metanoia names repentance, the turning of the soul's direction. It is offered here as a practice for an unsettled mind, and the sentence about the Word working 'on those' has no source."
+  },
+  {
+   "answer_words": "We did not ask anyone to force belief before it came.",
+   "source_words": "the staged catechumenate as a path of becoming (Paedagogus)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.gravity.soul-transformation manifestations. No cited record or passage states this, so it is supposition presented as the world's practice."
+  },
+  {
+   "answer_words": "For us, learning itself was formation.",
+   "source_words": "Strongly operative early/mid horizon; SIGNIFICANTLY ATTENUATED late ... after the Origen rupture and under the post-Nicene authority shift",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-formation description and name ('temporally qualified: the school period, c. 150-254'); use_note.not_for 'describing it as undiminished in the late horizon'."
+  },
+  {
+   "answer_words": "But the long formation I am describing here is the school's, and the school reached the few.",
+   "source_words": "What is well attested is the teachers and students - whether it was a formal school is disputed.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.catechetical-school plain_meaning. 'The school' reads as a settled institution, and the staged catechesis named earlier is folded into it."
+  },
+  {
+   "answer_words": "We did.",
+   "source_words": "For someone whose mind won't settle, does your community's practice offer anything?",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Type: other, a craft fault: the opening answers a present-tense question in the past tense ('does ... offer' answered with 'We did')."
+  }
+ ]
+}

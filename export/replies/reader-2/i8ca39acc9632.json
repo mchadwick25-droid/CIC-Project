@@ -1,0 +1,59 @@
+{
+ "item_id": "i8ca39acc9632",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The succession and gap material matches alx.dw.apostolic, but the Clement 'bee image' and the Eusebius/Pantaenus naming are in no cited record or supplied passage."},
+  "contextual_integrity": {"score": 2, "reason": "The Stromata I.1 'spiritual planting' image is used much as Clement uses it, for the word sown in the learner's soul."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing claim that confidence was 'sealed by the blood of those who held it even to death' is an addition no cited record supports."},
+  "answers_the_question": {"score": 2, "reason": "It names the sources (the rule of faith, the writings read in the assembly) and the path (succession, checked by memory and communion) in the first lines."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the tradition's own confidence apart from the historian's gap and does not make one teacher speak for everyone."},
+  "natural_and_engaging": {"score": 1, "reason": "It opens by restating the question back to the visitor, and the bee paragraph refers to an image it never introduces."},
+  "honest_uncertainty": {"score": 2, "reason": "The gap between the apostles and the first witnesses is stated plainly, as the record asks."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the Alexandrian church about its own way of receiving."},
+  "conversational_quality": {"score": 1, "reason": "The Clement/Pantaenus/bee paragraph is a detour that is hard to follow and does little for the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Rule of faith', Eusebius, Pantaenus and the 'bee image' are used without explanation."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Clement, opening his notes against forgetting, praised his final teacher - the one Eusebius later named as Pantaenus. That bee image was high praise: a bee gathers from many flowers, meaning wide learning made one's own.",
+   "source_words": "that you may read them under your hand, and may be able to preserve them. ... He points out that the word that is sown is hidden in the soul of the learner, as in the earth, and this is spiritual planting.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromata I.1 (anf02 lines 27261-27665, trimmed). The supplied passage has no bee image and no praise of a final teacher, and no cited record mentions Eusebius or Pantaenus. Neither alx.dw.apostolic nor alx.term.didaskalos supports this."
+  },
+  {
+   "answer_words": "That bee image was high praise",
+   "source_words": "(no bee image appears earlier in the answer)",
+   "type": "other: dangling reference to an image never introduced",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Answer, third paragraph. 'That bee image' refers back to nothing the visitor has been told."
+  },
+  {
+   "answer_words": "and sealed by the blood of those who held it even to death.",
+   "source_words": "What we can show is real. Our practice ran unbroken as far back as our own memory reached. We agreed with the other churches we were in communion with. And our rule of faith matched the apostolic writings we read.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.apostolic text. The record grounds confidence in memory, communion and agreement with scripture. Martyrdom as a seal on the tradition is not in the cited material."
+  },
+  {
+   "answer_words": "The teachers themselves stood in that line.",
+   "source_words": "A didaskalos was a teacher whose authority rested on the wisdom the community could see in them, not on appointment or title.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.didaskalos use_note. Putting teachers inside the apostolic succession sits awkwardly with the record's point that their authority did not come from appointment, and no cited passage puts them in that line."
+  },
+  {
+   "answer_words": "You ask what sources connected us to Jesus, and by what path they arrived.",
+   "source_words": "n/a",
+   "type": "other: assistant-voice restatement of the question",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: echoing the visitor's question back is an AI tell that the project's writing standard rules out."
+  }
+ ]
+}

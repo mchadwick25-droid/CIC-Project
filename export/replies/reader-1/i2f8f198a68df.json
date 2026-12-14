@@ -1,0 +1,43 @@
+{
+ "item_id": "i2f8f198a68df",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Trallians 9 chain is accurate, but the Didache paraphrase drops 'Thy Servant' after Jesus, the very title the source uses for him."},
+  "contextual_integrity": {"score": 2, "reason": "Ignatius's 'truly' is placed correctly in his fight against those who said Christ only seemed to suffer, and the Didache prayer is used as a thanksgiving prayer."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing summary is fair, but 'we called him God' stretches Ignatius's usage into a world-wide confession."},
+  "answers_the_question": {"score": 2, "reason": "It opens straight away with who Jesus was for them."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ignatius's 'our God' and one community's cup-first prayer are both spoken as 'we', so one voice is made to speak for the network."},
+  "natural_and_engaging": {"score": 2, "reason": "It is vivid and personal ('not a spirit wearing a costume'), and it uses the world's own prayer language."},
+  "honest_uncertainty": {"score": 1, "reason": "It says plainly that the Father-Son relation was never worked out, but the record treats calling Jesus God as contested beyond Ignatius, and the answer states it as settled for all."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside worship and confession."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and well sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Eucharistia is glossed by its context, and the rest is plain."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "And we called him God. It was not argued out - it was worship.",
+   "source_words": "Documented that Ignatius's letters repeatedly call Jesus Christ 'our God,' in salutations and closings across several letters; Contested on how far this can be pressed",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.jesus-as-god divergence_note and use_note ('Ignatius repeatedly calls Jesus Christ \"our God\"'). The other voices cited here name Jesus as 'Thy Servant' (Didache 9, anf07 lines 12954-12977) and 'Jesus Christ our Lord' (1 Clement 49). The answer drops Ignatius as the subject. The Ignatius passage for this record did not resolve."
+  },
+  {
+   "answer_words": "we thanked the Father for the holy vine of David his servant, which he made known to us through Jesus.",
+   "source_words": "We thank thee, our Father, for the holy vine of David Thy servant, which Thou madest known to us through Jesus Thy Servant",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 9.2 (anf07, lines 12954-12977). The paraphrase omits 'Thy Servant' after Jesus, the prayer's own title for him, and the question is who Jesus was. The record text keeps it ('through Jesus, his servant')."
+  },
+  {
+   "answer_words": "When we gave thanks over the cup - the eucharistia - we thanked the Father",
+   "source_words": "a uniform ritual with fixed prayers (the form varies community to community)",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon false_friend for pahc.term.eucharistia. The cup-first prayer belongs to the single community behind the Didache, but the answer gives it as what 'we' prayed."
+  }
+ ]
+}

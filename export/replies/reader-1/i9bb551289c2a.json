@@ -1,0 +1,67 @@
+{
+ "item_id": "i9bb551289c2a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Justin rendering and the Sunday reading are faithful, but the claim that apostolic writings and apostolic testimony stood level is not in 1 Clement 42, and the presider's 'exhorts to the imitation' becomes 'explained'."},
+  "contextual_integrity": {"score": 1, "reason": "Justin's apologetic argument to the emperor about Moses' age is used as if it showed why scripture is worth reading, and a ch. 44 sentence about free choice is set as proof of a ch. 59 claim about creation."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Neither one stood below the other' and 'not a private thing' claim more than the cited passages establish."},
+  "answers_the_question": {"score": 1, "reason": "An answer can be pieced together (hear it aloud, have it opened, read it toward Christ), but the reply opens and closes by declining to answer and spends a paragraph on Genesis and science, which the visitor did not ask about."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Justin's description of Sunday practice in Rome is presented as 'for us' across the whole world, with no note of place."},
+  "natural_and_engaging": {"score": 1, "reason": "The middle is vivid, but the disclaimers at the start and end ('We cannot tell you', 'we cannot answer that for you') make it defensive."},
+  "honest_uncertainty": {"score": 2, "reason": "The Moses-before-Plato claim is kept as Justin's argument rather than stated as fact, and nothing disputed is presented as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the gathering: reading aloud, the presider, the prophets pointing to Christ."},
+  "conversational_quality": {"score": 1, "reason": "It is somewhat long and indirect for the question, with an unprompted detour into Genesis and science."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain, and 'memoirs of the apostles' and 'Old Testament' are clear in context."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+   "source_words": "The apostles have preached the Gospel to us from the Lord Jesus Christ; Jesus Christ [has done so] from God. ... they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 42 (anf01 lines 1840-1870) concerns the apostles appointing bishops and deacons. Its only 'Scripture' is Isaiah. It says nothing about apostolic writings beside oral testimony, or about how they ranked. The scripture-and-testimony record's text carries the same unsupported claim."
+  },
+  {
+   "answer_words": "Reading, for us, was not a private thing done alone with a scroll.",
+   "source_words": "But by the agency of the devils death has been decreed against those who read the books of Hystaspes, or of the Sibyl, or of the prophets",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "First Apology 67 (anf01 lines 16490-16535) shows public reading, but it does not rule out private reading. First Apology 44 (lines 15608-15613) assumes that individuals read the prophets."
+  },
+  {
+   "answer_words": "Then the one who led us explained what had been read.",
+   "source_words": "then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "First Apology 67 (anf01 lines 16490-16535). The presider's word urged imitation, not only explanation. That point bears directly on what a modern reader misses, and the answer loses it (other: paraphrase narrows the source)."
+  },
+  {
+   "answer_words": "On the day we gathered, someone read aloud - the memoirs the apostles left, or the writings of the prophets.",
+   "source_words": "And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "First Apology 67 (anf01 lines 16490-16535) is Justin's account from Rome. The witness record's own position says 'in Rome', but the answer gives it as the practice of the whole world."
+  },
+  {
+   "answer_words": "When he argued from Genesis, it was not against a later question about nature and science - that fight had not been invented yet.",
+   "source_words": "a claim that this world read Genesis as a rival scientific account of nature",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The visitor asked what a modern reader misses in the scriptures, not about Genesis and science. This aside is carried over from a record written for another question (pahc.witness.scripture-and-testimony and the quote record's not_for)."
+  },
+  {
+   "answer_words": "that Plato himself had drawn on Moses' own account of creation. Justin wrote: “Moses is older than all the Greek writers.",
+   "source_words": "And so, too, Plato, when he says, “The blame is his who chooses, and God is blameless,” took this from the prophet Moses and uttered it. For Moses is more ancient than all the Greek writers.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The quotation comes from First Apology 44 (anf01 lines 15608-15613), where the borrowing concerns free choice and blame, and its list (soul, punishment, heavenly things) does not include creation. Placing it straight after the creation claim from ch. 59 makes it look like evidence for that claim."
+  }
+ ]
+}

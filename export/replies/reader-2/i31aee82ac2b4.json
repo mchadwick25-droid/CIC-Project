@@ -1,0 +1,59 @@
+{
+ "item_id": "i31aee82ac2b4",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Dionysius quotation matches its rendering and source, but Nepos, whom the source calls an 'Egyptian bishop', is called 'a teacher' twice, and synods are named as a tool the earlier years lacked, though the cited Demetrius story speaks of synods."},
+  "contextual_integrity": {"score": 2, "reason": "The Arsinoite story and the Nepos quotation are used in their own setting, and the answer does not make Dionysius's way the usual one."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Clement and Origen won their hearing that way, not through appointment' outruns the evidence, since Origen taught at Alexandria under Demetrius and handed the school to Heraclas."},
+  "answers_the_question": {"score": 1, "reason": "It traces who held authority and how that shifted, but says little about how leaders were actually chosen or installed."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It shows the teacher-bishop tension, the gap between persuasion and enforcement, and the change after Nicaea, without settling any of them."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as someone telling their own history, with concrete scenes."},
+  "honest_uncertainty": {"score": 2, "reason": "It closes by naming plainly whose voices survive (literate men) and whose do not (villagers, the unlettered, women)."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as 'our' teachers, 'our' bishops and 'our harder picture'."},
+  "conversational_quality": {"score": 1, "reason": "Long and lecture-like for one question, with a summary paragraph that restates the arc."},
+  "general_user_accessibility": {"score": 1, "reason": "'Presbyters', 'synods', 'the disputed confession' and 'Arsinoite' are used without explanation."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Clement and Origen won their hearing that way, not through appointment. Authority was earned, not conferred.",
+   "source_words": "About 231 Origen moved to Caesarea, leaving the school to Heraclas.; while Origen was conducting catechetical instruction at Alexandria",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.origen-demetrius reading_card.source_says; HE VI.8.1, npnf201 line 33134. Eusebius (HE VI.3) has Demetrius entrusting the instruction to Origen, and alx.term.catechetical-school marks the school's formal standing as disputed, so a flat 'not through appointment' is unsupported."
+  },
+  {
+   "answer_words": "split over a teacher's book about the end of the world; loved the dead teacher whose book he was refuting",
+   "source_words": "Of this Egyptian bishop Nepos, we know only what is told us in this chapter.",
+   "type": "other: wrong role, a bishop called a teacher",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "HE VII.24, npnf201 line 41227; alx.story.arsinoite-conference text 'Nepos, a bishop they loved'. On a question about authority, it matters that this was one bishop answering another bishop's book."
+  },
+  {
+   "answer_words": "with tools the earlier years did not have: exile, letters to every church, and synods",
+   "source_words": "The synods' rulings from the break are lost.",
+   "type": "other: contradicts a cited record",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.story.origen-demetrius telling and absent_detail ('The synodal documents are lost'): synods already acted in the Origen-Demetrius break of c. 231-234, which the answer itself recounts."
+  },
+  {
+   "answer_words": "The bishop held that boundary.",
+   "source_words": "Origen's De Principiis opens by stating it: what the apostles delivered plainly is fixed; what they left open is where inquiry may go.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.kanon-pisteos senses.evidential: the rule is attested through a teacher, Origen, and no cited record names the bishop as its keeper (its De Principiis passage is unresolved)."
+  },
+  {
+   "answer_words": "So the line runs this way: teachers first, then bishops, then the council backed by imperial power.",
+   "source_words": "Explain how leadership and authority were established within your community.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The question asks how leaders were established; the answer gives the sequence of who held authority, and the obvious cited witness on how presbyters were made, Clement's 'not regarded righteous because a presbyter, but enrolled in the presbyterate because righteous' (Stromateis VI.13, anf02 lines 47836-47903), goes unused."
+  }
+ ]
+}

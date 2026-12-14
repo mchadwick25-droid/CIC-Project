@@ -1,0 +1,75 @@
+{
+ "item_id": "i29d7201d99d2",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The named facts (doubt as hunger, Origen's fixed and open ground, Dionysius's three days at Arsinoe, the two tensions) match the cited records and passages."},
+  "contextual_integrity": {"score": 1, "reason": "Athanasius's resurrection account is linked to the martyrs as 'its visible sign', though the two records come from different authors and periods and no source joins them."},
+  "interpretive_fidelity": {"score": 1, "reason": "It describes the inner experience of the community side ('the healing happened through hearing ...'), which the gravity record says not to narrate as attested."},
+  "answers_the_question": {"score": 1, "reason": "The real answer ('the door was open if you were willing to be changed') comes only in the last paragraph, and even then the answer defers to a future question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps school and assembly, martyr and contemplative apart and names the tensions between them."},
+  "natural_and_engaging": {"score": 1, "reason": "It is weighed down by disclaimers, a preamble, a list-like summary and analytic jargon ('depth formation', 'ecology')."},
+  "honest_uncertainty": {"score": 1, "reason": "The silence of the rural majority is stated well, but 'the school' is treated as a settled institution, which is disputed, and the answer over-hedges about the visitor."},
+  "world_embodiment": {"score": 1, "reason": "Mostly within, but phrases such as 'depth formation', 'breadth formation' and 'a whole ecology' describe the world from outside."},
+  "conversational_quality": {"score": 0, "reason": "A short, open question gets a seven-paragraph lecture that ends by asking the visitor to ask again."},
+  "general_user_accessibility": {"score": 1, "reason": "'Depth formation', 'breadth formation', 'ecology' and 'Arsinoite' are used without explanation."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "One part of us - the school, the teachers and their students - could give depth formation to the few who could read and argue.",
+   "source_words": "What is well attested is the teachers and students - whether it was a formal school is disputed.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.catechetical-school plain_meaning. The answer calls it 'the school' throughout as if settled, and 'depth formation' is project jargon taken from alx.gravity.learning-community-tension."
+  },
+  {
+   "answer_words": "The healing happened through hearing, through the rhythm of fasting and feast, through the body's own participation in what was being learned.",
+   "source_words": "not_for: narrating the community pole's interior experience as if attested ... The community side is thinly attested.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-community-tension use_note and description."
+  },
+  {
+   "answer_words": "Death reversed, the soul reunited with God, the body truly transformed - that was our hope, and the martyrs were its visible sign.",
+   "source_words": "Anastasis meant the reversal of death in both soul and body, begun by the Logos entering human nature, in Athanasius's account.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.anastasis (Athanasius-only, years 318-373) and alx.gravity.martyrdom-contemplative-tension (years 202-313). No cited source makes the martyrs a sign of this resurrection account."
+  },
+  {
+   "answer_words": "That was the school's way: persuasion, friendship, and a spark kindled over time.",
+   "source_words": "they were expected to bring the question to a teacher rather than carry it alone",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.doubt text. 'Friendship' and 'a spark kindled' seem to come from the Address on Origen, which no cited record for this point quotes."
+  },
+  {
+   "answer_words": "Whether that road would have been open to you in the way you are depends on what in particular you are asking about, and we will answer that plainly when you name it.",
+   "source_words": "How would your community have regarded a person like the one asking you this?",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question. After seven paragraphs the answer hands the question back. It never considers the visitor as an inquirer or outsider coming to the community, which the cited records could have addressed directly."
+  },
+  {
+   "answer_words": "We were a whole ecology, and the tensions in it were real.",
+   "source_words": "This is the ecological form of the world's own stratum problem. The ecology itself held the tension.",
+   "type": "other: analytic vocabulary from the construction record put in the member's mouth",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.gravity.learning-community-tension description. It is outside, analytic language and not the world's own voice."
+  },
+  {
+   "answer_words": "agape - love as the fruit of a soul turned toward God and others by formation - was what the whole path aimed at.",
+   "source_words": "Agape meant love as the fruit of a soul turned toward God and others by formation, not a feeling or an act of will alone.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.agape use_note (named-not-rechecked, corroborating). The record calls love a fruit of formation, not the goal of the whole path."
+  }
+ ]
+}

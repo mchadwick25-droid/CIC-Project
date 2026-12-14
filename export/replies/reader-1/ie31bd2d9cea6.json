@@ -1,0 +1,51 @@
+{
+ "item_id": "ie31bd2d9cea6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Nothing is misquoted, but the claim that marriage 'happened after that threshold' of baptism has no source."},
+  "contextual_integrity": {"score": 1, "reason": "Records on baptism and the thanksgiving meal are pulled into a marriage answer they say nothing about."},
+  "interpretive_fidelity": {"score": 0, "reason": "A supposition, that marriage followed baptism inside the assembly's life, is presented as fact, and 'you went to him' states as practice what the record marks as instruction only."},
+  "answers_the_question": {"score": 1, "reason": "It never states the core teaching, Ignatius's instruction to marry with the bishop's approval, so 'that approval' is left with nothing to refer to, and most of the answer says what marriage was not."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ignatius's instruction distinct from general practice and shows the open leadership question."},
+  "natural_and_engaging": {"score": 1, "reason": "It is heavy with disclaimers ('We should say plainly what that means and what it does not') and has little of the world's own imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "It hedges heavily in one place, then states flatly that 'you went to him' and that marriage followed baptism."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, with only a brief comparison to modern weddings."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect: the positive answer is never given, and the leadership and baptism material wanders."},
+  "general_user_accessibility": {"score": 1, "reason": "Ignatius and Polycarp appear unexplained, and 'that approval' cannot be followed."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "And we cannot tell you every household actually sought that approval - Ignatius is telling Polycarp what should happen",
+   "source_words": "Ignatius told Polycarp that those who marry should do so with the bishop's own approval, so the marriage would be according to God and not out of mere desire.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.marriage-and-wealth text and positions. The answer never states the instruction itself, so the reader is never told what 'that approval' was, or what marriage was meant to be."
+  },
+  {
+   "answer_words": "In a church led by one bishop, you went to him.",
+   "source_words": "not_for: a claim that every household actually sought the bishop's approval before marrying; tension: This world's own record does not say whether every household actually asked the bishop's approval before marrying",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.marriage-and-wealth use_note and tensions. The answer states as practice what it had just called instruction only."
+  },
+  {
+   "answer_words": "Marriage happened after that threshold, within the assembly's life, not outside it.",
+   "source_words": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.baptisma and pahc.term.eucharistia say nothing about marriage. No cited source puts marriage after baptism, and converts could plainly be married already."
+  },
+  {
+   "answer_words": "how a marriage was approved would have looked different household to household.",
+   "source_words": "Some households had one overseer with elders beside him (Antioch, the cities of Asia Minor). Others had a council of elders with no one over them (Rome).",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.gravity.authority-consolidation description. The difference in leadership is regional (Antioch and Asia Minor against Rome), not household by household, and nothing describes how approval of a marriage worked under either."
+  }
+ ]
+}

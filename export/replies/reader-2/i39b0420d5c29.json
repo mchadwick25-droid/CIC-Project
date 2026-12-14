@@ -1,0 +1,83 @@
+{
+ "item_id": "i39b0420d5c29",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most claims track the records, but 'they wrote mostly for others like themselves' has no support, and most passages behind the ihidaya and Nisibis-morning claims could not be located."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's Demonstration I, a reply to one correspondent's letter, is presented as what the sage 'called his people to', and the limit on ritual sequence and the morning reconstruction are brought in where the question does not call for them."},
+  "interpretive_fidelity": {"score": 1, "reason": "The double sense of ihidaya is presented as the world's own meaning, although the record says the intended double hearing comes from modern scholarship and the teachers 'do not say'."},
+  "answers_the_question": {"score": 1, "reason": "Only the opening and closing address how the visitor would have been regarded, and only if he or she had taken the vow; the middle is about the covenant's structure, worship order and a reconstructed morning."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It rightly says that women's and lay voices are missing, but it makes a broad unsupported claim about who the surviving writers wrote for."},
+  "natural_and_engaging": {"score": 0, "reason": "Internal [[THIN GROUND: ...]] markers appear in the participant-facing text, and repeated 'we cannot tell you' disclaimers make it defensive."},
+  "honest_uncertainty": {"score": 1, "reason": "Limits are stated plainly, but uncertainty is overstated at the end ('we cannot honestly say') while the ihidaya caveat is dropped."},
+  "world_embodiment": {"score": 1, "reason": "Much of it describes 'our record' and its dating from outside rather than speaking from the world's own convictions about a questioner."},
+  "conversational_quality": {"score": 0, "reason": "The visitor gets a long, sprawling lecture on the covenant and on the limits of worship evidence, when they asked a personal question."},
+  "general_user_accessibility": {"score": 1, "reason": "Qyama, ihidaya and madrashe are explained, but the leaked markers and the unexplained plural 'ihidaye' get in the reader's way."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "our record does not say [[THIN GROUND: qyama rule, covenant structure, enclosure, hierarchy]]",
+   "source_words": "The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented - existence and character are solid, structural detail is not.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The answer includes eight internal [[THIN GROUND: ...]] tags (on the covenant, women, and ordinary believers), and none of the records contains them. Leaked internal markup in participant-facing text."
+  },
+  {
+   "answer_words": "We would have loved you and called you by your covenant name - one of the sons or daughters of the qyama, if you had taken the vow.",
+   "source_words": "Its members - the sons and daughters of the covenant - promised a celibate life for good.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama plain_meaning: no record says how the community felt toward a member, and 'covenant name' is not attested. The answer also assumes the visitor is a candidate for the vow."
+  },
+  {
+   "answer_words": "The two senses shared one root, so the one who lived single shared a name with Christ himself. Our own sage set the two side by side",
+   "source_words": "Modern scholars read the double hearing of ihidaya (vowed celibate and Only-Begotten) as intended, a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.ihidaya divergence_note and senses.informational ('Whether our teachers meant both senses on purpose, they do not say'). The answer drops this caveat and closes with 'the ihidaye, sharing a name with Christ' as the world's own self-understanding. The Aphrahat VI.8 passage could not be located."
+  },
+  {
+   "answer_words": "We also cannot tell you what any particular morning felt like from the inside, or exactly how a service went.",
+   "source_words": "We cannot walk you through our services step by step.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.limit.ritual-sequence and syr.story.qyama-morning: two paragraphs on the order of worship and a reconstructed morning do not bear on how a questioner would have been regarded."
+  },
+  {
+   "answer_words": "What we would have wanted you to hear is what our own sage called his people to.",
+   "source_words": "I have received thy letter, my beloved, and when I read it, it greatly gladdened me that thou hast turned thy thoughts to these investigations.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 lines 24584-25016 (Aphrahat, Demonstration I.1): the teaching on faith is a reply to a single correspondent's inquiry, not a call to 'his people'."
+  },
+  {
+   "answer_words": "Faith is a building. It rests on one foundation stone and goes up piece by piece.",
+   "source_words": "Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 lines 24584-25016 (Demonstration I.2): the answer leaves out the source's central identification of the foundation stone as Christ."
+  },
+  {
+   "answer_words": "The voices that survive are vowed celibates and clergy, and they wrote mostly for others like themselves.",
+   "source_words": "Doctrine is carried on the tune, stanza answering refrain, until the whole gathering holds the argument by heart.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.qyama-morning text. No cited record says the writers wrote mostly for fellow celibates. The claim also sits badly with the answer's own preceding line, 'They are in our record only as the ones our teachers addressed', and with Ephrem's hymns being sung teaching for the gathering."
+  },
+  {
+   "answer_words": "If you did not take it, we cannot honestly say. Our record does not reach that far.",
+   "source_words": "This world's voice says faith was a building rising over a lifetime, that hard outside questions were answered openly, and that only prying scrutiny of the Godhead was warned against.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.doubt use_note and text ('What we distrusted was not the struggling believer. It was the prying scrutinizer'), and Aphrahat XXI (npnf213 lines 27414-27992), where a questioner's taunt is engaged openly. The cited record does speak to how a questioner was regarded, so this uncertainty is overstated or invented."
+  }
+ ]
+}

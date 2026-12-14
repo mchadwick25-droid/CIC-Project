@@ -1,0 +1,67 @@
+{
+ "item_id": "i8298da9a1603",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "'God the Word' checks out in Clement (anf02 line 19255) and Origen (anf09 line 20565), and the triadic baptismal confession checks out in Ad Afros 11; the De Decretis claim could not be checked because that passage was not located."},
+  "contextual_integrity": {"score": 1, "reason": "Athanasius's late synodal letter (Ad Afros, c. 369), a polemic claiming the Spirit for Nicaea, is the only support given for baptism into Father, Son and Spirit 'from the beginning', which uses the source a little loosely."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Without embarrassment' overstates the case for Origen, whose language about the Word is carefully qualified, and the record itself warns that some pre-Nicene language sounds subordinationist."},
+  "answers_the_question": {"score": 1, "reason": "Jesus's status and the Nicene answer are covered, but the Spirit gets one clause and a baptismal formula, and the last paragraph drifts to the soul's origin and the end."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Arius is presented as 'the other side', with no sign that he was an Alexandrian presbyter inside this world, and the world's own tension between pre-Nicene and Nicene language is not shown."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking and keeps the world's light image and 'the work, and the wound' of its last years."},
+  "honest_uncertainty": {"score": 1, "reason": "It says plainly that the Spirit's status was clarified only later and that 'Trinity' comes mostly later, but it leaves out the subordinationist-sounding language the record names as a tension."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the world's worship and convictions, as 'we'."},
+  "conversational_quality": {"score": 1, "reason": "It is sized for a deep question, but the closing paragraph on open questions in general is a little off the point."},
+  "general_user_accessibility": {"score": 2, "reason": "Logos, homoousios and Arius's position are each explained when they first appear."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Clement and Origen say 'God the Word' without embarrassment.",
+   "source_words": "a claim that all pre-Nicene language was already Nicene, when some sounds subordinationist",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.was-jesus-god use_note not_for and tensions ('pre-Nicene subordinationist-sounding language vs the Nicene settlement'). Origen's Commentary on John, Book II (the record's own locus, line 22572), qualifies the Word's title of 'God' against 'the God'. The words are attested at anf09 line 20565 and anf02 line 19255, but 'without embarrassment' smooths over a tension the record says must be told as development."
+  },
+  {
+   "answer_words": "When Arius taught that the Son was the first and highest creature, the council at Nicaea answered with homoousios",
+   "source_words": "pre-Nicene subordinationist-sounding language vs the Nicene settlement - the world's own development, told as development",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.was-jesus-god tensions. Arius was a presbyter of Alexandria, inside this world, so this was a split within the community. The answer frames it as an outside opponent ('the other side') and does not show the tension inside the world. Omission of an internal tension."
+  },
+  {
+   "answer_words": "From the beginning we worshiped Jesus as the Logos, God's own Word, and we baptized into Father, Son, and Holy Spirit.",
+   "source_words": "one God, known in the holy and perfect Trinity, baptized into which, and in it united to the Deity, we believe that we have also inherited the kingdom of the heavens",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "npnf204 line 60954 (Ad Afros 11, c. 369): the cited support for the baptismal formula is a late Athanasian synodal letter. It confirms the formula in its own time, but it is not evidence for 'from the beginning'."
+  },
+  {
+   "answer_words": "Athanasius explains why the fathers reached for a word not found in scripture: every scriptural phrase had been swallowed by the other side with a private meaning of its own.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "source_passages_unresolved, alx.source.athanasius-de-decretis 19-21: the claim could not be checked against the vendored text. It matches the generally known content of De Decretis 19-20, but it is unverified here."
+  },
+  {
+   "answer_words": "The way God is known is the way light is known: you do not stare at the sun; you see everything else by it.",
+   "source_words": "Because He is called light, shall He be supposed to have any resemblance to the light of the sun?",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "anf04 lines 22643-22984 (De Principiis I.1.1): the cited passage resists comparing God to the sun's light. The sun image is the project's own, with no anchor in the cited passages, and in the answer it is moved into the paragraph about the Word. Image unanchored in the cited source."
+  },
+  {
+   "answer_words": "We argued about much - where the soul comes from, the shape of the end, how far philosophy could walk with faith.",
+   "source_words": "the dedicated answer on doubt, which sits in alx.dw.doubt",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.god text and use_note: the closing paragraph is carried over from the general record on God and does not bear on Jesus's relation to the Father and the Spirit."
+  }
+ ]
+}

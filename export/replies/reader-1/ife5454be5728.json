@@ -1,0 +1,67 @@
+{
+ "item_id": "ife5454be5728",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The school day is described as working through Scripture, while the cited Gregory passage describes a curriculum of reading 'all that has been written, both by the philosophers and by the poets of old'."},
+  "contextual_integrity": {"score": 1, "reason": "The oikos record is used to describe the days of the non-literate majority, although that record says its reach to those who could not read is not attested."},
+  "interpretive_fidelity": {"score": 1, "reason": "Several images ('in bodies, in streets, among neighbors') are offered as what the evidence 'tells you' without being marked as inference."},
+  "answers_the_question": {"score": 1, "reason": "It opens by declining the question and gives only a partial, abstract picture of a day."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the literate school stratum apart from the majority, but it speaks of 'the school' as a settled institution, which the world's own lexicon flags as disputed."},
+  "natural_and_engaging": {"score": 1, "reason": "The framing disclaimers at the start and end and an unclear phrase ('showed in how they stayed') make it a little stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "The limits on women's voices are stated well, but it says 'this is attested' of the majority's formation channel, which rests on an inference in the force record."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we', using the world's own frame of the soul formed toward God."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect for what was asked: little concrete daily texture and much framing."},
+  "general_user_accessibility": {"score": 1, "reason": "'the psyche, body and soul together' is confusing, since the psyche is the soul in this world's own usage."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "A student sat with a teacher, sometimes for years, working through Scripture at depth.",
+   "source_words": "he deemed it right for us to study philosophy in such wise, that we should read with utmost diligence all that has been written, both by the philosophers and by the poets of old, rejecting nothing",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Gregory Thaumaturgus, Address to Origen, Argument XIII (anf06 line 3661); alx.gravity.learning-formation manifestations list logic, physics, geometry, astronomy, ethics and theology, not Scripture study as the day's center."
+  },
+  {
+   "answer_words": "For those who could read and belonged to the school",
+   "source_words": "What is well attested is the teachers and students - whether it was a formal school is disputed.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.catechetical-school (lexicon flag; false friend 'a settled historical institution'); alx.gravity.learning-formation: 'the line rests on Eusebius and is contested'."
+  },
+  {
+   "answer_words": "The household, the oikos, was a place where formation happened through the daily round. That tells you something about ordinary days: they were lived in bodies, in streets, among neighbors",
+   "source_words": "Clement spoke to its heads as responsible for formation. How far it reached those who could not read is not attested.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.oikos translational sense and not_for ('narrating the inner formation of enslaved persons, women, or dependents'). The answer places this in its paragraph on the non-literate majority. 'In streets, among neighbors' has no cited source."
+  },
+  {
+   "answer_words": "What reached them - and this is attested - was baptism, the shared bread and cup, and the scriptures read aloud when the community gathered.",
+   "source_words": "The Instructor being practical, not theoretical, His aim is thus to improve the soul, not to teach",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.force.apostolic-tradition (verified-via-authority, specificity B) cites only Paedagogus I. The cited passage (anf02 lines 18661-18731) does not attest how the non-literate majority was reached. 'This is attested' rests on the record's own manifestation line, not on a source."
+  },
+  {
+   "answer_words": "the whole person - the psyche, body and soul together - was being formed toward God",
+   "source_words": "Not a ghost living inside a body. The whole human person, made for God - alive through the body, not caged in it",
+   "type": "other: garbled gloss of a world term",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.psyche plain_meaning: psyche is the soul, understood as the whole person, so 'psyche, body and soul together' confuses the term."
+  },
+  {
+   "answer_words": "and what people had learned showed in how they stayed",
+   "source_words": "A householder might claim to be turned toward God yet treat the household with contempt. Such a person had not taken in what they professed. The household was where that claim was tested.",
+   "type": "other: unclear wording",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.oikos personal sense; the answer's phrase is obscure and does not clearly carry the record's point that the household tested what was professed."
+  }
+ ]
+}

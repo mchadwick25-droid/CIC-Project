@@ -1,0 +1,59 @@
+{
+ "item_id": "i361020eeadf1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Small unsupported additions ('beheaded', 'the worship was there from the beginning') go beyond the records, but nothing is misquoted."},
+  "contextual_integrity": {"score": 1, "reason": "It ties the community's meaning of 'good' to what 'the plague years taught', but the cited plague letter is dated c. 263, after Origen's remedial teaching and outside the God record's 180-254 span."},
+  "interpretive_fidelity": {"score": 1, "reason": "'The wound is also the way he reaches us' pushes the remedial frame toward explaining suffering, which alx.dw.suffering limits with its 'honest silence'."},
+  "answers_the_question": {"score": 2, "reason": "The opening answers directly with one good creator God, then builds his character in order."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Origen's remedial-severity line is made the community's own definition of God's goodness ('when we called him good we meant'), though apokatastasis is correctly kept as Origen's contested hope."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking, using the world's own images: the sun seen by, the school of creation, the physician."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks the pre-Nicene limit and the contested restoration hope plainly, without hedging the settled core."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the community's convictions and experience."},
+  "conversational_quality": {"score": 2, "reason": "The length suits a deep question, and the closing line draws it together."},
+  "general_user_accessibility": {"score": 1, "reason": "'Logos' appears without explanation ('because the Logos entered human nature'); other terms, such as apokatastasis, are explained."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "He is good - and when we called him good we meant something the plague years taught us to hold onto: that his severity itself heals.",
+   "source_words": "This letter seems to have been written shortly before Easter of the year 263",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.22 (npnf201 lines 41021-41147) dates the plague letter to 263, after Origen's death. alx.dw.suffering gives the physician frame as 'the teacher's answer' (Origen) and the plague as the separate 'witness's answer'; it does not say the plague taught the remedial view. alx.dw.god spans 180-254."
+  },
+  {
+   "answer_words": "Only after the council at Nicaea was that last part said with full clarity, but the worship was there from the beginning.",
+   "source_words": "(Only after Nicaea was that last part said with full clarity.)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.god text. The added clause about worship has no support in any cited record or passage and softens the record's pre-Nicene qualification."
+  },
+  {
+   "answer_words": "our teachers' fathers beheaded",
+   "source_words": "persecutions that took our teachers' fathers",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.suffering text. 'Beheaded' is not in any cited source. The fact behind it, Origen's father Leonides, is one father, not plural."
+  },
+  {
+   "answer_words": "The wound is real. The wound is also the way he reaches us.",
+   "source_words": "Third, the honest silence: we do not claim to solve the riddle of each grief. Our confidence is in the Teacher's purpose, not in explanations of particular pains.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.suffering text, and its not_for: 'a claim that particular griefs are explained or deserved'. The answer leaves out the honest silence and makes the wound itself God's means."
+  },
+  {
+   "answer_words": "Some among us, Origen most boldly, even wondered whether God's healing might in the end reach every rational creature",
+   "source_words": "Apokatastasis named Origen's hope that God's healing punishment might finally restore every rational creature",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.apokatastasis use_note. The record attributes the hope to Origen alone; 'Some among us' implies other holders that no cited source names."
+  }
+ ]
+}

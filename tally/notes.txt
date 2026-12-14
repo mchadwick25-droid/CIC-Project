@@ -15,3 +15,8 @@ reader-1-17: alx.dw.god sun image vs De Princ I.1 denial; alx card athanasius-ma
 reader-2-19: syr.dw.adam-grace "asked no deeper questions" unsupported; scripture-and-testimony again.
 reader-2-15: pahc.witness.jesus-as-god "no voice explained" vs Justin 1 Apol 46/65; unattributed Tertullian Apol 39 near-quote in answer.
 reader-2-26: alx card historians_conclude cites project lexicon; Clement "necessary" softened to "helped" in card (corroborated).
+reader-2-32: alx card misquotes "lacking nothing of martyrdom" (source "seemed to lack"); pahc record "a Roman governor went looking for us" vs Pliny (denounced).
+reader-1-32: alx.force.apostolic-tradition cites Paedagogus for catechumenate vs alx.term.katechesis (record conflict).
+reader-2-30: syr.gravity.covenant-life ihidaya "binds" vs syr.term.ihidaya (modern scholarship) record conflict.
+reader-2-28: alx use_note (Clement Paed I.6 "already fully formed") reverses Clement; pahc record Justin 67 "explained" vs "exhorts"; syr record applies Aphrahat penitents to unsettled mind.
+reader-1-31: syr record supplies reply to taunt not in Aphrahat Dem XXI; pahc record catacombs "another city story" beyond sources.

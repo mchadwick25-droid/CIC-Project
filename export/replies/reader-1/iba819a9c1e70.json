@@ -1,0 +1,67 @@
+{
+ "item_id": "iba819a9c1e70",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Every factual statement (raza bound to shrara, Eden toward the cross, the harmony, the Jordan and the font) traces to the cited records, and there is no misquotation."},
+  "contextual_integrity": {"score": 1, "reason": "The line about not taking the text apart as a problem borrows the doubt record's warning against prying scrutiny of the Godhead and reuses it as a rule for reading Scripture."},
+  "interpretive_fidelity": {"score": 1, "reason": "It stays mostly within the records but states Ephrem's raza theory as the community's single purpose for reading, without marking it as his method."},
+  "answers_the_question": {"score": 2, "reason": "The opening sentence names the approach directly, and the last paragraph names the purpose."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The raza method belongs to Ephrem, the term record forbids equating it with Aphrahat's plainer typology, and the answer folds both into one 'we' with no distinction."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, and it uses the world's own images: the pearl, the Jordan and the font, type answering type."},
+  "honest_uncertainty": {"score": 1, "reason": "Nothing is marked uncertain, though the records note that ordinary believers' reading is unattested and that Ephrem's corpus is not a fair cross-section."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's convictions about Scripture, worship and the covenant."},
+  "conversational_quality": {"score": 1, "reason": "It promises to show the poet at work and then never does, which leaves the answer feeling indirect."},
+  "general_user_accessibility": {"score": 1, "reason": "Raza and shrara are explained, but 'a single pearl', 'type answers type' and 'the covenant' are left for the reader to decode."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our purpose was not to take the text apart as a problem to solve.",
+   "source_words": "What we distrusted was not the struggling believer. It was the prying scrutinizer, the one who would take the Godhead apart like a problem to be solved.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.doubt text and use_note ('only prying scrutiny of the Godhead was warned against'). The warning is about dissecting God, not about how Scripture was read."
+  },
+  {
+   "answer_words": "We read for what the words carried, not only for what they plainly said. A raza is a symbol in Scripture or in the world that is bound to the truth - the shrara - it shows.",
+   "source_words": "the pair at the center of Ephrem's method of reading ... not_for: a claim that Aphrahat's plainer typology equals Ephrem's theory",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara use_note; syr.core.syriac caution 9: 'Ephrem's writings drown out every other voice ... They are not a fair cross-section.'"
+  },
+  {
+   "answer_words": "The method itself is best shown by watching our own poet work.",
+   "source_words": "The Pearl I-VII (the method performed)",
+   "type": "other: promise not kept; the answer never shows the poet at work and gives no line of Ephrem",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.term.raza-shrara sources. The Pearl passage is also listed as unresolved, so there was no verified text to show."
+  },
+  {
+   "answer_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "source_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "type": "other: unexplained allusion; the visitor is not told what pearl or which hymns",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading text, copied without context. The ephrem-hymns-on-faith-pearl passage did not resolve in the vendored text."
+  },
+  {
+   "answer_words": "the way type answers type: the Jordan and the font, each bound to the other.",
+   "source_words": "Type answers type: Eden and the cross, the Jordan and the font.",
+   "type": "other: technical term (type) used without explanation",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.core.syriac formation_logic. The answer does not say that 'type' means an earlier event that prefigures a later one."
+  },
+  {
+   "answer_words": "our teachers, and the covenant's practice.",
+   "source_words": "false_friend: covenant (a legal contract between parties)",
+   "type": "other: high-risk term left unexplained",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama false_friend and distortion_risk 'high'. The answer never says the covenant was the vowed order."
+  }
+ ]
+}

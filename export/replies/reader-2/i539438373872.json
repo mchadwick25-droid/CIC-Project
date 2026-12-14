@@ -1,0 +1,59 @@
+{
+ "item_id": "i539438373872",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The answer follows the records closely, with one slip: 'no one now knows his exact rank' implies a known approximate rank where the record says his rank is unknown."},
+  "contextual_integrity": {"score": 2, "reason": "Demonstration X, Demonstration VI and the Nisibene memory of bishops are each used as they work in their own setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only what the records bear and keeps the hierarchy's ranking open, as they do."},
+  "answers_the_question": {"score": 2, "reason": "It answers early and closes with a direct summary of how anyone came to hold authority."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Nisibis, the Persian church, the covenant and the sage distinct, and shows the tension among the paths of authority."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member talking, with the city singing of its bishops and the 'Single Ones' giving it the world's own colour."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what was never settled and what is unknown about the sage."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside throughout ('our sage', 'our own years')."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, and it announces 'two footings' but then gives three."},
+  "general_user_accessibility": {"score": 1, "reason": "'our sage', 'the persecution' and 'synod' are used without being introduced to a general reader."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Authority among us stood on two footings, and we never finished settling which held stronger.",
+   "source_words": "Anyone came to have authority by being made a bishop, by taking the vow, or by being found trustworthy over time.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: internal inconsistency. syr.dw.authority-lived names three paths, and the answer itself later says 'office, vow, and teaching ran side by side' and adds a separate teacher path."
+  },
+  {
+   "answer_words": "Our sage did exactly that, and no one now knows his exact rank.",
+   "source_words": "The sage himself did, and no one now knows his rank.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.authority-lived text and use_note not_for ('a known office or rank for Aphrahat'). Adding 'exact' implies his general rank is known."
+  },
+  {
+   "answer_words": "at a synod under royal protection in 410",
+   "source_words": "When this was effected he permitted Maruthas",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "other: unsupported by the cited passage. The supplied Socrates VII.8 passage (npnf202, lines 19126-19205, trimmed) narrates Maruthas at the court of Isdigerdes and mentions neither a synod nor 410. The date rests only on the records' year bounds, although it is historically standard."
+  },
+  {
+   "answer_words": "They were the ihidaye, the Single Ones.",
+   "source_words": "at once the designation of this world's vowed celibates (near-synonym of covenant membership in Aphrahat)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The syr.term.ihidaya informational sense calls the word a near-synonym of covenant membership, and the answer equates the two outright."
+  },
+  {
+   "answer_words": "Our own sage wrote of pastors both gently and sternly",
+   "source_words": "The sage wrote of pastors gently and sternly",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unexplained reference. 'Our own sage' (Aphrahat), 'the persecution' and 'synod' are never introduced for a general reader (syr.dw.authority-lived; syr.dw.decides)."
+  }
+ ]
+}

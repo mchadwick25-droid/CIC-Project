@@ -1,0 +1,99 @@
+{
+ "item_id": "iec7e41bdd8a4",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The anti-Montanist source says 'the faithful throughout Asia' met, but the answer says it twice as 'gatherings of bishops', which is a wrong named fact."},
+  "contextual_integrity": {"score": 1, "reason": "Most sources are set in their own settings, but the 'rival's table' assumption and the claim about scripture disputes pull against the cited material."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Neither one stood below the other', 'could still be received directly from apostolic testimony' and the 'same Bible' claim all claim more than the passages can bear."},
+  "answers_the_question": {"score": 1, "reason": "It answers both parts, but the 'clearest picture' it promises is never described, so the first piece of evidence arrives as a dangling 'That account'."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ignatius as one man, Rome's letter as one church's, and the Asian synods as separate, so whose view is whose stays distinct."},
+  "natural_and_engaging": {"score": 1, "reason": "It is thoughtful, but a long block quotation and evidence-weighing language make it stiff in places."},
+  "honest_uncertainty": {"score": 1, "reason": "It is strong on what is not recorded, but it never says why the Melito fragment is insecure, and it overstates direct access to apostolic testimony."},
+  "world_embodiment": {"score": 1, "reason": "Long stretches read as an outside historian's weighing of evidence ('on secure evidence, the anti-docetic argument still rests essentially on one voice')."},
+  "conversational_quality": {"score": 1, "reason": "The question is a deep one, but the long verbatim block quotation makes the answer heavier than it needs to be."},
+  "general_user_accessibility": {"score": 1, "reason": "'Anti-docetic', 'presbyters' and the 'two natures' language of the Melito quotation are not explained for an ordinary reader."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "But it does show gatherings of bishops meeting to examine a live rival and decide against it.",
+   "source_words": "For when the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject, and subjected those novel doctrines to examination, and declared them to be spurious, and rejected them as heretical",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Anti-Montanist fragment (anf07, line 11308). The gravity record also has 'the faithful of Asia meeting'. The source names no bishops."
+  },
+  {
+   "answer_words": "Bishops gathering to examine a rival teaching and reject it.",
+   "source_words": "For when the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Anti-Montanist fragment (anf07, line 11308). The summary repeats the same misstatement."
+  },
+  {
+   "answer_words": "Here is the clearest picture we have. That account comes from someone hostile to the movement, so it gives you one side's memory of what happened, not a neutral record.",
+   "source_words": "the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "other: missing content. The 'clearest picture' is never given. The rival (Montanus and the New Prophecy), the place (Asia) and the event are never named, so 'That account' and 'the movement' have nothing to refer to."
+  },
+  {
+   "answer_words": "When the church at Corinth removed some of its own presbyters, the church at Rome wrote them a long letter insisting those men had served blamelessly and should not have been dismissed.",
+   "source_words": "The apostles have preached the Gospel to us from the Lord Jesus Christ ... they appointed the first-fruits [of their labours] ... to be bishops and deacons",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The supplied 1 Clement passage is ch. 42 only (anf01, lines 1840-1870), and no cited record states the Corinthian dismissal. The claim matches 1 Clement 44 as usually read, but nothing supplied supports it."
+  },
+  {
+   "answer_words": "whether a member refused a rival's table",
+   "source_words": "In Smyrnaeans 7 he says they stay away from the eucharist and prayer ... He does not say they held a rival eucharist.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.boundary-drawing description. The supplied Smyrnaeans 8 text (anf01, lines 8269-8311) mentions no rival eucharist. The answer follows the story record's absent_detail and the gravity record's manifestation ('refusing a rival teacher's separate eucharist'), which contradict the force record and the text."
+  },
+  {
+   "answer_words": "One fragment attributed to Melito of Sardis makes the same argument decades later ... So on secure evidence, the anti-docetic argument still rests essentially on one voice.",
+   "source_words": "this fragment survives only via Anastasius of Sinai (The Guide, ch. 13, 7th century) ... a transmission gap of roughly five centuries",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: it omits the reason for the doubt. pahc.quote.melito-no-phantom divergence_note gives the reason, and the passage heading reads 'In Anastasius of Sinai, The Guide, ch. 13'. The answer quotes the fragment at length and then calls it not secure, without telling the reader why."
+  },
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+   "source_words": "None of this world's own primary voices claims direct personal contact with an eyewitness to Jesus himself - the chain is always at least one remove. ... the direct chain was already felt as something ending",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.how-we-know tensions, a record this answer itself cites. The supplied 1 Clement 42 passage grounds church order in apostolic appointment and in 'the Scripture' (Isa. lx. 17), and it says nothing to rank apostolic writings against testimony."
+  },
+  {
+   "answer_words": "That means the kind of doctrinal dispute you may be picturing - where two sides open the same Bible and argue from it - is not quite the shape our disagreements took.",
+   "source_words": "Absurd ideas of the disciples of Valentinus ... with the passages of Scripture which they adapt to their opinions.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Irenaeus, Against Heresies I.1, chapter heading (anf01, lines 29912-30020). The cited hostile witness shows a rival arguing from shared scriptures. The 'closed Bible' point does not show that disputes were not argued from scripture."
+  },
+  {
+   "answer_words": "If you are asking us to name the one authority that decided for everyone, we cannot. That authority had not yet appeared.",
+   "source_words": "Reading these movements as 'undefeated' risks importing a retrospective judgment ... into a period when no such outcome was yet visible or assured",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.contested.rivals-undefeated held_against. 'Had not yet appeared' looks ahead to a later settling authority, the kind of hindsight the record warns against."
+  },
+  {
+   "answer_words": "So on secure evidence, the anti-docetic argument still rests essentially on one voice.",
+   "source_words": "The refusal of those who say the Lord's flesh was only appearance",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: specialist terms are left unexplained. 'Anti-docetic' is never given its plain meaning (pahc.gravity.boundary-drawing use_note), and 'presbyters' is not explained either."
+  }
+ ]
+}

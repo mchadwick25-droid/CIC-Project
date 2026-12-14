@@ -1,0 +1,59 @@
+{
+ "item_id": "ie76ee4ea1964",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The 1 Clement and Didache paraphrases match the passages, but Polycarp is credited with words he is quoting from Ephesians."},
+  "contextual_integrity": {"score": 1, "reason": "The single cited record concerns the later faith-alone debate, and its sources are moved onto a question about inherited guilt that they do not address."},
+  "interpretive_fidelity": {"score": 1, "reason": "'That teaching assumed you could walk one or the other' and 'a debate we did not have' are inferences presented as the world's own position."},
+  "answers_the_question": {"score": 1, "reason": "The opening paragraph answers a different question (faith against works), and the actual answer only arrives in the last lines."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of 'our writers' as several distinct voices and does not make one of them speak for everyone."},
+  "natural_and_engaging": {"score": 1, "reason": "The first paragraph is a flat recitation of the record's statement."},
+  "honest_uncertainty": {"score": 1, "reason": "It says the texts are silent on infant guilt, but no record checked for that, so the absence is asserted rather than shown."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world, in its own image of the water and the two roads."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect: most of the answer is about something the visitor did not ask."},
+  "general_user_accessibility": {"score": 1, "reason": "First Clement, Polycarp, the Teaching of the Twelve and 'the water' are not introduced for an ordinary reader."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "First Clement wrote that we are justified not by our own wisdom or works, but by the faith through which God has justified all people from the beginning.",
+   "source_words": "First Clement, Polycarp and the Didache speak of faith, grace, good works and love of God and neighbor, and none of them gives the later faith-alone argument.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.limit.faith-alone-later-frame use_note.means. The whole first paragraph restates a faith-alone record, and none of it bears on whether a person is born carrying guilt."
+  },
+  {
+   "answer_words": "Whether an infant carried guilt from birth before any choice was made - our own texts do not say.",
+   "source_words": "Searched: the vendored ANF volumes 1, 7 and 8 ... for 'faith alone', 'faith only' and 'only by faith'.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.faith-alone-later-frame why_sources_cannot_answer. The only recorded search was for faith-alone phrases. No cited record establishes that the texts are silent on inherited guilt."
+  },
+  {
+   "answer_words": "That teaching assumed you could walk one or the other.",
+   "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache I (anf07 lines 12696-12743). The text sets out the two ways. It makes no claim about a person's natural capacity, and the answer uses that inference as an implied answer on guilt."
+  },
+  {
+   "answer_words": "The question you are asking belongs to a debate we did not have.",
+   "source_words": "a claim that these writers would accept or reject the later doctrine",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.faith-alone-later-frame use_note.not_for. No cited record dates the inherited-guilt debate or places it outside the window."
+  },
+  {
+   "answer_words": "Polycarp wrote that you are saved by grace, not by works, but by the will of God through Jesus Christ.",
+   "source_words": "knowing that “by grace ye are saved, not of works,” Eph. ii. 8, 9 . but by the will of God through Jesus Christ.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Polycarp, Philippians I (anf01 lines 3256-3258); the record's own statement says 'Polycarp, taking up Paul's words from Ephesians'. Type: other, the attribution drops that Polycarp is quoting Paul."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "item_id": "idef3de0a319a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The teacher's words carry an added gloss ('the way Adam did') that is not in Aphrahat's text and narrows what he says."},
+  "contextual_integrity": {"score": 1, "reason": "The house picture comes from Aphrahat's teaching on faith and its works, but the answer presents it as an image of grace ending death's rule."},
+  "interpretive_fidelity": {"score": 1, "reason": "It mostly stays beside the later 'original guilt' frame as the record asks, but it makes mild leaps (the house picture as grace; death's kingdom held 'until One Man broke into it')."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly: death's rule and a wound, not inherited guilt in those terms."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's teaching is given as 'we held', though it is marked 'our teacher'; Ephrem's witness is not distinguished."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful speaker using the world's images of sickness, wound and death's kingdom."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that 'original guilt' is a later frame and does not claim that language."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world and refuses an anachronism in its own voice."},
+  "conversational_quality": {"score": 2, "reason": "Its length fits a doctrinal question, and it is direct."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, with no unexplained technical terms."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "from Adam's transgression, death has ruled over everyone, even over those who had not sinned the way Adam did.",
+   "source_words": "\"Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment.\"",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Aphrahat Dem. XXII.1, npnf213 lines 27994-28630; Aphrahat says death ruled over those who had not sinned at all, and the added 'the way Adam did' implies they too had sinned"
+  },
+  {
+   "answer_words": "That is how we spoke of what grace does - not as erasing inherited guilt, but as ending death's rule and healing the wound.",
+   "source_words": "syr.dw.adam-grace positions: \"faith is the one foundation, and the works are the house built on it - neither without the other\"",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.adam-grace (the house picture is Aphrahat Dem. I on faith and works, not about death's rule or the inherited wound)"
+  },
+  {
+   "answer_words": "death's kingdom held everyone alike until One Man broke into it.",
+   "source_words": "\"Thus, upon all men it passed from Moses until the world shall end. Yet Moses preached that its kingdom is made void.\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Aphrahat Dem. XXII.2, npnf213 lines 27994-28630; in the passage shown, death's rule lasts until the world ends, and its defeat is announced through Moses"
+  },
+  {
+   "answer_words": "We held that everyone enters the world under death's rule, and wounded by sin",
+   "source_words": "use_note means: \"Aphrahat teaches that death has ruled all since Adam as an inherited wound\"",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.dw.adam-grace use_note; the only resolved passage is Aphrahat, and Ephrem's cited homily is unresolved"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "item_id": "iaae0209af8fa",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The womb, garments, sealing and second-birth claims match the record, though the Epiphany hymns are unresolved and the trimmed Demonstration VI excerpt stops before the second-birth passage."},
+  "contextual_integrity": {"score": 2, "reason": "It sets the hymns as the churches' own singing, as the record's attribution caution requires, and keeps the new-birth language tied to baptism."},
+  "interpretive_fidelity": {"score": 2, "reason": "The contrast with a private modern conversion is the record's own, with only a slight overreach in 'before the assembly'."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once (they would recognize the words) and says what those words named for them."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'Our teachers called baptism a second birth' turns one cited author, Aphrahat, into a plural body of teachers."},
+  "natural_and_engaging": {"score": 2, "reason": "It is warm and concrete, with the world's own imagery of womb, shining garments and seal."},
+  "honest_uncertainty": {"score": 2, "reason": "It voices the hymns as the churches' singing rather than claiming them for the poet, and it invents no doubt."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's own worship."},
+  "conversational_quality": {"score": 2, "reason": "It is short and direct, though the second paragraph largely repeats the first."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language; 'sealing' is explained as the sign set on each new believer."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our teachers called baptism a second birth, in which the believer receives the Holy Spirit.",
+   "source_words": "VI (the second birth; the Spirit received in baptism)",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.born-again-endtimes sources: the only witness given for this claim is Aphrahat, Demonstration VI. The trimmed excerpt (npnf213 lines 25634-26374) stops before the passage, so the claim could not be checked word for word."
+  },
+  {
+   "answer_words": "all of it happening before the assembly, not hidden away in one person's private turning",
+   "source_words": "Let us now awake from our sleep ... Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Aphrahat, Demonstration VI.1, npnf213 lines 25634ff. The records attest the hymns sung in church, not baptism performed before the whole assembly, and Aphrahat's own call to personal turning makes the public/private split sharper than the source."
+  }
+ ]
+}

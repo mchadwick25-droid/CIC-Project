@@ -1,0 +1,51 @@
+{
+ "item_id": "i453bf3bde933",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The fasting, the water ladder, the triple pouring, the triadic name, baptism before the table, and the Didache 14 confession all match the records and passages."},
+  "contextual_integrity": {"score": 1, "reason": "Justin's weekly Sunday reading in Rome (First Apology 67) and the Didache's Lord's-day confession (14) are slotted in as steps of joining, though both describe the ongoing weekly gathering."},
+  "interpretive_fidelity": {"score": 1, "reason": "The answer builds a single sequence out of two communities' practices without saying the sequence is assembled."},
+  "answers_the_question": {"score": 2, "reason": "It moves step by step from teaching to fasting, water and table, as the question asked."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The Didache is carefully marked as one community's, but Justin's Roman practice comes in unmarked as 'whoever led us'."},
+  "natural_and_engaging": {"score": 1, "reason": "The flow is mostly clear, but 'what had been read' points back to a reading never mentioned, and a stray sentence on reconciling with someone absent breaks the thread."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the teaching comes from one manual whose reach is unknown, and that no named person's story survives."},
+  "world_embodiment": {"score": 2, "reason": "The answer speaks as a member, in 'we' and 'you'."},
+  "conversational_quality": {"score": 1, "reason": "A suitable length, but the forgiveness aside is out of place in a step-by-step answer."},
+  "general_user_accessibility": {"score": 2, "reason": "Baptisma and eucharistia are glossed, and the sentences are plain."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Before anything else, you were taught.",
+   "source_words": "Before anything else, one of us preparing for baptism was taught the Two Ways: a way of life and a way of death.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: what was taught is dropped. pahc.story.two-ways-catechumen tellable_as; Didache 1:1 (anf07 lines 12696-12743): 'There are two ways, one of life and one of death'. The first step comes out empty."
+  },
+  {
+   "answer_words": "Then whoever led us explained what had been read. That is how you received it, whether you could read for yourself or not: by hearing it and having it opened up to you.",
+   "source_words": "And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology 67 (anf01 lines 16490-16535), 'Weekly worship of the Christians' in Rome. This is the weekly gathering, not a step in joining. It is placed after baptism with no mention of Rome, and 'what had been read' refers to no reading the answer has described."
+  },
+  {
+   "answer_words": "Before the shared meal, in at least one of our communities, you confessed your wrongs before the assembly and made peace with anyone you were at odds with first.",
+   "source_words": "But every Lord's day do ye gather yourselves together, and break bread, and give thanksgiving after having confessed your transgressions",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Didache 14 (anf07 lines 13081-13127) is a rule for every Lord's day. The answer presents it as a one-time step on the way into the community."
+  },
+  {
+   "answer_words": "We should say plainly: this practice assumed the other person was still there, in the room, able to be made right with.",
+   "source_words": "a teaching about forgiving someone absent, unrepentant, or unwilling to reconcile",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.prayer-and-struggle text and use_note.not_for. The caveat answers a question about forgiving someone absent. It is carried over into an answer about joining, where it has no bearing."
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "item_id": "i4204da27ff74",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Clement quotations match, but Rufinus's Latin is given as Origen's own words, and several claims (the deathbed, the literate school, baptism open to everyone) rest on no cited record."},
+  "contextual_integrity": {"score": 1, "reason": "The faith-and-works honest_limit is lifted into a question about belonging, and its key point, that the quarrel came later, is dropped."},
+  "interpretive_fidelity": {"score": 1, "reason": "'The one thing we never made complicated' and 'That was the center' are suppositions stated as teaching."},
+  "answers_the_question": {"score": 1, "reason": "It turns the question back on the visitor and reaches its answer (the door stood open, the road was long) only late, after a long detour on faith and works."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Athanasius's account of resurrection is given as the whole world's 'center', and the disputed school is called 'a plain fact'."},
+  "natural_and_engaging": {"score": 1, "reason": "Parts are warm and vivid, but it repeatedly disclaims ('we cannot give you a verdict', 'We cannot say') and has stiff transitions."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about not judging and about the teachers' sources, but it drops the Rufinus caveat and flattens the dispute over the school."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, through formation, the road, the door and the table."},
+  "conversational_quality": {"score": 0, "reason": "It is a lecture of some 650 words for a personal question, including a doctrinal detour on faith and works."},
+  "general_user_accessibility": {"score": 1, "reason": "Terms are mostly explained, but the dangling 'taken a side in it' and the merging of mystery with resurrection are hard to follow."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "across two hundred and fifty years",
+   "source_words": "years: from 180 to 373 (the widest span among the cited records)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The use_note.years fields of the cited records span about 190 years. No cited record gives 250."
+  },
+  {
+   "answer_words": "The school's door belonged mostly to those who could read and argue. That is a plain fact, not a virtue",
+   "source_words": "What is well attested is the teachers and students - whether it was a formal school is disputed.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "lexicon_risk_flags alx.term.catechetical-school. No cited record supports the claim about literacy either."
+  },
+  {
+   "answer_words": "The water and the table reached everyone: baptism asked nothing of your letters, and the same bread, the same cup, was set before whoever had walked the road to it.",
+   "source_words": "the sources are the teachers'; the ordinary doubter's own experience is thin",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No baptism or eucharist record is cited. alx.dw.doubt tensions say the experience of ordinary members is thinly attested."
+  },
+  {
+   "answer_words": "We could only walk with you while it did, sometimes for years.",
+   "source_words": "They questioned inside the rule of faith, and they were expected to bring the question to a teacher rather than carry it alone.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.doubt text. No cited record gives a length of time."
+  },
+  {
+   "answer_words": "Origen held up the thief on the cross as justified by faith alone, without works.",
+   "source_words": "The full commentary survives only in Rufinus's later Latin, which shortens it. These are not Origen's exact words. (record statement); not_for: presenting Rufinus's Latin as Origen's exact words",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.limit.faith-alone-later-frame statement and use_note; Origen, Comm. Rom. III, Rufinus's Latin, lines 13333-13338."
+  },
+  {
+   "answer_words": "He added that forgiveness covers past wrongs, not wrongs still to come. We cannot say whether we would have taken a side in it.",
+   "source_words": "The quarrel over \"saved by faith alone\" came later. We cannot say whether we would have taken a side in it.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "other: key qualifier dropped. alx.limit.faith-alone-later-frame statement. Without the sentence placing the quarrel later, 'it' has nothing to refer to, and the record's main point is lost."
+  },
+  {
+   "answer_words": "and brought the repentant back even at the deathbed",
+   "source_words": "doubt was met communally - teachers, argument, patience - not policed",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or source passage mentions bringing anyone back at the deathbed (alx.dw.doubt positions)."
+  },
+  {
+   "answer_words": "And we can point you to the one thing we never made complicated. That was the mystery - not a puzzle to solve, but a depth known only from inside.",
+   "source_words": "This world meant something that does not dissolve when explained - a depth entered further, not a problem solved once. ... The most formed person ... was the one most aware of how much of God still lay beyond what they had received.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.mysterion senses.translational and personal. The record presents mystery as inexhaustible depth, not as the one uncomplicated thing, and does not identify it with the resurrection."
+  },
+  {
+   "answer_words": "The resurrection meant death reversed, both kinds: the soul reunited with God, and the body truly transformed, not left behind. That was the center.",
+   "source_words": "Anastasis meant the reversal of death in both soul and body, begun by the Logos entering human nature, in Athanasius's account. ... this claim is sourced to Athanasius alone, and the Clement side is left thin/unsupported",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.anastasis use_note.means and senses.evidential (years 318-373). Athanasius's account is made the 'center' for a community the answer had framed through Clement and Origen."
+  }
+ ]
+}

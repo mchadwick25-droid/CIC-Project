@@ -1,0 +1,83 @@
+{
+ "item_id": "i5babf6d9e4af",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Demetrius-Origen facts follow the force record, but 'most of whom could not read' and 'heard Scripture read aloud' are not in any cited record."},
+  "contextual_integrity": {"score": 1, "reason": "The teacher-bishop rupture is presented as the depth-breadth tension 'reaching sharp form', which merges two separate records."},
+  "interpretive_fidelity": {"score": 1, "reason": "The merger of the two tensions is the answer's own interpretation, offered as the world's account, and it is not marked."},
+  "answers_the_question": {"score": 2, "reason": "It names the unsettling thing in its first words and stays on it."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the few and the many distinct and does not resolve the tension toward either pole."},
+  "natural_and_engaging": {"score": 1, "reason": "It is mostly clear, but construction jargon ('one pole', 'the ecology itself held the tension') makes it stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid that the community side is thin, but it treats 'the school' as a settled institution and leaves out the Eusebius-dependent, high-risk transmission of the rupture."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, as 'us' and 'our greatest teacher'."},
+  "conversational_quality": {"score": 1, "reason": "A little long and repetitive for a personal question, and the closing paragraph restates the body."},
+  "general_user_accessibility": {"score": 1, "reason": "Logos, 'irregular ordination' and Caesarea are used without explanation, and 'ecology' is jargon."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "It broke us when the tension reached sharp form.",
+   "source_words": "The teacher-bishop tension reached sharp institutional form. (alx.force.origen-demetrius-conflict); One pole is the depth-formation the school could give the few. The other is the breadth-formation owed to the whole worshipping community. (alx.gravity.learning-community-tension)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The force record names the teacher-bishop tension. The gravity record names the depth-breadth tension, which is separated by population. The answer merges them into one tension that 'broke us'."
+  },
+  {
+   "answer_words": "the whole assembly, most of whom could not read",
+   "source_words": "whole-community (baptism, Eucharist, the calendar - no literacy required)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-community-tension manifestations. The record says the community channel required no literacy. It gives no proportion of readers."
+  },
+  {
+   "answer_words": "who came to the water and the table and heard Scripture read aloud",
+   "source_words": "the two formation channels: school (teacher-student depth) and whole-community (baptism, Eucharist, the calendar - no literacy required)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.gravity.learning-community-tension manifestations. No cited record mentions public reading of Scripture."
+  },
+  {
+   "answer_words": "Demetrius condemned Origen's irregular ordination, and Origen left for Caesarea.",
+   "source_words": "The structure is well attested. The details rest on Eusebius. (description); VI.8, VI.23-26 (HIGH-risk: doubly interested transmission) (locus)",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.origen-demetrius-conflict. The answer gives the sequence and cause as plain fact and drops the record's warning that the details rest on one interested transmitter. The record also orders it 'Origen left for Caesarea ... Demetrius condemned', not the causal order the answer implies."
+  },
+  {
+   "answer_words": "The school. It unsettled us, and it broke us.",
+   "source_words": "What is well attested is the teachers and students - whether it was a formal school is disputed.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.catechetical-school (lexicon flags): false_friend 'a settled historical institution'. The answer treats 'the school' as a definite institution throughout."
+  },
+  {
+   "answer_words": "The bishop governed the formation of everyone.",
+   "source_words": "projecting Athanasius's fourth-century episcopal role back onto Clement's time",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.episkopos use_note not_for. The whole-community governing role is evidenced from Athanasius's Festal Letters, but the answer states it timelessly beside the third-century school."
+  },
+  {
+   "answer_words": "The ecology itself held the tension.",
+   "source_words": "This is the ecological form of the world's own stratum problem. The ecology itself held the tension.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.gravity.learning-community-tension description. This is project construction jargon lifted straight into the participant voice."
+  },
+  {
+   "answer_words": "but everyone gathered around the Logos",
+   "source_words": "Not a building or a members list, but the assembly gathered around the Logos who calls it.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.term.ekklesia. Logos is never explained to the visitor; likewise 'irregular ordination' and Caesarea."
+  }
+ ]
+}

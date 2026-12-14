@@ -1,0 +1,43 @@
+{
+ "item_id": "i151a223d3f77",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "It follows the honest-limit statement closely, but 'went looking for us' misstates how Pliny came upon Christians (they were brought before him under interrogation)."},
+  "contextual_integrity": {"score": 2, "reason": "Pliny's report is used for what it is, the nearest outside view, and is not treated as evidence about the meeting place."},
+  "interpretive_fidelity": {"score": 1, "reason": "Two added sentences ('did not build differently', the house 'went back to being a house') are suppositions given as fact."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once: nothing physical survives, and here is why."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps later catacombs and house-churches apart from this world, and keeps the outsider's account separate."},
+  "natural_and_engaging": {"score": 2, "reason": "Spare and natural, with a clear voice."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the limit plainly, but then asserts how they gathered, which the record says rests on secondary reconstruction."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the world throughout."},
+  "conversational_quality": {"score": 2, "reason": "Sized well to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain, with 'ekklesia' explained."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "We did not build differently than anyone else around us.",
+   "source_words": "\"No building tied to us survives.\"; \"no archaeological or material-culture source registered at all\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.material-remains statement and why_sources_cannot_answer; nothing supports a claim about building practice"
+  },
+  {
+   "answer_words": "We gathered in someone's house, and afterward that house went back to being a house.",
+   "source_words": "\"what our houses really looked like - none of that has come down to us\"; \"the household/oikos gravity candidate (G06) ... found to rest almost entirely on secondary scholarly reconstruction ... not primary-voice attestation\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.material-remains statement and why_sources_cannot_answer"
+  },
+  {
+   "answer_words": "Once, a Roman governor went looking for us.",
+   "source_words": "locus: \"10.96-97 (this world's only outside, non-Christian description of its worship - reported under interrogation rather than eyewitnessed ...)\"",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: misstated occasion. Pliny 10.96 deals with those accused before him, not a search he started; the passage was unresolved in the vendored text (the record's own statement carries the same wording)"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "item_id": "i824183f307a9",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It credits Justin with a birth-and-washing teaching and an unnamed writer with the quote 'newborn children', and neither appears in any cited record or passage."},
+  "contextual_integrity": {"score": 1, "reason": "The Dialogue 8 account is used fairly in outline, but it is turned into evidence against a decisive inner turning, which the passage itself describes."},
+  "interpretive_fidelity": {"score": 1, "reason": "The answer claims that personal-decision 'born again' language is absent from the texts, and no cited record supports that absence claim."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once (birth language yes, the modern decision sense no) and then explains."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names Justin as one literate man and keeps his account apart from the non-literate majority, as the limit record requires."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking, with the flame image and the water."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit on ordinary believers' voices is stated plainly, but the absence of decision language is asserted more firmly than the sources allow."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as a member of the community."},
+  "conversational_quality": {"score": 2, "reason": "Two short paragraphs, sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout, and 'illumination' is explained when it is used."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Justin wrote that just as we were brought into the world without any knowledge or choice on our part, so we are brought to God through the washing - which we also call illumination, because those who learn these things have their understanding lit up.",
+   "source_words": "(no cited record or source passage contains this; the only cited Justin text is Dialogue 8: 'after being initiated, Literally: having become perfect. Some refer the words to perfection of character; some initiation by baptism.')",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Cited sources are pahc.limit.ordinary-majority, pahc.witness.apostolic-practice (1 Clement 42; Didache title) and pahc.witness.coming-to-belief (Dialogue 8); none supports this. It looks drawn from First Apology 61, which is uncited here, and there Justin contrasts the first birth without choice with a rebirth by choice and knowledge. The answer's 'just as ... so' turns that contrast into a parallel (fairly sure on this point)."
+  },
+  {
+   "answer_words": "One of us, writing to the churches, called the baptized 'newborn children'.",
+   "source_words": "(no cited record or source passage contains this phrase or attribution)",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Nothing in the cited records or passages supports this quotation, and the writer is never named."
+  },
+  {
+   "answer_words": "But we should say plainly: the phrase 'born again' as a moment of personal decision - the way it is used in much of today's language - does not appear in our own texts that way.",
+   "source_words": "Moreover, I would wish that all, making a resolution similar to my own, do not keep themselves away from the words of the Saviour.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, Dialogue 8 (anf01 lines 17846-17900) frames his turning as a resolution he urges on others. No honest_limit record documents a search for this absence."
+  },
+  {
+   "answer_words": "A single crisis moment of conversion worked out in an individual's head, separate from the community's own water and instruction - we cannot show you that.",
+   "source_words": "But straightway a flame was kindled in my soul; and a love of the prophets, and of those men who are friends of Christ, possessed me",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Dialogue 8 describes a sudden inner turning after a private talk, before any water or community instruction. The project-authored record pahc.witness.coming-to-belief ('We cannot promise you a moment of sudden certainty') also passes over 'straightway'."
+  },
+  {
+   "answer_words": "and a flame was kindled in his soul as he turned those words over in his mind.",
+   "source_words": "But straightway a flame was kindled in my soul; ... and whilst revolving his words in my mind, I found this philosophy alone to be safe and profitable.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Dialogue 8. In the source the flame comes 'straightway', and the turning-over of the words leads to his judgment that this philosophy alone is safe. The answer merges the two moments."
+  }
+ ]
+}

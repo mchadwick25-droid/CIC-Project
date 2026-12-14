@@ -1,0 +1,59 @@
+{
+ "item_id": "i0c7211b768be",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Aphrahat's reply is summarized as 'God's faithfulness runs longer than one generation's rescue', which the supplied passage does not show; there he answers by turning Scripture back on his questioner."},
+  "contextual_integrity": {"score": 0, "reason": "Demonstration XXI.1 answers a public taunt about God failing to stop persecution, and the answer recasts it as comfort for 'racing thoughts', which changes the point."},
+  "interpretive_fidelity": {"score": 1, "reason": "Applying penitence and the persecution taunt to a restless mind is the answer's own bridge, and it is not marked as such."},
+  "answers_the_question": {"score": 1, "reason": "It opens with a remedy for guilt the visitor never mentioned, and reaches the unsettled mind only in the second and third paragraphs."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat alone becomes 'our teachers', and the claim that the world had no idiom for quieting the mind is stated for the whole world."},
+  "natural_and_engaging": {"score": 2, "reason": "The wound, the physician and the battle line are vivid, and it reads as a person talking."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid about its limits, but 'That is not our idiom' is flatter than the tradition's own teaching on prayer of the heart allows."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside a persecuted community's pastoral practice."},
+  "conversational_quality": {"score": 2, "reason": "It is short and ends with a real question back to the visitor."},
+  "general_user_accessibility": {"score": 2, "reason": "There is no specialist vocabulary, and the sentences are short."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "For what your own head will not stop doing to you - the racing thoughts, the silence you pray into - we had something else to say. We knew that silence at its harshest.",
+   "source_words": "“If they have a God, why does He not avenge His people?” ... So apparently there is in all your people not one wise man, whose prayer is heard, and who asks of God that your persecutors should cease from you.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Aphrahat, Demonstration XXI.1 'Of Persecution' (npnf213 lines 27414-27992). The 'silence' was a public taunt about unanswered prayer under persecution, not an inner experience of racing thoughts. The answer drops the persecution setting that the record itself keeps ('our prayers had not stopped the killing')."
+  },
+  {
+   "answer_words": "Our teacher answered that God's faithfulness runs longer than one generation's rescue.",
+   "source_words": "Do ye trust that even when ye are dispersed God is with you? ... Thus there is not one righteous and good and wise man out of all your people, who could pass through the sea and live and not be drowned",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat XXI.2 (npnf213 lines 27414-27992). In the supplied passage Aphrahat answers by turning Lev. xxvi.44 and Is. xliii.2 back on his Jewish questioner. The 'faithfulness longer than one generation's rescue' formula is the record's own summary and is not visible in the passage. The answer gives it as the teacher's reply and leaves out the polemical exchange it came from."
+  },
+  {
+   "answer_words": "Our teachers called it the medicine of penitence. They talked like field surgeons",
+   "source_words": "VII (the whole teaching on penitents)",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer; its use_note says 'Aphrahat teaches penitence as medicine'. One author's Demonstration VII is voiced as 'our teachers', and that source is unresolved in the vendored text."
+  },
+  {
+   "answer_words": "What we cannot give you is a technique for quieting the mind itself. That is not our idiom.",
+   "source_words": "techniques for quieting the mind are not this world's own idiom",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.dw.penitence-prayer tensions (project-authored); none of the cited passages establishes this absence. Aphrahat's Demonstration IV 'Of Prayer', not supplied here, teaches that purity of heart is prayer and reads the shut inner chamber as the heart's quiet. That is close to an inner practice for a restless mind, so the flat denial may undersell the world."
+  },
+  {
+   "answer_words": "Yes. Our teachers called it the medicine of penitence.",
+   "source_words": "For the one who cannot quiet their own head, who prays into silence, who cannot forgive - our pastoral craft was the medicine of penitence.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer text. The visitor asked about a mind that won't settle and said nothing of wrongdoing, yet the answer leads with a remedy for sin. It reaches the question itself only in the second paragraph."
+  }
+ ]
+}

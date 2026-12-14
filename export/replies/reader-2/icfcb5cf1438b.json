@@ -1,0 +1,59 @@
+{
+ "item_id": "icfcb5cf1438b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "None of the three cited passages could be located, so nothing could be checked against a source, and the image of 'the turning of the pearl in the hand' is not in the record."},
+  "contextual_integrity": {"score": 1, "reason": "The Genesis-and-science framing is reused without the record's qualifier 'not because we doubted the text', which loosens how the record frames it."},
+  "interpretive_fidelity": {"score": 1, "reason": "'We read for something else entirely' and 'it was the argument itself' push a little past what the record says."},
+  "answers_the_question": {"score": 2, "reason": "The first lines answer directly: Scripture was supreme but always came through worship, the harmony, teachers and the covenant."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's symbolic way of reading is made the method of every reader in the world ('Every word was a raza'), with no distinction between authors."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads naturally, but it says 'One of our hymns shows the method plainly' and then never shows it."},
+  "honest_uncertainty": {"score": 2, "reason": "Nothing here is disputed, and the answer says plainly that 'only authority' is a later frame."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, in the world's own terms raza and shrara."},
+  "conversational_quality": {"score": 1, "reason": "It is short and direct, but the paragraph on Genesis and science answers a question that was not asked."},
+  "general_user_accessibility": {"score": 1, "reason": "'The harmony that gave the Gospel its shape' and the pearl hymn are never explained for a general reader."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "We did not read Genesis the way moderns argue about it - as science. We read for something else entirely.",
+   "source_words": "That was not because we doubted the text, but because we read for something else.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading text and use_note not_for ('a claim that this world read Genesis as natural science or doubted its truth'). The answer drops the qualifier and adds 'entirely', which opens the reading the record rules out: that the text's plain truth did not matter. Omission of the record's qualifier."
+  },
+  {
+   "answer_words": "We did not read Genesis the way moderns argue about it - as science.",
+   "source_words": "'only authority' and 'science' are later frames; the record answers from beside them",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading tensions: the visitor asked about authority, not Genesis or science, so this frame is brought in unprompted."
+  },
+  {
+   "answer_words": "One of our hymns shows the method plainly. The turning of the pearl in the hand was not decoration - it was the argument itself.",
+   "source_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading text. The detail of the pearl turned in the hand is not in the record, and the Hymns on Faith (Pearl) passage could not be located (source_passages_unresolved). The hymn is mentioned but never shown or explained. Detail unverified and left unexplained."
+  },
+  {
+   "answer_words": "Every word was a raza, a symbol bound to the truth it carries - the shrara.",
+   "source_words": "A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "lexicon syr.term.raza-shrara plain_meaning: a raza is a thing that shows a hidden truth, not every word. The reading note's own 'Scripture's words were each a raza' already stretches this, and 'every word' stretches it further and lays one poet's method on the whole world."
+  },
+  {
+   "answer_words": "the harmony that gave the Gospel its shape",
+   "source_words": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "lexicon syr.term.ewangeliyon-da-mhallete: the term is used without saying it means a single woven Gospel, so a general reader is left without the explanation."
+  }
+ ]
+}

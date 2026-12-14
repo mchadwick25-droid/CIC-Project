@@ -1,0 +1,67 @@
+{
+ "item_id": "i3e934ba69437",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most claims follow the records, but a 'he' with no antecedent carries an uncited view, and a general line from the records is pinned on Origen."},
+  "contextual_integrity": {"score": 2, "reason": "The Philocalia's levels of sense and the Nepos dispute are used in keeping with their settings."},
+  "interpretive_fidelity": {"score": 1, "reason": "It claims that even the method's critics shared its core conviction, and that Scripture reached the whole assembly equally, and neither claim is supported."},
+  "answers_the_question": {"score": 2, "reason": "Approach and purpose are both addressed from the first paragraph."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It is careful to say allegory centered on Origen and was contested, but it narrates the community channel as if attested, against the gravity record's caution."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear, but leans on polished aphorisms ('not to master Scripture but to be mastered by it') that sound generic rather than the world's own."},
+  "honest_uncertainty": {"score": 1, "reason": "It names the disagreement over allegory, but not that the community side is thinly attested or that the 'school' as an institution is disputed."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member formed by the Logos-reading tradition."},
+  "conversational_quality": {"score": 1, "reason": "Seven paragraphs is long even for a broad question, and it starts to read as a lecture."},
+  "general_user_accessibility": {"score": 2, "reason": "Logos, allegoria, ekklesia and the rule of faith are each glossed on or near first use."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "The reading was formative - it changed the reader. By that he meant God had been at work everywhere, and learning rightly used prepared a person for the Word.",
+   "source_words": "",
+   "type": "other: unattributed 'he' and uncited claim",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "'He' has no antecedent in the paragraph or the one before; the last-named person is Origen. The idea of learning as preparation for the Word, likely Clement's view of philosophy, appears in no cited record or supplied passage, and the 'by that he meant' does not follow from 'the reading was formative'."
+  },
+  {
+   "answer_words": "But even those who questioned the method shared the conviction under it: Scripture is deep. Every honest reading opens more than the last.",
+   "source_words": "the two books on the Promises ... in the second a detailed discussion of the Apocalypse upon which Nepos based his chiliastic opinions",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.24 (npnf201 lines 41227-41382); alx.term.allegoria cites Nepos's 'Refutation of Allegorists'. Nothing in the sources says the method's opponents shared a conviction that Scripture is inexhaustibly deep; Nepos argued for the literal reading of the promises."
+  },
+  {
+   "answer_words": "Origen insisted that every rational soul could be taught, and that inquiry was itself a way of loving God.",
+   "source_words": "Our teachers drew one careful line. What the apostles delivered plainly stood fixed. Everything else was open ground, where asking questions was itself a way of loving God.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.god text gives the 'way of loving God' line to 'our teachers' generally, not to Origen. No cited record or passage attributes 'every rational soul could be taught' to Origen, and the De Principiis praef. passage for alx.dw.doubt is unresolved."
+  },
+  {
+   "answer_words": "The other was the whole assembly - the ekklesia - where Scripture was read aloud to everyone who came. The same Word reached both, but by different paths.",
+   "source_words": "The school side is well attested. The community side is thinly attested.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-community-tension description and not_for 'narrating the community pole's interior experience as if attested'. Its manifestation lists the community channel as 'baptism, Eucharist, the calendar - no literacy required'. alx.gravity.scripture-formative not_for adds 'asserting that it shaped the non-literate rural majority'. The answer states the community's Scripture reading as fact and does not mark the thin evidence."
+  },
+  {
+   "answer_words": "One was the school - the teachers and students",
+   "source_words": "What is well attested is the teachers and students - whether it was a formal school is disputed.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.catechetical-school plain_meaning. 'The school' is used as a settled institution with no note that its formal status is disputed, though the answer's gloss does stress the teachers and students."
+  },
+  {
+   "answer_words": "Our purpose was not to master Scripture but to be mastered by it",
+   "source_words": "",
+   "type": "other: craft, generic aphorism",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "This is a stock modern devotional chiasmus with no anchor in the cited sources. It reads as assistant-voice polish rather than the world's own idiom."
+  }
+ ]
+}

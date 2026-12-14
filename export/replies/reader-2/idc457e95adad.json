@@ -1,0 +1,59 @@
+{
+ "item_id": "idc457e95adad",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The core facts match alx.limit.marriage, but 'teachers ... who said the body itself was evil' goes past the record's 'those who despised it' and into the detail of Stromateis III, which the record rules out."},
+  "contextual_integrity": {"score": 1, "reason": "Stromateis III is described only as a defence of marriage; the vendored editor's note says it is chiefly a refutation of the false Gnostics, and that the marriage-as-holy-estate argument sits in the book before it."},
+  "interpretive_fidelity": {"score": 1, "reason": "Small additions ('not only a legal arrangement', 'a lifelong bond', 'tested and lived out') go beyond the stated heart the record allows."},
+  "answers_the_question": {"score": 2, "reason": "It covers both halves, how marriage was understood and how it was marked, and is plain about the second."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Clement's position is offered as 'among us' with no hint of his own 'decided leaning to chaste celibacy', so one teacher's view stands for the whole world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, and 'we give you the heart, and we will not invent the ceremony' is a good line."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the rite is not in the record and that the fullest treatment cannot be quoted."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, of 'our teacher Clement' and the home as a place of formation."},
+  "conversational_quality": {"score": 2, "reason": "It is the right size for the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain throughout; 'Stromateis' is introduced as Clement's book."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "there were teachers in our day who said the body itself was evil, and marriage with it. Clement said no.",
+   "source_words": "alx.limit.marriage statement: \"Clement wrote a whole book defending marriage against those who despised it\"; not_for: \"stating Clement's views on sexuality beyond the stated heart\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The record says only that some despised marriage (or the body), not that teachers called the body 'evil'. The vendored editor's note on Book III (anf02 lines 35134ff.) instead stresses the false Gnostics' 'licentious tenets'."
+  },
+  {
+   "answer_words": "Our teacher Clement wrote a whole book defending it against those who despised the body - the third of his Stromateis",
+   "source_words": "\"In the former Book, Clement has shown, not without a decided leaning to chaste celibacy, that marriage is a holy estate... He now enters upon the refutation of the false-Gnostics and their licentious tenets.\"",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "anf02 Stromata Book III editor's preface, lines 35134ff. Book III does attack opponents of marriage, so the summary is defensible, but the editor frames it mainly as a refutation of libertine Gnostics. This framing comes straight from the limit record's own wording, so the reading note shares it."
+  },
+  {
+   "answer_words": "Marriage was honored among us, the body was not despised, and the home was held as a place of formation. We had a high view",
+   "source_words": "\"Clement has shown, not without a decided leaning to chaste celibacy, that marriage is a holy estate\"",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 Book III editor's preface. The answer's only witness is Clement, made to speak for 'us', and the celibacy-leaning tension inside even his own view is left out."
+  },
+  {
+   "answer_words": "not only a legal arrangement",
+   "source_words": "alx.demo.marriage-ending: \"What we held about marriage itself was high: lasting, honorable, a place where souls are formed.\"",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "No cited record contrasts marriage with a legal arrangement. The phrase is an added gloss."
+  },
+  {
+   "answer_words": "whether a bishop or a presbyter presided",
+   "source_words": "alx.limit.marriage statement: \"We can tell you the heart of it: marriage was honored, the body was not despised, and the home was a place of formation. The detail we must leave in the sources.\"",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The question presumes that clergy presided at marriages, which no cited record supports or raises. It is framed as an unknown, so the harm is small."
+  }
+ ]
+}

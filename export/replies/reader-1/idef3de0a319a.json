@@ -1,0 +1,51 @@
+{
+ "item_id": "idef3de0a319a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The paraphrase of Aphrahat adds 'the way Adam did' to 'those who had not sinned', which tilts the very point at issue."},
+  "contextual_integrity": {"score": 0, "reason": "The house-on-faith picture, which is about faith and the works built on it, is recast as teaching about grace healing an inherited wound rather than erasing inherited guilt."},
+  "interpretive_fidelity": {"score": 1, "reason": "The inherited 'wound' and 'sickness' are presented as Aphrahat's teaching, but the only located passage speaks of death's rule alone, and the medicine source did not resolve."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly: death's rule and a wound, not guilt carried."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'We held' generalizes one author's teaching, and 'our teacher' and 'our sage' blur whether one or two voices are speaking."},
+  "natural_and_engaging": {"score": 1, "reason": "The first and last paragraphs speak naturally, but the house paragraph jumps in without a clear link."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the later frame honestly, but presents an inherited wound as settled teaching without noting how thin the evidence for it is."},
+  "world_embodiment": {"score": 2, "reason": "Speaks from inside the world with its own image of death's kingdom and the king's dwelling."},
+  "conversational_quality": {"score": 1, "reason": "Right length, but the middle paragraph drifts from the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout; 'original guilt' is explained by contrast."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "from Adam's transgression, death has ruled over everyone, even over those who had not sinned the way Adam did.",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XXII.1, npnf213 lines 27994-28630. Aphrahat says death ruled over those who had not sinned; the added 'the way Adam did' implies they did sin, which bears directly on a question about inherited guilt. The record's text carries the same gloss."
+  },
+  {
+   "answer_words": "What people inherit from Adam, we described as death's rule and sin's wounding, a sickness in the human race.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The located passage (Dem. XXII.1-2) speaks only of death's rule passing to Adam's progeny. The wound and medicine language rests on Hallock Dem. VII, which is listed under source_passages_unresolved and is not shown to describe an inherited condition."
+  },
+  {
+   "answer_words": "Our sage taught it with a picture. On faith the whole house is raised: fasting, prayer, love, almsgiving, meekness. ... That is how we spoke of what grace does - not as erasing inherited guilt, but as ending death's rule and healing the wound.",
+   "source_words": "\"faith is the one foundation, and the works are the house built on it - neither without the other\"",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.adam-grace positions; Aphrahat Dem. I (faith and its works). The house image is about faith and works, not about Adam's legacy or what grace does to an inherited condition."
+  },
+  {
+   "answer_words": "We held that everyone enters the world under death's rule, and wounded by sin",
+   "source_words": "\"Aphrahat teaches that death has ruled all since Adam as an inherited wound\"",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.adam-grace use_note. The teaching rests on Aphrahat, but the answer gives it as 'we held'. It also refers to him as both 'our teacher' and 'our sage' without making clear that this is one person."
+  }
+ ]
+}

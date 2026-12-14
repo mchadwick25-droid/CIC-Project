@@ -1,0 +1,51 @@
+{
+ "item_id": "ife4eb5652875",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The claims about Hermas, the Didache and the three eucharist witnesses match the supplied passages and records, with only small softenings."},
+  "contextual_integrity": {"score": 1, "reason": "Hermas's line that a slow answer is not a refusal is offered as comfort to an unsettled mind. The same commandment condemns the wavering, 'double-souled' mind as wicked, and the answer leaves that out."},
+  "interpretive_fidelity": {"score": 1, "reason": "'It happened there, in the room, before the table' goes beyond the Didache, which bars the unreconciled from coming until they are reconciled."},
+  "answers_the_question": {"score": 1, "reason": "It offers prayer and the table, but much of the answer turns to forgiveness and reconciliation, which the visitor did not ask about."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks the Didache practice as one community's, and it names the three eucharist voices as separate and varied."},
+  "natural_and_engaging": {"score": 1, "reason": "It is largely the witness record text stitched together, with repeated phrases, so it reads a little assembled."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly what reach is unknown and what the sources cannot answer."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, from inside the community's practice of prayer and the table."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long and repetitive for the question, and it restates its closing advice twice."},
+  "general_user_accessibility": {"score": 2, "reason": "Eucharistia is glossed, and the sentences are plain."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "One of us was told plainly: if your prayer is slow to be answered, that is not the same as being refused.",
+   "source_words": "But if you doubt in your heart, you will receive none of your requests. For those who doubt regarding God are double-souled, and obtain not one of their requests. ... Consider this doubting state of mind, for it is wicked and senseless",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Shepherd of Hermas, Commandment Ninth (anf02, lines 2377-2431). The answer offers this to 'the mind that will not settle', but in this commandment the wavering, double-souled mind is condemned, and the slow-answer reassurance is for those who ask without doubting."
+  },
+  {
+   "answer_words": "Look first at what might be holding it back in yourself, and keep asking",
+   "source_words": "for invariably it is on account of some temptation or some sin of which you are ignorant that you are slower in obtaining your request",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: it softens the source. Hermas, Commandment Ninth, says the delay is always due to sin or temptation and that the one who wavers should 'blame yourself'. 'Might be' tones this down."
+  },
+  {
+   "answer_words": "It happened there, in the room, before the table.",
+   "source_words": "But let no one that is at variance with his fellow come together with you, until they be reconciled, that your sacrifice may not be profaned.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Didache 14.2 (anf07, lines 13081-13127). Confession happens at the gathering, but reconciliation is required before someone may come together with the others. The text does not place it in the room."
+  },
+  {
+   "answer_words": "Forgiving was not something worked out alone in your own head.",
+   "source_words": "Hermas teaches that a slow answer to prayer is not refusal, and one community made confession and reconciliation a precondition of shared worship.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The question asks about a restless or unsettled mind. The answer assumes the unrest is about an unresolved grievance and gives much of its length to forgiveness, a topic carried over from pahc.witness.prayer-and-struggle rather than asked for."
+  }
+ ]
+}

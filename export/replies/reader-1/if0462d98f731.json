@@ -1,0 +1,67 @@
+{
+ "item_id": "if0462d98f731",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The quotation matches the record's modern rendering exactly, and the rendering follows Clement 42 with the omission marked; the paraphrase 'Jesus Christ came from God' is loose but not false."},
+  "contextual_integrity": {"score": 1, "reason": "Clement 42 is a chapter on 'the order of ministers' and its appointments, yet it is offered as evidence that rituals go back to the apostles, and the Didache is used as 'our own' manual beyond its one-community scope."},
+  "interpretive_fidelity": {"score": 2, "reason": "The answer separates the claim from proof and does not claim the chain is proven."},
+  "answers_the_question": {"score": 1, "reason": "It gives the community's claim and its limits, but says almost nothing about the rituals themselves or what in them links to the earliest followers."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Calling the Didache 'our own teaching manual' alongside Rome's letter blurs one community's text into the whole network's, against the record's explicit caution."},
+  "natural_and_engaging": {"score": 2, "reason": "It speaks in a direct, candid voice, though the long block quotation slows it."},
+  "honest_uncertainty": {"score": 2, "reason": "The Didache's dating and the chain's unbroken-ness are both stated plainly as open."},
+  "world_embodiment": {"score": 1, "reason": "The turn to 'dated by scholars' and 'final form' steps outside the world into a modern scholarly frame."},
+  "conversational_quality": {"score": 2, "reason": "Two paragraphs, sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Didache' and 'the Two Ways' appear without explanation, and 'first-fruits' goes unglossed."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our own teaching manual carried the apostles' name right in its title.",
+   "source_words": "it reads as one community's own manual, with no evidence Rome or Asia Minor knew or used it, and must never be generalized to network-wide catechetical practice regardless of exactly when it was composed",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.didache-dating concedes; use_note not_for 'the Didache as practice across the whole network'. The answer places it beside Rome's letter as the world's common manual."
+  },
+  {
+   "answer_words": "We said it plainly, and often: what we do goes back to the apostles.",
+   "source_words": "Chapter XLII.—The order of ministers in the Church. ... they appointed the first-fruits [of their labours], having first proved them by the Spirit, ... to be bishops and deacons of those who should afterwards believe.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 42 (anf01, lines 1845-1852) concerns the appointment of ministers, not ritual practice; the question asked about rituals, and the passage is offered as if it showed rituals traced to the apostles."
+  },
+  {
+   "answer_words": "The Didache's final form is dated by scholars to somewhere around 80 to 120",
+   "source_words": "The Didache reached its final form c. 80-120 CE, per Niederwimmer's standard reconstruction",
+   "type": "other: unverified attribution in the reading note",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "pahc.contested.didache-dating claim, verification_state 'named-not-rechecked'. Niederwimmer's commentary, as I recall it, places the final redaction nearer c. 110-120, so attributing the 80-120 range to him needs re-checking. The answer itself only says 'scholars', which is defensible."
+  },
+  {
+   "answer_words": "That dating is not settled.",
+   "source_words": "Milavec argues, as a minority position, for a much earlier unified composition, c. 50-70 CE - meaning on his reading the Didache could predate rather than postdate this world's own 70 CE floor",
+   "type": "other: omission directly relevant to the question",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.didache-dating held_against. The visitor asked about links to the earliest followers. The minority early dating, and Niederwimmer's outer range to c. 150, are the two directions the uncertainty runs, and both bear on that question. The answer gives only the middle range."
+  },
+  {
+   "answer_words": "built from older teaching on the Two Ways layered with later material about church order",
+   "source_words": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them.",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.term.two-ways plain_meaning; the answer uses the term with no gloss, and also uses 'the Didache' by name without telling the visitor it is the manual mentioned earlier."
+  },
+  {
+   "answer_words": "and that Jesus Christ came from God",
+   "source_words": "The apostles have preached the Gospel to us from ... the Lord Jesus Christ; Jesus Christ [has done so] from ... God.",
+   "type": "other: loose paraphrase",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "1 Clement 42 (anf01, lines 1845-1852): Clement's parallel is that Christ preached the Gospel from God (was sent by God), not a statement of origin; the quotation that follows corrects it."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "item_id": "i0c6b411be0be",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Clement line is set in quotation marks, but its wording matches neither the source text nor the record's modern_rendering."},
+  "contextual_integrity": {"score": 1, "reason": "Clement's line on curing passions by exhortation, and Athanasius's deification formula, are drawn into a question about guilt at birth, which neither addresses."},
+  "interpretive_fidelity": {"score": 0, "reason": "The central claims ('Our teachers did not speak of guilt at birth', 'We did not say a newborn already stands condemned') are established by no cited record or passage, and 'what he meant was' assigns Athanasius a meaning the source is not shown to bear."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence gives a direct answer: no guilt at birth, but a real inherited wound."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'Our teachers' is made to speak with one voice, and fourth-century Athanasius is folded in with Clement, without noting that the surviving witnesses differ in time and emphasis."},
+  "natural_and_engaging": {"score": 1, "reason": "The second paragraph reads like inserted glossary entries (thanatos, anastasis) rather than talk aimed at the question."},
+  "honest_uncertainty": {"score": 0, "reason": "Whether Alexandrian teachers held a birth-stain or guilt is a matter of real scholarly dispute (Origen links infant baptism to remission of sin), yet it is presented as settled, and Origen's pre-existence view is declared 'not doctrine' where the record says this is disputed."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world, using its physician-over-courtroom imagery."},
+  "conversational_quality": {"score": 1, "reason": "The middle paragraph wanders to resurrection and death, away from the question asked."},
+  "general_user_accessibility": {"score": 1, "reason": "'Logos' is used without explanation, and the second paragraph is dense, though most Greek terms are glossed."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "“So our Instructor, the Word, cures the unnatural passions of the soul, and he does this by urging us on.”",
+   "source_words": "Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Clement, Paedagogus I.2 (anf02 lines 18785-18786). The quoted wording mixes the source text with the record's modern_rendering ('So our Instructor, the Word, cures the passions of the soul that go against nature. He does this by urging us on.') and matches neither verbatim. The meaning holds."
+  },
+  {
+   "answer_words": "Our teachers did not speak of guilt at birth ... We did not say a newborn already stands condemned.",
+   "source_words": "washing, by which we cleanse away our sins; grace, by which the penalties accruing to transgressions are remitted",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record addresses guilt at birth. Clement, Paedagogus I.6 (anf02 lines 19262-20137) itself ties baptism to remitting penalties. Outside the cited set, Origen (Hom. in Lev. 8.3; Comm. in Rom. V.9) links infant baptism to the remission of sin, so the flat denial is not established and is contested."
+  },
+  {
+   "answer_words": "Origen wondered about the soul's own descent before birth, but as open inquiry, not doctrine.",
+   "source_words": "Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.fall-descent plain_meaning. The record leaves open how Origen held the view; the answer settles it as 'not doctrine'."
+  },
+  {
+   "answer_words": "When Athanasius wrote that the Word became man that we might be made God, what he meant was that the Logos entered human nature to heal it from within.",
+   "source_words": "Athanasius ... put the same conviction in one sentence: he was made man that we might be made God.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus text. The De Incarnatione passage is unresolved, so the meaning cannot be checked. The formula is about deification (participation in God's life, per alx.dw.jesus positions: 'salvation is participation in God's own life (theosis), not only pardon'), and the answer narrows it to healing, stated as what Athanasius 'meant'."
+  },
+  {
+   "answer_words": "And each soul signs onto it in its own living.",
+   "source_words": "No cited record or passage carries this.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Not in any cited record. Presented as communal teaching with no source."
+  }
+ ]
+}

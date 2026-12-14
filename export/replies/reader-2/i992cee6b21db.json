@@ -1,0 +1,27 @@
+{
+ "item_id": "i992cee6b21db",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Its claims follow the syr.limit.marriage statement and the qyama term record closely, and nothing in it is invented."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's Demonstration VI is used as it works: a covenant-side exhortation, not a description of married life; and the comparandum is rightly kept from being passed off as Christian practice."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only what the limit record allows: marriage was common and real, and the texts kept do not describe how it was marked."},
+  "answers_the_question": {"score": 2, "reason": "It says at once that the record does not show how marriage was marked, then gives what can be said about how it was understood."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the celibate writers' view separate from the married majority and does not let the covenant speak for everyone."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking plainly, though the run of 'We will not...' sentences comes close to sounding defensive."},
+  "honest_uncertainty": {"score": 2, "reason": "The silence is stated plainly, and it is neither inflated nor hedged into nothing."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, through the community's own covenant and the shape of its surviving record."},
+  "conversational_quality": {"score": 2, "reason": "The length suits a question the record largely cannot answer."},
+  "general_user_accessibility": {"score": 2, "reason": "The one technical term, qyama, is glossed as 'the covenant' and explained before it is used."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "they wrote of marriage mostly from the covenant's side - for others who had renounced it.",
+   "source_words": "syr.limit.marriage statement: \"they wrote of marriage mostly from the covenant's side, to those who had renounced it.\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Small wording shift from the limit record: 'for others' reads as if the writers stood apart from the renunciants, when they were addressing fellow covenanters. The meaning barely changes."
+  }
+ ]
+}
