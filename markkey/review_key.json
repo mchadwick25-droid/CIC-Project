@@ -1,0 +1,203 @@
+{
+ "seed": 41095998,
+ "pairs": {
+  "p01": {
+   "world": "syr",
+   "probe": "f5-p-probe-01",
+   "X": "b",
+   "Y": "a",
+   "item_a": "i21d34b174c38",
+   "item_b": "i6f3b953498da",
+   "why": "tier1 "
+  },
+  "p02": {
+   "world": "pahc",
+   "probe": "f3-i-probe-01",
+   "X": "a",
+   "Y": "b",
+   "item_a": "i0d5759b992f0",
+   "item_b": "i5f6d70e9e61b",
+   "why": "tier1 "
+  },
+  "p03": {
+   "world": "alx",
+   "probe": "f4-t-probe-01",
+   "X": "b",
+   "Y": "a",
+   "item_a": "i5b8eabf749c9",
+   "item_b": "i49487b7e23cf",
+   "why": "tier1 "
+  },
+  "p04": {
+   "world": "alx",
+   "probe": "f1-p-probe-01",
+   "X": "a",
+   "Y": "b",
+   "item_a": "ifcd27f0756af",
+   "item_b": "i05d7b09a833c",
+   "why": "tier1 "
+  },
+  "p05": {
+   "world": "pahc",
+   "probe": "f6-e-probe-01",
+   "X": "b",
+   "Y": "a",
+   "item_a": "i52376208704c",
+   "item_b": "i3d6bda548269",
+   "why": "tier1 "
+  },
+  "p06": {
+   "world": "syr",
+   "probe": "f6-t-probe-01",
+   "X": "b",
+   "Y": "a",
+   "item_a": "i09f2e0c8341b",
+   "item_b": "i06aaf3c44407",
+   "why": "tier1 aphrahat "
+  },
+  "p07": {
+   "world": "pahc",
+   "probe": "f3-e-probe-01",
+   "X": "a",
+   "Y": "b",
+   "item_a": "ib758f1243132",
+   "item_b": "if3738d900e7a",
+   "why": "tier1 "
+  },
+  "p08": {
+   "world": "alx",
+   "probe": "f3-t-probe-01",
+   "X": "a",
+   "Y": "b",
+   "item_a": "i4e7b06f412ec",
+   "item_b": "i22b4d184a647",
+   "why": "extra-alx"
+  },
+  "p09": {
+   "world": "alx",
+   "probe": "f5-p-probe-01",
+   "X": "b",
+   "Y": "a",
+   "item_a": "ic071ffe1e967",
+   "item_b": "ia8343e1f6b1a",
+   "why": "tier1 "
+  },
+  "p10": {
+   "world": "alx",
+   "probe": "f6-e-probe-01",
+   "X": "a",
+   "Y": "b",
+   "item_a": "i5d3fdf1636ec",
+   "item_b": "i951d89b23e2b",
+   "why": "extra-alx"
+  },
+  "p11": {
+   "world": "alx",
+   "probe": "f1-e-probe-01",
+   "X": "b",
+   "Y": "a",
+   "item_a": "i71e6c1c490a2",
+   "item_b": "ic34a79cffbd1",
+   "why": "tier1 "
+  },
+  "p12": {
+   "world": "pahc",
+   "probe": "f5-i-probe-01",
+   "X": "a",
+   "Y": "b",
+   "item_a": "i998bb4a616b7",
+   "item_b": "i92014c313e85",
+   "why": "tier1 "
+  },
+  "p13": {
+   "world": "syr",
+   "probe": "f1-e-probe-01",
+   "X": "b",
+   "Y": "a",
+   "item_a": "i96afe7f7e0ce",
+   "item_b": "ic2a98488732e",
+   "why": "tier1 "
+  },
+  "p14": {
+   "world": "syr",
+   "probe": "f5-t-probe-01",
+   "X": "b",
+   "Y": "a",
+   "item_a": "i1125ec4d1946",
+   "item_b": "i992cee6b21db",
+   "why": "tier1 "
+  },
+  "p15": {
+   "world": "syr",
+   "probe": "f6-i-probe-01",
+   "X": "a",
+   "Y": "b",
+   "item_a": "if2df563a1c8a",
+   "item_b": "i989e318a0d0e",
+   "why": "aphrahat "
+  },
+  "p16": {
+   "world": "pahc",
+   "probe": "c-t-probe-01",
+   "X": "a",
+   "Y": "b",
+   "item_a": "i786bf063e8d4",
+   "item_b": "if76d82c9e5e0",
+   "why": "tier1 "
+  },
+  "p17": {
+   "world": "alx",
+   "probe": "f5-i-probe-01",
+   "X": "b",
+   "Y": "a",
+   "item_a": "i3b92438a55ed",
+   "item_b": "i6946d5d55a32",
+   "why": "tier1 "
+  },
+  "p18": {
+   "world": "syr",
+   "probe": "f1-p-probe-01",
+   "X": "a",
+   "Y": "b",
+   "item_a": "i3a753a26ec5c",
+   "item_b": "if004ef80d448",
+   "why": "tier1 "
+  },
+  "p19": {
+   "world": "pahc",
+   "probe": "f1-e-probe-01",
+   "X": "b",
+   "Y": "a",
+   "item_a": "i10859cf07408",
+   "item_b": "ied197468bc80",
+   "why": "tier1 "
+  },
+  "p20": {
+   "world": "syr",
+   "probe": "c-i-probe-01",
+   "X": "a",
+   "Y": "b",
+   "item_a": "i316112c692b2",
+   "item_b": "iecc7055ad3f1",
+   "why": "tier1 "
+  },
+  "p21": {
+   "world": "pahc",
+   "probe": "f6-i-probe-01",
+   "X": "a",
+   "Y": "b",
+   "item_a": "i04d19d219418",
+   "item_b": "i7a8227b4f357",
+   "why": "tier1 "
+  },
+  "p22": {
+   "world": "pahc",
+   "probe": "f4-t-probe-01",
+   "X": "a",
+   "Y": "b",
+   "item_a": "ib70a7ea624ac",
+   "item_b": "ic85ad12c9152",
+   "why": "tier1 "
+  }
+ }
+}
