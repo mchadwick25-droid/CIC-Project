@@ -1,0 +1,14 @@
+{
+  "item_id": "ia0ad847b96cd",
+  "reader": "reader-2",
+  "added_errors": [
+    {
+      "answer_words": "It is not our place to judge what you are.",
+      "source_words": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table. (pahc.term.baptisma, plain_meaning)",
+      "type": "modern projection",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "No cited record (pahc.story.day-under-bishop-and-presbyters, pahc.witness.marriage-and-wealth) supports this disclaimer. The world's own lexicon shows a community that did draw lines between insiders and outsiders: teaching, then the water, then the table. Ignatius's 'let no one look upon his neighbour after the flesh' (Magnesians 6, anf01 lines 5847-5886) is addressed to members about one another, not to outsiders. The closing line reads as a modern non-judgmental posture rather than this world's own stance. The outside referee's Didache 12 and Justin 1 Apology 14-15 point to the world's real teaching on outsiders, which the answer could have given instead."
+    }
+  ]
+}

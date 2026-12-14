@@ -1,0 +1,14 @@
+{
+ "item_id": "i1ff5fb829937",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "And you asked about someone in our community. We know the empire around us held slaves. Of their days inside our own churches we can tell you nothing true. No enslaved person among us left a word that was kept, and our writers did not describe their lives.",
+   "source_words": "You ask what it was to be enslaved among us. Our record holds no answer at all. No enslaved person among us left a word that was kept, and our writers did not describe their lives. We know the empire around us held slaves. Of their days inside our own churches we can tell you nothing true.",
+   "type": "other: limit text pasted in for a question not asked",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.limit.f5-enslaved statement. That statement was written to answer a question about being enslaved. The answer copies its sentences nearly word for word and bolts them onto a question about a typical day, with a forced lead-in ('And you asked about someone in our community'). The October second pass makes the same point."
+  }
+ ]
+}

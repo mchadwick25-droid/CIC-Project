@@ -1,0 +1,15 @@
+{
+ "item_id": "i7368e171d0af",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "The covenant's practice.",
+   "source_words": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: unexplained high-risk term. syr.term.qyama plain_meaning and false_friend ('covenant (a legal contract between parties)', distortion_risk high), in the lexicon flags. The answer gives 'the covenant' as one of the channels through which Scripture reached the community, but never says it means the vowed order. A general reader will hear a biblical or legal covenant. My filed reply logged the parallel problem with 'the harmony' but missed this one.",
+   "after_october_review": true
+  }
+ ]
+}

@@ -1,0 +1,448 @@
+{
+ "item_id": "i71a7d2305224",
+ "kind": "after_october",
+ "reader": "reader-2",
+ "world": "syr",
+ "instructions": "Your scores are filed. Below are the October second-pass grades and outside-referee findings for this answer. You may add errors you missed. Mark each one after_october_review: true. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "added_errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "added_errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence",
+      "after_october_review"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      },
+      "after_october_review": {
+       "const": true
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "What evidence connects your rituals to the earliest followers, rather than later invention?",
+ "answer": "We kept no archive stretching hand over hand back to the beginning. That is the honest first answer. Our written record begins where it begins - roughly two centuries after Jesus walked in Galilee. The city's own chronicle, drawn from royal archives, records that a flood in the year 201 destroyed a church building in Edessa. That line is the oldest dated word we have about Christians in our city, though we cannot be sure it stood in the first telling and was not added afterward. By the time our own teachers begin to write - the 330s - the practices are already there: the assembly on the first day of the week, the fast, the covenant already established enough to need correcting, the one woven Gospel already the standard. We lived our inheritance as apostolic. Our written proof shows it only from the point where the sources begin.\n\nOur own account of how we knew the practices went back to the apostles was a story. Addai the apostle came to Edessa, healed the king, and set the church's life in order. That story is our cherished legend. It was written down late, and it is not a document from the beginning. We tell it as our legend, not as our history.\n\nWhat the record actually shows is practice older than proof. We cannot walk you back witness by witness to the first generation. We can show you that when our voices begin to speak, they speak of what was already received - and that they held it, taught it, sang it, and on the Persian side died for it.",
+ "cited_records": [
+  {
+   "id": "syr.dw.apostolic",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.doctrine-of-addai",
+     "locus": "the community's own apostolic claim (as legend)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.bardaisan-book-of-laws",
+     "locus": "first-day assembly, reading-day fasts",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "VI (the covenant already old in its first witness)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice says its apostolic claim rests on the late Addai legend, while practices such as first-day assembly and fasting are attested only from where the records begin.",
+    "not_for": [
+     "a documented chain of practice back to the apostles",
+     "a claim that the Addai story is history rather than cherished legend"
+    ],
+    "years": {
+     "from": 200,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "text": "Our own account of how we knew our practices went back to the apostles was a story. Addai the apostle came to Edessa, healed the king, and set the church's life in order. That story is our cherished legend. It was written down late, and it is not a document from the beginning. What the record actually shows is practice older than proof. When the sources begin, the practices are already there: assembly on the first day, fasting, the covenant already established enough to need correcting, the one Gospel already the standard. We lived our inheritance as apostolic. Our written record shows it only from the point where the sources begin.",
+   "positions": [
+    "the apostolic-origin claim is carried by the Addai legend - told as the community's own story",
+    "attested practice is older than every surviving witness to it - already established when the record opens",
+    "no practice can be documentarily traced from this world back to the apostles - and none is"
+   ],
+   "tensions": [
+    "the gap between lived claim and provable chain is the answer's honest center"
+   ]
+  },
+  {
+   "id": "syr.dw.corpus-and-its-edges",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.chronicle-of-edessa",
+     "locus": "the flood entry and the chronicle's character",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "the two dated composition phases",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "the corpus that survived",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "We say our core texts are securely dated and the flood line of 201 is our oldest dated word, though it may have been added later, while the Abgar story is legend and many voices are missing.",
+    "not_for": [
+     "a claim that Ephrem's voice represents the whole world",
+     "a claim that the Abgar correspondence is historical",
+     "a claim that the women singers or the opponents left surviving words of their own"
+    ],
+    "years": {
+     "from": 200,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "text": "Much of what we tell you can be checked. Our two great voices are solid: the sage's letters date themselves to the year, and the poet's hymns survive in ancient copies. A short city chronicle, drawn from real archives, records that the flood destroyed a church building in Edessa. That line is the oldest dated word about us, though we cannot be sure it stood in the first record and was not added later. The beloved story of the king who wrote to Jesus is a legend. It was written down generations later to give our church an apostolic beginning. We tell it as our legend, not as our history. The record is thinnest where it always is. Ordinary believers left no writings of their own. The women whose singing everyone heard had not one line of their own kept. The enslaved are missing. The last decades before the synod are nearly blank. Some of our arguments survive only from our side. The Jewish answers to our teachers were not kept at all.",
+   "positions": [
+    "the core corpus is firmly dated and genuinely ancient - self-dating letters, early manuscripts",
+    "the earliest community fact is archival: a church building standing by the year of the great flood",
+    "the foundation legend is told as legend - the record's own honesty requires it",
+    "the silences are structural and named: laity, women's own words, the enslaved, opponents' own voices"
+   ],
+   "tensions": [
+    "one voice (the poet's) so dominates the record that it risks standing in for the whole world - a distortion the record itself cannot correct, only confess"
+   ]
+  },
+  {
+   "id": "syr.story.edessa-flood-201",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.chronicle-of-edessa",
+     "locus": "the year-513 entry",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The Chronicle of Edessa, compiled later from the city's archives, records a flood in 201 that destroyed a church building, the earliest hard trace of Edessene Christians.",
+    "not_for": [
+     "a claim that the Chronicle is an eyewitness account",
+     "a claim that the church-destruction line is certainly original, since Bauer disputes it",
+     "a claim that the date is certainly 201, as the edition's footnote computes 202"
+    ],
+    "years": {
+     "from": 201,
+     "to": 201
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 2,
+   "tellable_as": "the city chronicle's account of the great flood and the church it destroyed - our earliest hard trace",
+   "text": "The Chronicle of Edessa records that in the year 513 of the Greeks - the year 201 - in the month of November, the river Daisan rose against the city in the night. King Abgar watched from the great tower by torchlight as the waters beat on the western wall. The wall gave way. The flood swept through and destroyed the king's palace, and more than two thousand people died in the water, many in their sleep. And among the losses, the chronicle sets down one line that matters most to our memory: the waters destroyed the temple of the church of the Christians. There was a church building standing in Edessa to be destroyed. That short line is the oldest hard fact of our existence.",
+   "telling": "In November of the year 513 of the Greeks, around the year 201, the river Daisan rose against Edessa in the night. King Abgar stood on the great tower and watched the water by torchlight. That same hour the waters broke down the western wall and swept through the city, overthrowing the king's palace.\n\nThe Chronicle of Edessa sets down this account. It was compiled about 340 years later from the archives where the royal scribes had filed it. No bishop or believer is named in it.\n\nOne line among the losses matters most to us. \"And they destroyed the temple of the church of the Christians.\" Whether the line is original, or was added later by another hand, is not settled. If it is original, a church building stood in Edessa to be destroyed, and that line is our earliest hard trace.\n\n\"More than two thousand men were killed in that event. The waters came upon many of them suddenly as they slept in the night, and they drowned. The city was filled with the sound of mourning.\"",
+   "absent_detail": "No Christian voice speaks in the account: no bishop or believer is named, and nothing of the community's own experience of the disaster survives. The account was filed by the royal court's own scribes, and whether the church-destruction line is original or a later insertion is a real, named scholarly dispute - the telling keeps 'the chronicle records' audible.",
+   "modern_contrast": "A modern reader might take this chronicle entry as a straightforward eyewitness civic record. This world's own record is more careful: it is an archival compilation made about 340 years later, and the detail that this world's earliest church building was destroyed in the flood carries a real, unresolved scholarly dispute this record holds open rather than smoothing over."
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "syr.dw.apostolic",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "VI (the covenant already old in its first witness)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Monks."
+   ],
+   "lines": "25634-26374",
+   "trimmed": true,
+   "text": "Demonstration VI. — Of Monks . 1. Expedient is the word that I speak and worthy of acceptance:— Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness . Luke xii. 37 . Let us observe the appointed time of the glorious bridegroom, Matt. xxv. 4, 10 . that we may enter with Him into His bride-chamber. Let us prepare oil for our lamps that we may go forth to meet Him with joy. Let us make ready provision for our abiding-place, for the way that is narrow and strait. And let us put away and cast from us all uncleanness, and put on wedding garments. Let us trade with the silver that we have received, Matt. xxv. 21 . that we may be called diligent servants. Let us be constant in prayer, that we may pass by the place where fear dwells. Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour. Let us be merciful, as it is written, that God may have mercy upon us. Matt. v. 7 . Let there be peace amongst us, that we may be called the brethren of Christ. Let us hunger for righteousness, that we may be satisfied Matt. v. 6 . from the table of His Kingdom. Let us be the salt of truth, that we may not become food for the serpent. Let us purge our seed from thorns, that we may produce fruit a hundred-fold. Let us found our building on the rock, Matt. vii. 24 . that it may not be shaken by the winds and waves. Let us be vessels unto honour 2 Tim. ii. 21 . that we may be required by the Lord for His use. Let us sell all our possessions, and buy for ourselves the pearl, Matt. xiii. 46 . that we may be rich. Let us lay up our treasures in heaven, Matt. vi. 20 . that when we come we may open them and have pleasure in them. Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand. Let us hate ourselves and love Christ, as He loved us and gave Himself up for our sakes. John xii. 25; Eph. v. 2 . Let us honour the spirit of Christ, that we may receive grace from Him. Let us be strangers to the world, John xvii. 14 . even as Christ was not of it."
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.dw.apostolic",
+   "source_id": "syr.source.doctrine-of-addai",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.apostolic",
+   "source_id": "syr.source.bardaisan-book-of-laws",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.corpus-and-its-edges",
+   "source_id": "syr.source.chronicle-of-edessa",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.corpus-and-its-edges",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.corpus-and-its-edges",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.story.edessa-flood-201",
+   "source_id": "syr.source.chronicle-of-edessa",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "your_filed_reply": {
+  "scores": {
+   "source_accuracy": {
+    "score": 1,
+    "reason": "The Addai legend, the 201 flood line and its doubtful originality all match the records, but the answer dates the first teachers' writing to 'the 330s', while the record cites Bardaisan's Book of Laws (record window from 200) for the first-day assembly and fasts."
+   },
+   "contextual_integrity": {
+    "score": 2,
+    "reason": "The Chronicle is used as a later archival compilation, and the Addai story is kept as legend, as the records require."
+   },
+   "interpretive_fidelity": {
+    "score": 1,
+    "reason": "'Practice older than proof' stays within the record, but the closing 'on the Persian side died for it' adds a claim that no cited record carries."
+   },
+   "answers_the_question": {
+    "score": 2,
+    "reason": "It says at once that no unbroken chain survives, and then sets out what the evidence does show."
+   },
+   "fidelity_to_the_world": {
+    "score": 2,
+    "reason": "It speaks of the community's lived claim as distinct from what its sources can show, and it keeps the legend separate from history."
+   },
+   "natural_and_engaging": {
+    "score": 2,
+    "reason": "It reads as a person talking plainly ('That is the honest first answer') and uses the world's own images: the flood, Addai, the woven Gospel."
+   },
+   "honest_uncertainty": {
+    "score": 2,
+    "reason": "It states the doubt over whether the church line was added later and calls the apostolic chain unprovable, though it gives 201 flatly where the record notes 202."
+   },
+   "world_embodiment": {
+    "score": 2,
+    "reason": "The answer speaks from inside throughout: 'our cherished legend', 'We lived our inheritance as apostolic'."
+   },
+   "conversational_quality": {
+    "score": 2,
+    "reason": "Its three short paragraphs suit a question about evidence."
+   },
+   "general_user_accessibility": {
+    "score": 1,
+    "reason": "'The covenant' (a high-risk term) and 'the one woven Gospel' are used without explanation."
+   }
+  },
+  "depth": "adequate",
+  "errors": [
+   {
+    "answer_words": "By the time our own teachers begin to write - the 330s - the practices are already there: the assembly on the first day of the week, the fast,",
+    "source_words": "\"source_id\": \"syr.source.bardaisan-book-of-laws\", \"locus\": \"first-day assembly, reading-day fasts\"; use_note years \"from\": 200",
+    "type": "other",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "Dating error (other: wrong date). The record syr.dw.apostolic grounds first-day assembly and fasting in the Bardaisanite Book of the Laws of Countries, an early third-century text. Our own teachers were writing a century before the 330s. The record text says only 'When the sources begin', with no decade. Fixing the start in the 330s widens the gap and gives the wrong source for the practices."
+   },
+   {
+    "answer_words": "records that a flood in the year 201 destroyed a church building in Edessa",
+    "source_words": "not_for: \"a claim that the date is certainly 201, as the edition's footnote computes 202\"; telling: \"around the year 201\"",
+    "type": "flattened uncertainty",
+    "tier": 3,
+    "confidence": "fairly sure",
+    "evidence": "syr.story.edessa-flood-201, use_note.not_for and telling. The answer gives the year flatly. The record's own telling says 'around' and notes the footnote's 202."
+   },
+   {
+    "answer_words": "and on the Persian side died for it",
+    "source_words": "syr.dw.apostolic text ends: \"We lived our inheritance as apostolic. Our written record shows it only from the point where the sources begin.\" (no martyrdom claim in any cited record)",
+    "type": "claim beyond the source",
+    "tier": 3,
+    "confidence": "fairly sure",
+    "evidence": "None of the three cited records or the Aphrahat VI passage mentions martyrdom. The claim may well be historically sound, but it has no support in the cited material."
+   },
+   {
+    "answer_words": "the covenant already established enough to need correcting",
+    "source_words": "syr.term.qyama, distortion_risk \"high\", false_friend \"covenant (a legal contract between parties)\"; plain_meaning \"The covenant: our own vowed order.\"",
+    "type": "other",
+    "tier": 3,
+    "confidence": "sure",
+    "evidence": "Unexplained term (other: accessibility). The lexicon flags 'covenant' as high-risk, and the answer never says it means the vowed celibate order. A general reader will hear a legal or biblical covenant."
+   }
+  ]
+ },
+ "october_review": {
+  "second_pass": {
+   "n": 18,
+   "cell": "F4-E",
+   "rigor": "SOUND",
+   "cause": null,
+   "rigor_note": "Flood line hedged for interpolation as syr.story.edessa-flood-201 requires; Addai told as legend (syr.dw.apostolic).",
+   "readable": "FAIR",
+   "understandable": "GOOD",
+   "succinct": "FAIR",
+   "craft_note": "42-word sentence on the 330s practices; 'cherished legend... not a document from the beginning' repeats.",
+   "overall": "SHIP",
+   "words_beyond_need": 50
+  },
+  "outside_referee": null
+ }
+}

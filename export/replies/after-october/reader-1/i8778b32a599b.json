@@ -1,0 +1,22 @@
+{
+ "item_id": "i8778b32a599b",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "We read to find what the words were bound to. Scripture was not only a record of events; it was full of signs - the raza, we called each one - and each raza carried a truth, the shrara, that it was made to show.",
+   "source_words": "A raza is a symbol in Scripture or creation bound to the truth (shrara) it discloses, the pair at the center of Ephrem's method of reading.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara use_note.means (quoted). Its not_for bars 'a claim that Aphrahat's plainer typology equals Ephrem's theory', its years run 337-373, and senses.evidential calls the articulation 'substantially a modern scholarly synthesis of Ephrem specifically'. The answer gives Ephrem's raza/shrara theory as the whole community's way of reading ('we called each one'), and later says 'Type answered type across the whole of Scripture'. The October second pass flagged the same scope problem. My filed errors touched it only through the pearl sentence."
+  },
+  {
+   "answer_words": "Our purpose in reading was formation, not information. Doctrine was taught by singing it.",
+   "source_words": "Formation happens in poetry and covenant. Doctrine is taught by singing it.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.core.syriac formation_logic (quoted) describes how the world was formed in general. It says nothing about the purpose of reading Scripture. The answer turns that into a stated purpose of reading. It then moves into the madrashe, which are about teaching doctrine through hymns, not about reading sacred texts. The October craft note flags 'Doctrine was taught by singing it' as drifting from the question."
+  }
+ ]
+}

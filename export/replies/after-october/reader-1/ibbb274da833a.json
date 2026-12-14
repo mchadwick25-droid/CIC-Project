@@ -1,0 +1,22 @@
+{
+ "item_id": "ibbb274da833a",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "Athanasius put our whole hope in one sentence: “For he was made man, so that we might be made God...”",
+   "source_words": "Real risk: 'made God' can read on its surface as a claim to literal self- divinization or as several-gods polytheism to a modern ear.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "other: a high-risk phrase left unexplained. alx.quote.athanasius-made-god modern_lens_note and use_note.not_for ('a claim that humans become separate gods or divine in substance'); the lexicon's theosis entry lists 'becoming a god (polytheism)' as a false friend. The answer quotes 'made God' and gives no explanation, in an answer about divine status where that misreading is most likely. 'Our whole hope' also makes one author's line speak for the whole world."
+  },
+  {
+   "answer_words": "From the beginning we worshiped Jesus as the Logos, God's own Word, and we baptized into Father, Son, and Holy Spirit.",
+   "source_words": "For the Fathers, after speaking of the faith in the Son, straightway added, ‘And we believe in the Holy Ghost,’",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Athanasius, Ad Afros 11, npnf204 line 60954. This is the only passage cited for the triadic baptism. It is a synodal letter of c. 369 about the Nicene creed, and it cannot attest practice 'from the beginning' of a world that opens c. 180. The Clement (anf02 line 19255) and Origen (anf09 line 20565) passages support 'God the Word' but not the baptismal formula. I gave this reason in my contextual-integrity score but did not log it as an error."
+  }
+ ]
+}

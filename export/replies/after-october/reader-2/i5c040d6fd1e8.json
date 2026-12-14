@@ -1,0 +1,14 @@
+{
+  "item_id": "i5c040d6fd1e8",
+  "reader": "reader-2",
+  "added_errors": [
+    {
+      "answer_words": "and of the sealing, the sign set on each one who came up from the water.",
+      "source_words": "Outside referee (F4-T, n 20): 'Wrong order for the early Syriac rite. The rushma preceded immersion' - citing Didascalia 16; Acts of Thomas; Winkler 1978. Cited record syr.dw.born-again-endtimes text: 'the sealing, the sign set on each one who came up from the water.'",
+      "type": "other: wrong order of the rite (carried over from the record)",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "The outside referee holds that in the early Syriac rite of this window, the sealing or anointing (rushma) came before immersion, not after it. The answer copies this sentence word for word from syr.dw.born-again-endtimes, whose Epiphany-hymns source passage could not be found. So the error sits in the record as well as in the answer, and both need correcting. Neither cited Aphrahat passage (npnf213 lines 25634-26374, 27994-28630) supports a sealing after immersion. I missed this in my filed reply."
+    }
+  ]
+}

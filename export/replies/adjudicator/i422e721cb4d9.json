@@ -1,0 +1,113 @@
+{
+  "item_id": "i422e721cb4d9",
+  "reader": "adjudicator",
+  "scores": {
+    "source_accuracy": {
+      "score": 0,
+      "reason": "The 1 Clement 42 rendering matches its record and the passage, but the answer invents a teaching that no record or passage carries, that each believer judged the apostolic chain by his own conscience."
+    },
+    "contextual_integrity": {
+      "score": 1,
+      "reason": "1 Clement 42, Rome's case for the ordered appointment of ministers, is offered loosely as proof for 'what we do' in general, though Clement's own tie between ministry and ordered worship keeps the setting from overturning the point."
+    },
+    "interpretive_fidelity": {
+      "score": 0,
+      "reason": "A modern right of private judgment is presented as what 'we held', a supposition given as the world's teaching."
+    },
+    "answers_the_question": {
+      "score": 1,
+      "reason": "It says early that the evidence is the world's own claim of apostolic descent and that proof is lacking, but it never ties that evidence to any actual rite."
+    },
+    "fidelity_to_the_world": {
+      "score": 0,
+      "reason": "One community's Didache becomes the whole network's 'own teaching manual' against the dating record's explicit caution, and an invented principle is attributed to the world as a whole."
+    },
+    "natural_and_engaging": {
+      "score": 1,
+      "reason": "The candid voice works ('we will not pretend the claim and the proof are the same thing'), but the Clement chain is told three times and the dating sentence turns into an academic report."
+    },
+    "honest_uncertainty": {
+      "score": 2,
+      "reason": "It states plainly that the claim is not proof, that the Didache's date is not settled, and that the chain cannot be shown to be unbroken."
+    },
+    "world_embodiment": {
+      "score": 1,
+      "reason": "Mostly spoken from within, but 'dated by scholars' turns the speaker into a commentator on modern scholarship."
+    },
+    "conversational_quality": {
+      "score": 1,
+      "reason": "A little long for what it delivers, because the same chain is paraphrased, introduced and then quoted in full."
+    },
+    "general_user_accessibility": {
+      "score": 1,
+      "reason": "'The Two Ways' is unexplained, 'the Didache' is never tied in so many words to 'our teaching manual', and 'bishops and deacons' lacks the gloss its record supplies."
+    }
+  },
+  "depth": "adequate",
+  "errors": [
+    {
+      "answer_words": "Each believer, we held, had the right to weigh that chain for himself and accept only what his own conscience judged to be apostolic.",
+      "source_words": "The claim is ours, made with full confidence. Whether it holds up - when a text like our manual was actually written, and by whom - is a real, open question we cannot close for you, because we cannot close it for ourselves. / Both these appointments, ... then, were made in an orderly way, according to the will of God.",
+      "type": "invented",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "pahc.witness.apostolic-practice (text). The answer otherwise follows this reading note almost word for word and inserts this sentence between its sentences 'The claim is ours, made with full confidence.' and 'Whether it holds up...'. No cited record, position or passage says anything about believers judging by conscience what is apostolic; it projects a modern right of private judgment onto the world. The one passage that bears on it, 1 Clement XLII (anf01 lines 1845-1852), runs the other way, toward ministers appointed in God's order. Both readers' tier 1 finding is sustained."
+    },
+    {
+      "answer_words": "Our own teaching manual carried the apostles' name right in its title.",
+      "source_words": "it reads as one community's own manual, with no evidence Rome or Asia Minor knew or used it, and must never be generalized to network-wide catechetical practice regardless of exactly when it was composed",
+      "type": "one author as the tradition",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.contested.didache-dating (concedes; use_note not_for 'the Didache as practice across the whole network'). The answer speaks for a world that includes Rome ('One of us' is the Roman letter, and the church at Rome is named next) and calls the Didache 'our own teaching manual', later 'our manual'. The wording comes from the project's own reading note, pahc.witness.apostolic-practice (text and positions), which carries the same generalization against its sibling record. Both readers' tier 2 finding is sustained."
+    },
+    {
+      "answer_words": "carried the apostles' name right in its title",
+      "source_words": "The text survives almost entirely via a single 1056 CE manuscript (the Bryennios manuscript, undiscovered until 1873), with only partial independent corroboration",
+      "type": "flattened uncertainty",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "pahc.contested.didache-dating (held_against). The Didache passage did not resolve, so the title rests on the reading note alone (pahc.witness.apostolic-practice, source locus 'its own title'). From outside knowledge, not a supplied passage: whether either title in that one late manuscript is original is debated, and many commentators judge at least the longer one secondary, so whether this community's copy bore the apostles' name in this window is not settled. The answer treats the date as open but the title as fact."
+    },
+    {
+      "answer_words": "One of us traced it as a straight line - Christ sent the apostles, the apostles appointed others after them, and so it continued.",
+      "source_words": "Chapter XLII.—The order of ministers in the Church. ... they appointed the first-fruits [of their labours], having first proved them by the Spirit, ... to be bishops and deacons of those who should afterwards believe.",
+      "type": "out of context",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "1 Clement XLII (anf01 lines 1845-1852). The passage traces the sending and appointing of ministers, part of Rome's case for the standing of the Corinthian elders; with 'it' meaning 'what we do', the answer offers it as evidence for the community's practices in general. The use is loose rather than misleading: the reading note pahc.witness.apostolic-practice frames it the same way, the quotation that follows shows plainly that the chain is one of appointed ministers, and the wider letter ties these ministers to ordered worship (chs. 40-44, outside the supplied passage). The second reader's tier 2 is reduced to tier 3."
+    },
+    {
+      "answer_words": "Then they appointed them bishops and deacons of those who would believe later.",
+      "source_words": "Here episkopoi and diakonoi name roles still taking shape, not yet the settled offices later centuries built from this same vocabulary.",
+      "type": "other",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "Other: a high-risk term left without its record's lens. pahc.quote.first-clement-apostolic-chain (modern_lens_note; use_note not_for 'a claim that bishops and deacons were already fixed, ordained clerical offices with defined duties') and lexicon pahc.term.episkopos (distortion_risk high). The answer quotes the words bare, right after 'the apostles appointed others after them, and so it continued', which invites the later picture of an unbroken line of settled bishops. The quotation itself matches the record's modern_rendering and the source."
+    },
+    {
+      "answer_words": "The Didache's final form is dated by scholars to somewhere around 80 to 120",
+      "source_words": "Niederwimmer's composite-redaction reading is the dominant modern position; Milavec's unified-composition case is an explicit minority view.",
+      "type": "other",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "Other: outside academic phrasing in the world's voice. pahc.contested.didache-dating (divergence_note; claim 'per Niederwimmer's standard reconstruction'). 'Dated by scholars' is the generic outside hedge, where the reading note pahc.witness.apostolic-practice frames the same limit in the world's own terms. It also gives the dominant reconstruction as the view of scholars at large, and 'That dating is not settled' leaves the layering itself, which Milavec's minority case disputes, sounding settled."
+    },
+    {
+      "answer_words": "built from older teaching on the Two Ways layered with later material about church order",
+      "source_words": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them.",
+      "type": "other",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "Other: unexplained terms. Lexicon pahc.term.two-ways gives the plain meaning, but the answer never says what 'the Two Ways' is, and it never says in so many words that 'the Didache' is the manual named for the apostles, so an ordinary reader meets both cold in the dating sentence."
+    },
+    {
+      "answer_words": "The church at Rome wrote to Corinth that the apostles had preached the gospel to them from the Lord Jesus Christ, and that Jesus Christ came from God:",
+      "source_words": "1 Clement traces a direct chain from Christ to the apostles to their own appointed successors",
+      "type": "other",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "Other: one witness presented as two. pahc.witness.apostolic-practice (positions) shows that 'One of us traced it as a straight line' is this same letter, 1 Clement 42 and 44. Given first as 'one of us' and then as 'the church at Rome', it reads as a second witness in an answer about how much evidence there is."
+    }
+  ]
+}

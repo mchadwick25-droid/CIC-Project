@@ -1,0 +1,24 @@
+{
+ "item_id": "ia7754fb2d074",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "What we can tell you is how it reached us at all. None of us saw him ourselves. What we have is what was handed to us.",
+   "source_words": "Someone tells you they cannot manage to believe in Jesus - what is your response to them?",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The middle paragraph reuses pahc.witness.how-we-know, a record written for how the community knew of Jesus. As the October second pass noted, it does not speak to a person who cannot believe. My filed reply logged the Rome point and the closing paragraph, but not this paragraph's drift off the question.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "He turned the old man's words over in his mind and found this the one safe and worthwhile way.",
+   "source_words": "But straightway a flame was kindled in my soul; and a love of the prophets, and of those men who are friends of Christ, possessed me; and whilst revolving his words in my mind, I found this philosophy alone to be safe and profitable.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: omission that changes the account. Justin, Dialogue with Trypho VIII (anf01 lines 17846-17900). The record's own text and positions keep 'a flame was kindled in his soul', but the answer cuts it. What is left makes Justin's turn sound like calm intellectual weighing. In the source, love was kindled 'straightway' and the reflection came after. Paired with 'We cannot promise you a moment of sudden certainty', the answer hides the one sudden element Justin reports.",
+   "after_october_review": true
+  }
+ ]
+}

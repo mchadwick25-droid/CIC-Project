@@ -1,0 +1,14 @@
+{
+ "item_id": "i4e7b06f412ec",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "Whether any present-day church is 'our church' reaches past what we can see. We cannot trace the thread forward through the centuries that followed us, and we will not claim an heir we cannot name from inside our own time.",
+   "source_words": "We speak from before the splits that made today's map, and we say so.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: repeated disclaimer. alx.dw.one-church states the limit once. The answer states it in its first line ('we cannot say') and then three more times in this paragraph ('reaches past what we can see', 'cannot trace', 'will not claim'). The repeated disclaimer adds length and reads as a crutch rather than the world's own voice."
+  }
+ ]
+}

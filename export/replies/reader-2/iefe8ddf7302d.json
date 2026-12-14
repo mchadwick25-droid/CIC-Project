@@ -1,0 +1,113 @@
+{
+ "item_id": "iefe8ddf7302d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "Justin's 'of greater antiquity than the Greek writers' becomes 'the oldest text in the world', 1 Clement 42's pairing of apostolic preaching with a verse of Isaiah becomes 'what the apostles had written' standing level with testimony, and the scene of a leader explaining the readings has no cited source."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "1 Clement 42 argues that the apostles appointed 'bishops and deacons' in good order, backed by Isaiah, not that apostolic writings and testimony ranked equal, and Irenaeus's report of Marcion's doctrinal rejection of the Creator is brought in as if it showed the modern reader's problem was live then."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'Neither one stood below the other', 'Age was the real claim' and 'not as a rival account of nature' claim more than the passages bear, since Justin 59 reads Genesis as telling 'how and from what materials God at first formed the world' and chapter 60 faults Plato for missing 'the figure of the cross'."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It never says plainly what a modern reader is missing; only the middle paragraphs imply an answer (scripture heard and explained together, the older books read for their age), framed by an opening and a close about what this world never recorded."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "Justin's apologetic argument becomes 'our argument' for the older scriptures as a whole, and a reading-and-explaining practice with no cited source is given to 'whoever led us' and 'everyone in the room'."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "Five of its sentences are about what it cannot say or will not invent, which makes it defensive, and its one vivid image ('having it opened up to them afterward') is buried in the middle."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Marcion's hostile source and the silence about boredom are stated plainly, but two uncertain points (how written and spoken apostolic witness ranked, and whether every gathering heard scripture explained) are given as plain fact."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but much of the frame is an outsider's: what 'did not come down to us', what 'reaches you', a closing remark about not 'inventing a matching experience', and Justin described in the third person."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Five paragraphs that open and close on what it cannot say, with a detour through Marcion, are more roundabout than this reflective but direct question needs."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The words are mostly plain, but Justin appears with no word on who he was, and 'what could still be received directly from apostolic testimony' is hard going for an ordinary reader."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+   "source_words": "For thus saith the Scripture in a certain place, “I will appoint their bishops",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "1 Clement 42 (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 1840-1870), the cited place for pahc.witness.scripture-and-testimony, argues that the apostles preached and then appointed 'bishops and deacons' in good order, and backs this with 'the Scripture', which is Isaiah ('Isa. lx. 17 , Sept.; but the text is here altered by Clement.'). It says nothing about what the apostles wrote and does not rank written and spoken witness as equal. The record's own position reads 'Scripture was not this world's only authority - it was read alongside living apostolic testimony'; its text, which the answer copies, swaps in 'what the apostles had written' and adds the equal ranking. Chapter 44 is also cited but no passage for it was provided."
+  },
+  {
+   "answer_words": "Then whoever led us explained what had been read. That is how someone who could not read for themselves received it: the same way everyone in the room did, by hearing it and having it opened up to them afterward.",
+   "source_words": "59-60 (Moses read as older than, and the source drawn on by, Plato)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Neither cited record nor any of the four passages (Didache 1; Irenaeus, Against Heresies I.27; 1 Clement 42; Justin, First Apology 59-60) mentions scripture read aloud in the gathering, a leader explaining it, or members who could not read. The cited Justin chapters (lines 16149-16223) are about Plato borrowing from Moses. The scene resembles Justin's First Apology 67, which is not cited, and the answer gives it to every gathering ('whoever led us', 'everyone in the room'), so one witness's account becomes everyone's practice."
+  },
+  {
+   "answer_words": "Where we did use the older scriptures, we read them for something you probably are not looking for. Justin argued that Moses wrote long before Plato. That was our argument: who came first, and who borrowed from whom. Age was the real claim.",
+   "source_words": "Where we did use the opening of Genesis, it was for something else entirely. One of us, Justin, argued Moses wrote long before Plato.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.scripture-and-testimony text limits the point to 'the opening of Genesis' and to one writer; the answer widens it to the world's whole use of 'the older scriptures' and makes age 'the real claim'. The cited passages show other uses: Didache 1.2, 'The way of life, then, is this: First, thou shalt love God' (editor: 'These Old-Testament commands are thus taught by the Lord'); 1 Clement 42, 'For thus saith the Scripture in a certain place', using Isaiah as warrant for church order; Justin, First Apology 60, faulting Plato for 'not apprehending that it was the figure of the cross'. Justin's antiquity argument is also pitched to outsiders (the editor's note in the passage: 'perhaps to conciliate his sovereign'), not the community's own reason for reading."
+  },
+  {
+   "answer_words": "We read Genesis as the oldest text in the world, not as a rival account of nature.",
+   "source_words": "Moses, who, as above shown, was the first prophet, and of greater antiquity than the Greek writers; and through whom the Spirit of prophecy, signifying how and from what materials God at first formed the world, spake thus",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 59 (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16149-16223): Justin claims Moses is older than the Greek writers, not the oldest text in the world. He also reads Genesis precisely as an account of how the world was made ('by the word of God the whole world was made out of the substance spoken of before by Moses') and says Plato borrowed that account; the content about the world's making is his point, so 'not as a rival account of nature' (with 'Age was the real claim') misstates his use. The visitor did not raise science; the phrase carries over the record's answer to a Genesis-and-science question ('As for Genesis and science - that fight had not been invented yet')."
+  },
+  {
+   "answer_words": "But even his opponents' account shows that the problem was real in our own time.",
+   "source_words": "declaring Him to be the author of evils, to take delight in war, to be infirm of purpose, and even to be contrary to Himself.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Irenaeus, Against Heresies I.27 (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 33559-33640) reports a doctrinal rejection: the God of the law and the prophets is not the Father of Jesus, and Luke and Paul are cut to remove 'all that is said by the apostle respecting that God who made the world'. In an answer about scripture seeming confusing or dull, 'the problem' has no clear antecedent and reads as though Marcion shows that problem was live then; the record (pahc.witness.hard-texts use_note.means) supports only that being troubled by hard scriptures was a live question."
+  },
+  {
+   "answer_words": "Justin argued that Moses wrote long before Plato.",
+   "source_words": "One of us, Justin, argued Moses wrote long before Plato.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained name. The record (pahc.witness.scripture-and-testimony, text) introduces him as 'One of us'; the answer drops that, so a general reader meets 'Justin' with no word on who he was or that he belonged to this world."
+  },
+  {
+   "answer_words": "We should say first, directly, that not one of us whose writing survives wrote down finding them confusing or dull. That simply did not come down to us in our own words. So we cannot tell you what we made of confusion or boredom, because we never recorded making anything of it at all.",
+   "source_words": "A modern reader finds the scriptures confusing or dull - what would you say they are missing?",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The visitor asks what a modern reader is missing, not whether this world found scripture confusing. The opening answers that second question from pahc.witness.hard-texts (divergence_note: 'this record cannot answer from their own stated feeling'), and nowhere does the answer say plainly what is missing."
+  },
+  {
+   "answer_words": "If you are finding something confusing or dull that we never said we found that way, we cannot fix the gap by inventing a matching experience for ourselves.",
+   "source_words": "A modern reader finds the scriptures confusing or dull - what would you say they are missing?",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: defensive disclaimer in place of an answer. The close talks about the answer's own rule against inventing rather than about the world, and repeats the opening refusal; it reads as assistant voice, not the world's. No source passage applies."
+  }
+ ]
+}

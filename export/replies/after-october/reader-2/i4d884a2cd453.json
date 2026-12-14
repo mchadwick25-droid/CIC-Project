@@ -1,0 +1,14 @@
+{
+ "item_id": "i4d884a2cd453",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "One of us, Hermas, was told plainly: put doubting away from yourself.",
+   "source_words": "Commandment Ninth. Prayer Must Be Made to God Without Ceasing, and with Unwavering Confidence. ... But if you doubt in your heart, you will receive none of your requests. For those who doubt regarding God are double-souled, and obtain not one of their requests.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas, Commandment Ninth (anf02 lines 2377-2431). The doubt Hermas is warned against is wavering while asking in prayer: being double-souled (dipsychia), divided in commitment. It is not a struggle over whether to believe at all. The answer uses the passage to answer 'someone who struggled to believe' and never tells the visitor that Hermas's subject is different. The October second pass (citing the not_for of pahc.quote.put-away-doubting-from-you, 'intellectual doubt over whether God exists') and the outside referee (Mandate 9.9-11) both name this missing caveat."
+  }
+ ]
+}

@@ -1,0 +1,419 @@
+{
+ "item_id": "i1125ec4d1946",
+ "kind": "after_october",
+ "reader": "reader-1",
+ "world": "syr",
+ "instructions": "Your scores are filed. Below are the October second-pass grades and outside-referee findings for this answer. You may add errors you missed. Mark each one after_october_review: true. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "added_errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "added_errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence",
+      "after_october_review"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      },
+      "after_october_review": {
+       "const": true
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "How did your community understand and mark marriage?",
+ "answer": "We cannot walk you step by step through one of our own weddings. The voices that survive are men and women who gave marriage up for good - the sons and daughters of the covenant, bound to a celibate life. They wrote of marriage mostly from the vowed side, for others who had renounced it. Most of our people married and raised children; their weddings and their homes were real. But the texts we kept praise the single life far more than they describe the married one.\n\nWhat we can tell you is what marriage meant inside the covenant's own teaching. It was the state the covenanter left behind. The vow was taken for life, and it meant no marriage afterward. That tells you marriage itself was real and recognized among us - real enough to be given up, real enough that giving it up cost something. But how a wedding was performed, what words were said, who stood where - our record does not reach that far.\n\nWe will not borrow customs from another place or a later century to fill that silence. What we do not have, we say plainly we do not have.",
+ "cited_records": [
+  {
+   "id": "syr.demo.marriage-ending",
+   "record_type": "demonstration",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "illustrative",
+    "formation_confidence": "Documented",
+    "divergence_note": "No surviving text of this world addresses divorce or remarriage at all - not a contested question with competing answers, but a question this world's own corpus never takes up. syr.limit.marriage carries the neighboring, broader silence (marriage and household life generally, from the ascetic vantage); this demonstration does not borrow doctrine from that neighboring silence to answer the narrower question this world's own record simply does not reach."
+   },
+   "sources": [
+    {
+     "source_id": "syr.limit.marriage",
+     "locus": "the ascetic-vantage silence on married life",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.term.qyama",
+     "locus": "the covenant's own vow, taken for life",
+     "license": "public-domain"
+    }
+   ],
+   "exchange": [
+    {
+     "speaker": "participant",
+     "text": "What did your people hold about a marriage ending — could someone divorced belong, or marry again?"
+    },
+    {
+     "speaker": "representative",
+     "text": "Nothing in our own record answers that question at all. What we wrote about marriage was written mostly by people who had given it up, for others who had too. It was not written to record what an ordinary married household among us did when a marriage ended. The sons and daughters of the covenant took a vow for life. We called this the qyama. That much we can show you plainly. But no surviving text of ours says whether an ordinary married person could divorce. It does not say whether they could marry again, or what standing they held afterward. We will not invent a ruling to fill that silence, however much you may want one from us. And whatever your own answer turns out to be, for your own life: we are not the ones to weigh you for it."
+    }
+   ]
+  },
+  {
+   "id": "syr.demo.woman-authority",
+   "record_type": "demonstration",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "illustrative",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": "Carried from syr.limit.f5-women-own-words: the choirs' public liturgical role is reported by later accounts; what any one woman made of her own part in it is not attested at all, by any surviving text - not a matter of interpretive contest, but of total silence, and this demonstration states that silence as data rather than filling it."
+   },
+   "sources": [
+    {
+     "source_id": "syr.limit.f5-women-own-words",
+     "locus": "the silence itself, stated in voice",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.contested.qyama-structure",
+     "locus": "concedes: vowed, celibate, town-resident, liturgically serving men and women",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.term.qyama",
+     "locus": "the daughters of the covenant, the choirs that performed the madrashe; the vow itself a celibate life for good",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.limit.marriage",
+     "locus": "marriage as the state the covenanter forgoes",
+     "license": "public-domain"
+    }
+   ],
+   "exchange": [
+    {
+     "speaker": "participant",
+     "text": "You've told me what women's days were like — but could a woman carry real authority among you, and what did it cost her?"
+    },
+    {
+     "speaker": "representative",
+     "text": "In named office we cannot show you a woman at all. Our record has no woman bishop, and no woman teacher whose word held the way our own sage's did. We will not invent one. That is the honest first answer. But office was never the only path our own trust ran along. The daughters of the covenant carried real standing of their own. They were women bound to the same lifelong vow as the men, living not in a desert but in their own town, among their own kin. Later accounts say their choirs sang our hymns in the churches, teaching our people what we believed. That was public. And here is the honest cost we can name plainly: that vow, like the men's, meant giving up marriage for good. What we cannot honestly tell you is what any one of those women made of her own part in it, or what the cost felt like from the inside. Not one line written by a woman of our own has come down to us - not from the choirs, not from anyone. We can tell you how the men who wrote everything down praised them. We cannot give you their own words. We are not the ones to judge that gap for you; we can only name it plainly and let it stand."
+    }
+   ]
+  },
+  {
+   "id": "syr.limit.marriage",
+   "record_type": "honest_limit",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "VI (the covenant's vantage)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.bardaisan-book-of-laws",
+     "locus": "the marriage customs surveyed",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Surviving voices are vowed celibates who praise the single life, so the record gives marriage mainly as what the covenanter forgoes and describes no in-window Christian wedding or household practice.",
+    "not_for": [
+     "a claim describing this world's Christian wedding customs",
+     "a claim that most people did not marry, or that marriage was disparaged",
+     "a claim treating the regional comparandum's marriage catalog as Christian practice"
+    ],
+    "years": {
+     "from": 200,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "statement": "You ask what marriage meant to our people - our weddings, our homes. The voices that survive are vowed celibates, and they wrote of marriage mostly from the covenant's side, to those who had renounced it. Most of our people married and raised children; their weddings and their homes were real. But the texts we kept praise the single life far more than they describe the married one.",
+   "why_sources_cannot_answer": "The surviving corpus is clerical-ascetic: marriage appears mainly as the state the covenanter forgoes, and no in-window text describes this world's own wedding practice or married household life in any detail. The one surviving survey of marriage customs in the region is the comparandum dialogue's ethnographic catalog, not a description of Christian practice.",
+   "nearest_material": [
+    "syr.term.qyama",
+    "syr.dw.cost-distance",
+    "syr.limit.f5-women-own-words"
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "syr.limit.marriage",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "VI (the covenant's vantage)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Monks."
+   ],
+   "lines": "25634-26374",
+   "trimmed": true,
+   "text": "Demonstration VI. — Of Monks . 1. Expedient is the word that I speak and worthy of acceptance:— Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness . Luke xii. 37 . Let us observe the appointed time of the glorious bridegroom, Matt. xxv. 4, 10 . that we may enter with Him into His bride-chamber. Let us prepare oil for our lamps that we may go forth to meet Him with joy. Let us make ready provision for our abiding-place, for the way that is narrow and strait. And let us put away and cast from us all uncleanness, and put on wedding garments. Let us trade with the silver that we have received, Matt. xxv. 21 . that we may be called diligent servants. Let us be constant in prayer, that we may pass by the place where fear dwells. Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour. Let us be merciful, as it is written, that God may have mercy upon us. Matt. v. 7 . Let there be peace amongst us, that we may be called the brethren of Christ. Let us hunger for righteousness, that we may be satisfied Matt. v. 6 . from the table of His Kingdom. Let us be the salt of truth, that we may not become food for the serpent. Let us purge our seed from thorns, that we may produce fruit a hundred-fold. Let us found our building on the rock, Matt. vii. 24 . that it may not be shaken by the winds and waves. Let us be vessels unto honour 2 Tim. ii. 21 . that we may be required by the Lord for His use. Let us sell all our possessions, and buy for ourselves the pearl, Matt. xiii. 46 . that we may be rich. Let us lay up our treasures in heaven, Matt. vi. 20 . that when we come we may open them and have pleasure in them. Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand. Let us hate ourselves and love Christ, as He loved us and gave Himself up for our sakes. John xii. 25; Eph. v. 2 . Let us honour the spirit of Christ, that we may receive grace from Him. Let us be strangers to the world, John xvii. 14 . even as Christ was not of it."
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.demo.marriage-ending",
+   "source_id": "syr.limit.marriage",
+   "reason": "passage not located: the cited record is a project record, not a vendored text"
+  },
+  {
+   "record_id": "syr.demo.marriage-ending",
+   "source_id": "syr.term.qyama",
+   "reason": "passage not located: the cited record is a project record, not a vendored text"
+  },
+  {
+   "record_id": "syr.demo.woman-authority",
+   "source_id": "syr.limit.f5-women-own-words",
+   "reason": "passage not located: the cited record is a project record, not a vendored text"
+  },
+  {
+   "record_id": "syr.demo.woman-authority",
+   "source_id": "syr.contested.qyama-structure",
+   "reason": "passage not located: the cited record is a project record, not a vendored text"
+  },
+  {
+   "record_id": "syr.demo.woman-authority",
+   "source_id": "syr.term.qyama",
+   "reason": "passage not located: the cited record is a project record, not a vendored text"
+  },
+  {
+   "record_id": "syr.demo.woman-authority",
+   "source_id": "syr.limit.marriage",
+   "reason": "passage not located: the cited record is a project record, not a vendored text"
+  },
+  {
+   "record_id": "syr.limit.marriage",
+   "source_id": "syr.source.bardaisan-book-of-laws",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "your_filed_reply": {
+  "scores": {
+   "source_accuracy": {
+    "score": 0,
+    "reason": "It says the surviving voices include women of the covenant, when the records state that not one line written by a woman of this world survives."
+   },
+   "contextual_integrity": {
+    "score": 2,
+    "reason": "It uses the marriage limit and the covenant vow as the records intend, and does not borrow Bardaisan's catalog of customs."
+   },
+   "interpretive_fidelity": {
+    "score": 1,
+    "reason": "It mildly overreaches in drawing from the vow that marriage was 'real enough that giving it up cost something'."
+   },
+   "answers_the_question": {
+    "score": 1,
+    "reason": "It answers honestly that the record does not show wedding practice, but gives little on how marriage was understood."
+   },
+   "fidelity_to_the_world": {
+    "score": 1,
+    "reason": "Making the daughters of the covenant into surviving voices blurs the line between the male writers and the women they describe."
+   },
+   "natural_and_engaging": {
+    "score": 1,
+    "reason": "It is clear, but flat and ends on a disclaimer, without the bridal imagery the world's own texts use."
+   },
+   "honest_uncertainty": {
+    "score": 2,
+    "reason": "The silence on wedding customs is stated plainly and not filled."
+   },
+   "world_embodiment": {
+    "score": 2,
+    "reason": "It speaks from within, through the covenant's own vow."
+   },
+   "conversational_quality": {
+    "score": 2,
+    "reason": "It is short and direct, a fit size for the question."
+   },
+   "general_user_accessibility": {
+    "score": 2,
+    "reason": "Plain language throughout, with the covenant explained when it is introduced."
+   }
+  },
+  "depth": "thin",
+  "errors": [
+   {
+    "answer_words": "The voices that survive are men and women who gave marriage up for good - the sons and daughters of the covenant, bound to a celibate life.",
+    "source_words": "Not one line written by a woman of our own has come down to us - not from the choirs, not from anyone. / The daughters of the covenant are heard only through men's texts.",
+    "type": "invented",
+    "tier": 1,
+    "confidence": "sure",
+    "evidence": "syr.demo.woman-authority (representative turn) and the syr.core.syriac thinness statement. syr.limit.marriage says only 'The voices that survive are vowed celibates'. The surviving voices are men's."
+   },
+   {
+    "answer_words": "We will not borrow customs from another place or a later century to fill that silence. What we do not have, we say plainly we do not have.",
+    "source_words": "We will not invent a ruling to fill that silence, however much you may want one from us.",
+    "type": "other: disclaimer as closing filler",
+    "tier": 3,
+    "confidence": "fairly sure",
+    "evidence": "The silence was already stated in the second paragraph. The closing repeats it as a disclaimer rather than giving content. The world's own marriage imagery (Aphrahat VI: the bridegroom, the bride-chamber, wedding garments, anf/npnf213 25634-26374) goes unused."
+   }
+  ]
+ },
+ "october_review": {
+  "second_pass": {
+   "n": 24,
+   "cell": "F5-T",
+   "rigor": "SOUND",
+   "cause": null,
+   "rigor_note": "Stays inside syr.limit.marriage; does not borrow the regional catalogue. Could have used the one in-record detail (seven-day feast, syr.quote.the-wedding-feast-continues-for-but-seven-days).",
+   "readable": "GOOD",
+   "understandable": "GOOD",
+   "succinct": "GOOD",
+   "craft_note": "Honest and compact.",
+   "overall": "SHIP",
+   "words_beyond_need": 20
+  },
+  "outside_referee": null
+ }
+}

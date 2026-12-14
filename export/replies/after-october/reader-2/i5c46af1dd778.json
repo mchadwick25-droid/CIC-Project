@@ -1,0 +1,24 @@
+{
+ "item_id": "i5c46af1dd778",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "Justin, the one among us who wrote about how he read, went through the prophets at length.",
+   "source_words": "One of us, Justin, read the prophets at length, watching for how their own words already pointed toward Christ, long before Christ came.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.reading-scripture text says 'One of us, Justin'. The answer turns this into 'the one among us', which makes Justin the world's only witness to how scripture was read. The cited records show otherwise. 1 Clement XLII (anf01 lines 1840-1870), cited in this same item, reads Isaiah as 'the Scripture' and uses it to ground an argument. The uniqueness claim is not in any cited record.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "We were not working from one closed book held above everything else. What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+   "source_words": "Asking whether 'the Bible' was our only authority applies a later, settled category to a world that had not settled it yet.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: off-question paragraph. These three sentences are copied word for word from pahc.witness.scripture-and-testimony. As its tensions field shows, that record was written to answer whether scripture was the sole authority. The visitor asked about approach and purpose in reading. The paragraph neither describes how reading was done nor says what it was for, and it breaks the line from Justin's reading of the prophets. My filed error on the same words covers their content (claim beyond the source). This finding covers fit to the question.",
+   "after_october_review": true
+  }
+ ]
+}

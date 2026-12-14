@@ -1,0 +1,14 @@
+{
+ "item_id": "i7368e171d0af",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "And that reading happened inside the community. It was not a contest between the book and the church, with one claiming to trump the other. It was one life, sung and taught together.",
+   "source_words": "The book and the community that sang it were never rivals. The question assumes a separation we had not made.",
+   "type": "other: repetition of a point already made",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading text. The closing paragraph repeats the first paragraph's answer (book and community were never rivals). The record says it once. The repeat adds length without content, which fits the second pass's 40 words beyond need. My filed conversational-quality note named only the Genesis detour."
+  }
+ ]
+}

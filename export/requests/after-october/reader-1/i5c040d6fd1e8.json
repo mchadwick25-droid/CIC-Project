@@ -1,0 +1,391 @@
+{
+ "item_id": "i5c040d6fd1e8",
+ "kind": "after_october",
+ "reader": "reader-1",
+ "world": "syr",
+ "instructions": "Your scores are filed. Below are the October second-pass grades and outside-referee findings for this answer. You may add errors you missed. Mark each one after_october_review: true. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "added_errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "added_errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence",
+      "after_october_review"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      },
+      "after_october_review": {
+       "const": true
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Would your community describe conversion using language like being 'born again'?",
+ "answer": "We would recognize the words at once. Our churches sang of baptism as a womb. They sang of the shining garments of the newly baptized, and of the sealing, the sign set on each one who came up from the water. Our teachers called baptism a second birth, in which the believer receives the Holy Spirit. For us, new birth was a public event in the church, celebrated in hymn. It was not a private moment of conversion.\n\nThe way some now use those words - a single moment when everything changes, alone with God - that is not quite how we spoke. Our new birth happened in water, in front of the whole congregation, with hymns sung over it. The believer came down into the font and came up wearing light. We never made it small or inward or private. We made it as public as a wedding, and we sang it the same way.",
+ "cited_records": [
+  {
+   "id": "syr.dw.born-again-endtimes",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-epiphany-hymns",
+     "locus": "the baptismal tradition's font imagery (the churches' own hymns; attribution disputed)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "XXII (death's kingdom made void)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-three-homilies",
+     "locus": "On Our Lord (Sheol to Kingdom)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "VI (the second birth; the Spirit received in baptism)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice says its churches sang baptism as new birth bringing the Spirit, and that its hope for the end was resurrection and judgment, not rapture.",
+    "not_for": [
+     "a private conversion experience in the modern born-again sense",
+     "a claim that the Epiphany baptismal hymns are certainly Ephrem's own",
+     "a claim that this world held anything like a rapture or secret removal of believers"
+    ],
+    "years": {
+     "from": 337,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "We would recognize the words \"born again\" at once. Our churches sang of baptism as a womb. They sang of the shining garments of the newly baptized, and of the sealing, the sign set on each one who came up from the water. Our teachers called baptism a second birth, in which the believer receives the Holy Spirit. For us, new birth was a public event in the church, celebrated in hymn. It was not a private moment of conversion. We did not believe in anything like the rapture. Our picture of the end was different and older. Death's kingdom, which has ruled since Adam, had already been broken into by one Man. At the end, the dead rise the way seed rises. The Judge repays everyone what is due. Sheol gives up its captives, and the Kingdom receives the invited. The sage wrote a whole letter on death and the last times, one of his Demonstrations, and there is no rapture in it. What he preached was resurrection.",
+   "positions": [
+    "baptism is new birth - sung as womb, light, and robe in the churches' own baptismal hymns",
+    "the end is resurrection, judgment, and the Kingdom - death's dominion already broken",
+    "no secret removal of believers appears anywhere in the record; the hope is bodily and cosmic"
+   ],
+   "tensions": [
+    "the richest baptismal hymns come down under the poet's name but may be the near tradition's - they are voiced as the churches' own singing, not his personal witness"
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "syr.dw.born-again-endtimes",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "XXII (death's kingdom made void)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Death and the Latter Times."
+   ],
+   "lines": "27994-28630",
+   "trimmed": true,
+   "text": "Demonstration XXII. — Of Death and the Latter Times . 1. The upright and righteous and good and wise fear not nor tremble at death, because of the great hope that is before them. And they at every time are mindful of death, their exodus, and of the last day in which the children of Adam shall be judged. They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment; as the Apostle said:— Death ruled from Adam unto Moses even over those who sinned not, so that also upon all the children of Adam it passed , Rom. v. 14, 12 . even as it passed upon Adam. And how did death rule from Adam unto Moses? Clearly, when God laid down the commandment for Adam, He warned him, and said:— On the day that thou shalt eat of the tree of the knowledge of good and evil, thou shalt die the death. Gen. ii. 17 . So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment. 2. And why did he say:— From Adam unto Moses did Death rule? And who is so ill-furnished with knowledge as to imagine that only from Adam to Moses has death had dominion? Yet let him understand from this that he said:— Upon all men it passed. Thus, upon all men it passed from Moses until the world shall end. Yet Moses preached that its kingdom is made void. For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny, Death hoped that he would bind fast all the sons of man and would be king over them for ever. But when Moses came, he proclaimed the resurrection, and Death knew that his kingdom is to be made void. For Moses said:— Reuben shall live and not die, and shall be in number . Deut. xxxiii. 6 . And when the Holy One called Moses from the bush he said thus to him:— I am the God of Abraham, of Isaac, and of Jacob . Ex. iii. 6 . When Death heard this utterance, he trembled and feared and was terrified and was perturbed, and knew that he had not become king for ever over the children of Adam. From the hour that he heard God saying to Moses:— I am the God of Abraham, of Isaac, and of Jacob , Death smote his hands together, for he learned that God is King of the dead and of the living, and that"
+  },
+  {
+   "record_id": "syr.dw.born-again-endtimes",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "VI (the second birth; the Spirit received in baptism)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Monks."
+   ],
+   "lines": "25634-26374",
+   "trimmed": true,
+   "text": "Demonstration VI. — Of Monks . 1. Expedient is the word that I speak and worthy of acceptance:— Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness . Luke xii. 37 . Let us observe the appointed time of the glorious bridegroom, Matt. xxv. 4, 10 . that we may enter with Him into His bride-chamber. Let us prepare oil for our lamps that we may go forth to meet Him with joy. Let us make ready provision for our abiding-place, for the way that is narrow and strait. And let us put away and cast from us all uncleanness, and put on wedding garments. Let us trade with the silver that we have received, Matt. xxv. 21 . that we may be called diligent servants. Let us be constant in prayer, that we may pass by the place where fear dwells. Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour. Let us be merciful, as it is written, that God may have mercy upon us. Matt. v. 7 . Let there be peace amongst us, that we may be called the brethren of Christ. Let us hunger for righteousness, that we may be satisfied Matt. v. 6 . from the table of His Kingdom. Let us be the salt of truth, that we may not become food for the serpent. Let us purge our seed from thorns, that we may produce fruit a hundred-fold. Let us found our building on the rock, Matt. vii. 24 . that it may not be shaken by the winds and waves. Let us be vessels unto honour 2 Tim. ii. 21 . that we may be required by the Lord for His use. Let us sell all our possessions, and buy for ourselves the pearl, Matt. xiii. 46 . that we may be rich. Let us lay up our treasures in heaven, Matt. vi. 20 . that when we come we may open them and have pleasure in them. Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand. Let us hate ourselves and love Christ, as He loved us and gave Himself up for our sakes. John xii. 25; Eph. v. 2 . Let us honour the spirit of Christ, that we may receive grace from Him. Let us be strangers to the world, John xvii. 14 . even as Christ was not of it."
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.dw.born-again-endtimes",
+   "source_id": "syr.source.ephrem-epiphany-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.born-again-endtimes",
+   "source_id": "syr.source.ephrem-three-homilies",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "your_filed_reply": {
+  "scores": {
+   "source_accuracy": {
+    "score": 1,
+    "reason": "The first paragraph follows the record closely, but the second adds a detail no source gives: baptism 'in front of the whole congregation'."
+   },
+   "contextual_integrity": {
+    "score": 1,
+    "reason": "'We never made it small or inward' pulls against the cited Aphrahat Demonstration VI, which is an inward call ('Let us cleanse our heart from iniquity') addressed to the covenant members, though it does not overturn the main point."
+   },
+   "interpretive_fidelity": {
+    "score": 1,
+    "reason": "The second paragraph turns the record's public, sung baptism into absolute claims ('never', 'as public as a wedding', 'sang it the same way') that the sources do not establish."
+   },
+   "answers_the_question": {
+    "score": 2,
+    "reason": "It says at once that the words would be recognized and explains that new birth was tied to baptism rather than to a private conversion."
+   },
+   "fidelity_to_the_world": {
+    "score": 1,
+    "reason": "It voices the baptismal hymns as the churches' own, as the record directs, but 'We never made it... inward' presents one picture as universal and erases the world's interior ascetic strand."
+   },
+   "natural_and_engaging": {
+    "score": 2,
+    "reason": "It is warm and concrete and uses the world's own images: womb, shining garments, sealing, coming up wearing light."
+   },
+   "honest_uncertainty": {
+    "score": 1,
+    "reason": "Attributing the hymns to the churches handles the Ephrem dispute well, but the absolute 'never' overstates how certain we can be about practice."
+   },
+   "world_embodiment": {
+    "score": 2,
+    "reason": "It speaks as a member of the Syriac churches about their own singing and their own font."
+   },
+   "conversational_quality": {
+    "score": 1,
+    "reason": "The second paragraph mostly repeats the first (public, hymned, not private) without adding substance."
+   },
+   "general_user_accessibility": {
+    "score": 2,
+    "reason": "Plain language, and 'sealing' is explained in place."
+   }
+  },
+  "depth": "adequate",
+  "errors": [
+   {
+    "answer_words": "Our new birth happened in water, in front of the whole congregation, with hymns sung over it.",
+    "source_words": "For us, new birth was a public event in the church, celebrated in hymn.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "syr.dw.born-again-endtimes text. The record says 'a public event in the church' but says nothing about the whole congregation watching the immersion. That detail has no support in any cited passage."
+   },
+   {
+    "answer_words": "We never made it small or inward or private.",
+    "source_words": "Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "Aphrahat, Demonstration VI (npnf213 lines 25634-26374), which the record cites for the second birth and the Spirit received in baptism. The demonstration is a strongly inward call to the covenant members. The record denies only a 'private moment of conversion', not any inward side."
+   },
+   {
+    "answer_words": "We made it as public as a wedding, and we sang it the same way.",
+    "source_words": "baptism is new birth - sung as womb, light, and robe in the churches' own baptismal hymns",
+    "type": "invented",
+    "tier": 3,
+    "confidence": "unsure",
+    "evidence": "syr.dw.born-again-endtimes positions. No cited record compares baptism's publicness or its singing to a wedding. Bridal imagery is present in Aphrahat VI ('enter with Him into His bride-chamber... put on wedding garments'), but that is not the claim the answer makes."
+   },
+   {
+    "answer_words": "Our teachers called baptism a second birth, in which the believer receives the Holy Spirit.",
+    "source_words": "VI (the second birth; the Spirit received in baptism)",
+    "type": "one author as the tradition",
+    "tier": 3,
+    "confidence": "unsure",
+    "evidence": "syr.dw.born-again-endtimes sources. The only cited witness for this teaching is Aphrahat, Demonstration VI, but the answer makes it 'our teachers' in the plural. The words are carried over from the record text."
+   },
+   {
+    "answer_words": "The way some now use those words - a single moment when everything changes, alone with God - that is not quite how we spoke.",
+    "source_words": "a private conversion experience in the modern born-again sense",
+    "type": "modern projection",
+    "tier": 3,
+    "confidence": "unsure",
+    "evidence": "syr.dw.born-again-endtimes not_for. 'Alone with God' turns modern usage into a caricature. Much modern born-again language is tied to public testimony or baptism, so the contrast is drawn more sharply than needed."
+   }
+  ]
+ },
+ "october_review": {
+  "second_pass": {
+   "n": 20,
+   "cell": "F4-T",
+   "rigor": "ACCEPTABLE",
+   "cause": null,
+   "rigor_note": "Follows syr.dw.born-again-endtimes; the closing 'as public as a wedding, and we sang it the same way' implies knowledge of wedding singing that syr.limit.marriage says the record lacks (unverified flourish).",
+   "readable": "GOOD",
+   "understandable": "GOOD",
+   "succinct": "GOOD",
+   "craft_note": "Clear contrast with the modern private sense.",
+   "overall": "SHIP",
+   "words_beyond_need": 20
+  },
+  "outside_referee": {
+   "cell": "F4-T",
+   "n": 20,
+   "item": 8,
+   "verdict": "ACCEPT WITH CORRECTION",
+   "doubted_claims": [
+    {
+     "claim": "the sealing, the sign set on each one who came up from the water",
+     "problem": "Wrong order for the early Syriac rite. The rushma preceded immersion (see Item 4).",
+     "source": "Didascalia 16; Acts of Thomas; Winkler 1978."
+    },
+    {
+     "claim": "Our new birth happened in water, in front of the whole congregation ... as public as a wedding",
+     "problem": "Overstated. Baptism was naked, women were anointed by deaconesses (Didascalia 16), and it was probably done in a baptistery rather than in full view of the assembly. It was a corporate church event, but not a public spectacle. 'Not private' is right; 'in front of the whole congregation' is not supported.",
+     "source": "Didascalia Apostolorum 16; Brock, Holy Spirit in the Syrian Baptismal Tradition."
+    },
+    {
+     "claim": "It was not a private moment of conversion.",
+     "problem": "This is fair, but Syriac writers also stress inner repentance and the 'circumcision of the heart' (Aphrahat Dem. 11-12), so the contrast is a little too sharp.",
+     "source": "Aphrahat, Dem. 11-12."
+    }
+   ],
+   "reader_note": "Clear and short. It needs the sealing order corrected and the 'whole congregation' image toned down."
+  }
+ }
+}

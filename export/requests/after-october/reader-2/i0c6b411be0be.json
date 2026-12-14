@@ -1,0 +1,1061 @@
+{
+ "item_id": "i0c6b411be0be",
+ "kind": "after_october",
+ "reader": "reader-2",
+ "world": "alx",
+ "instructions": "Your scores are filed. Below are the October second-pass grades and outside-referee findings for this answer. You may add errors you missed. Mark each one after_october_review: true. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "added_errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "added_errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence",
+      "after_october_review"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      },
+      "after_october_review": {
+       "const": true
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Did your community hold that a person enters the world already carrying guilt?",
+ "answer": "Our teachers did not speak of guilt at birth, but we believed something real went wrong at the root of humanity. Adam's fall cast its shadow over every soul. Death and disorder came down to all of us, and no one reached God unwounded. What we spoke of was inherited death and weakness - the wound passed down, not the verdict. Origen wondered about the soul's own descent before birth, but as open inquiry, not doctrine. What stayed constant was the direction: the wound was real, universal, and inherited in its effects. And each soul signs onto it in its own living.\n\nThe doctor's imagery outweighed the courtroom's. When Athanasius wrote that the Word became man that we might be made God, what he meant was that the Logos entered human nature to heal it from within. Death - thanatos - was the ruin that follows when the soul turns from God and loses the knowledge of him, and bodily death completes it. The resurrection - anastasis - was death reversed in both soul and body: the soul rejoined to God, and the body truly changed. Clement described the Word as Instructor who cures the soul's unnatural passions by means of exhortation: “So our Instructor, the Word, cures the unnatural passions of the soul, and he does this by urging us on.”\n\nSo we held that every person needed healing, and that no one started whole. We did not say a newborn already stands condemned. We said the wound is real, and the healing is what baptism begins. It is a real crossing in the body into the new life, not a ceremony marking a choice already made.",
+ "cited_records": [
+  {
+   "id": "alx.dw.jesus",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.clement-protrepticus",
+     "locus": "I",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.athanasius-de-incarnatione",
+     "locus": "8-10, 54",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.origen-comm-john",
+     "locus": "I",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This witness presents Jesus as the Logos in flesh, in Clement's New Song and in Athanasius's line that he became man so we might become God.",
+    "not_for": [
+     "a claim that pre-Nicene writers spoke with later Nicene precision, when some sound subordinationist",
+     "the whole community's faith, when the surviving sources are intellectual",
+     "the Nicene question of whether Jesus was God, which sits in alx.dw.was-jesus-god"
+    ],
+    "years": {
+     "from": 180,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "To us Jesus is the Logos - God's own Word, through whom all things were made - come in flesh. Clement opens with him as the New Song that makes men out of stones and puts the world back in tune. Athanasius, in a book usually dated about 318, put the same conviction in one sentence: he was made man that we might be made God. Jesus is God's own self-expression, entering what he made in order to remake it. His death is the doctor entering the sickness. His resurrection - the anastasis - is unbreakable life let loose in human flesh. And for the people who followed him, it meant nothing less than a shared life - God's own - opened to them.",
+   "positions": [
+    "Jesus is the eternal Logos of God, become genuinely human",
+    "his coming is remedial: creation healed and completed, not abandoned",
+    "salvation is participation in God's own life (theosis), not only pardon",
+    "The cross and the resurrection are one movement: the Word enters death to undo it."
+   ],
+   "tensions": [
+    "the pre-Nicene writers speak of the Logos with subordinationist-sounding language later ruled out - the world's own century of clarification, held honestly",
+    "the intellectual register of the surviving sources vs the whole-community faith the sacraments carried"
+   ]
+  },
+  {
+   "id": "alx.limit.faith-alone-later-frame",
+   "record_type": "honest_limit",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": "That 'saved by faith alone' became a named doctrine in later centuries is the standard scholarly account; this record does not argue it. What it documents is narrower: what the vendored Alexandrian texts say and do not say."
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.clement-paidagogos",
+     "locus": "I.6 (anf02 lines 19356-19368): those who have believed have life; faith lacks nothing, as it is perfect and complete in itself",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.clement-quis-dives",
+     "locus": "27-29 (anf02 lines 56873-56945): addressed to the prosperous; the rich man is not saved by trusting and believing that he shall be saved (lines 56877-56880); love God, love the neighbour, do the Father's will",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.origen-comm-romans",
+     "locus": "III (Rufinus's Latin, lines 13333-13338 and 13410-13414): the thief on the cross justified by faith alone without works; forgiveness covers past sins, not licence to sin",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The Alexandrian teachers said faith already holds life and lacks nothing, and also that love of God and neighbor and doing God's will are needed, and none of the texts read sets faith against works as a contest.",
+    "not_for": [
+     "a claim that no Alexandrian ever wrote the words faith alone, since Origen's Romans commentary in Rufinus's Latin does",
+     "presenting Rufinus's Latin as Origen's exact words",
+     "a claim about whether these teachers would accept the later doctrine",
+     "a verdict on any person's standing"
+    ],
+    "years": {
+     "from": 180,
+     "to": 254
+    },
+    "status": "reviewed"
+   },
+   "statement": "Our teachers spoke of both faith and works. Clement wrote that those who have believed already have life, and that faith lacks nothing. He also told the rich that their wealth does not doom them, and that trusting they will be saved does not save them. They must love God and their neighbor and do the Father's will. Origen, in his commentary on Romans, held up the thief on the cross as justified by faith alone, without works. The full commentary survives only in Rufinus's later Latin, which shortens it. These are not Origen's exact words. Origen added that forgiveness covers past wrongs, not wrongs still to come. The quarrel over \"saved by faith alone\" came later. We cannot say whether we would have taken a side in it.\n",
+   "why_sources_cannot_answer": "Searched: the English Clement of Alexandria in the vendored ANF volume 2 and the English Origen in ANF volumes 4 and 9, for 'faith alone', 'faith only', 'only by faith' and 'justified by faith'; and the vendored Latin of Origen on Romans, books I-V, for 'sola fide' and its variants. Found: Clement, Paedagogus I.6, says those who have believed have life and nothing is wanting to faith. Clement, Quis Dives Salvetur 27, addressed to the prosperous, says the rich man is not saved by trusting and believing that he shall be saved, and 27-29 name love of God and neighbor and doing the Father's will. Clement, Stromateis I.9, reports others demanding bare faith alone and answers them, but the point there is bare faith without learning (philosophy, logic, natural science), not faith without works. Stromateis V.6 (anf02 line 41905) sets believers 'clothed in faith alone, and expecting their own individual abode' below the Gnostic; that too is faith beside knowledge, not faith against works. Origen on Romans III, in Rufinus's Latin, says the thief on the cross was justified 'sola fide' without works and then warns against treating this as leave to sin. Rufinus abridged the work and the Greek is not vendored, so the Latin is Origen as Rufinus gave him, not Origen verbatim. Not searched: Origen on Romans books VI-X, and the Greek of Clement. Assurance, how sure a person may feel, was not searched. So the phrase is not absent from every Alexandrian text, but no text read sets faith against works as a contest over how a person is saved. That is why the record states what the teachers held and stops there.",
+   "nearest_material": [
+    "alx.term.pistis",
+    "alx.term.salvation",
+    "alx.term.metanoia",
+    "alx.quote.clement-possessions"
+   ]
+  },
+  {
+   "id": "alx.quote.clement-instructor",
+   "record_type": "quote",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "illustrative",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.clement-paidagogos",
+     "locus": "I.2 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18785-18786)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Clement, in Paedagogus I.2, describes the Word as Instructor who cures the soul's passions that go against nature by means of exhortation.",
+    "not_for": [
+     "the modern sense of passion as enthusiasm, when Clement means disordered appetites",
+     "a description of a practiced therapeutic or disciplinary routine in the community",
+     "Clement's picture generalized as the teaching of all Alexandrian Christians"
+    ],
+    "years": {
+     "from": 180,
+     "to": 215
+    },
+    "status": "reviewed"
+   },
+   "text": "Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations.",
+   "modern_rendering": "So our Instructor, the Word, cures the passions of the soul that go against nature. He does this by urging us on.",
+   "modern_lens_note": "Real risk: 'passions of the soul' uses the ancient technical sense (disordered appetites/desires needing government) rather than the modern sense of 'passion' as enthusiasm or a positive trait - the two senses point in nearly opposite directions.\n",
+   "speaker_or_author": "alx.figure.clement",
+   "reading_card": {
+    "label": "Project-authored reading note. It is not an authority. Check it against the source passage.",
+    "card": {
+     "setting": "Clement, in the Instructor, a book the construction record calls explicitly catechetical.",
+     "source_says": "Sin goes against reason, so the Word took charge of us. Doctors heal bodies; the Word alone heals soul and body.",
+     "historians_conclude": {
+      "text": "The construction record holds God teaching through Scripture, catechesis and hardship as widely held; Origen's system is a reconstruction.",
+      "confidence": "Widely Accepted"
+     },
+     "contributes": "It shows formation as healing by persuasion, not force.",
+     "whose_view": "Clement's picture. Ordinary believers appear only as the taught, never as authors.",
+     "open": "How far it shaped the unlettered majority is unknown; the evidence is all literate.",
+     "reads_differently_today": "'Passions of the soul' means disordered appetites that need governing. It does not mean enthusiasm, almost the opposite.",
+     "sources": {
+      "setting": "alx.source.clement-paidagogos; Build/worlds/alx/Doc_02_Source_Ecology.md §2 Stream 2 (Paedagogus explicitly catechetical)",
+      "source_says": "alx.source.clement-paidagogos, Paedagogus I.2, anf02 lines 18768-18795",
+      "historians_conclude": "Build/worlds/alx/Doc_04_Gravity_Discovery.md §4 table (C3 Divine Pedagogy: core Widely Accepted); alx.gravity.divine-pedagogy body (Origen's systematic form DMR)",
+      "contributes": "alx.gravity.divine-pedagogy; alx.term.paideia",
+      "whose_view": "Build/worlds/alx/Doc_02_Source_Ecology.md §3.2",
+      "open": "alx.contested.ecology-wide-primacy",
+      "reads_differently_today": "alx.quote.clement-instructor, modern_lens_note"
+     }
+    }
+   }
+  },
+  {
+   "id": "alx.term.anastasis",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "named-not-rechecked",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.athanasius-de-incarnatione",
+     "locus": "8-10, 20-32",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Anastasis meant the reversal of death in both soul and body, begun by the Logos entering human nature, in Athanasius's account.",
+    "not_for": [
+     "attributing this account of resurrection to Clement, whose cited locus does not support it",
+     "describing it as a corpse simply reanimated",
+     "describing it as a soul surviving death while the body is left behind"
+    ],
+    "years": {
+     "from": 318,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "world_word": "anastasis (resurrection)",
+   "plain_meaning": "Death reversed, both kinds. The soul reunited with God. The body truly transformed, not left behind.",
+   "quick_meaning": "Death reversed: the soul rejoined to God, and the body truly changed.",
+   "senses": {
+    "informational": "The Logos entered human nature - flesh, suffering, mortality itself - and began turning it back from within. What was dying starts to live, because Life has entered it.",
+    "evidential": "Athanasius reads the resurrection as the Logos's reversal of the soul's drift toward non-being, with the body sharing fully (De Incarnatione 8-10, 20-32). There is no Clement side to this claim - Stromateis IV.26, \"How the Perfect Man Treats the Body and the Things of the World\" (anf02 lines 40510-40682, quoted at 40553 and 40578), contains no occurrence of \"resurrect*\" and actually argues the soul \"sojourning in the body\" is \"willing rather to be absent from the body, and present with God,\" which runs toward this very record's own false_friend rather than against it. No genuine Clement locus for \"resurrection as formation's completion\" was found in the vendored Stromateis; this claim is sourced to Athanasius alone, and the Clement side is left thin/unsupported rather than asserted.",
+    "personal": "Anyone who grew in prayer and shared life already lived in the resurrection at work in them. It was more than a hope for later.",
+    "translational": "Isn't resurrection just a body brought back to life? This world meant more: the soul's reunion with God, and the body truly changed. It was not resuscitation but the whole person raised into what formation had been preparing."
+   },
+   "false_friend": [
+    "a corpse simply reanimated",
+    "a soul surviving death while the body is left behind"
+   ],
+   "distortion_risk": "high"
+  },
+  {
+   "id": "alx.term.baptism",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "named-not-rechecked",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.clement-paidagogos",
+     "locus": "I.6-7",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Baptism meant a real crossing in the body into the new life, not a ceremony that announced a choice.",
+    "not_for": [
+     "describing it as a public statement of a private decision or as an empty symbol",
+     "attributing this account to Athanasius, who is not cited for it",
+     "saying the baptized come up from the water already fully formed"
+    ],
+    "years": {
+     "from": 180,
+     "to": 215
+    },
+    "status": "reviewed"
+   },
+   "world_word": "baptism, photismos (illumination)",
+   "plain_meaning": "Not a ceremony announcing a choice already made. A real crossing, in the body, into the new life.",
+   "quick_meaning": "Not a ceremony marking a choice. A real crossing, in the body, into the new life.",
+   "senses": {
+    "informational": "The name given to baptism - photismos, illumination - is the same word used for the nous being opened. The body goes under the water and the breath stops; the body is lifted out and breathes again. That bodily crossing is the soul's real sharing in Christ's death and resurrection, not a picture of it.",
+    "evidential": "Clement calls baptism the washing that opens the soul to what follows (Paed. I.6: \"Being baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect; being made perfect, we are made immortal\"). There is no Athanasius attribution here - De Incarnatione contains zero occurrences of \"bapti*\" anywhere in the vendored work; no Athanasius locus connecting baptism to Christ's victory over death was found in the vendored corpus, so this claim rests on Clement alone.",
+    "personal": "Clement said that at regeneration we are illuminated, which is to know God. He held that nothing was lacking to that faith, though its end waited for the resurrection.",
+    "translational": "Isn't baptism just a ceremony that marks a faith someone already has? This world meant something that happened. It was not only announced. It was a real change in the body and the soul together."
+   },
+   "false_friend": [
+    "a public statement of a private decision already made",
+    "an empty ritual that only symbolizes something"
+   ],
+   "distortion_risk": "high"
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "alx.dw.jesus",
+   "source_id": "alx.source.clement-protrepticus",
+   "locus": "I",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "CLEMENT OF ALEXANDRIA",
+    "Exhortation to the Heathen",
+    "Chapter I.—Exhortation to Abandon the Impious Mysteries of Idolatry for the Adoration of the Divine Word and God the Father."
+   ],
+   "lines": "15097-15410",
+   "trimmed": true,
+   "text": "Chapter I.—Exhortation to Abandon the Impious Mysteries of Idolatry for the Adoration of the Divine Word and God the Father. Amphion of Thebes and Arion of Methymna were both minstrels, and both were renowned in story. They are celebrated in song to this day in the chorus of the Greeks; the one for having allured the fishes, and the other for having surrounded Thebes with walls by the power of music. Another, a Thracian, a cunning master of his art (he also is the subject of a Hellenic legend), tamed the wild beasts by the mere might of song; and transplanted trees—oaks—by music. I might tell you also the story of another, a brother to these—the subject of a myth, and a minstrel—Eunomos the Locrian and the Pythic grasshopper. A solemn Hellenic assembly had met at Pytho, to celebrate the death of the Pythic serpent, when Eunomos sang the reptile’s epitaph. Whether his ode was a hymn in praise of the serpent, or a dirge, I am not able to say. But there was a contest, and Eunomos was playing the lyre in the summer time: it was when the grasshoppers, warmed by the sun, were chirping beneath the leaves along the hills; but they were singing not to that dead dragon, but to God All-wise,—a lay unfettered by rule, better than the numbers of Eunomos. The Locrian breaks a string. The grasshopper sprang on the neck of the instrument, and sang on it as on a branch; and the minstrel, adapting his strain to the grasshopper’s song, made up for the want of the missing string. The grasshopper then was attracted by the song of Eunomos, as the fable represents, according to which also a brazen statue of Eunomos with his lyre, and the Locrian’s ally in the contest, was erected at Pytho. But of its own accord it flew to the lyre, and of its own accord sang, and was regarded by the Greeks as a musical performer. How, let me ask, have you believed vain fables and supposed animals to be charmed by music; while Truth’s shining face alone, as would seem, appears to you disguised, and is looked on with incredulous eyes? And so Cithæron, and Helicon, and the mountains of the Odrysi, and the initiatory rites of the Thracians, mysteries of deceit, are hallowed and celebrated in hymns. For me, I am pained at such calamities as form the subjects of tragedy, though but myths; but by you the records of miseries are turned into dramatic compositions. But the dramas and the raving poets, now quite intoxicated, let us crown with ivy; and distracted outright as they are, in Bacchic fashion, with the satyrs, and"
+  },
+  {
+   "record_id": "alx.dw.jesus",
+   "source_id": "alx.source.origen-comm-john",
+   "locus": "I",
+   "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+   "division_path": [
+    "Epistle to Gregory and Origen's Commentary on the Gospel of John.",
+    "Origen's Commentary on the Gospel of John.",
+    "Book I.",
+    "How Christians are the Spiritual Israel."
+   ],
+   "lines": "20323-20375",
+   "trimmed": true,
+   "text": "Origen’s Commentary on the Gospel of John. ———————————— Book I. 1. How Christians are the Spiritual Israel. That people which was called of old the people of God was divided into twelve tribes, and over and above the other tribes it had the levitical order, which itself again carried on the service of God in various priestly and levitical suborders. In the same manner, it appears to me that the whole people of Christ, when we regard it in the aspect of the hidden man of the heart, Rom. ii. 29 . that people which is called “Jew inwardly,” and is circumcised in the spirit, has in a more mystic way the characteristics of the tribes. This may be more plainly gathered from John in his Apocalyse, though the other prophets also do not by any means conceal the state of matters from those who have the faculty of hearing them. John speaks as follows: Apoc. vii. 2–5 . “And I saw another angel ascending from the sunrising, having the seal of the living God, and he cried with a loud voice to the four angels to whom it was given to hurt the earth and the sea, saying, Hurt not either the earth, or the sea, or the trees, till we have sealed the servants of our God on their foreheads. And I heard the number of them that were sealed, a hundred and forty-four thousand who were sealed, out of every tribe of the children of Israel; of the tribe of Juda were sealed twelve thousand, of the tribe of Roubem twelve thousand.” And he mentioned each of the tribes singly, with the exception of Dan. Then, some way further on, Apoc. xiv. 1–5 . he continues: “And I saw, and behold the Lamb standing on Mount Zion, and with Him a hundred and forty-four thousand, having His name and the name of His Father written on their foreheads. And I heard a voice from heaven as the voice of many waters, and as the voice of a great thunder. And the voice which I heard was as the voice of harpers harping with their harps; and they sing a new song before the throne and before the four beasts and the elders, and no one could learn the song but the hundred and forty-four thousand who had been purchased from the earth. These are they which were not defiled with women, for they are virgins. These are they who follow the Lamb whithersover He goeth. These were purchased from among men, a first fruits to God and to the Lamb; and in their mouth was found no lie, for they are without blemish.” Now this is said"
+  },
+  {
+   "record_id": "alx.limit.faith-alone-later-frame",
+   "source_id": "alx.source.clement-paidagogos",
+   "locus": "I.6 (anf02 lines 19356-19368): those who have believed have life; faith lacks nothing, as it is perfect and complete in itself",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "CLEMENT OF ALEXANDRIA",
+    "The Instructor",
+    "Book I",
+    "Chapter VI.—The Name Children Does Not Imply Instruction in Elementary Principles."
+   ],
+   "lines": "19356-19368",
+   "trimmed": false,
+   "text": "opinion man was called by the ancients φώς . φως , light; φώς , a man. But he has not yet received, say they, the perfect gift. I also assent to this; but he is in the light, and the darkness comprehendeth him not. There is nothing intermediate between light and darkness. But the end is reserved till the resurrection of those who believe; and it is not the reception of some other thing, but the obtaining of the promise previously made. For we do not say that both take place together at the same time—both the arrival at the end, and the anticipation of that arrival. For eternity and time are not the same, neither is the attempt and the final result; but both have reference to the same thing, and one and the same person is concerned in both. Faith, so to speak, is the attempt generated in time; the final result is the attainment of the promise, secured for eternity. Now the Lord Himself has most clearly revealed the equality of salvation, when He said: “For this is the will of my Father, that every one that seeth the Son, and believeth on Him, should have everlasting life; and I will raise him up in the last day.” John vi. 40 . As far as possible in this world, which is what he means by the last day, and which is preserved till the time that it shall end, we believe that we are made perfect. Wherefore He says, “He that believeth on the Son hath everlasting life.” John iii. 36 . If, then, those who have believed have life, what remains beyond the possession of eternal life? Nothing is wanting to faith, as it is perfect and complete in itself. If aught is wanting to it, it is not wholly perfect. But faith is not lame in any respect; nor after our departure from this world does it make us who have believed, and received without distinction the earnest of future good, wait; but having in anticipation grasped by faith that which is future, after the resurrection we receive it as present, in order that that may be fulfilled which was spoken, “Be it according to thy faith.” Matt. ix. 29 . And where faith is, there is the promise; and the consummation of the promise is rest. So that in illumination what we receive is knowledge, and the end of knowledge is rest—the last thing conceived as the object of aspiration. As, then, inexperience comes to an end by experience, and perplexity by finding a clear outlet, so by illumination must darkness disappear. The darkness is ignorance, through which we fall into sins, purblind as"
+  },
+  {
+   "record_id": "alx.limit.faith-alone-later-frame",
+   "source_id": "alx.source.clement-quis-dives",
+   "locus": "27-29 (anf02 lines 56873-56945): addressed to the prosperous; the rich man is not saved by trusting and believing that he shall be saved (lines 56877-56880); love God, love the neighbour, do the Father's will",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "CLEMENT OF ALEXANDRIA",
+    "Who is the Rich Man that shall be saved?"
+   ],
+   "lines": "56873-56945",
+   "trimmed": true,
+   "text": "XXVII. Well, first let the point of the parable, which is evident, and the reason why it is spoken, be presented. Let it teach the prosperous that they are not to neglect their own salvation, as if they had been already fore-doomed, nor, on the other hand, to cast wealth into the sea, or condemn it as a traitor and an enemy to life, but learn in what way and how to use wealth and obtain life. For since neither does one perish by any means by fearing because he is rich, nor is by any means saved by trusting and believing that he shall be saved, come let them look what hope the Saviour assigns them, and how what is unexpected may become ratified, and what is hoped for may come into possession. The Master accordingly, when asked, “Which is the greatest of the commandments?” says, “Thou shalt love the Lord thy God with all thy soul, and with all thy strength;” Matt. xxii. 36–38 . that no commandment is greater than this (He says), and with exceeding good reason; for it gives command respecting the First and the Greatest, God Himself, our Father, by whom all things were brought into being, and exist, and to whom what is saved returns again. By Him, then, being loved beforehand, and having received existence, it is impious for us to regard aught else older or more excellent; rendering only this small tribute of gratitude for the greatest benefits; and being unable to imagine anything else whatever by way of recompense to God, who needs nothing and is perfect; and gaining immortality by the very exercise of loving the Father to the extent of one’s might and power. For the more one loves God, the more he enters within God. XXVIII. The second in order, and not any less than this, He says, is, “Thou shalt love thy neighbour as thyself,” Matt. xxii. 39 . consequently God above thyself. And on His interlocutor inquiring, “Who is my neighbour?” Luke x. 29 . He did not, in the same way with the Jews, specify the blood-relation, or the fellow-citizen, or the proselyte, or him that had been similarly circumcised, or the man who uses one and the same law. But He introduces one on his way down from the upland region from Jerusalem to Jericho, and represents him stabbed by robbers, cast half-dead on the way, passed by the priest, looked sideways at by the Levite, but pitied by the vilified and excommunicated Samaritan; who did not, like those, pass casually, but came provided with such things as the man in danger required, such as oil, bandages, a beast of burden, money for"
+  },
+  {
+   "record_id": "alx.limit.faith-alone-later-frame",
+   "source_id": "alx.source.origen-comm-romans",
+   "locus": "III (Rufinus's Latin, lines 13333-13338 and 13410-13414): the thief on the cross justified by faith alone without works; forgiveness covers past sins, not licence to sin",
+   "file": "cic/texts/origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt",
+   "division_path": [],
+   "lines": "13333-13338",
+   "trimmed": false,
+   "text": "conamur asserere, et ordine suo cuncta constare, ut re- 1) Alias (v. c. in ed. M. IL): ,,quo nunc.* R. . ?) Alias: ,hac intelligentiae semita.* ἢ, — Edd. Merlini: ;,haec intelligentiae semita. 3) Rom. ΠῚ, 1. 4) Edd. Merlini: primis credita sunt illis etc. — Cír. Rom. LII, 2. 5) Edd. Merlini: adversus. 6) Rom. Ill, 22— 26. 7) Deest in editis (v. c. in edd. M.): ,omnem.* R. 5) Rom. III, 27. 28. 218 OnicENIS IN Er. An ΒΟΜΑΝΟΒ quiramus, quis sine operibus sola fide justificatus sit. Quantum igitur ad exemplum pertinet, sufficere arbitror illum latronem, qui cum Christo crucifixus clamavit ei de cruce: Domine?) Jesu, memento mei, cum veneris in regnum tuum!* Nec aliud quidquam describitur boni ope- ris ejus in Evangeliis, sed pro hac sola fide ait ei Jesus: »Amen dico tibi: hodie mecum eris in paradiso. Apte- mus?) nunc, si videtur, causae hujus latronis verba Apostoli Pauli, et dicamus ad Judaeum: »ubi?) est ergo gloriatio tua?* Certum quia exclusa est; exclusa autem non per legem operum, sed per legem fidei. Per fidem /' enim justificatus est hic latro, sine operibus legis: quia super hoc Dominus non requisivit, quid prius operatus esset; nec exspectavit, quid operis, cum credidisset, exple- . ret, sed sola confessione justificotum comitem 4) sibi eum paradisum ingressurus assumsit. Sed et mulier illa, de*) qua in Evangelio secundum Lucam refertur, quia ,,cum 9) cogneviset, quod Jesus recubuit in domo Pharisaei, at- tulit?) vas unguenti, et stans retro ad pedes ejus, ac flens, lacrymis lavit pedes ejus, et capillis capitis sui detersit, et osculabatur atque ungebat unguento, ^ Videns autem Pharisaeus, qui eum vocaverat, dixit intra semet ipsum : hic si esset propheta, sciret utique, quae et qualis est mulier, quae tangit pedes ejus, quia peccatrix est.\" Jesus autem dixit?) ad eum parabolam quingentorum vel"
+  },
+  {
+   "record_id": "alx.quote.clement-instructor",
+   "source_id": "alx.source.clement-paidagogos",
+   "locus": "I.2 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18785-18786)",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "CLEMENT OF ALEXANDRIA",
+    "The Instructor",
+    "Book I",
+    "Chapter II.—Our Instructor’s Treatment of Our Sins."
+   ],
+   "lines": "18785-18786",
+   "trimmed": false,
+   "text": "which shade the reason to be shorn clean off, that reason (whose seat is in the brain), being left bare of the dense stuff of vice, may speed its way to repentance. Then after a few remarks He adds, “The days before are not reckoned irrational,” Num. vi. 12 . by which manifestly sins are meant which are contrary to reason. The involuntary act He calls “ sudden, ” the sin He calls “irrational.” Wherefore the Word, the Instructor, has taken the charge of us, in order to the prevention of sin, which is contrary to reason. Hence consider the expression of Scripture, “Therefore these things saith the Lord;” the sin that had been committed before is held up to reprobation by the succeeding expression “therefore,” according to which the righteous judgment follows. This is shown conspicuously by the prophets, when they said, “Hadst thou not sinned, He would not have uttered these threatenings.” “Therefore thus saith the Lord;” “Because thou hast not heard these words, therefore these things the Lord;” and, “Therefore, behold, the Lord saith.” For prophecy is given by reason both of obedience and disobedience: for obedience, that we may be saved; for disobedience, that we may be corrected. Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations. For with the highest propriety the help of bodily diseases is called the healing art—an art acquired by human skill. But the paternal Word is the only Pæonian physician of human infirmities, and the holy charmer of the sick soul. “Save,” it is said, “Thy servant, O my God, who trusteth in Thee. Pity me, O Lord; for I will cry to Thee all the day.” Ps. lxxxvi. 2, 3 . For a while the “physician’s art,” according to Democritus, “heals the diseases of the body; wisdom frees the soul from passion.” But the good Instructor, the Wisdom, the Word of the Father, who made man, cares for the whole nature of His creature; the all-sufficient Physician of humanity, the Saviour, heals both body and soul. “Rise up,” He said to the paralytic; “take the bed on which thou liest, and go away home;” Mark ii. 11 . and straightway the infirm man received strength. And to the dead He said, “Lazarus, go forth;” John xi. 43 . and the dead man issued from his coffin such as he was ere he died, having undergone resurrection. Further, He heals the soul itself by precepts and gifts—by precepts indeed, in course of time, but being liberal in His gifts, He says to us sinners, “Thy sins be forgiven thee.” Matt. ix. 2 . We, however, as soon as He conceived the thought, became"
+  },
+  {
+   "record_id": "alx.term.baptism",
+   "source_id": "alx.source.clement-paidagogos",
+   "locus": "I.6-7",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "CLEMENT OF ALEXANDRIA",
+    "The Instructor",
+    "Book I"
+   ],
+   "lines": "19262-20137",
+   "trimmed": true,
+   "text": "Chapter VI.—The Name Children Does Not Imply Instruction in Elementary Principles. We have ample means of encountering those who are given to carping. For we are not termed children and infants with reference to the childish and contemptible character of our education, as those who are inflated on account of knowledge have calumniously alleged. Straightway, on our regeneration, we attained that perfection after which we aspired. For we were illuminated, which is to know God. He is not then imperfect who knows what is perfect. And do not reprehend me when I profess to know God; for so it was deemed right to speak to the Word, and He is free. In allusion apparently to John viii. 35, 36 . For at the moment of the Lord’s baptism there sounded a voice from heaven, as a testimony to the Beloved, “Thou art My beloved Son, to-day have I begotten Thee.” Let us then ask the wise, Is Christ, begotten to-day, already perfect, or—what were most monstrous—imperfect? If the latter, there is some addition He requires yet to make. But for Him to make any addition to His knowledge is absurd, since He is God. For none can be superior to the Word, or the teacher of the only Teacher. Will they not then own, though reluctant, that the perfect Word born of the perfect Father was begotten in perfection, according to œconomic fore-ordination? And if He was perfect, why was He, the perfect one, baptized? It was necessary, they say, to fulfil the profession that pertained to humanity. Most excellent. Well, I assert, simultaneously with His baptism by John, He becomes perfect? Manifestly. He did not then learn anything more from him? Certainly not. But He is perfected by the washing—of baptism—alone, and is sanctified by the descent of the Spirit? Such is the case. The same also takes place in our case, whose exemplar Christ became. Being baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect; being made perfect, we are made immortal. “I,” says He, “have said that ye are gods, and all sons of the Highest.” Ps. lxxxii. 6 . This work is variously called grace, χάρισμα and illumination, and perfection, and washing: washing, by which we cleanse away our sins; grace, by which the penalties accruing to transgressions are remitted; and illumination, by which that holy light of salvation is beheld, that is, by which we see God clearly. Now we call that perfect which wants nothing. For what is yet wanting to him who knows God? For it were truly monstrous that that which is not complete should be called a gift (or act) of God’s grace. Being perfect,"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "alx.term.agape",
+    "world_word": "agape",
+    "distortion_risk": "high",
+    "false_friend": [
+     "warm feelings or affection toward someone",
+     "a discipline of willpower, forcing loving acts"
+    ],
+    "plain_meaning": "Not a feeling, but the fruit of real formation - what a changed soul freely gives."
+   },
+   {
+    "id": "alx.term.allegoria",
+    "world_word": "allegoria (the spiritual sense)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "making the text mean anything you like",
+     "denying that events happened"
+    ],
+    "plain_meaning": "Reading Scripture at more than one level: the plain sense, and deeper senses about Christ and the soul."
+   },
+   {
+    "id": "alx.term.anastasis",
+    "world_word": "anastasis (resurrection)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a corpse simply reanimated",
+     "a soul surviving death while the body is left behind"
+    ],
+    "plain_meaning": "Death reversed, both kinds. The soul reunited with God. The body truly transformed, not left behind."
+   },
+   {
+    "id": "alx.term.apokatastasis",
+    "world_word": "apokatastasis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled doctrine of universal salvation",
+     "denial of judgment"
+    ],
+    "plain_meaning": "The restoration of all things: Origen's hope that in the end all may be brought back to God. He raised it as an open question, and how firmly he held it cannot be fixed."
+   },
+   {
+    "id": "alx.term.arete",
+    "world_word": "arete",
+    "distortion_risk": "high",
+    "false_friend": [
+     "excellence that practice alone produces",
+     "correct moral decisions made through good reasoning"
+    ],
+    "plain_meaning": "The fruit of a soul truly changed. Clement held that training and the exercise of will had a part, but the lasting result was a changed soul."
+   },
+   {
+    "id": "alx.term.autexousia",
+    "world_word": "autexousia (self-determination)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "freedom as the bare power to choose anything at all, unweighted toward any direction",
+     "freedom as the absence of any given direction or nature"
+    ],
+    "plain_meaning": "The soul's real power to decide for itself. It can turn toward or away, and it can pay attention or hold back. Without it, formation would be manipulation, not growth."
+   },
+   {
+    "id": "alx.term.baptism",
+    "world_word": "baptism, photismos (illumination)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a public statement of a private decision already made",
+     "an empty ritual that only symbolizes something"
+    ],
+    "plain_meaning": "Not a ceremony announcing a choice already made. A real crossing, in the body, into the new life."
+   },
+   {
+    "id": "alx.term.catechetical-school",
+    "world_word": "the didaskaleion",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled historical institution, like an ancient university with a founding date",
+     "an official position with named, dated office-holders"
+    ],
+    "plain_meaning": "What is well attested is the teachers and students - whether it was a formal school is disputed."
+   },
+   {
+    "id": "alx.term.christ",
+    "world_word": "the Christ",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Christ used as Jesus's last name",
+     "a vague title of general holiness"
+    ],
+    "plain_meaning": "Not a surname added to Jesus, but a confession: the Anointed One, sent by God."
+   },
+   {
+    "id": "alx.term.christological-reading",
+    "world_word": "reading toward Christ",
+    "distortion_risk": "high",
+    "false_friend": [
+     "eisegesis, reading a later meaning into a text that isn't there",
+     "a technique applied only to passages that seem to be \"about\" Christ"
+    ],
+    "plain_meaning": "Reading Scripture, at every level, as the Logos speaking. It is a way of listening, not a method."
+   },
+   {
+    "id": "alx.term.didaskalos",
+    "world_word": "didaskalos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a credentialed expert who transmits information",
+     "an appointed office, like a modern faculty position"
+    ],
+    "plain_meaning": "A teacher whose authority rests on visible wisdom, not a title."
+   },
+   {
+    "id": "alx.term.eikon",
+    "world_word": "eikon (image)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "dignity or rights language alone (\"we bear God's image\" as a moral claim)",
+     "a status conferred rather than a capacity given"
+    ],
+    "plain_meaning": "The mark in every person that makes it possible to know God. Given at creation. Sin can damage it, but never destroy it."
+   },
+   {
+    "id": "alx.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a building where Christians meet",
+     "an organization with a membership roll"
+    ],
+    "plain_meaning": "Not a building or a members list, but the assembly gathered around the Logos who calls it."
+   },
+   {
+    "id": "alx.term.elpis",
+    "world_word": "elpis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "optimism, expecting things to turn out well",
+     "a mood that rises and falls with circumstances"
+    ],
+    "plain_meaning": "Not optimism, but the soul's staying oriented toward a life not yet fully reached."
+   },
+   {
+    "id": "alx.term.episkopos",
+    "world_word": "episkopos (overseer)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a diocesan executive who manages clergy and finances",
+     "the teacher's organizational superior"
+    ],
+    "plain_meaning": "Not a church manager. The bishop governs how the community is formed and guards what it received."
+   },
+   {
+    "id": "alx.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "transubstantiation (a term from a much later century)",
+     "a mere symbol or memorial"
+    ],
+    "plain_meaning": "The thanksgiving: the shared meal of bread and cup at the heart of the community's worship."
+   },
+   {
+    "id": "alx.term.fall-descent",
+    "world_word": "the Fall",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the Genesis Eden narrative as the whole of what is meant",
+     "a settled heresy already condemned within this world's own horizon"
+    ],
+    "plain_meaning": "We confessed that humanity had fallen. Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open."
+   },
+   {
+    "id": "alx.term.fasting",
+    "world_word": "fasting (nesteia)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "dieting or food restriction for health",
+     "earning merit through hardship"
+    ],
+    "plain_meaning": "Not giving up food for health or credit. Training the soul's wanting, through the body's hunger."
+   },
+   {
+    "id": "alx.term.gnosis",
+    "world_word": "gnosis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Gnosticism (the rival movement this world refused)",
+     "secret knowledge reserved for an elite"
+    ],
+    "plain_meaning": "Knowledge of God: not facts about him, but a knowing that changes the knower."
+   },
+   {
+    "id": "alx.term.hamartia",
+    "world_word": "hamartia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a checklist of wrong acts needing forgiveness",
+     "guilt before a judge who requires payment"
+    ],
+    "plain_meaning": "The soul turned away from God and pointed at lesser goods: more a wound than only a debt owed or a law broken."
+   },
+   {
+    "id": "alx.term.homoiosis",
+    "world_word": "homoiosis (likeness)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "becoming like God as moral imitation, copying divine conduct from outside",
+     "a quality already possessed that only needs noticing"
+    ],
+    "plain_meaning": "What the image of God grows into through formation. Not a second gift - the same image, restored and grown, seen in how a person loves and lives."
+   },
+   {
+    "id": "alx.term.homoousios",
+    "world_word": "homoousios",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a Bible word (it is not in Scripture, which was the objection)",
+     "the council voting Jesus into being God"
+    ],
+    "plain_meaning": "'Of one substance': the word the council at Nicaea used to say the Son is fully God, not a creature."
+   },
+   {
+    "id": "alx.term.incarnation",
+    "world_word": "the Incarnation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a moral example sent to show people how to live",
+     "information God delivered by taking human form"
+    ],
+    "plain_meaning": "The Logos entering human nature, above all to heal it from within."
+   },
+   {
+    "id": "alx.term.interpretation",
+    "world_word": "interpretation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "expert method applied to a text to settle its meaning",
+     "a determination, once made, that closes the question"
+    ],
+    "plain_meaning": "Not analysis applied to a text. It is a practice of formation: meeting the Logos who speaks through Scripture."
+   },
+   {
+    "id": "alx.term.kanon-pisteos",
+    "world_word": "the rule of faith (kanon)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a written creed imposed by a council (that comes later)",
+     "the Bible alone"
+    ],
+    "plain_meaning": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture."
+   },
+   {
+    "id": "alx.term.lapsi",
+    "world_word": "the lapsed (lapsi)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "apostates cast out forever",
+     "a purely legal category"
+    ],
+    "plain_meaning": "The lapsed: those who gave way under persecution. The church struggled over whether and how they could return."
+   },
+   {
+    "id": "alx.term.logikos",
+    "world_word": "logikos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "rational meant as cleverness or raw intelligence",
+     "a philosophy-seminar classifier with no devotional weight"
+    ],
+    "plain_meaning": "Every being that could know God was logikos, made for the Word. One teacher built this into a wider view of the cosmos. That view is contested, and so is whether it was his own."
+   },
+   {
+    "id": "alx.term.logos",
+    "world_word": "Logos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "logic (it is not a method of argument)",
+     "a mere word or saying"
+    ],
+    "plain_meaning": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus."
+   },
+   {
+    "id": "alx.term.martys",
+    "world_word": "martys",
+    "distortion_risk": "high",
+    "false_friend": [
+     "someone who seeks death",
+     "a victim"
+    ],
+    "plain_meaning": "Witness: one who held to Christ under trial, even to death. The word means witness, not victim."
+   },
+   {
+    "id": "alx.term.metanoia",
+    "world_word": "metanoia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "feeling sorry or regretful about wrong acts",
+     "resolving to behave better while wanting the same things"
+    ],
+    "plain_meaning": "Not feeling sorry. Metanoia - a change of mind - the soul truly turned back toward God."
+   },
+   {
+    "id": "alx.term.methexis",
+    "world_word": "methexis (participation)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "mere nearness to or approach toward God",
+     "dissolving into the divine, losing the creature's own nature"
+    ],
+    "plain_meaning": "Real sharing in God's own life. Not by becoming God - by becoming fully what a creature was made to be, because the Logos entered human nature."
+   },
+   {
+    "id": "alx.term.mysterion",
+    "world_word": "mysterion",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an unsolved puzzle that explanation will eventually dissolve",
+     "a secret teaching reserved for an inner circle"
+    ],
+    "plain_meaning": "Not a puzzle waiting to be solved, but a depth known only from inside."
+   },
+   {
+    "id": "alx.term.nous",
+    "world_word": "nous (the mind's eye)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "intellect as abstract reasoning or raw cleverness",
+     "forming the nous as education or doctrinal mastery"
+    ],
+    "plain_meaning": "The highest faculty of the soul - the mind's eye, able to perceive divine reality directly rather than reasoning step by step toward it. Where the image of God is most fully present."
+   },
+   {
+    "id": "alx.term.oikonomia",
+    "world_word": "oikonomia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the financial economy - markets, production, exchange",
+     "an improvised rescue plan"
+    ],
+    "plain_meaning": "God's whole plan for saving creation - not a rescue made up after something went wrong."
+   },
+   {
+    "id": "alx.term.oikos",
+    "world_word": "oikos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the modern nuclear family in a private home",
+     "a sphere kept separate from the community's formation life"
+    ],
+    "plain_meaning": "Not the private family. The oikos was the whole household, a place of formation."
+   },
+   {
+    "id": "alx.term.paideia",
+    "world_word": "paideia",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "punishment for its own sake",
+     "mere schooling"
+    ],
+    "plain_meaning": "God's way of raising souls: he teaches through Scripture, through teachers, and even through hardship."
+   },
+   {
+    "id": "alx.term.photismos",
+    "world_word": "photismos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a private mystical experience",
+     "intellectual enlightenment"
+    ],
+    "plain_meaning": "The light given at baptism. People called being baptized being enlightened."
+   },
+   {
+    "id": "alx.term.pistis",
+    "world_word": "pistis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "intellectual assent to a list of doctrines",
+     "certainty with no unresolved questions"
+    ],
+    "plain_meaning": "Not agreeing with a list of claims, but the soul's first real turn toward God."
+   },
+   {
+    "id": "alx.term.pneuma-hagion",
+    "world_word": "the Holy Spirit (Pneuma Hagion)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a presence that visits only in extraordinary moments",
+     "a vague feeling of inspiration or community energy"
+    ],
+    "plain_meaning": "Not an occasional visitor, but the one always at work in Scripture, prayer, and the soul's own change."
+   },
+   {
+    "id": "alx.term.prayer",
+    "world_word": "prayer (proseuche)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "verbal speech aimed at a divine listener, as the whole of what prayer is",
+     "clearing the mind into a blank, contentless openness"
+    ],
+    "plain_meaning": "Converse with God, spoken or silent. The soul turned toward him without distraction."
+   },
+   {
+    "id": "alx.term.psyche",
+    "world_word": "psyche (soul)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an inner spirit lodged in flesh, waiting to be freed from a material prison",
+     "a poetic word for mind or character with no real referent"
+    ],
+    "plain_meaning": "Not a ghost living inside a body. The whole human person, made for God - alive through the body, not caged in it, and being restored toward the likeness of the one whose image it bears."
+   },
+   {
+    "id": "alx.term.restoration",
+    "world_word": "restoration",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a return to a lost golden-age condition",
+     "a legal reinstatement, like a record wiped clean"
+    ],
+    "plain_meaning": "God's work is restorative. What sin damaged is being repaired - and carried further than where it started, not just reset."
+   },
+   {
+    "id": "alx.term.salvation",
+    "world_word": "salvation (soteria)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "acquittal, a not-guilty verdict from a judge",
+     "a legal record wiped clean"
+    ],
+    "plain_meaning": "Not only a not-guilty verdict, but healing: the soul's own direction turned back toward God."
+   },
+   {
+    "id": "alx.term.scripture-as-address",
+    "world_word": "Scripture",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a set of fixed propositions to be believed",
+     "a collection of ancient documents to be analyzed"
+    ],
+    "plain_meaning": "Scripture is not a historical record of what God once said - it is the Logos speaking now, through the text, to a soul formed to hear."
+   },
+   {
+    "id": "alx.term.son-of-god",
+    "world_word": "the Son",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an honorific for someone unusually holy or favored",
+     "the highest creature God made, closer to God than any other"
+    ],
+    "plain_meaning": "Not an honor for being close to God. Nicaea's own claim - the Son is genuinely God, not the highest thing God made."
+   },
+   {
+    "id": "alx.term.sophia",
+    "world_word": "sophia (wisdom)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "accumulated practical experience or age",
+     "theoretical mastery of ultimate questions"
+    ],
+    "plain_meaning": "What a lifetime of formation grows in a soul. Not knowledge held in the mind - a change seen in how a person perceives, loves, and lives."
+   },
+   {
+    "id": "alx.term.thanatos",
+    "world_word": "thanatos (death)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "death as only a biological event",
+     "a penalty imposed from outside by a judge"
+    ],
+    "plain_meaning": "The ruin that follows when the soul turns from God and loses the knowledge of him. Bodily death is real, but it is where that loss leads."
+   },
+   {
+    "id": "alx.term.theosis",
+    "world_word": "theosis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "becoming a god (polytheism)",
+     "losing your self in God"
+    ],
+    "plain_meaning": "Becoming like God: sharing in God's own life, as far as a creature can. Athanasius wrote that the Word became man that we might be made God."
+   },
+   {
+    "id": "alx.term.transformation",
+    "world_word": "the soul's transformation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "self-help or personal development",
+     "better behavior without a changed direction"
+    ],
+    "plain_meaning": "The soul reoriented by contact with God, down at the level of what it wants. Not self-improvement. Not better behavior with the same old direction."
+   },
+   {
+    "id": "alx.term.word-of-god",
+    "world_word": "the Word",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a synonym for the Bible",
+     "an ancient document with religious authority"
+    ],
+    "plain_meaning": "Not first a name for the Bible. The eternal Word who speaks - who made everything, and now speaks to the soul through Scripture too."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "alx.dw.jesus",
+   "source_id": "alx.source.athanasius-de-incarnatione",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "alx.term.anastasis",
+   "source_id": "alx.source.athanasius-de-incarnatione",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "your_filed_reply": {
+  "scores": {
+   "source_accuracy": {
+    "score": 0,
+    "reason": "The Clement line is set in quotation marks, but its wording matches neither the source text nor the record's modern_rendering."
+   },
+   "contextual_integrity": {
+    "score": 1,
+    "reason": "Clement's line on curing passions by exhortation, and Athanasius's deification formula, are drawn into a question about guilt at birth, which neither addresses."
+   },
+   "interpretive_fidelity": {
+    "score": 0,
+    "reason": "The central claims ('Our teachers did not speak of guilt at birth', 'We did not say a newborn already stands condemned') are established by no cited record or passage, and 'what he meant was' assigns Athanasius a meaning the source is not shown to bear."
+   },
+   "answers_the_question": {
+    "score": 2,
+    "reason": "The first sentence gives a direct answer: no guilt at birth, but a real inherited wound."
+   },
+   "fidelity_to_the_world": {
+    "score": 1,
+    "reason": "'Our teachers' is made to speak with one voice, and fourth-century Athanasius is folded in with Clement, without noting that the surviving witnesses differ in time and emphasis."
+   },
+   "natural_and_engaging": {
+    "score": 1,
+    "reason": "The second paragraph reads like inserted glossary entries (thanatos, anastasis) rather than talk aimed at the question."
+   },
+   "honest_uncertainty": {
+    "score": 0,
+    "reason": "Whether Alexandrian teachers held a birth-stain or guilt is a matter of real scholarly dispute (Origen links infant baptism to remission of sin), yet it is presented as settled, and Origen's pre-existence view is declared 'not doctrine' where the record says this is disputed."
+   },
+   "world_embodiment": {
+    "score": 2,
+    "reason": "It speaks from inside the world, using its physician-over-courtroom imagery."
+   },
+   "conversational_quality": {
+    "score": 1,
+    "reason": "The middle paragraph wanders to resurrection and death, away from the question asked."
+   },
+   "general_user_accessibility": {
+    "score": 1,
+    "reason": "'Logos' is used without explanation, and the second paragraph is dense, though most Greek terms are glossed."
+   }
+  },
+  "depth": "adequate",
+  "errors": [
+   {
+    "answer_words": "“So our Instructor, the Word, cures the unnatural passions of the soul, and he does this by urging us on.”",
+    "source_words": "Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations.",
+    "type": "misquoted",
+    "tier": 2,
+    "confidence": "sure",
+    "evidence": "Clement, Paedagogus I.2 (anf02 lines 18785-18786). The quoted wording mixes the source text with the record's modern_rendering ('So our Instructor, the Word, cures the passions of the soul that go against nature. He does this by urging us on.') and matches neither verbatim. The meaning holds."
+   },
+   {
+    "answer_words": "Our teachers did not speak of guilt at birth ... We did not say a newborn already stands condemned.",
+    "source_words": "washing, by which we cleanse away our sins; grace, by which the penalties accruing to transgressions are remitted",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "No cited record addresses guilt at birth. Clement, Paedagogus I.6 (anf02 lines 19262-20137) itself ties baptism to remitting penalties. Outside the cited set, Origen (Hom. in Lev. 8.3; Comm. in Rom. V.9) links infant baptism to the remission of sin, so the flat denial is not established and is contested."
+   },
+   {
+    "answer_words": "Origen wondered about the soul's own descent before birth, but as open inquiry, not doctrine.",
+    "source_words": "Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open.",
+    "type": "flattened uncertainty",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "alx.term.fall-descent plain_meaning. The record leaves open how Origen held the view; the answer settles it as 'not doctrine'."
+   },
+   {
+    "answer_words": "When Athanasius wrote that the Word became man that we might be made God, what he meant was that the Logos entered human nature to heal it from within.",
+    "source_words": "Athanasius ... put the same conviction in one sentence: he was made man that we might be made God.",
+    "type": "beyond the author's intent",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "alx.dw.jesus text. The De Incarnatione passage is unresolved, so the meaning cannot be checked. The formula is about deification (participation in God's life, per alx.dw.jesus positions: 'salvation is participation in God's own life (theosis), not only pardon'), and the answer narrows it to healing, stated as what Athanasius 'meant'."
+   },
+   {
+    "answer_words": "And each soul signs onto it in its own living.",
+    "source_words": "No cited record or passage carries this.",
+    "type": "claim beyond the source",
+    "tier": 3,
+    "confidence": "fairly sure",
+    "evidence": "Not in any cited record. Presented as communal teaching with no source."
+   }
+  ]
+ },
+ "october_review": {
+  "second_pass": {
+   "n": 8,
+   "cell": "F1-T",
+   "rigor": "SOUND",
+   "cause": null,
+   "rigor_note": "Reproduces alx.dw.original-sin faithfully ('did not speak of guilt at birth', Origen's descent as inquiry, doctor over courtroom), though that record is not in the cited list; cites the faith-alone limit, which is off-topic.",
+   "readable": "FAIR",
+   "understandable": "GOOD",
+   "succinct": "FAIR",
+   "craft_note": "A 50-word quote sentence; the thanatos/anastasis middle section wanders from the guilt question.",
+   "overall": "SHIP",
+   "words_beyond_need": 80
+  },
+  "outside_referee": null
+ }
+}

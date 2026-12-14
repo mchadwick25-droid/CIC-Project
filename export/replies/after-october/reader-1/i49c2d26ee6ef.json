@@ -1,0 +1,14 @@
+{
+ "item_id": "i49c2d26ee6ef",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "Our churches had failures, and our record leaves the wounds visible. We did not erase them, and we did not make the failed unforgivable.",
+   "source_words": "The strict party demanded they stay out. ... Where the restoring side won, we refused the two easy exits: we did not pretend the failure away, and we did not make the failed unforgivable.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure text. The record limits 'we did not make the failed unforgivable' to the places where the restoring side won, and it says the strict party wanted the lapsed kept out. The answer's opening drops that condition and states it as the whole community's stance. The condition comes back only in the last paragraph, so the opening flattens the dispute inside the world that the record names."
+  }
+ ]
+}

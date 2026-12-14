@@ -1,0 +1,22 @@
+{
+ "item_id": "i71a7d2305224",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "they held it, taught it, sang it, and on the Persian side died for it",
+   "source_words": "the gap between lived claim and provable chain is the answer's honest center",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "None of the three cited records (syr.dw.apostolic, syr.dw.corpus-and-its-edges, syr.story.edessa-flood-201) or the supplied Aphrahat VI passage (npnf213 lines 25634-26374) mentions martyrdom on the Persian side. The claim may be true of the world, but nothing cited here supports it, and it is placed as evidence in an answer about what the record can prove."
+  },
+  {
+   "answer_words": "That story is our cherished legend. It was written down late, and it is not a document from the beginning. We tell it as our legend, not as our history.",
+   "source_words": "The beloved story of the king who wrote to Jesus is a legend. It was written down generations later to give our church an apostolic beginning. We tell it as our legend, not as our history.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: repetition. Three sentences in a row make the same point (legend, written late, legend not history). The answer joins the wording of syr.dw.apostolic and syr.dw.corpus-and-its-edges without merging them. The October second pass flagged the same repeat."
+  }
+ ]
+}

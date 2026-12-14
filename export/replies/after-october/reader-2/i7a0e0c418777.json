@@ -1,0 +1,30 @@
+{
+  "item_id": "i7a0e0c418777",
+  "reader": "reader-2",
+  "added_errors": [
+    {
+      "answer_words": "We did not read Genesis the way people now argue about it - as science. That was not because we doubted the text. It was because we read for something else.",
+      "source_words": "Ephrem, Commentary on Genesis, Prologue and 1.1 (as cited by the outside referee): 'let no one think there is anything allegorical in the work of the six days'",
+      "type": "other: misleading by omission (the literal sense of Genesis)",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Outside referee (F2-P, n 11, item 7), citing Ephrem's Commentary on Genesis (tr. Mathews and Amar, FC 91). That source is not among this item's cited passages, so I cannot check it here. Ephrem insisted on a literal reading of the six days, so the symbolic reading sat alongside the historical one and did not replace it. 'We read for something else', together with the close 'the words were never only what they plainly said', leaves a visitor thinking the plain sense was set aside. The cited record syr.dw.reading uses the same framing, so the record needs correcting too, not only the answer."
+    },
+    {
+      "answer_words": "Scripture's words were each a raza to us",
+      "source_words": "A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. (syr.term.raza-shrara, plain_meaning)",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "The term record says a raza is a thing in Scripture or nature that discloses a truth. It does not say every word of Scripture is one. The outside referee (F2-P, n 11) also calls 'each' an overstatement. This is a separate point from my earlier one-author-as-tradition error on the same sentence: that error is about whose method it is, and this one is about how far the method reaches."
+    },
+    {
+      "answer_words": "the pointing is not arbitrary. The raza and its truth belong together.",
+      "source_words": "(no source; the answer has already said: 'The raza is not a stand-in a reader picks at will. It is bound to the truth it shows.')",
+      "type": "other: repetition (craft)",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "The October second pass (n 11, craft_note) found that the raza definition is repeated. The answer says three times that the raza is bound to its truth and is not arbitrary, using about 70 words beyond need."
+    }
+  ]
+}

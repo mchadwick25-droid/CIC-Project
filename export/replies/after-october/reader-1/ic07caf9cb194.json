@@ -1,0 +1,24 @@
+{
+ "item_id": "ic07caf9cb194",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "We did.",
+   "source_words": "No source; the question was 'For someone whose mind won't settle, does your community's practice offer anything?'",
+   "type": "other: opening does not match the question",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asks in the present tense whether the practice offers anything. 'We did.' replies to a different question, as if asked 'did you?', and it has no verb to complete it. This is a small but audible seam at the very start of the answer. The second pass flagged it.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "And after the council at Nicaea, when the emperors' power stood behind the church, saying no to the agreed faith could cost a person their place.",
+   "source_words": "the drawn boundary hardens post-325: the same tradition that licensed inquiry also learned to anathematize",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.dw.doubt (tensions; use_note not_for 'post-Nicene practice, when the same tradition learned to anathematize'). The record says the tradition itself came to anathematize after 325. No cited record or passage mentions imperial power. The answer adds the emperors as the setting of the hardening, which moves the weight from the church's own act to the state. The claim is broadly defensible historically, but nothing in this item sources it.",
+   "after_october_review": true
+  }
+ ]
+}

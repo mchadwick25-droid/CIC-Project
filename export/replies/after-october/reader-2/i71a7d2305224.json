@@ -1,0 +1,30 @@
+{
+  "item_id": "i71a7d2305224",
+  "reader": "reader-2",
+  "added_errors": [
+    {
+      "answer_words": "the one woven Gospel already the standard",
+      "source_words": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. (syr.term.ewangeliyon-da-mhallete, plain_meaning)",
+      "type": "other: unexplained term (accessibility)",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "Lexicon flag syr.term.ewangeliyon-da-mhallete. The answer never says that 'the one woven Gospel' means a single harmony of the four Gospels. A general reader cannot decode it. I named this in my accessibility score but logged only 'the covenant'."
+    },
+    {
+      "answer_words": "By the time our own teachers begin to write - the 330s - the practices are already there: the assembly on the first day of the week, the fast, the covenant already established enough to need correcting, the one woven Gospel already the standard.",
+      "source_words": "(no source; craft defect within the answer itself)",
+      "type": "other: overlong sentence (craft)",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "The October second pass (n 18, craft_note) flagged this 42-word sentence. It is well past the roughly 25-word ceiling. It also packs a dash-aside and a four-item list, two of whose items are unexplained terms, into one sentence."
+    },
+    {
+      "answer_words": "We tell it as our legend, not as our history.",
+      "source_words": "(no source; the answer has just said: 'That story is our cherished legend. It was written down late, and it is not a document from the beginning.')",
+      "type": "other: repetition (craft)",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "The October second pass (n 18, craft_note) noted that 'cherished legend... not a document from the beginning' repeats. The second paragraph says three times running that the Addai story is legend and not history. The answer is about 50 words longer than it needs to be."
+    }
+  ]
+}

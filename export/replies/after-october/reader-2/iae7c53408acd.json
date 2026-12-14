@@ -1,0 +1,15 @@
+{
+ "item_id": "iae7c53408acd",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "What turned dangerous was not gathering itself, but where you gathered and under whose crown.",
+   "source_words": "The churches were demolished, their vessels were deposited in the treasury, and Symeon was arrested as a traitor to the kingdom and the religion of the Persians. Thus the Magi, with the co-operation of the Jews, quickly destroyed the houses of prayer.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Sozomen HE II.9 (npnf202 lines 28868-28980). On the Persian side, gathering itself was the target: the Magi grew angry when the Christians 'began to form churches', and the churches and houses of prayer were demolished. 'Not gathering itself' fits Roman-side Edessa, but the sentence covers both sides. The phrase 'under whose crown' partly saves it, so I am unsure. syr.dw.outsiders-empire does not have this sentence, so it is the answer's own addition.",
+   "after_october_review": true
+  }
+ ]
+}

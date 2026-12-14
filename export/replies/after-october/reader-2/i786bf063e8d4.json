@@ -1,0 +1,22 @@
+{
+ "item_id": "i786bf063e8d4",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "But it was worship, not an argument worked out.",
+   "source_words": "passim (the monarchical-bishop program); Trall. 9 and Smyrn. 7 (whether Christ truly suffered in the flesh)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.god-and-argument sources. Ignatius is cited only for the bishop program and the suffering-in-the-flesh dispute, and his passage did not resolve. No cited record or passage calls Ignatius's 'our God' language worship rather than argument. This is an unmarked interpretation presented as fact. I noted it under interpretive fidelity but did not log it as an error."
+  },
+  {
+   "answer_words": "If you are asking what we argued about among ourselves, the honest answer is not God's nature as later councils took it up. No gathering of ours ever met to settle a question like that about God. That kind of deciding belongs to a later world. What we actually argued about, letter after letter, was two things. One was who should lead us: one bishop, or a council of elders. The other was whether Christ truly suffered in the flesh. Those were our real fights.",
+   "source_words": "But if you are asking what we argued about among ourselves, the honest answer is not God's nature as later councils took it up.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: off-question padding lifted almost word for word from pahc.witness.god-and-argument text. The visitor asked how Jesus relates to the Father and the Spirit. A third of the answer goes to the leadership and suffering-in-the-flesh disputes instead. The October second pass flagged this paragraph as off the question (about 80 words beyond need)."
+  }
+ ]
+}

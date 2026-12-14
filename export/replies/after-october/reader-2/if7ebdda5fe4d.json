@@ -1,0 +1,22 @@
+{
+  "item_id": "if7ebdda5fe4d",
+  "reader": "reader-2",
+  "added_errors": [
+    {
+      "answer_words": "It was the Logos speaking now, through the text, to a soul being formed to hear.",
+      "source_words": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus. (alx.term.logos, plain_meaning; false_friend: \"logic (it is not a method of argument)\", \"a mere word or saying\")",
+      "type": "other: unexplained high-risk term (accessibility)",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "Lexicon flag alx.term.logos (distortion_risk high). 'Logos' appears in the opening paragraph with no gloss, and the later 'the Word speaking now' is never tied back to it. A general reader may hear 'logic' or 'a word'. I noted this in my accessibility score but did not log it as an error."
+    },
+    {
+      "answer_words": "What you are missing is time, company, and the expectation that the text will do something to you rather than merely tell you something.",
+      "source_words": "(no source; craft defect within the answer itself: 'What you are missing is formation.' / 'You are also reading without a teacher.' / 'It was the Word speaking now, in this moment, to the person listening.')",
+      "type": "other: repetition (craft)",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "The October second pass (n 11, craft_note) found that the 'what you are missing' point is made four times in 375 words, with about 150 words beyond need. The closing sentence repeats points already made in paragraphs 1, 2, 4 and 5, and 'the Word speaking now' repeats the opening paragraph almost word for word."
+    }
+  ]
+}

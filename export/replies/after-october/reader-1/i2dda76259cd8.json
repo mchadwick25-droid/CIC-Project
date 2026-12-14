@@ -1,0 +1,22 @@
+{
+ "item_id": "i2dda76259cd8",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "We do not know how far that teaching reached beyond that one community.",
+   "source_words": "There are two ways of doctrine and authority, the one of light, and the other of darkness. But there is a great difference between these two ways.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Barnabas 18 (anf01 lines 13135-13286), together with the cited force record pahc.force.two-ways-catechetical-inheritance: 'Barnabas 18 to 20 gives the same pattern as light and darkness. A separate Latin witness shows it too. So the pattern was known more widely than the Didache's own version.' The answer hedges into near-total ignorance something the cited record treats as evidenced: the schema circulated beyond one community, even if its use as entry catechesis everywhere is unproven."
+  },
+  {
+   "answer_words": "We are not going to pretend it fits neatly together with Justin's own wider reach.",
+   "source_words": "So that even they who lived before Christ, and lived without reason, were wicked and hostile to Christ, and slew those who lived reasonably.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706). In the same passage Justin draws his own hard line between those who lived with reason and those who lived without it ('wicked and hostile to Christ'). The answer gives only Justin's inclusive half and sets it against a 'stark' Two Ways. That makes the contrast look sharper than the passage allows. Justin is also answering an objection about whether people before Christ were 'irresponsible', which is not a statement on the eternal fate of outsiders."
+  }
+ ]
+}

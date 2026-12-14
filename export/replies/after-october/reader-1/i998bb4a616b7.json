@@ -1,0 +1,30 @@
+{
+ "item_id": "i998bb4a616b7",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "The hours before it, the work that filled the rest of the week, what it meant to the person who could not read the scroll for themselves - we would rather tell you plainly that those details are missing than invent a day we cannot actually show you.",
+   "source_words": "Most of us could not read. Most of us left no letters because we could not have written one.",
+   "type": "other: craft - overlong sentence (47 words) built on a fronted list",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The October second pass ('One 47-word sentence'). This is far past the roughly 25-word ceiling for participant-facing text, and a fronted three-part list hangs off a dash before the main clause. pahc.limit.ordinary-majority statement shows the same limit put in short sentences."
+  },
+  {
+   "answer_words": "An ordinary member's day - what a morning looked like, what work filled the hours, how the teaching sounded when you could not read it yourself - none of that made it onto the page.",
+   "source_words": "The quiet majority of us never made it onto the page.",
+   "type": "other: craft - the limit is stated twice",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The October second pass ('the limit is stated twice'). The first paragraph's statement that ordinary days never reached the page is repeated almost item for item in the second paragraph's 'The hours before it, the work that filled the rest of the week ... those details are missing'. That adds length without adding content (pahc.limit.ordinary-majority statement)."
+  },
+  {
+   "answer_words": "who carried correction across distances, who argued about whether one bishop or a council of elders should govern",
+   "source_words": "We are of opinion, therefore, that those appointed by them, or afterwards by other eminent men, with the consent of the whole Church, and who have blamelessly served the flock of Christ ... cannot be justly dismissed from the ministry.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 44 (anf01 lines 1911-1945) argues against removing blameless appointed leaders, not over one bishop versus a council. Ignatius, Magnesians 6 (anf01 lines 5847-5886) urges unity with the bishop and does not argue against a plural pattern. The cited story record says the two-pattern comparison is 'this world's own analytical construction' (pahc.story.day-under-bishop-and-presbyters absent_detail). No writer framed that choice as a debate."
+  }
+ ]
+}

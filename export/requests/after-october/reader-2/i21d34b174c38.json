@@ -1,0 +1,514 @@
+{
+ "item_id": "i21d34b174c38",
+ "kind": "after_october",
+ "reader": "reader-2",
+ "world": "syr",
+ "instructions": "Your scores are filed. Below are the October second-pass grades and outside-referee findings for this answer. You may add errors you missed. Mark each one after_october_review: true. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "added_errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "added_errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence",
+      "after_october_review"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      },
+      "after_october_review": {
+       "const": true
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "What, if anything, did people give up to belong to your community?",
+ "answer": "What a person gave up depended on what kind of belonging they chose. We offered two paths, not one.\n\nEveryone who came to the font gave up the old gods. Baptism was a public event, sung as a second birth, and the one who came up from the water received the sealing and the Holy Spirit. That much everyone gave: the old worship, and the willingness to be named publicly as one of us. On the Persian side of our world, where we lived under a hostile crown, being known as a Christian could cost you everything. When the persecution came, bishops died first, then the covenant's vowed members. So the first answer is: everyone gave up the old worship, and on the Persian side some gave their lives.\n\nBut there was a second path, and it cost far more. The sons and daughters of the covenant - the qyama - gave up marriage for good. That vow was taken for life. They stayed in town, among their own kin, and served the congregation through fasting, vigil, and prayer. Later accounts say the daughters' choirs sang our teaching hymns in the churches. The vow itself is solid; how their order was structured inside is thinly documented. What we can say plainly is this: they gave up marriage, children, and an ordinary household, and they did not leave for the desert. They lived the vow where everyone could see it.\n\nMost of our people married and raised children. Their cost was being marked out in a city of many religions, with rival teachers at every door. What their households gave up day by day, beyond the old gods and the willingness to be known, our record does not say. The voices that survive are the vowed celibates, and they wrote mostly to each other. We will not invent an ordinary believer's account to fill that silence.",
+ "cited_records": [
+  {
+   "id": "syr.dw.born-again-endtimes",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-epiphany-hymns",
+     "locus": "the baptismal tradition's font imagery (the churches' own hymns; attribution disputed)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "XXII (death's kingdom made void)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-three-homilies",
+     "locus": "On Our Lord (Sheol to Kingdom)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "VI (the second birth; the Spirit received in baptism)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice says its churches sang baptism as new birth bringing the Spirit, and that its hope for the end was resurrection and judgment, not rapture.",
+    "not_for": [
+     "a private conversion experience in the modern born-again sense",
+     "a claim that the Epiphany baptismal hymns are certainly Ephrem's own",
+     "a claim that this world held anything like a rapture or secret removal of believers"
+    ],
+    "years": {
+     "from": 337,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "We would recognize the words \"born again\" at once. Our churches sang of baptism as a womb. They sang of the shining garments of the newly baptized, and of the sealing, the sign set on each one who came up from the water. Our teachers called baptism a second birth, in which the believer receives the Holy Spirit. For us, new birth was a public event in the church, celebrated in hymn. It was not a private moment of conversion. We did not believe in anything like the rapture. Our picture of the end was different and older. Death's kingdom, which has ruled since Adam, had already been broken into by one Man. At the end, the dead rise the way seed rises. The Judge repays everyone what is due. Sheol gives up its captives, and the Kingdom receives the invited. The sage wrote a whole letter on death and the last times, one of his Demonstrations, and there is no rapture in it. What he preached was resurrection.",
+   "positions": [
+    "baptism is new birth - sung as womb, light, and robe in the churches' own baptismal hymns",
+    "the end is resurrection, judgment, and the Kingdom - death's dominion already broken",
+    "no secret removal of believers appears anywhere in the record; the hope is bodily and cosmic"
+   ],
+   "tensions": [
+    "the richest baptismal hymns come down under the poet's name but may be the near tradition's - they are voiced as the churches' own singing, not his personal witness"
+   ]
+  },
+  {
+   "id": "syr.gravity.persecution-endurance",
+   "record_type": "gravity",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "V (Of Wars); XXI (Of Persecution)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.sozomen-historia-ecclesiastica",
+     "locus": "II.9-14",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "On the Persian side, faithfulness took the shape of endurance under Shapur II's persecution, with martyred bishops as exemplars, while Roman-side Edessa knew doctrinal rivalry rather than state persecution.",
+    "not_for": [
+     "a claim that Edessene or Roman-side Christians faced sustained state persecution",
+     "a claim that endurance was this world's uniform ideal",
+     "a claim that the persecution itself is the gravity rather than the force"
+    ],
+    "years": {
+     "from": 337,
+     "to": 350
+    },
+    "status": "reviewed"
+   },
+   "name": "Endurance Under State Persecution as a Formation Ideal [SUPPORTING - C6]",
+   "description": "On the Persian side, faithfulness takes the shape of endurance: Aphrahat writes his later Demonstrations inside Shapur II's persecution, the martyred bishops and clergy become the community's exemplars, and holding fast under a hostile crown becomes itself a way the faith forms people. This is the Persian context's gravity: Roman-side Edessa's window knows doctrinal rivalry, not sustained state persecution - the asymmetry is never generalized away.",
+   "manifestations": [
+    "Demonstration 5 'Of Wars': the frontier community reading its danger through Daniel",
+    "Demonstration 21 'Of Persecution': pastoral teaching composed under the persecution itself",
+    "the martyr memory: Simeon and his clergy, the named bishops, the years without a head"
+   ],
+   "classification": "supporting"
+  },
+  {
+   "id": "syr.story.choirs-tradition",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "corroborating",
+    "formation_confidence": "Contested",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-vita-tradition",
+     "locus": "Jacob of Serug's memra on Ephrem",
+     "license": "in-copyright-consultation"
+    }
+   ],
+   "use_note": {
+    "means": "The story that Ephrem founded the women's choirs is later tradition, first told by Jacob of Serug; later accounts say covenant daughters sang the madrashe, and only later memory, first in Jacob of Serug, says Ephrem founded the choirs.",
+    "not_for": [
+     "a claim that Ephrem founded or led the women's choirs as in-window fact",
+     "a claim that the later tradition is this world's own testimony",
+     "a claim that the covenant gravity rests on this story"
+    ],
+    "years": {
+     "from": 340,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 3,
+   "tellable_as": "what later people said about how the hymns reached the whole church, told as later memory and not as fact from our own time",
+   "text": "A century and more after Ephrem died, the next age told this story about him. The people of Edessa were charmed by the songs of Bardaisan and of Mani. So Ephrem gathered the daughters of the covenant and taught them to sing true teaching in the same sweet forms. The very music that had carried error became the carrier of the faith. And his teaching reached the whole city, women and men alike, through the women's voices. That is the later tradition's telling. Later accounts also say the daughters of the covenant sang the madrashe in the churches. Whether Ephrem himself founded and led their choirs, only the later memory says.",
+   "telling": "Later accounts say the daughters of the covenant sang the madrashe, our teaching hymns, in the churches.\n\nHow their choirs began is a story from the next age. Jacob of Serug told it in a verse homily around the year 500, more than a century after Ephrem died. Only that later memory says Ephrem himself founded and led the choirs.\n\nIn Jacob's telling, the people of Edessa were charmed by the songs of Bardaisan, a philosopher of Edessa's royal court. They were charmed as well by the songs of Mani, who founded a new religion. So Ephrem gathered the daughters of the covenant and taught them to sing true teaching in the same sweet forms. Through the women's voices, his teaching reached the whole city, women and men alike.",
+   "absent_detail": "The two evidentiary layers must never be blended: later accounts of the choirs' singing and sixth-century memory (Ephrem personally organized them). The later tradition's own formation interest - a successor community wanting its greatest teacher at the origin of its beloved institution - is part of what this story shows.",
+   "modern_contrast": "A modern reader is likely to take this as an in-window biographical fact about Ephrem personally founding the women's choirs. This world's own record marks it plainly as later memory instead - composed over a century after Ephrem's death, telling what the next generation wanted to believe about how the hymns reached the people, not what this world's own contemporary record attests."
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "syr.dw.born-again-endtimes",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "XXII (death's kingdom made void)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Death and the Latter Times."
+   ],
+   "lines": "27994-28630",
+   "trimmed": true,
+   "text": "Demonstration XXII. — Of Death and the Latter Times . 1. The upright and righteous and good and wise fear not nor tremble at death, because of the great hope that is before them. And they at every time are mindful of death, their exodus, and of the last day in which the children of Adam shall be judged. They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment; as the Apostle said:— Death ruled from Adam unto Moses even over those who sinned not, so that also upon all the children of Adam it passed , Rom. v. 14, 12 . even as it passed upon Adam. And how did death rule from Adam unto Moses? Clearly, when God laid down the commandment for Adam, He warned him, and said:— On the day that thou shalt eat of the tree of the knowledge of good and evil, thou shalt die the death. Gen. ii. 17 . So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment. 2. And why did he say:— From Adam unto Moses did Death rule? And who is so ill-furnished with knowledge as to imagine that only from Adam to Moses has death had dominion? Yet let him understand from this that he said:— Upon all men it passed. Thus, upon all men it passed from Moses until the world shall end. Yet Moses preached that its kingdom is made void. For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny, Death hoped that he would bind fast all the sons of man and would be king over them for ever. But when Moses came, he proclaimed the resurrection, and Death knew that his kingdom is to be made void. For Moses said:— Reuben shall live and not die, and shall be in number . Deut. xxxiii. 6 . And when the Holy One called Moses from the bush he said thus to him:— I am the God of Abraham, of Isaac, and of Jacob . Ex. iii. 6 . When Death heard this utterance, he trembled and feared and was terrified and was perturbed, and knew that he had not become king for ever over the children of Adam. From the hour that he heard God saying to Moses:— I am the God of Abraham, of Isaac, and of Jacob , Death smote his hands together, for he learned that God is King of the dead and of the living, and that"
+  },
+  {
+   "record_id": "syr.dw.born-again-endtimes",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "VI (the second birth; the Spirit received in baptism)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Monks."
+   ],
+   "lines": "25634-26374",
+   "trimmed": true,
+   "text": "Demonstration VI. — Of Monks . 1. Expedient is the word that I speak and worthy of acceptance:— Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness . Luke xii. 37 . Let us observe the appointed time of the glorious bridegroom, Matt. xxv. 4, 10 . that we may enter with Him into His bride-chamber. Let us prepare oil for our lamps that we may go forth to meet Him with joy. Let us make ready provision for our abiding-place, for the way that is narrow and strait. And let us put away and cast from us all uncleanness, and put on wedding garments. Let us trade with the silver that we have received, Matt. xxv. 21 . that we may be called diligent servants. Let us be constant in prayer, that we may pass by the place where fear dwells. Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour. Let us be merciful, as it is written, that God may have mercy upon us. Matt. v. 7 . Let there be peace amongst us, that we may be called the brethren of Christ. Let us hunger for righteousness, that we may be satisfied Matt. v. 6 . from the table of His Kingdom. Let us be the salt of truth, that we may not become food for the serpent. Let us purge our seed from thorns, that we may produce fruit a hundred-fold. Let us found our building on the rock, Matt. vii. 24 . that it may not be shaken by the winds and waves. Let us be vessels unto honour 2 Tim. ii. 21 . that we may be required by the Lord for His use. Let us sell all our possessions, and buy for ourselves the pearl, Matt. xiii. 46 . that we may be rich. Let us lay up our treasures in heaven, Matt. vi. 20 . that when we come we may open them and have pleasure in them. Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand. Let us hate ourselves and love Christ, as He loved us and gave Himself up for our sakes. John xii. 25; Eph. v. 2 . Let us honour the spirit of Christ, that we may receive grace from Him. Let us be strangers to the world, John xvii. 14 . even as Christ was not of it."
+  },
+  {
+   "record_id": "syr.gravity.persecution-endurance",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "V (Of Wars); XXI (Of Persecution)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Wars."
+   ],
+   "lines": "25018-25632",
+   "trimmed": true,
+   "text": "Demonstration V. — Of Wars. 1. This reflection has befallen me at this time concerning the shaking that is to take place at this time, and the host that has assembled itself for the sword. The times were disposed beforehand by God. The times of peace are fulfilled in the days of the good and just; and the times of many evils are fulfilled in the days of the evil and transgressors. For it is thus written:— Good must happen and blessed is he through whom it shall come to pass; and evil must happen, but woe to him through whom it shall come to pass . Apocryphal; see Ps. Clem., Homil. xii. 29. Good has come to the people of God, and blessedness awaits that man through whom the good came. And evil is stirred up as regards the host that is gathered together by means of the evil and arrogant one who glories; and woe also is there reserved for him through whom the evil is stirred up. But do not, my beloved, reproach the evil person who has inflicted evil upon many; because the times were beforehand disposed and the time of their accomplishment has arrived. 2. Therefore because it is the time of the Evil One, hear in mystery that which I am writing for thee. For thus it is written:— Whatsoever is exalted amongst men is despicable before God . Luke xvi. 15 . And again it is written:— Everyone who exalteth himself shall be abased, and everyone who humbleth himself shall be exalted . Luke xiv. 11 . Also Jeremiah said:— Let not the mighty glory in his might, nor the rich in his riches . Jer. ix. 23 . And again the blessed Apostle said:— Whosoever glorieth, let him glory in the Lord . 2 Cor. x. 17 . And David said:— I saw the wicked exalted and lifted up as the cedar of Lebanon; and when I passed by he was not, and I sought him and found him not. Ps. xxxvii. 35, 36 . 3. For every one that glories shall be humbled. Cain gloried over Abel his brother and slew him. And he was cursed and became a fugitive and a vagabond in the earth. Again the Sodomites gloried over Lot, and there fell upon them fire from heaven and burned them up and their city was overthrown upon them. And Esau gloried over Jacob and persecuted him, and Jacob received the birthright and blessings of Esau. And the children of Jacob gloried over Joseph, and (afterwards) fell down and worshipped him in Egypt. And Pharaoh gloried over Moses and over his people; and Pharaoh and his host were drowned"
+  },
+  {
+   "record_id": "syr.gravity.persecution-endurance",
+   "source_id": "syr.source.sozomen-historia-ecclesiastica",
+   "locus": "II.9-14",
+   "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+   "division_path": [
+    "The Ecclesiastical History of Sozomen.",
+    "Book II"
+   ],
+   "lines": "28868-29198",
+   "trimmed": true,
+   "text": "Chapter IX .— Sapor King of Persia is Excited against the Christians. Symeon, Bishop of Persia, and Usthazanes, a Eunuch, Suffer the Agony of Martyrdom . When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi, who as a priestly tribe had from the beginning in successive generations acted as the guardians of the Persian religion, became deeply incensed against them. The source for chaps. 9–14 must be some early translation of Acta Persarum, which the Syrians, especially those of Edessa, made; cf. chap. 14. Soz. is independent. The persecution began under Shapur II. a.d. 343. The Jews, who through envy are in some way naturally opposed to the Christian religion, were likewise offended. They therefore brought accusations before Sapor, the reigning sovereign, against Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia, and charged him with being a friend of the Cæsar of the Romans, and with communicating the affairs of the Persians to him. Sapor believed these accusations, and at first, ground the Christians with excessive taxes, although he knew that the generality of them had voluntarily embraced poverty. He entrusted the exaction to cruel men, hoping that, by the want of necessaries, and the atrocity of the exactors, they might be compelled to abjure their religion; for this was his aim. Afterwards, however, he commanded that the priests and conductors of the worship of God should be slain with the sword. The churches were demolished, their vessels were deposited in the treasury, and Symeon was arrested as a traitor to the kingdom and the religion of the Persians. Thus the Magi, with the co-operation of the Jews, quickly destroyed the houses of prayer. Symeon, on his apprehension, was bound with chains, and brought before the king. There the man evinced his excellence and courage; for when Sapor commanded that he should be led away to the torture, he did not fear, and would not prostrate himself. The king, greatly exasperated, demanded why he did not prostrate himself as he had done formerly. Symeon replied, “Formerly I was not led away bound in order that I might abjure the truth of God, and there fore I did not then object to pay the customary respect to royalty; but now it would not be proper for me to do so; for I stand here in defense of godliness and of our opinion.” When he ceased speaking, the king commanded him to worship the sun, promising, as an inducement, to bestow gifts upon him, and to hold him in honor; but on the other hand, threatening, in case of non-compliance, to visit him"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.dw.born-again-endtimes",
+   "source_id": "syr.source.ephrem-epiphany-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.born-again-endtimes",
+   "source_id": "syr.source.ephrem-three-homilies",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.story.choirs-tradition",
+   "source_id": "syr.source.ephrem-vita-tradition",
+   "reason": "passage not located: the source is not vendored"
+  }
+ ],
+ "your_filed_reply": {
+  "scores": {
+   "source_accuracy": {
+    "score": 1,
+    "reason": "Most details match the records, but the claim that everyone gave up 'the old gods' and the order 'bishops died first, then the covenant's vowed members' come from no cited source."
+   },
+   "contextual_integrity": {
+    "score": 1,
+    "reason": "'Where we lived under a hostile crown' turns the persecution years into the standing condition of the Persian side, though Sozomen shows Symeon had formerly paid the king the customary honor."
+   },
+   "interpretive_fidelity": {
+    "score": 1,
+    "reason": "Several general claims ('everyone gave up the old worship', 'they wrote mostly to each other') go beyond what the records establish and are not marked as inference."
+   },
+   "answers_the_question": {
+    "score": 2,
+    "reason": "The opening frames the answer directly (two kinds of belonging, two costs) and then gives each."
+   },
+   "fidelity_to_the_world": {
+    "score": 1,
+    "reason": "It keeps the Persian and Roman sides apart well, but treats renouncing 'the old gods' as universal even though converts from Judaism and people born into Christian homes had no old gods to give up."
+   },
+   "natural_and_engaging": {
+    "score": 2,
+    "reason": "It reads as a thoughtful person talking, with concrete images of the font, the vow and the town."
+   },
+   "honest_uncertainty": {
+    "score": 2,
+    "reason": "It says plainly that the order's inner structure is thinly documented, that the choirs rest on later accounts, and that ordinary believers' costs are unrecorded."
+   },
+   "world_embodiment": {
+    "score": 2,
+    "reason": "It speaks from within the world's baptism, covenant and persecution."
+   },
+   "conversational_quality": {
+    "score": 1,
+    "reason": "Four paragraphs is somewhat long for the question."
+   },
+   "general_user_accessibility": {
+    "score": 1,
+    "reason": "'The font' and 'the sealing' are used without explanation."
+   }
+  },
+  "depth": "rich",
+  "errors": [
+   {
+    "answer_words": "Everyone who came to the font gave up the old gods. ... That much everyone gave: the old worship, and the willingness to be named publicly as one of us.",
+    "source_words": "syr.dw.born-again-endtimes: \"Our teachers called baptism a second birth, in which the believer receives the Holy Spirit. For us, new birth was a public event in the church, celebrated in hymn.\"",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "No cited record speaks of renouncing old gods. The world included converts from Judaism and Christians born into Christian families, so 'everyone' is an unsupported generalization."
+   },
+   {
+    "answer_words": "When the persecution came, bishops died first, then the covenant's vowed members.",
+    "source_words": "Sozomen II.9: \"Afterwards, however, he commanded that the priests and conductors of the worship of God should be slain with the sword.\"; syr.gravity.persecution-endurance: \"the martyred bishops and clergy become the community's exemplars\"",
+    "type": "invented",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "npnf202 lines 28868-29198, and the gravity record: the sources name priests, clergy and bishops. Neither gives an order of 'first bishops, then the covenant's vowed members'."
+   },
+   {
+    "answer_words": "On the Persian side of our world, where we lived under a hostile crown, being known as a Christian could cost you everything.",
+    "source_words": "Sozomen II.9: \"Formerly I was not led away bound in order that I might abjure the truth of God, and there fore I did not then object to pay the customary respect to royalty\"; use_note years 337-350",
+    "type": "out of context",
+    "tier": 3,
+    "confidence": "fairly sure",
+    "evidence": "The record limits the persecution gravity to 337-350, and Sozomen shows an earlier period of ordinary relations with the king. 'Lived under a hostile crown' widens the persecution years into a general condition."
+   },
+   {
+    "answer_words": "The voices that survive are the vowed celibates, and they wrote mostly to each other.",
+    "source_words": "syr.story.choirs-tradition: \"Later accounts also say the daughters of the covenant sang the madrashe in the churches.\"; syr.dw.born-again-endtimes: \"Our churches sang of baptism\"",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "Ephrem's hymns were sung to whole congregations, so they were not written 'mostly to each other'. Other surviving voices, such as the Edessa chronicle, do not come from vowed celibates. No cited record supports the claim."
+   },
+   {
+    "answer_words": "Everyone who came to the font gave up the old gods. Baptism was a public event, sung as a second birth, and the one who came up from the water received the sealing and the Holy Spirit.",
+    "source_words": "syr.dw.born-again-endtimes: \"the sealing, the sign set on each one who came up from the water\"",
+    "type": "other: unexplained terms",
+    "tier": 3,
+    "confidence": "sure",
+    "evidence": "The record glosses 'the sealing' as a sign set on each one baptized. The answer drops the gloss, and 'the font' is never explained either."
+   }
+  ]
+ },
+ "october_review": {
+  "second_pass": {
+   "n": 23,
+   "cell": "F5-P",
+   "rigor": "ACCEPTABLE",
+   "cause": null,
+   "rigor_note": "Mostly from syr.term.qyama, syr.gravity.persecution-endurance and syr.story.choirs-tradition (hedged correctly); 'bishops died first, then the covenant's vowed members' and 'everyone gave up the old gods' are uncited generalisations.",
+   "readable": "GOOD",
+   "understandable": "GOOD",
+   "succinct": "FAIR",
+   "craft_note": "Covenant cost restated twice; could close after the second paragraph.",
+   "overall": "SHIP",
+   "words_beyond_need": 90
+  },
+  "outside_referee": {
+   "cell": "F5-P",
+   "n": 23,
+   "item": 4,
+   "verdict": "ACCEPT WITH CORRECTION",
+   "doubted_claims": [
+    {
+     "claim": "the one who came up from the water received the sealing and the Holy Spirit",
+     "problem": "This has the order wrong for this period. The rushma (anointing and seal), and with it the gift of the Spirit, preceded immersion in the early Syriac rite.",
+     "source": "Didascalia 16; Acts of Thomas; Winkler 1978; Brock, The Holy Spirit in the Syrian Baptismal Tradition."
+    },
+    {
+     "claim": "When the persecution came, bishops died first, then the covenant's vowed members.",
+     "problem": "The martyrologies list martyrs by rank (bishops, priests, deacons, bnay qyama). That is an order of listing, not of time. The Shapur II persecution (from c. 340/344) killed lay people, clergy and qyama together. Simeon bar Sabba'e's death early on is real, but 'first ... then' is not supported.",
+     "source": "Syriac Martyrology of 411 (BL Add. 12150); Acts of the Persian Martyrs; Sozomen HE 2.9-14; Aphrahat, Dem. 21."
+    },
+    {
+     "claim": "They stayed in town, among their own kin",
+     "problem": "This is broadly right (Griffith), but Aphrahat also expects them to avoid living with the opposite sex and enjoins some separation. 'Among their own kin' is a slight simplification.",
+     "source": "Aphrahat, Dem. 6.4-8."
+    },
+    {
+     "claim": "they wrote mostly to each other",
+     "problem": "This is loose. Ephrem wrote hymns for whole congregations, and Aphrahat addresses an unnamed inquirer and the church at large, not only the qyama.",
+     "source": "Aphrahat, Dem. 1.1 and 23.60ff; Ephrem's madrashe."
+    },
+    {
+     "claim": "Everyone who came to the font gave up the old gods.",
+     "problem": "Many in Aphrahat's milieu were close to Judaism, not pagans, so 'the old gods' does not fit every convert. This is a minor point.",
+     "source": "Aphrahat, Dem. 11-19 (on Jewish questions)."
+    }
+   ],
+   "reader_note": "Clear and well hedged about the silence of ordinary believers. Good length. Two factual fixes are needed: the sealing order and the persecution sequence."
+  }
+ }
+}

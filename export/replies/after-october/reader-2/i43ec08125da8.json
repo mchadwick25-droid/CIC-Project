@@ -1,0 +1,15 @@
+{
+ "item_id": "i43ec08125da8",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "The bread and the cup were open to whoever walked the road to them, whether or not they had letters.",
+   "source_words": "Its practice is the city's. It holds contemplation, asceticism, prayer, and teaching for baptism.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.soul-transformation description; no cited record or passage speaks of who came to the bread and cup. The sentence is off the question (how and why Scripture was read), as the October second pass also noted. Read loosely, 'open to whoever walked the road' could also suggest a table open to anyone. The cited records do not support that, and they do not address the link between baptism and the table at all.",
+   "after_october_review": true
+  }
+ ]
+}

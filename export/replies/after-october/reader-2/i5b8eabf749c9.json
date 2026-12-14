@@ -1,0 +1,24 @@
+{
+ "item_id": "i5b8eabf749c9",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "And it was the beginning of formation, not the end of it.",
+   "source_words": "Straightway, on our regeneration, we attained that perfection after which we aspired. For we were illuminated, which is to know God. He is not then imperfect who knows what is perfect.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6 (anf02 lines 19262-20137): 'Now we call that perfect which wants nothing. For what is yet wanting to him who knows God?' My filed error covered only the 'newborn ... not that they had already arrived' sentence. This sentence makes the same misreading, and so does the paragraph's modern foil ('a single moment when someone decides to believe and the whole thing is finished'). Clement does hold that something is completed at the washing: 'Being baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect.' The contrast the cited source can bear is a real crossing set against an announced private decision (the record's false_friend). It cannot bear 'beginning, not end' set against 'finished'. The record's own personal sense is the faithful reading: 'nothing was lacking to that faith, though its end waited for the resurrection'.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "And the Paschal night, when the catechumens crossed from the long preparation into baptism and first received the bread and cup, we called it illumination - photismos - being given the light.",
+   "source_words": "Being baptized, we are illuminated; illuminated, we become sons",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: overlong sentence. This one sentence runs to about 30 words, with a nested 'when' clause and two dashes. It is the 38-word sentence that the October second pass flagged under craft (readable: FAIR), and it is past the roughly 25-word ceiling. Clement's own line in Paedagogus I.6 (anf02 lines 19262-20137) makes the same point in short, separate clauses. This craft finding stands apart from my filed tier 1 finding on the sentence's content.",
+   "after_october_review": true
+  }
+ ]
+}

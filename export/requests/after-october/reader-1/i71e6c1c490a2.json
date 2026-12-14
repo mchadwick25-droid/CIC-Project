@@ -1,0 +1,1081 @@
+{
+ "item_id": "i71e6c1c490a2",
+ "kind": "after_october",
+ "reader": "reader-1",
+ "world": "alx",
+ "instructions": "Your scores are filed. Below are the October second-pass grades and outside-referee findings for this answer. You may add errors you missed. Mark each one after_october_review: true. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "added_errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "added_errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence",
+      "after_october_review"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      },
+      "after_october_review": {
+       "const": true
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "When your people disagreed about doctrine, who settled it, and what evidence tells us that process actually worked that way?",
+ "answer": "Who decided disputed belief changed across our own history: first the teachers, then the bishop, and at the end the council. Early on, teachers argued. They used books, lectures, and letters. Authority went to proven wisdom. In the middle years, the bishop's judgment grew. Demetrius condemned Origen's ordination. Dionysius was a teacher who had become bishop. He settled the Arsinoite dispute by sitting with the village presbyters and teachers, and any of the brethren who wished to come, from morning to evening for three days. At the end came the council. At Nicaea, bishops from everywhere ruled on the disputed confession for all. The emperor called it. He backed it with force.\n\nThe evidence sits in the books themselves. Origen answers Celsus point by point in the open, and he names his opponent. Dionysius's own letter tells the Arsinoite story. The Nicene creed survives, and so do Athanasius's letters defending it. Our teachers also marked what they received as fixed ground. That rule set the bounds; inside them, inquiry ranged free.\n\nOur best picture of deciding well is Dionysius at Arsinoe. It was patient public argument. It loved the man, and it honored the truth more. Our harder picture is the same power with an empire behind it.",
+ "cited_records": [
+  {
+   "id": "alx.dw.councils",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.athanasius-de-decretis",
+     "locus": "whole work",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.eusebius-historia-ecclesiastica",
+     "locus": "VI.8 (Demetrius condemning Origen's ordination - \"Demetrius... wrote of his deed as most foolish to the bishops throughout the world\" and later \"accused him bitterly\" over the ordination)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.eusebius-historia-ecclesiastica",
+     "locus": "VII.24 (Nepos and the Arsinoite dispute; this file's own text separately cites Dionysius settling the Arsinoite dispute)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This witness traces how disputed belief was decided: teachers' argument, then bishops' judgment like Demetrius's and Dionysius's, then Nicaea's imperially backed council.",
+    "not_for": [
+     "a claim that the Nicene council voted Jesus into being God",
+     "a claim that Dionysius's patient persuasion was the world's only or usual way of deciding",
+     "the Nepos exchange in Dionysius's own words, which sits in alx.quote.dionysius-nepos",
+     "a claim that Demetrius ruled on a doctrine, when what he condemned was Origen's ordination"
+    ],
+    "years": {
+     "from": 180,
+     "to": 352
+    },
+    "status": "reviewed"
+   },
+   "text": "Who decided disputed belief changed across our own history: first the teachers, then the bishop, and at the end the council. Early on, teachers argued. They used books, lectures, and letters. Authority went to proven wisdom. In the middle years, the bishop's judgment grew. Demetrius condemned Origen's ordination. Dionysius was a teacher who had become bishop. He settled the Arsinoite dispute by sitting with the village presbyters and teachers, and any of the brethren who wished to come, from morning to evening for three days. At the end came the council. At Nicaea, bishops from everywhere ruled on the disputed confession for all. The emperor called it. He backed it with force. Our best picture of deciding well is Dionysius at Arsinoe. It was patient public argument. It loved the man, and it honored the truth more. Our harder picture is the same power with an empire behind it.",
+   "positions": [
+    "decision migrated across the window: teacher's argument, bishop's judgment, council's ruling",
+    "The tradition praised an open search, persuasion, and love that put truth first.",
+    "The churches took Nicaea's authority as their own shared mind. It was not a new invention."
+   ],
+   "tensions": [
+    "'I've heard a council voted Jesus into being God' - answered by the council's own participant: the vote fenced existing worship (De Decretis)",
+    "persuasion vs enforcement: both are in the record, and the world never resolved which was its true face"
+   ]
+  },
+  {
+   "id": "alx.dw.doubt",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.clement-stromateis",
+     "locus": "II, V",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.origen-de-principiis",
+     "locus": "praef.",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.eusebius-historia-ecclesiastica",
+     "locus": "VII.24",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This witness says Alexandria's teachers treated doubt aimed at understanding as hunger, not sin, met within the rule of faith by teachers and open argument.",
+    "not_for": [
+     "the modern idea of a private crisis of faith, which this world lacked",
+     "unbounded inquiry, when questions stayed inside the rule of faith",
+     "ordinary doubters' own experience, which the teachers' sources barely show",
+     "post-Nicene practice, when the same tradition learned to anathematize"
+    ],
+    "years": {
+     "from": 180,
+     "to": 264
+    },
+    "status": "reviewed"
+   },
+   "text": "Our teachers left room for doubt. They built their whole method on questions. Clement insisted that faith is the foundation and not the ceiling. The believer is meant to grow from faith into understanding, and growing means asking. Origen's rule was blunter still. What the apostles delivered plainly is fixed. Everything else is open ground, and walking that ground - asking, testing, being wrong, correcting - is how a soul is actually formed. We treated doubt aimed at understanding as hunger, and did not count it as sin. What we did not have is the modern language of a private crisis of faith. Our doubters stood inside a praying community. They questioned inside the rule of faith, and they were expected to bring the question to a teacher rather than carry it alone. And when churches in the Arsinoite villages split over Nepos's reading of the promises, the bishop's answer was three days of open argument, not a condemnation.",
+   "positions": [
+    "faith is the foundation for understanding, not its substitute",
+    "open questions are legitimately open; inquiry there is devotion",
+    "doubt was met communally - teachers, argument, patience - not policed"
+   ],
+   "tensions": [
+    "the drawn boundary hardens post-325: the same tradition that licensed inquiry also learned to anathematize",
+    "the sources are the teachers'; the ordinary doubter's own experience is thin"
+   ]
+  },
+  {
+   "id": "alx.dw.record",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.origen-contra-celsum",
+     "locus": "praef., I",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.eusebius-historia-ecclesiastica",
+     "locus": "VII.25 (Dionysius's critical analysis of the Apocalypse)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.clement-quis-dives",
+     "locus": "ch. XLII (the John and the young robber story, \"handed down\")",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This witness argues its claims rest on public, checkable books and its teachers' own critical habits, while naming the thin places in what survives.",
+    "not_for": [
+     "a claim that ancient testimony meets modern historians' standards",
+     "the voices of ordinary believers, which survive almost not at all",
+     "Dionysius's handling of the Apocalypse in his own words, which sits in alx.quote.dionysius-too-high-for-me-to-grasp"
+    ],
+    "years": {
+     "from": 180,
+     "to": 264
+    },
+    "status": "reviewed"
+   },
+   "text": "Our account stands on our own books. They survive, they are public, and they were public from the start. Origen answered Celsus by name, point by point, in the open. The scriptures were read aloud to anyone who came. The record is also honest about its own edges. The teachers marked the difference between eyewitness testimony and received tradition - Clement flags the John story as 'handed down.' Dionysius weighed the Apocalypse's authorship by its style, like a critic. Origen compared manuscript readings. But there are real thin places, and we name them. Much of what survives comes through one later historian's selection. The majority who could not write left almost nothing. And some of the greatest teacher's works survive only in translations made by men with a stake in the outcome. What is claimed is claimed from named books a person can check.",
+   "positions": [
+    "The tradition's core texts are public, early, and still here, so its claims can be checked.",
+    "the tradition itself practiced source-criticism (authorship, manuscripts, tiers of testimony)",
+    "The answer names the record's known flaws. Much of it comes through one historian. It favors the educated. What survives was filtered."
+   ],
+   "tensions": [
+    "the world's confidence in its testimony vs the modern library's stricter tests - a gap the voice states, never bluffs across"
+   ]
+  },
+  {
+   "id": "alx.story.arsinoite-conference",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.eusebius-historia-ecclesiastica",
+     "locus": "VII.24 (npnf201 lines 41290-41382, covering the conference narrative itself - 'three successive days' at line 41358, Dionysius's own rejoicing at line 41361, and Coracion named at line 41375)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.dionysius-extant-fragments",
+     "locus": "On the Promises fragments",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Dionysius answered Nepos's book in the Arsinoite villages with three days of open argument until Coracion was persuaded, evidencing authority working by patient reasoning.",
+    "not_for": [
+     "presenting it as an inquisition or as a session that left the split open",
+     "reporting the arguments exchanged, which survive only in Dionysius's summary",
+     "describing Nepos's book or the villagers' own words as surviving"
+    ],
+    "years": {
+     "from": 248,
+     "to": 265
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 1,
+   "tellable_as": "Bishop Dionysius's own account of three days spent with the village churches near Arsinoe",
+   "text": "In the villages of the Arsinoite district, the churches followed the teaching of Nepos, a bishop they loved. He had written a book against the allegorists. The promises in Scripture, he said, meant a thousand-year kingdom of plenty on this earth, plainly read. Nepos had died, and his book ruled whole congregations. Dionysius went out to the villages. He called together the elders and the teachers, with any of the people who wished to come, and sat with them for three days, morning to evening, examining the book argument by argument. He wrote afterward that he loved Nepos - his faith, his hard work in the Scriptures, his psalms - 'but the truth should be loved and honored most of all.' He wrote that he rejoiced in the brethren's constancy, sincerity, and willingness to reconsider, as they weighed the arguments together, point by point. The leader of the other side, Coracion, was persuaded, and said so in front of everyone. Some of the other brethren, the account says, were glad at the spirit of agreement all had shown.",
+   "telling": "The village churches near Arsinoe loved a bishop named Nepos. He had written a book against the allegorists. The promises in Scripture, he said, meant a thousand-year kingdom of plenty on this earth, plainly read. Nepos had died, and his book now ruled whole congregations. That book is lost. We know it only from the bishop who answered it.\n\nOur bishop Dionysius went out to the villages. He told the story himself, in his book On the Promises, and Eusebius later quoted it. He called together the elders and the teachers, and any of the people who wished to come. For three days, from morning to evening, he sat with them and examined the book, argument by argument.\n\nHe wrote afterward that he loved Nepos for his faith, his hard work in the Scriptures and his psalms. Even so, he wrote, \"the truth should be loved and honored most of all.\" He rejoiced in the constancy and sincerity of the believers, and in their willingness to reconsider as they weighed the arguments together.\n\nAt the end, Coracion, the leader of the other side, was persuaded. He said so in front of everyone. Some of the other believers, the account says, were glad at the spirit of agreement all had shown.",
+   "absent_detail": "The arguments exchanged across the three days are summarized by Dionysius, not transcribed; the villagers' own voices survive only in his report of their patience and honesty. Nepos's book itself is lost - it is known only through the man who refuted it, and a telling should say so.",
+   "modern_contrast": "A modern reader may hear three days of a bishop examining a beloved local teacher's book as either an inquisition (a trial aimed at punishing dissent) or, at the other extreme, as a modern pluralist 'agree to disagree' session that leaves the disagreement open. This world's own record frames it as neither: authority here worked by open, patient argument aimed at restored shared truth (see alx.dw.councils) - not suppression, and not an agreement to remain divided.\n",
+   "reading_card": {
+    "label": "Project-authored reading note. It is not an authority. Check it against the source passage.",
+    "card": {
+     "setting": "Dionysius, bishop of Alexandria, recalls a visit to the Arsinoite villages; Eusebius quotes him.",
+     "source_says": "Nepos's teaching had split churches there. Dionysius spent three days with elders and teachers over the book, until its leader Coracion gave it up.",
+     "historians_conclude": {
+      "text": "The construction record holds that allegory ruled the literate tradition but was disputed inside Egypt, as here.",
+      "confidence": "Contested"
+     },
+     "contributes": "It shows disputed belief settled by patient argument, not decree.",
+     "whose_view": "Only Dionysius's side survives; Nepos's book is lost.",
+     "open": "He says the teaching caused 'schisms and apostasies of entire churches'; the harmony was won from a real split.",
+     "reads_differently_today": "Neither a trial to punish dissent nor an agreement to stay divided: authority worked through patient argument toward a truth held in common again.",
+     "complicated_by": [
+      "alx.contested.allegory-from-within"
+     ],
+     "sources": {
+      "setting": "alx.source.eusebius-historia-ecclesiastica, HE VII.24.3, 6, npnf201 lines 41300-41345",
+      "source_says": "alx.source.eusebius-historia-ecclesiastica, HE VII.24.6-9, npnf201 lines 41335-41382",
+      "historians_conclude": "alx.contested.allegory-from-within, concedes; Build/worlds/alx/Doc_05_Ecological_Reconstruction.md §6.4 construction note",
+      "contributes": "alx.term.allegoria (evidential sense); alx.gravity.scripture-formative",
+      "whose_view": "alx.story.arsinoite-conference, absent_detail",
+      "open": "alx.source.eusebius-historia-ecclesiastica, HE VII.24.6, npnf201 lines 41336-41345",
+      "reads_differently_today": "alx.story.arsinoite-conference, modern_contrast"
+     }
+    }
+   }
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "alx.dw.councils",
+   "source_id": "alx.source.eusebius-historia-ecclesiastica",
+   "locus": "VI.8 (Demetrius condemning Origen's ordination - \"Demetrius... wrote of his deed as most foolish to the bishops throughout the world\" and later \"accused him bitterly\" over the ordination)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "division_path": [
+    "The Church History of Eusebius.",
+    "Book VI",
+    "Origen's Daring Deed."
+   ],
+   "lines": "33134-33321",
+   "trimmed": true,
+   "text": "Chapter VIII.— Origen’s Daring Deed. 1. At this time while Origen was conducting catechetical instruction at Alexandria, a deed was done by him which evidenced an immature and youthful mind, but at the same time gave the highest proof of faith and continence. This act of Origen’s has been greatly discussed, and some have even gone so far as to believe that he never committed the act, but that the report of it arose from a misunderstanding of certain figurative expressions used by him (so, e.g., Boehringer, Schnitzer, and Baur). There is no reason, however, to doubt the report, for which we have unimpeachable testimony, and which is in itself not at all surprising (see the arguments of Redepenning, I. p. 444 sqq.). The act was contrary to the civil law (see Suetonius, Domitian, c. 7; and cf. Justin Martyr, Apol. I. 29), and yet was a very common one; the existence of the law itself would alone prove what we know from many sources to have been the fact. Nor was Origen alone among the Christians (cf. e.g. Origen, In Matt., XV. 1, the passage of Justin Martyr referred to above, and also the first canon of the Council of Nicæa, the very existence of which proves the necessity of it). It was natural that Christians, seeking purity of life, and strongly ascetic in their tendencies, should be influenced by the actions of those about them, who sought thus to be freed from the domination of the passions, and should interpret certain passages of the Bible as commending the act. Knowing it to be so common, and knowing Origen’s character, as revealed to us in chap. 3, above (to say nothing of his own writings), we can hardly be surprised that he performed the act. His chief motive was undoubtedly the same as that which actuated him in all his ascetic practices, the attainment of higher holiness through the subjugation of his passions, and the desire to sacrifice everything fleshly for the sake of Christ. Of course this could not have led him to perform the act he did, unless he had entirely misunderstood, as Eusebius says he did, the words of Christ quoted below. But he was by no means the only one to misunderstand them (see Suicer’s Thesaurus, I. 1255 sq.). Eusebius says that the requirements of his position also had something to do with his resolve. He was obliged to teach both men and women, and both day and night (as we learn from §7), and Eusebius thinks he would naturally desire to avoid scandal. At the same time, this motive can hardly have weighed very heavily, if at all, with him; for had his giving"
+  },
+  {
+   "record_id": "alx.dw.councils",
+   "source_id": "alx.source.eusebius-historia-ecclesiastica",
+   "locus": "VII.24 (Nepos and the Arsinoite dispute; this file's own text separately cites Dionysius settling the Arsinoite dispute)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "division_path": [
+    "The Church History of Eusebius.",
+    "Book VII",
+    "Nepos and his Schism."
+   ],
+   "lines": "41227-41382",
+   "trimmed": true,
+   "text": "Chapter XXIV.— Nepos and his Schism. Of this Egyptian bishop Nepos, we know only what is told us in this chapter. Upon chiliasm in the early Church, see above, Bk. III. chap. 39, note 19. It is interesting to note, that although chiliasm had long lost its hold wherever the philosophical theology of the third century had made itself felt, it still continued to maintain its sway in other parts of the Church, especially in outlying districts in the East, which were largely isolated from the great centers of thought, and in the greater part of the West. By such Christians it was looked upon, in fact, as the very kernel of Christianity,—they lived as most Christians of the second century had, in the constant hope of a speedy return of Christ to reign in power upon the earth. The gradual exclusion of this remnant of early Christian belief involved the same kind of consequences as the disappearance of the belief in the continued possession by the Church of the spirit of prophecy (see Bk. V. chap. 16, note 1), and marks another step in the progress of the Church from the peculiarly enthusiastic spirit of the first and second, to the more formal spirit of the third and following centuries. Compare the remarks of Harnack in his Dogmengeschichte, I. p. 482 sq. It seems, from §6, below, that Dionysius had engaged in an oral discussion of the doctrines taught in the book of Nepos, which had prevailed for a long time in Arsinoë, where the disputation was held. The best spirit was exhibited by both parties in the discussion, and the result was a decided victory for Dionysius. He was evidently afraid, however, that the book of Nepos, which was widely circulated, would still continue to do damage, and therefore he undertook to refute it in a work of his own, entitled On the Promises (see the next note). His work, like his disputation, undoubtedly had considerable effect, but chiliasm still prevailed in some of the outlying districts of Egypt for a number of generations. 1. Besides all these the two books on the Promises περὶ ἐπαγγελιῶν . This work, as we learn from §3, below, contained in the first book Dionysius’ own views on the subject under dispute, in the second a detailed discussion of the Apocalypse upon which Nepos based his chiliastic opinions. The work is no longer extant, though Eusebius gives extracts from the second book in this and in the next chapter; and three brief fragments have been preserved in a Vatican ms. , and are published in the various editions of Dionysius’ works. The Eusebian extracts are translated in the Ante-Nicene Fathers, Vol. VI."
+  },
+  {
+   "record_id": "alx.dw.doubt",
+   "source_id": "alx.source.clement-stromateis",
+   "locus": "II, V",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "CLEMENT OF ALEXANDRIA",
+    "The Stromata, or Miscellanies",
+    "Book II"
+   ],
+   "lines": "31888-35132",
+   "trimmed": true,
+   "text": "The Stromata, or Miscellanies. Book II. Chapter I.—Introductory. [“The Epistles of the New Testament have all a particular reference to the condition and usages of the Christian world at the time they were written. Therefore as they cannot be thoroughly understood, unless that condition and those usages are known and attended to, so futher, though they be known, yet if they be discontinued or changed … references to such circumstances, now ceased or altered, cannot, at this time, be urged in that manner and with that force which they were to the primitive Christians.” This quotation from one of Bishop Butler’s Ethical Sermons has many bearings on the study of our author; but the sermon itself, with its sequel, On Human Nature , may well be read in connection with the Stromata . See Butler, Ethical Discourses , p. 77. Philadelphia, 1855.] As Scripture has called the Greeks pilferers of the Barbarian Referring in particular to the Jews. philosophy, it will next have to be considered how this may be briefly demonstrated. For we shall not only show that they have imitated and copied the marvels recorded in our books; but we shall prove, besides, that they have plagiarized and falsified (our writings being, as we have shown, older) the chief dogmas they hold, both on faith and knowledge and science, and hope and love, and also on repentance and temperance and the fear of God,—a whole swarm, verily, of the virtues of truth. Whatever the explication necessary on the point in hand shall demand, shall be embraced, and especially what is occult in the barbarian philosophy, the department of symbol and enigma; which those who have subjected the teaching of the ancients to systematic philosophic study have affected, as being in the highest degree serviceable, nay, absolutely necessary to the knowledge of truth. In addition, it will in my opinion form an appropriate sequel to defend those tenets, on account of which the Greeks assail us, making use of a few Scriptures, if perchance the Jew also may listen [ Col. iv. 6 .] and be able quietly to turn from what he has believed to Him on whom he has not believed. The ingenuous among the philosophers will then with propriety be taken up in a friendly exposure both of their life and of the discovery of new dogmas, not in the way of our avenging ourselves on our detractors (for that is far from being the case with those who have learned to bless those who curse, even though they needlessly discharge on us words of blasphemy), but with a view to their conversion; if by any means these adepts in wisdom may feel ashamed, being brought"
+  },
+  {
+   "record_id": "alx.dw.doubt",
+   "source_id": "alx.source.eusebius-historia-ecclesiastica",
+   "locus": "VII.24",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "division_path": [
+    "The Church History of Eusebius.",
+    "Book VII",
+    "Nepos and his Schism."
+   ],
+   "lines": "41227-41382",
+   "trimmed": true,
+   "text": "Chapter XXIV.— Nepos and his Schism. Of this Egyptian bishop Nepos, we know only what is told us in this chapter. Upon chiliasm in the early Church, see above, Bk. III. chap. 39, note 19. It is interesting to note, that although chiliasm had long lost its hold wherever the philosophical theology of the third century had made itself felt, it still continued to maintain its sway in other parts of the Church, especially in outlying districts in the East, which were largely isolated from the great centers of thought, and in the greater part of the West. By such Christians it was looked upon, in fact, as the very kernel of Christianity,—they lived as most Christians of the second century had, in the constant hope of a speedy return of Christ to reign in power upon the earth. The gradual exclusion of this remnant of early Christian belief involved the same kind of consequences as the disappearance of the belief in the continued possession by the Church of the spirit of prophecy (see Bk. V. chap. 16, note 1), and marks another step in the progress of the Church from the peculiarly enthusiastic spirit of the first and second, to the more formal spirit of the third and following centuries. Compare the remarks of Harnack in his Dogmengeschichte, I. p. 482 sq. It seems, from §6, below, that Dionysius had engaged in an oral discussion of the doctrines taught in the book of Nepos, which had prevailed for a long time in Arsinoë, where the disputation was held. The best spirit was exhibited by both parties in the discussion, and the result was a decided victory for Dionysius. He was evidently afraid, however, that the book of Nepos, which was widely circulated, would still continue to do damage, and therefore he undertook to refute it in a work of his own, entitled On the Promises (see the next note). His work, like his disputation, undoubtedly had considerable effect, but chiliasm still prevailed in some of the outlying districts of Egypt for a number of generations. 1. Besides all these the two books on the Promises περὶ ἐπαγγελιῶν . This work, as we learn from §3, below, contained in the first book Dionysius’ own views on the subject under dispute, in the second a detailed discussion of the Apocalypse upon which Nepos based his chiliastic opinions. The work is no longer extant, though Eusebius gives extracts from the second book in this and in the next chapter; and three brief fragments have been preserved in a Vatican ms. , and are published in the various editions of Dionysius’ works. The Eusebian extracts are translated in the Ante-Nicene Fathers, Vol. VI."
+  },
+  {
+   "record_id": "alx.dw.record",
+   "source_id": "alx.source.origen-contra-celsum",
+   "locus": "praef., I",
+   "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "division_path": [
+    "Origen.",
+    "Origen Against Celsus.",
+    "I"
+   ],
+   "lines": "35870-39086",
+   "trimmed": true,
+   "text": "Origen Against Celsus. ———————————— Book I. Preface. 1. When false witnesses testified against our Lord and Saviour Jesus Christ, He remained silent; and when unfounded charges were brought against Him, He returned no answer, believing that His whole life and conduct among the Jews were a better refutation than any answer to the false testimony, or than any formal defence against the accusations. And I know not, my pious Ambrosius, This individual is mentioned by Eusebius ( Eccles. Hist ., vi. c. 18) as having been converted from the heresy of Valentinus to the faith of the Church by the efforts of Origen. [Lardner ( Credib ., vii. 210–212) is inclined to “place” Celsus in the year 176. Here and elsewhere this learned authority is diffuse on the subject, and merits careful attention.] why you wished me to write a reply to the false charges brought by Celsus against the Christians, and to his accusations directed against the faith of the Churches in his treatise; as if the facts themselves did not furnish a manifest refutation, and the doctrine a better answer than any writing, seeing it both disposes of the false statements, and does not leave to the accusations any credibility or validity. Now, with respect to our Lord’s silence when false witness was borne against Him, it is sufficient at present to quote the words of Matthew, for the testimony of Mark is to the same effect. And the words of Matthew are as follow: “And the high priest and the council sought false witness against Jesus to put Him to death, but found none, although many false witnesses came forward. At last two false witnesses came and said, This fellow said, I am able to destroy the temple of God, and after three days to build it up. And the high priest arose, and said to Him, Answerest thou nothing to what these witness against thee? But Jesus held His peace.” Cf. Matt. xxvi. 59–63 . And that He returned no answer when falsely accused, the following is the statement: “And Jesus stood before the governor; and he asked Him, saying, Art Thou the King of the Jews? And Jesus said to him, Thou sayest. And when He was accused of the chief priests and elders, He answered nothing. Then said Pilate unto Him, Hearest thou not how many things they witness against Thee? And He answered him to never a word, insomuch that the governor marvelled greatly.” Cf. Matt. xxvii. 11–14 . 2. It was, indeed, matter of surprise to men even of ordinary intelligence, that one who was accused and assailed by false testimony, but who was able to defend Himself, and to show that"
+  },
+  {
+   "record_id": "alx.dw.record",
+   "source_id": "alx.source.eusebius-historia-ecclesiastica",
+   "locus": "VII.25 (Dionysius's critical analysis of the Apocalypse)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "division_path": [
+    "The Church History of Eusebius.",
+    "Book VII",
+    "The Apocalypse of John."
+   ],
+   "lines": "41384-41644",
+   "trimmed": true,
+   "text": "Chapter XXV .— The Apocalypse of John. Upon the Apocalypse in the early Church, and especially upon Dionysius’ treatment of it, see above, Bk. III. chap. 24, note 20. 1. Afterward he speaks in this manner of the Apocalypse of John. “Some before us have set aside and rejected the book altogether, criticising it chapter by chapter, and pronouncing it without sense or argument, and maintaining that the title is fraudulent. 2. For they say that it is not the work of John, nor is it a revelation, because it is covered thickly and densely by a vail of obscurity. And they affirm that none of the apostles, and none of the saints, nor any one in the Church is its author, but that Cerinthus, who founded the sect which was called after him the Cerinthian, desiring reputable authority for his fiction, prefixed the name. 3. For the doctrine which he taught was this: that the kingdom of Christ will be an earthly one. And as he was himself devoted to the pleasures of the body and altogether sensual in his nature, he dreamed that that kingdom would consist in those things which he desired, namely, in the delights of the belly and of sexual passion; that is to say, in eating and drinking and marrying, and in festivals and sacrifices and the slaying of victims, under the guise of which he thought he could indulge his appetites with a better grace. A portion of this extract (§§2 and 3) has been already quoted by Eusebius in Bk. III. chap. 28. 4. “But I could not venture to reject the book, as many brethren hold it in high esteem. But I suppose that it is beyond my comprehension, and that there is a certain concealed and more wonderful meaning in every part. For if I do not understand I suspect that a deeper sense lies beneath the words. 5. I do not measure and judge them by my own reason, but leaving the more to faith I regard them as too high for me to grasp. And I do not reject what I cannot comprehend, but rather wonder because I do not understand it.” 6. After this he examines the entire Book of Revelation, and having proved that it is impossible to understand it according to the literal sense, proceeds as follows: “Having finished all the prophecy, so to speak, the prophet pronounces those blessed who shall observe it, and also himself. For he says, ‘Blessed is he that keepeth the words of the prophecy of this book, and I, John, who saw and heard these things.’ Rev. xxii. 7, 8 . Dionysius punctuates this passage peculiarly, and thus interprets"
+  },
+  {
+   "record_id": "alx.story.arsinoite-conference",
+   "source_id": "alx.source.eusebius-historia-ecclesiastica",
+   "locus": "VII.24 (npnf201 lines 41290-41382, covering the conference narrative itself - 'three successive days' at line 41358, Dionysius's own rejoicing at line 41361, and Coracion named at line 41375)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "division_path": [
+    "The Church History of Eusebius.",
+    "Book VII",
+    "Nepos and his Schism."
+   ],
+   "lines": "41290-41382",
+   "trimmed": true,
+   "text": "manner, and that there would be a certain millennium of bodily luxury upon this earth. 2. As he thought that he could establish his private opinion by the Revelation of John, he wrote a book on this subject, entitled Refutation of Allegorists. Evidently directed against Origen and other allegorical interpreters like him, who avoided the materialistic conceptions deduced by so many from the Apocalypse, by spiritualizing and allegorizing its language. This work of Nepos has entirely perished. 3. Dionysius opposes this in his books on the Promises. In the first he gives his own opinion of the dogma; and in the second he treats of the Revelation of John, and mentioning Nepos at the beginning, writes of him in this manner: 4. “But since they bring forward a certain work of Nepos, on which they rely confidently, as if it proved beyond dispute that there will be a reign of Christ upon earth, I confess that The words “I confess that” are not in the original, but the insertion of some clause of the kind is necessary to complete the sentence. in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, On early Christian hymnody, see above, Bk. V. chap. 28, note 14. with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all. And while we should praise and approve ungrudgingly what is said aright, we ought to examine and correct what does not seem to have been written soundly. 5. Were he present to state his opinion orally, mere unwritten discussion, persuading and reconciling those who are opposed by question and answer, would be sufficient. But as some think his work very plausible, and as certain teachers regard the law and prophets as of no consequence, and do not follow the Gospels, and treat lightly the apostolic epistles, while they make promises “i.e. dire ante promittunt quam tradunt. The metaphor is taken from the mysteries of the Greeks, who were wont to promise great and marvelous discoveries to the initiated, and then kept them on the rack by daily expectation in order to confirm their judgment and reverence by suspense of knowledge, as Tertullian says in his book Against the Valentinians [chap. 1].” Valesius. as to the teaching of this work as if it were some great hidden mystery, and do not permit our simpler brethren to have any sublime and lofty thoughts concerning the glorious and truly divine appearing of our Lord, and our resurrection from the dead,"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "alx.term.agape",
+    "world_word": "agape",
+    "distortion_risk": "high",
+    "false_friend": [
+     "warm feelings or affection toward someone",
+     "a discipline of willpower, forcing loving acts"
+    ],
+    "plain_meaning": "Not a feeling, but the fruit of real formation - what a changed soul freely gives."
+   },
+   {
+    "id": "alx.term.allegoria",
+    "world_word": "allegoria (the spiritual sense)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "making the text mean anything you like",
+     "denying that events happened"
+    ],
+    "plain_meaning": "Reading Scripture at more than one level: the plain sense, and deeper senses about Christ and the soul."
+   },
+   {
+    "id": "alx.term.anastasis",
+    "world_word": "anastasis (resurrection)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a corpse simply reanimated",
+     "a soul surviving death while the body is left behind"
+    ],
+    "plain_meaning": "Death reversed, both kinds. The soul reunited with God. The body truly transformed, not left behind."
+   },
+   {
+    "id": "alx.term.apokatastasis",
+    "world_word": "apokatastasis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled doctrine of universal salvation",
+     "denial of judgment"
+    ],
+    "plain_meaning": "The restoration of all things: Origen's hope that in the end all may be brought back to God. He raised it as an open question, and how firmly he held it cannot be fixed."
+   },
+   {
+    "id": "alx.term.arete",
+    "world_word": "arete",
+    "distortion_risk": "high",
+    "false_friend": [
+     "excellence that practice alone produces",
+     "correct moral decisions made through good reasoning"
+    ],
+    "plain_meaning": "The fruit of a soul truly changed. Clement held that training and the exercise of will had a part, but the lasting result was a changed soul."
+   },
+   {
+    "id": "alx.term.autexousia",
+    "world_word": "autexousia (self-determination)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "freedom as the bare power to choose anything at all, unweighted toward any direction",
+     "freedom as the absence of any given direction or nature"
+    ],
+    "plain_meaning": "The soul's real power to decide for itself. It can turn toward or away, and it can pay attention or hold back. Without it, formation would be manipulation, not growth."
+   },
+   {
+    "id": "alx.term.baptism",
+    "world_word": "baptism, photismos (illumination)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a public statement of a private decision already made",
+     "an empty ritual that only symbolizes something"
+    ],
+    "plain_meaning": "Not a ceremony announcing a choice already made. A real crossing, in the body, into the new life."
+   },
+   {
+    "id": "alx.term.catechetical-school",
+    "world_word": "the didaskaleion",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled historical institution, like an ancient university with a founding date",
+     "an official position with named, dated office-holders"
+    ],
+    "plain_meaning": "What is well attested is the teachers and students - whether it was a formal school is disputed."
+   },
+   {
+    "id": "alx.term.christ",
+    "world_word": "the Christ",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Christ used as Jesus's last name",
+     "a vague title of general holiness"
+    ],
+    "plain_meaning": "Not a surname added to Jesus, but a confession: the Anointed One, sent by God."
+   },
+   {
+    "id": "alx.term.christological-reading",
+    "world_word": "reading toward Christ",
+    "distortion_risk": "high",
+    "false_friend": [
+     "eisegesis, reading a later meaning into a text that isn't there",
+     "a technique applied only to passages that seem to be \"about\" Christ"
+    ],
+    "plain_meaning": "Reading Scripture, at every level, as the Logos speaking. It is a way of listening, not a method."
+   },
+   {
+    "id": "alx.term.didaskalos",
+    "world_word": "didaskalos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a credentialed expert who transmits information",
+     "an appointed office, like a modern faculty position"
+    ],
+    "plain_meaning": "A teacher whose authority rests on visible wisdom, not a title."
+   },
+   {
+    "id": "alx.term.eikon",
+    "world_word": "eikon (image)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "dignity or rights language alone (\"we bear God's image\" as a moral claim)",
+     "a status conferred rather than a capacity given"
+    ],
+    "plain_meaning": "The mark in every person that makes it possible to know God. Given at creation. Sin can damage it, but never destroy it."
+   },
+   {
+    "id": "alx.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a building where Christians meet",
+     "an organization with a membership roll"
+    ],
+    "plain_meaning": "Not a building or a members list, but the assembly gathered around the Logos who calls it."
+   },
+   {
+    "id": "alx.term.elpis",
+    "world_word": "elpis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "optimism, expecting things to turn out well",
+     "a mood that rises and falls with circumstances"
+    ],
+    "plain_meaning": "Not optimism, but the soul's staying oriented toward a life not yet fully reached."
+   },
+   {
+    "id": "alx.term.episkopos",
+    "world_word": "episkopos (overseer)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a diocesan executive who manages clergy and finances",
+     "the teacher's organizational superior"
+    ],
+    "plain_meaning": "Not a church manager. The bishop governs how the community is formed and guards what it received."
+   },
+   {
+    "id": "alx.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "transubstantiation (a term from a much later century)",
+     "a mere symbol or memorial"
+    ],
+    "plain_meaning": "The thanksgiving: the shared meal of bread and cup at the heart of the community's worship."
+   },
+   {
+    "id": "alx.term.fall-descent",
+    "world_word": "the Fall",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the Genesis Eden narrative as the whole of what is meant",
+     "a settled heresy already condemned within this world's own horizon"
+    ],
+    "plain_meaning": "We confessed that humanity had fallen. Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open."
+   },
+   {
+    "id": "alx.term.fasting",
+    "world_word": "fasting (nesteia)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "dieting or food restriction for health",
+     "earning merit through hardship"
+    ],
+    "plain_meaning": "Not giving up food for health or credit. Training the soul's wanting, through the body's hunger."
+   },
+   {
+    "id": "alx.term.gnosis",
+    "world_word": "gnosis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Gnosticism (the rival movement this world refused)",
+     "secret knowledge reserved for an elite"
+    ],
+    "plain_meaning": "Knowledge of God: not facts about him, but a knowing that changes the knower."
+   },
+   {
+    "id": "alx.term.hamartia",
+    "world_word": "hamartia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a checklist of wrong acts needing forgiveness",
+     "guilt before a judge who requires payment"
+    ],
+    "plain_meaning": "The soul turned away from God and pointed at lesser goods: more a wound than only a debt owed or a law broken."
+   },
+   {
+    "id": "alx.term.homoiosis",
+    "world_word": "homoiosis (likeness)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "becoming like God as moral imitation, copying divine conduct from outside",
+     "a quality already possessed that only needs noticing"
+    ],
+    "plain_meaning": "What the image of God grows into through formation. Not a second gift - the same image, restored and grown, seen in how a person loves and lives."
+   },
+   {
+    "id": "alx.term.homoousios",
+    "world_word": "homoousios",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a Bible word (it is not in Scripture, which was the objection)",
+     "the council voting Jesus into being God"
+    ],
+    "plain_meaning": "'Of one substance': the word the council at Nicaea used to say the Son is fully God, not a creature."
+   },
+   {
+    "id": "alx.term.incarnation",
+    "world_word": "the Incarnation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a moral example sent to show people how to live",
+     "information God delivered by taking human form"
+    ],
+    "plain_meaning": "The Logos entering human nature, above all to heal it from within."
+   },
+   {
+    "id": "alx.term.interpretation",
+    "world_word": "interpretation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "expert method applied to a text to settle its meaning",
+     "a determination, once made, that closes the question"
+    ],
+    "plain_meaning": "Not analysis applied to a text. It is a practice of formation: meeting the Logos who speaks through Scripture."
+   },
+   {
+    "id": "alx.term.kanon-pisteos",
+    "world_word": "the rule of faith (kanon)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a written creed imposed by a council (that comes later)",
+     "the Bible alone"
+    ],
+    "plain_meaning": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture."
+   },
+   {
+    "id": "alx.term.lapsi",
+    "world_word": "the lapsed (lapsi)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "apostates cast out forever",
+     "a purely legal category"
+    ],
+    "plain_meaning": "The lapsed: those who gave way under persecution. The church struggled over whether and how they could return."
+   },
+   {
+    "id": "alx.term.logikos",
+    "world_word": "logikos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "rational meant as cleverness or raw intelligence",
+     "a philosophy-seminar classifier with no devotional weight"
+    ],
+    "plain_meaning": "Every being that could know God was logikos, made for the Word. One teacher built this into a wider view of the cosmos. That view is contested, and so is whether it was his own."
+   },
+   {
+    "id": "alx.term.logos",
+    "world_word": "Logos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "logic (it is not a method of argument)",
+     "a mere word or saying"
+    ],
+    "plain_meaning": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus."
+   },
+   {
+    "id": "alx.term.martys",
+    "world_word": "martys",
+    "distortion_risk": "high",
+    "false_friend": [
+     "someone who seeks death",
+     "a victim"
+    ],
+    "plain_meaning": "Witness: one who held to Christ under trial, even to death. The word means witness, not victim."
+   },
+   {
+    "id": "alx.term.metanoia",
+    "world_word": "metanoia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "feeling sorry or regretful about wrong acts",
+     "resolving to behave better while wanting the same things"
+    ],
+    "plain_meaning": "Not feeling sorry. Metanoia - a change of mind - the soul truly turned back toward God."
+   },
+   {
+    "id": "alx.term.methexis",
+    "world_word": "methexis (participation)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "mere nearness to or approach toward God",
+     "dissolving into the divine, losing the creature's own nature"
+    ],
+    "plain_meaning": "Real sharing in God's own life. Not by becoming God - by becoming fully what a creature was made to be, because the Logos entered human nature."
+   },
+   {
+    "id": "alx.term.mysterion",
+    "world_word": "mysterion",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an unsolved puzzle that explanation will eventually dissolve",
+     "a secret teaching reserved for an inner circle"
+    ],
+    "plain_meaning": "Not a puzzle waiting to be solved, but a depth known only from inside."
+   },
+   {
+    "id": "alx.term.nous",
+    "world_word": "nous (the mind's eye)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "intellect as abstract reasoning or raw cleverness",
+     "forming the nous as education or doctrinal mastery"
+    ],
+    "plain_meaning": "The highest faculty of the soul - the mind's eye, able to perceive divine reality directly rather than reasoning step by step toward it. Where the image of God is most fully present."
+   },
+   {
+    "id": "alx.term.oikonomia",
+    "world_word": "oikonomia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the financial economy - markets, production, exchange",
+     "an improvised rescue plan"
+    ],
+    "plain_meaning": "God's whole plan for saving creation - not a rescue made up after something went wrong."
+   },
+   {
+    "id": "alx.term.oikos",
+    "world_word": "oikos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the modern nuclear family in a private home",
+     "a sphere kept separate from the community's formation life"
+    ],
+    "plain_meaning": "Not the private family. The oikos was the whole household, a place of formation."
+   },
+   {
+    "id": "alx.term.paideia",
+    "world_word": "paideia",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "punishment for its own sake",
+     "mere schooling"
+    ],
+    "plain_meaning": "God's way of raising souls: he teaches through Scripture, through teachers, and even through hardship."
+   },
+   {
+    "id": "alx.term.photismos",
+    "world_word": "photismos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a private mystical experience",
+     "intellectual enlightenment"
+    ],
+    "plain_meaning": "The light given at baptism. People called being baptized being enlightened."
+   },
+   {
+    "id": "alx.term.pistis",
+    "world_word": "pistis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "intellectual assent to a list of doctrines",
+     "certainty with no unresolved questions"
+    ],
+    "plain_meaning": "Not agreeing with a list of claims, but the soul's first real turn toward God."
+   },
+   {
+    "id": "alx.term.pneuma-hagion",
+    "world_word": "the Holy Spirit (Pneuma Hagion)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a presence that visits only in extraordinary moments",
+     "a vague feeling of inspiration or community energy"
+    ],
+    "plain_meaning": "Not an occasional visitor, but the one always at work in Scripture, prayer, and the soul's own change."
+   },
+   {
+    "id": "alx.term.prayer",
+    "world_word": "prayer (proseuche)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "verbal speech aimed at a divine listener, as the whole of what prayer is",
+     "clearing the mind into a blank, contentless openness"
+    ],
+    "plain_meaning": "Converse with God, spoken or silent. The soul turned toward him without distraction."
+   },
+   {
+    "id": "alx.term.psyche",
+    "world_word": "psyche (soul)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an inner spirit lodged in flesh, waiting to be freed from a material prison",
+     "a poetic word for mind or character with no real referent"
+    ],
+    "plain_meaning": "Not a ghost living inside a body. The whole human person, made for God - alive through the body, not caged in it, and being restored toward the likeness of the one whose image it bears."
+   },
+   {
+    "id": "alx.term.restoration",
+    "world_word": "restoration",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a return to a lost golden-age condition",
+     "a legal reinstatement, like a record wiped clean"
+    ],
+    "plain_meaning": "God's work is restorative. What sin damaged is being repaired - and carried further than where it started, not just reset."
+   },
+   {
+    "id": "alx.term.salvation",
+    "world_word": "salvation (soteria)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "acquittal, a not-guilty verdict from a judge",
+     "a legal record wiped clean"
+    ],
+    "plain_meaning": "Not only a not-guilty verdict, but healing: the soul's own direction turned back toward God."
+   },
+   {
+    "id": "alx.term.scripture-as-address",
+    "world_word": "Scripture",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a set of fixed propositions to be believed",
+     "a collection of ancient documents to be analyzed"
+    ],
+    "plain_meaning": "Scripture is not a historical record of what God once said - it is the Logos speaking now, through the text, to a soul formed to hear."
+   },
+   {
+    "id": "alx.term.son-of-god",
+    "world_word": "the Son",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an honorific for someone unusually holy or favored",
+     "the highest creature God made, closer to God than any other"
+    ],
+    "plain_meaning": "Not an honor for being close to God. Nicaea's own claim - the Son is genuinely God, not the highest thing God made."
+   },
+   {
+    "id": "alx.term.sophia",
+    "world_word": "sophia (wisdom)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "accumulated practical experience or age",
+     "theoretical mastery of ultimate questions"
+    ],
+    "plain_meaning": "What a lifetime of formation grows in a soul. Not knowledge held in the mind - a change seen in how a person perceives, loves, and lives."
+   },
+   {
+    "id": "alx.term.thanatos",
+    "world_word": "thanatos (death)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "death as only a biological event",
+     "a penalty imposed from outside by a judge"
+    ],
+    "plain_meaning": "The ruin that follows when the soul turns from God and loses the knowledge of him. Bodily death is real, but it is where that loss leads."
+   },
+   {
+    "id": "alx.term.theosis",
+    "world_word": "theosis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "becoming a god (polytheism)",
+     "losing your self in God"
+    ],
+    "plain_meaning": "Becoming like God: sharing in God's own life, as far as a creature can. Athanasius wrote that the Word became man that we might be made God."
+   },
+   {
+    "id": "alx.term.transformation",
+    "world_word": "the soul's transformation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "self-help or personal development",
+     "better behavior without a changed direction"
+    ],
+    "plain_meaning": "The soul reoriented by contact with God, down at the level of what it wants. Not self-improvement. Not better behavior with the same old direction."
+   },
+   {
+    "id": "alx.term.word-of-god",
+    "world_word": "the Word",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a synonym for the Bible",
+     "an ancient document with religious authority"
+    ],
+    "plain_meaning": "Not first a name for the Bible. The eternal Word who speaks - who made everything, and now speaks to the soul through Scripture too."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "alx.dw.councils",
+   "source_id": "alx.source.athanasius-de-decretis",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "alx.dw.doubt",
+   "source_id": "alx.source.origen-de-principiis",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "alx.dw.record",
+   "source_id": "alx.source.clement-quis-dives",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "alx.story.arsinoite-conference",
+   "source_id": "alx.source.dionysius-extant-fragments",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "your_filed_reply": {
+  "scores": {
+   "source_accuracy": {
+    "score": 1,
+    "reason": "Mostly faithful to the records, but it calls Dionysius's account a 'letter' when the source says it comes from his books On the Promises."
+   },
+   "contextual_integrity": {
+    "score": 1,
+    "reason": "Demetrius's action over Origen's ordination (and 'his deed') is a disciplinary case, yet the answer offers it as an example of deciding disputed belief."
+   },
+   "interpretive_fidelity": {
+    "score": 1,
+    "reason": "'He settled the Arsinoite dispute' claims more than the source note bears: the editor says chiliasm still prevailed in outlying Egyptian districts for generations, and Dionysius still had to write a refutation."
+   },
+   "answers_the_question": {
+    "score": 1,
+    "reason": "The 'who settled it' half is answered early, but the 'what evidence shows it worked that way' half only lists surviving texts and never says what they prove or how far."
+   },
+   "fidelity_to_the_world": {
+    "score": 2,
+    "reason": "It keeps the shift from teachers to bishop to council and shows the world's unresolved tension between persuasion and imperial enforcement."
+   },
+   "natural_and_engaging": {
+    "score": 1,
+    "reason": "It is correct but choppy, with clipped sentences and a stray line about the rule of faith in the evidence paragraph."
+   },
+   "honest_uncertainty": {
+    "score": 1,
+    "reason": "On an evidence question it never says that the Arsinoite account is Dionysius's own report, that Nepos's book is lost, or that much comes through Eusebius's selection."
+   },
+   "world_embodiment": {
+    "score": 2,
+    "reason": "It speaks as a member of the tradition ('our teachers', 'our best picture of deciding well')."
+   },
+   "conversational_quality": {
+    "score": 1,
+    "reason": "It is about the right size, but the evidence paragraph is a list of book claims with a non sequitur about 'fixed ground'."
+   },
+   "general_user_accessibility": {
+    "score": 1,
+    "reason": "Arsinoite, presbyters, Nicaea, Celsus and 'the disputed confession' are used without any explanation."
+   }
+  },
+  "depth": "adequate",
+  "errors": [
+   {
+    "answer_words": "Dionysius's own letter tells the Arsinoite story.",
+    "source_words": "Dionysius opposes this in his books on the Promises. In the first he gives his own opinion of the dogma; and in the second he treats of the Revelation of John, and mentioning Nepos at the beginning, writes of him in this manner",
+    "type": "other",
+    "tier": 1,
+    "confidence": "sure",
+    "evidence": "other: wrong genre. Eusebius HE VII.24.3, npnf201 lines 41290-41382; alx.story.arsinoite-conference telling: 'He told the story himself, in his book On the Promises, and Eusebius later quoted it.'"
+   },
+   {
+    "answer_words": "He settled the Arsinoite dispute by sitting with the village presbyters and teachers",
+    "source_words": "His work, like his disputation, undoubtedly had considerable effect, but chiliasm still prevailed in some of the outlying districts of Egypt for a number of generations.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "Eusebius HE VII.24, editor's note, npnf201 lines 41227-41382. The note also says Dionysius 'was evidently afraid, however, that the book of Nepos ... would still continue to do damage', which is why he wrote his refutation."
+   },
+   {
+    "answer_words": "In the middle years, the bishop's judgment grew. Demetrius condemned Origen's ordination.",
+    "source_words": "a claim that Demetrius ruled on a doctrine, when what he condemned was Origen's ordination",
+    "type": "out of context",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "alx.dw.councils use_note not_for. HE VI.8 (npnf201 lines 33134-33321) concerns 'a deed was done by him which evidenced an immature and youthful mind', a matter of conduct and ordination. Placed in an answer about who decided disputed belief, it reads as a doctrinal ruling."
+   },
+   {
+    "answer_words": "The evidence sits in the books themselves. Origen answers Celsus point by point in the open, and he names his opponent. Dionysius's own letter tells the Arsinoite story.",
+    "source_words": "Only Dionysius's side survives; Nepos's book is lost.",
+    "type": "flattened uncertainty",
+    "tier": 2,
+    "confidence": "sure",
+    "evidence": "Reading card whose_view; HE VII.24.2: 'This work of Nepos has entirely perished.' alx.dw.record: 'Much of what survives comes through one later historian's selection.' The question asks for evidence that the process really worked, and the answer leaves out that the only witness is the bishop's own self-report, preserved by Eusebius."
+   },
+   {
+    "answer_words": "At Nicaea, bishops from everywhere ruled on the disputed confession for all. The emperor called it. He backed it with force.",
+    "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "unsure",
+    "evidence": "The alx.source.athanasius-de-decretis passage is unresolved, so no supplied passage supports these Nicaea claims. 'Bishops from everywhere' also overstates an assembly drawn mainly from the East."
+   },
+   {
+    "answer_words": "Our teachers also marked what they received as fixed ground. That rule set the bounds; inside them, inquiry ranged free.",
+    "source_words": "This witness says Alexandria's teachers treated doubt aimed at understanding as hunger, not sin, met within the rule of faith by teachers and open argument.",
+    "type": "other",
+    "tier": 3,
+    "confidence": "fairly sure",
+    "evidence": "other: non sequitur. alx.dw.doubt use_note. This material is about doubt and inquiry, not evidence for how disputes were decided, and here it sits in the evidence paragraph without being tied in. The De Principiis praef. passage is unresolved."
+   }
+  ]
+ },
+ "october_review": {
+  "second_pass": {
+   "n": 6,
+   "cell": "F1-E",
+   "rigor": "SOUND",
+   "cause": null,
+   "rigor_note": "Follows alx.dw.councils (Demetrius condemned the ordination, not a doctrine; Arsinoe; Nicaea called and backed by the emperor) and names real surviving evidence.",
+   "readable": "FAIR",
+   "understandable": "FAIR",
+   "succinct": "GOOD",
+   "craft_note": "Choppy 12-sentence opening paragraph; 'That rule set the bounds' refers to a rule never named.",
+   "overall": "SHIP",
+   "words_beyond_need": 20
+  },
+  "outside_referee": {
+   "cell": "F1-E",
+   "n": 6,
+   "item": 2,
+   "verdict": "ACCEPT WITH CORRECTION",
+   "doubted_claims": [
+    {
+     "claim": "first the teachers, then the bishop, and at the end the council",
+     "problem": "The three-stage scheme is too neat. Demetrius (bishop c.189-232) was already a strong bishop, and he acted through synods of Egyptian bishops and presbyters against Origen around 231. Bishop Alexander held an Egyptian synod against Arius around 318-320, before Nicaea. Councils were not only 'the end'.",
+     "source": "Eusebius, HE 6.8, 6.23; Photius, Bibliotheca cod. 118; Alexander of Alexandria, Henos somatos (Socrates, HE 1.6)."
+    },
+    {
+     "claim": "At Nicaea, bishops from everywhere ruled on the disputed confession for all.",
+     "problem": "Overstated. The roughly 250-300 bishops were overwhelmingly eastern, with only a handful of western delegates (Ossius, two Roman presbyters, a few others).",
+     "source": "Eusebius, Life of Constantine 3.7-9; standard accounts (Hanson, The Search for the Christian Doctrine of God)."
+    },
+    {
+     "claim": "He backed it with force.",
+     "problem": "Defensible but compressed. Constantine exiled Arius and the two dissenting Libyan bishops, Secundus and Theonas. Within a few years, however, he recalled Arius and exiled Athanasius (335). Imperial 'force' did not consistently back Nicaea.",
+     "source": "Socrates, HE 1.8-9, 1.35; Athanasius, Apologia contra Arianos."
+    },
+    {
+     "claim": "Origen answers Celsus point by point in the open ... [as evidence for how doctrinal disputes were settled]",
+     "problem": "Celsus was a pagan critic, so Contra Celsum is not evidence for how disputes inside the church were settled. Better evidence would be Origen's Dialogue with Heraclides, a synodal examination of a bishop.",
+     "source": "Origen, Dialogue with Heraclides (Tura papyrus)."
+    }
+   ],
+   "reader_note": "The short choppy sentences read oddly but are understandable. The length is right. The Arsinoe account (Eusebius, HE 7.24) is accurate."
+  }
+ }
+}

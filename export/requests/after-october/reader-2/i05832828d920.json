@@ -1,0 +1,371 @@
+{
+ "item_id": "i05832828d920",
+ "kind": "after_october",
+ "reader": "reader-2",
+ "world": "pahc",
+ "instructions": "Your scores are filed. Below are the October second-pass grades and outside-referee findings for this answer. You may add errors you missed. Mark each one after_october_review: true. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "added_errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "added_errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence",
+      "after_october_review"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      },
+      "after_october_review": {
+       "const": true
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "What sources, if any, connected your community to Jesus, and by what path did they arrive?",
+ "answer": "None of us saw him ourselves. What we have is what was handed to us. The apostles preached what they had received from the Lord, and in turn appointed others to carry it forward when they themselves were gone. In Rome, on the day we gathered, someone read aloud from the memoirs the apostles wrote down or from the writings of the prophets, for as long as there was time. That is how it reached us: by receiving it and passing it on.\n\nWe should say plainly what we do not know. We cannot tell you which memoirs were read in every household, or whether the same ones reached all of us. We cannot tell you that the chain from the apostles to us stayed unbroken everywhere, or that everyone among us heard the same texts read. Those writings were read aloud when we gathered. That is the connection we held to.\n\nMost of us could not read. Everything we know of those memoirs came through hearing them read, and through what the one who led us said afterward to open them up. The voice that reaches you now is not the voice of those who sat and listened. It is the voice of the few who could write letters and instructions. The rest - what an ordinary hearer made of what was read, or whether they trusted the chain that brought it - we cannot say.",
+ "cited_records": [
+  {
+   "id": "pahc.witness.how-we-know",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Contested",
+    "divergence_note": "Documented that this world's own texts describe apostolic testimony and, in Rome specifically, memoirs of the apostles read aloud at weekly gathering; Contested/Inferential-Thin on whether any of this world's own primary voices had personal contact with an actual eyewitness - none claims to, and the value this world places on 'the living and abiding voice' (Papias) shows that direct chain was already felt to be thinning within this world's own window, not securely present throughout it."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "42, 44 (the apostolic chain of appointment, and the succession provision after the apostles' own deaths)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.justin-first-apology",
+     "locus": "67 ('the memoirs of the apostles or the writings of the prophets are read')",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world knew Jesus not by sight but through a chain handed on from the apostles and readings of their memoirs at gatherings.",
+    "not_for": [
+     "a claim that any of this world's primary voices had personal contact with an eyewitness of Jesus",
+     "a claim that the direct chain to eyewitnesses stayed secure throughout this world's window"
+    ],
+    "years": {
+     "from": 80,
+     "to": 157
+    },
+    "status": "reviewed"
+   },
+   "text": "None of us saw him ourselves. What we have is what was handed to us. The apostles preached what they had received from the Lord, and in turn appointed others to carry it forward when they themselves were gone. In Rome, on the day we gathered, someone read aloud from the memoirs the apostles wrote down or from the writings of the prophets, for as long as there was time. That is how it reached us: by receiving it and passing it on.",
+   "positions": [
+    "We did not see him ourselves. What we have is a chain: the apostles preached what they received from the Lord, and in turn appointed others after them.",
+    "In Rome by the mid-2nd century, memoirs of the apostles were read aloud at the weekly gathering, alongside the writings of the prophets, for as long as time allowed."
+   ],
+   "tensions": [
+    "None of this world's own primary voices claims direct personal contact with an eyewitness to Jesus himself - the chain is always at least one remove. The value this world places on hearing directly 'from the living and abiding voice' (a value this world's own figure Papias is remembered for holding) shows the direct chain was already felt as something ending, not something this world could still fully rely on."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.witness.how-we-know",
+   "source_id": "pahc.source.first-clement",
+   "locus": "42, 44 (the apostolic chain of appointment, and the succession provision after the apostles' own deaths)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter XLII.—The order of ministers in the Church."
+   ],
+   "lines": "1840-1870",
+   "trimmed": false,
+   "text": "Chapter XLII.—The order of ministers in the Church. The apostles have preached the Gospel to us from Or, “by the command of.” the Lord Jesus Christ; Jesus Christ [has done so] from Or, “by the command of.” God. Christ therefore was sent forth by God, and the apostles by Christ. Both these appointments, Literally, “both things were done.” then, were made in an orderly way, according to the will of God. Having therefore received their orders, and being fully assured by the resurrection of our Lord Jesus Christ, and established Or, “confirmed by.” in the word of God, with full assurance of the Holy Ghost, they went forth proclaiming that the kingdom of God was at hand. And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, Or, “having tested them in spirit.” to be bishops and deacons of those who should afterwards believe. Nor was this any new thing, since indeed many ages before it was written concerning bishops and deacons. For thus saith the Scripture in a certain place, “I will appoint their bishops Or, “overseers.” in righteousness, and their deacons Or, “servants.” in faith.” Isa. lx. 17 , Sept.; but the text is here altered by Clement. The LXX. have “I will give thy rulers in peace, and thy overseers in righteousness.”"
+  },
+  {
+   "record_id": "pahc.witness.how-we-know",
+   "source_id": "pahc.source.justin-first-apology",
+   "locus": "67 ('the memoirs of the apostles or the writings of the prophets are read')",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "JUSTIN MARTYR",
+    "The First Apology",
+    "Chapter LXVII.—Weekly worship of the Christians."
+   ],
+   "lines": "16490-16535",
+   "trimmed": false,
+   "text": "Chapter LXVII.—Weekly worship of the Christians. And we afterwards continually remind each other of these things. And the wealthy among us help the needy; and we always keep together; and for all things wherewith we are supplied, we bless the Maker of all through His Son Jesus Christ, and through the Holy Ghost. And on the day called Sunday, τῇ τοῦ ῾Ηλίου λεγομένη ἡμέρᾳ . all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things. Then we all rise together and pray, and, as we before said, when our prayer is ended, bread and wine and water are brought, and the president in like manner offers prayers and thanksgivings, according to his ability, ὅση δύναμις αὐτῷ, —a phrase over which there has been much contention, but which seems to admit of no other meaning than that given above. [No need of any “contention.” Langus renders, Pro virili suâ , and Grabe illustrates by reference to Apost. Const. , lib. viii. cap. 12. Our own learned translators render the same phrase (cap. xiii., above) “to the utmost of our power.” Some say this favours extemporary prayers, and others object. Oh! what matter either way? We all sing hymns, “according to our ability.”] and the people assent, saying Amen; and there is a distribution to each, and a participation of that over which thanks have been given, Or, of the eucharistic elements. and to those who are absent a portion is sent by the deacons. And they who are well to do, and willing, give what each thinks fit; and what is collected is deposited with the president, who succours the orphans and widows and those who, through sickness or any other cause, are in want, and those who are in bonds and the strangers sojourning among us, and in a word takes care of all who are in need. But Sunday is the day on which we all hold our common assembly, because it is the first day on which God, having wrought a change in the darkness and matter, made the world; and Jesus Christ our Saviour on the same day rose from the dead. For He was crucified on the day before that of Saturn (Saturday); and on the day after that of Saturn, which is the day of the Sun, having appeared to His apostles and disciples, He taught them these things, which we have submitted to you also for your consideration."
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "your_filed_reply": {
+  "scores": {
+   "source_accuracy": {
+    "score": 1,
+    "reason": "The Justin and 1 Clement material is accurate, but 'Most of us could not read' is a factual claim no cited source makes."
+   },
+   "contextual_integrity": {
+    "score": 1,
+    "reason": "1 Clement 42/44 is about who succeeds to the ministry, argued against Corinth's removal of presbyters; the answer uses it loosely as a chain for handing on knowledge of Jesus."
+   },
+   "interpretive_fidelity": {
+    "score": 1,
+    "reason": "Several unmarked inferences: on literacy, that 'everything' came by hearing, and that the president's exhortation 'opened up' the texts."
+   },
+   "answers_the_question": {
+    "score": 2,
+    "reason": "It names the sources (apostolic preaching, memoirs, prophets) and the path (received and passed on, read aloud) in the first paragraph."
+   },
+   "fidelity_to_the_world": {
+    "score": 1,
+    "reason": "It scopes the reading to Rome at first, then generalises it ('Those writings were read aloud when we gathered')."
+   },
+   "natural_and_engaging": {
+    "score": 2,
+    "reason": "Plain, warm, and spoken."
+   },
+   "honest_uncertainty": {
+    "score": 2,
+    "reason": "It states plainly what is not known about which memoirs were read, how far, and how unbroken the chain was."
+   },
+   "world_embodiment": {
+    "score": 2,
+    "reason": "Spoken from within as one who received the tradition."
+   },
+   "conversational_quality": {
+    "score": 2,
+    "reason": "Sized well to the question, though the 'we cannot tell you' lines repeat."
+   },
+   "general_user_accessibility": {
+    "score": 2,
+    "reason": "No specialist terms; 'memoirs the apostles wrote down' is self-explaining."
+   }
+  },
+  "depth": "adequate",
+  "errors": [
+   {
+    "answer_words": "Most of us could not read.",
+    "source_words": "and the memoirs of the apostles or the writings of the prophets are read, as long as time permits",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "Neither Justin, First Apology 67 (anf01 lines 16490-16535), nor 1 Clement 42 (lines 1840-1870), nor the record pahc.witness.how-we-know says anything about members' literacy. The claim is plausible background, but it is not derivable from the cited material."
+   },
+   {
+    "answer_words": "Everything we know of those memoirs came through hearing them read, and through what the one who led us said afterward to open them up.",
+    "source_words": "then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "Justin, First Apology 67. The president exhorts hearers to imitate what was read; the passage does not describe opening up or explaining the texts. 'Everything we know' also overclaims, since this is one Roman writer's account of one setting."
+   },
+   {
+    "answer_words": "and in turn appointed others to carry it forward when they themselves were gone",
+    "source_words": "they appointed the first-fruits [of their labours], having first proved them by the Spirit, ... to be bishops and deacons of those who should afterwards believe",
+    "type": "out of context",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "1 Clement 42 (anf01 lines 1840-1870), with ch. 44's 'other approved men should succeed them in their ministry'. Clement argues about succession to office, to oppose Corinth's removal of presbyters, not about passing on knowledge of Jesus. The wording comes straight from the reading note pahc.witness.how-we-know (text and positions), which carries the same loosening."
+   },
+   {
+    "answer_words": "Those writings were read aloud when we gathered. That is the connection we held to.",
+    "source_words": "And on the day called Sunday, ... all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read",
+    "type": "one author as the tradition",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "Justin, First Apology 67 describes one community's (Rome's) practice; the record's own position is scoped 'In Rome by the mid-2nd century'. Here it becomes 'we', the whole world."
+   },
+   {
+    "answer_words": "The voice that reaches you now is not the voice of those who sat and listened. It is the voice of the few who could write letters and instructions.",
+    "source_words": "Documented that this world's own texts describe apostolic testimony and, in Rome specifically, memoirs of the apostles read aloud at weekly gathering",
+    "type": "claim beyond the source",
+    "tier": 3,
+    "confidence": "unsure",
+    "evidence": "pahc.witness.how-we-know divergence_note. The cited record says nothing about whose voices survive. The point may be true for the world as a whole, but nothing cited here supports it."
+   }
+  ]
+ },
+ "october_review": {
+  "second_pass": {
+   "n": 2,
+   "cell": "C-E",
+   "rigor": "SOUND",
+   "cause": null,
+   "rigor_note": "Matches pahc.witness.how-we-know (chain from apostles; memoirs/prophets read in Rome) and its not_for on an unbroken chain.",
+   "readable": "GOOD",
+   "understandable": "GOOD",
+   "succinct": "FAIR",
+   "craft_note": "Second paragraph repeats the reading point ('Those writings were read aloud when we gathered') already made.",
+   "overall": "SHIP",
+   "words_beyond_need": 40
+  },
+  "outside_referee": null
+ }
+}

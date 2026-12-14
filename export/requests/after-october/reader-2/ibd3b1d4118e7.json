@@ -1,0 +1,499 @@
+{
+ "item_id": "ibd3b1d4118e7",
+ "kind": "after_october",
+ "reader": "reader-2",
+ "world": "pahc",
+ "instructions": "Your scores are filed. Below are the October second-pass grades and outside-referee findings for this answer. You may add errors you missed. Mark each one after_october_review: true. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "added_errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "added_errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence",
+      "after_october_review"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      },
+      "after_october_review": {
+       "const": true
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Describe, step by step, the process by which someone joined your community.",
+ "answer": "Someone asked to join. We taught them. They fasted. Then came the water.\n\nThe teaching was called the Two Ways. The teaching went all the way down to sharing what you had instead of calling it your own. That is what was put before the one who asked.\n\nThen came fasting - a day or two for the one being baptized, and the one baptizing fasted too. Then the baptisma: the washing in water. Running water where it could be found, other water if not, or water poured three times over the head, in the name of the Father, the Son, and the Holy Spirit. Only after it could a person come to the table.\n\nThat is the path as one of our own communities set it down. We cannot tell you how far this exact shape reached beyond that community. We can tell you what it looked like where it was practiced. The teaching, the fast, the water, the table.",
+ "cited_records": [
+  {
+   "id": "pahc.story.two-ways-catechumen",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Inferential-Thin",
+    "divergence_note": "Inferential-Thin always, per Tier 4 - the underlying textual facts are Documented, but the specific procedural detail (water-type fallback sequence, threefold pouring) is not claimed beyond the Didache's own single, likely Syrian, community. The general shape this story depicts (catechesis before baptism, triadic water-naming, pre-baptismal fasting) is independently corroborated elsewhere (Justin, First Apology 61/65-66; Ignatius, Smyrnaeans 8:2, more thinly) - this story's own specific sequence remains Didache-only."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "1:1-2; 2:1-4:14 (the Way of Life's own moral inventory and almsgiving instruction); 5:1 (the Way of Death, by contrast); 7 (the baptismal instruction)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Before baptism one of us is taught the Two Ways, then baptized in running water where found, with fasting beforehand for baptizer and baptized.",
+    "not_for": [
+     "a fixed confirmation-class curriculum set by a central authority",
+     "a record of one named person walking this path"
+    ],
+    "years": {
+     "from": 80,
+     "to": 150
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 4,
+   "tellable_as": "Before anything else, one of us preparing for baptism was taught the Two Ways: a way of life and a way of death. Then we were baptized, in running water where it could be found. The one baptizing and the one baptized fasted beforehand.",
+   "text": "This is how it would have been, in the typical life of one of us entering through the path the Didache itself lays out. Before anything else, the one preparing for baptism would be taught the Two Ways: \"There are two ways, one of life and one of death; but a great difference between the two ways\" - the Way of Life beginning with love of God and neighbor, and the Golden Rule turned into a rule of restraint: \"whatsoever thou wouldst should not occur to thee, thou also to another do not do.\" That teaching went on to name what the Way of Life actually forbade and required. Not to commit murder, adultery, pederasty, or fornication. Not to steal, practice magic or witchcraft, or murder a child by abortion. Not to swear falsely or bear false witness. And, turning from what is forbidden to what is required: not to turn away from one in need, but to share all things with your brother rather than call anything your own. The Way of Death was laid out by contrast, a catalog of what the Way of Life rejects. Once this teaching had been given, the one preparing would be baptized. Running water if it could be found; other water if not. If neither was available, water was poured three times over the head, in the name of the Father, and of the Son, and of the Holy Spirit. Before the baptism, both the one baptizing and the one being baptized were told to fast, along with any others who were able. The one being baptized fasted one or two days beforehand. This is not the account of one named person. It is a composite of the instructions the Didache itself gives for anyone undergoing this preparation, reconstructed as a continuous path from teaching to water.",
+   "absent_detail": "No source names a single person who actually walked this path - every element is instructional, drawn from what the Didache tells a community to do, never a record of one specific catechumen doing it.",
+   "modern_contrast": "A modern reader often hears \"taught before baptism\" as a fixed confirmation-class curriculum, set and approved by a central authority. This world's own record frames it differently: this is a looser, community-specific, orally-given moral teaching, adaptable in its wording, with no diocese or curriculum board standing behind it.\n"
+  },
+  {
+   "id": "pahc.term.baptisma",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "7 (living water; the fallback ladder; threefold pouring; pre-baptismal fasting)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.justin-first-apology",
+     "locus": "61 (the washing called illumination; 'except ye be born again'), 65-66 (baptism before the table)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "Smyrnaeans 8 (not lawful without the bishop to baptize - institutional only, no procedure)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The washing in water that marks entry into the community, given after teaching and fasting and before a person may come to the table.",
+    "not_for": [
+     "a uniform rite with one fixed mode",
+     "later debates over mode and timing"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "world_word": "baptisma",
+   "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table.",
+   "quick_meaning": "The water - the washing into the community, after teaching and fasting. It opens the way to the table.",
+   "senses": {
+    "informational": "Before the water, teaching (the Two Ways) and fasting - the one baptizing, the one baptized, and any who can. Then the water itself: living water if it can be had; if not, other water; if not cold, warm; and if none of that, water poured three times over the head, in the name of Father, Son, and Holy Spirit. In Rome a generation later the same basic shape holds - prayer and fasting, water under the threefold name - and there the rite carries a further name of its own: illumination. After the water, and only after, the table.",
+    "evidential": "The procedural detail is the Didache's alone (one community, one manuscript chain); Justin's Rome independently corroborates the basic sequence without matching the wording; Ignatius's Asia Minor attests only that baptism existed and belonged under the bishop - no method, formula, or sequence. Two independent accounts and one institutional witness - never harmonized into one composite rite.",
+    "personal": "The water was a threshold with a taught road leading to it. Nobody stumbled into it, and what it opened was a place at the table.",
+    "translational": "'Were you born again - is that how you'd put it?' Justin's Rome comes strikingly close: his account quotes the saying 'except ye be born again, ye shall not enter into the kingdom of heaven' as the reason for the washing, and calls the washed one illuminated. The words are near; the later revival-culture freight is not."
+   },
+   "false_friend": [
+    "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+    "later mode-and-timing debates read backward"
+   ],
+   "distortion_risk": "high"
+  },
+  {
+   "id": "pahc.witness.prayer-and-struggle",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.shepherd-hermas",
+     "locus": "Mandate 9 (ask without doubting; a slow answer is not a refusal)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "14-15 (confession before the assembly, reconciliation before offering)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Hermas teaches that a slow answer to prayer is not refusal, and one community made confession and reconciliation a precondition of shared worship.",
+    "not_for": [
+     "a teaching about forgiving someone absent, unrepentant, or unwilling to reconcile",
+     "a claim that every household practiced the Didache's confession and reconciliation"
+    ],
+    "years": {
+     "from": 80,
+     "to": 150
+    },
+    "status": "reviewed"
+   },
+   "text": "One of us was told plainly: if your prayer is slow to be answered, that is not the same as being refused. Look first at what might be holding it back in yourself, and keep asking - do not decide too soon that the silence means no. On forgiving, in at least one of our own communities, it was not something worked out alone in your own head. Before they made their offering together, they confessed their wrongs before the assembly, and made peace with anyone they were at odds with first. We do not know how far this specific practice reached beyond that community. We should say plainly, too: we have nothing written for you about forgiving someone who will not be reconciled. Our manual says only that no one should speak to a person who wronged another, until that person repents. This practice assumed the other person was still there, in the room, able to be made right with.",
+   "positions": [
+    "Hermas was told directly that a slow answer to prayer is not the same as a refusal - look first for what may be holding it back in yourself, and keep asking rather than concluding you were denied.",
+    "On forgiveness, at least one of our own communities practiced this communally, not privately: confess your wrongs before the gathered assembly before the offering is made, and be reconciled with anyone you are at odds with first - reconciliation was a precondition for worship there, not an inward feeling settled alone. We have no record of how far this specific practice reached beyond that one community."
+   ],
+   "tensions": [
+    "This world's own instruction on forgiveness assumes the other party is present and reconcilable within the same gathered community - it does not speak directly to forgiving someone who is not sorry, absent, or unwilling to be reconciled at all. And it comes from one community's own manual - we cannot tell you whether every household among us practiced it this same way."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.story.two-ways-catechumen",
+   "source_id": "pahc.source.didache",
+   "locus": "1:1-2; 2:1-4:14 (the Way of Life's own moral inventory and almsgiving instruction); 5:1 (the Way of Death, by contrast); 7 (the baptismal instruction)",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles",
+    "Chapter I.—The Two Ways; The First Commandment"
+   ],
+   "lines": "12696-12743",
+   "trimmed": true,
+   "text": "Chapter I.—The Two Ways; The First Commandment. 1. There are two ways, This phrase connects the book with the Duæ Viæ ; see Introductory Notice. Barnabas has “light” and “darkness” for “life” and “death.” one of life and one of death; Deut. xxx. 15, 19 ; Jer. xxi. 8 ; Matt. vii. 13, 14 but a great difference between the two ways. 2. The way of life, then, is this: First, thou shalt love God Comp. Deut. vi. 5 , which is fully cited in Apostolic Constitutions , vii. 2, though the verb here is more exactly cited from LXX. who made thee; second, thy neighbour as thyself; Lev. xix. 18 ; Matt. xxii. 37, 39 . Comp. Mark xii. 30, 31 and all things whatsoever thou wouldst should not occur to thee, thou also to another do not do. Comp. Tobit iv. 15 ; and Matt. vii. 12 ; Luke vi. 31 3. And of these sayings These Old-Testament commands are thus taught by the Lord. the teaching is this: Bless them that curse you, and pray for your enemies, and fast for them that persecute you. Matt. v. 44 . But the last clause is added, and is of unknown origin; not found in Apostolic Constitutions For what thank is there , if ye love them that love you? Do not also the Gentiles do the same? Matt. v. 46, 47 ; Luke vi. 32 . The two passages are combined. But do ye love them that hate you; and ye shall not have an enemy. So Apostolic Constitutions . Comp. 1 Pet. iii. 13 4. Abstain thou from fleshly and worldly lusts. 1 Pet. ii. 11 . The Codex has σωματικῶν , “bodily;” but editors correct to κοσμ ικῶν If one give thee a blow upon thy right cheek, turn to him the other also; Matt. v. 39 ; Luke vi. 29. and thou shalt be perfect. If one impress thee for one mile, go with him two. Matt. v. 41 If one take away thy cloak, give him also thy coat. Matt. v. 40 ; Luke vi. 29 If one take from thee thine own, ask it not back, Luke vi. 30 . The last clause is a peculiar addition: “art not able,” since thou art a Christian; otherwise it is a commonplace observation. for indeed thou art not able. 5. Give to every one that asketh thee, and ask it not back; Luke vi. 30 . The rest of the sentence is explained by the parallel passage in Apostolic Constitutions , which cites Matt. v. 45 . for the Father willeth that to all should be given of our own blessings (free gifts). Bryennios finds"
+  },
+  {
+   "record_id": "pahc.term.baptisma",
+   "source_id": "pahc.source.didache",
+   "locus": "7 (living water; the fallback ladder; threefold pouring; pre-baptismal fasting)",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles",
+    "Chapter VII.—Concerning Baptism"
+   ],
+   "lines": "12906-12927",
+   "trimmed": false,
+   "text": "Chapter VII.—Concerning Baptism. 1. And concerning baptism, Verse 1 is found, well-nigh entire, in Apostolic Constitutions vii. 22, but besides this only a few words of verses 2 and 4. The chapter has naturally called out much discussion as to the mode of baptism. thus baptize ye: [ -->Elucidation I -->.] Having first said all these things, baptize into the name of the Father, and of the Son, and of the Holy Spirit, Matt. xxviii. 19 . in living water. Probably running water . 2. But if thou have not living water, baptize into other water; and if thou canst not in cold, in warm. 3. But if thou have not either, pour out water thrice The previous verses point to immersion; this permits pouring in certain cases, which indicates that this mode was not unknown. The trine application of the water, and its being poured on the head, are both significant. upon the head into the name of Father and Son and Holy Spirit. 4. But before the baptism let the baptizer fast, and the baptized, and whatever others can; but thou shalt order the baptized to fast one or two days before. The fasting of the baptized is enjoined in Apostolic Constitutions , but that of the baptizer (and others) is peculiar to this document."
+  },
+  {
+   "record_id": "pahc.term.baptisma",
+   "source_id": "pahc.source.justin-first-apology",
+   "locus": "61 (the washing called illumination; 'except ye be born again'), 65-66 (baptism before the table)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "JUSTIN MARTYR",
+    "The First Apology",
+    "Chapter LXI.—Christian baptism."
+   ],
+   "lines": "16225-16271",
+   "trimmed": true,
+   "text": "Chapter LXI.—Christian baptism. I will also relate the manner in which we dedicated ourselves to God when we had been made new through Christ; lest, if we omit this, we seem to be unfair in the explanation we are making. As many as are persuaded and believe that what we teach and say is true, and undertake to be able to live accordingly, are instructed to pray and to entreat God with fasting, for the remission of their sins that are past, we praying and fasting with them. Then they are brought by us where there is water, and are regenerated in the same manner in which we were ourselves regenerated. For, in the name of God, the Father and Lord of the universe, and of our Saviour Jesus Christ, and of the Holy Spirit, they then receive the washing with water. For Christ also said, “Except ye be born again, ye shall not enter into the kingdom of heaven.” John iii. 5 . Now, that it is impossible for those who have once been born to enter into their mothers’ wombs, is manifest to all. And how those who have sinned and repent shall escape their sins, is declared by Esaias the prophet, as I wrote above; Chap. xliv. he thus speaks: “Wash you, make you clean; put away the evil of your doings from your souls; learn to do well; judge the fatherless, and plead for the widow: and come and let us reason together, saith the Lord. And though your sins be as scarlet, I will make them white like wool; and though they be as crimson, I will make them white as snow. But if ye refuse and rebel, the sword shall devour you: for the mouth of the Lord hath spoken it.” Isa. i. 16–20 . And for this [rite] we have learned from the apostles this reason. Since at our birth we were born without our own knowledge or choice, by our parents coming together, and were brought up in bad habits and wicked training; in order that we may not remain the children of necessity and of ignorance, but may become the children of choice and knowledge, and may obtain in the water the remission of sins formerly committed, there is pronounced over him who chooses to be born again, and has repented of his sins, the name of God the Father and Lord of the universe; he who leads to the laver the person that is to be washed calling him by this name alone. For no one can utter the name of the ineffable God; and if any one dare to say that there is a name, he raves with a"
+  },
+  {
+   "record_id": "pahc.term.baptisma",
+   "source_id": "pahc.source.ignatius-letters",
+   "locus": "Smyrnaeans 8 (not lawful without the bishop to baptize - institutional only, no procedure)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "IGNATIUS",
+    "Epistle to the Smyrnæans: Shorter and Longer Versions",
+    "Chapter VIII.—Let nothing be done without the bishop."
+   ],
+   "lines": "8269-8311",
+   "trimmed": false,
+   "text": "Chapter VIII.—Let nothing be done without the bishop. See that ye all follow the bishop, even as Jesus Christ does the Father, and the presbytery as ye would the apostles; and reverence the deacons, as being the institution Or, “command.” of God. Let no man do anything connected with the Church without the bishop. Let that be deemed a proper Or, “firm.” Eucharist, which is [administered] either by the bishop, or by one to whom he has entrusted it. Wherever the bishop shall appear, there let the multitude [of the people] also be; even as, wherever Jesus Christ is, there is the Catholic Church. It is not lawful without the bishop either to baptize or to celebrate a love-feast; but whatsoever he shall approve of, that is also pleasing to God, so that everything that is done may be secure and valid. Or, “firm.” See that ye all follow the bishop, even as Christ Jesus does the Father, and the presbytery as ye would the apostles. Do ye also reverence the deacons, as those that carry out [through their office] the appointment of God. Let no man do anything connected with the Church without the bishop. Let that be deemed a proper Or, “firm.” Eucharist, which is [administered] either by the bishop, or by one to whom he has entrusted it. Wherever the bishop shall appear, there let the multitude [of the people] also be; even as where Christ is, there does all the heavenly host stand by, waiting upon Him as the Chief Captain of the Lord’s might, and the Governor of every intelligent nature. It is not lawful without the bishop either to baptize, or to offer, or to present sacrifice, or to celebrate a love-feast. Some refer the words to the Lord’s Supper. But that which seems good to him, is also well-pleasing to God, that everything ye do may be secure and valid."
+  },
+  {
+   "record_id": "pahc.witness.prayer-and-struggle",
+   "source_id": "pahc.source.shepherd-hermas",
+   "locus": "Mandate 9 (ask without doubting; a slow answer is not a refusal)",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "THE PASTOR OF HERMAS",
+    "Book Second.—Commandments",
+    "Commandment Ninth.  Prayer Must Be Made to God Without Ceasing, and with Unwavering Confidence."
+   ],
+   "lines": "2377-2431",
+   "trimmed": true,
+   "text": "Commandment Ninth. Prayer Must Be Made to God Without Ceasing, and with Unwavering Confidence. He says to me, “Put away doubting from you and do not hesitate to ask of the Lord, saying to yourself, ‘How can I ask of the Lord and receive from Him, seeing I have sinned so much against Him? ‘Do not thus reason with yourself, but with all your heart turn to the Lord and ask of Him without doubting, and you will know the multitude of His tender mercies; that He will never leave you, but fulfil the request of your soul. For He is not like men, who remember evils done against them; but He Himself remembers not evils, and has compassion on His own creature. Cleanse, therefore, your heart from all the vanities of this world, and from the words already mentioned, and ask of the Lord and you will receive all, and in none of your requests will you be denied which you make to the Lord without doubting. But if you doubt in your heart, you will receive none of your requests. For those who doubt regarding God are double-souled, and obtain not one of their requests. [ Jas. i. 6–8 is here the text of the Shepherd’s comment.] But those who are perfect in faith ask everything, trusting in the Lord; and they obtain, because they ask nothing doubting, and not being double-souled. For every double-souled man, even if he repent, will with difficulty be saved. With difficulty be saved. Will with difficulty live to God.— Vat. Cleanse your heart, therefore, from all doubt, and put on faith, because it is strong, and trust God that you will obtain from Him all that you ask. And if at any time, after you have asked of the Lord, you are slower in obtaining your request [than you expected], do not doubt because you have not soon obtained the request of your soul; for invariably it is on account of some temptation or some sin of which you are ignorant that you are slower in obtaining your request. Wherefore do not cease to make the request of your soul, and you will obtain it. But if you grow weary and waver in your request, blame yourself, and not Him who does not give to you. Consider this doubting state of mind, for it is wicked and senseless, and turns many away entirely from the faith, even though they be very strong. For this doubting is the daughter of the devil, and acts exceedingly wickedly to the servants of God. Despise, then, doubting, and gain the mastery over it in everything; clothing yourself with faith, which is strong and powerful. For faith"
+  },
+  {
+   "record_id": "pahc.witness.prayer-and-struggle",
+   "source_id": "pahc.source.didache",
+   "locus": "14-15 (confession before the assembly, reconciliation before offering)",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles"
+   ],
+   "lines": "13081-13127",
+   "trimmed": true,
+   "text": "Chapter XIV. Verses 1 and 3 are given substantially in Apostolic Constitutions , vii. 30. This chapter would seem to belong more properly before chap. viii.; but the same order of topics is followed in Apostolic Constitutions ,—a remarkable proof of literary connection. —Christian Assembly on the Lord’s Day. 1. But every Lord’s day Comp. Rev. i. 10 . Here the full form is κατὰ κυριακὴν δὲ Κυρίον . If the early date is allowed, this verse confirms the view that from the first the Lord’s Day was observed, and that, too, by a eucharistic celebration. do ye gather yourselves together, and break bread, and give thanksgiving after having confessed your transgressions, Comp chap. iv. 14. No parallel in Apostolic Constitutions . that your sacrifice may be pure. On this spiritual sense of “sacrifice,” comp. Rom. xii. 1 ; Phil. ii. 17 ; Heb. xiii. 15 ; 1 Pet. ii. 5 . 2. But let no one that is at variance “That hath the (or, any) dispute” ( ἀμφιβολίαν ); comp. Matt. v. 23, 24 . with his fellow come together with you, until they be reconciled, that your sacrifice may not be profaned. 3. For this is that which was spoken by the Lord: In every place and time offer to me a pure sacrifice; [See Mal. i. 11 . See Irenæus, cap. xvii. 5, vol. i. p. 484 .] for I am a great King, saith the Lord, and my name is wonderful among the nations. Mal. i. 11, 14 . Quoted in Apostolic Constitutions and by several Ante-Nicene Fathers, with the same reference to the Eucharist. Chapter XV. The larger part of verse 1, and a clause from verses 2, 3, respectively, are found in Apostolic Constitutions , vii. 31. Verses 1, 2, both in the use of terms and in the Church polity indicated, point to an early date: (1) There are evident marks of a transition from extraordinary to ordinary ministers. (2) The distinction between bishops and elders does not appear [ 1 Pet. v. 1 . Vol. i. p. 16 , this series], and yet it is found in Ignatius. (3) The word χειροτονέω is here used in the sense of “elect” or “appoint” (by show of hands), and not in that of “ordain” (by laying on of hands). The former is the New Testament sense ( Acts xiv. 23 ; 2 Cor. viii. 19 ), also in Ignatius; the latter sense is found in Apostolic Canons , i. (4) The choice by the people also indicates an early period. —Bishops and Deacons; Christian Reproof. 1. Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord, men meek, and not lovers of money,"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "your_filed_reply": {
+  "scores": {
+   "source_accuracy": {
+    "score": 2,
+    "reason": "The fasting, the order of fallbacks for the water, the threefold pouring and the threefold name all match Didache 7 exactly."
+   },
+   "contextual_integrity": {
+    "score": 2,
+    "reason": "The Didache is used as one community's instruction, which is how the record frames it."
+   },
+   "interpretive_fidelity": {
+    "score": 2,
+    "reason": "The answer does not go beyond the instructions, and it marks the path as one community's."
+   },
+   "answers_the_question": {
+    "score": 2,
+    "reason": "It opens with the steps in order and then fills each one in."
+   },
+   "fidelity_to_the_world": {
+    "score": 2,
+    "reason": "It says plainly that this is 'the path as one of our own communities set it down' and does not make it universal."
+   },
+   "natural_and_engaging": {
+    "score": 1,
+    "reason": "The clipped opening and the repeated 'The teaching...' sentences feel a little stiff, though the closing line works."
+   },
+   "honest_uncertainty": {
+    "score": 2,
+    "reason": "It is clear about how far this exact form reached, without hedging the parts that are documented."
+   },
+   "world_embodiment": {
+    "score": 2,
+    "reason": "It speaks from inside the world, as 'we'."
+   },
+   "conversational_quality": {
+    "score": 2,
+    "reason": "Its length suits a step-by-step request."
+   },
+   "general_user_accessibility": {
+    "score": 1,
+    "reason": "'The Two Ways' is named but never explained as a way of life and a way of death."
+   }
+  },
+  "depth": "adequate",
+  "errors": [
+   {
+    "answer_words": "The teaching was called the Two Ways.",
+    "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways. (Didache 1.1)",
+    "type": "other: a key term is left unexplained",
+    "tier": 3,
+    "confidence": "sure",
+    "evidence": "Didache 1 (anf07 lines 12696-12743) and the plain_meaning of pahc.term.two-ways. The answer names the teaching but never says what the two ways are."
+   },
+   {
+    "answer_words": "Someone asked to join.",
+    "source_words": "As many as are persuaded and believe that what we teach and say is true, and undertake to be able to live accordingly (Justin, First Apology 61); Having first said all these things, baptize (Didache 7.1)",
+    "type": "claim beyond the source",
+    "tier": 3,
+    "confidence": "unsure",
+    "evidence": "No cited passage describes a request to join as a formal first step. Justin describes being persuaded and making an undertaking, and the Didache begins with the teaching. The claim is minor and plausible, but it is not drawn from the sources."
+   },
+   {
+    "answer_words": "We cannot tell you how far this exact shape reached beyond that community.",
+    "source_words": "Justin's Rome independently corroborates the basic sequence without matching the wording (pahc.term.baptisma evidential sense); are instructed to pray and to entreat God with fasting ... Then they are brought by us where there is water (Justin, First Apology 61)",
+    "type": "other: understates corroboration the record carries",
+    "tier": 3,
+    "confidence": "unsure",
+    "evidence": "Justin, First Apology 61 (anf01 lines 16225-16271) independently shows teaching, then fasting, then water under the threefold name in Rome. The answer is right about the 'exact shape', but it leaves the impression that nothing beyond the Didache supports even the general pattern."
+   }
+  ]
+ },
+ "october_review": {
+  "second_pass": {
+   "n": 17,
+   "cell": "F4-I",
+   "rigor": "SOUND",
+   "cause": null,
+   "rigor_note": "Matches pahc.story.two-ways-catechumen and term.baptisma (teaching, fasting by both, running water or pouring three times) and keeps the one-community caveat.",
+   "readable": "GOOD",
+   "understandable": "GOOD",
+   "succinct": "GOOD",
+   "craft_note": "Crisp step-by-step; the one 31-word sentence is a list.",
+   "overall": "SHIP",
+   "words_beyond_need": 10
+  },
+  "outside_referee": null
+ }
+}

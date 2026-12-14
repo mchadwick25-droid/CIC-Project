@@ -1,0 +1,14 @@
+{
+ "item_id": "ib7201f34af24",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "That is the instruction we have from one of our own letter-writers.",
+   "source_words": "Ignatius instructs that men and women who marry should do so 'with the approval of the bishop, that their marriage may be according to God, and not after their own lust' (pahc.witness.marriage-and-wealth positions)",
+   "type": "other: missing referent - 'the instruction' is pointed to before it is ever stated, and its author is never named",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.marriage-and-wealth text and positions name Ignatius and give the instruction: marry with the bishop's approval. The answer says 'That is the instruction' after a sentence that is not an instruction at all. The bishop's approval appears only afterward, and only indirectly ('It means the bishop's approval mattered'). Ignatius and Polycarp are never named, so the visitor cannot tell what was taught or who taught it. This matches the October craft note."
+  }
+ ]
+}

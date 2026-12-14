@@ -1,0 +1,14 @@
+{
+ "item_id": "ie76ee4ea1964",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "Whether an infant carried guilt from birth before any choice was made - our own texts do not say.",
+   "source_words": "(not in the cited passages) Justin, 1 Apology 61: at our first birth we were born without our own knowledge or choice and brought up in bad habits; Dialogue 88: the human race had fallen from Adam under death and the guile of the serpent; Hermas, Similitude 9.29: infants as the image of innocence",
+   "type": "other: overstated silence; the world's own texts touch the question",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "As the outside referee notes, citing Justin 1 Apology 61.10, Dialogue 88.4 and Hermas Similitude 9.29.1-3, this world's own writers speak to birth, Adam and infant innocence. None of them states a doctrine of inherited guilt, but the answer should name this material instead of saying the texts are silent. My filed error said only that no record showed the silence. This error is that the silence is partly false, and relevant texts from inside the world go unmentioned."
+  }
+ ]
+}

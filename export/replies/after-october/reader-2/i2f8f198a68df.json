@@ -1,0 +1,14 @@
+{
+ "item_id": "i2f8f198a68df",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "How he could be God when the Father is God, and God is one, none of us whose writing survives ever laid out. We did not work that through.",
+   "source_words": "none of this world's own six primary voices explains how calling Jesus God relates to calling the Father God (pahc.witness.jesus-as-god positions); \"In Justin's Rome they carried a share of the thanksgiving meal\" (lexicon pahc.term.diakonos, showing Justin is one of this world's voices)",
+   "type": "other: false negative claim about the world's corpus, inherited from the record",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The answer follows pahc.witness.jesus-as-god, but the record's claim is itself wrong for Justin, who belongs to this world (pahc years 80-193; the record's own years run 107-180). The outside referee is right. In Dialogue with Trypho 56, 61 and 128-129, and in 1 Apology 13 and 63, Justin argues that the Logos is 'another God' beside the Maker of all. He says the Logos is distinct in number but not in will, and begotten from the Father like fire kindled from fire. That is an attempt to lay out exactly this question. None of these Justin passages is in this item's supplied passages, and the wording here is from memory, so it should be re-verified against the vendored ANF01 text. The accurate claim is that the question was not settled, not that no one whose writing survives tried. The record should be corrected as well as the answer."
+  }
+ ]
+}

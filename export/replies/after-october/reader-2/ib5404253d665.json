@@ -1,0 +1,14 @@
+{
+ "item_id": "ib5404253d665",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "We did not think God's reach ended at our door.",
+   "source_words": "(not in any cited record or passage)",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The sentence before gives one teacher's view (Clement on Greek philosophy as a schoolmaster toward Christ, Stromateis I.5, not cited here). The answer then turns it into what 'we' thought. It also moves from philosophy as preparation to a claim about the eternal fate of outsiders, which the Clement view does not settle. No cited record supports either step."
+  }
+ ]
+}

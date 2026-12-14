@@ -1,0 +1,411 @@
+{
+ "item_id": "iae7c53408acd",
+ "kind": "after_october",
+ "reader": "reader-1",
+ "world": "syr",
+ "instructions": "Your scores are filed. Below are the October second-pass grades and outside-referee findings for this answer. You may add errors you missed. Mark each one after_october_review: true. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "added_errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "added_errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence",
+      "after_october_review"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      },
+      "after_october_review": {
+       "const": true
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Is it accurate that believers regularly concealed themselves underground?",
+ "answer": "No. We were not hiding in catacombs - that is another city's story. In Edessa, a church building stood early enough to be destroyed in the great flood, and the city's own chronicle records it as plainly as it records palaces. On the frontier, believers gathered openly on the first day of the week.\n\nWhat turned dangerous was not gathering itself, but where you gathered and under whose crown. When Rome's emperor became a Christian, the church on the Persian side paid for it. The King of Kings' court accused Persia's bishops of loving Rome. Being Christian began to sound like being the enemy's friend. That was when the cost became persecution and death, not because we were secret but because we were known.",
+ "cited_records": [
+  {
+   "id": "syr.dw.outsiders-empire",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.sozomen-historia-ecclesiastica",
+     "locus": "II.9 (the accusation against Symeon)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.chronicle-of-edessa",
+     "locus": "the civic record of churches",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.bardaisan-book-of-laws",
+     "locus": "the first-day assembly noticed",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice says Edessa's Christians worshipped publicly in a church recorded by 201, and that Rome's Christian emperor made Persian Christians suspect, as the charge against Symeon shows.",
+    "not_for": [
+     "a claim that these Christians hid in catacombs",
+     "a claim that Constantine's conversion benefited Christians on the Persian side"
+    ],
+    "years": {
+     "from": 201,
+     "to": 344
+    },
+    "status": "reviewed"
+   },
+   "text": "We were not hiding in catacombs - that is another city's story. In Edessa, a church building stood early enough to be destroyed in the great flood, and the city's own chronicle records it as plainly as it records palaces. On the frontier, believers gathered openly on the first day of the week. Here the story turns strange and sharp. When Rome's emperor became a Christian, the church on the PERSIAN side paid for it. The King of Kings' court accused Persia's bishops of loving Rome. The charge laid against Simeon was that his sympathies served the emperor. Being Christian began to sound like being the enemy's friend.",
+   "positions": [
+    "worship was public and civic: buildings, assemblies, a place in the city's own records",
+    "Rome's christianization made Persian Christians politically suspect - the frontier inversion of the Constantine story",
+    "an outsider would have found strangest, perhaps, the covenant: vowed celibates living at home among their kin"
+   ],
+   "tensions": [
+    "the catacomb and Constantine frames are other regions' stories - the answer's first move is honest relocation to this world's own frontier"
+   ]
+  },
+  {
+   "id": "syr.gravity.persecution-endurance",
+   "record_type": "gravity",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "V (Of Wars); XXI (Of Persecution)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.sozomen-historia-ecclesiastica",
+     "locus": "II.9-14",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "On the Persian side, faithfulness took the shape of endurance under Shapur II's persecution, with martyred bishops as exemplars, while Roman-side Edessa knew doctrinal rivalry rather than state persecution.",
+    "not_for": [
+     "a claim that Edessene or Roman-side Christians faced sustained state persecution",
+     "a claim that endurance was this world's uniform ideal",
+     "a claim that the persecution itself is the gravity rather than the force"
+    ],
+    "years": {
+     "from": 337,
+     "to": 350
+    },
+    "status": "reviewed"
+   },
+   "name": "Endurance Under State Persecution as a Formation Ideal [SUPPORTING - C6]",
+   "description": "On the Persian side, faithfulness takes the shape of endurance: Aphrahat writes his later Demonstrations inside Shapur II's persecution, the martyred bishops and clergy become the community's exemplars, and holding fast under a hostile crown becomes itself a way the faith forms people. This is the Persian context's gravity: Roman-side Edessa's window knows doctrinal rivalry, not sustained state persecution - the asymmetry is never generalized away.",
+   "manifestations": [
+    "Demonstration 5 'Of Wars': the frontier community reading its danger through Daniel",
+    "Demonstration 21 'Of Persecution': pastoral teaching composed under the persecution itself",
+    "the martyr memory: Simeon and his clergy, the named bishops, the years without a head"
+   ],
+   "classification": "supporting"
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "syr.dw.outsiders-empire",
+   "source_id": "syr.source.sozomen-historia-ecclesiastica",
+   "locus": "II.9 (the accusation against Symeon)",
+   "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+   "division_path": [
+    "The Ecclesiastical History of Sozomen.",
+    "Book II",
+    "Sapor King of Persia is excited against the Christians. Symeon, Bishop of Persia, and Usthazanes, a Eunuch, suffer the Agony of Martyrdom."
+   ],
+   "lines": "28868-28980",
+   "trimmed": true,
+   "text": "Chapter IX .— Sapor King of Persia is Excited against the Christians. Symeon, Bishop of Persia, and Usthazanes, a Eunuch, Suffer the Agony of Martyrdom . When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi, who as a priestly tribe had from the beginning in successive generations acted as the guardians of the Persian religion, became deeply incensed against them. The source for chaps. 9–14 must be some early translation of Acta Persarum, which the Syrians, especially those of Edessa, made; cf. chap. 14. Soz. is independent. The persecution began under Shapur II. a.d. 343. The Jews, who through envy are in some way naturally opposed to the Christian religion, were likewise offended. They therefore brought accusations before Sapor, the reigning sovereign, against Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia, and charged him with being a friend of the Cæsar of the Romans, and with communicating the affairs of the Persians to him. Sapor believed these accusations, and at first, ground the Christians with excessive taxes, although he knew that the generality of them had voluntarily embraced poverty. He entrusted the exaction to cruel men, hoping that, by the want of necessaries, and the atrocity of the exactors, they might be compelled to abjure their religion; for this was his aim. Afterwards, however, he commanded that the priests and conductors of the worship of God should be slain with the sword. The churches were demolished, their vessels were deposited in the treasury, and Symeon was arrested as a traitor to the kingdom and the religion of the Persians. Thus the Magi, with the co-operation of the Jews, quickly destroyed the houses of prayer. Symeon, on his apprehension, was bound with chains, and brought before the king. There the man evinced his excellence and courage; for when Sapor commanded that he should be led away to the torture, he did not fear, and would not prostrate himself. The king, greatly exasperated, demanded why he did not prostrate himself as he had done formerly. Symeon replied, “Formerly I was not led away bound in order that I might abjure the truth of God, and there fore I did not then object to pay the customary respect to royalty; but now it would not be proper for me to do so; for I stand here in defense of godliness and of our opinion.” When he ceased speaking, the king commanded him to worship the sun, promising, as an inducement, to bestow gifts upon him, and to hold him in honor; but on the other hand, threatening, in case of non-compliance, to visit him"
+  },
+  {
+   "record_id": "syr.gravity.persecution-endurance",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "V (Of Wars); XXI (Of Persecution)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Wars."
+   ],
+   "lines": "25018-25632",
+   "trimmed": true,
+   "text": "Demonstration V. — Of Wars. 1. This reflection has befallen me at this time concerning the shaking that is to take place at this time, and the host that has assembled itself for the sword. The times were disposed beforehand by God. The times of peace are fulfilled in the days of the good and just; and the times of many evils are fulfilled in the days of the evil and transgressors. For it is thus written:— Good must happen and blessed is he through whom it shall come to pass; and evil must happen, but woe to him through whom it shall come to pass . Apocryphal; see Ps. Clem., Homil. xii. 29. Good has come to the people of God, and blessedness awaits that man through whom the good came. And evil is stirred up as regards the host that is gathered together by means of the evil and arrogant one who glories; and woe also is there reserved for him through whom the evil is stirred up. But do not, my beloved, reproach the evil person who has inflicted evil upon many; because the times were beforehand disposed and the time of their accomplishment has arrived. 2. Therefore because it is the time of the Evil One, hear in mystery that which I am writing for thee. For thus it is written:— Whatsoever is exalted amongst men is despicable before God . Luke xvi. 15 . And again it is written:— Everyone who exalteth himself shall be abased, and everyone who humbleth himself shall be exalted . Luke xiv. 11 . Also Jeremiah said:— Let not the mighty glory in his might, nor the rich in his riches . Jer. ix. 23 . And again the blessed Apostle said:— Whosoever glorieth, let him glory in the Lord . 2 Cor. x. 17 . And David said:— I saw the wicked exalted and lifted up as the cedar of Lebanon; and when I passed by he was not, and I sought him and found him not. Ps. xxxvii. 35, 36 . 3. For every one that glories shall be humbled. Cain gloried over Abel his brother and slew him. And he was cursed and became a fugitive and a vagabond in the earth. Again the Sodomites gloried over Lot, and there fell upon them fire from heaven and burned them up and their city was overthrown upon them. And Esau gloried over Jacob and persecuted him, and Jacob received the birthright and blessings of Esau. And the children of Jacob gloried over Joseph, and (afterwards) fell down and worshipped him in Egypt. And Pharaoh gloried over Moses and over his people; and Pharaoh and his host were drowned"
+  },
+  {
+   "record_id": "syr.gravity.persecution-endurance",
+   "source_id": "syr.source.sozomen-historia-ecclesiastica",
+   "locus": "II.9-14",
+   "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+   "division_path": [
+    "The Ecclesiastical History of Sozomen.",
+    "Book II"
+   ],
+   "lines": "28868-29198",
+   "trimmed": true,
+   "text": "Chapter IX .— Sapor King of Persia is Excited against the Christians. Symeon, Bishop of Persia, and Usthazanes, a Eunuch, Suffer the Agony of Martyrdom . When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi, who as a priestly tribe had from the beginning in successive generations acted as the guardians of the Persian religion, became deeply incensed against them. The source for chaps. 9–14 must be some early translation of Acta Persarum, which the Syrians, especially those of Edessa, made; cf. chap. 14. Soz. is independent. The persecution began under Shapur II. a.d. 343. The Jews, who through envy are in some way naturally opposed to the Christian religion, were likewise offended. They therefore brought accusations before Sapor, the reigning sovereign, against Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia, and charged him with being a friend of the Cæsar of the Romans, and with communicating the affairs of the Persians to him. Sapor believed these accusations, and at first, ground the Christians with excessive taxes, although he knew that the generality of them had voluntarily embraced poverty. He entrusted the exaction to cruel men, hoping that, by the want of necessaries, and the atrocity of the exactors, they might be compelled to abjure their religion; for this was his aim. Afterwards, however, he commanded that the priests and conductors of the worship of God should be slain with the sword. The churches were demolished, their vessels were deposited in the treasury, and Symeon was arrested as a traitor to the kingdom and the religion of the Persians. Thus the Magi, with the co-operation of the Jews, quickly destroyed the houses of prayer. Symeon, on his apprehension, was bound with chains, and brought before the king. There the man evinced his excellence and courage; for when Sapor commanded that he should be led away to the torture, he did not fear, and would not prostrate himself. The king, greatly exasperated, demanded why he did not prostrate himself as he had done formerly. Symeon replied, “Formerly I was not led away bound in order that I might abjure the truth of God, and there fore I did not then object to pay the customary respect to royalty; but now it would not be proper for me to do so; for I stand here in defense of godliness and of our opinion.” When he ceased speaking, the king commanded him to worship the sun, promising, as an inducement, to bestow gifts upon him, and to hold him in honor; but on the other hand, threatening, in case of non-compliance, to visit him"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.dw.outsiders-empire",
+   "source_id": "syr.source.chronicle-of-edessa",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.outsiders-empire",
+   "source_id": "syr.source.bardaisan-book-of-laws",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "your_filed_reply": {
+  "scores": {
+   "source_accuracy": {
+    "score": 1,
+    "reason": "Sozomen has Jews (with the Magi incensed) accusing one bishop, Symeon, before Sapor, while the answer has 'The King of Kings' court' accusing 'Persia's bishops'."
+   },
+   "contextual_integrity": {
+    "score": 1,
+    "reason": "Sozomen is used broadly as he works, but the link to Constantine and the 'another city's story' about catacombs go beyond the cited material."
+   },
+   "interpretive_fidelity": {
+    "score": 1,
+    "reason": "'When Rome's emperor became a Christian, the church on the Persian side paid for it' is a reasonable reading but not marked as interpretation, and the cited passage gives other causes."
+   },
+   "answers_the_question": {
+    "score": 2,
+    "reason": "'No' comes first, with reasons."
+   },
+   "fidelity_to_the_world": {
+    "score": 2,
+    "reason": "Edessa and the Persian side are kept distinct, and the persecution is not spread to the Roman side."
+   },
+   "natural_and_engaging": {
+    "score": 2,
+    "reason": "It reads as a person talking, with sharp images such as 'under whose crown' and 'the enemy's friend'."
+   },
+   "honest_uncertainty": {
+    "score": 1,
+    "reason": "The church line in the chronicle is said to be recorded 'as plainly as it records palaces', although whether it is original is disputed."
+   },
+   "world_embodiment": {
+    "score": 2,
+    "reason": "It speaks from the frontier world, contrasting itself with 'another city's story'."
+   },
+   "conversational_quality": {
+    "score": 2,
+    "reason": "It is short and sized to a yes-or-no question with context."
+   },
+   "general_user_accessibility": {
+    "score": 2,
+    "reason": "It is plain; 'King of Kings' is clear enough from 'Persia'."
+   }
+  },
+  "depth": "adequate",
+  "errors": [
+   {
+    "answer_words": "The King of Kings' court accused Persia's bishops of loving Rome.",
+    "source_words": "The Jews, who through envy are in some way naturally opposed to the Christian religion, were likewise offended. They therefore brought accusations before Sapor, the reigning sovereign, against Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia, and charged him with being a friend of the Cæsar of the Romans",
+    "type": "other",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "Sozomen, HE II.9 (npnf202 lines 28868-28980). In Sozomen the accusers were others, who brought the charge before the king, and its target was one bishop, Symeon. The answer moves the accusation to the court and spreads it to all bishops (other: wrong attribution of accuser and target)."
+   },
+   {
+    "answer_words": "a church building stood early enough to be destroyed in the great flood, and the city's own chronicle records it as plainly as it records palaces",
+    "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+    "type": "flattened uncertainty",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "The Chronicle of Edessa passage could not be checked. Whether the church-destruction line is original or a later insertion is a known scholarly dispute (Bauer). 'As plainly as it records palaces' hides that dispute."
+   },
+   {
+    "answer_words": "We were not hiding in catacombs - that is another city's story.",
+    "source_words": "a claim that these Christians hid in catacombs",
+    "type": "modern projection",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "syr.dw.outsiders-empire use_note and text. No cited source says Christians anywhere hid in catacombs. The phrase affirms the popular image of Romans hiding underground, where the Roman catacombs were burial grounds, so a modern myth is corrected for this world but confirmed for another."
+   },
+   {
+    "answer_words": "When Rome's emperor became a Christian, the church on the Persian side paid for it.",
+    "source_words": "When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi, who as a priestly tribe had from the beginning in successive generations acted as the guardians of the Persian religion, became deeply incensed against them.",
+    "type": "claim beyond the source",
+    "tier": 3,
+    "confidence": "unsure",
+    "evidence": "Sozomen, HE II.9 (npnf202 lines 28868-28980). The cited passage gives the growth of the churches and the Magi's anger as causes, and mentions Rome only through the 'friend of the Cæsar' charge. The causal link to Constantine is a widely accepted reading, but it is given here as plain fact."
+   }
+  ]
+ },
+ "october_review": {
+  "second_pass": {
+   "n": 14,
+   "cell": "F3-E",
+   "rigor": "SOUND",
+   "cause": null,
+   "rigor_note": "Matches syr.dw.outsiders-empire and keeps the Roman/Persian asymmetry (syr.gravity.persecution-endurance).",
+   "readable": "GOOD",
+   "understandable": "GOOD",
+   "succinct": "GOOD",
+   "craft_note": "Short, direct, corrects the premise cleanly.",
+   "overall": "SHIP",
+   "words_beyond_need": 0
+  },
+  "outside_referee": null
+ }
+}

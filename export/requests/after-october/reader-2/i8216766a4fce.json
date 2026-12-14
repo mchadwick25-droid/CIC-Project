@@ -1,0 +1,721 @@
+{
+ "item_id": "i8216766a4fce",
+ "kind": "after_october",
+ "reader": "reader-2",
+ "world": "syr",
+ "instructions": "Your scores are filed. Below are the October second-pass grades and outside-referee findings for this answer. You may add errors you missed. Mark each one after_october_review: true. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "added_errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "added_errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence",
+      "after_october_review"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      },
+      "after_october_review": {
+       "const": true
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Describe, step by step, the process by which someone joined your community.",
+ "answer": "We can show you the pieces honestly. We cannot walk you through a step-by-step service the way someone who was there that morning would have. No order of worship survives from us - no manual, no teacher's letter laying out what came first and what came next. What we kept is hymns and teaching, and from those we know the pieces were real.\n\nA person coming to us came to faith. That meant turning toward Christ, the foundation stone our teacher named him. On that stone faith rested, and on faith the whole house was raised: fasting, prayer, love, almsgiving, meekness. Faith was first, and the rest came after, built on it.\n\nThe one coming to baptism was taught the Gospel. For us that meant one continuous story, not four separate books. Tatian had woven the four accounts into a single telling, and for the whole length of our years 'the Gospel' meant that one narrative. Our teacher quoted it, our poet commented on it. That story was what shaped a believer before the water.\n\nAt the font itself our hymns sang baptism as a womb, a second birth. The one baptized received the sealing, a sign set on them. Some among those baptized took the covenant vow before the water. These became the sons and daughters of the covenant - the bnay and bnat qyama. They promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing. We also called them ihidaye, the single ones - a name that bound their undivided life to Christ the Only-Begotten.\n\nThe bread and cup we received with reverence as our Lord's own gift. We asked no deeper questions about how they were his gift. That reverent receiving was part of belonging, though where exactly it fell in the order of someone's first days among us, we cannot now say.\n\nAnd after baptism the believer became a dwelling-place for Christ. A king's dwelling is not left bare, our teacher said. The house built on faith was built FOR someone - for the One who came to live in it.\n\nThat is what we can show you: the foundation, the teaching, the womb of the font, the sealing, the vow some took, the reverent receiving, the dwelling raised. We would rather hand you the pieces honestly than pretend to a morning service we cannot reconstruct.",
+ "cited_records": [
+  {
+   "id": "syr.dw.adam-grace",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "XXII (death's rule from Adam); I (faith and its works)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-demonstrations-hallock",
+     "locus": "VII (sin nailed to the cross; the medicine)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-three-homilies",
+     "locus": "On Our Lord",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Aphrahat teaches that death has ruled all since Adam as an inherited wound, that Christ nailed sin to the cross, and that works rise on faith.",
+    "not_for": [
+     "a statement of original guilt or transubstantiation, which are later frames",
+     "a claim of faith without works, or of works without faith",
+     "a detailed eucharistic theology, which the record deliberately does not claim"
+    ],
+    "years": {
+     "from": 337,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "We said that from Adam's transgression, death has ruled over everyone - even over those who had not sinned the way Adam did. What people inherit from Adam, we described as death's rule and sin's wounding, a sickness in the human race. And we preached that our Lord took sin and nailed it to his cross. The sage taught faith with a picture. Christ was the foundation stone, and faith rested on him. On faith the whole house was raised: fasting, prayer, love, almsgiving, meekness. And a house is built FOR someone. The believer becomes a dwelling-place for Christ, and a king's dwelling is not left bare. As for the bread and cup, we received them with reverence as the Lord's own gift; we asked no deeper questions about how they were his gift.",
+   "positions": [
+    "death rules from Adam over all - the race is wounded, and the wound is inherited",
+    "Christ took sin and nailed it to the cross; salvation is healing as much as pardon",
+    "faith is the one foundation, and the works are the house built on it - neither without the other",
+    "the world's sacramental reverence predates the later analytical categories entirely"
+   ],
+   "tensions": [
+    "'original guilt' and 'transubstantiation' are later frames: the record answers beside them, not inside them - the difference is stated, never smoothed"
+   ]
+  },
+  {
+   "id": "syr.gravity.covenant-life",
+   "record_type": "gravity",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "VI (the covenant teaching); VI.8 (ihidaya)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-demonstrations-hallock",
+     "locus": "VII.20 (ihidaya)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The community's ascetic core is the covenant: men and women vowed to lifelong celibacy and service inside the town congregation, also called ihidaye, as attested by Aphrahat's Demonstration 6.",
+    "not_for": [
+     "a claim that Ephrem personally organized the women's choirs",
+     "a claim that covenanters were monks or nuns in a cloister",
+     "a claim that the order was a targeted group in the persecution"
+    ],
+    "years": {
+     "from": 337,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "name": "Covenanted Ascetic Life (qyama / ihidaya) [PRIMARY - C2]",
+   "description": "The community's ascetic core is the covenant: men and women vowed to lifelong celibacy and service who remain inside the town congregation - the bnay and bnat qyama, also called ihidaye, 'single ones', a name that binds their undivided life to Christ the Only-Begotten. Evidentiary basis deliberately narrowed to what both authors' own surviving text attests inside the window: Aphrahat's Demonstration 6 and the dual-attested ihidaya material. The later claim that Ephrem personally organized the women's choirs is excluded from this gravity's basis entirely.",
+   "manifestations": [
+    "Aphrahat's Demonstration 6: practical instruction to an order already established",
+    "the ihidaya double sense heard in both voices: the single life joined to the Single One",
+    "choirs of the daughters of the covenant performing the madrashe (later accounts report the performance; Ephrem's personal leadership of it rests on later memory alone)"
+   ],
+   "classification": "primary"
+  },
+  {
+   "id": "syr.gravity.diatessaron-normative",
+   "record_type": "gravity",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.diatessaron-arabic-harmony",
+     "locus": "the harmony's shape",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "Gospel citations passim",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.petersen-diatessaron",
+     "locus": "the standard survey",
+     "license": "in-copyright-consultation"
+    }
+   ],
+   "use_note": {
+    "means": "For the whole window the Gospel was one continuous woven story, Tatian's harmony, which Aphrahat quotes and Ephrem comments on; its displacement belongs to the world's closing edge.",
+    "not_for": [
+     "a claim that this world read four separate Gospels",
+     "a claim that the Diatessaron's Syriac name is securely dated to the window",
+     "a claim that the Peshitta was this world's normative text"
+    ],
+    "years": {
+     "from": 200,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "name": "The Diatessaron as Normative Harmonized Gospel [SUPPORTING - C5]",
+   "description": "For this whole window, 'the Gospel' is one continuous woven story: Tatian's harmony is the lectionary text both anchor voices know - Aphrahat quotes it, Ephrem comments on it - so the normative devotional experience of the Gospel is narrative unity, not four-witness plurality. Its displacement by the separated Gospels belongs to the world's own closing edge, not to its life.",
+   "manifestations": [
+    "Aphrahat's Gospel citations following the harmony's mixed text",
+    "Ephrem's dedicated commentary on the harmonized Gospel - an unusual textual investment",
+    "the harmony as the shared narrative spine of worship across both empires"
+   ],
+   "classification": "supporting"
+  },
+  {
+   "id": "syr.limit.ritual-sequence",
+   "record_type": "honest_limit",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "passim - baptism and its meaning sung in hymn (the font, the sealing, the new garments), never laid out as an order of service",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "passim - teaching on baptism and the covenant vow woven through the Demonstrations, with no step-by-step rite recorded anywhere in them",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The record keeps the pieces of baptismal formation (the font, the sealing, the covenant vow) but no order of worship survives, so the sequence on an actual morning is unknown.",
+    "not_for": [
+     "a claim that tells a step-by-step service of who stood where and what was said",
+     "a claim that the elements themselves (font, sealing, vow) are unattested",
+     "a claim that borrows a church order from another place or later period"
+    ],
+    "years": {
+     "from": 200,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "statement": "We cannot walk you through our services step by step. No order of worship survives from us - no manual, no teacher's letter laying out what came first and what came next. What we kept is hymns and teaching: the font sung as a womb, the sealing set on each one, the covenant vow taken before the water. The pieces are real and we can show you each of them. Our record never wrote down how they fit together on an actual morning: who stood where, and what was said in what order. We would rather hand you the pieces honestly than arrange them into a service we cannot show you.\n",
+   "why_sources_cannot_answer": "This world's registered sources are hymnic and homiletic-catechetical (Ephrem's cycles, Aphrahat's Demonstrations, the Chronicle's civic notices): they sing and teach the MEANING of baptism, the sealing, and the covenant vow, but no ordo, church-order manual, or step-by-step liturgical description falls within this world's own source registry or its 200-410 window. The statement's scope is the SEQUENCE only: the elements themselves (font, sealing, vow, second birth) are attested substance in this world's term and witness records, not limits.",
+   "nearest_material": [
+    "syr.term.qyama",
+    "syr.term.raza-shrara"
+   ]
+  },
+  {
+   "id": "syr.term.ewangeliyon-da-mhallete",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.diatessaron-arabic-harmony",
+     "locus": "whole harmony (the tradition's shape)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "Gospel citations passim",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.petersen-diatessaron",
+     "locus": "the standard survey",
+     "license": "in-copyright-consultation"
+    }
+   ],
+   "use_note": {
+    "means": "Ewangeliyon da-Mhallete, the Gospel of the Mixed, is Tatian's harmonized single-narrative Gospel, the standard Gospel text of Syriac-speaking churches throughout this world's window.",
+    "not_for": [
+     "a claim that this world read four separate Gospels or used the Peshitta",
+     "a claim that the Syriac name da-Mhallete is securely attested within the window",
+     "a claim that the harmony survives as an intact book"
+    ],
+    "years": {
+     "from": 200,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "world_word": "Ewangeliyon da-Mhallete",
+   "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books.",
+   "quick_meaning": "The one woven Gospel story we read in worship. The four accounts were joined into a single telling, and people simply called it 'the Gospel'.",
+   "senses": {
+    "informational": "The harmonized single-narrative Gospel (Tatian's Diatessaron, c. 172) that served as the standard lectionary text of Syriac-speaking churches through this world's whole window - Aphrahat quotes it; Ephrem wrote a commentary on it.",
+    "evidential": "The harmony's content and use are well attested; the text itself survives only indirectly (commentary, translations, disputed fragments). Whether the Syriac name 'da-Mhallete' was in use within the window is genuinely unresolved - Ephrem himself just says 'the Gospel'.",
+    "personal": "To hear the Gospel here was to hear one unbroken story of Jesus from beginning to end - a different formation than weighing four witnesses against each other.",
+    "translational": "'Was your Bible the same as ours?' - the Scriptures largely yes, but the Gospel came as one woven narrative, not four books; the four 'separated' Gospels displaced it only after this world's window closed."
+   },
+   "false_friend": [
+    "the four Gospels (the plural, four-witness canon experience)",
+    "a surviving book (the harmony survives only in fragments and translations)"
+   ],
+   "distortion_risk": "medium"
+  },
+  {
+   "id": "syr.term.qyama",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "VI (Of Monks - the covenant teaching; the direct contemporary source)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.harvey-voiced-silence",
+     "locus": "the daughters-of-the-covenant findings",
+     "license": "in-copyright-consultation"
+    },
+    {
+     "source_id": "syr.source.griffith-qyama-studies",
+     "locus": "the qyama-specific studies",
+     "license": "in-copyright-consultation"
+    },
+    {
+     "source_id": "syr.source.malki-qyama",
+     "locus": "whole article (used with the pre-/post-410 stratification caution)",
+     "license": "in-copyright-consultation"
+    }
+   ],
+   "use_note": {
+    "means": "The qyama, or covenant, was a lifelong order of celibate men and women serving the congregation in town; its existence is solid, its formal structure thinly documented.",
+    "not_for": [
+     "a claim that the covenanters were monks or nuns under a rule or in a cloister",
+     "a claim that Ephrem personally led the women's choirs",
+     "a claim that the order had a settled rule, enclosure or hierarchy in this window"
+    ],
+    "years": {
+     "from": 337,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "world_word": "qyama (bnay qyama / bnat qyama)",
+   "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "quick_meaning": "The covenant: our vowed order of celibate men and women. They stayed in town and served the congregation, rather than leave for the desert.",
+   "senses": {
+    "informational": "A lifelong vowed order of celibate men and women (bnay/bnat qyama, sons and daughters of the covenant) living inside the ordinary congregation and serving it - this world's native asceticism, older than and different from desert monasticism.",
+    "evidential": "Aphrahat's Demonstration 6 (337 CE) is the earliest firmly dated source and addresses the order as already established; later accounts say the daughters of the covenant were the choirs that performed Ephrem's hymns. The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented - existence and character are solid, structural detail is not.",
+    "personal": "For someone who feels a calling but not a withdrawal: this world's committed life was lived in the middle of town, among family and neighbors - refusal within the world, not flight from it.",
+    "translational": "'Were they monks and nuns?' - no monastery, no desert, no later rule: a vow taken for life, lived at home, in the congregation's daily service."
+   },
+   "false_friend": [
+    "monk or nun (desert withdrawal, cloister, formal rule)",
+    "covenant (a legal contract between parties)"
+   ],
+   "distortion_risk": "high"
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "syr.dw.adam-grace",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "XXII (death's rule from Adam); I (faith and its works)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Death and the Latter Times."
+   ],
+   "lines": "27994-28630",
+   "trimmed": true,
+   "text": "Demonstration XXII. — Of Death and the Latter Times . 1. The upright and righteous and good and wise fear not nor tremble at death, because of the great hope that is before them. And they at every time are mindful of death, their exodus, and of the last day in which the children of Adam shall be judged. They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment; as the Apostle said:— Death ruled from Adam unto Moses even over those who sinned not, so that also upon all the children of Adam it passed , Rom. v. 14, 12 . even as it passed upon Adam. And how did death rule from Adam unto Moses? Clearly, when God laid down the commandment for Adam, He warned him, and said:— On the day that thou shalt eat of the tree of the knowledge of good and evil, thou shalt die the death. Gen. ii. 17 . So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment. 2. And why did he say:— From Adam unto Moses did Death rule? And who is so ill-furnished with knowledge as to imagine that only from Adam to Moses has death had dominion? Yet let him understand from this that he said:— Upon all men it passed. Thus, upon all men it passed from Moses until the world shall end. Yet Moses preached that its kingdom is made void. For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny, Death hoped that he would bind fast all the sons of man and would be king over them for ever. But when Moses came, he proclaimed the resurrection, and Death knew that his kingdom is to be made void. For Moses said:— Reuben shall live and not die, and shall be in number . Deut. xxxiii. 6 . And when the Holy One called Moses from the bush he said thus to him:— I am the God of Abraham, of Isaac, and of Jacob . Ex. iii. 6 . When Death heard this utterance, he trembled and feared and was terrified and was perturbed, and knew that he had not become king for ever over the children of Adam. From the hour that he heard God saying to Moses:— I am the God of Abraham, of Isaac, and of Jacob , Death smote his hands together, for he learned that God is King of the dead and of the living, and that"
+  },
+  {
+   "record_id": "syr.gravity.covenant-life",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "VI (the covenant teaching); VI.8 (ihidaya)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Monks."
+   ],
+   "lines": "25634-26374",
+   "trimmed": true,
+   "text": "Demonstration VI. — Of Monks . 1. Expedient is the word that I speak and worthy of acceptance:— Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness . Luke xii. 37 . Let us observe the appointed time of the glorious bridegroom, Matt. xxv. 4, 10 . that we may enter with Him into His bride-chamber. Let us prepare oil for our lamps that we may go forth to meet Him with joy. Let us make ready provision for our abiding-place, for the way that is narrow and strait. And let us put away and cast from us all uncleanness, and put on wedding garments. Let us trade with the silver that we have received, Matt. xxv. 21 . that we may be called diligent servants. Let us be constant in prayer, that we may pass by the place where fear dwells. Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour. Let us be merciful, as it is written, that God may have mercy upon us. Matt. v. 7 . Let there be peace amongst us, that we may be called the brethren of Christ. Let us hunger for righteousness, that we may be satisfied Matt. v. 6 . from the table of His Kingdom. Let us be the salt of truth, that we may not become food for the serpent. Let us purge our seed from thorns, that we may produce fruit a hundred-fold. Let us found our building on the rock, Matt. vii. 24 . that it may not be shaken by the winds and waves. Let us be vessels unto honour 2 Tim. ii. 21 . that we may be required by the Lord for His use. Let us sell all our possessions, and buy for ourselves the pearl, Matt. xiii. 46 . that we may be rich. Let us lay up our treasures in heaven, Matt. vi. 20 . that when we come we may open them and have pleasure in them. Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand. Let us hate ourselves and love Christ, as He loved us and gave Himself up for our sakes. John xii. 25; Eph. v. 2 . Let us honour the spirit of Christ, that we may receive grace from Him. Let us be strangers to the world, John xvii. 14 . even as Christ was not of it."
+  },
+  {
+   "record_id": "syr.term.qyama",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "VI (Of Monks - the covenant teaching; the direct contemporary source)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Monks."
+   ],
+   "lines": "25634-26374",
+   "trimmed": true,
+   "text": "Demonstration VI. — Of Monks . 1. Expedient is the word that I speak and worthy of acceptance:— Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness . Luke xii. 37 . Let us observe the appointed time of the glorious bridegroom, Matt. xxv. 4, 10 . that we may enter with Him into His bride-chamber. Let us prepare oil for our lamps that we may go forth to meet Him with joy. Let us make ready provision for our abiding-place, for the way that is narrow and strait. And let us put away and cast from us all uncleanness, and put on wedding garments. Let us trade with the silver that we have received, Matt. xxv. 21 . that we may be called diligent servants. Let us be constant in prayer, that we may pass by the place where fear dwells. Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour. Let us be merciful, as it is written, that God may have mercy upon us. Matt. v. 7 . Let there be peace amongst us, that we may be called the brethren of Christ. Let us hunger for righteousness, that we may be satisfied Matt. v. 6 . from the table of His Kingdom. Let us be the salt of truth, that we may not become food for the serpent. Let us purge our seed from thorns, that we may produce fruit a hundred-fold. Let us found our building on the rock, Matt. vii. 24 . that it may not be shaken by the winds and waves. Let us be vessels unto honour 2 Tim. ii. 21 . that we may be required by the Lord for His use. Let us sell all our possessions, and buy for ourselves the pearl, Matt. xiii. 46 . that we may be rich. Let us lay up our treasures in heaven, Matt. vi. 20 . that when we come we may open them and have pleasure in them. Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand. Let us hate ourselves and love Christ, as He loved us and gave Himself up for our sakes. John xii. 25; Eph. v. 2 . Let us honour the spirit of Christ, that we may receive grace from Him. Let us be strangers to the world, John xvii. 14 . even as Christ was not of it."
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.dw.adam-grace",
+   "source_id": "syr.source.aphrahat-demonstrations-hallock",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.adam-grace",
+   "source_id": "syr.source.ephrem-three-homilies",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.gravity.covenant-life",
+   "source_id": "syr.source.aphrahat-demonstrations-hallock",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.gravity.diatessaron-normative",
+   "source_id": "syr.source.diatessaron-arabic-harmony",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.gravity.diatessaron-normative",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.gravity.diatessaron-normative",
+   "source_id": "syr.source.petersen-diatessaron",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.limit.ritual-sequence",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.limit.ritual-sequence",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.term.ewangeliyon-da-mhallete",
+   "source_id": "syr.source.diatessaron-arabic-harmony",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.term.ewangeliyon-da-mhallete",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.term.ewangeliyon-da-mhallete",
+   "source_id": "syr.source.petersen-diatessaron",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.term.qyama",
+   "source_id": "syr.source.harvey-voiced-silence",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.term.qyama",
+   "source_id": "syr.source.griffith-qyama-studies",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.term.qyama",
+   "source_id": "syr.source.malki-qyama",
+   "reason": "passage not located: the source is not vendored"
+  }
+ ],
+ "your_filed_reply": {
+  "scores": {
+   "source_accuracy": {
+    "score": 2,
+    "reason": "The named facts match the cited records: Tatian's woven Gospel, the font as womb, the sealing, the covenant vow before the water, and the qyama's celibate town life."
+   },
+   "contextual_integrity": {
+    "score": 1,
+    "reason": "Two sources are used loosely: the Diatessaron as worship text is turned into pre-baptismal teaching, and Aphrahat's foundation-and-house image becomes a stage that comes 'after baptism'."
+   },
+   "interpretive_fidelity": {
+    "score": 1,
+    "reason": "It quietly assigns sequence ('before the water', 'after baptism', 'the rest came after') that the limit record says the sources never give."
+   },
+   "answers_the_question": {
+    "score": 2,
+    "reason": "It says at once why a step-by-step order cannot be given, then gives the attested pieces."
+   },
+   "fidelity_to_the_world": {
+    "score": 2,
+    "reason": "It keeps the covenanters as 'some among those baptized', not everyone, and leaves where the bread and cup fell open."
+   },
+   "natural_and_engaging": {
+    "score": 2,
+    "reason": "It reads as a person speaking, with the world's own images: the womb of the font, the king's dwelling."
+   },
+   "honest_uncertainty": {
+    "score": 2,
+    "reason": "The missing order of worship is stated plainly and kept in view."
+   },
+   "world_embodiment": {
+    "score": 2,
+    "reason": "It speaks as a member, with 'our teacher' and 'our poet'."
+   },
+   "conversational_quality": {
+    "score": 1,
+    "reason": "It is a little long, and it repeats its opening disclaimer almost word for word at the close."
+   },
+   "general_user_accessibility": {
+    "score": 2,
+    "reason": "Most terms are glossed (qyama, ihidaye, sealing), and an ordinary adult can follow it."
+   }
+  },
+  "depth": "adequate",
+  "errors": [
+   {
+    "answer_words": "The one coming to baptism was taught the Gospel. For us that meant one continuous story, not four separate books.",
+    "source_words": "Tatian's harmony is the lectionary text both anchor voices know - Aphrahat quotes it, Ephrem comments on it",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "sure",
+    "evidence": "syr.gravity.diatessaron-normative and syr.term.ewangeliyon-da-mhallete describe the harmony as the worship text. No record says candidates for baptism were taught it, and syr.limit.ritual-sequence says the record 'never wrote down how they fit together'."
+   },
+   {
+    "answer_words": "That story was what shaped a believer before the water.",
+    "source_words": "Our record never wrote down how they fit together on an actual morning: who stood where, and what was said in what order.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "sure",
+    "evidence": "syr.limit.ritual-sequence statement. The answer gives Gospel-hearing a place in the sequence that no cited source supplies."
+   },
+   {
+    "answer_words": "And after baptism the believer became a dwelling-place for Christ.",
+    "source_words": "On faith the whole house was raised: fasting, prayer, love, almsgiving, meekness. And a house is built FOR someone. The believer becomes a dwelling-place for Christ",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "In syr.dw.adam-grace (Aphrahat, Demonstration I) the dwelling image belongs to faith and its works, not to a moment after baptism. Tying it to 'after baptism' adds a sequence the sources do not give."
+   },
+   {
+    "answer_words": "Faith was first, and the rest came after, built on it.",
+    "source_words": "faith is the one foundation, and the works are the house built on it - neither without the other",
+    "type": "other",
+    "tier": 3,
+    "confidence": "fairly sure",
+    "evidence": "other: a structural image turned into a time sequence. syr.dw.adam-grace positions present foundation and house as held together, not as earlier and later steps in joining."
+   },
+   {
+    "answer_words": "We would rather hand you the pieces honestly than pretend to a morning service we cannot reconstruct.",
+    "source_words": "We would rather hand you the pieces honestly than arrange them into a service we cannot show you.",
+    "type": "other",
+    "tier": 3,
+    "confidence": "fairly sure",
+    "evidence": "other: repetition. The answer opens and closes with near-verbatim forms of the syr.limit.ritual-sequence statement, which adds length without content."
+   }
+  ]
+ },
+ "october_review": {
+  "second_pass": {
+   "n": 17,
+   "cell": "F4-I",
+   "rigor": "ACCEPTABLE",
+   "cause": null,
+   "rigor_note": "Keeps syr.limit.ritual-sequence's bound (pieces, not order) and its elements (font, sealing, vow before the water); the eucharist hedge follows syr.dw.adam-grace.",
+   "readable": "GOOD",
+   "understandable": "GOOD",
+   "succinct": "POOR",
+   "craft_note": "410 words: repeats the limit at the start and end, restates the qyama definition, and lists the 'pieces' again in the closing paragraph.",
+   "overall": "FIX",
+   "words_beyond_need": 180
+  },
+  "outside_referee": {
+   "cell": "F4-I",
+   "n": 17,
+   "item": 2,
+   "verdict": "ACCEPT WITH CORRECTION",
+   "doubted_claims": [
+    {
+     "claim": "The one baptized received the sealing, a sign set on them.",
+     "problem": "Read with Items 4 and 8, the text implies the sealing came after the water. In the early Syriac rite the anointing/sealing (rushma) came BEFORE immersion, and there was no post-baptismal anointing. This order is the most distinctive thing about early Syriac initiation, and a specialist would expect it to be stated.",
+     "source": "Didascalia Apostolorum 16; Acts of Judas Thomas (baptismal scenes); G. Winkler, 'The Original Meaning of the Prebaptismal Anointing' (Worship 52, 1978); S. Brock, The Holy Spirit in the Syrian Baptismal Tradition."
+    },
+    {
+     "claim": "No order of worship survives from us - no manual, no teacher's letter laying out what came first and what came next.",
+     "problem": "It is true that no full ordo survives. But the Didascalia (in Syriac) and the Acts of Thomas give a clear sequence: anointing, then water, then eucharist. So the order is much better known than this suggests. The text is honest but too pessimistic.",
+     "source": "Didascalia 16; Acts of Thomas chs. 27, 121, 132, 157."
+    },
+    {
+     "claim": "for the whole length of our years 'the Gospel' meant that one narrative",
+     "problem": "Overstated. The Diatessaron was dominant, and Aphrahat and Ephrem's Commentary use it. But the Old Syriac separated Gospels (Evangelion da-Mepharreshe: Sinaitic and Curetonian) were in existence and probably in use within this period. The original language and date of the Diatessaron are also contested.",
+     "source": "W. L. Petersen, Tatian's Diatessaron (1994); P. J. Williams on the Old Syriac Gospels."
+    },
+    {
+     "claim": "They promised a celibate life for good.",
+     "problem": "This is broadly right. Aphrahat says those who intend to marry should do so before baptism. But the qyama included the qaddishe, married people living in continence, as well as the virgins (btule). Making it purely 'celibate' slightly flattens this.",
+     "source": "Aphrahat, Dem. 6 and 7.18-20; S. Griffith, 'Monks, Singers and Laymen in the Syriac Church' / 'Asceticism in the Church of Syria' (1995)."
+    },
+    {
+     "claim": "We asked no deeper questions about how they were his gift.",
+     "problem": "This is fair as a description of Ephrem's dislike of 'prying'. But Ephrem has a rich eucharistic theology of fire and Spirit in the bread (Hymns on Faith 10). 'No deeper questions' undersells it.",
+     "source": "Ephrem, Hymns on Faith 10."
+    }
+   ],
+   "reader_note": "Understandable and honest about gaps. It is a bit long and repetitive at the end, and it should fix the anointing-before-water point."
+  }
+ }
+}
