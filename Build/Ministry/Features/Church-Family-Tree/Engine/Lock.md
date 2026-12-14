@@ -4,18 +4,18 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 
 | File | Fingerprint | Change order |
 |---|---|---|
-| `Bar.md` | 53c25891e41d9714 | M23 |
+| `Bar.md` | 3776979314564c51 | M33 |
 | `Focus.md` | ed34f8a0e010ea78 | M29 |
 | `Foundation.md` | 23724b7ed6cf7fa6 | V1 |
 | `Length.md` | d3a9276cbb425a7d | M15 |
-| `README.md` | a2860a80aca29a91 | M29 |
-| `Rulings.md` | 500a336926f30d7a | M32 |
+| `README.md` | e30b2c679502e5ef | M33 |
+| `Rulings.md` | 2de552058eed4b11 | M33 |
 | `checks/build_notes.py` | 35ace11bef6dc01c | M23 |
 | `checks/build_page.py` | 34b42a1ddfeb2a3c | M12 |
 | `checks/check_batch.py` | 161094fa38f04cc9 | M26 |
 | `checks/check_brief.py` | b47d8b34ac69b151 | M26 |
 | `checks/check_lock.py` | 8585184968a055ca | M29 |
-| `checks/check_pages.py` | e89a118c6ad5f7d0 | M29 |
+| `checks/check_pages.py` | 7daa9691881678d0 | M33 |
 | `checks/check_record.py` | 7fb52b3a161bbc96 | V1 |
 | `checks/check_rulings.py` | 17e2575e3730de3a | V1 |
 | `checks/replay/post-apostolic-house-church.txt` | e2b47756f6535d8e | M26 |
@@ -97,8 +97,8 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `checks/replay/standards/syriac-edessa-nisibis/syriac-edessa-nisibis.titles.txt` | 94a2d5633e730d01 | V1 |
 | `checks/replay/syriac-edessa-nisibis.txt` | d07d8ced766cd5a6 | M26 |
 | `checks/replay.py` | 159601f5590fa992 | V1 |
-| `checks/tally.py` | dc6c032418353d44 | M21 |
-| `checks/test_checks.py` | a91f95bfa1735bdd | M26 |
+| `checks/tally.py` | b3d67a35f35431d9 | M33 |
+| `checks/test_checks.py` | 34a743b518f60656 | M33 |
 | `kinds/home.md` | 54cbe85ae749ee5b | M31 |
 | `standard/accessibility.md` | c9216dc5a444e931 | V1 |
 | `standard/craft.md` | ecb038aab74bdd54 | M26 |
@@ -110,10 +110,10 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `steps/card-check.md` | 1958358bc4fab86b | M28 |
 | `steps/card.md` | 0bf8bda2a19c8813 | V1 |
 | `steps/changes.md` | 632390cb37817f31 | M25 |
-| `steps/claims-check.md` | 26c902c721395922 | M12 |
-| `steps/coordinator.md` | ef12e4c833d27772 | M32 |
+| `steps/claims-check.md` | a374f9cd4f23e53e | M33 |
+| `steps/coordinator.md` | ac5597e89bded1a5 | M33 |
 | `steps/judged-set.md` | f00e1954b785eff7 | V1 |
-| `steps/listen.md` | ca756b50bed4a950 | M24 |
+| `steps/listen.md` | e64f7d9d8a497431 | M33 |
 | `steps/outside-review.md` | 5c5d39f210ba3d54 | M25 |
 | `steps/plan.md` | c8c9a97bb40d85c6 | M29 |
 | `steps/recheck.md` | 3b79b3b179540e8a | M12 |
@@ -121,7 +121,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `steps/research-check.md` | 7547a77e3562588b | M12 |
 | `steps/research.md` | 6719b2092632fde2 | M12 |
 | `steps/seats.md` | dbbe253df64dbb75 | M12 |
-| `steps/source-check.md` | b15381524c6e0e5b | M14 |
+| `steps/source-check.md` | 8f933889a14d0849 | M33 |
 | `steps/thread.md` | d7a542f2cb7b56de | M12 |
 | `steps/write.md` | 2274841fa07a6128 | M32 |
 | `templates/Card-Handover.md` | ab6f35d507d8c863 | M19 |
