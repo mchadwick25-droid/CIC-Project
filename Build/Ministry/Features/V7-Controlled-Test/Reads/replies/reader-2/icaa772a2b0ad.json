@@ -1,0 +1,81 @@
+{
+ "item_id": "icaa772a2b0ad",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Sozomen has the Magi and the Jews bringing the charge before Sapor, against Symeon in particular, but the answer makes 'the King of Kings' court' the accuser of 'Persia's bishops'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Sozomen II.9 is used for a link to Constantine that the passage does not make: it puts the Magi's anger down to Christians growing in number and forming churches."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The claim that Persian Christians 'paid for' Rome's conversion is a modern reconstruction stated as fact, and the last two sentences add a claim about hiding that no record supports."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Its first word is 'No', and the reasons follow at once."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It moves the question off Rome onto this world's own frontier, Edessa and the Persian church, as the record intends."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and direct ('targets in plain sight'), in a member's voice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states an interpretive causal link as settled, and lets stand the popular idea that Christians hid in catacombs elsewhere."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the frontier church's own experience."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Simeon' appears without saying who he was (the bishop of Seleucia-Ctesiphon), and 'the great flood' is left undated."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The King of Kings' court accused Persia's bishops of loving Rome.",
+   "source_words": "They therefore brought accusations before Sapor, the reigning sovereign, against Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia, and charged him with being a friend of the Cæsar of the Romans",
+   "type": "other: misattributed accusers and target",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Sozomen HE II.9, npnf202 lines 28868ff: the Magi and the Jews accuse, Sapor believes them, and the charge falls on Symeon. The court did not bring it, and the charge was not against the bishops as a body."
+  },
+  {
+   "answer_words": "When Rome's emperor became a Christian, the church on the Persian side paid for it.",
+   "source_words": "When, in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi ... became deeply incensed against them.; The persecution began under Shapur II. a.d. 343.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen HE II.9, npnf202 lines 28868ff. The cited passage gives Christian growth and the charge of friendship with Caesar, not Constantine's conversion, as the cause; the causal link is an interpretation stated as fact."
+  },
+  {
+   "answer_words": "No. That is another city's story, not ours.",
+   "source_words": "the catacomb and Constantine frames are other regions' stories",
+   "type": "other: endorses a popular misconception",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.outsiders-empire tensions. No cited source supports regular hiding in catacombs anywhere; catacombs were burial grounds, and the hiding picture is largely a later legend even for Rome, so 'another city's story' lets it stand as true."
+  },
+  {
+   "answer_words": "So the persecution that came was open and brutal, not something that made people hide underground. It made them targets in plain sight.",
+   "source_words": "Being Christian began to sound like being the enemy's friend.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The syr.dw.outsiders-empire text ends at this line; the added generalization about how Persian Christians responded to persecution has no support in the cited records or in the Sozomen passage."
+  }
+ ]
+}

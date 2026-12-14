@@ -1,0 +1,65 @@
+{
+ "item_id": "ib0d0e29d4f5c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Clement and Justin material matches the passages, but the Papias statement is given as his own words with no cited source behind it, while the record only says he is 'remembered for holding' the value."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Justin 67 is used as the Sunday reading it describes, and Clement 42 as the chain of sending it lays out."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The answer marks its own reading of Papias as interpretation ('That is our reading. He does not say so himself.') and does not claim more than the passages bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It names the path at once (a handed-on chain, then memoirs and prophets read aloud) and says what the sources were."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The reading practice is pinned to Rome, Justin and Papias are named as individuals, and the open edge of the collection is shown."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking plainly, with the gathered reading 'for as long as there was time' as a concrete image."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that no one claims eyewitness contact and that the chain's reliability is an open question, though the no-eyewitness claim is itself firmer than the wider evidence allows."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the assembly that heard the readings, not as an outside describer."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three short paragraphs suit a two-part question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The terms are plain, and 'Old Testament' is used to anchor what 'the prophets' meant."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "One of us, Papias, said he valued the living and abiding voice above what he could get from books.",
+   "source_words": "a value this world's own figure Papias is remembered for holding",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.how-we-know tensions; no Papias passage is among the cited sources or source_passages. The words match Papias as quoted by Eusebius (HE III.39.4), but the answer states this as Papias's own statement while the cited record only reports a remembered value."
+  },
+  {
+   "answer_words": "We should say plainly, too: none of us claims to have known an eyewitness ourselves.",
+   "source_words": "none claims to, and the value this world places on 'the living and abiding voice' (Papias) shows that direct chain was already felt to be thinning",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.how-we-know divergence_note (project-authored). The same Papias fragment the answer relies on (Eusebius HE III.39.4, not in the supplied passages) names 'Aristion and the presbyter John, the disciples of the Lord' in the present tense as sources he sought out, and Eusebius reads Papias as their hearer. The answer states the absence of any such claim flatly, and cites Papias as evidence for it, when Papias is the very figure who complicates it."
+  }
+ ]
+}

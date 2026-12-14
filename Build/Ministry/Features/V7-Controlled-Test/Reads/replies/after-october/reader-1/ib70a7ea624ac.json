@@ -1,0 +1,30 @@
+{
+ "item_id": "ib70a7ea624ac",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "The one who walked with Jesus said it first: a person must be born of water and Spirit.",
+   "source_words": "(no cited record or passage contains the saying; in John 3:5 the words 'Except a man be born of water and of the Spirit' are spoken by Jesus himself)",
+   "type": "other: misattribution of the saying",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "John 3:3-5. In that text Jesus speaks the saying, not the disciple, so it is wrong to say the disciple 'said it first'. The October second pass notes that pahc.term.baptisma has Justin quoting this as Christ's own saying. The lexicon excerpt in this item does not show that line, so I could not check it here. My filed error marked the sentence as unsupported; this is a separate error about who is said to have spoken it."
+  },
+  {
+   "answer_words": "The one who walked with Jesus said it first",
+   "source_words": "The claim is ours, made with full confidence. Whether it holds up - when a text like our manual was actually written, and by whom - is a real, open question we cannot close for you",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.apostolic-practice (formation_confidence Contested) treats claims of apostolic authorship as the world's own assertion. The answer states as fact that the Fourth Gospel was written by an eyewitness who walked with Jesus, and that authorship is disputed. The outside referee raises this too (John 3:3-5; Justin 1 Apology 61.4; C. E. Hill 2004). My filed flattened-uncertainty error covers only the closing line."
+  },
+  {
+   "answer_words": "reaches us in a letter written for the emperor and the Senate",
+   "source_words": "(not in the cited passages; Justin, 1 Apology 1 addresses Antoninus Pius, his sons, the sacred Senate and the whole Roman people)",
+   "type": "other: slip of detail on genre and audience",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Justin, 1 Apology 1, as the outside referee notes. The work is an apology, not a letter, and it is addressed more widely than 'the emperor and the Senate'. This does not change the answer's point that the word comes from a learned, public-facing text."
+  }
+ ]
+}

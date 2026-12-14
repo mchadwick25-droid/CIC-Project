@@ -1,0 +1,14 @@
+{
+ "item_id": "i6aa2d878a4d0",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "The catacombs, the house-churches you can visit today - those belong to a later world. Ours had already closed.",
+   "source_words": "with the earliest candidate material evidence (Dura-Europos, the Roman catacombs, the Abercius stone) falling at or after this world's own c. 200 close",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.limit.material-remains why_sources_cannot_answer (quoted). The record dates the earliest candidate remains 'at or after' an approximate c. 200 close, so some may fall right at the edge of this world. 'Ours had already closed' turns that edge case into a clean separation. The words are the record's own statement, but its own reasoning is more careful."
+  }
+ ]
+}

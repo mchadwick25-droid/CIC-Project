@@ -1,0 +1,105 @@
+{
+ "item_id": "ibd95bd870347",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Clement quotation matches the record's modern_rendering word for word and fairly renders Stromateis I.5, but the conference is placed 'at Arsinoe' when it was in the villages of the Arsinoite district."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's preparation image, Dionysius's conference and the Eusebius succession are each used as they work in their own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It predicts that the pistis claim 'would survive' and the record claim 'would pass', when the pistis record is only 'named-not-rechecked' and the record witness itself warns that its testimony does not meet modern tests."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once ('survival would be uneven') and then sorts the claims into those that survive and those that fail."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Clement's gnosis apart from the world's view, marks the stratum limit on Logos-unity, and notes that the school succession rests on Eusebius."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads like an audit checklist of 'the claim that...' items, with little of the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid about the school, gnosis and the villagers, but it states with too much confidence that the pistis and public-record claims would pass."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Talk of 'the witness card', 'the record names that limit' and 'a stratum claim presented as an ecology-wide one' is the project's own vocabulary spoken from outside the world."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little long and list-like for the question, though the question invites some breadth."
+  },
+  "general_user_accessibility": {
+   "score": 0,
+   "reason": "Pistis, gnosis and Logos go unexplained, along with 'stratum claim' and 'ecology-wide', so an ordinary reader needs specialist knowledge to follow the main assessments."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The claim that our teachers held pistis as a foundation compatible with unresolved questions would survive.",
+   "source_words": "\"verification_state\": \"named-not-rechecked\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.pistis confidence block. The record has not been checked against its sources, and its evidential sense gives the 'compatible with unresolved questions' point to Origen only. The cited Contra Celsum I.9 passage (anf04 lines 36325-36595) is about the multitude believing 'without a reason', which a rigorous reader could set against this claim. Saying it 'would survive' overstates the case."
+  },
+  {
+   "answer_words": "The claim that our account rests on public, checkable books and names its own thin places would pass, since the witness card itself names them.",
+   "source_words": "the world's confidence in its testimony vs the modern library's stricter tests - a gap the voice states, never bluffs across",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record tensions, and use_note not_for 'a claim that ancient testimony meets modern historians' standards'. The reasoning is also circular, since the claim passes only because the record says it names its limits. The record itself notes 'one later historian's selection' and translations by 'men with a stake in the outcome', both of which a scholar would press on."
+  },
+  {
+   "answer_words": "three days' open argument over Nepos's teaching at Arsinoe",
+   "source_words": "In the villages of the Arsinoite district, the churches followed the teaching of Nepos",
+   "type": "other: detail slip (place)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.arsinoite-conference text and tellable_as ('the village churches near Arsinoe'). The meeting was with the village churches of the district, not in the city of Arsinoe."
+  },
+  {
+   "answer_words": "The claim that philosophy was presented as preparation - using Clement's schoolmaster image - survives in his own text",
+   "source_words": "'schoolmaster' as a teacher or headmaster, when paidagogos means a child's escort and custodian",
+   "type": "other: unglossed term the record flags as misleading",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.clement-schoolmaster use_note not_for and modern_lens_note. The answer calls it the 'schoolmaster image' without the escort and guardian sense, and then quotes a rendering that says 'guardian', which leaves a general reader unsure what the image is. It also presents a modern rendering of an English translation as 'his own text'."
+  },
+  {
+   "answer_words": "the witness card itself names them ... The record says that explicitly ... The record names that limit ... a stratum claim presented as an ecology-wide one",
+   "source_words": "Stratum bias is the main limit. Every surviving source is literate, Greek and educated.",
+   "type": "other: project-internal jargon breaks the voice and accessibility",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.core.alexandria cautions. The content is correct, but the build's own vocabulary ('witness card', 'stratum', 'ecology-wide') reaches the participant without explanation."
+  },
+  {
+   "answer_words": "The villagers' own experience of the three-day conference survives only in their bishop's report of their patience.",
+   "source_words": "Dionysius, bishop of Alexandria, recalls a visit to the Arsinoite villages",
+   "type": "other: loose description of the bishop",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.story.arsinoite-conference reading_card setting. Dionysius was bishop of Alexandria who came out to the villages, while Nepos was the bishop they followed, so 'their bishop' may mislead."
+  },
+  {
+   "answer_words": "(reading note, alx.quote.clement-schoolmaster) Before Christ, philosophy helped the Greeks toward righteousness; now it trains those reaching faith by reasoning. God gave it, as he gave the law.",
+   "source_words": "before the advent of the Lord, philosophy was necessary to the Greeks for righteousness. ... For God is the cause of all good things; but of some primarily, as of the Old and the New Testament; and of others by consequence, as philosophy.",
+   "type": "other: reading note flattens the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Stromateis I.5, anf02 lines 27890-27894. Clement's 'necessary ... for righteousness' is softened to 'helped ... toward', and his distinction between what God gives 'primarily' (the Testaments) and 'by consequence' (philosophy) is collapsed into 'God gave it, as he gave the law'. The answer does not repeat this, but the note itself is inaccurate."
+  }
+ ]
+}

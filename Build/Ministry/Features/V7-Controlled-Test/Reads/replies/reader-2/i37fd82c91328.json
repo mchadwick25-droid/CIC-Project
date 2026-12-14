@@ -1,0 +1,81 @@
+{
+ "item_id": "i37fd82c91328",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The answer follows the record closely, but it turns the record's 'favorite name' into a claim about how often the name was used, and it adds 'while you live', which no cited text supports; the only resolved passage (Nativity Hymn I) has 'Medicine of Life' but never the title Physician."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The physician-of-penitence teaching is about sinners who repent, and the answer stretches it slightly to cover someone who cannot believe, though the record's own framing of 'the one who wants to believe and cannot' partly licenses this."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The sentence 'not believing yet is not the same as being shut out' is the answer's own pastoral inference, presented as what the world held, not as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once with the world's own response, the Physician who receives whoever comes."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Aphrahat's and Ephrem's images are merged into a single 'we' with a frequency claim ('most often') that blurs whose image it was."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It sounds like a person talking and uses the world's own images of the wound, the physician and the open door."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that 'We cannot make you believe' and that coming has a cost, without inventing doubts or hedging."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's preaching and hymns, not about them from outside."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, warm and the right size for a personal question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "There are no technical terms, and the sentences are short and clear."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "we would call him what we called him most often: the Physician",
+   "source_words": "we answered with our favorite name for him: the Physician",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician text. The only resolved source passage, Ephrem Nativity Hymn I (npnf213 lines 17524-17753), says 'the Medicine of Life hidden in him' but does not use the title Physician. The Aphrahat VII and Sinful Woman passages did not resolve, so the record's 'favorite name' cannot be checked, and nothing supports 'most often'."
+  },
+  {
+   "answer_words": "not believing yet is not the same as being shut out",
+   "source_words": "And he does not reject the one who repents",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician positions: 'God does not reject the penitent'. The record's welcome is to the penitent who comes. Its claim is not that unbelief leaves one inside, and the answer presents this extension as the world's own teaching."
+  },
+  {
+   "answer_words": "But the door stands open while you live.",
+   "source_words": "in her we saw the door standing open. Whoever comes is received.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.physician text has no limit tied to this life. Aphrahat Demonstration VII may speak of repentance before death, but that passage did not resolve, so 'while you live' cannot be traced to a cited source."
+  },
+  {
+   "answer_words": "To the one who cannot manage to believe, we would call him what we called him most often",
+   "source_words": "To the one who wants to believe and cannot, or who fears Jesus would want nothing to do with them, we answered with our favorite name for him",
+   "type": "other: ambiguous pronoun",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician text. In the answer, 'call him' first reads as calling the unbeliever by a name, not naming Jesus. The record's 'we answered with' avoids that reading."
+  }
+ ]
+}

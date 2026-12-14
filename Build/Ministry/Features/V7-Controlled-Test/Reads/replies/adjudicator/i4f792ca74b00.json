@@ -1,0 +1,97 @@
+{
+ "item_id": "i4f792ca74b00",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "It follows the physician record closely but turns the record's 'favorite name' into 'what we called him most often'; 'sung in our hymns' is not an error, since the located Nativity Hymn I itself names Christ 'the Medicine of Life', so the first reader's finding on that line is not upheld."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's physician of penitence and Ephrem's sinful woman concern sinners who come in repentance and are here applied to someone who cannot believe, but the record frames them that way and the answer keeps repentance, so the use is loose rather than distorting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Not believing yet is not the same as being shut out' is given as 'what we held' though the record speaks only of receiving the penitent who comes, a mild overreach."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence gives the response, the Physician, and the last paragraph says plainly what can and cannot be offered."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The Physician title and the sinful woman are presented as shared community images drawn from both Aphrahat and Ephrem, and the record's tension (welcome through repentance, neither unconditional nor a test) is kept."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Warm and in the world's own imagery, but 'again and again' comes twice in two sentences and the opening 'him' is unclear."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Nothing disputed is flattened, but the frequency claim and the held teaching about those who do not yet believe are stated as settled, with no sign that they go past the record."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, with the world's own picture of the Physician and the open door."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three short paragraphs sized to a pastoral question; the repetition is counted under natural and engaging."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language with no specialist terms."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "we would call him what we called him most often: the Physician.",
+   "source_words": "we answered with our favorite name for him: the Physician.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician text. 'Favorite' is the record's own judgment, and 'most often' turns it into a frequency claim that no located passage supports (Aphrahat VII and the Ephrem homily were not located). The point, that the Physician was a beloved title, is unchanged, so the first reader's tier 2 is lowered to tier 3, with the second reader."
+  },
+  {
+   "answer_words": "To the one who cannot manage to believe, we would call him",
+   "source_words": "To the one who wants to believe and cannot, or who fears Jesus would want nothing to do with them, we answered with our favorite name for him",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: unclear reference. syr.dw.physician text. Coming straight after 'the one who cannot manage to believe', 'we would call him' reads as naming the unbeliever the Physician. The record's 'we answered with our favorite name for him' has no such ambiguity."
+  },
+  {
+   "answer_words": "We can tell you what we held: that whoever came was received, and that not believing yet is not the same as being shut out.",
+   "source_words": "the sinful woman's welcome is the community's own picture of how he receives the unworthy",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician positions and the Aphrahat locus 'VII (the physician of penitence; God does not reject the penitent)'. The sources speak of sinners who come in repentance, and the record's frame is 'the one who wants to believe and cannot'. No record or passage gives a teaching on the standing of those who do not yet believe, yet the answer presents one as 'what we held', widening the teaching from the penitent who comes to unbelief in general. The first reader's tier 2 is upheld over the second reader's tier 3. The first reader's separate out-of-context finding on the opening line is folded in here, since that line follows the record's own frame and the visitor's 'cannot manage' fits it."
+  },
+  {
+   "answer_words": "And he does not turn away the one who is sorry.",
+   "source_words": "And he does not reject the one who repents",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: repentance softened to regret. syr.dw.physician text, use_note.not_for ('an unconditional acceptance that bypasses repentance') and tensions ('the world's welcome runs through repentance'). 'Sorry' names a feeling where the record names a turning, though the answer restores repentance at the end. Both readers agree on tier 3."
+  },
+  {
+   "answer_words": "We also loved to tell, again and again, of a woman who came to him in tears past every watching eye. Her story was told among us again and again",
+   "source_words": "We also loved to preach about the woman who came to Jesus in tears, past every watching eye. Her story was told among us again and again",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: repetition. syr.dw.physician text. The answer adds 'again and again' to the first sentence and keeps it in the second. Both readers agree."
+  },
+  {
+   "answer_words": "We cannot make you believe.",
+   "source_words": "[question wording withheld] - [question wording withheld] them?",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: change of address. The visitor asked about a third person; the answer moves from 'the one who cannot manage to believe' to 'you' without marking that it is now voicing the reply, so the visitor is addressed as the unbeliever. Upheld from the second reader, with lower confidence, since the paragraph can also be read as the reply itself."
+  }
+ ]
+}

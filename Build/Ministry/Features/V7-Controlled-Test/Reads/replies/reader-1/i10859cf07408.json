@@ -1,0 +1,65 @@
+{
+ "item_id": "i10859cf07408",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Every named fact (no doctrinal council, Rome's letter to Corinth, removed presbyters, Corinth's reply lost) matches the cited records and the 1 Clement passage."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "1 Clement is used for what it is, one church's appeal about removed leaders, and the answer is careful to call it a leadership dispute rather than a doctrinal ruling."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims no more than the letter can bear and says outright that the outcome is unknown."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that no one 'settled' doctrine by council, then answers the evidence half of the question: letters survive, outcomes do not."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It separates the leadership argument, the argument over Christ's suffering and the late Asian synods, and does not present one writer's view as the world's ruling."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person explaining plainly, without filler or disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Plain statements that Corinth's reply and the dissenters' fate are lost, without inventing doubt elsewhere."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within ('our own years', 'what we have is letters')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three short paragraphs, which suits a two-part question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The answer says 'a council of elders' and later 'presbyters' without telling the reader these are the same people."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Rome wrote a long one to Corinth when Corinth removed some of its own presbyters.",
+   "source_words": "we feel that we have been somewhat tardy in turning our attention to the points respecting which you consulted us; [Note the fact that the Corinthians asked this of their brethren",
+   "type": "other: reading-note error (the record pahc.story.first-clement-corinthian-dispute)",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The answer is accurate here, but its source record's modern_contrast calls the letter 'an unrequested letter correcting another church's leadership choices'; 1 Clement ch. I (anf01, lines 514-553) says Corinth had consulted Rome, so the reading note misdescribes the letter's occasion."
+  },
+  {
+   "answer_words": "Rome argued those men had served blamelessly and should not have been removed.",
+   "source_words": "What we actually argued about, letter after letter, was who should lead: one bishop, or a council of elders.",
+   "type": "other: craft - unexplained term",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "'Presbyters' appears with no gloss, after the answer had said 'elders'; the record's telling glosses it ('its presbyters, its elders')."
+  }
+ ]
+}

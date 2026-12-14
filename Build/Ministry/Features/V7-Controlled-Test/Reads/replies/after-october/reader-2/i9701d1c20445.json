@@ -1,0 +1,22 @@
+{
+ "item_id": "i9701d1c20445",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "or a dated manuscript that settles when our manual was compiled",
+   "source_words": "The text survives almost entirely via a single 1056 CE manuscript (the Bryennios manuscript, undiscovered until 1873), with only partial independent corroboration",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.didache-dating held_against. Missing manuscript evidence for dating the Didache is a modern textual-critical problem, created by an 11th-century copy found in 1873. Spoken in the community's voice, it makes members unable to date their own manual for want of a manuscript, which is a historian's frame. The same goes for 'we cannot close it for ourselves', taken over from pahc.witness.apostolic-practice. My filed world_embodiment reason named this but logged no error."
+  },
+  {
+   "answer_words": "The teaching of the Two Ways that we gave before baptism may go back earlier than our own time.",
+   "source_words": "a composite document layering older catechetical material (the Two Ways, chs. 1-6) with later church-order material (chs. 7-15)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.contested.didache-dating claim. The record says only that the Two Ways layer is older than the church-order layer. The only reading it gives that reaches before this world's 70 CE floor is Milavec's, which it labels a minority view. 'Earlier than our own time' goes past the record. Unsure: it is hedged with 'may', and outside this request, Jewish two-ways teaching is widely thought to predate the Didache. So the fault is that nothing cited grounds it, not that it is false."
+  }
+ ]
+}

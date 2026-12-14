@@ -1,0 +1,105 @@
+{
+ "item_id": "i7a8227b4f357",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Marcion details hold against Irenaeus I.27 ('author of evils, to take delight in war... contrary to Himself', 'mutilates the Gospel which is according to Luke', 'dismembered the Epistles of Paul'), but 'Most of the people... left no words' softens the record's 'almost none', one slip of detail that does not reverse the meaning (first reader upheld over second)."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Irenaeus is used as the hostile heresiologist he is and marked as such, and 1 Clement 42 is not itself pulled out of its setting; the stretch on leadership is an interpretive overreach on the record, scored under interpretive fidelity, not a source wrenched from its occasion (first reader upheld over second)."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Both readers are right that a 'fight' that 'troubled our gatherings' goes past a record whose elder-led towns felt 'nothing missing', and that an evidentiary gap is offered as the community's own unease."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The first paragraph answers a question about troubling scripture the visitor did not ask, and the real answer (unsettled leadership, unheard members) arrives only in the second paragraph."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Marcion is kept outside 'us', the opponents' account is marked as theirs, and neither leadership pattern is made the world's rule."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Humane in places ('the ones who were simply there'), but stacked caveats about the hostile source and stock openers make it stiff and thin on the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The absence of recorded unease about scripture, the hostile source on Marcion, the unsettled leadership and the unheard poor are each stated plainly without invented doubt."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but much of it is commentary on what survives and 'what reaches you', an archivist's view rather than the community's convictions and practice."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A short personal question gets two paragraphs, the first on a topic the visitor did not raise."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The words are plain and Marcion is introduced before use, but the closing sentence's 'what unsettled you' has no clear referent and will puzzle an ordinary reader (second reader upheld over first)."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "What we can tell you directly is what troubled our gatherings, not what troubled individual consciences reading alone. The fight over who should lead - one bishop or a council of elders - was never settled among us.",
+   "source_words": "In others, a council of elders - the presbyterion - led, and no one felt anything was missing from that.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). pahc.witness.what-we-never-settled text and positions[0] ('another held a council of elders with nothing felt missing') give an unresolved regional difference, not a fight that troubled the gatherings. The only resolved passage, 1 Clement 42 (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 1840-1870), says the apostles appointed 'bishops and deacons' 'in an orderly way, according to the will of God' and shows no contest between one bishop and a council; the Ignatius passage did not resolve. The answer's own next sentence ('Both patterns held, side by side') fits the record; 'fight' does not."
+  },
+  {
+   "answer_words": "And there is one other unsettling thing we must name plainly. Most of the people who actually filled our rooms left no words of their own.",
+   "source_words": "And there is a second hard truth, just as real: almost none of the people who actually filled our rooms left any words of their own. Everything you can hear from us was written by someone who could read and write, and mostly by someone who already led.",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). pahc.witness.what-we-never-settled names a gap in the surviving evidence, addressed to a present-day listener. Placed under 'what troubled our gatherings' in answer to 'what unsettled you', it turns a modern historian's concern into the community's own unease; no cited record or passage says the community was troubled that its poor and enslaved left no writing."
+  },
+  {
+   "answer_words": "Most of the people who actually filled our rooms left no words of their own.",
+   "source_words": "almost none of the people who actually filled our rooms left any words of their own",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: softens the record's quantity. Upheld (first reader). pahc.witness.what-we-never-settled text; positions[1] adds that the poor, the enslaved and the untaught 'left no words of their own at all'. 'Most' leaves room for many ordinary members having left words; the record says almost none did."
+  },
+  {
+   "answer_words": "None of us wrote down feeling troubled by the harder parts of the older scriptures - that is simply not something that survives from us in our own words.",
+   "source_words": "[question wording withheld] unsettled you?",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers). The whole first paragraph is pahc.witness.hard-texts text copied word for word; its use_note.means ('This world's voices left no word of being troubled by hard scriptures...') answers a question about troubling scripture. The visitor raised no scripture question, so the direct answer waits until paragraph two."
+  },
+  {
+   "answer_words": "He is said to have cut apart the Gospel of Luke and Paul's own letters over it. We should say plainly: what reaches you about him comes from his opponents, not from him.",
+   "source_words": "a fair statement of Marcion's own words rather than his opponents' account",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: repeated disclaimer. Upheld (first reader). One paragraph flags the hostile source four times ('is remembered by his own opponents', 'He is said to', this sentence, 'at least as his enemies tell it'). pahc.witness.hard-texts use_note.not_for needs the account marked once, plainly; four times reads as defensive. The wording is the record's own text, so the record shares the fault."
+  },
+  {
+   "answer_words": "not what troubled individual consciences reading alone",
+   "source_words": "Everything you can hear from us was written by someone who could read and write, and mostly by someone who already led.",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Upheld at tier 3, unsure (first reader). pahc.witness.what-we-never-settled says most members could not read; neither cited record frames the scripture question as private reading by individual consciences, so the contrast imports a later picture. It is a framing phrase rather than an asserted fact, so it stays at craft level."
+  },
+  {
+   "answer_words": "Whether what unsettled you also unsettled them, our record cannot say.",
+   "source_words": "[question wording withheld] unsettled you?",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: misreads the question / pronoun slip. Upheld (both readers). The visitor asked what unsettled the community and named nothing that unsettled themselves, so 'you' has no referent; the line fits the hard-texts record's own scripture question, not this one."
+  }
+ ]
+}

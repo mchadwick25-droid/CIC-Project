@@ -1,0 +1,89 @@
+{
+ "item_id": "i21d34b174c38",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The order of martyrdom, 'bishops died first, then the covenant's vowed members', is an invented fact: Sozomen puts heavy taxes first and then the killing of 'priests and conductors of the worship of God', and no cited record names the covenant's members as the next to die."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Roman-side Edessa's doctrinal rivalry is stretched into the lot of 'most of our people' in 'a city of many religions', though 'under a hostile crown' is the gravity record's own phrase for the Persian side and is not an error (second reader's tier 3 finding not upheld)."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Several general claims ('everyone gave up the old worship', 'they wrote mostly to each other', the 'marked out' cost) go beyond what the records establish and are not marked as inference."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once, with two kinds of belonging and what each cost."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the Persian and Roman sides apart, but it makes renouncing 'the old gods' universal and treats all the surviving voices as one vowed group."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member talking, with the font, the water, the sealing and the vow lived where everyone could see it."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the choirs rest on later accounts, that the order's inner structure is thinly documented, and that ordinary households' costs are not recorded."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world's baptism, covenant and persecution."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Four short paragraphs suit an open question about cost and belonging, and each paragraph moves the answer forward."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Qyama is glossed, but 'the font' and 'the sealing' are used without explanation."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "When the persecution came, bishops died first, then the covenant's vowed members.",
+   "source_words": "Sapor believed these accusations, and at first, ground the Christians with excessive taxes ... Afterwards, however, he commanded that the priests and conductors of the worship of God should be slain with the sword.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen, Ecclesiastical History II.9 (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 28868-29198); syr.gravity.persecution-endurance description: 'the martyred bishops and clergy become the community's exemplars'. The sources name taxes first, then priests, clergy and bishops; the second stage, 'then the covenant's vowed members', appears in no cited record or passage. Both readers found this; it is ruled an invented fact (tier 1), not only a scope slip, because it states a specific sequence of victims the record does not give."
+  },
+  {
+   "answer_words": "Everyone who came to the font gave up the old gods. ... That much everyone gave: the old worship, and the willingness to be named publicly as one of us.",
+   "source_words": "Our teachers called baptism a second birth, in which the believer receives the Holy Spirit. For us, new birth was a public event in the church, celebrated in hymn.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.born-again-endtimes (text). The baptism witness speaks of womb, garments, sealing, second birth and the Spirit; no cited record mentions renouncing gods, and 'everyone' makes an unsourced point universal for a community that also held converts from Judaism and children of Christian homes. Both readers agree; upheld at tier 2."
+  },
+  {
+   "answer_words": "Their cost was being marked out in a city of many religions, with rival teachers at every door.",
+   "source_words": "Roman-side Edessa's window knows doctrinal rivalry, not sustained state persecution - the asymmetry is never generalized away.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.persecution-endurance (description). No cited record says ordinary believers were 'marked out' or names this as their cost. One city's doctrinal rivalry is made the cost for 'most of our people' on both sides of the frontier, and the next sentence admits the record does not say what households gave up. First reader's finding upheld."
+  },
+  {
+   "answer_words": "The voices that survive are the vowed celibates, and they wrote mostly to each other.",
+   "source_words": "For us, new birth was a public event in the church, celebrated in hymn.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.born-again-endtimes (text) and syr.story.choirs-tradition telling ('Later accounts say the daughters of the covenant sang the madrashe, our teaching hymns, in the churches'). The cited records place the hymns in the churches' public singing, and Demonstration V (lines 25018-25632) addresses 'my beloved' about the war, not the vowed alone. Only Demonstration VI is plainly addressed to the vowed. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "Everyone who came to the font gave up the old gods. Baptism was a public event, sung as a second birth, and the one who came up from the water received the sealing and the Holy Spirit.",
+   "source_words": "and of the sealing, the sign set on each one who came up from the water",
+   "type": "other: unexplained terms",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.born-again-endtimes (text) glosses 'the sealing' as a sign set on each one baptized; the answer drops the gloss, and 'the font' is never explained. Second reader's finding upheld."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "item_id": "i1600e68b02e4",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most claims match the records, but 'established enough to need correcting' is moved from the covenant to fasting."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The covenant, women's-voice and enslaved-silence records are each used as framed, the singing is kept to 'later accounts', and the bread-and-cup line repeats syr.dw.adam-grace within its own stated limit, so the first reader's tier 3 scope finding on it is not upheld."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Readers split (1 / 2); ruled 1: 'no order of worship survives' is a flat claim of absence that no cited record makes, and it is open to dispute."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Readers split (1 / 2); ruled 2: it says at once that the record gives no typical day, then offers what can be pieced together and says plainly that this is the vowed order's life, not an ordinary household's."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the covenant's life apart from ordinary believers, women and the enslaved, and marks what we know of the daughters as coming through men's texts."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The in-world imagery (the fast, the watch, the vigil) is undercut by clipped lines like 'nothing true at all' and a repeated list of what cannot be shown."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The silences about lay believers, women and the enslaved are stated plainly, and the choirs are attributed to later accounts."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member about 'our teaching hymns', 'the covenant's vow' and 'the one woven Gospel'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The limits are stated at the start and again at the end, so it is a little long for what it gives."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Readers split (1 / 2); ruled 1: qyama is glossed, but 'the one woven Gospel' is never explained."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Fasting was established enough to need correcting.",
+   "source_words": "When the sources begin, the practices are already there: assembly on the first day, fasting, the covenant already established enough to need correcting, the one Gospel already the standard.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers). syr.dw.apostolic text: 'established enough to need correcting' describes the covenant, which the cited Aphrahat Demonstration VI (npnf213 lines 25634-26374) addresses as an order already in place, not fasting."
+  },
+  {
+   "answer_words": "But no order of worship survives - no letter laying out who stood where, what was said first, what came next.",
+   "source_words": "As for the bread and cup, we received them with reverence as the Lord's own gift; we asked no deeper questions about how they were his gift.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (first reader, tier 2 unsure); the second reader did not log it. No cited record (syr.dw.adam-grace, syr.dw.apostolic, syr.limit.f5-enslaved, syr.limit.f5-women-own-words, syr.term.qyama) states this absence, and no honest_limit record carries it. The East Syriac anaphora of Addai and Mari is often argued to have an early core, and Syriac church-order material of the period describes seating in the assembly, so a flat 'no order of worship survives' is at least contestable. Confidence is in the lack of support; how far it is false depends on what counts as 'ours'."
+  },
+  {
+   "answer_words": "The one woven Gospel was already the standard.",
+   "source_words": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Upheld (first reader). Craft: term used without explanation. Lexicon syr.term.ewangeliyon-da-mhallete plain_meaning. The answer never says what the 'woven' Gospel is."
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "item_id": "i6f3b953498da",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Persian taxing then killing, the rivals and the covenant all match the records, but 'Everyone gave up other names' and 'Not one line from any of them was kept' go beyond them."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Sozomen's Persian persecution and Aphrahat's answer to the taunt are each used as they work in their own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The opening sweeping claim and the absolute claim about women's writings are not clearly marked as inference."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It names concrete things given up (communion with rivals, life and safety, standing, marriage) and starts doing so from the first line."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Persian and Roman costs apart, the covenant apart from ordinary members, and leaders' voices apart from the silent laity."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Dangling references ('that warning', 'the question') and choppy transitions make parts read as if earlier sentences were cut."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that ordinary members' inner costs and the women's own experience are not in the record."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within, in the world's own terms (the covenant, 'under that crown', the sage)."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long, and it jumps between topics."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The sage', Marcion, Bardaisan and Mani are named without introduction, and 'the question' refers to something never stated."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Everyone gave up other names.",
+   "source_words": "We would not share their communion.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.one-church supports refusing communion with rival groups, not a universal renouncing of 'other names'. The answer's own next paragraph ('at least where that warning was given') contradicts 'Everyone'."
+  },
+  {
+   "answer_words": "That was how it was done, at least where that warning was given.",
+   "source_words": "Their teaching we answered by name, in prose and in song.",
+   "type": "other: craft - dangling reference",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "No warning has been mentioned before this point, so 'that warning' points to nothing in the answer."
+  },
+  {
+   "answer_words": "The sage said the question troubled him. He answered it from Scripture, not by claiming the prayers had worked.",
+   "source_words": "So apparently there is in all your people not one wise man, whose prayer is heard, and who asks of God that your persecutors should cease from you.",
+   "type": "other: craft - unexplained reference",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "In Aphrahat, Demonstration XXI (npnf213, lines 27414-27992) the taunt is that prayers did not stop the persecution, but the answer never states it. 'The sage' (Aphrahat) is not introduced, so a reader cannot tell what 'the question' was."
+  },
+  {
+   "answer_words": "What that felt like from the inside, not one woman of our own wrote down. Not one line from any of them was kept.",
+   "source_words": "the inward texture of ordinary members' costs is thin in the record",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No cited record or passage makes this absolute claim. syr.dw.cost-distance says only that the record is 'thin', and the Harvey source that might support it is not vendored. It may be true, but it is stated more absolutely than the cited material allows."
+  },
+  {
+   "answer_words": "Bishops died first. The covenant's vowed members were marked out for it.",
+   "source_words": "Afterwards, however, he commanded that the priests and conductors of the worship of God should be slain with the sword.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Sozomen II.9 (npnf202, lines 28868-29198) names priests and 'conductors of the worship of God', with Symeon arrested, but the passage shown does not say covenant members were singled out. The record syr.dw.cost-distance asserts it on authority."
+  },
+  {
+   "answer_words": "Later accounts say the women's choirs sang our hymns in the churches, teaching the people what we believed.",
+   "source_words": "The story that Ephrem founded the women's choirs is later tradition, first told by Jacob of Serug; later accounts say covenant daughters sang the madrashe, and only later memory, first in Jacob of Serug, says Ephrem founded the choirs.",
+   "type": "other: reading-note craft",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The answer handles this correctly. The use_note 'means' of syr.story.choirs-tradition says the Jacob of Serug point twice in one garbled sentence, and its absent_detail says 'sixth-century memory' where its telling dates Jacob's homily 'around the year 500'."
+  }
+ ]
+}

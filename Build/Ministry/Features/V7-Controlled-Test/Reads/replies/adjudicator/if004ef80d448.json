@@ -1,0 +1,105 @@
+{
+ "item_id": "if004ef80d448",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The penitence wording is reproduced faithfully and nothing is misquoted, but 'Our teachers did not expect anyone to start out certain' has no basis in any cited record, and the ihidaya name is said to have 'bound them to Christ' though the term record says the teachers never state that."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Ruling for the second reader: Aphrahat's teaching on penitents (sin, confession, the physician's mercy) is recast as teaching about unbelief, so the point changes, and Edessa c. 200 is welded to a 337-344 Persian-side witness as one scene."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "Ruling for the second reader: 'Our teachers did not expect anyone to start out certain' and 'The question was whether they were willing to be helped' are suppositions presented as the world's teaching, with no cited source behind them."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says 'Yes' at once, but the covenant paragraph and the closing paragraph on the order of worship do not bear on someone struggling to believe."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Aphrahat's teaching becomes 'our teachers' inside an early Edessene scene, which blurs which voice and which place each claim belongs to."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The field-surgeon image is vivid, but the later paragraphs read as stitched-together glossary entries and an unrelated honest-limit statement."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The ihidaya double sense is given as intended though the term record marks that as modern scholarship's reading, and the one limit it states answers a different question."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Ruling for the first reader: mostly a member's voice, but 'No single orthodox identity had formed yet' is a modern historian's description of the world from outside."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "Ruling for the second reader: about half of a long answer (the covenant order, the ihidaya gloss, the missing order of worship) is off the visitor's question, which goes beyond 'a little long or indirect'."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Qyama and ihidaye are glossed, but Marcion and Bardaisan are named without explanation."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Our teachers did not expect anyone to start out certain.",
+   "source_words": "For the one who cannot quiet their own head, who prays into silence, who cannot forgive - our pastoral craft was the medicine of penitence.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld at tier 2 (both readers). No cited record or passage says anything about what the teachers expected of a person's initial certainty. syr.dw.penitence-prayer concerns penitence and unanswered prayer. The second reader typed this 'invented'; ruled 'claim beyond the source', since it is an unsupported generalization presented as teaching rather than a demonstrably false fact."
+  },
+  {
+   "answer_words": "They talked about belief the way field surgeons talked about wounds",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers). syr.dw.penitence-prayer use_note.means and text ('Our teachers talked like field surgeons. Everyone in this war gets wounded.'): the wound image belongs to sin and penitence (Aphrahat, Demonstration VII), not to belief or doubt. The record's material that does come near doubt, unanswered prayer endured under persecution (Demonstration XXI.1, npnf213 lines 27414-27992), goes unused."
+  },
+  {
+   "answer_words": "So the one who struggled to believe was not alone in the city. The question was whether they were willing to be helped.",
+   "source_words": "Its religious life was truly mixed. There were pagans and a large Jewish community. There were followers of Marcion, and Bardaisan's circle at the royal court. No single 'orthodox' identity had formed yet.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers). syr.force.frontier-plural-milieu describes Edessa's religious mix around 200-214 and says nothing about believers who struggled or about their willingness to be helped. The answer joins it to syr.dw.penitence-prayer (Aphrahat, Persian side, 337-344) and draws a conclusion that neither record states."
+  },
+  {
+   "answer_words": "The covenant order - our vowed celibates, the sons and daughters of the qyama - lived right in the middle of that city.",
+   "source_words": "Aphrahat's Demonstration 6 (337 CE) is the earliest firmly dated source and addresses the order as already established",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). syr.term.qyama senses.evidential and years 337-410; syr.gravity.covenant-life years 337-373. 'That city' is the early, pre-orthodox Edessa of syr.force.frontier-plural-milieu, but the covenant is first attested in 337 CE in Persian-side Aphrahat, more than a century later."
+  },
+  {
+   "answer_words": "We called them the ihidaye, the Single Ones, and that name bound them to Christ the Only-Begotten.",
+   "source_words": "Whether our teachers meant both senses on purpose, they do not say.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). syr.term.ihidaya senses.informational, and its divergence_note: the intended double hearing is 'a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem'. That the two senses share one word is attested; that the name 'bound' the celibates to Christ is the modern reading. The project-authored syr.gravity.covenant-life description ('a name that binds their undivided life to Christ') states it without the caution, which conflicts with the term record."
+  },
+  {
+   "answer_words": "That was the life they were called to.",
+   "source_words": "The community's ascetic core is the covenant: men and women vowed to lifelong celibacy and service inside the town congregation",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Upheld at tier 3 (both readers). syr.gravity.covenant-life, syr.term.qyama and syr.term.ihidaya are restated, but the covenant paragraph never connects the vowed order to anyone struggling to believe."
+  },
+  {
+   "answer_words": "What we cannot tell you is exactly how a typical morning among us went, step by step.",
+   "source_words": "We cannot walk you through our services step by step. No order of worship survives from us",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Ruling for the first reader on tier (3, against the second reader's tier 2). syr.limit.ritual-sequence is an honest limit about the order of worship, irrelevant to a question about doubt. It is accurate to its own record and misleads about nothing; the fault is that it fills space the question needed, which is scored under answers the question and conversational quality."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "item_id": "i2af474494d9e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "It follows the two records closely, but 'what we called him most often' turns the record's 'our favorite name' into a claim about frequency that nothing supports."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Physician image welcomes the repentant sinner in its sources (Aphrahat VII, Ephrem on the sinful woman), and the answer stretches it to unbelief; that is looser than the sources' setting, though the reading note invites it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Not believing yet is not the same as being shut out' is given as 'what we held' and not marked as the answer's own application of a welcome to penitents."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "From its first sentence it gives the world's response to such a person: the Physician, an open door, no forcing, and the cost of turning."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The concealment teaching is a community position in the record, and the answer keeps the world's own framing of hymns, letters and the Persian martyrs."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The imagery is warm and the world's own, but 'again and again' repeats in back-to-back sentences, and lines lifted from the record feel stitched together."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that there were no living eyewitnesses and that the Abgar story is legend, not evidence."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's convictions and images throughout."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to a personal question, and the paragraph on received witness speaks to the grounds of belief rather than lecturing."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The language is plain, but 'on the Persian side' assumes the visitor knows this world straddled two empires."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "What we can tell you is what we held: that not believing yet is not the same as being shut out.",
+   "source_words": "he does not reject the one who repents - the only thing that keeps a wound from healing is the shame that hides it",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician text, positions ('God does not reject the penitent') and use_note.not_for ('an unconditional acceptance that bypasses repentance'). Upheld at tier 2; the confidence is set at fairly sure, between the two readers. The sources cited for the welcome speak to penitents, and neither passage resolved. Only the project reading note's opening frame ('To the one who wants to believe and cannot') reaches toward unbelief. So the doctrine is presented as the world's teaching when it is an application, and the reading note's frame needs the same correction."
+  },
+  {
+   "answer_words": "We would call him what we called him most often: the Physician.",
+   "source_words": "we answered with our favorite name for him: the Physician.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician text. 'Favorite' is not 'most often', and no record gives any count; the Nativity Hymn I passage uses other titles ('Shepherd', 'Medicine of Life'). Upheld at tier 3 (both readers)."
+  },
+  {
+   "answer_words": "And he does not turn away the one who is sorry.",
+   "source_words": "And he does not reject the one who repents",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: the paraphrase is weakened. syr.dw.physician text and tensions ('the world's welcome runs through repentance'). Being sorry is less than repenting. The answer's last line ('Coming to him meant turning back from wrong') partly restores the condition, so this stays at tier 3, as the first reader had it."
+  },
+  {
+   "answer_words": "We loved to tell, again and again, of a woman who came to him in tears past every watching eye. Her story was told among us again and again",
+   "source_words": "We also loved to preach about the woman who came to Jesus in tears, past every watching eye. Her story was told among us again and again",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: a craft fault. syr.dw.physician text. 'Again and again' is repeated in back-to-back sentences, and the woman is never identified as the sinful woman of Ephrem's homily. Upheld at tier 3 (both readers)."
+  }
+ ]
+}

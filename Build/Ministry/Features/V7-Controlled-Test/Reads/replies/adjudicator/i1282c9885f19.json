@@ -1,0 +1,105 @@
+{
+ "item_id": "i1282c9885f19",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most claims follow their records, but 'the harmony we called the Ewangeliyon da-Mhallete' asserts a name the term record marks as unresolved for the window, and 'Most of our people married' has no cited support."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's teaching on death from Adam and on faith as a house is set out as if it were what joining consisted of, a setting none of its records gives it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It is careful about the lost rite, but it implies, without marking the inference, that the listed doctrines and the covenant order were the content of joining, and it settles the vow-and-marriage question by assertion."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The honest limit on sequence comes first and is right, but the answer then never shows the attested pieces it promises (font, sealing, vow) and fills the space with general doctrine."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'From Adam's transgression, we said' makes Aphrahat's Demonstration XXII the world's voice, though 'our sage' is kept distinct elsewhere."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads as record texts stitched together, opens and closes on the same disclaimer, and ends on a clumsy doubled 'rather'."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is plain that no order of worship survives, but it presents the disputed name da-Mhallete as the community's own settled usage."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks consistently as a member, with the world's own images of the font as a womb and the house built for a king."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is long and indirect for a procedural question, with two middle paragraphs that do not bear on joining."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Our sage', 'the sealing' and 'the font' are used without explanation for a reader who does not know baptismal vocabulary."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "the harmony we called the Ewangeliyon da-Mhallete, the Gospel of the Mixed.",
+   "source_words": "Whether the Syriac name 'da-Mhallete' was in use within the window is genuinely unresolved - Ephrem himself just says 'the Gospel'.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.term.ewangeliyon-da-mhallete senses.evidential and use_note.not_for ('a claim that the Syriac name da-Mhallete is securely attested within the window'). Both readers upheld."
+  },
+  {
+   "answer_words": "Not everyone took the vow. Most of our people married and raised children.",
+   "source_words": "The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented - existence and character are solid, structural detail is not.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama senses.evidential; syr.force.qyama-commitment; syr.gravity.covenant-life. No cited record gives the proportion of married members or how the covenant vow related to baptism, which is a contested question in the study of early Syriac Christianity. The answer settles it by assertion. Both readers upheld."
+  },
+  {
+   "answer_words": "What we can tell you is this. The Gospel was taught as one continuous story ... From Adam's transgression, we said, death has ruled over everyone",
+   "source_words": "The statement's scope is the SEQUENCE only: the elements themselves (font, sealing, vow, second birth) are attested substance in this world's term and witness records, not limits.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.ritual-sequence why_sources_cannot_answer and use_note.not_for ('a claim that the elements themselves (font, sealing, vow) are unattested'). Ruling on the tier disagreement: tier 2, for the second reader. The answer says 'The pieces are real and we can show you each of them', then shows none of them. Placing general doctrine under 'What we can tell you' misleads the visitor about what joining involved."
+  },
+  {
+   "answer_words": "even those who had not sinned the way Adam did",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment.",
+   "type": "other: qualification added to Aphrahat's sentence (carried over from the project-authored record)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XXII.1, npnf213 lines 27994-28630; syr.dw.adam-grace text has the same wording. The qualifier echoes Rom. v.14, which Aphrahat quotes in shorter form, so the meaning is not much changed. Both readers agree on tier 3."
+  },
+  {
+   "answer_words": "Our sage taught faith with a picture.",
+   "source_words": "Aphrahat teaches that death has ruled all since Adam as an inherited wound, that Christ nailed sin to the cross, and that works rise on faith.",
+   "type": "other: unidentified speaker",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.adam-grace use_note.means. 'Our sage' (Aphrahat) is never named or introduced."
+  },
+  {
+   "answer_words": "From Adam's transgression, we said, death has ruled over everyone",
+   "source_words": "Aphrahat teaches that death has ruled all since Adam as an inherited wound",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.adam-grace use_note.means attributes the teaching to Aphrahat, though the record's own text also uses 'We said'."
+  },
+  {
+   "answer_words": "What we would rather hand you is the pieces honestly, rather than arrange them into a step-by-step service we cannot show you.",
+   "source_words": "We would rather hand you the pieces honestly than arrange them into a service we cannot show you.",
+   "type": "other: awkward doubled 'rather' and a repeat of the opening",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.limit.ritual-sequence statement."
+  }
+ ]
+}

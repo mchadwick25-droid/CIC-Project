@@ -1,0 +1,33 @@
+{
+ "item_id": "i2dda76259cd8",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "Socrates among the Greeks, others among peoples you might not expect him to name",
+   "source_words": "as, among the Greeks, Socrates and Heraclitus, and men like them; and among the barbarians, Abraham, and Ananias, and Azarias, and Mishael, and Elias, and many others",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706). The 'barbarians' Justin names are Abraham, the three young men of Daniel and Elijah, all figures from Israel's Scriptures. By leaving them unnamed and calling them unexpected, the answer suggests righteous outsiders from other nations and religions, which makes Justin's reach toward 'those outside' look wider than the passage shows. The record's own position line ('even the barbarians' own righteous figures') carries the same slant.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "argued that anyone who lived reasonably",
+   "source_words": "He is the Word of whom every race of men were partakers; and those who lived reasonably μετὰ λόγου , “with reason,” or “the Word.” are Christians",
+   "type": "other",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Other: the ground of the argument is dropped. Justin, First Apology 46 (anf01 lines 15674-15706). Justin's point is that every race shared in the Word (Logos), and the translator's note says 'lived reasonably' can equally mean 'lived with the Word'. The answer leaves this out, so it reads as a reward for good moral conduct rather than a claim about Christ the Word already present among them.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "We do not know how far that teaching reached beyond that one community.",
+   "source_words": "Barnabas 18 to 20 gives the same pattern as light and darkness. A separate Latin witness shows it too. So the pattern was known more widely than the Didache's own version.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance description; Barnabas 18-20 (anf01 lines 13135-13286). The answer is right that its use as entry teaching across the network is not shown. But the two-ways teaching itself is shown to have circulated beyond the Didache's community, and the answer says nothing of that evidence.",
+   "after_october_review": true
+  }
+ ]
+}

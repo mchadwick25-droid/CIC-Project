@@ -1,0 +1,65 @@
+{
+ "item_id": "i04a2d7c5b364",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The facts inside the window match the core record and lexicon: the window closes in 410 with the synod that gave the Persian church its structure, the one Gospel harmony was read in worship, and the covenant was older than desert monasticism and different from it."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The one-church record says it is not for 'an answer to which modern church continues this one', yet the answer names modern churches and confirms that they continue something."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Claims that modern churches 'honor our memory' and 'carry something real forward' are stated as fact although no cited record supports them, even if they are broadly true."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It opens with 'We cannot trace that line', but the plain 'no' to 'exact tradition' comes only in the last paragraph."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It treats the world's practices as its own, names the Persian synod correctly, and does not let any one voice stand for the whole."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a calm person speaking and closes well with 'a question for the living, not for us'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that it cannot trace the line or rank today's churches, without inventing doubt where there is none."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "A voice from before 410 names Assyrian, Chaldean and Syrian Orthodox churches and speaks of 'our own window', which describes the world from outside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A yes-or-no question gets three paragraphs, with the direct answer held back until the end."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The covenant order' is never explained, so an ordinary reader cannot tell what is being compared with desert monasticism."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The Syriac-speaking churches that carry our name forward - the churches of the East, the churches called Assyrian or Chaldean or Syrian Orthodox - are real, and they honor our memory.",
+   "source_words": "whether a modern visitor could find 'their church' today is the doorway's question, not the window's - the voice speaks from inside its own years",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.one-church: tensions; use_note.not_for 'an answer to which modern church continues this one'. No cited record names a modern church. The sentence comes right after the voice's own 'what happened after them is not ours to tell'. 'The Diatessaron harmony we read in worship was later replaced by the four separate Gospels' also reports events after 410."
+  },
+  {
+   "answer_words": "If you are asking whether they carry something real forward from us: yes, they do.",
+   "source_words": "an answer to which modern church continues this one",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.one-church: use_note.not_for and tensions. The voice confirms that the named modern churches continue its tradition, a question the record leaves to 'the doorway', not to the voice inside its window. Declining in the next sentence to rank the churches is in line with the record."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "item_id": "i8778b32a599b",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "Our purpose in reading was formation, not information. Doctrine was taught by singing it. The madrashe - our teaching hymns - carried theological argument in verse, with melody and refrain so the congregation learned the faith by keeping the tune.",
+   "source_words": "Formation happens in poetry and covenant. Doctrine is taught by singing it. Ephrem's madrashe are teaching hymns that carry theological argument in verse. (syr.core.syriac formation_logic)",
+   "type": "other: drift from the question - hymn-teaching offered as the purpose of reading Scripture",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.core.syriac formation_logic and syr.term.madrasha plain_meaning. Both describe how doctrine was taught. Neither says what reading Scripture was for. The paragraph moves from 'Our purpose in reading' straight to how the congregation learned doctrine by song, so it leaves the visitor's question about reading behind. The October craft note flags the same drift."
+  },
+  {
+   "answer_words": "Our own poet showed this in one of his hymns about a pearl.",
+   "source_words": "Ephrem's securely genuine hymns perform this method constantly (the Pearl hymns are a sustained example) (syr.term.raza-shrara senses.evidential)",
+   "type": "other: unexplained reference - the poet is never named",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.term.raza-shrara senses.evidential and syr.dw.reading sources (ephrem-hymns-on-faith-pearl). 'Our own poet' is Ephrem, but the answer never names him. An ordinary reader cannot tell who is meant or find the hymns. It also calls them 'one of his hymns', while the record cites a cycle (The Pearl I-VII)."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "item_id": "if3738d900e7a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'An outsider sneering at us still wrote down' the community's care for its own is invented, because the only outside account in the records (Pliny) says nothing of such care."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Pliny is used in broadly the right setting, but the answer goes beyond what the honest-limit records allow about where and how the communities met."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'That is not a hidden people' is inferred from the word ekklesia, and 'We met in households, not in caves' is stated as fact, although the cited limit says this rests on secondary reconstruction."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says early that the catacomb picture belongs to a later age."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It generalises about the danger being 'local, and uneven' and about gathering 'openly or carefully' with no cited record behind either claim."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, in clear and concrete language."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about the missing material evidence and the silent majority, but it states household meeting places and the pattern of persecution as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world in the first person."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little long, and the last paragraph drifts into literacy, away from the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ekklesia is explained, and the rest is plain."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "It is a people whose care for its own was visible enough that an outsider sneering at us still wrote it down.",
+   "source_words": "What he wrote down afterward comes closer to an outside view of a meeting than anything we wrote ourselves.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.material-remains statement. The only outside account in the cited records is Pliny's, which reports a dawn meeting, an oath and a meal. Nothing records an outsider noting the community's care for its own. The answer itself calls Pliny's letter 'the only outside description of our worship that survives'."
+  },
+  {
+   "answer_words": "We met in households, not in caves.",
+   "source_words": "the household/oikos gravity candidate (G06) was directly tested against this world's own Native primary-voice set and found to rest almost entirely on secondary scholarly reconstruction",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.material-remains why_sources_cannot_answer, and its statement: 'We would rather say plainly that it is missing than describe a house we cannot actually show you.' The answer states the meeting place as settled fact, against its own cited limit."
+  },
+  {
+   "answer_words": "We were not always hunted, and we were not always safe. The danger was real, local, and uneven - never constant or everywhere at once. Whether we gathered openly or carefully varied by place and year.",
+   "source_words": "(no cited record addresses the pattern of persecution or caution in gathering)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Neither cited record (pahc.limit.material-remains, pahc.limit.ordinary-majority) says anything about how persecution was spread or about open versus careful gathering. The claim may be widely accepted, but it has no source in this item."
+  },
+  {
+   "answer_words": "That is not a hidden people.",
+   "source_words": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.ekklesia plain_meaning (lexicon). The word's meaning does not show whether the community was visible or hidden. The conclusion does not follow from it."
+  },
+  {
+   "answer_words": "Once, a Roman governor had some of us brought before him. People who had left us told him how we met.",
+   "source_words": "Once, a Roman governor went looking for us.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.limit.material-remains statement. Its Pliny locus says only 'reported under interrogation rather than eyewitnessed'. 'People who had left us' is not in the record, and the Pliny passage is unresolved, so it cannot be checked here, though it may be accurate to Pliny 10.96."
+  }
+ ]
+}

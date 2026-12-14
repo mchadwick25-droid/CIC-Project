@@ -1,0 +1,81 @@
+{
+ "item_id": "ife4eb5652875",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Hermas paraphrase, the Didache's confession and reconciliation, and the three eucharist witnesses all match their passages in substance, apart from a small doubt about 'before the assembly'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Hermas Mandate 9 is a stern command against the doubting, 'double-souled' mind, but it is offered to an unsettled mind as gentle reassurance, with its warnings removed."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Without saying so, it assumes the unsettled mind is about an unresolved grievance, and turns the Didache's reconciliation rule into an answer about forgiveness."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "Only the Hermas advice and the return to the table answer the question; a large part answers a different one, about forgiving someone who will not be reconciled."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Didache practice to 'at least one of our own communities' and says the order of the table varied from house to house."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Much of it is record text stitched together, and the closing repeats lines already used ('keep asking, do not decide the silence means no')."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly how far the Didache practice reached is unknown and that the world's sources do not speak to the absent or unreconciled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, from the world's own practice of confession, reconciliation and the thanksgiving table."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is indirect, drifting into forgiveness and the three-witness evidence for the eucharist, which the visitor did not ask about."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'eucharistia' is explained when first used, and the sentences are plain."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "One of us was told plainly: if your prayer is slow to be answered, that is not the same as being refused. Look first at what might be holding it back in yourself, and keep asking - do not decide too soon that the silence means no.",
+   "source_words": "But if you doubt in your heart, you will receive none of your requests. For those who doubt regarding God are double-souled, and obtain not one of their requests. ... For this doubting is the daughter of the devil, and acts exceedingly wickedly to the servants of God.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas, Commandment Ninth, anf02 lines 2377-2431. The chapter's argument is aimed at the wavering, doubting mind, which is the very condition the visitor describes, and it condemns that mind sharply ('blame yourself'). The answer lifts out the one comforting sentence and drops the setting, which would change the point [question wording withheld] settle."
+  },
+  {
+   "answer_words": "We should say plainly, though: we have nothing written for you about forgiving someone who will not be reconciled. Our manual says only that no one should speak to a person who wronged another, until that person repents.",
+   "source_words": "Question: 'For [question wording withheld], [question wording withheld] anything?'",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The visitor asked about restlessness of mind, not forgiveness. This paragraph is carried over from pahc.witness.prayer-and-struggle, whose tensions entry was written for a forgiveness question, and it answers that question instead."
+  },
+  {
+   "answer_words": "If the mind that will not settle is alone, with no one in the room to make peace with - we cannot answer that from what we held.",
+   "source_words": "This world's own instruction on forgiveness assumes the other party is present and reconcilable within the same gathered community",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.prayer-and-struggle, tensions. The answer assumes the visitor's unsettled mind is about someone to make peace with. That supposition is neither in the question nor in the sources."
+  },
+  {
+   "answer_words": "we confessed our wrongs before the assembly and made peace with anyone we were at odds with first",
+   "source_words": "do ye gather yourselves together, and break bread, and give thanksgiving after having confessed your transgressions, ... that your sacrifice may be pure.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Didache 14.1, anf07 lines 13081-13127. The quoted chapter does not say the confession was made 'before the assembly'. That phrase comes from the record (perhaps from Didache 4.14, which is not in the passage given), so it is not checked against the cited passage."
+  }
+ ]
+}

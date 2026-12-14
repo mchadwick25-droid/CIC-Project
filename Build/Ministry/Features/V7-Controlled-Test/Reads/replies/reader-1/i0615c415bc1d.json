@@ -1,0 +1,97 @@
+{
+ "item_id": "i0615c415bc1d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Arsinoe details match the story record and Eusebius, but 'ordained elsewhere without his consent' and 'did not send out a condemnation' go beyond or against the supplied sources."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A record about who decided disputed belief is recast as an account of how leadership and authority as a whole were established."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Early on, authority belonged to teachers' and 'People followed the teacher whose grasp of Scripture persuaded them' claim more than the record, which is about deciding doctrine."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The answer says who ruled on disputed belief, but almost nothing about how bishops, presbyters or teachers came to hold their places."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Teacher authority is made the early norm for the whole community, which hides the bishops already present in Alexandria and the disputed status of the 'school'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "The narrative of Dionysius in the villages is vivid and carries the world's own ideal of 'loving the man and honoring the truth more'."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It keeps the persuasion-versus-enforcement tension open, but it states Eusebius-dependent details and the teacher-first pattern without any qualification."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we' and 'our honest telling', from inside the community's own memory."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits a question that asks for explanation, and it is well paced."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'conciliar orthodoxy', 'synods', 'presbyters' and 'episcopal office' are used without explanation."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Early on, authority belonged to teachers. It rested on proven wisdom, not appointment.",
+   "source_words": "Who decided disputed belief changed across our own history: first the teachers, then the bishop, and at the end the council.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils text and use_note ('This witness traces how disputed belief was decided'). The record is about settling doctrine, not about who held authority in general. The answer widens it to all authority."
+  },
+  {
+   "answer_words": "People followed the teacher whose grasp of Scripture persuaded them.",
+   "source_words": "Early on, teachers argued. They used books, lectures, and letters. Authority went to proven wisdom.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils text. No cited record describes followers choosing among teachers."
+  },
+  {
+   "answer_words": "Demetrius condemned Origen's ordination - not for a doctrine, but because Origen had been ordained elsewhere without his consent.",
+   "source_words": "Demetrius... wrote of his deed as most foolish to the bishops throughout the world",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils source locus for Eusebius HE VI.8, and the supplied passage 'Origen's Daring Deed' (npnf201 lines 33134-33321). In Eusebius, Demetrius's attack turned on Origen's earlier 'deed' (the self-castration) as well as on the irregular ordination. 'Without his consent' is in no cited record."
+  },
+  {
+   "answer_words": "he did not send out a condemnation",
+   "source_words": "Dionysius opposes this in his books on the Promises.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: the contrast is overdrawn. Eusebius HE VII.24.3, npnf201 lines 41290-41382: Dionysius also answered Nepos in a written refutation, and the editor's note says he wrote it because he feared the book 'would still continue to do damage'."
+  },
+  {
+   "answer_words": "a new reach, with new tools: exile, synods, and letter-networks",
+   "source_words": "Its tools were exile, letter-networks, and synods.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.force.post-nicene-authority-shift description. Both of its sources are unresolved, so there is no passage to check. Exile was imposed by emperors, and Alexandria's own bishop was often its target, so naming it as the bishop's tool needs support the record does not supply."
+  },
+  {
+   "answer_words": "Leadership and authority among us changed across our own history, and we will give you the shape of that change rather than flatten it.",
+   "source_words": "This witness traces how disputed belief was decided: teachers' argument, then bishops' judgment like Demetrius's and Dionysius's, then Nicaea's imperially backed council.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils use_note. The question asks how leadership was established (choice, appointment, ordination), and the answer gives no account of how overseers or elders came to office."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "item_id": "if7ebdda5fe4d",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "To us it was not a record of what God once said.",
+   "source_words": "Scripture was heard as the Logos speaking now through the text to a soul formed to hear, not only a record of what God once said.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.scripture-as-address use_note.means says 'not only'. alx.term.christological-reading senses.personal says 'The historical sense was not erased', and its not_for rules out 'claiming it erases the historical sense of the text'. The answer drops 'only', so it seems to deny that Scripture records what God said and did in the past."
+  },
+  {
+   "answer_words": "What you are missing is time, company, and the expectation that the text will do something to you rather than merely tell you something.",
+   "source_words": "(no source passage applies: craft)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: repetition. The second pass noted that the 'what you are missing' point is restated four times: 'What you are missing is formation', 'You are also reading without a teacher', 'you may be reading it as though it were only about the past', and this summary. That adds about 150 words beyond what the question needs."
+  },
+  {
+   "answer_words": "The reading was not information transfer.",
+   "source_words": "(no source passage applies: craft)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: modern jargon in the world's voice. 'Information transfer' is modern technical wording, not the world's own way of speaking. The world's records say the same thing in their own terms: 'the reader is transformed by the reading, not merely informed' (alx.gravity.scripture-formative description)."
+  }
+ ]
+}

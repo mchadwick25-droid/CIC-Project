@@ -1,0 +1,97 @@
+{
+ "item_id": "i4f792ca74b00",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The only resolved passage (Nativity Hymn I) has nothing about the Physician or the weeping woman, the other two sources are unresolved, and 'most often' turns the note's 'favorite name' into a frequency claim."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The material is about a physician of penitence and a sinner's welcome, and it is applied to someone who cannot believe, which is a different case."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Not believing yet is not the same as being shut out' is presented as the world's teaching, but no cited source speaks to unbelief."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It does give a response, but it treats unbelief as a wound needing repentance and only reaches the visitor's case directly in the last paragraph."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The Physician title and the sinful woman are fairly presented as shared community images, drawn from both Aphrahat and Ephrem."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The voice is warm and uses the world's images, but 'again and again' comes twice in two sentences and the second paragraph repeats itself."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "'What we called him most often' states as settled a frequency that the sources here don't establish."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the world, with its own picture of the Physician and the open door."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little indirect for a pastoral question, and the woman's story is introduced twice."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it with no specialist terms."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "we would call him what we called him most often: the Physician.",
+   "source_words": "we answered with our favorite name for him: the Physician.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Text of syr.dw.physician. 'Favorite' is the note's own judgment, and 'most often' turns it into a claim about frequency that no resolved passage supports. Aphrahat VII and the Ephrem homily are unresolved."
+  },
+  {
+   "answer_words": "To the one who cannot manage to believe, we would call him what we called him most often: the Physician.",
+   "source_words": "VII (the physician of penitence; God does not reject the penitent)",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician source locus and positions ('God does not reject the penitent'). The sources speak to sinners who repent. The note's own frame is 'the one who wants to believe and cannot, or who fears Jesus would want nothing to do with them'. Here that is stretched to cover anyone who cannot believe."
+  },
+  {
+   "answer_words": "We can tell you what we held: that whoever came was received, and that not believing yet is not the same as being shut out.",
+   "source_words": "the sinful woman's welcome is the community's own picture of how he receives the unworthy",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician positions. The record speaks of receiving the unworthy and the penitent. It holds no teaching about people who do not yet believe, so this is presented as 'what we held' without support."
+  },
+  {
+   "answer_words": "That was our experience of him, sung in our hymns and taught in our letters.",
+   "source_words": "For there came from Ephrata a Shepherd, and His staff swayed over souls.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ephrem, Nativity Hymn I (npnf213 lines 17524-17753), the only resolved passage. It is about prophecies fulfilled at the birth and has no physician or welcome to the penitent, so the hymn the reading note cites doesn't support the claim. The sinful-woman piece is a homily, not a hymn."
+  },
+  {
+   "answer_words": "And he does not turn away the one who is sorry.",
+   "source_words": "And he does not reject the one who repents",
+   "type": "other: paraphrase weakens repentance to regret",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Text of syr.dw.physician. Under the use_note's not_for, acceptance must not bypass repentance, and 'sorry' softens repentance to a feeling of regret, though the answer brings repentance back at the end."
+  },
+  {
+   "answer_words": "We also loved to tell, again and again, of a woman who came to him in tears past every watching eye. Her story was told among us again and again",
+   "source_words": "We also loved to preach about the woman who came to Jesus in tears, past every watching eye. Her story was told among us again and again",
+   "type": "other: repetition",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Text of syr.dw.physician. The answer puts 'again and again' into the first sentence and keeps it in the second as well."
+  }
+ ]
+}

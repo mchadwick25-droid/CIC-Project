@@ -1,0 +1,89 @@
+{
+ "item_id": "i9cf960cbdf68",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Didache, First Clement and Polycarp are paraphrased accurately, but Polycarp's line is his quotation of Ephesians, given as his own words."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Each passage is reported faithfully, but the two-ways teaching and the faith-and-works passages are pressed into an answer about guilt at birth, which none of them addresses."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "The headline denial of original guilt rests on no cited source, and the record's own modern reading of the Didache is passed off as the community's."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives a one-line 'no' at the start, then talks about the two ways and about faith and works, so the visitor gets no account of how this world saw a person coming into the world."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It names Clement and Polycarp as individual voices, but makes one community's Didache 'our teaching manual' for the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear but flat and bookish ('Chapter six of that same manual...'), with little of the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It gives a categorical 'we did not teach' where the cited texts are simply silent on the question, instead of saying the question in that form is not in them."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Partly spoken from within, but largely a report on what 'our writers' and 'that same manual' say."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Short enough, but indirect: most of it answers questions the visitor did not ask."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The water' for baptism and 'justified' are used without explanation."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "We did not teach what you are calling original guilt.",
+   "source_words": "Nothing here says what these writers would have answered to it.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or passage speaks of guilt at birth, Adam, infants or inherited sin: pahc.force.two-ways-catechetical-inheritance is about the moral teaching before baptism, and pahc.limit.faith-alone-later-frame is about the later 'faith alone' frame. The limit record's discipline (why_sources_cannot_answer; use_note not_for 'a claim that these writers would accept or reject the later doctrine') is to say what the texts say and that the later framing is not in them. The denial may fit the period, but nothing cited shows it; the answer gives it flat, for the whole world, then offers material that does not bear on it."
+  },
+  {
+   "answer_words": "What our teaching manual said was this: there are two ways, one of life and one of death.",
+   "source_words": "The Didache itself is probably the document of one community, likely in Syria. / Its evidence comes from one community, so it cannot be assumed to hold across the whole network.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance (description; its divergence_note rates network-wide use Inferential-Thin). The answer calls the Didache 'our teaching manual' for a world that also speaks through Clement of Rome and Polycarp."
+  },
+  {
+   "answer_words": "We read that as a live moral fork that continues, not a nature settled once at the water.",
+   "source_words": "This record reads that as a continuing choice and not a nature settled once at baptism. That contrast is the record's own reading.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance (description). The record marks the contrast as its own modern reading; the answer hands it to the ancient community ('We read that as'). And the texts behind it, Didache 6:1 and 16:2, concern conduct after teaching and baptism, not the condition a person is born in, so they cannot settle whether a newborn carries guilt."
+  },
+  {
+   "answer_words": "Polycarp wrote that you are saved by grace, not by works, but by the will of God through Jesus Christ.",
+   "source_words": "knowing that “by grace ye are saved, not of works,” Eph. ii. 8, 9 . but by the will of God through Jesus Christ.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: a quotation of Paul given as Polycarp's own words. Polycarp, To the Philippians 1 (anf01, lines 3256-3258) marks the words as Ephesians 2:8-9, and pahc.limit.faith-alone-later-frame's statement keeps that ('Polycarp, taking up Paul's words from Ephesians, wrote that...'); the answer drops it."
+  },
+  {
+   "answer_words": "Our writers hold faith, grace, and the way of life side by side. The later argument that sets one against the other came after us.",
+   "source_words": "First Clement, Polycarp and the Didache speak of faith, grace, good works and love of God and neighbor, and none of them gives the later faith-alone argument.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.faith-alone-later-frame (use_note) answers whether these writers set faith against works, which is a different question. Used here, it implies that the later debate behind the visitor's question about guilt at birth is the faith-versus-works one, so it runs two separate later controversies together and leaves the question unanswered. In this setting, First Clement's 'God has justified all people from the beginning' (meaning all the justified since the world began, by faith; anf01 lines 1527-1546) can also be misheard as everyone being justified from birth."
+  }
+ ]
+}

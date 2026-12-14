@@ -1,0 +1,121 @@
+{
+ "item_id": "i2bb42fb8b32a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Dionysius quotation matches its approved rendering, but the answer invents 'consent of the governed' and an equal voice, calls the bishop Nepos a teacher, and says synods and church-wide letters were new after Nicaea, when the records show Demetrius using both."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Dionysius's words are used as he meant them, but the record's sequence for deciding disputed belief is turned into a sequence of who held authority at all."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "A modern democratic picture ('the consent of the governed', 'an equal voice') is presented as the community's own practice, with no source behind it."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It shows how authority was used and how that changed, but says little about how leaders were actually chosen or installed."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps Demetrius, Dionysius and Nicaea distinct and shows the tension between persuasion and force, but it presents an invented equal-voice practice as the whole community's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with concrete scenes such as the three days in the Arsinoite villages."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names the limits of male, literate sources, but tells the Origen-Demetrius break without Eusebius's bias and states its unsupported claims as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside ('our best picture', 'his bishop Demetrius'), with the world's own convictions about formation and truth."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A broad question earns some length, but at about 750 words with a long block quotation it runs a little long."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The episkopos and the rule of faith are explained, but presbyters, synods and Nicaea are used without explanation."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Authority was earned, not conferred, and it rested on the consent of the governed, with every member holding an equal voice.",
+   "source_words": "Early on, teachers argued. They used books, lectures, and letters. Authority went to proven wisdom.",
+   "type": "modern projection",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.dw.councils text. No cited record or passage speaks of consent or of equal voices; 'the consent of the governed' is modern political language. The records show a bishop who 'governed the church' (alx.story.origen-demetrius), and a bishop who called together the elders and teachers while others came if they wished (alx.story.arsinoite-conference)."
+  },
+  {
+   "answer_words": "Among us, who held authority changed over our own years. Early on, the teachers carried it.",
+   "source_words": "Who decided disputed belief changed across our own history: first the teachers, then the bishop, and at the end the council.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.councils text: the sequence is about who settled disputed belief, not who held authority. alx.story.origen-demetrius: 'For years the teacher and the bishop held together. Demetrius governed the church, Origen taught.' So the bishop governed during the teachers' years. The later summary, 'teachers first, then bishops, then the council backed by imperial power', repeats the shift."
+  },
+  {
+   "answer_words": "Clement and Origen won their hearing that way, not through appointment.",
+   "source_words": "About 231 Origen moved to Caesarea, leaving the school to Heraclas.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Reading card on alx.story.origen-demetrius (source_says, citing Church History VI.26). No cited passage says how Clement or Origen gained their standing. Eusebius, Church History VI.3.8 (outside the trimmed passage), says Demetrius, who presided over the church, entrusted the catechetical teaching to Origen. The lexicon also calls the school's formal status disputed ('whether it was a formal school is disputed')."
+  },
+  {
+   "answer_words": "He was not an administrator running budgets and clergy.",
+   "source_words": "Origen was ordained a presbyter by the bishops there - without his own bishop's consent. Demetrius condemned the ordination, and the teacher with it.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.origen-demetrius text. The answer's own next paragraph shows the bishop ruling on a clergy ordination. The episkopos record behind this line is 'named-not-rechecked', and its only located passage (Clement, Stromateis VI.13, anf02 lines 47836-47903) speaks of presbyters ('enrolled in the presbyterate because righteous'), not of bishops, budgets or clergy."
+  },
+  {
+   "answer_words": "When the village churches of the Arsinoite district split over a teacher's book about the end of the world",
+   "source_words": "Of this Egyptian bishop Nepos, we know only what is told us in this chapter.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Other: Nepos is misdescribed. The editor's note to Eusebius, Church History VII.24 (npnf201 lines 41227-41382) and the alx.quote.dionysius-nepos use_note ('the late bishop Nepos') both make Nepos a bishop. The answer twice calls him a teacher (also 'the dead teacher whose book he was refuting'). In an answer built on teachers versus bishops, that hides that this was one bishop answering another bishop's teaching."
+  },
+  {
+   "answer_words": "When Origen was ordained in another city without his own bishop's consent, his bishop Demetrius condemned the ordination and Origen left Alexandria. That was the bishop's power, exercised.",
+   "source_words": "Nearly every particular reaches us through Eusebius's selection, and he is an interested narrator (an admirer of Origen, hostile to Demetrius's memory).",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.origen-demetrius absent_detail. Its reading card adds 'Demetrius's side is not preserved' and 'Both men's motives are unrecoverable, and the synod documents are lost.' The answer tells the episode as plain fact. Its closing limit says the account comes mostly from 'the teachers' and bishops' own' writings, but this part comes through Eusebius."
+  },
+  {
+   "answer_words": "with tools the earlier years did not have: exile, letters to every church, and synods",
+   "source_words": "The synods' rulings from the break are lost.",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.story.origen-demetrius telling: synods ruled on Origen in the 230s. The alx.dw.councils locus for Church History VI.8 has Demetrius writing about Origen 'to the bishops throughout the world', a letter to every church in the earlier years. alx.force.post-nicene-authority-shift calls the change after Nicaea a new 'doctrinal-boundary scope', not new tools."
+  },
+  {
+   "answer_words": "Our harder picture is the same authority, now with an empire behind it.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Neither source for alx.force.post-nicene-authority-shift (Festal Letters, De Decretis) was located. So the claim that the bishop enforced the faith with 'exile' and the empire behind him rests on no located passage. Exile was an imperial penalty, and emperors exiled Athanasius himself several times (335, 339, 356, 362, 365). 'An empire behind it' flattens a period when the empire often stood against the Nicene bishop of Alexandria."
+  },
+  {
+   "answer_words": "That is our best picture of authority working well: patient, public, loving the person and the truth together.",
+   "source_words": "But the truth should be loved and honored most of all.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: this flattens Dionysius's ranking. Eusebius, Church History VII.24.4 (npnf201 lines 41312-41317) puts the truth above the man, as does alx.dw.councils ('It loved the man, and it honored the truth more'). 'Together' makes the two equal."
+  }
+ ]
+}

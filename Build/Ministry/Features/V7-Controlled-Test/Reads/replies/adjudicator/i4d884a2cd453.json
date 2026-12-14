@@ -1,0 +1,105 @@
+{
+ "item_id": "i4d884a2cd453",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Mandate 9 paraphrase is mostly faithful, but a commandment is called 'the vision', 'a thing with no power' cannot be checked in the supplied passage, and 'the way we do' softens 'remembers not evils'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A commandment about doubting while praying for a request is stretched, without saying so, to cover someone struggling to believe at all."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Space to be slow' moves the source's slowness from God's answer to the believer, and 'what it presses against is the refusal to ask' softens a text that calls doubting 'the daughter of the devil'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Ruling for the first reader: the first sentence already tells the visitor how doubt was met, and the plain 'there was space, yes' with its limits follows in the second paragraph of a short answer."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'We were taught to do the same' makes Hermas's commandment the community's teaching, though the answer later calls him 'one voice, from Rome'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and spoken, with the source's own 'double-souled' image."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that Hermas is one Roman voice and that how far his teaching reached is unknown."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community, about its own teacher and its own reading aloud."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized to a personal question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ruling for the first reader: 'the double-souled' comes right after several sentences on doubting and is clear enough from them, and the rest is plain language."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "So there was space, yes - space to keep asking, space to be slow.",
+   "source_words": "And if at any time, after you have asked of the Lord, you are slower in obtaining your request [than you expected], do not doubt because you have not soon obtained the request of your soul",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas, Commandment Ninth, anf02 lines 2377-2431. The slowness belongs to God's answer, and the same passage says 'if you doubt in your heart, you will receive none of your requests'. Hermas grants no room to be slow to believe. Both readers upheld at tier 2. Ruled 'beyond the author's intent' because the words are his but the room they open is not."
+  },
+  {
+   "answer_words": "What it presses against is the refusal to ask at all, the turning away.",
+   "source_words": "Consider this doubting state of mind, for it is wicked and senseless, and turns many away entirely from the faith ... For this doubting is the daughter of the devil ... Despise, then, doubting, and gain the mastery over it in everything",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Commandment Ninth, anf02 lines 2377-2431. The commandment presses hardest against doubting itself, and turning away is what doubt leads to, not the main target. Moving the target softens the source, and the answer leaves out its strongest words. Both readers upheld."
+  },
+  {
+   "answer_words": "The vision assumes God's patience toward those who ask.",
+   "source_words": "Book Second.—Commandments ... Commandment Ninth. Prayer Must Be Made to God Without Ceasing, and with Unwavering Confidence.",
+   "type": "other: wrong part of the work named",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Shepherd of Hermas, anf02 lines 2377-2431 (division path 'Book Second.—Commandments'). The teaching is Mandate 9, not one of the Visions."
+  },
+  {
+   "answer_words": "It was called wicked and senseless, a thing with no power.",
+   "source_words": "Consider this doubting state of mind, for it is wicked and senseless, and turns many away entirely from the faith, even though they be very strong.",
+   "type": "other: wording that cannot be checked in the supplied passage",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Commandment Ninth as supplied (trimmed, ending at 'For faith'). 'Wicked and senseless' is verbatim, but 'no power' is not in the visible text."
+  },
+  {
+   "answer_words": "He does not remember evils the way we do.",
+   "source_words": "For He is not like men, who remember evils done against them; but He Himself remembers not evils",
+   "type": "other: softened paraphrase",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Commandment Ninth, anf02 lines 2377-2431. The source says God does not remember evils at all, and 'the way we do' can be read as saying he remembers them differently."
+  },
+  {
+   "answer_words": "He was told to master doubt through faith, and we were taught to do the same.",
+   "source_words": "Hermas teaches that a slow answer to prayer is not refusal, and one community made confession and reconciliation a precondition of shared worship.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.prayer-and-struggle use_note.means; pahc.story.hermas-visions absent_detail ('Nothing in Hermas's own text says how widely his visions actually circulated'). The sentence contradicts the answer's own later caveat. Both readers agree on tier 3."
+  },
+  {
+   "answer_words": "One of us, Hermas, was told plainly: put doubting away from yourself.",
+   "source_words": "Commandment Ninth. Prayer Must Be Made to God Without Ceasing, and with Unwavering Confidence. He says to me, 'Put away doubting from you and do not hesitate to ask of the Lord'",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Commandment Ninth, anf02 lines 2377-2431. The doubting addressed is double-mindedness while praying for a request. The answer applies it, without saying so, to the broader question of struggling to believe."
+  }
+ ]
+}

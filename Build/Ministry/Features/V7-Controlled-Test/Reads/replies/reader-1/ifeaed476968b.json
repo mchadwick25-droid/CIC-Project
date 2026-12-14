@@ -1,0 +1,105 @@
+{
+ "item_id": "ifeaed476968b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The bee quotation is the project's modern rendering presented in quotation marks as Clement's words, and 'made him a Christian' goes beyond the record's crown vision."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Potamiaena's martyr story is made into a source of authority beside Scripture, when the record uses it as witness that moved the soldier, not as an authority."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The rule came first' ranks the rule above Scripture, where the record says Scripture was supreme and read within the rule, and the bishop's role is stated with no time frame."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly that Scripture was never alone."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The rule of faith rests on Origen's preface alone, through Rufinus, but is presented as what the community 'always' did across the world's whole span."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking and uses the world's own bee image, though the closing 'four anchors' summary is a little list-like."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It rightly marks Potamiaena's story as tradition, but says nothing on the disputed status of the school or on how teacher and bishop related, both of which the question touches."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, in the world's own terms: the rule, teacher, bishop and martyr."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized and direct for the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The rule of faith is explained before use, and the bee image is glossed in context."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "So the rule came first, as the boundary, and Scripture was the depth explored inside it.",
+   "source_words": "Scripture was supreme and read within the rule the apostles handed down; the two were never rivals here.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.kanon-pisteos senses.translational; use_note not_for 'setting it against the Bible as a rival authority'. The Origen De Principiis passage is unresolved, so the ordering cannot be checked against the text."
+  },
+  {
+   "answer_words": "Scripture was never alone - it was always read inside the rule of faith",
+   "source_words": "locus: praef. (Rufinus-mediated); years from 203 to 254",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.term.kanon-pisteos sources and use_note.years. The evidence is one Origen preface in Rufinus's Latin, generalized here to 'always'."
+  },
+  {
+   "answer_words": "“He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.”",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Clement, Stromateis I.1, anf02 lines 27492-27495. The quoted words are the record's modern_rendering, not the source text, and nothing marks them as a rendering."
+  },
+  {
+   "answer_words": "the soldier who led her out later said she had come to him in the night and made him a Christian.",
+   "source_words": "He said Potamiaena had come to him in the night and set a crown on his head.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.potamiaena text and telling. The tradition reports a crown set on his head, not that she 'made him a Christian'. The Eusebius VI.5 passage given is cut off before the vision."
+  },
+  {
+   "answer_words": "And the martyr's witness carried weight that no argument could ... So the picture has four anchors: ... and the witness of blood.",
+   "source_words": "It shows witness that moved the soldier who led her to death. (reading note); The one whose testimony under trial ... was the community's most public evidence of what it believed (alx.term.martys)",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.potamiaena reading_card.contributes; alx.term.martys senses.informational. Martyrdom is evidence of belief, not a source of authority set beside Scripture."
+  },
+  {
+   "answer_words": "The bishop governed formation and guarded what the community received.",
+   "source_words": "not as being ordained by men, nor regarded righteous because a presbyter, but enrolled in the presbyterate because righteous (Clement, Strom. VI.13); not_for: projecting Athanasius's fourth-century episcopal role back onto Clement's time",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.term.episkopos use_note; Clement Stromateis VI.13, anf02 lines 47836-47903. The Athanasius passages that carry the 'governs formation' claim are unresolved, and the answer gives no period."
+  },
+  {
+   "answer_words": "The teacher's authority rested on visible wisdom - Clement praised his own final teacher",
+   "source_words": "source_says: He names teachers from Greece to the East. (reading note) vs. Of these the one, in Greece, an Ionic; ... the other in Magna Græcia ... and others in the East. (source)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: error in the project reading note behind this sentence. The card's source_says states Clement 'names' his teachers, but its own historians_conclude says 'Clement names no one', and the source (Strom. I.1, anf02 lines 27492-27495) gives places only."
+  }
+ ]
+}

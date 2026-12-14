@@ -1,0 +1,81 @@
+{
+ "item_id": "i1600e68b02e4",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most claims match the records, but 'established enough to need correcting' is moved from the covenant to fasting."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The covenant, women's-voice and enslaved-silence records are each used as framed, and the singing is kept to 'later accounts'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'No order of worship survives' is a flat claim of absence that no cited record makes, and it is contestable given the early Syriac anaphora of Addai and Mari."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says early that no typical day survives, but what follows mostly covers the vowed minority and lists what cannot be shown, rather than sketching an ordinary member's day from the evidence there is."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the covenant's life distinct from the ordinary congregation's and marks men's texts about women as men's."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Its plain, in-world imagery (the fast, the watch, the vigil) is undercut by a repetitive closing list of 'we have / we do not have'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The silence about women's and enslaved people's own words is stated plainly, and the singing is marked as resting on later accounts."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member about 'our teaching hymns', 'the covenant's vow' and 'the one woven Gospel'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little long, and the final paragraph mostly restates the first."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The one woven Gospel' is not explained (the Diatessaron, a single harmony of the four Gospels)."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Fasting was established enough to need correcting.",
+   "source_words": "assembly on the first day, fasting, the covenant already established enough to need correcting, the one Gospel already the standard.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.apostolic text. The record says the covenant needed correcting, not fasting. The covenant locus is Aphrahat Dem. VI (npnf213 lines 25634-26374)."
+  },
+  {
+   "answer_words": "But no order of worship survives - no letter laying out who stood where, what was said first, what came next.",
+   "source_words": "As for the bread and cup, we received them with reverence as the Lord's own gift; we asked no deeper questions about how they were his gift.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No cited record (syr.dw.adam-grace, syr.dw.apostolic, the two limits, syr.term.qyama) states this absence. The eucharistic prayer of Addai and Mari is often argued to have an early East Syriac core, so a flat 'no order of worship survives' is at least contestable."
+  },
+  {
+   "answer_words": "The one woven Gospel was already the standard.",
+   "source_words": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172.",
+   "type": "other: craft - term used without explanation",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "lexicon syr.term.ewangeliyon-da-mhallete plain_meaning. The answer never says what the 'woven' Gospel is."
+  },
+  {
+   "answer_words": "The bread and cup were received with reverence as the Lord's own gift.",
+   "source_words": "a detailed eucharistic theology, which the record deliberately does not claim",
+   "type": "other: record used outside its scope - a doctrinal record on Adam and grace cited as evidence of daily practice",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.adam-grace use_note. The claim matches the record's text, but the record's sources (Aphrahat XXII on death, Hallock VII) concern sin and grace, not the shape of the assembly."
+  }
+ ]
+}

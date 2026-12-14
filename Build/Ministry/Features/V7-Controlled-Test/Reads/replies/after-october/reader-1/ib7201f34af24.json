@@ -1,0 +1,14 @@
+{
+ "item_id": "ib7201f34af24",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "Marriage, among us, was not a private arrangement between two people.",
+   "source_words": "Marriage, among us, was not simply a private matter between two people.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.marriage-and-wealth text ('not simply a private matter') and positions ('Marriage was not a private arrangement alone'). The answer drops 'simply' and 'alone'. The record says marriage was private and communal at once, while the answer denies that it was private at all, which is a stronger claim than the record makes."
+  }
+ ]
+}

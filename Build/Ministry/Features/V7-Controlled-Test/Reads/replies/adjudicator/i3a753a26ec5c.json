@@ -1,0 +1,97 @@
+{
+ "item_id": "i3a753a26ec5c",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'Our teachers never expected anyone to start certain' is given as the community's teaching with no record or passage behind it."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's medicine of penitence, about sin confessed, is applied to struggling to believe without saying so, but the unanswered-prayer material under persecution does bear on a strained faith."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "The answer's own inferences ('A building is not finished in a day. Neither is a believer'; 'the one who struggles is not the same as the one who quits') are presented as what the sage taught and what 'we held'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'Yes' at once and stays on the question; the weakness of its support is scored elsewhere."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One author, Aphrahat, becomes 'our teachers' and 'what we held', with nothing marking him as a single voice."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Vivid, but clipped aphorisms and wound and fighter images that arrive with no frame."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It never says the cited records do not speak to doubt about belief, and it closes on a settled 'Space for the struggle was there'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the persecuted Persian church, with the physician, the taunt and the sage."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "With the field-surgeon setup cut, 'the wound', 'the physician' and 'the fallen fighter ... goes back into the line' leave a reader guessing what is meant."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Our teachers never expected anyone to start certain.",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Both readers agree; upheld. Neither syr.dw.penitence-prayer nor syr.dw.adam-grace, nor the supplied passages (npnf213 lines 27414-27992, 27994-28630), says anything about certainty or how faith begins; Aphrahat Dem. VII (Hallock) did not resolve."
+  },
+  {
+   "answer_words": "The only fatal mistake is hiding the wound until it gets worse. Confess, to one who can help. The physician must not turn you away, or tell others what you show him.",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers agree; upheld. syr.dw.penitence-prayer use_note (Aphrahat Dem. VII, passage not located). The wound is sin and the medicine is penitence; the answer never says so and offers it as the answer to struggling to believe, so the visitor would take doubt to be a wound to confess."
+  },
+  {
+   "answer_words": "The fallen fighter, healed, goes back into the line.",
+   "source_words": "Our teachers talked like field surgeons. Everyone in this war gets wounded.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unanchored metaphor. syr.dw.penitence-prayer text. With the setup sentences cut, the wound and the fighter have no frame."
+  },
+  {
+   "answer_words": "We kept praying anyway. We answered that God's faithfulness is longer than one generation's rescue.",
+   "source_words": "Then I also questioned him on sayings from the Law and from the Prophets, and said to him:—Do ye trust that even when ye are dispersed God is with you?",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Readers split (tier 2 / tier 3 unsure); ruled tier 3. Aphrahat Dem. XXI.1-2 (npnf213 lines 27414-27992): in the supplied lines his immediate reply turns Israel's dispersion back on his questioner, and 'We kept praying anyway' does not appear. The 'longer faithfulness' line is the record's summary and may reflect the rest of Dem. XXI, which is trimmed from the passage, so it cannot be shown wrong. The first reader's further point, that using the taunt for a struggle to believe is out of context, is not upheld: the passage records Aphrahat's own distress ('darkness more exceedingly has thickened upon me') under unanswered prayer, which bears on a strained faith."
+  },
+  {
+   "answer_words": "Our own sage taught that faith is like a building: it sits on one foundation stone and goes up slowly, piece by piece - prayer, fasting, love, each added over time. A building is not finished in a day. Neither is a believer.",
+   "source_words": "Christ was the foundation stone, and faith rested on him. On faith the whole house was raised: fasting, prayer, love, almsgiving, meekness.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers agree on tier 2; upheld with a narrower basis. syr.dw.adam-grace text and use_note ('works rise on faith'); Aphrahat Dem. I was not among the supplied passages. Comparing faith itself to a building of many pieces is not the error: Dem. I opens that way in the NPNF 13 translation, though that text lies outside the supplied passages. The errors are that the foundation stone is left unnamed when in the record it is Christ, and that 'Neither is a believer' turns the image into reassurance about slow growth for people who struggle to believe. That application is the answer's own, presented as the sage's teaching."
+  },
+  {
+   "answer_words": "What we held is that the one who struggles is not the same as the one who quits.",
+   "source_words": "unanswered prayer was a lived, named question - met with endurance, not explanation",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Readers split (tier 1 invented / tier 2 invented); ruled tier 2, claim beyond the source. syr.dw.penitence-prayer positions ('met with endurance'; 'the healed return to the community's full life and struggle'). The maxim loosely draws on attested endurance and restoration, so it is not wholly fabricated. But it is the answer's own distinction, stated as the world's held teaching, which is a misleading interpretation."
+  }
+ ]
+}

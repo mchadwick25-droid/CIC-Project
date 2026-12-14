@@ -1,0 +1,89 @@
+{
+ "item_id": "i998bb4a616b7",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Justin account is close, but 'After that came prayers' leaves out the president's instruction and exhortation that come between the reading and the prayer."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's account, written to outsiders as a defense, is given as 'what we can show you' without saying it is one Roman writer's description."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Whether you lived under a single bishop or a council of elders made a real difference' states as fact what the story record calls a Tier 4 reconstruction."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers the limit plainly and early, but gives only the Sunday gathering and leaves out weekly-life material the cited passages do hold."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'The writers among us were also the ones who led' makes every writer a leader, and the Roman gathering is not marked as one community's form."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "A warm, plain, spoken voice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It overstates the silence about the rest of the week and flattens the inferential status of the bishop-versus-elders contrast."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Speaks from within, as one of the many who could not write."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well for the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain throughout, and eucharistia is explained."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "After that came prayers, and the thanksgiving meal",
+   "source_words": "then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things. Then we all rise together and pray",
+   "type": "other: leaves out a step in the order the source describes",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology 67, anf01 lines 16490-16535"
+  },
+  {
+   "answer_words": "The hours before it, the work that filled the rest of the week, what it meant to the person who could not read the scroll for themselves - we would rather tell you plainly that those details are missing",
+   "source_words": "And the wealthy among us help the needy; and we always keep together ... what is collected is deposited with the president, who succours the orphans and widows and those who, through sickness or any other cause, are in want, and those who are in bonds and the strangers sojourning among us",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 67, anf01 lines 16490-16535: the cited passage gives material on care of the needy and keeping together through the week, which the answer says is missing"
+  },
+  {
+   "answer_words": "Whether you lived under a single bishop or a council of elders made a real difference.",
+   "source_words": "Both pictures are reconstructions of what it would have meant to live inside each of our own answers.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "record pahc.story.day-under-bishop-and-presbyters text; formation_confidence 'Inferential-Thin always, per Tier 4'"
+  },
+  {
+   "answer_words": "The writers among us were also the ones who led",
+   "source_words": "But you will read the words in this city, along with the presbyters who preside over the Church.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Shepherd of Hermas, Vision 2.4.3, anf02 lines 991-1027: Hermas writes but is not among those who preside; the limit record pahc.limit.ordinary-majority says the writers were the few who could write, not that they were all leaders"
+  },
+  {
+   "answer_words": "That gathering is what we can show you.",
+   "source_words": "The fullest account (Justin's) must not be read as the most representative simply for being the most explained; which order was oldest or most widely kept, the record does not say.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "record pahc.term.eucharistia evidential sense; the Didache 9-10 order (cup before bread) shows the form varied. The answer does say 'In Rome', but never marks the account as one writer's, written for outsiders."
+  }
+ ]
+}

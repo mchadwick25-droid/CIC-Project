@@ -1,0 +1,97 @@
+{
+ "item_id": "iae7c53408acd",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Sozomen has the charge of being 'a friend of the Cæsar of the Romans' brought before Sapor against one bishop, Symeon, while the answer has the court itself accusing 'Persia's bishops' in general."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Sozomen is narrowed to political suspicion, though his passage puts the Magi's religious anger at the Christians' growth first and has Symeon arrested as a traitor to 'the religion of the Persians' as well."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The link from Rome's Christian emperor to the Persian persecution is a widely accepted reading but is stated as plain fact, and 'another city's story' lends weight to a catacomb picture no source supports."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "'No.' comes first, followed at once by the world's own counter-evidence."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Roman-side Edessa's public worship apart from the Persian side's persecution, as the gravity record requires."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and spoken, with images of its own: 'under whose crown', 'the enemy's friend'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Ruling for the second reader: the claims match records rated Widely Accepted, and the possible dispute over the Edessa church notice cannot be shown from the supplied material, so no disputed matter is shown to be flattened."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we' from the frontier, inside the world's own memory."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and direct, sized to a yes-or-no question that needs a reason."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Ruling for the second reader: 'The King of Kings' is the Persian royal title, which a Christian reader may take for a title of Christ, and it is not explained."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The King of Kings' court accused Persia's bishops of loving Rome.",
+   "source_words": "They therefore brought accusations before Sapor, the reigning sovereign, against Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia, and charged him with being a friend of the Cæsar of the Romans, and with communicating the affairs of the Persians to him.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers' finding is confirmed. Other: the accuser and the target are both shifted. In Sozomen HE II.9 (npnf202 lines 28868-28980) the Magi are incensed and others bring the charge before the king, so the court hears the accusation rather than makes it. The charge falls on one man, Symeon, not on Persia's bishops as a body. The sentence is taken word for word from syr.dw.outsiders-empire, but the answer drops the record's next sentence, which names Simeon. Leaving out Sozomen's naming of the Jews is defensible under syr.term.anti-jewish-polemic."
+  },
+  {
+   "answer_words": "We were not hiding in catacombs - that is another city's story.",
+   "source_words": "syr.dw.outsiders-empire tensions: \"the catacomb and Constantine frames are other regions' stories - the answer's first move is honest relocation to this world's own frontier\"",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers' finding is confirmed at tier 2, with the type ruled as modern projection. The visitor asked whether believers regularly hid underground. 'Another city's story' will read as 'yes, in Rome'. No cited source says Christians anywhere regularly hid in catacombs, and the record itself treats the catacomb picture only as a 'frame'. The answer corrects the popular image for this world but confirms it for another, which is beyond what any source supports."
+  },
+  {
+   "answer_words": "When Rome's emperor became a Christian, the church on the Persian side paid for it.",
+   "source_words": "When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi, who as a priestly tribe had from the beginning in successive generations acted as the guardians of the Persian religion, became deeply incensed against them.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Ruling on the split (first reader tier 3, second tier 2): tier 3. Sozomen HE II.9 (npnf202 lines 28868-28980) puts the Magi's religious anger first and does not mention Constantine's conversion. However, the 'friend of the Cæsar' charge in the same passage does carry the link to Rome, the reading is the record's Widely Accepted position (positions[1]), and the answer does not claim it was the only cause. This is an unmarked emphasis, not a misleading claim."
+  },
+  {
+   "answer_words": "In Edessa, a church building stood early enough to be destroyed in the great flood, and the city's own chronicle records it as plainly as it records palaces.",
+   "source_words": "source_passages_unresolved: syr.source.chronicle-of-edessa, \"passage not located: the locus and the record's words did not resolve in the vendored text\"",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Ruling on the first reader's tier 2: lowered to tier 3. The Chronicle passage could not be checked. The claimed scholarly dispute over whether the church notice is original rests on the reader's outside knowledge, not on any supplied passage, and the record rates the claim Widely Accepted. 'As plainly as it records palaces' is still unverified, and it is rhetorically stronger than anything shown here supports."
+  },
+  {
+   "answer_words": "On the frontier, believers gathered openly on the first day of the week.",
+   "source_words": "syr.dw.outsiders-empire sources[2] locus: \"the first-day assembly noticed\"",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Book of the Laws of Countries passage did not resolve. 'Openly' carries the answer's argument, but it rests only on the record's paraphrase."
+  },
+  {
+   "answer_words": "The King of Kings' court",
+   "source_words": "Sapor, the reigning sovereign",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: unexplained term. 'King of Kings' is the Persian royal title, and in a Christian setting it is also a title of Christ. Nothing in the answer tells the reader it means the Persian shah."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "item_id": "i0c7211b768be",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The penitence imagery follows its record (Demonstration VII could not be checked), but 'people to stand in the silence with you' is in no cited source, and the reply given as Aphrahat's is the record's paraphrase, not visible in the passage."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Ruling for the second reader: the persecution taunt in Demonstration XXI is moved onto racing thoughts without its setting, but enduring unanswered prayer still carries over to someone praying into silence, so the setting loosens the point without overturning it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The bridge from penitence and endurance under persecution to a restless mind is the answer's own, and it is not marked as such."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Ruling for the second reader: it says 'Yes' at once, separates guilt from a racing mind ('That was for what you had done'), says plainly what it cannot offer, and closes by asking which case applies."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Aphrahat's teaching is voiced as 'our teachers', which widens one author into the tradition."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "The wound, the physician and the battle line are vivid, and it reads as a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Ruling for the second reader: it states its limit plainly, and 'That is not our idiom' rests on the cited record's own tension, while the objection from an uncited Demonstration IV cannot be checked here."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside a persecuted community's pastoral craft."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and well sized, and it ends with a fitting question back to the visitor."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words, short sentences, no unexplained terms."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "For what your own head will not stop doing to you - the racing thoughts, the silence you pray into - we had something else to say. We knew that silence at its harshest.",
+   "source_words": "So apparently there is in all your people not one wise man, whose prayer is heard, and who asks of God that your persecutors should cease from you.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Aphrahat, Demonstration XXI.1 'Of Persecution', npnf213 lines 27414-27992. The silence was a public taunt that prayer had not stopped the persecution, which the record itself keeps ('our prayers had not stopped the killing'). The answer drops that setting and applies the reply to inner racing thoughts. Both readers upheld at tier 2."
+  },
+  {
+   "answer_words": "Our teacher answered that God's faithfulness runs longer than one generation's rescue.",
+   "source_words": "Do ye trust that even when ye are dispersed God is with you? And he professed to me, 'God is with us, because that God said unto Israel:— Even in the lands of their enemies, I yet did not forsake them, nor did I make void My covenant with them.'",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Aphrahat XXI.2, npnf213 lines 27414-27992 (trimmed); syr.dw.penitence-prayer text. Ruling on the first reader's tier 2: downgraded to tier 3. The words are the record's summary, not Aphrahat's. Even so, his turn to Lev. xxvi.44 (God stays with a people not rescued from dispersion) bears that summary out, so the paraphrase is not false. That the polemical exchange is dropped is already counted in the out-of-context error."
+  },
+  {
+   "answer_words": "Yes. Our teachers called it the medicine of penitence. They talked like field surgeons",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer use_note.means. The teaching is Aphrahat's Demonstration VII, which is unresolved in the vendored text. Both readers agree on tier 3."
+  },
+  {
+   "answer_words": "What we had was people to stand in the silence with you",
+   "source_words": "its gifts here are the physician's mercy and the long endurance, offered as what they are",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer tensions. No cited source speaks of companions keeping the silence with a sufferer."
+  }
+ ]
+}

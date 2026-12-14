@@ -1,0 +1,105 @@
+{
+ "item_id": "i0c6b411be0be",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Clement quotation in quotation marks blends the source text with the project's modern rendering and matches neither, and the central claims about Adam and inherited guilt have no cited source."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's physician passage is used in its own setting, but the same chapter and Paed. I.6 also use judgment and penalty language, which the answer's 'doctor over courtroom' contrast leaves out."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "The core answer (no guilt at birth, a wound inherited in its effects, each soul 'signs onto it') is supposition presented as the community's teaching, and none of the cited records addresses it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers yes or no in the first sentence."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Clement, Origen and Athanasius's resurrection account are folded into 'our teachers' and 'we', though the anastasis record is Athanasius-only."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's wound and physician imagery."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "Whether Alexandrian teachers held something like inherited sin is a contested matter with no cited support here, and the answer presents it as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's healing and formation outlook."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The middle paragraph on thanatos and anastasis drifts away from the question of guilt at birth."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Logos' is used without explanation, and 'unnatural passions' is left open to the modern false-friend reading that the quote's own lens note warns about."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our teachers did not speak of guilt at birth, but we believed something real went wrong at the root of humanity.",
+   "source_words": "(no cited record addresses guilt at birth, inherited sin or Adam; the closest cited limit, alx.limit.faith-alone-later-frame, concerns faith and works only)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Cited records: alx.dw.jesus, alx.limit.faith-alone-later-frame, alx.quote.clement-instructor, alx.term.anastasis, alx.term.baptism. None documents this absence. The vendored Origen on Romans I-V (Rufinus) was not searched for it, and that work is commonly read as tying infant baptism to sin present from birth."
+  },
+  {
+   "answer_words": "Adam's fall cast its shadow over every soul. Death and disorder came down to all of us, and no one reached God unwounded. What we spoke of was inherited death and weakness - the wound passed down, not the verdict.",
+   "source_words": "We confessed that humanity had fallen.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Only the lexicon gloss alx.term.fall-descent touches the fall, and it says nothing of inheritance from Adam. 'Inherited death ... the wound passed down' has no cited Alexandrian source."
+  },
+  {
+   "answer_words": "What stayed constant was the direction: the wound was real, universal, and inherited in its effects. And each soul signs onto it in its own living.",
+   "source_words": "(no cited record or passage contains this)",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record states this doctrine. It is a synthesis presented as what the community held."
+  },
+  {
+   "answer_words": "Origen wondered about the soul's own descent before birth, but as open inquiry, not doctrine.",
+   "source_words": "Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.fall-descent plain_meaning. The record says it is disputed whether he taught it, and the answer settles it as 'not doctrine'."
+  },
+  {
+   "answer_words": "“So our Instructor, the Word, cures the unnatural passions of the soul, and he does this by urging us on.”",
+   "source_words": "Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Clement, Paedagogus I.2 (anf02 lines 18785-18786). The words in quotation marks blend the source with the modern_rendering ('So our Instructor, the Word, cures the passions of the soul that go against nature. He does this by urging us on.') and match neither word for word."
+  },
+  {
+   "answer_words": "The doctor's imagery outweighed the courtroom's.",
+   "source_words": "the sin that had been committed before is held up to reprobation by the succeeding expression 'therefore,' according to which the righteous judgment follows ... grace, by which the penalties accruing to transgressions are remitted",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Paedagogus I.2 (anf02 lines 18785-18786) and I.6 (lines 19262-20137). Clement sets judgment and penalty language beside the healing image, so the ranking is the answer's own."
+  },
+  {
+   "answer_words": "The resurrection - anastasis - was death reversed in both soul and body: the soul rejoined to God, and the body truly changed.",
+   "source_words": "Anastasis meant the reversal of death in both soul and body, begun by the Logos entering human nature, in Athanasius's account.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.anastasis use_note (years 318-373; Clement side explicitly unsupported). The answer gives it as the whole community's view without a name, and it is beside the point of the question."
+  }
+ ]
+}

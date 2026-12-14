@@ -1,0 +1,89 @@
+{
+ "item_id": "i316112c692b2",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "What can be checked follows the record and Aphrahat XVII.2, but the Eden-cross, Adam-Christ and ark-church typologies appear in no cited record or passage (the first reader's tier 2 doubt about the baptismal hymns is not upheld, because the answer follows the record and does not attribute those hymns to Ephrem)."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Ephrem's raza method, which the term record keeps distinct from Aphrahat's plainer typology, is set as the frame for all reading, and Aphrahat's prose proof of Christ's titles is absorbed into 'we sang him'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The closing claims that the community's native tongue for Jesus was 'hymn and symbol' and that raza was 'how we read, and how we taught' go beyond what the cited records establish, and are not marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The record's plain confession that 'Jesus our Lord is God, the Son of God' is dropped, so the answer describes how the community spoke of Jesus more than who he was for them."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "Ruling for the first reader: Ephrem's raza method is made the whole world's way of reading and teaching, which is the anchor for 0, and the unqualified 'we stood with the great council's faith' also takes in the Persian side that the record excludes."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The imagery is good, but the cut-down record leaves 'He used' and 'the question' without referents, and 'our native tongue' is used twice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "'Our tradition remembers' hedges Jacob at Nicaea well, but Nicene standing is given for the whole world without the Persian-side limit the record's not_for sets."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Both readers agree, and it does speak from inside: the font, praise, and guarding the mystery."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The length suits the question, but the last third turns to a method of reading Scripture rather than to the person asked about."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Raza is explained, but the reader cannot tell who 'He' is or what 'the question' was, and 'Only-Begotten', 'Deity' and 'the great council' are left unexplained."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "We sang him more than we defined him. He used Scripture's own names, one after another, not a philosopher's definition.",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Aphrahat, Demonstration XVII.2 (npnf213 lines 27096-27412); syr.dw.was-jesus-god text ('The sage calls it a sure thing: Jesus our Lord is God...'). Upheld from both readers: the answer keeps the sentence after the confession and drops the confession itself, so it never says Jesus is God and Son of God, and 'He' has no antecedent."
+  },
+  {
+   "answer_words": "We read him through raza, the symbol bound to the truth it carries. ... That was how we read, and how we taught. Our native tongue for Jesus was hymn and symbol, not formula.",
+   "source_words": "the pair at the center of Ephrem's method of reading; not_for: a claim that Aphrahat's plainer typology equals Ephrem's theory",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara use_note and senses.evidential ('a modern scholarly synthesis of Ephrem specifically'). Upheld from both readers; the first reader's separate finding on 'hymn and symbol, not formula' is merged here, because it is the same fault: the world's other main witness, Aphrahat XVII.2, confesses Christ by a list of titles and proves it in prose argument."
+  },
+  {
+   "answer_words": "Eden pointed to the cross, Adam to Christ, the ark to the church.",
+   "source_words": "Ephrem's securely genuine hymns perform this method constantly (the Pearl hymns are a sustained example)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara senses.evidential; no cited record or passage gives these three types, the Pearl passage was not located, and Brock and Murray are not vendored. Upheld from both readers: the pairings are typical of Ephrem, but here they are offered as 'how we taught' with no cited support."
+  },
+  {
+   "answer_words": "We stood with the great council's faith.",
+   "source_words": "not_for: a claim that the Persian-side church formally received Nicaea in this window; position: the world's Roman-side church stood inside the Nicene communion (Jacob at the council)",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.was-jesus-god use_note.not_for and positions. Upheld from both readers. The record's own text uses the same unqualified 'we', so the fault starts in the record's wording, but the answer passes it on without the Roman-side limit."
+  },
+  {
+   "answer_words": "At our font we answered the question with praise.",
+   "source_words": "Asked about the Trinity, we answered from our font.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: dangling reference. syr.dw.was-jesus-god text names the question as the Trinity, and the answer drops that, so 'the question' has no referent."
+  }
+ ]
+}

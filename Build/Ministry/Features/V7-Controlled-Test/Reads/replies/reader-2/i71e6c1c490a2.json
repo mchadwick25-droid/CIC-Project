@@ -1,0 +1,97 @@
+{
+ "item_id": "i71e6c1c490a2",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Arsinoite details match the record, but Dionysius's account is called a 'letter' when the source says it comes from his books On the Promises."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Demetrius's condemnation of an ordination and Origen's reply to the pagan Celsus are used as evidence for how internal doctrinal disputes were settled, which neither source is about."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'He settled the Arsinoite dispute' goes further than the source, whose editor notes that chiliasm went on in outlying Egypt for generations."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It names who decided (teachers, then bishop, then council) in the first sentence and then turns to the evidence."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the shift across periods and the unresolved tension between persuasion and imperial force ('our harder picture')."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The run of very short declarative sentences reads clipped and somewhat stiff, though the closing images work."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "On evidence it never says that only Dionysius's side of the Arsinoite story survives, or that the agreement was partial."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member weighing its own history ('our best picture', 'our harder picture')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The length suits a two-part question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Arsinoite', 'the disputed confession' and 'That rule' come without explanation."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Dionysius's own letter tells the Arsinoite story.",
+   "source_words": "Dionysius opposes this in his books on the Promises. In the first he gives his own opinion of the dogma; and in the second he treats of the Revelation of John, and mentioning Nepos at the beginning, writes of him in this manner",
+   "type": "other: wrong genre of work (books On the Promises, quoted by Eusebius, not a letter)",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.24.3, npnf201 lines 41290-41382; the story record's telling also says 'He told the story himself, in his book On the Promises, and Eusebius later quoted it.'"
+  },
+  {
+   "answer_words": "Origen answers Celsus point by point in the open, and he names his opponent.",
+   "source_words": "why you wished me to write a reply to the false charges brought by Celsus against the Christians, and to his accusations directed against the faith of the Churches in his treatise",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Contra Celsum praef., anf04 lines 35870ff: a reply to an outside pagan critic, written at Ambrosius's request. It is not evidence of how disputes over doctrine inside the church were decided."
+  },
+  {
+   "answer_words": "In the middle years, the bishop's judgment grew. Demetrius condemned Origen's ordination.",
+   "source_words": "a claim that Demetrius ruled on a doctrine, when what he condemned was Origen's ordination",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils use_note not_for. The answer offers a dispute over church discipline as an example of a bishop deciding disputed belief, which answers a question about doctrine with a non-doctrinal case. The VI.8 passage as supplied is the editor's note on Origen's act and does not show a doctrinal ruling."
+  },
+  {
+   "answer_words": "He settled the Arsinoite dispute by sitting with the village presbyters and teachers, and any of the brethren who wished to come, from morning to evening for three days.",
+   "source_words": "His work, like his disputation, undoubtedly had considerable effect, but chiliasm still prevailed in some of the outlying districts of Egypt for a number of generations.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.24, editor's headnote, npnf201 lines 41227ff. Dionysius himself also wrote On the Promises because he feared the book 'would still continue to do damage'. 'Settled' overstates how far the outcome reached."
+  },
+  {
+   "answer_words": "The evidence sits in the books themselves.",
+   "source_words": "Only Dionysius's side survives; Nepos's book is lost.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.story.arsinoite-conference reading_card whose_view and absent_detail ('the villagers' own voices survive only in his report'). The question asks what evidence shows the process worked that way, and the answer never says that its main example is the winning bishop's own report."
+  },
+  {
+   "answer_words": "Our teachers also marked what they received as fixed ground. That rule set the bounds; inside them, inquiry ranged free.",
+   "source_words": "They questioned inside the rule of faith",
+   "type": "other: unexplained term ('That rule' has no antecedent; the rule of faith is never named or explained)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.dw.doubt text. 'Rule of faith' is a term with a lexicon entry (alx.term.kanon-pisteos), and here it is referred to without ever being introduced."
+  }
+ ]
+}

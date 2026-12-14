@@ -1,0 +1,22 @@
+{
+ "item_id": "if229b8376a3d",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "What we did not keep - or perhaps never wrote - was any account of what happened when the failure ran the other way: when a bishop turned harsh, when the congregation shut someone out who should have been received, when someone was used badly by those who should have protected them.",
+   "source_words": "(no source; a readability defect in the answer itself)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: overlong sentence. It runs to about 50 words, with a dash aside and three stacked 'when' clauses, which is twice the project's roughly 25-word ceiling. The October second pass flagged the same sentence."
+  },
+  {
+   "answer_words": "I will not invent a process we did not document.",
+   "source_words": "(no record supplies this)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: a disclaimer-as-crutch. The answer talks about its own method instead of the world. It then repeats the gap the second and third paragraphs already named (October craft_note: 'the closing two paragraphs restate the gap')."
+  }
+ ]
+}

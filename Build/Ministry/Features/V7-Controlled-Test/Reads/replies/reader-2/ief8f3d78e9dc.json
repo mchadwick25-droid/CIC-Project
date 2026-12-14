@@ -1,0 +1,97 @@
+{
+ "item_id": "ief8f3d78e9dc",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "It names 'overseer and elder' as the offices taking the prophet's place, but the Didache, the cited source, has bishops and deacons, as the term record's own evidential note quotes."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Rome's letter to Corinth is described as pressing 'with force', which goes against the record's own reading of it as an appeal without power to compel; also, the story record's modern_contrast calls the letter 'unrequested', but 1 Clement I refers to points 'respecting which you consulted us'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Neither one stood below the other' and the neat count of 'three sources' claim more than Clement XLII and the other passages establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once that scripture was not the sole authority, then names the other sources."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The Didache's single-community practice of testing prophets is presented as 'we also listened', with only a partial 'in some places' hedge."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking and uses the world's own picture of letters holding communities together."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It treats the Corinthian elders as 'wrongly removed', settling a dispute where only Rome's side survives."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the network of churches."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two paragraphs suit the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'Prophetes' is explained in place, and the rest is plain."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "So you could say we had at least three sources: the apostles' own writings, the testimony still handed on among us, and the letters that held us together across distance.",
+   "source_words": "For thus saith the Scripture in a certain place, “I will appoint their bishops in righteousness, and their deacons in faith.” Isa. lx. 17",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Other: the scriptures are left out. The list omits the prophets (the later Old Testament), which this world chiefly meant by 'Scripture'. Clement himself cites Isaiah as 'the Scripture' in 1 Clement XLII (anf01 lines 1840-1870), and the answer quietly makes 'the apostles' own writings' stand for scripture."
+  },
+  {
+   "answer_words": "In some places the settled offices of overseer and elder were taking the prophet's place.",
+   "source_words": "tells communities to appoint bishops and deacons 'for they also render to you the service of prophets and teachers.' (pahc.term.prophetes evidential sense)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 15:1, as quoted in the term record's own evidential sense, names bishops and deacons, not elders. The plain_meaning in the term record carries the same mistake."
+  },
+  {
+   "answer_words": "When Rome wrote to Corinth about elders wrongly removed, it pressed its own view of proper order with force.",
+   "source_words": "It does not command, in the tone of a later church authority. It appeals ... Corinth's own side of the dispute does not survive - only Rome's letter does.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The story record pahc.story.first-clement-corinthian-dispute calls the letter an appeal and notes that Corinth's side is lost. 'Wrongly removed' takes Rome's view as fact, and 'with force' suggests compulsion."
+  },
+  {
+   "answer_words": "Neither one stood below the other.",
+   "source_words": "The apostles have preached the Gospel to us from the Lord Jesus Christ ... they appointed the first-fruits [of their labours] ... to be bishops and deacons of those who should afterwards believe.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement XLII (anf01 lines 1840-1870) describes apostolic preaching and appointment. It does not rank apostolic writings against testimony."
+  },
+  {
+   "answer_words": "what could still be received directly from apostolic testimony",
+   "source_words": "they appointed the first-fruits ... to be bishops and deacons of those who should afterwards believe",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "In 1 Clement XLII (anf01 lines 1840-1870) testimony passes through appointed successors, so it is mediated. 'Directly' suggests a living link to the apostles that the passage does not show."
+  },
+  {
+   "answer_words": "They were welcomed where genuine and tested where doubtful.",
+   "source_words": "And every prophet that speaketh in the Spirit ye shall neither try nor judge ... But not every one that speaketh in the Spirit is a prophet; but only if he hold the ways of the Lord.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: the nuance is flattened. Didache XI.7-8 (anf07 lines 13008-13079) forbids judging what a prophet speaks in the Spirit and tests his conduct instead, which the answer's 'tested' blurs."
+  }
+ ]
+}

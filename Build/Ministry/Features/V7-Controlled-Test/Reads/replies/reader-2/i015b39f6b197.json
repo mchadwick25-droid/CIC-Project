@@ -1,0 +1,65 @@
+{
+ "item_id": "i015b39f6b197",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The summaries of the harmony, madrashe, qyama and plural authority match their records, but 'given a settled head' goes beyond the core record's 'structured church with metropolitan provinces'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Each record is used for what it describes, inside its own window."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It speculates about present-day Syriac churches and their hymns with no record behind it, while also saying that what came after its window is not its to say."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It states its limit at the start, but most of the answer then catalogues what the community was rather than speaking to continuity."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps authority plural and unsettled and does not make one voice stand for the world."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The second paragraph reads as a list of features, and 'we will not invent an answer' sounds a little defensive."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that it does not know whether any church carries the tradition forward and does not invent continuity."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member bounded by its own years."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The self-description is more than the question asked for."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The synod of Seleucia-Ctesiphon' and 'the Persian side' are used without explanation."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Our own years closed in 410, when the Persian side was given a settled head at the synod of Seleucia-Ctesiphon.",
+   "source_words": "closes with the Synod of Seleucia-Ctesiphon in 410, when Persian Christianity was organized into a structured church with metropolitan provinces / 'Catholicos' is too late a title for before the fifth century.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.core.syriac horizon and cautions 3 and 7; syr.dw.authority-lived use_note.not_for ('a claim that the Persian church had a settled hierarchy under one head'). The record speaks of metropolitan provinces, not a settled single head."
+  },
+  {
+   "answer_words": "Churches that call themselves Syriac today may claim us as ancestors. They may sing hymns descended from what we sang.",
+   "source_words": "What happened after our window is not ours to say.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "No cited record covers anything after 410 (syr.core.syriac horizon ends at 410). This guess about modern churches and hymn descent has no source, and it contradicts the answer's own preceding sentence."
+  }
+ ]
+}

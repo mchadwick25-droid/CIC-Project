@@ -1,0 +1,14 @@
+{
+ "item_id": "ib7d1711173e9",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "We had a word that carried two meanings at once: ihidaya, the Single One.",
+   "source_words": "[none: no cited record speaks of how the community regarded an inquirer or visitor]",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question asks how the community would have regarded the asker. The whole first paragraph is a lesson on the term ihidaya (syr.term.ihidaya plain_meaning) and does not touch the question. The October craft note says the same: 'the ihidaya root explanation is off the question'. My filed 'does not answer' error covered only the cost sentence in the second paragraph."
+  }
+ ]
+}

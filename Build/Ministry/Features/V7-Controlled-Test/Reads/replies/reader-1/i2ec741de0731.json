@@ -1,0 +1,57 @@
+{
+ "item_id": "i2ec741de0731",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The answer makes no claim about the world, so nothing in it is misquoted or misattributed."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is used, so none is pulled out of context."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It makes no interpretive claim at all."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "It misreads '[question wording withheld]' as an unnamed third person and gives no answer."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Nothing in it blurs whose view is whose, though it shows nothing of the world either."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Polite and plain, but flat."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It invents an ambiguity in the question that is not there."
+  },
+  "world_embodiment": {
+   "score": 0,
+   "reason": "No conviction, practice or way of seeing from the world appears; it reads as a generic clarifying question."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "A two-sentence fragment in reply to a real question about how the world would see the visitor."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Easy to follow."
+  }
+ },
+ "depth": "flat",
+ "errors": [
+  {
+   "answer_words": "You have not yet told me what person you are asking about. What would you have me understand about them before I answer?",
+   "source_words": "Question: \"[question wording withheld] one asking you this?\"",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question names its person: the visitor who is asking. The answer says no person was given, which is false, and offers nothing about how the world regarded an outsider or inquirer. No records were cited."
+  }
+ ]
+}

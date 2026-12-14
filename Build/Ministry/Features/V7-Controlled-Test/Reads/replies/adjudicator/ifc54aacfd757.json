@@ -1,0 +1,81 @@
+{
+ "item_id": "ifc54aacfd757",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The three paths, the Nisibis bishops, Aphrahat's shepherd line and the qyama and ihidaya glosses match the records, but the closing royal synod that gave the Persian church one head appears in no cited record or passage."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Aphrahat's Of Pastors is used as what it is, an exhortation to pastors modelled on the Good Shepherd, and the term records are used within their stated range."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The ihidaya point stays at a shared name rather than a claimed intent, but the last paragraph puts a unifying head inside the window, which the records say stayed unsettled through it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence names the three footings of authority and that their ranking was never settled, and the rest explains each one."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Nisibis's bishops, the Persian bishops, the covenant and the sage distinct, and shows the plural authority as a real tension."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images of the shepherd, the city's fathers and the Single Ones."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the ranking was never settled, that the sage's rank is unknown and that catholicos is a later title; the synod slip is an added fact rather than a hedge removed."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside throughout ('our own sage', 'we never settled while we lived')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits a broad 'explain how' question, and it is organized around the three paths."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Qyama, ihidaye and catholicos are explained in place, but 'our own sage' is never identified and 'synod' is left unexplained."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Only at the very end of our years did a royal synod give the Persian church one head.",
+   "source_words": "this world had plural, contested bishops and no settled titled head before its window closed",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). syr.term.catholicos use_note means and translational sense ('no such settled titled head until after its window closed'); syr.dw.authority-lived position 'the hierarchy's reach and ranking stayed genuinely unsettled through the whole window'. No cited record or passage mentions a royal synod, and GEDSH is not vendored. The answer places the unifying act inside the window."
+  },
+  {
+   "answer_words": "served the congregation: the fast, the watch, the vigil, the singing",
+   "source_words": "later accounts say the daughters of the covenant were the choirs that performed Ephrem's hymns. The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Upheld as tier 3. syr.term.qyama evidential sense: the singing rests on later accounts and belongs to the daughters of the covenant. The answer copies the record's own plain_meaning, so the project-authored gloss carries the same flattening."
+  },
+  {
+   "answer_words": "Our own sage wrote of pastors both gently and sternly: the good shepherd gives himself for the flock.",
+   "source_words": "is the disciple of our Good Shepherd, who gave Himself in behalf of His sheep",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Upheld as tier 3. Other: slight shift of referent. Aphrahat Dem. X.1 (npnf213 lines 26853-27094): the self-giving Good Shepherd is Christ, and the watchful pastor is his disciple. The answer, like the record text, folds the two into a generic 'good shepherd'. The point does not change, since Aphrahat also has pastors toil on behalf of the sheep."
+  },
+  {
+   "answer_words": "Our own sage wrote of pastors both gently and sternly",
+   "source_words": "Aphrahat:  Select Demonstrations. ... Of Pastors.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (second reader). Other: unexplained reference. The answer never names Aphrahat or says who 'the sage' is, so a general reader cannot tell who wrote on pastors or who wrote to bishops 'in a synod's own name' (npnf213 division path for Dem. X)."
+  }
+ ]
+}

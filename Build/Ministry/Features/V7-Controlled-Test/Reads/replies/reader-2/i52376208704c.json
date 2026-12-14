@@ -1,0 +1,81 @@
+{
+ "item_id": "i52376208704c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says the worship report 'comes from that interrogation' and then that the letter 'does not say' where the details came from, which goes against the record's ruling that they did not come from the tortured women."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Pliny's letter is used as an outsider report, but the roles of his informants and of the tortured women are blurred."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It makes the claim the record's not_for forbids, that the worship details came from the tortured ministrae."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It addresses reliability, but it accepts the question's false premise and misses the decisive point that the worship account did not come from torture."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Pliny's view, the women's silence and the community's voice distinct."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a direct, thoughtful reply in the community's voice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It invents uncertainty about where the worship details came from, a point the record treats as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the community looking at an outsider's report of 'us'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain throughout, and ministrae is flagged as Pliny's Latin word."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "What he wrote down comes from that interrogation.",
+   "source_words": "a claim that the worship details came from the tortured ministrae",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.witness.outsider-view use_note.not_for. Its means says the account is 'Pliny's report of what informants told him'."
+  },
+  {
+   "answer_words": "Whether the torture of those two women produced the worship details, or whether they came from other informants, his letter does not say.",
+   "source_words": "a claim that the worship details came from the tortured ministrae; The clearest outsider account is Pliny's report of what informants told him",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.outsider-view use_note. In Pliny Ep. 10.96 the worship account comes from accused people who said they had once been Christians and had given it up. The torture of the two women came afterwards and, he says, found 'nothing but' superstition. The Pliny passage is unresolved in this item, so this rests on the record's not_for."
+  },
+  {
+   "answer_words": "You are right to ask.",
+   "source_words": "an eyewitness account by Pliny rather than his informants' testimony; a claim that the worship details came from the tortured ministrae",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.outsider-view use_note.not_for. The answer accepts the premise that the worship record was 'obtained under torture' and never corrects it, although the cited record says otherwise."
+  },
+  {
+   "answer_words": "Later, he was told, we met again for a meal he called common yet harmless.",
+   "source_words": "then met again later for a meal they themselves called, in his own recorded phrase, 'common yet harmless.'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.outsider-view positions. Here the description is the informants' claim as Pliny recorded it, but the answer makes it Pliny's own judgment. The record's text field also says 'He described it', so the records themselves differ."
+  }
+ ]
+}

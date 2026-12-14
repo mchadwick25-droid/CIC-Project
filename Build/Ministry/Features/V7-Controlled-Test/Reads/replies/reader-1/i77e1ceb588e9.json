@@ -1,0 +1,105 @@
+{
+ "item_id": "i77e1ceb588e9",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no outright misquotations, but several claims are not in the cited records, such as the hope to kindle love for the Word and baptism called a mysterion, and one claim reverses the purpose Origen gives for examining candidates."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Contra Celsum III.51's inquiry into candidates' lives is softened into a benign check, and the levels of reading Scripture are moved into the joining process."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The literate-attested formation sequence, catechesis through wisdom, is offered as the steps of joining, which goes past what the gravity record allows."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "A rough sequence emerges (teaching, testing, baptism, eucharist), but the concrete stages in Origen's account are not given, the promised 'short way' never appears, and a digression on apostolic continuity crowds the answer."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It names the school-versus-community tension well, yet it still presents the school tradition's formation steps as the road 'for most'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "There are vivid moments (the water and the table), but stitched-in record sentences such as 'What we can show is real.' read stiff and disjointed."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It plainly says what cannot be shown about the unlettered and about documentary continuity back to the apostles."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks consistently as a member, using the community's own words and convictions."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is long for a step-by-step question and wanders into apostolic succession and mysterion."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Greek terms are glossed, but phrases like 'depth-formation', 'breadth-formation' and 'poles separated by population' are project jargon."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Formation meant healing, step by step, and the steps were catechesis, purification, illumination, knowledge, and wisdom.",
+   "source_words": "This is the primary gravity only for the part of the community that literate sources attest. Whether it is primary for the whole community is left open.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.soul-transformation description and use_note not_for 'claiming it is Primary for the whole community' and 'presenting Origen's contemplative-ascent mechanism as ecology-wide'; the sequence includes illumination (= baptism per alx.term.photismos), knowledge and wisdom, which are not pre-baptismal steps of joining."
+  },
+  {
+   "answer_words": "And you were watched: not to catch you failing, but to see whether the teaching was taking root.",
+   "source_words": "there are certain persons appointed to make inquiries regard ing the lives and behaviour of those who join them, in order that they may prevent those who commit acts of infamy from coming into their public assembly",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Contra Celsum III.51, anf04 lines 44833-44868: the examination existed precisely to exclude those living badly."
+  },
+  {
+   "answer_words": "That is what we hoped the teaching would do: kindle love for the Word himself, through the words taught and the teacher who taught them.",
+   "source_words": "Gregory's first-person account of being re-formed by teaching (Address, Arguments VI-IX)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record states this aim; the only nearby support is the Gregory Address manifestation in alx.gravity.soul-transformation, whose passage is unresolved, and Gregory describes a student's formation, not pre-baptismal catechesis."
+  },
+  {
+   "answer_words": "The teaching had levels. The plain sense built up simple believers. The deeper senses served the advanced.",
+   "source_words": "Origen reads Scripture's depths as genuinely present but received only as far as the reader's formation allows.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.term.mysterion evidential sense and allegoria lexicon entry concern levels of reading Scripture; the staging of candidates in Contra Celsum III.51 is about tested classes of entrants, not exegetical senses."
+  },
+  {
+   "answer_words": "We called what happened in baptism a mysterion - not a puzzle waiting to be solved, but a depth known only from inside.",
+   "source_words": "Clement treats mystery as the movement from surface to depth in both Scripture and formation; Origen reads Scripture's depths as genuinely present but received only as far as the reader's formation allows.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.mysterion senses.evidential: the cited record ties mysterion to Scripture and formation, not to baptism; neither the baptism nor the photismos record uses the word."
+  },
+  {
+   "answer_words": "The answer depends on when you ask it - the long way or the short way - and on what kind of person you were.",
+   "source_words": "The long, staged teaching that led a person to baptism.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The 'short way' is never described anywhere in the answer, and no cited record describes one (alx.term.katechesis quick_meaning)."
+  },
+  {
+   "answer_words": "For most, the road was long.",
+   "source_words": "The school side is well attested. The community side is thinly attested.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.gravity.learning-community-tension description; the answer later concedes it cannot say what the teaching for the unlettered looked like, which sits awkwardly with the confident 'for most'."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "item_id": "if225a21eb519",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "We said Jesus was God, in our own way of speaking.",
+   "source_words": "while we grant to them that He is man, and (while) we at the same time honour Him and call Him God and Lord ... For the venerated name of Godhead has been applied also to righteous men, and they have been held worthy to be called by it. ... When He chose Moses ... he called him God.",
+   "type": "other: Aphrahat's distinct argument smoothed into one community 'we'",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XVII.2-3 (npnf213 lines 27096-27412). Aphrahat grants that Christ is man. He defends calling him God partly by the precedent of righteous men like Moses being called 'God', which is an early, careful idiom. Ephrem's confession of the Only-Begotten 'who was with Deity' speaks in another register. The answer folds both into one uniform 'we said Jesus was God' and drops the concession to Christ's humanity. syr.dw.was-jesus-god tensions warn that 'his register must not be silently upgraded'. The outside referee makes the same point about the Aphrahat-Ephrem difference."
+  },
+  {
+   "answer_words": "Asked about the Trinity, we answered from our font.",
+   "source_words": "n/a (craft)",
+   "type": "other: unexplained terms",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "'Font' (the baptismal font), 'Godhead', 'the great council' and 'the borrowed language of Greek essence' are not explained for an ordinary reader. My scores counted this, but my error log did not list it."
+  }
+ ]
+}

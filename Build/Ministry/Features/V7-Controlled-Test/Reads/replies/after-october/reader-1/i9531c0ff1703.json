@@ -1,0 +1,22 @@
+{
+ "item_id": "i9531c0ff1703",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "Whether it happened in purpose-built rooms, or rented spaces, or believers' homes alone, our record does not say.",
+   "source_words": "the world's literary sources rarely describe physical meeting places",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.limit.material-remains why_sources_cannot_answer says 'rarely', not 'never', and the record's years run from 150 to 400. As the outside referee notes, Alexandria's named churches (Theonas, Baucalis) and Dionysius's assembly places (Eusebius HE VII.11) fall inside that window and in this world's own cited sources. None of those passages is shown here. The honest limit is that physical remains are meager, but the answer turns it into a claim that the written record is silent about where the community met."
+  },
+  {
+   "answer_words": "We know the boy Origen learned Scripture from his father in his own house, and that his mother stopped him from running to martyrdom by hiding his clothes. Formation happened there.",
+   "source_words": "Eusebius reports that in about 202 Leonides was beheaded while Origen's mother kept her teenage son from joining him, evidencing persecution's cost and a check on zeal.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.leonides-martyrdom use_note.means. The record uses the story to show what persecution cost and how zeal was checked. The answer reuses it as an example of household formation, in reply to a question about meeting places, and leaves out the father's death that is the story's point. I gave this reason in my contextual-integrity score but did not log it as an error."
+  }
+ ]
+}

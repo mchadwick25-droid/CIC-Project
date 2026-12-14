@@ -1,0 +1,89 @@
+{
+ "item_id": "i1dca7e2aa63e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and the claims about the rule of faith and reading at several levels match the cited term records."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The rule of faith is presented, as its record requires, as a handed-down frame that does not rival Scripture, not as a council creed."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It states apostolic continuity as plain fact and leaves out the documentary gap that alx.dw.apostolic says must be stated."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "'Scripture was never sole' answers in the first sentence."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'Our teachers read it at depth' presents allegorical reading as the shared practice, though the record says it was concentrated in Origen and contested inside Egypt."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is clear and spoken, with an image (Scripture fed and tested the rule) that carries the idea."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It mentions neither the gap between the apostles and the first witnesses nor the dispute over allegory, and both are central in the cited records."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community ('We called it the rule of faith')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and direct, matched to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'the Logos' is used without explanation."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Our teachers read it at depth, always listening for the Logos who speaks through it.",
+   "source_words": "It seems, from §6, below, that Dionysius had engaged in an oral discussion of the doctrines taught in the book of Nepos, which had prevailed for a long time in Arsinoë",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.24, npnf201 lines 41227-41382: Nepos's book against the allegorists held sway in Arsinoe. The alx.term.allegoria use_note rules out 'presenting allegorical reading as the uncontested practice of all Egyptian Christians' and 'treating the systematized method as common to every Alexandrian teacher rather than concentrated in Origen'."
+  },
+  {
+   "answer_words": "It was read inside what the churches kept from the apostles - a living continuity of teaching",
+   "source_words": "Between the apostles and our first witnesses lies a gap our sources do not fill.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.apostolic text and positions ('There is a real gap in the evidence ... and the answer says so'). Its tension: 'the tradition's confidence in its inheritance vs the historian's gap - held open, not resolved'."
+  },
+  {
+   "answer_words": "So the answer is this: Scripture carried its own weight, but it was always read inside the living teaching the community received from the apostles.",
+   "source_words": "Baptism, the bread and cup - the eucharistia, the thanksgiving - the scriptures read aloud were the tradition's general, unobjected practice. ... We agreed with the other churches we were in communion with.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.apostolic text. The visitor asked whether there were other sources of authority, and the answer names only the rule of faith. It leaves out the received practices and the agreement of churches in communion, which the cited record names as checks."
+  },
+  {
+   "answer_words": "But Scripture held its own authority, and it was central.",
+   "source_words": "Scripture was supreme and read within the rule the apostles handed down; the two were never rivals here.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.kanon-pisteos, translational sense. The record says Scripture was supreme. The answer leads with 'never sole' and then calls Scripture only 'central', which slightly lowers its standing."
+  },
+  {
+   "answer_words": "always listening for the Logos who speaks through it",
+   "source_words": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: the high-risk lexicon term 'Logos' is used without the plain meaning the lexicon supplies."
+  }
+ ]
+}

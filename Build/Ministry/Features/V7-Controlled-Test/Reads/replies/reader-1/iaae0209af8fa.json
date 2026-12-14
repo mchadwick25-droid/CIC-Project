@@ -1,0 +1,73 @@
+{
+ "item_id": "iaae0209af8fa",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Nothing contradicts the record or the passages that resolved; the hymn imagery and Aphrahat's 'second birth' match the record's loci."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The hymns are voiced as the churches' singing rather than as Ephrem's personal witness, which respects the disputed attribution."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The claim that it all happened 'before the assembly, not hidden away in one person's private turning' goes past the sources, which also show a strong call to personal turning."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers yes in its first sentence, then says how the meaning differs."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One author's teaching (Aphrahat, Demonstration VI) is put forward as 'Our teachers'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is vivid and uses the world's own images of womb, garments and seal."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It frames the hymns as the churches' own, avoiding the attribution question, and invents no doubt."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the church's baptismal life."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The second paragraph mostly repeats the first."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'Sealing' is explained, and the language is plain."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "all of it happening before the assembly, not hidden away in one person's private turning",
+   "source_words": "Let us now awake from our sleep ... Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited source says baptism was performed before the assembly; Aphrahat Demonstration VI (npnf213 lines 25634-26374) is a call to personal awakening and turning, so the sharp public-versus-private contrast is overdrawn"
+  },
+  {
+   "answer_words": "Our teachers called baptism a second birth, in which the believer receives the Holy Spirit.",
+   "source_words": "syr.source.aphrahat-select-demonstrations, locus 'VI (the second birth; the Spirit received in baptism)'",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.born-again-endtimes sources: the only support is one Demonstration by one author"
+  },
+  {
+   "answer_words": "What we meant by it was something sung and visible: the water, the garments, the seal, the Spirit received - all of it happening before the assembly",
+   "source_words": "For us, new birth was a public event in the church, celebrated in hymn. It was not a private moment of conversion.",
+   "type": "other: repetition",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The second paragraph restates the first paragraph's point"
+  }
+ ]
+}

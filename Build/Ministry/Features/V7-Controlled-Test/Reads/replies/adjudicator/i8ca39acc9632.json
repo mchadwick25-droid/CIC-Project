@@ -1,0 +1,81 @@
+{
+ "item_id": "i8ca39acc9632",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The succession and gap material matches alx.dw.apostolic, and the Clement, final-teacher and Eusebius/Pantaenus details are correct for Stromateis I.1, but the bee gloss misdescribes what Clement's bee gathers."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's teacher gathered from 'the prophetic and apostolic meadow', and turning that into 'wide learning' loosens the image away from the very point the question needs, though it does not overturn the answer."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Two unmarked additions, the 'wide learning' gloss and confidence 'sealed by the blood', go beyond the cited material."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It names the sources (the rule of faith and the writings read in the assembly) and the path (succession, checked by memory and communion) in the opening paragraphs."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Clement's praise apart from Eusebius's later identification and holds the tradition's confidence and the historian's gap side by side, and the second reader's tier 3 finding on 'The teachers themselves stood in that line' is not upheld, because in Stromateis I.1 Clement describes his teachers as preserving a tradition derived from the apostles and the supplied excerpt describes teaching as 'spiritual planting' in the learner's soul."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "'We owe you the honest edge' sounds like a person talking, but the answer opens by restating the question and refers to a bee image it never introduces."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The gap between the apostles and the first witnesses is stated plainly, as the record asks."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within: our teachers, our rule of faith, our confidence in what was received."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The Clement/Pantaenus/bee paragraph is a hard-to-follow detour in an otherwise well-sized answer."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The rule of faith', Eusebius and Pantaenus are not introduced for a general reader, and 'that bee image' cannot be followed."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "That bee image was high praise: a bee gathers from many flowers, meaning wide learning made one's own.",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "First reader's finding, upheld. Clement, Stromateis I.1, inside the cited range (anf02 lines 27261-27665) but beyond the trimmed excerpt. Clement's bee gathers from the prophets and apostles, which is the point that answers the visitor's question about the path back to Jesus; 'wide learning' replaces it. The second reader's tier 2 finding on the same sentences, that the bee, the final teacher, the notes against forgetting and Eusebius's naming of Pantaenus are unsupported, is not upheld as an error of fact. These details are correct for Stromateis I.1 (the full cited range, not the supplied excerpt), and the answer marks Eusebius's naming as a later identification. Only the gloss is wrong."
+  },
+  {
+   "answer_words": "That bee image was high praise",
+   "source_words": "He, the true, the Sicilian bee",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: dangling reference. The answer never quotes or describes the bee image before calling it 'that bee image', so a general reader cannot follow it (both readers)."
+  },
+  {
+   "answer_words": "and sealed by the blood of those who held it even to death",
+   "source_words": "What we can show is real. Our practice ran unbroken as far back as our own memory reached. We agreed with the other churches we were in communion with. And our rule of faith matched the apostolic writings we read.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). alx.dw.apostolic text and tensions ('the tradition's confidence in its inheritance vs the historian's gap - held open, not resolved'). The record grounds confidence in memory, communion and agreement with scripture. Martyrdom as a seal on what was handed down appears in no cited record or passage, and ending on it tips a tension the record holds open."
+  },
+  {
+   "answer_words": "You ask what sources connected us [question wording withheld] path they arrived.",
+   "source_words": "We received our practices, and we kept the receiving visible.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: assistant-voice restatement of the question (both readers). The record alx.dw.apostolic opens with the answer itself. Echoing the visitor's question back is an AI tell."
+  }
+ ]
+}

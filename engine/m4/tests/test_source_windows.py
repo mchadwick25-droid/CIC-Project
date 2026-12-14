@@ -239,3 +239,24 @@ def test_a_mandate_resolves_to_the_commandment_the_edition_numbers_it_by(tmp_pat
               "edition": f"Fixture, vendored as cic/texts/{NAME}"}
     (block,) = source_windows.context_blocks(_story("Mandate 4 (on a wife's infidelity)", source), {source["id"]: source}, tmp_path)
     assert block["text"] == "Commandment four text."
+
+
+def test_a_book_titled_after_its_work_name_holds_the_chapter_a_book_and_chapter_reference_names(tmp_path):
+    lines = ['<div1 title="IRENÆUS" id="ix">', '<div2 title="Against Heresies: Book I" id="ix.ii">',
+             '<div3 title="Chapter I.—Absurd ideas of the disciples of Valentinus." id="ix.ii.ii">', "<p>Valentinian aeons text.</p>",
+             "</div3>",
+             '<div3 title="Chapter XXVII.—Doctrines and practices of Cerdo and Marcion." id="ix.ii.xxviii">', "<p>Marcion text.</p>",
+             "</div3>", "</div2>",
+             '<div2 title="Against Heresies: Book II" id="ix.iii">',
+             '<div3 title="Chapter I.—There is but one God." id="ix.iii.ii">', "<p>Book two chapter one text.</p>", "</div3>",
+             "</div2>", "</div1>"]
+    path = tmp_path / "cic" / "texts" / NAME
+    path.parent.mkdir(parents=True)
+    path.write_text("\n".join(lines), encoding="utf-8")
+    source = {"id": "w.source.irenaeus", "record_type": "source", "author": "Irenaeus of Lyons",
+              "work": "Adversus Haereses (Against Heresies)", "edition": f"Fixture, vendored as cic/texts/{NAME} (div1 ix)"}
+    records = {source["id"]: source}
+    (block,) = source_windows.context_blocks(_story("Book I, ch. 27 (Marcion, per this hostile witness)", source), records, tmp_path)
+    assert block["text"] == "Marcion text."
+    (block,) = source_windows.context_blocks(_story("Book II, ch. 1", source), records, tmp_path)
+    assert block["text"] == "Book two chapter one text."

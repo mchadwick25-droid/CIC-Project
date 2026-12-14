@@ -1,0 +1,73 @@
+{
+ "item_id": "i151a223d3f77",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "It follows the honest-limit statement closely, but 'went looking for us' misstates how Pliny came upon Christians, since his cases came by accusation and Trajan's reply in the cited 10.97 says they are not to be sought out."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Pliny is used for what he is, the nearest outside account of a meeting, and is not treated as evidence about a place."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Two added sentences, on how they built and on meeting in someone's house, are reconstruction given as testimony straight after 'We cannot say'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once: nothing physical survives, and here is what remains instead."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the later catacombs and house-churches apart from this world and keeps the outsider's account separate; the house-meeting sentence is a sourcing problem, scored under interpretive fidelity and uncertainty, not one voice made to speak for all."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Spare and plain, in the world's own voice, with a strong close about not describing a house it cannot show."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The absence is stated plainly, but the added house sentences treat as settled a picture the limit record says rests on secondary reconstruction."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community about its own invisibility."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two short paragraphs suit the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ekklesia is glossed and everything else is plain."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "We did not build differently than anyone else around us.",
+   "source_words": "This world's own evidentiary base is exclusively literary and epistolary ... with no archaeological or material-culture source registered at all",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers found this; upheld at tier 2 as a claim beyond the source. Source: pahc.limit.material-remains why_sources_cannot_answer, and its statement 'No building tied to us survives'. Nothing cited supports any claim about building practice, and the sentence implies the community built at all. It is likely true in gist, so it is not ruled tier 1 invented."
+  },
+  {
+   "answer_words": "We gathered in someone's house, and afterward that house went back to being a house.",
+   "source_words": "the household/oikos gravity candidate (G06) was directly tested against this world's own Native primary-voice set and found to rest almost entirely on secondary scholarly reconstruction (Meeks, Gehring, Balch, MacDonald), not primary-voice attestation",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers found this; upheld. Source: pahc.limit.material-remains why_sources_cannot_answer and statement ('what our houses really looked like - none of that has come down to us'). The record's own wording presumes houses, and house-meeting is the dominant modern reconstruction, so the gist is not false. But a reconstruction is given as the community's testimony, and 'went back to being a house' is supposition, both straight after 'We cannot say.'"
+  },
+  {
+   "answer_words": "Once, a Roman governor went looking for us.",
+   "source_words": "10.96-97 (this world's only outside, non-Christian description of its worship - reported under interrogation rather than eyewitnessed, and silent on the physical place)",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: misstated occasion. Source: pahc.limit.material-remains locus for pahc.source.pliny-letters; the passage is unresolved in the vendored text. Ruled tier 2, siding with the second reader over the first reader's tier 3. In Pliny 10.96, Christians were brought before him by accusers and an anonymous pamphlet. Trajan's reply in 10.97, inside the cited locus, says they are not to be sought out. 'Went looking for us' turns accusation-driven trials into a hunt. The record's own statement carries the same wording and should be corrected too."
+  }
+ ]
+}

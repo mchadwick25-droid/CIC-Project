@@ -1,0 +1,33 @@
+{
+ "item_id": "ib758f1243132",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "He described it as common yet harmless.",
+   "source_words": "then met again later for a meal they themselves called, in his own recorded phrase, 'common yet harmless.'",
+   "type": "other: misattribution",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "See the positions in pahc.witness.outsider-view. The Pliny Ep. 10.96 passage did not resolve in the vendored text. 'Common yet harmless' is what Pliny's informants told him in their own defence. His own verdict, according to the same record, was 'a depraved and immoderate superstition'. The answer gives the believers' self-defence as Pliny's own description, and that misreading leads straight into the 'mockery' line. The October second pass named this inversion. My filed errors flagged only the mockery sentence.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "Later, he was told, we met again for a meal.",
+   "source_words": "He also reports that the meal had stopped after his edict banning associations",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The source words are the outside referee's summary of Pliny Ep. 10.96.7. The Pliny passage is not vendored (pahc.source.pliny-letters is unresolved for both cited records). Pliny's informants said they had given up the meal after his edict against associations. The answer leaves this out and then uses the report to argue the community was visible rather than hidden. The omitted detail shows that believers did change their gatherings under pressure.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "No grave or building from our own time can be shown to be ours.",
+   "source_words": "No building tied to us survives. No burial or inscription does either.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "This follows the pahc.limit.material-remains statement, but it is stated without a hedge. The outside referee notes the aedicula in the Vatican necropolis (c. 160-170). It falls inside the record's 70-200 window and is widely, though not universally, taken as a Christian memorial, probably the 'trophy' Gaius mentions (Eusebius, HE 2.25.7). This cannot be checked against the cited passages, because the Pliny source is unresolved and nothing material is cited.",
+   "after_october_review": true
+  }
+ ]
+}

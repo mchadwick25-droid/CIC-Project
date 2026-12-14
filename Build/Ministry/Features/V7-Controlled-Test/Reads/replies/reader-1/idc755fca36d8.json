@@ -1,0 +1,89 @@
+{
+ "item_id": "idc755fca36d8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The honest-limit opening, the Leonides details and the term glosses all match their records, but the claim that the persecutions 'left graves' is a physical-evidence claim that no cited record or passage supports."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Leonides story is used to answer a question about the remains of a meeting place, which bends its point, and the oikos record is turned into a location for the eucharist that it never claims."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It places the meal in the household and says persecution left graves, both of which go past what the records will bear on physical remains, though most other claims stay inside them."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first paragraph answers directly and honestly that the record cannot say what a dig would find."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'What we kept was the formation of souls' slides the gravity record toward the whole community, when that record limits it to the literate-attested ecology and leaves the wider question open."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads clearly, but the middle runs through ekklesia, eucharistia and oikos one after another, like a glossary."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states the material limit plainly but then asserts graves and a household setting, which the same limit says the record cannot establish."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks throughout as a member of the community, using its own convictions about assembly, witness and formation."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "After a direct opening it drifts into persecution and the stages of formation, which makes it longer than a question about physical remains needs."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Logos' and 'catechesis' are used without explanation, though the other terms are glossed."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "That meal happened somewhere, in a room whose shape we do not describe. And it happened in the household - the oikos, the whole household, not a private family, where formation was tested in daily life.",
+   "source_words": "For most believers, this was where formation actually happened, far more than the school or even the weekly Eucharist. / not_for: inferring layouts or locations from the rebuilt city; describing buildings or meeting rooms as if attested",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.oikos senses.informational contrasts the household with the Eucharist rather than placing the Eucharist in it; alx.limit.material-remains use_note.not_for forbids assigning meeting locations. No cited passage puts the eucharist in households."
+  },
+  {
+   "answer_words": "The persecutions were real - the Severan, the Decian, the Diocletianic - and they left graves, not monuments.",
+   "source_words": "Alexandria's Christian meeting places left little physical trace and the sources describe souls and books more than rooms, so the record cannot say what a dig would find.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.limit.material-remains use_note.means and why_sources_cannot_answer; alx.force.persecution describes the events but says nothing of graves or other physical remains; Eusebius HE VI.1 (npnf201 lines 32388-32663) has no such detail."
+  },
+  {
+   "answer_words": "The one physical thing our record keeps visible is cost. When Leonides, Origen's father, was beheaded under the emperor Severus, the family lost not only the father but their property.",
+   "source_words": "It shows persecution costing a family its father and property.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.leonides-martyrdom tells of the cost to one household. It says nothing about the material traces of a gathering place, so calling it 'the one physical thing' stretches the story to fit a question it does not answer."
+  },
+  {
+   "answer_words": "What we kept was the formation of souls - the real turning of the whole person toward God, done step by step through catechesis, purification, illumination, knowledge, and wisdom.",
+   "source_words": "This is the primary gravity only for the part of the community that literate sources attest. Whether it is primary for the whole community is left open. / not_for: claiming it is Primary for the whole community",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.gravity.soul-transformation description and use_note.not_for. The answer's 'we' does not keep the literate-ecology scope, although the next sentence does narrow it to 'what our teachers wrote down'."
+  },
+  {
+   "answer_words": "When Leonides, Origen's father, was beheaded under the emperor Severus",
+   "source_words": "historians_conclude: {\"text\": \"The persecutions are documented, but Leonides's particulars rest on Eusebius alone and are carried lightly.\", \"confidence\": \"Contested\"} vs record formation_confidence: \"Widely Accepted\"; open: \"Eusebius praises the boy's zeal\" vs modern_contrast: \"This world's own record presents it as PREVENTED, not admired\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Error in the project-authored reading note, not in the answer. On alx.story.leonides-martyrdom, the reading_card's 'Contested' conflicts with the record's own 'Widely Accepted', and its 'Eusebius praises the boy's zeal' conflicts with the modern_contrast's 'not admired'. The trimmed passage of HE VI.1-2 (lines 32388-32663) does not reach the zeal passage, so neither side can be settled from the text supplied."
+  }
+ ]
+}

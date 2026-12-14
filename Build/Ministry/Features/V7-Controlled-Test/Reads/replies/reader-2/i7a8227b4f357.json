@@ -1,0 +1,81 @@
+{
+ "item_id": "i7a8227b4f357",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Marcion details match Irenaeus, Against Heresies I.27 ('author of evils... contrary to Himself', 'mutilates the Gospel which is according to Luke', 'dismembered the Epistles of Paul'), and the rest adds no named fact beyond the cited records."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Irenaeus is used as the hostile witness he is, but the leadership material is stretched a little, since 1 Clement 42 shows the apostles appointing 'bishops and deacons' 'in an orderly way' and nothing provided shows the two patterns fighting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Mild overreach: a 'fight' that 'troubled our gatherings' goes past the record's 'we never agreed' and its note that elder-led towns felt nothing missing, and a gap in the surviving evidence is offered as something that unsettled the community."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The first paragraph answers whether anyone was troubled by hard scriptures, which the visitor did not ask, and the real answer, the unsettled question of who should lead, comes only in the second paragraph."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Marcion is kept outside the community ('We did not follow him there'), neither leadership pattern is made the world's norm, and the answer says plainly that ordinary members cannot be heard."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It sounds like a person and has some texture ('the people who actually filled our rooms'), but stacked caveats ('We would rather tell you the truth', 'We should say plainly', 'at least as his enemies tell it', 'we must name plainly') make it stiff."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The hostile source on Marcion, the absence of any recorded unease about scripture, the unsettled leadership and the unheard poor are each stated plainly, and nothing settled is hedged away."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we' from inside the community, but much of it is commentary on what survives and 'what reaches you', which is a historian's view from outside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A short, personal question gets two long paragraphs, the first spent on a topic the visitor did not raise."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The words are plain and Marcion is introduced before he is discussed, but the closing sentence's 'what unsettled you' has no clear referent and will puzzle a reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "None of us wrote down feeling troubled by the harder parts of the older scriptures - that is simply not something that survives from us in our own words.",
+   "source_words": "[question wording withheld] unsettled you?",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks what in the community's life unsettled them. The whole first paragraph repeats the text of pahc.witness.hard-texts, whose use_note.means is 'This world's voices left no word of being troubled by hard scriptures, though Marcion's rejection, known through opponents, shows the question was live', so it answers a question about troubling scriptures; the answer turns to the question actually asked only in paragraph two ('What we can tell you directly is what troubled our gatherings')."
+  },
+  {
+   "answer_words": "What we can tell you directly is what troubled our gatherings, not what troubled individual consciences reading alone. The fight over who should lead - one bishop or a council of elders - was never settled among us.",
+   "source_words": "In others, a council of elders - the presbyterion - led, and no one felt anything was missing from that.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.what-we-never-settled, text and positions[0] ('another held a council of elders with nothing felt missing'): the record says the two patterns ran side by side and were never agreed, not that a fight troubled the gatherings. The one resolved passage, 1 Clement 42 (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 1840-1870), says the apostles appointed overseers 'to be bishops and deacons of those who should afterwards believe' and that this was done 'in an orderly way, according to the will of God'; it shows no contest between one bishop and a council. The Ignatius passage the record leans on for the push toward one bishop did not resolve, so nothing provided shows a fight."
+  },
+  {
+   "answer_words": "And there is one other unsettling thing we must name plainly. Most of the people who actually filled our rooms left no words of their own.",
+   "source_words": "And there is a second hard truth, just as real: almost none of the people who actually filled our rooms left any words of their own.",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.what-we-never-settled text goes on: 'Everything you can hear from us was written by someone who could read and write, and mostly by someone who already led.' The record names a gap in the evidence that survives, seen from now. Offered in answer to what unsettled the community, it turns a modern historian's concern into the community's own unease; no cited source shows the community was troubled that its poor and enslaved members left no writing."
+  },
+  {
+   "answer_words": "Whether what unsettled you also unsettled them, our record cannot say.",
+   "source_words": "[question wording withheld] unsettled you?",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: pronoun slip. The visitor named nothing that unsettled them; the sentence seems to mean what unsettled 'us', the leaders who wrote, so 'you' has no referent and muddles the close. No source passage applies."
+  }
+ ]
+}

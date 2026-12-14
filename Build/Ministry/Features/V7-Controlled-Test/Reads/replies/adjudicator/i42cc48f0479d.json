@@ -1,0 +1,97 @@
+{
+ "item_id": "i42cc48f0479d",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most lines follow alx.dw.church-failure, but the ordination detail rests on no cited record or supplied passage (the record's not_for sends it elsewhere), and 'we expected that' is an attitude no record gives, though no stated fact is false."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The 'two easy exits' sentence loses its qualifier 'Where the restoring side won', and the lapsed fight is reduced to a calm aside, so two parts of the record are used loosely without overturning its main point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The bishop-against-teacher tension is built from the definitions in two term records and given as what 'we held' and what unsettled the community, without being marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first paragraph names what unsettled the community, and the answer stays on that."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ruling for the first reader: the restoring side's stance ('we brought them back', 'we refused the two easy exits') is given as the whole community's, though the record names a strict party that fought it, which is one blurring of whose view is whose."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking honestly about a wound, with images such as 'a wound inside the household'."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid about failure, but it turns the bitter lapsed controversy into something expected and settled, and it uses 'the school' as if the institution were not disputed."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community and owns its record in the first person."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits a reflective question, and it is direct."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Nicaea' is never explained, and 'Caesarea' and 'ordained' get no introduction for a general reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The hardest thing for us was not that some gave way under persecution - we expected that, and we brought them back.",
+   "source_words": "When peace came, the community fought bitterly over them. The strict party demanded they stay out. The tradition that won here brought the repentant back in, even at the deathbed, and Dionysius defended doing so.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.church-failure text and its position 'restoration of the fallen prevailed over rigorism - with real struggle'. Both readers agree and so do I. Nothing supports 'we expected that', and the strict party and the bitter fight are gone, so a contested outcome reads as an easy, shared one."
+  },
+  {
+   "answer_words": "Origen had been ordained in Palestine without the permission of Demetrius, who was bishop here. Demetrius condemned it. Origen left for Caesarea and never returned.",
+   "source_words": "the detail of the Demetrius-Origen rupture, which sits in alx.quote.demetrius-accused-him-bitterly",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure use_note.not_for. The record that holds this detail is not cited. The only supplied passage (Eusebius HE VI.8, npnf201 lines 33134-33321, trimmed) is the editor's note on Origen's 'daring deed' and says nothing of an ordination, Demetrius's condemnation or a move to Caesarea. Both readers agree. The account fits the standard history, so it is tier 2 (unsupported here), not tier 1 (false)."
+  },
+  {
+   "answer_words": "The teacher the school most prized for his seeing was sent away - by the bishop, not by pagans.",
+   "source_words": "What is well attested is the teachers and students - whether it was a formal school is disputed.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon flag alx.term.catechetical-school, and alx.term.didaskalos not_for 'asserting a chartered school behind the title'. The readers split between tier 3 and tier 2, and I rule tier 3. 'The school' is a passing phrase that gives no founding, charter or office, and the supplied Eusebius VI.8 passage itself has Origen 'conducting catechetical instruction at Alexandria'. It still treats a disputed institution as given, and 'most prized for his seeing' goes a little past the record's 'our greatest teacher'."
+  },
+  {
+   "answer_words": "we held that the bishop governed the community's formation, and we also held that a teacher's authority rested on the wisdom everyone could see in them. When those two pulled against each other, the structure itself did not tell us which one ought to win.",
+   "source_words": "honoring the office vs telling the truth about its holders - the record does both, uncomfortably",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure tensions name a different tension. The structural clash is put together from the use_notes of alx.term.episkopos and alx.term.didaskalos, and neither of them says the rupture turned on it. The answer stays inside both records' not_for lists (it does not rank teacher over bishop or bishop over teacher). But it gives the clash as the community's own testimony and does not mark it as interpretation. Both readers agree."
+  },
+  {
+   "answer_words": "We refused the two easy exits: we did not pretend the failure away, and we did not make the failed unforgivable.",
+   "source_words": "Where the restoring side won, we refused the two easy exits: we did not pretend the failure away, and we did not make the failed unforgivable.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure text. The record also places this sentence after the post-Nicene line, but its opening 'Where the restoring side won' ties it back to the lapsed. The answer cuts that qualifier, and it has already dealt with the lapsed in its first paragraph. So the sentence now reads as a claim about how the church handled its own post-Nicene coercion, and 'we did not make the failed unforgivable' has no support in that setting. Both readers agree."
+  },
+  {
+   "answer_words": "After Nicaea, it got harder still.",
+   "source_words": "After Nicaea, the church itself learned to use exile and condemnation",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unexplained term. The claim matches alx.dw.church-failure, but Nicaea (the council of 325) is never introduced for a general reader. 'Caesarea' and 'ordained' in the second paragraph are likewise left unglossed."
+  }
+ ]
+}

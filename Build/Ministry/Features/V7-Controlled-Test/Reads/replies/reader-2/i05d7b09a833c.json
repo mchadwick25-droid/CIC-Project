@@ -1,0 +1,113 @@
+{
+ "item_id": "i05d7b09a833c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is wrong, but the line that Clement said faith 'lacks nothing' and the claim that Greek was not spoken in the villages up the river rest on nothing in the cited records or passages."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Gregory's years at Caesarea become the experience of 'our students' and of any struggler, and the Paedagogus's language of curing the soul appears to be laid on the teaching before baptism, though the main point survives."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The line between the school and the wider community is carefully drawn, but the closing 'what we held across the whole tradition' overrides the record's own statement that this is attested only for the school."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says yes in its first words and spends the rest showing how that space worked."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It names the gap between the school and ordinary believers well, then claims the school's conviction for 'the whole tradition'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Warm and direct ('You came asking, and stayed asking'), but the Gregory paragraph is broken and 'Not force. Persuasion.' reads as clipped."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states the school-community gap plainly, but claims a full silence about the villages that its own record partly fills and drops the open question of who gave the farewell speech."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks throughout as a member, through the community's own practices: the long teaching, the water and the table."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Six paragraphs is a little long for the question, and one of them is a fragment."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Pistis is glossed, but the Gregory paragraph never says what he put plainly, and Clement's 'faith lacks nothing' beside 'belief is where you start' is left unexplained."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "One of our students, Gregory ... We cannot make it happen for you; we could only walk with you while it grew.",
+   "source_words": "Delivered by Gregory Thaumaturgus in the Palestinian Cæsareia, when about to leave for his own country, after many years’ instruction under that teacher. ... he studied by all means to associate us closely with him, contriving all kinds of arguments, and putting every rope in motion (as the proverb goes), and bringing all his powers to bear on that object.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml, line 2288 and Argument VI (lines 2912-3083); alx.story.gregory-formation use_note.not_for ('relocating the account to Alexandria or treating it as the ordinary Alexandrian catechumen's experience') and the reading card's whose_view ('One gifted pupil at Caesarea'). The answer calls him one of 'our students', with no mention of Caesarea, and turns his case into a rule for any struggler. The Address also shows Origen pressing two reluctant students to stay 'almost against their will', which is more than 'only walk with you'."
+  },
+  {
+   "answer_words": "put it plainly in his own farewell",
+   "source_words": "He tells how he was taught in a farewell speech of praise, though who gave it, and when, is not settled. (Reading card, open: 'Nautin disputed its authorship and date.')",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.gregory-formation telling and the reading card's 'open' field. The answer drops the record's hedge and makes the speech Gregory's own as a settled fact."
+  },
+  {
+   "answer_words": "It was love for the Word, and for the man who taught him.",
+   "source_words": "like a spark falling on his inmost soul, love was kindled - for the Word, and for this man who was the Word's friend.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: broken paragraph. The answer says Gregory 'put it plainly' but never says what, and 'It' has no referent. The story record (alx.story.gregory-formation, text) supplies what is missing: love kindled in him by the teaching. A reader cannot tell what Gregory's case shows about struggling to believe."
+  },
+  {
+   "answer_words": "Clement said those who have believed already have life, and that faith lacks nothing.",
+   "source_words": "Clement insisted that faith is the foundation and not the ceiling. The believer is meant to grow from faith into understanding, and growing means asking.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or supplied passage carries this line. The Clement passages given are Stromateis II.1 (anf02 lines 31888-35132) and Paedagogus I.1 and I.8 (lines 18661-18731, 20139-20813), and alx.dw.doubt credits him only with faith as foundation, not ceiling. The line appears to come from Paedagogus I.6, a work alx.term.katechesis says addresses the already-baptized. Set next to 'belief is where you start', it is left unexplained and seems to contradict it."
+  },
+  {
+   "answer_words": "The teaching was not information poured in. It was the soul cured of what distorted it.",
+   "source_words": "promising the cure of the passions within us. ... The Instructor being practical, not theoretical, His aim is thus to improve the soul, not to teach",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Clement, Paedagogus I.1 (anf02 lines 18661-18731); alx.term.katechesis use_note.not_for ('treating Clement's Paedagogus as pre-baptismal catechesis, since it addresses the already baptized'). The cure-not-teaching language is the Paedagogus's, here attached to 'the long teaching that led toward baptism'. Contra Celsum III.51 (anf04 lines 44833-44868), the record's source for that earlier stage, describes testing souls and inquiring into lives. The link to the Paedagogus is inferred, hence unsure."
+  },
+  {
+   "answer_words": "we cannot say from our own sources. That silence is part of our record's truth.",
+   "source_words": "Dionysius had engaged in an oral discussion of the doctrines taught in the book of Nepos, which had prevailed for a long time in Arsinoë, where the disputation was held. The best spirit was exhibited by both parties in the discussion",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: an overstated silence. Editor's note to Eusebius, HE VII.24 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 41227-41382), and alx.dw.doubt itself: 'when churches in the Arsinoite villages split over Nepos's reading of the promises, the bishop's answer was three days of open argument, not a condemnation'. The record's tension calls the ordinary doubter's experience 'thin', not absent. The answer claims a full silence about the villages up the river where its own cited record gives a case."
+  },
+  {
+   "answer_words": "the villages up the river, where most of our people lived and where Greek was not spoken",
+   "source_words": "He was evidently afraid, however, that the book of Nepos, which was widely circulated, would still continue to do damage",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Editor's note to Eusebius, HE VII.24 (npnf201, lines 41227-41382): the village churches of Arsinoë read Nepos's widely circulated book and debated it with Dionysius. No cited record or passage says most of the community lived in the villages or that Greek was not spoken there."
+  },
+  {
+   "answer_words": "What we held across the whole tradition was this",
+   "source_words": "This is attested for the school tradition. Its presence in the broader community is a reconstruction, stated as such.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.force.knowing-impulse, description. The answer has just said 'the picture I have just given you is the school's', then claims the school's conviction for the whole tradition without marking it as a reconstruction."
+  }
+ ]
+}

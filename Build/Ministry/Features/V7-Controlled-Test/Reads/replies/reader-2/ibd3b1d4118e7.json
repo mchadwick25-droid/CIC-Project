@@ -1,0 +1,73 @@
+{
+ "item_id": "ibd3b1d4118e7",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The fasting, the order of fallbacks for the water, the threefold pouring and the threefold name all match Didache 7 exactly."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Didache is used as one community's instruction, which is how the record frames it."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The answer does not go beyond the instructions, and it marks the path as one community's."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with the steps in order and then fills each one in."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It says plainly that this is 'the path as one of our own communities set it down' and does not make it universal."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The clipped opening and the repeated 'The teaching...' sentences feel a little stiff, though the closing line works."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It is clear about how far this exact form reached, without hedging the parts that are documented."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world, as 'we'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits a step-by-step request."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The Two Ways' is named but never explained as a way of life and a way of death."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The teaching was called the Two Ways.",
+   "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways. (Didache 1.1)",
+   "type": "other: a key term is left unexplained",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Didache 1 (anf07 lines 12696-12743) and the plain_meaning of pahc.term.two-ways. The answer names the teaching but never says what the two ways are."
+  },
+  {
+   "answer_words": "Someone asked to join.",
+   "source_words": "As many as are persuaded and believe that what we teach and say is true, and undertake to be able to live accordingly (Justin, First Apology 61); Having first said all these things, baptize (Didache 7.1)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No cited passage describes a request to join as a formal first step. Justin describes being persuaded and making an undertaking, and the Didache begins with the teaching. The claim is minor and plausible, but it is not drawn from the sources."
+  },
+  {
+   "answer_words": "We cannot tell you how far this exact shape reached beyond that community.",
+   "source_words": "Justin's Rome independently corroborates the basic sequence without matching the wording (pahc.term.baptisma evidential sense); are instructed to pray and to entreat God with fasting ... Then they are brought by us where there is water (Justin, First Apology 61)",
+   "type": "other: understates corroboration the record carries",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Justin, First Apology 61 (anf01 lines 16225-16271) independently shows teaching, then fasting, then water under the threefold name in Rome. The answer is right about the 'exact shape', but it leaves the impression that nothing beyond the Didache supports even the general pattern."
+  }
+ ]
+}

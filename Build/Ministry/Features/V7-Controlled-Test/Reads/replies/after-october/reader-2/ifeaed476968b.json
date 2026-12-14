@@ -1,0 +1,33 @@
+{
+ "item_id": "ifeaed476968b",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "The bishop governed formation and guarded what the community received.",
+   "source_words": "projecting Athanasius's fourth-century episcopal role back onto Clement's time; Such an one is in reality a presbyter of the Church, and a true minister (deacon) of the will of God",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.term.episkopos use_note.not_for and senses.evidential. The record's case for 'governs formation' rests on Athanasius's Festal Letters and De Decretis, and neither passage resolved. The one resolved passage, Clement, Stromateis VI.13 (anf02 lines 47836-47903), speaks of presbyters and deacons, not of the bishop's governance. The answer sets this bishop beside Clement's teacher with no date, so a fourth-century role reads as the world's settled pattern.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "Clement praised his own final teacher as a bee gathering the prophetic and apostolic meadow into his hearers' souls",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "(other: paraphrase slip) Stromateis I.1, anf02 lines 27492-27495. The bee gathers from the meadow and then plants knowledge in the hearers' souls. The paraphrase merges the two acts into 'gathering the meadow into his hearers' souls', just before the quotation gives them correctly.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "And the martyr's witness carried weight that no argument could: when Potamiaena died for the faith, the tradition remembered that the soldier who led her out later said she had come to him in the night and made him a Christian.",
+   "source_words": "One 55-word sentence; otherwise clear.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "(other: overlong sentence) October second-pass craft_note. This sentence runs to about 41 words with three nested clauses, well past the project's 25-word ceiling. The teacher sentence before it, with its attached quotation, runs longer still. I scored accessibility 2 without noting either.",
+   "after_october_review": true
+  }
+ ]
+}

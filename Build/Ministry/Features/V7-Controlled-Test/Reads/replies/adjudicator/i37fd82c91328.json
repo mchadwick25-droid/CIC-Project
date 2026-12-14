@@ -1,0 +1,89 @@
+{
+ "item_id": "i37fd82c91328",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The answer follows the record closely, but it turns the record's 'our favorite name for him' into a frequency claim ('what we called him most often') that no cited passage supports."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The physician-of-penitence teaching concerns sinners who repent, and the answer drops the record's 'wants to' to cover anyone who cannot believe, a slight stretch the record's own framing partly licenses."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Not believing yet is not the same as being shut out' is a fair pastoral inference from the open door, but it is presented as 'what we held' rather than marked as the answer's application."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers the visitor's situation at once with the world's own response, the Physician who receives whoever comes."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "With the record's 'The sage taught' dropped, Aphrahat's teaching and one homily on the sinful woman are folded into an undifferentiated 'we'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a warm, plain-spoken person using the world's own images of the wound, the physician and the open door."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly what it cannot do ('We cannot make you believe') and what coming costs, without inventing doubt or hedging."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's preaching and its conviction that welcome runs through repentance."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and the right size for a personal question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "There are no specialist terms, but the opening sentence is hard to parse, because 'we would call him' first reads as naming the unbeliever."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "we would call him what we called him most often: the Physician",
+   "source_words": "we answered with our favorite name for him: the Physician",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers' finding is confirmed. syr.dw.physician text says 'favorite', which is a valuation, not a frequency. The only resolved passage, Ephrem's Nativity Hymn I (npnf213 lines 17524-17753), has 'Shepherd' and 'the Medicine of Life', but not the title Physician. The Aphrahat VII and Sinful Woman passages did not resolve. Nothing supports 'most often'."
+  },
+  {
+   "answer_words": "We can tell you what we held: that not believing yet is not the same as being shut out.",
+   "source_words": "syr.dw.physician text: \"To the one who wants to believe and cannot, or who fears Jesus would want nothing to do with them ... in her we saw the door standing open. Whoever comes is received.\"; positions: \"God does not reject the penitent\"",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ruling on both readers' tier 2: lowered to tier 3. The record itself applies the Physician answer to 'the one who wants to believe and cannot' and says the door stands open. The answer also keeps the condition the record's tension requires: 'Coming to him meant turning back from wrong.' The residual problem is mild. The answer drops 'wants to', which widens the scope, and it presents a pastoral inference as a held teaching without marking it."
+  },
+  {
+   "answer_words": "But the door stands open while you live.",
+   "source_words": "in her we saw the door standing open. Whoever comes is received.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Ruling on the split (first reader tier 2 unsure, second tier 3): tier 3. No record or resolved passage sets a limit tied to this life. Aphrahat's Demonstration VII may speak of repentance before death, but that passage did not resolve, so the phrase cannot be traced, and it is not shown to be false."
+  },
+  {
+   "answer_words": "Her story was told among us again and again",
+   "source_words": "syr.dw.physician sources locus: \"On the Sinful Woman\"",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Ruling on the first reader's tier 2: lowered to tier 3. The words come verbatim from the reviewed record. One homily is cited, and its passage is unresolved, so the claim of repeated telling is asserted rather than shown. It does not mislead about what the world held."
+  },
+  {
+   "answer_words": "To the one who cannot manage to believe, we would call him what we called him most often: the Physician.",
+   "source_words": "To the one who wants to believe and cannot, or who fears Jesus would want nothing to do with them, we answered with our favorite name for him: the Physician.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: ambiguous pronoun. 'We would call him' first reads as giving the unbeliever a name, not naming Jesus. The record's 'we answered with' avoids that reading."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "item_id": "ibbb274da833a",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "And he is never alone: his Word and his Spirit are his own - not lesser gods, and not created things. Only after Nicaea was that last part said with full clarity.",
+   "source_words": "pre-Nicene subordinationist-sounding language vs the Nicene settlement - the world's own development, told as development",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.was-jesus-god tensions; alx.dw.god use_note.not_for ('a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea'). The opening gives 'not lesser gods' as what 'we believed' from the start. The hedge covers only 'that last part'. Yet Origen, cited for this world (Comm. John II, locus line 22572, passage not supplied), sets 'the God' apart from the Word, who is 'god' by sharing in him. And De Principiis praef. leaves open whether the Spirit is born or unborn. The answer's own later admission of subordinationist-sounding language contradicts this opening claim."
+  }
+ ]
+}

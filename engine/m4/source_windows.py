@@ -43,7 +43,8 @@ after ":" is a verse, finer than any edition marks, and is not used.
   searches the whole file.
 - Each number is the shallowest division beneath the last that carries it:
   as its `n` (with a `type`), as the number after one label word in its
-  title or short title ("Chapter IV.", "Vision Second."), or, for a typed
+  title or short title ("Chapter IV.", "Vision Second.", or after a work
+  name and a colon, "Against Heresies: Book I"), or, for a typed
   division with no `n`, at the head of its own text ("Chapter XXVI.—").
   For the last number a chapter is preferred to any other label, unless a
   shallower division carries the number and does not hold that chapter
@@ -290,10 +291,18 @@ def _lead(path: str, first: int) -> tuple[str, int | None]:
     return _label_number(opening)
 
 
+def _title_labels(title: str | None) -> list[str]:
+    """The title, and the label that follows a work name and a colon ("Against Heresies: Book I")."""
+    if not title:
+        return []
+    tail = title.rsplit(":", 1)[-1].strip()
+    return [title, tail] if ":" in title and len(tail.split()) == 2 else [title]
+
+
 def _matches(path: str, division: dict, value: int, name: str | None) -> bool:
     if name is None and division.get("type") and division.get("n") and number(division["n"]) == value:
         return True
-    for label in (division.get("shorttitle"), division.get("title")):
+    for label in (t for raw in (division.get("shorttitle"), division.get("title")) for t in _title_labels(raw)):
         word, found = _ordinal_title(label or "")
         if found == value and (name is None or _labels(word) == _labels(name)):
             return True

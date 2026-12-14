@@ -1,0 +1,97 @@
+{
+ "item_id": "i9701d1c20445",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is wrong, and the manual's title and the letter-carrying match the records, but 'teachers appointing others' loosens 1 Clement's apostles appointing bishops and deacons."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The answer uses the letter network as evidence that rituals continued, although its own record says it shows no link with shared worship, and it treats Clement's argued chain as evidence rather than as the claim."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It asserts that 'The chain we claimed is real' and that the same practices were repeated in Antioch, Asia Minor and Rome, and the cited records establish neither."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It takes the question on at once by separating the claim of apostolic origin from proof, then says what it does have."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "One community's manual and its Two Ways teaching become what 'we gave', and the same practices are placed in all three regions, against the Didache record's explicit warning."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking candidly, with concrete images such as the thanksgiving over bread and cup and a scroll from an apostle's own hand."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It says plainly that the manual's date and authorship are open, but then ends by declaring the contested chain real, and the next sentence only half takes that back."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly spoken from inside, but the talk of a dated manuscript that would settle when the manual was compiled is a modern scholar's frame."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two direct paragraphs, sized to a serious question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The teaching of the Two Ways' is used without saying what it is."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "the same practices repeated in Antioch, in Asia Minor, in Rome",
+   "source_words": "No link is shown with boundary-drawing or with shared worship.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.gravity.translocal-network, description: the network of letters is attested in all three regions, but no link with shared worship is shown. pahc.contested.didache-dating, concedes: the Didache 'reads as one community's own manual, with no evidence Rome or Asia Minor knew or used it'. Lexicon pahc.term.eucharistia, false_friend: 'a uniform ritual with fixed prayers (the form varies community to community)'."
+  },
+  {
+   "answer_words": "The chain we claimed is real.",
+   "source_words": "Contested on whether that claim holds up under scrutiny - the Didache's own title claims apostolic authorship while its actual dating is contested (see pahc.contested.didache-dating), and none of this world's own voices offers independent proof beyond its own assertion of continuity.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.apostolic-practice: divergence_note (formation_confidence Contested); use_note.not_for 'proof that this world's practices trace unbroken to the apostles'; tensions 'what it has is its own claim to that continuity'. The answer's own first paragraph calls the same matter 'a real, open question'."
+  },
+  {
+   "answer_words": "The teaching of the Two Ways that we gave before baptism",
+   "source_words": "it reads as one community's own manual, with no evidence Rome or Asia Minor knew or used it, and must never be generalized to network-wide catechetical practice regardless of exactly when it was composed.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.contested.didache-dating: concedes; use_note.not_for 'the Didache as practice across the whole network'. In the world's collective voice, 'we gave' turns one community's catechesis into the whole world's practice."
+  },
+  {
+   "answer_words": "Our shared meal, our thanksgiving over bread and cup - we received these, we did not invent them.",
+   "source_words": "This world openly claimed its practices came from the apostles, while admitting the claim is its own assertion, not proof.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.apostolic-practice: use_note.means; not_for 'proof that this world's practices trace unbroken to the apostles'. No cited record or passage speaks to where the meal came from. The 1 Clement 42 passage (anf01 lines 1840-1870) is about appointing bishops and deacons. The sentence is the direct reply to 'rather than later invention', and it reads as fact, not as the world's claim."
+  },
+  {
+   "answer_words": "teachers appointing others",
+   "source_words": "they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: imprecise paraphrase. In 1 Clement 42 (anf01 lines 1840-1870) the apostles do the appointing and the people appointed are bishops and deacons, not teachers. pahc.witness.apostolic-practice treats this chain as the world's own assertion, yet the answer lists it under 'What we have'."
+  },
+  {
+   "answer_words": "Our own teaching manual carried the apostles' name right in its title.",
+   "source_words": "it reads as one community's own manual, with no evidence Rome or Asia Minor knew or used it",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "pahc.contested.didache-dating, concedes. This sentence comes word for word from the text of pahc.witness.apostolic-practice, so the record has the same problem. Spoken in the world's collective voice, 'our own' makes one community's manual belong to the whole world."
+  }
+ ]
+}

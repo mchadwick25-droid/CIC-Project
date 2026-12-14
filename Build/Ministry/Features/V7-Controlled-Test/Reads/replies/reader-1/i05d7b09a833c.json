@@ -1,0 +1,137 @@
+{
+ "item_id": "i05d7b09a833c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most claims follow the cited records, but 'faith lacks nothing' / 'those who have believed already have life' is not in any cited record or passage, and several village and sacrament claims have no source at all."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The Paedagogus language of healing by persuasion is applied to pre-baptismal teaching, which the katechesis record expressly forbids, and Gregory's Caesarea farewell is drawn in as an Alexandrian student's answer to doubt."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The core reading (doubt aimed at understanding treated as hunger) is supported, but the record's gloss on Origen's rule and the closing account of what 'happens to you' are given as teaching rather than marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with a direct 'Yes' and explains how the space was made."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It rightly separates the school from the wider community, but then says 'across the whole tradition' for a conviction the force record attests only for the school tradition."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Parts are vivid, but the Gregory paragraph is garbled ('put it plainly' with no content) and the clipped 'Not force. Persuasion.' reads stiffly."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid about the silent villages but drops the disputed authorship of Gregory's Address, the reconstruction status of the knowing-impulse outside the school, and the later hardening the record names as a tension."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions about faith growing into knowledge and formation by a teacher."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Somewhat long for the question, with six paragraphs and a sermon-like close."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Pistis is glossed and most sentences are plain, but the Gregory paragraph cannot be followed and 'the rule' is left vague."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "One of our students, Gregory, put it plainly in his own farewell. It was love for the Word, and for the man who taught him.",
+   "source_words": "This is one gifted pupil's experience at Caesarea after the Alexandrian rupture - not the ordinary Alexandrian catechumen's, and a telling must not relocate it to Alexandria.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.story.gregory-formation, absent_detail and use_note.not_for ('relocating the account to Alexandria or treating it as the ordinary Alexandrian catechumen's experience'); the Address is about a staged curriculum, not about a struggle to believe."
+  },
+  {
+   "answer_words": "put it plainly in his own farewell",
+   "source_words": "Nautin disputed its authorship and date.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.gregory-formation reading_card.open; the telling itself says 'who gave it, and when, is not settled.'"
+  },
+  {
+   "answer_words": "Clement said those who have believed already have life, and that faith lacks nothing.",
+   "source_words": "The believer is meant to grow from faith into understanding, and growing means asking.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record (alx.dw.doubt, alx.force.knowing-impulse) or supplied passage (Stromateis II, lines 31888-35132) contains this; it appears to come from Paedagogus I.6, which the katechesis record says addresses the already baptized."
+  },
+  {
+   "answer_words": "The teaching was not information poured in. It was the soul cured of what distorted it. Not force. Persuasion.",
+   "source_words": "treating Clement's Paedagogus as pre-baptismal catechesis, since it addresses the already baptized",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.katechesis use_note.not_for; the curing-by-persuasion language is Paedagogus I.1 ('persuasive discourse applies itself to heal the passions', lines 18661-18731), here attached to 'the long teaching that led toward baptism'."
+  },
+  {
+   "answer_words": "What we held across the whole tradition was this: the soul was made to know God, not only to agree with claims about him.",
+   "source_words": "This is attested for the school tradition. Its presence in the broader community is a reconstruction, stated as such.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.force.knowing-impulse, description."
+  },
+  {
+   "answer_words": "What reached everyone was the water and the table: baptism asked nothing of your letters, and the bread was set before whoever had walked the road to it.",
+   "source_words": "the sources are the teachers'; the ordinary doubter's own experience is thin",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or passage speaks of baptism and the eucharist reaching everyone; alx.dw.doubt tensions say ordinary members' experience is barely shown."
+  },
+  {
+   "answer_words": "the villages up the river, where most of our people lived and where Greek was not spoken",
+   "source_words": "when churches in the Arsinoite villages split over Nepos's reading of the promises, the bishop's answer was three days of open argument",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Neither the share of members living in villages nor the absence of Greek there is in any cited record; the only village evidence cited (alx.dw.doubt; Eusebius VII.24, lines 41227-41382) shows a Greek-language disputation held at Arsinoe."
+  },
+  {
+   "answer_words": "But how the struggle to believe was met in the villages up the river, where most of our people lived and where Greek was not spoken, we cannot say from our own sources.",
+   "source_words": "And when churches in the Arsinoite villages split over Nepos's reading of the promises, the bishop's answer was three days of open argument, not a condemnation.",
+   "type": "other: leaves out the cited record's own village evidence",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.dw.doubt text; Eusebius VII.24 editor's note ('Dionysius had engaged in an oral discussion ... in Arsinoe'). The Nepos dispute concerns doctrine more than doubt, so the overlap is partial."
+  },
+  {
+   "answer_words": "Our teachers said faith - pistis - was the foundation, not the ceiling",
+   "source_words": "Clement insisted that faith is the foundation and not the ceiling.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt text attributes this to Clement alone, and 'not the ceiling' is the record's paraphrase, not words found in the supplied Stromateis passage."
+  },
+  {
+   "answer_words": "Origen's rule was: what the apostles delivered plainly stayed fixed; everything else was open ground, and walking that ground - asking, testing, being wrong, correcting - was itself formation.",
+   "source_words": "Everything else is open ground, and walking that ground - asking, testing, being wrong, correcting - is how a soul is actually formed.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "This is alx.dw.doubt's own gloss presented as 'Origen's rule'; the De Principiis praef. passage is listed under source_passages_unresolved, so the gloss could not be checked against the text."
+  },
+  {
+   "answer_words": "(reading note, alx.story.gregory-formation) historians_conclude: The construction record reads the Address as first-person testimony whose praise idealizes but does not invent.",
+   "source_words": "historians_conclude ... sources: Build/worlds/alx/Doc_09_Story_Inventory.md §2 (alexstory001); Doc_02_Source_Ecology.md §3.6",
+   "type": "other: reading note labels a project document's judgment as what historians conclude",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.story.gregory-formation reading_card; the field cites only the project's own build documents, and its 'Widely Accepted' rating sits beside the Nautin dispute noted in the same card's 'open' field."
+  }
+ ]
+}

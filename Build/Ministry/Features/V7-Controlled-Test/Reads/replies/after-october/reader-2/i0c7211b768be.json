@@ -1,0 +1,15 @@
+{
+ "item_id": "i0c7211b768be",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "the promise that showing the wound does not drive the physician away",
+   "source_words": "The physician must not turn you away, or tell others what you show him.",
+   "type": "beyond the author's intent",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.penitence-prayer text and use_note.means ('a physician bound to mercy and secrecy'). The record puts a duty on the healer. The answer turns that duty into a promise to the sufferer. The Demonstration VII passage (Hallock) did not resolve, so whom Aphrahat was addressing cannot be checked here.",
+   "after_october_review": true
+  }
+ ]
+}

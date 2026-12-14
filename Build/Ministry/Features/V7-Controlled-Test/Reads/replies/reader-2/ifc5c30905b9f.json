@@ -1,0 +1,89 @@
+{
+ "item_id": "ifc5c30905b9f",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Nicene wording and the Origen 'God the Word' support hold, but one sentence has a 'He' with no named author, 'near the end of our years' loosely reframes a book the record dates to about 318, and the Athanasius quotation cannot be checked here because its passage was not located."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "'From the beginning ... we baptized into Father, Son, and Holy Spirit' rests on Athanasius's Ad Afros 11 (c. 369), a late letter about the Nicene creed, which is used as evidence for practice from the start."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Theosis is carefully bounded, but 'the whole of what we believed' and 'the worship we had always given' claim more than the intellectual sources can show."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly: Jesus is God's own Word come in flesh."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A few teachers' convictions are spoken as the whole community's belief, which the record's not_for warns against."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid imagery from the world itself, such as the doctor entering the sickness and life let loose in flesh, read as a person speaking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It admits the wording was the 'wound' of the last years, but leaves out the subordinationist-sounding pre-Nicene language that both records name as a tension."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "The answer speaks from inside the Alexandrian world's convictions about Logos and theosis."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Four short paragraphs suit an open 'describe who Jesus was' question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Logos, anastasis and homoousios are each explained where they first appear."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "He meant that the one who first set the world in order had come into it, to set people right.",
+   "source_words": "Clement opens with him as the New Song that makes men out of stones and puts the world back in tune.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: the pronoun has no antecedent. The answer never names Clement, so 'He' cannot be identified. The record sentence it comes from (alx.dw.jesus text) names Clement. The vendored Protrepticus I passage (anf02 lines 15097-15410, trimmed) does not reach the New Song wording."
+  },
+  {
+   "answer_words": "Near the end of our years, Athanasius put our whole hope in one sentence",
+   "source_words": "Athanasius, in a book usually dated about 318, put the same conviction in one sentence",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus text. The record dates the work to about 318 with a hedge ('usually dated'), in a window running to 373. 'Our whole hope' also enlarges 'the same conviction'."
+  },
+  {
+   "answer_words": "That is the whole of what we believed, and everything else grew from it.",
+   "source_words": "the whole community's faith, when the surviving sources are intellectual",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus use_note.not_for, and its tension 'the intellectual register of the surviving sources vs the whole-community faith the sacraments carried'."
+  },
+  {
+   "answer_words": "From the beginning we worshiped him as God's Word, and we baptized into Father, Son, and Holy Spirit.",
+   "source_words": "For the Fathers, after speaking of the faith in the Son, straightway added, 'And we believe in the Holy Ghost,' ... one God, known in the holy and perfect Trinity, baptized into which",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The only cited support for the triadic baptism is Athanasius, Ad Afros 11 (npnf204 line 60954), a synodal letter of about 369 about the Nicene creed. It does not show baptismal practice 'from the beginning' of this world's window. The Origen line 20565 ('God the Word') supports the worship claim, not the baptismal formula; the record itself notes this."
+  },
+  {
+   "answer_words": "That word fenced the worship we had always given, rather than inventing it.",
+   "source_words": "the pre-Nicene writers speak of the Logos with subordinationist-sounding language later ruled out - the world's own century of clarification, held honestly",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus tensions, and the not_for in both alx.dw.jesus and alx.dw.was-jesus-god against implying that pre-Nicene language was already Nicene. The answer gives an unbroken continuity and leaves out the subordinationist-sounding strand."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "item_id": "i96afe7f7e0ce",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says each of the twenty-three Demonstrations was written to refute a named rival or correct an error, but the cited Demonstration X is a pastoral exhortation that names no one."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Sozomen's account of Ephrem answering Harmonius's songs is widened into a contest with Marcion and Mani as well, and the polemic is softened."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Its claims about the evidence go past what teaching texts and later chronicle can show, and it presents later tradition as plainly shown."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers who settled disputes, and then turns explicitly to the evidence."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps bishops, synods and teachers distinct, but it softens the scornful polemic that the world's own record shows."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member speaking, in the world's own images of the sage, the poet and the sung refrain."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It says no standing court existed, but it does not say that the evidence for how this worked is thin and late."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world, about its bishops, its hymns and its boundary."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is somewhat long, and the first paragraph is the record's text almost verbatim."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The sage', 'our poet', the Demonstrations, and Bardaisan, Marcion and Mani are not introduced for an ordinary reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "twenty-three Demonstrations, each one written to refute a rival teacher by name or to correct a wrong turn inside the faith.",
+   "source_words": "Pastors are set over the flock, and give the sheep the food of life. Whosoever is watchful, and toils in behalf of his sheep, is careful for his flock",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Aphrahat Demonstration X, Of Pastors (npnf213 lines 26853-27094). This is pastoral exhortation and names no rival. No cited record says every Demonstration is a refutation."
+  },
+  {
+   "answer_words": "answered Bardaisan, Marcion, and Mani not by silencing them but by singing the true teaching louder.",
+   "source_words": "Harmonius, his son ... was the first to subdue his native tongue to meters and musical laws; these verses he delivered to the choirs ... Our great poet, who sang so well, could also be scornful. ... Our polemic flattened neighbors into demons' tools.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Sozomen III.16 (npnf202 lines 32040-32181) names only Bardesanes and Harmonius, and Marcion and Mani appear in no cited source. syr.dw.unsettled records the poet's scorn, which 'not by silencing them' softens."
+  },
+  {
+   "answer_words": "That much the writings themselves show us plainly.",
+   "source_words": "'how do we know how that worked' - thinly: the record is teaching texts and later chronicle, not minutes",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.decides tensions. The visitor asked directly about evidence, and the record's answer, that the evidence is thin, is not given."
+  },
+  {
+   "answer_words": "The Persian bishops fought over their own chief's claim to first place. The persecution left the chief seat empty for twenty years.",
+   "source_words": "the Persian hierarchy's early shape is knowable only through later tradition - both stay open",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.decides tensions. These claims rest on later chronicle and on GEDSH, which is not vendored (source_passages_unresolved), yet the answer states them as plain fact."
+  }
+ ]
+}

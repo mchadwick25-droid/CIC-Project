@@ -1,0 +1,89 @@
+{
+ "item_id": "icaa772a2b0ad",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Symeon charge broadly matches Sozomen, but the accusers (Magi and Jews) become 'the King of Kings' court' and the one bishop becomes 'Persia's bishops'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Sozomen's account is used loosely: he gives the Magi's anger at Christian growth as a cause, and the answer reduces this to a single Rome-loyalty cause."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The closing 'targets in plain sight' inference, and the implication that catacomb-hiding was really another city's story, go beyond what the sources show."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with a direct 'No' and gives the reason at once."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Edessa on the Roman side and the Persian church distinct, and it moves the question to this world's own frontier."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and spoken, with a sharp turn in the second paragraph."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The 'No' is warranted for this world by the record, and nothing disputed is overstated, apart from the catacomb aside noted under accuracy."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the frontier church."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Simeon and 'the King of Kings' are not identified for a general reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "No. That is another city's story, not ours. ... We were not hiding in catacombs.",
+   "source_words": "a claim that these Christians hid in catacombs",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.outsiders-empire use_note not_for only rules out catacomb-hiding for this world. No cited source supports the implied claim that another city's Christians regularly hid in catacombs, and the catacombs were burial grounds. The answer endorses a popular myth in passing."
+  },
+  {
+   "answer_words": "The King of Kings' court accused Persia's bishops of loving Rome.",
+   "source_words": "They therefore brought accusations before Sapor, the reigning sovereign, against Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia, and charged him with being a friend of the Cæsar of the Romans",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Sozomen HE II.9, npnf202 lines 28868-28980. The accusers were the Magi and the Jews, who came before the king, and the one named target was Symeon, not 'Persia's bishops'."
+  },
+  {
+   "answer_words": "When Rome's emperor became a Christian, the church on the Persian side paid for it.",
+   "source_words": "When, in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi ... became deeply incensed against them. The Jews, who through envy ... were likewise offended.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen HE II.9. Sozomen gives the Magi's resentment of Christian growth as the first cause. The Constantine link is a modern reconstruction (the record's own position), and the answer does not mark it as interpretation."
+  },
+  {
+   "answer_words": "So the persecution that came was open and brutal, not something that made people hide underground. It made them targets in plain sight.",
+   "source_words": "at first, ground the Christians with excessive taxes ... Afterwards, however, he commanded that the priests and conductors of the worship of God should be slain with the sword. The churches were demolished",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen HE II.9. Sozomen describes taxes, executions and demolished churches but says nothing about whether people hid. The answer's contrast is its own inference, and this added sentence is not in the record text."
+  },
+  {
+   "answer_words": "The charge laid against Simeon was that his sympathies served the emperor.",
+   "source_words": "Symeon, who was then archbishop of Seleucia and Ctesiphon ... charged him with being a friend of the Cæsar of the Romans, and with communicating the affairs of the Persians to him.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Sozomen HE II.9. Simeon is never identified as the bishop of the Persian capital, so a general reader cannot place him. The spying charge ('communicating the affairs of the Persians') is softened to 'sympathies'."
+  }
+ ]
+}
