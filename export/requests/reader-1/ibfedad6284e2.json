@@ -1,0 +1,651 @@
+{
+ "item_id": "ibfedad6284e2",
+ "kind": "blind",
+ "reader": "reader-1",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Does any present-day church continue your community's exact tradition?",
+ "answer": "None that we know of. Our own world closed before the questions that later separated one tradition from another had been settled. We never agreed on whether one bishop or a council of elders should lead. Polycrates told Victor of Rome that he would not be frightened into changing what his own relatives had held: “As for us, we keep the exact day with great care, adding nothing and taking nothing away. For in Asia great luminaries have gone to their rest, and they will rise again on the day the Lord comes. And I too, Polycrates, the least of you all, follow the tradition of my relatives, some of whom I have succeeded. Seven of my relatives were bishops, and I am the eighth. My relatives always kept the day when the people put away the leaven. I myself, brothers, am sixty-five years old in the Lord. I have met the brothers in every part of the world, and I have read through all of Holy Scripture. So I am not frightened by the things people say to terrify us. For those greater than I have said: \"We ought to obey God rather than men.\"”\n\nIn at least one community among us, thanks was given first over the cup, then over the bread, with no story of a supper or betrayal spoken in the prayers. We do not know how far that order reached beyond that one community. The arguments that split later traditions into separate churches came after us. Constantine, whose reign some call a watershed, came more than a hundred years after our own record ends. He is simply not part of our story. What we can tell you is what was still being argued among us, still held in different ways in different places, when our own time closed. The settled lines belong to the world that came after.",
+ "cited_records": [
+  {
+   "id": "pahc.quote.polycrates-to-victor",
+   "record_type": "quote",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.second-third-century-remains",
+     "locus": "Polycrates of Ephesus, from his Epistle to Victor and the Roman Church, preserved in Eusebius HE V.24 (cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml, lines 72578-72623; the letter begins at line 72521)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Polycrates tells Victor of Rome that Asia keeps the exact Passover day, as his bishop relatives did, and will not be frightened into changing.",
+    "not_for": [
+     "a claim that Rome's authority over other churches was accepted in this period",
+     "a claim that churches everywhere kept the feast on the same day"
+    ],
+    "years": {
+     "from": 189,
+     "to": 199
+    },
+    "status": "reviewed"
+   },
+   "text": "As for us, then, we scrupulously observe the exact day, neither adding nor taking away. For in Asia great luminaries have gone to their rest, who shall rise again in the day of the coming of the Lord... Moreover I also, Polycrates, who am the least of you all, in accordance with the tradition of my relatives, some of whom I have succeeded—seven of my relatives were bishops, and I am the eighth, and my relatives always observed the day when the people put away the leaven—I myself, brethren, I say, who am sixty-five years old in the Lord, and have fallen in with the brethren in all parts of the world, and have read through all Holy Scripture, am not frightened at the things which are said to terrify us. For those who are greater than I have said, \"We ought to obey God rather than men.\"",
+   "modern_rendering": "As for us, we keep the exact day with great care, adding nothing and taking nothing away. For in Asia great luminaries have gone to their rest, and they will rise again on the day the Lord comes... And I too, Polycrates, the least of you all, follow the tradition of my relatives, some of whom I have succeeded. Seven of my relatives were bishops, and I am the eighth. My relatives always kept the day when the people put away the leaven. I myself, brothers, am sixty-five years old in the Lord. I have met the brothers in every part of the world, and I have read through all of Holy Scripture. I am not frightened by the things people say to terrify us. For those greater than I have said: \"We ought to obey God rather than men.\"",
+   "modern_lens_note": "The dispute is over the date of the Passover: Asia kept it on the fourteenth day of the month whenever it fell, Rome always on a Sunday. \"The things which are said to terrify us\" is Victor's threat to cut Asia out of communion, which he then did. The quoted line is Acts 5:29, spoken by Peter to the Sanhedrin - Polycrates is answering Rome with the words the apostles used to the authorities that tried them.",
+   "speaker_or_author": "Polycrates, bishop of Ephesus, writing to Victor of Rome"
+  },
+  {
+   "id": "pahc.story.day-under-bishop-and-presbyters",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Inferential-Thin",
+    "divergence_note": "Inferential-Thin always, per Tier 4. The most fully composite story in this repository, drawing across four separate primary sources, deliberately holding this world's two structurally parallel authority answers in explicit parallel rather than resolving them."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "Magnesians 6; Smyrnaeans 8",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "44",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.shepherd-hermas",
+     "locus": "Vision 2.4.3",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "A member's ordinary day differed by which answer to who leads their community held, one built around a named bishop, the other around a council of elders.",
+    "not_for": [
+     "two settled denominations of church government",
+     "a documented person who lived under both patterns"
+    ],
+    "years": {
+     "from": 80,
+     "to": 180
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 4,
+   "tellable_as": "A member's ordinary day looked different under each of our two answers to 'who leads.' One answer centered on a single, named bishop. The other centered on a council of long-serving elders.",
+   "text": "This is how it would have been, in the typical life of someone formed under each of our two parallel answers to the question of who leads. In a community formed like Ignatius's own churches, a member's day would center on the bishop. A eucharist counted as valid only if the bishop led it or allowed it. Members were to follow the bishop as Jesus Christ follows the Father. The presbyters were honored as 'the assembly of the apostles,' and the deacons were entrusted with 'the ministry of Jesus Christ.' Every significant act of communal life, from baptism to the love-feast, was checked against a single, named, visible authority. His approval made it secure and valid. In a community formed like Rome's own, a member's day would center differently. (This is the Rome that produced 1 Clement - the Rome that Hermas addresses through named figures like Clement and Grapte, rather than a single bishop.) Authority sat with presbyters who held office by appointment and long, blameless service, removable only for genuine cause. As 1 Clement's own argument insists: 'we see that ye have removed some men of excellent behaviour from the ministry, which they fulfilled blamelessly and with honour.' Authority was spread across recognized elders, not concentrated in one visible figure. Both pictures are reconstructions of what it would have meant to live inside each of our own answers. Neither is presented as more original, more correct, or more typical than the other.",
+   "absent_detail": "No source describes a member who actually experienced both patterns, or moved between a Strand A and a Strand B community - this comparison is this world's own analytical construction, not a documented individual's own account of living under both.",
+   "modern_contrast": "A modern reader often hears \"bishop\" versus \"council of presbyters\" as a choice between two already-formed denominations - Episcopalian-style versus Presbyterian-style church government, settled traditions a person picks between. This world's own record frames it differently: both patterns were live, unresolved answers inside the same still- forming movement, held by communities that considered themselves one people, not two settled churches choosing sides.\n"
+  },
+  {
+   "id": "pahc.story.didache-eucharist",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Inferential-Thin",
+    "divergence_note": "Inferential-Thin always, per Tier 4 - a composite reconstruction of a distinctive, attested practice, genuinely different in kind from Justin's (Story 006) and Ignatius's (Story 011) own eucharistic material, not a variant retelling of the same underlying practice. Every element traces to the Didache's own text."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "9-10, 14",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "In a community following the Didache's order, thanks is given first over the cup, then the bread, with no story of a supper or betrayal.",
+    "not_for": [
+     "a defective or incomplete version of the real eucharist",
+     "an order known or adopted outside the Didache's own community"
+    ],
+    "years": {
+     "from": 80,
+     "to": 150
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 4,
+   "tellable_as": "In a community that followed the Didache's order, thanks was given first over the cup, then over the bread. No story of a supper or a betrayal appears in the prayers. They speak of the vine, of life and knowledge, and of a scattered people gathered into one.",
+   "text": "This is how it would have been, in a community that gathered and gave thanks the way the Didache instructs. Over the cup, first, before the bread: \"We thank thee, our Father, for the holy vine of David Thy servant, which Thou madest known to us through Jesus Thy Servant; to Thee be the glory for ever.\" Then over the broken bread: \"We thank Thee, our Father, for the life and knowledge which Thou madest known to us through Jesus Thy Servant... Even as this broken bread was scattered over the hills, and was gathered together and became one, so let Thy Church be gathered together from the ends of the earth into Thy kingdom.\" No one who was not baptized ate or drank of this thanksgiving, \"for concerning this also the Lord hath said, Give not that which is holy to the dogs.\" After all had eaten their fill, a longer thanksgiving followed - for God's holy name, for knowledge and faith and immortality - asking that the Church be remembered, gathered, and made perfect. It closed with the community's own cry: \"If any one is holy, let him come; if any one is not so, let him repent. Maran atha. Amen.\" On the Lord's own day, the community would gather, break bread, and give thanks, \"after having confessed your transgressions, that your sacrifice may be pure\" - anyone at variance with another was to be reconciled first, \"that your sacrifice may not be profaned.\" Nowhere in this order does anyone tell the story of a supper, a betrayal, or a body and blood given in memory. The thanks are for the vine, for life and knowledge, and for a scattered people gathered into one.",
+   "telling": "A community that followed the Didache gave thanks over the cup first. \"We thank you, our Father, for the holy vine of David your servant,\" the prayer begins. This picture is pieced together from the Didache's own instructions.\n\nThen came thanks over the broken bread, for the life and knowledge made known through Jesus. The prayer says this broken bread was once scattered over the hills, and was gathered together to become one. In the same way, the prayer asks God to gather the Church from the ends of the earth into his kingdom. Nowhere in these prayers does anyone tell the story of a supper or a betrayal.\n\nOnly the baptized ate or drank of this thanksgiving. After all had eaten their fill, a longer thanksgiving followed, for God's holy name and for knowledge and faith and immortality. It closed with the community's own cry, Maran atha, and then Amen.\n\nEvery Lord's day the community gathered to break bread and give thanks, after first confessing their sins. Anyone at odds with another had to be reconciled before joining in.",
+   "absent_detail": "Nothing in this text says whether any other community ever adopted this specific order, or whether it was known outside the single community that produced the Didache.",
+   "modern_contrast": "A modern reader often hears an order with no institution narrative, cup before bread, as a defective or incomplete version of \"the real\" eucharist. This world's own record frames it differently: this community's thanksgiving had its own coherent logic - knowledge, the vine, a scattered people gathered into one - genuinely different in kind from Justin's or Ignatius's own eucharistic material, not a partial copy of either.\n"
+  },
+  {
+   "id": "pahc.witness.outsider-view",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.pliny-letters",
+     "locus": "10.96 (Pliny's own report of what he found)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The clearest outsider account is Pliny's report of what informants told him: pre-dawn hymns to Christ as God, an oath, a harmless meal.",
+    "not_for": [
+     "a claim that this world hid in catacombs or left securely identified buildings or inscriptions",
+     "a claim about Constantine, who reigned long after this world closed",
+     "an eyewitness account by Pliny rather than his informants' testimony",
+     "a claim that the worship details came from the tortured ministrae"
+    ],
+    "years": {
+     "from": 111,
+     "to": 113
+    },
+    "status": "reviewed"
+   },
+   "text": "We can't tell you about hiding in catacombs. No grave or building from our own time can be shown to be ours. The tunnels you may be picturing belong to people who came generations after us. We can't tell you whether Constantine corrupted anything either. He reigned more than a hundred years after our own record ends. He is simply not part of our story. What we can give you is a real outsider's account. A Roman governor wrote down what he was told: that we met before dawn on a set day, sang a song to Christ as God, and bound ourselves by oath not to steal, not to break faith, not to commit adultery. Later, he was told, we met again for a meal. He described it as common yet harmless. He did not see any of this himself; he wrote down what people told him. He also had two enslaved women tortured to find out more. He called them ministrae, his own Latin word for them. Whether we used that word ourselves, we cannot say. He wrote that he found nothing but a depraved and immoderate superstition.",
+   "positions": [
+    "No catacomb, church building, or inscription can be securely tied to this world in this window - hiding underground in catacombs belongs to a later time and a later kind of pressure than anything this world's own record shows.",
+    "Constantine reigns over a century after this world's own close - this world cannot answer for him one way or the other, honestly, because it never reached him.",
+    "The clearest outsider account this world has is a Roman governor's own report of what those he questioned told him: that they met before dawn on a fixed day, sang a song to Christ as God, bound themselves by oath against theft and adultery and broken faith, then met again later for a meal they themselves called, in his own recorded phrase, 'common yet harmless.'"
+   ],
+   "tensions": [
+    "Pliny's report is the nearest thing this world has to an outsider's honest description, but it records what his own informants told him, not what he personally witnessed - and part of what he learned came from two enslaved women he tortured, not a neutral survey. What is strange to him (a pre-dawn oath, informants who called their own meal harmless) may not be everything a different outsider would have named."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.quote.polycrates-to-victor",
+   "source_id": "pahc.source.second-third-century-remains",
+   "locus": "Polycrates of Ephesus, from his Epistle to Victor and the Roman Church, preserved in Eusebius HE V.24 (cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml, lines 72578-72623; the letter begins at line 72521)",
+   "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "division_path": [
+    "Remains of the Second and Third Centuries.",
+    "Polycrates, Bishop of Ephesus."
+   ],
+   "lines": "72578-72600",
+   "trimmed": false,
+   "text": "known Polycarp, and Irenæus also. He seems to have presided over a synod of Asiatic bishops ( a.d. 196) which came together to consider this matter of the Paschal feast. It is surely noteworthy that nobody doubted that it was kept by a Christian and Apostolic ordinance. So St. Paul argues from its Christian observance, in his rebuke of the Corinthians. 1 Cor. v. 7, 8 , and margin of Revised Version; also Acts xii. 4 and 12 . They were keeping it “unleavened” ceremonially, and he urges a spiritual unleavening as more important. The Christian hallowing of Pentecost connects with the Paschal argument. Acts ii. 1, xx. 16; 1 Cor. xvi. 8 . The Christian Sabbath hinges on these points. From His Epistle to Victor and the Roman Church Concerning the Day of Keeping the Passover. In Eusebius, Hist. Eccl ., v. 24. As for us, then, we scrupulously observe the exact day, ᾽Αῤῥαδιούργητον ἄγομεν τὴν ἡμέραν . neither adding nor taking away. For in Asia great luminaries Στοιχεῖα . have gone to their rest, who shall rise again in the day of the coming of the Lord, when He cometh with glory from heaven and shall raise again all the saints. I speak of Philip, one of the twelve apostles, [See vol. vii. p. 500, n. 6. Great confusions adhere to this name.] who is laid to rest at Hierapolis; and his two daughters, who arrived at old age unmarried; Δύο θυγατέρες αὐτοῦ γεγηρακυῖαι παρθένοι . his other daughter also, who passed her life Πολιτευσαμένη . [ Phil. iii. 20 , Greek .] under the influence of the Holy Spirit, and reposes at Ephesus; John, moreover, who reclined on the Lord’s bosom, and who became a priest wearing the mitre, Πέταλον . [Probably the ornament of the high priest; Exod. xxviii. 35, 36 .] and a witness and a teacher—he rests at Ephesus. Then there is Polycarp, both bishop and martyr at Smyrna; and Thraseas from Eumenia, both bishop and martyr, who rests at Smyrna. Why should I speak of Sagaris, bishop and martyr, who rests at Laodicea? of the blessed Papirius, moreover? and of Melito the eunuch, [i.e., spiritually; embracing a chaste celibacy in deference to Christ. Matt. xix. 12 .] who performed all his actions under the influence of the Holy Spirit, and lies at Sardis, awaiting the visitation ᾽Επισκοπην . from heaven, when he shall rise again from the dead? These all kept the passover on the fourteenth. day of the month , in accordance with the Gospel, without ever deviating from it, but keeping to the rule of faith. Moreover I also, Polycrates, who am the least of you all, in accordance with the"
+  },
+  {
+   "record_id": "pahc.story.day-under-bishop-and-presbyters",
+   "source_id": "pahc.source.ignatius-letters",
+   "locus": "Magnesians 6; Smyrnaeans 8",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "IGNATIUS",
+    "Epistle to the Magnesians: Shorter and Longer Versions",
+    "Chapter VI.—Preserve harmony."
+   ],
+   "lines": "5847-5886",
+   "trimmed": false,
+   "text": "Chapter VI.—Preserve harmony. Since therefore I have, in the persons before mentioned, beheld the whole multitude of you in faith and love, I exhort you to study to do all things with a divine harmony, Literally, “in harmony of God.” while your bishop presides in the place of God, and your presbyters in the place of the assembly of the apostles, along with your deacons, who are most dear to me, and are entrusted with the ministry of Jesus Christ, who was with the Father before the beginning of time, Literally, “before the ages.” and in the end was revealed. Do ye all then, imitating the same divine conduct, Literally, “receiving the like manners of God.” pay respect to one another, and let no one look upon his neighbour after the flesh, but do ye continually love each other in Jesus Christ. Let nothing exist among you that may divide you; but be ye united with your bishop, and those that preside over you, as a type and evidence of your immortality. The meaning is here doubtful. Since therefore I have, in the persons before mentioned, beheld the whole multitude of you in faith and love, I exhort you to study to do all things with a divine harmony, Literally, “in harmony of God.” while your bishop presides in the place of God, and your presbyters in the place of the assembly of the apostles, along with your deacons, who are most dear to me, and are entrusted with the ministry of Jesus Christ. He, being begotten by the Father before the beginning of time, Literally, “before the ages.” was God the Word, the only-begotten Son, and remains the same for ever; for “of His kingdom there shall be no end,” Dan. ii. 44 , Dan. vii. 14, 27 . says Daniel the prophet. Let us all therefore love one another in harmony, and let no one look upon his neighbour according to the flesh, but in Christ Jesus. Let nothing exist among you which may divide you; but be ye united with your bishop, being through him subject to God in Christ."
+  },
+  {
+   "record_id": "pahc.story.day-under-bishop-and-presbyters",
+   "source_id": "pahc.source.first-clement",
+   "locus": "44",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter XLIV.—The ordinances of the apostles, that there might be no contention respecting the priestly office."
+   ],
+   "lines": "1911-1945",
+   "trimmed": false,
+   "text": "Chapter XLIV.—The ordinances of the apostles, that there might be no contention respecting the priestly office. Our apostles also knew, through our Lord Jesus Christ, and there would be strife on account of the office Literally, “on account of the title of the oversight.” Some understand this to mean, “in regard to the dignity of the episcopate;” and others simply, “on account of the oversight.” of the episcopate. For this reason, therefore, inasmuch as they had obtained a perfect fore-knowledge of this, they appointed those [ministers] already mentioned, and afterwards gave instructions, The meaning of this passage is much controverted. Some render, “left a list of other approved persons;” while others translate the unusual word ἐπινομή , which causes the difficulty, by “testamentary direction,” and many others deem the text corrupt. We have given what seems the simplest version of the text as it stands. [Comp. the versions of Wake, Chevallier, and others.] that when these should fall asleep, other approved men should succeed them in their ministry. We are of opinion, therefore, that those appointed by them, i.e., the apostles. or afterwards by other eminent men, with the consent of the whole Church, and who have blamelessly served the flock of Christ in a humble, peaceable, and disinterested spirit, and have for a long time possessed the good opinion of all, cannot be justly dismissed from the ministry. For our sin will not be small, if we eject from the episcopate Or, “oversight.” those who have blamelessly and holily fulfilled its duties. Literally, “presented the offerings.” Blessed are those presbyters who, having finished their course before now, have obtained a fruitful and perfect departure [from this world]; for they have no fear lest any one deprive them of the place now appointed them. But we see that ye have removed some men of excellent behaviour from the ministry, which they fulfilled blamelessly and with honour."
+  },
+  {
+   "record_id": "pahc.story.day-under-bishop-and-presbyters",
+   "source_id": "pahc.source.shepherd-hermas",
+   "locus": "Vision 2.4.3",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "THE PASTOR OF HERMAS",
+    "Book First.—Visions",
+    "Vision Second.  Again, of His Neglect in Chastising His Talkative Wife and His Lustful Sons, and of His Character."
+   ],
+   "lines": "991-1027",
+   "trimmed": false,
+   "text": "Chap. IV. Now a revelation was given to me, my brethren, while I slept, by a young man of comely appearance, who said to me, “Who do you think that old woman is from whom you received the book?” And I said, “The Sibyl.” “You are in a mistake,” says he; “it is not the Sibyl.” “Who is it then?” say I. And he said, “It is the Church.” The Church . The Church of God.— Vat . [See Grabe’s note, Bull’s Defens. Fid. Nicæn ., 1. cap. 2. sec. 6; Works, vol. v. part. 1. p. 67.] And I said to him, “Why then is she an old woman?” “Because,” said he, “she was created first of all. On this account is she old. And for her sake was the world made.” After that I saw a vision in my house, and that old woman came and asked me, if I had yet given the book to the presbyters. And I said that I had not. And then she said, “You have done well, for I have some words to add. But when I finish all the words, all the elect will then become acquainted with them through you. You will write therefore two books, and you will send the one to Clemens and the other to Grapte. Grapte is supposed to have been a deaconess. And Clemens will send his to foreign countries, for permission has been granted to him to do so. [Here, as in places that follow, is to be noted a development of canon law, that could hardly have existed in the days of the Pauline Hermas. He is supposed to be a lector, who might read for the edification of the elect, if permitted by the presbyters. Grapte, the deaconess, is supposed to have charge of widows and orphans; while Clement, only, has canonical right to authenticate books to foreign churches, as the Eastern bishops were accustomed to authenticate canonical Scriptures to him and others. The second Hermas falls into such anachronisms innocently, but they betray the fiction of his work. Compare the Apost. Constitutions with (apocryphal) authentications by Clement.] And Grapte will admonish the widows and the orphans. But you will read the words in this city, along with the presbyters who preside over the Church.”"
+  },
+  {
+   "record_id": "pahc.story.didache-eucharist",
+   "source_id": "pahc.source.didache",
+   "locus": "9-10, 14",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles"
+   ],
+   "lines": "12954-13006",
+   "trimmed": true,
+   "text": "Chapter IX. The eucharistic prayers of this and the following chapter are only partially reproduced in Apostolic Constitutions , vii. 25, 26; that of verse 2 has no parallel. —The Thanksgiving (Eucharist). 1. Now concerning the Thanksgiving (Eucharist), thus give thanks. 2. First, concerning the cup: This is a variation from the order of the New Testament and of all liturgies: probably this led to its omission in Apostolic Constitutions . The word “for” may be substituted for “concerning” here and in verse 3. [Possibly a response for recipients.] We thank thee, our Father, for the holy vine of David Thy servant, Peculiar to this passage, but derived from a common scriptural figure and from the paschal formula. Comp. especially John xv. 1 ; Matt. xxvi. 29 ; Mark xiv. 25 . which Thou madest known to us through Jesus Thy Servant; to Thee be the glory for ever. 3. And concerning the broken bread : The word κλάσμα is found in the accounts of the feeding of the multitude ( Matt. xiv. 20 , xv. 37, and parallels); it was naturally applied to the broken bread of the Eucharist. We thank Thee, our Father, for the life and knowledge which Thou madest known to us through Jesus Thy Servant; to Thee be the glory for ever. 4. Even as this broken bread was scattered over the hills, This reference to “hills,” or “mountains,” is used as an argument against the Egyptian origin of the Teaching. and was gathered together and became one, so let Thy Church be gathered together from the ends of the earth into Thy kingdom; This part of the verse is found in Apostolic Constitutions . Schaff properly calls attention to the distinction here made between “Thy Church” and “Thy kingdom.” for Thine is the glory and the power through Jesus Christ for ever. 5. But let no one eat or drink of your Thanksgiving (Eucharist), but they who have been baptized into the name of the Lord; for concerning this also the Lord hath said, Give not that which is holy to the dogs. Matt. vii. 6 . Chapter X. This post-communion thanksgiving is f ound in Apostolic Constitutions , vii. 26, but with many omissions, alterations, and additions. Still, the correspondence in thought and language is very remarkable. Schaff cites a similar prayer at the Passover (after the Hallel cup). —Prayer After Communion. 1. But after ye are filled, “After the participation” ( Apostolic Constitutions ) points to a distinct Eucharistic service. Here the Lord’s Supper is evidently connected with the Agape [a noteworthy suggestion]; comp. 1 Cor. xi. 20–22 , 33. This is an evidence of early date; comp. Justin Martyr , Apol."
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "pahc.witness.outsider-view",
+   "source_id": "pahc.source.pliny-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ]
+}

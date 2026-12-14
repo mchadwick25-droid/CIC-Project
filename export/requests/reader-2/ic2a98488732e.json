@@ -1,0 +1,707 @@
+{
+ "item_id": "ic2a98488732e",
+ "kind": "blind",
+ "reader": "reader-2",
+ "world": "syr",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "When your people disagreed about doctrine, who settled it, and what evidence tells us that process actually worked that way?",
+ "answer": "The right to decide disputed belief was still being worked out among us, and our record shows the working. There were bishops - Nisibis remembered its line of them with love, and our tradition remembers that one of them sat at the great council of Nicaea. There were synods: the sage himself drafted a letter in the name of assembled bishops and clergy. There were teachers whose word carried because their teaching held. But no settled machinery stood over the whole. The Persian bishops fought over their own chief's claim to first place. The persecution left the chief seat empty for twenty years. And only at the very end of our years did a synod under royal protection give the Persian church a settled order.\n\nIn practice, disputed belief was met with teaching, with answers in writing, and with our own boundary - not with a standing court. The sage's Demonstrations are themselves evidence of the process: letters answering error, dated to the year, addressed sometimes to one person and sometimes to many, and one of them written in bishops' names without the sage's own office ever being named. The poet answered rivals in sung madrashe - teaching hymns meant to be performed, so the congregation learned the faith by keeping the tune. That was the method: refutation by name, communion refused, and the line held in worship.\n\nWhat our evidence does NOT show is a verdict handed down by a standing authority that everyone acknowledged. The machinery for that came later. What we had was bishops whose standing was real but contested, teachers whose word held without title, and the covenant's own members whose vow carried weight of its own. Which of these finally outranked the others, we never settled in our own years.",
+ "cited_records": [
+  {
+   "id": "syr.dw.authority-lived",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "X (Of Pastors)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "I-XXI (Jacob, Babu, Valgash remembered)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.gedsh",
+     "locus": "the Persian sees",
+     "license": "in-copyright-consultation"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice describes bishops, the vowed covenant, and trusted teachers as parallel paths of authority, and says it never settled which finally outranked the others.",
+    "not_for": [
+     "a claim that the Persian church had a settled hierarchy under one head throughout",
+     "a known office or rank for Aphrahat",
+     "an account of how members experienced plural authority, which is unattested"
+    ],
+    "years": {
+     "from": 300,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "text": "Authority among us lay first with shepherds - bishops. Nisibis sang of its own, Jacob and Babu and Valgash, as the city's fathers and the ones who prayed for it. The Persian church had its bishops too, enough of them to quarrel over precedence. The sage wrote of pastors gently and sternly: the good shepherd gives himself for the flock. But office was not the only path a community's trust ran along. The covenant's vowed men and women carried a standing of their own. And a teacher whose word held could write to bishops in a synod's name. The sage himself did, and no one now knows his rank. Anyone came to have authority by being made a bishop, by taking the vow, or by being found trustworthy over time. Which of these finally outranked the others, we never settled in our own years.",
+   "positions": [
+    "bishops led and were beloved - the episcopal line is part of the community's own memory",
+    "the covenant order and received teachers were real authority pathways beside office",
+    "the hierarchy's reach and ranking stayed genuinely unsettled through the whole window"
+   ],
+   "tensions": [
+    "the lived texture of negotiating plural authority is not attested - the condition is documented, the experience is not, and the difference is held"
+   ]
+  },
+  {
+   "id": "syr.dw.decides",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "X (Of Pastors); the Demonstration 14 synodal-letter tradition",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "I-XXI (the bishops' line remembered)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.socrates-historia-ecclesiastica",
+     "locus": "VII.8 (the synod's door opened at the close)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice says the right to settle disputed belief lay unsettled among bishops, occasional synods and trusted teachers until a royally protected synod at the window's close.",
+    "not_for": [
+     "a claim that a standing court or council adjudicated doctrine for the whole world",
+     "a claim that Aphrahat held a known church office",
+     "a detailed account of how decisions were made, since the record is teaching texts and later chronicle"
+    ],
+    "years": {
+     "from": 315,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "text": "The right to decide disputed belief was still being worked out among us, and our record shows the working. There were bishops - Nisibis remembered its line of them with love, and our tradition remembers that one of them sat at the great council of Nicaea. There were synods: the sage himself drafted a letter in the name of assembled bishops and clergy. There were teachers whose word carried because their teaching held. But no settled machinery stood over the whole. The Persian bishops fought over their own chief's claim to first place. The persecution left the chief seat empty for twenty years. And only at the very end of our years did a synod under royal protection give the Persian church a settled order. In practice, disputed belief was met with teaching, with answers in writing, and with our own boundary - not with a standing court.",
+   "positions": [
+    "episcopal authority was real: local bishops, occasional synods, one bishop at Nicaea",
+    "teaching authority ran alongside office - the sage's letters were received as weighty",
+    "no settled adjudicating structure existed across the whole world until the synod at its close",
+    "refutation and communal boundary, not trial, were how false teaching was actually met"
+   ],
+   "tensions": [
+    "whether the sage himself held office is unknown, and the Persian hierarchy's early shape is knowable only through later tradition - both stay open",
+    "'how do we know how that worked' - thinly: the record is teaching texts and later chronicle, not minutes"
+   ]
+  },
+  {
+   "id": "syr.dw.one-church",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-prose-refutations",
+     "locus": "the boundary drawn in argument",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.bardaisan-book-of-laws",
+     "locus": "'wherever we are, we are all called after the one name of Christ'",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.eusebius-historia-ecclesiastica",
+     "locus": "IV.29-30 (the rival currents)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice says rival Christ-invoking communities shared its streets and were met with refutation and refused communion, while it saw itself as one people under Christ's name.",
+    "not_for": [
+     "a claim that rivals were suppressed by councils or force in this window",
+     "a claim that the 'one name' line is the community's own rather than from Bardaisan's dialogue",
+     "an answer to which modern church continues this one"
+    ],
+    "years": {
+     "from": 200,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "We did not have denominations, not as the word is now meant. But our streets held rival communities who all invoked Christ. Marcion's people had their smaller Bible and their stranger God. Bardaisan's circle had their songs. Later came Mani's missionaries. The church handled them not with councils or force, in these years, but by keeping the line clear. We would not share their communion. Their teaching we answered by name, in prose and in song. And we held to the wholeness we had received: one God, the whole of Scripture, the body's resurrection. What we would have wanted said of us is the line our own era kept: wherever they are, Christians are all called after the one name of Christ. We knew ourselves as part of that one people, across two empires and beyond.",
+   "positions": [
+    "rival Christ-invoking communities were near neighbors, not distant abstractions",
+    "the church's response in-window was refutation and boundary, not coercion",
+    "its self-understanding was one people under one name, across every border it knew"
+   ],
+   "tensions": [
+    "the 'one name' line is preserved in the rival's own dialogue - the record's ironies run deep, and the attribution stays honest",
+    "whether a modern visitor could find 'their church' today is the doorway's question, not the window's - the voice speaks from inside its own years"
+   ]
+  },
+  {
+   "id": "syr.term.madrasha",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-hymns-on-faith-pearl",
+     "locus": "the Pearl cycle (the genre performed)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "passim (stanzas and refrains)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.sozomen-historia-ecclesiastica",
+     "locus": "III.16 (the rival hymnody answered in kind)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The madrasha is the stanzaic teaching hymn with refrain, Ephrem's chief vehicle for theological argument, sung by choirs rather than read, in which doctrine was taught as song.",
+    "not_for": [
+     "a claim that the hymn was mere decoration beside the real teaching",
+     "a claim that Ephrem matched a specific rival's meter",
+     "a claim that madrasha means the later Islamic school"
+    ],
+    "years": {
+     "from": 200,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "world_word": "madrasha (pl. madrashe)",
+   "plain_meaning": "The teaching hymn: a sung poem with stanzas and a refrain, made to be performed. Among us, doctrine was taught by singing it. The melody and the refrain carry the argument into the body, so the congregation learns the faith by keeping the tune.",
+   "quick_meaning": "The madrasha is the teaching hymn: a sung poem with a refrain. Among us, doctrine was taught by singing it.",
+   "senses": {
+    "informational": "The stanzaic teaching hymn with refrain - Ephrem's dominant vehicle for theological argument, performed by choirs (later accounts name the daughters of the covenant), often acrostic, meant to be sung rather than read.",
+    "evidential": "The genre was not Ephrem's invention: Bardaisan's circle had already made sung, stanzaic verse the register of popular theology in Edessa, and the church historians record Ephrem deliberately answering those songs with his own. Genre-level continuity is attested; claims about matching a specific rival's meter are not made.",
+    "personal": "For someone who learns by heart and not by argument: this world taught its deepest convictions as songs you could keep - the refrain does the remembering for you.",
+    "translational": "'Hymn' undersells it: the madrasha was itself the argument, not the decoration around one."
+   },
+   "false_friend": [
+    "hymn (a decorative worship song beside the real teaching)",
+    "madrasa (the later Islamic school - an unrelated word-echo)"
+   ],
+   "distortion_risk": "low"
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "syr.dw.authority-lived",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "X (Of Pastors)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Pastors."
+   ],
+   "lines": "26853-27094",
+   "trimmed": true,
+   "text": "Demonstration X. — Of Pastors. 1. Pastors are set over the flock, and give the sheep the food of life. Whosoever is watchful, and toils in behalf of his sheep, is careful for his flock, and is the disciple of our Good Shepherd, who gave Himself in behalf of His sheep. John x. 11 , sq. And whosoever brings not back his flock carefully, is likened to the hireling who has no care for the sheep. Be ye like, O Pastors, to those righteous Pastors of old. Jacob fed the sheep of Laban, and guarded them and toiled and was watchful, and so received the reward. For Jacob said to Laban:— Lo! twenty years am I with thee. Thy sheep and thy flocks I have not robbed and the males of thy sheep I have not eaten. That which was broken I did not bring unto thee, but thou required it at my hands! In the daytime the heat devoured me and the cold by night. Gen. xxxi. 38, 40 . My sleep departed from my eyes. Observe, ye Pastors, that Pastor, how he cared for his flock. He used to watch in the night-time to guard it and was vigilant; and he used to toil in the daytime to feed it. As Jacob was a pastor, so Joseph was a pastor and his brethren were pastors. Moses was a pastor, and David also was a pastor. So Amos was a pastor. These all were pastors who fed the sheep and led them well. 2. Now, why, my beloved, did these pastors first feed the sheep, and were then chosen to be pastors of men? Clearly that they might learn how a pastor cares for his sheep, and is watchful and toils in behalf of his sheep. And when they had learned the manners of pastors, they were chosen for the pastoral office. Jacob fed the sheep of Laban and toiled and was vigilant and led them well; and then he tended and guided well his sons, and taught them the pattern of pastoral work. And Joseph used to tend the sheep along with his brethren; and in Egypt he became guide to a numerous people, and led them back, as a good pastor does his flock. Moses fed the sheep of Jethro his father-in-law, and he was chosen from (tending) the sheep to tend his people, and as a good pastor he guided them. Moses bore his staff upon his shoulder, and went in front of his people that he was leading, and tended them for forty years; and he was vigilant and toiled on behalf of his sheep, a diligent and good pastor. When his Lord wished to"
+  },
+  {
+   "record_id": "syr.dw.decides",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "X (Of Pastors); the Demonstration 14 synodal-letter tradition",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Pastors."
+   ],
+   "lines": "26853-27094",
+   "trimmed": true,
+   "text": "Demonstration X. — Of Pastors. 1. Pastors are set over the flock, and give the sheep the food of life. Whosoever is watchful, and toils in behalf of his sheep, is careful for his flock, and is the disciple of our Good Shepherd, who gave Himself in behalf of His sheep. John x. 11 , sq. And whosoever brings not back his flock carefully, is likened to the hireling who has no care for the sheep. Be ye like, O Pastors, to those righteous Pastors of old. Jacob fed the sheep of Laban, and guarded them and toiled and was watchful, and so received the reward. For Jacob said to Laban:— Lo! twenty years am I with thee. Thy sheep and thy flocks I have not robbed and the males of thy sheep I have not eaten. That which was broken I did not bring unto thee, but thou required it at my hands! In the daytime the heat devoured me and the cold by night. Gen. xxxi. 38, 40 . My sleep departed from my eyes. Observe, ye Pastors, that Pastor, how he cared for his flock. He used to watch in the night-time to guard it and was vigilant; and he used to toil in the daytime to feed it. As Jacob was a pastor, so Joseph was a pastor and his brethren were pastors. Moses was a pastor, and David also was a pastor. So Amos was a pastor. These all were pastors who fed the sheep and led them well. 2. Now, why, my beloved, did these pastors first feed the sheep, and were then chosen to be pastors of men? Clearly that they might learn how a pastor cares for his sheep, and is watchful and toils in behalf of his sheep. And when they had learned the manners of pastors, they were chosen for the pastoral office. Jacob fed the sheep of Laban and toiled and was vigilant and led them well; and then he tended and guided well his sons, and taught them the pattern of pastoral work. And Joseph used to tend the sheep along with his brethren; and in Egypt he became guide to a numerous people, and led them back, as a good pastor does his flock. Moses fed the sheep of Jethro his father-in-law, and he was chosen from (tending) the sheep to tend his people, and as a good pastor he guided them. Moses bore his staff upon his shoulder, and went in front of his people that he was leading, and tended them for forty years; and he was vigilant and toiled on behalf of his sheep, a diligent and good pastor. When his Lord wished to"
+  },
+  {
+   "record_id": "syr.dw.decides",
+   "source_id": "syr.source.socrates-historia-ecclesiastica",
+   "locus": "VII.8 (the synod's door opened at the close)",
+   "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+   "division_path": [
+    "The Ecclesiastical History of Socrates Scholasticus.",
+    "Book VII",
+    "Propagation of Christianity among the Persians by Maruthas Bishop of Mesopotamia."
+   ],
+   "lines": "19126-19205",
+   "trimmed": true,
+   "text": "Chapter VIII.— Propagation of Christianity among the Persians by Maruthas Bishop of Mesopotamia. About this same time it happened that Christianity was disseminated in Persia, by reason of the following causes. Frequent embassies were sent to and fro between the sovereigns of Persia and the Roman empire, for which there were continual occasions. Necessity brought it about at that time that the Roman emperor thought proper to send Maruthas bishop of Mesopotamia, who has been before mentioned, Cf. VI. 15. on a mission to the king of the Persians. The king discovering great piety in the man treated him with great honor, and gave heed to him as one who was indeed beloved of God. This excited the jealousy of the magi, A caste of priests who exercised great influence in Persia mentioned both in the Old and the New Testament. Cf. Smith, Dict. of the Bible, art. Magi . whose influence is considerable over the Persian monarch, for they feared lest he should persuade the king to embrace Christianity. For Maruthas had by his prayers cured the king of a violent headache to which he had been long subject, and which the magi had been unable to relieve. The magicians therefore had recourse to this deception. As the Persians worship fire, and the king was accustomed to pay his adorations in a certain edifice to the fire which was kept perpetually burning, they concealed a man underneath the sacred hearth, ordering him to make this exclamation at the time of day when the king was accustomed to perform his devotion! ‘The king should be thrust out because he is guilty of impiety, in imagining a Christian priest to be loved by the Deity.’ When Isdigerdes—for that was the king’s name—heard these words, he determined to dismiss Maruthas, notwithstanding the reverence with which he regarded him. But Maruthas being truly a God-loving man, by the earnestness of his prayers, detected the imposition of the magi. Going to the king therefore he addressed him thus: ‘Be not deluded, O king,’ said he, ‘but when you again enter that edifice and hear the same voice, explore the ground below, and you will discover the fraud. For it is not the fire that speaks, but human contrivance does this.’ The king received the suggestion of Maruthas and went as usual to the little house where the ever-burning fire was. When he again heard the same voice, he ordered the hearth to be dug up; whereupon the impostor, who uttered the supposed words of the Deity, was discovered. Becoming indignant at the deception thus attempted the king commanded that the tribe of the magi should be decimated. When this was effected he permitted Maruthas"
+  },
+  {
+   "record_id": "syr.dw.one-church",
+   "source_id": "syr.source.eusebius-historia-ecclesiastica",
+   "locus": "IV.29-30 (the rival currents)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "division_path": [
+    "The Church History of Eusebius.",
+    "Book IV"
+   ],
+   "lines": "26189-26666",
+   "trimmed": true,
+   "text": "Chapter XXIX .— The Heresy of Tatian. From his Oratio (chap. 42) we learn that Tatian was born in Assyria, and that he was early educated in Greek philosophy, from which we may conclude that he was of Greek parentage,—a conclusion confirmed by the general tone of the Oratio (cf. Harnack, Ueberlieferung der Griech. Apol. p. 199 sq., who refutes Zahn’s opinion that Tatian was a Syrian by race). We learn from his Oratio also that he was converted to Christianity in mature life (cf. chap. 29 sq.). From the passage quoted in the present chapter from Irenæus, we learn that Tatian, after the death of Justin (whose disciple he was; see also chap. 16, above), fell into heresy, and the general fact is confirmed by Tertullian, Hippolytus, Clement of Alexandria, Origen, and others. Beyond these meager notices we have little information in regard to Tatian’s life. Rhodo (quoted in Bk. V. chap. 13, below) mentions him, and “confesses” that he was a pupil of Tatian’s in Rome, perhaps implying that this was after Tatian had left the Catholic Church (though inasmuch as the word “confesses” is Eusebius’, not Rhodo’s, we can hardly lay the stress that Harnack does upon its use in this connection). Epiphanius gives quite an account of Tatian in his Hær . XLVI. 1, but as usual he falls into grave errors (especially in his chronology). The only trustworthy information that can be gathered from him is that Tatian, after becoming a Christian, returned to Mesopotamia and taught for a while there (see Harnack, ibid. p. 208 sq.). We learn from his Oratio that he was already in middle life at the time when he wrote it, i.e. about 152 a.d. (see note 13, below), and as a consequence it is commonly assumed that he cannot have been born much later than 110 a.d. Eusebius in his Chron. (XII. year of Marcus Aurelius, 172 a.d. ) says, Tatianus hæreticus agnoscitur, a quo Encratitæ. There is no reason to doubt that this represents with reasonable accuracy the date of Tatian’s break with the Catholic Church. We know at any rate that it did not take place until after Justin’s death (165 a.d. ). In possession of these various facts in regard to Titian, his life has been constructed in various ways by historians, but Harnack seems to have come nearest to the truth in his account of him on p. 212 sq. He holds that he was converted about 150, but soon afterward left for the Orient, and while there wrote his Oratio ad Græcos; that afterward he returned to Rome and was an honored teacher in the Church for some time but finally becoming heretical, broke"
+  },
+  {
+   "record_id": "syr.term.madrasha",
+   "source_id": "syr.source.sozomen-historia-ecclesiastica",
+   "locus": "III.16 (the rival hymnody answered in kind)",
+   "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+   "division_path": [
+    "The Ecclesiastical History of Sozomen.",
+    "Book III",
+    "Concerning St. Ephraim."
+   ],
+   "lines": "32040-32181",
+   "trimmed": true,
+   "text": "Chapter XVI .— Concerning St. Ephraim . Ephraim the Syrian See below, vi. 34. This chapter is independent. Theod. iv. 29 has Soz. before him, and possibly also the same original. Cf. Hieron. de vir. illust . cxv. was entitled to the highest honors, and was the greatest ornament of the Catholic Church. He was a native of Nisibis, or his family was of the neighboring territory. He devoted his life to monastic philosophy; and although he received no instruction, he became, contrary to all expectation, so proficient in the learning and language of the Syrians, that he comprehended with ease the most abstruse theorems of philosophy. His style of writing was so replete with splendid oratory and with richness and temperateness of thought that he surpassed the most approved writers of Greece. If the works of these writers were to be translated into Syriac, or any other language, and divested, as it were, of the beauties of the Greek language, they would retain little of their original elegance and value. The productions of Ephraim have not this disadvantage: they were translated into Greek during his life, and translations are even now being made, and yet they preserve much of their original force, so that his works are not less admired when read in Greek than when read in Syriac. Basil, who was subsequently bishop of the metropolis of Cappadocia, was a great admirer of Ephraim, and was astonished at his erudition. The opinion of Basil, who is universally confessed to have been the most eloquent man of his age, is a stronger testimony, I think, to the merit of Ephraim, than anything that could be indited to his praise. It is said that he wrote three hundred thousand verses, and that he had many disciples who were zealously attached to his doctrines. The most celebrated of his disciples were Abbas, Zenobius, Abraham, Maras, and Simeon, in whom the Syrians and whoever among them pursued accurate learning make a great boast. Paulanas and Aranad are praised for their finished speech, although reported to have deviated from sound doctrine. I am not ignorant that there were some very learned men who formerly flourished in Osroëne, as, for instance, Bardasanes, who devised a heresy designated by his name, Cf. Euseb. H. E. iv. 30. and Harmonius, his son. It is related that this latter was deeply versed in Grecian erudition, and was the first to subdue his native tongue to meters and musical laws; these verses he delivered to the choirs, and even now the Syrians frequently sing, not the precise copies by Harmonius, but the same melodies. For as Harmonius was not altogether free from the errors of his father, and"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.dw.authority-lived",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.authority-lived",
+   "source_id": "syr.source.gedsh",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.dw.decides",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.one-church",
+   "source_id": "syr.source.ephrem-prose-refutations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.one-church",
+   "source_id": "syr.source.bardaisan-book-of-laws",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.term.madrasha",
+   "source_id": "syr.source.ephrem-hymns-on-faith-pearl",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.term.madrasha",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ]
+}

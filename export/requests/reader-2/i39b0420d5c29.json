@@ -1,0 +1,819 @@
+{
+ "item_id": "i39b0420d5c29",
+ "kind": "blind",
+ "reader": "reader-2",
+ "world": "syr",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "How would your community have regarded a person like the one asking you this?",
+ "answer": "We would have loved you and called you by your covenant name - one of the sons or daughters of the qyama, if you had taken the vow. That vow was for life: you promised celibacy for good, and you stayed in town among your own kin to serve the congregation - the fast, the watch, the vigil, the singing. We called you ihidaya, the Single One. That word named the vowed celibate, single-minded and undivided for God. And it was also our own title for Christ as the Only-Begotten. The two senses shared one root, so the one who lived single shared a name with Christ himself. Our own sage set the two side by side, writing that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice.\n\nThe covenant stood at the heart of our own community early on. The first writing we can date that talks about it comes from the year 337. That text treats the order as already set up. It needed correcting more than founding. How much earlier it began, we do not know. And what formal structure it had - whether there was a rule, or enclosure, or a settled hierarchy inside it - our record does not say [[THIN GROUND: qyama rule, covenant structure, enclosure, hierarchy]]. What we can show you is that it existed, and what its character was [[THIN GROUND: qyama rule, covenant structure, enclosure, hierarchy]].\n\nWe also cannot tell you what any particular morning felt like from the inside, or exactly how a service went. No order of worship survives from us - no manual, no teacher's letter laying out what came first and what came next. What we kept is hymns and teaching: the font sung as a womb, the sealing set on each one, the covenant vow taken before the water. The pieces are real and we can show you each of them. Our record never wrote down how they fit together on an actual morning: who stood where, and what was said in what order.\n\nBut we can offer you a picture, built from the pieces our record does hold. A typical morning in Nisibis before the city was ceded to Persia in 363 would have gone something like this. The covenant's vigil, with sung madrashe - our teaching-hymns. The harmony read: the one continuous Gospel story we heard in worship, not four separate books. And the vow lived at home, not away in the desert. That is a reconstruction. Every piece of it is separately attested, but no such specific morning is recorded anywhere.\n\nWhat we would have wanted you to hear is what our own sage called his people to. And he taught that faith is not finished in a day. Faith is a building. It rests on one foundation stone and goes up piece by piece. Fasting, prayer and love are each added like courses of stone.\n\nNow here is what we cannot tell you. We cannot give you the words of the daughters of the covenant themselves [[THIN GROUND: women, daughters of the covenant, bnat qyama, women's own words]]. What we have about them comes only through men's texts [[THIN GROUND: women, daughters of the covenant, bnat qyama, women's own words]]. No writing by a woman of our own has come down to us [[THIN GROUND: women, daughters of the covenant, bnat qyama, women's own words]]. And we cannot tell you what an ordinary believer who was not part of the covenant would have made of your life [[THIN GROUND: ordinary believers, laity, lay, everyday members]]. They are in our record only as the ones our teachers addressed [[THIN GROUND: ordinary believers, laity, lay, everyday members]]. The voices that survive are vowed celibates and clergy, and they wrote mostly for others like themselves.\n\nSo what would we have made of you? If you took the vow, you were one of us at the heart of things - the ihidaye, sharing a name with Christ. If you did not take it, we cannot honestly say. Our record does not reach that far.",
+ "cited_records": [
+  {
+   "id": "syr.dw.doubt",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "I (faith as a building that rises)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-hymns-on-faith-pearl",
+     "locus": "the warnings against prying scrutiny",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "XXI (the outsider's hard questions engaged)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice says faith was a building rising over a lifetime, that hard outside questions were answered openly, and that only prying scrutiny of the Godhead was warned against.",
+    "not_for": [
+     "a record of private inner crises of doubt, which the sources do not describe",
+     "a claim that all questioning was discouraged",
+     "a claim that open-ended uncertainty was valued as an end in itself"
+    ],
+    "years": {
+     "from": 337,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "Our word for the life of belief was not certainty but faith. Faith, the sage taught, is a building. It rests on one foundation stone and goes up piece by piece. Fasting, prayer and love are each added like courses of stone. A building is not finished in a day. What we distrusted was not the struggling believer. It was the prying scrutinizer, the one who would take the Godhead apart like a problem to be solved. Our own poet sang against that scrutiny while asking questions of his own, hymn after hymn. And we did not run from hard challenges. The sage records a debater's taunt: if your faith were true, would your prayers not have stopped the persecution? He says the taunt troubled him, and he answered it from Scripture. A private inner crisis of doubt is not something we wrote about. Our faith was questioned, and it kept growing.",
+   "positions": [
+    "faith is a structure that grows over a life - incompleteness is its normal condition",
+    "hard questions were engaged in the open, including the hardest, why God does not stop this",
+    "what is warned against is prying dissection of God, not the struggling questioner"
+   ],
+   "tensions": [
+    "the modern inner experience of doubt is not directly attested - the record's questioners are mostly outsiders or opponents, and honesty requires saying the category difference out loud"
+   ]
+  },
+  {
+   "id": "syr.force.qyama-commitment",
+   "record_type": "force",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "VI (the order already established)",
+     "license": "public-domain"
+    }
+   ],
+   "name": "Early Institutional Commitment to the Covenant Order [1B-2 - initiating/internal]",
+   "kind": "initiating",
+   "description": "The covenant order stood at the heart of the community early on. Its first datable witness is Demonstration 6, from 337. That text treats the order as already set up. It needs correcting more than founding. No source says how much earlier it began.",
+   "manifestations": [
+    "Aphrahat's 'rule'-like instruction to standing covenanters",
+    "vowed celibacy entered for life, lived among kin, serving the congregation"
+   ]
+  },
+  {
+   "id": "syr.limit.ritual-sequence",
+   "record_type": "honest_limit",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "passim - baptism and its meaning sung in hymn (the font, the sealing, the new garments), never laid out as an order of service",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "passim - teaching on baptism and the covenant vow woven through the Demonstrations, with no step-by-step rite recorded anywhere in them",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The record keeps the pieces of baptismal formation (the font, the sealing, the covenant vow) but no order of worship survives, so the sequence on an actual morning is unknown.",
+    "not_for": [
+     "a claim that tells a step-by-step service of who stood where and what was said",
+     "a claim that the elements themselves (font, sealing, vow) are unattested",
+     "a claim that borrows a church order from another place or later period"
+    ],
+    "years": {
+     "from": 200,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "statement": "We cannot walk you through our services step by step. No order of worship survives from us - no manual, no teacher's letter laying out what came first and what came next. What we kept is hymns and teaching: the font sung as a womb, the sealing set on each one, the covenant vow taken before the water. The pieces are real and we can show you each of them. Our record never wrote down how they fit together on an actual morning: who stood where, and what was said in what order. We would rather hand you the pieces honestly than arrange them into a service we cannot show you.\n",
+   "why_sources_cannot_answer": "This world's registered sources are hymnic and homiletic-catechetical (Ephrem's cycles, Aphrahat's Demonstrations, the Chronicle's civic notices): they sing and teach the MEANING of baptism, the sealing, and the covenant vow, but no ordo, church-order manual, or step-by-step liturgical description falls within this world's own source registry or its 200-410 window. The statement's scope is the SEQUENCE only: the elements themselves (font, sealing, vow, second birth) are attested substance in this world's term and witness records, not limits.",
+   "nearest_material": [
+    "syr.term.qyama",
+    "syr.term.raza-shrara"
+   ]
+  },
+  {
+   "id": "syr.story.qyama-morning",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "corroborating",
+    "formation_confidence": "Inferential-Thin",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "VI (the vow and discipline)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "the sung teaching",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.diatessaron-arabic-harmony",
+     "locus": "the one Gospel read",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.harvey-voiced-silence",
+     "locus": "later accounts of the choirs' performance",
+     "license": "in-copyright-consultation"
+    }
+   ],
+   "use_note": {
+    "means": "A composite reconstruction of a typical pre-363 Nisibis morning, every element separately attested, shows the covenant's vigil with sung madrashe, the harmony read, and the vow lived at home.",
+    "not_for": [
+     "a claim that the scene is a remembered event with named participants",
+     "a claim that Nisibis practice describes all Syriac Christian communities",
+     "a claim that the record gives a step-by-step order of worship"
+    ],
+    "years": {
+     "from": 337,
+     "to": 363
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 4,
+   "tellable_as": "a typical morning gathering as it would have gone - offered openly as reconstruction, never as a remembered event",
+   "text": "No single morning like this was written down. Pieced together from separate sources, a typical one might have gone like this. Before dawn in Nisibis, in the years before the city was given away, those bound by the covenant gather for the vigil. They are men and women who have taken the vow, unmarried, walking from their own family houses through the dark streets. Among them, later accounts say, stands the choir of the daughters of the covenant. They will raise the madrasha. The hymn is itself the teaching. Doctrine is carried on the tune, stanza answering refrain, until the whole gathering holds the argument by heart. The Gospel read out is one unbroken story, the harmony, heard as a single unfolding account. The feast this season keeps the Lord's birth and his baptism together, in one observance, as this city then did. When the light is full, the covenanters keep their fast and go back to their own households and their work in town. There is no cloister.",
+   "telling": "Before dawn in Nisibis, those bound by the covenant gather for the vigil. No single morning like this was written down. This one is pieced together from separate sources, from the years before the city was handed to Persia in 363.\n\nThe covenanters are men and women who have taken the vow and stay unmarried. They walk through the dark streets from their own family houses, since there is no cloister. Among them, later accounts say, stands the choir of the daughters of the covenant. They will raise the madrasha, the teaching hymn.\n\nThe hymn carries the teaching on its tune, stanza answering refrain, until the whole gathering holds the argument by heart. The Gospel read out is the harmony, the Gospels woven into one unbroken story.\n\nThe feast this season keeps the Lord's birth and his baptism together in one observance, as this city then did. When the light is full, the covenanters keep their fast and go back to their own households and their work in town.",
+   "absent_detail": "This is a composite: no such specific morning is recorded anywhere, and the interior experience of the worshippers is not attested. The calendar detail (birth and baptism kept together) belongs to pre-363 Nisibis specifically and must not be generalized to Edessa after the move or to the Persian-side communities.",
+   "modern_contrast": "A modern reader might take this as an account of one particular, remembered morning. This world's own record is explicit that it is not: a composite scene built from separately attested elements - the vow, the choirs, the harmonized Gospel, the calendar - rather than a single dated occasion or named participants, offered openly as reconstruction of what a typical gathering would have looked like, never as a remembered event."
+  },
+  {
+   "id": "syr.term.ihidaya",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": "Modern scholars read the double hearing of ihidaya (vowed celibate and Only-Begotten) as intended, a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem."
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "VI.8 and the covenant teaching; VII.20 in the Hallock set",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.griffith-qyama-studies",
+     "locus": "the ihidaya studies",
+     "license": "in-copyright-consultation"
+    },
+    {
+     "source_id": "syr.source.gedsh",
+     "locus": "s.v. Ihidaya",
+     "license": "in-copyright-consultation"
+    },
+    {
+     "source_id": "syr.source.brock-luminous-eye",
+     "locus": "the single-mindedness discussion",
+     "license": "in-copyright-consultation"
+    }
+   ],
+   "use_note": {
+    "means": "Ihidaya, the Single One, names both the vowed celibate and Christ as the Only-Begotten, two senses sharing the root yhd and attested together in Aphrahat and Ephrem.",
+    "not_for": [
+     "a claim that an ihidaya was a solitary, hermit or monk",
+     "a claim that this world's usage matches the later drifted sense of monk",
+     "a claim that the christological and ascetic senses were unrelated"
+    ],
+    "years": {
+     "from": 337,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "world_word": "ihidaya (pl. ihidaye)",
+   "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice.",
+   "quick_meaning": "The Single One: our word for the vowed celibate - and, at the same time, our title for Christ the Only-Begotten.",
+   "senses": {
+    "informational": "The 'Single One': at once the designation of this world's vowed celibates (near-synonym of covenant membership in Aphrahat) and the christological title 'Only-Begotten' - one root, yhd, 'one', heard in both. Whether our teachers meant both senses on purpose, they do not say.",
+    "evidential": "Genuinely dual-attested in both primary voices inside the window (Aphrahat's Demonstrations; Ephrem's hymns) - unlike the later choir-leadership traditions. The later semantic drift toward 'monk' postdates this world.",
+    "personal": "To be named ihidaya was to be told, in your own title, that your undivided life shares in the undividedness of the Only-Begotten - vocation as likeness.",
+    "translational": "'Solitary' misleads: the ihidaye lived among the congregation, not in isolation; the singleness is of heart and allegiance, not of address."
+   },
+   "false_friend": [
+    "solitary or hermit (physical isolation)",
+    "monk (the later, drifted sense of the word)"
+   ],
+   "distortion_risk": "medium"
+  },
+  {
+   "id": "syr.term.qyama",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "VI (Of Monks - the covenant teaching; the direct contemporary source)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.harvey-voiced-silence",
+     "locus": "the daughters-of-the-covenant findings",
+     "license": "in-copyright-consultation"
+    },
+    {
+     "source_id": "syr.source.griffith-qyama-studies",
+     "locus": "the qyama-specific studies",
+     "license": "in-copyright-consultation"
+    },
+    {
+     "source_id": "syr.source.malki-qyama",
+     "locus": "whole article (used with the pre-/post-410 stratification caution)",
+     "license": "in-copyright-consultation"
+    }
+   ],
+   "use_note": {
+    "means": "The qyama, or covenant, was a lifelong order of celibate men and women serving the congregation in town; its existence is solid, its formal structure thinly documented.",
+    "not_for": [
+     "a claim that the covenanters were monks or nuns under a rule or in a cloister",
+     "a claim that Ephrem personally led the women's choirs",
+     "a claim that the order had a settled rule, enclosure or hierarchy in this window"
+    ],
+    "years": {
+     "from": 337,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "world_word": "qyama (bnay qyama / bnat qyama)",
+   "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "quick_meaning": "The covenant: our vowed order of celibate men and women. They stayed in town and served the congregation, rather than leave for the desert.",
+   "senses": {
+    "informational": "A lifelong vowed order of celibate men and women (bnay/bnat qyama, sons and daughters of the covenant) living inside the ordinary congregation and serving it - this world's native asceticism, older than and different from desert monasticism.",
+    "evidential": "Aphrahat's Demonstration 6 (337 CE) is the earliest firmly dated source and addresses the order as already established; later accounts say the daughters of the covenant were the choirs that performed Ephrem's hymns. The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented - existence and character are solid, structural detail is not.",
+    "personal": "For someone who feels a calling but not a withdrawal: this world's committed life was lived in the middle of town, among family and neighbors - refusal within the world, not flight from it.",
+    "translational": "'Were they monks and nuns?' - no monastery, no desert, no later rule: a vow taken for life, lived at home, in the congregation's daily service."
+   },
+   "false_friend": [
+    "monk or nun (desert withdrawal, cloister, formal rule)",
+    "covenant (a legal contract between parties)"
+   ],
+   "distortion_risk": "high"
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "syr.dw.doubt",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "I (faith as a building that rises)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Faith."
+   ],
+   "lines": "24584-25016",
+   "trimmed": true,
+   "text": "The “Demonstrations” of Aphrahat. Demonstration I. — Of Faith . 1. I have received thy letter, my beloved, and when I read it, it greatly gladdened me that thou hast turned thy thoughts to these investigations. For this thing that thou hast asked of me shall be freely granted, S. Matt x. 8 . for freely it was received. And whosoever has, and desires to withhold from him that seeks, whatsoever he withholds shall be taken away from him. Whoever of free grace receives, of free grace also does it behove him to give. And so, my beloved, as to that which thou hast asked of me, so far as my insignificance has apprehended, I will write to thee. And also whatsoever thou hast not sought of me, invoking God, I will explain to thee. Hear then, my beloved, and open the inward ears of thy heart unto me, and the spiritual perceptions of thy mind to that which I say unto thee. 2. Faith is compounded of many things, and by many kinds is it brought to perfection. For it is like a building that is built up of many pieces of workmanship and so its edifice rises to the top. And know, my beloved, that in the foundations of the building stones are laid, and so resting upon stones the whole edifice rises until it is perfected. Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith. And on Him, on [this] Stone faith is based. And resting on faith all the structure rises until it is completed. For it is the foundation that is the beginning of all the building. For when any one is brought nigh unto faith, it is laid for him upon the Stone, that is our Lord Jesus Christ. And his building cannot be shaken by the waves, nor can it be injured by the winds. By the stormy blasts it does not fall, because its structure is reared upon the rock of the true Stone. And in this that I have called Christ the Stone, I have not spoken of my own thought, but the Prophets beforehand called Him the Stone. And this I shall make clear to thee. 3. And now hear concerning faith that is based upon the Stone, and concerning the structure that is reared up upon the Stone. For first a man believes, and when he believes, he loves. When he loves, he hopes. When he hopes, he is justified. When he is justified, he is perfected. When he is perfected, he is consummated. And when his whole structure is raised up, consummated, and perfected, then he becomes a house and a"
+  },
+  {
+   "record_id": "syr.dw.doubt",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "XXI (the outsider's hard questions engaged)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Persecution."
+   ],
+   "lines": "27414-27992",
+   "trimmed": true,
+   "text": "Demonstration XXI. — Of Persecution. 1. I have heard a reproach, which has greatly vexed me. The unclean (the heathen) say, that this people, which is gathered together out of all nations, has no God. And thus say the impious:—“If they have a God, why does He not avenge His people?” And darkness more exceedingly has thickened upon me, because the Jews also reproach us, and magnify themselves over the children of our people. It happened one day, that a man, who is called wise amongst the Jews, questioned me, saying:—Jesus, Who is called your Teacher, wrote for you, that If there shall be in you faith like one grain of mustard, ye shall say to this mountain, Remove, and it shall remove from before you; and (ye shall say) even, Be lifted up and fall into the sea, and it shall obey you . Matt. xvii. 19; xxi. 22 . So apparently there is in all your people not one wise man, whose prayer is heard, and who asks of God that your persecutors should cease from you. For clearly it is written for you in that passage, There is nothing which ye shall not be able to do. 2. And when I saw that he was blaspheming and speaking much against the Way (the Christian religion), my mind was disturbed, and I understood that he would not admit the interpretation of the words that he quoted to me. Then I also questioned him on sayings from the Law and from the Prophets, and said to him:—Do ye trust that even when ye are dispersed God is with you? And he professed to me, “God is with us, because that God said unto Israel:— Even in the lands of their enemies, I yet did not forsake them, nor did I make void My covenant with them. ” Lev. xxvi. 44 . In answer I said to him:—“Right good is this that I have heard from thee, that God is with you. Against thy words will I also speak unto thee. For I said the Prophet said unto Israel, as from the mouth of God:— If thou shalt pass through the sea, I will be with thee, and the rivers shall not overflow thee; and if thou shalt walk upon fire, thou shalt not be burned, and the flame shall not search thee; because the Lord thy God is with thee . Is. xliii. 2, 3 . Thus there is not one righteous and good and wise man out of all your people, who could pass through the sea and live and not be drowned; or (through) the river without its overflowing him; or who could walk over fire and"
+  },
+  {
+   "record_id": "syr.force.qyama-commitment",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "VI (the order already established)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Monks."
+   ],
+   "lines": "25634-26374",
+   "trimmed": true,
+   "text": "Demonstration VI. — Of Monks . 1. Expedient is the word that I speak and worthy of acceptance:— Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness . Luke xii. 37 . Let us observe the appointed time of the glorious bridegroom, Matt. xxv. 4, 10 . that we may enter with Him into His bride-chamber. Let us prepare oil for our lamps that we may go forth to meet Him with joy. Let us make ready provision for our abiding-place, for the way that is narrow and strait. And let us put away and cast from us all uncleanness, and put on wedding garments. Let us trade with the silver that we have received, Matt. xxv. 21 . that we may be called diligent servants. Let us be constant in prayer, that we may pass by the place where fear dwells. Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour. Let us be merciful, as it is written, that God may have mercy upon us. Matt. v. 7 . Let there be peace amongst us, that we may be called the brethren of Christ. Let us hunger for righteousness, that we may be satisfied Matt. v. 6 . from the table of His Kingdom. Let us be the salt of truth, that we may not become food for the serpent. Let us purge our seed from thorns, that we may produce fruit a hundred-fold. Let us found our building on the rock, Matt. vii. 24 . that it may not be shaken by the winds and waves. Let us be vessels unto honour 2 Tim. ii. 21 . that we may be required by the Lord for His use. Let us sell all our possessions, and buy for ourselves the pearl, Matt. xiii. 46 . that we may be rich. Let us lay up our treasures in heaven, Matt. vi. 20 . that when we come we may open them and have pleasure in them. Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand. Let us hate ourselves and love Christ, as He loved us and gave Himself up for our sakes. John xii. 25; Eph. v. 2 . Let us honour the spirit of Christ, that we may receive grace from Him. Let us be strangers to the world, John xvii. 14 . even as Christ was not of it."
+  },
+  {
+   "record_id": "syr.story.qyama-morning",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "VI (the vow and discipline)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Monks."
+   ],
+   "lines": "25634-26374",
+   "trimmed": true,
+   "text": "Demonstration VI. — Of Monks . 1. Expedient is the word that I speak and worthy of acceptance:— Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness . Luke xii. 37 . Let us observe the appointed time of the glorious bridegroom, Matt. xxv. 4, 10 . that we may enter with Him into His bride-chamber. Let us prepare oil for our lamps that we may go forth to meet Him with joy. Let us make ready provision for our abiding-place, for the way that is narrow and strait. And let us put away and cast from us all uncleanness, and put on wedding garments. Let us trade with the silver that we have received, Matt. xxv. 21 . that we may be called diligent servants. Let us be constant in prayer, that we may pass by the place where fear dwells. Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour. Let us be merciful, as it is written, that God may have mercy upon us. Matt. v. 7 . Let there be peace amongst us, that we may be called the brethren of Christ. Let us hunger for righteousness, that we may be satisfied Matt. v. 6 . from the table of His Kingdom. Let us be the salt of truth, that we may not become food for the serpent. Let us purge our seed from thorns, that we may produce fruit a hundred-fold. Let us found our building on the rock, Matt. vii. 24 . that it may not be shaken by the winds and waves. Let us be vessels unto honour 2 Tim. ii. 21 . that we may be required by the Lord for His use. Let us sell all our possessions, and buy for ourselves the pearl, Matt. xiii. 46 . that we may be rich. Let us lay up our treasures in heaven, Matt. vi. 20 . that when we come we may open them and have pleasure in them. Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand. Let us hate ourselves and love Christ, as He loved us and gave Himself up for our sakes. John xii. 25; Eph. v. 2 . Let us honour the spirit of Christ, that we may receive grace from Him. Let us be strangers to the world, John xvii. 14 . even as Christ was not of it."
+  },
+  {
+   "record_id": "syr.term.qyama",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "VI (Of Monks - the covenant teaching; the direct contemporary source)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Monks."
+   ],
+   "lines": "25634-26374",
+   "trimmed": true,
+   "text": "Demonstration VI. — Of Monks . 1. Expedient is the word that I speak and worthy of acceptance:— Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness . Luke xii. 37 . Let us observe the appointed time of the glorious bridegroom, Matt. xxv. 4, 10 . that we may enter with Him into His bride-chamber. Let us prepare oil for our lamps that we may go forth to meet Him with joy. Let us make ready provision for our abiding-place, for the way that is narrow and strait. And let us put away and cast from us all uncleanness, and put on wedding garments. Let us trade with the silver that we have received, Matt. xxv. 21 . that we may be called diligent servants. Let us be constant in prayer, that we may pass by the place where fear dwells. Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour. Let us be merciful, as it is written, that God may have mercy upon us. Matt. v. 7 . Let there be peace amongst us, that we may be called the brethren of Christ. Let us hunger for righteousness, that we may be satisfied Matt. v. 6 . from the table of His Kingdom. Let us be the salt of truth, that we may not become food for the serpent. Let us purge our seed from thorns, that we may produce fruit a hundred-fold. Let us found our building on the rock, Matt. vii. 24 . that it may not be shaken by the winds and waves. Let us be vessels unto honour 2 Tim. ii. 21 . that we may be required by the Lord for His use. Let us sell all our possessions, and buy for ourselves the pearl, Matt. xiii. 46 . that we may be rich. Let us lay up our treasures in heaven, Matt. vi. 20 . that when we come we may open them and have pleasure in them. Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand. Let us hate ourselves and love Christ, as He loved us and gave Himself up for our sakes. John xii. 25; Eph. v. 2 . Let us honour the spirit of Christ, that we may receive grace from Him. Let us be strangers to the world, John xvii. 14 . even as Christ was not of it."
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.dw.doubt",
+   "source_id": "syr.source.ephrem-hymns-on-faith-pearl",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.limit.ritual-sequence",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.limit.ritual-sequence",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.story.qyama-morning",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.story.qyama-morning",
+   "source_id": "syr.source.diatessaron-arabic-harmony",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.story.qyama-morning",
+   "source_id": "syr.source.harvey-voiced-silence",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.term.ihidaya",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.term.ihidaya",
+   "source_id": "syr.source.griffith-qyama-studies",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.term.ihidaya",
+   "source_id": "syr.source.gedsh",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.term.ihidaya",
+   "source_id": "syr.source.brock-luminous-eye",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.term.qyama",
+   "source_id": "syr.source.harvey-voiced-silence",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.term.qyama",
+   "source_id": "syr.source.griffith-qyama-studies",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.term.qyama",
+   "source_id": "syr.source.malki-qyama",
+   "reason": "passage not located: the source is not vendored"
+  }
+ ]
+}

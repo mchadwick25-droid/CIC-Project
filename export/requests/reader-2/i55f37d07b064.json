@@ -1,0 +1,629 @@
+{
+ "item_id": "i55f37d07b064",
+ "kind": "blind",
+ "reader": "reader-2",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "What, if anything, did people give up to belong to your community?",
+ "answer": "We will tell you what we asked, and then the silence in our own record.\n\nBefore the water - the baptisma - a person was taught the Two Ways, a way of life and a way of death. It went all the way down to sharing what you had instead of calling it your own. After teaching and fasting came the washing. Only after it could a person come to the table.\n\nOn the day we gathered - Justin tells it to the emperor himself - we brought what we had for those in need. The presider took up a collection for orphans, widows, the sick, prisoners, and strangers among us.\n\nWhat it cost in practice to live that way, our record does not say. The people who walked that road could not read or write, and they left no account in their own words. Everything we left behind was written by the few among us who could write, and mostly by someone who already led. What an ordinary believer gave up to belong - a marriage, a trade, a place in the household they were born into - our own words cannot show you.",
+ "cited_records": [
+  {
+   "id": "pahc.story.justin-sunday-gathering",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": "Widely Accepted as an accurate description of Roman practice; Contested as a network-wide template (Bradshaw's caution) - this is one Roman writer's own account, addressed to an outside audience, not evidence every community practiced this way."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.justin-first-apology",
+     "locus": "65-67",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Justin describes to the emperor what happens when his community gathers on the day of the sun: reading, sermon, prayer, thanksgiving over bread and wine, and a collection.",
+    "not_for": [
+     "an already institutional church service with clergy and a dedicated building",
+     "the same order in Antioch or Asia Minor"
+    ],
+    "years": {
+     "from": 153,
+     "to": 157
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 1,
+   "tellable_as": "Justin tells the emperor and the Senate what happens when his community gathers on the day named for the sun. There is reading, a sermon, common prayer, thanksgiving over bread and wine, and a collection for those in need.",
+   "text": "Writing to the emperor and the Roman Senate in defense of Christian practice, Justin tells us plainly what 'we' do. On the day named for the sun, those in the cities and the countryside gather in one place. The memoirs of the apostles, or the writings of the prophets, are read for as long as time permits. Then the one presiding gives a talk, urging the people to imitate these good things. Then all rise together and pray. Bread and wine and water are brought. The president offers prayers and thanksgivings according to his ability, and the people assent, saying 'Amen.' Those present who have means, and are willing, give what they choose. What is collected is deposited with the one presiding, who cares for orphans and widows, the sick, those in prison, and strangers passing through - 'in a word,' Justin writes, he 'takes care of all who are in need.' This is Justin's own report, addressed to an outside, imperial audience, of what happens on the day his own community gathers.",
+   "telling": "Justin wrote to the emperor and the Roman Senate to defend Christian practice. He tells them plainly what his community at Rome does on the day named for the sun. He does not say whether the churches of Antioch or Asia Minor followed the same order.\n\nOn that day, those who live in the cities and in the countryside gather in one place. The memoirs of the apostles or the writings of the prophets are read for as long as time permits. Then the one presiding gives a talk, urging the people to imitate these good things, and all rise together and pray.\n\nBread and wine and water are brought. The one presiding offers prayers and thanksgivings according to his ability, and the people give their assent by saying Amen. Those who have means and are willing give what they choose, and the gifts are left with him.\n\nThe one presiding cares for orphans and widows, the sick, those in prison and strangers passing through. In a word, Justin writes, he looks after everyone who is in need.",
+   "absent_detail": "Justin's account describes Rome specifically and does not say whether or how closely communities in Antioch or Asia Minor followed the same order.",
+   "modern_contrast": "A modern reader often hears \"reading, a homily, common prayer, thanksgiving, a collection\" as a description of an already- institutional church service - ordained clergy, a dedicated building, a fixed order of worship. This world's own record frames it differently: Justin describes a modest, likely house-based gathering, defending its ordinariness to a hostile emperor precisely because nothing about its shape was yet settled or protected by law.\n"
+  },
+  {
+   "id": "pahc.term.baptisma",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "7 (living water; the fallback ladder; threefold pouring; pre-baptismal fasting)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.justin-first-apology",
+     "locus": "61 (the washing called illumination; 'except ye be born again'), 65-66 (baptism before the table)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "Smyrnaeans 8 (not lawful without the bishop to baptize - institutional only, no procedure)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The washing in water that marks entry into the community, given after teaching and fasting and before a person may come to the table.",
+    "not_for": [
+     "a uniform rite with one fixed mode",
+     "later debates over mode and timing"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "world_word": "baptisma",
+   "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table.",
+   "quick_meaning": "The water - the washing into the community, after teaching and fasting. It opens the way to the table.",
+   "senses": {
+    "informational": "Before the water, teaching (the Two Ways) and fasting - the one baptizing, the one baptized, and any who can. Then the water itself: living water if it can be had; if not, other water; if not cold, warm; and if none of that, water poured three times over the head, in the name of Father, Son, and Holy Spirit. In Rome a generation later the same basic shape holds - prayer and fasting, water under the threefold name - and there the rite carries a further name of its own: illumination. After the water, and only after, the table.",
+    "evidential": "The procedural detail is the Didache's alone (one community, one manuscript chain); Justin's Rome independently corroborates the basic sequence without matching the wording; Ignatius's Asia Minor attests only that baptism existed and belonged under the bishop - no method, formula, or sequence. Two independent accounts and one institutional witness - never harmonized into one composite rite.",
+    "personal": "The water was a threshold with a taught road leading to it. Nobody stumbled into it, and what it opened was a place at the table.",
+    "translational": "'Were you born again - is that how you'd put it?' Justin's Rome comes strikingly close: his account quotes the saying 'except ye be born again, ye shall not enter into the kingdom of heaven' as the reason for the washing, and calls the washed one illuminated. The words are near; the later revival-culture freight is not."
+   },
+   "false_friend": [
+    "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+    "later mode-and-timing debates read backward"
+   ],
+   "distortion_risk": "high"
+  },
+  {
+   "id": "pahc.witness.what-we-never-settled",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "the monarchical-bishop program, held against the plural presbyteral pattern",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "42, 44",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world never settled whether one bishop or a council of elders should lead, and almost none of its ordinary members left words.",
+    "not_for": [
+     "a claim that single-bishop leadership was settled within this world's window",
+     "a claim that surviving texts preserve the voices of the poor, enslaved, or untaught members"
+    ],
+    "years": {
+     "from": 80,
+     "to": 180
+    },
+    "status": "reviewed"
+   },
+   "text": "If you want the hardest true thing about us, it is this: we never agreed on who should lead. In some of our towns, one bishop - the episkopos - with elders and deacons beside him, was the whole shape of how we held together. Presbyteros and diakonos were our own words for the elder and the deacon. In others, a council of elders - the presbyterion - led, and no one felt anything was missing from that. Both went on, unresolved, for as long as our own story runs - it was only settled afterward, by people who came after us. And there is a second hard truth, just as real: almost none of the people who actually filled our rooms left any words of their own. Everything you can hear from us was written by someone who could read and write, and mostly by someone who already led. The poor among us, the enslaved among us, the ones who were simply there - we cannot let you hear them.",
+   "positions": [
+    "The hardest true thing: we never settled who should lead. One region pressed toward a single bishop; another held a council of elders with nothing felt missing. Both persisted, unresolved, for the whole of our own window - the question was only settled after we had already closed, by a world that came after us.",
+    "The second hardest true thing: almost no one ordinary speaks in what survives of us. Every voice you can hear from us belonged to someone literate, and mostly someone already leading. The people who filled the rooms we wrote about - the poor, the enslaved, the untaught - left no words of their own at all."
+   ],
+   "tensions": [
+    "We do not resolve either of these for you now, because we could not resolve them then. Naming them honestly is the most honest thing this record can do."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.story.justin-sunday-gathering",
+   "source_id": "pahc.source.justin-first-apology",
+   "locus": "65-67",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "JUSTIN MARTYR",
+    "The First Apology"
+   ],
+   "lines": "16401-16535",
+   "trimmed": true,
+   "text": "Chapter LXV.—Administration of the sacraments. But we, after we have thus washed him who has been convinced and has assented to our teaching, bring him to the place where those who are called brethren are assembled, in order that we may offer hearty prayers in common for ourselves and for the baptized [illuminated] person, and for all others in every place, that we may be counted worthy, now that we have learned the truth, by our works also to be found good citizens and keepers of the commandments, so that we may be saved with an everlasting salvation. Having ended the prayers, we salute one another with a kiss. The kiss of charity, the kiss of peace, or “the peace” ( ἡ εἰπήνη ), was enjoined by the Apostle Paul in his Epistles to the Corinthians, Thessalonians, and Romans, and thence passed into a common Christian usage. It was continued in the Western Church, under regulations to prevent its abuse, until the thirteenth century. Stanley remarks ( Corinthians , i. 414), “It is still continued in the worship of the Coptic Church.” There is then brought to the president of the brethren τῷ προεστῶτι τῶν ἀδελφῶν . This expression may quite legitimately be translated, “to that one of the brethren who was presiding.” bread and a cup of wine mixed with water; and he taking them, gives praise and glory to the Father of the universe, through the name of the Son and of the Holy Ghost, and offers thanks at considerable length for our being counted worthy to receive these things at His hands. And when he has concluded the prayers and thanksgivings, all the people present express their assent by saying Amen. This word Amen answers in the Hebrew language to γένοιτο [so be it]. And when the president has given thanks, and all the people have expressed their assent, those who are called by us deacons give to each of those present to partake of the bread and wine mixed with water over which the thanksgiving was pronounced, and to those who are absent they carry away a portion. Chapter LXVI.—Of the Eucharist. And this food is called among us Εὐχαριστία Literally, thanksgiving. See Matt. xxvi. 27 . [the Eucharist], of which no one is allowed to partake but the man who believes that the things which we teach are true, and who has been washed with the washing that is for the remission of sins, and unto regeneration, and who is so living as Christ has enjoined. For not as common bread and common drink do we receive these; but in like manner as Jesus Christ our Saviour, having been made flesh by the Word of"
+  },
+  {
+   "record_id": "pahc.term.baptisma",
+   "source_id": "pahc.source.didache",
+   "locus": "7 (living water; the fallback ladder; threefold pouring; pre-baptismal fasting)",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles",
+    "Chapter VII.—Concerning Baptism"
+   ],
+   "lines": "12906-12927",
+   "trimmed": false,
+   "text": "Chapter VII.—Concerning Baptism. 1. And concerning baptism, Verse 1 is found, well-nigh entire, in Apostolic Constitutions vii. 22, but besides this only a few words of verses 2 and 4. The chapter has naturally called out much discussion as to the mode of baptism. thus baptize ye: [ -->Elucidation I -->.] Having first said all these things, baptize into the name of the Father, and of the Son, and of the Holy Spirit, Matt. xxviii. 19 . in living water. Probably running water . 2. But if thou have not living water, baptize into other water; and if thou canst not in cold, in warm. 3. But if thou have not either, pour out water thrice The previous verses point to immersion; this permits pouring in certain cases, which indicates that this mode was not unknown. The trine application of the water, and its being poured on the head, are both significant. upon the head into the name of Father and Son and Holy Spirit. 4. But before the baptism let the baptizer fast, and the baptized, and whatever others can; but thou shalt order the baptized to fast one or two days before. The fasting of the baptized is enjoined in Apostolic Constitutions , but that of the baptizer (and others) is peculiar to this document."
+  },
+  {
+   "record_id": "pahc.term.baptisma",
+   "source_id": "pahc.source.justin-first-apology",
+   "locus": "61 (the washing called illumination; 'except ye be born again'), 65-66 (baptism before the table)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "JUSTIN MARTYR",
+    "The First Apology",
+    "Chapter LXI.—Christian baptism."
+   ],
+   "lines": "16225-16271",
+   "trimmed": true,
+   "text": "Chapter LXI.—Christian baptism. I will also relate the manner in which we dedicated ourselves to God when we had been made new through Christ; lest, if we omit this, we seem to be unfair in the explanation we are making. As many as are persuaded and believe that what we teach and say is true, and undertake to be able to live accordingly, are instructed to pray and to entreat God with fasting, for the remission of their sins that are past, we praying and fasting with them. Then they are brought by us where there is water, and are regenerated in the same manner in which we were ourselves regenerated. For, in the name of God, the Father and Lord of the universe, and of our Saviour Jesus Christ, and of the Holy Spirit, they then receive the washing with water. For Christ also said, “Except ye be born again, ye shall not enter into the kingdom of heaven.” John iii. 5 . Now, that it is impossible for those who have once been born to enter into their mothers’ wombs, is manifest to all. And how those who have sinned and repent shall escape their sins, is declared by Esaias the prophet, as I wrote above; Chap. xliv. he thus speaks: “Wash you, make you clean; put away the evil of your doings from your souls; learn to do well; judge the fatherless, and plead for the widow: and come and let us reason together, saith the Lord. And though your sins be as scarlet, I will make them white like wool; and though they be as crimson, I will make them white as snow. But if ye refuse and rebel, the sword shall devour you: for the mouth of the Lord hath spoken it.” Isa. i. 16–20 . And for this [rite] we have learned from the apostles this reason. Since at our birth we were born without our own knowledge or choice, by our parents coming together, and were brought up in bad habits and wicked training; in order that we may not remain the children of necessity and of ignorance, but may become the children of choice and knowledge, and may obtain in the water the remission of sins formerly committed, there is pronounced over him who chooses to be born again, and has repented of his sins, the name of God the Father and Lord of the universe; he who leads to the laver the person that is to be washed calling him by this name alone. For no one can utter the name of the ineffable God; and if any one dare to say that there is a name, he raves with a"
+  },
+  {
+   "record_id": "pahc.term.baptisma",
+   "source_id": "pahc.source.ignatius-letters",
+   "locus": "Smyrnaeans 8 (not lawful without the bishop to baptize - institutional only, no procedure)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "IGNATIUS",
+    "Epistle to the Smyrnæans: Shorter and Longer Versions",
+    "Chapter VIII.—Let nothing be done without the bishop."
+   ],
+   "lines": "8269-8311",
+   "trimmed": false,
+   "text": "Chapter VIII.—Let nothing be done without the bishop. See that ye all follow the bishop, even as Jesus Christ does the Father, and the presbytery as ye would the apostles; and reverence the deacons, as being the institution Or, “command.” of God. Let no man do anything connected with the Church without the bishop. Let that be deemed a proper Or, “firm.” Eucharist, which is [administered] either by the bishop, or by one to whom he has entrusted it. Wherever the bishop shall appear, there let the multitude [of the people] also be; even as, wherever Jesus Christ is, there is the Catholic Church. It is not lawful without the bishop either to baptize or to celebrate a love-feast; but whatsoever he shall approve of, that is also pleasing to God, so that everything that is done may be secure and valid. Or, “firm.” See that ye all follow the bishop, even as Christ Jesus does the Father, and the presbytery as ye would the apostles. Do ye also reverence the deacons, as those that carry out [through their office] the appointment of God. Let no man do anything connected with the Church without the bishop. Let that be deemed a proper Or, “firm.” Eucharist, which is [administered] either by the bishop, or by one to whom he has entrusted it. Wherever the bishop shall appear, there let the multitude [of the people] also be; even as where Christ is, there does all the heavenly host stand by, waiting upon Him as the Chief Captain of the Lord’s might, and the Governor of every intelligent nature. It is not lawful without the bishop either to baptize, or to offer, or to present sacrifice, or to celebrate a love-feast. Some refer the words to the Lord’s Supper. But that which seems good to him, is also well-pleasing to God, that everything ye do may be secure and valid."
+  },
+  {
+   "record_id": "pahc.witness.what-we-never-settled",
+   "source_id": "pahc.source.first-clement",
+   "locus": "42, 44",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter XLII.—The order of ministers in the Church."
+   ],
+   "lines": "1840-1870",
+   "trimmed": false,
+   "text": "Chapter XLII.—The order of ministers in the Church. The apostles have preached the Gospel to us from Or, “by the command of.” the Lord Jesus Christ; Jesus Christ [has done so] from Or, “by the command of.” God. Christ therefore was sent forth by God, and the apostles by Christ. Both these appointments, Literally, “both things were done.” then, were made in an orderly way, according to the will of God. Having therefore received their orders, and being fully assured by the resurrection of our Lord Jesus Christ, and established Or, “confirmed by.” in the word of God, with full assurance of the Holy Ghost, they went forth proclaiming that the kingdom of God was at hand. And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, Or, “having tested them in spirit.” to be bishops and deacons of those who should afterwards believe. Nor was this any new thing, since indeed many ages before it was written concerning bishops and deacons. For thus saith the Scripture in a certain place, “I will appoint their bishops Or, “overseers.” in righteousness, and their deacons Or, “servants.” in faith.” Isa. lx. 17 , Sept.; but the text is here altered by Clement. The LXX. have “I will give thy rulers in peace, and thy overseers in righteousness.”"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "pahc.witness.what-we-never-settled",
+   "source_id": "pahc.source.ignatius-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ]
+}

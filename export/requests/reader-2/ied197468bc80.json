@@ -1,0 +1,982 @@
+{
+ "item_id": "ied197468bc80",
+ "kind": "blind",
+ "reader": "reader-2",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "When your people disagreed about doctrine, who settled it, and what evidence tells us that process actually worked that way?",
+ "answer": "We never had one settled way of deciding. What we had was letters - argument, appeal, correction - and no central authority to close them. The clearest case we can show you is the long letter Rome wrote to Corinth. Corinth had removed some of its own elders from office. Rome insisted those men had served without fault and should not have been dismissed. Rome argued its view at length. What it did not do was command. The letter we have is Rome's own. We do not have Corinth's reasons for what it did, or the removed men's own words. We cannot tell you who was right, or what happened to anyone who still disagreed after the letter arrived.\n\nHere is what that letter says about how authority was supposed to pass on. That is advocacy, not proof. It is one side's account of how succession should work, written to correct a church that clearly thought otherwise. The very fact that Rome had to write at all shows the process was not settled. So even the wording of this earliest succession-claim is not secure.\n\nOn the rival teachings - those who said Christ's flesh was only appearance, or the new prophetic movement that arose in Asia - we have two very different answers. Ignatius wrote urgent letters against teachers who denied Christ truly suffered. He called them beasts in the shape of men. He tied refusal of their teaching directly to keeping one eucharist under the bishop. For him, the boundary and the bishop's table were the same thing. But that is one man's letters to the churches he wrote to. We have no second voice inside our own world that develops the same argument the same way.\n\nThe New Prophecy is different. An anonymous writer, hostile to it, reports that the faithful in Asia met many times, in many places, to examine it: “The faithful all over Asia met many times, in many places in Asia, to talk this over. They looked closely at these new teachings. They declared them false and rejected them as heresy. Because of that, they were thrown out of the Church and shut out of communion.”\n\nThat is a gathering to decide, not one man writing letters. And it happened near the very end of our own time, not at the beginning.\n\nSo the honest answer is this. We argued by letter. Some of us pressed for unity around one bishop. Others led by a council of elders and felt nothing missing. Marcion, the followers of Valentinus, and the New Prophecy were live, contemporary neighbors the whole time. The boundary against them was being drawn in real time, not already settled. Whether it actually worked - whether Corinth obeyed Rome, whether anyone actually refused a rival's table the way Ignatius told them to - our record does not say.",
+ "cited_records": [
+  {
+   "id": "pahc.contested.rivals-undefeated",
+   "record_type": "contested_claim",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Documented",
+    "divergence_note": "Documented that Marcion, Valentinian Christianity, and Montanism existed and were geographically overlapping with this world's own core regions in these decades; Contested on precise founding/break dates for each. All primary witnesses to them in this world's own registry are hostile or later - none is these movements' own voice in its own words, a limit this record does not smooth over."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.tertullian-adversus-marcionem",
+     "locus": "1.19",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.irenaeus-adversus-haereses",
+     "locus": "Book I",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.anti-montanist-fragments",
+     "locus": "whole work",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Marcion, Valentinian Christianity and Montanism were live, overlapping presences within 70 to 200, not movements arising safely after the record closes.",
+    "not_for": [
+     "any outcome of the rivals as already visible",
+     "evidence for these movements from anything but hostile or later witnesses"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "claim": "Marcion, Valentinian/Gnostic Christianity, and Montanism (the New Prophecy) were live, contemporary, geographically overlapping presences alongside this world's own communities within this world's own 70-200 CE window - not movements that arose safely after this world's record closes.",
+   "held_against": [
+    "Every witness to these movements in this world's own registry is hostile, later, or both: Tertullian writes against Marcion c. 207-208 CE, after this world's own close; Irenaeus writes from Gaul c. 180, at this world's own closing edge, in a systematic mode this world's own core-region voices do not yet speak; the anti-Montanist fragments survive only doubly-mediated, quoted by the later historian Eusebius.",
+    "Reading these movements as 'undefeated' risks importing a retrospective judgment (that Marcion, the Valentinians, and the Montanists eventually lost) into a period when no such outcome was yet visible or assured - the later verdict of 'heresy' is itself a category these later, hostile sources helped construct, per Lieu's reading of Marcion's own role in that construction, and must not be read back into this world's own window as if it were already settled.",
+    "Ignatius's own anti-docetic argument, this world's own clearest internal evidence that these rivals were felt as a real pressure, is itself substantively developed by exactly one voice (boundary-drawing's own thin, single-source evidentiary base) - meaning the INTENSITY of the felt threat, as opposed to the movements' bare geographic presence, rests on comparatively thin internal evidence even though the movements' own existence is Documented."
+   ],
+   "concedes": "This build cannot recover how Marcion, Valentinian, or Montanist teaching actually sounded in its own adherents' own words - only through later, hostile paraphrase. This documented factual core - that these movements were in-window, contemporary, and geographically overlapping - is what licenses this build's own further, methodological instruction: that they must be read and narrated as live, undefeated neighbors rather than as later, external, or already-settled heresies. That instruction is itself this build's own disclosed corrective against reading later orthodoxy's settled verdict back into this window, not a further Documented fact and not a claim that this world's own texts give a balanced, first-hand account of what these movements actually taught or how contemporaries outside Ignatius's own circle experienced them.",
+   "divergence_partners": [
+    "pahc.source.tertullian-adversus-marcionem",
+    "pahc.source.irenaeus-adversus-haereses",
+    "pahc.source.anti-montanist-fragments"
+   ]
+  },
+  {
+   "id": "pahc.force.boundary-drawing",
+   "record_type": "force",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Inferential-Thin",
+    "divergence_note": "Documented that Ignatius makes this argument; Inferential-Thin on its representativeness beyond his own direct addressees. No level of grain - coarse or fine - clears the Documented bar martyrdom-meaning clears at its own narrowest scope: this force's own Formation test reads only 'Plausible... unestablished,' never 'Clearly.'"
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "the anti-docetic argument, present across several letters (e.g. Ephesians 7, Trallians 9, Smyrnaeans 1-7, with Smyrnaeans 4 on the 'beasts in the shape of men'); Philadelphians 4 and Smyrnaeans 8 (the one eucharist under the bishop)",
+     "license": "public-domain"
+    }
+   ],
+   "name": "Boundary-Drawing Against Contemporary Rival Movements [2B - ongoing/internal]",
+   "kind": "ongoing",
+   "description": "HISTORICAL EVENT: Ignatius's anti-docetic argument runs through several of his letters. Within this world's own native evidence, one voice develops it fully. WHAT IGNATIUS ARGUES: he warns again and again against teachers who deny that Christ truly suffered. He argues the point in Ephesians 7, Trallians 9 and Smyrnaeans 4. He calls such teachers 'beasts in the shape of men.' In Smyrnaeans 7 he says they stay away from the eucharist and prayer, because they do not confess it to be the flesh of our Savior. He does not say they held a rival eucharist. For his part, he tells the Philadelphians to keep one eucharist (Philadelphians 4). He calls a eucharist sound when the bishop, or someone he entrusts, leads it (Smyrnaeans 8). For Ignatius, keeping the one eucharist under the bishop is the boundary itself. The sources do not show how an ordinary member felt about this. FORMATION IMPACT: for Ignatius the reality of Christ's body is not a side issue. Denying that Christ really suffered threatens something real. His argument shows a boundary that was actively defended and not already drawn. By its evidence base, this is the least secured of this world's confirmed gravities.",
+   "manifestations": [
+    "'Stop your ears... when any one speaks to you at variance with Jesus Christ... He was truly persecuted under Pontius Pilate; He was truly crucified' (Ignatius, Trallians 9)",
+    "'They abstain from the Eucharist and from prayer, because they confess not the Eucharist to be the flesh of our Saviour Jesus Christ' (Ignatius, Smyrnaeans 7)",
+    "keeping the one eucharist under the bishop as the boundary itself (Philadelphians 4; Smyrnaeans 8)"
+   ]
+  },
+  {
+   "id": "pahc.gravity.authority-consolidation",
+   "record_type": "gravity",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Contested",
+    "divergence_note": "The coarse claim (authority required active organizing once the apostles' generation was gone) is Widely Accepted; the specific resolution (a secured monarchical office in Antioch/Asia Minor) is Contested, resting overwhelmingly on Ignatius's own three-way-disputed corpus. The Cross-Check found no separable non-Contested content does this gravity's actual interaction/dependency work - see body."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "Ephesians 4 (the harp image); Smyrnaeans 8; passim",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "42, 44 (interchangeable episkopos/presbyteros for a plural college)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.shepherd-hermas",
+     "locus": "Vision 2.4.3 (plural presiding presbyters)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "15:1 (transitional instruction to appoint bishops and deacons)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The open question of who leads once those who walked with the Lord are gone, with one overseer in some households and a council of elders in others.",
+    "not_for": [
+     "one pattern of leadership being called wrong or settled",
+     "a secured monarchical office everywhere"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "name": "Authority Consolidation - the episkopos/presbyteros/diakonos question [SUPPORTING]",
+   "description": "Who leads, and how leadership is secured once those who walked with the Lord are gone. Some households had one overseer with elders beside him (Antioch, the cities of Asia Minor). Others had a council of elders with no one over them (Rome). Both patterns appear in the same letters, and neither is called wrong.\nThis question runs through every main voice in this world. Much else depends on how it is answered: who presides at worship, who disciplines, and how lines are drawn around the community. It shapes whom members obey and who leads the rites. It also explains why most of the surviving writing is letters about disputes over authority. The question stays visible in both regions across the whole period. But its specific shape keeps changing, and that is part of why it stays open rather than settled.\nThis question is linked to every other major pattern in this world. Its link to the letter network between churches is the best grounded, because several independent voices support it. Its links to state pressure, boundary-drawing, the meaning of martyrdom, and shared worship are weaker. Each of these goes back to one passage in Ignatius, used as evidence for several links at once. That is not independent confirmation.\nThat leadership was debated and had to be organized is widely accepted. But the part that matters most here is the difference itself: one overseer in Antioch and Asia Minor, a council of elders in Rome. That difference is exactly the disputed part. So this is treated as an important supporting pattern, not a central one. Stating the uncertainty openly is not a reason to rank it higher. The pressure is confirmed in both regions: authority had to be actively organized. The answers differed. Antioch and Asia Minor moved toward a single office. Rome moved toward a group of equal elders who could stand in for one another.",
+   "manifestations": [
+    "one bishop, flanked by presbyters and deacons, obeyed as the shape of unity - 'your justly renowned presbytery, worthy of God, is fitted as exactly to the bishop as the strings are to the harp' (Ignatius, Ephesians 4)",
+    "a plural college of presbyters, interchangeable with episkopos in the same letter (1 Clement 42, 44)",
+    "the Didache's own transition instruction: appoint bishops and deacons for yourselves (15:1)",
+    "Polycarp addressed as bishop by Ignatius, while his own letter opens 'Polycarp, and the presbyters with him, to the Church of God sojourning at Philippi' - naming himself alongside the presbyters, not with a bishop's title"
+   ],
+   "classification": "supporting"
+  },
+  {
+   "id": "pahc.gravity.boundary-drawing",
+   "record_type": "gravity",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Inferential-Thin",
+    "divergence_note": "Documented that Ignatius makes this argument; Inferential-Thin on its representativeness beyond his own direct addressees. No level of grain - coarse or fine - clears the Documented bar martyrdom-meaning clears at its own narrowest scope: this gravity's own Formation test reads only 'Plausible... unestablished,' never 'Clearly.'"
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "the anti-docetic argument, present across several letters (e.g. Trallians 9, Smyrnaeans 1-7)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.second-third-century-remains",
+     "locus": "Melito of Sardis, Fragment VII, 'On the Nature of Christ' (anf08 lines 71176-71206) - a candidate second anti-docetic voice, flagged rather than counted; see this record's own trailing note",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.anti-montanist-fragments",
+     "locus": "Book I, the Asia-wide synodical rejection of the New Prophecy (anf07 line 11308) - a primary-voice witness to a different named contemporary rival; see this record's own trailing note",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The refusal of those who say the Lord's flesh was only appearance, pressed most sharply by Ignatius in communities with one overseer.",
+    "not_for": [
+     "a refusal held the same way in every household",
+     "a second inside voice securely confirming the anti-docetic argument"
+    ],
+    "years": {
+     "from": 107,
+     "to": 180
+    },
+    "status": "reviewed"
+   },
+   "name": "Boundary-Drawing Against Contemporary Rival Movements - anti-docetic polemic [TENSIONAL, Strand A only]",
+   "description": "Refusing those who say the Lord's flesh was only appearance. The refusal is urgent, and it is not the same in every household. It belongs most sharply to the communities with one overseer.\nAmong the sources from inside this world, essentially one writer develops this: Ignatius. Other teachings were real rivals at the time, among them Marcion, the followers of Valentinus, and the New Prophecy. But we know that from comparing the wider setting, not from a second voice inside this world, so it does not count as a second witness. Ignatius ties his call to obey the bishop directly to his argument against those who deny the Lord's real flesh. But the dependence runs mostly one way. His warnings plausibly shaped the churches he wrote to. Beyond them, it is not established. His argument explains his own writing. It does not explain the Roman material, which shows nothing like it. Outside Ignatius, no source inside this world shows this concern, so it cannot be traced across places or time.\nThis refusal connects with leadership, the meaning of martyrdom, and shared worship. But each of those links rests on a single Ignatius passage doing double duty, not on independent support. No text links it directly to the letter network. No text links it directly to state pressure at the level of the broad pattern either. A separate, later reading suggests something narrower. For a member in Antioch or Asia Minor, legal danger and the refusal of rivals may have taught the same lesson. That is an interpretation offered here, not something the sources say. It describes what a member lived through, not the broad pattern, so the two statements do not clash.\nBecause one voice carries this, the risk that it reflects one man's concerns rather than common practice is high. That risk was flagged from the start. The same weakness affects leadership and the meaning of martyrdom. For Asia Minor, all three rest on Ignatius as the only witness. A confirmed, independent third witness from Asia Minor could strengthen the case. None has been found, and none is assumed.\nTwo further sources have been checked against this gap. Melito of Sardis, in a fragment called 'On the Nature of Christ,' makes much the same argument against a phantom Christ as Ignatius does. But that fragment survives only because Anastasius of Sinai quoted it in the seventh century. Most of this world's other fragments come down through Eusebius instead. The gap between Melito's death and that quotation is about five centuries. That makes it much weaker evidence than Ignatius's letters. It stands as a possible second voice, not a confirmed one. On secure evidence, the case still rests essentially on one writer.\nThe second check is stronger. Fragments from writers against the New Prophecy are a separate, independent, first-hand source. They show the faithful of Asia meeting often, in many places, to examine the New Prophecy and reject it at the time it arose. So for the New Prophecy, the rivalry is no longer just background: a direct witness confirms it. This supports the broader claim that drawing lines against living rivals was real in this world and had more than one voice. But that dispute was about who could speak as a prophet, not about the Lord's flesh. It adds no second witness to the argument against a phantom Christ.\nThe evidence is too thin to treat this as a central pattern, or even a firm supporting one. What it does show is a real, live, unsettled line against rivals of the time. It stands as an open tension that keeps this world from reading as already-settled orthodoxy, without claiming to organize the whole. It belongs to Antioch and Asia Minor only.",
+   "manifestations": [
+    "'Stop your ears... when any one speaks to you at variance with Jesus Christ... He was truly persecuted under Pontius Pilate; He was truly crucified' (Ignatius, Trallians 9)",
+    "'They abstain from the Eucharist and from prayer, because they confess not the Eucharist to be the flesh of our Saviour Jesus Christ' (Ignatius, Smyrnaeans 7)",
+    "refusing a rival teacher's separate eucharist while holding to the one eucharist under the community's own bishop (Smyrnaeans 8)"
+   ],
+   "classification": "tensional"
+  },
+  {
+   "id": "pahc.quote.asia-rejected-new-prophecy",
+   "record_type": "quote",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "corroborating",
+    "formation_confidence": "Contested",
+    "divergence_note": "Doubly-mediated hostile testimony, same discipline as pahc.source.anti-montanist- fragments itself: an anonymous opponent, preserved only in Eusebius's later quotations, printed by ANF under the conjectural name 'Asterius Urbanus,' which this build does not treat as a real attribution. The dating (c. 192-193) follows the fragment's own internal chronology, not the ANF introduction's Tillemont-derived 'circa A.D. 232.'"
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.anti-montanist-fragments",
+     "locus": "Book I, from the Anonymous's own account of the Asia-wide synodical response to the New Prophecy (cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml, line 11308), the same passage preserved at Eusebius HE V.16.10",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "An anonymous hostile writer reports that Asia's faithful met repeatedly, examined the New Prophecy, rejected it as heresy, and expelled its adherents.",
+    "not_for": [
+     "a second voice for the anti-docetic claim that Christ's flesh was real",
+     "a claim that the writer is a known figure named Asterius Urbanus",
+     "a neutral account of what the New Prophecy itself taught"
+    ],
+    "years": {
+     "from": 192,
+     "to": 193
+    },
+    "status": "reviewed"
+   },
+   "text": "For when the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject, and subjected those novel doctrines to examination, and declared them to be spurious, and rejected them as heretical, they were in consequence of that expelled from the Church and debarred from communion.",
+   "modern_rendering": "The faithful all over Asia met many times, in many places in Asia, to talk this over. They looked closely at these new teachings. They declared them false and rejected them as heresy. Because of that, those who had been led astray were thrown out of the Church and shut out of communion.",
+   "modern_lens_note": "This is not Ignatius, and it is not about docetism - it is a separate Asia Minor voice, roughly three generations after Ignatius, describing a different contemporary rival (the New Prophecy / Montanism) being examined and rejected by the faithful meeting together across Asia rather than by one man's letters. It corroborates that this world's boundary-drawing against contemporary rivals was a real, live, multi-voiced pattern - not that this specific gravity's anti-docetic claim has a second voice.",
+   "speaker_or_author": "The Anonymous anti-Montanist writer (c. 192-193 CE), addressing Avircius Marcellus; printed by ANF under the conjectural name 'Asterius Urbanus,' not treated as a real attribution here"
+  },
+  {
+   "id": "pahc.story.first-clement-corinthian-dispute",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": "Widely Accepted that Rome intervened this way; Contested on the exact date (traditional c. 96 CE, Welborn's broadened range 80-140 CE - see pahc.contested.first-clement-dating). The letter is anonymous in its own text; attribution to Clement is traditional, not self-declared."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "1, 44, 47",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The church at Rome wrote a long letter to Corinth, which had removed several elders, arguing that men who served blamelessly should not have been removed.",
+    "not_for": [
+     "a bishop exercising jurisdiction over a neighboring diocese",
+     "Corinth's own side of the dispute"
+    ],
+    "years": {
+     "from": 96,
+     "to": 96
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 1,
+   "tellable_as": "The church at Rome writes a long letter to the church at Corinth. Corinth had removed several of its own elders from office. Rome argues that men who served blamelessly should not have been removed.",
+   "text": "In this letter, the church at Rome tells us that the church at Corinth had removed certain presbyters from office - men who had served blamelessly and with honor. (The letter is anonymous in its own text; later tradition names Clement as its author.) The letter addresses the removal directly. Through example after example of jealousy and strife destroying what unity had built, it argues that the Corinthians' action broke proper order. And it calls on those who started the revolt to submit to the presbyters. The letter does not claim any formal jurisdiction over Corinth. It does not command, in the tone of a later church authority. It appeals - at length, and with real theological seriousness - as one church writing to another out of concern. Rome's own letter tells us Rome believed a dispute in a sister church was its business to address, even without any power to force a result.",
+   "telling": "The church at Corinth had removed some of its presbyters, its elders, from office. The church at Rome answered with a long letter. It names no author, though later tradition says Clement wrote it. We usually date it around 96, though it may be as late as 140.\n\nRome's letter says the presbyters had served blamelessly and with honor. Only Rome's letter survives, and Corinth's own side of the dispute is lost.\n\nThe letter takes up the removal directly. It gives example after example of jealousy and strife destroying what unity had built. Rome wrote as one church to another, out of concern. It could only appeal, and it gave no orders the way a later church authority would.\n\nCorinth's action, the letter argues, broke proper order, and it calls on those who started the revolt to submit to the presbyters.",
+   "absent_detail": "Corinth's own side of the dispute does not survive - only Rome's letter does. Why the Corinthian presbyters were actually removed, and what happened to anyone who still disagreed after Rome's letter arrived, is not something this world's own texts say.",
+   "modern_contrast": "A modern reader often hears an unrequested letter correcting another church's leadership choices as a bishop exercising jurisdiction over a neighboring diocese. This world's own record frames it differently: Rome had no such authority to compel Corinth - this is a peer appeal, grounded in a shared apostolic inheritance and long-serving presbyters' own claim to blameless service, not a command backed by office.\n"
+  },
+  {
+   "id": "pahc.story.one-eucharist-under-bishop",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Inferential-Thin",
+    "divergence_note": "Inferential-Thin always, per Tier 4. The underlying instructional text is Documented, but how far it reflects settled practice versus an aspirational program pressed by one advocate is Doc_01's own open Strand Determination question. Carries the same three-way authenticity/dating dispute as pahc.story.ignatius-guarded-journey, since it draws on the same contested corpus."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "Philadelphians 4; Smyrnaeans 8",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Ignatius wrote that only a eucharist the bishop led or allowed was valid, and that the churches should follow the bishop as Jesus Christ follows the Father.",
+    "not_for": [
+     "a settled doctrine of sacramental validity",
+     "a rule every community already agreed to",
+     "a record of a member actually doing this"
+    ],
+    "years": {
+     "from": 107,
+     "to": 180
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 4,
+   "tellable_as": "Ignatius wrote to the churches that they should treat only the eucharist that the bishop led, or allowed, as valid. He told them to follow the bishop as Jesus Christ follows the Father.",
+   "text": "This is how it would have been, in a community formed under Ignatius's own instruction. 'Take ye heed, then, to have but one Eucharist,' he writes. 'For there is one flesh of our Lord Jesus Christ, and one cup to [show forth] the unity of His blood; one altar; as there is one bishop, along with the presbytery and deacons.' Whatever the bishop approves, he insists elsewhere, is pleasing to God. No one should do anything pertaining to the church without the bishop. 'Let that be deemed a proper Eucharist, which is administered either by the bishop, or by one to whom he has entrusted it.' Wherever the bishop appears, he writes, let the people be there also - 'even as, wherever Jesus Christ is, there is the Catholic Church.' It is not lawful, apart from the bishop, either to baptize or to hold a love-feast. A member formed this way would refuse, on Ignatius's own instruction, to attend any gathering that broke bread apart from this single, bishop-anchored table. The eucharist itself was inseparable from the question of who legitimately gathers the community at all.",
+   "absent_detail": "No source records a specific member actually doing this - refusing a rival's table, insisting on the bishop's own. The instruction survives; whether or how consistently it was followed does not.",
+   "modern_contrast": "A modern reader often hears \"only the bishop's own eucharist is valid\" as a settled doctrine of sacramental validity, the kind later councils would define. This world's own record frames it differently: this is Ignatius's own urgent argument, pressed against a real, live rival threat in his own communities, not a description of a rule every community already agreed to.\n"
+  },
+  {
+   "id": "pahc.witness.our-own-failures",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Contested",
+    "divergence_note": "Documented that Corinth's presbyters were deposed and that Rome intervened; Contested on how to read that intervention itself - 1 Clement's own persuasive purpose (defending its own view of settled order) means its account of the dispute is not a neutral record, and this world's own texts do not preserve the deposed presbyters' own side."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "1, 44, 47 (the deposition at Corinth and Rome's own corrective letter)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Rome's letter rebuking Corinth for deposing its presbyters is this world's clearest institutional conflict, preserved only in the intervening party's account.",
+    "not_for": [
+     "a balanced account of the Corinthian dispute",
+     "a verdict on whether Corinth or Rome was right",
+     "a claim about what happened to those who disagreed with Rome's correction"
+    ],
+    "years": {
+     "from": 80,
+     "to": 140
+    },
+    "status": "reviewed"
+   },
+   "text": "We will not claim a clean record. Here is the clearest case of real conflict we have. A church in Corinth removed some of its own presbyters from office. Another church, Rome, wrote them a long letter about it. Rome insisted those men had served without fault and could not rightly be dismissed, and it pressed its own view of proper order. But the letter we have is Rome's, not Corinth's. We don't have Corinth's own reasons for what it did. We don't have the removed men's own words either. So we can tell you this dispute happened, and that one side's account is what survived. We cannot tell you who was right, or what became of anyone who still disagreed after the letter arrived.",
+   "positions": [
+    "This world's clearest record of institutional conflict is Rome's own long letter to Corinth, written because Corinth had removed presbyters from office - the deposed men had, in Rome's own account, served blamelessly.",
+    "The letter that survives is the powerful party's own account, sent to correct another church's decision from outside - it does not preserve Corinth's own reasons for acting, or the deposed presbyters' own voices."
+   ],
+   "tensions": [
+    "This world cannot answer 'did your church protect people who caused harm' or 'did your church use power against dissent' with a balanced account, because the one detailed institutional dispute it preserves survives only in the intervening party's own letter. Whether Corinth had real cause, and what happened to those who disagreed with Rome's own correction, is not something this world's own texts say."
+   ]
+  },
+  {
+   "id": "pahc.witness.what-we-never-settled",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "the monarchical-bishop program, held against the plural presbyteral pattern",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "42, 44",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world never settled whether one bishop or a council of elders should lead, and almost none of its ordinary members left words.",
+    "not_for": [
+     "a claim that single-bishop leadership was settled within this world's window",
+     "a claim that surviving texts preserve the voices of the poor, enslaved, or untaught members"
+    ],
+    "years": {
+     "from": 80,
+     "to": 180
+    },
+    "status": "reviewed"
+   },
+   "text": "If you want the hardest true thing about us, it is this: we never agreed on who should lead. In some of our towns, one bishop - the episkopos - with elders and deacons beside him, was the whole shape of how we held together. Presbyteros and diakonos were our own words for the elder and the deacon. In others, a council of elders - the presbyterion - led, and no one felt anything was missing from that. Both went on, unresolved, for as long as our own story runs - it was only settled afterward, by people who came after us. And there is a second hard truth, just as real: almost none of the people who actually filled our rooms left any words of their own. Everything you can hear from us was written by someone who could read and write, and mostly by someone who already led. The poor among us, the enslaved among us, the ones who were simply there - we cannot let you hear them.",
+   "positions": [
+    "The hardest true thing: we never settled who should lead. One region pressed toward a single bishop; another held a council of elders with nothing felt missing. Both persisted, unresolved, for the whole of our own window - the question was only settled after we had already closed, by a world that came after us.",
+    "The second hardest true thing: almost no one ordinary speaks in what survives of us. Every voice you can hear from us belonged to someone literate, and mostly someone already leading. The people who filled the rooms we wrote about - the poor, the enslaved, the untaught - left no words of their own at all."
+   ],
+   "tensions": [
+    "We do not resolve either of these for you now, because we could not resolve them then. Naming them honestly is the most honest thing this record can do."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.contested.rivals-undefeated",
+   "source_id": "pahc.source.irenaeus-adversus-haereses",
+   "locus": "Book I",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "IRENÆUS",
+    "Against Heresies: Book I",
+    "Chapter I.—Absurd ideas of the disciples of Valentinus as to the origin, name, order, and conjugal productions of their fancied Æons, with the passages of Scripture which they adapt to their opinions."
+   ],
+   "lines": "29912-30020",
+   "trimmed": true,
+   "text": "Chapter I.—Absurd ideas of the disciples of Valentinus as to the origin, name, order, and conjugal productions of their fancied Æons, with the passages of Scripture which they adapt to their opinions. 1. They maintain, then, that in the invisible and ineffable heights above there exists a certain perfect, pre-existent Æon, This term Æon ( Αἰών ) seems to have been formed from the words ἀεὶ ὤν , ever-existing . “We may take αἰών , therefore,” says Harvey ( Irenæus , cxix.), “in the Valentinian acceptation of the word, to mean an emanation from the divine substance, subsisting co-ordinately and co-eternally with the Deity, the Pleroma still remaining one.” whom they call Proarche, Propator, and Bythus, and describe as being invisible and incomprehensible. Eternal and unbegotten, he remained throughout innumerable cycles of ages in profound serenity and quiescence. There existed along with him Ennœa, whom they also call Charis and Sige. Sige, however, was no true consort of Bythus, who included in himself the idea of male and female, and was the one cause of all things: comp. Hippolytus, Philosop. , vi. 29. There seems to have been considerable disagreement among these heretics as to the completion of the mystical number thirty. Valentinus himself appears to have considered Bythus as a monad, and Sige as a mere nonentity. The two latest Æons, Christ and the Holy Spirit, would then complete the number thirty. But other Gnostic teachers included both Bythus and Sige in that mystical number. At last this Bythus determined to send forth from himself the beginning of all things, and deposited this production (which he had resolved to bring forth) in his contemporary Sige, even as seed is deposited in the womb. She then, having received this seed, and becoming pregnant, gave birth to Nous, who was both similar and equal to him who had produced him, and was alone capable of comprehending his father’s greatness. This Nous they call also Monogenes, and Father, and the Beginning of all Things. Along with him was also produced Aletheia; and these four constituted the first and first-begotten Pythagorean Tetrad, which they also denominate the root of all things. For there are first Bythus and Sige, and then Nous and Aletheia. And Monogenes, perceiving for what purpose he had been produced, also himself sent forth Logos and Zoe, being the father of all those who were to come after him, and the beginning and fashioning of the entire Pleroma. By the conjunction of Logos and Zoe were brought forth Anthropos and Ecclesia; and thus was formed the first-begotten Ogdoad, the root and substance of all things, called among them by four names, viz., Bythus, and Nous, and Logos, and Anthropos. For"
+  },
+  {
+   "record_id": "pahc.gravity.authority-consolidation",
+   "source_id": "pahc.source.ignatius-letters",
+   "locus": "Ephesians 4 (the harp image); Smyrnaeans 8; passim",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "IGNATIUS",
+    "Epistle to the Ephesians: Shorter and Longer Versions",
+    "Chapter IV.—The same continued."
+   ],
+   "lines": "4824-4862",
+   "trimmed": false,
+   "text": "Chapter IV.—The same continued. Wherefore it is fitting that ye should run together in accordance with the will of your bishop, which thing also ye do. For your justly renowned presbytery, worthy of God, is fitted as exactly to the bishop as the strings are to the harp. Therefore in your concord and harmonious love, Jesus Christ is sung. And do ye, man by man, become a choir, that being harmonious in love, and taking up the song of God in unison, ye may with one voice sing to the Father through Jesus Christ, so that He may both hear you, and perceive by your works that ye are indeed the members of His Son. It is profitable, therefore, that you should live in an unblameable unity, that thus ye may always enjoy communion with God. Wherefore it is fitting that ye also should run together in accordance with the will of the bishop who by God’s appointment Literally, “according to God.” rules over you. Which thing ye indeed of yourselves do, being instructed by the Spirit. For your justly-renowned presbytery, being worthy of God, is fitted as exactly to the bishop as the strings are to the harp. Thus, being joined together in concord and harmonious love, of which Jesus Christ is the Captain and Guardian, do ye, man by man, become but one choir; so that, agreeing together in concord, and obtaining Literally, “receiving a union to God in oneness.” a perfect unity with God, ye may indeed be one in harmonious feeling with God the Father, and His beloved Son Jesus Christ our Lord. For, says He, “Grant unto them, Holy Father, that as I and Thou are one, they also may be one in us.” John xvii. 11, 12 . It is therefore profitable that you, being joined together with God in an unblameable unity, should be the followers of the example of Christ, of whom also ye are members."
+  },
+  {
+   "record_id": "pahc.gravity.authority-consolidation",
+   "source_id": "pahc.source.first-clement",
+   "locus": "42, 44 (interchangeable episkopos/presbyteros for a plural college)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter XLII.—The order of ministers in the Church."
+   ],
+   "lines": "1840-1870",
+   "trimmed": false,
+   "text": "Chapter XLII.—The order of ministers in the Church. The apostles have preached the Gospel to us from Or, “by the command of.” the Lord Jesus Christ; Jesus Christ [has done so] from Or, “by the command of.” God. Christ therefore was sent forth by God, and the apostles by Christ. Both these appointments, Literally, “both things were done.” then, were made in an orderly way, according to the will of God. Having therefore received their orders, and being fully assured by the resurrection of our Lord Jesus Christ, and established Or, “confirmed by.” in the word of God, with full assurance of the Holy Ghost, they went forth proclaiming that the kingdom of God was at hand. And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, Or, “having tested them in spirit.” to be bishops and deacons of those who should afterwards believe. Nor was this any new thing, since indeed many ages before it was written concerning bishops and deacons. For thus saith the Scripture in a certain place, “I will appoint their bishops Or, “overseers.” in righteousness, and their deacons Or, “servants.” in faith.” Isa. lx. 17 , Sept.; but the text is here altered by Clement. The LXX. have “I will give thy rulers in peace, and thy overseers in righteousness.”"
+  },
+  {
+   "record_id": "pahc.gravity.authority-consolidation",
+   "source_id": "pahc.source.shepherd-hermas",
+   "locus": "Vision 2.4.3 (plural presiding presbyters)",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "THE PASTOR OF HERMAS",
+    "Book First.—Visions",
+    "Vision Second.  Again, of His Neglect in Chastising His Talkative Wife and His Lustful Sons, and of His Character."
+   ],
+   "lines": "991-1027",
+   "trimmed": false,
+   "text": "Chap. IV. Now a revelation was given to me, my brethren, while I slept, by a young man of comely appearance, who said to me, “Who do you think that old woman is from whom you received the book?” And I said, “The Sibyl.” “You are in a mistake,” says he; “it is not the Sibyl.” “Who is it then?” say I. And he said, “It is the Church.” The Church . The Church of God.— Vat . [See Grabe’s note, Bull’s Defens. Fid. Nicæn ., 1. cap. 2. sec. 6; Works, vol. v. part. 1. p. 67.] And I said to him, “Why then is she an old woman?” “Because,” said he, “she was created first of all. On this account is she old. And for her sake was the world made.” After that I saw a vision in my house, and that old woman came and asked me, if I had yet given the book to the presbyters. And I said that I had not. And then she said, “You have done well, for I have some words to add. But when I finish all the words, all the elect will then become acquainted with them through you. You will write therefore two books, and you will send the one to Clemens and the other to Grapte. Grapte is supposed to have been a deaconess. And Clemens will send his to foreign countries, for permission has been granted to him to do so. [Here, as in places that follow, is to be noted a development of canon law, that could hardly have existed in the days of the Pauline Hermas. He is supposed to be a lector, who might read for the edification of the elect, if permitted by the presbyters. Grapte, the deaconess, is supposed to have charge of widows and orphans; while Clement, only, has canonical right to authenticate books to foreign churches, as the Eastern bishops were accustomed to authenticate canonical Scriptures to him and others. The second Hermas falls into such anachronisms innocently, but they betray the fiction of his work. Compare the Apost. Constitutions with (apocryphal) authentications by Clement.] And Grapte will admonish the widows and the orphans. But you will read the words in this city, along with the presbyters who preside over the Church.”"
+  },
+  {
+   "record_id": "pahc.gravity.authority-consolidation",
+   "source_id": "pahc.source.didache",
+   "locus": "15:1 (transitional instruction to appoint bishops and deacons)",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles",
+    "Chapter XV.—Bishops and Deacons; Christian Reproof"
+   ],
+   "lines": "13106-13127",
+   "trimmed": false,
+   "text": "Chapter XV. The larger part of verse 1, and a clause from verses 2, 3, respectively, are found in Apostolic Constitutions , vii. 31. Verses 1, 2, both in the use of terms and in the Church polity indicated, point to an early date: (1) There are evident marks of a transition from extraordinary to ordinary ministers. (2) The distinction between bishops and elders does not appear [ 1 Pet. v. 1 . Vol. i. p. 16 , this series], and yet it is found in Ignatius. (3) The word χειροτονέω is here used in the sense of “elect” or “appoint” (by show of hands), and not in that of “ordain” (by laying on of hands). The former is the New Testament sense ( Acts xiv. 23 ; 2 Cor. viii. 19 ), also in Ignatius; the latter sense is found in Apostolic Canons , i. (4) The choice by the people also indicates an early period. —Bishops and Deacons; Christian Reproof. 1. Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord, men meek, and not lovers of money, Comp. 1 Tim. iii. 4 . and truthful and proved; for they also render to you the service Or, “ministry.” This clause and the following verse indicate that the extraordinary ministers were as yet more highly regarded. of prophets and teachers. 2. Despise them not therefore, for they are your honoured ones, together with the prophets and teachers. 3. And reprove one another, not in anger, but in peace, as ye have it in the Gospel; Comp. Matt. xviii. 15–17 . but to every one that acts amiss The word ἀστοχέω , occurring here, means “to miss the mark;” in New Testament, “to err” or, “swerve.” See 1 Tim. i. 6 , vi. 21; 2 Tim. ii. 18 . against another, let no one speak, nor let him hear aught from you until he repent. 4. But your prayers and alms and all your deeds so do, as ye have it in the Gospel of our Lord. The reference here is probably to the Sermon on the Mount: Matt. v. -vii., especially to chap. vi."
+  },
+  {
+   "record_id": "pahc.gravity.boundary-drawing",
+   "source_id": "pahc.source.second-third-century-remains",
+   "locus": "Melito of Sardis, Fragment VII, 'On the Nature of Christ' (anf08 lines 71176-71206) - a candidate second anti-docetic voice, flagged rather than counted; see this record's own trailing note",
+   "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "division_path": [
+    "Remains of the Second and Third Centuries.",
+    "Melito, the Philosopher.",
+    "On the Nature of Christ."
+   ],
+   "lines": "71176-71206",
+   "trimmed": false,
+   "text": "VII. On the Nature of Christ. In Anastasius of Sinai, The Guide , ch. 13. For there is no need, to persons of intelligence, to attempt to prove, from the deeds of Christ subsequent to His baptism, that His soul and His body, His human nature Or, according to Migne’s punctuation, “His soul, and the body of His human nature.” The words are, τὸ ἀληθὲς καὶ ἀφάνταστον τῆς ψυχῆς αὐτοῦ καὶ τοῦ σώματος τῆς καθ᾽ ἡμᾶς ἀνθρωπινῆς φύσεως . like ours, were real, and no phantom of the imagination. For the deeds done by Christ after His baptism, and especially His miracles, gave indication and assurance to the world of the Deity hidden in His flesh. For, being at once both God and perfect man likewise, He gave us sure indications of His two natures: Οὐσίας . [Comp. note 13, infra .] of His Deity, by His miracles during the three years that elapsed after His baptism; of His humanity, during the thirty similar periods which preceded His baptism, in which, by reason of His low estate Τὸ ἀτέλες . as regards the flesh, He concealed the signs of His Deity, although He was the true God existing before all ages."
+  },
+  {
+   "record_id": "pahc.gravity.boundary-drawing",
+   "source_id": "pahc.source.anti-montanist-fragments",
+   "locus": "Book I, the Asia-wide synodical rejection of the New Prophecy (anf07 line 11308) - a primary-voice witness to a different named contemporary rival; see this record's own trailing note",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "Asterius Urbanus",
+    "The Extant Writings of Asterius Urbanus"
+   ],
+   "lines": "11308-11308",
+   "trimmed": false,
+   "text": "were mindful of the Lord’s distinction διαστολη̑ς . and threatening, whereby He warned them to be on their guard vigilantly against the coming of the false prophets. But there were others too, who, as if elated by the Holy Spirit and the prophetic gift, and not a little puffed up, and forgetting entirely the Lord’s distinction, challenged the maddening and insidious and seductive spirit, being themselves cajoled and misled by him, so that there was no longer any checking him to silence. εἰς τὸ μηκέτι κωλύεσθαι σιωπα̑ν . And thus by a kind of artifice, or rather by such a process of craft, the devil having devised destruction against those who were disobedient to the Lord’s warning , and being unworthily honoured by them, secretly excited and inflamed their minds that had already left the faith which is according to truth, in order to play the harlot with error. τὴν ἀποκεκοιμημένην , etc; the verb being used literally of the wife who proves false to her marriage vow. For he stirred up two others also, women, and filled them with the spurious spirit, so that they too spoke in a frenzy and unseasonably, and in a strange manner, like the person already mentioned, while the spirit called them happy as they rejoiced and exulted proudly at his working, and puffed them up by the magnitude of his promises; while, on the other hand, at times also he condemned them skilfully and plausibly, in order that he might seem to them also to have the power of reproof. ἐλεγκτικόν . Montanus , that is to say, or the demon that spake by Montanus , knew that it had been said of old by the Lord, that when the Spirit came He would convince or reprove the world of sin; and hence this false spirit, with the view of confirming his hearers in the belief that he was the true Spirit of God, sometimes rebuked and condemned them. See a passage in Ambrose ’s Epistle to the Thessal. , ch. v. (Migne). And those few who were thus deluded were Phrygians. But the same arrogant spirit taught them to revile the Church universal under heaven, because that false spirit of prophecy found neither honour from it nor entrance into it. For when the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject, and subjected those novel doctrines to examination, and declared them to be spurious, and rejected them as heretical, they were in consequence of that expelled from the Church and debarred from communion. [Vol. ii. pp. 4, 5 .] iii. from book ii. Wherefore, since they stigmatized us as slayers of the prophets"
+  },
+  {
+   "record_id": "pahc.quote.asia-rejected-new-prophecy",
+   "source_id": "pahc.source.anti-montanist-fragments",
+   "locus": "Book I, from the Anonymous's own account of the Asia-wide synodical response to the New Prophecy (cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml, line 11308), the same passage preserved at Eusebius HE V.16.10",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "Asterius Urbanus",
+    "The Extant Writings of Asterius Urbanus"
+   ],
+   "lines": "11308-11308",
+   "trimmed": false,
+   "text": "were mindful of the Lord’s distinction διαστολη̑ς . and threatening, whereby He warned them to be on their guard vigilantly against the coming of the false prophets. But there were others too, who, as if elated by the Holy Spirit and the prophetic gift, and not a little puffed up, and forgetting entirely the Lord’s distinction, challenged the maddening and insidious and seductive spirit, being themselves cajoled and misled by him, so that there was no longer any checking him to silence. εἰς τὸ μηκέτι κωλύεσθαι σιωπα̑ν . And thus by a kind of artifice, or rather by such a process of craft, the devil having devised destruction against those who were disobedient to the Lord’s warning , and being unworthily honoured by them, secretly excited and inflamed their minds that had already left the faith which is according to truth, in order to play the harlot with error. τὴν ἀποκεκοιμημένην , etc; the verb being used literally of the wife who proves false to her marriage vow. For he stirred up two others also, women, and filled them with the spurious spirit, so that they too spoke in a frenzy and unseasonably, and in a strange manner, like the person already mentioned, while the spirit called them happy as they rejoiced and exulted proudly at his working, and puffed them up by the magnitude of his promises; while, on the other hand, at times also he condemned them skilfully and plausibly, in order that he might seem to them also to have the power of reproof. ἐλεγκτικόν . Montanus , that is to say, or the demon that spake by Montanus , knew that it had been said of old by the Lord, that when the Spirit came He would convince or reprove the world of sin; and hence this false spirit, with the view of confirming his hearers in the belief that he was the true Spirit of God, sometimes rebuked and condemned them. See a passage in Ambrose ’s Epistle to the Thessal. , ch. v. (Migne). And those few who were thus deluded were Phrygians. But the same arrogant spirit taught them to revile the Church universal under heaven, because that false spirit of prophecy found neither honour from it nor entrance into it. For when the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject, and subjected those novel doctrines to examination, and declared them to be spurious, and rejected them as heretical, they were in consequence of that expelled from the Church and debarred from communion. [Vol. ii. pp. 4, 5 .] iii. from book ii. Wherefore, since they stigmatized us as slayers of the prophets"
+  },
+  {
+   "record_id": "pahc.story.first-clement-corinthian-dispute",
+   "source_id": "pahc.source.first-clement",
+   "locus": "1, 44, 47",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter I.—The salutation. Praise of the Corinthians before the breaking forth of schism among them."
+   ],
+   "lines": "514-553",
+   "trimmed": false,
+   "text": "Chapter I.—The salutation. Praise of the Corinthians before the breaking forth of schism among them. The Church of God which sojourns at Rome, to the Church of God sojourning at Corinth, to them that are called and sanctified by the will of God, through our Lord Jesus Christ: Grace unto you, and peace, from Almighty God through Jesus Christ, be multiplied. Owing, dear brethren, to the sudden and successive calamitous events which have happened to ourselves, we feel that we have been somewhat tardy in turning our attention to the points respecting which you consulted us; [Note the fact that the Corinthians asked this of their brethren, the personal friends of their apostle St. Paul. Clement’s own name does not appear in this Epistle.] and especially to that shameful and detestable sedition, utterly abhorrent to the elect of God, which a few rash and self-confident persons have kindled to such a pitch of frenzy, that your venerable and illustrious name, worthy to be universally loved, has suffered grievous injury. Literally, “is greatly blasphemed.” For who ever dwelt even for a short time among you, and did not find your faith to be as fruitful of virtue as it was firmly established? Literally, “did not prove your all-virtuous and firm faith.” Who did not admire the sobriety and moderation of your godliness in Christ? Who did not proclaim the magnificence of your habitual hospitality? And who did not rejoice over your perfect and well-grounded knowledge? For ye did all things without respect of persons, and walked in the commandments of God, being obedient to those who had the rule over you, and giving all fitting honour to the presbyters among you. Ye enjoined young men to be of a sober and serious mind; ye instructed your wives to do all things with a blameless, becoming, and pure conscience, loving their husbands as in duty bound; and ye taught them that, living in the rule of obedience, they should manage their household affairs becomingly, and be in every respect marked by discretion."
+  },
+  {
+   "record_id": "pahc.story.one-eucharist-under-bishop",
+   "source_id": "pahc.source.ignatius-letters",
+   "locus": "Philadelphians 4; Smyrnaeans 8",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "IGNATIUS",
+    "Epistle to the Philadelphians: Shorter and Longer Versions",
+    "Chapter IV.—Have but one Eucharist, etc."
+   ],
+   "lines": "7490-7574",
+   "trimmed": true,
+   "text": "Chapter IV.—Have but one Eucharist, etc. Take ye heed, then, to have but one Eucharist. For there is one flesh of our Lord Jesus Christ, and one cup to [show forth Literally, “into.” ] the unity of His blood; one altar; as there is one bishop, along with the presbytery and deacons, my fellow-servants: that so, whatsoever ye do, ye may do it according to [the will of] God. I have confidence of you in the Lord, that ye will be of no other mind. Wherefore I write boldly to your love, which is worthy of God, and exhort you to have but one faith, and one [kind of] preaching, and one Eucharist. For there is one flesh of the Lord Jesus Christ; and His blood which was shed for us is one; one loaf also is broken to all [the communicants], and one cup is distributed among them all: there is but one altar for the whole Church, and one bishop, with the presbytery and deacons, my fellow-servants. Since, also, there is but one unbegotten Being, God, even the Father; and one only-begotten Son, God, the Word and man; and one Comforter, the Spirit of truth; and also one preaching, and one faith, and one baptism; Eph. iv. 5 . and one Church which the holy apostles established from one end of the earth to the other by the blood of Christ, and by their own sweat and toil; it behoves you also, therefore, as “a peculiar people, and a holy nation,” Tit. ii. 14 ; 1 Pet. ii. 9 to perform all things with harmony in Christ. Wives, be ye subject to your husbands in the fear of God; Eph. v. 22 . and ye virgins, to Christ in purity, not counting marriage an abomination, but desiring that which is better, not for the reproach of wedlock, but for the sake of meditating on the law. Children, obey your parents, and have an affection for them, as workers together with God for your birth [into the world]. Servants, be subject to your masters in God, that ye may be the freed-men of Christ. 1 Cor. vii. 22 . Husbands, love your wives, as fellow-servants of God, as your own body, as the partners of your life, and your co-adjutors in the procreation of children. Virgins, have Christ alone before your eyes, and His Father in your prayers, being enlightened by the Spirit. May I have pleasure in your purity, as that of Elijah, or as of Joshua the son of Nun, as of Melchizedek, or as of Elisha, as of Jeremiah, or as of John the Baptist, as of the beloved disciple, as of Timothy, as of Titus,"
+  },
+  {
+   "record_id": "pahc.witness.our-own-failures",
+   "source_id": "pahc.source.first-clement",
+   "locus": "1, 44, 47 (the deposition at Corinth and Rome's own corrective letter)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter I.—The salutation. Praise of the Corinthians before the breaking forth of schism among them."
+   ],
+   "lines": "514-553",
+   "trimmed": false,
+   "text": "Chapter I.—The salutation. Praise of the Corinthians before the breaking forth of schism among them. The Church of God which sojourns at Rome, to the Church of God sojourning at Corinth, to them that are called and sanctified by the will of God, through our Lord Jesus Christ: Grace unto you, and peace, from Almighty God through Jesus Christ, be multiplied. Owing, dear brethren, to the sudden and successive calamitous events which have happened to ourselves, we feel that we have been somewhat tardy in turning our attention to the points respecting which you consulted us; [Note the fact that the Corinthians asked this of their brethren, the personal friends of their apostle St. Paul. Clement’s own name does not appear in this Epistle.] and especially to that shameful and detestable sedition, utterly abhorrent to the elect of God, which a few rash and self-confident persons have kindled to such a pitch of frenzy, that your venerable and illustrious name, worthy to be universally loved, has suffered grievous injury. Literally, “is greatly blasphemed.” For who ever dwelt even for a short time among you, and did not find your faith to be as fruitful of virtue as it was firmly established? Literally, “did not prove your all-virtuous and firm faith.” Who did not admire the sobriety and moderation of your godliness in Christ? Who did not proclaim the magnificence of your habitual hospitality? And who did not rejoice over your perfect and well-grounded knowledge? For ye did all things without respect of persons, and walked in the commandments of God, being obedient to those who had the rule over you, and giving all fitting honour to the presbyters among you. Ye enjoined young men to be of a sober and serious mind; ye instructed your wives to do all things with a blameless, becoming, and pure conscience, loving their husbands as in duty bound; and ye taught them that, living in the rule of obedience, they should manage their household affairs becomingly, and be in every respect marked by discretion."
+  },
+  {
+   "record_id": "pahc.witness.what-we-never-settled",
+   "source_id": "pahc.source.first-clement",
+   "locus": "42, 44",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter XLII.—The order of ministers in the Church."
+   ],
+   "lines": "1840-1870",
+   "trimmed": false,
+   "text": "Chapter XLII.—The order of ministers in the Church. The apostles have preached the Gospel to us from Or, “by the command of.” the Lord Jesus Christ; Jesus Christ [has done so] from Or, “by the command of.” God. Christ therefore was sent forth by God, and the apostles by Christ. Both these appointments, Literally, “both things were done.” then, were made in an orderly way, according to the will of God. Having therefore received their orders, and being fully assured by the resurrection of our Lord Jesus Christ, and established Or, “confirmed by.” in the word of God, with full assurance of the Holy Ghost, they went forth proclaiming that the kingdom of God was at hand. And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, Or, “having tested them in spirit.” to be bishops and deacons of those who should afterwards believe. Nor was this any new thing, since indeed many ages before it was written concerning bishops and deacons. For thus saith the Scripture in a certain place, “I will appoint their bishops Or, “overseers.” in righteousness, and their deacons Or, “servants.” in faith.” Isa. lx. 17 , Sept.; but the text is here altered by Clement. The LXX. have “I will give thy rulers in peace, and thy overseers in righteousness.”"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "pahc.contested.rivals-undefeated",
+   "source_id": "pahc.source.tertullian-adversus-marcionem",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.contested.rivals-undefeated",
+   "source_id": "pahc.source.anti-montanist-fragments",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.force.boundary-drawing",
+   "source_id": "pahc.source.ignatius-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.gravity.boundary-drawing",
+   "source_id": "pahc.source.ignatius-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.witness.what-we-never-settled",
+   "source_id": "pahc.source.ignatius-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ]
+}

@@ -1,0 +1,823 @@
+{
+ "item_id": "i06aaf3c44407",
+ "kind": "blind",
+ "reader": "reader-1",
+ "world": "syr",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "What did your community hold about the eternal fate of those outside it?",
+ "answer": "We held that judgment is real and is just, and that the Judge knows who comes gladly when the door is open. We said that Death has ruled everyone since Adam, without distinction, and that one Man broke into that kingdom and beat it. What waits beyond death is not a roster but the Judge, who repays everyone what is due and admits the invited with distinction. Our teacher wrote that every man will receive his reward by his work. Those with a small fault the Judge will rebuke, and then he will give them the inheritance of life. He left the reckoning to the Judge himself.\n\nWhat we did not do was draw the modern map of who exactly burns. Our certainties were these: death is beaten, judgment is real and just, and the door stands open while life lasts. We preached the warning as urgently as the hope. But our confidence lay in the Judge, not in a list of the excluded.\n\nNow here is what honesty makes us say plainly. We drew real boundaries around ourselves. We answered Marcion, Bardaisan, and Mani by name, calling them deception. We would not share their communion. And our argument with the Jewish people among us was real, local, and bitter. Roughly four of our sage's letters carry that bitterness, and we saved only our own side. No answering voice was kept. We cannot promise you that our record was even-handed about difference. In that direction, plainly, it was not.\n\nWhat we will not do is pretend we declared their eternal fate while we lived. That judgment we left where we said we left it: with the Judge.",
+ "cited_records": [
+  {
+   "id": "syr.demo.someone-like-me",
+   "record_type": "demonstration",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "illustrative",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": "This world's own record shows a real, documented boundary drawn against rival religious teachers (syr.gravity.heresiological-self-definition) and a real, documented one-sidedness toward the Jewish people among it (syr.dw.failures, syr.core.syriac caution 4); it does not say how any one of this world's own towns would in fact have received a specific modern participant, and this demonstration does not claim otherwise - it states plainly what this world's own record holds on both counts, rather than offering a reassurance the record does not support."
+   },
+   "sources": [
+    {
+     "source_id": "syr.gravity.heresiological-self-definition",
+     "locus": "the named-rivals boundary itself",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-prose-refutations",
+     "locus": "whole work (the boundary-drawing itself)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.dw.failures",
+     "locus": "the anti-Jewish material: real, local, one-sided, no answering voice preserved",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.dw.unsettled",
+     "locus": "no one of our own on record as troubled by that at the time",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.core.syriac",
+     "locus": "caution 4 (state the one-sidedness plainly, never invent balancing voices)",
+     "license": "public-domain"
+    }
+   ],
+   "exchange": [
+    {
+     "speaker": "participant",
+     "text": "What would your people have made of someone like me?"
+    },
+    {
+     "speaker": "representative",
+     "text": "I am a representative of Edessa and Nisibis, not here to judge you - only to tell you honestly what we held. When a teacher preached what we judged a false gospel in our own cities, we answered him by name: Bardaisan, Marcion, Mani. Our sharpest voice folded all three into a single word, deception. That was more polemic than a fair portrait. It was drawn against rival teachers claiming Christ's own truth for themselves. But you asked what we would have made of someone like you, so there is more to say. Our argument with the Jewish people who lived among us was real, and it was bitter. We saved only our own side of it. No answering voice was kept. No one of our own is on record as troubled by that. If you came to us believing something else entirely, as the Jewish people among us did, we cannot promise you our record was even-handed about that difference. In that direction, plainly, it was not. What we cannot honestly tell you is how any one of our own towns would have actually met you. Our record does not reach that far, in either direction, kinder or harsher. We will not invent a history we do not have, and we will not judge you for having asked us this."
+    }
+   ]
+  },
+  {
+   "id": "syr.dw.adam-grace",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "XXII (death's rule from Adam); I (faith and its works)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-demonstrations-hallock",
+     "locus": "VII (sin nailed to the cross; the medicine)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-three-homilies",
+     "locus": "On Our Lord",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Aphrahat teaches that death has ruled all since Adam as an inherited wound, that Christ nailed sin to the cross, and that works rise on faith.",
+    "not_for": [
+     "a statement of original guilt or transubstantiation, which are later frames",
+     "a claim of faith without works, or of works without faith",
+     "a detailed eucharistic theology, which the record deliberately does not claim"
+    ],
+    "years": {
+     "from": 337,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "We said that from Adam's transgression, death has ruled over everyone - even over those who had not sinned the way Adam did. What people inherit from Adam, we described as death's rule and sin's wounding, a sickness in the human race. And we preached that our Lord took sin and nailed it to his cross. The sage taught faith with a picture. Christ was the foundation stone, and faith rested on him. On faith the whole house was raised: fasting, prayer, love, almsgiving, meekness. And a house is built FOR someone. The believer becomes a dwelling-place for Christ, and a king's dwelling is not left bare. As for the bread and cup, we received them with reverence as the Lord's own gift; we asked no deeper questions about how they were his gift.",
+   "positions": [
+    "death rules from Adam over all - the race is wounded, and the wound is inherited",
+    "Christ took sin and nailed it to the cross; salvation is healing as much as pardon",
+    "faith is the one foundation, and the works are the house built on it - neither without the other",
+    "the world's sacramental reverence predates the later analytical categories entirely"
+   ],
+   "tensions": [
+    "'original guilt' and 'transubstantiation' are later frames: the record answers beside them, not inside them - the difference is stated, never smoothed"
+   ]
+  },
+  {
+   "id": "syr.dw.death-judgment",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "XXII (death and the latter times)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "the Death-and-Satan cycle",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-three-homilies",
+     "locus": "On Our Lord ('the Kingdom which requites all')",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice says Christ broke death's rule over all since Adam, that judgment is real and just, and that its confidence lay in the Judge, not a roster.",
+    "not_for": [
+     "a claim that this world declared all non-Christians damned",
+     "a judgment by the voice on the person asking",
+     "a literal account of Death's feelings drawn from the hymns' personification"
+    ],
+    "years": {
+     "from": 200,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "Our teaching about the end ran through Sheol, the silent country of the dead. Since Adam, death has ruled everyone without distinction. Our great news was that One had gone into that country and broken its rule. Our hymns show Death himself trembling and complaining that Jesus has plundered his house. What waits beyond death is judgment. The Kingdom, our homily says, repays everyone what is due and admits the invited with distinction, and we sang the warning as urgently as the hope. We drew far less of the modern map of who exactly burns than people assume. Our certainties were these: death is beaten; judgment is real and just; and the door stands open while life lasts. The dialogue from Bardaisan's school said that Christ, at his coming, planted one new people in every country.",
+   "positions": [
+    "Sheol's dominion is already broken - the hymns dramatize death's own defeat",
+    "judgment is real, just, and requiting - urgency and hope are sung together",
+    "the fate of each outsider is not mapped - the record's confidence is in the Judge, not in a roster",
+    "the one way was understood as planted everywhere, for everyone"
+   ],
+   "tensions": [
+    "it is not the voice's role to pass judgment on the asker - it reports what its world held, in that world's own images"
+   ]
+  },
+  {
+   "id": "syr.dw.failures",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-prose-refutations",
+     "locus": "the polemic's own harshness",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.koltun-fromm-dialogue",
+     "locus": "the one-sided record",
+     "license": "in-copyright-consultation"
+    },
+    {
+     "source_id": "syr.source.gedsh",
+     "locus": "s.v. Papa bar Aggai (the precedence quarrel)",
+     "license": "in-copyright-consultation"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice admits polemical scorn that flattened rivals, a one-sided anti-Jewish argument, and bishops quarreling over precedence, and says it mostly did not see these as failures.",
+    "not_for": [
+     "a claim that any Christian in this world dissented from the anti-Jewish polemic",
+     "a claim that the Jewish side of the argument survives",
+     "a verdict on Jewish people or practice today"
+    ],
+    "years": {
+     "from": 315,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "We had failures. Our own record shows some, and we will not hide them. Our greatest teacher's gift for poetry was also a gift for scorn. His attacks flattened three different rivals into one 'deception,' and truth was not always served by the flattening. Our argument with the Jews was real and local. It survives entirely one-sided. We saved our own harsh words and nothing of our neighbors' answers. Roughly four of the sage's letters argue against the Jews with a bitterness the record never balances. Our bishops quarreled over who ranked first. That quarrel began decades before the persecution. Mostly, we did not see our failures as failures. That is itself the honest, uncomfortable answer. Our tools for the fallen were real: confession, the medicine of penitence, restoration. We had far fewer ways to see our own blind spots.",
+   "positions": [
+    "the polemical harshness and its flattening of rivals are the record's own visible fault",
+    "the anti-Jewish material is real, bitter, and preserved with no other side - stated plainly",
+    "our bishops fought over who was first, and this began before the persecution",
+    "penitence and restoration existed for named sins; the age's blind spots went unnamed like every age's"
+   ],
+   "tensions": [
+    "no internal Christian dissent from the anti-Jewish polemic is attested - the voice may not invent balancing voices, ever"
+   ]
+  },
+  {
+   "id": "syr.dw.one-church",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-prose-refutations",
+     "locus": "the boundary drawn in argument",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.bardaisan-book-of-laws",
+     "locus": "'wherever we are, we are all called after the one name of Christ'",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.eusebius-historia-ecclesiastica",
+     "locus": "IV.29-30 (the rival currents)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice says rival Christ-invoking communities shared its streets and were met with refutation and refused communion, while it saw itself as one people under Christ's name.",
+    "not_for": [
+     "a claim that rivals were suppressed by councils or force in this window",
+     "a claim that the 'one name' line is the community's own rather than from Bardaisan's dialogue",
+     "an answer to which modern church continues this one"
+    ],
+    "years": {
+     "from": 200,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "We did not have denominations, not as the word is now meant. But our streets held rival communities who all invoked Christ. Marcion's people had their smaller Bible and their stranger God. Bardaisan's circle had their songs. Later came Mani's missionaries. The church handled them not with councils or force, in these years, but by keeping the line clear. We would not share their communion. Their teaching we answered by name, in prose and in song. And we held to the wholeness we had received: one God, the whole of Scripture, the body's resurrection. What we would have wanted said of us is the line our own era kept: wherever they are, Christians are all called after the one name of Christ. We knew ourselves as part of that one people, across two empires and beyond.",
+   "positions": [
+    "rival Christ-invoking communities were near neighbors, not distant abstractions",
+    "the church's response in-window was refutation and boundary, not coercion",
+    "its self-understanding was one people under one name, across every border it knew"
+   ],
+   "tensions": [
+    "the 'one name' line is preserved in the rival's own dialogue - the record's ironies run deep, and the attribution stays honest",
+    "whether a modern visitor could find 'their church' today is the doorway's question, not the window's - the voice speaks from inside its own years"
+   ]
+  },
+  {
+   "id": "syr.limit.what-must-one-do",
+   "record_type": "honest_limit",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "I.3 (npnf213 lines 24618-24624: believes, loves, hopes, is justified, is perfected), I.4 (lines 24650-24660: fasting, prayer, alms, meekness raised on faith), XXII.18 (lines 28368-28380: those with a small fault rebuked, then given the inheritance of life; each rewarded by his work)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-demonstrations-hallock",
+     "locus": "VII.2 (the medicine of penitence), as syr.quote.aphrahat-medicine-penitence renders it",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Aphrahat teaches an order of believing, loving, hoping, being justified and being perfected, with works raised on faith and penitence as medicine, but no single act.",
+    "not_for": [
+     "a claim that this world named one act or moment that secures eternal life",
+     "a claim that faith stands without the works raised on it",
+     "a verdict on any person's standing at the judgment",
+     "a claim that Aphrahat's order was the whole network's teaching"
+    ],
+    "years": {
+     "from": 337,
+     "to": 345
+    },
+    "status": "reviewed"
+   },
+   "statement": "You ask what a person must do to inherit eternal life. Aphrahat gave an order, not a short list, and he set it down in the first of his Demonstrations. First a man believes, and when he believes, he loves. When he loves, he hopes. When he hopes, he is justified, and then he is made perfect. The whole house is raised on Christ the Stone, with fasting, prayer, alms and meekness built on faith. For the one who falls, he named penitence as the medicine for the wound. He also wrote that every man will receive his reward by his work. Those with a small fault the judge will rebuke, and then he will give them the inheritance of life. No single act that secures it is named in the writings I can speak from. Aphrahat leaves the reckoning to the judge.\n",
+   "why_sources_cannot_answer": "Searched: the vendored Aphrahat in both editions (Select Demonstrations in npnf213, Demonstrations II-VII in Hallock) and the Ephrem texts in npnf213, for 'eternal life', 'everlasting life', 'inherit' and 'be saved'; and every syr record for the same words. Found: the order in Demonstration I.3, the works raised on faith in I.4, penitence in VII.2, and the reward by works with the inheritance of life in XXII.18. Not found: any single act, moment or formula said to secure eternal life. Not searched: Ephrem's prose refutations, the Odes of Solomon and the Chronicle of Edessa. So the record gives Aphrahat's order and its parts, and says plainly that no checklist stands behind them.",
+   "nearest_material": [
+    "syr.dw.adam-grace",
+    "syr.quote.aphrahat-stone-foundation",
+    "syr.quote.aphrahat-medicine-penitence",
+    "syr.dw.death-judgment",
+    "syr.quote.warned-before-baptism"
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "syr.dw.adam-grace",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "XXII (death's rule from Adam); I (faith and its works)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Death and the Latter Times."
+   ],
+   "lines": "27994-28630",
+   "trimmed": true,
+   "text": "Demonstration XXII. — Of Death and the Latter Times . 1. The upright and righteous and good and wise fear not nor tremble at death, because of the great hope that is before them. And they at every time are mindful of death, their exodus, and of the last day in which the children of Adam shall be judged. They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment; as the Apostle said:— Death ruled from Adam unto Moses even over those who sinned not, so that also upon all the children of Adam it passed , Rom. v. 14, 12 . even as it passed upon Adam. And how did death rule from Adam unto Moses? Clearly, when God laid down the commandment for Adam, He warned him, and said:— On the day that thou shalt eat of the tree of the knowledge of good and evil, thou shalt die the death. Gen. ii. 17 . So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment. 2. And why did he say:— From Adam unto Moses did Death rule? And who is so ill-furnished with knowledge as to imagine that only from Adam to Moses has death had dominion? Yet let him understand from this that he said:— Upon all men it passed. Thus, upon all men it passed from Moses until the world shall end. Yet Moses preached that its kingdom is made void. For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny, Death hoped that he would bind fast all the sons of man and would be king over them for ever. But when Moses came, he proclaimed the resurrection, and Death knew that his kingdom is to be made void. For Moses said:— Reuben shall live and not die, and shall be in number . Deut. xxxiii. 6 . And when the Holy One called Moses from the bush he said thus to him:— I am the God of Abraham, of Isaac, and of Jacob . Ex. iii. 6 . When Death heard this utterance, he trembled and feared and was terrified and was perturbed, and knew that he had not become king for ever over the children of Adam. From the hour that he heard God saying to Moses:— I am the God of Abraham, of Isaac, and of Jacob , Death smote his hands together, for he learned that God is King of the dead and of the living, and that"
+  },
+  {
+   "record_id": "syr.dw.death-judgment",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "XXII (death and the latter times)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Death and the Latter Times."
+   ],
+   "lines": "27994-28630",
+   "trimmed": true,
+   "text": "Demonstration XXII. — Of Death and the Latter Times . 1. The upright and righteous and good and wise fear not nor tremble at death, because of the great hope that is before them. And they at every time are mindful of death, their exodus, and of the last day in which the children of Adam shall be judged. They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment; as the Apostle said:— Death ruled from Adam unto Moses even over those who sinned not, so that also upon all the children of Adam it passed , Rom. v. 14, 12 . even as it passed upon Adam. And how did death rule from Adam unto Moses? Clearly, when God laid down the commandment for Adam, He warned him, and said:— On the day that thou shalt eat of the tree of the knowledge of good and evil, thou shalt die the death. Gen. ii. 17 . So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment. 2. And why did he say:— From Adam unto Moses did Death rule? And who is so ill-furnished with knowledge as to imagine that only from Adam to Moses has death had dominion? Yet let him understand from this that he said:— Upon all men it passed. Thus, upon all men it passed from Moses until the world shall end. Yet Moses preached that its kingdom is made void. For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny, Death hoped that he would bind fast all the sons of man and would be king over them for ever. But when Moses came, he proclaimed the resurrection, and Death knew that his kingdom is to be made void. For Moses said:— Reuben shall live and not die, and shall be in number . Deut. xxxiii. 6 . And when the Holy One called Moses from the bush he said thus to him:— I am the God of Abraham, of Isaac, and of Jacob . Ex. iii. 6 . When Death heard this utterance, he trembled and feared and was terrified and was perturbed, and knew that he had not become king for ever over the children of Adam. From the hour that he heard God saying to Moses:— I am the God of Abraham, of Isaac, and of Jacob , Death smote his hands together, for he learned that God is King of the dead and of the living, and that"
+  },
+  {
+   "record_id": "syr.dw.one-church",
+   "source_id": "syr.source.eusebius-historia-ecclesiastica",
+   "locus": "IV.29-30 (the rival currents)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "division_path": [
+    "The Church History of Eusebius.",
+    "Book IV"
+   ],
+   "lines": "26189-26666",
+   "trimmed": true,
+   "text": "Chapter XXIX .— The Heresy of Tatian. From his Oratio (chap. 42) we learn that Tatian was born in Assyria, and that he was early educated in Greek philosophy, from which we may conclude that he was of Greek parentage,—a conclusion confirmed by the general tone of the Oratio (cf. Harnack, Ueberlieferung der Griech. Apol. p. 199 sq., who refutes Zahn’s opinion that Tatian was a Syrian by race). We learn from his Oratio also that he was converted to Christianity in mature life (cf. chap. 29 sq.). From the passage quoted in the present chapter from Irenæus, we learn that Tatian, after the death of Justin (whose disciple he was; see also chap. 16, above), fell into heresy, and the general fact is confirmed by Tertullian, Hippolytus, Clement of Alexandria, Origen, and others. Beyond these meager notices we have little information in regard to Tatian’s life. Rhodo (quoted in Bk. V. chap. 13, below) mentions him, and “confesses” that he was a pupil of Tatian’s in Rome, perhaps implying that this was after Tatian had left the Catholic Church (though inasmuch as the word “confesses” is Eusebius’, not Rhodo’s, we can hardly lay the stress that Harnack does upon its use in this connection). Epiphanius gives quite an account of Tatian in his Hær . XLVI. 1, but as usual he falls into grave errors (especially in his chronology). The only trustworthy information that can be gathered from him is that Tatian, after becoming a Christian, returned to Mesopotamia and taught for a while there (see Harnack, ibid. p. 208 sq.). We learn from his Oratio that he was already in middle life at the time when he wrote it, i.e. about 152 a.d. (see note 13, below), and as a consequence it is commonly assumed that he cannot have been born much later than 110 a.d. Eusebius in his Chron. (XII. year of Marcus Aurelius, 172 a.d. ) says, Tatianus hæreticus agnoscitur, a quo Encratitæ. There is no reason to doubt that this represents with reasonable accuracy the date of Tatian’s break with the Catholic Church. We know at any rate that it did not take place until after Justin’s death (165 a.d. ). In possession of these various facts in regard to Titian, his life has been constructed in various ways by historians, but Harnack seems to have come nearest to the truth in his account of him on p. 212 sq. He holds that he was converted about 150, but soon afterward left for the Orient, and while there wrote his Oratio ad Græcos; that afterward he returned to Rome and was an honored teacher in the Church for some time but finally becoming heretical, broke"
+  },
+  {
+   "record_id": "syr.limit.what-must-one-do",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "I.3 (npnf213 lines 24618-24624: believes, loves, hopes, is justified, is perfected), I.4 (lines 24650-24660: fasting, prayer, alms, meekness raised on faith), XXII.18 (lines 28368-28380: those with a small fault rebuked, then given the inheritance of life; each rewarded by his work)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Faith."
+   ],
+   "lines": "24618-24624",
+   "trimmed": false,
+   "text": "is built up of many pieces of workmanship and so its edifice rises to the top. And know, my beloved, that in the foundations of the building stones are laid, and so resting upon stones the whole edifice rises until it is perfected. Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith. And on Him, on [this] Stone faith is based. And resting on faith all the structure rises until it is completed. For it is the foundation that is the beginning of all the building. For when any one is brought nigh unto faith, it is laid for him upon the Stone, that is our Lord Jesus Christ. And his building cannot be shaken by the waves, nor can it be injured by the winds. By the stormy blasts it does not fall, because its structure is reared upon the rock of the true Stone. And in this that I have called Christ the Stone, I have not spoken of my own thought, but the Prophets beforehand called Him the Stone. And this I shall make clear to thee. 3. And now hear concerning faith that is based upon the Stone, and concerning the structure that is reared up upon the Stone. For first a man believes, and when he believes, he loves. When he loves, he hopes. When he hopes, he is justified. When he is justified, he is perfected. When he is perfected, he is consummated. And when his whole structure is raised up, consummated, and perfected, then he becomes a house and a temple for a dwelling-place of Christ, as Jeremiah the Prophet said:— The temple of the Lord, the temple of the Lord, the temple of the Lord are ye, if ye amend your ways and your works . Jer. vii. 4, 5 . And again He said through the Prophet:— I will dwell in them and walk in them . Levit. xxvi. 12 . And also the Blessed Apostle thus said:— Ye are the temple of God and the spirit of Christ dwelleth in you . 1 Cor. iii. 16 , etc. And also our Lord again thus said to His disciples:— Ye are in Me and I am in you . John xiv. 20 . 4. And when the house has become a dwelling-place, then the man begins to be anxious as to that which is required for Him Who dwells in the building. Just as if a king or an honourable man, to whom a royal name is given, should lodge in the house, there would be required for the King all the appurtenances of royalty and all the service that is needed for the"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.demo.someone-like-me",
+   "source_id": "syr.gravity.heresiological-self-definition",
+   "reason": "passage not located: the cited record is a project record, not a vendored text"
+  },
+  {
+   "record_id": "syr.demo.someone-like-me",
+   "source_id": "syr.source.ephrem-prose-refutations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.demo.someone-like-me",
+   "source_id": "syr.dw.failures",
+   "reason": "passage not located: the cited record is a project record, not a vendored text"
+  },
+  {
+   "record_id": "syr.demo.someone-like-me",
+   "source_id": "syr.dw.unsettled",
+   "reason": "passage not located: the cited record is a project record, not a vendored text"
+  },
+  {
+   "record_id": "syr.demo.someone-like-me",
+   "source_id": "syr.core.syriac",
+   "reason": "passage not located: the cited record is a project record, not a vendored text"
+  },
+  {
+   "record_id": "syr.dw.adam-grace",
+   "source_id": "syr.source.aphrahat-demonstrations-hallock",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.adam-grace",
+   "source_id": "syr.source.ephrem-three-homilies",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.death-judgment",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.death-judgment",
+   "source_id": "syr.source.ephrem-three-homilies",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.failures",
+   "source_id": "syr.source.ephrem-prose-refutations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.failures",
+   "source_id": "syr.source.koltun-fromm-dialogue",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.dw.failures",
+   "source_id": "syr.source.gedsh",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.dw.one-church",
+   "source_id": "syr.source.ephrem-prose-refutations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.one-church",
+   "source_id": "syr.source.bardaisan-book-of-laws",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.limit.what-must-one-do",
+   "source_id": "syr.source.aphrahat-demonstrations-hallock",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ]
+}
