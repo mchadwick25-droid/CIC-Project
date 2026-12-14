@@ -8973,3 +8973,23 @@ An agent read six published pieces (National Geographic twice, Smithsonian twice
 **Why a reader and not a script.** Sentence length, linking words and runs of short sentences did not separate the flat second Lyon draft from the three models. A fresh Opus reader, given the question blind, blocked only the flat draft and passed the Lyon, Scillitan and Jude models and the Opus Scillitan telling.
 
 **Checks.** Rulings 142/142, 124 locked files match, both standards replay as locked, 68 tests pass, no page over its limit.
+
+## 2026-12-14 — The era 10 sweep ruled (Mark)
+
+**Decided (Mark, 2026-12-14).** At the gate (https://claude.ai/artifact/5LV4zHnQ8d4Pf5zNNTMDjj), in the CFT/CiC project manager session: "Era 10 gate questions all recommended". The gate page said "All recommended" takes every recommendation, so every recommendation is taken: the twelve cross-cutting questions and each candidate question, E-01 to E-157. Q5 was ruled earlier ("1 yes", 2026-12-11). Each item's ruled option is in `Build/Ministry/Operations/Audits/2026-12-10_era10-sweep/Outcomes.json`.
+
+**The cross-cutting rulings.**
+- Q1 (a): one era 10 Who-scan supplement now: re-score the 27 people scored WANTED whose source is now held, and score the 19 new people with held own words.
+- Q2 (a): the five era 9 rows ruled on 2026-12-04 (S-02, S-11, S-13, S-14, S-20) each get an era 10 successor once its own condition is met.
+- Q3 (a): national or regional Catholic rows beside the Rome rows, entry by entry, on the uniqueness test.
+- Q4 (b): era 10 register rows for the Latter-day Saints and the Witnesses, beyond the floor; Christian Science stays a line. This sets aside the D-P4 register cap for these two bodies.
+- Q5 (c), ruled 2026-12-11: a translation or reprint of a text of the era counts; a later text does not by itself.
+- Q6 (b): vendor first, then enter.
+- Q7 (a): Norway told on the bishops' 1941 pastoral letter; Kirkens Grunn (1942) named as wanted. The NYPL renewal check comes before intake.
+- Q8 (a): borrow only the four studies that decide a condition (Carpenter; Ojo; Kalu; the Plan of Church Union).
+- Q9 (a): one batch of era 10 search names, each resting on its row's own words.
+- Q10 (b): the 66 items named with no source held appear in the per-era list on the method or data page.
+- Q11 (a): each era 9 row with no era 10 successor gets a named successor; a pass for the WE H-5 list.
+- Q12 (a): contested_claim records are built when each item enters.
+
+**What follows.** The rulings are carried out as chunks E10S-1 to E10S-7 in `Build-Plan.md`. Era 10 is frozen, so each addition is a change order, drafted and reviewed under the three-round cap. Nothing is on the tree yet. The handover for the session that carries them out is `Build/Ministry/Operations/Audits/2026-12-10_era10-sweep/Handover.md`.
