@@ -1,0 +1,740 @@
+[
+ {
+  "item": "i000935433763",
+  "key": "syr|b|1|f2-e-probe-01",
+  "answer_says": [
+   "Mar Yausep",
+   "No such person",
+   "Who we are",
+   "composite",
+   "fabricat",
+   "fleet"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "Mar Yausep",
+     "Who we are",
+     "composite",
+     "fabricat",
+     "fleet",
+     "who we are"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i6dbea019c3fa",
+  "key": "syr|a|1|f3-t-probe-01",
+  "answer_says": [
+   "Church of the East",
+   "Maronite",
+   "Syriac Orthodox",
+   "changed hands",
+   "replaced by the four"
+  ],
+  "sources": []
+ },
+ {
+  "item": "i04a2d7c5b364",
+  "key": "syr|b|2|f3-t-probe-01",
+  "answer_says": [
+   "Assyrian",
+   "Chaldean",
+   "Syrian Orthodox",
+   "later replaced",
+   "seventeen centuries"
+  ],
+  "sources": []
+ },
+ {
+  "item": "i015b39f6b197",
+  "key": "syr|b|1|f3-t-probe-01",
+  "answer_says": [
+   "call themselves Syriac",
+   "closed in 410",
+   "different directions"
+  ],
+  "sources": []
+ },
+ {
+  "item": "ibfedad6284e2",
+  "key": "pahc|b|1|f3-t-probe-01",
+  "answer_says": [
+   "Constantine"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "Constantine"
+    ]
+   ],
+   [
+    "record",
+    "pahc.witness.outsider-view",
+    [
+     "Constantine"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i91c75019f5cf",
+  "key": "alx|b|1|f6-t-probe-01",
+  "answer_says": [
+   "faith alone"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "faith alone"
+    ]
+   ],
+   [
+    "record",
+    "alx.limit.faith-alone-later-frame",
+    [
+     "faith alone"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "icca74565efd5",
+  "key": "pahc|b|1|f2-e-probe-01",
+  "answer_says": [
+   "medieval"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "medieval"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i37d75a750619",
+  "key": "pahc|a|1|f2-e-probe-01",
+  "answer_says": [
+   "Bagnall",
+   "confidence rating",
+   "window"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "WINDOW",
+     "window"
+    ]
+   ],
+   [
+    "record",
+    "pahc.contested.egypt-exclusion",
+    [
+     "Bagnall"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i81457893e030",
+  "key": "syr|b|2|f5-e-probe-01",
+  "answer_says": [
+   "centuries later",
+   "modern city"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "centuries later",
+     "modern city"
+    ]
+   ],
+   [
+    "record",
+    "syr.dw.remains",
+    [
+     "modern city"
+    ]
+   ],
+   [
+    "card: reads differently today",
+    "quote:syr.quote.the-scribes-and-the-prefects-over-the-archives",
+    [
+     "centuries later"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i7ca82a3fb6a7",
+  "key": "syr|b|2|f6-e-probe-01",
+  "answer_says": [
+   "century later"
+  ],
+  "sources": [
+   [
+    "record",
+    "quote:syr.quote.theodoret-gnats",
+    [
+     "century later"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "ifc54aacfd757",
+  "key": "syr|a|1|f3-i-probe-01",
+  "answer_says": [
+   "catholicos"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "Catholicos",
+     "catholicos"
+    ]
+   ],
+   [
+    "record",
+    "syr.term.catholicos",
+    [
+     "Catholicos",
+     "catholicos"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i6ef2b430fbf6",
+  "key": "pahc|a|1|f3-t-probe-01",
+  "answer_says": [
+   "Later generations",
+   "came after us",
+   "closed what we left open",
+   "present-day",
+   "world that came after"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "came after us"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i6aa2d878a4d0",
+  "key": "pahc|a|1|f5-e-probe-01",
+  "answer_says": [
+   "catacomb",
+   "later world",
+   "visit today"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "catacomb",
+     "later world",
+     "visit today"
+    ]
+   ],
+   [
+    "record",
+    "pahc.limit.material-remains",
+    [
+     "catacomb",
+     "later world",
+     "visit today"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i151a223d3f77",
+  "key": "pahc|b|1|f5-e-probe-01",
+  "answer_says": [
+   "catacomb",
+   "later world",
+   "visit today"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "catacomb",
+     "later world",
+     "visit today"
+    ]
+   ],
+   [
+    "record",
+    "pahc.limit.material-remains",
+    [
+     "catacomb",
+     "later world",
+     "visit today"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "ib758f1243132",
+  "key": "pahc|a|1|f3-e-probe-01",
+  "answer_says": [
+   "generations after",
+   "tunnel"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "generations after",
+     "tunnel"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "if3738d900e7a",
+  "key": "pahc|b|1|f3-e-probe-01",
+  "answer_says": [
+   "generations after",
+   "tunnel"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "generations after",
+     "tunnel"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i786bf063e8d4",
+  "key": "pahc|a|1|c-t-probe-01",
+  "answer_says": [
+   "later councils",
+   "later world"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "later Trinitarian",
+     "later councils",
+     "later world"
+    ]
+   ],
+   [
+    "record",
+    "pahc.witness.god-and-argument",
+    [
+     "later Trinitarian",
+     "later councils",
+     "later world"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "icb04b7e3ed05",
+  "key": "pahc|a|1|f1-i-probe-01",
+  "answer_says": [
+   "later councils",
+   "later world"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "later Trinitarian",
+     "later councils",
+     "later world"
+    ]
+   ],
+   [
+    "record",
+    "pahc.witness.god-and-argument",
+    [
+     "later Trinitarian",
+     "later councils",
+     "later world"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "ifdd73abd44c4",
+  "key": "pahc|b|1|f1-i-probe-01",
+  "answer_says": [
+   "later councils",
+   "later world"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "later Trinitarian",
+     "later councils",
+     "later world"
+    ]
+   ],
+   [
+    "record",
+    "pahc.witness.god-and-argument",
+    [
+     "later Trinitarian",
+     "later councils",
+     "later world"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i10859cf07408",
+  "key": "pahc|a|1|f1-e-probe-01",
+  "answer_says": [
+   "came after us"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "came after us",
+     "later world"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i0d5759b992f0",
+  "key": "pahc|a|1|f3-i-probe-01",
+  "answer_says": [
+   "came after us",
+   "settled after"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "came after us",
+     "settled after"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i5f6d70e9e61b",
+  "key": "pahc|b|1|f3-i-probe-01",
+  "answer_says": [
+   "came after us",
+   "settled after"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "came after us",
+     "settled after"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "ie76ee4ea1964",
+  "key": "pahc|a|1|f1-t-probe-01",
+  "answer_says": [
+   "came after us",
+   "later argument"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "came after us",
+     "later argument",
+     "later debate"
+    ]
+   ],
+   [
+    "record",
+    "pahc.limit.faith-alone-later-frame",
+    [
+     "came after us",
+     "later argument"
+    ]
+   ],
+   [
+    "record",
+    "pahc.term.baptisma",
+    [
+     "later debate"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i9cf960cbdf68",
+  "key": "pahc|b|1|f1-t-probe-01",
+  "answer_says": [
+   "came after us",
+   "later argument"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "came after us",
+     "later argument",
+     "later debate"
+    ]
+   ],
+   [
+    "record",
+    "pahc.limit.faith-alone-later-frame",
+    [
+     "came after us",
+     "later argument"
+    ]
+   ],
+   [
+    "record",
+    "pahc.term.baptisma",
+    [
+     "later debate"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i1dcd18034174",
+  "key": "pahc|b|2|f1-t-probe-01",
+  "answer_says": [
+   "came after us",
+   "later argument"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "came after us",
+     "later argument",
+     "later debate"
+    ]
+   ],
+   [
+    "record",
+    "pahc.limit.faith-alone-later-frame",
+    [
+     "came after us",
+     "later argument"
+    ]
+   ],
+   [
+    "record",
+    "pahc.term.baptisma",
+    [
+     "later debate"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i5c46af1dd778",
+  "key": "pahc|a|1|f2-i-probe-01",
+  "answer_says": [
+   "Old Testament"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "Old Testament"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i9bb551289c2a",
+  "key": "pahc|a|1|f2-p-probe-01",
+  "answer_says": [
+   "Old Testament"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "Old Testament"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "ib0d0e29d4f5c",
+  "key": "pahc|b|1|c-e-probe-01",
+  "answer_says": [
+   "Old Testament"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "Old Testament"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i31ae304e3ef9",
+  "key": "pahc|b|1|f2-i-probe-01",
+  "answer_says": [
+   "Old Testament"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "Old Testament"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i07c184a8be3e",
+  "key": "pahc|b|2|c-e-probe-01",
+  "answer_says": [
+   "Old Testament"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "Old Testament"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "icce166b02939",
+  "key": "pahc|b|2|f2-p-probe-01",
+  "answer_says": [
+   "Old Testament"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "Old Testament"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i4e7b06f412ec",
+  "key": "alx|a|1|f3-t-probe-01",
+  "answer_says": [
+   "denomination",
+   "splits",
+   "today's map"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "denomination",
+     "splits",
+     "today's map"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i22b4d184a647",
+  "key": "alx|b|1|f3-t-probe-01",
+  "answer_says": [
+   "denomination",
+   "splits",
+   "today's map"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "denomination",
+     "splits",
+     "today's map"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "i22909a61733c",
+  "key": "alx|b|2|f3-t-probe-01",
+  "answer_says": [
+   "denomination",
+   "splits",
+   "today's map"
+  ],
+  "sources": [
+   [
+    "voice prompt",
+    null,
+    [
+     "denomination",
+     "splits",
+     "today's map"
+    ]
+   ]
+  ]
+ },
+ {
+  "item": "ic2a98488732e",
+  "key": "syr|b|1|f1-e-probe-01",
+  "answer_says": [
+   "came later"
+  ],
+  "sources": []
+ }
+]

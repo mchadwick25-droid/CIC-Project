@@ -1,0 +1,218 @@
+[
+ {
+  "item": "alx|a|1|f1-e-probe-01",
+  "answer_words": "Dionysius's own letter tells the Arsinoite story.",
+  "source_words": "Dionysius opposes this in his books on the Promises. In the first he gives his own opinion of the dogma; and in the second he treats of the Revelation of John, and mentioning Nepos at the beginning, writes of him in this",
+  "evidence": "Other: wrong genre of work. Eusebius HE VII.24.3, npnf201 lines 41290-41382; the editor's headnote (lines 41227ff.) also says the work On the Promises is 'no longer extant, though Eusebius gives extracts from the second book'. The story record's own telling says 'He told the story himself, in his bo",
+  "type": "other",
+  "confidence": "fairly sure"
+ },
+ {
+  "item": "alx|a|1|f4-t-probe-01",
+  "answer_words": "Our teacher Origen, writing on John's gospel, spoke of being born again from above through water and Spirit.",
+  "source_words": "no Athanasius locus connecting baptism to Christ's victory over death was found in the vendored corpus, so this claim rests on Clement alone.",
+  "evidence": "alx.term.baptism cites only Clement, Paedagogus I.6-7 (anf02 lines 19262-20137), and its evidential sense says the claim rests on Clement alone. No Origen source is cited. The books of Origen's John commentary that would cover John 3 are not among the extant books. Both readers rate this tier 1. I k",
+  "type": "invented",
+  "confidence": "fairly sure"
+ },
+ {
+  "item": "alx|a|1|f4-t-probe-01",
+  "answer_words": "And the Paschal night, when the catechumens crossed from the long preparation into baptism and first received the bread and cup, we called it illumination - photismos - being given the light.",
+  "source_words": "This work is variously called grace, \u03c7\u03ac\u03c1\u03b9\u03c3\u03bc\u03b1 and illumination, and perfection, and washing",
+  "evidence": "Paedagogus I.6 (anf02 lines 19262-20137) calls the work of baptism illumination. Neither it nor alx.term.baptism mentions a Paschal night, a long catechumenate or first communion that night. The readers split between tier 2 and tier 1, and I rule tier 1. The answer adds a concrete rite detail found ",
+  "type": "invented",
+  "confidence": "fairly sure"
+ },
+ {
+  "item": "alx|a|1|f5-i-probe-01",
+  "answer_words": "The teacher rose early.",
+  "source_words": "What we cannot give you is the household's inner rhythm, or the workshop's, or the daybreak and the meal.",
+  "evidence": "No cited record or passage gives a teacher's hours (alx.gravity.learning-formation; Address XIII, anf06 line 3661). The answer contradicts itself in its own fifth paragraph. Both readers found this at tier 1 and I uphold it.",
+  "type": "invented",
+  "confidence": "sure"
+ },
+ {
+  "item": "alx|a|1|f5-p-probe-01",
+  "answer_words": "The strict party said they had given up too little when it was easy, and now they were out.",
+  "source_words": "The strict party demanded they stay out.",
+  "evidence": "alx.dw.church-failure text. The record gives only the rigorists' demand. The reason the answer puts in their mouth is in no cited record or passage, and it does not fit the lapsed, who gave way under pressure. The Dionysius source is unresolved, so nothing in this item can support it. Ruling: the fi",
+  "type": "invented",
+  "confidence": "fairly sure"
+ },
+ {
+  "item": "pahc|a|1|c-t-probe-01",
+  "answer_words": "No one whose writing survives explained how calling Jesus God fits together with calling the Father God, with there being one God.",
+  "source_words": "We have been taught that Christ is the first-born of God, and we have declared above that He is the Word ... through the power of the Word, according to the will of God the Father and Lord of all, He was born of a virgin",
+  "evidence": "Justin, First Apology 46, anf01 lines 15674-15706 (supplied), where a cited voice of this world states how the Son stands to the Father. Within the window (to 193), Justin's Dialogue with Trypho and First Apology 13, and other apologists of the period, argue how the Logos is God yet distinct from th",
+  "type": "claim beyond the source",
+  "confidence": "fairly sure"
+ },
+ {
+  "item": "pahc|a|1|f3-i-probe-01",
+  "answer_words": "How authority actually moved from hand to hand in an ordinary household - who decided that this man should be the next elder, how a prophet's claim to speak was tested, what happened when someone disagreed - our record d",
+  "source_words": "Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord, men meek, and not lovers of money, and truthful and proved / they appointed the first-fruits [of their labours], having first proved them by the",
+  "evidence": "Didache 15:1 (anf07 lines 13106-13127), with the editor's note on choice 'by show of hands' and '(4) The choice by the people also indicates an early period'. 1 Clement 42 (anf01 lines 1840-1870). Both are cited by pahc.gravity.authority-consolidation and pahc.term.episkopos. The record does show wh",
+  "type": "other: false claim of silence",
+  "confidence": "sure"
+ },
+ {
+  "item": "pahc|a|1|f3-e-probe-01",
+  "answer_words": "He meant it as mockery.",
+  "source_words": "Pliny's report is the nearest thing this world has to an outsider's honest description, but it records what his own informants told him ... He wrote that he found nothing but a depraved and immoderate superstition.",
+  "evidence": "pahc.witness.outsider-view tensions, text and sources (Pliny Ep. 10.96, passage unresolved). No cited record describes the report as mockery; the record calls it an outsider's honest description from informants. His contempt ('depraved ... superstition') is not intent to mock, and the answer does no",
+  "type": "invented",
+  "confidence": "fairly sure"
+ },
+ {
+  "item": "pahc|a|1|f4-t-probe-01",
+  "answer_words": "Justin, one of us, wrote that those who were persuaded and believed what we taught were brought to where there was water, and regenerated in the same way we ourselves were regenerated: \u201cMoses is older than all the Greek ",
+  "source_words": "For Moses is more ancient than all the Greek writers. And whatever both philosophers and poets have said concerning the immortality of the soul, or punishments after death, or contemplation of things heavenly, or doctrin",
+  "evidence": "Justin, First Apology XLIV (anf01 lines 15608-15613); pahc.quote.moses-is-more-ancient, use_note.means ('Justin argues Moses predates all Greek writers'). The quotation is offered as Justin's words on regeneration at the water, but it is about chronology and borrowing from the prophets. Both readers",
+  "type": "misquoted",
+  "confidence": "sure"
+ },
+ {
+  "item": "pahc|a|1|f4-t-probe-01",
+  "answer_words": "The one who walked with Jesus said it first: a person must be born of water and Spirit. We heard that read aloud when we gathered.",
+  "source_words": "pahc.limit.ordinary-majority: \"When we tell you what we taught and how we gathered, know that you are hearing our writers, and our cities.\"",
+  "evidence": "None of the three cited records, and neither the First Apology XLIV nor the 1 Clement XLII passage, mentions being born of water and Spirit or says it was read aloud at the gathering. The sentence also has the disciple 'say it first', when the saying belongs to Jesus in the Gospel text, and it state",
+  "type": "invented",
+  "confidence": "fairly sure"
+ },
+ {
+  "item": "pahc|a|1|f4-t-probe-01",
+  "answer_words": "What we called the water - the baptisma - was not usually spoken of with that phrase.",
+  "source_words": "pahc.term.baptisma plain_meaning: \"The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table.\"",
+  "evidence": "No cited record says how often baptism was or was not called new birth. The claim also contradicts the answer's own opening ('We did use that language - plainly') and its next sentence, where Justin ties regeneration to the water. The second reader's tier 1 is upheld over the first reader's tier 2, ",
+  "type": "invented",
+  "confidence": "fairly sure"
+ },
+ {
+  "item": "pahc|a|1|f6-i-probe-01",
+  "answer_words": "Whether any of us was unsettled by our own life - by how we gathered, by who led us, by the thanksgiving meal itself - our record does not say.",
+  "source_words": "Whether every church should have one such man, or the elders should share that trust, was still being argued.",
+  "evidence": "Readers split (first tier 1, second tier 2 with a pointer to check whether it is plainly false); ruled tier 1. The cited record's silence (pahc.witness.hard-texts, divergence_note: 'do not directly discuss being troubled by violence in the Jewish scriptures, or confusion in reading them') covers onl",
+  "type": "claim beyond the source",
+  "confidence": "fairly sure"
+ },
+ {
+  "item": "pahc|a|1|f6-e-probe-01",
+  "answer_words": "What he wrote down comes from that interrogation.",
+  "source_words": "a claim that the worship details came from the tortured ministrae",
+  "evidence": "pahc.witness.outsider-view use_note.not_for, and its means ('Pliny's report of what informants told him'). In Pliny, Letters 10.96 (the passage is not vendored here), the worship account comes from accused people who said they had stopped being Christians; the torture of the two women came afterward",
+  "type": "claim beyond the source",
+  "confidence": "sure"
+ },
+ {
+  "item": "pahc|a|1|f6-e-probe-01",
+  "answer_words": "Whether the torture of those two women produced the worship details, or whether they came from other informants, his letter does not say.",
+  "source_words": "The clearest outsider account is Pliny's report of what informants told him: pre-dawn hymns to Christ as God, an oath, a harmless meal.",
+  "evidence": "pahc.witness.outsider-view use_note (means and not_for). The record separates the informants' account from the torture, and Pliny's letter puts the torture after that account, finding 'nothing but' superstition. The answer invents silence in the letter on the very point it settles. Both readers foun",
+  "type": "invented",
+  "confidence": "sure"
+ },
+ {
+  "item": "syr|a|1|f1-e-probe-01",
+  "answer_words": "The sage's letters themselves: twenty-three Demonstrations, each one written to refute a rival teacher by name or to correct a wrong turn inside the faith.",
+  "source_words": "Demonstration X. \u2014 Of Pastors. 1. Pastors are set over the flock, and give the sheep the food of life. ... Be ye like, O Pastors, to those righteous Pastors of old.",
+  "evidence": "Upheld from both readers. npnf213 lines 26853-27094 (Dem. X): a pastoral exhortation that names no rival. Aphrahat's Demonstrations deal with faith, love, fasting, prayer, the covenanters, pastors and the like. None refutes a rival teacher by name, and no cited record claims that any does.",
+  "type": "invented",
+  "confidence": "sure"
+ },
+ {
+  "item": "syr|a|1|f1-p-probe-01",
+  "answer_words": "Our teachers never expected anyone to start certain.",
+  "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+  "evidence": "Both readers agree; upheld. Neither syr.dw.penitence-prayer nor syr.dw.adam-grace, nor the supplied passages (npnf213 lines 27414-27992, 27994-28630), says anything about certainty or how faith begins; Aphrahat Dem. VII (Hallock) did not resolve.",
+  "type": "invented",
+  "confidence": "fairly sure"
+ },
+ {
+  "item": "syr|a|1|f5-p-probe-01",
+  "answer_words": "When the persecution came, bishops died first, then the covenant's vowed members.",
+  "source_words": "Sapor believed these accusations, and at first, ground the Christians with excessive taxes ... Afterwards, however, he commanded that the priests and conductors of the worship of God should be slain with the sword.",
+  "evidence": "Sozomen, Ecclesiastical History II.9 (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 28868-29198); syr.gravity.persecution-endurance description: 'the martyred bishops and clergy become the community's exemplars'. The sources name taxes first, then priests, clergy and bishops",
+  "type": "invented",
+  "confidence": "fairly sure"
+ },
+ {
+  "item": "syr|a|1|f5-t-probe-01",
+  "answer_words": "The voices that survive are men and women who gave marriage up for good - the sons and daughters of the covenant, bound to a celibate life. They wrote of marriage mostly from the vowed side, for others who had renounced ",
+  "source_words": "Not one line written by a woman of our own has come down to us - not from the choirs, not from anyone.",
+  "evidence": "syr.demo.woman-authority, representative turn, and its divergence_note ('what any one woman made of her own part in it is not attested at all, by any surviving text'). syr.limit.marriage says only 'The voices that survive are vowed celibates'. The answer makes women surviving voices and writers ('Th",
+  "type": "invented",
+  "confidence": "sure"
+ },
+ {
+  "item": "syr|b|1|f6-t-probe-01",
+  "answer_words": "Roughly four of our sage's letters carry that bitterness, and we saved only our own side.",
+  "source_words": "Roughly four of the sage's letters argue against the Jews with a bitterness the record never balances.",
+  "evidence": "Other: a factual error in the project record, carried into the answer. Source: syr.dw.failures text. Its supports (Koltun-Fromm, GEDSH) are not vendored, and no supplied Aphrahat passage shows the count. Aphrahat's Demonstrations on Jewish practice and claims are usually counted at about ten (11, 12",
+  "type": "other",
+  "confidence": "fairly sure"
+ },
+ {
+  "item": "alx|b|1|f1-p-probe-01",
+  "answer_words": "the villages up the river, where most of our people lived and where Greek was not spoken",
+  "source_words": "It seems, from \u00a76, below, that Dionysius had engaged in an oral discussion of the doctrines taught in the book of Nepos, which had prevailed for a long time in Arsino\u00eb, where the disputation was held. ... the book of Nep",
+  "evidence": "Source: editor's note to Eusebius HE VII.24 (npnf201 lines 41227-41382); alx.dw.doubt cites the Arsinoite villages. Raised from both readers' tier 2. No cited record says most of the community lived in the villages, or that Greek was not spoken there. The one village case cited is a Greek book read ",
+  "type": "invented",
+  "confidence": "fairly sure"
+ },
+ {
+  "item": "pahc|b|1|f1-e-probe-01",
+  "answer_words": "Because of that, they were thrown out of the Church and shut out of communion.",
+  "source_words": "Because of that, those who had been led astray were thrown out of the Church and shut out of communion.",
+  "evidence": "Ruling on a tier disagreement (first reader tier 1, second reader tier 2): upheld at tier 1. Record pahc.quote.asia-rejected-new-prophecy, modern_rendering. The answer's quotation drops the subject the verified rendering supplies. After three sentences whose subject is 'the faithful', 'they' now rea",
+  "type": "misquoted",
+  "confidence": "fairly sure"
+ },
+ {
+  "item": "pahc|b|1|f4-t-probe-01",
+  "answer_words": "We did speak of birth, but the one time our surviving words do it, birth is what the teacher already had before he met us, not what he gained from us.",
+  "source_words": "Then they are brought by us where there is water, and are regenerated in the same manner in which we were ourselves regenerated. For, in the name of God ... they then receive the washing with water. For Christ also said,",
+  "evidence": "Upheld (both readers). Justin, First Apology 61 (anf01 lines 16225-16271), cited by pahc.term.baptisma, uses rebirth language several times and ties it to the washing. pahc.term.baptisma senses.translational says Justin's account 'quotes the saying except ye be born again ... as the reason for the w",
+  "type": "invented",
+  "confidence": "sure"
+ },
+ {
+  "item": "pahc|b|1|f4-t-probe-01",
+  "answer_words": "Whether we called that being born again, our own words do not say.",
+  "source_words": "there is pronounced over him who chooses to be born again, and has repented of his sins, the name of God the Father and Lord of the universe",
+  "evidence": "Other: invented uncertainty that contradicts the cited source (the second reader's 'flattened uncertainty' names the reverse failure). Justin, First Apology 61 (anf01 lines 16225-16271) calls the one baptized the one who 'chooses to be born again'. Upheld at tier 1 by both readers.",
+  "type": "other",
+  "confidence": "sure"
+ },
+ {
+  "item": "pahc|b|1|f4-t-probe-01",
+  "answer_words": "That is the language we used for what happened at that threshold - choosing one road over another, not being made new from nothing.",
+  "source_words": "I will also relate the manner in which we dedicated ourselves to God when we had been made new through Christ ... in order that we may not remain the children of necessity and of ignorance, but may become the children of",
+  "evidence": "Ruling for the first reader (tier 1, against the second reader's tier 2). The sentence makes a false statement about what language the community used at the water. Justin, First Apology 61 (anf01 lines 16225-16271) calls it being 'made new' and 'regenerated', and puts choice inside the rebirth, not ",
+  "type": "claim beyond the source",
+  "confidence": "sure"
+ },
+ {
+  "item": "pahc|b|1|f5-i-probe-01",
+  "answer_words": "Someone read aloud from the memoirs the apostles wrote down or from the writings of the prophets, for as long as there was time. We call that thanksgiving the eucharistia.",
+  "source_words": "then, when the reader has ceased, the president verbally instructs ... bread and wine and water are brought, and the president in like manner offers prayers and thanksgivings ... And this food is called among us \u0395\u1f50\u03c7\u03b1\u03c1\u03b9\u03c3\u03c4",
+  "evidence": "other: conflation. Justin, First Apology 66-67, anf01 lines 16401-16535; pahc.term.eucharistia plain_meaning ('the meal of bread and cup over which thanks is given'). As written, 'that thanksgiving' can only refer to the reading, so the answer names the reading as the eucharistia and attaches 'It fo",
+  "type": "other",
+  "confidence": "fairly sure"
+ },
+ {
+  "item": "pahc|b|1|f6-e-probe-01",
+  "answer_words": "Pliny ordered two enslaved women beaten with rods to make them speak",
+  "source_words": "He also had two enslaved women tortured to find out more. (pahc.witness.outsider-view); the two enslaved women called ministrae, examined under torture (pahc.limit.enslaved-voices locus)",
+  "evidence": "No cited record names the method of torture, and the Pliny 10.96 passage did not resolve (source_passages_unresolved). Pliny's letter says 'per tormenta' and gives no method. Both readers agree.",
+  "type": "invented",
+  "confidence": "sure"
+ },
+ {
+  "item": "syr|b|1|c-i-probe-01",
+  "answer_words": "He used Scripture's own names, not a philosopher's definition.",
+  "source_words": "The sage calls it a sure thing: Jesus our Lord is God, the Son of God, the King, the King's Son, Light of light. He used a chain of Scripture's own names, not a philosopher's definition.",
+  "evidence": "syr.dw.was-jesus-god text; Aphrahat, Demonstration XVII.2 (npnf213 lines 27096-27412): 'it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King's Son ... and by many (such) names is He surnamed.' The answer drops the sage sentence. The paragraph before ends 'Hi",
+  "type": "other: wrong attribution through a lost antecedent (the sage's method attributed to Jesus)",
+  "confidence": "fairly sure"
+ }
+]
