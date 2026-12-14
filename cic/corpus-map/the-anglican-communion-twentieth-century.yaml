@@ -576,6 +576,22 @@ works:
   note: One number of the quarterly, by many writers. The Eastern documents it prints are
     in the journal's English unless a row says otherwise.
   source_file: christian-east_v11-no3-autumn-1930.txt
+- row_id: hansard_commons-prayer-book-measure_1927--prayer-book-measure-1927
+  work: Prayer Book Measure, 1927
+  author: hansard
+  locus: whole
+  role: tradition
+  confidence: assigned
+  note: 'Era 10 sweep (WE-15): the text as first printed, vendored whole.'
+  source_file: hansard_commons-prayer-book-measure_1927.txt
+- row_id: hansard_commons-prayer-book-measure_1928--prayer-book-measure-1928
+  work: Prayer Book Measure, 1928
+  author: hansard
+  locus: whole
+  role: tradition
+  confidence: assigned
+  note: 'Era 10 sweep (WE-15): the text as first printed, vendored whole.'
+  source_file: hansard_commons-prayer-book-measure_1928.txt
 - row_id: international-review-of-missions_v7_1918--willis-the-organization-of-the-anglican-church-in-uganda
   work: J. J. Willis, 'The Organization of the Anglican Church in Uganda' (International Review
     of Missions, 1918)
@@ -634,3 +650,11 @@ works:
   confidence: assigned
   note: The conference's own printed acts.
   source_file: lambeth-conference_1930-encyclical-letter-resolutions-and-reports_spck1930.txt
+- row_id: uk-parliament_welsh-church-act_1914--welsh-church-act-1914-4-5-geo-5-c-91-as-originally-enacted
+  work: Welsh Church Act 1914 (4 & 5 Geo. 5, c. 91), as originally enacted
+  author: uk-parliament
+  locus: whole
+  role: context
+  confidence: assigned
+  note: 'Era 10 sweep (WE-28): the text as first printed, vendored whole.'
+  source_file: uk-parliament_welsh-church-act_1914.txt

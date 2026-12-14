@@ -1,0 +1,11 @@
+source_file: guilday_national-pastorals-of-the-american-hierarchy_1923.txt
+assignments:
+- row_id: guilday_national-pastorals-of-the-american-hierarchy_1923--the-national-pastorals-of-the-american-hierarchy-1792-1919
+  work: The National Pastorals of the American Hierarchy (1792-1919), with a Foreword, Notes, and Index
+  author: guilday
+  locus: whole
+  atlas_ids:
+  - the-catholic-church-pius-x-to-the-council
+  role: context
+  confidence: assigned
+  note: 'Era 10 sweep (NA-01): the text as first printed, vendored whole.'

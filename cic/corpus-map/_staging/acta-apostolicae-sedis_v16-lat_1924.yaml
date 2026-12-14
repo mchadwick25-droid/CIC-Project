@@ -1,0 +1,11 @@
+source_file: acta-apostolicae-sedis_v16-lat_1924.txt
+assignments:
+- row_id: acta-apostolicae-sedis_v16-lat_1924--acta-apostolicae-sedis
+  work: Acta Apostolicae Sedis
+  author: acta-apostolicae-sedis
+  locus: whole
+  atlas_ids:
+  - the-catholic-church-pius-x-to-the-council
+  role: tradition
+  confidence: assigned
+  note: 'Era 10 sweep (AP-02): the text as first printed, vendored whole.'

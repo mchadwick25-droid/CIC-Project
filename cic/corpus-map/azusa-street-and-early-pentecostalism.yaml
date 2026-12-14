@@ -3,6 +3,14 @@
 # overwrites it. The filename is the census movement id; that is the join.
 atlas_id: azusa-street-and-early-pentecostalism
 works:
+- row_id: assemblies-of-god_minutes-of-the-general-council-st-louis_1916--minutes-of-the-general-council-of-the-assemblies-of-god
+  work: Minutes of the General Council of the Assemblies of God
+  author: assemblies-of-god
+  locus: whole
+  role: tradition
+  confidence: assigned
+  note: 'Era 10 sweep (NA-03): the text as first printed, vendored whole.'
+  source_file: assemblies-of-god_minutes-of-the-general-council-st-louis_1916.txt
 - row_id: barratt_in-the-days-of-the-latter-rain_1909--barratt-in-the-days-of-the-latter-rain
   work: Barratt, In the Days of the Latter Rain
   author: barratt
@@ -11,3 +19,19 @@ works:
   confidence: assigned
   note: His own book, printed in London in 1909.
   source_file: barratt_in-the-days-of-the-latter-rain_1909.txt
+- row_id: confidence_january-1909--confidence
+  work: Confidence
+  author: confidence
+  locus: whole
+  role: context
+  confidence: assigned
+  note: 'Era 10 sweep (WE-01): the text as first printed, vendored whole.'
+  source_file: confidence_january-1909.txt
+- row_id: confidence_no-1-april-1908--confidence
+  work: Confidence
+  author: confidence
+  locus: whole
+  role: context
+  confidence: assigned
+  note: 'Era 10 sweep (WE-01): the text as first printed, vendored whole.'
+  source_file: confidence_no-1-april-1908.txt
