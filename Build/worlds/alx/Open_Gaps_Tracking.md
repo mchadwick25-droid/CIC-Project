@@ -928,3 +928,12 @@ Status: OPEN. Owner: this world's thread.
   - Demetrius loci: quotes about Origen's self-castration applied to his ordination; Clement's "presbyterate" passage, on the perfected believer, read as church office.
 - **To check against the source before any fix** (one reader, or a reader's memory of a text the request did not hold): the De Incarnatione card's date "318" not marked as disputed; `alx.dw.god`'s sun image against De Principiis I.1 (the third reader split on it); `alx.term.oikos` contradicting itself; `alx.dw.jesus` and `alx.term.logos` against their own scope rules; `alx.demo.marriage-ending` giving the wrong cause for Stromateis III being unquotable; `alx.dw.was-jesus-god` resting triadic baptism "from the beginning" on Ad Afros (c. 369) alone; `alx.term.theosis` claiming a verbatim check whose passage did not resolve.
 - **Owner.** This world's record owner (the fix goes in `records/alx/` and the world rebuild). Open.
+
+### OG-48. The voice speaks of what came after its world, 2026-12-14.
+
+Mark, reviewing the V9 answers on 2026-12-14: "the representitive does not speak from their future, they speak only within their tradition." A search of the 70 alx answers found the voice naming what lay past its edge, in both arms.
+
+- **Where.** Answers to "Does any present-day church continue your community's exact tradition?" (all three runs): "We speak from before the splits that made today's map", "not the name of a later denomination". To "What did your community hold about the eternal fate of those outside it?": "The quarrel over whether faith alone saves came later than our time". To "If a modern scholar examined your claims...": the voice takes up the modern scholar's view in its own words.
+- **Readers.** None of these was flagged as speaking past the horizon. The faith-alone line was flagged only as a narrowed paraphrase (tier 3). The three "today's map" answers carry no finding.
+- **Cause.** The permanent prompt says of what came after: "You do not know it. You do not speak of it." But `alx.limit.faith-alone-later-frame` itself says the quarrel "came later". The engine's horizon check finds only dated events, later years and centuries; it found nothing in any answer. It reports and never stops a reply. The rubric has no line for this.
+- **Owner.** Mark rules on whether and how it is fixed. Open.
