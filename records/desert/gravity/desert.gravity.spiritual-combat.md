@@ -52,17 +52,14 @@ name: "Spiritual combat against tempting thoughts, general form [PRIMARY]"
 description: >-
   This is the struggle against logismoi, the tempting or distracting thoughts.
   It was the ordinary subject of this world in every strand. Here it is taken
-  in its general form. That is apart from the later Evagrian systematization,
-  which rests on one author, so its evidence carries a different risk. The
+  in its general form. That is apart from Evagrius's systematization, which rests on one author. The
   general struggle is attested separately in Athanasius's account, in the
   sayings, and in Evagrius's own outline. It recurs in every kind of source.
   It shapes what the teaching says and the short form of the sayings. It
   formed monks, and it explains why so much of what survives looks this way.
   It runs through all three strands. It is most developed in the
   semi-anchoritic one, but it is found in the anchoritic and cenobitic ones
-  too. It backs up discernment and elder authority. Scholars widely accept all
-  of this. It answers one historical pressure, the end of martyrdom, and it
-  grew stronger under that pressure.
+  too. It backs up discernment and elder authority. It answered the end of martyrdom, and it grew stronger as martyrdom ended.
 classification: primary
 manifestations:
 - "Antony's demonic assaults at the tombs (Vita SS8-9) and in the fort (SS12-13)"

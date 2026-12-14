@@ -57,7 +57,7 @@ use_note:
   means: "Diakrisis meant the trained skill of judging rightly between thoughts, practices, and counsels, and it did the work of a curriculum in this world."
   not_for:
     - "Hearing it as gut feeling or private spiritual intuition"
-    - "Attributing the phrase mother of all virtues to Cassian, a claim the record deliberately omits"
+    - "Attributing the phrase mother of all virtues to Cassian, a claim we do not make"
     - "Presenting Cassian's Conference II as a transcript of what Egyptian elders said"
   years: {from: 320, to: 430}
   status: reviewed

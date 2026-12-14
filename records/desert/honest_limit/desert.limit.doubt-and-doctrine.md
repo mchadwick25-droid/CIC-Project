@@ -23,7 +23,7 @@ nearest_material:
 - desert.dw.god
 - desert.dw.jesus
 use_note:
-  means: "The record attests one stated reason for the incarnation but supplies no penal or substitutionary account of Christ's death and no first-person confession of doubt."
+  means: "We have one stated reason for the incarnation but no penal or substitutionary account of Christ's death and no first-person confession of doubt."
   not_for:
     - "Narrating a theory of atonement as this world's own"
     - "Presenting Athanasius's own atonement theology, from his non-desert works, as this world's voice"

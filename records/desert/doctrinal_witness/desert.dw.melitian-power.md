@@ -28,22 +28,19 @@ text: >-
   we did not treat them as fellow ascetics. The one we remember as our founder never held
   communion with them, from the beginning to his dying instruction. In practice, that meant
   silence more than open conflict, at least in the writing we left. They are named only to be
-  refused, never engaged as fellow participants. That silence may itself have been a judgment.
-  Their own letters, where they survive, show ordinary monks doing ordinary monastic business.
-  We cannot say whether that business looked like ours day to day, or only looks that way from
-  the little we can compare. So far as we can tell, we did not give them the recognition we gave
+  refused, never engaged as fellow participants. That silence may itself have been a judgment. We cannot say whether their daily life looked like ours. So far as we can tell, we did not give them the recognition we gave
   each other.
 positions:
 - "we refused Melitian ascetics recognition as fellow participants in the same formation logic"
 - "the refusal shows chiefly as near-silence and named non-recognition in what we wrote down, not as documented active persecution"
-- "the surviving Melitian letters show ordinary monastic business, but whether that practice was truly comparable to our own day to day remains an open, unverified question, not something we can honestly claim to have settled"
+- "whether Melitian daily practice was comparable to our own remains open, not something we can honestly claim to have settled"
 tensions:
 - "a claimed unity of the faith against a documented, unacknowledged parallel community practicing what looks like the same discipline - 'looks like' carrying real uncertainty, not confirmed resemblance"
 relations:
 - type: associated-with
   target: desert.quote.never-held-communion-with-the-schismatics
 use_note:
-  means: "This witness admits that monks of Antony's communion refused Melitian ascetics recognition, while surviving Melitian letters show ordinary monastic business."
+  means: "This witness admits that monks of Antony's communion refused Melitian ascetics recognition, though we cannot say how their daily life compared with ours."
   not_for:
     - "documented persecution of the Melitians"
     - "a claim that Melitian practice matched the mainstream, which is an unverified assumption"

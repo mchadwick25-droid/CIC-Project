@@ -43,21 +43,7 @@ relations:
 - type: illustrated-by
   target: desert.story.angel-hands-the-tablet
 name: "Koinonia - communal rule and common property [SUPPORTING]"
-description: "Koinonia was the Pachomian federation's own name for its linked houses, which lived under one written rule and one
-  head. It is the organizing principle of the federation's whole social structure.
-
-
-  Within the Pachomian writings the case is strong on every count. It recurs often, much depends on it, it forms people
-  directly, and it explains a great deal. But it fails outright on one point: it does not persist across this world.
-  Nothing like it exists among the solitary hermits or in the settlements of Nitria, Kellia, and Scetis. The evidence is
-  not the problem, since scholars broadly accept it. What limits it is that it never spreads beyond the federation.
-
-
-  So it organizes a real and major part of this world's life, within the setting that this world's central patterns
-  establish. But it does not organize the whole. It stands at one end of the tension over authority, opposite the model
-  of a living elder's personal example and counsel. It grew specifically from the problem of reproducing Antony's path
-  at scale. It did not grow directly from the force that set this world in motion, the fact that martyrdom was no longer
-  available."
+description: "Koinonia was the Pachomian federation's own name for its linked houses, which lived under one written rule and one head. It is the organizing principle of the federation's whole social structure.\n\nWithin the Pachomian writings it recurs often, much depends on it, and it forms people directly. But it does not run across this world. Nothing like it exists among the solitary hermits or in the settlements of Nitria, Kellia, and Scetis. It never spreads beyond the federation.\n\nSo it organizes a real and major part of this world's life. But it does not organize the whole. It stands at one end of the tension over authority, opposite the model of a living elder's personal example and counsel. It grew specifically from the problem of reproducing Antony's path at scale. It did not grow directly from the end of martyrdom."
 classification: supporting
 manifestations:
 - "nine men's houses and two women's houses under Pachomius by his death in 346 (federation history, via Rousseau - not carried by either vendored witness, which give population figures, not house counts)"
@@ -68,7 +54,7 @@ use_note:
   not_for:
     - "Applying koinonia to solitary or semi-solitary monks"
     - "Presenting it as the organization of the whole world"
-    - "Presenting Rule detail as verified when it comes by consult-only scholarship"
+    - "Presenting Rule detail as verified when it reaches us only at second hand"
   years: {from: 318, to: 430}
   status: reviewed
 ---

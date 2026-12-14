@@ -32,7 +32,7 @@ names:
 - name: Amma Sarah (4th-early 5th c.)
   tag: scholarly
 narratable: true
-bridge_line: one of a few women remembered by name in the desert's teaching tradition. The Syriac collection keeps six sayings under her name. In one, she used to say to her brothers that she was a man and they were women.
+bridge_line: one of a few women remembered by name in the desert's teaching tradition. A few sayings are kept under her name. In one, she used to say to her brothers that she was a man and they were women.
 relations:
 - type: associated-with
   target: desert.term.geron-abba-amma

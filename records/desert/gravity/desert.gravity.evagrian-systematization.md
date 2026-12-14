@@ -36,33 +36,7 @@ relations:
 - type: associated-with
   target: desert.quote.god-is-not-a-body
 name: "Evagrian systematized interior psychology [SUPPORTING]"
-description: "This is the systematic form that the general theme of spiritual combat takes in Evagrius's writing. Spiritual combat
-  is a person's struggle against tempting or destructive thoughts. Evagrius sorted those thoughts into eight logismoi,
-  or kinds of tempting thought. He laid out a path from praktike (ascetic practice) to apatheia (freedom from passion)
-  to theoria (contemplation). And he applied it through antirrhesis, the technique of 'talking back' to the thoughts.
-  This system belongs to one author's writings and his learned circle at Kellia. It was not the vocabulary of the wider
-  movement.
-
-
-  Within its own scope, it recurs strongly, and much depends on it. It directly formed a narrower group: the more
-  educated ascetics in the settlements of Nitria, Kellia, and Scetis. It explains a great deal about how those ascetics
-  were formed. But it does not explain formation among the solitary hermits or in the Pachomian federation. Within its
-  own scope, diakrisis, or discernment, held it back from excess.
-
-
-  It fails outright on one point: it does not persist across this world. Nothing comparable exists among the hermits or
-  in the Pachomian federation. Scholars broadly accept the evidence for it. So it is this narrow reach, not weak
-  evidence, that keeps it from counting among this world's central patterns.
-
-
-  Our own reading links this pattern to two further forces. One is an ongoing intellectual intensification centered at
-  Kellia. The other is the Origenist controversy, the later intervention by bishops. That intervention exploited the
-  same narrowness, because a system held by one circle made a clear target that could be singled out.
-
-
-  This link does not decisively confirm where the pattern sits among this world's patterns. It is only the historical
-  outcome that the pattern's narrowness would predict. None of the four main forces named for this world shows a
-  demonstrated link to this pattern; this link comes from a wider set of forces."
+description: "This is the systematic form that the general theme of spiritual combat takes in Evagrius's writing. Spiritual combat is a person's struggle against tempting or destructive thoughts. Evagrius sorted those thoughts into eight logismoi, or kinds of tempting thought. He laid out a path from praktike (ascetic practice) to apatheia (freedom from passion) to theoria (contemplation). And he applied it through antirrhesis, the technique of 'talking back' to the thoughts. This system belongs to one author's writings and his learned circle at Kellia. It was not the vocabulary of the wider movement.\n\nIt directly formed a narrower group: the more educated ascetics in the settlements of Nitria, Kellia, and Scetis. It explains a great deal about how those ascetics were formed. But it does not explain formation among the solitary hermits or in the Pachomian federation. Within its own reach, diakrisis, or discernment, held it back from excess. Nothing comparable existed among the hermits or in the Pachomian federation.\n\nAs we read it, it ties to two further matters. One is the growing intellectual intensification centered at Kellia. The other is the Origenist controversy, the intervention by bishops. That intervention fell on the same narrowness, because a system held by one circle made a clear target that could be singled out."
 classification: supporting
 manifestations:
 - "the eight-logismoi taxonomy as a named, systematic scheme, distinct from the general combat theme's looser attestation"

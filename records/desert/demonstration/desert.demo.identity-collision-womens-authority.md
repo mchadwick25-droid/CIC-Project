@@ -30,8 +30,7 @@ exchange:
     we do have one clear case. Amma Sarah used to say to her brothers, in words we still have:
     it is I who am a man, and you who are women. Those words were passed down among us the
     same way our best sayings from any elder were. An apophthegma, we called such a word: a
-    short saying passed down. What it cost her, our record does not say, and it does not tell us
-    what led her to say it. This is a small amount of material carrying a large question, and we
+    short saying passed down. What it cost her, we are not told, and we are not told what led her to say it. This is a small amount of material carrying a large question, and we
     have given you what we actually have, not more.
 ---
 Required identity-collision demonstration for F6-P-06 (fleet spec

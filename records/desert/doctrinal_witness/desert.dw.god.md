@@ -36,7 +36,7 @@ text: >-
   among us called that contemplation.
 positions:
 - "the Son is not a lesser or created being but the Eternal Word of the Father's own being - stated plainly, in public, when called on"
-- "In the Life of Antony, as Athanasius reports it, Antony's own form of this boundary was refusal. It was not argument. But this world's own record shows public argument more than once. Antony argued against the Arians. The bishops had summoned him. He also argued against pagan philosophers. That was at his own mountain."
+- "In the Life of Antony, as Athanasius reports it, Antony's own form of this boundary was refusal. It was not argument. But our own accounts show public argument more than once. Antony argued against the Arians. The bishops had summoned him. He also argued against pagan philosophers. That was at his own mountain."
 - "God known through stilling the passions (apatheia), not chiefly through argument"
 - "contemplation (theoria) as an earned seeing, available in full only to a few"
 tensions:
@@ -54,7 +54,7 @@ use_note:
   means: "This witness pairs Antony's public Nicene confession and refusal of the Arians with the Evagrian teaching that God is seen through stilled passions."
   not_for:
     - "contemplative theoria as ordinary desert experience rather than that of a few"
-    - "a claim either source makes, when the joining is this record's own synthesis"
+    - "a claim either source makes, when the joining of the two is not theirs"
     - "the desert's only answer, beside the Macarian current in desert.dw.the-heart-and-the-spirit"
   years: {from: 313, to: 399}
   status: reviewed

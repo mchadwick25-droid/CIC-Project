@@ -29,7 +29,7 @@ relations:
 - type: associated-with
   target: desert.dw.only-true-religion
 use_note:
-  means: "The record attests that this world held its way to be the one true way but supplies no statement on whether outsiders stood condemned."
+  means: "This world held its way to be the one true way but gives no statement on whether outsiders stood condemned."
   not_for:
     - "Narrating that outsiders were sent to hell"
     - "Narrating that outsiders were saved"

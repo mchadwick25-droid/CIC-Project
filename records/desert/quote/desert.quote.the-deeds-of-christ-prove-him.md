@@ -43,7 +43,7 @@ use_note:
   means: "In the Life of Antony, Antony tells Greek philosophers that the healings, raisings and other signs show Christ's deeds prove him God come for salvation."
   not_for:
     - "certainly Antony's own argument, when the Vita puts these words in his mouth"
-    - "proof as evidence weighed in the modern sense"
+    - "proof as evidence weighed like a case in court"
     - "a habit of argued apologetics among desert monks, drawn from one disputation"
   years: {from: 313, to: 356}
   status: reviewed

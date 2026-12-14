@@ -49,8 +49,8 @@ relations:
 use_note:
   means: "Cassian records Abbot Moses of Scetis calling discretion the greatest prize of grace, without which a monk errs even in plain matters."
   not_for:
-    - "discretion in the modern sense of tact or reticence"
-    - "Moses's exact speech rather than Cassian's literary Latin composed decades later in Gaul"
+    - "discretion as tact or reticence"
+    - "Moses's exact speech rather than Cassian's literary Latin composed in Gaul"
   years: {from: 385, to: 429}
   status: reviewed
 ---

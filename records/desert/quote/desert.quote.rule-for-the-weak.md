@@ -35,7 +35,7 @@ modern_rendering: >-
   But the perfect do not want a rule for themselves. For in their own dwellings they have given
   their whole lives over to the Lord, who sees it. I have ordained these things for those who
   have no one to advise them...
-speaker_or_author: Pachomius and the angel of the Lord, in the Ethiopic recension of the Rule
+speaker_or_author: Pachomius and the angel of the Lord, as the rule handed down gives it
 license: verbatim
 modern_lens_note: >-
   The founder objects that the rule asks too LITTLE, and is overruled. A modern reader expects a
@@ -58,11 +58,11 @@ relations:
 - type: associated-with
   target: desert.story.pachomius-founding
 use_note:
-  means: "In the Ethiopic rule, the angel answers Pachomius's complaint of too few prayers by saying the ordinance is pitched for the weak and those without advisers."
+  means: "In the rule handed down under Pachomius's name, the angel answers Pachomius's complaint of too few prayers by saying the ordinance is pitched for the weak and those without advisers."
   not_for:
     - "the angelic exchange as a historical event"
     - "a claim that the rule ranked above the elder, when it presents itself as a substitute for one"
-    - "the Ethiopic recension's wording as the original Coptic rule"
+    - "this wording as Pachomius's own first rule"
   years: {from: 320, to: 346}
   status: reviewed
 ---

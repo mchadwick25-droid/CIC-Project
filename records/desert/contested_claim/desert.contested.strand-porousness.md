@@ -17,7 +17,7 @@ sources:
   locus: "the Amoun/Antony founding link's most likely home, paraphrase-only under the compiler screen (no vendored edition; Doc_01's own hedged sentence for this claim does not itself name a specific source, so this attribution is this record's own best inference, not a pinned citation); the collection's own cross-strand compilation - elders associated with all three patterns gathered into one teaching corpus"
 - source_id: desert.source.nepheros-archive
   locus: "the archive's own editors reading its Melitian community as organizationally intermediary, between full cenobium and hermit-scatter - no clean fit to any of the three strands"
-claim: "The three organizational patterns of desert monastic life (solitary/anchoritic; cenobitic under a written rule; semi-anchoritic settlements gathering weekly) mark real, lived organizational and authority differences that participants themselves experienced as boundaries - not merely a later editorial artifact of how the sayings tradition's compilers arranged inherited material into one corpus."
+claim: "The three patterns of desert monastic life (solitary; communal under a written rule; semi-solitary settlements gathering weekly) mark real, lived differences in organization and authority that participants themselves felt as boundaries - not merely a result of how the sayings were arranged into one collection."
 held_against:
 - "Kellia (the semi-anchoritic pattern) was reportedly founded on the paradigmatic solitary figure's own advice - a direct personal link between the two patterns' most prominent figures, suggesting a participant could move between what this claim calls distinct patterns without necessarily experiencing that move as a boundary crossing"
 - "The sayings tradition's own compiled structure draws material from elders associated with all three patterns into a single collected tradition, arranged by elder rather than by pattern - later compilers, at least, treated the material as belonging to one shared teaching corpus regardless of which pattern an elder belonged to"
@@ -38,10 +38,10 @@ relations:
 - type: associated-with
   target: desert.force.melitian-rivalry
 use_note:
-  means: "The claim that the three organizational patterns were real boundaries felt by participants, not editorial artifacts of the compilers, is contested."
+  means: "The claim that the three organizational patterns were real boundaries felt by participants, not a result of how the sayings were arranged, is contested."
   not_for:
     - "Presenting how sharply participants felt the patterns' edges as settled"
-    - "Placing the Nepheros community cleanly in any one of the three patterns"
+    - "Placing a rival community cleanly in any one of the three patterns"
     - "Citing Kellia's founding on Antony's advice as pinned to a source, when the attribution is inferred"
   years: {from: 320, to: 430}
   status: reviewed

@@ -26,7 +26,7 @@ sources:
   license: public-domain
 name: "Ongoing economic and administrative embeddedness in the surrounding Nile valley economy [2A - ongoing/external]"
 kind: ongoing
-description: "A continuous external pressure requiring this world's participants to sustain real economic ties to the surrounding villages and provincial economy throughout their active life, not only at withdrawal's own founding moment. This is the force this corpus can document least confidently at Layer 2 specifically, among forces with a Layer 2 account to give at all: the literary self-presentation (Athanasius, the sayings tradition) emphasizes total withdrawal and does not, in its own preserved words, dwell on the economic entanglement the documentary and archaeological record independently shows. Whether that silence reflects rhetorical choice, genuine felt experience, or simply what survived is not resolved here."
+description: "A steady outside pressure kept us tied to the surrounding villages and the wider provincial economy, through our whole working life and not only at the moment of withdrawal. This is the force whose felt side we can document least confidently. Our own accounts, Athanasius and the sayings, stress total withdrawal and do not, in their own words, dwell on these ties. Whether that silence was a choice of how to speak, what people really felt, or only what has come down to you, we cannot say."
 matrix_cell: 2A
 manifestations:
 - "Kellia's excavated commercial center, showing trade actually running alongside the ascetic settlement"

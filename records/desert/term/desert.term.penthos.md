@@ -44,7 +44,7 @@ use_note:
   not_for:
     - "Hearing it as depression or bereavement"
     - "Applying it to a participant's own disclosed distress, as though that sorrow were to be cultivated"
-    - "Presenting sayings about it as unmediated, when compilers shaped the tradition"
+    - "Presenting sayings about it as unmediated"
   years: {from: 320, to: 430}
   status: reviewed
 ---

@@ -42,7 +42,7 @@ relations:
 use_note:
   means: "Evagrius's Praktikos names eight generic thoughts, from gluttony to pride, and says their arrival is not up to us but their lingering is."
   not_for:
-    - "the later seven deadly sins, or the thoughts as sins in themselves"
+    - "the thoughts as sins in themselves"
     - "what ordinary desert monks taught, when Evagrius is this world's least typical author"
     - "Cassian's Latin list of eight faults, which is carried by desert.quote.eight-principal-faults"
   years: {from: 385, to: 399}

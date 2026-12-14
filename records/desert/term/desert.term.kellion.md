@@ -44,7 +44,7 @@ use_note:
   means: "A kellion was the small dwelling of one monk or a few, the basic unit from which semi-solitary settlements such as Kellia were built."
   not_for:
     - "Hearing it as a prison cell or just a room"
-    - "Tying an excavated structure to a named monk"
+    - "Tying a particular dwelling to a named monk"
     - "Applying Kellia's cell pattern to Pachomian houses or to all hermits"
   years: {from: 320, to: 430}
   status: reviewed

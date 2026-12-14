@@ -53,8 +53,8 @@ use_note:
   means: "This witness reports Cassian's Abbot Chaeremon holding grace and free will in harmony, giving grace the main share in salvation and effort a real share."
   not_for:
     - "the Egyptian elders' unmediated teaching rather than Cassian's Latin written in Gaul"
-    - "an answer to the faith-alone-versus-works debate"
-    - "accepted Western doctrine, when Prosper attacked it and later theology called it semi-Pelagian"
+    - "an answer to whether faith or works saves"
+    - "accepted doctrine in the West"
   years: {from: 385, to: 429}
   status: reviewed
 ---

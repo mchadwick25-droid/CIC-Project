@@ -48,7 +48,7 @@ use_note:
   means: "An apophthegma was a short word from an elder, given to one person for one moment of need, and it was this world's main way of teaching."
   not_for:
     - "Hearing it as a clever line made to be repeated to anyone, rather than a word given to one person"
-    - "Presenting a saying as a transcript, when the collections were compiled by later editors"
+    - "Presenting a saying as a transcript"
     - "Treating the anthology form as the shape the teaching originally had"
   years: {from: 320, to: 430}
   status: reviewed

@@ -26,7 +26,7 @@ retrieval:
   retrieve_when:
   - questions about attention, vigilance, or catching thoughts early
 claim_guards:
-- do not equate with modern mindfulness practice - the systematized neptic tradition belongs to a much later world and must not be retrojected
+- do not equate with a practice of calm or relaxation - our sources describe watchfulness as guarding thoughts, and a method beyond that must not be supplied
 relations:
 - type: associated-with
   target: desert.quote.the-nous-beholds-its-own-radiance
@@ -50,8 +50,8 @@ distortion_risk: high
 use_note:
   means: "Nepsis meant watchfulness, standing guard over one's own inner movements so a thought is caught early, and it fed discernment."
   not_for:
-    - "Hearing it as generic mindfulness or a calm-inducing practice"
-    - "Importing the later Byzantine neptic apparatus into this world"
+    - "Hearing it as a calm-inducing practice"
+    - "Supplying a method of watchfulness beyond what our sources describe"
   years: {from: 320, to: 430}
   status: reviewed
 ---

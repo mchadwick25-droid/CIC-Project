@@ -22,8 +22,7 @@ sources:
 name: "The unresolved, ongoing tension between person-based and office-based authority [2B - ongoing/internal]"
 kind: ongoing
 description: "The Pachomian Rule had its own offices, such as housemaster and steward. These existed side by side with the sayings
-  tradition's own authority of elder over disciple. We know the offices as the Latin Rule tradition passes them on, and
-  as Rousseau's scholarship reports them. Both models lived in the same decades and the same broader region. This was
+  tradition's own authority of elder over disciple. We know the offices as the Latin Rule passes them on. Both models lived in the same decades and the same broader region. This was
   not an abstract question about how to organize a group. It was two genuinely different ways of understanding what it
   means to obey a legitimate spiritual authority.
 
