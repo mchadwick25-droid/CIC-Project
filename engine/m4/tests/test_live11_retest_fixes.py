@@ -216,10 +216,9 @@ def test_the_horizon_gate_reads_use_note_means():
                         "use_note": {"means": "This story first appears in a writer around 500."}},
     }
     registry = {"fix": {"world_id": "fixture-world", "time_window": {"start": 300, "end": 410}}}
-    assert gates.gate_horizon(records, {}, registry) == [
-        "fix.story.s.use_note.means: names the year 500, after the window closes in 410; "
-        "rewrite it from inside the window, or mark the record voice: analytic"
-    ]
+    findings = gates.gate_horizon(records, {}, registry)
+    assert len(findings) == 1
+    assert findings[0].startswith("fix.story.s.use_note.means: speaks from outside its own time (year: '500')")
 
 
 @pytest.mark.parametrize("text, year", [

@@ -1,16 +1,20 @@
-"""A record's use note rides beside it: in the compiled prompt's section and
-on its evidence-block line, with its not-for claims joining the claim guards."""
+"""A record's use note meaning rides beside it, in the compiled prompt's
+section and on its evidence-block line; its not-for claims are guards, kept
+apart from speakable text in the guard section and the limits section."""
 from engine.m1.loader import load_world_records
 from engine.m2 import builders
 from engine.m4.evidence import render_evidence_block
 
 
-def test_the_prompt_section_carries_the_note_beside_the_record():
+def test_the_prompt_section_carries_the_meaning_and_the_guard_section_the_not_for():
     records = load_world_records("fix")
     prompt = builders.build_prompt(records, {"display_name": "Testland"}).decode()
     note = records["fix.term.the-three"]["use_note"]
     assert f"Means: {note['means']}" in prompt
-    assert "Not for: " + "; ".join(note["not_for"]) in prompt
+    assert "Not for:" not in prompt
+    guards = prompt.index(f"## {builders.GUARD_HEADER}")
+    assert guards < prompt.index("## Below this line")
+    assert all(f"- {n}" in prompt[guards:prompt.index("## Below this line")] for n in note["not_for"])
 
 
 def test_a_record_without_a_note_renders_as_before():

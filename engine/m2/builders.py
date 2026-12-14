@@ -255,15 +255,41 @@ def _worked_line(records: dict) -> str | None:
 
 
 def _with_note(body: str | None, record: dict) -> str | None:
-    """A record's section body with its use note beside it, as data: what
-    the record means in our frame and the claims it is not a ground for."""
+    """A record's section body with its use note's meaning beside it, as
+    data. The claims a record is not a ground for are guards, and go to the
+    guard section (_guard_section), never beside speakable text."""
     note = record.get("use_note") or {}
     if not body or not note.get("means"):
         return body
-    lines = [body.strip(), f"Means: {note['means'].strip()}"]
-    if note.get("not_for"):
-        lines.append("Not for: " + "; ".join(n.strip() for n in note["not_for"]))
-    return "\n".join(lines)
+    return "\n".join([body.strip(), f"Means: {note['means'].strip()}"])
+
+
+GUARD_HEADER = "What we keep out of our answers"
+_GUARD_PREFACE = (
+    "These are limits on what we say. We keep to them and never say them aloud. "
+    "Nothing here is a fact to tell or to cite."
+)
+
+
+def _guard_section(records: dict) -> str | None:
+    """Guard text, kept apart from what the voice may say: the world's
+    cautions and every record's not-for lines. A guard read beside speakable
+    text was spoken as content ("don't say X" became "X came after us")."""
+    core = _one(records, "world_core") or {}
+    cautions = (core.get("cautions") or "").strip()
+    not_for = list(dict.fromkeys(
+        n.strip() for r in sorted(records.values(), key=lambda r: r["id"])
+        if r.get("voice") != "analytic"
+        for n in ((r.get("use_note") or {}).get("not_for") or []) if isinstance(n, str) and n.strip()
+    ))
+    if not cautions and not not_for:
+        return None
+    parts = [_GUARD_PREFACE]
+    if cautions:
+        parts.append(cautions)
+    if not_for:
+        parts.append("Our record is never a ground for:\n" + "\n".join(f"- {n}" for n in not_for))
+    return "\n\n".join(parts)
 
 
 def build_prompt(records: dict, registry_entry: dict) -> bytes:
@@ -396,22 +422,18 @@ def build_prompt(records: dict, registry_entry: dict) -> bytes:
                 "How we word things",
                 "\n".join(f"- [{n.get('segment')}] {n.get('note')}" for n in notes),
             )
+    instruct(GUARD_HEADER, _guard_section(records))
 
     core = _one(records, "world_core")
     if core:
-        # Five sections, one record - they are all fields of world_core, and
+        # Three sections, one record - they are all fields of world_core, and
         # saying so is what stops "Formation logic" becoming a namespace.
-        # Living traditions is the fifth and newest (engine/m1/schemas.py's
-        # world_core.living_traditions): present only for a world with a CONFIRMED Article 29
-        # determination and something to say, so most worlds emit four
-        # sections here, not five - `emit()` already no-ops on an unset
-        # field, the same way it does for any other optional world_core
-        # content.
+        # Cautions are guards and go to the guard section above the line.
+        # Living traditions is what the world became after its years: the
+        # Facilitator speaks it, never the voice (engine.m4.facilitator_turns).
         emit("Horizon", core.get("horizon"), core["id"])
         emit("Formation logic", core.get("formation_logic"), core["id"])
         emit("Thinness", core.get("thinness"), core["id"])
-        emit("Cautions", core.get("cautions"), core["id"])
-        emit("Living traditions", core.get("living_traditions"), core["id"])
 
     for term in _by_type(records, "term"):
         body = "\n\n".join(filter(None, [term.get("plain_meaning"), term.get("quick_meaning")]))
