@@ -180,7 +180,7 @@ Each answer's exact input was rebuilt offline from its run's own commit, with ma
 - **The records' horizon gate and the reply check** both exist. They find only dated events, later years and centuries, so they miss all 35. The reply check only reports; it never stops a reply.
 - **The compiler** hands guard text to the voice along with the speakable text.
 - **No check** looks for project language in a reply.
-- **Next.** The guard is being designed in the project manager thread (Decision-Log 86). Nothing in records, prompts or checks has changed.
+- **Next.** Mark ruled the guard on 2026-12-14: clean the records, route present-day questions to the Facilitator, a blocking reply check, project language blocked, a tier 1 test measure, and guards kept out of the voice's mouth. The ruling is logged in the System Hub Decision Log as "Fleet method: the horizon guard, a Representative speaks only from inside its own time and tradition" (2026-12-14).
 
 ## The reading, verified
 

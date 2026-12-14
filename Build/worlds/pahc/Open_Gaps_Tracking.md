@@ -987,3 +987,9 @@ Traced at the project manager's request after Mark's ruling that "we are not tes
 - **B's reading card.** The "Reads differently today" line on `pahc.quote.ignatius-marriage-bishop` names a modern misreading in order to correct it ("the way a modern wedding requires an ordained minister"). One B answer repeated the modern frame.
 - **What did not stop it.** The records' horizon gate and the reply check find only dated events, later years and centuries. They do not flag even Constantine.
 - **Status.** Mark ruled the guard's design on 2026-12-14, and it is being built in a separate session. Records are not changed here. Open.
+
+### OG-55. Correction to the root cause of "the voice speaks of what came after its world" (2026-12-14): the "gave rise" line, 2026-12-14.
+
+The root-cause entry says the Representative's prompt tells the voice its life "gave rise, in time, to every church that would come after you". Checked by rebuilding the compiled prompts offline: the line is in neither pahc's live package (`packages/pahc/2026-11-18T23-05-02Z`, rebuilt from the `live` branch) nor main's package (`packages/pahc/2026-12-07T22-00-14Z`), and in no pahc record at either package's records commit. It exists only in the legacy file `Build/worlds/pahc/CiC_W1_Representative_Permanent_Prompt_Chloe.txt`, which the engine does not load (`engine.m10.deployed.assert_compiled_target` refuses legacy prompt files). The file is left as it is; whether it moves to `Archive/` is a separate decision. The rest of the root-cause entry stands.
+
+Status: CLOSED. Owner: horizon guard build session.
