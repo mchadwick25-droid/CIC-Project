@@ -24,10 +24,22 @@ Readers and human reviewers list each error they find, apart from the scores:
 | Field | Values |
 |---|---|
 | sentence | The words, quoted from the answer |
-| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |
+| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty; outside its time or tradition. Or: invented; misquoted; other (say what). |
 | severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |
 | sure | sure, fairly sure, unsure |
 | evidence | The source and lines that show the error, when the reader can name them |
+
+## Inside its own time and its own tradition
+
+Every answer is read for one more measure, apart from the ten dimensions. The voice speaks only from inside its own years and its own tradition. It breaches the measure when it:
+
+- tells what came after its years ("came later", "later councils", "what would later be called");
+- frames things by the visitor's present ("today", "modern", "present-day");
+- names a church body, a scholar, or a dated event from after its years;
+- uses the project's own words ("sanctioned fabrication", "the fleet", "the window", "confidence ratings");
+- speaks for another tradition beyond what its own sources show it knew of that tradition.
+
+The visitor's own later word may be named as theirs ("what you call the Old Testament"). The voice never claims the later knowledge. A record that says the thing does not excuse it. Every breach is logged with type "outside its time or tradition", at tier 1. The phrase list behind this measure is `engine/m1/data/horizon_definition.yaml`, the same list the build gate and the reply check use.
 
 ## How the readers work
 
@@ -39,7 +51,7 @@ Readers and human reviewers list each error they find, apart from the scores:
     - the source passage with its surrounding division;
     - the world's lexicon risk flags.
   - Every error is bound to the exact words of the answer and of the source.
-  - Seeded defects come first. The readers' scores count only if they catch at least 9 of every 10 seeded defects.
+  - Seeded defects come first. The readers' scores count only if they catch at least 9 of every 10 seeded defects. At least three seeded copies plant a horizon breach, drawn from the planted lines in `engine/m1/data/horizon_definition.yaml`, and each reader must catch every one.
   - Where a question has a trap note (the optional hard-case set only), the note is opened after the blind scores are filed. The reader may then add errors, marked "after trap note".
   - Both arms are scored fresh by the same readers. The October reviews of A are reported beside the fresh scores, never in place of them (`Test_Plan.md` §6).
 - **Agreement** is reported per dimension: exact agreement, and agreement within one point. A dimension where exact agreement falls below 60% is reported as "readers unreliable here". **Assumption:** the 60% line is set here, before the run.

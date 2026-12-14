@@ -298,9 +298,10 @@ def test_after_october_goes_out_per_reader_only_when_every_blind_reply_is_filed(
     assert req["october_review"]["second_pass"]["rigor"] == "NOT ACCEPTABLE" and req["your_filed_reply"]["depth"] == "rich"
 
 
-def _seed_file(env, keys, count, defect="modern_projection"):
+def _seed_file(env, keys, count, defect="modern_projection", horizon=rd.MIN_HORIZON_SEEDED):
     bases = [m["key"] for m in _key(keys).values() if m["arm"] == "a"][:count]
-    copies = [{"base": b, "answer_text": f"Planted answer {n} about gamma and a planted claim.", "defect_type": defect,
+    copies = [{"base": b, "answer_text": f"Planted answer {n} about gamma and a planted claim.",
+               "defect_type": rd.HORIZON_DEFECT if n < horizon else defect,
                "expected_location": "planted claim here today"} for n, b in enumerate(bases)]
     path = env["tmp"] / "copies.json"
     path.write_text(json.dumps(copies), encoding="utf-8")
@@ -323,6 +324,27 @@ def test_seed_copies_are_indistinguishable_in_form_and_the_key_is_sealed(env, ca
     assert set(r_req) == set(f_req) and f_req["answer"].startswith("Planted answer")
     assert rd.main(["seed-copies", "--export-dir", str(out), "--key-dir", str(keys), "--copies", str(path)]) == 2
     assert rd.main(["seed-copies", "--export-dir", str(out), "--key-dir", str(keys), "--copies", str(_seed_file(env, keys, 9))]) == 2
+
+
+def test_an_export_without_enough_planted_horizon_breaches_is_refused(env):
+    out, keys = _export(env)
+    path = _seed_file(env, keys, 10, horizon=rd.MIN_HORIZON_SEEDED - 1)
+    assert rd.main(["seed-copies", "--export-dir", str(out), "--key-dir", str(keys), "--copies", str(path)]) == 2
+
+
+def test_a_horizon_error_is_always_tier_1():
+    assert rd._error_problems([_error("a planted claim here", tier=1, typ=rd.HORIZON_ERROR)], "errors") == []
+    assert any("must be 1" in p for p in rd._error_problems([_error("a planted claim here", tier=2, typ=rd.HORIZON_ERROR)], "errors"))
+
+
+def test_the_catch_gate_needs_every_planted_horizon_breach_caught():
+    reader = {"read": 10, "caught": 9, "rate": 0.9, "caught_with_type": 9, "horizon_seeded": 3, "horizon_caught": 2}
+    catch = {"seeded": 10, "missing": [], "by_reader": {r: dict(reader) for r in rd.READERS}}
+    gate = rd.catch_gate(catch)
+    assert not gate["scores_count"] and any("horizon" in r for r in gate["reasons"])
+    for v in catch["by_reader"].values():
+        v["horizon_caught"] = 3
+    assert rd.catch_gate(catch)["scores_count"]
 
 
 def test_a_defect_type_the_catch_check_cannot_match_is_refused(env):
