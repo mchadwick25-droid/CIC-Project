@@ -3,6 +3,7 @@ id: gallic.quote.gibson-priests-not-to-invade-episcopal-prerogative
 world_id: gallic-monastic-ascetic-christianity
 record_type: quote
 schema_version: 2
+voice: analytic
 status: ready
 register: emic
 canon_cells: []

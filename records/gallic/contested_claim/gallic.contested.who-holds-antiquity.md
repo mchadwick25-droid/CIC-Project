@@ -59,9 +59,9 @@ sources:
     reference only (Registry row 39)"
 claim: >-
   Vincent's rule - "universality, antiquity, consent" against "profane novelties" - was a neutral
-  instrument this world applied consistently: it settled the case for the ancient faith against every
-  innovator from Novatian to Nestorius, and Celestine's own sentence, "let novelty cease to assail
-  antiquity," confirmed which side was antiquity's.
+  instrument our houses applied consistently: it settled the case for the ancient faith against
+  every innovator from Novatian to Nestorius, and Celestine's own sentence, "let novelty cease to
+  assail antiquity," confirmed which side was antiquity's.
 held_against:
 - >-
   Inside the window the same instrument was being turned the other way, in the same words. Prosper
@@ -124,11 +124,11 @@ relations:
 - type: associated-with
   target: gallic.gravity.received-not-invented
 use_note:
-  means: "The claim that Vincent's rule settled antiquity's side consistently is contested, since the Massilians also pleaded antiquity and who held the fathers' consent in the live dispute cannot be settled."
+  means: "The claim that Vincent's rule settled antiquity's side consistently is disputed, since the Massilians also pleaded antiquity and who held the fathers' consent in the live dispute cannot be settled."
   not_for:
     - "the rule as a neutral instrument applied consistently"
     - "Celestine's sentence as settling the grace dispute for Vincent's side"
-    - "the rule's later career in Anglican, Roman Catholic and Orthodox argument"
+    - "the rule's use in any quarrel beyond our own"
     - "the rule itself, which sits in gallic.term.the-rule"
   years: {from: 397, to: 434}
   status: reviewed

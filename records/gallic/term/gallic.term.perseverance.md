@@ -118,7 +118,7 @@ distortion_risk: high
 use_note:
   means: "Perseverance meant holding on to the end, both the endurance a newcomer proves at the door and, in the grace argument, God's gift of keeping us in the good begun."
   not_for:
-    - "the later Reformed perseverance of the saints as eternal security"
+    - "perseverance understood as eternal security"
     - "perseverance as sheer willpower"
     - "the first stage of grace, which sits in gallic.term.beginning-of-a-good-will"
     - "the cooling that is its failure, which sits in gallic.term.lukewarmness"

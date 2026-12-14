@@ -106,7 +106,7 @@ use_note:
   means: "Merit meant two things in two rooms: at Marseilles what effort cannot claim against grace, at Tours the saint's standing before God by which a miracle is asked."
   not_for:
     - "works-righteousness, or earning salvation"
-    - "merit in the later scholastic sense, or a treasury of saints' merits"
+    - "merit as a store of credit, or a treasury of saints' merits"
     - "the broader doctrine, which sits in gallic.term.grace"
     - "the saint's power as such, which sits in gallic.term.virtus"
   years: {from: 404, to: 426}

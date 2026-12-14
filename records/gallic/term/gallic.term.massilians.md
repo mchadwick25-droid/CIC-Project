@@ -84,14 +84,14 @@ senses:
     name. Both are outsiders' words - one a contemporary opponent's label for one city, the other a
     coinage a thousand years later - naming from outside a position our own texts never label.
 quick_meaning: >-
-  An opponent's word for the brethren of one city, Marseilles, who held that grace and effort
-  work together. We never called ourselves this. "Semi-Pelagian" is a still later word.
+  An opponent's word for the brethren of one city, Marseilles, who held that grace and effort work
+  together. We never called ourselves this.
 distortion_risk: high
 use_note:
   means: "Massilians was an outsider's label for the Marseilles monks and clergy who held that grace and effort work together, never a name they used of themselves."
   not_for:
     - "a self-designation or a sect"
-    - "semi-Pelagian as a settled label for a heresy the brethren taught, a later word"
+    - "a settled label for a heresy the brethren taught"
     - "the doctrine itself, which sits in gallic.term.grace"
     - "the contest over the label, which sits in gallic.contested.massilian-label"
   years: {from: 428, to: 429}

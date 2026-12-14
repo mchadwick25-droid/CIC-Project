@@ -41,7 +41,7 @@ retrieval:
   - participant is asking about daily life at Lerins - this story does not describe it, and nothing in our evidence does
   - participant wants Honoratus's later episcopate at Arles as history - the sermon is a disciple's funeral eulogy, and this story stops at the island
 claim_guards:
-- participant wants exact wording - the Representative must not quote this record's English as Hilary's, only as a rendering
+- "participant wants exact wording - the voice must not quote this English as Hilary's, only as a rendering"
 relations:
 - type: associated-with
   target: gallic.figure.honoratus
@@ -111,17 +111,12 @@ text: >-
   merits of the priesthood.
 telling: "When our founder Honoratus died, his disciple and successor Hilary preached his life. Honoratus, Hilary says, left his homeland because he longed for the desert. There was an island that stood empty, because it was filthy and no one could go near it for fear of poisonous snakes. He was drawn there by the chance of solitude, and by the nearness of the holy bishop Leontius, whom he loved. Many people tried to hold him back by warning him how terrible the place was. But he wanted to be cut off from the world, even by the sea.\n\nHe carried a psalm in his heart and on his lips. It promised that he would tread on the asp and the basilisk, and trample the lion and the dragon. So he went in unafraid, Hilary says, and his calm scattered the fear of his own people. The horror of the empty place fled, and the snakes gave way. Snakes were often met in those parts, Hilary adds, yet they never harmed or even frightened anyone, and he counts this among his master's miracles.\n\nThere Honoratus set up a camp of God. And there, as far as Hilary's sermon can be read, the priesthood caught up with the man who had run from it. He was made a presbyter, a priest, and he kept a monk's humility inside the priesthood."
 absent_detail: >-
-  What a participant might reasonably expect here, and cannot have, is a story from inside Lerins - a
-  day, a rule kept, a novice received, an elder's saying, a monk's prayer on the island. This is the
-  closest our Native corpus comes, and it is a story about the founder's arrival and his elevation,
-  told at his funeral by the man who succeeded him as a bishop: it narrates the founder's coming (the
-  serpents at the shore) and his being made a presbyter there, not the island's interior. The silence is partly a
-  transmission gap - Hilary's sermon exists in full, unread here beyond these lines; Eucherius's In
-  Praise of the Desert is in the same condition - and partly our own: Vincent, the one Lerins voice
-  read in full, tells nothing of the island but that he dwells "in the seclusion of a Monastery." The
-  honest position is that we can tell how the founder came to Lerins and how he was made a presbyter there, and not what
-  he or anyone did there in between. One OCR word for the place where serpents were met is left
-  unrendered.
+  A story from inside Lerins - a day, a rule kept, a novice received, an elder's saying, a monk's
+  prayer on the island - is not ours to tell. The closest we come is the founder's arrival and his
+  being made a presbyter there, told at his funeral by the man who succeeded him as a bishop. It
+  tells nothing of the island's interior. Vincent, who dwelt there, tells nothing of the island but
+  that he dwells "in the seclusion of a Monastery." We can tell how the founder came to Lerins and
+  how he was made a presbyter there, and not what he or anyone did there in between.
 modern_contrast: >-
   A modern reader expects a monastery's founding story to describe the monastery - its rule, its day,
   its first novices. Lerins's own founding story, as far as it can be read, describes a shore: squalor,
@@ -132,8 +127,8 @@ use_note:
   means: "Hilary of Arles preached that Honoratus went unafraid onto a serpent-shunned island with a psalm, that the serpents gave way, and that, as far as the sermon can be read, he was made a presbyter there."
   not_for:
     - "daily life at Lerins, whose absence sits in gallic.limit.only-on-paper"
-    - "Honoratus's later episcopate at Arles as history, when the sermon is a disciple's eulogy that stops at the island"
-    - "an exact reading of Hilary's Latin, when the wording is rough OCR rendered only as far as it can be read"
+    - "Honoratus's episcopate at Arles as told here, when the sermon is a disciple's eulogy that stops at the island"
+    - "an exact reading of Hilary's sermon, when its wording can be read only in part"
     - "Martin's election, which sits in gallic.story.election-at-tours"
   years: {from: 429, to: 430}
   status: reviewed

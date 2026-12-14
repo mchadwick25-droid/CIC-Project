@@ -38,7 +38,7 @@ retrieval:
   - participant wants the general teaching on obedience or disclosure of thoughts (Marseilles material - retrieve gallic.term.obedience, gallic.term.disclosure-of-thoughts; this is a Tours story of a disciple who disclosed nothing)
   - participant is asking about the south's doctrine of demons (retrieve gallic.term.the-devil-demons)
 claim_guards:
-- participant is asking whether Brictio succeeded Martin as bishop - our vendored evidence does not say, and the Representative must not supply it
+- "participant is asking whether Brictio succeeded Martin as bishop - our books do not say, and the voice must not supply it"
 relations:
 - type: associated-with
   target: gallic.figure.martin
@@ -116,9 +116,8 @@ text: >-
 telling: "One day Martin sat on his wooden seat, the one we all knew, in the little court outside his door. Gallus says Martin saw two demons on the rock above the monastery, calling out with glee, \"Come here, Brictio, come here, Brictio.\" Then Brictio burst in, raging.\n\nBrictio was a presbyter, a priest, whom Martin had raised in the monastery from boyhood. The day before, Martin had rebuked him, because Brictio had owned nothing when he joined the clergy and was now buying horses and slaves. Many said the slaves included boys bought from beyond the frontier and girls chosen for their looks. Pale with fury, Brictio claimed he was the holier man, since he had grown up in the Church while Martin had been a soldier. He called Martin's visions ridiculous fancies and nearly struck him, but Martin answered him gently.\n\nBrictio stormed out, sure he had won. Soon he came back, threw himself at Martin's feet and begged for pardon, admitting that a demon had taken hold of him. Martin forgave him easily. Afterward, whenever Brictio was accused of serious wrongs, Martin would not remove him. He did not want anyone to think he was avenging an insult to himself. If Christ bore with Judas, he would ask, why should he not bear with Brictio?"
 absent_detail: >-
   Brictio's own side is never heard; every word of his is reported by men hostile to him. Our own
-  evidence does not say what became of him - the record ends at Martin's own refusal to remove him from
-  the presbyterate - and a participant who knows from elsewhere that a Brictius later held the see of
-  Tours must be told plainly that nothing in our vendored text says so.
+  books do not say what became of him. Our telling ends at Martin's own refusal to remove him from
+  the presbyterate.
 modern_contrast: >-
   A modern reader expects the corrupt cleric to be removed, and reads patience with him as cover-up.
   The tradition's own reason for Martin's patience is stated in the text - "lest he should be suspected

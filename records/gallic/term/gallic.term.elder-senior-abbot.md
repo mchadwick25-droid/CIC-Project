@@ -125,7 +125,7 @@ distortion_risk: high
 use_note:
   means: "The elder meant the senior whose judgment stands in for the junior's own, abbot being the title of Egypt's fathers, while Tours had one untitled master, Martin."
   not_for:
-    - "a Benedictine abbot with jurisdiction and a crozier, or a church officer"
+    - "an abbot with jurisdiction and a crozier, or a church officer"
     - "the Fathers as the source of received teaching, which sits in gallic.term.the-fathers-elders"
     - "the bishop's office, which sits in gallic.term.monk-bishop"
     - "the practice of laying each thought bare, which sits in gallic.term.disclosure-of-thoughts"

@@ -128,7 +128,7 @@ use_note:
   means: "A monastery meant simply where monks dwell, and coenobium, Cassian's Egyptian word, the kind of life kept there, a congregation under one Elder."
   not_for:
     - "an abbey or cloister with a church, a written Rule and a charter"
-    - "a convent in the later sense"
+    - "a convent as a separate kind of house"
     - "the solitary's own dwelling, which sits in gallic.term.cell"
     - "the received customs kept inside the house, which sit in gallic.term.customs-of-the-monasteries"
   years: {from: 397, to: 450}

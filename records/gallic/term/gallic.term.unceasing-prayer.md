@@ -136,10 +136,10 @@ distortion_risk: high
 use_note:
   means: "Unceasing prayer meant the aim of every monk, attested at Tours only as that aim, and served at Marseilles by Cassian's received Egyptian system of twelve psalms at fixed hours."
   not_for:
-    - "the Divine Office as one settled book, or later hours whose names Lauds, Prime and Compline are the editor's"
+    - "the Divine Office as one settled book, or hours called by names our texts do not give"
     - "fixed hours or a sung office at Tours, where only the aim is attested"
     - "the mill-wheel of thoughts fed by psalms learned by heart, which sits in gallic.term.thoughts"
-    - "reading of Scripture or lessons at the hours, which this record does not hold"
+    - "reading of Scripture or lessons at the hours, which this word does not cover"
   years: {from: 397, to: 426}
   status: reviewed
 ---

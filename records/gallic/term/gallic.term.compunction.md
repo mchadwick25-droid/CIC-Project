@@ -117,7 +117,7 @@ use_note:
     - "guilt, scrupulosity or shame as burdens to be relieved"
     - "tears as breakdown"
     - "the public discipline for a fault, which sits in gallic.term.penance-satisfaction"
-    - "a widely attested northern term, when the one Tours use rests on a translator's word choice"
+    - "a widely attested northern term, when the one Tours use rests on a single word"
   years: {from: 404, to: 426}
   status: reviewed
 ---

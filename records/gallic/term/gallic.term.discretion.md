@@ -132,7 +132,7 @@ use_note:
     - "tact, prudence or confidentiality, or a private intuition"
     - "the practice of laying each thought bare to the senior, and the maxim that a hidden thought is the devil's, which sit in gallic.term.disclosure-of-thoughts"
     - "a Tours teaching, where the practice appears without the word"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 426}
   status: reviewed
 ---

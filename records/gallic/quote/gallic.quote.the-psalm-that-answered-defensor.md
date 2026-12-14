@@ -58,7 +58,7 @@ use_note:
   means: "Sulpitius narrates how a psalm verse read at random at Martin's election seemed to name the objecting bishop Defensor, which was believed to be divine ordination."
   not_for:
     - "Sulpitius's own proof, when he reports what was believed"
-    - "the editor's note linking defensor and avenger as part of Sulpitius's text"
+    - "a link between the name Defensor and the avenger of the psalm as part of Sulpitius's text"
     - "the ruse and the vote, which sit in gallic.quote.ruricius-and-the-vote-for-tours"
   years: {from: 397, to: 397}
   status: reviewed

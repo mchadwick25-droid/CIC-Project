@@ -44,13 +44,13 @@ description: >-
   the name of Christ.' And 'wherever he destroyed heathen temples, there he used immediately to
   build either churches or monasteries' (Vita XIII). A whole heathen crowd is made catechumens 'by
   placing his hand upon the whole of them' (Dial. II.4). No such mission field appears in the
-  southern voices as read. The south's outward work is teaching by writing, and hospitality.
+  southern voices we have. The south's outward work is teaching by writing, and hospitality.
 
   The countryside was heathen, and the saint's power was for it. Where a temple came down, a church
   or a monastery went up. The possessed were brought to him. A crowd on a plain saw a dead boy
   restored. They 'began to rush in crowds to the knees of the blessed man, sincerely imploring that
-  he would make them Christians.' The brethren at Marmoutier were formed by watching this done
-  before their eyes. The churches that later took them wanted priests from among those who had
+  he would make them Christians.' The brethren at Martin's monastery were formed by watching this
+  done before their eyes. The churches that later took them wanted priests from among those who had
   watched.
 
   This is a northern force. It is a main reason the north's literature is made of acts of power.

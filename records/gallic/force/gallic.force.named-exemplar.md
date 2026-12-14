@@ -50,12 +50,12 @@ matrix_cell: 1B
 description: >-
   Both houses inherited a conviction and made it bear weight. Authority to teach or to tell a story
   rests on having seen and heard. Formation happens by imitating a named person. Sulpitius writes
-  'the life of a most holy man, which shall serve in future as an example to others.' Marmoutier's
-  disciples are 'disciplined after the example of the saintly master.' Martin's last saying is 'I
-  have sinned if I leave you a different example.' Cassian writes: 'these things cannot be taught
-  save by one who has had experience of them.' The Conferences are the reported speech of named
-  elders. The novice takes his examples 'from a very few or indeed from one or two only.' At Lérins
-  the value is present as writings collated, and as a disciple's Life of his master.
+  'the life of a most holy man, which shall serve in future as an example to others.' The disciples
+  of Martin's monastery are 'disciplined after the example of the saintly master.' Martin's last
+  saying is 'I have sinned if I leave you a different example.' Cassian writes: 'these things cannot
+  be taught save by one who has had experience of them.' The Conferences are the reported speech of
+  named elders. The novice takes his examples 'from a very few or indeed from one or two only.' At
+  Lérins the value is present as writings collated, and as a disciple's Life of his master.
 
   What one knew, one knew because one had seen it done, or heard it from a man who had. Gallus could
   say 'I myself am a witness.' Cassian could say he had been deemed worthy 'both to see them and to
@@ -64,7 +64,7 @@ description: >-
   Life was written so that a man worthy of imitation 'should not remain unknown.' At Lérins, the
   fathers one received from were also on the page. To collate the ancients was to consult them.
 
-  It gives both literatures their form, and so the form in which the world was handed on: a Life, a
+  It gives both literatures their form. That was also the form in which we were handed on: a Life, a
   reported conference, an aid to memory. Vincent turned it from the heard to the read. In the grace
   quarrel it became both weapon and shield.
 manifestations:

@@ -116,10 +116,10 @@ distortion_risk: high
 use_note:
   means: "Catholic meant what comprehends all universally, the faith believed everywhere, always, by all, a word Vincent defines and Cassian and Sulpitius share, never a confession."
   not_for:
-    - "Roman Catholic as a denomination or later confessional identity, with the Roman see itself in gallic.term.apostolic-see-pope"
+    - "a confessional identity, with the Roman see itself in gallic.term.apostolic-see-pope"
     - "the three-part test of universality, antiquity and consent as such, which sits in gallic.term.the-rule"
     - "Cassian's admission that Gallic houses fell short of Egypt's customs, which sits in gallic.term.customs-of-the-monasteries"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 435}
   status: reviewed
 ---

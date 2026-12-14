@@ -81,7 +81,7 @@ use_note:
     - "a brief administrative wait before an expected infant baptism"
     - "the mission to the pagan countryside in general, which sits in gallic.term.heathen-rustics"
     - "the monastic sense of turning, which sits in gallic.term.conversion"
-    - "later catechumenate rites"
+    - "a fixed order of catechumenate rites"
   years: {from: 397, to: 406}
   status: reviewed
 ---

@@ -52,9 +52,9 @@ description: >-
 
   Its words belong to the south. It was the felt form of the south's way of receiving Egypt as the
   measure. In the body, the brethren were the colder, weaker, later people. It is why the received
-  program was an adapted one, and the adapting is the part of Cassian that belongs to this world.
-  The cold was the one physical fact both houses shared. In the same breath as the climate, Cassian
-  warns against 'coldness of spirit' (IV.11).
+  program was an adapted one, and the adapting is the part of Cassian that belongs to us. The cold
+  was the one physical fact both houses shared. In the same breath as the climate, Cassian warns
+  against 'coldness of spirit' (IV.11).
 manifestations:
 - "Egyptian dress refitted for Gaul - slippers, tunics, hoods, sheepskin 'a subject for derision' (Inst. I.10)"
 - "The hours adjusted because 'neither the climate nor the weakness of our constitution would permit' (Inst. IV.10-11)"

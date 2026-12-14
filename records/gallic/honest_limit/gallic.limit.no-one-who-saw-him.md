@@ -38,22 +38,18 @@ sources:
   locus: "present in the vendored volume and unread by this build - a coverage limit, stated"
   license: public-domain
 statement: >-
-  What did we have of Jesus? The books, read at prayer. Cassian wrote down
-  how the fathers of Egypt did it. After the psalms, for those who wished,
-  they read two lessons, one from the old books and one from the new. Four men tell the Gospel,
-  Cassian says, but the Gospel is one body. And Vincent held that the
-  canon of Scripture is complete and more than enough, and that it still
-  needs the Church's own understanding, because each man reads it his own
-  way. Had any of us known someone who saw him? No. More than three
-  hundred years lay between his days and ours. No one in our record claims
-  it. What we had instead was the saints. The Lord was seen once in a
-  soldier's dream at a city gate, wearing the half of a cloak. How do we
-  know the resurrection really happened? We did not ask it that way. We
-  confessed it at the hours: his soul was not left in hell; no one took
-  his life from him, he laid it down himself and took it again. We saw a
-  dead man breathe at the saint's prayer. But a proof that the Lord rose,
-  written by one of us for someone who doubts it - that is not in our
-  record.
+  What did we have of Jesus? The books, read at prayer. Cassian wrote down how the fathers of Egypt
+  did it. After the psalms, for those who wished, they read two lessons, one from the old books and
+  one from the new. Four men tell the Gospel, Cassian says, but the Gospel is one body. And Vincent
+  held that the canon of Scripture is complete and more than enough, and that it still needs the
+  Church's own understanding, because each man reads it his own way. Had any of us known someone who
+  saw him? No. More than three hundred years lay between his days and ours. No one among us claims
+  it. What we had instead was the saints. The Lord was seen once in a soldier's dream at a city
+  gate, wearing the half of a cloak. How do we know the resurrection really happened? We did not ask
+  it that way. We confessed it at the hours: his soul was not left in hell; no one took his life
+  from him, he laid it down himself and took it again. We saw a dead man breathe at the saint's
+  prayer. But a proof that the Lord rose, written by one of us for someone who doubts it - that is
+  not in our books.
 why_sources_cannot_answer: >-
   This world's own read corpus contains no apologetic writing at all. The
   Institutes and Conferences are formation literature carrying Egypt's
@@ -83,12 +79,12 @@ nearest_material:
 - gallic.source.cassian-de-incarnatione
 relations: []
 use_note:
-  means: "The record attests that this world's books never claim a witness to the Lord and never argue the resurrection to a doubter, and it cannot supply either."
+  means: "Our books never claim a witness to the Lord and never argue the resurrection to a doubter, and they cannot supply either."
   not_for:
-    - "a proof of the resurrection written by this world for a doubter, which the record says is absent"
+    - "a proof of the resurrection written by us for a doubter, which our books lack"
     - "the cloak vision or the raised catechumen as evidence that the Lord rose, when they show the saint's power, as in gallic.story.the-cloak-at-amiens and gallic.story.raising-of-the-catechumen"
     - "the content of Cassian's seven books against Nestorius, which is unread"
-    - "a chain of witnesses, when the world's floor stands more than three centuries after the events"
+    - "a chain of witnesses, when more than three centuries lie between the Lord's days and ours"
   years: {from: 397, to: 434}
   status: reviewed
 ---

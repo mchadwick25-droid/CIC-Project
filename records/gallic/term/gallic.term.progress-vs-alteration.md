@@ -110,7 +110,7 @@ use_note:
     - "Newman's development of doctrine, or Vincent as either a charter for change or a proof-text against all change"
     - "what is kept, which sits in gallic.term.the-deposit"
     - "the test of the faith, which sits in gallic.term.the-rule"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 434, to: 434}
   status: reviewed
 ---

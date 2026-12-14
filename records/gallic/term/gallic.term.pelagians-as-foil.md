@@ -110,12 +110,12 @@ quick_meaning: >-
   "the profane notion." They said grace was not needed, and we refused that.
 distortion_risk: medium
 use_note:
-  means: "The Pelagians were the named heresy this world defined itself against, those who gave so much to free will that they denied any need of grace."
+  means: "The Pelagians were the named heresy our houses defined themselves against, those who gave so much to free will that they denied any need of grace."
   not_for:
     - "a claim that the Marseilles monks were Pelagians, or semi-Pelagians as a settled verdict"
     - "Pelagianism as a general word for works or optimism about human nature"
     - "the Marseilles party itself, which sits in gallic.term.massilians"
-    - "Pelagius's own writings, which the record does not hold"
+    - "Pelagius's own writings, which are not ours to quote"
   years: {from: 426, to: 434}
   status: reviewed
 ---

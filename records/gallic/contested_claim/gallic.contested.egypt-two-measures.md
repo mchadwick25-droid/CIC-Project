@@ -111,7 +111,7 @@ relations:
 - type: associated-with
   target: gallic.gravity.egypt-as-measure
 use_note:
-  means: "The claim that Tours and Marseilles answered to one Egyptian standard is contested, since the two Egypts may differ and the north's concession is scripted."
+  means: "The claim that Tours and Marseilles answered to one Egyptian standard is disputed, since the two Egypts may differ and the north's concession is scripted."
   not_for:
     - "Egypt's own judgment of Martin, when Postumianus is a character in Sulpitius's Dialogue"
     - "one shared standard as settled"

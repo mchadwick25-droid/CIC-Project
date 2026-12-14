@@ -118,7 +118,7 @@ use_note:
     - "communion as the eucharist alone"
     - "a denominational body, or excommunication as a legal penalty"
     - "the public discipline for a fault, which sits in gallic.term.penance-satisfaction"
-    - "documented Gallic eucharistic frequency, when that rests on an editor's footnote"
+    - "documented Gallic eucharistic frequency, when our text does not give it"
   years: {from: 397, to: 435}
   status: reviewed
 ---

@@ -107,7 +107,7 @@ name: "The grace-and-effort argument"
 classification: supporting
 description: >-
   Human effort and free choice are real, and they matter. Cassian argued this point. Whether he
-  wrote it against Augustine's later teaching on grace is disputed.
+  wrote it against Augustine's teaching on grace is disputed.
 
   Cassian's own text states the position directly. He gives it through the teaching he attributes to
   Abbot Chaeremon. God's grace always works together with a person's own will, for that will's own
@@ -122,31 +122,27 @@ description: >-
   What the wider Church heard about this teaching came mostly at second hand. Augustine himself
   reports that the Gallic monks he is answering already grant one point: that God's grace goes ahead
   of the human will. But they remain unsettled on the question of predestination. That is a report
-  from the other side, not this world's own voice. What is known of Rome's own reply survives only
-  at a distance - Prosper's appeal to the Pope, Celestine's letter to the Gallic bishops, a Roman
-  critique of Cassian's own thirteenth Conference. None of it comes from a text this world wrote
-  itself; it comes through a modern editor's own account of that history. Gennadius, writing on his
-  own, confirms only that a dispute between Cassian and Prosper existed at all. At Tours, there is
-  simply nothing on this question. The writings from Tours were finished before it was raised.
+  from the other side, not our own voice. What is known of Rome's own reply comes from other hands.
+  There is Prosper's appeal to the Pope, Celestine's letter to the Gallic bishops, and a Roman
+  critique of Cassian's own thirteenth Conference. None of it comes from a text we wrote ourselves.
+  At Tours, there is simply nothing on this question. The writings from Tours were finished before
+  it was raised.
 
   At Lérins, the current runs the other way, though how far Vincent himself took part is genuinely
   disputed. He quotes Pope Celestine's own words, that novelty must give way to old and settled
   teaching. He reads those words as backing his own side. But nothing in his surviving text names
   Augustine, or the fight itself, outright.
 
-  This argument is Cassian's own, within this world's own voices. No other founding voice holds it
-  independently. Yet it matters enormously wherever it appears. Several other parts of this world's
-  own literature depend on it. It turned one whole Conference, out of twenty-four, into a direct
-  answer to a crisis in formation. And it explains a great deal of what survives about Prosper,
-  Celestine, and a Roman critique of Cassian himself. But it does not appear evenly across this
-  world's whole span. Tours has nothing to say about it, for reasons of plain timing, not
-  disagreement. For that reason, it is a supporting idea at the level of the whole world. Within the
-  southern house alone, though, it is the leading concern. The evidence for the position is strong.
-  Yet its reach across the whole world stays narrow. That narrow reach casts no doubt on what
-  Cassian and Chaeremon actually taught.
+  This argument is Cassian's own, within our own voices. No other founding voice holds it
+  independently. Yet it matters enormously wherever it appears. Several other parts of our own
+  writings depend on it. It turned one whole Conference, out of twenty-four, into a direct answer to
+  a crisis in formation. And it explains a great deal of what survives about Prosper, Celestine, and
+  a Roman critique of Cassian himself. But it does not appear evenly across our whole span. Tours
+  has nothing to say about it, for reasons of plain timing, not disagreement. Within the southern
+  house alone, it is the leading concern.
 
-  Inside this world's own literature, it began as something simple: a remedy for the pride of a monk
-  who feels, at last, that he is making progress.
+  Inside our own writings, it began as something simple: a remedy for the pride of a monk who feels,
+  at last, that he is making progress.
 manifestations:
 - "Conf. XIII: Germanus's scruple at morning service over whether effort accomplishes anything, and Chaeremon's two-sided answer ending in a declared limit of human reason (XIII.1, XIII.18)"
 - "Inst. XII.9-33: the monk who feels progress is to say 'Not I, but the grace of God with me'; 'not giving my own opinion, but that of the elders'; the work's closing sentence on grace"
@@ -158,10 +154,10 @@ manifestations:
 use_note:
   means: "Human effort and free choice are held real while grace works with the will and sometimes waits on real effort, a relation Cassian says reason cannot fully grasp, and whether he argued it against Augustine is disputed."
   not_for:
-    - "a settled semi-Pelagian position, when that label is contested in gallic.contested.massilian-label"
+    - "a settled verdict on the position, when the label put on it is disputed in gallic.contested.massilian-label"
     - "Cassian's target as Augustine's doctrine of predestination, when his intent is contested in gallic.contested.beginning-of-good-will"
-    - "Faustus's synodal commission, which falls after the window"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "a synodal commission given to any of our writers"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 415, to: 434}
   status: reviewed
 ---

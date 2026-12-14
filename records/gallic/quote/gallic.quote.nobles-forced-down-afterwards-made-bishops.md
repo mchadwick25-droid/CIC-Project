@@ -49,7 +49,7 @@ relations:
 use_note:
   means: "Sulpitius records that noble-born disciples at Martin's monastery took up humble discipline and that he had seen many of them later made bishops."
   not_for:
-    - "a count or list of bishops drawn from Martin's monastery, which the record does not give"
+    - "a count or list of bishops drawn from Martin's monastery, which our books do not give"
     - "evidence that most Gallic bishops were monks"
     - "Martin's own conduct as bishop, which sits in gallic.quote.martin-kept-the-virtues-of-a-monk"
   years: {from: 397, to: 397}

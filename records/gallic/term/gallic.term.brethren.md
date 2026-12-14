@@ -96,8 +96,8 @@ use_note:
   not_for:
     - "Vincent's holy brethren, which means the faithful at large"
     - "the monk as such, which sits in gallic.term.monk-solitary"
-    - "a Latin fratres confirmed in the sources, when it appears only in an editor's note"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "the Latin word behind brethren, which we do not give"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 434}
   status: reviewed
 ---

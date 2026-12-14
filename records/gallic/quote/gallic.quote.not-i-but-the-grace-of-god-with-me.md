@@ -53,7 +53,7 @@ use_note:
   means: "Cassian, in Institutes XII, gives monks a remedy for pride: crediting every felt progress in virtue to God's grace in Paul's words."
   not_for:
     - "Cassian's stated position on effort and grace, which sits in gallic.quote.perfection-not-gained-without-grace"
-    - "an argument in the later grace controversy rather than a practical habit of speech"
+    - "an argument in the grace dispute rather than a practical habit of speech"
     - "evidence that Cassian taught grace alone without effort"
   years: {from: 415, to: 426}
   status: reviewed

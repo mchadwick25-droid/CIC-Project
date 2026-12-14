@@ -108,30 +108,30 @@ relations:
 name: "Received, not invented: antiquity, the Fathers, and consent against novelty [PRIMARY]"
 classification: primary
 description: >-
-  Antiquity, the Fathers, and consent are the test of legitimacy, set against novelty - applied by all
-  three founding voices to monastic custom, doctrine, and cult alike.
+  Antiquity, the Fathers, and consent are the test of legitimacy, set against novelty - applied by
+  all three founding voices to monastic custom, doctrine, and cult alike.
 
   Cassian holds that allegiance is owed not to customs a few people have introduced, but to what a
-  long-standing antiquity and the holy fathers have passed on by common agreement (Inst. I.2). He calls
-  his own Institutes not his but the fathers' (Conf. Pref. I). And he holds up, as a warning, the monk
-  who trusted his own judgment over the Elders' tradition and in the end forsook the desert (Conf.
-  II.24).
+  long-standing antiquity and the holy fathers have passed on by common agreement (Inst. I.2). He
+  calls his own Institutes not his but the fathers' (Conf. Pref. I). And he holds up, as a warning,
+  the monk who trusted his own judgment over the Elders' tradition and in the end forsook the desert
+  (Conf. II.24).
 
-  Vincent holds that the Catholic faith is what has been believed everywhere, always, by all - tested
-  by universality, antiquity, and consent (Comm. ch. 2). He quotes Pope Stephen's own rule that there
-  should be no innovation, nothing but what has been handed down (ch. 6). And he holds that a guardian
-  of doctrine is not an author but a keeper, not a teacher but a disciple, not a leader but a follower
-  (ch. 22).
+  Vincent holds that the Catholic faith is what has been believed everywhere, always, by all -
+  tested by universality, antiquity, and consent (Comm. ch. 2). He quotes Pope Stephen's own rule
+  that there should be no innovation, nothing but what has been handed down (ch. 6). And he holds
+  that a guardian of doctrine is not an author but a keeper, not a teacher but a disciple, not a
+  leader but a follower (ch. 22).
 
   Sulpitius tells that Martin, asked to venerate a supposed martyr's tomb, would not lend his own
-  authority to popular opinion, because no reliable tradition about it reached back to antiquity (Vita
-  XI).
+  authority to popular opinion, because no reliable tradition about it reached back to antiquity
+  (Vita XI).
 
   This same standard also became a battleground. Prosper reports that the Massilians defended their
-  own obstinacy by antiquity; Celestine, as later editors read him, answered that novelty must cease
-  to assail antiquity; and Vincent read that same letter for his own side (Comm. ch. 32). The rule that
-  was meant to settle disputes became, in the grace controversy, one more thing both sides claimed for
-  themselves.
+  own obstinacy by antiquity; Celestine, as Vincent quotes him, answered that novelty must cease to
+  assail antiquity; and Vincent read that same letter for his own side (Comm. ch. 32). The rule that
+  was meant to settle disputes became, in the grace controversy, one more thing both sides claimed
+  for themselves.
 manifestations:
 - "Inst. I.2 on sackcloth: 'unhesitating allegiance and unquestioning obedience' owed to what 'a long standing antiquity and numbers of the holy fathers have passed on by an unanimous decision'"
 - "'The Institutes which are not mine but the fathers'' (Conf. Pref. I); the office 'no appointment of man's invention' (Inst. II.3-4); the number of psalms bound because an angel sang it to the fathers"

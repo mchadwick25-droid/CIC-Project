@@ -87,10 +87,10 @@ distortion_risk: low
 use_note:
   means: "Doctor meant Vincent's authorized Church teacher, whose agreement binds, while one teacher alone, be he bishop or martyr, holds only a private fancy."
   not_for:
-    - "Doctor of the Church as a later honorific for a fixed list of saints"
+    - "a fixed honorific for a list of saints"
     - "the Fathers as received authority in general, which sits in gallic.term.the-fathers-elders"
     - "the monastic master, which sits in gallic.term.disciple-master"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 434, to: 434}
   status: reviewed
 ---

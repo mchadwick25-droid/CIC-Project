@@ -169,10 +169,10 @@ distortion_risk: high
 use_note:
   means: "Grace meant, for Cassian's Marseilles, God's help working with the will, assisting and defending it, held on purpose with a free will in a relation beyond reason's grasp."
   not_for:
-    - "a binary of grace alone against works, or semi-Pelagian as a settled verdict, a label contested in gallic.contested.massilian-label"
+    - "a binary of grace alone against works, or a settled verdict on the brethren's teaching, a label disputed in gallic.contested.massilian-label"
     - "Martin's power to heal, which sits in gallic.term.grace-as-charism"
     - "the full saying that denying God wills all to be saved is grievous blasphemy, which sits in gallic.quote.grievous-blasphemy-not-all-men-to-be-saved"
-    - "a teaching on guilt inherited from birth, which this record does not hold"
+    - "a teaching on guilt inherited from birth, which this word does not carry"
   years: {from: 415, to: 434}
   status: reviewed
 ---

@@ -62,8 +62,8 @@ claim: >-
   monastery by a trick and made bishop of Tours by the one wish of all the people, over the impious
   resistance of a few bishops whose only objection was that his clothing was mean and his hair
   disgusting, and the objectors were confounded by a psalm; the same shape holds at every house -
-  Honoratus overtaken by the dignity he fled, Archebius "carried off" - so that nobody in this
-  world's own stories wanted the see.
+  Honoratus overtaken by the dignity he fled, Archebius "carried off" - so that nobody in our own
+  stories wanted the see.
 held_against:
 - >-
   One witness for Tours, not present, and no friend to the objectors: Sulpitius met Martin later and
@@ -121,7 +121,7 @@ relations:
 - type: associated-with
   target: gallic.gravity.monk-bishop
 use_note:
-  means: "The claim that monk-bishops came to office as captives, never candidates, is contested, since the houses tell their own founders' stories and Martin's election is told at second hand."
+  means: "The claim that monk-bishops came to office as captives, never candidates, is disputed, since the houses tell their own founders' stories and Martin's election is told at second hand."
   not_for:
     - "the reluctance as total fact for every house"
     - "the story of Tours itself, which sits in gallic.story.election-at-tours"

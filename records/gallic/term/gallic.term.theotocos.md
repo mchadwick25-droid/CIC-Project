@@ -77,7 +77,7 @@ distortion_risk: low
 use_note:
   means: "Theotocos appears as Vincent's example against Nestorius: two substances and one Person in Christ, so that Mary is truly the mother of God, a proof-case for his rule."
   not_for:
-    - "the title as belonging to later Marian devotion"
+    - "the title as belonging to a devotion to Mary beyond what Vincent says"
     - "a center of this world's own formation life, when Christology is peripheral to it"
     - "the content of Cassian's seven books on the Incarnation, which sit in unread gallic.source.cassian-de-incarnatione"
     - "the rule the example tests, which sits in gallic.term.the-rule"

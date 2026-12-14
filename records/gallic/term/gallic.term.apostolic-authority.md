@@ -110,7 +110,7 @@ use_note:
     - "apostolic succession of validly ordained bishops, or Martin's apostolic authority as jurisdiction"
     - "Rome as such, which sits in gallic.term.apostolic-see-pope"
     - "the saint's power as such, which sits in gallic.term.virtus"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 435}
   status: reviewed
 ---

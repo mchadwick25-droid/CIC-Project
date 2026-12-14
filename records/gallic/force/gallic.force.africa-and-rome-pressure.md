@@ -25,6 +25,9 @@ confidence:
     the Lérins sentences. Prosper's Ep. 225 reaches this build only as Heurtley's Latin quotation
     (row 31 unvendored).
 sources:
+- source_id: gallic.source.celestine-letter-to-the-gallic-bishops
+  locus: "cic/texts/facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt, lines 21219-21282: the salutation naming Venerius first; the presbyters to be subject to the bishops"
+  license: public-domain
 - source_id: gallic.source.cassian-conferences-part-ii
   locus: "XIII.7, XIII.11, XIII.13, XIII.16, XIII.18 (iv.v.iv.*): 'the grace of God always co-operates with our will'; the double error; 'the profane notion of some who attribute everything to free will'; 'all the Catholic fathers'"
   license: public-domain
@@ -90,27 +93,27 @@ name: "The pressure from Africa and Rome on the grace teaching (Lérins-Marseill
 kind: ongoing
 matrix_cell: 2A
 description: |-
-  Two things made up the one sustained outside doctrinal pressure this world's texts record. They were Augustine's later teaching, reported from Gaul, and the response of the Roman see. The texts record it almost entirely through outside report and editors' notes, and not in the world's own name.
+  Two things made up the one sustained outside pressure on our teaching. They were Augustine's teaching, reported from Gaul, and the answer of the Roman see. We know of it almost entirely through outside report, and not in our own name.
 
-  What the world held was Cassian's view. The grace of God always works together with our will, for its good (Conferences XIII.13). Cassian called it grievous blasphemy to say that God does not will all people generally to be saved, but only some (XIII.7). On the other side he rejected the profane notion of some who put everything down to free will (XIII.16).
+  What we held was Cassian's view. The grace of God always works together with our will, for its good (Conferences XIII.13). Cassian called it grievous blasphemy to say that God does not will all people generally to be saved, but only some (XIII.7). On the other side he rejected the profane notion of some who put everything down to free will (XIII.16).
 
   What the outside reported was Augustine's view. Augustine wrote that these brethren were as yet in darkness. The question was the predestination of the saints (On the Predestination of the Saints, ch. 2).
 
-  What came back is known through Gibson's editorial introduction. Celestine wrote to the bishops of Gaul and named Venerius of Marseilles first. He warned that priests ought not to teach so as to invade the bishops' rights. The Massilians clung to their views despite the Pope's authority.
+  What came back was Celestine's letter to the bishops of Gaul. It named Venerius of Marseilles first. It warned that priests ought not to teach so as to invade the bishops' rights.
 
-  Gibson also reports Contra Collatorem, which examines the thirteenth Conference and never once names Cassian directly. Heurtley's appendices add Prosper's charge that they defended their obstinacy by antiquity. They also add Celestine's line that novelty should cease to assail antiquity, as Vincent quotes it. Gennadius independently attests the fight.
+  Prosper's Contra Collatorem examines the thirteenth Conference and never once names Cassian directly. Prosper charged that they defended their obstinacy by antiquity. Vincent also quotes Celestine's line that novelty should cease to assail antiquity.
 
-  From within, the brethren were not answering a man. They were keeping the faith of the fathers, giving the elders' view and not their own (Institutes XII.14). They did not name the bishop across the sea, and the world's own text nowhere does.
+  From within, the brethren were not answering a man. They were keeping the faith of the fathers, giving the elders' view and not their own (Institutes XII.14). They did not name the bishop across the sea, and our own texts nowhere do.
 
   They refused one error as blasphemy against God's will that all be saved. They refused it also as a taking away of the labor the fathers had commanded. On the other side they refused Pelagius. Vincent of Lérins, in his Commonitory, called such people an ephemeral, moribund set of frogs, fleas, and flies.
 
   When the letter came from the Apostolic See, it said that novelty should cease to assail antiquity. Vincent, at Lérins, read it as written for his side. The name the reporters gave them, Massilians and remnants of the Pelagians, was not a name they used of themselves.
 
-  This pressure gave the grace argument its outside occasion and its fame. Part of that fame is an artifact of how it was reported. The position sat inside the formation manual as a remedy for pride before any report made it the Massilian position.
+  This pressure gave the grace argument its outside occasion. The position sat inside the formation manual as a remedy for pride before any report made it the Massilian position.
 
-  Under the pressure, the appeal to Egypt hardened into a plea of all the Catholic fathers. In 434 Vincent set the appeal to received tradition down as a formal rule of antiquity. Whether he aimed it at Augustine's party is disputed. On the editor's account, the south's unease with authority took the form of holding out against the Apostolic See.
+  Under the pressure, the appeal to Egypt hardened into a plea of all the Catholic fathers. In 434 Vincent set the appeal to received tradition down as a formal rule of antiquity. Whether he aimed it at Augustine's party is disputed.
 
-  It bore on the formation manual's own summit and not on a separable doctrine, so it pressed the whole southern program. It also started a loop. The world's own rule of antiquity was applied to it from outside, and, on one editor's reading, the world's answer was to plead that rule harder. The Tours writings were finished before the question was asked.
+  It bore on the formation manual's own summit and not on a separable doctrine, so it pressed the whole southern program. The Tours writings were finished before the question was asked.
 manifestations:
 - "Conf. XIII's two-sided position - grace always co-operating with a will 'open to either side'; the refusal of limited saving will as 'grievous blasphemy'"
 - "Augustine's report that the brethren are 'in darkness' on predestination (Praed. ch. 2, context only); Warfield's editorial 'remnants of the Pelagians'"

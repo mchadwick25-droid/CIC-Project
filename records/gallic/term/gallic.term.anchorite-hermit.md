@@ -68,9 +68,10 @@ relations:
   target: gallic.term.kingdom-within
 plain_meaning: >-
   For us an anchorite is the monk who, "first trained in the Coenobium," withdraws to the desert "to
-  fight with the devils in open conflict." No Gallic voice claims the grade for himself. The boy Martin
-  "desired to enter on the life of a hermit"; Marmoutier gives its bishop "the solitude of a hermit";
-  Cassian hopes monks near our houses will "try to carry out the rule of anchorites."
+  fight with the devils in open conflict." No Gallic voice claims the grade for himself. The boy
+  Martin "desired to enter on the life of a hermit"; Martin's monastery gives its bishop "the
+  solitude of a hermit"; Cassian hopes monks near our houses will "try to carry out the rule of
+  anchorites."
 world_word: anchorite / hermit (eremite)
 false_friend:
 - a recluse as the purest or most original form of monk, whom community life dilutes
@@ -112,7 +113,7 @@ use_note:
   not_for:
     - "a recluse as the purest original monk, with community life as a dilution"
     - "a medieval anchorhold walled into a church"
-    - "a claim that Gallic monks called themselves anchorites, when no Gallic voice in the record does"
+    - "a claim that Gallic monks called themselves anchorites, when no Gallic voice in our books does"
     - "the monk in general, which sits in gallic.term.monk-solitary"
   years: {from: 397, to: 435}
   status: reviewed

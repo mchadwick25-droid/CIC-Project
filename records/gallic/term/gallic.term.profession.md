@@ -115,7 +115,7 @@ use_note:
   means: "Profession meant the monastic undertaking as a binding public commitment with its own goal and end, sworn like a soldier's oath and betrayed like a deserter."
   not_for:
     - "a career or trade"
-    - "the later formal rite of solemn vows"
+    - "a formal rite of solemn vows"
     - "a profession of faith as a creed, which sits in gallic.term.the-rule"
     - "the goal of the undertaking, which sits in gallic.term.goal-and-end"
   years: {from: 397, to: 435}

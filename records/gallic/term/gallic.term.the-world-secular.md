@@ -127,7 +127,7 @@ distortion_risk: medium
 use_note:
   means: "The world meant what a monk has left, kin, property, honors and business, named from the harbor as a warfare one was discharged from, never as a place without God."
   not_for:
-    - "secular in the modern sense of non-religious or secular government"
+    - "secular in the sense of non-religious or of civil government"
     - "contempt for the created order, or misanthropy"
     - "the act of leaving, which sits in gallic.term.renunciation"
     - "the Roman province and its ruin, which sit in gallic.term.gaul and gallic.term.government-of-god"

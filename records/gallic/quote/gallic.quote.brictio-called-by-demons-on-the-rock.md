@@ -52,7 +52,7 @@ use_note:
   not_for:
     - "an independently attested event, when the demons rest on Gallus's account"
     - "the reproof over horses and slaves, which sits in gallic.quote.brictio-horses-and-slaves"
-    - "Brictio's own side of the quarrel, which the record does not give"
+    - "Brictio's own side of the quarrel, which our books do not give"
   years: {from: 404, to: 406}
   status: reviewed
 ---

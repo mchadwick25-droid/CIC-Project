@@ -107,7 +107,7 @@ use_note:
     - "a wish, a prayer or a kindly word"
     - "the Tours sense of power read into Cassian, whose uses are ordinary"
     - "the saint's power in general, which sits in gallic.term.virtus"
-    - "the later cult of Martin's relics, which lies outside the window"
+    - "a cult of Martin's relics"
   years: {from: 397, to: 426}
   status: reviewed
 ---

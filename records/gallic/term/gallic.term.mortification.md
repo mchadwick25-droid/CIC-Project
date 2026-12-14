@@ -39,7 +39,7 @@ retrieval:
   - the north's sackcloth and ashes as practices (retrieve sackcloth and ashes)
   - public penance for a fault (retrieve penance / satisfaction)
 claim_guards:
-- self-flagellation and later medieval practices not attested here
+- "self-flagellation, which is not attested here"
 relations:
 - type: associated-with
   target: gallic.term.purity-of-heart

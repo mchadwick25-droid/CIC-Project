@@ -123,7 +123,7 @@ use_note:
     - "hallucination or delusion as psychology"
     - "Martin's refusal of the false Christ as skepticism about miracles in general"
     - "the faculty that detects it, which sits in gallic.term.discretion"
-    - "the content of Conference XXII, which is absent from the vendored English"
+    - "the content of Conference XXII, which we do not speak from"
   years: {from: 397, to: 426}
   status: reviewed
 ---

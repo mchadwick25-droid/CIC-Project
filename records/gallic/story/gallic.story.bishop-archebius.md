@@ -111,10 +111,9 @@ text: >-
   journey, and led them himself.
 absent_detail: >-
   No witness to Archebius survives outside Cassian, and the interval between the journey and the
-  writing is not stated. The sermon that tells of Honoratus does not mention Archebius, and Cassian
-  does not name Lerins; that Cassian's "holy brothers" are Honoratus of Lerins and Eucherius, and that
-  Honoratus read this story, is the editorial apparatus's identification and the construction's
-  inference, disclosed as such.
+  writing is not stated. The sermon that tells of Honoratus does not mention Archebius. Cassian
+  names his holy brothers Honoratus and Eucherius, but he does not name Lerins, and he does not say
+  that Honoratus read this story.
 modern_contrast: >-
   A modern reader hears "reluctant bishop" as a pious convention, a modesty formula. Archebius's
   complaint is not modesty: he counts thirty-seven years of the monastic life and calls his consecration
@@ -128,7 +127,7 @@ use_note:
     - "an independent witness to Archebius, when none survives outside Cassian"
     - "Gallic bishops as such, which sit in gallic.story.election-at-tours"
     - "Cassian's teaching that the wish for office is vainglory, which sits in gallic.term.monk-bishop"
-    - "the identification of the holy brothers with Lerins and its abbot as the text's own, when it is the editors'"
+    - "the identification of the holy brothers with Lerins and its abbot as the text's own, when Cassian does not make it"
   years: {from: 426, to: 426}
   status: reviewed
 ---

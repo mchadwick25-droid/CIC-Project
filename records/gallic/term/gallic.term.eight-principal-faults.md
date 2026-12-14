@@ -109,12 +109,12 @@ senses:
     missing from our English text.
 quick_meaning: >-
   Eight named spirits fought in a fixed order - gluttony first, pride last - each with a book and a
-  handed-down remedy. Not the later "seven deadly sins."
+  handed-down remedy.
 distortion_risk: high
 use_note:
   means: "The eight principal faults meant Cassian's fixed list of spirits that the monk fights in order, gluttony first and pride last, each with a book and a handed-down remedy."
   not_for:
-    - "the later seven deadly sins"
+    - "a list of seven"
     - "vices as bad habits, or the faults as psychology rather than spirits to be fought"
     - "accidie in particular, which sits in gallic.term.accidie"
     - "the combat idiom as such, which sits in gallic.term.combat-athlete"

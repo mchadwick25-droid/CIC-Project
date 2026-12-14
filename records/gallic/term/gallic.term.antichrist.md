@@ -93,7 +93,7 @@ use_note:
     - "apocalyptic expectation as fringe, metaphor or a vague background mood"
     - "Salvian's teaching that judgment is already being executed, which sits in gallic.term.government-of-god"
     - "an Antichrist teaching by Cassian, who has judgment and hell as motives but no Antichrist in what was read"
-    - "a later apocalyptic system"
+    - "a system of the last things"
   years: {from: 397, to: 434}
   status: reviewed
 ---

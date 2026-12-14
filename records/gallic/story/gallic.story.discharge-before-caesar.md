@@ -101,9 +101,9 @@ text: >-
   killed.
 telling: "Barbarians were pushing into Gaul, and Julian Caesar had gathered his army to meet them. He was handing out a donative, a gift of money, and calling his soldiers forward one by one. When Martin's turn came, he would not take the money. He had served Caesar long enough, he said, and now he asked to serve God. As Christ's soldier, it was not lawful for him to fight.\n\nJulian, whom Sulpitius calls the tyrant, said Martin was running from the coming battle out of fear. The charge only made Martin firmer. If this was cowardice, he said, he would stand before the enemy line the next day with no weapon. The sign of the cross would be his only protection. He was sent back to prison to wait for morning.\n\nThe next day the enemy sent envoys to ask for peace. Sulpitius tells us God was sparing Martin the sight of other men dying. The enemy gave up themselves and everything they had, and no battle was fought."
 absent_detail: >-
-  The text gives no year and names the emperor only as "Julian Caesar" and the place only as "the city
-  of the Vaugiones"; Sulpitius was not present, and no witness to the scene other than his own Life
-  survives in our record. Cassian never mentions Martin, so the south's view of this scene is not
+  The text gives no year and names the emperor only as "Julian Caesar" and the place only as "the
+  city of the Vaugiones"; Sulpitius was not present, and no witness to the scene other than his own
+  Life is known to us. Cassian never mentions Martin, so the south's view of this scene is not
   recorded anywhere.
 modern_contrast: >-
   A modern reader will hear this as conscientious objection or pacifism. Martin does not say war is
@@ -117,7 +117,7 @@ use_note:
   not_for:
     - "the cloak scene and Martin's years as an unbaptized catechumen, which sit in gallic.story.the-cloak-at-amiens and gallic.term.catechumen"
     - "Cassian's dress-mysticism soldier, which sits in gallic.term.soldier-of-christ"
-    - "the editors' identification of Julian and Worms as the text's own"
+    - "an identification of the emperor and the city beyond what Sulpitius names"
     - "a general Christian refusal of military service, when it is one saint's act"
   years: {from: 397, to: 397}
   status: reviewed

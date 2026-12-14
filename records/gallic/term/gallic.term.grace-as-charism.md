@@ -114,7 +114,7 @@ use_note:
   means: "Grace as charism meant a bestowed power, such as healing or prophecy, that a saint holds more or less of and can lose and repair, not saving grace."
   not_for:
     - "the grace of the Massilian argument, which sits in gallic.term.grace"
-    - "charisma, or modern charismatic gifts"
+    - "charisma as a trait of character"
     - "the saint's power as such, which sits in gallic.term.virtus"
     - "one doctrine of grace common to Martin's healing and Cassian's argument"
   years: {from: 397, to: 435}

@@ -61,8 +61,8 @@ sources:
     own title - named here for that fact only; not read"
 claim: >-
   The monks and clergy of Marseilles and Lerins were "the Massilians" - "the remnants of the
-  Pelagians," the semi-Pelagian party - a school of one doctrine, opposed to predestination, that
-  Cassian, Vincent, and Faustus alike held and that Rome condemned.
+  Pelagians" - a school of one doctrine, opposed to predestination, that Cassian and Vincent alike
+  held and that Rome condemned.
 held_against:
 - >-
   Neither name is this world's own. "Massilians" is a period-contemporary but hostile outsider's
@@ -122,12 +122,12 @@ relations:
 - type: associated-with
   target: gallic.gravity.grace-and-effort
 use_note:
-  means: "The claim that the Marseilles and Lerins monks formed one semi-Pelagian school called the Massilians is contested, since neither name is theirs and the first is an outsider's label."
+  means: "The claim that the Marseilles and Lerins monks formed one school called the Massilians is disputed, since neither name is theirs and the first is an outsider's label."
   not_for:
     - "a self-description by the Marseilles monks"
-    - "semi-Pelagian as a settled verdict on a heresy"
+    - "a settled verdict that the brethren held a heresy"
     - "the term's meaning, which sits in gallic.term.massilians"
-    - "Faustus's later De gratia as this world's own voice, when its prologue falls after the window"
+    - "Faustus's book on grace as our own voice, which is not ours to speak from"
   years: {from: 426, to: 434}
   status: reviewed
 ---

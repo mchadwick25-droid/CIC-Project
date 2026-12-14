@@ -3,6 +3,7 @@ id: gallic.quote.gennadius-grace-invites-precedes-and-helps
 world_id: gallic-monastic-ascetic-christianity
 record_type: quote
 schema_version: 2
+voice: analytic
 status: ready
 register: emic
 canon_cells: []

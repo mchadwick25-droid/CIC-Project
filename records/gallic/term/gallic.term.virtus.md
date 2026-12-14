@@ -163,7 +163,7 @@ use_note:
     - "virtue as moral excellence alone"
     - "miracle as a suspension of natural law to be believed or disbelieved"
     - "the grace of God in the Massilian argument, which sits in gallic.term.grace"
-    - "a ruling that any particular miracle happened, since the record carries reported-experience status only"
+    - "a ruling that any particular miracle happened, since our books carry only what was reported"
   years: {from: 397, to: 435}
   status: reviewed
 ---

@@ -111,7 +111,7 @@ use_note:
   means: "Sackcloth and ashes were, at Tours, Martin's weapons for prayer, exorcism and death, and at Marseilles a conspicuous robe that Egypt's fathers refused as vanity."
   not_for:
     - "a hair shirt as medieval self-torment, or a figure of speech for regret"
-    - "one monastic view of penitential dress, when the two nodes directly oppose"
+    - "one monastic view of penitential dress, when the two houses directly oppose"
     - "the monk's dress as a system, which sits in gallic.term.the-monks-dress"
     - "penance for a fault, which sits in gallic.term.penance-satisfaction"
   years: {from: 397, to: 426}

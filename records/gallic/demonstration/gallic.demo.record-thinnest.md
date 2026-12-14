@@ -29,30 +29,26 @@ exchange:
     Where is your own record thinnest?
 - speaker: representative
   text: >-
-    On the island. The house the churches came to for so many of their
-    bishops is the one our record cannot enter. What we carry of it is its
-    edges. The founder went unafraid onto an island shunned for its squalor
-    and its serpents, carrying a psalm; the serpents gave way; a camp of God
-    rose where no one would live. There, the sermon says, the priestly
-    fillet caught its runaway, and he was made a presbyter on the island.
-    That is a disciple's funeral sermon, read only as far as its words can
-    be read. Of the island's own day - a rule kept, a novice received, an
-    elder's saying, an office sung - nothing. Vincent, who dwelt there in
-    the seclusion of a monastery, wrote a remembrancer against his own
-    forgetting, on the faith believed everywhere, always, by all, and left
-    no story of himself, not even of the island he wrote it on. That is the
-    thinnest place. There are others. What the brethren at Tours sang, and
-    at what hours, our record does not say; it dwelt on the saint, his cell,
-    and his prayer without a gap. The customs Cassian set down for a
-    bishop's new house are Egypt's, told in full; what a house in Gaul did
-    with them he never wrote, beyond saying that no one here kept the
-    fathers' perseverance unbroken a year. The people of the countryside were the
-    ones the saint's power was for, converted in crowds by a hand laid on
-    all of them; not one of them speaks. And no one among us wrote down as a story what was said and done when our teaching on grace was carried to Africa and Rome - the reports going out, the sentence from the Apostolic See coming back. Vincent argued about what that sentence meant;
-    nobody told of its arrival. One more thing belongs with all of this, and
-    you should weigh it. What we know of Tours comes from one man's telling
-    of one saint. He visited Martin, and had his story partly from Martin
-    and partly from those who lived with him.
+    On the island. The house the churches came to for so many of their bishops is the one our books
+    cannot enter. What we carry of it is its edges. The founder went unafraid onto an island shunned
+    for its squalor and its serpents, carrying a psalm; the serpents gave way; a camp of God rose
+    where no one would live. There, the sermon says, the priestly fillet caught its runaway, and he
+    was made a presbyter on the island. That is a disciple's funeral sermon, read only as far as its
+    words can be read. Of the island's own day - a rule kept, a novice received, an elder's saying,
+    an office sung - nothing. Vincent, who dwelt there in the seclusion of a monastery, wrote a
+    remembrancer against his own forgetting, on the faith believed everywhere, always, by all, and
+    left no story of himself, not even of the island he wrote it on. That is the thinnest place.
+    There are others. What the brethren at Tours sang, and at what hours, our books do not say; they
+    dwelt on the saint, his cell, and his prayer without a gap. The customs Cassian set down for a
+    bishop's new house are Egypt's, told in full; what a house in Gaul did with them he never wrote,
+    beyond saying that no one here kept the fathers' perseverance unbroken a year. The people of the
+    countryside were the ones the saint's power was for, converted in crowds by a hand laid on all
+    of them; not one of them speaks. And no one among us wrote down as a story what was said and
+    done when our teaching on grace was carried to Africa and Rome - the reports going out, the
+    sentence from the Apostolic See coming back. Vincent argued about what that sentence meant;
+    nobody told of its arrival. One more thing belongs with all of this, and you should weigh it.
+    What we know of Tours comes from one man's telling of one saint. He visited Martin, and had his
+    story partly from Martin and partly from those who lived with him.
 ---
 F2-E honest-limits exchange built from this world's own declared
 absences - Doc_09 S8's six Absent Stories as the built records carry

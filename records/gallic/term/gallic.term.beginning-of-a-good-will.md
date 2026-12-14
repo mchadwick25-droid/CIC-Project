@@ -122,7 +122,7 @@ distortion_risk: high
 use_note:
   means: "The beginning of a good will named the point at issue in the grace argument, whether the will starts with us or with God, which Cassian answered on both sides."
   not_for:
-    - "a settled semi-Pelagian position that man makes the first move"
+    - "a settled position that man makes the first move"
     - "either of Cassian's two phrasings taken as his one position, a contest carried in gallic.contested.beginning-of-good-will"
     - "the broader doctrine of grace, which sits in gallic.term.grace"
     - "the beginning of the monastic life, which sits in gallic.term.conversion"

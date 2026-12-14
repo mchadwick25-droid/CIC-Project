@@ -82,7 +82,7 @@ use_note:
     - "monks in general, which sit in gallic.term.monk-solitary"
     - "the house as such, which sits in gallic.term.monastery-coenobium"
     - "a Tours word, which no one at Tours uses"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 426, to: 435}
   status: reviewed
 ---

@@ -91,10 +91,10 @@ text: >-
   sharing a drink from it. It might be clearing a little dust from a cell. Each one, they believe,
   earns a reward from the Lord - just as carelessness with an equally small thing earns a penance.
 absent_detail: >-
-  No house, brother, steward, or abbot is named, and nothing places the episode at Marseilles or in any
-  Gallic house; Cassian himself did not think any Gallic house matched it. The north records common
-  property and a ban on buying and selling at Martin's monastery, but no such graded sanctions, no
-  steward, and no dean - the two nodes' pictures of property differ in kind.
+  No house, brother, steward, or abbot is named, and nothing places the episode at Marseilles or in
+  any Gallic house; Cassian himself did not think any Gallic house matched it. The north records
+  common property and a ban on buying and selling at Martin's monastery, but no such graded
+  sanctions, no steward, and no dean - the two houses' pictures of property differ in kind.
 modern_contrast: >-
   A modern reader hears the punishment as cruelty over waste, and the rule as pettiness. The brother
   was not punished for waste but for handling "sacred property" carelessly, because "everything that
@@ -105,7 +105,7 @@ modern_contrast: >-
 use_note:
   means: "Cassian relays that a cook who left three lentils on the floor was judged a pilferer of sacred property and barred from prayer, because the house's goods are the Lord's."
   not_for:
-    - "Marmoutier's common property, which sits in gallic.term.monastery-coenobium"
+    - "the common property of Martin's monastery, which sits in gallic.term.monastery-coenobium"
     - "the sanction of suspension from prayer as doctrine, which sits in gallic.term.penance-satisfaction"
     - "a Gallic house's practice, when it describes the coenobia of the East"
   years: {from: 415, to: 426}

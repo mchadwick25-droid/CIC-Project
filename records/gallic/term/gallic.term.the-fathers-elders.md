@@ -136,10 +136,10 @@ distortion_risk: medium
 use_note:
   means: "The fathers meant the prior generations, as persons, from whom all legitimate teaching is received: living old men for Cassian, collated doctors for Vincent, remembering clergy for Martin."
   not_for:
-    - "a settled patristic canon of authors, or elders as a modern church office"
+    - "a settled canon of authors, or elders as a church office"
     - "the elder's disciplinary role over a junior, which sits in gallic.term.elder-senior-abbot"
     - "the three-part test of faith, which sits in gallic.term.the-rule"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 434}
   status: reviewed
 ---

@@ -144,10 +144,9 @@ text: >-
   was Martin's own triumph, sung that day in psalm and hymn.
 telling: "Martin had long known when he would die, Sulpitius writes, and he had told the brothers so. When the clergy at Condate fell to quarreling, he went to make peace among them. One more church at peace, he judged, would be a fitting end to his life.\n\nPeace was made, but as he was about to return to the monastery, his strength failed. The brothers wept and begged him not to leave them, and Martin wept too. He prayed that he would not refuse more work if he was still needed, and he left the choice to God.\n\nFor some days he lay in fever on sackcloth and ashes, praying through whole nights. When his disciples asked to put some ordinary straw under him, he refused. A Christian should die among ashes, he said, and he would be sinning if he left them a different example. Those who were there told us that he saw the devil standing near and rebuked him without fear. Then he died, and they said his face looked like an angel's.\n\nThe whole city his body was brought to poured out to meet it, with people from the villages and towns around. Almost two thousand monks, it is said, came to his funeral. Old men walked with young soldiers of Christ, and a choir of virgins kept their grief hidden."
 absent_detail: >-
-  The letter never names the city the body was brought to; Sulpitius was not present at the death; the
-  numbers at the funeral are report. The "choir of virgins" is the only trace of the women who chose
-  this life at Tours, and not one of them speaks. Everything after this - the basilica, the cult's
-  growth, the chroniclers of Martin's own city - lies outside our window and evidence.
+  The letter never names the city the body was brought to; Sulpitius was not present at the death;
+  the numbers at the funeral are report. The "choir of virgins" is the only trace of the women who
+  chose this life at Tours, and not one of them speaks.
 modern_contrast: >-
   A modern reader expects a good death to be peaceful, private, and comfortable. Martin's is a public
   instruction: he refuses straw because "I have sinned if I leave you a different example," dies in the
@@ -160,7 +159,7 @@ use_note:
   means: "Sulpitius tells Bassula that Martin, foreknowing his death, went to make peace at Condate, died refusing straw, and that, it is said, nearly two thousand monks and a choir of virgins gathered at his funeral."
   not_for:
     - "an eyewitness account, when Sulpitius disclaims being present"
-    - "the later cult of Martin at Tours, which lies outside the window"
+    - "what was built or told of Martin after his burial"
     - "the south's teaching on death or judgment, which sits in gallic.term.fear-hope-love"
     - "the funeral-as-triumph passage verbatim, which sits in gallic.quote.martin-funeral-triumph-contrast"
   years: {from: 397, to: 397}

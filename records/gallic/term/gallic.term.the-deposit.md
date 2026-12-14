@@ -93,7 +93,7 @@ distortion_risk: medium
 use_note:
   means: "The deposit meant the faith held in trust, gold received and gold to be returned, by one who is a keeper and not an author, in Vincent's reading of Timothy."
   not_for:
-    - "the later dogmatic deposit of faith administered by a magisterium"
+    - "a deposit of faith administered by a teaching office"
     - "a bank balance"
     - "the three-part test, which sits in gallic.term.the-rule"
     - "legitimate growth, which sits in gallic.term.progress-vs-alteration"

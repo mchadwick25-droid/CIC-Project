@@ -154,7 +154,7 @@ use_note:
     - "sexual purity or moral spotlessness"
     - "sincerity or good intentions"
     - "the end, the kingdom, which sits in gallic.term.goal-and-end"
-    - "the south's own chastity teaching, since Conference XII is excised from the vendored edition"
+    - "the south's own chastity teaching, since we do not speak from Conference XII"
   years: {from: 415, to: 426}
   status: reviewed
 ---

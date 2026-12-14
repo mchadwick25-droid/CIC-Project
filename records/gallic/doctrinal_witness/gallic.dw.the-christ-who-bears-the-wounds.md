@@ -113,7 +113,7 @@ relations:
 - type: associated-with
   target: gallic.quote.receiving-christ-in-you
 use_note:
-  means: "This witness says this world knew Jesus as the crucified one met in the poor, kept his death and rising at the hours, and preached grace drawing the unwilling."
+  means: "This witness says we knew Jesus as the crucified one met in the poor, kept his death and rising at the hours, and preached grace drawing the unwilling."
   not_for:
     - "a Gallic treatise on the atonement, which no one in this world wrote"
     - "the Christ with wounds as independently witnessed, when one author reports Martin's word"
