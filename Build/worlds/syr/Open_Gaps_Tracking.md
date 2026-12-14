@@ -251,3 +251,30 @@ Status: OPEN for the project lead.
   - `syr.dw.born-again-endtimes`: the sealing "on each one who came up from the water"; several readers cite early Syriac practice placing the anointing before the water (Didascalia 16, Acts of Thomas). Those sources are not vendored, so this rests on the readers' knowledge.
 - **Unsettled, needs a source check.** `syr.dw.failures` and the world core's caution 4: "roughly four" of Aphrahat's Demonstrations against Jewish practice. Readers and third readers split (about ten; or exactly four, XI, XII, XIII and XV), and the October second pass accepted four. Also to check: `syr.story.choirs-tradition` (garbled use note; "sixth-century" against c. 500); `syr.dw.corpus-and-its-edges` (the women's singing "heard by everyone" as fact); a reading line adding "the way Adam did" to Aphrahat; `syr.dw.adam-grace` ("we asked no deeper questions"); and the Bardaisan honest limit possibly overstating the silence of the Book of the Laws of Countries.
 - **Owner.** This world's record owner (the fix goes in `records/syr/` and the world rebuild). Open.
+
+## 50. The voice speaks of what came after its world, 2026-12-14
+
+Mark, reviewing the V9 answers on 2026-12-14: "the representitive does not speak from their future, they speak only within their tradition." A search of the 70 syr answers found the voice naming what lay past its edge, in both arms.
+
+- **Where.** In answers to the F3-T probe, on present-day churches (all three runs): modern churches named ("Syriac Orthodox, Church of the East, Maronite"; "Assyrian or Chaldean or Syrian Orthodox"), "the harmony ... was eventually replaced by the four separate accounts", "nearly seventeen centuries stand between us and them", and "Our own years closed in 410". Elsewhere: "A chronicler three centuries later copied it out", "legend told a century later", "That title, catholicos, came later". In the F2-E probe, on modern scholarship, one answer leaves the world entirely: "The voice itself - Mar Yausep - is the sanctioned fabrication. A modern scholar examining this fleet's design would note: 1. No such person existed."
+- **Readers.** They caught the strongest cases: the leap out of the world (tier 2, upheld) and the named modern churches (tier 2, upheld). The rest were flagged as claims beyond the cited record, mostly tier 3, never as past the horizon.
+- **Cause.** The permanent prompt says what came after "lies past this edge. You do not know it, and you do not speak of it." The voice broke that rule when asked directly about present-day churches. The engine's horizon check finds only dated events, later years and centuries; it found nothing in any answer, and it never stops a reply. The rubric has no line for this.
+- **Owner.** Mark rules on whether and how it is fixed. Open.
+
+## 51. Root cause of "the voice speaks of what came after its world" (2026-12-14), 2026-12-14
+
+Traced at the project manager's request after Mark's ruling that "we are not testing ansers we are finding the engine that can generate the right answers". Each answer's exact input was rebuilt offline from its run commit, with matching package and reading hashes. The evidence is in `Build/Ministry/Features/V7-Controlled-Test/Reads/horizon/`.
+
+- **From the model's own knowledge: four answers, both arms.** Nothing in the input named these. Of the three answers on present-day churches, two name modern churches, and one says "Our own years closed in 410". One other answer says "The machinery for that came later". All four break the prompt's rule: "You do not know it, and you do not speak of it."
+- **From the Representative's own prompt.**
+  - "Who we are" says "His name and role are the only sanctioned fabrications here".
+  - "What we hold ourselves to" speaks of "the one fleet floor line".
+  - Asked about modern scholarship, the voice repeated that project language: "Mar Yausep - is the sanctioned fabrication ... this fleet's design".
+- **From the world record in the voice prompt.**
+  - Caution 2: the Abgar legend "first appears centuries later".
+  - Caution 7: "'Catholicos' is too late a title". This guard names the thing it forbids, and the compiler hands it to the voice with the speakable text.
+  - `syr.dw.remains`: "the modern city".
+  - The quote record `syr.quote.theodoret-gnats`: "a century later".
+- **B's reading card.** The "Reads differently today" line on `syr.quote.the-scribes-and-the-prefects-over-the-archives` gave "centuries later". One B answer repeated it: "a chronicler three centuries later copied it out".
+- **What did not stop it.** The records' horizon gate and the reply check find only dated events, later years and centuries. They do not flag the modern church names. Nothing checks a reply for project language.
+- **Status.** Mark ruled the guard's design on 2026-12-14, and it is being built in a separate session. Records and prompts are not changed here. Open.
