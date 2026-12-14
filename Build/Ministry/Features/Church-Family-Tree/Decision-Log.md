@@ -8923,3 +8923,18 @@ An agent read six published pieces (National Geographic twice, Smithsonian twice
 **What changed.** The four folders moved by `git mv` to `Archive/Church-Family-Tree-Retired-Homes-2026-12-11/`. Their old paths are in `tools/retired_paths.txt`. Two citations the path check reads were re-pointed: one Open-Gaps entry (the batch 10 launch prompt) and `Short-Descriptions/2026-11-26_built-worlds-v2/Header.md`. Dated audit records and this log keep the paths they cited at the time. `tools/check_standard_lock.py` no longer locks `Stage-Two-Kit/`, which has left the folder; the Brief Kit and `Who-Profiles/bar/` stay locked. `README.md` is rewritten as a map of the folder as it is now.
 
 **Not changed.** The Brief Kit, its lock and its standing in `CLAUDE.md`; every working folder and log; `Code-Notes_2026-11-06.md` and `Handover_era1_2026-11-28.md`.
+
+## 2026-12-14 — Brief engine change orders M33 and M34: the plan binds the checks; a chain blocks (Mark)
+
+**What came to Mark.** Open-Gaps 530 and 531, through the project manager's thread, then the wording on one page (https://claude.ai/artifact/Gtv2DgADDQvLGjXwagAhvC).
+
+**Decided (Mark).** "All six recommended" (items 5 and 6, relayed by the project manager's thread); on the wording and the two limits: "Approve both".
+
+**What changed.**
+- M33: `Bar.md`, How findings are given: "A scene or row the plan sent to the card is no finding. A check that holds a listener would be misled without it gives it as a stop, for Mark to rule." The source and claims reports gain a `stops: <n>` line, and `checks/tally.py` sends any stop at the full check, the recheck or the outside check to Mark. Two new tests. `Bar.md`'s limit goes from 1,100 to 1,140 words.
+- M34: `steps/claims-check.md` gains question 8, a chain of three sentences or more that each tell the next act with nothing to join them, which blocks as bar 23; `steps/listen.md` treats a chain as a break for the last check, or for Mark. The claims check's limit goes to 460 words. A grade under 8.0 stays an alarm.
+- M32, completed: `steps/coordinator.md`, Who runs what, gains "A story's writing: Fable".
+
+**Why a reader and not a script.** Sentence length, linking words and runs of short sentences did not separate the flat second Lyon draft from the three models. A fresh Opus reader, given the question blind, blocked only the flat draft and passed the Lyon, Scillitan and Jude models and the Opus Scillitan telling.
+
+**Checks.** Rulings 142/142, 124 locked files match, both standards replay as locked, 68 tests pass, no page over its limit.

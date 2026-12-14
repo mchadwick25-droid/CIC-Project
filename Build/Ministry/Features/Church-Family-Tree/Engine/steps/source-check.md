@@ -10,6 +10,7 @@ Every report opens with these lines, then one table: each sentence, held or not,
 sentences: <n>
 not_held: <n>
 findings: <n>
+stops: <n>
 bars: <each bar number cited, with commas>
 ```
 
