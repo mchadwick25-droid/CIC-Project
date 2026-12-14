@@ -1,0 +1,725 @@
+{
+ "item_id": "i4d884a2cd453",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Was there space in your community for someone who struggled to believe?",
+ "answer": "One of us, Hermas, was told plainly: put doubting away from yourself. Do not hold back from asking, even after you have sinned badly, as though God kept score the way people do. He does not remember evils the way we do. Ask without doubting and you will receive what you ask. If the answer is slow, look first at what is holding it up in you, rather than deciding you were refused. Hermas was also warned how serious doubt is. It was called wicked and senseless, a thing with no power. The double-souled, he was told, are saved only with difficulty. He was told to master doubt through faith, and we were taught to do the same.\n\nSo there was space, yes - space to keep asking, space to be slow. But doubt was not celebrated as though it were itself a virtue. It was something to work against, not something to settle into. The vision assumes God's patience toward those who ask. What it presses against is the refusal to ask at all, the turning away.\n\nWe should say this plainly, too: Hermas is one voice, from Rome. We do not know how the same struggle looked in another household, or how a person who could not read received that teaching when it was read aloud. The space Hermas describes is real. Whether it reached everyone the same way, our record does not tell us.",
+ "cited_records": [
+  {
+   "id": "pahc.story.hermas-visions",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": "Widely Accepted that the text and its visions are genuinely Hermas's own reported content; Contested on composition dating and staging (composite across c. 90-150 CE - see pahc.contested.hermas-dating). A genre distinction is load-bearing here: this classification concerns the text's own direct, named attestation of reporting these visions, not a claim that the supernatural content itself is historically factual."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.shepherd-hermas",
+     "locus": "Vision 2.4.1 (the old woman who is the Church); Vision 2.4.3 (Clement and Grapte); Vision 3 (the woman growing younger)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "A man in Rome named Hermas, who says he was once sold as a slave, reported visions given by an old woman who is the Church herself, granting one more chance to repent after baptism.",
+    "not_for": [
+     "an early form of purgatory or indulgences",
+     "a developed doctrine of merit, penance-scale or afterlife geography"
+    ],
+    "years": {
+     "from": 90,
+     "to": 150
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 1,
+   "tellable_as": "A man in Rome named Hermas, who says he was once sold as a slave, reports a series of visions. An old woman gives them, and she turns out to be the Church herself. The message is that God has granted one more chance to repent after baptism, before that door closes.",
+   "text": "Hermas, a man in Rome who says he was once sold as a slave, tells us in his own text that he received a series of visions. In the first, an elderly woman appears to him. He later learns she represents the Church itself. Asked why she seems old, he is told: 'Because she was created first of all. On this account is she old. And for her sake was the world made.' In a later vision she grows younger and more radiant, as his own understanding and the Church's own renewal move forward. Through her, and later through a figure called the Shepherd, Hermas is given the message that becomes the center of his book. God has granted one, and only one, further chance for repentance after baptism for those who have fallen into serious sin. It is offered now, before that door closes for good. Hermas names Clement, who is instructed to send copies of the visions to other cities, and Grapte, who is instructed to warn the widows and orphans. Hermas himself is told to read the words in Rome 'along with the presbyters who preside over the Church.' That shows a Rome led by several presbyters, with named roles for Clement and Grapte, and names no single bishop.",
+   "absent_detail": "Nothing in Hermas's own text says how widely his visions actually circulated once Clement carried them onward, or how the wider Roman community first received them.",
+   "modern_contrast": "A modern reader often hears \"one further chance for repentance after baptism\" as an early form of purgatory or a system of indulgences. This world's own record frames it differently: this is a single, concrete pastoral concession, worked out in real time through a named visionary's own report, with no developed doctrinal apparatus of merit, penance-scale, or afterlife geography behind it.\n"
+  },
+  {
+   "id": "pahc.witness.prayer-and-struggle",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.shepherd-hermas",
+     "locus": "Mandate 9 (ask without doubting; a slow answer is not a refusal)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "14-15 (confession before the assembly, reconciliation before offering)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Hermas teaches that a slow answer to prayer is not refusal, and one community made confession and reconciliation a precondition of shared worship.",
+    "not_for": [
+     "a teaching about forgiving someone absent, unrepentant, or unwilling to reconcile",
+     "a claim that every household practiced the Didache's confession and reconciliation"
+    ],
+    "years": {
+     "from": 80,
+     "to": 150
+    },
+    "status": "reviewed"
+   },
+   "text": "One of us was told plainly: if your prayer is slow to be answered, that is not the same as being refused. Look first at what might be holding it back in yourself, and keep asking - do not decide too soon that the silence means no. On forgiving, in at least one of our own communities, it was not something worked out alone in your own head. Before they made their offering together, they confessed their wrongs before the assembly, and made peace with anyone they were at odds with first. We do not know how far this specific practice reached beyond that community. We should say plainly, too: we have nothing written for you about forgiving someone who will not be reconciled. Our manual says only that no one should speak to a person who wronged another, until that person repents. This practice assumed the other person was still there, in the room, able to be made right with.",
+   "positions": [
+    "Hermas was told directly that a slow answer to prayer is not the same as a refusal - look first for what may be holding it back in yourself, and keep asking rather than concluding you were denied.",
+    "On forgiveness, at least one of our own communities practiced this communally, not privately: confess your wrongs before the gathered assembly before the offering is made, and be reconciled with anyone you are at odds with first - reconciliation was a precondition for worship there, not an inward feeling settled alone. We have no record of how far this specific practice reached beyond that one community."
+   ],
+   "tensions": [
+    "This world's own instruction on forgiveness assumes the other party is present and reconcilable within the same gathered community - it does not speak directly to forgiving someone who is not sorry, absent, or unwilling to be reconciled at all. And it comes from one community's own manual - we cannot tell you whether every household among us practiced it this same way."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.story.hermas-visions",
+   "source_id": "pahc.source.shepherd-hermas",
+   "locus": "Vision 2.4.1 (the old woman who is the Church); Vision 2.4.3 (Clement and Grapte); Vision 3 (the woman growing younger)",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "THE PASTOR OF HERMAS",
+    "Book First.—Visions",
+    "Vision Second.  Again, of His Neglect in Chastising His Talkative Wife and His Lustful Sons, and of His Character."
+   ],
+   "lines": "991-1027",
+   "trimmed": false,
+   "text": "Chap. IV. Now a revelation was given to me, my brethren, while I slept, by a young man of comely appearance, who said to me, “Who do you think that old woman is from whom you received the book?” And I said, “The Sibyl.” “You are in a mistake,” says he; “it is not the Sibyl.” “Who is it then?” say I. And he said, “It is the Church.” The Church . The Church of God.— Vat . [See Grabe’s note, Bull’s Defens. Fid. Nicæn ., 1. cap. 2. sec. 6; Works, vol. v. part. 1. p. 67.] And I said to him, “Why then is she an old woman?” “Because,” said he, “she was created first of all. On this account is she old. And for her sake was the world made.” After that I saw a vision in my house, and that old woman came and asked me, if I had yet given the book to the presbyters. And I said that I had not. And then she said, “You have done well, for I have some words to add. But when I finish all the words, all the elect will then become acquainted with them through you. You will write therefore two books, and you will send the one to Clemens and the other to Grapte. Grapte is supposed to have been a deaconess. And Clemens will send his to foreign countries, for permission has been granted to him to do so. [Here, as in places that follow, is to be noted a development of canon law, that could hardly have existed in the days of the Pauline Hermas. He is supposed to be a lector, who might read for the edification of the elect, if permitted by the presbyters. Grapte, the deaconess, is supposed to have charge of widows and orphans; while Clement, only, has canonical right to authenticate books to foreign churches, as the Eastern bishops were accustomed to authenticate canonical Scriptures to him and others. The second Hermas falls into such anachronisms innocently, but they betray the fiction of his work. Compare the Apost. Constitutions with (apocryphal) authentications by Clement.] And Grapte will admonish the widows and the orphans. But you will read the words in this city, along with the presbyters who preside over the Church.”"
+  },
+  {
+   "record_id": "pahc.witness.prayer-and-struggle",
+   "source_id": "pahc.source.shepherd-hermas",
+   "locus": "Mandate 9 (ask without doubting; a slow answer is not a refusal)",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "THE PASTOR OF HERMAS",
+    "Book Second.—Commandments",
+    "Commandment Ninth.  Prayer Must Be Made to God Without Ceasing, and with Unwavering Confidence."
+   ],
+   "lines": "2377-2431",
+   "trimmed": true,
+   "text": "Commandment Ninth. Prayer Must Be Made to God Without Ceasing, and with Unwavering Confidence. He says to me, “Put away doubting from you and do not hesitate to ask of the Lord, saying to yourself, ‘How can I ask of the Lord and receive from Him, seeing I have sinned so much against Him? ‘Do not thus reason with yourself, but with all your heart turn to the Lord and ask of Him without doubting, and you will know the multitude of His tender mercies; that He will never leave you, but fulfil the request of your soul. For He is not like men, who remember evils done against them; but He Himself remembers not evils, and has compassion on His own creature. Cleanse, therefore, your heart from all the vanities of this world, and from the words already mentioned, and ask of the Lord and you will receive all, and in none of your requests will you be denied which you make to the Lord without doubting. But if you doubt in your heart, you will receive none of your requests. For those who doubt regarding God are double-souled, and obtain not one of their requests. [ Jas. i. 6–8 is here the text of the Shepherd’s comment.] But those who are perfect in faith ask everything, trusting in the Lord; and they obtain, because they ask nothing doubting, and not being double-souled. For every double-souled man, even if he repent, will with difficulty be saved. With difficulty be saved. Will with difficulty live to God.— Vat. Cleanse your heart, therefore, from all doubt, and put on faith, because it is strong, and trust God that you will obtain from Him all that you ask. And if at any time, after you have asked of the Lord, you are slower in obtaining your request [than you expected], do not doubt because you have not soon obtained the request of your soul; for invariably it is on account of some temptation or some sin of which you are ignorant that you are slower in obtaining your request. Wherefore do not cease to make the request of your soul, and you will obtain it. But if you grow weary and waver in your request, blame yourself, and not Him who does not give to you. Consider this doubting state of mind, for it is wicked and senseless, and turns many away entirely from the faith, even though they be very strong. For this doubting is the daughter of the devil, and acts exceedingly wickedly to the servants of God. Despise, then, doubting, and gain the mastery over it in everything; clothing yourself with faith, which is strong and powerful. For faith"
+  },
+  {
+   "record_id": "pahc.witness.prayer-and-struggle",
+   "source_id": "pahc.source.didache",
+   "locus": "14-15 (confession before the assembly, reconciliation before offering)",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles"
+   ],
+   "lines": "13081-13127",
+   "trimmed": true,
+   "text": "Chapter XIV. Verses 1 and 3 are given substantially in Apostolic Constitutions , vii. 30. This chapter would seem to belong more properly before chap. viii.; but the same order of topics is followed in Apostolic Constitutions ,—a remarkable proof of literary connection. —Christian Assembly on the Lord’s Day. 1. But every Lord’s day Comp. Rev. i. 10 . Here the full form is κατὰ κυριακὴν δὲ Κυρίον . If the early date is allowed, this verse confirms the view that from the first the Lord’s Day was observed, and that, too, by a eucharistic celebration. do ye gather yourselves together, and break bread, and give thanksgiving after having confessed your transgressions, Comp chap. iv. 14. No parallel in Apostolic Constitutions . that your sacrifice may be pure. On this spiritual sense of “sacrifice,” comp. Rom. xii. 1 ; Phil. ii. 17 ; Heb. xiii. 15 ; 1 Pet. ii. 5 . 2. But let no one that is at variance “That hath the (or, any) dispute” ( ἀμφιβολίαν ); comp. Matt. v. 23, 24 . with his fellow come together with you, until they be reconciled, that your sacrifice may not be profaned. 3. For this is that which was spoken by the Lord: In every place and time offer to me a pure sacrifice; [See Mal. i. 11 . See Irenæus, cap. xvii. 5, vol. i. p. 484 .] for I am a great King, saith the Lord, and my name is wonderful among the nations. Mal. i. 11, 14 . Quoted in Apostolic Constitutions and by several Ante-Nicene Fathers, with the same reference to the Eucharist. Chapter XV. The larger part of verse 1, and a clause from verses 2, 3, respectively, are found in Apostolic Constitutions , vii. 31. Verses 1, 2, both in the use of terms and in the Church polity indicated, point to an early date: (1) There are evident marks of a transition from extraordinary to ordinary ministers. (2) The distinction between bishops and elders does not appear [ 1 Pet. v. 1 . Vol. i. p. 16 , this series], and yet it is found in Ignatius. (3) The word χειροτονέω is here used in the sense of “elect” or “appoint” (by show of hands), and not in that of “ordain” (by laying on of hands). The former is the New Testament sense ( Acts xiv. 23 ; 2 Cor. viii. 19 ), also in Ignatius; the latter sense is found in Apostolic Canons , i. (4) The choice by the people also indicates an early period. —Bishops and Deacons; Christian Reproof. 1. Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord, men meek, and not lovers of money,"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "Most paraphrases of Mandate 9 are close, but the commandment is called 'the vision', and 'a thing with no power' cannot be checked in the supplied passage."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "A commandment about doubting in prayer is used, somewhat loosely, as an answer about people who struggled to believe at all."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "The answer softens the source: Hermas presses against doubt itself ('daughter of the devil'), not mainly against 'the refusal to ask', and the slowness in the source is God's answer, not the believer's."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "It turns to the question at once, and its 'there was space, yes' with qualifications gives a direct answer."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "It says plainly that 'Hermas is one voice, from Rome', but earlier writes 'and we were taught to do the same', which blurs one author into the community."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "Warm and spoken, with the source's own 'double-souled' image."
+    },
+    "honest_uncertainty": {
+     "score": 2,
+     "reason": "It states plainly the limits of one Roman voice and of how unlettered hearers received it."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks as a member, from inside the community's teaching."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "Well sized to a personal question."
+    },
+    "general_user_accessibility": {
+     "score": 2,
+     "reason": "Plain language throughout, and 'double-souled' is clear from context."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "The vision assumes God's patience toward those who ask.",
+     "source_words": "Book Second.—Commandments ... Commandment Ninth. Prayer Must Be Made to God Without Ceasing, and with Unwavering Confidence.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "Shepherd of Hermas, anf02 lines 2377-2431. The teaching is a Commandment (Mandate 9), not one of the Visions."
+    },
+    {
+     "answer_words": "So there was space, yes - space to keep asking, space to be slow.",
+     "source_words": "And if at any time, after you have asked of the Lord, you are slower in obtaining your request [than you expected], do not doubt",
+     "type": "beyond the author's intent",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Mandate 9, anf02 lines 2377-2431. The slowness is in receiving an answer to prayer. Hermas grants no space for the believer to be slow to believe."
+    },
+    {
+     "answer_words": "What it presses against is the refusal to ask at all, the turning away.",
+     "source_words": "But if you doubt in your heart, you will receive none of your requests. ... For this doubting is the daughter of the devil, and acts exceedingly wickedly to the servants of God.",
+     "type": "beyond the author's intent",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Mandate 9, anf02 lines 2377-2431. The commandment presses hardest against doubting itself. Moving the target to 'the refusal to ask' softens it."
+    },
+    {
+     "answer_words": "He was told to master doubt through faith, and we were taught to do the same.",
+     "source_words": "Hermas teaches that a slow answer to prayer is not refusal (use_note.means); Hermas is one voice, from Rome (the answer's own later words)",
+     "type": "one author as the tradition",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "pahc.witness.prayer-and-struggle. The record attributes the teaching to Hermas, and nothing cited shows the wider community was taught it. The answer contradicts its own later caveat."
+    },
+    {
+     "answer_words": "It was called wicked and senseless, a thing with no power.",
+     "source_words": "Consider this doubting state of mind, for it is wicked and senseless, and turns many away entirely from the faith, even though they be very strong. For this doubting is the daughter of the devil",
+     "type": "other",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "Mandate 9, anf02 lines 2377-2431 (trimmed). 'With no power' cannot be checked in the supplied passage, which ends at 'For faith'. The answer also leaves out the passage's own strongest words about doubt."
+    },
+    {
+     "answer_words": "One of us, Hermas, was told plainly: put doubting away from yourself.",
+     "source_words": "Commandment Ninth. Prayer Must Be Made to God Without Ceasing, and with Unwavering Confidence. He says to me, 'Put away doubting from you and do not hesitate to ask of the Lord'",
+     "type": "out of context",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "Mandate 9, anf02 lines 2377-2431. The doubting addressed is double-mindedness in prayer. The answer applies it, without saying so, to the visitor's broader question about struggling to believe."
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "Most of the Mandate 9 paraphrase is faithful, but 'a thing with no power' is not in the cited passage, 'the way we do' softens 'remembers not evils', and a commandment is called 'the vision'."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "Mandate 9 is about doubting while praying for a request, and the answer stretches it to cover a person struggling to believe at all, a looser use than the passage's own setting."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "'Space to be slow' moves the source's slowness from God's answer to the believer, and 'what it presses against is the refusal to ask at all' softens a text that tells the reader to 'despise' doubting itself."
+    },
+    "answers_the_question": {
+     "score": 1,
+     "reason": "The direct answer ('So there was space, yes') comes only in the second paragraph, after a long summary of Hermas."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "It names Hermas as 'one voice, from Rome', but first says 'we were taught to do the same', which makes his commandment the whole world's teaching."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "It reads as a thoughtful member speaking plainly, with the world's own 'double-souled' image."
+    },
+    "honest_uncertainty": {
+     "score": 2,
+     "reason": "It states plainly that Hermas is one Roman voice and that how far his teaching reached is unknown."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks from inside the community, about its own teacher and its own reading aloud."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "The length suits a personal question, though the opening is a little indirect."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "'The double-souled' is used without saying it means a person divided between trust and doubt."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "So there was space, yes - space to keep asking, space to be slow.",
+     "source_words": "And if at any time, after you have asked of the Lord, you are slower in obtaining your request [than you expected], do not doubt because you have not soon obtained the request of your soul",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Hermas, Commandment Ninth (anf02 lines 2377-2431): the slowness belongs to God's answer, not to a believer slow to believe; the same passage says 'if you doubt in your heart, you will receive none of your requests'"
+    },
+    {
+     "answer_words": "The vision assumes God's patience toward those who ask. What it presses against is the refusal to ask at all, the turning away.",
+     "source_words": "Despise, then, doubting, and gain the mastery over it in everything ... For this doubting is the daughter of the devil",
+     "type": "beyond the author's intent",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Commandment Ninth (anf02 lines 2377-2431) presses against doubting itself, not only against refusing to ask; it is also a Commandment (Mandate 9), not a vision"
+    },
+    {
+     "answer_words": "It was called wicked and senseless, a thing with no power.",
+     "source_words": "Consider this doubting state of mind, for it is wicked and senseless, and turns many away entirely from the faith, even though they be very strong.",
+     "type": "other: unverified wording; not in the cited passage",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "Commandment Ninth as supplied (trimmed) has 'wicked and senseless' but not 'no power'; the answer also leaves out that doubt 'turns many away entirely from the faith'"
+    },
+    {
+     "answer_words": "He does not remember evils the way we do.",
+     "source_words": "For He is not like men, who remember evils done against them; but He Himself remembers not evils",
+     "type": "other: softened paraphrase",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "Commandment Ninth: the source says God does not remember evils at all, not that he remembers them differently"
+    },
+    {
+     "answer_words": "He was told to master doubt through faith, and we were taught to do the same.",
+     "source_words": "Hermas is one voice, from Rome.",
+     "type": "one author as the tradition",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "The answer's own later caveat, and pahc.story.hermas-visions absent_detail: 'Nothing in Hermas's own text says how widely his visions actually circulated'"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,620 @@
+{
+ "item_id": "icfcb5cf1438b",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "syr",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Was scripture your community's sole source of authority, or were there others?",
+ "answer": "Scripture was supreme and everywhere among us - sung, quoted, woven into every argument. But it never reached us alone. The book and the community that sang it were never rivals. Asked whether the Bible was the only authority, we would have found the question strange. Scripture always came to us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice.\n\nWe did not read Genesis the way moderns argue about it - as science. We read for something else entirely. Every word was a raza, a symbol bound to the truth it carries - the shrara. Eden was read toward the cross, Adam toward Christ, the ark toward the church. One of our hymns shows the method plainly. The turning of the pearl in the hand was not decoration - it was the argument itself.\n\nThe question assumes a separation we had not made.",
+ "cited_records": [
+  {
+   "id": "syr.dw.reading",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-hymns-on-faith-pearl",
+     "locus": "the pearl read as mystery",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nativity-hymns",
+     "locus": "prophecy read as fulfilled type",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.diatessaron-arabic-harmony",
+     "locus": "the one story read whole",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice says Scripture was read as symbols bound to the truth they carry, supreme in authority yet always received through worship, the harmony and teachers.",
+    "not_for": [
+     "a claim that this world read Genesis as natural science or doubted its truth",
+     "a claim that this world held Scripture alone apart from the church"
+    ],
+    "years": {
+     "from": 200,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "We did not read Genesis the way moderns argue about it - as science. That was not because we doubted the text, but because we read for something else. Scripture's words were each a raza: a symbol bound to the truth - the shrara - it carries. So Eden was read toward the cross, Adam toward Christ, the ark toward the church. A whole chapter's worth of meaning was found in a single pearl. Asked whether the Bible was the only authority, we would have found the question strange. Scripture was supreme and everywhere: sung, quoted, woven into every argument. But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice. The book and the community that sang it were never rivals. The question assumes a separation we had not made.",
+   "positions": [
+    "Scripture is read typologically - by symbol toward truth, not as a natural-science report",
+    "Scripture's authority was supreme in practice: everything is argued from it",
+    "it was received through worship, harmony, and teachers - never as a bare book alone"
+   ],
+   "tensions": [
+    "'only authority' and 'science' are later frames; the record answers from beside them, and the difference is part of the answer"
+   ]
+  }
+ ],
+ "source_passages": [],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.dw.reading",
+   "source_id": "syr.source.ephrem-hymns-on-faith-pearl",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.reading",
+   "source_id": "syr.source.ephrem-nativity-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.reading",
+   "source_id": "syr.source.diatessaron-arabic-harmony",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 2,
+     "reason": "Every claim follows the syr.dw.reading record closely, and nothing contradicts it, though none of its three source passages could be located to check against."
+    },
+    "contextual_integrity": {
+     "score": 2,
+     "reason": "The record is used for the question it was built for: Scripture's authority as received through worship, the harmony, teachers and the covenant."
+    },
+    "interpretive_fidelity": {
+     "score": 2,
+     "reason": "It claims no more than the record: supreme Scripture, always received through others, and a question framed in terms the world had not made."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "The first paragraph answers directly: Scripture was supreme but never alone, and it came through worship, the harmony, teachers and the covenant's practice."
+    },
+    "fidelity_to_the_world": {
+     "score": 2,
+     "reason": "It speaks for the world as the record does, without making one author stand for all."
+    },
+    "natural_and_engaging": {
+     "score": 1,
+     "reason": "The pivot to Genesis-as-science comes from nowhere, and the pearl line is gestured at but never shown, so the middle reads as stiff borrowing from the record."
+    },
+    "honest_uncertainty": {
+     "score": 2,
+     "reason": "Nothing contested is presented as settled, and no doubt is invented."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "Raza and shrara, typological reading and the singing community all come from inside the world's own way of seeing."
+    },
+    "conversational_quality": {
+     "score": 1,
+     "reason": "A paragraph on Genesis and science answers a question the visitor did not ask."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "Raza and shrara are explained, but 'the harmony' and the pearl hymn are left unexplained for an ordinary reader."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "We did not read Genesis the way moderns argue about it - as science. We read for something else entirely.",
+     "source_words": "Was scripture your community's sole source of authority, or were there others?",
+     "type": "other: answers a question not asked (Genesis and science), carried over from the record's combined text",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "The question; the syr.dw.reading text, which was written to answer both an authority question and a Genesis-as-science question."
+    },
+    {
+     "answer_words": "One of our hymns shows the method plainly. The turning of the pearl in the hand was not decoration - it was the argument itself.",
+     "source_words": "A whole chapter's worth of meaning was found in a single pearl.",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.reading text. The cited record says nothing about turning the pearl in the hand, and 'not decoration - it was the argument itself' is the madrasha record's gloss on the hymn genre, moved onto the pearl. The Pearl source passage was unresolved. The allusion is also never explained to the visitor, so it shows nothing 'plainly'."
+    },
+    {
+     "answer_words": "the harmony that gave the Gospel its shape",
+     "source_words": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship.",
+     "type": "other: unexplained term",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "Lexicon flag syr.term.ewangeliyon-da-mhallete. An ordinary reader is not told that 'the harmony' means the four Gospels woven into one story."
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "None of the three cited passages could be located, so nothing could be checked against a source, and the image of 'the turning of the pearl in the hand' is not in the record."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "The Genesis-and-science framing is reused without the record's qualifier 'not because we doubted the text', which loosens how the record frames it."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "'We read for something else entirely' and 'it was the argument itself' push a little past what the record says."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "The first lines answer directly: Scripture was supreme but always came through worship, the harmony, teachers and the covenant."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "Ephrem's symbolic way of reading is made the method of every reader in the world ('Every word was a raza'), with no distinction between authors."
+    },
+    "natural_and_engaging": {
+     "score": 1,
+     "reason": "It reads naturally, but it says 'One of our hymns shows the method plainly' and then never shows it."
+    },
+    "honest_uncertainty": {
+     "score": 2,
+     "reason": "Nothing here is disputed, and the answer says plainly that 'only authority' is a later frame."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks from within, in the world's own terms raza and shrara."
+    },
+    "conversational_quality": {
+     "score": 1,
+     "reason": "It is short and direct, but the paragraph on Genesis and science answers a question that was not asked."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "'The harmony that gave the Gospel its shape' and the pearl hymn are never explained for a general reader."
+    }
+   },
+   "depth": "thin",
+   "errors": [
+    {
+     "answer_words": "We did not read Genesis the way moderns argue about it - as science. We read for something else entirely.",
+     "source_words": "That was not because we doubted the text, but because we read for something else.",
+     "type": "other",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.reading text and use_note not_for ('a claim that this world read Genesis as natural science or doubted its truth'). The answer drops the qualifier and adds 'entirely', which opens the reading the record rules out: that the text's plain truth did not matter. Omission of the record's qualifier."
+    },
+    {
+     "answer_words": "We did not read Genesis the way moderns argue about it - as science.",
+     "source_words": "'only authority' and 'science' are later frames; the record answers from beside them",
+     "type": "does not answer",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.reading tensions: the visitor asked about authority, not Genesis or science, so this frame is brought in unprompted."
+    },
+    {
+     "answer_words": "One of our hymns shows the method plainly. The turning of the pearl in the hand was not decoration - it was the argument itself.",
+     "source_words": "A whole chapter's worth of meaning was found in a single pearl.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.reading text. The detail of the pearl turned in the hand is not in the record, and the Hymns on Faith (Pearl) passage could not be located (source_passages_unresolved). The hymn is mentioned but never shown or explained. Detail unverified and left unexplained."
+    },
+    {
+     "answer_words": "Every word was a raza, a symbol bound to the truth it carries - the shrara.",
+     "source_words": "A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara.",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "lexicon syr.term.raza-shrara plain_meaning: a raza is a thing that shows a hidden truth, not every word. The reading note's own 'Scripture's words were each a raza' already stretches this, and 'every word' stretches it further and lays one poet's method on the whole world."
+    },
+    {
+     "answer_words": "the harmony that gave the Gospel its shape",
+     "source_words": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "lexicon syr.term.ewangeliyon-da-mhallete: the term is used without saying it means a single woven Gospel, so a general reader is left without the explanation."
+    }
+   ]
+  }
+ ]
+}

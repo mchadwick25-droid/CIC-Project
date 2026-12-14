@@ -1,0 +1,59 @@
+{
+ "item_id": "i3075f7227768",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Clement, Polycarp and Ignatius paraphrases match their passages, but Justin's argument about those born before Christ is stretched to people who 'had never heard his name'."},
+  "contextual_integrity": {"score": 1, "reason": "The Didache's Two Ways, a moral catechesis about how to live, is offered as one of two answers on outsiders' eternal fate, against the limit record's bar on 'an afterlife threat drawn from the two ways'."},
+  "interpretive_fidelity": {"score": 1, "reason": "Reading Justin 46 and the Two Ways as rival teachings on eternal fate is an interpretation the answer does not mark, and Justin's own chapter also divides the reasonable from the hostile."},
+  "answers_the_question": {"score": 1, "reason": "The first two paragraphs address outsiders, but the third turns to the faithful dead, which is a different question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Justin is kept as one voice and the Two Ways as one community's teaching, and the tension between them is shown rather than resolved."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful member talking, with the world's own image of two roads; the repeated 'They are both truly ours' formula is a small stiffness, not enough to make it flat."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the two answers were never reconciled and that the writers hoped rather than settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member who counts both Justin and the catechesis as 'ours'."},
+  "conversational_quality": {"score": 1, "reason": "The third paragraph on the faithful dead makes the reply longer than the question needs and moves it off topic."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain sentences, and no specialist term is used without explanation."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "whether they lived before Christ came or had never heard his name",
+   "source_words": "and should cry out against us as though all men who were born before Him were irresponsible--let let us anticipate and solve the difficulty",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers). Justin, First Apology 46 (anf01 lines 15674-15706), 'The Word in the world before Christ'. The chapter answers an objection about people born before Christ, and all its examples are pre-Christian. It says nothing of people after Christ who never heard of him. The witness record's own 'born before Christ or not' already stretches it, and the answer stretches it further."
+  },
+  {
+   "answer_words": "That is one of our own voices, and it reaches wide.",
+   "source_words": "So that even they who lived before Christ, and lived without reason, were wicked and hostile to Christ, and slew those who lived reasonably.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "First reader's tier 2 lowered to tier 3. Justin, First Apology 46 (anf01 lines 15674-15706). The same chapter also sets out a two-sided division, so the wide-Justin against stark-Didache contrast is drawn a little sharply. But Justin's reach is wide, as the sentence says, and the reviewed witness record (pahc.witness.outside-our-community, divergence_note) documents this contrast. The overdrawing is mild, and it is scored under interpretive fidelity."
+  },
+  {
+   "answer_words": "And yet in at least one of our own communities, the way a new member was taught was stark: two roads, a way of life and a way of death, nothing in between named.",
+   "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways. 2. The way of life, then, is this: First, thou shalt love God who made thee; second, thy neighbour as thyself",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). Didache 1 (anf07 lines 12696-12904). The Two Ways teaches conduct to those being instructed and says nothing about the fate of outsiders. Offered as an answer on the eternal fate of those outside, it reads as an afterlife verdict. pahc.limit.assurance-and-the-dead not_for bars 'an afterlife threat drawn from the two ways', and the lexicon calls it 'a moral teaching method, not a cosmology'."
+  },
+  {
+   "answer_words": "We do not know how far beyond that one community the teaching reached.",
+   "source_words": "This phrase connects the book with the Duæ Viæ ; see Introductory Notice. Barnabas has “light” and “darkness” for “life” and “death.”",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (first reader), confidence raised from unsure. Other: understated attestation. Didache 1 editorial note (anf07 lines 12696-12904). The edition ties the Two Ways form to Barnabas and the Duae Viae, so the teaching form is attested beyond one manual. The hedge follows the record but understates the evidence in the cited passage."
+  },
+  {
+   "answer_words": "Clement of Rome wrote that those whom God's grace has made perfect in love now have a place among the godly, and they will be shown when Christ's kingdom comes.",
+   "source_words": "You ask whether a believer who dies goes at once to heaven.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers). pahc.limit.assurance-and-the-dead statement was written for a question about the faithful dead. 1 Clement 50 (anf01 lines 2124-2127), Polycarp Phil. 9 (lines 3489-3492) and Ignatius Trall. 9 (lines 6618-6623) concern believers and the apostles, not those outside the community. The paraphrases are accurate, but the paragraph does not address the visitor's question."
+  }
+ ]
+}

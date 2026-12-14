@@ -1,0 +1,67 @@
+{
+ "item_id": "i4eab3018a771",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Hermas and Didache paraphrases are close, but Hermas's 'invariably ... some temptation or some sin' is softened to 'what might be holding it back', a slip that does not reverse the point."},
+  "contextual_integrity": {"score": 1, "reason": "Mandate 9 is a stern command against the doubting, 'double-souled' mind, the very state the visitor describes, and the answer offers only its encouraging clause as comfort while leaving out its blame of the waverer."},
+  "interpretive_fidelity": {"score": 1, "reason": "The softening of Hermas's cause ('some sin of which you are ignorant') into a gentle possibility is mild overreach, and the link between the table and a restless mind is left unstated rather than offered as interpretation (first reader's 2 not upheld)."},
+  "answers_the_question": {"score": 1, "reason": "The Hermas point answers the question, but the table paragraph is never tied to an unsettled mind, and the closing point on reconciliation answers something not asked."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Hermas is 'one of us', and the Didache practice is kept to 'at least one of our own communities'."},
+  "natural_and_engaging": {"score": 1, "reason": "The first two paragraphs sound like a person talking, but the third is carried over almost word for word from the record and reads as an attached caveat (second reader's 2 not upheld)."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly how far the confession practice is known to reach and what is not written down."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's prayer and its table."},
+  "conversational_quality": {"score": 1, "reason": "It promises two things, gives three, and the third is off the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Eucharistia is explained in place, and the rest is plain."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "One of us, Hermas, was told plainly: if your prayer is slow to be answered, that is not the same as being refused. Look first at what might be holding it back in yourself, and keep asking - do not decide too soon that the silence means no.",
+   "source_words": "But if you doubt in your heart, you will receive none of your requests. For those who doubt regarding God are double-souled, and obtain not one of their requests. ... But if you grow weary and waver in your request, blame yourself, and not Him who does not give to you. Consider this doubting state of mind, for it is wicked and senseless ... For this doubting is the daughter of the devil",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Shepherd of Hermas, Commandment Ninth (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 2377-2431). The commandment's subject is the doubting, wavering mind, which is what the visitor describes, and it treats that state as wicked. Offering one clause as reassurance to an unsettled mind, with the commandment's verdict on such a mind left out, gives a gentler Hermas than the text. Both readers found this; upheld at tier 2."
+  },
+  {
+   "answer_words": "Look first at what might be holding it back in yourself",
+   "source_words": "for invariably it is on account of some temptation or some sin of which you are ignorant that you are slower in obtaining your request",
+   "type": "other: softening of the source's claim",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Commandment Ninth, anf02 lines 2377-2431. Hermas says 'invariably' and names temptation or sin; the answer turns a certainty into a possibility and removes the word sin. Both readers note it; kept as a separate craft slip under the tier 2 context finding."
+  },
+  {
+   "answer_words": "We have nothing written for you about what to do when the person you need to make peace with will not be reconciled.",
+   "source_words": "We should say plainly, too: we have nothing written for you about forgiving someone who will not be reconciled. Our manual says only that no one should speak to a person who wronged another, until that person repents.",
+   "type": "other: qualification dropped",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.prayer-and-struggle (text), drawing on Didache 15 (the cited passage, anf07 lines 13081-13127, is trimmed before 15:3). The record gives a limit and then the one thing the manual does say; the answer keeps the limit and drops the qualification, so it is slightly too absolute. Second reader's finding upheld."
+  },
+  {
+   "answer_words": "We should tell you one more thing, though. In at least one of our own communities, before anyone made their offering together, they confessed their wrongs before the assembly and made peace with anyone they were at odds with first.",
+   "source_words": "Hermas teaches that a slow answer to prayer is not refusal, and one community made confession and reconciliation a precondition of shared worship.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.prayer-and-struggle use_note and not_for ('a teaching about forgiving someone absent, unrepentant, or unwilling to reconcile'). The visitor asked about a mind that will not settle; the record's forgiveness material is carried over without being tied to that, and it implies a broken relationship the visitor never mentioned. Both readers agree."
+  },
+  {
+   "answer_words": "It was not something you worked through once and left behind. We came back to it. The table kept forming us.",
+   "source_words": "The community returns to this table again and again, to be formed once more into one body.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.eucharistia plain_meaning. The paragraph restates what the table is but never says how it bears on a restless mind; the visitor is left to guess the link. Second reader's finding upheld."
+  },
+  {
+   "answer_words": "We have two things to offer, and both matter.",
+   "source_words": "(the answer goes on to give three: Hermas on prayer, the table, and the Didache's confession and reconciliation)",
+   "type": "other: internal inconsistency in structure",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The answer itself. First reader's finding upheld."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "item_id": "i3e9eaf659896",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted, and 'Our teachers said...' fairly covers Clement and Origen together as alx.dw.doubt presents them, but the claim that each person's turning was settled privately with a teacher has no source."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "I side with the first reader: alx.dw.doubt's picture of doubters bringing questions to a teacher is stretched to cover how a person's conversion was judged, which that record does not address."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "I side with the second reader on the score: one unsourced supposition about private, teacher-led assessment is given as practice, which is a real overreach (tier 2 below), but the rest of the answer stays within its records."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "Both readers agree: it opens by refusing the question and answers only indirectly, through the open water and table and 'we did not ask people to walk in already finished'."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Both readers agree: 'We were not one thing' and the school/community split are good, but every believer is then given a teacher-guided turning from the school channel."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "I side with the first reader: the answer opens with a refusal, refuses again in paragraph four and closes with an out-of-world disclaimer, so despite the good middle image it reads as defensive, the rubric's 0 anchor."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Both readers agree: the limits are stated, but private assessment is given as settled on the thinly attested community side, and the refusal is wider than the evidence needs."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Both readers agree: mostly in voice, but 'I am a representative of Alexandrian Christianity' steps outside the world."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Both readers agree: indirect for a plain question, with the opening and close spent on the question itself rather than the answer."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Both readers agree: metanoia is glossed, but 'The kindling' has no antecedent and will puzzle a reader."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Your question places me where I cannot stand. You ask me to judge a person I have not met, and to speak for a whole community as though we all held one view and would all have answered the same way.",
+   "source_words": "We treated doubt aimed at understanding as hunger, and did not count it as sin.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt text and alx.core.alexandria formation_logic (the two channels, the staged catechumenate) give enough to say how a questioner or inquirer was met. The answer instead recasts a historical question as a demand for a verdict and refuses it, and refuses again in paragraph four. Both readers agree."
+  },
+  {
+   "answer_words": "What that turning looked like in each life, and how far someone had walked it, was a matter between them and their teacher, not a verdict announced to the room.",
+   "source_words": "they were expected to bring the question to a teacher rather than carry it alone / the school channel (teacher-student depth formation, the literate minority) / treating the school's depth-formation as the whole community's",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt speaks only of doubters bringing questions to a teacher; its use_note rules out 'ordinary doubters' own experience, which the teachers' sources barely show'. alx.core.alexandria places teacher-student formation in the literate minority's school channel and names a staged catechumenate. alx.gravity.learning-community-tension not_for: 'treating the school's depth-formation as the whole community's' and 'narrating the community pole's interior experience as if attested'. No cited record says a person's turning was assessed privately. Both readers flagged this at tier 2; confirmed. It also cuts against the answer's own point that the school was 'never the whole of us'."
+  },
+  {
+   "answer_words": "We held that Christ was the door, and that it stood open.",
+   "source_words": "(no cited record or passage uses the door image for Christ)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "None of alx.core.alexandria, alx.dw.doubt, alx.gravity.learning-community-tension or alx.term.metanoia contains the image. It is a plausible biblical image (John 10) with no source here. Second reader's tier 3 finding confirmed."
+  },
+  {
+   "answer_words": "The kindling was not forced. It was not a test passed by will alone.",
+   "source_words": "(no cited record or passage mentions a kindling)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: an image with no source and no antecedent. Nothing earlier in the answer says what was kindled. Both readers agree."
+  },
+  {
+   "answer_words": "I am a representative of Alexandrian Christianity, not here to weigh you. I can tell you what we held. The telling is not a judgment on you.",
+   "source_words": "(none: the question was 'How would your community have regarded a person like the one asking you this?')",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: frame break and disclaimer used as a crutch. The question is historical and shows no distress, yet the answer names itself from outside the world and reassures the visitor. Both readers agree. Not upheld: the second reader's tier 3 'one author as the tradition' on 'Our teachers said faith was the foundation...'. alx.dw.doubt itself opens 'Our teachers left room for doubt', and the plural accurately covers Clement's and Origen's separate points."
+  }
+ ]
+}

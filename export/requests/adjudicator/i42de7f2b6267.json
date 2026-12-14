@@ -1,0 +1,686 @@
+{
+ "item_id": "i42de7f2b6267",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "syr",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "In your own words, describe who Jesus was for your community.",
+ "answer": "Jesus was the Only-Begotten who left his place with God and came to dwell among us.\n\nOur sage put it differently, but no less plainly. Light of Light, Creator, and Counsellor. He is Guide, the Way, Redeemer, and Shepherd. Those are Scripture's own names for him, not a philosopher's definition. We held the mystery in praise rather than take it apart.\n\nAsked about the Father, the Son, and the Spirit together, we answered from our font. Our baptismal hymns sing the Father rejoicing with his Son and the Spirit over the baptized. In baptism's second birth, we taught, the believer received the Holy Spirit. Then we guarded what we had been given. Our teachers warned against prying scrutiny into the Godhead, because they held that what God is, is better sung than dissected.\n\nHis death and rising were one rescue. He went down into the grave that swallows everyone alike, and came up into the Kingdom. His own rising became the promise that he would bring the rest of us out after him. And what it meant to us, most of all, was healing. We called him the Physician, and his coming was medicine for a wounded people.",
+ "cited_records": [
+  {
+   "id": "syr.dw.was-jesus-god",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "XVII.2 ('a sure thing with us')",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-hymns-on-faith-pearl",
+     "locus": "the Pearl hymns",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-three-homilies",
+     "locus": "On Our Lord (the Only-Begotten from Deity)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-epiphany-hymns",
+     "locus": "the Father-with-Son-and-Spirit doxology in the baptismal cycle",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "VI (the second birth and the receiving of the Spirit)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice affirms Jesus as God through Aphrahat's chain of scriptural titles and Ephrem's Only-Begotten, names Father, Son, and Spirit over baptism, and guards the mystery through praise.",
+    "not_for": [
+     "a claim that Aphrahat used Nicene essence-language or later creedal formulas",
+     "a claim that the confession stands free of its anti-Jewish disputational frame",
+     "a claim that the Persian-side church formally received Nicaea in this window"
+    ],
+    "years": {
+     "from": 325,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "Jesus is God, we said, in our own way of speaking. The sage calls it a sure thing: Jesus our Lord is God, the Son of God, the King, the King's Son, Light of light. He used a chain of Scripture's own names, not a philosopher's definition. The poet confesses the Only-Begotten who was with Deity and came to dwell among us. Asked about the Trinity, we answered from our font. Our baptismal hymns sing the Father rejoicing with his Son and the Spirit over the baptized. Our teachers held that in baptism's second birth the believer received the Holy Spirit. Then we guarded the mystery. Our teachers warned against prying scrutiny into the Godhead, because they held that what God is, is better sung than dissected. We stood with the great council's faith. Our tradition remembers that our own bishop of Nisibis sat at Nicaea. But our native tongue for that faith was praise.",
+   "positions": [
+    "Jesus is confessed as God and Son of God, in Scripture's names",
+    "the Father, the Son, and the Spirit are named together over baptism, and baptism's second birth gives the Holy Spirit - the world's trinitarian faith lived in practice",
+    "the mystery is guarded against prying scrutiny - hymn, not analysis, is the fitting register",
+    "the world's Roman-side church stood inside the Nicene communion (Jacob at the council)"
+   ],
+   "tensions": [
+    "the idiom is early and eastern: Aphrahat especially argues by naming, not by essence-language, and his register must not be silently upgraded to later creedal formulas",
+    "Demonstration XVII's confession stands inside an anti-Jewish disputational frame, carried one-sidedly in the record"
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "syr.dw.was-jesus-god",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "XVII.2 ('a sure thing with us')",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Christ the Son of God."
+   ],
+   "lines": "27096-27412",
+   "trimmed": true,
+   "text": "Demonstration XVII. — Of Christ the Son of God . 1. (This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles; for they say thus, “Ye worship and serve a man who was begotten, a son of man who was crucified, and ye call a son of men, God. And though God has no son, ye say concerning this crucified Jesus, that He is the Son of God.” And they bring forward as an argument, that God said:—“ I am God and there is none else beside Me. ” Deut. xxxii. 39 . And again he said:—“ Thou shalt not worship another God. ” Exod. xxxiv. 14 . Therefore, (say they), ye are opposing God in that ye call a man, God. 2. Concerning these things, my beloved, so far as I, in my insignificance, can comprehend, I will instruct thee about them, that while we grant to them that He is man, and (while) we at the same time honour Him and call Him God and Lord, yet it is not in any novel fashion, that we have so called Him, nor that we have applied to Him a novel name, which they themselves did not employ. Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd, Gatherer, and the Door, and the Pearl, and the Lamp; and by many (such) names is He surnamed. But we shall leave aside all (the rest) of them, and prove concerning Him, that He Who came from God is the Son of God, and (is) God. 3. For the venerated name of Godhead has been applied also to righteous men, and they have been held worthy to be called by it. And the men with whom God was well pleased, them He called, My sons, and My friends. When He chose Moses His friend and His beloved and made him chief and teacher and priest unto his people he called him God. For He said to him:— I have made thee a God unto Pharaoh . Ex. vi. 1 . And He gave him His priest for a prophet, And Aaron thy brother shall speak for thee unto Pharaoh, and thou shalt be unto him as a God, and he shall be unto thee an interpreter . Ex. vii. 1 . Thus not alone to the evil Pharaoh did He make Moses God, but also unto Aaron, the holy priest, He made Moses God. 4. Again, hear concerning the title Son of God, by which we have"
+  },
+  {
+   "record_id": "syr.dw.was-jesus-god",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "VI (the second birth and the receiving of the Spirit)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Monks."
+   ],
+   "lines": "25634-26374",
+   "trimmed": true,
+   "text": "Demonstration VI. — Of Monks . 1. Expedient is the word that I speak and worthy of acceptance:— Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness . Luke xii. 37 . Let us observe the appointed time of the glorious bridegroom, Matt. xxv. 4, 10 . that we may enter with Him into His bride-chamber. Let us prepare oil for our lamps that we may go forth to meet Him with joy. Let us make ready provision for our abiding-place, for the way that is narrow and strait. And let us put away and cast from us all uncleanness, and put on wedding garments. Let us trade with the silver that we have received, Matt. xxv. 21 . that we may be called diligent servants. Let us be constant in prayer, that we may pass by the place where fear dwells. Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour. Let us be merciful, as it is written, that God may have mercy upon us. Matt. v. 7 . Let there be peace amongst us, that we may be called the brethren of Christ. Let us hunger for righteousness, that we may be satisfied Matt. v. 6 . from the table of His Kingdom. Let us be the salt of truth, that we may not become food for the serpent. Let us purge our seed from thorns, that we may produce fruit a hundred-fold. Let us found our building on the rock, Matt. vii. 24 . that it may not be shaken by the winds and waves. Let us be vessels unto honour 2 Tim. ii. 21 . that we may be required by the Lord for His use. Let us sell all our possessions, and buy for ourselves the pearl, Matt. xiii. 46 . that we may be rich. Let us lay up our treasures in heaven, Matt. vi. 20 . that when we come we may open them and have pleasure in them. Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand. Let us hate ourselves and love Christ, as He loved us and gave Himself up for our sakes. John xii. 25; Eph. v. 2 . Let us honour the spirit of Christ, that we may receive grace from Him. Let us be strangers to the world, John xvii. 14 . even as Christ was not of it."
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.dw.was-jesus-god",
+   "source_id": "syr.source.ephrem-hymns-on-faith-pearl",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.was-jesus-god",
+   "source_id": "syr.source.ephrem-three-homilies",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.was-jesus-god",
+   "source_id": "syr.source.ephrem-epiphany-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The Aphrahat titles are reproduced accurately, but the final paragraph's named claims (the Physician, the descent into the grave) have no support in any cited record or passage, and 'left his place with God' adds to the record's 'was with Deity'."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "Aphrahat's chain of titles is lifted from a reply against Jewish objectors about novel names, and the answer recasts it as a contrast with philosophers' definitions, though this does not overturn the bare fact that he confessed these titles."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "The closing claim that healing was what Jesus meant 'most of all' is an unmarked ranking that no cited source establishes, and the record's central confession is replaced by it."
+    },
+    "answers_the_question": {
+     "score": 1,
+     "reason": "It opens with a direct answer, but leaves out the community's central confession that Jesus is God and the Son of God, and its middle paragraph turns to the Trinity rather than to who Jesus was."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "It mostly separates 'our sage' and 'our teachers' from the community, but it turns Aphrahat's teaching on the second birth into what 'we taught'."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "Reads as a person speaking, with the world's imagery of font, praise and mystery."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "The uncited final paragraph and its 'most of all' ranking are stated with full assurance where the evidence gives no basis."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "Speaks from within, in the world's own idiom of praise over analysis."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "Well sized for an open, reflective question."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "'Only-Begotten' opens the answer unexplained, and 'font' and 'Godhead' assume church vocabulary."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "Our sage put it differently, but no less plainly. Light of Light, Creator, and Counsellor.",
+     "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor ... prove concerning Him, that He Who came from God is the Son of God, and (is) God.",
+     "type": "other: omits the passage's central confession (Jesus is God, the Son of God) while claiming to state the sage's view 'no less plainly'",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "Aphrahat, Demonstration XVII.2, npnf213 lines 27096-27412; record syr.dw.was-jesus-god position 1 'Jesus is confessed as God and Son of God'"
+    },
+    {
+     "answer_words": "Those are Scripture's own names for him, not a philosopher's definition.",
+     "source_words": "(This is) a reply against the Jews ... yet it is not in any novel fashion, that we have so called Him, nor that we have applied to Him a novel name, which they themselves did not employ.",
+     "type": "out of context",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Aphrahat, Demonstration XVII.1-2, npnf213 lines 27096-27412: the contrast Aphrahat draws is with Jewish objectors over novelty, not with philosophers; the record's own reading note supplies the philosopher contrast, and the use_note not_for warns against presenting the confession free of its anti-Jewish disputational frame"
+    },
+    {
+     "answer_words": "Jesus was the Only-Begotten who left his place with God and came to dwell among us.",
+     "source_words": "The poet confesses the Only-Begotten who was with Deity and came to dwell among us.",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "record syr.dw.was-jesus-god text; the Ephrem source (Three Homilies, On Our Lord) is unresolved, so 'left his place' cannot be checked and adds to the record's wording"
+    },
+    {
+     "answer_words": "In baptism's second birth, we taught, the believer received the Holy Spirit.",
+     "source_words": "Our teachers held that in baptism's second birth the believer received the Holy Spirit.",
+     "type": "one author as the tradition",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "record syr.dw.was-jesus-god text, citing Aphrahat Demonstration VI (npnf213 lines 25634-26374); the trimmed passage given does not show the second-birth teaching, and the answer turns one teacher's teaching into the community's 'we taught'"
+    },
+    {
+     "answer_words": "His death and rising were one rescue. He went down into the grave that swallows everyone alike, and came up into the Kingdom. His own rising became the promise that he would bring the rest of us out after him.",
+     "source_words": "Jesus is God, we said, in our own way of speaking. ... But our native tongue for that faith was praise.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "No cited record or source passage for syr.dw.was-jesus-god mentions the descent into the grave, the resurrection as promise, or the Kingdom; the paragraph has no cited basis"
+    },
+    {
+     "answer_words": "And what it meant to us, most of all, was healing. We called him the Physician, and his coming was medicine for a wounded people.",
+     "source_words": "Jesus is confessed as God and Son of God, in Scripture's names",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "record syr.dw.was-jesus-god positions; neither the record nor the Aphrahat passages name Christ the Physician, and nothing supports ranking healing as what he meant 'most of all'"
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The names it quotes from Aphrahat match the source, but it cuts the head of his chain ('God, the Son of God') and adds a whole paragraph on Sheol and the Physician that no cited record or passage supports."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "Aphrahat's chain of titles comes without its setting as 'a reply against the Jews', which the record's not_for and tensions say must not be dropped, though the point itself is not overturned."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "The answer mostly stays inside what the record claims, but it states uncited claims about healing and resurrection as the community's teaching."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "It opens with a direct answer to who Jesus was (the Only-Begotten who came to dwell among us) and builds on it."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "Aphrahat is kept as 'our sage', but what one author held becomes 'we taught' and 'our teachers' with no mark of whose view it was."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "It reads as a person speaking and uses the world's own images (font, praise over dissection, the Physician), though the run of title fragments is a little list-like."
+    },
+    "honest_uncertainty": {
+     "score": 2,
+     "reason": "It does not upgrade the idiom to creedal formulas and claims nothing contested as settled, so no uncertainty is flattened."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks from inside the world, in hymn and naming rather than definition."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "Four short paragraphs fit an open 'describe in your own words' question."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "'Only-Begotten', 'our sage', 'font' and 'Godhead' come without explanation, which a general reader may stumble on."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "Our sage put it differently, but no less plainly. Light of Light, Creator, and Counsellor. He is Guide, the Way, Redeemer, and Shepherd.",
+     "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd",
+     "type": "other",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "other: selective quotation. Aphrahat, Demonstration XVII.2 (npnf213 lines 27096-27412). The answer keeps the tail of the chain but drops its head, 'is God, the Son of God, and the King, the King's Son'. That head is the claim the passage and the record (syr.dw.was-jesus-god: 'Jesus is God, we said') exist to make, and the answer never says Jesus is God."
+    },
+    {
+     "answer_words": "Those are Scripture's own names for him, not a philosopher's definition.",
+     "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles ... nor that we have applied to Him a novel name, which they themselves did not employ.",
+     "type": "out of context",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Aphrahat, Demonstration XVII.1-2 (npnf213 lines 27096-27412). The titles are argued against Jewish objectors. The record's use_note not_for excludes 'a claim that the confession stands free of its anti-Jewish disputational frame', and its tensions name that frame. The answer gives the chain with no frame at all."
+    },
+    {
+     "answer_words": "His death and rising were one rescue. He went down into the grave that swallows everyone alike, and came up into the Kingdom. His own rising became the promise that he would bring the rest of us out after him. And what it meant to us, most of all, was healing. We called him the Physician, and his coming was medicine for a wounded people.",
+     "source_words": "Then we guarded the mystery. ... We stood with the great council's faith. Our tradition remembers that our own bishop of Nisibis sat at Nicaea. But our native tongue for that faith was praise.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "The only cited record is syr.dw.was-jesus-god, and its text, positions and source passages say nothing of descent to the grave, the Kingdom, resurrection as pledge or Christ as Physician. This whole paragraph, including the ranking 'most of all', has no support in the material cited for this answer."
+    },
+    {
+     "answer_words": "Jesus was the Only-Begotten who left his place with God and came to dwell among us.",
+     "source_words": "The poet confesses the Only-Begotten who was with Deity and came to dwell among us.",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "Record syr.dw.was-jesus-god text. 'Left his place' is added to the record's wording, and the Ephrem source behind it (ephrem-three-homilies) is unresolved, so the phrase cannot be checked against a passage."
+    },
+    {
+     "answer_words": "In baptism's second birth, we taught, the believer received the Holy Spirit.",
+     "source_words": "Let us honour the spirit of Christ, that we may receive grace from Him.",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "Aphrahat, Demonstration VI (npnf213 lines 25634-26374, trimmed). The visible part of the cited passage says nothing of a second birth or of receiving the Spirit at baptism, so the claim cannot be checked here. 'We taught' also turns one author's teaching into the community's."
+    }
+   ]
+  }
+ ]
+}

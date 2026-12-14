@@ -1,0 +1,51 @@
+{
+ "item_id": "ie31bd2d9cea6",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "'Marriage happened after that threshold' is an invented fact: no cited record or passage ties marriage to baptism or its timing (second reader upheld over the first reader's 1)."},
+  "contextual_integrity": {"score": 1, "reason": "The baptism and table records are described accurately in their own terms but are pulled into a marriage answer they say nothing about."},
+  "interpretive_fidelity": {"score": 0, "reason": "'In a church led by one bishop, you went to him' states as practice what the marriage record marks as instruction only, and the baptism-then-marriage order is a supposition given as fact."},
+  "answers_the_question": {"score": 1, "reason": "It says marriage was not private and not a rite, but it never states the one positive teaching on record, Ignatius's instruction to marry with the bishop's approval 'according to God'."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It shows that leadership varied, but then turns Ignatius's single instruction into what members of one-bishop churches did (second reader upheld over the first reader's 2)."},
+  "natural_and_engaging": {"score": 1, "reason": "Much of it is given over to what marriage was not, with disclaimers and little of the world's own voice on marriage."},
+  "honest_uncertainty": {"score": 1, "reason": "It hedges carefully about whether households sought approval, then states flatly that 'you went to him' and that marriage followed baptism."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, with only a brief comparison to modern weddings."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect: the positive answer is never given, and the leadership and baptism material drifts from marriage."},
+  "general_user_accessibility": {"score": 1, "reason": "'That approval' has no antecedent, and Ignatius and Polycarp appear with no introduction."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Marriage happened after that threshold, within the assembly's life, not outside it.",
+   "source_words": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.term.baptisma plain_meaning and use_note, and the located Didache 7 (anf07 lines 12906-12927), Justin 1 Apology 61 (anf01 lines 16225-16271) and Ignatius Smyrnaeans 8 (anf01 lines 8269-8311) passages say nothing about marriage; pahc.witness.marriage-and-wealth says nothing about baptism. The order 'baptism, then marriage' is invented, and converts could already be married. Both readers found this at tier 1; upheld."
+  },
+  {
+   "answer_words": "In a church led by one bishop, you went to him.",
+   "source_words": "a claim that every household actually sought the bishop's approval before marrying ... Both are teaching, not a census of what every family in every city actually did.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.marriage-and-wealth use_note.not_for and tensions. Ignatius's instruction to Polycarp becomes a description of what members did, against the answer's own earlier hedge. Both readers found this; upheld."
+  },
+  {
+   "answer_words": "And we cannot tell you every household actually sought that approval - Ignatius is telling Polycarp what should happen, not reporting what already does everywhere.",
+   "source_words": "Ignatius instructs that men and women who marry should do so 'with the approval of the bishop, that their marriage may be according to God, and not after their own lust' - a communal, not purely personal, act.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.marriage-and-wealth positions and text. The answer refers to 'that approval' without ever saying what the instruction was or why it was given, so the only positive teaching on marriage in the record is missing and the answer is left as a list of what marriage was not. The Ignatius passage itself was not located (source_passages_unresolved), so the check rests on the record. Both readers found this at tier 2; upheld."
+  },
+  {
+   "answer_words": "No text of ours describes a bishop or presbyter marrying anyone.",
+   "source_words": "a claim that a bishop or presbyter performed a marriage rite",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.marriage-and-wealth use_note.not_for. The record only rules out using it for such a claim; it does not itself state that no text describes one. The absence claim is probably right but goes beyond what the cited material says. Second reader's finding upheld at tier 3."
+  }
+ ]
+}

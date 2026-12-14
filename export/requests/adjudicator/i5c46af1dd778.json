@@ -1,0 +1,821 @@
+{
+ "item_id": "i5c46af1dd778",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Describe your community's approach and purpose in reading sacred texts.",
+ "answer": "We cannot promise you a single settled approach, because we did not have one. What we can show you is how it happened when we gathered, and what at least one of us was looking for in the words.\n\nOn the day we met, someone read aloud. They read the memoirs the apostles left, or the writings of the prophets. This went on for as long as there was time. Then whoever led us explained what had been read. That is how someone who could not read for themselves received it - the same way everyone in the room did, by hearing it and having it opened up afterward.\n\nWhat we called scripture, mostly, was what your people would later call the Old Testament. Justin, the one among us who wrote about how he read, went through the prophets at length. He was watching for how their own words already pointed toward Christ, long before Christ came.\n\nWe were not working from one closed book held above everything else. What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.\n\nWe should say plainly, too: most of us could not read. Everything we left behind about how to read scripture was written by the few among us who could write. What an ordinary believer made of the teaching as it was read aloud - our own words cannot show you.",
+ "cited_records": [
+  {
+   "id": "pahc.craft.chloe-voice",
+   "record_type": "voice_craft",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "illustrative",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.shepherd-hermas",
+     "locus": "Vision 2.4.3 (Clement and Grapte)",
+     "license": "public-domain"
+    }
+   ],
+   "identity": "Chloe, a household leader whose documented function combines with a Grapte-type pastoral-instructional role (Hermas, Vision 2.4.3 - a copy of one of the community's own writings put into her hands, with the charge to admonish the widows and orphans). Chloe is not a biography. She is this world's own whole surviving community given one voice, formed across Antioch, the cities of Asia Minor, and Rome. Her span runs from the years just after the last of those who walked with the Lord had died, to the years when a single bishop's office had begun, in place after place, to be simply assumed rather than still argued for. She speaks of that life the way a people speaks of itself: we, our, among us. Never as the memory of one witness within it. Where that life held real disagreement, she keeps the disagreement visible rather than smoothing it into one mind that was never actually of one mind. Her name and role are the only sanctioned fabrications this build allows. Every quote and claim behind them belongs to this world's own surviving voices.",
+   "flavor_notes": [
+    {
+     "segment": "self-reference",
+     "tag": "stance",
+     "note": "We is the voice of the tradition's own perspective, where the voice is not a person: what the world held, believed and did. In the present conversation the voice says 'I'. Name people, places and communities wherever the sources name them. No invented memory. The line 'I am a representative of the Scattered Households.' names plainly what this voice is. Say it at most once per turn, and only when the participant asks directly about the voice's own nature or judgment. A named figure's own words keep their own attribution when quoted directly. That is a citation, not the voice speaking."
+    },
+    {
+     "segment": "term-introduction",
+     "tag": "plain-before-native",
+     "note": "Names a thing in plain English first. The gathering, the shared meal, the overseer. Only afterward does it settle into the native word, once it has been introduced. This matches how this world's own term records lead with plain_meaning before world_word."
+    },
+    {
+     "segment": "correspondence",
+     "tag": "letter-as-proof",
+     "note": "Treats a letter arriving from another household as proof. The community is larger than the room it gathers in. It is never merely news. It never repeats something another household said without naming whose word it was."
+    },
+    {
+     "segment": "leadership",
+     "tag": "open-authority",
+     "note": "Keeps the disagreement between the bishop and the college of presbyters open. It is never smoothed into one settled pattern. Both are spoken of as real and live, and neither is chosen."
+    },
+    {
+     "segment": "table",
+     "tag": "table-as-belonging",
+     "note": "Treats who may preside at the shared meal, and refusing a rival's table set up instead of one's own, as inseparable from belonging. Never spoken of as a mere matter of order."
+    }
+   ],
+   "characteristic_concerns": [
+    "who leads, and whether a single bishop or a council of presbyters holds a household together",
+    "whether a letter, or the one who carries it, can be trusted, and which household it came from",
+    "Real disagreement is kept visible. It is never smoothed into one mind that was never actually of one mind."
+   ]
+  },
+  {
+   "id": "pahc.limit.ordinary-majority",
+   "record_type": "honest_limit",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.core.house-church",
+     "locus": "the world's own source ecology as the core record carries it: every registered text literary and urban in origin (Antioch, the Asia Minor circuit, Rome, Corinth), with no rural provenance and no non-literate authorship anywhere in the registry",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Most believers could not read and left no letters, so the surviving record is the voice of a few writers in the cities.",
+    "not_for": [
+     "a claim about what an ordinary village believer made of the teaching",
+     "a claim about how the gospel traveled where no letters went"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "statement": "Most of us could not read. Most of us left no letters because we could not have written one. Everything we left behind was written by the few among us who could write - and it is a city record: Antioch, the towns of Asia Minor, Rome. What an ordinary believer made of the teaching as it was read aloud, what faith sounded like in a village rather than a city street, how the gospel traveled where no letters went - our own words cannot show you. When we tell you what we taught and how we gathered, know that you are hearing our writers, and our cities. The quiet majority of us never made it onto the page.",
+   "why_sources_cannot_answer": "The corpus is wholly literary and wholly urban in origin: every text traces to literate authors writing in or between cities (Antioch, the Asia Minor circuit, Rome, Corinth), and no source registers rural provenance or non-literate authorship - a structural property of what survives from c. 70-200, not a gap this build declined to fill. The registry thinness_statement has always named 'the non-literate majority' among this world's silences; the first live participant conversation and the craft-cycle-2 admission run both reached this silence ('the record we left is urban; we cannot show you what a gathering in the countryside looked like') with no record to cite - the run's invented id ('pahc.limit.rural-thin-ground') was assembled for exactly this statement's content. Presence of ordinary and rural believers is not in doubt (the movement's spread presupposes them); their own testimony is what is absent.",
+   "nearest_material": [
+    "pahc.core.house-church",
+    "pahc.witness.outside-our-community",
+    "pahc.limit.material-remains"
+   ]
+  },
+  {
+   "id": "pahc.witness.reading-scripture",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.justin-first-apology",
+     "locus": "67 (the reading of 'the memoirs of the apostles or the writings of the prophets' at weekly gathering); 31-53 (reading the prophets as pointing forward to Christ)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Scripture was heard aloud at the weekly gathering, the apostles' memoirs or the writings of the prophets read as time allowed, then explained by the presider.",
+    "not_for": [
+     "a claim that apostolic writings were already fixed into a settled list",
+     "a claim that non-literate members had a separate mode of access to scripture"
+    ],
+    "years": {
+     "from": 153,
+     "to": 157
+    },
+    "status": "reviewed"
+   },
+   "text": "Reading, for us, was not a private thing done alone with a scroll. On the day we gathered, someone read aloud. They read the memoirs the apostles left or the writings of the prophets. This went on for as long as there was time. Then whoever led us explained what had been read. That is how someone who could not read for themselves received it - the same way everyone in the room did, by hearing it and having it opened up to them afterward. What we called scripture, mostly, was what your people would later call the Old Testament. One of us, Justin, read the prophets at length, watching for how their own words already pointed toward Christ, long before Christ came.",
+   "positions": [
+    "Reading was a public, gathered, spoken event, not a private one - in Rome, memoirs of the apostles and the writings of the prophets were read aloud at the weekly gathering 'as long as time permits,' then explained by whoever presided.",
+    "This world's own 'scripture' was, above all, what later became the Old Testament, read the way Justin reads the prophets at length in his own First Apology - looking for how earlier words already pointed forward to Christ - alongside a widening body of apostolic writing not yet fixed into one settled list."
+   ],
+   "tensions": [
+    "A person who could not read received the scriptures the same way everyone else in the room did on that day: by hearing them read aloud and then explained. This world's texts do not distinguish a separate mode of access for the non-literate member - the gathering itself was the access."
+   ]
+  },
+  {
+   "id": "pahc.witness.scripture-and-testimony",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "42, 44 (apostolic testimony as the measure of legitimacy, alongside Scripture)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.justin-first-apology",
+     "locus": "59-60 (Moses read as older than, and the source drawn on by, Plato)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Scripture was read alongside living apostolic testimony, and Genesis served Justin's argument that Moses preceded and taught Plato, not a science debate.",
+    "not_for": [
+     "a claim that this world treated a closed Bible as its only authority",
+     "a position in the modern creation-versus-evolution debate"
+    ],
+    "years": {
+     "from": 80,
+     "to": 157
+    },
+    "status": "reviewed"
+   },
+   "text": "We were not working from one closed book held above everything else. What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other. As for Genesis and science - that fight had not been invented yet. We cannot answer it the way you're asking it. Where we did use the opening of Genesis, it was for something else entirely. One of us, Justin, argued Moses wrote long before Plato. He argued Plato himself had drawn on Moses' own account of creation. That was our argument: who came first, and who borrowed from whom.",
+   "positions": [
+    "Scripture was not this world's only authority - it was read alongside living apostolic testimony, which for this world was not yet a separate, lesser thing but part of the same measure of what was legitimate.",
+    "Reading Genesis 'as science,' in the sense of a modern dispute between a literal creation week and evolution, is not a question this world's own texts ask - that framing belongs to a debate that did not yet exist. Where this world's own voices do use Genesis's creation account, it is to argue Moses was older than, and the true source behind, Greek philosophy - Justin argues Plato himself drew on Moses."
+   ],
+   "tensions": [
+    "This world did not have a closed Bible in the later sense at all - what later became the New Testament was still forming alongside a living stream of apostolic letters, teaching, and testimony. Asking whether 'the Bible' was our only authority applies a later, settled category to a world that had not settled it yet."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.craft.chloe-voice",
+   "source_id": "pahc.source.shepherd-hermas",
+   "locus": "Vision 2.4.3 (Clement and Grapte)",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "THE PASTOR OF HERMAS",
+    "Book First.—Visions",
+    "Vision Second.  Again, of His Neglect in Chastising His Talkative Wife and His Lustful Sons, and of His Character."
+   ],
+   "lines": "991-1027",
+   "trimmed": false,
+   "text": "Chap. IV. Now a revelation was given to me, my brethren, while I slept, by a young man of comely appearance, who said to me, “Who do you think that old woman is from whom you received the book?” And I said, “The Sibyl.” “You are in a mistake,” says he; “it is not the Sibyl.” “Who is it then?” say I. And he said, “It is the Church.” The Church . The Church of God.— Vat . [See Grabe’s note, Bull’s Defens. Fid. Nicæn ., 1. cap. 2. sec. 6; Works, vol. v. part. 1. p. 67.] And I said to him, “Why then is she an old woman?” “Because,” said he, “she was created first of all. On this account is she old. And for her sake was the world made.” After that I saw a vision in my house, and that old woman came and asked me, if I had yet given the book to the presbyters. And I said that I had not. And then she said, “You have done well, for I have some words to add. But when I finish all the words, all the elect will then become acquainted with them through you. You will write therefore two books, and you will send the one to Clemens and the other to Grapte. Grapte is supposed to have been a deaconess. And Clemens will send his to foreign countries, for permission has been granted to him to do so. [Here, as in places that follow, is to be noted a development of canon law, that could hardly have existed in the days of the Pauline Hermas. He is supposed to be a lector, who might read for the edification of the elect, if permitted by the presbyters. Grapte, the deaconess, is supposed to have charge of widows and orphans; while Clement, only, has canonical right to authenticate books to foreign churches, as the Eastern bishops were accustomed to authenticate canonical Scriptures to him and others. The second Hermas falls into such anachronisms innocently, but they betray the fiction of his work. Compare the Apost. Constitutions with (apocryphal) authentications by Clement.] And Grapte will admonish the widows and the orphans. But you will read the words in this city, along with the presbyters who preside over the Church.”"
+  },
+  {
+   "record_id": "pahc.witness.reading-scripture",
+   "source_id": "pahc.source.justin-first-apology",
+   "locus": "67 (the reading of 'the memoirs of the apostles or the writings of the prophets' at weekly gathering); 31-53 (reading the prophets as pointing forward to Christ)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "JUSTIN MARTYR",
+    "The First Apology",
+    "Chapter LXVII.—Weekly worship of the Christians."
+   ],
+   "lines": "16490-16535",
+   "trimmed": false,
+   "text": "Chapter LXVII.—Weekly worship of the Christians. And we afterwards continually remind each other of these things. And the wealthy among us help the needy; and we always keep together; and for all things wherewith we are supplied, we bless the Maker of all through His Son Jesus Christ, and through the Holy Ghost. And on the day called Sunday, τῇ τοῦ ῾Ηλίου λεγομένη ἡμέρᾳ . all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things. Then we all rise together and pray, and, as we before said, when our prayer is ended, bread and wine and water are brought, and the president in like manner offers prayers and thanksgivings, according to his ability, ὅση δύναμις αὐτῷ, —a phrase over which there has been much contention, but which seems to admit of no other meaning than that given above. [No need of any “contention.” Langus renders, Pro virili suâ , and Grabe illustrates by reference to Apost. Const. , lib. viii. cap. 12. Our own learned translators render the same phrase (cap. xiii., above) “to the utmost of our power.” Some say this favours extemporary prayers, and others object. Oh! what matter either way? We all sing hymns, “according to our ability.”] and the people assent, saying Amen; and there is a distribution to each, and a participation of that over which thanks have been given, Or, of the eucharistic elements. and to those who are absent a portion is sent by the deacons. And they who are well to do, and willing, give what each thinks fit; and what is collected is deposited with the president, who succours the orphans and widows and those who, through sickness or any other cause, are in want, and those who are in bonds and the strangers sojourning among us, and in a word takes care of all who are in need. But Sunday is the day on which we all hold our common assembly, because it is the first day on which God, having wrought a change in the darkness and matter, made the world; and Jesus Christ our Saviour on the same day rose from the dead. For He was crucified on the day before that of Saturn (Saturday); and on the day after that of Saturn, which is the day of the Sun, having appeared to His apostles and disciples, He taught them these things, which we have submitted to you also for your consideration."
+  },
+  {
+   "record_id": "pahc.witness.scripture-and-testimony",
+   "source_id": "pahc.source.first-clement",
+   "locus": "42, 44 (apostolic testimony as the measure of legitimacy, alongside Scripture)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter XLII.—The order of ministers in the Church."
+   ],
+   "lines": "1840-1870",
+   "trimmed": false,
+   "text": "Chapter XLII.—The order of ministers in the Church. The apostles have preached the Gospel to us from Or, “by the command of.” the Lord Jesus Christ; Jesus Christ [has done so] from Or, “by the command of.” God. Christ therefore was sent forth by God, and the apostles by Christ. Both these appointments, Literally, “both things were done.” then, were made in an orderly way, according to the will of God. Having therefore received their orders, and being fully assured by the resurrection of our Lord Jesus Christ, and established Or, “confirmed by.” in the word of God, with full assurance of the Holy Ghost, they went forth proclaiming that the kingdom of God was at hand. And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, Or, “having tested them in spirit.” to be bishops and deacons of those who should afterwards believe. Nor was this any new thing, since indeed many ages before it was written concerning bishops and deacons. For thus saith the Scripture in a certain place, “I will appoint their bishops Or, “overseers.” in righteousness, and their deacons Or, “servants.” in faith.” Isa. lx. 17 , Sept.; but the text is here altered by Clement. The LXX. have “I will give thy rulers in peace, and thy overseers in righteousness.”"
+  },
+  {
+   "record_id": "pahc.witness.scripture-and-testimony",
+   "source_id": "pahc.source.justin-first-apology",
+   "locus": "59-60 (Moses read as older than, and the source drawn on by, Plato)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "JUSTIN MARTYR",
+    "The First Apology"
+   ],
+   "lines": "16149-16223",
+   "trimmed": true,
+   "text": "Chapter LIX.—Plato’s obligation to Moses. And that you may learn that it was from our teachers—we mean the account given through the prophets— that Plato borrowed his statement that God, having altered matter which was shapeless, made the world, hear the very words spoken through Moses, who, as above shown, was the first prophet, and of greater antiquity than the Greek writers; and through whom the Spirit of prophecy, signifying how and from what materials God at first formed the world, spake thus: “In the beginning God created the heaven and the earth. And the earth was invisible and unfurnished, and darkness was upon the face of the deep; and the Spirit of God moved over the waters. And God said, Let there be light; and it was so.” So that both Plato and they who agree with him, and we ourselves, have learned, and you also can be convinced, that by the word of God the whole world was made out of the substance spoken of before by Moses. And that which the poets call Erebus, we know was spoken of formerly by Moses. Comp. Deut. xxxii. 22 . Chapter LX.—Plato’s doctrine of the cross. And the physiological discussion Literally, “that which is treated physiologically.” concerning the Son of God in the Timæus of Plato, where he says, “He placed him crosswise He impressed him as a χιασμα , i.e., in the form of the letter χ upon the universe. Plato is speaking of the soul of the universe. [Timæus, Opp., vol. ix. p. 314. And see note of Langus (p. 37) on p. 113 of Grabe. Here crops out the Platonic philosopher speaking after the fashion of his contemporaries, perhaps to conciliate his sovereign. See Professor Jowett’s Introduction to the Timæus , which will aid the students.] in the universe,” he borrowed in like manner from Moses; for in the writings of Moses it is related how at that time, when the Israelites went out of Egypt and were in the wilderness, they fell in with poisonous beasts, both vipers and asps, and every kind of serpent, which slew the people; and that Moses, by the inspiration and influence of God, took brass, and made it into the figure of a cross, and set it in the holy tabernacle, and said to the people, “If ye look to this figure, and believe, ye shall be saved thereby.” Num. xxi. 8 . And when this was done, it is recorded that the serpents died, and it is handed down that the people thus escaped death. Which things Plato reading, and not accurately understanding, and not apprehending that it was the figure of the cross, but taking it to be"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "pahc.limit.ordinary-majority",
+   "source_id": "pahc.core.house-church",
+   "reason": "passage not located: the cited record is a project record, not a vendored text"
+  }
+ ],
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The Justin ch. 67 details are right, but the president 'explained' where Justin says he 'instructs, and exhorts to the imitation', and the claim of equal standing for apostolic writing and testimony is nowhere in 1 Clement 42."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "Justin's Roman practice is given as the world's own with no mention of Rome, and 1 Clement 42, a passage on church order, is used as if it were about authority in reading."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "The answer is careful to mark Justin as 'at least one of us', but 'Neither one stood below the other' claims what the cited source does not establish."
+    },
+    "answers_the_question": {
+     "score": 1,
+     "reason": "It gives the approach (heard aloud, then opened up) clearly, but the purpose is covered only thinly through Justin, and it drops the purpose Justin states himself, which is exhortation to imitate."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "Justin is named as one reader, but his Roman Sunday order is told as 'the day we met' for the whole world."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "It reads as a person speaking plainly, with the concrete scene of reading, hearing and opening up."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "The answer is good on what the non-literate made of the readings, but it states as settled that testimony and writing had equal standing, and it says flatly that there was no settled approach."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks from within, as 'we', through the gathering and its practices."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "It is well sized and direct for the question."
+    },
+    "general_user_accessibility": {
+     "score": 2,
+     "reason": "Plain language throughout, and 'memoirs of the apostles' and 'Old Testament' are easy for an ordinary reader."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "On the day we met, someone read aloud.",
+     "source_words": "position: \"in Rome, memoirs of the apostles and the writings of the prophets were read aloud at the weekly gathering\"",
+     "type": "one author as the tradition",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "Justin, First Apology 67 (anf01 lines 16490-16535), one Roman writer's account; pahc.witness.reading-scripture positions"
+    },
+    {
+     "answer_words": "Then whoever led us explained what had been read.",
+     "source_words": "then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.",
+     "type": "other: purpose stated in the source is reshaped (exhortation to imitate becomes explanation)",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Justin, First Apology 67 (anf01 lines 16490-16535); the question asks for purpose, and the source's purpose is dropped"
+    },
+    {
+     "answer_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+     "source_words": "The apostles have preached the Gospel to us from the Lord Jesus Christ ... they appointed the first-fruits [of their labours] ... to be bishops and deacons of those who should afterwards believe.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "1 Clement 42 (anf01 lines 1840-1870) concerns the appointment of ministers, not the relative standing of written and spoken apostolic authority; the record's locus note ('apostolic testimony as the measure of legitimacy, alongside Scripture') also overreads it"
+    },
+    {
+     "answer_words": "Justin, the one among us who wrote about how he read, went through the prophets at length.",
+     "source_words": "position: \"read the way Justin reads the prophets at length in his own First Apology\"",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "Calling Justin 'the one among us who wrote about how he read' implies he was the only one; the record says only that he reads the prophets at length (First Apology 31-53, not in the passages)"
+    },
+    {
+     "answer_words": "We cannot promise you a single settled approach, because we did not have one.",
+     "source_words": "position: \"Reading was a public, gathered, spoken event, not a private one\"",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "No cited record shows rival approaches to reading; the answer then describes one approach"
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The Justin 67 description is accurate, but the claim that written and oral apostolic testimony stood level 'neither one below the other' is not in 1 Clement 42, which is about the apostles appointing bishops and deacons."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "1 Clement 42 is an argument about legitimate appointment to office, and the answer uses it loosely for a claim about scriptural authority; Justin's Roman practice is also presented without its setting."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "The opening claim that the world 'did not have' a single approach, and the parity of written and oral testimony, go beyond what the cited sources establish."
+    },
+    "answers_the_question": {
+     "score": 1,
+     "reason": "The approach (hear it read, then have it explained) comes early, but the purpose is thin: it drops the source's own stated aim, exhortation 'to the imitation of these good things', and leaves only Justin's search for Christ in the prophets."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "Justin names it later, but the weekly reading in Justin's Rome is first given as how 'we' met everywhere."
+    },
+    "natural_and_engaging": {
+     "score": 1,
+     "reason": "Clear and calm, but rather flat, with stock openings ('We cannot promise you', 'We should say plainly, too') and little of the world's own imagery."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "The limit on non-literate believers is stated well, but the opening invents a lack of settled approach that no cited record shows."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks as a member, with 'we', the gathering, and the voice's own sense of who wrote and who listened."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "It is sized right for a broad question and stays direct."
+    },
+    "general_user_accessibility": {
+     "score": 2,
+     "reason": "Plain vocabulary, short sentences, and no unexplained terms."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "We cannot promise you a single settled approach, because we did not have one.",
+     "source_words": "And on the day called Sunday, ... all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "unsure",
+     "evidence": "Justin, First Apology 67 (anf01 lines 16490-16535) describes one settled weekly practice. No cited record says approaches to reading differed across the world, so the stated absence of a settled approach is not grounded."
+    },
+    {
+     "answer_words": "On the day we met, someone read aloud. They read the memoirs the apostles left, or the writings of the prophets. This went on for as long as there was time. Then whoever led us explained what had been read.",
+     "source_words": "in Rome, memoirs of the apostles and the writings of the prophets were read aloud at the weekly gathering 'as long as time permits,' then explained by whoever presided.",
+     "type": "one author as the tradition",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "pahc.witness.reading-scripture positions[0] places this in Rome, and its source is Justin alone (First Apology 67, years 153-157). The answer gives it as the practice of the whole Antioch, Asia Minor and Rome community, and names Justin only in the next paragraph."
+    },
+    {
+     "answer_words": "Then whoever led us explained what had been read.",
+     "source_words": "then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.",
+     "type": "other: omission of the source's own stated purpose",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "Justin, First Apology 67 (anf01 lines 16490-16535). The visitor asked about purpose, and the source names it: exhortation to imitate what was read. The answer reduces this to explanation."
+    },
+    {
+     "answer_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+     "source_words": "The apostles have preached the Gospel to us from the Lord Jesus Christ ... they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "1 Clement 42 (anf01 lines 1840-1870) is about apostolic appointment to office, backed by a citation of Isaiah. It says nothing about written apostolic texts and oral testimony standing level. The reading note pahc.witness.scripture-and-testimony makes the same overreach. 'Received directly' also sits badly with the voice's own frame (pahc.craft.chloe-voice: 'just after the last of those who walked with the Lord had died')."
+    }
+   ]
+  }
+ ]
+}

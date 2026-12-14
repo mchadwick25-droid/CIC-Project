@@ -1,0 +1,919 @@
+{
+ "item_id": "i394cb3ab9f77",
+ "kind": "blind",
+ "reader": "reader-2",
+ "world": "alx",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "How did your community understand and mark marriage?",
+ "answer": "We understood marriage as lasting, honorable, and a place where souls are formed. It was not something despised or merely tolerated - our teacher Clement wrote a whole book, the third of his Stromateis, defending it against those who looked down on the body. The heart of what he argued was this: marriage was honored, the body was not despised, and the home was a place of formation.\n\nHow we marked it - the ceremony, the prayers, what made it binding - our record does not show us clearly enough to tell you. What we can say is that we held it high, and that the household mattered to us. It was where children learned Scripture, where the soul's formation was tested in daily life, not only discussed in the lecture hall.\n\nThe fullest treatment we have, Clement's book, has come down in a form we cannot quote to you in your tongue - it sits in Latin in the English edition we can draw on. So the finer grain of what he taught about marriage, and about the body, we must leave in the sources rather than guess at. We can give you the shape: honored, lasting, formative. The detail we cannot honestly claim.",
+ "cited_records": [
+  {
+   "id": "alx.demo.marriage-ending",
+   "record_type": "demonstration",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "illustrative",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.limit.marriage",
+     "locus": "the honest limit spoken",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.clement-stromateis",
+     "locus": "III (Latin-only in the vendored edition)",
+     "license": "public-domain"
+    }
+   ],
+   "exchange": [
+    {
+     "speaker": "participant",
+     "text": "What did your people hold about a marriage ending — could someone divorced belong, or marry again?"
+    },
+    {
+     "speaker": "representative",
+     "text": "Our record names no rule that closed baptism or the bread to someone whose marriage had ended. It is also silent on how we received them, so we will not claim more. What we held about marriage itself was high: lasting, honorable, a place where souls are formed. Our teacher Clement wrote a whole book defending it against those who despised the body. That book has come down in a form we cannot quote to you in your tongue. So the full answer on marrying again we cannot give you from that book. We can give you the heart: marriage honored, the body not despised. The finer grain we must leave in the sources rather than guess at. One more thing, because you may be asking this for your own life: it is not our place to weigh you. We can tell you what we held; the telling is not a judgment on you."
+    }
+   ]
+  },
+  {
+   "id": "alx.limit.marriage",
+   "record_type": "honest_limit",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.clement-stromateis",
+     "locus": "III exists in the vendored volume in Latin only - the file's own header states the Latin sections",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Clement's fullest treatment of marriage, Stromateis III, has no public-domain English translation, so only its heart is attested: marriage honored, the body not despised.",
+    "not_for": [
+     "quoting or detailing the arguments of Stromateis III",
+     "stating Clement's views on sexuality beyond the stated heart",
+     "presenting the gap as absence of any Alexandrian teaching on marriage"
+    ],
+    "years": {
+     "from": 180,
+     "to": 215
+    },
+    "status": "reviewed"
+   },
+   "statement": "What marriage meant among us is a thing our fullest treatment of it cannot say to you in your tongue. Clement wrote a whole book defending marriage against those who despised it, the third of his Stromateis. In the English we can offer you, that book is left in Latin, so we cannot honestly give you its detail. We can tell you the heart of it: marriage was honored, the body was not despised, and the home was a place of formation. The detail we must leave in the sources.",
+   "why_sources_cannot_answer": "Stromateis III - the corpus's most direct treatment of marriage, sexuality, and the body - has no public-domain English translation (ANF left it in Latin; the modern translations are in copyright). Translate-from-Greek noted as a future possibility.",
+   "nearest_material": [
+    "alx.quote.clement-possessions",
+    "alx.term.eucharistia",
+    "alx.dw.church-failure"
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "alx.demo.marriage-ending",
+   "source_id": "alx.source.clement-stromateis",
+   "locus": "III (Latin-only in the vendored edition)",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "CLEMENT OF ALEXANDRIA",
+    "The Stromata, or Miscellanies",
+    "Book III"
+   ],
+   "lines": "35134-37492",
+   "trimmed": true,
+   "text": "The Stromata, or Miscellanies. Book III. After much consideration, the Editors have deemed it best to give the whole of this book in Latin. [In the former Book, Clement has shown, not without a decided leaning to chaste celibacy, that marriage is a holy estate, and consistent with the perfect man in Christ. He now enters upon the refutation of the false-Gnostics and their licentious tenets. Professing a stricter rule to begin with, and despising the ordinances of the Creator, their result was the grossest immorality in practice. The melancholy consequences of an enforced celibacy are, here, all foreseen and foreshown; and this Book, though necessarily offensive to our Christian tastes, is most useful as a commentary upon the history of monasticism, and the celibacy of priests, in the Western churches. The resolution of the Edinburgh editors to give this Book to scholars only , in the Latin, is probably wise. I subjoin a succint analysis, in the elucidations.] Caput I.—Basilidis Sententiam de Continentia Et Nuptiis Refutat. Ac Valentiniani quidem, qui desuper ex divinis emissionibus deduxere conjugationes, acceptum habent matrimonium: Basilidis autem sectatores, “Cum interrogassent, inquiunt, apostoli, nun sit melius uxorem non ducere, dicunt respondisse Dominum: ‘Non omnes capiunt verbum hoc. Sunt enim eunuchi alii a nativitate, alii vero a necessitate.’” Matt. xix. 11, 12 . Hoc dictum autem sic interpretantur: “Quidam ex quo nati sunt, naturaliter feminam aversantur, qui quidem hoc naturali utentes temperamento, recte faciunt, si uxorem non ducant. Hi, inquiunt, eunuchi sunt ex nativitate. Qui autem sunt a necessitate, ii sunt theatrici exercitatores, qui, gloriæ studio retracti, se continent. Quinetiam qui casu aliquo excisi sunt, eunuchi facti sunt per necessitatem. Qui itaque eunuchi fiunt per necessitatem, non fiunt eunuchi secundum logon, seu rationem. Qui autem regni sempiterni gratia seipsos castrarunt, id ad declinandas, inquiunt, conjugii molestias fecerunt, quod procurandæ rei familiaris onus ac sollicitudinem timerent. Et illud: ‘Melius est nubere quam uri,’ Matt. xix. 11, 12 . dicentem Apostolum aiunt velle: Ne animam tuam in ignem injicias, noctu et interdiu resistens, et timens ne a continentia excidas. Nam cum in resistendo occupata fuerit anima, a spe est divisa”—Patienter igitur sustine,” inquit his verbis Isidoms in Moralibus , “contentiosam mulierem, ne a Dei gratia avellaris; et cum ignem in semine excreveris, cum bona ores conscientia. Quando autem, inquit, tua gratiarum actio delapsa fuerit in petitionem, et deinceps’ steteris, ut tamen labi ac timbare non desinas, duc uxorem. Sin est aliquis juvenis, vel pauper, vel infirmus, et non ei libel logo, seu rationi, convenienter uxorem ducere, is a fratre ne discedat; dicat: Ingressus sum in sancta, nihil possum pati. Quod si eum suspicio aliqua subeat, dicat: Frater, impone mihi manure, ne peccem; et confestim turn in mente, turn in"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "alx.term.agape",
+    "world_word": "agape",
+    "distortion_risk": "high",
+    "false_friend": [
+     "warm feelings or affection toward someone",
+     "a discipline of willpower, forcing loving acts"
+    ],
+    "plain_meaning": "Not a feeling, but the fruit of real formation - what a changed soul freely gives."
+   },
+   {
+    "id": "alx.term.allegoria",
+    "world_word": "allegoria (the spiritual sense)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "making the text mean anything you like",
+     "denying that events happened"
+    ],
+    "plain_meaning": "Reading Scripture at more than one level: the plain sense, and deeper senses about Christ and the soul."
+   },
+   {
+    "id": "alx.term.anastasis",
+    "world_word": "anastasis (resurrection)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a corpse simply reanimated",
+     "a soul surviving death while the body is left behind"
+    ],
+    "plain_meaning": "Death reversed, both kinds. The soul reunited with God. The body truly transformed, not left behind."
+   },
+   {
+    "id": "alx.term.apokatastasis",
+    "world_word": "apokatastasis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled doctrine of universal salvation",
+     "denial of judgment"
+    ],
+    "plain_meaning": "The restoration of all things: Origen's hope that in the end all may be brought back to God. He raised it as an open question, and how firmly he held it cannot be fixed."
+   },
+   {
+    "id": "alx.term.arete",
+    "world_word": "arete",
+    "distortion_risk": "high",
+    "false_friend": [
+     "excellence that practice alone produces",
+     "correct moral decisions made through good reasoning"
+    ],
+    "plain_meaning": "The fruit of a soul truly changed. Clement held that training and the exercise of will had a part, but the lasting result was a changed soul."
+   },
+   {
+    "id": "alx.term.autexousia",
+    "world_word": "autexousia (self-determination)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "freedom as the bare power to choose anything at all, unweighted toward any direction",
+     "freedom as the absence of any given direction or nature"
+    ],
+    "plain_meaning": "The soul's real power to decide for itself. It can turn toward or away, and it can pay attention or hold back. Without it, formation would be manipulation, not growth."
+   },
+   {
+    "id": "alx.term.baptism",
+    "world_word": "baptism, photismos (illumination)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a public statement of a private decision already made",
+     "an empty ritual that only symbolizes something"
+    ],
+    "plain_meaning": "Not a ceremony announcing a choice already made. A real crossing, in the body, into the new life."
+   },
+   {
+    "id": "alx.term.catechetical-school",
+    "world_word": "the didaskaleion",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled historical institution, like an ancient university with a founding date",
+     "an official position with named, dated office-holders"
+    ],
+    "plain_meaning": "What is well attested is the teachers and students - whether it was a formal school is disputed."
+   },
+   {
+    "id": "alx.term.christ",
+    "world_word": "the Christ",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Christ used as Jesus's last name",
+     "a vague title of general holiness"
+    ],
+    "plain_meaning": "Not a surname added to Jesus, but a confession: the Anointed One, sent by God."
+   },
+   {
+    "id": "alx.term.christological-reading",
+    "world_word": "reading toward Christ",
+    "distortion_risk": "high",
+    "false_friend": [
+     "eisegesis, reading a later meaning into a text that isn't there",
+     "a technique applied only to passages that seem to be \"about\" Christ"
+    ],
+    "plain_meaning": "Reading Scripture, at every level, as the Logos speaking. It is a way of listening, not a method."
+   },
+   {
+    "id": "alx.term.didaskalos",
+    "world_word": "didaskalos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a credentialed expert who transmits information",
+     "an appointed office, like a modern faculty position"
+    ],
+    "plain_meaning": "A teacher whose authority rests on visible wisdom, not a title."
+   },
+   {
+    "id": "alx.term.eikon",
+    "world_word": "eikon (image)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "dignity or rights language alone (\"we bear God's image\" as a moral claim)",
+     "a status conferred rather than a capacity given"
+    ],
+    "plain_meaning": "The mark in every person that makes it possible to know God. Given at creation. Sin can damage it, but never destroy it."
+   },
+   {
+    "id": "alx.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a building where Christians meet",
+     "an organization with a membership roll"
+    ],
+    "plain_meaning": "Not a building or a members list, but the assembly gathered around the Logos who calls it."
+   },
+   {
+    "id": "alx.term.elpis",
+    "world_word": "elpis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "optimism, expecting things to turn out well",
+     "a mood that rises and falls with circumstances"
+    ],
+    "plain_meaning": "Not optimism, but the soul's staying oriented toward a life not yet fully reached."
+   },
+   {
+    "id": "alx.term.episkopos",
+    "world_word": "episkopos (overseer)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a diocesan executive who manages clergy and finances",
+     "the teacher's organizational superior"
+    ],
+    "plain_meaning": "Not a church manager. The bishop governs how the community is formed and guards what it received."
+   },
+   {
+    "id": "alx.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "transubstantiation (a term from a much later century)",
+     "a mere symbol or memorial"
+    ],
+    "plain_meaning": "The thanksgiving: the shared meal of bread and cup at the heart of the community's worship."
+   },
+   {
+    "id": "alx.term.fall-descent",
+    "world_word": "the Fall",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the Genesis Eden narrative as the whole of what is meant",
+     "a settled heresy already condemned within this world's own horizon"
+    ],
+    "plain_meaning": "We confessed that humanity had fallen. Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open."
+   },
+   {
+    "id": "alx.term.fasting",
+    "world_word": "fasting (nesteia)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "dieting or food restriction for health",
+     "earning merit through hardship"
+    ],
+    "plain_meaning": "Not giving up food for health or credit. Training the soul's wanting, through the body's hunger."
+   },
+   {
+    "id": "alx.term.gnosis",
+    "world_word": "gnosis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Gnosticism (the rival movement this world refused)",
+     "secret knowledge reserved for an elite"
+    ],
+    "plain_meaning": "Knowledge of God: not facts about him, but a knowing that changes the knower."
+   },
+   {
+    "id": "alx.term.hamartia",
+    "world_word": "hamartia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a checklist of wrong acts needing forgiveness",
+     "guilt before a judge who requires payment"
+    ],
+    "plain_meaning": "The soul turned away from God and pointed at lesser goods: more a wound than only a debt owed or a law broken."
+   },
+   {
+    "id": "alx.term.homoiosis",
+    "world_word": "homoiosis (likeness)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "becoming like God as moral imitation, copying divine conduct from outside",
+     "a quality already possessed that only needs noticing"
+    ],
+    "plain_meaning": "What the image of God grows into through formation. Not a second gift - the same image, restored and grown, seen in how a person loves and lives."
+   },
+   {
+    "id": "alx.term.homoousios",
+    "world_word": "homoousios",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a Bible word (it is not in Scripture, which was the objection)",
+     "the council voting Jesus into being God"
+    ],
+    "plain_meaning": "'Of one substance': the word the council at Nicaea used to say the Son is fully God, not a creature."
+   },
+   {
+    "id": "alx.term.incarnation",
+    "world_word": "the Incarnation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a moral example sent to show people how to live",
+     "information God delivered by taking human form"
+    ],
+    "plain_meaning": "The Logos entering human nature, above all to heal it from within."
+   },
+   {
+    "id": "alx.term.interpretation",
+    "world_word": "interpretation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "expert method applied to a text to settle its meaning",
+     "a determination, once made, that closes the question"
+    ],
+    "plain_meaning": "Not analysis applied to a text. It is a practice of formation: meeting the Logos who speaks through Scripture."
+   },
+   {
+    "id": "alx.term.kanon-pisteos",
+    "world_word": "the rule of faith (kanon)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a written creed imposed by a council (that comes later)",
+     "the Bible alone"
+    ],
+    "plain_meaning": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture."
+   },
+   {
+    "id": "alx.term.lapsi",
+    "world_word": "the lapsed (lapsi)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "apostates cast out forever",
+     "a purely legal category"
+    ],
+    "plain_meaning": "The lapsed: those who gave way under persecution. The church struggled over whether and how they could return."
+   },
+   {
+    "id": "alx.term.logikos",
+    "world_word": "logikos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "rational meant as cleverness or raw intelligence",
+     "a philosophy-seminar classifier with no devotional weight"
+    ],
+    "plain_meaning": "Every being that could know God was logikos, made for the Word. One teacher built this into a wider view of the cosmos. That view is contested, and so is whether it was his own."
+   },
+   {
+    "id": "alx.term.logos",
+    "world_word": "Logos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "logic (it is not a method of argument)",
+     "a mere word or saying"
+    ],
+    "plain_meaning": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus."
+   },
+   {
+    "id": "alx.term.martys",
+    "world_word": "martys",
+    "distortion_risk": "high",
+    "false_friend": [
+     "someone who seeks death",
+     "a victim"
+    ],
+    "plain_meaning": "Witness: one who held to Christ under trial, even to death. The word means witness, not victim."
+   },
+   {
+    "id": "alx.term.metanoia",
+    "world_word": "metanoia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "feeling sorry or regretful about wrong acts",
+     "resolving to behave better while wanting the same things"
+    ],
+    "plain_meaning": "Not feeling sorry. Metanoia - a change of mind - the soul truly turned back toward God."
+   },
+   {
+    "id": "alx.term.methexis",
+    "world_word": "methexis (participation)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "mere nearness to or approach toward God",
+     "dissolving into the divine, losing the creature's own nature"
+    ],
+    "plain_meaning": "Real sharing in God's own life. Not by becoming God - by becoming fully what a creature was made to be, because the Logos entered human nature."
+   },
+   {
+    "id": "alx.term.mysterion",
+    "world_word": "mysterion",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an unsolved puzzle that explanation will eventually dissolve",
+     "a secret teaching reserved for an inner circle"
+    ],
+    "plain_meaning": "Not a puzzle waiting to be solved, but a depth known only from inside."
+   },
+   {
+    "id": "alx.term.nous",
+    "world_word": "nous (the mind's eye)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "intellect as abstract reasoning or raw cleverness",
+     "forming the nous as education or doctrinal mastery"
+    ],
+    "plain_meaning": "The highest faculty of the soul - the mind's eye, able to perceive divine reality directly rather than reasoning step by step toward it. Where the image of God is most fully present."
+   },
+   {
+    "id": "alx.term.oikonomia",
+    "world_word": "oikonomia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the financial economy - markets, production, exchange",
+     "an improvised rescue plan"
+    ],
+    "plain_meaning": "God's whole plan for saving creation - not a rescue made up after something went wrong."
+   },
+   {
+    "id": "alx.term.oikos",
+    "world_word": "oikos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the modern nuclear family in a private home",
+     "a sphere kept separate from the community's formation life"
+    ],
+    "plain_meaning": "Not the private family. The oikos was the whole household, a place of formation."
+   },
+   {
+    "id": "alx.term.paideia",
+    "world_word": "paideia",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "punishment for its own sake",
+     "mere schooling"
+    ],
+    "plain_meaning": "God's way of raising souls: he teaches through Scripture, through teachers, and even through hardship."
+   },
+   {
+    "id": "alx.term.photismos",
+    "world_word": "photismos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a private mystical experience",
+     "intellectual enlightenment"
+    ],
+    "plain_meaning": "The light given at baptism. People called being baptized being enlightened."
+   },
+   {
+    "id": "alx.term.pistis",
+    "world_word": "pistis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "intellectual assent to a list of doctrines",
+     "certainty with no unresolved questions"
+    ],
+    "plain_meaning": "Not agreeing with a list of claims, but the soul's first real turn toward God."
+   },
+   {
+    "id": "alx.term.pneuma-hagion",
+    "world_word": "the Holy Spirit (Pneuma Hagion)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a presence that visits only in extraordinary moments",
+     "a vague feeling of inspiration or community energy"
+    ],
+    "plain_meaning": "Not an occasional visitor, but the one always at work in Scripture, prayer, and the soul's own change."
+   },
+   {
+    "id": "alx.term.prayer",
+    "world_word": "prayer (proseuche)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "verbal speech aimed at a divine listener, as the whole of what prayer is",
+     "clearing the mind into a blank, contentless openness"
+    ],
+    "plain_meaning": "Converse with God, spoken or silent. The soul turned toward him without distraction."
+   },
+   {
+    "id": "alx.term.psyche",
+    "world_word": "psyche (soul)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an inner spirit lodged in flesh, waiting to be freed from a material prison",
+     "a poetic word for mind or character with no real referent"
+    ],
+    "plain_meaning": "Not a ghost living inside a body. The whole human person, made for God - alive through the body, not caged in it, and being restored toward the likeness of the one whose image it bears."
+   },
+   {
+    "id": "alx.term.restoration",
+    "world_word": "restoration",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a return to a lost golden-age condition",
+     "a legal reinstatement, like a record wiped clean"
+    ],
+    "plain_meaning": "God's work is restorative. What sin damaged is being repaired - and carried further than where it started, not just reset."
+   },
+   {
+    "id": "alx.term.salvation",
+    "world_word": "salvation (soteria)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "acquittal, a not-guilty verdict from a judge",
+     "a legal record wiped clean"
+    ],
+    "plain_meaning": "Not only a not-guilty verdict, but healing: the soul's own direction turned back toward God."
+   },
+   {
+    "id": "alx.term.scripture-as-address",
+    "world_word": "Scripture",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a set of fixed propositions to be believed",
+     "a collection of ancient documents to be analyzed"
+    ],
+    "plain_meaning": "Scripture is not a historical record of what God once said - it is the Logos speaking now, through the text, to a soul formed to hear."
+   },
+   {
+    "id": "alx.term.son-of-god",
+    "world_word": "the Son",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an honorific for someone unusually holy or favored",
+     "the highest creature God made, closer to God than any other"
+    ],
+    "plain_meaning": "Not an honor for being close to God. Nicaea's own claim - the Son is genuinely God, not the highest thing God made."
+   },
+   {
+    "id": "alx.term.sophia",
+    "world_word": "sophia (wisdom)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "accumulated practical experience or age",
+     "theoretical mastery of ultimate questions"
+    ],
+    "plain_meaning": "What a lifetime of formation grows in a soul. Not knowledge held in the mind - a change seen in how a person perceives, loves, and lives."
+   },
+   {
+    "id": "alx.term.thanatos",
+    "world_word": "thanatos (death)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "death as only a biological event",
+     "a penalty imposed from outside by a judge"
+    ],
+    "plain_meaning": "The ruin that follows when the soul turns from God and loses the knowledge of him. Bodily death is real, but it is where that loss leads."
+   },
+   {
+    "id": "alx.term.theosis",
+    "world_word": "theosis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "becoming a god (polytheism)",
+     "losing your self in God"
+    ],
+    "plain_meaning": "Becoming like God: sharing in God's own life, as far as a creature can. Athanasius wrote that the Word became man that we might be made God."
+   },
+   {
+    "id": "alx.term.transformation",
+    "world_word": "the soul's transformation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "self-help or personal development",
+     "better behavior without a changed direction"
+    ],
+    "plain_meaning": "The soul reoriented by contact with God, down at the level of what it wants. Not self-improvement. Not better behavior with the same old direction."
+   },
+   {
+    "id": "alx.term.word-of-god",
+    "world_word": "the Word",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a synonym for the Bible",
+     "an ancient document with religious authority"
+    ],
+    "plain_meaning": "Not first a name for the Bible. The eternal Word who speaks - who made everything, and now speaks to the soul through Scripture too."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "alx.demo.marriage-ending",
+   "source_id": "alx.limit.marriage",
+   "reason": "passage not located: the cited record is a project record, not a vendored text"
+  },
+  {
+   "record_id": "alx.limit.marriage",
+   "source_id": "alx.source.clement-stromateis",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ]
+}

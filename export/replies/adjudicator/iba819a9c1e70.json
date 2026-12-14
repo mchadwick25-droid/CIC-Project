@@ -1,0 +1,97 @@
+{
+ "item_id": "iba819a9c1e70",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Ruling for the first reader: every factual statement (raza bound to shrara, Eden toward the cross, the harmony, the Jordan and the font) traces to syr.dw.reading, syr.core.syriac or the raza term, and 'each bound to the other' is loose phrasing of typological correspondence, not a factual mismatch."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The wording 'take the text apart as a problem to solve' is lifted from syr.dw.doubt's warning about the Godhead, though the point itself is supported by the raza term's 'closer to meeting than decoding'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It presents Ephrem's raza method as the community's single purpose for reading without marking Aphrahat's plainer typology."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Both readers agree: the first sentence names the approach and the last paragraph names the purpose."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It credits 'our own poet' as the exemplar but folds his theory and Aphrahat's plainer typology into one 'we', which the raza term's not_for warns against."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Ruling for the second reader: the world's imagery is there, but the answer promises to show the poet at work and never does, and the next paragraph opens with an unearned 'So'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Ruling for the second reader: nothing contested is presented as settled, and the modern 'hidden power' synthesis is avoided; the Ephrem-heavy evidence base is a matter of whose view, scored under fidelity to the world."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, with Scripture sung and received through worship, teachers and the covenant."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Ruling for the second reader: it is a sensible length for an open question and direct, and the unkept promise is scored under natural and engaging."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Raza and shrara are explained, but 'the harmony', 'the covenant's practice', 'a single pearl', 'type' and 'the font' are left for the reader to decode."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our purpose was not to take the text apart as a problem to solve.",
+   "source_words": "It was the prying scrutinizer, the one who would take the Godhead apart like a problem to be solved. (syr.dw.doubt); reading is closer to meeting than decoding (syr.term.raza-shrara senses.personal)",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.doubt text and use_note ('only prying scrutiny of the Godhead was warned against'). Both readers' tier 2 is downgraded: the wording is borrowed from the warning about the Godhead, but the cited raza term supports the point for Scripture ('reading is closer to meeting than decoding'; false friend 'mystery (a puzzle waiting to be solved)'), so the visitor is not misled."
+  },
+  {
+   "answer_words": "We read for what the words carried, not only for what they plainly said. A raza is a symbol in Scripture or in the world that is bound to the truth - the shrara - it shows.",
+   "source_words": "the pair at the center of Ephrem's method of reading; not_for: a claim that Aphrahat's plainer typology equals Ephrem's theory",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.term.raza-shrara use_note and senses.evidential; syr.core.syriac caution 9. Both readers' tier 2 is downgraded: the cited syr.core.syriac formation_logic itself states that 'Scripture and the world are read through raza' as the world's way, and the answer names 'our own poet' as the place the method is shown, so what remains is that Aphrahat's plainer typology is not marked."
+  },
+  {
+   "answer_words": "the way type answers type: the Jordan and the font, each bound to the other.",
+   "source_words": "Type answers type: Eden and the cross, the Jordan and the font. Each is bound to shrara, the truth the symbol carries.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: imprecise use of a high-risk term, and 'type' unexplained. syr.core.syriac formation_logic. The second reader's tier 2 is downgraded: type and antitype are linked in this world's reading, so 'each bound to the other' is not false, but after defining raza as bound to the truth it blurs the term, and 'type' is never explained (first reader's tier 3 merged here)."
+  },
+  {
+   "answer_words": "The method itself is best shown by watching our own poet work.",
+   "source_words": "Ephrem's securely genuine hymns perform this method constantly (the Pearl hymns are a sustained example)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: promise not kept. syr.term.raza-shrara senses.evidential. The answer never quotes or describes a hymn, the poet is unnamed, and the next paragraph begins 'So' as though it had. The Pearl passage did not resolve."
+  },
+  {
+   "answer_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "source_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unexplained allusion. Copied from syr.dw.reading without saying that it refers to Ephrem's hymns on the pearl; the Pearl passage did not resolve."
+  },
+  {
+   "answer_words": "the harmony that gave the Gospel its own shape, our teachers, and the covenant's practice",
+   "source_words": "The Gospel is met as one continuous story, the Diatessaron harmony, not as four separate books. At the core of the community stands the qyama, the covenant.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: high-risk terms left unexplained. syr.core.syriac formation_logic explains both, the answer does not, and lexicon syr.term.qyama lists 'covenant (a legal contract between parties)' as a high-risk false friend."
+  }
+ ]
+}

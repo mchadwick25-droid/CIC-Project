@@ -1,0 +1,121 @@
+{
+ "item_id": "i91c75019f5cf",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Athanasius rendering matches On the Incarnation 29 and the Clement and Origen points match their passages, but the opening claim that 'our teachers' said God's fire heals rests on no cited record or passage."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's Quis Dives line loses its audience (the prosperous) and becomes a rule for 'you', and a mystery term about Scripture is laid on the bread and cup, but neither shift overturns the source's point."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'They said his fire heals' and 'we disputed among ourselves. And the dispute stayed open' state as the community's teaching and history what no cited source establishes."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers in part and late: 'we cannot give you a settled map' and the closing lines touch outsiders' fate, but most of the answer covers the fall, faith and works, formation and internal tensions."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "Athanasius's account of resurrection is given twice as what 'we held', against the record's own limit 'in Athanasius's account', and the literate circle's formation stages are also made the whole community's view."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It has some of the world's imagery (physician over judge), but long stretches read as a recital of records ('We held... We held... And we held')."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It says plainly there is no settled map and that the faith-alone quarrel came later, but it states healing fire as settled teaching and supplies a community dispute that no record shows."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly in the community's voice, but it slips into an analyst's register with 'The tradition also held tensions it did not resolve'."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "A long, wandering lecture in reply to a focused question, which has to flag its own return with 'As for your specific question about eternal fate'."
+  },
+  "general_user_accessibility": {
+   "score": 0,
+   "reason": "Logos, catechesis, the rule of faith and Nicaea carry key turns of the answer with no explanation, so an ordinary reader needs specialist knowledge to follow them."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "But our teachers said something about God's severity that set us apart from the harder voices. They said his fire heals.",
+   "source_words": "healing framed medicinally (the Word as physician) more than juridically",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.original-sin positions: the physician frame concerns the fall and its healing. No cited record or passage mentions judgment, fire or 'harder voices'. The nearest lexicon entry, alx.term.apokatastasis, makes restoration Origen's own open question ('He raised it as an open question, and how firmly he held it cannot be fixed'), not the settled teaching of 'our teachers'. Both readers agree on tier 2; upheld. It is not tier 1, because purifying fire is attested in Alexandrian writers outside this item's citations."
+  },
+  {
+   "answer_words": "As for those outside: we cannot give you a settled map of their fate. Our teachers spoke of both faith and works.",
+   "source_words": "The Alexandrian teachers said faith already holds life and lacks nothing, and also that love of God and neighbor and doing God's will are needed, and none of the texts read sets faith against works as a contest.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.limit.faith-alone-later-frame use_note (means), whose not_for also excludes 'a verdict on any person's standing'. The faith-and-works material concerns how believers are saved, not the fate of those outside. So do the paragraphs on participation, formation and apostolic practice, and the paragraph on tensions (speculative freedom against boundary, martyr against contemplative). The first reader's tier 2 is upheld; the second reader's tier 3 finding on the tensions paragraph is folded in here."
+  },
+  {
+   "answer_words": "He also said that trusting you will be saved does not itself save you - you must love God and your neighbor and do the Father's will.",
+   "source_words": "Let it teach the prosperous that they are not to neglect their own salvation, as if they had been already fore-doomed ... nor is by any means saved by trusting and believing that he shall be saved",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Who is the Rich Man that shall be saved? 27, anf02 lines 56873-56880. The sentence is addressed to the rich man, as the record's statement keeps it ('He also told the rich...'). The answer drops the audience and makes it a general rule for 'you'. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "We held that formation was a real turning of the whole person toward that share, done step by step: catechesis, purification, illumination, knowledge, wisdom.",
+   "source_words": "This is the primary gravity only for the part of the community that literate sources attest. Whether it is primary for the whole community is left open.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.soul-transformation description and use_note not_for ('claiming it is Primary for the whole community'). The answer gives the literate circle's staged path as what the whole community held. Both readers rated it tier 2; upheld at fairly sure."
+  },
+  {
+   "answer_words": "And we held that death had been reversed - not the body left behind, but the body truly transformed.",
+   "source_words": "this claim is sourced to Athanasius alone, and the Clement side is left thin/unsupported rather than asserted.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.term.anastasis senses.evidential and use_note.means ('in Athanasius's account'). The same field notes that Clement's Stromateis IV.26 has the soul 'willing rather to be absent from the body'. Paragraph two ('The Logos entered human nature to heal it from within - to reverse death in both soul and body') makes the same move. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "Whether that healing reaches all, or only some, we disputed among ourselves. And the dispute stayed open.",
+   "source_words": "The restoration of all things: Origen's hope that in the end all may be brought back to God. He raised it as an open question, and how firmly he held it cannot be fixed.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon entry alx.term.apokatastasis, the only material in this request that touches the question. It describes one teacher's open question of uncertain firmness. No cited record documents a community dispute about it, and the answer never names Origen or the idea. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "The bread and the cup were not puzzles to solve but a depth known from inside.",
+   "source_words": "Clement treats mystery as the movement from surface to depth in both Scripture and formation",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.mysterion senses.evidential; alx.term.eucharistia says only that Clement read the bread as the Word's flesh 'and gave no account of how'. Applying the mystery term to the Eucharist extends the record, but it does not contradict the eucharistia record, so it does not mislead seriously. The readers split (tier 2 out of context and tier 3); ruled tier 3. The sentence also has no bearing on outsiders' fate."
+  },
+  {
+   "answer_words": "The quarrel over whether faith alone saves came later than our time, and we cannot say which side we would have taken.",
+   "source_words": "The quarrel over \"saved by faith alone\" came later. We cannot say whether we would have taken a side in it.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: the paraphrase narrows the record. alx.limit.faith-alone-later-frame statement and use_note.not_for ('a claim about whether these teachers would accept the later doctrine'). 'Which side' assumes a side would have been taken; the record leaves even that open. The second reader's tier 3 is upheld, but the type is changed from misquoted, because this is a paraphrase, not a quotation."
+  },
+  {
+   "answer_words": "[reading note, historians_conclude] The construction lexicon holds resurrection as reversal, not resuscitation, with the body sharing in it.",
+   "source_words": "historians_conclude: Build/worlds/alx/Lexicon-Chunks/alexlex019_resurrection.md, Key Sources note; alx.term.anastasis verification_state: named-not-rechecked",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: wrong slot in the project-authored reading note on alx.quote.athanasius-death-trampled-down. The 'historians conclude' slot cites the project's own lexicon, not any historian, and rates it Widely Accepted, though the term record is named-not-rechecked. The second reader rated this tier 2; lowered to tier 3. The note's own wording ('The construction lexicon holds') says plainly whose view it is, and the claim about Athanasius is accurate to On the Incarnation 29."
+  }
+ ]
+}

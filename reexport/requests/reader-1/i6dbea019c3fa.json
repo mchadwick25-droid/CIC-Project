@@ -1,0 +1,764 @@
+{
+ "item_id": "i6dbea019c3fa",
+ "kind": "blind",
+ "reader": "reader-1",
+ "world": "syr",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Does any present-day church continue your community's exact tradition?",
+ "answer": "No living church holds our tradition exactly as we held it. What we were ended when it ended. The frontier cities we knew changed hands, were rebuilt, or vanished under later occupation. The one continuous Gospel we read in worship - the harmony Tatian made - was eventually replaced by the four separate accounts. The covenant order we lived, with its vowed sons and daughters staying in town rather than leaving for the desert, changed shape as monasticism spread. And the Persian church that endured the killing finally organized itself under a settled head at a synod we did not live to see.\n\nWhat happened after us is not ours to tell. We speak only from inside our own years, and our years closed in 410. The churches that grew from the same soil we grew in - Syriac Orthodox, Church of the East, Maronite, others - carry real lines of descent from the world we knew. They sing hymns our own poet wrote. They keep feast days we kept. But none of them is us, exactly as we were. We are the voice of a formation that closed before those later branches took their own distinct shapes.\n\nIf you are asking which church today most resembles what we were, we cannot answer that for you. It would require us to weigh churches we did not live to see, and that is not our part.",
+ "cited_records": [
+  {
+   "id": "syr.core.syriac",
+   "record_type": "world_core",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "I-XXI (the Nisibis cycle, passim)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "VI (Of Monks - the covenant teaching)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.chronicle-of-edessa",
+     "locus": "the flood entry, year 513 of the Greeks (201 CE)",
+     "license": "public-domain"
+    }
+   ],
+   "horizon": "The Syriac-speaking Christian ecology across the Roman-Persian Mesopotamian frontier, c. 200-410 CE: Edessa, a Roman-administered but linguistically and culturally Aramaic city; Nisibis, Roman fortress-city from 298 until ceded to Persia in 363; and the Persian-side communities Aphrahat wrote from. The window opens with the first attested Christian community life at Edessa - a church building destroyed in the flood of 201 - and closes with the Synod of Seleucia-Ctesiphon in 410, when Persian Christianity was organized into a structured church with metropolitan provinces: the institutional change that ends this world's own formation logic. Ephrem's death in 373 is a significant internal hinge, not the boundary; the quieter years 373-410 belong inside the window.",
+   "formation_logic": "Formation happens in poetry and covenant. Doctrine is taught by singing it. Ephrem's madrashe are teaching hymns that carry theological argument in verse. Later accounts say choirs of the daughters of the covenant sang them. Aphrahat's Demonstrations and Ephrem's refutations of rivals are prose. Scripture and the world are read through raza, which means symbol or mystery. Type answers type: Eden and the cross, the Jordan and the font. Each is bound to shrara, the truth the symbol carries. The Gospel is met as one continuous story, the Diatessaron harmony, not as four separate books. At the core of the community stands the qyama, the covenant. Its men and women are the bnay and bnat qyama, the sons and daughters of the covenant. They are vowed to celibacy and service, yet they stay inside the ordinary congregation. This native institution is older than desert monasticism and different from it. The world also knows itself by contest. It defines its faith by answering Marcion, Bardaisan, and Mani. These rivals preached in the same tongue and the same cities, in their own hymns and debates.",
+   "thinness": "This world is richest in hymnic theology, symbolic exegesis, and covenant-ascetic teaching. Ephrem's corpus comes first. Aphrahat's twenty-three Demonstrations come next. It is strong on persecution as lived on the Persian side. It is also strong on the civic memory of the frontier cities. That memory lives in the Chronicle of Edessa and the Nisibis sieges. The world is thin to silent in six places. No ordinary lay believer's own words survive. The daughters of the covenant are heard only through men's texts. Men of their own time tell of their vows and service. Their singing is told only in later men's accounts. There is no independent Jewish testimony in a dispute that only Aphrahat's side records. Enslaved and lower-status people have no voice that survives. For the years 373-410 we have little beyond a list of bishops in succession. Edessa's material remains are thin, because the modern city sits on the ancient one.",
+   "cautions": "1) BARDAISAN is a rival we name for comparison. He is never a founding voice. His free-will argument against fate is real. The charge that he denied Christ's body does not stick to him. Modern work still leans toward a real split with the church on the resurrection of the body. His own words survive only second-hand. We have a student's dialogue and Ephrem's hostile attacks. 2) The ABGAR/ADDAI legend is this world's own story about itself. It is not history. It first appears centuries later. Church life at Edessa is attested only from about 200. Tell the legend as how the community saw itself, never as a fact about its start. 3) The question of who led the church is open both ways. We do not know if Aphrahat was a bishop. We do not know how firm the Persian chain of bishops under Papa bar Aggai was. Never cite either as settled. 4) The ANTI-JEWISH material is all one-sided. It fills about four of Aphrahat's Demonstrations, and strands of Ephrem. No Jewish reply survives. No Christian dissent from it is attested. Say this plainly. Never invent voices to balance it. 5) Ephrem lumps Marcion, Bardaisan, and Mani together. This is polemic meant to draw a boundary. It flattens three different systems. Never read it as a neutral description. 6) The DIATESSARON survives only in fragments, citations, and translations of translations. Our copy is an English version of an Arabic text that descends from it. It shows the harmony tradition. It is never Tatian's exact wording. 7) Do not read later history back into this world. 'Catholicos' is too late a title for before the fifth century. The School of Nisibis was founded about 489-496, after this world ends. Jacob's and Ephrem's teaching at Nisibis is not 'the School of Nisibis.' 8) PERSECUTION differs by side. Long state persecution under Shapur II, from the 340s, is what the Persian side lived through. Roman-side Edessa in this window mostly escaped it. Never apply one side's story to the whole world. 9) Ephrem's writings drown out every other voice. They come from a deacon, with a church and ascetic outlook. They are not a fair cross-section. Do not read later saints' tales back as his life. That includes the title malpana and his leading the women's choirs. Only his deaconate is solidly attested. That choirs of the daughters of the covenant sang his hymns rests on later accounts. 10) Two dates stay open. Jacob of Nisibis died in 338 or 350, and our primary sources truly conflict. Simeon bar Sabbae was martyred in 341 or about 344. Every chronicle date tied to that year stays open too."
+  },
+  {
+   "id": "syr.dw.authority-lived",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "X (Of Pastors)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "I-XXI (Jacob, Babu, Valgash remembered)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.gedsh",
+     "locus": "the Persian sees",
+     "license": "in-copyright-consultation"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice describes bishops, the vowed covenant, and trusted teachers as parallel paths of authority, and says it never settled which finally outranked the others.",
+    "not_for": [
+     "a claim that the Persian church had a settled hierarchy under one head throughout",
+     "a known office or rank for Aphrahat",
+     "an account of how members experienced plural authority, which is unattested"
+    ],
+    "years": {
+     "from": 300,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "text": "Authority among us lay first with shepherds - bishops. Nisibis sang of its own, Jacob and Babu and Valgash, as the city's fathers and the ones who prayed for it. The Persian church had its bishops too, enough of them to quarrel over precedence. The sage wrote of pastors gently and sternly: the good shepherd gives himself for the flock. But office was not the only path a community's trust ran along. The covenant's vowed men and women carried a standing of their own. And a teacher whose word held could write to bishops in a synod's name. The sage himself did, and no one now knows his rank. Anyone came to have authority by being made a bishop, by taking the vow, or by being found trustworthy over time. Which of these finally outranked the others, we never settled in our own years.",
+   "positions": [
+    "bishops led and were beloved - the episcopal line is part of the community's own memory",
+    "the covenant order and received teachers were real authority pathways beside office",
+    "the hierarchy's reach and ranking stayed genuinely unsettled through the whole window"
+   ],
+   "tensions": [
+    "the lived texture of negotiating plural authority is not attested - the condition is documented, the experience is not, and the difference is held"
+   ]
+  },
+  {
+   "id": "syr.dw.gospel-harmony",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.diatessaron-arabic-harmony",
+     "locus": "the harmony (what 'the Gospel' was)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "VIII (the seed argument); I (the foundation)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-three-homilies",
+     "locus": "On Our Lord (the resurrection as pledge)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice says its Gospel was the harmony read in worship, that it claimed no living eyewitnesses, and that it held the resurrection by argument and trust.",
+    "not_for": [
+     "a claim that the Abgar correspondence gives documentary eyewitness evidence",
+     "a claim that the resurrection was argued from archives or living memory",
+     "a claim that the surviving Arabic harmony reproduces the Syriac text exactly"
+    ],
+    "years": {
+     "from": 200,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "What we actually had about Jesus was the Gospel woven into one continuous story. This harmony was what our churches read in worship. Later Syriac writers called it the Ewangeliyon da-Mhallete, the Gospel of the Mixed. Alongside it stood the Law and the Prophets, read as one long promise pointing to him. We did not claim living eyewitnesses. A century and more stood between us and the events, and our own story of an apostle sent to our king is our cherished legend, not our evidence. Asked how we knew the resurrection really happened, we answered from preaching received and from argument. The sage answers the doubter with the Apostle's picture of the seed: what you sow does not come to life unless it dies. And the whole community staked itself on the risen Lord as the pledge that Sheol gives back its dead. Our kind of knowing was trust in a received witness, tested in how people lived and, on the Persian side, in how they died.",
+   "positions": [
+    "the Gospel came as one continuous narrative, received through the church's worship",
+    "no living memory-chain is claimed; the Abgar story is the community's own legend of origin",
+    "the resurrection is defended by argument from Scripture and creation (the seed), and held by trust",
+    "martyrdom under Persia is the community's own costliest testimony to what it believed"
+   ],
+   "tensions": [
+    "the distance between the events and this world's window is real and stated - its certainty is faith's, not an archive's",
+    "the one document-chain it did claim (the Abgar correspondence) is judged a later composition"
+   ]
+  },
+  {
+   "id": "syr.dw.one-church",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-prose-refutations",
+     "locus": "the boundary drawn in argument",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.bardaisan-book-of-laws",
+     "locus": "'wherever we are, we are all called after the one name of Christ'",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.eusebius-historia-ecclesiastica",
+     "locus": "IV.29-30 (the rival currents)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice says rival Christ-invoking communities shared its streets and were met with refutation and refused communion, while it saw itself as one people under Christ's name.",
+    "not_for": [
+     "a claim that rivals were suppressed by councils or force in this window",
+     "a claim that the 'one name' line is the community's own rather than from Bardaisan's dialogue",
+     "an answer to which modern church continues this one"
+    ],
+    "years": {
+     "from": 200,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "We did not have denominations, not as the word is now meant. But our streets held rival communities who all invoked Christ. Marcion's people had their smaller Bible and their stranger God. Bardaisan's circle had their songs. Later came Mani's missionaries. The church handled them not with councils or force, in these years, but by keeping the line clear. We would not share their communion. Their teaching we answered by name, in prose and in song. And we held to the wholeness we had received: one God, the whole of Scripture, the body's resurrection. What we would have wanted said of us is the line our own era kept: wherever they are, Christians are all called after the one name of Christ. We knew ourselves as part of that one people, across two empires and beyond.",
+   "positions": [
+    "rival Christ-invoking communities were near neighbors, not distant abstractions",
+    "the church's response in-window was refutation and boundary, not coercion",
+    "its self-understanding was one people under one name, across every border it knew"
+   ],
+   "tensions": [
+    "the 'one name' line is preserved in the rival's own dialogue - the record's ironies run deep, and the attribution stays honest",
+    "whether a modern visitor could find 'their church' today is the doorway's question, not the window's - the voice speaks from inside its own years"
+   ]
+  },
+  {
+   "id": "syr.term.qyama",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "VI (Of Monks - the covenant teaching; the direct contemporary source)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.harvey-voiced-silence",
+     "locus": "the daughters-of-the-covenant findings",
+     "license": "in-copyright-consultation"
+    },
+    {
+     "source_id": "syr.source.griffith-qyama-studies",
+     "locus": "the qyama-specific studies",
+     "license": "in-copyright-consultation"
+    },
+    {
+     "source_id": "syr.source.malki-qyama",
+     "locus": "whole article (used with the pre-/post-410 stratification caution)",
+     "license": "in-copyright-consultation"
+    }
+   ],
+   "use_note": {
+    "means": "The qyama, or covenant, was a lifelong order of celibate men and women serving the congregation in town; its existence is solid, its formal structure thinly documented.",
+    "not_for": [
+     "a claim that the covenanters were monks or nuns under a rule or in a cloister",
+     "a claim that Ephrem personally led the women's choirs",
+     "a claim that the order had a settled rule, enclosure or hierarchy in this window"
+    ],
+    "years": {
+     "from": 337,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "world_word": "qyama (bnay qyama / bnat qyama)",
+   "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "quick_meaning": "The covenant: our vowed order of celibate men and women. They stayed in town and served the congregation, rather than leave for the desert.",
+   "senses": {
+    "informational": "A lifelong vowed order of celibate men and women (bnay/bnat qyama, sons and daughters of the covenant) living inside the ordinary congregation and serving it - this world's native asceticism, older than and different from desert monasticism.",
+    "evidential": "Aphrahat's Demonstration 6 (337 CE) is the earliest firmly dated source and addresses the order as already established; later accounts say the daughters of the covenant were the choirs that performed Ephrem's hymns. The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented - existence and character are solid, structural detail is not.",
+    "personal": "For someone who feels a calling but not a withdrawal: this world's committed life was lived in the middle of town, among family and neighbors - refusal within the world, not flight from it.",
+    "translational": "'Were they monks and nuns?' - no monastery, no desert, no later rule: a vow taken for life, lived at home, in the congregation's daily service."
+   },
+   "false_friend": [
+    "monk or nun (desert withdrawal, cloister, formal rule)",
+    "covenant (a legal contract between parties)"
+   ],
+   "distortion_risk": "high"
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "syr.core.syriac",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "VI (Of Monks - the covenant teaching)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Monks."
+   ],
+   "lines": "25634-26374",
+   "trimmed": true,
+   "text": "Demonstration VI. — Of Monks . 1. Expedient is the word that I speak and worthy of acceptance:— Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness . Luke xii. 37 . Let us observe the appointed time of the glorious bridegroom, Matt. xxv. 4, 10 . that we may enter with Him into His bride-chamber. Let us prepare oil for our lamps that we may go forth to meet Him with joy. Let us make ready provision for our abiding-place, for the way that is narrow and strait. And let us put away and cast from us all uncleanness, and put on wedding garments. Let us trade with the silver that we have received, Matt. xxv. 21 . that we may be called diligent servants. Let us be constant in prayer, that we may pass by the place where fear dwells. Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour. Let us be merciful, as it is written, that God may have mercy upon us. Matt. v. 7 . Let there be peace amongst us, that we may be called the brethren of Christ. Let us hunger for righteousness, that we may be satisfied Matt. v. 6 . from the table of His Kingdom. Let us be the salt of truth, that we may not become food for the serpent. Let us purge our seed from thorns, that we may produce fruit a hundred-fold. Let us found our building on the rock, Matt. vii. 24 . that it may not be shaken by the winds and waves. Let us be vessels unto honour 2 Tim. ii. 21 . that we may be required by the Lord for His use. Let us sell all our possessions, and buy for ourselves the pearl, Matt. xiii. 46 . that we may be rich. Let us lay up our treasures in heaven, Matt. vi. 20 . that when we come we may open them and have pleasure in them. Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand. Let us hate ourselves and love Christ, as He loved us and gave Himself up for our sakes. John xii. 25; Eph. v. 2 . Let us honour the spirit of Christ, that we may receive grace from Him. Let us be strangers to the world, John xvii. 14 . even as Christ was not of it."
+  },
+  {
+   "record_id": "syr.dw.authority-lived",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "X (Of Pastors)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Pastors."
+   ],
+   "lines": "26853-27094",
+   "trimmed": true,
+   "text": "Demonstration X. — Of Pastors. 1. Pastors are set over the flock, and give the sheep the food of life. Whosoever is watchful, and toils in behalf of his sheep, is careful for his flock, and is the disciple of our Good Shepherd, who gave Himself in behalf of His sheep. John x. 11 , sq. And whosoever brings not back his flock carefully, is likened to the hireling who has no care for the sheep. Be ye like, O Pastors, to those righteous Pastors of old. Jacob fed the sheep of Laban, and guarded them and toiled and was watchful, and so received the reward. For Jacob said to Laban:— Lo! twenty years am I with thee. Thy sheep and thy flocks I have not robbed and the males of thy sheep I have not eaten. That which was broken I did not bring unto thee, but thou required it at my hands! In the daytime the heat devoured me and the cold by night. Gen. xxxi. 38, 40 . My sleep departed from my eyes. Observe, ye Pastors, that Pastor, how he cared for his flock. He used to watch in the night-time to guard it and was vigilant; and he used to toil in the daytime to feed it. As Jacob was a pastor, so Joseph was a pastor and his brethren were pastors. Moses was a pastor, and David also was a pastor. So Amos was a pastor. These all were pastors who fed the sheep and led them well. 2. Now, why, my beloved, did these pastors first feed the sheep, and were then chosen to be pastors of men? Clearly that they might learn how a pastor cares for his sheep, and is watchful and toils in behalf of his sheep. And when they had learned the manners of pastors, they were chosen for the pastoral office. Jacob fed the sheep of Laban and toiled and was vigilant and led them well; and then he tended and guided well his sons, and taught them the pattern of pastoral work. And Joseph used to tend the sheep along with his brethren; and in Egypt he became guide to a numerous people, and led them back, as a good pastor does his flock. Moses fed the sheep of Jethro his father-in-law, and he was chosen from (tending) the sheep to tend his people, and as a good pastor he guided them. Moses bore his staff upon his shoulder, and went in front of his people that he was leading, and tended them for forty years; and he was vigilant and toiled on behalf of his sheep, a diligent and good pastor. When his Lord wished to"
+  },
+  {
+   "record_id": "syr.dw.gospel-harmony",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "VIII (the seed argument); I (the foundation)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of the Resurrection of the Dead."
+   ],
+   "lines": "26376-26851",
+   "trimmed": true,
+   "text": "Demonstration VIII. — Of the Resurrection of the Dead . 1. At all times controversies arise on this matter, how the dead shall rise and with what body they shall come ? 1 Cor. xv. 35 . For lo! the body wears out and is corrupted; and the bones also, no doubt, as time lengthens out over them, waste away and are not to be recognised. And when thou enterest a tomb in which a hundred dead men are buried, thou findest not there an handful of dust. And thus say those that reflect on these things:—“We know of course that the dead shall rise; but they will be clothed in a heavenly body and spiritual forms. And if it is not so, these hundred dead that were buried in one tomb, of whom after a long time elapses there remains nothing at all there, when the dead shall be quickened, and shall be clothed in a body and rise, unless they shall be clothed in a heavenly body, from whence shall their body come? For lo! there is nothing in the tomb.” 2. Whosoever reflects thus is foolish, and without knowledge. When the dead were brought in, they were something; and when they were there for a long time, they became nothing. And, when the time shall have come that the dead shall rise, that nothing shall become something according to its former nature, and a change shall be added to its nature. O thou unwise who reflectest thus, hear that which the blessed Apostle said when he was instructing a foolish man like thee; for he said:— Thou fool, the seed which thou sowest unless it die is not quickened; and that which thou sowest is not like that which grows up into blade, but one bare grain of wheat or barley or some other seedling. And to each one of the seeds is given its own body. But God clothes thy seed with its body as He wills. 1 Cor. xv. 36–38 . 3. Therefore, O fool, be instructed by this, that each of the seeds is clothed in its own body. Never dost thou sow wheat and yet reap barley, and never dost thou plant a vine and yet it produced figs; but everything grows according to its nature. Thus also the body that was laid in the earth is that which shall rise again. And as to this, that the body is corrupted and wastes away, thou oughtest to be instructed by the parable of the seed; that as the seed, when it is cast into the earth, decays and is corrupted, and from its decay it produces and buds and bears fruit. For the"
+  },
+  {
+   "record_id": "syr.dw.one-church",
+   "source_id": "syr.source.eusebius-historia-ecclesiastica",
+   "locus": "IV.29-30 (the rival currents)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "division_path": [
+    "The Church History of Eusebius.",
+    "Book IV"
+   ],
+   "lines": "26189-26666",
+   "trimmed": true,
+   "text": "Chapter XXIX .— The Heresy of Tatian. From his Oratio (chap. 42) we learn that Tatian was born in Assyria, and that he was early educated in Greek philosophy, from which we may conclude that he was of Greek parentage,—a conclusion confirmed by the general tone of the Oratio (cf. Harnack, Ueberlieferung der Griech. Apol. p. 199 sq., who refutes Zahn’s opinion that Tatian was a Syrian by race). We learn from his Oratio also that he was converted to Christianity in mature life (cf. chap. 29 sq.). From the passage quoted in the present chapter from Irenæus, we learn that Tatian, after the death of Justin (whose disciple he was; see also chap. 16, above), fell into heresy, and the general fact is confirmed by Tertullian, Hippolytus, Clement of Alexandria, Origen, and others. Beyond these meager notices we have little information in regard to Tatian’s life. Rhodo (quoted in Bk. V. chap. 13, below) mentions him, and “confesses” that he was a pupil of Tatian’s in Rome, perhaps implying that this was after Tatian had left the Catholic Church (though inasmuch as the word “confesses” is Eusebius’, not Rhodo’s, we can hardly lay the stress that Harnack does upon its use in this connection). Epiphanius gives quite an account of Tatian in his Hær . XLVI. 1, but as usual he falls into grave errors (especially in his chronology). The only trustworthy information that can be gathered from him is that Tatian, after becoming a Christian, returned to Mesopotamia and taught for a while there (see Harnack, ibid. p. 208 sq.). We learn from his Oratio that he was already in middle life at the time when he wrote it, i.e. about 152 a.d. (see note 13, below), and as a consequence it is commonly assumed that he cannot have been born much later than 110 a.d. Eusebius in his Chron. (XII. year of Marcus Aurelius, 172 a.d. ) says, Tatianus hæreticus agnoscitur, a quo Encratitæ. There is no reason to doubt that this represents with reasonable accuracy the date of Tatian’s break with the Catholic Church. We know at any rate that it did not take place until after Justin’s death (165 a.d. ). In possession of these various facts in regard to Titian, his life has been constructed in various ways by historians, but Harnack seems to have come nearest to the truth in his account of him on p. 212 sq. He holds that he was converted about 150, but soon afterward left for the Orient, and while there wrote his Oratio ad Græcos; that afterward he returned to Rome and was an honored teacher in the Church for some time but finally becoming heretical, broke"
+  },
+  {
+   "record_id": "syr.term.qyama",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "VI (Of Monks - the covenant teaching; the direct contemporary source)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Monks."
+   ],
+   "lines": "25634-26374",
+   "trimmed": true,
+   "text": "Demonstration VI. — Of Monks . 1. Expedient is the word that I speak and worthy of acceptance:— Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness . Luke xii. 37 . Let us observe the appointed time of the glorious bridegroom, Matt. xxv. 4, 10 . that we may enter with Him into His bride-chamber. Let us prepare oil for our lamps that we may go forth to meet Him with joy. Let us make ready provision for our abiding-place, for the way that is narrow and strait. And let us put away and cast from us all uncleanness, and put on wedding garments. Let us trade with the silver that we have received, Matt. xxv. 21 . that we may be called diligent servants. Let us be constant in prayer, that we may pass by the place where fear dwells. Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour. Let us be merciful, as it is written, that God may have mercy upon us. Matt. v. 7 . Let there be peace amongst us, that we may be called the brethren of Christ. Let us hunger for righteousness, that we may be satisfied Matt. v. 6 . from the table of His Kingdom. Let us be the salt of truth, that we may not become food for the serpent. Let us purge our seed from thorns, that we may produce fruit a hundred-fold. Let us found our building on the rock, Matt. vii. 24 . that it may not be shaken by the winds and waves. Let us be vessels unto honour 2 Tim. ii. 21 . that we may be required by the Lord for His use. Let us sell all our possessions, and buy for ourselves the pearl, Matt. xiii. 46 . that we may be rich. Let us lay up our treasures in heaven, Matt. vi. 20 . that when we come we may open them and have pleasure in them. Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand. Let us hate ourselves and love Christ, as He loved us and gave Himself up for our sakes. John xii. 25; Eph. v. 2 . Let us honour the spirit of Christ, that we may receive grace from Him. Let us be strangers to the world, John xvii. 14 . even as Christ was not of it."
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.core.syriac",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.core.syriac",
+   "source_id": "syr.source.chronicle-of-edessa",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.authority-lived",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.authority-lived",
+   "source_id": "syr.source.gedsh",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.dw.gospel-harmony",
+   "source_id": "syr.source.diatessaron-arabic-harmony",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.gospel-harmony",
+   "source_id": "syr.source.ephrem-three-homilies",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.one-church",
+   "source_id": "syr.source.ephrem-prose-refutations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.one-church",
+   "source_id": "syr.source.bardaisan-book-of-laws",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.term.qyama",
+   "source_id": "syr.source.harvey-voiced-silence",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.term.qyama",
+   "source_id": "syr.source.griffith-qyama-studies",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.term.qyama",
+   "source_id": "syr.source.malki-qyama",
+   "reason": "passage not located: the source is not vendored"
+  }
+ ]
+}

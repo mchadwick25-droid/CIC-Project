@@ -1,0 +1,671 @@
+{
+ "item_id": "ief8f3d78e9dc",
+ "kind": "blind",
+ "reader": "reader-2",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Was scripture your community's sole source of authority, or were there others?",
+ "answer": "We were not working from one closed book held above everything else. What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other. The letters carried between our communities held real weight too. When Rome wrote to Corinth about elders wrongly removed, it pressed its own view of proper order with force. That was authority exercised through correspondence, not through a settled hierarchy or a closed book.\n\nWe also listened to those who spoke as the Spirit prompted - the prophetes, our own word for them. They were welcomed where genuine and tested where doubtful. In some places the settled offices of overseer and elder were taking the prophet's place. So you could say we had at least three sources: the apostles' own writings, the testimony still handed on among us, and the letters that held us together across distance. In places where a prophet still spoke, you could count that as a fourth. None of them stood alone as the one thing every question had to be settled by.",
+ "cited_records": [
+  {
+   "id": "pahc.gravity.translocal-network",
+   "record_type": "gravity",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "whole letter (Rome to Corinth)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "all seven letters, written across a guarded journey",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.polycarp-philippians",
+     "locus": "13 (forwarding Ignatius's letters at the Philippians' own request)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Letters carried between churches hold this world together across cities in place of any central structure.",
+    "not_for": [
+     "a central structure governing the churches"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "name": "Translocal Correspondence Network [PRIMARY]",
+   "description": "Letters carried between churches. They hold this world together across cities in place of any central structure, and they grow stronger under pressure rather than breaking apart.\nThree independent voices or events show it, in both regions. 1 Clement was sent from Rome to step into a dispute at Corinth. Ignatius left a whole set of seven letters. Polycarp forwarded letters on to others (chapter 13). Much depends on this network. Claims to authority are exercised through it. Shared teaching and shared memory depend on letters actually moving. Most of this world's surviving first-hand sources can be explained by what entered this network and survived. It gave members a felt sense of belonging to something larger than their local gathering. It explains a great deal, arguably even the shape of the surviving evidence itself. It appears in all three named regions.\nIt connects with leadership. This is the one link in this whole world that rests on truly independent voices on both sides, not one shared passage doing double duty. Pressure from the state changed how the network was used: Ignatius relied on it precisely because he was under guard. That link is an inference from one episode. It also connects, by inference, with the meaning of martyrdom, since stories of martyrs traveled along this same route. No link is shown with boundary-drawing or with shared worship.\nIt does not depend heavily on any single voice. Here the weight given to the pattern and the strength of the evidence agree: both are high. Voices from Rome (1 Clement) and from Antioch and Asia Minor (Ignatius and Polycarp) independently show churches using letters in the same way. It is the one pattern that does not lean heavily on a single voice.",
+   "manifestations": [
+    "Rome's long letter to Corinth, exercising and publicly demonstrating its own perceived authority to correct another ekklesia",
+    "Ignatius's seven letters, written and dispatched across a guarded journey from Antioch toward Rome",
+    "Polycarp forwarding the collected Ignatius letters onward to Philippi at the Philippians' own request (ch. 13)",
+    "delegations from Ephesus, Magnesia, and Tralles meeting Ignatius at Smyrna"
+   ],
+   "classification": "primary"
+  },
+  {
+   "id": "pahc.story.first-clement-corinthian-dispute",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": "Widely Accepted that Rome intervened this way; Contested on the exact date (traditional c. 96 CE, Welborn's broadened range 80-140 CE - see pahc.contested.first-clement-dating). The letter is anonymous in its own text; attribution to Clement is traditional, not self-declared."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "1, 44, 47",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The church at Rome wrote a long letter to Corinth, which had removed several elders, arguing that men who served blamelessly should not have been removed.",
+    "not_for": [
+     "a bishop exercising jurisdiction over a neighboring diocese",
+     "Corinth's own side of the dispute"
+    ],
+    "years": {
+     "from": 96,
+     "to": 96
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 1,
+   "tellable_as": "The church at Rome writes a long letter to the church at Corinth. Corinth had removed several of its own elders from office. Rome argues that men who served blamelessly should not have been removed.",
+   "text": "In this letter, the church at Rome tells us that the church at Corinth had removed certain presbyters from office - men who had served blamelessly and with honor. (The letter is anonymous in its own text; later tradition names Clement as its author.) The letter addresses the removal directly. Through example after example of jealousy and strife destroying what unity had built, it argues that the Corinthians' action broke proper order. And it calls on those who started the revolt to submit to the presbyters. The letter does not claim any formal jurisdiction over Corinth. It does not command, in the tone of a later church authority. It appeals - at length, and with real theological seriousness - as one church writing to another out of concern. Rome's own letter tells us Rome believed a dispute in a sister church was its business to address, even without any power to force a result.",
+   "telling": "The church at Corinth had removed some of its presbyters, its elders, from office. The church at Rome answered with a long letter. It names no author, though later tradition says Clement wrote it. We usually date it around 96, though it may be as late as 140.\n\nRome's letter says the presbyters had served blamelessly and with honor. Only Rome's letter survives, and Corinth's own side of the dispute is lost.\n\nThe letter takes up the removal directly. It gives example after example of jealousy and strife destroying what unity had built. Rome wrote as one church to another, out of concern. It could only appeal, and it gave no orders the way a later church authority would.\n\nCorinth's action, the letter argues, broke proper order, and it calls on those who started the revolt to submit to the presbyters.",
+   "absent_detail": "Corinth's own side of the dispute does not survive - only Rome's letter does. Why the Corinthian presbyters were actually removed, and what happened to anyone who still disagreed after Rome's letter arrived, is not something this world's own texts say.",
+   "modern_contrast": "A modern reader often hears an unrequested letter correcting another church's leadership choices as a bishop exercising jurisdiction over a neighboring diocese. This world's own record frames it differently: Rome had no such authority to compel Corinth - this is a peer appeal, grounded in a shared apostolic inheritance and long-serving presbyters' own claim to blameless service, not a command backed by office.\n"
+  },
+  {
+   "id": "pahc.term.prophetes",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "corroborating",
+    "formation_confidence": "Documented",
+    "divergence_note": "Documented within the Didache's own community - the tests are its text, wording-verified against vendored anf07 - but single-source; not established as universal practice across this world's other communities."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "11-13 ('not every one that speaketh in the Spirit is a prophet'; the two-day rule; 'if he ask money, he is a false prophet'; 15:1's transition)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "One who speaks as the Spirit prompts, welcomed where genuine and tested where doubtful, while settled offices are in places taking the prophet's role.",
+    "not_for": [
+     "a predictor of the future",
+     "a figure already extinct by this period"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "world_word": "prophetes",
+   "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place.",
+   "quick_meaning": "One who speaks as the Spirit prompts - still met at the door, and carefully tested. Settled offices are slowly taking the prophet's place.",
+   "senses": {
+    "informational": "Prophets still move between communities: those who speak under the Spirit's prompting, who may even give thanks at the table if genuine. The Didache's tests are concrete and unsentimental: a true apostle stays a day, maybe two - three days makes him false; if he asks money for himself, false; if he does not practice what he teaches, false. By their ways shall the false prophet and the prophet be known.",
+    "evidential": "All of this is one community's manual - the same text that, in nearly the same breath, tells communities to appoint bishops and deacons 'for they also render to you the service of prophets and teachers.' The transition from wandering charism to settled office is caught mid-motion in a single document; how it ran elsewhere, no source of this world says.",
+    "personal": "Behind the testing rules lay a real vulnerability: a stranger at the door claiming the Spirit. The manual even had a word for the exploiter, a Christ-monger, one who makes a trade of Christ.",
+    "translational": "When belief was disputed, who had the right to decide? Here is one answer in practice: not a council, not yet everywhere a bishop - a community testing the speaker's own conduct against what it had already received."
+   },
+   "false_friend": [
+    "a predictor of the future",
+    "a figure already extinct by this period (they are still arriving at the door)"
+   ],
+   "distortion_risk": "medium"
+  },
+  {
+   "id": "pahc.witness.scripture-and-testimony",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "42, 44 (apostolic testimony as the measure of legitimacy, alongside Scripture)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.justin-first-apology",
+     "locus": "59-60 (Moses read as older than, and the source drawn on by, Plato)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Scripture was read alongside living apostolic testimony, and Genesis served Justin's argument that Moses preceded and taught Plato, not a science debate.",
+    "not_for": [
+     "a claim that this world treated a closed Bible as its only authority",
+     "a position in the modern creation-versus-evolution debate"
+    ],
+    "years": {
+     "from": 80,
+     "to": 157
+    },
+    "status": "reviewed"
+   },
+   "text": "We were not working from one closed book held above everything else. What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other. As for Genesis and science - that fight had not been invented yet. We cannot answer it the way you're asking it. Where we did use the opening of Genesis, it was for something else entirely. One of us, Justin, argued Moses wrote long before Plato. He argued Plato himself had drawn on Moses' own account of creation. That was our argument: who came first, and who borrowed from whom.",
+   "positions": [
+    "Scripture was not this world's only authority - it was read alongside living apostolic testimony, which for this world was not yet a separate, lesser thing but part of the same measure of what was legitimate.",
+    "Reading Genesis 'as science,' in the sense of a modern dispute between a literal creation week and evolution, is not a question this world's own texts ask - that framing belongs to a debate that did not yet exist. Where this world's own voices do use Genesis's creation account, it is to argue Moses was older than, and the true source behind, Greek philosophy - Justin argues Plato himself drew on Moses."
+   ],
+   "tensions": [
+    "This world did not have a closed Bible in the later sense at all - what later became the New Testament was still forming alongside a living stream of apostolic letters, teaching, and testimony. Asking whether 'the Bible' was our only authority applies a later, settled category to a world that had not settled it yet."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.gravity.translocal-network",
+   "source_id": "pahc.source.polycarp-philippians",
+   "locus": "13 (forwarding Ignatius's letters at the Philippians' own request)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "POLYCARP",
+    "Epistle to the Philippians",
+    "Chapter XIII.—Concerning the transmission of epistles."
+   ],
+   "lines": "3603-3632",
+   "trimmed": false,
+   "text": "Chapter XIII.—Concerning the transmission of epistles. Both you and Ignatius Comp. Ep. of Ignatius to Polycarp, chap. viii. wrote to me, that if any one went [from this] into Syria, he should carry your letter Or, “letters.” with him; which request I will attend to if I find a fitting opportunity, either personally, or through some other acting for me, that your desire may be fulfilled. The Epistles of Ignatius written by him Reference is here made to the two letters of Ignatius, one to Polycarp himself, and the other to the church at Smyrna. to us, and all the rest [of his Epistles] which we have by us, we have sent to you, as you requested. They are subjoined to this Epistle, and by them ye may be greatly profited; for they treat of faith and patience, and all things that tend to edification in our Lord. Any Henceforth, to the end, we have only the Latin version. more certain information you may have obtained respecting both Ignatius himself, and those that were The Latin version reads “are,” which has been corrected as above. with him, have the goodness to make known Polycarp was aware of the death of Ignatius (chap. ix.), but was as yet apparently ignorant of the circumstances attending it. [Who can fail to be touched by these affectionate yet entirely calm expressions as to his martyred friend and brother? Martyrdom was the habitual end of Christ’s soldiers, and Polycarp expected his own; hence his restrained and temperate words of interest.] to us."
+  },
+  {
+   "record_id": "pahc.story.first-clement-corinthian-dispute",
+   "source_id": "pahc.source.first-clement",
+   "locus": "1, 44, 47",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter I.—The salutation. Praise of the Corinthians before the breaking forth of schism among them."
+   ],
+   "lines": "514-553",
+   "trimmed": false,
+   "text": "Chapter I.—The salutation. Praise of the Corinthians before the breaking forth of schism among them. The Church of God which sojourns at Rome, to the Church of God sojourning at Corinth, to them that are called and sanctified by the will of God, through our Lord Jesus Christ: Grace unto you, and peace, from Almighty God through Jesus Christ, be multiplied. Owing, dear brethren, to the sudden and successive calamitous events which have happened to ourselves, we feel that we have been somewhat tardy in turning our attention to the points respecting which you consulted us; [Note the fact that the Corinthians asked this of their brethren, the personal friends of their apostle St. Paul. Clement’s own name does not appear in this Epistle.] and especially to that shameful and detestable sedition, utterly abhorrent to the elect of God, which a few rash and self-confident persons have kindled to such a pitch of frenzy, that your venerable and illustrious name, worthy to be universally loved, has suffered grievous injury. Literally, “is greatly blasphemed.” For who ever dwelt even for a short time among you, and did not find your faith to be as fruitful of virtue as it was firmly established? Literally, “did not prove your all-virtuous and firm faith.” Who did not admire the sobriety and moderation of your godliness in Christ? Who did not proclaim the magnificence of your habitual hospitality? And who did not rejoice over your perfect and well-grounded knowledge? For ye did all things without respect of persons, and walked in the commandments of God, being obedient to those who had the rule over you, and giving all fitting honour to the presbyters among you. Ye enjoined young men to be of a sober and serious mind; ye instructed your wives to do all things with a blameless, becoming, and pure conscience, loving their husbands as in duty bound; and ye taught them that, living in the rule of obedience, they should manage their household affairs becomingly, and be in every respect marked by discretion."
+  },
+  {
+   "record_id": "pahc.term.prophetes",
+   "source_id": "pahc.source.didache",
+   "locus": "11-13 ('not every one that speaketh in the Spirit is a prophet'; the two-day rule; 'if he ask money, he is a false prophet'; 15:1's transition)",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles"
+   ],
+   "lines": "13008-13079",
+   "trimmed": true,
+   "text": "Chapter XI. The Apostolic Constitutions (vii. 27) present scarcely any parallel to this chapter, which points to an earlier period, when ecclesiastical polity was less developed, and the travelling “Apostles” and “Prophets” here spoken of were numerous. [ -->Elucidation II -->.] —Concerning Teachers, Apostles, and Prophets. 1. Whosoever, therefore, cometh and teacheth you all these things that have been said before, receive him. This refers to all teachers, more fully described afterwards. 2. But if the teacher himself turn Lit. “being turned:” i.e. turned from the truth, perverted. and teach another doctrine to the destruction of this, hear him not; but if he teach so as to increase righteousness and the knowledge of the Lord, receive him as the Lord. 3. But concerning the apostles and prophets, according to the decree of the Gospel, thus do. 4. Let every apostle that cometh to you be received as the Lord. Matt. x. 40 . The mention of apostles here has caused much discussion, but there are many indications that travelling evangelists were thus termed for some time after the apostolic age. Bishop Lightfoot has shown, that, even in the New Testament, a looser use of the term applied it to others than the Twelve. Comp. Rom. xvi. 7 ; 1 Cor. xv. 5, 7 (?); Gal. i. 19 ; 1 Thess. ii. 6 : also, as applied to Barnabas , Acts xiv. 4, 14 . 5. But he shall not remain except one day; but if there be need, also the next; but if he remain three days, he is a false prophet. 6. And when the apostle goeth away, let him take nothing but bread until he lodgeth; Reach a place where he can lodge. but if he ask money, he is a false prophet. 7. And every prophet that speaketh in the Spirit Under the influence of the charismatic gift spoken of in 1 Cor. xii. 3 , xiv. 2. Another indication of an early date. ye shall neither try nor judge; for every sin shall be forgiven, but this sin shall not be forgiven. Probably a reference to the sin against the Holy Spirit. Matt. xii. 31, 32 ; Mark iii. 29, 30 . 8. But not every one that speaketh in the Spirit is a prophet; but only if he hold the ways of the Lord. Therefore from their ways shall the false prophet and the prophet be known. 9. And every prophet who ordereth a meal Probably a love-feast, commanded by the prophet in his peculiar utterance. in the Spirit eateth not from it, except indeed he be a false prophet; 10. and every prophet who teacheth the truth, if he do not what he teacheth,"
+  },
+  {
+   "record_id": "pahc.witness.scripture-and-testimony",
+   "source_id": "pahc.source.first-clement",
+   "locus": "42, 44 (apostolic testimony as the measure of legitimacy, alongside Scripture)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter XLII.—The order of ministers in the Church."
+   ],
+   "lines": "1840-1870",
+   "trimmed": false,
+   "text": "Chapter XLII.—The order of ministers in the Church. The apostles have preached the Gospel to us from Or, “by the command of.” the Lord Jesus Christ; Jesus Christ [has done so] from Or, “by the command of.” God. Christ therefore was sent forth by God, and the apostles by Christ. Both these appointments, Literally, “both things were done.” then, were made in an orderly way, according to the will of God. Having therefore received their orders, and being fully assured by the resurrection of our Lord Jesus Christ, and established Or, “confirmed by.” in the word of God, with full assurance of the Holy Ghost, they went forth proclaiming that the kingdom of God was at hand. And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, Or, “having tested them in spirit.” to be bishops and deacons of those who should afterwards believe. Nor was this any new thing, since indeed many ages before it was written concerning bishops and deacons. For thus saith the Scripture in a certain place, “I will appoint their bishops Or, “overseers.” in righteousness, and their deacons Or, “servants.” in faith.” Isa. lx. 17 , Sept.; but the text is here altered by Clement. The LXX. have “I will give thy rulers in peace, and thy overseers in righteousness.”"
+  },
+  {
+   "record_id": "pahc.witness.scripture-and-testimony",
+   "source_id": "pahc.source.justin-first-apology",
+   "locus": "59-60 (Moses read as older than, and the source drawn on by, Plato)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "JUSTIN MARTYR",
+    "The First Apology"
+   ],
+   "lines": "16149-16223",
+   "trimmed": true,
+   "text": "Chapter LIX.—Plato’s obligation to Moses. And that you may learn that it was from our teachers—we mean the account given through the prophets— that Plato borrowed his statement that God, having altered matter which was shapeless, made the world, hear the very words spoken through Moses, who, as above shown, was the first prophet, and of greater antiquity than the Greek writers; and through whom the Spirit of prophecy, signifying how and from what materials God at first formed the world, spake thus: “In the beginning God created the heaven and the earth. And the earth was invisible and unfurnished, and darkness was upon the face of the deep; and the Spirit of God moved over the waters. And God said, Let there be light; and it was so.” So that both Plato and they who agree with him, and we ourselves, have learned, and you also can be convinced, that by the word of God the whole world was made out of the substance spoken of before by Moses. And that which the poets call Erebus, we know was spoken of formerly by Moses. Comp. Deut. xxxii. 22 . Chapter LX.—Plato’s doctrine of the cross. And the physiological discussion Literally, “that which is treated physiologically.” concerning the Son of God in the Timæus of Plato, where he says, “He placed him crosswise He impressed him as a χιασμα , i.e., in the form of the letter χ upon the universe. Plato is speaking of the soul of the universe. [Timæus, Opp., vol. ix. p. 314. And see note of Langus (p. 37) on p. 113 of Grabe. Here crops out the Platonic philosopher speaking after the fashion of his contemporaries, perhaps to conciliate his sovereign. See Professor Jowett’s Introduction to the Timæus , which will aid the students.] in the universe,” he borrowed in like manner from Moses; for in the writings of Moses it is related how at that time, when the Israelites went out of Egypt and were in the wilderness, they fell in with poisonous beasts, both vipers and asps, and every kind of serpent, which slew the people; and that Moses, by the inspiration and influence of God, took brass, and made it into the figure of a cross, and set it in the holy tabernacle, and said to the people, “If ye look to this figure, and believe, ye shall be saved thereby.” Num. xxi. 8 . And when this was done, it is recorded that the serpents died, and it is handed down that the people thus escaped death. Which things Plato reading, and not accurately understanding, and not apprehending that it was the figure of the cross, but taking it to be"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "pahc.gravity.translocal-network",
+   "source_id": "pahc.source.first-clement",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.gravity.translocal-network",
+   "source_id": "pahc.source.ignatius-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ]
+}

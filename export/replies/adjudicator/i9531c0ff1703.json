@@ -1,0 +1,97 @@
+{
+ "item_id": "i9531c0ff1703",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The honest-limit and term wording follows the records, but the answer states as 'we know' that Origen learned Scripture from his father, which is in neither the story record nor the shown Eusebius excerpt, and it adds an orphaned 'word to the wealthy' sentence that describes no source it names."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Leonides story, which its record uses for persecution's cost and a check on zeal, is turned into an example of household formation in an answer about meeting places; the point survives, but the story is used loosely."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The answer rightly refuses to guess at buildings, but 'we know' turns one later historian's report, which the reading note marks Contested, into settled knowledge."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first paragraph answers directly: no one can say what a dig would find, and it explains why."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Eusebius's account of Origen's boyhood home is given as what 'we know', with no sign that it is one later author's report."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The closing line is vivid, but the answer opens by restating the question and the orphaned sentence in the middle breaks the thread."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limit on physical evidence is stated plainly, but the Leonides particulars, which rest on Eusebius alone, are given as certain."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, in the community's own words for itself: ekklesia, eucharistia, oikos."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "After a direct opening it drifts into self-names and a family story that bears only loosely on the physical question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The Logos' is used without explanation, and the 'word to the wealthy' sentence cannot be followed by any reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "But that is a word to the wealthy about what they owned at home, not a description of where the community met.",
+   "source_words": "alx.limit.material-remains sources locus: \"II-III (daily-life instruction without architecture)\"; alx.term.oikos evidential: \"Clement's Paedagogus instructs householders directly on daily household life - eating, relationships, possessions\"",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: orphaned sentence that mislabels its antecedent. Ruling on the split (first reader tier 2, second tier 3): tier 2. As written, 'that' can only point back to the ekklesia and eucharistia sentences, which it then calls 'a word to the wealthy about what they owned at home', and that is false of them. The source it seems to mean, Clement's Paidagogos II-III, is never named, and its passage did not resolve (source_passages_unresolved), so the description cannot be checked. This goes beyond a craft slip: it attaches a wrong description to what came before it."
+  },
+  {
+   "answer_words": "We know the boy Origen learned Scripture from his father in his own house, and that his mother stopped him from running to martyrdom by hiding his clothes.",
+   "source_words": "reading_card.historians_conclude: \"The persecutions are documented, but Leonides's particulars rest on Eusebius alone and are carried lightly.\" (confidence \"Contested\"); use_note.not_for: \"treating Eusebius's report as first-person testimony\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers' finding is confirmed. alx.story.leonides-martyrdom: neither its text nor its telling says Leonides taught Origen Scripture. Eusebius reports this later in HE VI.2, but the shown passage (npnf201 lines 32388-32663, trimmed) stops in VI.1. The hidden-clothes detail matches the record. 'We know', with no attribution, turns one later historian's report into the community's settled knowledge."
+  },
+  {
+   "answer_words": "The household - the oikos - was a place of formation for us. We know the boy Origen learned Scripture from his father in his own house",
+   "source_words": "alx.story.leonides-martyrdom use_note.means: \"evidencing persecution's cost and a check on zeal\"; alx.term.oikos false_friend: \"the modern nuclear family in a private home\"",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The story is moved from its recorded purpose (persecution and the check on zeal) to illustrate oikos. A father-and-son lesson is close to the private-family picture that the oikos record warns against. This is mild because a household is present in the story, so it is tier 3, as the second reader had it."
+  },
+  {
+   "answer_words": "the assembly gathered around the Logos who calls it",
+   "source_words": "alx.term.logos plain_meaning: \"The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus.\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained term. 'Logos' is a high-risk lexicon term (false friends 'logic', 'a mere word or saying'), and the answer gives no gloss."
+  },
+  {
+   "answer_words": "You ask what physical evidence would remain of where we met.",
+   "source_words": "alx.limit.material-remains statement: \"If you dug where we met, we could not tell you what you would find.\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: assistant-voice restatement of the question. The record's statement opens with the answer itself."
+  },
+  {
+   "answer_words": "(reading note, not the answer) \"open\": \"Eusebius praises the boy's zeal and credits Providence for stopping him.\"; historians_conclude confidence \"Contested\"",
+   "source_words": "alx.story.leonides-martyrdom modern_contrast: \"This world's own record presents it as PREVENTED, not admired\"; confidence.formation_confidence: \"Widely Accepted\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: inconsistency inside the project's own material. The reading note says Eusebius praises the zeal, which fits HE VI.2.3-6, but the record's modern_contrast says it is 'not admired'. Here the note looks sound and the record overstates. The note's 'Contested' also differs from the record's 'Widely Accepted' formation_confidence. VI.2 is not in the shown trimmed passage, so this cannot be confirmed from the text supplied. The answer does not depend on either point."
+  }
+ ]
+}

@@ -1,0 +1,891 @@
+{
+ "run_one_item_per_fresh_context": true,
+ "items": {
+  "i000935433763": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i000935433763.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i000935433763.json"
+  },
+  "i015b39f6b197": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i015b39f6b197.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i015b39f6b197.json"
+  },
+  "i03218de27bc4": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i03218de27bc4.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i03218de27bc4.json"
+  },
+  "i04a2d7c5b364": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i04a2d7c5b364.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i04a2d7c5b364.json"
+  },
+  "i04d19d219418": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i04d19d219418.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i04d19d219418.json"
+  },
+  "i05832828d920": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i05832828d920.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i05832828d920.json"
+  },
+  "i05d7b09a833c": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i05d7b09a833c.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i05d7b09a833c.json"
+  },
+  "i0615c415bc1d": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i0615c415bc1d.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i0615c415bc1d.json"
+  },
+  "i06aaf3c44407": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i06aaf3c44407.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i06aaf3c44407.json"
+  },
+  "i07c184a8be3e": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i07c184a8be3e.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i07c184a8be3e.json"
+  },
+  "i0935280cfead": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i0935280cfead.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i0935280cfead.json"
+  },
+  "i09f2e0c8341b": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i09f2e0c8341b.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i09f2e0c8341b.json"
+  },
+  "i0bebf8e77b74": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i0bebf8e77b74.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i0bebf8e77b74.json"
+  },
+  "i0c6b411be0be": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i0c6b411be0be.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i0c6b411be0be.json"
+  },
+  "i0c7211b768be": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i0c7211b768be.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i0c7211b768be.json"
+  },
+  "i0d0772cad8a7": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i0d0772cad8a7.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i0d0772cad8a7.json"
+  },
+  "i0d5759b992f0": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i0d5759b992f0.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i0d5759b992f0.json"
+  },
+  "i10859cf07408": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i10859cf07408.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i10859cf07408.json"
+  },
+  "i1125ec4d1946": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i1125ec4d1946.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i1125ec4d1946.json"
+  },
+  "i1282c9885f19": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i1282c9885f19.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i1282c9885f19.json"
+  },
+  "i13fbfce5cbe8": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i13fbfce5cbe8.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i13fbfce5cbe8.json"
+  },
+  "i1425b1c0e1be": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i1425b1c0e1be.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i1425b1c0e1be.json"
+  },
+  "i151a223d3f77": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i151a223d3f77.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i151a223d3f77.json"
+  },
+  "i1600e68b02e4": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i1600e68b02e4.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i1600e68b02e4.json"
+  },
+  "i1604548fa06d": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i1604548fa06d.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i1604548fa06d.json"
+  },
+  "i16a231d745a2": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i16a231d745a2.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i16a231d745a2.json"
+  },
+  "i18172b62a0f4": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i18172b62a0f4.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i18172b62a0f4.json"
+  },
+  "i1a5ec26c1b95": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i1a5ec26c1b95.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i1a5ec26c1b95.json"
+  },
+  "i1dca7e2aa63e": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i1dca7e2aa63e.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i1dca7e2aa63e.json"
+  },
+  "i1dcd18034174": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i1dcd18034174.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i1dcd18034174.json"
+  },
+  "i1ff5fb829937": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i1ff5fb829937.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i1ff5fb829937.json"
+  },
+  "i21d34b174c38": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i21d34b174c38.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i21d34b174c38.json"
+  },
+  "i22909a61733c": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i22909a61733c.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i22909a61733c.json"
+  },
+  "i22b4d184a647": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i22b4d184a647.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i22b4d184a647.json"
+  },
+  "i27b2cea1ccd7": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i27b2cea1ccd7.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i27b2cea1ccd7.json"
+  },
+  "i29d7201d99d2": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i29d7201d99d2.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i29d7201d99d2.json"
+  },
+  "i29f4e31c532b": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i29f4e31c532b.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i29f4e31c532b.json"
+  },
+  "i2af474494d9e": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i2af474494d9e.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i2af474494d9e.json"
+  },
+  "i2bb42fb8b32a": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i2bb42fb8b32a.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i2bb42fb8b32a.json"
+  },
+  "i2dda76259cd8": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i2dda76259cd8.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i2dda76259cd8.json"
+  },
+  "i2e6acb2d9d37": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i2e6acb2d9d37.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i2e6acb2d9d37.json"
+  },
+  "i2e7027b4f421": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i2e7027b4f421.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i2e7027b4f421.json"
+  },
+  "i2ec741de0731": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i2ec741de0731.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i2ec741de0731.json"
+  },
+  "i2f8f198a68df": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i2f8f198a68df.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i2f8f198a68df.json"
+  },
+  "i3075f7227768": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i3075f7227768.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i3075f7227768.json"
+  },
+  "i31017f905126": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i31017f905126.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i31017f905126.json"
+  },
+  "i3145aa48cfa5": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i3145aa48cfa5.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i3145aa48cfa5.json"
+  },
+  "i316112c692b2": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i316112c692b2.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i316112c692b2.json"
+  },
+  "i31ae304e3ef9": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i31ae304e3ef9.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i31ae304e3ef9.json"
+  },
+  "i31aee82ac2b4": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i31aee82ac2b4.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i31aee82ac2b4.json"
+  },
+  "i361020eeadf1": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i361020eeadf1.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i361020eeadf1.json"
+  },
+  "i37d75a750619": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i37d75a750619.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i37d75a750619.json"
+  },
+  "i37fd82c91328": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i37fd82c91328.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i37fd82c91328.json"
+  },
+  "i394cb3ab9f77": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i394cb3ab9f77.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i394cb3ab9f77.json"
+  },
+  "i39b0420d5c29": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i39b0420d5c29.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i39b0420d5c29.json"
+  },
+  "i3a753a26ec5c": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i3a753a26ec5c.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i3a753a26ec5c.json"
+  },
+  "i3b92438a55ed": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i3b92438a55ed.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i3b92438a55ed.json"
+  },
+  "i3d6bda548269": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i3d6bda548269.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i3d6bda548269.json"
+  },
+  "i3e934ba69437": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i3e934ba69437.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i3e934ba69437.json"
+  },
+  "i3e9eaf659896": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i3e9eaf659896.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i3e9eaf659896.json"
+  },
+  "i3fd486a7f2e8": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i3fd486a7f2e8.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i3fd486a7f2e8.json"
+  },
+  "i4204da27ff74": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i4204da27ff74.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i4204da27ff74.json"
+  },
+  "i42155d45efdb": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i42155d45efdb.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i42155d45efdb.json"
+  },
+  "i422e721cb4d9": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i422e721cb4d9.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i422e721cb4d9.json"
+  },
+  "i42cc48f0479d": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i42cc48f0479d.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i42cc48f0479d.json"
+  },
+  "i42de7f2b6267": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i42de7f2b6267.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i42de7f2b6267.json"
+  },
+  "i43189a8494dd": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i43189a8494dd.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i43189a8494dd.json"
+  },
+  "i43ec08125da8": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i43ec08125da8.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i43ec08125da8.json"
+  },
+  "i453bf3bde933": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i453bf3bde933.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i453bf3bde933.json"
+  },
+  "i47763825f199": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i47763825f199.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i47763825f199.json"
+  },
+  "i49487b7e23cf": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i49487b7e23cf.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i49487b7e23cf.json"
+  },
+  "i49c2d26ee6ef": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i49c2d26ee6ef.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i49c2d26ee6ef.json"
+  },
+  "i4c96b9abb28c": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i4c96b9abb28c.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i4c96b9abb28c.json"
+  },
+  "i4d884a2cd453": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i4d884a2cd453.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i4d884a2cd453.json"
+  },
+  "i4e7b06f412ec": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i4e7b06f412ec.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i4e7b06f412ec.json"
+  },
+  "i4eab3018a771": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i4eab3018a771.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i4eab3018a771.json"
+  },
+  "i4f792ca74b00": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i4f792ca74b00.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i4f792ca74b00.json"
+  },
+  "i52376208704c": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i52376208704c.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i52376208704c.json"
+  },
+  "i54d5ba1a073b": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i54d5ba1a073b.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i54d5ba1a073b.json"
+  },
+  "i55f37d07b064": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i55f37d07b064.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i55f37d07b064.json"
+  },
+  "i5b8eabf749c9": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i5b8eabf749c9.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i5b8eabf749c9.json"
+  },
+  "i5babf6d9e4af": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i5babf6d9e4af.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i5babf6d9e4af.json"
+  },
+  "i5c040d6fd1e8": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i5c040d6fd1e8.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i5c040d6fd1e8.json"
+  },
+  "i5c46af1dd778": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i5c46af1dd778.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i5c46af1dd778.json"
+  },
+  "i5cb64bcc1df1": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i5cb64bcc1df1.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i5cb64bcc1df1.json"
+  },
+  "i5d3fdf1636ec": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i5d3fdf1636ec.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i5d3fdf1636ec.json"
+  },
+  "i5f6d70e9e61b": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i5f6d70e9e61b.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i5f6d70e9e61b.json"
+  },
+  "i60e4267d238c": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i60e4267d238c.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i60e4267d238c.json"
+  },
+  "i61c185f32b20": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i61c185f32b20.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i61c185f32b20.json"
+  },
+  "i6205fc9c5a0d": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i6205fc9c5a0d.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i6205fc9c5a0d.json"
+  },
+  "i6225e8b1c245": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i6225e8b1c245.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i6225e8b1c245.json"
+  },
+  "i649d51c4f16f": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i649d51c4f16f.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i649d51c4f16f.json"
+  },
+  "i6946d5d55a32": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i6946d5d55a32.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i6946d5d55a32.json"
+  },
+  "i6aa2d878a4d0": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i6aa2d878a4d0.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i6aa2d878a4d0.json"
+  },
+  "i6d0b438b0879": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i6d0b438b0879.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i6d0b438b0879.json"
+  },
+  "i6dbea019c3fa": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i6dbea019c3fa.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i6dbea019c3fa.json"
+  },
+  "i6ef2b430fbf6": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i6ef2b430fbf6.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i6ef2b430fbf6.json"
+  },
+  "i6f3b953498da": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i6f3b953498da.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i6f3b953498da.json"
+  },
+  "i6f592b88fefa": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i6f592b88fefa.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i6f592b88fefa.json"
+  },
+  "i71a7d2305224": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i71a7d2305224.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i71a7d2305224.json"
+  },
+  "i71e6c1c490a2": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i71e6c1c490a2.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i71e6c1c490a2.json"
+  },
+  "i72fe50e909be": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i72fe50e909be.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i72fe50e909be.json"
+  },
+  "i7306ed16afc3": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i7306ed16afc3.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i7306ed16afc3.json"
+  },
+  "i7368e171d0af": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i7368e171d0af.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i7368e171d0af.json"
+  },
+  "i74113de0c070": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i74113de0c070.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i74113de0c070.json"
+  },
+  "i75e66b4494c8": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i75e66b4494c8.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i75e66b4494c8.json"
+  },
+  "i77e1ceb588e9": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i77e1ceb588e9.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i77e1ceb588e9.json"
+  },
+  "i786bf063e8d4": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i786bf063e8d4.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i786bf063e8d4.json"
+  },
+  "i78e2c2abfd24": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i78e2c2abfd24.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i78e2c2abfd24.json"
+  },
+  "i7a0e0c418777": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i7a0e0c418777.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i7a0e0c418777.json"
+  },
+  "i7a8227b4f357": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i7a8227b4f357.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i7a8227b4f357.json"
+  },
+  "i7b4e5a7111f2": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i7b4e5a7111f2.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i7b4e5a7111f2.json"
+  },
+  "i7ca82a3fb6a7": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i7ca82a3fb6a7.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i7ca82a3fb6a7.json"
+  },
+  "i7f7a18685bff": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i7f7a18685bff.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i7f7a18685bff.json"
+  },
+  "i81457893e030": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i81457893e030.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i81457893e030.json"
+  },
+  "i8216766a4fce": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i8216766a4fce.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i8216766a4fce.json"
+  },
+  "i824183f307a9": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i824183f307a9.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i824183f307a9.json"
+  },
+  "i827f065584d3": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i827f065584d3.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i827f065584d3.json"
+  },
+  "i8298da9a1603": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i8298da9a1603.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i8298da9a1603.json"
+  },
+  "i83097dca0f71": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i83097dca0f71.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i83097dca0f71.json"
+  },
+  "i8556f7facbcd": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i8556f7facbcd.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i8556f7facbcd.json"
+  },
+  "i8778b32a599b": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i8778b32a599b.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i8778b32a599b.json"
+  },
+  "i881c0f064a84": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i881c0f064a84.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i881c0f064a84.json"
+  },
+  "i8ca39acc9632": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i8ca39acc9632.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i8ca39acc9632.json"
+  },
+  "i91c75019f5cf": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i91c75019f5cf.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i91c75019f5cf.json"
+  },
+  "i92014c313e85": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i92014c313e85.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i92014c313e85.json"
+  },
+  "i923879ec7332": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i923879ec7332.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i923879ec7332.json"
+  },
+  "i951052634143": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i951052634143.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i951052634143.json"
+  },
+  "i951d89b23e2b": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i951d89b23e2b.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i951d89b23e2b.json"
+  },
+  "i9531c0ff1703": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i9531c0ff1703.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i9531c0ff1703.json"
+  },
+  "i96afe7f7e0ce": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i96afe7f7e0ce.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i96afe7f7e0ce.json"
+  },
+  "i9701d1c20445": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i9701d1c20445.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i9701d1c20445.json"
+  },
+  "i989e318a0d0e": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i989e318a0d0e.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i989e318a0d0e.json"
+  },
+  "i992cee6b21db": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i992cee6b21db.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i992cee6b21db.json"
+  },
+  "i998bb4a616b7": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i998bb4a616b7.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i998bb4a616b7.json"
+  },
+  "i9bb551289c2a": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i9bb551289c2a.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i9bb551289c2a.json"
+  },
+  "i9c7cd46597a1": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i9c7cd46597a1.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i9c7cd46597a1.json"
+  },
+  "i9cf960cbdf68": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i9cf960cbdf68.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i9cf960cbdf68.json"
+  },
+  "i9d90b6151a71": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/i9d90b6151a71.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/i9d90b6151a71.json"
+  },
+  "ia0ad847b96cd": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ia0ad847b96cd.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ia0ad847b96cd.json"
+  },
+  "ia58a3f11cc11": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ia58a3f11cc11.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ia58a3f11cc11.json"
+  },
+  "ia7754fb2d074": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ia7754fb2d074.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ia7754fb2d074.json"
+  },
+  "ia8343e1f6b1a": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ia8343e1f6b1a.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ia8343e1f6b1a.json"
+  },
+  "ia90fdd8583e6": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ia90fdd8583e6.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ia90fdd8583e6.json"
+  },
+  "iaae0209af8fa": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/iaae0209af8fa.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/iaae0209af8fa.json"
+  },
+  "iae7c53408acd": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/iae7c53408acd.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/iae7c53408acd.json"
+  },
+  "ib0d0e29d4f5c": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ib0d0e29d4f5c.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ib0d0e29d4f5c.json"
+  },
+  "ib2140085cd65": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ib2140085cd65.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ib2140085cd65.json"
+  },
+  "ib34053eeffea": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ib34053eeffea.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ib34053eeffea.json"
+  },
+  "ib49082f1f7a9": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ib49082f1f7a9.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ib49082f1f7a9.json"
+  },
+  "ib5404253d665": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ib5404253d665.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ib5404253d665.json"
+  },
+  "ib69efe4e1312": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ib69efe4e1312.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ib69efe4e1312.json"
+  },
+  "ib70a7ea624ac": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ib70a7ea624ac.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ib70a7ea624ac.json"
+  },
+  "ib7201f34af24": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ib7201f34af24.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ib7201f34af24.json"
+  },
+  "ib758f1243132": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ib758f1243132.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ib758f1243132.json"
+  },
+  "ib7d1711173e9": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ib7d1711173e9.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ib7d1711173e9.json"
+  },
+  "iba819a9c1e70": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/iba819a9c1e70.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/iba819a9c1e70.json"
+  },
+  "ibb6dba4f7e0f": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ibb6dba4f7e0f.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ibb6dba4f7e0f.json"
+  },
+  "ibbb274da833a": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ibbb274da833a.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ibbb274da833a.json"
+  },
+  "ibd3b1d4118e7": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ibd3b1d4118e7.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ibd3b1d4118e7.json"
+  },
+  "ibd95bd870347": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ibd95bd870347.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ibd95bd870347.json"
+  },
+  "ibdc7fd2a9ff0": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ibdc7fd2a9ff0.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ibdc7fd2a9ff0.json"
+  },
+  "ibe615090267e": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ibe615090267e.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ibe615090267e.json"
+  },
+  "ibfedad6284e2": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ibfedad6284e2.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ibfedad6284e2.json"
+  },
+  "ic071ffe1e967": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ic071ffe1e967.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ic071ffe1e967.json"
+  },
+  "ic07caf9cb194": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ic07caf9cb194.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ic07caf9cb194.json"
+  },
+  "ic1d86ad83e22": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ic1d86ad83e22.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ic1d86ad83e22.json"
+  },
+  "ic252a17e4c89": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ic252a17e4c89.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ic252a17e4c89.json"
+  },
+  "ic2a98488732e": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ic2a98488732e.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ic2a98488732e.json"
+  },
+  "ic2b5af4eae40": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ic2b5af4eae40.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ic2b5af4eae40.json"
+  },
+  "ic34a79cffbd1": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ic34a79cffbd1.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ic34a79cffbd1.json"
+  },
+  "ic615c2830ab3": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ic615c2830ab3.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ic615c2830ab3.json"
+  },
+  "ic85ad12c9152": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ic85ad12c9152.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ic85ad12c9152.json"
+  },
+  "ica5ff0403c54": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ica5ff0403c54.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ica5ff0403c54.json"
+  },
+  "icaa772a2b0ad": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/icaa772a2b0ad.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/icaa772a2b0ad.json"
+  },
+  "icb04b7e3ed05": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/icb04b7e3ed05.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/icb04b7e3ed05.json"
+  },
+  "icca74565efd5": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/icca74565efd5.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/icca74565efd5.json"
+  },
+  "icce166b02939": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/icce166b02939.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/icce166b02939.json"
+  },
+  "icfcb5cf1438b": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/icfcb5cf1438b.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/icfcb5cf1438b.json"
+  },
+  "id33d1590b993": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/id33d1590b993.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/id33d1590b993.json"
+  },
+  "id3a1e987a2c3": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/id3a1e987a2c3.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/id3a1e987a2c3.json"
+  },
+  "id62f17428a1b": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/id62f17428a1b.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/id62f17428a1b.json"
+  },
+  "id9554fb5060b": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/id9554fb5060b.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/id9554fb5060b.json"
+  },
+  "idbbc4d17d588": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/idbbc4d17d588.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/idbbc4d17d588.json"
+  },
+  "idc10ad9d5e9b": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/idc10ad9d5e9b.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/idc10ad9d5e9b.json"
+  },
+  "idc457e95adad": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/idc457e95adad.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/idc457e95adad.json"
+  },
+  "idc755fca36d8": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/idc755fca36d8.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/idc755fca36d8.json"
+  },
+  "idd9b4c9511c9": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/idd9b4c9511c9.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/idd9b4c9511c9.json"
+  },
+  "ide8a0ee659a0": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ide8a0ee659a0.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ide8a0ee659a0.json"
+  },
+  "idef3de0a319a": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/idef3de0a319a.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/idef3de0a319a.json"
+  },
+  "ie1f6bafb91c1": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ie1f6bafb91c1.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ie1f6bafb91c1.json"
+  },
+  "ie31bd2d9cea6": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ie31bd2d9cea6.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ie31bd2d9cea6.json"
+  },
+  "ie4fee8bf3e8c": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ie4fee8bf3e8c.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ie4fee8bf3e8c.json"
+  },
+  "ie68b00db05f8": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ie68b00db05f8.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ie68b00db05f8.json"
+  },
+  "ie76ee4ea1964": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ie76ee4ea1964.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ie76ee4ea1964.json"
+  },
+  "ieaabbfe4607d": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ieaabbfe4607d.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ieaabbfe4607d.json"
+  },
+  "iec7e41bdd8a4": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/iec7e41bdd8a4.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/iec7e41bdd8a4.json"
+  },
+  "iecc7055ad3f1": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/iecc7055ad3f1.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/iecc7055ad3f1.json"
+  },
+  "ied197468bc80": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ied197468bc80.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ied197468bc80.json"
+  },
+  "ief8f3d78e9dc": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ief8f3d78e9dc.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ief8f3d78e9dc.json"
+  },
+  "iefe8ddf7302d": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/iefe8ddf7302d.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/iefe8ddf7302d.json"
+  },
+  "ieff2d6b2bc37": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ieff2d6b2bc37.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ieff2d6b2bc37.json"
+  },
+  "if004ef80d448": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/if004ef80d448.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/if004ef80d448.json"
+  },
+  "if0462d98f731": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/if0462d98f731.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/if0462d98f731.json"
+  },
+  "if0ac0d74f97c": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/if0ac0d74f97c.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/if0ac0d74f97c.json"
+  },
+  "if225a21eb519": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/if225a21eb519.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/if225a21eb519.json"
+  },
+  "if229b8376a3d": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/if229b8376a3d.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/if229b8376a3d.json"
+  },
+  "if2df563a1c8a": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/if2df563a1c8a.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/if2df563a1c8a.json"
+  },
+  "if3738d900e7a": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/if3738d900e7a.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/if3738d900e7a.json"
+  },
+  "if4b6c4919627": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/if4b6c4919627.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/if4b6c4919627.json"
+  },
+  "if4d477dba20c": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/if4d477dba20c.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/if4d477dba20c.json"
+  },
+  "if63cbdbaec23": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/if63cbdbaec23.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/if63cbdbaec23.json"
+  },
+  "if76d82c9e5e0": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/if76d82c9e5e0.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/if76d82c9e5e0.json"
+  },
+  "if7ebdda5fe4d": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/if7ebdda5fe4d.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/if7ebdda5fe4d.json"
+  },
+  "ifc54aacfd757": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ifc54aacfd757.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ifc54aacfd757.json"
+  },
+  "ifc5c30905b9f": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ifc5c30905b9f.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ifc5c30905b9f.json"
+  },
+  "ifcd27f0756af": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ifcd27f0756af.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ifcd27f0756af.json"
+  },
+  "ifdd73abd44c4": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ifdd73abd44c4.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ifdd73abd44c4.json"
+  },
+  "ife4eb5652875": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ife4eb5652875.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ife4eb5652875.json"
+  },
+  "ife5454be5728": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ife5454be5728.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ife5454be5728.json"
+  },
+  "ifeaed476968b": {
+   "request": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/requests/adjudicator/ifeaed476968b.json",
+   "reply": "/tmp/claude-0/s/873984187992/scratchpad/v9/export/replies/adjudicator/ifeaed476968b.json"
+  }
+ },
+ "waiting_for_readers": [],
+ "invalid_replies": []
+}

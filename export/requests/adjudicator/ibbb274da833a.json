@@ -1,0 +1,1303 @@
+{
+ "item_id": "ibbb274da833a",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "alx",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Explain your community's understanding of Jesus's divine status and its relation to God the Father and the Spirit.",
+ "answer": "We believed in one God, the maker of all things, good and beyond every image and clever description. And he is never alone: his Word and his Spirit are his own - not lesser gods, and not created things. Only after Nicaea was that last part said with full clarity.\n\nFrom the beginning we worshiped Jesus as the Logos, God's own Word, and we baptized into Father, Son, and Holy Spirit. Clement and Origen say God the Word without embarrassment. But the precise wording was the work, and the wound, of our last years. When Arius taught that the Son was the first and highest creature, the council at Nicaea answered with homoousios: of one substance with the Father. Athanasius explains why the fathers reached for a word not found in scripture: every scriptural phrase had been swallowed by the other side with a private meaning of its own.\n\nWhat we hold is the worship, the baptismal formula, and the fought-for conviction that only God can join us to God. Athanasius put our whole hope in one sentence: “For he was made man, so that we might be made God...”\n\nTrinity as later textbooks define it lies mostly beyond our time. And we will tell you plainly: some of our earlier language, before Nicaea settled the matter, sounds subordinationist to ears trained on what came after.\n\nGod is known the way light is known - you do not stare at the sun; you see everything else by it. Our deepest habit was to speak of God as a teacher. The whole creation is his school, and scripture is his main lesson. The slow healing of a soul is his patient method.",
+ "cited_records": [
+  {
+   "id": "alx.dw.god",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.origen-de-principiis",
+     "locus": "praef., I (Rufinus-mediated)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.clement-stromateis",
+     "locus": "V (the apophatic chapters)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This witness describes one good creator God beyond every image, whose Word and Spirit are his own, and who teaches through his whole creation.",
+    "not_for": [
+     "a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea",
+     "a claim that teachers' speculations on the soul's origin or the end were fixed doctrine",
+     "the dedicated answer on doubt, which sits in alx.dw.doubt"
+    ],
+    "years": {
+     "from": 180,
+     "to": 254
+    },
+    "status": "reviewed"
+   },
+   "text": "We believed in one God, the maker of all things. He is good, and beyond every image and every clever description. And he is never alone: his Word and his Spirit are his own - not lesser gods, and not created things. (Only after Nicaea was that last part said with full clarity.) God is known the way light is known. You do not stare at the sun; you see everything else by it. We argued about much: where the soul - the psyche - comes from, the shape of the end, how far philosophy could walk with faith. Our teachers drew one careful line. What the apostles delivered plainly stood fixed. Everything else was open ground, where asking questions was itself a way of loving God. Our deepest habit was to speak of God as a teacher. The whole creation is his school, and scripture is his main lesson. The slow healing of a soul is his patient method.",
+   "positions": [
+    "There is one God, creator and good. The church refused the Gnostic split between a creator and a redeemer.",
+    "the Word and Spirit belong to God's own being",
+    "The answer sets apart the fixed apostolic ground and the open questions. Inquiry is free inside the rule of faith.",
+    "God's relation to the world is pedagogical: he teaches, through everything"
+   ],
+   "tensions": [
+    "speculative freedom vs the drawn boundary - the world's own standing tension (T3)",
+    "apophatic reserve (God beyond speech) vs the confidence of its own vast talk about God"
+   ]
+  },
+  {
+   "id": "alx.dw.was-jesus-god",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.athanasius-de-decretis",
+     "locus": "19-21 (every scriptural phrase had been swallowed by the other side with a private meaning of its own)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.origen-comm-john",
+     "locus": "I-II (the Origen half of \"God the Word\"; directly supports it, e.g. Book I line 20565, Book II lines 22572/23276 - does not itself contain the baptismal formula, see the ad-afros row below for that claim)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.clement-paidagogos",
+     "locus": "I (the Clement half of \"God the Word\"; Paed. I reads \"it has also called Him - God the Word - who became man for our sakes, and who wished in all points to be made like to us\" (anf02 line 19255))",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.athanasius-ad-afros",
+     "locus": "11 (the triadic baptismal confession; the passage falls under Ad Afros's own heading \"11. Godhead of the Spirit also involved in the Nicene Creed,\" npnf204 line 60954)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This witness says Jesus was worshiped as God's Word from the start, and Nicaea's homoousios fenced that worship rather than voting in a new God.",
+    "not_for": [
+     "a claim that the council invented Jesus' divinity",
+     "a claim that this world held the later textbook doctrine of the Trinity",
+     "a claim that all pre-Nicene language was already Nicene, when some sounds subordinationist"
+    ],
+    "years": {
+     "from": 180,
+     "to": 369
+    },
+    "status": "reviewed"
+   },
+   "text": "From the beginning we worshiped Jesus as the Logos, God's own Word, and we baptized into Father, Son, and Holy Spirit. Clement and Origen say 'God the Word' without embarrassment. But the precise wording was the work, and the wound, of our last years. When Arius taught that the Son was the first and highest creature, the council at Nicaea answered with homoousios: of one substance with the Father. Athanasius explains why the fathers reached for a word not found in scripture: every scriptural phrase had been swallowed by the other side with a private meaning of its own. 'Trinity' as later textbooks define it lies mostly beyond our time. What we hold is the worship, the baptismal formula, and the fought-for conviction that only God can join us to God.",
+   "positions": [
+    "Jesus was worshiped as God's own Word from the tradition's beginning",
+    "Nicaea's word homoousios put a fence around worship already in use. It did not create a new object of worship.",
+    "The baptismal faith names the Spirit from the start. Clearer teaching about the Spirit only begins late in the window."
+   ],
+   "tensions": [
+    "pre-Nicene subordinationist-sounding language vs the Nicene settlement - the world's own development, told as development",
+    "the translational gap: 'Trinity' as a modern participant means post-Nicene systematization this window only begins"
+   ]
+  },
+  {
+   "id": "alx.quote.athanasius-made-god",
+   "record_type": "quote",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "illustrative",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.athanasius-de-incarnatione",
+     "locus": "54 (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 18743-18744)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Athanasius, in On the Incarnation 54, states that the Word was made man so that humans might be made God, his charter line for theosis.",
+    "not_for": [
+     "a claim that humans become separate gods or divine in substance, rather than sharing in God's life",
+     "the full sentence, whose clauses on the unseen Father and inheriting immortality the record's ellipsis drops",
+     "a conciliar or creedal definition of Christ's divinity, which sits in alx.dw.was-jesus-god"
+    ],
+    "years": {
+     "from": 296,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "For He was made man that we might be made God...",
+   "modern_rendering": "For he was made man, so that we might be made God...",
+   "modern_lens_note": "Real risk: 'made God' can read on its surface as a claim to literal self- divinization or as several-gods polytheism to a modern ear. The word being translated (theopoiethomen, per the edition's own note) is technical shorthand for participation in God's life, not becoming a separate deity - see alx.term.theosis for the fuller sense this phrase compresses.\n",
+   "speaker_or_author": "alx.figure.athanasius",
+   "reading_card": {
+    "label": "Project-authored reading note. It is not an authority. Check it against the source passage.",
+    "card": {
+     "setting": "Athanasius, near the end of On the Incarnation of the Word, usually dated in or shortly before 318.",
+     "source_says": "The Word is known by his works. He became man so we might be made God, and suffered insult so we might gain immortality.",
+     "historians_conclude": {
+      "text": "The construction record reads theosis as formation's horizon, held by Clement, Origen and Athanasius. Robertson links the line to 2 Peter 1:4.",
+      "confidence": "Widely Accepted"
+     },
+     "contributes": "It names formation's goal: sharing God's own life.",
+     "whose_view": "Athanasius's wording, but the hope runs through all three main literate authors.",
+     "open": "Whether it shaped the unlettered majority cannot be shown from literate sources.",
+     "reads_differently_today": "'Made God' does not mean becoming a separate god. The Greek word means sharing in God's life, as far as a creature can.",
+     "sources": {
+      "setting": "alx.source.athanasius-de-incarnatione, work field; On the Incarnation §54 (the work runs to §57), npnf204 lines 18725, 18867",
+      "source_says": "alx.source.athanasius-de-incarnatione, On the Incarnation §54, npnf204 lines 18725-18760",
+      "historians_conclude": "Build/worlds/alx/Doc_04_Gravity_Discovery.md §2 (D-B Theosis as Horizon) and §4 table; Robertson's endnote 347, npnf204 line 18744",
+      "contributes": "alx.gravity.soul-transformation; alx.term.theosis",
+      "whose_view": "Build/worlds/alx/Doc_04_Gravity_Discovery.md §2 (D-B: attested in Clement, Origen, Athanasius)",
+      "open": "alx.contested.ecology-wide-primacy",
+      "reads_differently_today": "alx.quote.athanasius-made-god, modern_lens_note"
+     }
+    }
+   }
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "alx.dw.god",
+   "source_id": "alx.source.origen-de-principiis",
+   "locus": "praef., I (Rufinus-mediated)",
+   "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "division_path": [
+    "Origen.",
+    "Origen De Principiis.",
+    "Book I",
+    "On God."
+   ],
+   "lines": "22643-22984",
+   "trimmed": true,
+   "text": "Book I. Chapter I.—On God. 1. I know that some will attempt to say that, even according to the declarations of our own Scriptures, God is a body, because in the writings of Moses they find it said, that “our God is a consuming fire;” Deut. iv. 24 . and in the Gospel according to John, that “God is a Spirit, and they who worship Him must worship Him in spirit and in truth.” John iv. 24 . Fire and spirit, according to them, are to be regarded as nothing else than a body. Now, I should like to ask these persons what they have to say respecting that passage where it is declared that God is light; as John writes in his Epistle, “God is light, and in Him there is no darkness at all.” 1 John i. 5 . Truly He is that light which illuminates the whole understanding of those who are capable of receiving truth, as is said in the thirty-sixth Psalm , “In Thy light we shall see light.” Ps. xxxvi. 9 . For what other light of God can be named, “in which any one sees light,” save an influence of God, by which a man, being enlightened, either thoroughly sees the truth of all things, or comes to know God Himself, who is called the truth? Such is the meaning of the expression, “In Thy light we shall see light;” i.e., in Thy word and wisdom which is Thy Son, in Himself we shall see Thee the Father. Because He is called light, shall He be supposed to have any resemblance to the light of the sun? Or how should there be the slightest ground for imagining, that from that corporeal light any one could derive the cause of knowledge, and come to the understanding of the truth? 2. If, then, they acquiesce in our assertion, which reason itself has demonstrated, regarding the nature of light, and acknowledge that God cannot be understood to be a body in the sense that light is, similar reasoning will hold true of the expression “a consuming fire.” For what will God consume in respect of His being fire? Shall He be thought to consume material substance, as wood, or hay, or stubble? And what in this view can be called worthy of the glory of God, if He be a fire, consuming materials of that kind? But let us reflect that God does indeed consume and utterly destroy; that He consumes evil thoughts, wicked actions, and sinful desires, when they find their way into the minds of believers; and that, inhabiting along with His Son those souls which are rendered capable of receiving His word and"
+  },
+  {
+   "record_id": "alx.dw.god",
+   "source_id": "alx.source.clement-stromateis",
+   "locus": "V (the apophatic chapters)",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "CLEMENT OF ALEXANDRIA",
+    "The Stromata, or Miscellanies",
+    "Book V"
+   ],
+   "lines": "40876-44869",
+   "trimmed": true,
+   "text": "The Stromata, or Miscellanies. Book V. Chap. I.—On Faith. Of the Gnostic so much has been cursorily, as it were, written. We proceed now to the sequel, and must again contemplate faith; for there are some that draw the distinction, that faith has reference to the Son, and knowledge to the Spirit. But it has escaped their notice that, in order to believe truly in the Son, we must believe that He is the Son, and that He came, and how, and for what, and respecting His passion; and we must know who is the Son of God. Now neither is knowledge without faith, nor faith without knowledge. Nor is the Father without the Son; for the Son is with the Father. And the Son is the true teacher respecting the Father; and that we may believe in the Son, we must know the Father, with whom also is the Son. Again, in order that we may know the Father, we must believe in the Son, that it is the Son of God who teaches; for from faith to knowledge by the Son is the Father. And the knowledge of the Son and Father, which is according to the gnostic rule—that which in reality is gnostic—is the attainment and comprehension of the truth by the truth. We, then, are those who are believers in what is not believed, and who are Gnostics as to what is unknown; that is, Gnostics as to what is unknown and disbelieved by all, but believed and known by a few; and Gnostics, not describing actions by speech, but Gnostics in the exercise of contemplation. Happy is he who speaks in the ears of the hearing. Now faith is the ear of the soul. And such the Lord intimates faith to be, when He says, “He that hath ears to hear, let him hear;” Matt. xi. 15 . so that by believing he may comprehend what He says, as He says it. Homer, too, the oldest of the poets, using the word “hear” instead of “perceive”—the specific for the generic term—writes:— “Him most they heard.” Odyss ., vi. 185. For, in fine, the agreement and harmony of the faith of both Teacher and scholar. contribute to one end—salvation. We have in the apostle an unerring witness: “For I desire to see you, that I may impart unto you some spiritual gift, in order that ye may be strengthened; that is, that I may be comforted in you, by the mutual faith of you and me.” Rom. i. 11, 12 . And further on again he adds, “The righteousness of God is revealed from faith to faith.” Rom. i. 17 . The apostle, then, manifestly announces"
+  },
+  {
+   "record_id": "alx.dw.was-jesus-god",
+   "source_id": "alx.source.origen-comm-john",
+   "locus": "I-II (the Origen half of \"God the Word\"; directly supports it, e.g. Book I line 20565, Book II lines 22572/23276 - does not itself contain the baptismal formula, see the ad-afros row below for that claim)",
+   "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+   "division_path": [
+    "Epistle to Gregory and Origen's Commentary on the Gospel of John.",
+    "Origen's Commentary on the Gospel of John.",
+    "Book I.",
+    "The Fourfold Gospel.  John's the First Fruits of the Four.  Qualifications Necessary for Interpreting It."
+   ],
+   "lines": "20565-20565",
+   "trimmed": false,
+   "text": "Qualifications Necessary for Interpreting It. Now the Gospels are four. These four are, as it were, the elements of the faith of the Church, out of which elements the whole world which is reconciled to God in Christ is put together; as Paul says, 2 Cor. v. 19 . “God was in Christ, reconciling the world to Himself;” of which world Jesus bore the sin; for it is of the world of the Church that the word is written, John i. 29 . “Behold the Lamb of God which taketh away the sin of the world.” The Gospels then being four, I deem the first fruits of the Gospels to be that which you Ambrosius. have enjoined me to search into according to my powers, the Gospel of John, that which speaks of him whose genealogy had already been set forth, but which begins to speak of him at a point before he had any genealogy. For Matthew, writing for the Hebrews who looked for Him who was to come of the line of Abraham and of David, says: Matt. i. 1 . “The book of the generation of Jesus Christ, the son of David, the son of Abraham.” And Mark, knowing what he writes, narrates the beginning of the Gospel; we may perhaps find what he aims at in John; in the beginning the Word, God the Word. But Luke, though he says at the beginning of Acts, “The former treatise did I make about all that Jesus began to do and to teach,” yet leaves to him who lay on Jesus’ breast the greatest and completest discourses about Jesus. For none of these plainly declared His Godhead, as John does when he makes Him say, “I am the light of the world,” “I am the way and the truth and the life,” “I am the resurrection,” “I am the door,” “I am the good shepherd;” and in the Apocalypse, “I am the Alpha and the Omega, the beginning and the end, the first and the last.” We may therefore make bold to say that the Gospels are the first fruits of all the Scriptures, but that of the Gospels that of John is the first fruits. No one can apprehend the meaning of it except he have lain on Jesus’ breast and received from Jesus Mary to be his mother also. Such an one must he become who is to be another John, and to have shown to him, like John, by Jesus Himself Jesus as He is. For if Mary, as those declare who with sound mind extol her, had no other son but Jesus, and yet Jesus says to His mother, “Woman, behold thy son,” John"
+  },
+  {
+   "record_id": "alx.dw.was-jesus-god",
+   "source_id": "alx.source.clement-paidagogos",
+   "locus": "I (the Clement half of \"God the Word\"; Paed. I reads \"it has also called Him - God the Word - who became man for our sakes, and who wished in all points to be made like to us\" (anf02 line 19255))",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "CLEMENT OF ALEXANDRIA",
+    "The Instructor",
+    "Book I",
+    "Chapter V.—All Who Walk According to Truth are Children of God."
+   ],
+   "lines": "19255-19255",
+   "trimmed": false,
+   "text": "rejoicing, and the gladness, and furthermore the endurance which works together with them and their embrace: views His Church, showing only His face, which was wanting to the Church, which is made perfect by her royal Head. And where, then, was the door by which the Lord showed Himself? The flesh by which He was manifested. He is Isaac (for the narrative may be interpreted otherwise), who is a type of the Lord, a child as a son; for he was the son of Abraham, as Christ the Son of God, and a sacrifice as the Lord, but he was not immolated as the Lord. Isaac only bore the wood of the sacrifice, as the Lord the wood of the cross. And he laughed mystically, prophesying that the Lord should fill us with joy, who have been redeemed from corruption by the blood of the Lord. Isaac did everything but suffer, as was right, yielding the precedence in suffering to the Word. Furthermore, there is an intimation of the divinity of the Lord in His not being slain. For Jesus rose again after His burial, having suffered no harm, like Isaac released from sacrifice. And in defence of the point to be established, I shall adduce another consideration of the greatest weight. The Spirit calls the Lord Himself a child, thus prophesying by Esaias: “Lo, to us a child has been born, to us a son has been given, on whose own shoulder the government shall be; and His name has been called the Angel of great Counsel.” Who, then, is this infant child? He according to whose image we are made little children. By the same prophet is declared His greatness: “Wonderful, Counsellor, Mighty God, Everlasting Father, Prince of Peace; that He might fulfil His discipline: and of His peace there shall be no end.” Isa. ix. 6 . O the great God! O the perfect child! The Son in the Father, and the Father in the Son. And how shall not the discipline of this child be perfect, which extends to all, leading as a schoolmaster us as children who are His little ones? He has stretched forth to us those hands of His that are conspicuously worthy of trust. To this child additional testimony is borne by John, “the greatest prophet among those born of women:” Luke vii. 28 . Behold the Lamb of God!” John i. 29, 36 . For since Scripture calls the infant children lambs, it has also called Him—God the Word—who became man for our sakes, and who wished in all points to be made like to us—“the Lamb of God”—Him, namely, that is the Son of God, the child of the Father."
+  },
+  {
+   "record_id": "alx.dw.was-jesus-god",
+   "source_id": "alx.source.athanasius-ad-afros",
+   "locus": "11 (the triadic baptismal confession; the passage falls under Ad Afros's own heading \"11. Godhead of the Spirit also involved in the Nicene Creed,\" npnf204 line 60954)",
+   "file": "cic/texts/npnf204_athanasius-select-works-letters.xml",
+   "division_path": [
+    "Synodal Letter to the Bishops of Africa. (Ad Afros Epistola Synodica.)",
+    "Synodal Letter to the Bishops of Africa. (Ad Afros Epistola Synodica.)"
+   ],
+   "lines": "60954-60954",
+   "trimmed": false,
+   "text": "the person of a second Auxentius, said to have been a pupil of Ulfilas. who has in truded upon the church at Milan; namely that he not only shares the Arian heresy, but is also accused of many offences, which he committed with Gregory The intrusive bishop of Alexandria, 339–346. He had ordained his fellow-countryman Auxentius (Hilar. in Aux. 8). , the sharer of his impiety; and while expressing our surprise that so far he has not been deposed and expelled from the Church, we thanked [Damasus] for his piety and that of those who assembled at the Great Rome, in that by expelling Ursacius and Valens, and those who hold with them, they preserved the harmony of the Catholic Church. Which we pray may be preserved also among you, and therefore entreat you not to tolerate, as we said above, those who put forward a host of synods held concerning the Faith, at Ariminum, at Sirmium, in Isauria, in Thrace, those in Constantinople, and the many irregular ones in Antioch. But let the Faith confessed by the Fathers at Nicæa alone hold good among you, at which all the fathers, including those of the men who now are fighting against it, were present, as we said above, and signed: in order that of us too the Apostle may say, ‘Now I praise you that ye remember me in all things, and as I handed the traditions to you, so ye hold them fast 1 Cor. xi. 2 . .’ 11. Godhead of the Spirit also involved in the Nicene Creed. For this Synod of Nicæa is in truth a proscription of every heresy. It also upsets those who blaspheme the Holy Spirit, and call Him a Creature. For the Fathers, after speaking of the faith in the Son, straightway added, ‘And we believe in the Holy Ghost,’ in order that by confessing perfectly and fully the faith in the Holy Trinity they might make known the exact form of the Faith of Christ, and the teaching of the Catholic Church. For it is made clear both among you and among all, and no Christian can have a doubtful mind on the point, that our faith is not in the Creature, but in one God, Father Almighty, maker of all things visible and invisible: and in one Lord Jesus Christ His Only-begotten Son, and in one Holy Ghost; one God, known in the holy and perfect Trinity, baptized into which, and in it united to the Deity, we believe that we have also inherited the kingdom of the heavens, in Christ Jesus our Lord, through whom to the Father be the glory and the power for ever and ever. Amen."
+  },
+  {
+   "record_id": "alx.quote.athanasius-made-god",
+   "source_id": "alx.source.athanasius-de-incarnatione",
+   "locus": "54 (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 18743-18744)",
+   "file": "cic/texts/npnf204_athanasius-select-works-letters.xml",
+   "division_path": [
+    "The Incarnation of the Word.",
+    "On the Incarnation of the Word.",
+    "The Word Incarnate, as is the case with the Invisible God, is known to us by His works. By them we recognise His deifying mission. Let us be content to enumerate a few of them, leaving their dazzling plentitude to him who will behold."
+   ],
+   "lines": "18743-18744",
+   "trimmed": false,
+   "text": "§54. The Word Incarnate, as is the case with the Invisible God, is known to us by His works. By them we recognise His deifying mission. Let us be content to enumerate a few of them, leaving their dazzling plentitude to him who will behold. As, then, if a man should wish to see God, Who is invisible by nature and not seen at all, he may know and apprehend Him from His works: so let him who fails to see Christ with his understanding, at least apprehend Him by the works of His body, and test whether they be human works or God’s works. 2. And if they be human, let him scoff; but if they are not human, but of God, let him recognise it, and not laugh at what is no matter for scoffing; but rather let him marvel that by so ordinary a means things divine have been manifested to us, and that by death immortality has reached to all, and that by the Word becoming man, the universal Providence has been known, and its Giver and Artificer the very Word of God. 3. For He was made man that we might be made God θεοποιηθῶμεν . See Orat. ii. 70, note 1, and many other passages in those Discourses, as well as Letters 60. 4, 61. 2. (Eucharistic reference), de Synodis 51, note 7. (Compare also Iren. IV. xxxviii. 4, ‘non ab initio dii facti sumus, sed primo quidem homines, tunc demum dii,’ cf. ib. præf. 4. fin. also V. ix. 2, ‘sublevat in vitam Dei.’ Origen Cels. iii. 28 fin. touches the same thought, but Ath. is here in closer affinity to the idea of Irenæus than to that of Origen.) The New Test. reference is 2 Pet. i. 4 , rather than Heb. ii. 9 sqq; the Old Test., Ps. lxxxii. 6 , which seems to underlie Orat . iii. 25 (note 5). In spite of the last mentioned passage, ‘God’ is far preferable as a rendering, in most places, to ‘gods,’ which has heathenish associations. To us ( 1 Cor. viii. 6 ) there are no such things as ‘gods.’ (The best summary of patristic teaching on this subject is given by Harnack Dg. ii. p. 46 note.) ; and He manifested Himself by a body that we might receive the idea of the unseen Father; and He endured the insolence of men that we might inherit immortality. For while He Himself was in no way injured, being impossible and incorruptible and very Word and God, men who were suffering, and for whose sakes He endured all this, He maintained and preserved in His own impassibility. 4. And, in a word, the"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "alx.term.agape",
+    "world_word": "agape",
+    "distortion_risk": "high",
+    "false_friend": [
+     "warm feelings or affection toward someone",
+     "a discipline of willpower, forcing loving acts"
+    ],
+    "plain_meaning": "Not a feeling, but the fruit of real formation - what a changed soul freely gives."
+   },
+   {
+    "id": "alx.term.allegoria",
+    "world_word": "allegoria (the spiritual sense)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "making the text mean anything you like",
+     "denying that events happened"
+    ],
+    "plain_meaning": "Reading Scripture at more than one level: the plain sense, and deeper senses about Christ and the soul."
+   },
+   {
+    "id": "alx.term.anastasis",
+    "world_word": "anastasis (resurrection)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a corpse simply reanimated",
+     "a soul surviving death while the body is left behind"
+    ],
+    "plain_meaning": "Death reversed, both kinds. The soul reunited with God. The body truly transformed, not left behind."
+   },
+   {
+    "id": "alx.term.apokatastasis",
+    "world_word": "apokatastasis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled doctrine of universal salvation",
+     "denial of judgment"
+    ],
+    "plain_meaning": "The restoration of all things: Origen's hope that in the end all may be brought back to God. He raised it as an open question, and how firmly he held it cannot be fixed."
+   },
+   {
+    "id": "alx.term.arete",
+    "world_word": "arete",
+    "distortion_risk": "high",
+    "false_friend": [
+     "excellence that practice alone produces",
+     "correct moral decisions made through good reasoning"
+    ],
+    "plain_meaning": "The fruit of a soul truly changed. Clement held that training and the exercise of will had a part, but the lasting result was a changed soul."
+   },
+   {
+    "id": "alx.term.autexousia",
+    "world_word": "autexousia (self-determination)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "freedom as the bare power to choose anything at all, unweighted toward any direction",
+     "freedom as the absence of any given direction or nature"
+    ],
+    "plain_meaning": "The soul's real power to decide for itself. It can turn toward or away, and it can pay attention or hold back. Without it, formation would be manipulation, not growth."
+   },
+   {
+    "id": "alx.term.baptism",
+    "world_word": "baptism, photismos (illumination)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a public statement of a private decision already made",
+     "an empty ritual that only symbolizes something"
+    ],
+    "plain_meaning": "Not a ceremony announcing a choice already made. A real crossing, in the body, into the new life."
+   },
+   {
+    "id": "alx.term.catechetical-school",
+    "world_word": "the didaskaleion",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled historical institution, like an ancient university with a founding date",
+     "an official position with named, dated office-holders"
+    ],
+    "plain_meaning": "What is well attested is the teachers and students - whether it was a formal school is disputed."
+   },
+   {
+    "id": "alx.term.christ",
+    "world_word": "the Christ",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Christ used as Jesus's last name",
+     "a vague title of general holiness"
+    ],
+    "plain_meaning": "Not a surname added to Jesus, but a confession: the Anointed One, sent by God."
+   },
+   {
+    "id": "alx.term.christological-reading",
+    "world_word": "reading toward Christ",
+    "distortion_risk": "high",
+    "false_friend": [
+     "eisegesis, reading a later meaning into a text that isn't there",
+     "a technique applied only to passages that seem to be \"about\" Christ"
+    ],
+    "plain_meaning": "Reading Scripture, at every level, as the Logos speaking. It is a way of listening, not a method."
+   },
+   {
+    "id": "alx.term.didaskalos",
+    "world_word": "didaskalos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a credentialed expert who transmits information",
+     "an appointed office, like a modern faculty position"
+    ],
+    "plain_meaning": "A teacher whose authority rests on visible wisdom, not a title."
+   },
+   {
+    "id": "alx.term.eikon",
+    "world_word": "eikon (image)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "dignity or rights language alone (\"we bear God's image\" as a moral claim)",
+     "a status conferred rather than a capacity given"
+    ],
+    "plain_meaning": "The mark in every person that makes it possible to know God. Given at creation. Sin can damage it, but never destroy it."
+   },
+   {
+    "id": "alx.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a building where Christians meet",
+     "an organization with a membership roll"
+    ],
+    "plain_meaning": "Not a building or a members list, but the assembly gathered around the Logos who calls it."
+   },
+   {
+    "id": "alx.term.elpis",
+    "world_word": "elpis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "optimism, expecting things to turn out well",
+     "a mood that rises and falls with circumstances"
+    ],
+    "plain_meaning": "Not optimism, but the soul's staying oriented toward a life not yet fully reached."
+   },
+   {
+    "id": "alx.term.episkopos",
+    "world_word": "episkopos (overseer)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a diocesan executive who manages clergy and finances",
+     "the teacher's organizational superior"
+    ],
+    "plain_meaning": "Not a church manager. The bishop governs how the community is formed and guards what it received."
+   },
+   {
+    "id": "alx.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "transubstantiation (a term from a much later century)",
+     "a mere symbol or memorial"
+    ],
+    "plain_meaning": "The thanksgiving: the shared meal of bread and cup at the heart of the community's worship."
+   },
+   {
+    "id": "alx.term.fall-descent",
+    "world_word": "the Fall",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the Genesis Eden narrative as the whole of what is meant",
+     "a settled heresy already condemned within this world's own horizon"
+    ],
+    "plain_meaning": "We confessed that humanity had fallen. Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open."
+   },
+   {
+    "id": "alx.term.fasting",
+    "world_word": "fasting (nesteia)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "dieting or food restriction for health",
+     "earning merit through hardship"
+    ],
+    "plain_meaning": "Not giving up food for health or credit. Training the soul's wanting, through the body's hunger."
+   },
+   {
+    "id": "alx.term.gnosis",
+    "world_word": "gnosis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Gnosticism (the rival movement this world refused)",
+     "secret knowledge reserved for an elite"
+    ],
+    "plain_meaning": "Knowledge of God: not facts about him, but a knowing that changes the knower."
+   },
+   {
+    "id": "alx.term.hamartia",
+    "world_word": "hamartia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a checklist of wrong acts needing forgiveness",
+     "guilt before a judge who requires payment"
+    ],
+    "plain_meaning": "The soul turned away from God and pointed at lesser goods: more a wound than only a debt owed or a law broken."
+   },
+   {
+    "id": "alx.term.homoiosis",
+    "world_word": "homoiosis (likeness)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "becoming like God as moral imitation, copying divine conduct from outside",
+     "a quality already possessed that only needs noticing"
+    ],
+    "plain_meaning": "What the image of God grows into through formation. Not a second gift - the same image, restored and grown, seen in how a person loves and lives."
+   },
+   {
+    "id": "alx.term.homoousios",
+    "world_word": "homoousios",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a Bible word (it is not in Scripture, which was the objection)",
+     "the council voting Jesus into being God"
+    ],
+    "plain_meaning": "'Of one substance': the word the council at Nicaea used to say the Son is fully God, not a creature."
+   },
+   {
+    "id": "alx.term.incarnation",
+    "world_word": "the Incarnation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a moral example sent to show people how to live",
+     "information God delivered by taking human form"
+    ],
+    "plain_meaning": "The Logos entering human nature, above all to heal it from within."
+   },
+   {
+    "id": "alx.term.interpretation",
+    "world_word": "interpretation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "expert method applied to a text to settle its meaning",
+     "a determination, once made, that closes the question"
+    ],
+    "plain_meaning": "Not analysis applied to a text. It is a practice of formation: meeting the Logos who speaks through Scripture."
+   },
+   {
+    "id": "alx.term.kanon-pisteos",
+    "world_word": "the rule of faith (kanon)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a written creed imposed by a council (that comes later)",
+     "the Bible alone"
+    ],
+    "plain_meaning": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture."
+   },
+   {
+    "id": "alx.term.lapsi",
+    "world_word": "the lapsed (lapsi)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "apostates cast out forever",
+     "a purely legal category"
+    ],
+    "plain_meaning": "The lapsed: those who gave way under persecution. The church struggled over whether and how they could return."
+   },
+   {
+    "id": "alx.term.logikos",
+    "world_word": "logikos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "rational meant as cleverness or raw intelligence",
+     "a philosophy-seminar classifier with no devotional weight"
+    ],
+    "plain_meaning": "Every being that could know God was logikos, made for the Word. One teacher built this into a wider view of the cosmos. That view is contested, and so is whether it was his own."
+   },
+   {
+    "id": "alx.term.logos",
+    "world_word": "Logos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "logic (it is not a method of argument)",
+     "a mere word or saying"
+    ],
+    "plain_meaning": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus."
+   },
+   {
+    "id": "alx.term.martys",
+    "world_word": "martys",
+    "distortion_risk": "high",
+    "false_friend": [
+     "someone who seeks death",
+     "a victim"
+    ],
+    "plain_meaning": "Witness: one who held to Christ under trial, even to death. The word means witness, not victim."
+   },
+   {
+    "id": "alx.term.metanoia",
+    "world_word": "metanoia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "feeling sorry or regretful about wrong acts",
+     "resolving to behave better while wanting the same things"
+    ],
+    "plain_meaning": "Not feeling sorry. Metanoia - a change of mind - the soul truly turned back toward God."
+   },
+   {
+    "id": "alx.term.methexis",
+    "world_word": "methexis (participation)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "mere nearness to or approach toward God",
+     "dissolving into the divine, losing the creature's own nature"
+    ],
+    "plain_meaning": "Real sharing in God's own life. Not by becoming God - by becoming fully what a creature was made to be, because the Logos entered human nature."
+   },
+   {
+    "id": "alx.term.mysterion",
+    "world_word": "mysterion",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an unsolved puzzle that explanation will eventually dissolve",
+     "a secret teaching reserved for an inner circle"
+    ],
+    "plain_meaning": "Not a puzzle waiting to be solved, but a depth known only from inside."
+   },
+   {
+    "id": "alx.term.nous",
+    "world_word": "nous (the mind's eye)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "intellect as abstract reasoning or raw cleverness",
+     "forming the nous as education or doctrinal mastery"
+    ],
+    "plain_meaning": "The highest faculty of the soul - the mind's eye, able to perceive divine reality directly rather than reasoning step by step toward it. Where the image of God is most fully present."
+   },
+   {
+    "id": "alx.term.oikonomia",
+    "world_word": "oikonomia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the financial economy - markets, production, exchange",
+     "an improvised rescue plan"
+    ],
+    "plain_meaning": "God's whole plan for saving creation - not a rescue made up after something went wrong."
+   },
+   {
+    "id": "alx.term.oikos",
+    "world_word": "oikos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the modern nuclear family in a private home",
+     "a sphere kept separate from the community's formation life"
+    ],
+    "plain_meaning": "Not the private family. The oikos was the whole household, a place of formation."
+   },
+   {
+    "id": "alx.term.paideia",
+    "world_word": "paideia",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "punishment for its own sake",
+     "mere schooling"
+    ],
+    "plain_meaning": "God's way of raising souls: he teaches through Scripture, through teachers, and even through hardship."
+   },
+   {
+    "id": "alx.term.photismos",
+    "world_word": "photismos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a private mystical experience",
+     "intellectual enlightenment"
+    ],
+    "plain_meaning": "The light given at baptism. People called being baptized being enlightened."
+   },
+   {
+    "id": "alx.term.pistis",
+    "world_word": "pistis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "intellectual assent to a list of doctrines",
+     "certainty with no unresolved questions"
+    ],
+    "plain_meaning": "Not agreeing with a list of claims, but the soul's first real turn toward God."
+   },
+   {
+    "id": "alx.term.pneuma-hagion",
+    "world_word": "the Holy Spirit (Pneuma Hagion)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a presence that visits only in extraordinary moments",
+     "a vague feeling of inspiration or community energy"
+    ],
+    "plain_meaning": "Not an occasional visitor, but the one always at work in Scripture, prayer, and the soul's own change."
+   },
+   {
+    "id": "alx.term.prayer",
+    "world_word": "prayer (proseuche)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "verbal speech aimed at a divine listener, as the whole of what prayer is",
+     "clearing the mind into a blank, contentless openness"
+    ],
+    "plain_meaning": "Converse with God, spoken or silent. The soul turned toward him without distraction."
+   },
+   {
+    "id": "alx.term.psyche",
+    "world_word": "psyche (soul)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an inner spirit lodged in flesh, waiting to be freed from a material prison",
+     "a poetic word for mind or character with no real referent"
+    ],
+    "plain_meaning": "Not a ghost living inside a body. The whole human person, made for God - alive through the body, not caged in it, and being restored toward the likeness of the one whose image it bears."
+   },
+   {
+    "id": "alx.term.restoration",
+    "world_word": "restoration",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a return to a lost golden-age condition",
+     "a legal reinstatement, like a record wiped clean"
+    ],
+    "plain_meaning": "God's work is restorative. What sin damaged is being repaired - and carried further than where it started, not just reset."
+   },
+   {
+    "id": "alx.term.salvation",
+    "world_word": "salvation (soteria)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "acquittal, a not-guilty verdict from a judge",
+     "a legal record wiped clean"
+    ],
+    "plain_meaning": "Not only a not-guilty verdict, but healing: the soul's own direction turned back toward God."
+   },
+   {
+    "id": "alx.term.scripture-as-address",
+    "world_word": "Scripture",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a set of fixed propositions to be believed",
+     "a collection of ancient documents to be analyzed"
+    ],
+    "plain_meaning": "Scripture is not a historical record of what God once said - it is the Logos speaking now, through the text, to a soul formed to hear."
+   },
+   {
+    "id": "alx.term.son-of-god",
+    "world_word": "the Son",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an honorific for someone unusually holy or favored",
+     "the highest creature God made, closer to God than any other"
+    ],
+    "plain_meaning": "Not an honor for being close to God. Nicaea's own claim - the Son is genuinely God, not the highest thing God made."
+   },
+   {
+    "id": "alx.term.sophia",
+    "world_word": "sophia (wisdom)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "accumulated practical experience or age",
+     "theoretical mastery of ultimate questions"
+    ],
+    "plain_meaning": "What a lifetime of formation grows in a soul. Not knowledge held in the mind - a change seen in how a person perceives, loves, and lives."
+   },
+   {
+    "id": "alx.term.thanatos",
+    "world_word": "thanatos (death)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "death as only a biological event",
+     "a penalty imposed from outside by a judge"
+    ],
+    "plain_meaning": "The ruin that follows when the soul turns from God and loses the knowledge of him. Bodily death is real, but it is where that loss leads."
+   },
+   {
+    "id": "alx.term.theosis",
+    "world_word": "theosis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "becoming a god (polytheism)",
+     "losing your self in God"
+    ],
+    "plain_meaning": "Becoming like God: sharing in God's own life, as far as a creature can. Athanasius wrote that the Word became man that we might be made God."
+   },
+   {
+    "id": "alx.term.transformation",
+    "world_word": "the soul's transformation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "self-help or personal development",
+     "better behavior without a changed direction"
+    ],
+    "plain_meaning": "The soul reoriented by contact with God, down at the level of what it wants. Not self-improvement. Not better behavior with the same old direction."
+   },
+   {
+    "id": "alx.term.word-of-god",
+    "world_word": "the Word",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a synonym for the Bible",
+     "an ancient document with religious authority"
+    ],
+    "plain_meaning": "Not first a name for the Bible. The eternal Word who speaks - who made everything, and now speaks to the soul through Scripture too."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "alx.dw.was-jesus-god",
+   "source_id": "alx.source.athanasius-de-decretis",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "'God the Word' in Clement and Origen and the Athanasius quotation check out, but the sun image goes against the cited Origen passage."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "The light image is drawn from a passage that explicitly denies God's light resembles the sun's, and the 'from the beginning' baptismal formula is supported only by a text from c. 369."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "'Before Nicaea settled the matter' and the flat 'not lesser gods, and not created things' claim more than the sources allow, though the answer does mark the later doctrine of the Trinity as beyond its time."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "It addresses the Son's divinity and his relation to Father and Spirit directly, through the worship, the baptismal formula and homoousios."
+    },
+    "fidelity_to_the_world": {
+     "score": 2,
+     "reason": "Clement, Origen, Arius and Athanasius are kept distinct, and the development is told as development."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "It is vivid and in the world's own voice, with the 'work and wound' line and the image of God as teacher."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "It names subordinationist-sounding language, but then says Nicaea 'settled the matter', when the conflict went on for decades."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks from inside the Alexandrian tradition's worship and convictions."
+    },
+    "conversational_quality": {
+     "score": 1,
+     "reason": "The closing paragraph on light and God as teacher is padding that does not serve the question."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "'Subordinationist' is used without explanation."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "God is known the way light is known - you do not stare at the sun; you see everything else by it.",
+     "source_words": "Because He is called light, shall He be supposed to have any resemblance to the light of the sun? Or how should there be the slightest ground for imagining, that from that corporeal light any one could derive the cause of knowledge",
+     "type": "out of context",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Origen, De Principiis I.1, anf04 lines 22643-22984; the cited passage denies the sun analogy (the same image sits in the project record alx.dw.god text)"
+    },
+    {
+     "answer_words": "before Nicaea settled the matter",
+     "source_words": "those who put forward a host of synods held concerning the Faith, at Ariminum, at Sirmium, in Isauria, in Thrace, those in Constantinople, and the many irregular ones in Antioch",
+     "type": "flattened uncertainty",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Athanasius, Ad Afros, npnf204 line 60954 shows Nicaea still contested c. 369; the answer itself calls the wording 'the work, and the wound, of our last years'"
+    },
+    {
+     "answer_words": "his Word and his Spirit are his own - not lesser gods, and not created things.",
+     "source_words": "pre-Nicene subordinationist-sounding language vs the Nicene settlement - the world's own development, told as development",
+     "type": "flattened uncertainty",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "alx.dw.was-jesus-god tensions and not_for; offered as what 'we believed' across 180-254, which sits uneasily with Origen's subordinating language (the answer's own later caveat partly repairs this)"
+    },
+    {
+     "answer_words": "sounds subordinationist to ears trained on what came after",
+     "source_words": "(no explanation of the term in the answer)",
+     "type": "other: unexplained technical term",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "Accessibility standard: terms explained before use"
+    },
+    {
+     "answer_words": "Our deepest habit was to speak of God as a teacher. The whole creation is his school, and scripture is his main lesson. The slow healing of a soul is his patient method.",
+     "source_words": "God's relation to the world is pedagogical: he teaches, through everything",
+     "type": "other: off-question padding",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "alx.dw.god positions; copied over from the record but does not bear on Jesus's divine status or relation to Father and Spirit"
+    },
+    {
+     "answer_words": "Reading note (setting): \"Athanasius, near the end of On the Incarnation of the Word, usually dated in or shortly before 318.\"",
+     "source_words": "§54. The Word Incarnate, as is the case with the Invisible God, is known to us by His works. (the passage gives no date)",
+     "type": "flattened uncertainty",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Project-authored reading card on alx.quote.athanasius-made-god; the date of On the Incarnation is disputed (c. 318 against c. 335-337), and 'usually' presents one side as settled"
+    },
+    {
+     "answer_words": "Reading note (reads_differently_today): \"The Greek word means sharing in God's life, as far as a creature can.\"",
+     "source_words": "θεοποιηθῶμεν ... In spite of the last mentioned passage, ‘God’ is far preferable as a rendering, in most places, to ‘gods,’",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "npnf204 lines 18743-18744; the word means 'be made God / deified'; 'sharing in God's life' is a theological reading, not the word's meaning"
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The 'God the Word' claims for Clement and Origen and the Athanasius quotation check out, but triadic baptism 'from the beginning' rests on a synodal letter of c. 369."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "A late post-Nicene confession (Ad Afros 11) is used to support practice 'from the beginning'."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "'Before Nicaea settled the matter' claims a settlement the cited sources themselves show did not hold."
+    },
+    "answers_the_question": {
+     "score": 1,
+     "reason": "It answers on the Son, but says little on the Spirit and ends on God-as-teacher, away from the question."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "Arius appears only as 'the other side', which hides that the dispute arose inside this world's own church, and nearly two centuries of voices are merged into one 'we'."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "It reads as a thoughtful speaker, with the world's light and teacher imagery."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "It marks the pre-Nicene subordinationist-sounding language, but says Nicaea 'settled the matter' and does not say that teaching on the Spirit only becomes clearer late."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks from within the community's worship, baptism and hope of being joined to God."
+    },
+    "conversational_quality": {
+     "score": 1,
+     "reason": "The closing paragraph drifts from the question asked."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "Homoousios and Logos are explained, but 'subordinationist' is not."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "From the beginning we worshiped Jesus as the Logos, God's own Word, and we baptized into Father, Son, and Holy Spirit.",
+     "source_words": "one God, known in the holy and perfect Trinity, baptized into which, and in it united to the Deity, we believe that we have also inherited the kingdom of the heavens",
+     "type": "out of context",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Athanasius, Ad Afros 11 (npnf204 line 60954). This synodal letter of the late 360s is the only cited support for the baptismal formula, and it cannot by itself show practice 'from the beginning'."
+    },
+    {
+     "answer_words": "And we will tell you plainly: some of our earlier language, before Nicaea settled the matter, sounds subordinationist to ears trained on what came after.",
+     "source_words": "entreat you not to tolerate, as we said above, those who put forward a host of synods held concerning the Faith, at Ariminum, at Sirmium, in Isauria, in Thrace, those in Constantinople, and the many irregular ones in Antioch",
+     "type": "flattened uncertainty",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "Ad Afros (npnf204 line 60954). Decades after Nicaea the matter was still being fought out by synods. The answer itself calls it 'the work, and the wound, of our last years'."
+    },
+    {
+     "answer_words": "sounds subordinationist to ears trained on what came after",
+     "source_words": "a claim that all pre-Nicene language was already Nicene, when some sounds subordinationist",
+     "type": "other",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "alx.dw.was-jesus-god use_note.not_for. Accessibility: the technical term is carried into participant-facing text unexplained."
+    },
+    {
+     "answer_words": "Athanasius put our whole hope in one sentence: “For he was made man, so that we might be made God...”",
+     "source_words": "Real risk: 'made God' can read on its surface as a claim to literal self- divinization or as several-gods polytheism to a modern ear.",
+     "type": "modern projection",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "alx.quote.athanasius-made-god modern_lens_note. The high-risk phrase is given with no gloss. 'One sentence' is also given only in part, though the use_note says the ellipsis drops the clauses on the unseen Father and on inheriting immortality (De Incarnatione 54, npnf204 lines 18743-18744)."
+    },
+    {
+     "answer_words": "God is known the way light is known - you do not stare at the sun; you see everything else by it.",
+     "source_words": "Because He is called light, shall He be supposed to have any resemblance to the light of the sun?",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "unsure",
+     "evidence": "Origen, De Principiis I.1.1 (anf04 lines 22643-22984). The cited passage expressly declines to compare God's light with sunlight. The 'see everything else by it' idea fits 'In Thy light we shall see light', but the sun image is not Origen's."
+    },
+    {
+     "answer_words": "Our deepest habit was to speak of God as a teacher. The whole creation is his school, and scripture is his main lesson. The slow healing of a soul is his patient method.",
+     "source_words": "The baptismal faith names the Spirit from the start. Clearer teaching about the Spirit only begins late in the window.",
+     "type": "does not answer",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "alx.dw.was-jesus-god positions. The question asks about the Spirit, and the answer closes on a different theme without giving the record's point about how late teaching on the Spirit became clearer."
+    },
+    {
+     "answer_words": "When Arius taught that the Son was the first and highest creature, the council at Nicaea answered with homoousios",
+     "source_words": "pre-Nicene subordinationist-sounding language vs the Nicene settlement - the world's own development, told as development",
+     "type": "other",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "alx.dw.was-jesus-god tensions. Arius was a presbyter of Alexandria (general history, not in the cited records). Calling him 'the other side' hides that the conflict was internal to this world."
+    },
+    {
+     "answer_words": "Athanasius put our whole hope in one sentence",
+     "source_words": "Athanasius, near the end of On the Incarnation of the Word, usually dated in or shortly before 318.",
+     "type": "flattened uncertainty",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Reading note (alx.quote.athanasius-made-god reading_card.setting). The date of On the Incarnation is disputed, and some scholars place it c. 335-337. The cited passage (npnf204 lines 18743-18744) carries no date, yet the card gives the early date without saying it is disputed."
+    },
+    {
+     "answer_words": "“For he was made man, so that we might be made God...”",
+     "source_words": "θεοποιηθῶμεν ... In spite of the last mentioned passage, ‘God’ is far preferable as a rendering, in most places, to ‘gods,’ which has heathenish associations.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "unsure",
+     "evidence": "Reading note (reading_card.reads_differently_today: 'The Greek word means sharing in God's life, as far as a creature can'). The edition's note (npnf204 line 18744) discusses the rendering and points to 2 Pet. i. 4. It does not say the word 'means' sharing; that is the project's interpretation, stated as lexical fact."
+    }
+   ]
+  }
+ ]
+}

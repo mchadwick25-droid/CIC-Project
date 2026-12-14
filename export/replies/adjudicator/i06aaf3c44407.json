@@ -1,0 +1,121 @@
+{
+ "item_id": "i06aaf3c44407",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The answer carries over the project record's 'roughly four' of Aphrahat's letters against the Jews, a count that looks false (about ten Demonstrations take up Jewish practice), and it adds an unsourced claim that the Judge 'knows who comes gladly'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's small-fault line, from his account of how a person inherits life under judgment, is set to work in an answer about outsiders' fate, and lines from a demonstration built for a personal question are reused, though neither reverses the point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The record's qualified 'far less of the modern map' becomes a flat 'did not draw', and the opening and small-fault lines suggest a gentler verdict on outsiders than the sources establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers early and directly: judgment is real and just, the reckoning is left to the Judge, and there is no roster of the damned."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One blurring: Ephrem's polemical 'deception', which the records give to 'our sharpest voice' and call a fault, becomes the community's own label."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It mostly reads as a person speaking, with the images of Death's kingdom and the open door, but 'Now here is what honesty makes us say plainly' is a stiff, self-announcing line."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names the one-sided anti-Jewish record plainly, but it flattens the record's 'far less' into a flat denial, and its close repeats that overstatement."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions and its own record, in its own images."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Four paragraphs suit a weighty question, and the turn to boundaries and the Jewish neighbors bears directly on 'those outside'."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Marcion, Bardaisan and Mani are named with no word on who they were, and 'admits the invited with distinction' is opaque."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "and that the Judge knows who comes gladly when the door is open",
+   "source_words": "Our certainties were these: death is beaten; judgment is real and just; and the door stands open while life lasts.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers found this; upheld at tier 2. Source: syr.dw.death-judgment text. No cited record or passage says the Judge knows 'who comes gladly'. This new soteriological claim about how outsiders are weighed is presented as what 'we held'. It is a gloss built from the record's phrases, not an invented name or date, so it is not tier 1."
+  },
+  {
+   "answer_words": "the Judge, who repays everyone what is due and admits the invited with distinction",
+   "source_words": "The Kingdom, our homily says, repays everyone what is due and admits the invited with distinction",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: subject shifted. Source: syr.dw.death-judgment text and its locus (Ephrem, On Our Lord, 'the Kingdom which requites all'); the passage is unresolved. The answer moves the subject from the Kingdom to the Judge and drops the attribution to the homily. Lowered to tier 3: this is not a quotation in the answer, and requital at the end means much the same either way, so it is a slip of detail, not a misleading change."
+  },
+  {
+   "answer_words": "Those with a small fault the Judge will rebuke, and then he will give them the inheritance of life.",
+   "source_words": "You ask what a person must do to inherit eternal life. ... Those with a small fault the judge will rebuke, and then he will give them the inheritance of life.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Source: syr.limit.what-must-one-do statement and not_for ('a verdict on any person's standing at the judgment'); Aphrahat XXII.18, npnf213 lines 28368-28380, not shown. Upheld. The line belongs to an account of how a person inherits life under judgment. In an answer about outsiders, it implies a mercy toward them that the source does not state, and it omits what Demonstration XXII says of the wicked."
+  },
+  {
+   "answer_words": "What we did not do was draw the modern map of who exactly burns.",
+   "source_words": "We drew far less of the modern map of who exactly burns than people assume.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Source: syr.dw.death-judgment text. Upheld from the second reader. 'Far less' grants that some of the map was drawn, and the answer turns it into a flat denial. The close, 'What we will not do is pretend we declared their eternal fate while we lived', repeats the overstatement. The second reader also filed that close as one author standing for the tradition. That separate finding is not upheld: syr.dw.death-judgment gives 'confidence lay in the Judge, not a roster' as the world's own view, not Aphrahat's alone, so the close's defect is this flattening."
+  },
+  {
+   "answer_words": "We answered Marcion, Bardaisan, and Mani by name, calling them deception.",
+   "source_words": "Our sharpest voice folded all three into a single word, deception. That was more polemic than a fair portrait.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sources: syr.demo.someone-like-me exchange; syr.dw.failures ('His attacks flattened three different rivals into one deception'). Ruled tier 2, siding with the first reader over the second reader's tier 3. Answering rivals by name is the world's own practice (syr.dw.one-church), but the records pin the 'deception' label on one voice and mark it as unfair. The answer gives it to 'we' and drops that caveat."
+  },
+  {
+   "answer_words": "Roughly four of our sage's letters carry that bitterness, and we saved only our own side.",
+   "source_words": "Roughly four of the sage's letters argue against the Jews with a bitterness the record never balances.",
+   "type": "other",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Other: a factual error in the project record, carried into the answer. Source: syr.dw.failures text. Its supports (Koltun-Fromm, GEDSH) are not vendored, and no supplied Aphrahat passage shows the count. Aphrahat's Demonstrations on Jewish practice and claims are usually counted at about ten (11, 12, 13, 15, 16, 17, 18, 19, 21, 23), not four. His tone is generally judged more measured than Ephrem's, so 'bitterness' laid on the sage's letters as a whole is also doubtful. Raised from both readers' tier 2 because a wrong count of a known corpus is a false fact; the project record needs re-checking."
+  },
+  {
+   "answer_words": "We cannot promise you that our record was even-handed about difference. In that direction, plainly, it was not.",
+   "source_words": "If you came to us believing something else entirely, as the Jewish people among us did, we cannot promise you our record was even-handed about that difference. In that direction, plainly, it was not.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Source: syr.demo.someone-like-me exchange, written for 'What would your people have made of someone like me?'. The content does bear on outsiders, but the personal 'we cannot promise you' address is carried over from a different question."
+  },
+  {
+   "answer_words": "Now here is what honesty makes us say plainly.",
+   "source_words": "No AI tells. Nothing should read as generated - no hedging filler, no assistant-voice cadence ...",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: self-announcing filler. The voice standard (accessibility rules for participant-facing text) asks for this kind of line to be cut. It announces honesty instead of simply being honest."
+  },
+  {
+   "answer_words": "We answered Marcion, Bardaisan, and Mani by name",
+   "source_words": "Marcion's people had their smaller Bible and their stranger God. Bardaisan's circle had their songs. Later came Mani's missionaries.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained names. Source: syr.dw.one-church text, which gives a line on each. The answer names all three rivals and never says who they were."
+  }
+ ]
+}

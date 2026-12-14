@@ -1,0 +1,65 @@
+{
+ "item_id": "i1125ec4d1946",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says the surviving voices include the daughters of the covenant, an invented fact that the world's own records directly contradict: 'Not one line written by a woman of our own has come down to us'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The marriage limit and the covenant vow are used as the records intend, and Bardaisan's regional catalog of customs is not borrowed as Christian practice."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The inference that marriage was 'real enough to be given up' is modest and plainly built on the vow, and it is backed by syr.limit.marriage ('their weddings and their homes were real') and the cost named in syr.demo.woman-authority."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says early what can be said about how marriage was understood (the state the covenanter forgoes) and that how it was marked is not recorded, which is the full answer the record allows."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Folding women into the surviving voices blurs whose view the record actually holds, which is that of vowed men writing about women."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is clear but flat, and the closing paragraph is a defensive disclaimer repeating a limit already stated."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The silence on wedding customs is stated plainly and not filled with borrowed practice."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we' through the covenant's own vow, and its talk of 'the texts we kept' is the world's own honest-limit voice rather than outside description."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized to a question the record can only partly answer."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout, with the sons and daughters of the covenant explained before 'covenanter' is used."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "The voices that survive are men and women who gave marriage up for good - the sons and daughters of the covenant, bound to a celibate life. They wrote of marriage mostly from the vowed side, for others who had renounced it.",
+   "source_words": "Not one line written by a woman of our own has come down to us - not from the choirs, not from anyone.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.demo.woman-authority, representative turn, and its divergence_note ('what any one woman made of her own part in it is not attested at all, by any surviving text'). syr.limit.marriage says only 'The voices that survive are vowed celibates'. The answer makes women surviving voices and writers ('They wrote'), which is false to the record. Both readers are upheld at tier 1, sure."
+  },
+  {
+   "answer_words": "We will not borrow customs from another place or a later century to fill that silence. What we do not have, we say plainly we do not have.",
+   "source_words": "But the texts we kept praise the single life far more than they describe the married one.",
+   "type": "other: disclaimer as closing filler",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.marriage statement ends on the limit itself, with no disclaimer. The answer had already stated the silence in its second paragraph ('our record does not reach that far'). The close repeats it as a disclaimer and adds no content. Both readers are upheld at tier 3."
+  }
+ ]
+}

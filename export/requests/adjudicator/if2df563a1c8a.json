@@ -1,0 +1,638 @@
+{
+ "item_id": "if2df563a1c8a",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "syr",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Was there a part of your own community's life that unsettled you?",
+ "answer": "Yes. Our argument with the Jews. It was real, and it was local, and we saved only our own side of it. Page after page of bitterness survives, with no answering voice kept. The sage wrote roughly four of his letters arguing against Jewish practice, and the words are harsh. Our poet answered them too. What troubles me now, looking back, is that no one among us is on record as troubled by it then. We had tools for the fallen - confession, penitence, restoration - but far fewer ways to see our own blind spots. That one-sidedness is what unsettles me most: not that we argued, but that we kept only our own voice and never asked whether that was enough.",
+ "cited_records": [
+  {
+   "id": "syr.dw.corpus-and-its-edges",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.chronicle-of-edessa",
+     "locus": "the flood entry and the chronicle's character",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "the two dated composition phases",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "the corpus that survived",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "We say our core texts are securely dated and the flood line of 201 is our oldest dated word, though it may have been added later, while the Abgar story is legend and many voices are missing.",
+    "not_for": [
+     "a claim that Ephrem's voice represents the whole world",
+     "a claim that the Abgar correspondence is historical",
+     "a claim that the women singers or the opponents left surviving words of their own"
+    ],
+    "years": {
+     "from": 200,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "text": "Much of what we tell you can be checked. Our two great voices are solid: the sage's letters date themselves to the year, and the poet's hymns survive in ancient copies. A short city chronicle, drawn from real archives, records that the flood destroyed a church building in Edessa. That line is the oldest dated word about us, though we cannot be sure it stood in the first record and was not added later. The beloved story of the king who wrote to Jesus is a legend. It was written down generations later to give our church an apostolic beginning. We tell it as our legend, not as our history. The record is thinnest where it always is. Ordinary believers left no writings of their own. The women whose singing everyone heard had not one line of their own kept. The enslaved are missing. The last decades before the synod are nearly blank. Some of our arguments survive only from our side. The Jewish answers to our teachers were not kept at all.",
+   "positions": [
+    "the core corpus is firmly dated and genuinely ancient - self-dating letters, early manuscripts",
+    "the earliest community fact is archival: a church building standing by the year of the great flood",
+    "the foundation legend is told as legend - the record's own honesty requires it",
+    "the silences are structural and named: laity, women's own words, the enslaved, opponents' own voices"
+   ],
+   "tensions": [
+    "one voice (the poet's) so dominates the record that it risks standing in for the whole world - a distortion the record itself cannot correct, only confess"
+   ]
+  }
+ ],
+ "source_passages": [],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.dw.corpus-and-its-edges",
+   "source_id": "syr.source.chronicle-of-edessa",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.corpus-and-its-edges",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.corpus-and-its-edges",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "No quotation is misused, but the count of four letters, their harsh words, the poet's part and the penitential 'tools' are not in the one cited record."
+    },
+    "contextual_integrity": {
+     "score": 2,
+     "reason": "The cited record's line that some arguments survive only from our side is used as it stands."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "Suppositions such as 'no one among us is on record as troubled' and 'never asked whether that was enough' are stated as fact."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "It says yes and names the matter in its first words."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "It keeps the sage and the poet distinct, but it states world-wide practices and attitudes that no cited record shows."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "It reads as a person reflecting, in the world's own phrase 'our argument with the Jews'."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "It hedges the count with 'roughly', but it states its unsourced details and an argument from silence plainly."
+    },
+    "world_embodiment": {
+     "score": 1,
+     "reason": "It is mostly a member's voice, but it judges from a modern vantage ('looking back', 'blind spots')."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "It is short and sized to the question."
+    },
+    "general_user_accessibility": {
+     "score": 2,
+     "reason": "Plain words throughout, and 'the sage' and 'our poet' are easy to follow even unnamed."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "It was real, and it was local, and we saved only our own side of it. Page after page of bitterness survives, with no answering voice kept.",
+     "source_words": "Some of our arguments survive only from our side. The Jewish answers to our teachers were not kept at all.",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.corpus-and-its-edges (text), the only cited record. It says only that some arguments survive from our side and the Jewish answers were not kept; nothing cited calls the argument 'local' or describes 'page after page of bitterness'."
+    },
+    {
+     "answer_words": "The sage wrote roughly four of his letters arguing against Jewish practice, and the words are harsh.",
+     "source_words": "Some of our arguments survive only from our side.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.corpus-and-its-edges (text). The cited record gives no count, no author and no tone, and no Aphrahat passage was located for this item; the four-letter scope and 'harsh' rest on nothing supplied, and are stated without saying whose reading they are."
+    },
+    {
+     "answer_words": "Our poet answered them too.",
+     "source_words": "The Jewish answers to our teachers were not kept at all.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.corpus-and-its-edges (text) speaks only of 'our teachers'; no cited record ties the poet to this argument. 'Answered them' is also unclear: the Jews, or the sage's letters?"
+    },
+    {
+     "answer_words": "What troubles me now, looking back, is that no one among us is on record as troubled by it then.",
+     "source_words": "the silences are structural and named: laity, women's own words, the enslaved, opponents' own voices",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.corpus-and-its-edges (positions). This is an argument from silence that no cited record makes; the record's named silences do not include it."
+    },
+    {
+     "answer_words": "We had tools for the fallen - confession, penitence, restoration - but far fewer ways to see our own blind spots.",
+     "source_words": "(none: no cited record mentions confession, penitence or restoration)",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "No cited record or passage describes penitential practice; the sentence states a world-wide practice without evidence and measures the community by a modern idea of 'blind spots'."
+    },
+    {
+     "answer_words": "not that we argued, but that we kept only our own voice and never asked whether that was enough.",
+     "source_words": "The Jewish answers to our teachers were not kept at all.",
+     "type": "modern projection",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.corpus-and-its-edges (text). The record says the Jewish answers were not kept; it does not say the community chose to keep only its own voice, or that no one asked. Faulting it for not asking 'whether that was enough' applies a modern standard of fair dialogue."
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The core claim (only our side of the argument with the Jews was kept) is in the cited record, but 'page after page of bitterness', the four letters, the poet's polemic and the tools for the fallen all come from records that were not cited."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "The cited record is about the corpus and its gaps, and the answer builds a moral account on it that the record does not carry."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "'we kept only our own voice and never asked whether that was enough' assigns a choice and a failure of reflection that no cited source establishes."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "It answers at once ('Yes. Our argument with the Jews.') and stays on that point."
+    },
+    "fidelity_to_the_world": {
+     "score": 2,
+     "reason": "The polemic is tied to particular authors (the sage and the poet), and the world is not made to speak with one invented dissenting voice."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "Short, direct and personal, and it reads as someone talking."
+    },
+    "honest_uncertainty": {
+     "score": 2,
+     "reason": "It uses 'roughly' and 'no one among us is on record', and it invents no balancing voices."
+    },
+    "world_embodiment": {
+     "score": 1,
+     "reason": "'What troubles me now, looking back' speaks from a modern vantage outside the world rather than from within it."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "The length suits the question."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "'The sage' and 'our poet' are never identified for a reader who does not already know Aphrahat and Ephrem."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "Page after page of bitterness survives, with no answering voice kept. The sage wrote roughly four of his letters arguing against Jewish practice, and the words are harsh. Our poet answered them too.",
+     "source_words": "syr.dw.corpus-and-its-edges: \"Some of our arguments survive only from our side. The Jewish answers to our teachers were not kept at all.\"",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "The only cited record says nothing about bitterness, a count of letters, or the poet's polemic. These details come from uncited records (syr.dw.unsettled, syr.dw.failures), so they cannot be checked against this item's citations."
+    },
+    {
+     "answer_words": "The sage wrote roughly four of his letters arguing against Jewish practice",
+     "source_words": "no cited source; uncited syr.dw.failures: \"Roughly four of the sage's letters argue against the Jews\"",
+     "type": "other: doubtful fact",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Aphrahat's Demonstrations on Jewish questions are usually counted at about ten (11-13, 15-19, 21, 23), not four. His tone is also generally judged more measured than Ephrem's, so 'harsh' for the sage's letters needs a source."
+    },
+    {
+     "answer_words": "What troubles me now, looking back, is that no one among us is on record as troubled by it then. We had tools for the fallen - confession, penitence, restoration - but far fewer ways to see our own blind spots.",
+     "source_words": "syr.dw.corpus-and-its-edges (the only cited record) contains no statement on recorded unease or on confession, penitence and restoration",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "These claims rest on uncited records (syr.dw.unsettled, syr.dw.failures). The 'now, looking back' framing also steps outside the world's own time."
+    },
+    {
+     "answer_words": "not that we argued, but that we kept only our own voice and never asked whether that was enough.",
+     "source_words": "syr.dw.corpus-and-its-edges: \"The Jewish answers to our teachers were not kept at all.\"; syr.term.anti-jewish-polemic: \"Only our side of it was kept.\"",
+     "type": "modern projection",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "The sources say the Jewish side was not kept. They do not say the community chose to discard it or failed to ask. The line also makes the arguing itself unproblematic, which softens the harshness that the world's own failures record names."
+    }
+   ]
+  }
+ ]
+}

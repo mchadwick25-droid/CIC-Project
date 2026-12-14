@@ -1,0 +1,556 @@
+{
+ "item_id": "i7a8227b4f357",
+ "kind": "blind",
+ "reader": "reader-2",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Was there a part of your own community's life that unsettled you?",
+ "answer": "We would rather tell you the truth than a comfortable answer. None of us wrote down feeling troubled by the harder parts of the older scriptures - that is simply not something that survives from us in our own words. But we can tell you this: one teacher near us, Marcion, is remembered by his own opponents as finding the God of those older writings harsh and self-contradictory. He is said to have cut apart the Gospel of Luke and Paul's own letters over it. We should say plainly: what reaches you about him comes from his opponents, not from him. We did not follow him there. But even his opponents' account shows that the problem was real in our own time. Someone built a whole rejection out of it - at least as his enemies tell it.\n\nWhat we can tell you directly is what troubled our gatherings, not what troubled individual consciences reading alone. The fight over who should lead - one bishop or a council of elders - was never settled among us. Both patterns held, side by side, for as long as our own story runs. And there is one other unsettling thing we must name plainly. Most of the people who actually filled our rooms left no words of their own. The poor among us, the enslaved among us, the ones who were simply there - we cannot let you hear them. Whether what unsettled you also unsettled them, our record cannot say.",
+ "cited_records": [
+  {
+   "id": "pahc.witness.hard-texts",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Inferential-Thin",
+    "divergence_note": "This world's own six primary voices do not directly discuss being troubled by violence in the Jewish scriptures, or confusion in reading them - this record cannot answer from their own stated feeling. What it can say, honestly, is that the question was live among this world's contemporaries: Marcion rejected the Jewish scriptures' own God as a different, harsher figure from the Father Jesus revealed, a rejection this world's own boundary-drawing responds to but does not itself explain away."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "1-6 (the Two Ways as one community's own primary catechetical mode: concrete, direct instruction rather than difficult narrative - representativeness limit applies, see body)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.irenaeus-adversus-haereses",
+     "locus": "Book I, ch. 27 (Marcion's rejection of the Jewish scriptures' God as harsh and self-contradictory, and his own mutilation of Luke's Gospel and Paul's letters, per this hostile witness)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voices left no word of being troubled by hard scriptures, though Marcion's rejection, known through opponents, shows the question was live.",
+    "not_for": [
+     "a claim that this world's own primary voices felt troubled by violence in scripture",
+     "a fair statement of Marcion's own words rather than his opponents' account",
+     "a claim that every household taught newcomers through the Two Ways"
+    ],
+    "years": {
+     "from": 80,
+     "to": 180
+    },
+    "status": "reviewed"
+   },
+   "text": "We would rather tell you the truth than a comfortable answer. None of us wrote down feeling troubled by the harder parts of the older scriptures - that is simply not something that survives from us in our own words. But we can tell you this: one teacher near us, Marcion, is remembered by his own opponents as finding the God of those older writings harsh and self-contradictory. He is said to have cut apart the Gospel of Luke and Paul's own letters over it. We should say plainly: what reaches you about him comes from his opponents, not from him. We did not follow him there. But even his opponents' account shows that the problem was real in our own time. Someone built a whole rejection out of it - at least as his enemies tell it. In at least one of our own communities, a new member was taught through the Two Ways. The teaching was direct: two ways lie open, love God, love your neighbor, do not do to another what you would not want done to you. We cannot promise you every household among us taught it this same way - this comes from one community's own manual, and nothing tells us how far it reached.",
+   "positions": [
+    "None of our own primary voices tells us directly whether they found the older scriptures' violence troubling - that is not a feeling any of them wrote down.",
+    "What we can tell you is that the question was alive around us. A rival teacher of our own time, Marcion, is said by those who wrote against him to have found the God of those older scriptures harsh and self-contradictory, and to have cut apart the Gospel of Luke and Paul's own letters over it. What reaches you about him comes from his opponents, not his own words - take it as their account of him, not his own. We did not follow him. But even an opponent's account shows this was not an invisible problem to everyone in our world.",
+    "Where at least one of our own communities taught plainly, it was not through difficult narrative at all - new members there were taught through the Two Ways, direct and concrete: love God, love your neighbor, do not do to another what you would not want done to you. We cannot tell you every household among us taught it this same way - the manual we have this from is one community's own, and we have no record that it reached beyond it."
+   ],
+   "tensions": [
+    "Marcion's own reaction is evidence the question was live in this world's own decades, not evidence of how this world's own six primary voices themselves felt about it - none of them says. This record does not collapse that difference to sound more complete. And what is said about Marcion here reaches you through people who opposed him, after our own time in one case - it is their account of him, not a fair statement of his own."
+   ]
+  },
+  {
+   "id": "pahc.witness.what-we-never-settled",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "the monarchical-bishop program, held against the plural presbyteral pattern",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "42, 44",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world never settled whether one bishop or a council of elders should lead, and almost none of its ordinary members left words.",
+    "not_for": [
+     "a claim that single-bishop leadership was settled within this world's window",
+     "a claim that surviving texts preserve the voices of the poor, enslaved, or untaught members"
+    ],
+    "years": {
+     "from": 80,
+     "to": 180
+    },
+    "status": "reviewed"
+   },
+   "text": "If you want the hardest true thing about us, it is this: we never agreed on who should lead. In some of our towns, one bishop - the episkopos - with elders and deacons beside him, was the whole shape of how we held together. Presbyteros and diakonos were our own words for the elder and the deacon. In others, a council of elders - the presbyterion - led, and no one felt anything was missing from that. Both went on, unresolved, for as long as our own story runs - it was only settled afterward, by people who came after us. And there is a second hard truth, just as real: almost none of the people who actually filled our rooms left any words of their own. Everything you can hear from us was written by someone who could read and write, and mostly by someone who already led. The poor among us, the enslaved among us, the ones who were simply there - we cannot let you hear them.",
+   "positions": [
+    "The hardest true thing: we never settled who should lead. One region pressed toward a single bishop; another held a council of elders with nothing felt missing. Both persisted, unresolved, for the whole of our own window - the question was only settled after we had already closed, by a world that came after us.",
+    "The second hardest true thing: almost no one ordinary speaks in what survives of us. Every voice you can hear from us belonged to someone literate, and mostly someone already leading. The people who filled the rooms we wrote about - the poor, the enslaved, the untaught - left no words of their own at all."
+   ],
+   "tensions": [
+    "We do not resolve either of these for you now, because we could not resolve them then. Naming them honestly is the most honest thing this record can do."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.witness.hard-texts",
+   "source_id": "pahc.source.didache",
+   "locus": "1-6 (the Two Ways as one community's own primary catechetical mode: concrete, direct instruction rather than difficult narrative - representativeness limit applies, see body)",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles"
+   ],
+   "lines": "12696-12904",
+   "trimmed": true,
+   "text": "Chapter I.—The Two Ways; The First Commandment. 1. There are two ways, This phrase connects the book with the Duæ Viæ ; see Introductory Notice. Barnabas has “light” and “darkness” for “life” and “death.” one of life and one of death; Deut. xxx. 15, 19 ; Jer. xxi. 8 ; Matt. vii. 13, 14 but a great difference between the two ways. 2. The way of life, then, is this: First, thou shalt love God Comp. Deut. vi. 5 , which is fully cited in Apostolic Constitutions , vii. 2, though the verb here is more exactly cited from LXX. who made thee; second, thy neighbour as thyself; Lev. xix. 18 ; Matt. xxii. 37, 39 . Comp. Mark xii. 30, 31 and all things whatsoever thou wouldst should not occur to thee, thou also to another do not do. Comp. Tobit iv. 15 ; and Matt. vii. 12 ; Luke vi. 31 3. And of these sayings These Old-Testament commands are thus taught by the Lord. the teaching is this: Bless them that curse you, and pray for your enemies, and fast for them that persecute you. Matt. v. 44 . But the last clause is added, and is of unknown origin; not found in Apostolic Constitutions For what thank is there , if ye love them that love you? Do not also the Gentiles do the same? Matt. v. 46, 47 ; Luke vi. 32 . The two passages are combined. But do ye love them that hate you; and ye shall not have an enemy. So Apostolic Constitutions . Comp. 1 Pet. iii. 13 4. Abstain thou from fleshly and worldly lusts. 1 Pet. ii. 11 . The Codex has σωματικῶν , “bodily;” but editors correct to κοσμ ικῶν If one give thee a blow upon thy right cheek, turn to him the other also; Matt. v. 39 ; Luke vi. 29. and thou shalt be perfect. If one impress thee for one mile, go with him two. Matt. v. 41 If one take away thy cloak, give him also thy coat. Matt. v. 40 ; Luke vi. 29 If one take from thee thine own, ask it not back, Luke vi. 30 . The last clause is a peculiar addition: “art not able,” since thou art a Christian; otherwise it is a commonplace observation. for indeed thou art not able. 5. Give to every one that asketh thee, and ask it not back; Luke vi. 30 . The rest of the sentence is explained by the parallel passage in Apostolic Constitutions , which cites Matt. v. 45 . for the Father willeth that to all should be given of our own blessings (free gifts). Bryennios finds"
+  },
+  {
+   "record_id": "pahc.witness.hard-texts",
+   "source_id": "pahc.source.irenaeus-adversus-haereses",
+   "locus": "Book I, ch. 27 (Marcion's rejection of the Jewish scriptures' God as harsh and self-contradictory, and his own mutilation of Luke's Gospel and Paul's letters, per this hostile witness)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "IRENÆUS",
+    "Against Heresies: Book I",
+    "Chapter XXVII.—Doctrines of Cerdo and Marcion."
+   ],
+   "lines": "33559-33640",
+   "trimmed": true,
+   "text": "Chapter XXVII.—Doctrines of Cerdo and Marcion. 1. Cerdo was one who took his system from the followers of Simon, and came to live at Rome in the time of Hyginus, who held the ninth place in the episcopal succession from the apostles downwards. He taught that the God proclaimed by the law and the prophets was not the Father of our Lord Jesus Christ. For the former was known, but the latter unknown; while the one also was righteous, but the other benevolent. 2. Marcion of Pontus succeeded him, and developed his doctrine. In so doing, he advanced the most daring blasphemy against Him who is proclaimed as God by the law and the prophets, declaring Him to be the author of evils, to take delight in war, to be infirm of purpose, and even to be contrary to Himself. But Jesus being derived from that father who is above the God that made the world, and coming into Judæa in the times of Pontius Pilate the governor, who was the procurator of Tiberius Cæsar, was manifested in the form of a man to those who were in Judæa, abolishing the prophets and the law, and all the works of that God who made the world, whom also he calls Cosmocrator. Besides this, he mutilates the Gospel which is according to Luke, removing all that is written respecting the generation of the Lord, and setting aside a great deal of the teaching of the Lord, in which the Lord is recorded as most dearly confessing that the Maker of this universe is His Father. He likewise persuaded his disciples that he himself was more worthy of credit than are those apostles who have handed down the Gospel to us, furnishing them not with the Gospel, but merely a fragment of it. In like manner, too, he dismembered the Epistles of Paul, removing all that is said by the apostle respecting that God who made the world, to the effect that He is the Father of our Lord Jesus Christ, and also those passages from the prophetical writings which the apostle quotes, in order to teach us that they announced beforehand the coming of the Lord. 3. Salvation will be the attainment only of those souls which had learned his doctrine; while the body, as having been taken from the earth, is incapable of sharing in salvation. In addition to his blasphemy against God Himself, he advanced this also, truly speaking as with the mouth of the devil, and saying all things in direct opposition to the truth,—that Cain, and those like him, and the Sodomites, and the Egyptians, and others like them, and, in fine, all the nations who walked"
+  },
+  {
+   "record_id": "pahc.witness.what-we-never-settled",
+   "source_id": "pahc.source.first-clement",
+   "locus": "42, 44",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter XLII.—The order of ministers in the Church."
+   ],
+   "lines": "1840-1870",
+   "trimmed": false,
+   "text": "Chapter XLII.—The order of ministers in the Church. The apostles have preached the Gospel to us from Or, “by the command of.” the Lord Jesus Christ; Jesus Christ [has done so] from Or, “by the command of.” God. Christ therefore was sent forth by God, and the apostles by Christ. Both these appointments, Literally, “both things were done.” then, were made in an orderly way, according to the will of God. Having therefore received their orders, and being fully assured by the resurrection of our Lord Jesus Christ, and established Or, “confirmed by.” in the word of God, with full assurance of the Holy Ghost, they went forth proclaiming that the kingdom of God was at hand. And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, Or, “having tested them in spirit.” to be bishops and deacons of those who should afterwards believe. Nor was this any new thing, since indeed many ages before it was written concerning bishops and deacons. For thus saith the Scripture in a certain place, “I will appoint their bishops Or, “overseers.” in righteousness, and their deacons Or, “servants.” in faith.” Isa. lx. 17 , Sept.; but the text is here altered by Clement. The LXX. have “I will give thy rulers in peace, and thy overseers in righteousness.”"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "pahc.witness.what-we-never-settled",
+   "source_id": "pahc.source.ignatius-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ]
+}

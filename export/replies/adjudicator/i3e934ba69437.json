@@ -1,0 +1,105 @@
+{
+ "item_id": "i3e934ba69437",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most claims follow the records, but 'every rational soul could be taught' is given to Origen with no support in the records, and one view is given to a 'he' with no antecedent."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The allegoria record cites the Nepos dispute as evidence that allegory was contested, and the answer turns that contest into agreement ('even those who questioned the method shared the conviction'), though the setting does not wholly overturn its point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Several statements (the critics' shared conviction, learning as preparation, Origen on every rational soul) go beyond what the sources bear and are not marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The approach is answered in the first paragraph and the purpose in the last."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It rightly centres the systematic method on Origen and says it was contested, but it blurs whose view the learning-as-preparation idea is and calls literate-ecology convictions 'our whole method'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person talking, with the world's own images (the living teacher, open ground, the door to the table); the one stock aphorism is logged as a craft error."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names the disagreement over allegory, but stays vague about who disagreed and does not mark the thin evidence for the community side or the disputed status of 'the school'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member formed by the conviction that the Logos speaks through Scripture."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "At seven paragraphs it runs long even for a broad question and begins to read as a lecture."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Logos, allegoria, ekklesia and the rule of faith are glossed, but the project term 'depth-formation' slips in unexplained."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "The reading was formative - it changed the reader. By that he meant God had been at work everywhere, and learning rightly used prepared a person for the Word.",
+   "source_words": "We argued about much: where the soul - the psyche - comes from, the shape of the end, how far philosophy could walk with faith.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.god text. 'He' has no antecedent (the nearest name, Origen, is two paragraphs back), and no cited record or resolved passage states the learning-as-preparation view. alx.dw.god lists how far philosophy could go with faith as argued, not settled. Both readers' tier 2 is upheld under 'claim beyond the source'. It is not tier 1, because the view itself is a real Alexandrian position; the fault is that it is unsourced, unattributed and stated as settled."
+  },
+  {
+   "answer_words": "But even those who questioned the method shared the conviction under it: Scripture is deep. Every honest reading opens more than the last.",
+   "source_words": "in the second a detailed discussion of the Apocalypse upon which Nepos based his chiliastic opinions",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.24 (npnf201 lines 41227-41382). alx.term.allegoria evidential sense: 'It was contested even inside Egypt - Nepos wrote against it'. Its not_for excludes 'treating allegorical reading as uncontested'. Nothing cited shows the method's critics sharing a conviction that Scripture is endlessly deep. Both readers agree; tier 2 upheld."
+  },
+  {
+   "answer_words": "Origen insisted that every rational soul could be taught, and that inquiry was itself a way of loving God.",
+   "source_words": "Our teachers drew one careful line. What the apostles delivered plainly stood fixed. Everything else was open ground, where asking questions was itself a way of loving God.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.god gives 'a way of loving God' to 'our teachers' generally. alx.dw.doubt gives Origen only the rule of fixed ground and open ground. 'Every rational soul could be taught' is in no cited record, and alx.term.logikos marks the wider view of rational beings as contested. The De Principiis praef. passage is unresolved. Tier 2 upheld. The first reader's type 'misquoted' is not upheld, because the answer quotes nothing; 'claim beyond the source' is the correct type."
+  },
+  {
+   "answer_words": "The other was the whole assembly - the ekklesia - where Scripture was read aloud to everyone who came. The same Word reached both, but by different paths.",
+   "source_words": "The school side is well attested. The community side is thinly attested.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.gravity.learning-community-tension description and not_for ('narrating the community pole's interior experience as if attested'). The first reader's tier 2 is lowered to tier 3. The answer narrates no interior experience and makes no claim of formative primacy for the non-literate. Public reading fits the 'lectionary' practice-cluster that alx.gravity.scripture-formative names. It still does not mark that the community side is thinly attested."
+  },
+  {
+   "answer_words": "One was the school - the teachers and students, those who could read and argue, working line by line through a text for years.",
+   "source_words": "What is well attested is the teachers and students - whether it was a formal school is disputed.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.catechetical-school plain_meaning and false friend ('a settled historical institution'). 'The school' is presented as settled. The gloss 'the teachers and students' partly follows the lexicon, which lowers the risk."
+  },
+  {
+   "answer_words": "Our purpose was not to master Scripture but to be mastered by it",
+   "source_words": "Scripture read at depth is the primary instrument by which this world forms people - the reader is transformed by the reading, not merely informed.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: craft, a generic aphorism. alx.gravity.scripture-formative description gives the idea, but the chiasmus is a stock modern devotional line, not the world's own idiom, and it reads as assistant-voice polish."
+  },
+  {
+   "answer_words": "That depth-formation reached the few.",
+   "source_words": "One pole is the depth-formation the school could give the few.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: project jargon in participant-facing text. The analytic label from alx.gravity.learning-community-tension is carried into the voice without explanation."
+  }
+ ]
+}

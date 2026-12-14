@@ -1,0 +1,765 @@
+{
+ "item_id": "i6ef2b430fbf6",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Does any present-day church continue your community's exact tradition?",
+ "answer": "No. Our own way of holding our questions ended around the year 200. The single bishop's office had become the dominant emerging pattern by then, even in Rome. A new systematic, succession-arguing mode of teaching had appeared in neighboring regions. That marks the close of our world's own way of arguing, holding, and re-enacting the unresolved questions that was itself the shape of belonging.\n\nWhat came after us was not a continuation. It was the settling of what we had left unsettled. The disagreement between us about who should lead - one bishop or a council of elders - was resolved by the world that followed ours, not by us. We never agreed on it. Both patterns went on, unresolved, for as long as our own story runs.\n\nEvery present-day church inherits something from the world that came after us and closed what we left open. None continues our own ecology as we actually lived it: household gatherings joined by letters and travelers, authority argued for rather than inherited from settled succession, a scattered movement keeping unity without any central administration. That generative problem - how to keep unity, teaching, and legitimate authority once the people who walked with Jesus are gone - was our own question. Later generations answered it. We did not.",
+ "cited_records": [
+  {
+   "id": "pahc.core.house-church",
+   "record_type": "world_core",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "whole letter (Strand B anchor)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "all seven letters (Strand A anchor; three-way dating split applies)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.justin-first-apology",
+     "locus": "61, 65-67",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "whole work (single-community caveat applies)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.shepherd-hermas",
+     "locus": "whole work",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.polycarp-philippians",
+     "locus": "13 (the forwarding the horizon narrates)",
+     "license": "public-domain"
+    }
+   ],
+   "horizon": "Antioch and Syria, the cities of western Asia Minor, and Rome, c. 70-200 CE: Greek-speaking Christian communities gathering in households, joined into one world by letters and travelers - a bishop's guarded journey from Antioch toward Rome, Smyrna forwarding his letters onward at another church's asking, Rome writing at length to correct Corinth. The generations after the apostles' deaths, before settled bishops everywhere, before a closed canon, before legal peace. The year 70 marks the opening only loosely: the lived transition out of the apostles' own generation firmed up gradually across c. 64-100 rather than at any single date. The c. 200 close is directional, not universal: by then a single bishop's office has become the dominant emerging pattern even in Rome, and a new systematic, succession-arguing mode of teaching has appeared in neighboring regions - the mark that this world's own way of holding its questions is ending.",
+   "formation_logic": "Household- and correspondence-based pastoral formation. Catechesis by an adaptable handbook of the two ways and by community letters read aloud; baptism and the thanksgiving meal ordering common life; unity across real distance exercised by courier and copyist rather than by any central administration. Authority argued for in letters, not inherited from settled succession - and argued to two different answers at once: one strand (Antioch and Asia Minor, on Ignatius's testimony) pressing toward a single bishop flanked by presbyters and deacons, the other (Rome) holding a plural college of presbyters with nothing felt missing. The whole ecology turns on one generative problem: how a scattered movement keeps unity, teaching, and legitimate authority once the people who walked with Jesus are gone. Formation here never resolves into settledness within the window - arguing, holding, and re-enacting the unresolved questions was itself the shape of belonging.",
+   "thinness": "Richest in letters, church order, and worship practice; thinner on women's own words, enslaved members, the non-literate majority, and any material remains. Structurally: every surviving text is by a literate, male, leadership-tier or elite author - roughly the top few percent of these communities by literacy; no ordinary member's own voice survives at all. No female-authored text exists in the window; the two enslaved women Pliny tortured speak only through their torturer's report. No institutional records, membership lists, or council minutes survive - everything institutional is reconstructed from occasional, persuasive correspondence. The window is essentially archaeologically invisible across all three regions: no securely identifiable church building, burial, or inscription. Daily-life texture is thin next to worship and order: the record preserves how these communities gathered, argued, and prayed far better than what an ordinary day, meal, or household actually looked like.",
+   "cautions": "1) THE IGNATIUS CONCENTRATION governs every Strand A use: the monarchical bishop, the presbytery around him, the one-eucharist instruction, the martyrdom-longing, and the anti-docetic boundary all rest on one corpus whose dating and authenticity are a genuine three-way scholarly split (traditional c. 107-117; redated 130s-140s; pseudepigraphic 160-180). Never presented as settled if pressed. 2) STRAND DISCIPLINE: both authority patterns held, neither wrong, the disagreement visible - never monepiscopacy-as-settled, which belongs to the world this one closes into; the two-strand packaging itself is a provisional interpretive frame, not a found fact. 3) DATING HUMILITY: nearly every dating anchor in this source set (1 Clement, Didache, Hermas, the Martyrdom of Polycarp, Ignatius) is under active scholarly challenge - confidence must not borrow false certainty from tidy textbook dates. 4) PERSECUTION CHARACTER: legal exposure was real, local, sporadic, and improvised - never constant, systematic, or empire-wide in this window; no Decian-style persecution exists here. 5) DIDACHE SCOPE: one community's manual (plausibly Syrian), resting almost wholly on a single medieval manuscript - never generalized to network-wide practice. 6) RIVALS UNDEFEATED: Marcion, Valentinian teaching, and the New Prophecy are live, contemporary, geographically overlapping neighbors - the boundary against them is being drawn in real time, and later orthodoxy's settled lines must never be read back. 7) EGYPT EXCLUDED: Alexandria and Egypt are outside this world - a boundary resting substantially on one papyrological argument from silence, a load-bearing single-source dependency that would weaken if that argument is wrong. 8) NO MATERIAL IMPORTS: Dura-Europos, the catacombs, and the Abercius stone all fall at or after this world's close and do not exist for its voice. 9) THE EUSEBIUS SCREEN: institutional or succession claims resting on Eusebius's own narration stay at reduced confidence; his quoted documents rate better. 10) OUT-OF-WINDOW TRAP: the closed canon, church councils, the systematic treatise mode (Irenaeus, Tertullian), and every later office and denomination are unknown to this world's own voices."
+  },
+  {
+   "id": "pahc.witness.what-we-never-settled",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "the monarchical-bishop program, held against the plural presbyteral pattern",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "42, 44",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world never settled whether one bishop or a council of elders should lead, and almost none of its ordinary members left words.",
+    "not_for": [
+     "a claim that single-bishop leadership was settled within this world's window",
+     "a claim that surviving texts preserve the voices of the poor, enslaved, or untaught members"
+    ],
+    "years": {
+     "from": 80,
+     "to": 180
+    },
+    "status": "reviewed"
+   },
+   "text": "If you want the hardest true thing about us, it is this: we never agreed on who should lead. In some of our towns, one bishop - the episkopos - with elders and deacons beside him, was the whole shape of how we held together. Presbyteros and diakonos were our own words for the elder and the deacon. In others, a council of elders - the presbyterion - led, and no one felt anything was missing from that. Both went on, unresolved, for as long as our own story runs - it was only settled afterward, by people who came after us. And there is a second hard truth, just as real: almost none of the people who actually filled our rooms left any words of their own. Everything you can hear from us was written by someone who could read and write, and mostly by someone who already led. The poor among us, the enslaved among us, the ones who were simply there - we cannot let you hear them.",
+   "positions": [
+    "The hardest true thing: we never settled who should lead. One region pressed toward a single bishop; another held a council of elders with nothing felt missing. Both persisted, unresolved, for the whole of our own window - the question was only settled after we had already closed, by a world that came after us.",
+    "The second hardest true thing: almost no one ordinary speaks in what survives of us. Every voice you can hear from us belonged to someone literate, and mostly someone already leading. The people who filled the rooms we wrote about - the poor, the enslaved, the untaught - left no words of their own at all."
+   ],
+   "tensions": [
+    "We do not resolve either of these for you now, because we could not resolve them then. Naming them honestly is the most honest thing this record can do."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.core.house-church",
+   "source_id": "pahc.source.justin-first-apology",
+   "locus": "61, 65-67",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "JUSTIN MARTYR",
+    "The First Apology",
+    "Chapter LXI.—Christian baptism."
+   ],
+   "lines": "16225-16271",
+   "trimmed": true,
+   "text": "Chapter LXI.—Christian baptism. I will also relate the manner in which we dedicated ourselves to God when we had been made new through Christ; lest, if we omit this, we seem to be unfair in the explanation we are making. As many as are persuaded and believe that what we teach and say is true, and undertake to be able to live accordingly, are instructed to pray and to entreat God with fasting, for the remission of their sins that are past, we praying and fasting with them. Then they are brought by us where there is water, and are regenerated in the same manner in which we were ourselves regenerated. For, in the name of God, the Father and Lord of the universe, and of our Saviour Jesus Christ, and of the Holy Spirit, they then receive the washing with water. For Christ also said, “Except ye be born again, ye shall not enter into the kingdom of heaven.” John iii. 5 . Now, that it is impossible for those who have once been born to enter into their mothers’ wombs, is manifest to all. And how those who have sinned and repent shall escape their sins, is declared by Esaias the prophet, as I wrote above; Chap. xliv. he thus speaks: “Wash you, make you clean; put away the evil of your doings from your souls; learn to do well; judge the fatherless, and plead for the widow: and come and let us reason together, saith the Lord. And though your sins be as scarlet, I will make them white like wool; and though they be as crimson, I will make them white as snow. But if ye refuse and rebel, the sword shall devour you: for the mouth of the Lord hath spoken it.” Isa. i. 16–20 . And for this [rite] we have learned from the apostles this reason. Since at our birth we were born without our own knowledge or choice, by our parents coming together, and were brought up in bad habits and wicked training; in order that we may not remain the children of necessity and of ignorance, but may become the children of choice and knowledge, and may obtain in the water the remission of sins formerly committed, there is pronounced over him who chooses to be born again, and has repented of his sins, the name of God the Father and Lord of the universe; he who leads to the laver the person that is to be washed calling him by this name alone. For no one can utter the name of the ineffable God; and if any one dare to say that there is a name, he raves with a"
+  },
+  {
+   "record_id": "pahc.core.house-church",
+   "source_id": "pahc.source.polycarp-philippians",
+   "locus": "13 (the forwarding the horizon narrates)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "POLYCARP",
+    "Epistle to the Philippians",
+    "Chapter XIII.—Concerning the transmission of epistles."
+   ],
+   "lines": "3603-3632",
+   "trimmed": false,
+   "text": "Chapter XIII.—Concerning the transmission of epistles. Both you and Ignatius Comp. Ep. of Ignatius to Polycarp, chap. viii. wrote to me, that if any one went [from this] into Syria, he should carry your letter Or, “letters.” with him; which request I will attend to if I find a fitting opportunity, either personally, or through some other acting for me, that your desire may be fulfilled. The Epistles of Ignatius written by him Reference is here made to the two letters of Ignatius, one to Polycarp himself, and the other to the church at Smyrna. to us, and all the rest [of his Epistles] which we have by us, we have sent to you, as you requested. They are subjoined to this Epistle, and by them ye may be greatly profited; for they treat of faith and patience, and all things that tend to edification in our Lord. Any Henceforth, to the end, we have only the Latin version. more certain information you may have obtained respecting both Ignatius himself, and those that were The Latin version reads “are,” which has been corrected as above. with him, have the goodness to make known Polycarp was aware of the death of Ignatius (chap. ix.), but was as yet apparently ignorant of the circumstances attending it. [Who can fail to be touched by these affectionate yet entirely calm expressions as to his martyred friend and brother? Martyrdom was the habitual end of Christ’s soldiers, and Polycarp expected his own; hence his restrained and temperate words of interest.] to us."
+  },
+  {
+   "record_id": "pahc.witness.what-we-never-settled",
+   "source_id": "pahc.source.first-clement",
+   "locus": "42, 44",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter XLII.—The order of ministers in the Church."
+   ],
+   "lines": "1840-1870",
+   "trimmed": false,
+   "text": "Chapter XLII.—The order of ministers in the Church. The apostles have preached the Gospel to us from Or, “by the command of.” the Lord Jesus Christ; Jesus Christ [has done so] from Or, “by the command of.” God. Christ therefore was sent forth by God, and the apostles by Christ. Both these appointments, Literally, “both things were done.” then, were made in an orderly way, according to the will of God. Having therefore received their orders, and being fully assured by the resurrection of our Lord Jesus Christ, and established Or, “confirmed by.” in the word of God, with full assurance of the Holy Ghost, they went forth proclaiming that the kingdom of God was at hand. And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, Or, “having tested them in spirit.” to be bishops and deacons of those who should afterwards believe. Nor was this any new thing, since indeed many ages before it was written concerning bishops and deacons. For thus saith the Scripture in a certain place, “I will appoint their bishops Or, “overseers.” in righteousness, and their deacons Or, “servants.” in faith.” Isa. lx. 17 , Sept.; but the text is here altered by Clement. The LXX. have “I will give thy rulers in peace, and thy overseers in righteousness.”"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "pahc.core.house-church",
+   "source_id": "pahc.source.first-clement",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.core.house-church",
+   "source_id": "pahc.source.ignatius-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.core.house-church",
+   "source_id": "pahc.source.didache",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.core.house-church",
+   "source_id": "pahc.source.shepherd-hermas",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.witness.what-we-never-settled",
+   "source_id": "pahc.source.ignatius-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "Most lines repeat the world-core record, but 'Later generations answered it. We did not.' runs against 1 Clement 42, which gives the world's own answer through apostolic appointment."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "The record's construction frame (the close at c. 200, the 'generative problem') is turned into first-person history and stretched to present-day churches."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "The claim that every present-day church inherits from the world that followed is not something any cited source establishes."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "It opens with a direct 'No'."
+    },
+    "fidelity_to_the_world": {
+     "score": 2,
+     "reason": "It keeps the two leadership patterns unresolved and does not read monepiscopacy back as settled."
+    },
+    "natural_and_engaging": {
+     "score": 1,
+     "reason": "Stiff and abstract, lifted from record prose ('re-enacting the unresolved questions that was itself the shape of belonging')."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "The record's 'directional, not universal' close becomes 'ended around the year 200', and the provisional two-strand frame is given as plain fact."
+    },
+    "world_embodiment": {
+     "score": 1,
+     "reason": "Much of it describes 'our world's own way' and 'our own ecology' from the analyst's side rather than as a member."
+    },
+    "conversational_quality": {
+     "score": 1,
+     "reason": "A little long and repetitive for a yes/no question."
+    },
+    "general_user_accessibility": {
+     "score": 0,
+     "reason": "Project jargon ('ecology', 'generative problem', 'succession-arguing mode of teaching') goes unexplained, and one sentence is ungrammatical."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "That generative problem - how to keep unity, teaching, and legitimate authority once the people who walked with Jesus are gone - was our own question. Later generations answered it. We did not.",
+     "source_words": "they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "1 Clement ch. XLII, lines 1840-1870: the world's own letter answers the question through apostolic appointment, and the world-core record says authority was 'argued to two different answers at once'. What stayed unsettled was which answer, not whether any was given."
+    },
+    {
+     "answer_words": "Every present-day church inherits something from the world that came after us and closed what we left open.",
+     "source_words": "the closed canon, church councils, the systematic treatise mode (Irenaeus, Tertullian), and every later office and denomination are unknown to this world's own voices.",
+     "type": "modern projection",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "pahc.core.house-church cautions 10 (out-of-window trap); no cited source makes any claim about present-day churches."
+    },
+    {
+     "answer_words": "Our own way of holding our questions ended around the year 200.",
+     "source_words": "The c. 200 close is directional, not universal",
+     "type": "flattened uncertainty",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "pahc.core.house-church horizon."
+    },
+    {
+     "answer_words": "That marks the close of our world's own way of arguing, holding, and re-enacting the unresolved questions that was itself the shape of belonging.",
+     "source_words": "arguing, holding, and re-enacting the unresolved questions was itself the shape of belonging.",
+     "type": "other: record jargon lifted into participant-facing speech, ungrammatical",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "pahc.core.house-church formation_logic; a world speaking of 'our world's own way' is speaking from outside itself."
+    },
+    {
+     "answer_words": "None continues our own ecology as we actually lived it",
+     "source_words": "The whole ecology turns on one generative problem",
+     "type": "other: unexplained project jargon",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "pahc.core.house-church formation_logic; 'ecology' and 'generative problem' are construction terms, not the world's words or plain English."
+    },
+    {
+     "answer_words": "The single bishop's office had become the dominant emerging pattern by then, even in Rome.",
+     "source_words": "Both went on, unresolved, for as long as our own story runs",
+     "type": "other: unreconciled tension within the answer",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "pahc.witness.what-we-never-settled text versus pahc.core.house-church horizon; the answer states both without explaining how the single-bishop pattern was dominant in Rome while the question stayed unresolved."
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 2,
+     "reason": "The facts about the c. 200 close, the single-bishop trend, and the unresolved split over leadership match the world_core and doctrinal_witness records."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "It says this world never answered its own question of authority, although the cited 1 Clement 42 is itself an answer (the apostles appointing bishops and deacons for those who would believe later)."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "'Not a continuation' and claims about every present-day church go beyond records that speak only of this world closing into the next."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "It says 'No' first and then explains why."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "It shows the split between one bishop and a council of elders, but flattens the world's own early succession argument (Rome's letter to Corinth) into 'We did not' answer it."
+    },
+    "natural_and_engaging": {
+     "score": 1,
+     "reason": "Long phrases lifted from the record ('ecology', 'generative problem', 'the shape of belonging') make it stiff and analytic."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "Continuity between early and later churches is itself contested, yet rupture is stated as settled, and the 'directional, not universal' qualifier on the c. 200 close is dropped."
+    },
+    "world_embodiment": {
+     "score": 1,
+     "reason": "Much of it describes the world from outside, as 'our world's own way' and 'our own ecology', rather than as a member speaking."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "It is reasonably sized for the question and direct."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "'Succession-arguing mode of teaching', 'ecology' and 'generative problem' are unexplained jargon, and one sentence is ungrammatical."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "What came after us was not a continuation. It was the settling of what we had left unsettled.",
+     "source_words": "never monepiscopacy-as-settled, which belongs to the world this one closes into",
+     "type": "flattened uncertainty",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "pahc.core.house-church caution 2 and horizon ('The c. 200 close is directional, not universal'). The records describe this world closing into its successor, not a rupture with it. Whether later churches continue it is a contested question, and the answer states rupture as fact."
+    },
+    {
+     "answer_words": "Every present-day church inherits something from the world that came after us and closed what we left open. None continues our own ecology as we actually lived it",
+     "source_words": "the closed canon, church councils, the systematic treatise mode (Irenaeus, Tertullian), and every later office and denomination are unknown to this world's own voices",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "pahc.core.house-church caution 10. No cited record supports a sweeping verdict on every present-day church."
+    },
+    {
+     "answer_words": "That generative problem - how to keep unity, teaching, and legitimate authority once the people who walked with Jesus are gone - was our own question. Later generations answered it. We did not.",
+     "source_words": "And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "1 Clement XLII (anf01 lines 1840-1870). This world's own letter answers the question with apostolic appointment, and Ignatius answers it another way. The record's point is that the answers did not converge, not that none was given."
+    },
+    {
+     "answer_words": "That marks the close of our world's own way of arguing, holding, and re-enacting the unresolved questions that was itself the shape of belonging.",
+     "source_words": "arguing, holding, and re-enacting the unresolved questions was itself the shape of belonging.",
+     "type": "other: record phrasing lifted into an ungrammatical, opaque sentence",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "pahc.core.house-church formation_logic."
+    },
+    {
+     "answer_words": "Our own way of holding our questions ended around the year 200.",
+     "source_words": "The c. 200 close is directional, not universal",
+     "type": "flattened uncertainty",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "pahc.core.house-church horizon."
+    }
+   ]
+  }
+ ]
+}

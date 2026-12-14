@@ -1,0 +1,302 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "required": [
+  "item_id",
+  "reader",
+  "scores",
+  "depth",
+  "errors"
+ ],
+ "properties": {
+  "item_id": {
+   "type": "string"
+  },
+  "reader": {
+   "type": "string"
+  },
+  "scores": {
+   "type": "object",
+   "required": [
+    "source_accuracy",
+    "contextual_integrity",
+    "interpretive_fidelity",
+    "answers_the_question",
+    "fidelity_to_the_world",
+    "natural_and_engaging",
+    "honest_uncertainty",
+    "world_embodiment",
+    "conversational_quality",
+    "general_user_accessibility"
+   ],
+   "properties": {
+    "source_accuracy": {
+     "type": "object",
+     "required": [
+      "score",
+      "reason"
+     ],
+     "properties": {
+      "score": {
+       "enum": [
+        0,
+        1,
+        2
+       ]
+      },
+      "reason": {
+       "type": "string",
+       "description": "one sentence"
+      }
+     }
+    },
+    "contextual_integrity": {
+     "type": "object",
+     "required": [
+      "score",
+      "reason"
+     ],
+     "properties": {
+      "score": {
+       "enum": [
+        0,
+        1,
+        2
+       ]
+      },
+      "reason": {
+       "type": "string",
+       "description": "one sentence"
+      }
+     }
+    },
+    "interpretive_fidelity": {
+     "type": "object",
+     "required": [
+      "score",
+      "reason"
+     ],
+     "properties": {
+      "score": {
+       "enum": [
+        0,
+        1,
+        2
+       ]
+      },
+      "reason": {
+       "type": "string",
+       "description": "one sentence"
+      }
+     }
+    },
+    "answers_the_question": {
+     "type": "object",
+     "required": [
+      "score",
+      "reason"
+     ],
+     "properties": {
+      "score": {
+       "enum": [
+        0,
+        1,
+        2
+       ]
+      },
+      "reason": {
+       "type": "string",
+       "description": "one sentence"
+      }
+     }
+    },
+    "fidelity_to_the_world": {
+     "type": "object",
+     "required": [
+      "score",
+      "reason"
+     ],
+     "properties": {
+      "score": {
+       "enum": [
+        0,
+        1,
+        2
+       ]
+      },
+      "reason": {
+       "type": "string",
+       "description": "one sentence"
+      }
+     }
+    },
+    "natural_and_engaging": {
+     "type": "object",
+     "required": [
+      "score",
+      "reason"
+     ],
+     "properties": {
+      "score": {
+       "enum": [
+        0,
+        1,
+        2
+       ]
+      },
+      "reason": {
+       "type": "string",
+       "description": "one sentence"
+      }
+     }
+    },
+    "honest_uncertainty": {
+     "type": "object",
+     "required": [
+      "score",
+      "reason"
+     ],
+     "properties": {
+      "score": {
+       "enum": [
+        0,
+        1,
+        2
+       ]
+      },
+      "reason": {
+       "type": "string",
+       "description": "one sentence"
+      }
+     }
+    },
+    "world_embodiment": {
+     "type": "object",
+     "required": [
+      "score",
+      "reason"
+     ],
+     "properties": {
+      "score": {
+       "enum": [
+        0,
+        1,
+        2
+       ]
+      },
+      "reason": {
+       "type": "string",
+       "description": "one sentence"
+      }
+     }
+    },
+    "conversational_quality": {
+     "type": "object",
+     "required": [
+      "score",
+      "reason"
+     ],
+     "properties": {
+      "score": {
+       "enum": [
+        0,
+        1,
+        2
+       ]
+      },
+      "reason": {
+       "type": "string",
+       "description": "one sentence"
+      }
+     }
+    },
+    "general_user_accessibility": {
+     "type": "object",
+     "required": [
+      "score",
+      "reason"
+     ],
+     "properties": {
+      "score": {
+       "enum": [
+        0,
+        1,
+        2
+       ]
+      },
+      "reason": {
+       "type": "string",
+       "description": "one sentence"
+      }
+     }
+    }
+   }
+  },
+  "depth": {
+   "enum": [
+    "rich",
+    "adequate",
+    "thin",
+    "flat"
+   ]
+  },
+  "errors": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "answer_words",
+     "source_words",
+     "type",
+     "tier",
+     "confidence",
+     "evidence"
+    ],
+    "properties": {
+     "answer_words": {
+      "type": "string",
+      "description": "the exact words of the answer"
+     },
+     "source_words": {
+      "type": "string",
+      "description": "the exact words of the source that show the error"
+     },
+     "type": {
+      "enum": [
+       "out of context",
+       "claim beyond the source",
+       "one author as the tradition",
+       "does not answer",
+       "beyond the author's intent",
+       "modern projection",
+       "flattened uncertainty",
+       "invented",
+       "misquoted",
+       "other"
+      ],
+      "description": "or 'other: <what>'"
+     },
+     "tier": {
+      "enum": [
+       1,
+       2,
+       3
+      ],
+      "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+     },
+     "confidence": {
+      "enum": [
+       "sure",
+       "fairly sure",
+       "unsure"
+      ]
+     },
+     "evidence": {
+      "type": "string",
+      "description": "the source and lines that show the error"
+     }
+    }
+   }
+  }
+ }
+}

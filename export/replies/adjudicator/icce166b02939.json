@@ -1,0 +1,83 @@
+{
+ "item_id": "icce166b02939",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Justin 67 description is close, but 'Genesis was the oldest text in the world' inflates Justin's 'of greater antiquity than the Greek writers'."},
+  "contextual_integrity": {"score": 1, "reason": "1 Clement 42, which is about the apostles appointing bishops and deacons, is made to carry a claim about apostolic writings ranking level with testimony, and Justin's argument that Plato borrowed from Moses is cut down to bare age."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Neither one stood below the other' and 'the confusion or clarity happened in the room' go beyond what the cited passages show, though neither overturns the core point about hearing Scripture together."},
+  "answers_the_question": {"score": 1, "reason": "It opens by saying it cannot answer, gives the real answer (Scripture heard together, then expounded, and read toward Christ) only by implication, and spends a paragraph on Genesis and science, which was not asked."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Justin's account of one Roman Sunday gathering (153-157) is told as 'we' for the whole world, without marking it as one witness from one city."},
+  "natural_and_engaging": {"score": 1, "reason": "The voice is warm in places, but the defensive opening and the stitched-in Genesis paragraph make it stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "It invents a limit in its opening ('we cannot tell you what we ourselves made of it') about something its own records describe."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the gathered community and its practice of reading aloud."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect, and part of it is padded with material from a record written for a different question."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain and needs no specialist knowledge."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "We cannot tell you what a modern reader is missing, because we cannot tell you what we ourselves made of it.",
+   "source_words": "One of us, Justin, read the prophets at length, watching for how their own words already pointed toward Christ, long before Christ came.",
+   "type": "other: invented uncertainty that misstates what the record shows",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.reading-scripture text and positions; Justin, First Apology LXVII (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml, lines 16490-16535). The records do show what the community made of Scripture, and the answer itself goes on to describe it. Opening by denying this misleads the visitor about what the world can say. First reader's tier 2 upheld over the second reader's tier 3, retyped from 'does not answer' because the fault is a false limit, not only evasion."
+  },
+  {
+   "answer_words": "Age was his argument - Genesis was the oldest text in the world, not a rival account of nature.",
+   "source_words": "Moses, who, as above shown, was the first prophet, and of greater antiquity than the Greek writers",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology LIX (anf01 lines 16149-16223). Justin claims that Moses was earlier than the Greek writers, not that Genesis is the oldest text in the world. Both readers found this; upheld."
+  },
+  {
+   "answer_words": "not a rival account of nature",
+   "source_words": "it was from our teachers—we mean the account given through the prophets— that Plato borrowed his statement that God, having altered matter which was shapeless, made the world ... by the word of God the whole world was made out of the substance spoken of before by Moses",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "First Apology LIX (anf01 lines 16149-16223) and pahc.witness.scripture-and-testimony use_note.means ('Moses preceded and taught Plato, not a science debate'). The answer drops the borrowing argument the record names and leaves only 'age'. But 'not a rival account' can be read as the record's own point (not a science debate, and the source of Plato rather than his rival), so it does not reverse Justin. Second reader's tier 2 lowered to tier 3."
+  },
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+   "source_words": "The apostles have preached the Gospel to us from the Lord Jesus Christ ... they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement XLII (anf01 lines 1840-1870), cited for pahc.witness.scripture-and-testimony, is about the orderly appointment of ministers. It says nothing about apostolic writings or how they rank against oral testimony, and the 'Scripture' it quotes is Isaiah. The record carries the same stretch, and the answer repeats it as fact. Both readers found this at tier 2; upheld."
+  },
+  {
+   "answer_words": "On the day we gathered, someone read aloud. They read the memoirs the apostles left or the writings of the prophets.",
+   "source_words": "in Rome, memoirs of the apostles and the writings of the prophets were read aloud at the weekly gathering 'as long as time permits,' then explained by whoever presided.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.reading-scripture positions (which say 'in Rome') and use_note.years 153-157; Justin, First Apology LXVII. One Roman writer's account is given as the whole world's practice, and the answer drops the record's 'in Rome'. First reader's finding upheld; the second reader reflects the same point in its fidelity score."
+  },
+  {
+   "answer_words": "The confusion or clarity happened in the room, after the reading, when the one who led explained what had been heard.",
+   "source_words": "then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology LXVII (anf01 lines 16490-16535). The president's word is instruction and a call to imitate, not a clearing-up of hard passages, and nothing speaks of members' confusion or clarity. The record's own word 'explained' already loosens the source. The setting is right, though (reading, then the president's word), so this is a mild overreach: the second reader's tier 2 is lowered to tier 3, and the first reader's tier 3 is upheld at higher confidence."
+  },
+  {
+   "answer_words": "That is how someone who could not read for themselves received it - the same way everyone in the room did, by hearing it and having it opened up to them afterward.",
+   "source_words": "all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Justin LXVII says nothing about literacy; pahc.witness.reading-scripture tensions states the point as an inference from silence, and the answer presents it as documented. Second reader's finding upheld."
+  },
+  {
+   "answer_words": "When he spoke of Genesis, it was not to answer a question about science. That fight had not been invented yet.",
+   "source_words": "a position in the modern creation-versus-evolution debate",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.scripture-and-testimony use_note.not_for. The paragraph is carried over from a record written for a Genesis-and-science question and does not bear on why a modern reader finds Scripture confusing or dull. Second reader's finding upheld. (The second reader's tier 3 'unsure' finding on 'What we called scripture, mostly, was ... the Old Testament' is not upheld: the record states it as its own position, and it is a fair judgement for Justin's Rome.)"
+  }
+ ]
+}

@@ -1,0 +1,872 @@
+{
+ "item_id": "ie31bd2d9cea6",
+ "kind": "blind",
+ "reader": "reader-2",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "How did your community understand and mark marriage?",
+ "answer": "Marriage, among us, was not a private contract made apart from the assembly.\n\nWe should say plainly what that means and what it does not. It is not yet a rite performed by a bishop or elder, the way a modern wedding requires an officiant. No text of ours describes a bishop or presbyter marrying anyone. And we cannot tell you every household actually sought that approval - Ignatius is telling Polycarp what should happen, not reporting what already does everywhere.\n\nWhere leadership itself was still contested - one overseer in some churches, a council of elders in others, neither pattern settled - how a marriage was approved would have looked different household to household. In a church led by one bishop, you went to him. In a church led by a council of elders, we cannot say exactly how it worked, because no text describes it.\n\nThe water - the baptisma - marked entry into the community. Only after it could a person come to the table, the thanksgiving meal we returned to again and again. Marriage happened after that threshold, within the assembly's life, not outside it.",
+ "cited_records": [
+  {
+   "id": "pahc.gravity.authority-consolidation",
+   "record_type": "gravity",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Contested",
+    "divergence_note": "The coarse claim (authority required active organizing once the apostles' generation was gone) is Widely Accepted; the specific resolution (a secured monarchical office in Antioch/Asia Minor) is Contested, resting overwhelmingly on Ignatius's own three-way-disputed corpus. The Cross-Check found no separable non-Contested content does this gravity's actual interaction/dependency work - see body."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "Ephesians 4 (the harp image); Smyrnaeans 8; passim",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "42, 44 (interchangeable episkopos/presbyteros for a plural college)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.shepherd-hermas",
+     "locus": "Vision 2.4.3 (plural presiding presbyters)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "15:1 (transitional instruction to appoint bishops and deacons)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The open question of who leads once those who walked with the Lord are gone, with one overseer in some households and a council of elders in others.",
+    "not_for": [
+     "one pattern of leadership being called wrong or settled",
+     "a secured monarchical office everywhere"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "name": "Authority Consolidation - the episkopos/presbyteros/diakonos question [SUPPORTING]",
+   "description": "Who leads, and how leadership is secured once those who walked with the Lord are gone. Some households had one overseer with elders beside him (Antioch, the cities of Asia Minor). Others had a council of elders with no one over them (Rome). Both patterns appear in the same letters, and neither is called wrong.\nThis question runs through every main voice in this world. Much else depends on how it is answered: who presides at worship, who disciplines, and how lines are drawn around the community. It shapes whom members obey and who leads the rites. It also explains why most of the surviving writing is letters about disputes over authority. The question stays visible in both regions across the whole period. But its specific shape keeps changing, and that is part of why it stays open rather than settled.\nThis question is linked to every other major pattern in this world. Its link to the letter network between churches is the best grounded, because several independent voices support it. Its links to state pressure, boundary-drawing, the meaning of martyrdom, and shared worship are weaker. Each of these goes back to one passage in Ignatius, used as evidence for several links at once. That is not independent confirmation.\nThat leadership was debated and had to be organized is widely accepted. But the part that matters most here is the difference itself: one overseer in Antioch and Asia Minor, a council of elders in Rome. That difference is exactly the disputed part. So this is treated as an important supporting pattern, not a central one. Stating the uncertainty openly is not a reason to rank it higher. The pressure is confirmed in both regions: authority had to be actively organized. The answers differed. Antioch and Asia Minor moved toward a single office. Rome moved toward a group of equal elders who could stand in for one another.",
+   "manifestations": [
+    "one bishop, flanked by presbyters and deacons, obeyed as the shape of unity - 'your justly renowned presbytery, worthy of God, is fitted as exactly to the bishop as the strings are to the harp' (Ignatius, Ephesians 4)",
+    "a plural college of presbyters, interchangeable with episkopos in the same letter (1 Clement 42, 44)",
+    "the Didache's own transition instruction: appoint bishops and deacons for yourselves (15:1)",
+    "Polycarp addressed as bishop by Ignatius, while his own letter opens 'Polycarp, and the presbyters with him, to the Church of God sojourning at Philippi' - naming himself alongside the presbyters, not with a bishop's title"
+   ],
+   "classification": "supporting"
+  },
+  {
+   "id": "pahc.story.day-under-bishop-and-presbyters",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Inferential-Thin",
+    "divergence_note": "Inferential-Thin always, per Tier 4. The most fully composite story in this repository, drawing across four separate primary sources, deliberately holding this world's two structurally parallel authority answers in explicit parallel rather than resolving them."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "Magnesians 6; Smyrnaeans 8",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "44",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.shepherd-hermas",
+     "locus": "Vision 2.4.3",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "A member's ordinary day differed by which answer to who leads their community held, one built around a named bishop, the other around a council of elders.",
+    "not_for": [
+     "two settled denominations of church government",
+     "a documented person who lived under both patterns"
+    ],
+    "years": {
+     "from": 80,
+     "to": 180
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 4,
+   "tellable_as": "A member's ordinary day looked different under each of our two answers to 'who leads.' One answer centered on a single, named bishop. The other centered on a council of long-serving elders.",
+   "text": "This is how it would have been, in the typical life of someone formed under each of our two parallel answers to the question of who leads. In a community formed like Ignatius's own churches, a member's day would center on the bishop. A eucharist counted as valid only if the bishop led it or allowed it. Members were to follow the bishop as Jesus Christ follows the Father. The presbyters were honored as 'the assembly of the apostles,' and the deacons were entrusted with 'the ministry of Jesus Christ.' Every significant act of communal life, from baptism to the love-feast, was checked against a single, named, visible authority. His approval made it secure and valid. In a community formed like Rome's own, a member's day would center differently. (This is the Rome that produced 1 Clement - the Rome that Hermas addresses through named figures like Clement and Grapte, rather than a single bishop.) Authority sat with presbyters who held office by appointment and long, blameless service, removable only for genuine cause. As 1 Clement's own argument insists: 'we see that ye have removed some men of excellent behaviour from the ministry, which they fulfilled blamelessly and with honour.' Authority was spread across recognized elders, not concentrated in one visible figure. Both pictures are reconstructions of what it would have meant to live inside each of our own answers. Neither is presented as more original, more correct, or more typical than the other.",
+   "absent_detail": "No source describes a member who actually experienced both patterns, or moved between a Strand A and a Strand B community - this comparison is this world's own analytical construction, not a documented individual's own account of living under both.",
+   "modern_contrast": "A modern reader often hears \"bishop\" versus \"council of presbyters\" as a choice between two already-formed denominations - Episcopalian-style versus Presbyterian-style church government, settled traditions a person picks between. This world's own record frames it differently: both patterns were live, unresolved answers inside the same still- forming movement, held by communities that considered themselves one people, not two settled churches choosing sides.\n"
+  },
+  {
+   "id": "pahc.term.baptisma",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "7 (living water; the fallback ladder; threefold pouring; pre-baptismal fasting)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.justin-first-apology",
+     "locus": "61 (the washing called illumination; 'except ye be born again'), 65-66 (baptism before the table)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "Smyrnaeans 8 (not lawful without the bishop to baptize - institutional only, no procedure)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The washing in water that marks entry into the community, given after teaching and fasting and before a person may come to the table.",
+    "not_for": [
+     "a uniform rite with one fixed mode",
+     "later debates over mode and timing"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "world_word": "baptisma",
+   "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table.",
+   "quick_meaning": "The water - the washing into the community, after teaching and fasting. It opens the way to the table.",
+   "senses": {
+    "informational": "Before the water, teaching (the Two Ways) and fasting - the one baptizing, the one baptized, and any who can. Then the water itself: living water if it can be had; if not, other water; if not cold, warm; and if none of that, water poured three times over the head, in the name of Father, Son, and Holy Spirit. In Rome a generation later the same basic shape holds - prayer and fasting, water under the threefold name - and there the rite carries a further name of its own: illumination. After the water, and only after, the table.",
+    "evidential": "The procedural detail is the Didache's alone (one community, one manuscript chain); Justin's Rome independently corroborates the basic sequence without matching the wording; Ignatius's Asia Minor attests only that baptism existed and belonged under the bishop - no method, formula, or sequence. Two independent accounts and one institutional witness - never harmonized into one composite rite.",
+    "personal": "The water was a threshold with a taught road leading to it. Nobody stumbled into it, and what it opened was a place at the table.",
+    "translational": "'Were you born again - is that how you'd put it?' Justin's Rome comes strikingly close: his account quotes the saying 'except ye be born again, ye shall not enter into the kingdom of heaven' as the reason for the washing, and calls the washed one illuminated. The words are near; the later revival-culture freight is not."
+   },
+   "false_friend": [
+    "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+    "later mode-and-timing debates read backward"
+   ],
+   "distortion_risk": "high"
+  },
+  {
+   "id": "pahc.term.eucharistia",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": "Documented for the baseline practice - thanksgiving over bread and cup, independently attested across every strand. Contested specifically for whether Justin's fuller account represents a network-wide template or one community's own elaboration (the term's own CT contest, Historical scope). The two-level split is the approved lexicon's own calibration; this record's top-level field states the baseline level, and the Contested layer is carried in the evidential sense and the CT note below rather than flattened into one word."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "9-10, 14 (cup before bread, no institution narrative)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "Philadelphians 4 (the one-eucharist instruction); Smyrnaeans 7-8 (the flesh of our Saviour; bishop-validated)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.justin-first-apology",
+     "locus": "65-67 (the fullest account - one Roman writer's own)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The thanksgiving: the meal of bread and cup over which thanks is given, to which the community returns to be formed again into one body.",
+    "not_for": [
+     "a uniform ritual with fixed prayers",
+     "transubstantiation or later presence-theology"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "world_word": "eucharistia",
+   "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body.",
+   "quick_meaning": "The thanksgiving - the bread-and-cup meal at the center of the community's life; its form varied from church to church.",
+   "senses": {
+    "informational": "Whatever else is decided or left open, these communities gather to give thanks over bread and cup, and that table does more of the ongoing forming than anything else they do. The form varies: one handbook gives thanks cup-first for vine and knowledge with no supper story told at all; Rome's account runs reading, discourse, prayer, thanksgiving, and a collection for the needy; the letters from Antioch bind the table to the bishop. The constancy is the table itself.",
+    "evidential": "Three independent voices across all three regions - the Didache, Ignatius, Justin - each attest a genuinely different order. The fullest account (Justin's) must not be read as the most representative simply for being the most explained; which order was oldest or most widely kept, the record does not say.",
+    "personal": "The table was where belonging was enacted: who presided, who could eat, and whom you refused to eat with were never merely liturgical questions. To hold to your own community's table was, in the same breath, worship and belonging.",
+    "translational": "'Is that what we call transubstantiation?' - the later word answers a question this world had not yet asked in that form. What it held is strong enough in its own words: Ignatius calls the eucharist 'the flesh of our Saviour Jesus Christ, which suffered for our sins' - against those who denied the body's reality - and the Didache's prayers give thanks for life and knowledge. Between those two registers no single doctrine of the elements is yet settled."
+   },
+   "false_friend": [
+    "a uniform ritual with fixed prayers (the form varies community to community)",
+    "transubstantiation and later presence-theology (later categories)"
+   ],
+   "distortion_risk": "high"
+  },
+  {
+   "id": "pahc.witness.marriage-and-wealth",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "To Polycarp 5 (marriage 'with the approval of the bishop')",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.shepherd-hermas",
+     "locus": "Similitude 2 (the elm and the vine - rich and poor as mutually necessary)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Marriage here was communal, made with the bishop's approval, and rich and poor were bound together like Hermas's vine on an elm.",
+    "not_for": [
+     "a claim that every household actually sought the bishop's approval before marrying",
+     "a claim that Hermas's rich-and-poor image describes lived practice rather than teaching",
+     "a claim that a bishop or presbyter performed a marriage rite"
+    ],
+    "years": {
+     "from": 90,
+     "to": 180
+    },
+    "status": "reviewed"
+   },
+   "text": "Marriage, among us, was not simply a private matter between two people. Ignatius told Polycarp that those who marry should do so with the bishop's own approval, so the marriage would be according to God and not out of mere desire. As for money - we did not treat wealth and poverty as separate stories. One of our own teachers, Hermas, was shown a vine growing up an elm tree: the elm bears no fruit itself, but without it the vine, left on the ground, produces only rotten fruit. So it was, he was told, with the rich and the poor among us. The rich man helped the poor man, and the poor man prayed for him. That prayer was a wealth the rich man needed. Neither one stood alone.",
+   "positions": [
+    "Marriage was not a private arrangement alone: Ignatius instructs that men and women who marry should do so 'with the approval of the bishop, that their marriage may be according to God, and not after their own lust' - a communal, not purely personal, act.",
+    "Wealth and poverty were held together, not judged separately: Hermas's own teacher compares the rich and the poor to a vine trained on an elm - the rich man's wealth 'nourishes' the poor man's prayer, and the poor man's prayer, 'rich in intercession,' in turn benefits the rich man before God. Neither stands alone."
+   ],
+   "tensions": [
+    "This world's own record does not say whether every household actually asked the bishop's approval before marrying, or whether Hermas's rich-and-poor image reflects lived practice rather than an ideal one teacher held up. Both are teaching, not a census of what every family in every city actually did."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.gravity.authority-consolidation",
+   "source_id": "pahc.source.ignatius-letters",
+   "locus": "Ephesians 4 (the harp image); Smyrnaeans 8; passim",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "IGNATIUS",
+    "Epistle to the Ephesians: Shorter and Longer Versions",
+    "Chapter IV.—The same continued."
+   ],
+   "lines": "4824-4862",
+   "trimmed": false,
+   "text": "Chapter IV.—The same continued. Wherefore it is fitting that ye should run together in accordance with the will of your bishop, which thing also ye do. For your justly renowned presbytery, worthy of God, is fitted as exactly to the bishop as the strings are to the harp. Therefore in your concord and harmonious love, Jesus Christ is sung. And do ye, man by man, become a choir, that being harmonious in love, and taking up the song of God in unison, ye may with one voice sing to the Father through Jesus Christ, so that He may both hear you, and perceive by your works that ye are indeed the members of His Son. It is profitable, therefore, that you should live in an unblameable unity, that thus ye may always enjoy communion with God. Wherefore it is fitting that ye also should run together in accordance with the will of the bishop who by God’s appointment Literally, “according to God.” rules over you. Which thing ye indeed of yourselves do, being instructed by the Spirit. For your justly-renowned presbytery, being worthy of God, is fitted as exactly to the bishop as the strings are to the harp. Thus, being joined together in concord and harmonious love, of which Jesus Christ is the Captain and Guardian, do ye, man by man, become but one choir; so that, agreeing together in concord, and obtaining Literally, “receiving a union to God in oneness.” a perfect unity with God, ye may indeed be one in harmonious feeling with God the Father, and His beloved Son Jesus Christ our Lord. For, says He, “Grant unto them, Holy Father, that as I and Thou are one, they also may be one in us.” John xvii. 11, 12 . It is therefore profitable that you, being joined together with God in an unblameable unity, should be the followers of the example of Christ, of whom also ye are members."
+  },
+  {
+   "record_id": "pahc.gravity.authority-consolidation",
+   "source_id": "pahc.source.first-clement",
+   "locus": "42, 44 (interchangeable episkopos/presbyteros for a plural college)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter XLII.—The order of ministers in the Church."
+   ],
+   "lines": "1840-1870",
+   "trimmed": false,
+   "text": "Chapter XLII.—The order of ministers in the Church. The apostles have preached the Gospel to us from Or, “by the command of.” the Lord Jesus Christ; Jesus Christ [has done so] from Or, “by the command of.” God. Christ therefore was sent forth by God, and the apostles by Christ. Both these appointments, Literally, “both things were done.” then, were made in an orderly way, according to the will of God. Having therefore received their orders, and being fully assured by the resurrection of our Lord Jesus Christ, and established Or, “confirmed by.” in the word of God, with full assurance of the Holy Ghost, they went forth proclaiming that the kingdom of God was at hand. And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, Or, “having tested them in spirit.” to be bishops and deacons of those who should afterwards believe. Nor was this any new thing, since indeed many ages before it was written concerning bishops and deacons. For thus saith the Scripture in a certain place, “I will appoint their bishops Or, “overseers.” in righteousness, and their deacons Or, “servants.” in faith.” Isa. lx. 17 , Sept.; but the text is here altered by Clement. The LXX. have “I will give thy rulers in peace, and thy overseers in righteousness.”"
+  },
+  {
+   "record_id": "pahc.gravity.authority-consolidation",
+   "source_id": "pahc.source.shepherd-hermas",
+   "locus": "Vision 2.4.3 (plural presiding presbyters)",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "THE PASTOR OF HERMAS",
+    "Book First.—Visions",
+    "Vision Second.  Again, of His Neglect in Chastising His Talkative Wife and His Lustful Sons, and of His Character."
+   ],
+   "lines": "991-1027",
+   "trimmed": false,
+   "text": "Chap. IV. Now a revelation was given to me, my brethren, while I slept, by a young man of comely appearance, who said to me, “Who do you think that old woman is from whom you received the book?” And I said, “The Sibyl.” “You are in a mistake,” says he; “it is not the Sibyl.” “Who is it then?” say I. And he said, “It is the Church.” The Church . The Church of God.— Vat . [See Grabe’s note, Bull’s Defens. Fid. Nicæn ., 1. cap. 2. sec. 6; Works, vol. v. part. 1. p. 67.] And I said to him, “Why then is she an old woman?” “Because,” said he, “she was created first of all. On this account is she old. And for her sake was the world made.” After that I saw a vision in my house, and that old woman came and asked me, if I had yet given the book to the presbyters. And I said that I had not. And then she said, “You have done well, for I have some words to add. But when I finish all the words, all the elect will then become acquainted with them through you. You will write therefore two books, and you will send the one to Clemens and the other to Grapte. Grapte is supposed to have been a deaconess. And Clemens will send his to foreign countries, for permission has been granted to him to do so. [Here, as in places that follow, is to be noted a development of canon law, that could hardly have existed in the days of the Pauline Hermas. He is supposed to be a lector, who might read for the edification of the elect, if permitted by the presbyters. Grapte, the deaconess, is supposed to have charge of widows and orphans; while Clement, only, has canonical right to authenticate books to foreign churches, as the Eastern bishops were accustomed to authenticate canonical Scriptures to him and others. The second Hermas falls into such anachronisms innocently, but they betray the fiction of his work. Compare the Apost. Constitutions with (apocryphal) authentications by Clement.] And Grapte will admonish the widows and the orphans. But you will read the words in this city, along with the presbyters who preside over the Church.”"
+  },
+  {
+   "record_id": "pahc.gravity.authority-consolidation",
+   "source_id": "pahc.source.didache",
+   "locus": "15:1 (transitional instruction to appoint bishops and deacons)",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles",
+    "Chapter XV.—Bishops and Deacons; Christian Reproof"
+   ],
+   "lines": "13106-13127",
+   "trimmed": false,
+   "text": "Chapter XV. The larger part of verse 1, and a clause from verses 2, 3, respectively, are found in Apostolic Constitutions , vii. 31. Verses 1, 2, both in the use of terms and in the Church polity indicated, point to an early date: (1) There are evident marks of a transition from extraordinary to ordinary ministers. (2) The distinction between bishops and elders does not appear [ 1 Pet. v. 1 . Vol. i. p. 16 , this series], and yet it is found in Ignatius. (3) The word χειροτονέω is here used in the sense of “elect” or “appoint” (by show of hands), and not in that of “ordain” (by laying on of hands). The former is the New Testament sense ( Acts xiv. 23 ; 2 Cor. viii. 19 ), also in Ignatius; the latter sense is found in Apostolic Canons , i. (4) The choice by the people also indicates an early period. —Bishops and Deacons; Christian Reproof. 1. Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord, men meek, and not lovers of money, Comp. 1 Tim. iii. 4 . and truthful and proved; for they also render to you the service Or, “ministry.” This clause and the following verse indicate that the extraordinary ministers were as yet more highly regarded. of prophets and teachers. 2. Despise them not therefore, for they are your honoured ones, together with the prophets and teachers. 3. And reprove one another, not in anger, but in peace, as ye have it in the Gospel; Comp. Matt. xviii. 15–17 . but to every one that acts amiss The word ἀστοχέω , occurring here, means “to miss the mark;” in New Testament, “to err” or, “swerve.” See 1 Tim. i. 6 , vi. 21; 2 Tim. ii. 18 . against another, let no one speak, nor let him hear aught from you until he repent. 4. But your prayers and alms and all your deeds so do, as ye have it in the Gospel of our Lord. The reference here is probably to the Sermon on the Mount: Matt. v. -vii., especially to chap. vi."
+  },
+  {
+   "record_id": "pahc.story.day-under-bishop-and-presbyters",
+   "source_id": "pahc.source.ignatius-letters",
+   "locus": "Magnesians 6; Smyrnaeans 8",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "IGNATIUS",
+    "Epistle to the Magnesians: Shorter and Longer Versions",
+    "Chapter VI.—Preserve harmony."
+   ],
+   "lines": "5847-5886",
+   "trimmed": false,
+   "text": "Chapter VI.—Preserve harmony. Since therefore I have, in the persons before mentioned, beheld the whole multitude of you in faith and love, I exhort you to study to do all things with a divine harmony, Literally, “in harmony of God.” while your bishop presides in the place of God, and your presbyters in the place of the assembly of the apostles, along with your deacons, who are most dear to me, and are entrusted with the ministry of Jesus Christ, who was with the Father before the beginning of time, Literally, “before the ages.” and in the end was revealed. Do ye all then, imitating the same divine conduct, Literally, “receiving the like manners of God.” pay respect to one another, and let no one look upon his neighbour after the flesh, but do ye continually love each other in Jesus Christ. Let nothing exist among you that may divide you; but be ye united with your bishop, and those that preside over you, as a type and evidence of your immortality. The meaning is here doubtful. Since therefore I have, in the persons before mentioned, beheld the whole multitude of you in faith and love, I exhort you to study to do all things with a divine harmony, Literally, “in harmony of God.” while your bishop presides in the place of God, and your presbyters in the place of the assembly of the apostles, along with your deacons, who are most dear to me, and are entrusted with the ministry of Jesus Christ. He, being begotten by the Father before the beginning of time, Literally, “before the ages.” was God the Word, the only-begotten Son, and remains the same for ever; for “of His kingdom there shall be no end,” Dan. ii. 44 , Dan. vii. 14, 27 . says Daniel the prophet. Let us all therefore love one another in harmony, and let no one look upon his neighbour according to the flesh, but in Christ Jesus. Let nothing exist among you which may divide you; but be ye united with your bishop, being through him subject to God in Christ."
+  },
+  {
+   "record_id": "pahc.story.day-under-bishop-and-presbyters",
+   "source_id": "pahc.source.first-clement",
+   "locus": "44",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter XLIV.—The ordinances of the apostles, that there might be no contention respecting the priestly office."
+   ],
+   "lines": "1911-1945",
+   "trimmed": false,
+   "text": "Chapter XLIV.—The ordinances of the apostles, that there might be no contention respecting the priestly office. Our apostles also knew, through our Lord Jesus Christ, and there would be strife on account of the office Literally, “on account of the title of the oversight.” Some understand this to mean, “in regard to the dignity of the episcopate;” and others simply, “on account of the oversight.” of the episcopate. For this reason, therefore, inasmuch as they had obtained a perfect fore-knowledge of this, they appointed those [ministers] already mentioned, and afterwards gave instructions, The meaning of this passage is much controverted. Some render, “left a list of other approved persons;” while others translate the unusual word ἐπινομή , which causes the difficulty, by “testamentary direction,” and many others deem the text corrupt. We have given what seems the simplest version of the text as it stands. [Comp. the versions of Wake, Chevallier, and others.] that when these should fall asleep, other approved men should succeed them in their ministry. We are of opinion, therefore, that those appointed by them, i.e., the apostles. or afterwards by other eminent men, with the consent of the whole Church, and who have blamelessly served the flock of Christ in a humble, peaceable, and disinterested spirit, and have for a long time possessed the good opinion of all, cannot be justly dismissed from the ministry. For our sin will not be small, if we eject from the episcopate Or, “oversight.” those who have blamelessly and holily fulfilled its duties. Literally, “presented the offerings.” Blessed are those presbyters who, having finished their course before now, have obtained a fruitful and perfect departure [from this world]; for they have no fear lest any one deprive them of the place now appointed them. But we see that ye have removed some men of excellent behaviour from the ministry, which they fulfilled blamelessly and with honour."
+  },
+  {
+   "record_id": "pahc.story.day-under-bishop-and-presbyters",
+   "source_id": "pahc.source.shepherd-hermas",
+   "locus": "Vision 2.4.3",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "THE PASTOR OF HERMAS",
+    "Book First.—Visions",
+    "Vision Second.  Again, of His Neglect in Chastising His Talkative Wife and His Lustful Sons, and of His Character."
+   ],
+   "lines": "991-1027",
+   "trimmed": false,
+   "text": "Chap. IV. Now a revelation was given to me, my brethren, while I slept, by a young man of comely appearance, who said to me, “Who do you think that old woman is from whom you received the book?” And I said, “The Sibyl.” “You are in a mistake,” says he; “it is not the Sibyl.” “Who is it then?” say I. And he said, “It is the Church.” The Church . The Church of God.— Vat . [See Grabe’s note, Bull’s Defens. Fid. Nicæn ., 1. cap. 2. sec. 6; Works, vol. v. part. 1. p. 67.] And I said to him, “Why then is she an old woman?” “Because,” said he, “she was created first of all. On this account is she old. And for her sake was the world made.” After that I saw a vision in my house, and that old woman came and asked me, if I had yet given the book to the presbyters. And I said that I had not. And then she said, “You have done well, for I have some words to add. But when I finish all the words, all the elect will then become acquainted with them through you. You will write therefore two books, and you will send the one to Clemens and the other to Grapte. Grapte is supposed to have been a deaconess. And Clemens will send his to foreign countries, for permission has been granted to him to do so. [Here, as in places that follow, is to be noted a development of canon law, that could hardly have existed in the days of the Pauline Hermas. He is supposed to be a lector, who might read for the edification of the elect, if permitted by the presbyters. Grapte, the deaconess, is supposed to have charge of widows and orphans; while Clement, only, has canonical right to authenticate books to foreign churches, as the Eastern bishops were accustomed to authenticate canonical Scriptures to him and others. The second Hermas falls into such anachronisms innocently, but they betray the fiction of his work. Compare the Apost. Constitutions with (apocryphal) authentications by Clement.] And Grapte will admonish the widows and the orphans. But you will read the words in this city, along with the presbyters who preside over the Church.”"
+  },
+  {
+   "record_id": "pahc.term.baptisma",
+   "source_id": "pahc.source.didache",
+   "locus": "7 (living water; the fallback ladder; threefold pouring; pre-baptismal fasting)",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles",
+    "Chapter VII.—Concerning Baptism"
+   ],
+   "lines": "12906-12927",
+   "trimmed": false,
+   "text": "Chapter VII.—Concerning Baptism. 1. And concerning baptism, Verse 1 is found, well-nigh entire, in Apostolic Constitutions vii. 22, but besides this only a few words of verses 2 and 4. The chapter has naturally called out much discussion as to the mode of baptism. thus baptize ye: [ -->Elucidation I -->.] Having first said all these things, baptize into the name of the Father, and of the Son, and of the Holy Spirit, Matt. xxviii. 19 . in living water. Probably running water . 2. But if thou have not living water, baptize into other water; and if thou canst not in cold, in warm. 3. But if thou have not either, pour out water thrice The previous verses point to immersion; this permits pouring in certain cases, which indicates that this mode was not unknown. The trine application of the water, and its being poured on the head, are both significant. upon the head into the name of Father and Son and Holy Spirit. 4. But before the baptism let the baptizer fast, and the baptized, and whatever others can; but thou shalt order the baptized to fast one or two days before. The fasting of the baptized is enjoined in Apostolic Constitutions , but that of the baptizer (and others) is peculiar to this document."
+  },
+  {
+   "record_id": "pahc.term.baptisma",
+   "source_id": "pahc.source.justin-first-apology",
+   "locus": "61 (the washing called illumination; 'except ye be born again'), 65-66 (baptism before the table)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "JUSTIN MARTYR",
+    "The First Apology",
+    "Chapter LXI.—Christian baptism."
+   ],
+   "lines": "16225-16271",
+   "trimmed": true,
+   "text": "Chapter LXI.—Christian baptism. I will also relate the manner in which we dedicated ourselves to God when we had been made new through Christ; lest, if we omit this, we seem to be unfair in the explanation we are making. As many as are persuaded and believe that what we teach and say is true, and undertake to be able to live accordingly, are instructed to pray and to entreat God with fasting, for the remission of their sins that are past, we praying and fasting with them. Then they are brought by us where there is water, and are regenerated in the same manner in which we were ourselves regenerated. For, in the name of God, the Father and Lord of the universe, and of our Saviour Jesus Christ, and of the Holy Spirit, they then receive the washing with water. For Christ also said, “Except ye be born again, ye shall not enter into the kingdom of heaven.” John iii. 5 . Now, that it is impossible for those who have once been born to enter into their mothers’ wombs, is manifest to all. And how those who have sinned and repent shall escape their sins, is declared by Esaias the prophet, as I wrote above; Chap. xliv. he thus speaks: “Wash you, make you clean; put away the evil of your doings from your souls; learn to do well; judge the fatherless, and plead for the widow: and come and let us reason together, saith the Lord. And though your sins be as scarlet, I will make them white like wool; and though they be as crimson, I will make them white as snow. But if ye refuse and rebel, the sword shall devour you: for the mouth of the Lord hath spoken it.” Isa. i. 16–20 . And for this [rite] we have learned from the apostles this reason. Since at our birth we were born without our own knowledge or choice, by our parents coming together, and were brought up in bad habits and wicked training; in order that we may not remain the children of necessity and of ignorance, but may become the children of choice and knowledge, and may obtain in the water the remission of sins formerly committed, there is pronounced over him who chooses to be born again, and has repented of his sins, the name of God the Father and Lord of the universe; he who leads to the laver the person that is to be washed calling him by this name alone. For no one can utter the name of the ineffable God; and if any one dare to say that there is a name, he raves with a"
+  },
+  {
+   "record_id": "pahc.term.baptisma",
+   "source_id": "pahc.source.ignatius-letters",
+   "locus": "Smyrnaeans 8 (not lawful without the bishop to baptize - institutional only, no procedure)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "IGNATIUS",
+    "Epistle to the Smyrnæans: Shorter and Longer Versions",
+    "Chapter VIII.—Let nothing be done without the bishop."
+   ],
+   "lines": "8269-8311",
+   "trimmed": false,
+   "text": "Chapter VIII.—Let nothing be done without the bishop. See that ye all follow the bishop, even as Jesus Christ does the Father, and the presbytery as ye would the apostles; and reverence the deacons, as being the institution Or, “command.” of God. Let no man do anything connected with the Church without the bishop. Let that be deemed a proper Or, “firm.” Eucharist, which is [administered] either by the bishop, or by one to whom he has entrusted it. Wherever the bishop shall appear, there let the multitude [of the people] also be; even as, wherever Jesus Christ is, there is the Catholic Church. It is not lawful without the bishop either to baptize or to celebrate a love-feast; but whatsoever he shall approve of, that is also pleasing to God, so that everything that is done may be secure and valid. Or, “firm.” See that ye all follow the bishop, even as Christ Jesus does the Father, and the presbytery as ye would the apostles. Do ye also reverence the deacons, as those that carry out [through their office] the appointment of God. Let no man do anything connected with the Church without the bishop. Let that be deemed a proper Or, “firm.” Eucharist, which is [administered] either by the bishop, or by one to whom he has entrusted it. Wherever the bishop shall appear, there let the multitude [of the people] also be; even as where Christ is, there does all the heavenly host stand by, waiting upon Him as the Chief Captain of the Lord’s might, and the Governor of every intelligent nature. It is not lawful without the bishop either to baptize, or to offer, or to present sacrifice, or to celebrate a love-feast. Some refer the words to the Lord’s Supper. But that which seems good to him, is also well-pleasing to God, that everything ye do may be secure and valid."
+  },
+  {
+   "record_id": "pahc.term.eucharistia",
+   "source_id": "pahc.source.didache",
+   "locus": "9-10, 14 (cup before bread, no institution narrative)",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles"
+   ],
+   "lines": "12954-13006",
+   "trimmed": true,
+   "text": "Chapter IX. The eucharistic prayers of this and the following chapter are only partially reproduced in Apostolic Constitutions , vii. 25, 26; that of verse 2 has no parallel. —The Thanksgiving (Eucharist). 1. Now concerning the Thanksgiving (Eucharist), thus give thanks. 2. First, concerning the cup: This is a variation from the order of the New Testament and of all liturgies: probably this led to its omission in Apostolic Constitutions . The word “for” may be substituted for “concerning” here and in verse 3. [Possibly a response for recipients.] We thank thee, our Father, for the holy vine of David Thy servant, Peculiar to this passage, but derived from a common scriptural figure and from the paschal formula. Comp. especially John xv. 1 ; Matt. xxvi. 29 ; Mark xiv. 25 . which Thou madest known to us through Jesus Thy Servant; to Thee be the glory for ever. 3. And concerning the broken bread : The word κλάσμα is found in the accounts of the feeding of the multitude ( Matt. xiv. 20 , xv. 37, and parallels); it was naturally applied to the broken bread of the Eucharist. We thank Thee, our Father, for the life and knowledge which Thou madest known to us through Jesus Thy Servant; to Thee be the glory for ever. 4. Even as this broken bread was scattered over the hills, This reference to “hills,” or “mountains,” is used as an argument against the Egyptian origin of the Teaching. and was gathered together and became one, so let Thy Church be gathered together from the ends of the earth into Thy kingdom; This part of the verse is found in Apostolic Constitutions . Schaff properly calls attention to the distinction here made between “Thy Church” and “Thy kingdom.” for Thine is the glory and the power through Jesus Christ for ever. 5. But let no one eat or drink of your Thanksgiving (Eucharist), but they who have been baptized into the name of the Lord; for concerning this also the Lord hath said, Give not that which is holy to the dogs. Matt. vii. 6 . Chapter X. This post-communion thanksgiving is f ound in Apostolic Constitutions , vii. 26, but with many omissions, alterations, and additions. Still, the correspondence in thought and language is very remarkable. Schaff cites a similar prayer at the Passover (after the Hallel cup). —Prayer After Communion. 1. But after ye are filled, “After the participation” ( Apostolic Constitutions ) points to a distinct Eucharistic service. Here the Lord’s Supper is evidently connected with the Agape [a noteworthy suggestion]; comp. 1 Cor. xi. 20–22 , 33. This is an evidence of early date; comp. Justin Martyr , Apol."
+  },
+  {
+   "record_id": "pahc.term.eucharistia",
+   "source_id": "pahc.source.ignatius-letters",
+   "locus": "Philadelphians 4 (the one-eucharist instruction); Smyrnaeans 7-8 (the flesh of our Saviour; bishop-validated)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "IGNATIUS",
+    "Epistle to the Philadelphians: Shorter and Longer Versions",
+    "Chapter IV.—Have but one Eucharist, etc."
+   ],
+   "lines": "7490-7574",
+   "trimmed": true,
+   "text": "Chapter IV.—Have but one Eucharist, etc. Take ye heed, then, to have but one Eucharist. For there is one flesh of our Lord Jesus Christ, and one cup to [show forth Literally, “into.” ] the unity of His blood; one altar; as there is one bishop, along with the presbytery and deacons, my fellow-servants: that so, whatsoever ye do, ye may do it according to [the will of] God. I have confidence of you in the Lord, that ye will be of no other mind. Wherefore I write boldly to your love, which is worthy of God, and exhort you to have but one faith, and one [kind of] preaching, and one Eucharist. For there is one flesh of the Lord Jesus Christ; and His blood which was shed for us is one; one loaf also is broken to all [the communicants], and one cup is distributed among them all: there is but one altar for the whole Church, and one bishop, with the presbytery and deacons, my fellow-servants. Since, also, there is but one unbegotten Being, God, even the Father; and one only-begotten Son, God, the Word and man; and one Comforter, the Spirit of truth; and also one preaching, and one faith, and one baptism; Eph. iv. 5 . and one Church which the holy apostles established from one end of the earth to the other by the blood of Christ, and by their own sweat and toil; it behoves you also, therefore, as “a peculiar people, and a holy nation,” Tit. ii. 14 ; 1 Pet. ii. 9 to perform all things with harmony in Christ. Wives, be ye subject to your husbands in the fear of God; Eph. v. 22 . and ye virgins, to Christ in purity, not counting marriage an abomination, but desiring that which is better, not for the reproach of wedlock, but for the sake of meditating on the law. Children, obey your parents, and have an affection for them, as workers together with God for your birth [into the world]. Servants, be subject to your masters in God, that ye may be the freed-men of Christ. 1 Cor. vii. 22 . Husbands, love your wives, as fellow-servants of God, as your own body, as the partners of your life, and your co-adjutors in the procreation of children. Virgins, have Christ alone before your eyes, and His Father in your prayers, being enlightened by the Spirit. May I have pleasure in your purity, as that of Elijah, or as of Joshua the son of Nun, as of Melchizedek, or as of Elisha, as of Jeremiah, or as of John the Baptist, as of the beloved disciple, as of Timothy, as of Titus,"
+  },
+  {
+   "record_id": "pahc.term.eucharistia",
+   "source_id": "pahc.source.justin-first-apology",
+   "locus": "65-67 (the fullest account - one Roman writer's own)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "JUSTIN MARTYR",
+    "The First Apology"
+   ],
+   "lines": "16401-16535",
+   "trimmed": true,
+   "text": "Chapter LXV.—Administration of the sacraments. But we, after we have thus washed him who has been convinced and has assented to our teaching, bring him to the place where those who are called brethren are assembled, in order that we may offer hearty prayers in common for ourselves and for the baptized [illuminated] person, and for all others in every place, that we may be counted worthy, now that we have learned the truth, by our works also to be found good citizens and keepers of the commandments, so that we may be saved with an everlasting salvation. Having ended the prayers, we salute one another with a kiss. The kiss of charity, the kiss of peace, or “the peace” ( ἡ εἰπήνη ), was enjoined by the Apostle Paul in his Epistles to the Corinthians, Thessalonians, and Romans, and thence passed into a common Christian usage. It was continued in the Western Church, under regulations to prevent its abuse, until the thirteenth century. Stanley remarks ( Corinthians , i. 414), “It is still continued in the worship of the Coptic Church.” There is then brought to the president of the brethren τῷ προεστῶτι τῶν ἀδελφῶν . This expression may quite legitimately be translated, “to that one of the brethren who was presiding.” bread and a cup of wine mixed with water; and he taking them, gives praise and glory to the Father of the universe, through the name of the Son and of the Holy Ghost, and offers thanks at considerable length for our being counted worthy to receive these things at His hands. And when he has concluded the prayers and thanksgivings, all the people present express their assent by saying Amen. This word Amen answers in the Hebrew language to γένοιτο [so be it]. And when the president has given thanks, and all the people have expressed their assent, those who are called by us deacons give to each of those present to partake of the bread and wine mixed with water over which the thanksgiving was pronounced, and to those who are absent they carry away a portion. Chapter LXVI.—Of the Eucharist. And this food is called among us Εὐχαριστία Literally, thanksgiving. See Matt. xxvi. 27 . [the Eucharist], of which no one is allowed to partake but the man who believes that the things which we teach are true, and who has been washed with the washing that is for the remission of sins, and unto regeneration, and who is so living as Christ has enjoined. For not as common bread and common drink do we receive these; but in like manner as Jesus Christ our Saviour, having been made flesh by the Word of"
+  },
+  {
+   "record_id": "pahc.witness.marriage-and-wealth",
+   "source_id": "pahc.source.shepherd-hermas",
+   "locus": "Similitude 2 (the elm and the vine - rich and poor as mutually necessary)",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "THE PASTOR OF HERMAS",
+    "Book Third.—Similitudes",
+    "Similitude Second.  As the Vine is Supported by the Elm, So is the Rich Man Helped by the Prayer of the Poor."
+   ],
+   "lines": "2930-3021",
+   "trimmed": true,
+   "text": "Similitude Second. As the Vine is Supported by the Elm, So is the Rich Man Helped by the Prayer of the Poor. As I was walking in the field, and observing an elm and vine, and determining in my own mind respecting them and their fruits, the Shepherd appears to me, and says, “What is it that you are thinking about the elm and vine?” “I am considering,” I reply, “that they become each other exceedingly well.” “These two trees,” he continues, “are intended as an example for the servants of God.” “I would like to know,” said I, “the example which these trees you say, are intended to teach.” “Do you see,” he says, “the elm and the vine?” “I see them sir,” I replied. “This vine,” he continued, “produces fruit, and the elm is an unfruitful tree; but unless the vine be trained upon the elm, it cannot bear much fruit when extended at length upon the ground; The Vatican reads: “Unless this vine be attached to the elm, and rest upon it, it cannot bear much fruit. For, lying upon the ground, it produces bad fruit, because it is not suspended upon the elm.” and the fruit which it does bear is rotten, because the plant is not suspended upon the elm. When, therefore, the vine is cast upon the elm, it yields fruit both from itself and from the elm. You see, moreover, that the elm also produces much fruit, not less than the vine, but even more; because,” The Vatican here makes Hermas interrupt the Shepherd, and ask, “How greater than the vine?” he continued, “the vine, when suspended upon the elm, yields much fruit, and good; but when thrown upon the ground, what it produces is small and rotten. This similitude, [Based on Jas. i. 9–11 , 27, and ii. 1–9: introducing the heathen world to just ideas of human brotherhood, and the mutual relations of the poor and the rich.] therefore, is for the servants of God—for the poor man and for the rich.” “How so, sir?” said I; “explain the matter to me.” “Listen,” he said: “The rich man has much wealth, but is poor in matters relating to the Lord, because he is distracted about his riches; and he offers very few confessions and intercessions to the Lord, and those which he does offer are small and weak, and have no power above. But when the rich man refreshes The translation of the text is based on the Palatine. Lips. Reads: “When the rich man fills out upon the poor.” Hilgenfeld amends this: “When the rich man recovers breath upon the poor.” Neither gives sense. The Æthiopic has: “But if the"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "pahc.witness.marriage-and-wealth",
+   "source_id": "pahc.source.ignatius-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ]
+}

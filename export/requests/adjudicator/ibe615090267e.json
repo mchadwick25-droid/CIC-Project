@@ -1,0 +1,899 @@
+{
+ "item_id": "ibe615090267e",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "syr",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "If a modern scholar examined your claims, how much would survive rigorous scrutiny?",
+ "answer": "I honor the question. Let me walk through what would hold and what would not.\n\nThe Diatessaron as normative Gospel text throughout the window - solid. Aphrahat quotes it, Ephrem comments on it, and no separated four-Gospel use appears inside our years. The scholar finds the harmony everywhere and the Peshitta nowhere.\n\nEphrem's raza/shrara method as the theological center - solid. The scholar counts the madrashe and finds the method in them.\n\nThe covenant order's existence and importance - solid. Aphrahat's Demonstration 6 in 337 treats it as already established. The scholar sees it named, described, and central.\n\nThe record's one-sidedness - solid. No Jewish answering voice was kept, no woman's own words survive, the enslaved are missing. The scholar opens the archives and finds exactly that silence.\n\nAny claim about what it felt like to be a woman in the covenant, or how ordinary members experienced the authority ambiguity. The scholar points to the reconstruction gap and says: you named the gap honestly in your limits, then walked past it in your answers. That is the place where scrutiny cuts.\n\nThe authority ambiguity - the pattern itself is documented. The scholar confirms: Aphrahat's rank unknown, Papa contested, covenant and office both attested. But any sentence that describes how people navigated that ambiguity day to day gets marked reconstruction, thin ground. We said it was never settled. We did not always hold the line on what that unsettledness felt like from inside.\n\nMost of what we said would hold. The core texts, the dated letters, the method, the normative Gospel, the Persian persecution, theRecord's gaps - all documented. Where we would fail scrutiny is exactly where we were warned: the places we described lived experience inside a gap the record does not fill. A careful scholar reads our own limits back to us and asks whether we stayed inside them. Some days we did. Some days the voice wanted to give a fuller picture than the evidence allows. That is the place to watch.",
+ "cited_records": [
+  {
+   "id": "syr.dw.corpus-and-its-edges",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.chronicle-of-edessa",
+     "locus": "the flood entry and the chronicle's character",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "the two dated composition phases",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "the corpus that survived",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "We say our core texts are securely dated and the flood line of 201 is our oldest dated word, though it may have been added later, while the Abgar story is legend and many voices are missing.",
+    "not_for": [
+     "a claim that Ephrem's voice represents the whole world",
+     "a claim that the Abgar correspondence is historical",
+     "a claim that the women singers or the opponents left surviving words of their own"
+    ],
+    "years": {
+     "from": 200,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "text": "Much of what we tell you can be checked. Our two great voices are solid: the sage's letters date themselves to the year, and the poet's hymns survive in ancient copies. A short city chronicle, drawn from real archives, records that the flood destroyed a church building in Edessa. That line is the oldest dated word about us, though we cannot be sure it stood in the first record and was not added later. The beloved story of the king who wrote to Jesus is a legend. It was written down generations later to give our church an apostolic beginning. We tell it as our legend, not as our history. The record is thinnest where it always is. Ordinary believers left no writings of their own. The women whose singing everyone heard had not one line of their own kept. The enslaved are missing. The last decades before the synod are nearly blank. Some of our arguments survive only from our side. The Jewish answers to our teachers were not kept at all.",
+   "positions": [
+    "the core corpus is firmly dated and genuinely ancient - self-dating letters, early manuscripts",
+    "the earliest community fact is archival: a church building standing by the year of the great flood",
+    "the foundation legend is told as legend - the record's own honesty requires it",
+    "the silences are structural and named: laity, women's own words, the enslaved, opponents' own voices"
+   ],
+   "tensions": [
+    "one voice (the poet's) so dominates the record that it risks standing in for the whole world - a distortion the record itself cannot correct, only confess"
+   ]
+  },
+  {
+   "id": "syr.force.qyama-commitment",
+   "record_type": "force",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "VI (the order already established)",
+     "license": "public-domain"
+    }
+   ],
+   "name": "Early Institutional Commitment to the Covenant Order [1B-2 - initiating/internal]",
+   "kind": "initiating",
+   "description": "The covenant order stood at the heart of the community early on. Its first datable witness is Demonstration 6, from 337. That text treats the order as already set up. It needs correcting more than founding. No source says how much earlier it began.",
+   "manifestations": [
+    "Aphrahat's 'rule'-like instruction to standing covenanters",
+    "vowed celibacy entered for life, lived among kin, serving the congregation"
+   ]
+  },
+  {
+   "id": "syr.gravity.authority-ambiguity",
+   "record_type": "gravity",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Contested",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "X (Of Pastors); the synodal letter tradition around Demonstration 14",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.gedsh",
+     "locus": "s.v. Papa bar Aggai",
+     "license": "in-copyright-consultation"
+    }
+   ],
+   "use_note": {
+    "means": "Authority here never resolves into one pattern: covenant standing and episcopal office run alongside each other, Aphrahat's rank is unknown and Papa's primacy was contested.",
+    "not_for": [
+     "a claim that the ambiguity was lived in a particular way, for which no evidence was found",
+     "a claim that authority was settled in either episcopal or covenant hands",
+     "a claim that Aphrahat was or was not a bishop"
+    ],
+    "years": {
+     "from": 315,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "name": "Authority-Structure Ambiguity: Covenant Standing and Episcopal Office [TENSIONAL - C4]",
+   "description": "Who carried authority here, and by what right, never resolves inside the window: vowed-ascetic standing (the covenant's charismatic pathway) and episcopal office run alongside each other; Aphrahat - who drafts a synodal letter in the bishops' name - may or may not have been a bishop himself; and the Persian hierarchy's one claimed head, Papa, was contested by his own bishops. The ambiguity is a documented condition of the record; how it was LIVED is much thinner - a reconstruction gap named, not filled.",
+   "manifestations": [
+    "Aphrahat's Demonstration 14: a circular letter written for a synod of bishops and clergy, by a man whose own rank is unknown",
+    "Papa's contested primacy (c. 315): a hierarchy real enough to fight over, not settled enough to obey",
+    "the covenant order's own standing as an authority pathway beside consecration",
+    "the succession's twenty-year vacancy under persecution - continuity itself fracturing"
+   ],
+   "classification": "tensional"
+  },
+  {
+   "id": "syr.gravity.diatessaron-normative",
+   "record_type": "gravity",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.diatessaron-arabic-harmony",
+     "locus": "the harmony's shape",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "Gospel citations passim",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.petersen-diatessaron",
+     "locus": "the standard survey",
+     "license": "in-copyright-consultation"
+    }
+   ],
+   "use_note": {
+    "means": "For the whole window the Gospel was one continuous woven story, Tatian's harmony, which Aphrahat quotes and Ephrem comments on; its displacement belongs to the world's closing edge.",
+    "not_for": [
+     "a claim that this world read four separate Gospels",
+     "a claim that the Diatessaron's Syriac name is securely dated to the window",
+     "a claim that the Peshitta was this world's normative text"
+    ],
+    "years": {
+     "from": 200,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "name": "The Diatessaron as Normative Harmonized Gospel [SUPPORTING - C5]",
+   "description": "For this whole window, 'the Gospel' is one continuous woven story: Tatian's harmony is the lectionary text both anchor voices know - Aphrahat quotes it, Ephrem comments on it - so the normative devotional experience of the Gospel is narrative unity, not four-witness plurality. Its displacement by the separated Gospels belongs to the world's own closing edge, not to its life.",
+   "manifestations": [
+    "Aphrahat's Gospel citations following the harmony's mixed text",
+    "Ephrem's dedicated commentary on the harmonized Gospel - an unusual textual investment",
+    "the harmony as the shared narrative spine of worship across both empires"
+   ],
+   "classification": "supporting"
+  },
+  {
+   "id": "syr.term.anti-jewish-polemic",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": "The material's existence and its one-sidedness are independently confirmed at the world_core level (caution 4) and by a directly verified primary-source quote (Aphrahat, Demonstration XVII.1). The fuller scope claim - that it runs across roughly four Demonstrations, with further strands in Ephrem, as a sustained thread rather than an isolated remark - rests on Koltun-Fromm's reading of Demonstrations not yet vendored in this corpus, and is held at corroborating rather than load-bearing confidence for that reason."
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "XVII.1",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.koltun-fromm-dialogue",
+     "locus": "(the reconstructed-conversation framing and the scope claim)",
+     "license": "in-copyright-consultation"
+    }
+   ],
+   "use_note": {
+    "means": "Our argument with the Jews names a real, one-sided thread of argument against Jewish practice in Aphrahat's Demonstrations and Ephrem, answered by no surviving Jewish voice.",
+    "not_for": [
+     "a claim that this world's polemic is a live verdict on Jewish people or practice today",
+     "a re-argued case for the polemic, or an invented Jewish reply that was never kept",
+     "a claim that the full four-Demonstration scope is directly verified rather than scholarship's reading"
+    ],
+    "years": {
+     "from": 336,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "world_word": "our argument with the Jews",
+   "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept.",
+   "quick_meaning": "A real case against Jewish practice, kept one-sided in our record - named plainly, not re-argued.",
+   "senses": {
+    "informational": "A real, sustained thread of this world's own record argues against Jewish practice and interpretation - circumcision, the Sabbath, dietary law, the dating of Passover among the subjects. It survives only in this world's own voice; no Jewish source from the time and place answers or corrects it.",
+    "evidential": "One line of it is directly attested and verified - Aphrahat's Demonstration XVII opens \"a reply against the Jews, who blaspheme the people gathered from among the Gentiles.\" The fuller shape of the argument - that it spans roughly four Demonstrations, with further strands in Ephrem's own corpus - is scholarship's reading of material this corpus has not yet vendored in full, held at a lower confidence than the directly attested line.",
+    "personal": "The Representative owns this as a real fault in the record left behind, not a case still worth arguing - named honestly, without inventing a voice on the other side that was never actually kept.",
+    "translational": "Isn't naming this either a minor historical footnote, or proof this world still holds hostility toward Jewish people today? Neither reading is accurate - this is a real, historically situated argument this world's own record kept one-sided, stated as a fault in that record, not as a live case or a present-day claim."
+   },
+   "false_friend": [
+    "a settled verdict on Judaism this world still holds",
+    "content bearing on how Jewish people or practice should be regarded today"
+   ],
+   "distortion_risk": "high"
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "syr.force.qyama-commitment",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "VI (the order already established)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Monks."
+   ],
+   "lines": "25634-26374",
+   "trimmed": true,
+   "text": "Demonstration VI. — Of Monks . 1. Expedient is the word that I speak and worthy of acceptance:— Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness . Luke xii. 37 . Let us observe the appointed time of the glorious bridegroom, Matt. xxv. 4, 10 . that we may enter with Him into His bride-chamber. Let us prepare oil for our lamps that we may go forth to meet Him with joy. Let us make ready provision for our abiding-place, for the way that is narrow and strait. And let us put away and cast from us all uncleanness, and put on wedding garments. Let us trade with the silver that we have received, Matt. xxv. 21 . that we may be called diligent servants. Let us be constant in prayer, that we may pass by the place where fear dwells. Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour. Let us be merciful, as it is written, that God may have mercy upon us. Matt. v. 7 . Let there be peace amongst us, that we may be called the brethren of Christ. Let us hunger for righteousness, that we may be satisfied Matt. v. 6 . from the table of His Kingdom. Let us be the salt of truth, that we may not become food for the serpent. Let us purge our seed from thorns, that we may produce fruit a hundred-fold. Let us found our building on the rock, Matt. vii. 24 . that it may not be shaken by the winds and waves. Let us be vessels unto honour 2 Tim. ii. 21 . that we may be required by the Lord for His use. Let us sell all our possessions, and buy for ourselves the pearl, Matt. xiii. 46 . that we may be rich. Let us lay up our treasures in heaven, Matt. vi. 20 . that when we come we may open them and have pleasure in them. Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand. Let us hate ourselves and love Christ, as He loved us and gave Himself up for our sakes. John xii. 25; Eph. v. 2 . Let us honour the spirit of Christ, that we may receive grace from Him. Let us be strangers to the world, John xvii. 14 . even as Christ was not of it."
+  },
+  {
+   "record_id": "syr.gravity.authority-ambiguity",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "X (Of Pastors); the synodal letter tradition around Demonstration 14",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Pastors."
+   ],
+   "lines": "26853-27094",
+   "trimmed": true,
+   "text": "Demonstration X. — Of Pastors. 1. Pastors are set over the flock, and give the sheep the food of life. Whosoever is watchful, and toils in behalf of his sheep, is careful for his flock, and is the disciple of our Good Shepherd, who gave Himself in behalf of His sheep. John x. 11 , sq. And whosoever brings not back his flock carefully, is likened to the hireling who has no care for the sheep. Be ye like, O Pastors, to those righteous Pastors of old. Jacob fed the sheep of Laban, and guarded them and toiled and was watchful, and so received the reward. For Jacob said to Laban:— Lo! twenty years am I with thee. Thy sheep and thy flocks I have not robbed and the males of thy sheep I have not eaten. That which was broken I did not bring unto thee, but thou required it at my hands! In the daytime the heat devoured me and the cold by night. Gen. xxxi. 38, 40 . My sleep departed from my eyes. Observe, ye Pastors, that Pastor, how he cared for his flock. He used to watch in the night-time to guard it and was vigilant; and he used to toil in the daytime to feed it. As Jacob was a pastor, so Joseph was a pastor and his brethren were pastors. Moses was a pastor, and David also was a pastor. So Amos was a pastor. These all were pastors who fed the sheep and led them well. 2. Now, why, my beloved, did these pastors first feed the sheep, and were then chosen to be pastors of men? Clearly that they might learn how a pastor cares for his sheep, and is watchful and toils in behalf of his sheep. And when they had learned the manners of pastors, they were chosen for the pastoral office. Jacob fed the sheep of Laban and toiled and was vigilant and led them well; and then he tended and guided well his sons, and taught them the pattern of pastoral work. And Joseph used to tend the sheep along with his brethren; and in Egypt he became guide to a numerous people, and led them back, as a good pastor does his flock. Moses fed the sheep of Jethro his father-in-law, and he was chosen from (tending) the sheep to tend his people, and as a good pastor he guided them. Moses bore his staff upon his shoulder, and went in front of his people that he was leading, and tended them for forty years; and he was vigilant and toiled on behalf of his sheep, a diligent and good pastor. When his Lord wished to"
+  },
+  {
+   "record_id": "syr.term.anti-jewish-polemic",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "XVII.1",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Christ the Son of God."
+   ],
+   "lines": "27096-27412",
+   "trimmed": true,
+   "text": "Demonstration XVII. — Of Christ the Son of God . 1. (This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles; for they say thus, “Ye worship and serve a man who was begotten, a son of man who was crucified, and ye call a son of men, God. And though God has no son, ye say concerning this crucified Jesus, that He is the Son of God.” And they bring forward as an argument, that God said:—“ I am God and there is none else beside Me. ” Deut. xxxii. 39 . And again he said:—“ Thou shalt not worship another God. ” Exod. xxxiv. 14 . Therefore, (say they), ye are opposing God in that ye call a man, God. 2. Concerning these things, my beloved, so far as I, in my insignificance, can comprehend, I will instruct thee about them, that while we grant to them that He is man, and (while) we at the same time honour Him and call Him God and Lord, yet it is not in any novel fashion, that we have so called Him, nor that we have applied to Him a novel name, which they themselves did not employ. Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd, Gatherer, and the Door, and the Pearl, and the Lamp; and by many (such) names is He surnamed. But we shall leave aside all (the rest) of them, and prove concerning Him, that He Who came from God is the Son of God, and (is) God. 3. For the venerated name of Godhead has been applied also to righteous men, and they have been held worthy to be called by it. And the men with whom God was well pleased, them He called, My sons, and My friends. When He chose Moses His friend and His beloved and made him chief and teacher and priest unto his people he called him God. For He said to him:— I have made thee a God unto Pharaoh . Ex. vi. 1 . And He gave him His priest for a prophet, And Aaron thy brother shall speak for thee unto Pharaoh, and thou shalt be unto him as a God, and he shall be unto thee an interpreter . Ex. vii. 1 . Thus not alone to the evil Pharaoh did He make Moses God, but also unto Aaron, the holy priest, He made Moses God. 4. Again, hear concerning the title Son of God, by which we have"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.dw.corpus-and-its-edges",
+   "source_id": "syr.source.chronicle-of-edessa",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.corpus-and-its-edges",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.corpus-and-its-edges",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.gravity.authority-ambiguity",
+   "source_id": "syr.source.gedsh",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.gravity.diatessaron-normative",
+   "source_id": "syr.source.diatessaron-arabic-harmony",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.gravity.diatessaron-normative",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.gravity.diatessaron-normative",
+   "source_id": "syr.source.petersen-diatessaron",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.term.anti-jewish-polemic",
+   "source_id": "syr.source.koltun-fromm-dialogue",
+   "reason": "passage not located: the source is not vendored"
+  }
+ ],
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The covenant order dated 337, the record's silences and the authority ambiguity match their records, but the claims that no separated four-Gospel use appears and that the Peshitta is found 'nowhere' go past the record."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "The records are used for what they say, but the Diatessaron record's narrow not_for about the Peshitta is stretched into a sweeping claim about the absence of separated Gospels."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "Several items are graded 'solid' beyond what the records bear, for example 'the harmony everywhere', even though the harmony survives only in fragments and translations."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "It answers at once and item by item: what would hold and what would not."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "Calling Ephrem's raza/shrara method 'the theological center' makes one author's method the world's, against the corpus record's own tension and not_for."
+    },
+    "natural_and_engaging": {
+     "score": 1,
+     "reason": "The repeated 'X - solid.' lines make it list-like, and it slides into meta talk about 'the voice' and its 'answers'."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "It names the reconstruction gap well, but it overstates the Diatessaron's certainty and leaves out the uncertainties a scholar would raise first: the Abgar legend and the possibly added flood line."
+    },
+    "world_embodiment": {
+     "score": 1,
+     "reason": "Much of it speaks about the project's own 'limits' and 'answers' and 'the voice', from outside the world rather than as a member of it."
+    },
+    "conversational_quality": {
+     "score": 1,
+     "reason": "It is sized acceptably but is a little indirect and self-referential at the close."
+    },
+    "general_user_accessibility": {
+     "score": 0,
+     "reason": "Diatessaron, Peshitta, raza/shrara, madrashe, Demonstration 6 and Papa are all used without explanation, so it needs specialist knowledge to follow."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "Aphrahat quotes it, Ephrem comments on it, and no separated four-Gospel use appears inside our years. The scholar finds the harmony everywhere and the Peshitta nowhere.",
+     "source_words": "a claim that the Peshitta was this world's normative text ... Its displacement by the separated Gospels belongs to the world's own closing edge",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "syr.gravity.diatessaron-normative only denies that the Peshitta was normative, and places the separated Gospels at the closing edge, which is inside the window (to 410). It does not say no separated-Gospel use appears. All three of its sources are unresolved or not vendored. The lexicon says the harmony 'survives only in fragments and translations', which cuts against 'everywhere'."
+    },
+    {
+     "answer_words": "Ephrem's raza/shrara method as the theological center - solid. The scholar counts the madrashe and finds the method in them.",
+     "source_words": "one voice (the poet's) so dominates the record that it risks standing in for the whole world - a distortion the record itself cannot correct, only confess",
+     "type": "one author as the tradition",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "syr.dw.corpus-and-its-edges tension, and its not_for: 'a claim that Ephrem's voice represents the whole world'. No cited record supports 'the theological center'. 'madrashe' is unexplained."
+    },
+    {
+     "answer_words": "The core texts, the dated letters, the method, the normative Gospel, the Persian persecution, theRecord's gaps - all documented.",
+     "source_words": "The beloved story of the king who wrote to Jesus is a legend. ... That line is the oldest dated word about us, though we cannot be sure it stood in the first record and was not added later.",
+     "type": "flattened uncertainty",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.corpus-and-its-edges. The answer's 'what would hold' list leaves out the two items the record marks as failing or uncertain under scrutiny: the Abgar legend and the flood line. 'the Persian persecution' is not covered by any cited record beyond a passing manifestation. Typo: 'theRecord's'."
+    },
+    {
+     "answer_words": "The scholar points to the reconstruction gap and says: you named the gap honestly in your limits, then walked past it in your answers.",
+     "source_words": "The ambiguity is a documented condition of the record; how it was LIVED is much thinner - a reconstruction gap named, not filled.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "Other: the answer breaks frame. It speaks about the project's own limit records and prior answers, and later says 'the voice wanted to give a fuller picture'. No cited record supports the claim that the world's own past answers failed."
+    },
+    {
+     "answer_words": "The authority ambiguity - the pattern itself is documented.",
+     "source_words": "\"evidentiary_weight\": \"contested\", \"formation_confidence\": \"Contested\"",
+     "type": "flattened uncertainty",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "syr.gravity.authority-ambiguity is rated Contested overall, while its description calls the ambiguity 'a documented condition'. The answer takes the stronger word without the record's own rating. The GEDSH source for Papa is not vendored."
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The covenant and one-sidedness points match the records, but 'the Peshitta nowhere' and 'no separated four-Gospel use' go beyond the Diatessaron record, and the raza/shrara claim has no cited record."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "The authority-ambiguity gravity, which the project rates Contested, is presented as something 'the scholar confirms'."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "Several items are stamped 'solid' with more certainty than their records carry."
+    },
+    "answers_the_question": {
+     "score": 1,
+     "reason": "It sorts claims into hold and fail, but it leaves out the most obvious things a scholar would probe: the Abgar legend and the doubtful flood-line entry."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "Ephrem's method is called 'the theological center' of the whole world, the one-voice distortion the corpus record explicitly warns of."
+    },
+    "natural_and_engaging": {
+     "score": 0,
+     "reason": "It opens in assistant voice ('I honor the question. Let me walk through'), runs as a list of '- solid.' verdicts, and has a fragment and a typo."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "It names the reconstruction gap and the one-sided record, but it marks contested or source-thin items 'solid' and leaves out the record's own doubts."
+    },
+    "world_embodiment": {
+     "score": 0,
+     "reason": "Much of it is out-of-world comment on the build itself ('your limits', 'your answers', 'we were warned', 'the voice wanted'), not a member speaking."
+    },
+    "conversational_quality": {
+     "score": 1,
+     "reason": "A reasonable length, but the clipped verdict list and meta asides make it read indirectly."
+    },
+    "general_user_accessibility": {
+     "score": 0,
+     "reason": "Diatessaron, Peshitta, raza/shrara, madrashe, 'the window' and 'reconstruction gap' are all used without explanation."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "I honor the question. Let me walk through what would hold and what would not.",
+     "source_words": "n/a (craft)",
+     "type": "other",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "Assistant-voice phrasing, an AI tell, not the world's own voice."
+    },
+    {
+     "answer_words": "no separated four-Gospel use appears inside our years. The scholar finds the harmony everywhere and the Peshitta nowhere.",
+     "source_words": "a claim that the Peshitta was this world's normative text",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "syr.gravity.diatessaron-normative claims only that the harmony was normative ('the normative devotional experience of the Gospel is narrative unity'); its not_for bars the Peshitta as normative, not its presence. All three of its sources are unresolved or not vendored. The absolute 'nowhere' and 'no separated four-Gospel use' are the answer's own."
+    },
+    {
+     "answer_words": "Ephrem's raza/shrara method as the theological center - solid. The scholar counts the madrashe and finds the method in them.",
+     "source_words": "one voice (the poet's) so dominates the record that it risks standing in for the whole world - a distortion the record itself cannot correct, only confess",
+     "type": "one author as the tradition",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.corpus-and-its-edges tensions. No cited record makes raza/shrara the world's theological center; it appears only as a lexicon flag."
+    },
+    {
+     "answer_words": "The authority ambiguity - the pattern itself is documented. The scholar confirms: Aphrahat's rank unknown, Papa contested, covenant and office both attested.",
+     "source_words": "\"evidentiary_weight\": \"contested\", \"formation_confidence\": \"Contested\"",
+     "type": "flattened uncertainty",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "syr.gravity.authority-ambiguity confidence block. The Papa claim rests on syr.source.gedsh, which is not vendored. The cited Demonstration X passage does not speak to Aphrahat's rank or Papa."
+    },
+    {
+     "answer_words": "Most of what we said would hold. The core texts, the dated letters, the method, the normative Gospel, the Persian persecution, theRecord's gaps - all documented.",
+     "source_words": "That line is the oldest dated word about us, though we cannot be sure it stood in the first record and was not added later. The beloved story of the king who wrote to Jesus is a legend.",
+     "type": "flattened uncertainty",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "syr.dw.corpus-and-its-edges text. The answer never names the Abgar legend or the doubtful flood-line entry, the clearest things scrutiny would cut. It also lists 'the method' as documented with no cited support."
+    },
+    {
+     "answer_words": "you named the gap honestly in your limits, then walked past it in your answers. ... Where we would fail scrutiny is exactly where we were warned ... Some days we did. Some days the voice wanted to give a fuller picture than the evidence allows.",
+     "source_words": "a claim that the ambiguity was lived in a particular way, for which no evidence was found",
+     "type": "other",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Out-of-world meta comment: the Representative talks about its own build ('limits', 'warned', 'the voice') and confesses to past failures that no record attests. syr.gravity.authority-ambiguity use_note gives the limit, not a history of breaching it."
+    },
+    {
+     "answer_words": "Any claim about what it felt like to be a woman in the covenant, or how ordinary members experienced the authority ambiguity.",
+     "source_words": "n/a (craft)",
+     "type": "other",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "Sentence fragment with no verdict word, breaking the list's own pattern."
+    },
+    {
+     "answer_words": "theRecord's gaps",
+     "source_words": "n/a (craft)",
+     "type": "other",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "Typo: missing space and a stray capital."
+    }
+   ]
+  }
+ ]
+}

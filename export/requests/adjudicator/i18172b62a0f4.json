@@ -1,0 +1,733 @@
+{
+ "item_id": "i18172b62a0f4",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Every community has failed people at times - how did yours respond when it failed someone?",
+ "answer": "We will not claim a clean record. Here is the clearest case of real conflict we have. A church in Corinth removed some of its own presbyters from office. Another church, Rome, wrote them a long letter about it. Rome insisted those men had served without fault and could not rightly be dismissed, and it pressed its own view of proper order. But the letter we have is Rome's, not Corinth's. We don't have Corinth's own reasons for what it did. We don't have the removed men's own words either. So we can tell you this dispute happened, and that one side's account is what survived. We cannot tell you who was right, or what became of anyone who still disagreed after the letter arrived.\n\nThat is the one documented case where something broke badly enough that another church intervened. You ask what happened when a community failed someone. We have to say plainly: what that looked like from the person who felt wronged is missing. The enslaved women tortured for what we believed left no words of their own. The poor among us, the ones who were simply there - almost none of them left any words. Everything you can hear from us was written by someone who could read and write, and mostly by someone who already led. So when you ask how we responded when we failed someone, the honest answer is: we have one letter from the side that intervened, and silence from everyone else.",
+ "cited_records": [
+  {
+   "id": "pahc.limit.enslaved-voices",
+   "record_type": "honest_limit",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.pliny-letters",
+     "locus": "10.96 (the two enslaved women called ministrae, examined under torture - the only place an enslaved member of this world comes individually into view at all, and through an interrogator's pen)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Enslaved people were among these communities and two enslaved women were tortured for answers, but nothing survives in an enslaved person's own voice.",
+    "not_for": [
+     "a claim about what an enslaved member made of the teaching or the meal",
+     "words spoken or written by any enslaved person"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "statement": "Enslaved people were among us. Our instruction spoke to them directly, in the same breath as everyone else. Two enslaved women among us were called ministrae - servants, deacons - and when a Roman governor wanted to know what we did, it was those two he had tortured for answers. So we can tell you they were here. We can tell you they served, and that they were tortured. What we cannot give you is a single word any of them chose to write or say for themselves. What an enslaved sister or brother made of our teaching, or of our meal - none of that survives in their own voice. Everything we know of them passed through other hands. We would rather tell you that plainly than put words in their mouths now.",
+   "why_sources_cannot_answer": "This world's evidentiary base contains no text authored by an enslaved person: the corpus is letters, a manual, church orders, and an apology, all authored by literate free men (or communities speaking through them). Enslaved members appear only as addressees of instruction (household-directed passages), as objects of description, and - in the single individualized case - as Pliny's two tortured ministrae (Ep. 10.96), whose testimony survives only as summarized by their interrogator. This record and its two siblings exist so that this world's own named structural silences (its registry thinness_statement lists them) are citable rather than tag-less.",
+   "nearest_material": [
+    "pahc.figure.ministrae",
+    "pahc.term.ministrae",
+    "pahc.witness.outsider-view"
+   ]
+  },
+  {
+   "id": "pahc.witness.our-own-failures",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Contested",
+    "divergence_note": "Documented that Corinth's presbyters were deposed and that Rome intervened; Contested on how to read that intervention itself - 1 Clement's own persuasive purpose (defending its own view of settled order) means its account of the dispute is not a neutral record, and this world's own texts do not preserve the deposed presbyters' own side."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "1, 44, 47 (the deposition at Corinth and Rome's own corrective letter)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Rome's letter rebuking Corinth for deposing its presbyters is this world's clearest institutional conflict, preserved only in the intervening party's account.",
+    "not_for": [
+     "a balanced account of the Corinthian dispute",
+     "a verdict on whether Corinth or Rome was right",
+     "a claim about what happened to those who disagreed with Rome's correction"
+    ],
+    "years": {
+     "from": 80,
+     "to": 140
+    },
+    "status": "reviewed"
+   },
+   "text": "We will not claim a clean record. Here is the clearest case of real conflict we have. A church in Corinth removed some of its own presbyters from office. Another church, Rome, wrote them a long letter about it. Rome insisted those men had served without fault and could not rightly be dismissed, and it pressed its own view of proper order. But the letter we have is Rome's, not Corinth's. We don't have Corinth's own reasons for what it did. We don't have the removed men's own words either. So we can tell you this dispute happened, and that one side's account is what survived. We cannot tell you who was right, or what became of anyone who still disagreed after the letter arrived.",
+   "positions": [
+    "This world's clearest record of institutional conflict is Rome's own long letter to Corinth, written because Corinth had removed presbyters from office - the deposed men had, in Rome's own account, served blamelessly.",
+    "The letter that survives is the powerful party's own account, sent to correct another church's decision from outside - it does not preserve Corinth's own reasons for acting, or the deposed presbyters' own voices."
+   ],
+   "tensions": [
+    "This world cannot answer 'did your church protect people who caused harm' or 'did your church use power against dissent' with a balanced account, because the one detailed institutional dispute it preserves survives only in the intervening party's own letter. Whether Corinth had real cause, and what happened to those who disagreed with Rome's own correction, is not something this world's own texts say."
+   ]
+  },
+  {
+   "id": "pahc.witness.what-we-never-settled",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "the monarchical-bishop program, held against the plural presbyteral pattern",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "42, 44",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world never settled whether one bishop or a council of elders should lead, and almost none of its ordinary members left words.",
+    "not_for": [
+     "a claim that single-bishop leadership was settled within this world's window",
+     "a claim that surviving texts preserve the voices of the poor, enslaved, or untaught members"
+    ],
+    "years": {
+     "from": 80,
+     "to": 180
+    },
+    "status": "reviewed"
+   },
+   "text": "If you want the hardest true thing about us, it is this: we never agreed on who should lead. In some of our towns, one bishop - the episkopos - with elders and deacons beside him, was the whole shape of how we held together. Presbyteros and diakonos were our own words for the elder and the deacon. In others, a council of elders - the presbyterion - led, and no one felt anything was missing from that. Both went on, unresolved, for as long as our own story runs - it was only settled afterward, by people who came after us. And there is a second hard truth, just as real: almost none of the people who actually filled our rooms left any words of their own. Everything you can hear from us was written by someone who could read and write, and mostly by someone who already led. The poor among us, the enslaved among us, the ones who were simply there - we cannot let you hear them.",
+   "positions": [
+    "The hardest true thing: we never settled who should lead. One region pressed toward a single bishop; another held a council of elders with nothing felt missing. Both persisted, unresolved, for the whole of our own window - the question was only settled after we had already closed, by a world that came after us.",
+    "The second hardest true thing: almost no one ordinary speaks in what survives of us. Every voice you can hear from us belonged to someone literate, and mostly someone already leading. The people who filled the rooms we wrote about - the poor, the enslaved, the untaught - left no words of their own at all."
+   ],
+   "tensions": [
+    "We do not resolve either of these for you now, because we could not resolve them then. Naming them honestly is the most honest thing this record can do."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.witness.our-own-failures",
+   "source_id": "pahc.source.first-clement",
+   "locus": "1, 44, 47 (the deposition at Corinth and Rome's own corrective letter)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter I.—The salutation. Praise of the Corinthians before the breaking forth of schism among them."
+   ],
+   "lines": "514-553",
+   "trimmed": false,
+   "text": "Chapter I.—The salutation. Praise of the Corinthians before the breaking forth of schism among them. The Church of God which sojourns at Rome, to the Church of God sojourning at Corinth, to them that are called and sanctified by the will of God, through our Lord Jesus Christ: Grace unto you, and peace, from Almighty God through Jesus Christ, be multiplied. Owing, dear brethren, to the sudden and successive calamitous events which have happened to ourselves, we feel that we have been somewhat tardy in turning our attention to the points respecting which you consulted us; [Note the fact that the Corinthians asked this of their brethren, the personal friends of their apostle St. Paul. Clement’s own name does not appear in this Epistle.] and especially to that shameful and detestable sedition, utterly abhorrent to the elect of God, which a few rash and self-confident persons have kindled to such a pitch of frenzy, that your venerable and illustrious name, worthy to be universally loved, has suffered grievous injury. Literally, “is greatly blasphemed.” For who ever dwelt even for a short time among you, and did not find your faith to be as fruitful of virtue as it was firmly established? Literally, “did not prove your all-virtuous and firm faith.” Who did not admire the sobriety and moderation of your godliness in Christ? Who did not proclaim the magnificence of your habitual hospitality? And who did not rejoice over your perfect and well-grounded knowledge? For ye did all things without respect of persons, and walked in the commandments of God, being obedient to those who had the rule over you, and giving all fitting honour to the presbyters among you. Ye enjoined young men to be of a sober and serious mind; ye instructed your wives to do all things with a blameless, becoming, and pure conscience, loving their husbands as in duty bound; and ye taught them that, living in the rule of obedience, they should manage their household affairs becomingly, and be in every respect marked by discretion."
+  },
+  {
+   "record_id": "pahc.witness.what-we-never-settled",
+   "source_id": "pahc.source.first-clement",
+   "locus": "42, 44",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter XLII.—The order of ministers in the Church."
+   ],
+   "lines": "1840-1870",
+   "trimmed": false,
+   "text": "Chapter XLII.—The order of ministers in the Church. The apostles have preached the Gospel to us from Or, “by the command of.” the Lord Jesus Christ; Jesus Christ [has done so] from Or, “by the command of.” God. Christ therefore was sent forth by God, and the apostles by Christ. Both these appointments, Literally, “both things were done.” then, were made in an orderly way, according to the will of God. Having therefore received their orders, and being fully assured by the resurrection of our Lord Jesus Christ, and established Or, “confirmed by.” in the word of God, with full assurance of the Holy Ghost, they went forth proclaiming that the kingdom of God was at hand. And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, Or, “having tested them in spirit.” to be bishops and deacons of those who should afterwards believe. Nor was this any new thing, since indeed many ages before it was written concerning bishops and deacons. For thus saith the Scripture in a certain place, “I will appoint their bishops Or, “overseers.” in righteousness, and their deacons Or, “servants.” in faith.” Isa. lx. 17 , Sept.; but the text is here altered by Clement. The LXX. have “I will give thy rulers in peace, and thy overseers in righteousness.”"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "pahc.limit.enslaved-voices",
+   "source_id": "pahc.source.pliny-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.witness.what-we-never-settled",
+   "source_id": "pahc.source.ignatius-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The Corinth facts match the record, but the answer says the enslaved women were tortured 'for what we believed', when the cited record says the governor had them tortured for answers about what the community did."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "The answer presents 1 Clement as an outside intervention, but the letter's own opening says it is replying to points the Corinthians had put to Rome, so the setting is used a little loosely."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "By treating the deposition as the case where 'a community failed someone' and speaking of 'the person who felt wronged', the answer leans toward the deposed presbyters' side, which the record forbids ('a verdict on whether Corinth or Rome was right')."
+    },
+    "answers_the_question": {
+     "score": 1,
+     "reason": "It gives one conflict and an honest account of what is missing, but it never says how the community responded to a failure, and the Corinth case is not clearly a failure toward a person."
+    },
+    "fidelity_to_the_world": {
+     "score": 2,
+     "reason": "Rome's view is kept as Rome's, and the silence of Corinth, the deposed men, the enslaved and the poor is named."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "It reads as a frank speaker owning the gaps in its own record, without filler."
+    },
+    "honest_uncertainty": {
+     "score": 2,
+     "reason": "It states plainly what can and cannot be known about the dispute and about the voiceless members."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks as 'we' from inside the world's own record and its own silences."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "Its length suits a serious question, and it is direct."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "'Presbyters' is used without explanation, though the rest is plain."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "That is the one documented case where something broke badly enough that another church intervened.",
+     "source_words": "we feel that we have been somewhat tardy in turning our attention to the points respecting which you consulted us; and especially to that shameful and detestable sedition",
+     "type": "out of context",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "1 Clement ch. 1 (anf01 lines 514-553): the letter presents itself as a reply to a Corinthian consultation, not an uninvited intervention. The record pahc.witness.our-own-failures carries the same framing ('sent to correct another church's decision from outside'), and the answer repeats it in 'we have one letter from the side that intervened'."
+    },
+    {
+     "answer_words": "The enslaved women tortured for what we believed left no words of their own.",
+     "source_words": "when a Roman governor wanted to know what we did, it was those two he had tortured for answers",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "pahc.limit.enslaved-voices statement and use_note (Pliny Ep. 10.96, passage unresolved): they were tortured to extract information about the community's practice. The record does not say they were tortured for their belief."
+    },
+    {
+     "answer_words": "We have to say plainly: what that looked like from the person who felt wronged is missing.",
+     "source_words": "not_for: a verdict on whether Corinth or Rome was right",
+     "type": "beyond the author's intent",
+     "tier": 2,
+     "confidence": "unsure",
+     "evidence": "pahc.witness.our-own-failures use_note. Read as an answer to 'when it failed someone', this casts the deposed presbyters as the wronged party, which is Rome's reading. The record holds that reading as only one side."
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The first paragraph reproduces pahc.witness.our-own-failures faithfully, but 'the one documented case' strengthens the record's 'clearest case', and 'intervened' sits awkwardly with the located chapter I, where Rome writes of 'the points respecting which you consulted us'."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "The enslaved ministrae, tortured by a Roman governor, are placed inside an answer about how the community failed people, which implies a failure the honest_limit record does not describe."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "It mostly keeps within the records, but it ends by reducing the world's whole record to 'one letter... and silence from everyone else', which goes further than the records claim."
+    },
+    "answers_the_question": {
+     "score": 1,
+     "reason": "It gives one case and an account of what is missing, but says little about how the community actually responded, for example what Rome's letter asked Corinth to do."
+    },
+    "fidelity_to_the_world": {
+     "score": 2,
+     "reason": "It keeps Rome's view clearly marked as one side's account and does not speak for Corinth or the removed presbyters."
+    },
+    "natural_and_engaging": {
+     "score": 1,
+     "reason": "It is sincere but leans on repeated disclaimers ('We will not claim', 'We have to say plainly', 'the honest answer is')."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "It states uncertainty plainly but slightly overstates the silence, collapsing everything into one letter and nothing else."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks as a member owning the community's partial record."
+    },
+    "conversational_quality": {
+     "score": 1,
+     "reason": "The second paragraph repeats the first paragraph's point about missing voices at some length."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "'Presbyters' is used without explanation."
+    }
+   },
+   "depth": "thin",
+   "errors": [
+    {
+     "answer_words": "That is the one documented case where something broke badly enough that another church intervened.",
+     "source_words": "Here is the clearest case of real conflict we have.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "pahc.witness.our-own-failures text calls it the 'clearest' case, not the only documented one. Also, the located 1 Clement ch. I (anf01 lines 514-553) reads 'we have been somewhat tardy in turning our attention to the points respecting which you consulted us', and the editor notes 'the Corinthians asked this of their brethren'. 'Intervened' from outside is therefore not what this edition of the cited source shows (the Greek rendering is debated)."
+    },
+    {
+     "answer_words": "The enslaved women tortured for what we believed left no words of their own.",
+     "source_words": "when a Roman governor wanted to know what we did, it was those two he had tortured for answers",
+     "type": "out of context",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "pahc.limit.enslaved-voices statement. The women were tortured by Pliny to get information about Christian practice. Listing them in an answer about 'when a community failed someone' suggests the community failed them, which no record says. 'For what we believed' also shifts Pliny's aim, which was to learn what Christians did."
+    },
+    {
+     "answer_words": "the honest answer is: we have one letter from the side that intervened, and silence from everyone else.",
+     "source_words": "So we can tell you this dispute happened, and that one side's account is what survived.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "Overstated absence. pahc.witness.our-own-failures limits only the Corinthian dispute to one side's account. Turning that into the world's whole answer on failure ('silence from everyone else') goes further than the record claims."
+    },
+    {
+     "answer_words": "A church in Corinth removed some of its own presbyters from office.",
+     "source_words": "Presbyteros and diakonos were our own words for the elder and the deacon.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "Accessibility: 'presbyters' is not glossed as elders. pahc.witness.what-we-never-settled supplies the gloss, but the answer does not."
+    }
+   ]
+  }
+ ]
+}

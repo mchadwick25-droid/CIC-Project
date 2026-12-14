@@ -1,0 +1,105 @@
+{
+ "item_id": "i54d5ba1a073b",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Hermas paraphrases ('put away doubting', 'wicked and senseless', 'with difficulty be saved') match Commandment Ninth, but the answer calls a commandment 'the same vision'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Hermas's teaching on a believer's hesitation to pray because of sin is used to answer a question about struggling to believe, though the answer does name the kind of doubt meant."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It stretches prayer-doubt teaching into a statement about room for unbelief and adds an unmarked inference that the Way of Life continued after baptism."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It never says directly whether there was room for someone who struggled, and the most relevant material, Justin's long search, is reduced to one detached opening line."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Hermas is named as one voice but his instruction becomes what 'we held', and the Didache's Two Ways is given as the world's baptismal practice without marking it as one community's."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It carries the world's images (double-souled, the Two Ways, the faces of the saints), but its three paragraphs do not join up."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The household limit is stated plainly, but the one-voice and one-community limits of its own sources are not."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we' and 'one of us', from inside the world."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The length suits the question, but the reply is indirect about what was asked."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Double-souled' is used without saying it is Hermas's name for the one who doubts."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "One of us, Hermas, was told plainly: put doubting away from yourself. That kind of doubt - the thought that you have no right to ask - was met with instruction to keep asking anyway.",
+   "source_words": "Put away doubting from you and do not hesitate to ask of the Lord, saying to yourself, ‘How can I ask of the Lord and receive from Him, seeing I have sinned so much against Him?",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers agree; upheld at fairly sure. Shepherd of Hermas, Commandment Ninth (anf02 lines 2377-2431); pahc.witness.doubt-and-asking use_note.not_for ('a claim that Hermas mainly addresses doubt about whether to believe') and tensions. The asking is prayer by a believer who fears his sins bar him; the answer drops the sin and offers it as the answer to struggling to believe. 'That kind of doubt' partly marks the difference, which is why this is not rated higher."
+  },
+  {
+   "answer_words": "So we held both at once: doubt was something to work against, not an unforgivable failure.",
+   "source_words": "it does not claim to speak for how every member in every household handled doubt, only for how this one figure was taught to answer it.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers agree; upheld. pahc.witness.doubt-and-asking tensions and use_note.not_for. The answer moves from what Hermas was told to what 'we held'."
+  },
+  {
+   "answer_words": "Before baptism came the teaching of the Two Ways: a way of life and a way of death.",
+   "source_words": "is not claimed beyond the Didache's own single, likely Syrian, community",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "First reader's finding upheld; the second reader did not list it. pahc.story.two-ways-catechumen confidence.divergence_note (formation_confidence Inferential-Thin; 'this story's own specific sequence remains Didache-only'). Teaching before baptism in general is corroborated by Justin, but the Two Ways as that teaching is the Didache's (anf07 lines 12696-12743), and the answer states it as the world's practice. The lexicon's own unqualified plain_meaning for the term carries the same blur."
+  },
+  {
+   "answer_words": "The same vision warned how serious doubt is.",
+   "source_words": "Commandment Ninth. Prayer Must Be Made to God Without Ceasing, and with Unwavering Confidence.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: mislabels the part of the work. The division path places the passage in 'Book Second.—Commandments' (anf02 lines 2377-2431); the Visions are a separate book. A slip of detail that does not change the meaning, so source accuracy is scored 1."
+  },
+  {
+   "answer_words": "We cannot promise you a moment of sudden certainty.",
+   "source_words": "We cannot promise you a moment of sudden certainty. For the one among us who wrote about it, belief came at the end of a long search.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Both readers agree. pahc.witness.coming-to-belief text; Justin, Dialogue 8 (anf01 lines 17846-17900). The opening line is borrowed from the Justin record, but the account that gives it meaning (the long search, the old man, 'a flame was kindled in my soul') is left out, and it is the material that speaks most directly to the question."
+  },
+  {
+   "answer_words": "The double-souled, Hermas was told, are saved only with difficulty.",
+   "source_words": "For every double-souled man, even if he repent, will with difficulty be saved.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: term not explained. Commandment Ninth (anf02 lines 2377-2431) defines it: 'those who doubt regarding God are double-souled'. The answer never says so."
+  },
+  {
+   "answer_words": "But even after the water, the way of life did not end. It asked a person to seek out the faces of the saints day by day.",
+   "source_words": "Once this teaching had been given, the one preparing would be baptized.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Second reader's finding upheld at tier 3. pahc.story.two-ways-catechumen text presents the Two Ways as pre-baptismal teaching. The 'faces of the saints' line is Didache 4:2, inside the record's cited locus (2:1-4:14) but outside the trimmed passage (anf07 lines 12696-12743). That it 'did not end' after baptism is a fair but unmarked inference, and the answer never explains the phrase or ties it to the one who struggles."
+  }
+ ]
+}

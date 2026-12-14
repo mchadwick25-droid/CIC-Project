@@ -1,0 +1,113 @@
+{
+ "item_id": "i7ca82a3fb6a7",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The answer attaches 'legend told a century later' to nothing it has named (so it reads as describing the archival chronicle, with a date no record gives), and it repeats a tax-collector refusal that the cited Sozomen passage contradicts."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Simeon hagiography is fairly labelled, but a martyrdom is used to answer a question about evidence taken under torture, and the chronicle and legend material are run together so their settings blur."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Written freely', 'sung freely' and 'civic clerks' are inferences about how the sources came about, presented as fact to serve the argument."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It rightly says this world holds no torture-obtained record of its worship and does not borrow another world's, but it never addresses how far coerced testimony can be trusted, and it drifts to who did the torturing."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps to this world's own sources and labels the sage, the poet, the chronicle and the Simeon hagiography by kind."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The tone turns defensive ('TO us, not BY us', 'What I will not do is invent'), which the question does not call for."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It marks the Simeon account as hagiography but drops the record's doubt about whether the flood line stood in the first record or was added later."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member about 'our own sage', 'our own poet' and 'our own bishop'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It asks the visitor to name the source at both the start and the end, and the middle lists material the visitor did not ask about."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Hagiography' is not explained, and 'That is legend told a century later' has no clear subject."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "A city chronicle, drawn from real archives, records that the flood destroyed our church building.",
+   "source_words": "That line is the oldest dated word about us, though we cannot be sure it stood in the first record and was not added later.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.corpus-and-its-edges, text and use_note ('though it may have been added later'). The answer drops the caveat while holding the line up as its model of reliable testimony. Both readers agree; upheld at tier 2."
+  },
+  {
+   "answer_words": "That is legend told a century later, not testimony under duress.",
+   "source_words": "A short city chronicle, drawn from real archives, records that the flood destroyed a church building in Edessa. ... The beloved story of the king who wrote to Jesus is a legend. It was written down generations later to give our church an apostolic beginning.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Other: garbled referent and an unsupported date. syr.dw.corpus-and-its-edges text. The legend in the record is the Abgar story, which the answer never mentions, so 'That' falls on the chronicle just described. 'A century later' matches neither the Abgar record ('generations later') nor anything about the chronicle. It echoes Theodoret's dating in syr.story.jacob-deliverance. Ruling on the readers' split (tier 2 against tier 1): tier 2. The sentence directly follows 'drawn from real archives', so a reader meets a contradiction and is confused rather than given a clean false claim. It is seriously misleading, but it is not a fabricated fact asserted outright."
+  },
+  {
+   "answer_words": "Those were civic clerks, not prisoners.",
+   "source_words": "A short city chronicle, drawn from real archives",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges says nothing about who kept the chronicle, and the Chronicle of Edessa passage did not resolve."
+  },
+  {
+   "answer_words": "Our own sage's letters date themselves to the year, written freely. Our own poet's hymns survive in ancient copies, sung freely.",
+   "source_words": "the sage's letters date themselves to the year, and the poet's hymns survive in ancient copies",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.corpus-and-its-edges text. 'Written freely' and 'sung freely' are the answer's own additions, made to serve its argument."
+  },
+  {
+   "answer_words": "our own bishop Simeon refusing, under the King of Kings' hand, to collect the doubled tax or bow to the sun",
+   "source_words": "Sapor believed these accusations, and at first, ground the Christians with excessive taxes ... He entrusted the exaction to cruel men",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen, HE II.9 (npnf202 lines 28868-29030). In the cited source the king gives the collecting to 'cruel men', and the taxes are 'excessive', not 'doubled'. Simeon's refusal to act as collector is only in the project-authored text of syr.story.simeon-martyrdom, and that record's own telling leaves it out. The record goes beyond its cited source, and the answer repeats it. 'King of Kings' is also not in the source. Both readers agree; upheld at tier 2."
+  },
+  {
+   "answer_words": "The one account we have of torture in our own years is the other way around",
+   "source_words": "a claim that comparable narratives exist for the other named martyrs (syr.story.simeon-martyrdom use_note not_for); when Sapor commanded that he should be led away to the torture, he did not fear (Sozomen II.9)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The second reader rated this tier 2; ruled down to tier 3. The record's own not_for warns against claiming comparable narratives for the other named martyrs, so 'the one account' is defensible within this world's records. The remaining overreach is calling the Simeon story an account of torture, when Sozomen II.9 mentions torture only as a command or threat before the execution."
+  },
+  {
+   "answer_words": "But the torture was done TO us, not BY us, and we were not the ones holding the instruments.",
+   "source_words": "Given that a key outside record of your worship was obtained under torture, how reliable is that source?",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question field. Ruling on the readers' split (tier 3 against tier 2): tier 3. The question asks whether coerced testimony can be relied on and accuses no one. The sentence defends against a charge nobody made. That is a misreading and a lapse of tone, but it misstates no source, so it is a craft error."
+  },
+  {
+   "answer_words": "That telling is hagiography, and its details are the tradition's own shaping.",
+   "source_words": "The exact words of the royal audiences, the precise sequence, and the companions' speeches are the hagiographic tradition's own shaping",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained technical term. syr.story.simeon-martyrdom absent_detail. The claim is accurate, but 'hagiography' is not explained for a general reader."
+  }
+ ]
+}

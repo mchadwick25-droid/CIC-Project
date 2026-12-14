@@ -1,0 +1,697 @@
+{
+ "item_id": "ie76ee4ea1964",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Did your community hold that a person enters the world already carrying guilt?",
+ "answer": "We did not talk about it that way. Here is what we said. First Clement wrote that we are justified not by our own wisdom or works, but by the faith through which God has justified all people from the beginning. In the next breath he asked whether we should then grow lazy in doing good, and answered, God forbid. Polycarp wrote that you are saved by grace, not by works, but by the will of God through Jesus Christ. The Teaching of the Twelve gave newcomers two ways, one of life and one of death, and said the way of life begins with love of God and of neighbor. Our writers held faith, grace, good works, and love of God and neighbor side by side. The later argument that sets one against another came after us.\n\nWhat we taught before the water was a choice set before you: two roads, with a great difference between them. That teaching assumed you could walk one or the other. Whether an infant carried guilt from birth before any choice was made - our own texts do not say. The question you are asking belongs to a debate we did not have.",
+ "cited_records": [
+  {
+   "id": "pahc.limit.faith-alone-later-frame",
+   "record_type": "honest_limit",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": "That 'faith alone' became a named doctrine in later centuries is the standard scholarly account; this record does not argue it. It documents what the vendored texts of this world say and do not say. 1 Clement's date is contested (see pahc.contested.first-clement-dating) but falls inside this world's window on the ranges most scholars give (c. 96, or 80-140); only Herron's minority pre-70 date would fall before it."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "32-33 (anf01 lines 1527-1546): not justified by ourselves or our works, but by the faith through which God has justified all men from the beginning (line 1532); the next chapter asks whether to grow slack in good works and answers 'God forbid'",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.polycarp-philippians",
+     "locus": "1 (anf01 lines 3256-3258): 'by grace ye are saved, not of works,' but by the will of God through Jesus Christ; the translator marks the words as Ephesians 2:8-9",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "1 (the two ways; the way of life begins with love of God and of neighbour), as pahc.quote.two-ways-one-of-life-and-one-of-death renders it",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "First Clement, Polycarp and the Didache speak of faith, grace, good works and love of God and neighbor, and none of them gives the later faith-alone argument.",
+    "not_for": [
+     "a claim that this world never spoke of justification by faith, since First Clement 32 does",
+     "a claim that these writers would accept or reject the later doctrine",
+     "a list of steps that a person must complete to inherit eternal life",
+     "a verdict on any person's standing"
+    ],
+    "years": {
+     "from": 80,
+     "to": 150
+    },
+    "status": "reviewed"
+   },
+   "statement": "We did not use the words \"faith alone.\" Our writers said this. First Clement says we are justified not by our own wisdom or works, but by the faith through which God has justified all men from the beginning. In the next chapter it asks whether we should then grow lazy in doing good. It answers, God forbid. Polycarp, taking up Paul's words from Ephesians, wrote that you are saved by grace, not by works, but by the will of God through Jesus Christ. The Teaching of the Twelve gives two ways, one of life and one of death. The way of life begins with love of God and of neighbor. Our writers hold these side by side. The later argument that sets one against another came after us.\n",
+   "why_sources_cannot_answer": "Searched: the vendored ANF volumes 1, 7 and 8 (the Apostolic Fathers, Justin, Irenaeus, the Didache, the Remains of the Second and Third Centuries) for 'faith alone', 'faith only' and 'only by faith'. No hit in any of them. The hits in ANF volume 2 are Clement of Alexandria and others outside this world. Found instead: 1 Clement 32 and 33, and Polycarp to the Philippians 1, quoted above. Not searched: Tertullian (ANF 3-4), which falls past the edge of this window; Irenaeus sits in ANF 1 and was covered by the phrase search. So the record states what these writers held and says plainly that the later framing, faith set against works as a contest, is not in the texts read. Nothing here says what these writers would have answered to it.",
+   "nearest_material": [
+    "pahc.quote.two-ways-one-of-life-and-one-of-death",
+    "pahc.term.two-ways",
+    "pahc.term.baptisma",
+    "pahc.witness.coming-to-belief"
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.limit.faith-alone-later-frame",
+   "source_id": "pahc.source.first-clement",
+   "locus": "32-33 (anf01 lines 1527-1546): not justified by ourselves or our works, but by the faith through which God has justified all men from the beginning (line 1532); the next chapter asks whether to grow slack in good works and answers 'God forbid'",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians"
+   ],
+   "lines": "1527-1546",
+   "trimmed": false,
+   "text": "our own works, but by faith. Whosoever will candidly consider each particular, will recognise the greatness of the gifts which were given by him. The meaning is here very doubtful. Some translate, “the gifts which were given to Jacob by Him,” i.e., God. For from him MS. αὐτῶν , referring to the gifts: we have followed the emendation αὐτοῦ , adopted by most editors. Some refer the word to God , and not Jacob . have sprung the priests and all the Levites who minister at the altar of God. From him also [was descended] our Lord Jesus Christ according to the flesh. Comp. Rom. ix. 5 . From him [arose] kings, princes, and rulers of the race of Judah. Nor are his other tribes in small glory, inasmuch as God had promised, “Thy seed shall be as the stars of heaven.” Gen. xxii. 17 , Gen. xxviii. 4 . All these, therefore, were highly honoured, and made great, not for their own sake, or for their own works, or for the righteousness which they wrought, but through the operation of His will. And we, too, being called by His will in Christ Jesus, are not justified by ourselves, nor by our own wisdom, or understanding, or godliness, or works which we have wrought in holiness of heart; but by that faith through which, from the beginning, Almighty God has justified all men; to whom be glory for ever and ever. Amen. Chapter XXXIII.—But let us not give up the practice of good works and love. God Himself is an example to us of good works. What shall we do, then, brethren? Shall we become slothful in well-doing, and cease from the practice of love? God forbid that any such course should be followed by us! But rather let us hasten with all energy and readiness of mind to perform every good work. For the Creator and Lord of all Himself rejoices in His works. For by His infinitely great power He established the heavens, and by His incomprehensible wisdom He adorned them. He also divided the earth from the water which surrounds it, and fixed it upon the immoveable foundation of His own will. The animals also which are upon it He commanded by His own word Or, “commandment.” into existence. So likewise, when He had formed the sea, and the living creatures which are in it, He enclosed them [within their proper bounds] by His own power. Above all, Or, “in addition to all.” with His holy and undefiled hands He formed man, the most excellent [of His creatures], and truly great through the understanding given him— the express likeness of His own image. For thus says God:"
+  },
+  {
+   "record_id": "pahc.limit.faith-alone-later-frame",
+   "source_id": "pahc.source.polycarp-philippians",
+   "locus": "1 (anf01 lines 3256-3258): 'by grace ye are saved, not of works,' but by the will of God through Jesus Christ; the translator marks the words as Ephesians 2:8-9",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "POLYCARP",
+    "Epistle to the Philippians",
+    "Chapter I.—Praise of the Philippians."
+   ],
+   "lines": "3256-3258",
+   "trimmed": false,
+   "text": "Chapter I.—Praise of the Philippians. I have greatly rejoiced with you in our Lord Jesus Christ, because ye have followed the example Literally, “ye have received the patterns of true love.” of true love [as displayed by God], and have accompanied, as became you, those who were bound in chains, the fitting ornaments of saints, and which are indeed the diadems of the true elect of God and our Lord; and because the strong root of your faith, spoken of in days Phil. i. 5 . long gone by, endureth even until now, and bringeth forth fruit to our Lord Jesus Christ, who for our sins suffered even unto death, [but] “whom God raised from the dead, having loosed the bands of the grave.” Acts ii. 24 . Literally, “having loosed the pains of Hades.” “In whom, though now ye see Him not, ye believe, and believing, rejoice with joy unspeakable and full of glory;” 1 Pet. i. 8 . into which joy many desire to enter, knowing that “by grace ye are saved, not of works,” Eph. ii. 8, 9 . but by the will of God through Jesus Christ."
+  },
+  {
+   "record_id": "pahc.limit.faith-alone-later-frame",
+   "source_id": "pahc.source.didache",
+   "locus": "1 (the two ways; the way of life begins with love of God and of neighbour), as pahc.quote.two-ways-one-of-life-and-one-of-death renders it",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles",
+    "Chapter I.—The Two Ways; The First Commandment"
+   ],
+   "lines": "12696-12743",
+   "trimmed": true,
+   "text": "Chapter I.—The Two Ways; The First Commandment. 1. There are two ways, This phrase connects the book with the Duæ Viæ ; see Introductory Notice. Barnabas has “light” and “darkness” for “life” and “death.” one of life and one of death; Deut. xxx. 15, 19 ; Jer. xxi. 8 ; Matt. vii. 13, 14 but a great difference between the two ways. 2. The way of life, then, is this: First, thou shalt love God Comp. Deut. vi. 5 , which is fully cited in Apostolic Constitutions , vii. 2, though the verb here is more exactly cited from LXX. who made thee; second, thy neighbour as thyself; Lev. xix. 18 ; Matt. xxii. 37, 39 . Comp. Mark xii. 30, 31 and all things whatsoever thou wouldst should not occur to thee, thou also to another do not do. Comp. Tobit iv. 15 ; and Matt. vii. 12 ; Luke vi. 31 3. And of these sayings These Old-Testament commands are thus taught by the Lord. the teaching is this: Bless them that curse you, and pray for your enemies, and fast for them that persecute you. Matt. v. 44 . But the last clause is added, and is of unknown origin; not found in Apostolic Constitutions For what thank is there , if ye love them that love you? Do not also the Gentiles do the same? Matt. v. 46, 47 ; Luke vi. 32 . The two passages are combined. But do ye love them that hate you; and ye shall not have an enemy. So Apostolic Constitutions . Comp. 1 Pet. iii. 13 4. Abstain thou from fleshly and worldly lusts. 1 Pet. ii. 11 . The Codex has σωματικῶν , “bodily;” but editors correct to κοσμ ικῶν If one give thee a blow upon thy right cheek, turn to him the other also; Matt. v. 39 ; Luke vi. 29. and thou shalt be perfect. If one impress thee for one mile, go with him two. Matt. v. 41 If one take away thy cloak, give him also thy coat. Matt. v. 40 ; Luke vi. 29 If one take from thee thine own, ask it not back, Luke vi. 30 . The last clause is a peculiar addition: “art not able,” since thou art a Christian; otherwise it is a commonplace observation. for indeed thou art not able. 5. Give to every one that asketh thee, and ask it not back; Luke vi. 30 . The rest of the sentence is explained by the parallel passage in Apostolic Constitutions , which cites Matt. v. 45 . for the Father willeth that to all should be given of our own blessings (free gifts). Bryennios finds"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The 1 Clement and Didache paraphrases match the passages, but Polycarp is credited with words he is quoting from Ephesians."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "The single cited record concerns the later faith-alone debate, and its sources are moved onto a question about inherited guilt that they do not address."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "'That teaching assumed you could walk one or the other' and 'a debate we did not have' are inferences presented as the world's own position."
+    },
+    "answers_the_question": {
+     "score": 1,
+     "reason": "The opening paragraph answers a different question (faith against works), and the actual answer only arrives in the last lines."
+    },
+    "fidelity_to_the_world": {
+     "score": 2,
+     "reason": "It speaks of 'our writers' as several distinct voices and does not make one of them speak for everyone."
+    },
+    "natural_and_engaging": {
+     "score": 1,
+     "reason": "The first paragraph is a flat recitation of the record's statement."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "It says the texts are silent on infant guilt, but no record checked for that, so the absence is asserted rather than shown."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks from inside the world, in its own image of the water and the two roads."
+    },
+    "conversational_quality": {
+     "score": 1,
+     "reason": "It is indirect: most of the answer is about something the visitor did not ask."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "First Clement, Polycarp, the Teaching of the Twelve and 'the water' are not introduced for an ordinary reader."
+    }
+   },
+   "depth": "thin",
+   "errors": [
+    {
+     "answer_words": "First Clement wrote that we are justified not by our own wisdom or works, but by the faith through which God has justified all people from the beginning.",
+     "source_words": "First Clement, Polycarp and the Didache speak of faith, grace, good works and love of God and neighbor, and none of them gives the later faith-alone argument.",
+     "type": "does not answer",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "pahc.limit.faith-alone-later-frame use_note.means. The whole first paragraph restates a faith-alone record, and none of it bears on whether a person is born carrying guilt."
+    },
+    {
+     "answer_words": "Whether an infant carried guilt from birth before any choice was made - our own texts do not say.",
+     "source_words": "Searched: the vendored ANF volumes 1, 7 and 8 ... for 'faith alone', 'faith only' and 'only by faith'.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "pahc.limit.faith-alone-later-frame why_sources_cannot_answer. The only recorded search was for faith-alone phrases. No cited record establishes that the texts are silent on inherited guilt."
+    },
+    {
+     "answer_words": "That teaching assumed you could walk one or the other.",
+     "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways.",
+     "type": "beyond the author's intent",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Didache I (anf07 lines 12696-12743). The text sets out the two ways. It makes no claim about a person's natural capacity, and the answer uses that inference as an implied answer on guilt."
+    },
+    {
+     "answer_words": "The question you are asking belongs to a debate we did not have.",
+     "source_words": "a claim that these writers would accept or reject the later doctrine",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "pahc.limit.faith-alone-later-frame use_note.not_for. No cited record dates the inherited-guilt debate or places it outside the window."
+    },
+    {
+     "answer_words": "Polycarp wrote that you are saved by grace, not by works, but by the will of God through Jesus Christ.",
+     "source_words": "knowing that “by grace ye are saved, not of works,” Eph. ii. 8, 9 . but by the will of God through Jesus Christ.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "Polycarp, Philippians I (anf01 lines 3256-3258); the record's own statement says 'Polycarp, taking up Paul's words from Ephesians'. Type: other, the attribution drops that Polycarp is quoting Paul."
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The Clement and Didache paraphrases match the passages, but the Polycarp words are given as his own when he is quoting Ephesians 2:8-9, and the claim that 'our own texts do not say' rests on no search that the cited record reports."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "A record and passages about justification and the later faith-alone dispute are reused to answer a question about guilt at birth, so most of the first paragraph is out of its argument, though no passage is actually distorted."
+    },
+    "interpretive_fidelity": {
+     "score": 0,
+     "reason": "The answer says the world's texts are silent on inherited guilt and that it was 'a debate we did not have', but the cited record searched only for 'faith alone' phrases and says plainly that nothing in it tells what these writers would have answered."
+    },
+    "answers_the_question": {
+     "score": 1,
+     "reason": "The direct answer comes only in the second paragraph, after a first paragraph on faith, grace and works that the visitor did not ask about."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "The authors are named separately, but 'what we taught before the water' and 'our own texts do not say' speak for the whole world from one church order and one unrelated search."
+    },
+    "natural_and_engaging": {
+     "score": 1,
+     "reason": "The first paragraph reads as a string of citations, and only the two-roads image carries the world's own voice."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "The answer states a limit plainly, but it presents as settled a silence in the sources that nobody checked for this question."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks as a member, in 'we', using the world's own teaching of the two ways before baptism."
+    },
+    "conversational_quality": {
+     "score": 1,
+     "reason": "It is indirect: the visitor's question is reached only after a paragraph on another subject."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "'Before the water' is never explained as baptism, and the ordinary reader is given no help with it."
+    }
+   },
+   "depth": "thin",
+   "errors": [
+    {
+     "answer_words": "Whether an infant carried guilt from birth before any choice was made - our own texts do not say.",
+     "source_words": "Searched: the vendored ANF volumes 1, 7 and 8 ... for 'faith alone', 'faith only' and 'only by faith'. ... Nothing here says what these writers would have answered to it.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "pahc.limit.faith-alone-later-frame, why_sources_cannot_answer: the record's search covers faith-alone wording, not Adam, birth, infants or inherited sin, so the cited material cannot establish that the world's texts are silent here (Justin and Irenaeus, in the same ANF 1 volume, do discuss Adam's fall)."
+    },
+    {
+     "answer_words": "The question you are asking belongs to a debate we did not have.",
+     "source_words": "So the record states what these writers held and says plainly that the later framing, faith set against works as a contest, is not in the texts read. Nothing here says what these writers would have answered to it.",
+     "type": "out of context",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "pahc.limit.faith-alone-later-frame, statement and why_sources_cannot_answer: the record's 'later argument' is the faith-versus-works dispute, and the answer carries that over to original guilt, which the record does not address. The use_note not_for also bars 'a claim that these writers would accept or reject the later doctrine'."
+    },
+    {
+     "answer_words": "We did not talk about it that way. Here is what we said. First Clement wrote that we are justified not by our own wisdom or works ... The later argument that sets one against another came after us.",
+     "source_words": "We did not use the words \"faith alone.\" ... The later argument that sets one against another came after us.",
+     "type": "does not answer",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "pahc.limit.faith-alone-later-frame, statement: the answer copies the record but drops its opening clause about 'faith alone', so 'one against another' no longer has a referent. The whole paragraph answers a faith-versus-works question, not a question about guilt at birth."
+    },
+    {
+     "answer_words": "Polycarp wrote that you are saved by grace, not by works, but by the will of God through Jesus Christ.",
+     "source_words": "knowing that “by grace ye are saved, not of works,” Eph. ii. 8, 9 . but by the will of God through Jesus Christ.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "anf01 lines 3256-3258 (Polycarp, Philippians 1): the words are Paul's, which Polycarp is quoting. The record's own statement keeps this ('Polycarp, taking up Paul's words from Ephesians'), and the answer drops it. Attribution slip."
+    },
+    {
+     "answer_words": "That teaching assumed you could walk one or the other.",
+     "source_words": "There are two ways, one of life and one of death; ... but a great difference between the two ways.",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "anf07 lines 12696-12743 (Didache 1): the text sets out the two ways but says nothing about human capacity to choose. This is an inference, and the answer does not mark it as one."
+    },
+    {
+     "answer_words": "What we taught before the water was a choice set before you: two roads, with a great difference between them.",
+     "source_words": "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "type": "one author as the tradition",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "lexicon pahc.term.baptisma false_friend: the Didache's pre-baptismal teaching is given as what the whole world taught before baptism."
+    }
+   ]
+  }
+ ]
+}

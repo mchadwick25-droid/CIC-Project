@@ -1,0 +1,105 @@
+{
+ "item_id": "i42155d45efdb",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The curriculum order, the metanoia gloss and the five stages match the records, but the curriculum is given to 'our teachers' generally, and details such as refusing to 'force belief' have no source."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Gregory's account of one gifted pupil at Caesarea becomes the general method of 'the teacher', which the story record explicitly rules out, though the point that learning is formation survives."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Some statements are suppositions presented as practice ('questions that opened more questions', 'did not ask anyone to force belief'), though the closing limit is well marked."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says yes at once and gives three concrete things the practice offered; leaving out prayer narrows the answer but does not avoid the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The staged path is first called 'our practice', and Origen's single curriculum stands in for 'our teachers' until the closing paragraph limits it to the school's literate few."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The voice is warm, but 'First... Second... And third' makes it list-like, and 'We did.' does not fit the question's present tense."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The closing paragraph says plainly that this formation reached the few and that the community record is too thin to say more."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world's convictions: the restless mind as 'a soul on its way', and the doors that ask nothing of your letters."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is reasonably sized for a personal question and direct; its list form is scored under natural and engaging."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Metanoia is explained, but catechesis, purification and illumination are given without explanation."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The teacher's work was to carry a student through stages: logic first, then natural science, then ethics, and only at the end theology.",
+   "source_words": "This is one gifted pupil's experience at Caesarea after the Alexandrian rupture - not the ordinary Alexandrian catechumen's, and a telling must not relocate it to Alexandria.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Both readers agree; upheld. alx.story.gregory-formation absent_detail and use_note not_for ('treating it as the ordinary Alexandrian catechumen's experience'); the reading card's whose_view ('One gifted pupil at Caesarea, not the ordinary Alexandrian catechumen') checks out against the record. Gregory, Address XIII (anf06 line 3661), describes Origen's own method only. The answer makes it what 'our teachers' did."
+  },
+  {
+   "answer_words": "Our teachers did not give answers to shut down questions - they gave questions that opened more questions.",
+   "source_words": "He began like a farmer testing soil - questioning, digging, watching what the young man's mind did under pressure. / with what judiciousness and careful preparation he would have us familiarized with all discourse about the Divinity, guarding sedulously against our being in any peril",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers agree; upheld. alx.story.gregory-formation shows Origen's questioning as diagnostic, testing the pupil. Address XIII (anf06 line 3661) shows wide reading under close guidance, not an open-ended multiplying of questions. The answer reshapes this into a general method and gives it to 'our teachers' as a group."
+  },
+  {
+   "answer_words": "We did not ask anyone to force belief before it came.",
+   "source_words": "Origen grounds genuine repentance in the soul's own uncompelled freedom, the same freedom that turned away in the first place.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers flag this at tier 2; upheld, with confidence set at 'fairly sure'. No cited record or passage states such a practice. The nearest, alx.term.metanoia senses.evidential, concerns the freedom of repentance, not when belief was required. alx.gravity.soul-transformation shows a staged catechumenate, which did lead toward professed faith. The sentence presents a supposition as the community's practice."
+  },
+  {
+   "answer_words": "For us, learning itself was formation.",
+   "source_words": "Strongly operative early/mid horizon; SIGNIFICANTLY ATTENUATED late (the persistence test's partial failure is the classification's own basis)",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "First reader's tier 2 downgraded to tier 3 (the second reader did not flag it). alx.gravity.learning-formation is temporally qualified (c. 150-254) and the answer omits that. But the answer does not describe the practice as undiminished, which is the use_note's not_for, and its closing paragraph confines it to the school. The missing time limit is a craft omission, not misleading scope."
+  },
+  {
+   "answer_words": "The Word works on those, steadily, through teaching.",
+   "source_words": "Clement treats repentance as the foundational change that opens a person to formation / It is, however, one and the self-same word which rescues man from the custom of this world in which he has been reared, and trains him up in the one salvation of faith in God.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: unclear antecedent. Ruled tier 3 (second reader) over tier 2 out of context (first reader). The metanoia gloss before it matches alx.term.metanoia faithfully. The Word training the soul through instruction is in Clement, Paedagogus I.1 (anf02 lines 18661-18731), cited under alx.gravity.soul-transformation. 'Those' has no clear referent. Offering repentance to an unsettled mind is a stretch but not a change of the term's meaning."
+  },
+  {
+   "answer_words": "We did.",
+   "source_words": "For someone whose mind won't settle, does your community's practice offer anything?",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: craft. A present-tense question ('does ... offer') is answered in the past tense."
+  },
+  {
+   "answer_words": "Our practice was staged: catechesis, purification, illumination, knowledge, wisdom.",
+   "source_words": "This is the primary gravity only for the part of the community that literate sources attest. Whether it is primary for the whole community is left open.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: unexplained terms, and the scope limit comes late. Second reader upheld. 'Catechesis', 'purification' and 'illumination' are not explained. alx.gravity.soul-transformation limits this path to the literate-attested part of the community, and the answer gives that limit only in its final paragraph. The first reader's separate tier 3 finding on 'the school' as a settled institution is not upheld: the cited gravity records themselves speak of 'the school', and the answer claims no founding or formal office."
+  }
+ ]
+}

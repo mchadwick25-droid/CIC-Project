@@ -1,0 +1,620 @@
+{
+ "item_id": "i3075f7227768",
+ "kind": "blind",
+ "reader": "reader-1",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "What did your community hold about the eternal fate of those outside it?",
+ "answer": "We held two answers at once, and we never made them fit together. One of us, Justin, argued that anyone who lived reasonably - Socrates among the Greeks, Abraham among another people - was already, in a real sense, a Christian, whether they lived before Christ came or had never heard his name. That is one of our own voices, and it reaches wide.\n\nAnd yet in at least one of our own communities, the way a new member was taught was stark: two roads, a way of life and a way of death, nothing in between named. We do not know how far beyond that one community the teaching reached. We are not going to pretend it fits neatly together with Justin's own wider reach. They are both truly ours.\n\nOn what happens after death, we can tell you what our own writers hoped, not what they settled. Clement of Rome wrote that those whom God's grace has made perfect in love now have a place among the godly, and they will be shown when Christ's kingdom comes. Polycarp wrote that Ignatius, Paul and the other apostles are now in their due place with the Lord. Ignatius himself wrote that the Father will raise up those who believe in him through Christ Jesus. How the time between death and that day is spent, we cannot lay out. We cannot speak for any one person.",
+ "cited_records": [
+  {
+   "id": "pahc.limit.assurance-and-the-dead",
+   "record_type": "honest_limit",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": "Ignatius's letters carry a three-way scholarly split on date (see pahc.contested.ignatius-dating)."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "50 (anf01 lines 2124-2127): those made perfect in love through God's grace now possess a place among the godly and shall be made manifest at the revelation of the kingdom of Christ",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.polycarp-philippians",
+     "locus": "9 (anf01 lines 3489-3492): Ignatius, Paul and the other apostles are [now] in their due place in the presence of the Lord",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "Trallians 9, shorter recension (anf01 lines 6618-6623): the Father will raise up us who believe in him; apart from Christ we have no true life",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.second-third-century-remains",
+     "locus": "Polycrates of Ephesus to Victor (anf08 lines 72582-72585): the great luminaries of Asia have gone to their rest and will rise on the day of the Lord's coming",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The record's writers say that those made perfect in love now have a place among the godly and that the apostles and martyrs are with the Lord, and they hope for a rising when the Lord comes, with no full account of the time between.",
+    "not_for": [
+     "a claim that these writers set a present place with the Lord against the rising, or the rising against it",
+     "a claim about where any person went after death, including anyone the visitor names",
+     "an afterlife threat drawn from the two ways"
+    ],
+    "years": {
+     "from": 80,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "statement": "You ask whether a believer who dies goes at once to heaven. Our writers said two things about the faithful dead. Clement of Rome wrote that those whom God's grace has made perfect in love now have a place among the godly. They will be shown when Christ's kingdom comes. Polycarp wrote that Ignatius, Paul and the other apostles are now in their due place with the Lord. Our writers also hope for a rising. Ignatius wrote that the Father will raise up those who believe in him through Christ Jesus. Polycrates wrote that the great ones of Asia had gone to their rest and would rise when the Lord comes. How the time between death and that day is spent, we cannot lay out. We cannot speak for any one person. We can tell you what our writers hoped.\n",
+   "why_sources_cannot_answer": "Searched: every pahc record for 'heaven', 'eternal life', 'resurrection', 'afterlife' and 'rise again'; the vendored 1 Clement 50, Polycarp to the Philippians 9, Ignatius, Polycrates and Justin passages above, read in the file. Also found and read: 1 Clement 5 (anf01 lines 687 and 704), which says Peter departed to the place of glory due to him and Paul went into the holy place. Found: the statements above, and pahc.story.hermas-visions, whose own text carries no merit, penance-scale or afterlife geography. Justin's target in Dialogue 80 is some who are called Christians, who deny the resurrection and blaspheme the God of Abraham; the passage is cited for his charge and for what he holds, not as the common view of this network. Not searched end to end: the Martyrdom of Polycarp, Barnabas, Irenaeus and the Shepherd of Hermas outside the visions. Vendored but not yet recorded: Justin, Dialogue 5, which argues the soul is not immortal in its own nature, and Hermas, Similitudes 9.16, which has the apostles preaching to the dead. Neither is used here because neither has been read for this record. So the record can say what these writers hoped for and where they place the faithful dead and the martyrs. It cannot give their full teaching on the state of the dead before the rising. Assurance for a living person was not searched.",
+   "nearest_material": [
+    "pahc.quote.ignatius-truly-born",
+    "pahc.quote.polycrates-to-victor",
+    "pahc.story.hermas-visions",
+    "pahc.quote.two-ways-one-of-life-and-one-of-death"
+   ]
+  },
+  {
+   "id": "pahc.witness.outside-our-community",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Contested",
+    "divergence_note": "Documented that Justin makes this specific inclusive argument (reasonable pagans before Christ counted as Christians in some sense) and that the Didache's Two Ways schema is exclusively either/or in its own form; Contested on how to hold the two together, since neither of this world's own voices reconciles them explicitly, and this record does not manufacture a reconciliation neither text offers."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.justin-first-apology",
+     "locus": "46 (Socrates, Heraclitus, and reasonable pagans as Christians in a broader sense)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "1-6 (the two ways, held as a stark either/or)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.shepherd-hermas",
+     "locus": "Mandate 4 (on a wife's infidelity, separation, and the limits of remarriage)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world held unreconciled answers: Justin counted reasonable pagans as Christians, while one community's manual taught a stark choice between two ways.",
+    "not_for": [
+     "a claim that Justin's argument and the Two Ways teaching were reconciled",
+     "a claim that the Two Ways teaching reached every community in this world",
+     "a claim that repentance after infidelity was available without limit"
+    ],
+    "years": {
+     "from": 80,
+     "to": 157
+    },
+    "status": "reviewed"
+   },
+   "text": "We will give you both of our own answers, because we actually held both. One of us, Justin, argued that anyone who lived reasonably - Socrates among the Greeks, others among peoples you might not expect him to name - was, in a real sense, already a Christian, born before Christ or not. And yet in at least one of our own communities, the way a new member was taught was stark: two roads, a way of life and a way of death, nothing in between named. We do not know how far that teaching reached beyond that one community. We are not going to pretend it fits neatly together with Justin's own wider reach. They are both truly ours. On marriage ending - if a wife was unfaithful and would not stop, her husband was told to separate from her, not to remarry, and to take her back if she later repented. That fell on husband and wife alike. But repentance was not endless - there was, in our own teaching, only so much room for it.",
+   "positions": [
+    "One of us, Justin, argued that anyone who 'lived reasonably' - even Socrates, even Heraclitus, even the barbarians' own righteous figures, born before Christ - was in some real sense already a Christian, whether or not they were ever thought so.",
+    "At the same time, at least one of our own communities taught new members something stark: a way of life and a way of death, no third road named. We do not know how far that teaching reached beyond the one community whose manual we have - but we hold both it and Justin's own wider reach without reconciling them for you.",
+    "On a marriage ending: if a wife proved unfaithful and did not repent, the husband should separate from her but not remarry - and if she later repented, he was expected to take her back. The instruction falls equally on husband and wife, and repentance was never treated as available without limit."
+   ],
+   "tensions": [
+    "We cannot tell you our own texts agree with each other here. One of us reaches toward everyone who ever lived reasonably; our own catechesis draws a hard line between two roads. We hold both because both are ours - we will not soften either one to make us sound more consistent than we were."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.limit.assurance-and-the-dead",
+   "source_id": "pahc.source.first-clement",
+   "locus": "50 (anf01 lines 2124-2127): those made perfect in love through God's grace now possess a place among the godly and shall be made manifest at the revelation of the kingdom of Christ",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter L.—Let us pray to be thought worthy of love."
+   ],
+   "lines": "2124-2127",
+   "trimmed": false,
+   "text": "Chapter L.—Let us pray to be thought worthy of love. Ye see, beloved, how great and wonderful a thing is love, and that there is no declaring its perfection. Who is fit to be found in it, except such as God has vouchsafed to render so? Let us pray, therefore, and implore of His mercy, that we may live blameless in love, free from all human partialities for one above another. All the generations from Adam even unto this day have passed away; but those who, through the grace of God, have been made perfect in love, now possess a place among the godly, and shall be made manifest at the revelation Literally, “visitation.” of the kingdom of Christ. For it is written, “Enter into thy secret chambers for a little time, until my wrath and fury pass away; and I will remember a propitious Or, “good.” day, and will raise you up out of your graves.” Isa. xxvi. 20 . Blessed are we, beloved, if we keep the commandments of God in the harmony of love; that so through love our sins may be forgiven us. For it is written, “Blessed are they whose transgressions are forgiven, and whose sins are covered. Blessed is the man whose sin the Lord will not impute to him, and in whose mouth there is no guile.” Ps. xxxii. 1, 2 . This blessedness cometh upon those who have been chosen by God through Jesus Christ our Lord; to whom be glory for ever and ever. Amen."
+  },
+  {
+   "record_id": "pahc.limit.assurance-and-the-dead",
+   "source_id": "pahc.source.polycarp-philippians",
+   "locus": "9 (anf01 lines 3489-3492): Ignatius, Paul and the other apostles are [now] in their due place in the presence of the Lord",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "POLYCARP",
+    "Epistle to the Philippians",
+    "Chapter IX.—Patience inculcated."
+   ],
+   "lines": "3489-3492",
+   "trimmed": false,
+   "text": "Chapter IX.—Patience inculcated. I exhort you all, therefore, to yield obedience to the word of righteousness, and to exercise all patience, such as ye have seen [set] before your eyes, not only in the case of the blessed Ignatius, and Zosimus, and Rufus, but also in others among yourselves, and in Paul himself, and the rest of the apostles. [This do] in the assurance that all these have not run Comp. Phil. ii. 16 ; Gal. ii. 2 . in vain, but in faith and righteousness, and that they are [now] in their due place in the presence of the Lord, with whom also they suffered. For they loved not this present world, but Him who died for us, and for our sakes was raised again by God from the dead."
+  },
+  {
+   "record_id": "pahc.limit.assurance-and-the-dead",
+   "source_id": "pahc.source.ignatius-letters",
+   "locus": "Trallians 9, shorter recension (anf01 lines 6618-6623): the Father will raise up us who believe in him; apart from Christ we have no true life",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "IGNATIUS",
+    "Epistle to the Trallians: Shorter and Longer Versions",
+    "Chapter IX.—Reference to the history of Christ."
+   ],
+   "lines": "6618-6623",
+   "trimmed": false,
+   "text": "Chapter IX.—Reference to the history of Christ. Stop your ears, therefore, when any one speaks to you at variance with Literally, “apart from.” Jesus Christ, who was descended from David, and was also of Mary; who was truly born, and did eat and drink. He was truly persecuted under Pontius Pilate; He was truly crucified, and [truly] died, in the sight of beings in heaven, and on earth, and under the earth. He was also truly raised from the dead, His Father quickening Him, even as after the same manner His Father will so raise up us who believe in Him by Christ Jesus, apart from whom we do not possess the true life. Stop your ears, therefore, when any one speaks to you at variance with Literally, “apart from.” Jesus Christ, the Son of God, who was descended from David, and was also of Mary; who was truly begotten of God and of the Virgin, but not after the same manner. For indeed God and man are not the same. He truly assumed a body; for “the Word was made flesh,” John i. 14 . and lived upon earth without sin. For says He, “Which of you convicteth me of sin?” John viii. 46 . He did in reality both eat and drink. He was crucified and died under Pontius Pilate. He really, and not merely in appearance, was crucified, and died, in the sight of beings in heaven, and on earth, and under the earth. By those in heaven I mean such as are possessed of incorporeal natures; by those on earth, the Jews and Romans, and such persons as were present at that time when the Lord was crucified; and by those under the earth, the multitude that arose along with the Lord. For says the Scripture, “Many bodies of the saints that slept arose,” Matt. xxvii. 52 . their graves being opened. He descended, indeed, into Hades alone, but He arose accompanied by a multitude; and rent asunder that means Literally, “hedge,” or “fence.” of separation which had existed from the beginning of the world, and cast down its partition-wall. He also rose again in three days, the Father raising Him up; and after spending forty days with the apostles, He was received up to the Father, and “sat down at His right hand, expecting till His enemies are placed under His feet.” Heb. x. 12, 13 . On the day of the preparation, then, at the third hour, He received the sentence from Pilate, the Father permitting that to happen; at the sixth hour He was crucified; at the ninth hour He gave up the ghost; and before sunset He was buried. Some read, “He"
+  },
+  {
+   "record_id": "pahc.limit.assurance-and-the-dead",
+   "source_id": "pahc.source.second-third-century-remains",
+   "locus": "Polycrates of Ephesus to Victor (anf08 lines 72582-72585): the great luminaries of Asia have gone to their rest and will rise on the day of the Lord's coming",
+   "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "division_path": [
+    "Remains of the Second and Third Centuries.",
+    "Polycrates, Bishop of Ephesus."
+   ],
+   "lines": "72582-72585",
+   "trimmed": false,
+   "text": "agreed to keep it “not with the old leaven.” Our author belonged to a family in which he was the eighth Christian bishop; and he presided over the church of Ephesus, in which the traditions of St. John were yet fresh in men’s minds at the date of his birth. He had doubtless known Polycarp, and Irenæus also. He seems to have presided over a synod of Asiatic bishops ( a.d. 196) which came together to consider this matter of the Paschal feast. It is surely noteworthy that nobody doubted that it was kept by a Christian and Apostolic ordinance. So St. Paul argues from its Christian observance, in his rebuke of the Corinthians. 1 Cor. v. 7, 8 , and margin of Revised Version; also Acts xii. 4 and 12 . They were keeping it “unleavened” ceremonially, and he urges a spiritual unleavening as more important. The Christian hallowing of Pentecost connects with the Paschal argument. Acts ii. 1, xx. 16; 1 Cor. xvi. 8 . The Christian Sabbath hinges on these points. From His Epistle to Victor and the Roman Church Concerning the Day of Keeping the Passover. In Eusebius, Hist. Eccl ., v. 24. As for us, then, we scrupulously observe the exact day, ᾽Αῤῥαδιούργητον ἄγομεν τὴν ἡμέραν . neither adding nor taking away. For in Asia great luminaries Στοιχεῖα . have gone to their rest, who shall rise again in the day of the coming of the Lord, when He cometh with glory from heaven and shall raise again all the saints. I speak of Philip, one of the twelve apostles, [See vol. vii. p. 500, n. 6. Great confusions adhere to this name.] who is laid to rest at Hierapolis; and his two daughters, who arrived at old age unmarried; Δύο θυγατέρες αὐτοῦ γεγηρακυῖαι παρθένοι . his other daughter also, who passed her life Πολιτευσαμένη . [ Phil. iii. 20 , Greek .] under the influence of the Holy Spirit, and reposes at Ephesus; John, moreover, who reclined on the Lord’s bosom, and who became a priest wearing the mitre, Πέταλον . [Probably the ornament of the high priest; Exod. xxviii. 35, 36 .] and a witness and a teacher—he rests at Ephesus. Then there is Polycarp, both bishop and martyr at Smyrna; and Thraseas from Eumenia, both bishop and martyr, who rests at Smyrna. Why should I speak of Sagaris, bishop and martyr, who rests at Laodicea? of the blessed Papirius, moreover? and of Melito the eunuch, [i.e., spiritually; embracing a chaste celibacy in deference to Christ. Matt. xix. 12 .] who performed all his actions under the influence of the Holy Spirit, and lies at Sardis, awaiting the visitation ᾽Επισκοπην . from heaven,"
+  },
+  {
+   "record_id": "pahc.witness.outside-our-community",
+   "source_id": "pahc.source.justin-first-apology",
+   "locus": "46 (Socrates, Heraclitus, and reasonable pagans as Christians in a broader sense)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "JUSTIN MARTYR",
+    "The First Apology",
+    "Chapter XLVI.—The Word in the world before Christ."
+   ],
+   "lines": "15674-15706",
+   "trimmed": false,
+   "text": "Chapter XLVI.—The Word in the world before Christ. But lest some should, without reason, and for the perversion of what we teach, maintain that we say that Christ was born one hundred and fifty years ago under Cyrenius, and subsequently, in the time of Pontius Pilate, taught what we say He taught; and should cry out against us as though all men who were born before Him were irresponsible--let let us anticipate and solve the difficulty. We have been taught that Christ is the first-born of God, and we have declared above that He is the Word of whom every race of men were partakers; and those who lived reasonably μετὰ λόγου , “with reason,” or “the Word.” [This remarkable passage on the salvability and accountability of the heathen is noteworthy. See, on St. Matt. xxv. 32 , Morsels of Criticism by the eccentric but thoughtful Ed. King, p. 341. London, 1788]. are Christians, even though they have been thought atheists; as, among the Greeks, Socrates and Heraclitus, and men like them; and among the barbarians, Abraham, and Ananias, and Azarias, and Mishael, and Elias, and many others whose actions and names we now decline to recount, because we know it would be tedious. So that even they who lived before Christ, and lived without reason, were wicked and hostile to Christ, and slew those who lived reasonably. But who, through the power of the Word, according to the will of God the Father and Lord of all, He was born of a virgin as a man, and was named Jesus, and was crucified, and died, and rose again, and ascended into heaven, an intelligent man will be able to comprehend from what has been already so largely said. And we, since the proof of this subject is less needful now, will pass for the present to the proof of those things which are urgent."
+  },
+  {
+   "record_id": "pahc.witness.outside-our-community",
+   "source_id": "pahc.source.didache",
+   "locus": "1-6 (the two ways, held as a stark either/or)",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles"
+   ],
+   "lines": "12696-12904",
+   "trimmed": true,
+   "text": "Chapter I.—The Two Ways; The First Commandment. 1. There are two ways, This phrase connects the book with the Duæ Viæ ; see Introductory Notice. Barnabas has “light” and “darkness” for “life” and “death.” one of life and one of death; Deut. xxx. 15, 19 ; Jer. xxi. 8 ; Matt. vii. 13, 14 but a great difference between the two ways. 2. The way of life, then, is this: First, thou shalt love God Comp. Deut. vi. 5 , which is fully cited in Apostolic Constitutions , vii. 2, though the verb here is more exactly cited from LXX. who made thee; second, thy neighbour as thyself; Lev. xix. 18 ; Matt. xxii. 37, 39 . Comp. Mark xii. 30, 31 and all things whatsoever thou wouldst should not occur to thee, thou also to another do not do. Comp. Tobit iv. 15 ; and Matt. vii. 12 ; Luke vi. 31 3. And of these sayings These Old-Testament commands are thus taught by the Lord. the teaching is this: Bless them that curse you, and pray for your enemies, and fast for them that persecute you. Matt. v. 44 . But the last clause is added, and is of unknown origin; not found in Apostolic Constitutions For what thank is there , if ye love them that love you? Do not also the Gentiles do the same? Matt. v. 46, 47 ; Luke vi. 32 . The two passages are combined. But do ye love them that hate you; and ye shall not have an enemy. So Apostolic Constitutions . Comp. 1 Pet. iii. 13 4. Abstain thou from fleshly and worldly lusts. 1 Pet. ii. 11 . The Codex has σωματικῶν , “bodily;” but editors correct to κοσμ ικῶν If one give thee a blow upon thy right cheek, turn to him the other also; Matt. v. 39 ; Luke vi. 29. and thou shalt be perfect. If one impress thee for one mile, go with him two. Matt. v. 41 If one take away thy cloak, give him also thy coat. Matt. v. 40 ; Luke vi. 29 If one take from thee thine own, ask it not back, Luke vi. 30 . The last clause is a peculiar addition: “art not able,” since thou art a Christian; otherwise it is a commonplace observation. for indeed thou art not able. 5. Give to every one that asketh thee, and ask it not back; Luke vi. 30 . The rest of the sentence is explained by the parallel passage in Apostolic Constitutions , which cites Matt. v. 45 . for the Father willeth that to all should be given of our own blessings (free gifts). Bryennios finds"
+  },
+  {
+   "record_id": "pahc.witness.outside-our-community",
+   "source_id": "pahc.source.shepherd-hermas",
+   "locus": "Mandate 4 (on a wife's infidelity, separation, and the limits of remarriage)",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "THE PASTOR OF HERMAS",
+    "Book Second.—Commandments",
+    "Commandment Fourth. On Putting One’s Wife Away for Adultery."
+   ],
+   "lines": "1881-2046",
+   "trimmed": true,
+   "text": "Commandment Fourth. On Putting One’s Wife Away for Adultery. Chap. I. “I charge you,” said he, “to guard your chastity, and let no thought enter your heart of another man’s wife, or of fornication, or of similar iniquities; for by doing this you commit a great sin. But if you always remember your own wife, you will never sin. For if this thought This thought. [ Matt. v. 28 . See, further, Simil. ix. cap. II.] The thought of another man’s wife or of fornication. enter your heart, then you will sin; and if, in like manner, you think other wicked thoughts, you commit sin. For this thought is great sin in a servant of God. But if any one commit this wicked deed, he works death for himself. Attend, therefore, and refrain from this thought; for where purity dwells, there iniquity ought not to enter the heart of a righteous man.” I said to him, “Sir, permit me to ask you a few questions.” Questions. “I charge you,” said he, “to guard your chastity, and let no thought enter your heart of another man’s marriage (i.e., wife), or of fornication, for this produces a great transgression. But be always mindful of the Lord at all hours, and you will never sin. For if this very wicked thought enter your heart, you commit a great sin, and they who practice such deeds follow the way of death. Take heed, therefore, and refrain from this thought. For where chastity remains in the heart of a righteous man, never ought there to arise any evil thought.” I said to him,” Sir, permit me to say a few words to you.” “Say on,” said he.— Vat . “Say on,” said he. And I said to him, “Sir, if any one has a wife who trusts in the Lord, and if he detect her in adultery, does the man sin if he continue to live with her?” And he said to me, “As long as he remains ignorant of her sin, the husband commits no transgression in living with her. But if the husband know that his wife has gone astray, and if the woman does not repent, but persists in her fornication, and yet the husband continues to live with her, he also is guilty of her crime, and a sharer in her adultery.” And I said to him, “What then, sir, is the husband to do, if his wife continue in her vicious practices?” And he said, “The husband should put her away, and remain by himself. But if he put his wife away and marry another, he also commits adultery.” Matt. v. 32 , xix. 9. And I said to him,"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ }
+}

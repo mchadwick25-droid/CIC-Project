@@ -1,0 +1,59 @@
+{
+ "item_id": "i49c2d26ee6ef",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The lapsed controversy, the Origen rupture and the deathbed readmission all match the record, but 'our own sources report without pride' about post-Nicene coercion rests on no cited source: Dionysius died before Nicaea and Eusebius's History ends before it."},
+  "contextual_integrity": {"score": 2, "reason": "The lapsed controversy and the teacher's expulsion are each used as the record frames them, and nothing is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "Mild overreach: the post-Nicene 'our own sources' claim has no cited support, and 'costly, tested' adds a gloss the record does not carry and its deathbed example cuts against."},
+  "answers_the_question": {"score": 1, "reason": "It answers early, but its lead case is members who failed the community, while the cases where the church failed a person get only a thin account of how it responded."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the strict party and the restoring tradition distinct and shows the tension between honoring the office and telling the truth about those who held it."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member speaking frankly about the community's own wounds, with a clear voice ('At our worst, we did what churches with power do')."},
+  "honest_uncertainty": {"score": 2, "reason": "It neither softens the failures nor invents doubt, and it gives the double verdict plainly."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside throughout ('our bishop Dionysius', 'our greatest teacher', 'our record')."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "The language is plain, but the teacher and his bishop go unnamed and Nicaea is never explained, so a general reader cannot tell who or when."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Some of what was done with that power our own sources report without pride.",
+   "source_words": "sources: alx.source.dionysius-extant-fragments, locus 'the lapsed letters'; alx.source.eusebius-historia-ecclesiastica, locus 'VI.8 (the rupture), VII (the lapsed controversy)'",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (first reader). alx.dw.church-failure sources. Dionysius died c. 264 and Eusebius's Church History ends before Nicaea, so neither cited source can report post-Nicene exile and condemnation. The record text makes the same claim, but its own cited sources do not support it, and the Dionysius passage did not resolve in the vendored text."
+  },
+  {
+   "answer_words": "The clearest test came under persecution. Many gave way. Some sacrificed to the gods.",
+   "source_words": "the asker's wound (a church that protected harm-doers) meets a record of a church that fought about exactly this and did not always choose well",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ruling between the readers (first: tier 3 unsure; second: tier 2 fairly sure): tier 3. alx.dw.church-failure tensions. The visitor asked how the community responded when it failed someone. The lapsed were members who failed under persecution, yet the answer calls this 'the clearest test'. Where the church did fail a person, the response it gives is thin ('remembered both men', 'report without pride'). The lapsed material itself is reported accurately, and the misfit is captured in the answers_the_question score, so this is a focus defect, not a misleading claim about the sources."
+  },
+  {
+   "answer_words": "Our greatest teacher was driven out by his own bishop, not by pagans. The church remembered both men rather than erasing either.",
+   "source_words": "This witness says the community's own record keeps its failures visible: Demetrius against Origen, the lapsed controversy, and post-Nicene exile and condemnation.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Upheld (second reader). Other: unnamed figures. The record's use_note names Demetrius and Origen, but the answer never does, so a visitor cannot tell who 'our greatest teacher' and 'his own bishop' were."
+  },
+  {
+   "answer_words": "And after Nicaea, the church itself learned to use exile and condemnation.",
+   "source_words": "post-Nicene exile and condemnation",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (second reader). Other: unexplained term. alx.dw.church-failure use_note. 'Nicaea' (the council of 325) is not explained, and no example says who was exiled or condemned."
+  },
+  {
+   "answer_words": "Where the restoring side won, we brought people back through repentance - costly, tested, real.",
+   "source_words": "The tradition that won here brought the repentant back in, even at the deathbed, and Dionysius defended doing so.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (second reader), confidence raised from unsure. alx.dw.church-failure text. 'Costly, tested' is not in the record, and the record's own example is readmission at the deathbed, where no long testing could take place."
+  }
+ ]
+}

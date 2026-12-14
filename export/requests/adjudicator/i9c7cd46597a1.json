@@ -1,0 +1,1004 @@
+{
+ "item_id": "i9c7cd46597a1",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "syr",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Explain your community's understanding of Jesus's divine status and its relation to God the Father and the Spirit.",
+ "answer": "We confessed Jesus as God, in our own way of speaking. Our teacher put it plainly: Jesus our Lord is God, the Son of God, the King, the King's Son, Light of light. He did not write it as a philosopher's definition. He wrote it as a chain of Scripture's own names, each one a title the prophets had already given. Our great poet sang the same truth differently.\n\nSo we held both truths at once: that Jesus was with God before Bethlehem, and that he entered our world by ordinary birth. His death and rising we understood as one rescue. He went down into Sheol, the world of the dead that swallows everyone alike, and came out into the Kingdom. His own rising became the promise that he would bring the rest of us out after him.\n\nAsked about the Spirit, we answered from our font. Our baptismal hymns sing the Father rejoicing with his Son and the Spirit over the baptized. Our teachers held that in baptism's second birth the believer received the Holy Spirit. And then we guarded the mystery. Our teachers warned against prying scrutiny into the Godhead, because they held that what God is, is better sung than dissected.\n\nWe stood with the great council's faith. Our own tradition remembers that our bishop of Nisibis sat at Nicaea. But our native tongue for that faith was praise. We sang more than we defined. In that sense we were early Trinitarians of the kind modern Catholics and Protestants alike would recognize, holding one creed with them across the centuries. What held us together was the one God who made all things from nothing, good and just in the same person. Against Marcion we held that the Maker of this world is the Father of Jesus, not a lesser or harsher god. Against those who split the world between two powers, we refused the split. And we believed this out loud, in the same streets, often in the same verse forms, against teachers everyone knew by name.\n\nThere is one more thing worth telling you here. A bishop from outside our world, Basil of Caesarea, once credited an unnamed Syrian with a reading of Genesis that struck him as truer than his own: “How then did the Spirit of God move upon the waters? The explanation I am about to give you is not my own. It comes from a Syrian, who knew little of this world's wisdom but much of the knowledge of the Truth. He said that the Syriac word was more expressive. Because it was closer to the Hebrew term, it came nearer to the meaning of Scripture. This is the meaning of the word. By 'was borne,' he says, the Syrians understand that it cherished the nature of the waters. It is the way a bird covers her eggs with her body and gives them life from her own warmth.”\n\nThat is how we read: the Spirit was not an impersonal force. The Spirit was already cherishing what would come to life.",
+ "cited_records": [
+  {
+   "id": "syr.dw.god",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-prose-refutations",
+     "locus": "the anti-Marcion and anti-Bardaisan discourses",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.bardaisan-book-of-laws",
+     "locus": "the rival cosmology answered",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "I (the one foundation)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.eusebius-historia-ecclesiastica",
+     "locus": "IV.30 (Bardaisan against the Marcionites)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice says one good and just God made all things from nothing, against Marcion, Bardaisan and Mani, while agreeing with Bardaisan that the stars do not compel freedom.",
+    "not_for": [
+     "a neutral description of Marcion's, Bardaisan's, or Mani's own teachings",
+     "a claim that this world disagreed with Bardaisan on free will"
+    ],
+    "years": {
+     "from": 200,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "We believed in one God, maker of all things, good and just in the same person. And we believed this out loud, against neighbors who taught otherwise. Against Marcion we held that the Maker of this world is the Father of Jesus, not a lesser or harsher god. Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order. Against Mani we refused a world split between two powers. And with Bardaisan, notably, we agreed on one great point: the stars do not rule us; free will is God's gift and cannot be compelled. Among ourselves we argued about exactly these things: creation, freedom, the body's worth, the resurrection. The arguments happened in the same streets, often in the same verse forms, against teachers everyone knew by name.",
+   "positions": [
+    "one God, maker of all things visible and invisible, both good and just",
+    "creation from nothing - against eternal pre-existent elements",
+    "free will is real: neither nature nor fate compels the soul",
+    "the body is God's work and will rise - against every teaching that despised it"
+   ],
+   "tensions": [
+    "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems - the record's own construction is named, not treated as neutral description",
+    "on free will this world and its chief rival stood together against fate - the disagreement was elsewhere, and honesty requires saying so"
+   ]
+  },
+  {
+   "id": "syr.dw.jesus",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-three-homilies",
+     "locus": "On Our Lord, opening sections",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nativity-hymns",
+     "locus": "Hymn I",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "XVII",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice confesses Jesus as the Only-Begotten who dwelt in the Virgin, fulfilled prophecy at Bethlehem, emptied Sheol by rising, and came as Physician to a wounded people.",
+    "not_for": [
+     "a Greek conciliar formula recast from a sung and symbolic confession",
+     "a claim that Aphrahat's parallel confession stands free of its anti-Jewish disputational frame"
+    ],
+    "years": {
+     "from": 337,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "To us, Jesus is the Only-Begotten of God - the Ihidaya, our own name for him. He left his place with God and made his home in the Virgin, and by being born as we are born, he became the brother of many. In him the words of the prophets, kings, and priests came true. The Nativity hymns sing of the day that made them glad, because every old promise came true at Bethlehem. His death and rising are one rescue. He went down into Sheol, the world of the dead that swallows everyone alike, and came out into the Kingdom. His own resurrection is the promise that he will bring us out after him. And what it meant to those who followed him was healing: he is the Physician, and his coming is medicine for a wounded people.",
+   "positions": [
+    "Jesus is the Only-Begotten (Ihidaya) of God, become genuinely human of the Virgin",
+    "his birth fulfills the whole weave of prophecy - promise and fulfillment answering as type and truth",
+    "his resurrection is a pledge: Sheol is emptied toward the Kingdom",
+    "his work is a physician's: sin and death are wounds he comes to heal"
+   ],
+   "tensions": [
+    "the answer is sung and symbolic, not defined - this world refuses the categorical register, and its confession must not be recast as a Greek formula",
+    "Aphrahat's parallel confession stands inside an anti-Jewish disputational frame that the record carries one-sidedly"
+   ]
+  },
+  {
+   "id": "syr.dw.was-jesus-god",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "XVII.2 ('a sure thing with us')",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-hymns-on-faith-pearl",
+     "locus": "the Pearl hymns",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-three-homilies",
+     "locus": "On Our Lord (the Only-Begotten from Deity)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-epiphany-hymns",
+     "locus": "the Father-with-Son-and-Spirit doxology in the baptismal cycle",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "VI (the second birth and the receiving of the Spirit)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice affirms Jesus as God through Aphrahat's chain of scriptural titles and Ephrem's Only-Begotten, names Father, Son, and Spirit over baptism, and guards the mystery through praise.",
+    "not_for": [
+     "a claim that Aphrahat used Nicene essence-language or later creedal formulas",
+     "a claim that the confession stands free of its anti-Jewish disputational frame",
+     "a claim that the Persian-side church formally received Nicaea in this window"
+    ],
+    "years": {
+     "from": 325,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "Jesus is God, we said, in our own way of speaking. The sage calls it a sure thing: Jesus our Lord is God, the Son of God, the King, the King's Son, Light of light. He used a chain of Scripture's own names, not a philosopher's definition. The poet confesses the Only-Begotten who was with Deity and came to dwell among us. Asked about the Trinity, we answered from our font. Our baptismal hymns sing the Father rejoicing with his Son and the Spirit over the baptized. Our teachers held that in baptism's second birth the believer received the Holy Spirit. Then we guarded the mystery. Our teachers warned against prying scrutiny into the Godhead, because they held that what God is, is better sung than dissected. We stood with the great council's faith. Our tradition remembers that our own bishop of Nisibis sat at Nicaea. But our native tongue for that faith was praise.",
+   "positions": [
+    "Jesus is confessed as God and Son of God, in Scripture's names",
+    "the Father, the Son, and the Spirit are named together over baptism, and baptism's second birth gives the Holy Spirit - the world's trinitarian faith lived in practice",
+    "the mystery is guarded against prying scrutiny - hymn, not analysis, is the fitting register",
+    "the world's Roman-side church stood inside the Nicene communion (Jacob at the council)"
+   ],
+   "tensions": [
+    "the idiom is early and eastern: Aphrahat especially argues by naming, not by essence-language, and his register must not be silently upgraded to later creedal formulas",
+    "Demonstration XVII's confession stands inside an anti-Jewish disputational frame, carried one-sidedly in the record"
+   ]
+  },
+  {
+   "id": "syr.quote.basil-credits-a-syrian",
+   "record_type": "quote",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": "The Syrian is unnamed and stays unnamed. The vendored volume's own endnote records that Tillemont read him as Eusebius of Samosata and the Benedictine editors as Ephrem Syrus; syr.story.basil-legend, following modern scholarship, names Eusebius of Emesa. No record may resolve this from the passage, which supplies no name."
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.basil-hexaemeron",
+     "locus": "Hexaemeron, Homily II, on Genesis 1:2 (cic/texts/npnf208_basil-letters-select-works.xml, lines 16726-16796)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Basil, in his second Hexaemeron homily, credits an unnamed Syrian with reading Genesis 1:2's Spirit over the waters as brooding like a bird over eggs.",
+    "not_for": [
+     "a claim that the unnamed Syrian was Ephrem or any other identified person",
+     "a claim that Basil judged Syriac superior to Greek in general rather than on this one verb",
+     "evidence that Basil himself read Syriac"
+    ],
+    "years": {
+     "from": 370,
+     "to": 378
+    },
+    "status": "reviewed"
+   },
+   "text": "How then did the Spirit of God move upon the waters? The explanation that I am about to give you is not an original one, but that of a Syrian, who was as ignorant in the wisdom of this world as he was versed in the knowledge of the Truth. He said, then, that the Syriac word was more expressive, and that being more analogous to the Hebrew term it was a nearer approach to the scriptural sense. This is the meaning of the word; by \"was borne\" the Syrians, he says, understand: it cherished the nature of the waters as one sees a bird cover the eggs with her body and impart to them vital force from her own warmth.",
+   "modern_rendering": "How then did the Spirit of God move upon the waters? The explanation I am about to give you is not my own, but a Syrian's. He was as unschooled in this world's wisdom as he was learned in the knowledge of the Truth. He said that the Syriac word was more expressive. He said too that, being closer to the Hebrew term, it came nearer to the meaning of Scripture. This is the meaning of the word. By 'was borne,' he says, the Syrians understand that it nurtured the nature of the waters. It did so, he says, as one sees a bird cover her eggs with her body and give them vital force from her own warmth.",
+   "modern_lens_note": "\"Ignorant in the wisdom of this world\" is not an insult and is not condescension exactly: Greek paideia is the wisdom meant, and Basil, who had it in full, is saying the man without it read the verse better. A modern reader may hear a backhanded compliment. What his hearers would have heard is a bishop conceding a point of exegesis, in public, to someone outside the educational system that qualified him to preach. The ground he gives is narrow: the Syrian said this one Syriac word sat closer to the Hebrew. \"It cherished\" renders a verb of brooding, as a bird over eggs.",
+   "speaker_or_author": "Basil of Caesarea, in the Hexaemeron"
+  },
+  {
+   "id": "syr.story.jacob-nicaea",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "corroborating",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.theodoret-historia-ecclesiastica",
+     "locus": "the Jacobus notices",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "the bishops' cycle (Jacob remembered)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Later sources and reconstructed subscription lists place Jacob of Nisibis among the bishops at Nicaea in 325, a collected tradition not independently confirmed by any contemporary document.",
+    "not_for": [
+     "a claim that Jacob's attendance is confirmed by a fourth-century document",
+     "a claim that blends the Nicaea tradition with the siege miracle legend",
+     "a claim that Jacob's Nicaea attendance speaks for all Syriac Christianity"
+    ],
+    "years": {
+     "from": 325,
+     "to": 325
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 2,
+   "tellable_as": "the tradition's memory of its own bishop standing at the great council",
+   "text": "In the year 325, the bishops of the whole world gathered at Nicaea to answer Arius. The tradition remembers that Jacob, bishop of Nisibis, was among them: one voice from the Syriac-speaking frontier, standing with those who confessed the Son as true God. The lists that record the council's signers were pieced together by later hands. They carry his name among the assembled bishops. His own city remembered him afterward as its father and guardian, and Ephrem's hymns for Nisibis sing of Jacob first among its bishops.",
+   "telling": "Jacob, bishop of Nisibis, is remembered among the bishops at the great council of Nicaea. In the year 325, bishops from the whole world gathered there to answer Arius. Our tradition holds Jacob to be one voice from our Syriac-speaking frontier. He stood with those who confessed the Son as true God.\n\nNothing survives of what Jacob said or did at the council. The lists of its signers were pieced together by later hands, and they carry his name among the assembled bishops. Theodoret of Cyrus, a Greek church historian of the next century, also counts him among them. No document from the fourth century itself confirms that he was there.\n\nAt home in Nisibis, Ephrem praised Jacob as the city's wall.",
+   "absent_detail": "No account of what Jacob said or did at the council survives - only the memory of his presence and his stand. The signature lists are late, composite reconstructions, and the telling keeps 'the tradition remembers' audible rather than claiming a contemporary document.",
+   "modern_contrast": "A modern reader might assume a bishop's attendance at so famous a council is as firmly documented as the council's more famous participants. This world's own record is more cautious: no contemporary fourth-century source confirms it directly - this is the community's own later, collected memory of its own bishop's place at Nicaea, reasonably secure but resting on later sources and reconstructed lists, not eyewitness record."
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "syr.dw.god",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "I (the one foundation)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Faith."
+   ],
+   "lines": "24584-25016",
+   "trimmed": true,
+   "text": "The “Demonstrations” of Aphrahat. Demonstration I. — Of Faith . 1. I have received thy letter, my beloved, and when I read it, it greatly gladdened me that thou hast turned thy thoughts to these investigations. For this thing that thou hast asked of me shall be freely granted, S. Matt x. 8 . for freely it was received. And whosoever has, and desires to withhold from him that seeks, whatsoever he withholds shall be taken away from him. Whoever of free grace receives, of free grace also does it behove him to give. And so, my beloved, as to that which thou hast asked of me, so far as my insignificance has apprehended, I will write to thee. And also whatsoever thou hast not sought of me, invoking God, I will explain to thee. Hear then, my beloved, and open the inward ears of thy heart unto me, and the spiritual perceptions of thy mind to that which I say unto thee. 2. Faith is compounded of many things, and by many kinds is it brought to perfection. For it is like a building that is built up of many pieces of workmanship and so its edifice rises to the top. And know, my beloved, that in the foundations of the building stones are laid, and so resting upon stones the whole edifice rises until it is perfected. Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith. And on Him, on [this] Stone faith is based. And resting on faith all the structure rises until it is completed. For it is the foundation that is the beginning of all the building. For when any one is brought nigh unto faith, it is laid for him upon the Stone, that is our Lord Jesus Christ. And his building cannot be shaken by the waves, nor can it be injured by the winds. By the stormy blasts it does not fall, because its structure is reared upon the rock of the true Stone. And in this that I have called Christ the Stone, I have not spoken of my own thought, but the Prophets beforehand called Him the Stone. And this I shall make clear to thee. 3. And now hear concerning faith that is based upon the Stone, and concerning the structure that is reared up upon the Stone. For first a man believes, and when he believes, he loves. When he loves, he hopes. When he hopes, he is justified. When he is justified, he is perfected. When he is perfected, he is consummated. And when his whole structure is raised up, consummated, and perfected, then he becomes a house and a"
+  },
+  {
+   "record_id": "syr.dw.god",
+   "source_id": "syr.source.eusebius-historia-ecclesiastica",
+   "locus": "IV.30 (Bardaisan against the Marcionites)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "division_path": [
+    "The Church History of Eusebius.",
+    "Book IV",
+    "Bardesanes the Syrian and his Extant Works."
+   ],
+   "lines": "26519-26666",
+   "trimmed": true,
+   "text": "Chapter XXX.— Bardesanes the Syrian and his Extant Works. 1. In the same reign, as heresies were abounding in the region between the rivers, i.e. Mesopotamia: ἐπὶ τῆς μέσης τῶν ποταμῶν . a certain Bardesanes, Bardesanes or Bardaisan (Greek, Βαρδησ€νης ), a distinguished Syrian scholar, poet, and theologian, who lived at the court of the king of Edessa, is commonly classed among the Gnostics, but, as Hort shows, without sufficient reason. Our reports in regard to him are very conflicting. Epiphanius and Barhebræus relate that he was at first a distinguished Christian teacher, but afterward became corrupted by the doctrines of Valentinus. Eusebius on the other hand says that he was originally a Valentinian, but afterward left that sect and directed his attacks against it. Moses of Chorene gives a similar account. To Hippolytus he appeared as a member of the Eastern school of Valentinians, while to Ephraem the Syrian he seemed in general one of the most pernicious of heretics, who nevertheless pretended to be orthodox, veiling his errors in ambiguous language, and thus carrying away many of the faithful. According to Hort, who has given the subject very careful study, “there is no reason to suppose that Bardesanes rejected the ordinary faith of the Christians as founded on the Gospels and the writings of the apostles, except on isolated points. The more startling peculiarities of which we hear belong for the most part to an outer region of speculation, which it may easily have seemed possible to combine with Christianity, more especially with the undeveloped Christianity of Syria in the third century. The local color is everywhere prominent. In passing over to the new faith Bardaisan could not shake off the ancient glamour of the stars, or abjure the Semitic love of clothing thoughts in mythological forms.” This statement explains clearly enough the reputation for heresy which Bardesanes enjoyed in subsequent generations. There is no reason to think that he taught a system of æons like the Gnostics, but he does seem to have leaned toward docetism, and also to have denied the proper resurrection of the body. Ephraem accuses him of teaching Polytheism, in effect if not in words, but this charge seems to have arisen from a misunderstanding of his mythological forms; he apparently maintained always the supremacy of the one Christian God. There is nothing in his theology itself to imply Valentinian influence, but the traditions to that effect are too strong to be entirely set aside. It is not improbable that he may, as Eusebius says, have been a Valentinian for a time, and afterward, upon entering the orthodox church, have retained some of the views which he gained under their influence. This would"
+  },
+  {
+   "record_id": "syr.dw.jesus",
+   "source_id": "syr.source.ephrem-nativity-hymns",
+   "locus": "Hymn I",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Ephraim Syrus:  Nineteen Hymns on the Nativity of Christ in the Flesh.",
+    "Hymn I."
+   ],
+   "lines": "17524-17753",
+   "trimmed": true,
+   "text": "Hymns on the Nativity. ———————————— Hymn I. This is the day that gladdened them, the Prophets, Kings, and Priests, for in it were their words fulfilled, and thus were the whole of them indeed performed! For the Virgin this day brought forth Immanuel in Bethlehem. The voice that of old Isaiah spake, Is. x. 19 . to-day became reality. He was born there who in writing should tell the Gentiles’ number! The Psalm that David once sang, by its fulfilment came to-day! Ps. lxxxvii. 6 . The word that Micah once spake, Mic. v. 2 . to-day was come indeed to pass! For there came from Ephrata a Shepherd, and His staff swayed over souls. Lo! from Jacob shone the Star, Num. xxiv. 17 . and from Israel rose the Head. Hos. i. 11 . The prophecy that Balaam spake had its interpreting to-day! Down also came the hidden Light, and from the Body rose His beauty! The light that spake in Zachary, to-day shined in Bethlehem! Risen is the Light of the kingdom, in Ephrata the city of the King. The blessing wherewith Jacob blessed, to its fulfilment came to-day! That tree likewise, [the tree] of life, brings hope to mortal men! Solomon’s hidden proverb Prov. iii. 18 . had to-day its explanation! To-day was born the Child, and His name was called Wonder! Isa. ix. 6 . For a wonder it is that God as a Babe should show Himself. By the word Worm did the Spirit foreshow Him in parable, Ps. xxii. 6 . because His generation was without marriage. The type that the Holy Ghost figured to-day its meaning was [explained.] He came up as a root before Him, as a root of parched ground. Is. liii. 2 . Aught that covertly was said, openly to-day was done! The King that in Judah was hidden, Thamar stole Him from his thigh; to-day arose His conquering beauty, which in hidden estate she loved. Ruth at Boaz’ side lay down, because the Medicine of Life hidden in him she perceived. To-day was fulfilled her vow, since from her seed arose the Quickener of all. Travail Adam on the woman brought, that from him had come forth. She to-day her travail ransomed, who to her a Saviour bare! To Eve our mother a man gave birth, who himself had had no birth. How much more should Eve’s daughter be believed to have borne a Child without a man! The virgin earth, she bare that Adam that was head over the earth! The Virgin bare to-day the Adam that was Head over the Heavens. The staff of Aaron, it budded, and the dry wood yielded fruit! Its mystery is cleared"
+  },
+  {
+   "record_id": "syr.dw.jesus",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "XVII",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Christ the Son of God."
+   ],
+   "lines": "27096-27412",
+   "trimmed": true,
+   "text": "Demonstration XVII. — Of Christ the Son of God . 1. (This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles; for they say thus, “Ye worship and serve a man who was begotten, a son of man who was crucified, and ye call a son of men, God. And though God has no son, ye say concerning this crucified Jesus, that He is the Son of God.” And they bring forward as an argument, that God said:—“ I am God and there is none else beside Me. ” Deut. xxxii. 39 . And again he said:—“ Thou shalt not worship another God. ” Exod. xxxiv. 14 . Therefore, (say they), ye are opposing God in that ye call a man, God. 2. Concerning these things, my beloved, so far as I, in my insignificance, can comprehend, I will instruct thee about them, that while we grant to them that He is man, and (while) we at the same time honour Him and call Him God and Lord, yet it is not in any novel fashion, that we have so called Him, nor that we have applied to Him a novel name, which they themselves did not employ. Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd, Gatherer, and the Door, and the Pearl, and the Lamp; and by many (such) names is He surnamed. But we shall leave aside all (the rest) of them, and prove concerning Him, that He Who came from God is the Son of God, and (is) God. 3. For the venerated name of Godhead has been applied also to righteous men, and they have been held worthy to be called by it. And the men with whom God was well pleased, them He called, My sons, and My friends. When He chose Moses His friend and His beloved and made him chief and teacher and priest unto his people he called him God. For He said to him:— I have made thee a God unto Pharaoh . Ex. vi. 1 . And He gave him His priest for a prophet, And Aaron thy brother shall speak for thee unto Pharaoh, and thou shalt be unto him as a God, and he shall be unto thee an interpreter . Ex. vii. 1 . Thus not alone to the evil Pharaoh did He make Moses God, but also unto Aaron, the holy priest, He made Moses God. 4. Again, hear concerning the title Son of God, by which we have"
+  },
+  {
+   "record_id": "syr.dw.was-jesus-god",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "XVII.2 ('a sure thing with us')",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Christ the Son of God."
+   ],
+   "lines": "27096-27412",
+   "trimmed": true,
+   "text": "Demonstration XVII. — Of Christ the Son of God . 1. (This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles; for they say thus, “Ye worship and serve a man who was begotten, a son of man who was crucified, and ye call a son of men, God. And though God has no son, ye say concerning this crucified Jesus, that He is the Son of God.” And they bring forward as an argument, that God said:—“ I am God and there is none else beside Me. ” Deut. xxxii. 39 . And again he said:—“ Thou shalt not worship another God. ” Exod. xxxiv. 14 . Therefore, (say they), ye are opposing God in that ye call a man, God. 2. Concerning these things, my beloved, so far as I, in my insignificance, can comprehend, I will instruct thee about them, that while we grant to them that He is man, and (while) we at the same time honour Him and call Him God and Lord, yet it is not in any novel fashion, that we have so called Him, nor that we have applied to Him a novel name, which they themselves did not employ. Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd, Gatherer, and the Door, and the Pearl, and the Lamp; and by many (such) names is He surnamed. But we shall leave aside all (the rest) of them, and prove concerning Him, that He Who came from God is the Son of God, and (is) God. 3. For the venerated name of Godhead has been applied also to righteous men, and they have been held worthy to be called by it. And the men with whom God was well pleased, them He called, My sons, and My friends. When He chose Moses His friend and His beloved and made him chief and teacher and priest unto his people he called him God. For He said to him:— I have made thee a God unto Pharaoh . Ex. vi. 1 . And He gave him His priest for a prophet, And Aaron thy brother shall speak for thee unto Pharaoh, and thou shalt be unto him as a God, and he shall be unto thee an interpreter . Ex. vii. 1 . Thus not alone to the evil Pharaoh did He make Moses God, but also unto Aaron, the holy priest, He made Moses God. 4. Again, hear concerning the title Son of God, by which we have"
+  },
+  {
+   "record_id": "syr.dw.was-jesus-god",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "VI (the second birth and the receiving of the Spirit)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Monks."
+   ],
+   "lines": "25634-26374",
+   "trimmed": true,
+   "text": "Demonstration VI. — Of Monks . 1. Expedient is the word that I speak and worthy of acceptance:— Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness . Luke xii. 37 . Let us observe the appointed time of the glorious bridegroom, Matt. xxv. 4, 10 . that we may enter with Him into His bride-chamber. Let us prepare oil for our lamps that we may go forth to meet Him with joy. Let us make ready provision for our abiding-place, for the way that is narrow and strait. And let us put away and cast from us all uncleanness, and put on wedding garments. Let us trade with the silver that we have received, Matt. xxv. 21 . that we may be called diligent servants. Let us be constant in prayer, that we may pass by the place where fear dwells. Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour. Let us be merciful, as it is written, that God may have mercy upon us. Matt. v. 7 . Let there be peace amongst us, that we may be called the brethren of Christ. Let us hunger for righteousness, that we may be satisfied Matt. v. 6 . from the table of His Kingdom. Let us be the salt of truth, that we may not become food for the serpent. Let us purge our seed from thorns, that we may produce fruit a hundred-fold. Let us found our building on the rock, Matt. vii. 24 . that it may not be shaken by the winds and waves. Let us be vessels unto honour 2 Tim. ii. 21 . that we may be required by the Lord for His use. Let us sell all our possessions, and buy for ourselves the pearl, Matt. xiii. 46 . that we may be rich. Let us lay up our treasures in heaven, Matt. vi. 20 . that when we come we may open them and have pleasure in them. Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand. Let us hate ourselves and love Christ, as He loved us and gave Himself up for our sakes. John xii. 25; Eph. v. 2 . Let us honour the spirit of Christ, that we may receive grace from Him. Let us be strangers to the world, John xvii. 14 . even as Christ was not of it."
+  },
+  {
+   "record_id": "syr.quote.basil-credits-a-syrian",
+   "source_id": "syr.source.basil-hexaemeron",
+   "locus": "Hexaemeron, Homily II, on Genesis 1:2 (cic/texts/npnf208_basil-letters-select-works.xml, lines 16726-16796)",
+   "file": "cic/texts/npnf208_basil-letters-select-works.xml",
+   "division_path": [
+    "The Hexæmeron.",
+    "“The Earth was Invisible and Unfinished.”"
+   ],
+   "lines": "16726-16739",
+   "trimmed": false,
+   "text": "light, a body, a dark place. The shadow of heaven forms the darkness of the world. Understand, I pray you, what I mean, by a simple example; by raising for yourself at mid-day a tent of some compact and impenetrable material, and shutting yourself up in it in sudden darkness. Suppose that original darkness was like this, not subsisting directly by itself, but resulting from some external causes. If it is said that it rested upon the deep, it is because the extremity of air naturally touches the surface of bodies; and as at that time the water covered everything, we are obliged to say that darkness was upon the face of the deep. 6. And the Spirit of God was borne upon the face of the waters . Gen. i. 2 , lxxx. Does this spirit mean the diffusion of air? The sacred writer wishes to enumerate to you the elements of the world, to tell you that God created the heavens, the earth, water, and air and that the last was now diffused and in motion; or rather, that which is truer and confirmed by the authority of the ancients, by the Spirit of God, he means the Holy Spirit. It is, as has been remarked, the special name, the name above all others that Scripture delights to give to the Holy Spirit, and always by the spirit of God the Holy Spirit is meant, the Spirit which completes the divine and blessed Trinity. You will find it better therefore to take it in this sense. How then did the Spirit of God move upon the waters? The explanation that I am about to give you is not an original one, but that of a Syrian, Tillemont understands Eusebius of Samosata. The Ben. note prefers Ephrem Syrus, and compares Jerome, Quæst. Heb . Col. 508 . who was as ignorant in the wisdom of this world as he was versed in the knowledge of the Truth. He said, then, that the Syriac word was more expressive, and that being more analogous to the Hebrew term it was a nearer approach to the scriptural sense. This is the meaning of the word; by “was borne” the Syrians, he says, understand: it cherished Gen. i. 2 . Vide R.V. margin. The word rachaph , “brood,” is not used of wind, and itself appears to fix the meaning of the Spirit in the place. An old interpretation of the Orphic Poem Argonautica would identify the brooding Spirit of Genesis with the All Wise Love of the Greek poet: πρῶτα μὲν ἀρχαίου χάεος μεγαλήφατον ὕμνον, ὡς ἐπάμειψε φύσεις, ὥς τ᾽ οὐρανος ἐς πέρας ἦλθεν , γῆς τ᾽ εὐρυστέρνου γένεσιν, πυθμένας τε θαλάσσης"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.dw.god",
+   "source_id": "syr.source.ephrem-prose-refutations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.god",
+   "source_id": "syr.source.bardaisan-book-of-laws",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.jesus",
+   "source_id": "syr.source.ephrem-three-homilies",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.was-jesus-god",
+   "source_id": "syr.source.ephrem-hymns-on-faith-pearl",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.was-jesus-god",
+   "source_id": "syr.source.ephrem-three-homilies",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.was-jesus-god",
+   "source_id": "syr.source.ephrem-epiphany-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.story.jacob-nicaea",
+   "source_id": "syr.source.theodoret-historia-ecclesiastica",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.story.jacob-nicaea",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 0,
+     "reason": "Aphrahat's words are given accurately, but the Basil passage is quoted in a wording that matches neither the source nor its approved rendering, and the claim of one creed shared with modern churches is invented."
+    },
+    "contextual_integrity": {
+     "score": 0,
+     "reason": "Aphrahat's confession is lifted out of his reply to Jewish objections, and Basil's own argument is passed off as the Syriac world's reading."
+    },
+    "interpretive_fidelity": {
+     "score": 0,
+     "reason": "A way of naming that the records say must not be upgraded is presented as the Trinitarian creed of modern Catholics and Protestants."
+    },
+    "answers_the_question": {
+     "score": 1,
+     "reason": "It answers on divine status at once and touches the Spirit, but the Son's relation to the Father is thin, and it never gives the world's own title for him, the Only-Begotten (Ihidaya)."
+    },
+    "fidelity_to_the_world": {
+     "score": 0,
+     "reason": "The Roman-side church's Nicene stance is given as the whole world's, and the world is then merged into one creed with later churches."
+    },
+    "natural_and_engaging": {
+     "score": 1,
+     "reason": "It uses the world's own imagery (the font, Sheol, the brooding bird), but the jumps from Nicaea to Marcion to Basil feel stitched together."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "It keeps 'tradition remembers' for Jacob at Nicaea and leaves the Syrian unnamed, but it states the shared-creed claim as settled."
+    },
+    "world_embodiment": {
+     "score": 1,
+     "reason": "Mostly from inside, but measuring the world against 'modern Catholics and Protestants' is an outside, modern view."
+    },
+    "conversational_quality": {
+     "score": 1,
+     "reason": "It runs somewhat long for the question, with a detour through death and resurrection and a long block quotation."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "Sheol is explained, but Marcion, Nicaea and the unnamed 'teacher' and 'poet' are left for the reader to work out."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "Our teacher put it plainly: Jesus our Lord is God, the Son of God, the King, the King's Son, Light of light.",
+     "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles",
+     "type": "out of context",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Aphrahat, Demonstration XVII.1-3 (npnf213 lines 27096-27412). The syr.dw.was-jesus-god use_note excludes 'a claim that the confession stands free of its anti-Jewish disputational frame'. In context, Aphrahat grants 'that He is man' and defends the title God by noting that Scripture called Moses God. The answer presents the line as a plain statement standing on its own, and later upgrades it to a shared creed."
+    },
+    {
+     "answer_words": "each one a title the prophets had already given",
+     "source_words": "Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd, Gatherer, and the Door, and the Pearl, and the Lamp",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "Aphrahat, Demonstration XVII.2. His list goes on to Gospel images (the Way, the Door, the Pearl, the Lamp) and includes 'Light of light', which no prophet used as a title. He claims only that these are not 'a novel name, which they themselves did not employ', and he sets out to prove just two of the titles ('the Son of God, and (is) God')."
+    },
+    {
+     "answer_words": "and that he entered our world by ordinary birth",
+     "source_words": "For a wonder it is that God as a Babe should show Himself. ... because His generation was without marriage.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Ephrem, Nativity Hymn I (npnf213 lines 17524-17753); syr.dw.jesus has him 'made his home in the Virgin'. The record's 'born as we are born' means a real human birth. 'Ordinary birth' drops the Virgin and contradicts the hymn's 'wonder', in an answer about his divine status."
+    },
+    {
+     "answer_words": "We stood with the great council's faith.",
+     "source_words": "the world's Roman-side church stood inside the Nicene communion (Jacob at the council)",
+     "type": "other",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Other: one part of the world given as the whole. syr.dw.was-jesus-god positions[3] limits the Nicene stance to the Roman-side church, and its use_note excludes 'a claim that the Persian-side church formally received Nicaea in this window'. The answer says 'We' for the whole world, Aphrahat's Persian side included. (For Jacob himself, the answer rightly keeps 'tradition remembers', since syr.story.jacob-nicaea notes that no fourth-century document confirms he attended.)"
+    },
+    {
+     "answer_words": "In that sense we were early Trinitarians of the kind modern Catholics and Protestants alike would recognize, holding one creed with them across the centuries.",
+     "source_words": "the idiom is early and eastern: Aphrahat especially argues by naming, not by essence-language, and his register must not be silently upgraded to later creedal formulas",
+     "type": "modern projection",
+     "tier": 1,
+     "confidence": "sure",
+     "evidence": "syr.dw.was-jesus-god tensions[0]; also syr.dw.jesus tensions[0] ('its confession must not be recast as a Greek formula'). No cited source supports a creed shared with modern churches. The Syriac churches later divided from the Greek and Latin churches over the councils of Ephesus and Chalcedon, so 'one creed with them across the centuries' is false as well as anachronistic."
+    },
+    {
+     "answer_words": "Because it was closer to the Hebrew term, it came nearer to the meaning of Scripture.",
+     "source_words": "He said, then, that the Syriac word was more expressive, and that being more analogous to the Hebrew term it was a nearer approach to the scriptural sense.",
+     "type": "misquoted",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "Basil, Hexaemeron II.6 (npnf208 lines 16726-16739), and the record's modern_rendering ('He said too that, being closer to the Hebrew term...'). The quotation matches neither. Dropping 'He said too that' turns the Syrian's reported claim into Basil's own. 'gives them life' replaces 'impart to them vital force'. 'who knew little of this world's wisdom but much of the knowledge of the Truth' rewords the approved rendering."
+    },
+    {
+     "answer_words": "once credited an unnamed Syrian with a reading of Genesis that struck him as truer than his own",
+     "source_words": "The explanation that I am about to give you is not an original one, but that of a Syrian",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "Basil, Hexaemeron II.6 (npnf208 lines 16726-16739). Basil adopts the Syrian's explanation and says it is not his own; he sets no reading of his own against it. The record's modern_lens_note calls the ground he gives 'narrow'."
+    },
+    {
+     "answer_words": "That is how we read: the Spirit was not an impersonal force.",
+     "source_words": "Does this spirit mean the diffusion of air? ... or rather, that which is truer and confirmed by the authority of the ancients, by the Spirit of God, he means the Holy Spirit.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Basil, Hexaemeron II.6 (npnf208 lines 16726-16739). The argument that the Spirit here is not air but the Holy Spirit, 'the Spirit which completes the divine and blessed Trinity', is Basil's own, made in Greek before he brings in the Syrian. The Syrian's reported point is only about one verb (brooding). The answer makes Basil's reasoning the Syriac world's reading of the Spirit's status."
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 0,
+     "reason": "The block quotation from Basil matches neither the vendored translation nor the record's approved modern rendering, and 'ordinary birth' runs against the Nativity hymn the record rests on."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "Aphrahat's confession is lifted out of his reply to Jewish objectors and Basil's crediting of the Syrian is recast as a ranking against his own reading, though neither shift overturns the basic point."
+    },
+    "interpretive_fidelity": {
+     "score": 0,
+     "reason": "A creed held in common with modern Catholics and Protestants, and a Spirit that 'was not an impersonal force', are given as the world's teaching with no source behind them."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "It opens on Jesus as God and goes on to the Father (the Maker as the Father of Jesus, the baptismal doxology) and to the Spirit (given at the font, brooding at creation)."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "Aphrahat and Ephrem are kept apart, but Jacob's remembered presence at Nicaea and the Roman-side church's standing are made to speak for the whole world, the Persian sage included."
+    },
+    "natural_and_engaging": {
+     "score": 1,
+     "reason": "It carries the world's own imagery (the font, Sheol, the brooding bird), but the long block quotation and the aside about modern Catholics and Protestants break the voice."
+    },
+    "honest_uncertainty": {
+     "score": 0,
+     "reason": "Jacob's attendance is kept as remembered tradition, but a creed shared across the centuries is stated as settled where the records say this early eastern idiom must not be upgraded to later creedal formulas."
+    },
+    "world_embodiment": {
+     "score": 1,
+     "reason": "Mostly a member speaking, but it steps outside to set the community beside 'modern Catholics and Protestants' and to speak of 'a bishop from outside our world'."
+    },
+    "conversational_quality": {
+     "score": 1,
+     "reason": "Long for the question, with a detour through Marcion and the two powers and a full block quotation where a sentence or two would do."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "The sentences are plain, but Marcion, Nicaea and Nisibis appear with no word on who or what they were."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "Our teacher put it plainly: Jesus our Lord is God, the Son of God, the King, the King's Son, Light of light.",
+     "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles; for they say thus, “Ye worship and serve a man who was begotten, a son of man who was crucified, and ye call a son of men, God.”",
+     "type": "out of context",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Aphrahat, Demonstration XVII.1-2 (cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 27096-27412). The confession is his answer inside a dispute with Jewish objectors, and syr.dw.was-jesus-god's use_note bars 'a claim that the confession stands free of its anti-Jewish disputational frame'. The answer gives it as a plain statement of faith with no hint of that frame."
+    },
+    {
+     "answer_words": "He wrote it as a chain of Scripture's own names, each one a title the prophets had already given.",
+     "source_words": "yet it is not in any novel fashion, that we have so called Him, nor that we have applied to Him a novel name, which they themselves did not employ. ... But we shall leave aside all (the rest) of them ... For the venerated name of Godhead has been applied also to righteous men",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Aphrahat, Demonstration XVII.2-3 (npnf213, lines 27096-27412). Aphrahat says the names are not new because his opponents 'themselves' used such names, and his first proof is that Scripture called Moses 'God'. He sets the rest of the list aside, and several of its titles (the Door, the Way, the Pearl) are Gospel images, not prophets' titles. 'Each one' given by the prophets is the answer's addition."
+    },
+    {
+     "answer_words": "that he entered our world by ordinary birth",
+     "source_words": "For the Virgin this day brought forth Immanuel in Bethlehem. ... For a wonder it is that God as a Babe should show Himself. By the word Worm did the Spirit foreshow Him in parable, ... because His generation was without marriage.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Ephrem, Nativity Hymn I (npnf213, lines 17524-17753), cited by syr.dw.jesus, whose text says he 'made his home in the Virgin, and by being born as we are born'. The answer drops the Virgin and calls the birth 'ordinary', which reads as the opposite of the hymn's wonder of a birth 'without marriage'."
+    },
+    {
+     "answer_words": "We stood with the great council's faith. Our own tradition remembers that our bishop of Nisibis sat at Nicaea.",
+     "source_words": "the world's Roman-side church stood inside the Nicene communion (Jacob at the council)",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.was-jesus-god positions and use_note.not_for ('a claim that the Persian-side church formally received Nicaea in this window'); syr.story.jacob-nicaea use_note.not_for ('a claim that Jacob's Nicaea attendance speaks for all Syriac Christianity'). The record's text has the same sentence, but its position limits it to the Roman-side church. The answer's 'we' takes in the Persian sage it has just quoted, and the next sentences build a shared creed on it. Both passages for the Jacob story are unresolved."
+    },
+    {
+     "answer_words": "In that sense we were early Trinitarians of the kind modern Catholics and Protestants alike would recognize, holding one creed with them across the centuries.",
+     "source_words": "the idiom is early and eastern: Aphrahat especially argues by naming, not by essence-language, and his register must not be silently upgraded to later creedal formulas",
+     "type": "modern projection",
+     "tier": 1,
+     "confidence": "sure",
+     "evidence": "syr.dw.was-jesus-god tensions and use_note.not_for ('a claim that Aphrahat used Nicene essence-language or later creedal formulas'); syr.dw.jesus use_note.not_for ('a Greek conciliar formula recast from a sung and symbolic confession'). No record or passage mentions modern Catholics, Protestants or a creed held in common. The sentence is invented and lays a later frame over the world."
+    },
+    {
+     "answer_words": "It comes from a Syrian, who knew little of this world's wisdom but much of the knowledge of the Truth. He said that the Syriac word was more expressive. Because it was closer to the Hebrew term, it came nearer to the meaning of Scripture. ... It is the way a bird covers her eggs with her body and gives them life from her own warmth.",
+     "source_words": "but that of a Syrian, who was as ignorant in the wisdom of this world as he was versed in the knowledge of the Truth. He said, then, that the Syriac word was more expressive, and that being more analogous to the Hebrew term it was a nearer approach to the scriptural sense. ... it cherished the nature of the waters as one sees a bird cover the eggs with her body and impart to them vital force from her own warmth. (Approved modern rendering: 'He said too that, being closer to the Hebrew term, it came nearer to the meaning of Scripture. ... It did so, he says, as one sees a bird cover her eggs with her body and give them vital force from her own warmth.')",
+     "type": "misquoted",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "Basil, Hexaemeron II.6 (cic/texts/npnf208_basil-letters-select-works.xml, lines 16726-16739; the bird image is in the record's verified text) and syr.quote.basil-credits-a-syrian modern_rendering. The words inside the quotation marks match neither. Dropping 'He said too that' moves the claim about the Hebrew from the Syrian's report into Basil's own voice, and dropping 'he says' does the same to the bird image."
+    },
+    {
+     "answer_words": "once credited an unnamed Syrian with a reading of Genesis that struck him as truer than his own",
+     "source_words": "The explanation that I am about to give you is not an original one, but that of a Syrian",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Basil, Hexaemeron II.6 (npnf208, lines 16726-16739). Basil sets no reading of his own on this verb against the Syrian's; he says only that the explanation is not original to him. The record's modern_lens_note ('a bishop conceding a point of exegesis', 'read the verse better') leans the same way, but the passage shows Basil adopting and crediting the reading, not conceding against one of his own."
+    },
+    {
+     "answer_words": "That is how we read: the Spirit was not an impersonal force.",
+     "source_words": "Does this spirit mean the diffusion of air? ... or rather, that which is truer and confirmed by the authority of the ancients, by the Spirit of God, he means the Holy Spirit.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Basil, Hexaemeron II.6 (npnf208, lines 16726-16739). Setting aside 'diffusion of air' for the Holy Spirit is Basil's own argument, made before he brings in the Syrian, who supplies only the sense of the verb (brooding, 'cherished'). The answer turns one unnamed man's gloss, reported by an outsider, into the world's settled reading and adds a personal-versus-impersonal frame no source uses."
+    }
+   ]
+  }
+ ]
+}

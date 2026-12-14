@@ -1,0 +1,113 @@
+{
+ "item_id": "ibe615090267e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The covenant order dated 337, the one-sided record and the authority ambiguity match their records, but 'no separated four-Gospel use' and 'the Peshitta nowhere' go beyond the Diatessaron record, and 'the method' as the theological center has no cited record."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Diatessaron record's narrow not_for about the Peshitta is stretched into a sweeping claim of absence, even though the record places the separated Gospels' arrival at the window's own closing edge."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Several items are stamped 'solid' with more certainty than their records carry, for example 'the harmony everywhere' for a text the lexicon says survives only in fragments and translations."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It sorts claims into hold and fail at once, but it leaves out the clearest things scrutiny would cut (the Abgar legend and the possibly added flood line), so the account of what fails is partial; I side with the second reader."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Calling Ephrem's raza/shrara method 'the theological center' makes one author's method the world's, the distortion the corpus record names in its own tension."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "It opens in assistant voice ('I honor the question. Let me walk through') and runs as a list of '- solid.' verdicts with a fragment and a typo, which meets the rubric's 'list-like' anchor; I side with the second reader."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names the reconstruction gap and the one-sided record plainly, but it marks source-thin items 'solid' and leaves out the record's own stated doubts."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Most of it speaks as 'we' about 'our years', but the last third breaks frame to talk about the build's 'limits', 'answers' and 'the voice', so I side with the first reader: mostly from within, not an outside encyclopedia throughout."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The length is reasonable, but the clipped verdict list and the self-referential close make it read indirectly."
+  },
+  "general_user_accessibility": {
+   "score": 0,
+   "reason": "Diatessaron, Peshitta, raza/shrara, madrashe, Demonstration 6, Papa and 'reconstruction gap' are all used without explanation."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Aphrahat quotes it, Ephrem comments on it, and no separated four-Gospel use appears inside our years. The scholar finds the harmony everywhere and the Peshitta nowhere.",
+   "source_words": "a claim that the Peshitta was this world's normative text ... Its displacement by the separated Gospels belongs to the world's own closing edge, not to its life.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.diatessaron-normative, use_note.not_for and description. The record denies only that the Peshitta was normative, and it places the separated Gospels at the closing edge, which is inside the window (to 410). It does not say no separated-Gospel use appears. All three of its sources are unresolved or not vendored. The ewangeliyon-da-mhallete lexicon entry says the harmony 'survives only in fragments and translations', which cuts against 'everywhere'. Both readers' findings are upheld."
+  },
+  {
+   "answer_words": "Ephrem's raza/shrara method as the theological center - solid. The scholar counts the madrashe and finds the method in them.",
+   "source_words": "one voice (the poet's) so dominates the record that it risks standing in for the whole world - a distortion the record itself cannot correct, only confess",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.corpus-and-its-edges, tensions and use_note.not_for ('a claim that Ephrem's voice represents the whole world'). No cited record makes raza/shrara the world's theological center; it appears only as a lexicon flag. 'madrashe' is never explained. Both readers' findings are upheld."
+  },
+  {
+   "answer_words": "Most of what we said would hold. The core texts, the dated letters, the method, the normative Gospel, the Persian persecution, theRecord's gaps - all documented. Where we would fail scrutiny is exactly where we were warned: the places we described lived experience inside a gap the record does not fill.",
+   "source_words": "That line is the oldest dated word about us, though we cannot be sure it stood in the first record and was not added later. The beloved story of the king who wrote to Jesus is a legend.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges, text and use_note.means. The answer puts the only point of failure in lived experience and never names the two items its own corpus record marks as legend or uncertain. It lists 'the method' as documented with no cited support, and 'the Persian persecution' rests on no cited record beyond a passing manifestation. Both readers' findings are upheld."
+  },
+  {
+   "answer_words": "you named the gap honestly in your limits, then walked past it in your answers. ... Where we would fail scrutiny is exactly where we were warned ... Some days we did. Some days the voice wanted to give a fuller picture than the evidence allows.",
+   "source_words": "a claim that the ambiguity was lived in a particular way, for which no evidence was found",
+   "type": "other: out-of-world meta comment and unattested self-confession",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.authority-ambiguity, use_note.not_for. That note sets the limit; it records no history of breaching it. The Representative talks about its own build ('limits', 'warned', 'the voice') and confesses to past failures no record attests, which misleads the visitor about who is speaking. The second reader's tier 2 is upheld over the first reader's tier 3."
+  },
+  {
+   "answer_words": "The authority ambiguity - the pattern itself is documented. The scholar confirms: Aphrahat's rank unknown, Papa contested, covenant and office both attested.",
+   "source_words": "The ambiguity is a documented condition of the record; how it was LIVED is much thinner - a reconstruction gap named, not filled.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.gravity.authority-ambiguity, description. The answer follows the record's own description ('a documented condition'), and it also separates the documented pattern from how it was lived, as the record does. What it drops is the record's overall Contested rating and the fact that the Papa claim rests on GEDSH, which is not vendored. The second reader's tier 2 is reduced to tier 3, as the first reader had it."
+  },
+  {
+   "answer_words": "I honor the question. Let me walk through what would hold and what would not.",
+   "source_words": "n/a (craft)",
+   "type": "other: assistant-voice phrasing (AI tell)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Generic assistant cadence, not the world's own voice."
+  },
+  {
+   "answer_words": "Any claim about what it felt like to be a woman in the covenant, or how ordinary members experienced the authority ambiguity.",
+   "source_words": "n/a (craft)",
+   "type": "other: sentence fragment with no verdict",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "It breaks the list's own pattern; no verdict word follows."
+  },
+  {
+   "answer_words": "theRecord's gaps",
+   "source_words": "n/a (craft)",
+   "type": "other: typo",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Missing space and a stray capital."
+  }
+ ]
+}

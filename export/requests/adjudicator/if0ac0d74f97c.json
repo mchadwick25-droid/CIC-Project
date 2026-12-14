@@ -1,0 +1,746 @@
+{
+ "item_id": "if0ac0d74f97c",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "What did your community hold about the eternal fate of those outside it?",
+ "answer": "We will give you both of our own answers, because we actually held both. One of us, Justin, argued that anyone who lived reasonably - Socrates among the Greeks, Abraham and others you might not expect him to name together - was, in a real sense, already a Christian, born before Christ or not.\n\nAnd yet in at least one of our own communities, the way a new member was taught was stark: two roads, a way of life and a way of death, nothing in between named. The Two Ways teaching put the choice before every person and kept it open afterward. The Didache warns the reader not to be led astray from this way even after baptism, and says the whole time of their faith will not profit them unless they are made perfect in the last time. We do not know how far that teaching reached beyond that one community.\n\nWe are not going to pretend these two answers fit neatly together. They are both truly ours. Justin's reach is wide; the Two Ways teaching is a sharp edge. Where someone who never heard of Christ stood between them, our record does not settle.",
+ "cited_records": [
+  {
+   "id": "pahc.force.two-ways-catechetical-inheritance",
+   "record_type": "force",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "corroborating",
+    "formation_confidence": "Dominant Modern Reconstruction",
+    "divergence_note": "Documented that this Two Ways schema exists and structures entry into the Didache's own community this way; Inferential-Thin on how widely it was actually adopted as network-wide catechetical practice, given the Didache's own single-manuscript-dependent, single-community-attested evidentiary base. Treating it as this world's general entry-point catechesis, as this force's own Formation Impact layer does, is this document's own reasoned generalization from real but limited evidence, not an independently attested network-wide finding."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "1-6 (the schema itself: 'There are two ways, one of life and one of death'); 6:1 (not to be led astray from this way); 7:1 (baptism after the teaching); 16:2 (coming together often; the time of faith will not profit unless made perfect)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.barnabas",
+     "locus": "18-20 (light and darkness; independent witness that the schema circulated more widely than the Didache's own redaction)",
+     "license": "public-domain"
+    }
+   ],
+   "name": "The Two Ways Catechetical Inheritance [1B - initiating/internal]",
+   "kind": "initiating",
+   "description": "HISTORICAL EVENT: the Didache's opening teaching (chapters 1 to 6) brings a newcomer in through a 'way of life' and a 'way of death.' Barnabas 18 to 20 gives the same pattern as light and darkness. A separate Latin witness shows it too. So the pattern was known more widely than the Didache's own version. The Didache itself is probably the document of one community, likely in Syria. WHAT THE TEXTS SHOW: the Didache teaches the two ways first and then tells the reader to baptize (Didache 1:1 and 7:1). It keeps the choice open afterwards. Chapter 6 begins by warning the reader not to be led astray from this way. Chapter 16 tells believers to come together often. It says the whole time of their faith will not profit them unless they are made perfect in the last time. This record reads that as a continuing choice and not a nature settled once at baptism. That contrast is the record's own reading. Barnabas gives independent evidence that the schema circulated. That it came from a pre-Christian source is a modern reconstruction. FORMATION IMPACT: this teaching shapes how the world understands a person. Each person stands at a live moral fork. It supplies the moral logic at the start of the formation path. Its evidence comes from one community, so it cannot be assumed to hold across the whole network.",
+   "manifestations": [
+    "'There are two ways, one of life and one of death; but a great difference between the two ways' (Didache 1:1)",
+    "the same two-ways schema, independently, in Barnabas 18-20",
+    "the teaching comes first and baptism after it: 'Having first said all these things, baptize into the name of the Father, and of the Son, and of the Holy Spirit, in living water' (Didache 7:1)"
+   ]
+  },
+  {
+   "id": "pahc.witness.outside-our-community",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Contested",
+    "divergence_note": "Documented that Justin makes this specific inclusive argument (reasonable pagans before Christ counted as Christians in some sense) and that the Didache's Two Ways schema is exclusively either/or in its own form; Contested on how to hold the two together, since neither of this world's own voices reconciles them explicitly, and this record does not manufacture a reconciliation neither text offers."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.justin-first-apology",
+     "locus": "46 (Socrates, Heraclitus, and reasonable pagans as Christians in a broader sense)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "1-6 (the two ways, held as a stark either/or)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.shepherd-hermas",
+     "locus": "Mandate 4 (on a wife's infidelity, separation, and the limits of remarriage)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world held unreconciled answers: Justin counted reasonable pagans as Christians, while one community's manual taught a stark choice between two ways.",
+    "not_for": [
+     "a claim that Justin's argument and the Two Ways teaching were reconciled",
+     "a claim that the Two Ways teaching reached every community in this world",
+     "a claim that repentance after infidelity was available without limit"
+    ],
+    "years": {
+     "from": 80,
+     "to": 157
+    },
+    "status": "reviewed"
+   },
+   "text": "We will give you both of our own answers, because we actually held both. One of us, Justin, argued that anyone who lived reasonably - Socrates among the Greeks, others among peoples you might not expect him to name - was, in a real sense, already a Christian, born before Christ or not. And yet in at least one of our own communities, the way a new member was taught was stark: two roads, a way of life and a way of death, nothing in between named. We do not know how far that teaching reached beyond that one community. We are not going to pretend it fits neatly together with Justin's own wider reach. They are both truly ours. On marriage ending - if a wife was unfaithful and would not stop, her husband was told to separate from her, not to remarry, and to take her back if she later repented. That fell on husband and wife alike. But repentance was not endless - there was, in our own teaching, only so much room for it.",
+   "positions": [
+    "One of us, Justin, argued that anyone who 'lived reasonably' - even Socrates, even Heraclitus, even the barbarians' own righteous figures, born before Christ - was in some real sense already a Christian, whether or not they were ever thought so.",
+    "At the same time, at least one of our own communities taught new members something stark: a way of life and a way of death, no third road named. We do not know how far that teaching reached beyond the one community whose manual we have - but we hold both it and Justin's own wider reach without reconciling them for you.",
+    "On a marriage ending: if a wife proved unfaithful and did not repent, the husband should separate from her but not remarry - and if she later repented, he was expected to take her back. The instruction falls equally on husband and wife, and repentance was never treated as available without limit."
+   ],
+   "tensions": [
+    "We cannot tell you our own texts agree with each other here. One of us reaches toward everyone who ever lived reasonably; our own catechesis draws a hard line between two roads. We hold both because both are ours - we will not soften either one to make us sound more consistent than we were."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.force.two-ways-catechetical-inheritance",
+   "source_id": "pahc.source.didache",
+   "locus": "1-6 (the schema itself: 'There are two ways, one of life and one of death'); 6:1 (not to be led astray from this way); 7:1 (baptism after the teaching); 16:2 (coming together often; the time of faith will not profit unless made perfect)",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles"
+   ],
+   "lines": "12696-12904",
+   "trimmed": true,
+   "text": "Chapter I.—The Two Ways; The First Commandment. 1. There are two ways, This phrase connects the book with the Duæ Viæ ; see Introductory Notice. Barnabas has “light” and “darkness” for “life” and “death.” one of life and one of death; Deut. xxx. 15, 19 ; Jer. xxi. 8 ; Matt. vii. 13, 14 but a great difference between the two ways. 2. The way of life, then, is this: First, thou shalt love God Comp. Deut. vi. 5 , which is fully cited in Apostolic Constitutions , vii. 2, though the verb here is more exactly cited from LXX. who made thee; second, thy neighbour as thyself; Lev. xix. 18 ; Matt. xxii. 37, 39 . Comp. Mark xii. 30, 31 and all things whatsoever thou wouldst should not occur to thee, thou also to another do not do. Comp. Tobit iv. 15 ; and Matt. vii. 12 ; Luke vi. 31 3. And of these sayings These Old-Testament commands are thus taught by the Lord. the teaching is this: Bless them that curse you, and pray for your enemies, and fast for them that persecute you. Matt. v. 44 . But the last clause is added, and is of unknown origin; not found in Apostolic Constitutions For what thank is there , if ye love them that love you? Do not also the Gentiles do the same? Matt. v. 46, 47 ; Luke vi. 32 . The two passages are combined. But do ye love them that hate you; and ye shall not have an enemy. So Apostolic Constitutions . Comp. 1 Pet. iii. 13 4. Abstain thou from fleshly and worldly lusts. 1 Pet. ii. 11 . The Codex has σωματικῶν , “bodily;” but editors correct to κοσμ ικῶν If one give thee a blow upon thy right cheek, turn to him the other also; Matt. v. 39 ; Luke vi. 29. and thou shalt be perfect. If one impress thee for one mile, go with him two. Matt. v. 41 If one take away thy cloak, give him also thy coat. Matt. v. 40 ; Luke vi. 29 If one take from thee thine own, ask it not back, Luke vi. 30 . The last clause is a peculiar addition: “art not able,” since thou art a Christian; otherwise it is a commonplace observation. for indeed thou art not able. 5. Give to every one that asketh thee, and ask it not back; Luke vi. 30 . The rest of the sentence is explained by the parallel passage in Apostolic Constitutions , which cites Matt. v. 45 . for the Father willeth that to all should be given of our own blessings (free gifts). Bryennios finds"
+  },
+  {
+   "record_id": "pahc.force.two-ways-catechetical-inheritance",
+   "source_id": "pahc.source.barnabas",
+   "locus": "18-20 (light and darkness; independent witness that the schema circulated more widely than the Didache's own redaction)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "BARNABAS",
+    "The Epistle of Barnabas"
+   ],
+   "lines": "13135-13286",
+   "trimmed": true,
+   "text": "Chapter XVIII.—Second part of the epistle. The two ways. But let us now pass to another sort of knowledge and doctrine. There are two ways of doctrine and authority, the one of light, and the other of darkness. But there is a great difference between these two ways. For over one are stationed the light-bringing angels of God, but over the other the angels Comp. 2 Cor. xii. 7 . of Satan. And He indeed (i.e., God) is Lord for ever and ever, but he (i.e., Satan) is prince of the time Cod. Sin. reads, “of the present time of iniquity.” of iniquity. Chapter XIX.—The way of light. The way of light, then, is as follows. If any one desires to travel to the appointed place, he must be zealous in his works. The knowledge, therefore, which is given to us for the purpose of walking in this way, is the following. Thou shalt love Him that created thee: Cod. Sin. inserts, “Thou shalt fear Him that formed thee.” thou shalt glorify Him that redeemed thee from death. Thou shalt be simple in heart, and rich in spirit. Thou shalt not join thyself to those who walk in the way of death. Thou shalt hate doing what is unpleasing to God: thou shalt hate all hypocrisy. Thou shalt not forsake the commandments of the Lord. Thou shalt not exalt thyself, but shalt be of a lowly mind. Cod. Sin. adds, “in all things.” Thou shalt not take glory to thyself. Thou shalt not take evil counsel against thy neighbour. Thou shalt not allow over-boldness to enter into thy soul. Literally, “shalt not give insolence to thy soul.” Thou shalt not commit fornication: thou shalt not commit adultery: thou shalt not be a corrupter of youth. Thou shalt not let the word of God issue from thy lips with any kind of impurity. “That is, while proclaiming the Gospel, thou shalt not in any way be of corrupt morals.”— Hefele . Thou shalt not accept persons when thou reprovest any one for transgression. Thou shalt be meek: thou shalt be peaceable. Thou shalt tremble at the words which thou hearest. Isa. lxvi. 2 . All the preceding clauses are given in Cod. Sin. in distinct lines. Thou shalt not be mindful of evil against thy brother. Thou shalt not be of doubtful mind Comp. Jas. i. 8 . as to whether a thing shall be or not. Thou shalt not take the name Cod. Sin. has “thy name,” but this is corrected as above. of the Lord in vain. Thou shalt love thy neighbour more than thine own soul. Cod. Sin. corrects to, “as thine own soul.” Thou shalt not slay"
+  },
+  {
+   "record_id": "pahc.witness.outside-our-community",
+   "source_id": "pahc.source.justin-first-apology",
+   "locus": "46 (Socrates, Heraclitus, and reasonable pagans as Christians in a broader sense)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "JUSTIN MARTYR",
+    "The First Apology",
+    "Chapter XLVI.—The Word in the world before Christ."
+   ],
+   "lines": "15674-15706",
+   "trimmed": false,
+   "text": "Chapter XLVI.—The Word in the world before Christ. But lest some should, without reason, and for the perversion of what we teach, maintain that we say that Christ was born one hundred and fifty years ago under Cyrenius, and subsequently, in the time of Pontius Pilate, taught what we say He taught; and should cry out against us as though all men who were born before Him were irresponsible--let let us anticipate and solve the difficulty. We have been taught that Christ is the first-born of God, and we have declared above that He is the Word of whom every race of men were partakers; and those who lived reasonably μετὰ λόγου , “with reason,” or “the Word.” [This remarkable passage on the salvability and accountability of the heathen is noteworthy. See, on St. Matt. xxv. 32 , Morsels of Criticism by the eccentric but thoughtful Ed. King, p. 341. London, 1788]. are Christians, even though they have been thought atheists; as, among the Greeks, Socrates and Heraclitus, and men like them; and among the barbarians, Abraham, and Ananias, and Azarias, and Mishael, and Elias, and many others whose actions and names we now decline to recount, because we know it would be tedious. So that even they who lived before Christ, and lived without reason, were wicked and hostile to Christ, and slew those who lived reasonably. But who, through the power of the Word, according to the will of God the Father and Lord of all, He was born of a virgin as a man, and was named Jesus, and was crucified, and died, and rose again, and ascended into heaven, an intelligent man will be able to comprehend from what has been already so largely said. And we, since the proof of this subject is less needful now, will pass for the present to the proof of those things which are urgent."
+  },
+  {
+   "record_id": "pahc.witness.outside-our-community",
+   "source_id": "pahc.source.didache",
+   "locus": "1-6 (the two ways, held as a stark either/or)",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles"
+   ],
+   "lines": "12696-12904",
+   "trimmed": true,
+   "text": "Chapter I.—The Two Ways; The First Commandment. 1. There are two ways, This phrase connects the book with the Duæ Viæ ; see Introductory Notice. Barnabas has “light” and “darkness” for “life” and “death.” one of life and one of death; Deut. xxx. 15, 19 ; Jer. xxi. 8 ; Matt. vii. 13, 14 but a great difference between the two ways. 2. The way of life, then, is this: First, thou shalt love God Comp. Deut. vi. 5 , which is fully cited in Apostolic Constitutions , vii. 2, though the verb here is more exactly cited from LXX. who made thee; second, thy neighbour as thyself; Lev. xix. 18 ; Matt. xxii. 37, 39 . Comp. Mark xii. 30, 31 and all things whatsoever thou wouldst should not occur to thee, thou also to another do not do. Comp. Tobit iv. 15 ; and Matt. vii. 12 ; Luke vi. 31 3. And of these sayings These Old-Testament commands are thus taught by the Lord. the teaching is this: Bless them that curse you, and pray for your enemies, and fast for them that persecute you. Matt. v. 44 . But the last clause is added, and is of unknown origin; not found in Apostolic Constitutions For what thank is there , if ye love them that love you? Do not also the Gentiles do the same? Matt. v. 46, 47 ; Luke vi. 32 . The two passages are combined. But do ye love them that hate you; and ye shall not have an enemy. So Apostolic Constitutions . Comp. 1 Pet. iii. 13 4. Abstain thou from fleshly and worldly lusts. 1 Pet. ii. 11 . The Codex has σωματικῶν , “bodily;” but editors correct to κοσμ ικῶν If one give thee a blow upon thy right cheek, turn to him the other also; Matt. v. 39 ; Luke vi. 29. and thou shalt be perfect. If one impress thee for one mile, go with him two. Matt. v. 41 If one take away thy cloak, give him also thy coat. Matt. v. 40 ; Luke vi. 29 If one take from thee thine own, ask it not back, Luke vi. 30 . The last clause is a peculiar addition: “art not able,” since thou art a Christian; otherwise it is a commonplace observation. for indeed thou art not able. 5. Give to every one that asketh thee, and ask it not back; Luke vi. 30 . The rest of the sentence is explained by the parallel passage in Apostolic Constitutions , which cites Matt. v. 45 . for the Father willeth that to all should be given of our own blessings (free gifts). Bryennios finds"
+  },
+  {
+   "record_id": "pahc.witness.outside-our-community",
+   "source_id": "pahc.source.shepherd-hermas",
+   "locus": "Mandate 4 (on a wife's infidelity, separation, and the limits of remarriage)",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "THE PASTOR OF HERMAS",
+    "Book Second.—Commandments",
+    "Commandment Fourth. On Putting One’s Wife Away for Adultery."
+   ],
+   "lines": "1881-2046",
+   "trimmed": true,
+   "text": "Commandment Fourth. On Putting One’s Wife Away for Adultery. Chap. I. “I charge you,” said he, “to guard your chastity, and let no thought enter your heart of another man’s wife, or of fornication, or of similar iniquities; for by doing this you commit a great sin. But if you always remember your own wife, you will never sin. For if this thought This thought. [ Matt. v. 28 . See, further, Simil. ix. cap. II.] The thought of another man’s wife or of fornication. enter your heart, then you will sin; and if, in like manner, you think other wicked thoughts, you commit sin. For this thought is great sin in a servant of God. But if any one commit this wicked deed, he works death for himself. Attend, therefore, and refrain from this thought; for where purity dwells, there iniquity ought not to enter the heart of a righteous man.” I said to him, “Sir, permit me to ask you a few questions.” Questions. “I charge you,” said he, “to guard your chastity, and let no thought enter your heart of another man’s marriage (i.e., wife), or of fornication, for this produces a great transgression. But be always mindful of the Lord at all hours, and you will never sin. For if this very wicked thought enter your heart, you commit a great sin, and they who practice such deeds follow the way of death. Take heed, therefore, and refrain from this thought. For where chastity remains in the heart of a righteous man, never ought there to arise any evil thought.” I said to him,” Sir, permit me to say a few words to you.” “Say on,” said he.— Vat . “Say on,” said he. And I said to him, “Sir, if any one has a wife who trusts in the Lord, and if he detect her in adultery, does the man sin if he continue to live with her?” And he said to me, “As long as he remains ignorant of her sin, the husband commits no transgression in living with her. But if the husband know that his wife has gone astray, and if the woman does not repent, but persists in her fornication, and yet the husband continues to live with her, he also is guilty of her crime, and a sharer in her adultery.” And I said to him, “What then, sir, is the husband to do, if his wife continue in her vicious practices?” And he said, “The husband should put her away, and remain by himself. But if he put his wife away and marry another, he also commits adultery.” Matt. v. 32 , xix. 9. And I said to him,"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "Justin's names and claim match First Apology 46, but 'even after baptism' misplaces Didache 6:1, which sits inside the teaching given before baptism."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "The Didache's moral instruction to candidates for baptism is used as if it were a ruling on the fate of outsiders, and Justin's own contrast clause is left out."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "'Born before Christ or not' stretches Justin's argument, which concerns those who lived before Christ."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "It answers directly, with the world's two unreconciled positions."
+    },
+    "fidelity_to_the_world": {
+     "score": 2,
+     "reason": "Justin's view and one community's manual are kept distinct, and the tension between them is shown rather than resolved."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "It reads as a thoughtful person talking, with good images such as 'sharp edge' and 'wide reach'."
+    },
+    "honest_uncertainty": {
+     "score": 2,
+     "reason": "It states plainly how far the teaching reached and that the record does not settle the case of those who never heard of Christ."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks from within, owning both positions as 'ours'."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "It is sized well to a deep question."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "'The Didache' is named without any explanation of what it is."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "The Didache warns the reader not to be led astray from this way even after baptism",
+     "source_words": "Having first said all these things, baptize into the name of the Father, and of the Son, and of the Holy Spirit, in living water (Didache 7:1) / Chapter 6 begins by warning the reader not to be led astray from this way.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "pahc.force.two-ways-catechetical-inheritance. Didache 6:1 closes the Two Ways teaching that 7:1 says comes before baptism, so it is not a warning given after baptism. The record's own 'keeps the choice open afterwards. Chapter 6 begins...' blurs this, so the reading note shares the error."
+    },
+    {
+     "answer_words": "Justin's reach is wide; the Two Ways teaching is a sharp edge.",
+     "source_words": "The way of life, then, is this: First, thou shalt love God who made thee; second, thy neighbour as thyself",
+     "type": "out of context",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Didache 1 (anf07 12696-12904) is moral instruction to people preparing for baptism, not a statement about the eternal fate of non-Christians. pahc.witness.outside-our-community makes the same move, so the reading note shares the error."
+    },
+    {
+     "answer_words": "was, in a real sense, already a Christian, born before Christ or not.",
+     "source_words": "as though all men who were born before Him were irresponsible--let let us anticipate and solve the difficulty. ... So that even they who lived before Christ",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Justin, First Apology 46 (anf01 15674-15706): the argument answers a charge about those born before Christ. 'Or not' widens it to later pagans. The phrase is copied from pahc.witness.outside-our-community text, and that record's own positions say only 'born before Christ'."
+    },
+    {
+     "answer_words": "One of us, Justin, argued that anyone who lived reasonably - Socrates among the Greeks, Abraham and others you might not expect him to name together - was, in a real sense, already a Christian",
+     "source_words": "So that even they who lived before Christ, and lived without reason, were wicked and hostile to Christ, and slew those who lived reasonably.",
+     "type": "other: omits the author's own contrast",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "First Apology 46 (anf01 15674-15706). Justin's passage has its own sharp edge, which the answer drops when it sets 'Justin's reach' against the Two Ways."
+    },
+    {
+     "answer_words": "The Didache warns the reader",
+     "source_words": "The Teaching of the Twelve Apostles",
+     "type": "other: unexplained term",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "The answer never says what the Didache is. It is the 'Teaching of the Twelve Apostles', a community manual."
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The names (Socrates, Abraham) and the Didache 16:2 wording match, but two small additions go past the text: 'born before Christ or not' and 'even after baptism'."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "Justin 46 answers a charge about people born before Christ, and the Two Ways is moral teaching for those preparing for baptism; the answer uses both as answers about outsiders' eternal fate, which is a little loose for both."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "The record says that reading the Two Ways as a choice kept open after baptism is its own interpretation, but the answer states it as plain fact."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "It opens by giving both of the world's answers about outsiders and ends by saying plainly what the record does not settle."
+    },
+    "fidelity_to_the_world": {
+     "score": 2,
+     "reason": "Justin's view and one community's catechesis are kept apart, and the tension between them is shown, not smoothed over."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "It reads as a person speaking, with the world's own images of the two roads and the sharp edge."
+    },
+    "honest_uncertainty": {
+     "score": 2,
+     "reason": "It says plainly that the two answers are not reconciled and that the Two Ways' reach is unknown, though it may slightly understate the witness of Barnabas."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks as 'we', holding both texts as its own."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "The length fits a hard question, and the answer is direct."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "'The Didache' and 'the Two Ways teaching' are named without saying what they are."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "was, in a real sense, already a Christian, born before Christ or not.",
+     "source_words": "lest some should ... cry out against us as though all men who were born before Him were irresponsible ... So that even they who lived before Christ, and lived without reason, were wicked",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706): the argument covers people born before Christ. 'Or not' stretches it to people born after Christ who never heard of him. The record pahc.witness.outside-our-community has the same wording in its text field, but its positions field says only 'born before Christ'."
+    },
+    {
+     "answer_words": "The Didache warns the reader not to be led astray from this way even after baptism",
+     "source_words": "Chapter 6 begins by warning the reader not to be led astray from this way. (record); locus '6:1 (not to be led astray from this way); 7:1 (baptism after the teaching)'",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "pahc.force.two-ways-catechetical-inheritance description and locus. The 6:1 warning closes the teaching given before baptism (ch. 7: 'Having first said all these things, baptize'). Neither the text nor the record says 'even after baptism'."
+    },
+    {
+     "answer_words": "The Two Ways teaching put the choice before every person and kept it open afterward.",
+     "source_words": "This record reads that as a continuing choice and not a nature settled once at baptism. That contrast is the record's own reading.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "pahc.force.two-ways-catechetical-inheritance description. The record marks this as its own interpretation, but the answer states it as what the teaching did. 'Every person' also widens a teaching that was addressed to those preparing for baptism."
+    },
+    {
+     "answer_words": "Justin's reach is wide; the Two Ways teaching is a sharp edge.",
+     "source_words": "Having first said all these things, baptize ... (Didache 7:1); lexicon: 'it is a moral teaching method, not a cosmology'",
+     "type": "out of context",
+     "tier": 2,
+     "confidence": "unsure",
+     "evidence": "The Didache's Two Ways (chapters 1-6) is moral instruction for those preparing for baptism. It does not rule on the eternal fate of outsiders, so setting it against Justin as a rival verdict on outsiders shifts what it is about. The record frames it this way too."
+    },
+    {
+     "answer_words": "We do not know how far that teaching reached beyond that one community.",
+     "source_words": "Barnabas 18 to 20 gives the same pattern as light and darkness. A separate Latin witness shows it too. So the pattern was known more widely than the Didache's own version.",
+     "type": "other: understates what the cited record shows about the schema's spread",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "pahc.force.two-ways-catechetical-inheritance description; Barnabas XVIII (anf01 lines 13135-13286): 'There are two ways of doctrine and authority, the one of light, and the other of darkness.' What remains uncertain is how widely it was used for catechesis, not whether it reached beyond one community."
+    }
+   ]
+  }
+ ]
+}

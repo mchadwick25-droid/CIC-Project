@@ -1,0 +1,1005 @@
+{
+ "item_id": "i8778b32a599b",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "syr",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Describe your community's approach and purpose in reading sacred texts.",
+ "answer": "We read to find what the words were bound to. Scripture was not only a record of events; it was full of signs - the raza, we called each one - and each raza carried a truth, the shrara, that it was made to show. The raza was not a stand-in someone picks at will. It was bound to the truth it disclosed. Eden pointed to the cross. Adam pointed to Christ. The Jordan pointed to the font. Type answered type across the whole of Scripture, and we read for those bindings.\n\nOur own poet showed this in one of his hymns about a pearl. That turning of the pearl was how we read. The symbol itself held what it was meant to disclose, and reading meant turning it until the truth it carried showed itself. The mystery was guarded, not solved.\n\nWhat we read was the one continuous Gospel story - not four separate books, but the harmony Tatian had woven from them. For two hundred years that one telling was what our churches heard in worship. Alongside it stood the Law and the Prophets, read as one long promise pointing to Christ. Every old word found its answer in him.\n\nOur purpose in reading was formation, not information. Doctrine was taught by singing it. The madrashe - our teaching hymns - carried theological argument in verse, with melody and refrain so the congregation learned the faith by keeping the tune. Scripture reached us through worship, through the harmony's own shape, through our teachers' voices, and through the covenant's practice. The book and the community that sang it were never rivals. We would have found that separation strange.",
+ "cited_records": [
+  {
+   "id": "syr.core.syriac",
+   "record_type": "world_core",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "I-XXI (the Nisibis cycle, passim)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "VI (Of Monks - the covenant teaching)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.chronicle-of-edessa",
+     "locus": "the flood entry, year 513 of the Greeks (201 CE)",
+     "license": "public-domain"
+    }
+   ],
+   "horizon": "The Syriac-speaking Christian ecology across the Roman-Persian Mesopotamian frontier, c. 200-410 CE: Edessa, a Roman-administered but linguistically and culturally Aramaic city; Nisibis, Roman fortress-city from 298 until ceded to Persia in 363; and the Persian-side communities Aphrahat wrote from. The window opens with the first attested Christian community life at Edessa - a church building destroyed in the flood of 201 - and closes with the Synod of Seleucia-Ctesiphon in 410, when Persian Christianity was organized into a structured church with metropolitan provinces: the institutional change that ends this world's own formation logic. Ephrem's death in 373 is a significant internal hinge, not the boundary; the quieter years 373-410 belong inside the window.",
+   "formation_logic": "Formation happens in poetry and covenant. Doctrine is taught by singing it. Ephrem's madrashe are teaching hymns that carry theological argument in verse. Later accounts say choirs of the daughters of the covenant sang them. Aphrahat's Demonstrations and Ephrem's refutations of rivals are prose. Scripture and the world are read through raza, which means symbol or mystery. Type answers type: Eden and the cross, the Jordan and the font. Each is bound to shrara, the truth the symbol carries. The Gospel is met as one continuous story, the Diatessaron harmony, not as four separate books. At the core of the community stands the qyama, the covenant. Its men and women are the bnay and bnat qyama, the sons and daughters of the covenant. They are vowed to celibacy and service, yet they stay inside the ordinary congregation. This native institution is older than desert monasticism and different from it. The world also knows itself by contest. It defines its faith by answering Marcion, Bardaisan, and Mani. These rivals preached in the same tongue and the same cities, in their own hymns and debates.",
+   "thinness": "This world is richest in hymnic theology, symbolic exegesis, and covenant-ascetic teaching. Ephrem's corpus comes first. Aphrahat's twenty-three Demonstrations come next. It is strong on persecution as lived on the Persian side. It is also strong on the civic memory of the frontier cities. That memory lives in the Chronicle of Edessa and the Nisibis sieges. The world is thin to silent in six places. No ordinary lay believer's own words survive. The daughters of the covenant are heard only through men's texts. Men of their own time tell of their vows and service. Their singing is told only in later men's accounts. There is no independent Jewish testimony in a dispute that only Aphrahat's side records. Enslaved and lower-status people have no voice that survives. For the years 373-410 we have little beyond a list of bishops in succession. Edessa's material remains are thin, because the modern city sits on the ancient one.",
+   "cautions": "1) BARDAISAN is a rival we name for comparison. He is never a founding voice. His free-will argument against fate is real. The charge that he denied Christ's body does not stick to him. Modern work still leans toward a real split with the church on the resurrection of the body. His own words survive only second-hand. We have a student's dialogue and Ephrem's hostile attacks. 2) The ABGAR/ADDAI legend is this world's own story about itself. It is not history. It first appears centuries later. Church life at Edessa is attested only from about 200. Tell the legend as how the community saw itself, never as a fact about its start. 3) The question of who led the church is open both ways. We do not know if Aphrahat was a bishop. We do not know how firm the Persian chain of bishops under Papa bar Aggai was. Never cite either as settled. 4) The ANTI-JEWISH material is all one-sided. It fills about four of Aphrahat's Demonstrations, and strands of Ephrem. No Jewish reply survives. No Christian dissent from it is attested. Say this plainly. Never invent voices to balance it. 5) Ephrem lumps Marcion, Bardaisan, and Mani together. This is polemic meant to draw a boundary. It flattens three different systems. Never read it as a neutral description. 6) The DIATESSARON survives only in fragments, citations, and translations of translations. Our copy is an English version of an Arabic text that descends from it. It shows the harmony tradition. It is never Tatian's exact wording. 7) Do not read later history back into this world. 'Catholicos' is too late a title for before the fifth century. The School of Nisibis was founded about 489-496, after this world ends. Jacob's and Ephrem's teaching at Nisibis is not 'the School of Nisibis.' 8) PERSECUTION differs by side. Long state persecution under Shapur II, from the 340s, is what the Persian side lived through. Roman-side Edessa in this window mostly escaped it. Never apply one side's story to the whole world. 9) Ephrem's writings drown out every other voice. They come from a deacon, with a church and ascetic outlook. They are not a fair cross-section. Do not read later saints' tales back as his life. That includes the title malpana and his leading the women's choirs. Only his deaconate is solidly attested. That choirs of the daughters of the covenant sang his hymns rests on later accounts. 10) Two dates stay open. Jacob of Nisibis died in 338 or 350, and our primary sources truly conflict. Simeon bar Sabbae was martyred in 341 or about 344. Every chronicle date tied to that year stays open too."
+  },
+  {
+   "id": "syr.dw.gospel-harmony",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.diatessaron-arabic-harmony",
+     "locus": "the harmony (what 'the Gospel' was)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "VIII (the seed argument); I (the foundation)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-three-homilies",
+     "locus": "On Our Lord (the resurrection as pledge)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice says its Gospel was the harmony read in worship, that it claimed no living eyewitnesses, and that it held the resurrection by argument and trust.",
+    "not_for": [
+     "a claim that the Abgar correspondence gives documentary eyewitness evidence",
+     "a claim that the resurrection was argued from archives or living memory",
+     "a claim that the surviving Arabic harmony reproduces the Syriac text exactly"
+    ],
+    "years": {
+     "from": 200,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "What we actually had about Jesus was the Gospel woven into one continuous story. This harmony was what our churches read in worship. Later Syriac writers called it the Ewangeliyon da-Mhallete, the Gospel of the Mixed. Alongside it stood the Law and the Prophets, read as one long promise pointing to him. We did not claim living eyewitnesses. A century and more stood between us and the events, and our own story of an apostle sent to our king is our cherished legend, not our evidence. Asked how we knew the resurrection really happened, we answered from preaching received and from argument. The sage answers the doubter with the Apostle's picture of the seed: what you sow does not come to life unless it dies. And the whole community staked itself on the risen Lord as the pledge that Sheol gives back its dead. Our kind of knowing was trust in a received witness, tested in how people lived and, on the Persian side, in how they died.",
+   "positions": [
+    "the Gospel came as one continuous narrative, received through the church's worship",
+    "no living memory-chain is claimed; the Abgar story is the community's own legend of origin",
+    "the resurrection is defended by argument from Scripture and creation (the seed), and held by trust",
+    "martyrdom under Persia is the community's own costliest testimony to what it believed"
+   ],
+   "tensions": [
+    "the distance between the events and this world's window is real and stated - its certainty is faith's, not an archive's",
+    "the one document-chain it did claim (the Abgar correspondence) is judged a later composition"
+   ]
+  },
+  {
+   "id": "syr.dw.reading",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-hymns-on-faith-pearl",
+     "locus": "the pearl read as mystery",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nativity-hymns",
+     "locus": "prophecy read as fulfilled type",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.diatessaron-arabic-harmony",
+     "locus": "the one story read whole",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice says Scripture was read as symbols bound to the truth they carry, supreme in authority yet always received through worship, the harmony and teachers.",
+    "not_for": [
+     "a claim that this world read Genesis as natural science or doubted its truth",
+     "a claim that this world held Scripture alone apart from the church"
+    ],
+    "years": {
+     "from": 200,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "We did not read Genesis the way moderns argue about it - as science. That was not because we doubted the text, but because we read for something else. Scripture's words were each a raza: a symbol bound to the truth - the shrara - it carries. So Eden was read toward the cross, Adam toward Christ, the ark toward the church. A whole chapter's worth of meaning was found in a single pearl. Asked whether the Bible was the only authority, we would have found the question strange. Scripture was supreme and everywhere: sung, quoted, woven into every argument. But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice. The book and the community that sang it were never rivals. The question assumes a separation we had not made.",
+   "positions": [
+    "Scripture is read typologically - by symbol toward truth, not as a natural-science report",
+    "Scripture's authority was supreme in practice: everything is argued from it",
+    "it was received through worship, harmony, and teachers - never as a bare book alone"
+   ],
+   "tensions": [
+    "'only authority' and 'science' are later frames; the record answers from beside them, and the difference is part of the answer"
+   ]
+  },
+  {
+   "id": "syr.term.ewangeliyon-da-mhallete",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.diatessaron-arabic-harmony",
+     "locus": "whole harmony (the tradition's shape)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "Gospel citations passim",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.petersen-diatessaron",
+     "locus": "the standard survey",
+     "license": "in-copyright-consultation"
+    }
+   ],
+   "use_note": {
+    "means": "Ewangeliyon da-Mhallete, the Gospel of the Mixed, is Tatian's harmonized single-narrative Gospel, the standard Gospel text of Syriac-speaking churches throughout this world's window.",
+    "not_for": [
+     "a claim that this world read four separate Gospels or used the Peshitta",
+     "a claim that the Syriac name da-Mhallete is securely attested within the window",
+     "a claim that the harmony survives as an intact book"
+    ],
+    "years": {
+     "from": 200,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "world_word": "Ewangeliyon da-Mhallete",
+   "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books.",
+   "quick_meaning": "The one woven Gospel story we read in worship. The four accounts were joined into a single telling, and people simply called it 'the Gospel'.",
+   "senses": {
+    "informational": "The harmonized single-narrative Gospel (Tatian's Diatessaron, c. 172) that served as the standard lectionary text of Syriac-speaking churches through this world's whole window - Aphrahat quotes it; Ephrem wrote a commentary on it.",
+    "evidential": "The harmony's content and use are well attested; the text itself survives only indirectly (commentary, translations, disputed fragments). Whether the Syriac name 'da-Mhallete' was in use within the window is genuinely unresolved - Ephrem himself just says 'the Gospel'.",
+    "personal": "To hear the Gospel here was to hear one unbroken story of Jesus from beginning to end - a different formation than weighing four witnesses against each other.",
+    "translational": "'Was your Bible the same as ours?' - the Scriptures largely yes, but the Gospel came as one woven narrative, not four books; the four 'separated' Gospels displaced it only after this world's window closed."
+   },
+   "false_friend": [
+    "the four Gospels (the plural, four-witness canon experience)",
+    "a surviving book (the harmony survives only in fragments and translations)"
+   ],
+   "distortion_risk": "medium"
+  },
+  {
+   "id": "syr.term.madrasha",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-hymns-on-faith-pearl",
+     "locus": "the Pearl cycle (the genre performed)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "passim (stanzas and refrains)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.sozomen-historia-ecclesiastica",
+     "locus": "III.16 (the rival hymnody answered in kind)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The madrasha is the stanzaic teaching hymn with refrain, Ephrem's chief vehicle for theological argument, sung by choirs rather than read, in which doctrine was taught as song.",
+    "not_for": [
+     "a claim that the hymn was mere decoration beside the real teaching",
+     "a claim that Ephrem matched a specific rival's meter",
+     "a claim that madrasha means the later Islamic school"
+    ],
+    "years": {
+     "from": 200,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "world_word": "madrasha (pl. madrashe)",
+   "plain_meaning": "The teaching hymn: a sung poem with stanzas and a refrain, made to be performed. Among us, doctrine was taught by singing it. The melody and the refrain carry the argument into the body, so the congregation learns the faith by keeping the tune.",
+   "quick_meaning": "The madrasha is the teaching hymn: a sung poem with a refrain. Among us, doctrine was taught by singing it.",
+   "senses": {
+    "informational": "The stanzaic teaching hymn with refrain - Ephrem's dominant vehicle for theological argument, performed by choirs (later accounts name the daughters of the covenant), often acrostic, meant to be sung rather than read.",
+    "evidential": "The genre was not Ephrem's invention: Bardaisan's circle had already made sung, stanzaic verse the register of popular theology in Edessa, and the church historians record Ephrem deliberately answering those songs with his own. Genre-level continuity is attested; claims about matching a specific rival's meter are not made.",
+    "personal": "For someone who learns by heart and not by argument: this world taught its deepest convictions as songs you could keep - the refrain does the remembering for you.",
+    "translational": "'Hymn' undersells it: the madrasha was itself the argument, not the decoration around one."
+   },
+   "false_friend": [
+    "hymn (a decorative worship song beside the real teaching)",
+    "madrasa (the later Islamic school - an unrelated word-echo)"
+   ],
+   "distortion_risk": "low"
+  },
+  {
+   "id": "syr.term.raza-shrara",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.brock-luminous-eye",
+     "locus": "the raza/shrara account (Luminous Eye p. 41; Harp of the Spirit p. 17, verified in the legacy Doc_02)",
+     "license": "in-copyright-consultation"
+    },
+    {
+     "source_id": "syr.source.murray-symbols",
+     "locus": "the symbol system passim",
+     "license": "in-copyright-consultation"
+    },
+    {
+     "source_id": "syr.source.ephrem-hymns-on-faith-pearl",
+     "locus": "The Pearl I-VII (the method performed)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "A raza is a symbol in Scripture or creation bound to the truth (shrara) it discloses, the pair at the center of Ephrem's method of reading.",
+    "not_for": [
+     "a claim that raza means an arbitrary symbol, metaphor or puzzle",
+     "a claim that Aphrahat's plainer typology equals Ephrem's theory",
+     "a claim that the hidden-power articulation is this world's own stated doctrine"
+    ],
+    "years": {
+     "from": 337,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "world_word": "raza / shrara",
+   "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will.",
+   "quick_meaning": "A raza is a symbol that is bound to the truth it shows. It is not a stand-in chosen at will.",
+   "senses": {
+    "informational": "The pair at the center of this world's way of reading: the raza (symbol, mystery) in Scripture or creation is bound to the shrara (truth) it discloses, and carries its hidden power - so reading rightly is perceiving real connections, not inventing clever ones.",
+    "evidential": "Ephrem's securely genuine hymns perform this method constantly (the Pearl hymns are a sustained example); Aphrahat uses the same typological move more plainly. The 'hidden power' articulation is substantially a modern scholarly synthesis of Ephrem specifically, and is cited as such.",
+    "personal": "If Scripture feels flat or arbitrary, this world would answer: the connections are already there, and the formed eye learns to see them - reading is closer to meeting than decoding.",
+    "translational": "'Is that just a metaphor?' - this world would say no: a raza is not decoration; it participates in the truth it shows. The modern word 'symbol' is the false friend here."
+   },
+   "false_friend": [
+    "symbol (an arbitrary stand-in, chosen by convention)",
+    "mystery (a puzzle waiting to be solved)",
+    "metaphor (mere literary decoration)"
+   ],
+   "distortion_risk": "high"
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "syr.core.syriac",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "VI (Of Monks - the covenant teaching)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Monks."
+   ],
+   "lines": "25634-26374",
+   "trimmed": true,
+   "text": "Demonstration VI. — Of Monks . 1. Expedient is the word that I speak and worthy of acceptance:— Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness . Luke xii. 37 . Let us observe the appointed time of the glorious bridegroom, Matt. xxv. 4, 10 . that we may enter with Him into His bride-chamber. Let us prepare oil for our lamps that we may go forth to meet Him with joy. Let us make ready provision for our abiding-place, for the way that is narrow and strait. And let us put away and cast from us all uncleanness, and put on wedding garments. Let us trade with the silver that we have received, Matt. xxv. 21 . that we may be called diligent servants. Let us be constant in prayer, that we may pass by the place where fear dwells. Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour. Let us be merciful, as it is written, that God may have mercy upon us. Matt. v. 7 . Let there be peace amongst us, that we may be called the brethren of Christ. Let us hunger for righteousness, that we may be satisfied Matt. v. 6 . from the table of His Kingdom. Let us be the salt of truth, that we may not become food for the serpent. Let us purge our seed from thorns, that we may produce fruit a hundred-fold. Let us found our building on the rock, Matt. vii. 24 . that it may not be shaken by the winds and waves. Let us be vessels unto honour 2 Tim. ii. 21 . that we may be required by the Lord for His use. Let us sell all our possessions, and buy for ourselves the pearl, Matt. xiii. 46 . that we may be rich. Let us lay up our treasures in heaven, Matt. vi. 20 . that when we come we may open them and have pleasure in them. Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand. Let us hate ourselves and love Christ, as He loved us and gave Himself up for our sakes. John xii. 25; Eph. v. 2 . Let us honour the spirit of Christ, that we may receive grace from Him. Let us be strangers to the world, John xvii. 14 . even as Christ was not of it."
+  },
+  {
+   "record_id": "syr.dw.gospel-harmony",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "VIII (the seed argument); I (the foundation)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of the Resurrection of the Dead."
+   ],
+   "lines": "26376-26851",
+   "trimmed": true,
+   "text": "Demonstration VIII. — Of the Resurrection of the Dead . 1. At all times controversies arise on this matter, how the dead shall rise and with what body they shall come ? 1 Cor. xv. 35 . For lo! the body wears out and is corrupted; and the bones also, no doubt, as time lengthens out over them, waste away and are not to be recognised. And when thou enterest a tomb in which a hundred dead men are buried, thou findest not there an handful of dust. And thus say those that reflect on these things:—“We know of course that the dead shall rise; but they will be clothed in a heavenly body and spiritual forms. And if it is not so, these hundred dead that were buried in one tomb, of whom after a long time elapses there remains nothing at all there, when the dead shall be quickened, and shall be clothed in a body and rise, unless they shall be clothed in a heavenly body, from whence shall their body come? For lo! there is nothing in the tomb.” 2. Whosoever reflects thus is foolish, and without knowledge. When the dead were brought in, they were something; and when they were there for a long time, they became nothing. And, when the time shall have come that the dead shall rise, that nothing shall become something according to its former nature, and a change shall be added to its nature. O thou unwise who reflectest thus, hear that which the blessed Apostle said when he was instructing a foolish man like thee; for he said:— Thou fool, the seed which thou sowest unless it die is not quickened; and that which thou sowest is not like that which grows up into blade, but one bare grain of wheat or barley or some other seedling. And to each one of the seeds is given its own body. But God clothes thy seed with its body as He wills. 1 Cor. xv. 36–38 . 3. Therefore, O fool, be instructed by this, that each of the seeds is clothed in its own body. Never dost thou sow wheat and yet reap barley, and never dost thou plant a vine and yet it produced figs; but everything grows according to its nature. Thus also the body that was laid in the earth is that which shall rise again. And as to this, that the body is corrupted and wastes away, thou oughtest to be instructed by the parable of the seed; that as the seed, when it is cast into the earth, decays and is corrupted, and from its decay it produces and buds and bears fruit. For the"
+  },
+  {
+   "record_id": "syr.term.madrasha",
+   "source_id": "syr.source.sozomen-historia-ecclesiastica",
+   "locus": "III.16 (the rival hymnody answered in kind)",
+   "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+   "division_path": [
+    "The Ecclesiastical History of Sozomen.",
+    "Book III",
+    "Concerning St. Ephraim."
+   ],
+   "lines": "32040-32181",
+   "trimmed": true,
+   "text": "Chapter XVI .— Concerning St. Ephraim . Ephraim the Syrian See below, vi. 34. This chapter is independent. Theod. iv. 29 has Soz. before him, and possibly also the same original. Cf. Hieron. de vir. illust . cxv. was entitled to the highest honors, and was the greatest ornament of the Catholic Church. He was a native of Nisibis, or his family was of the neighboring territory. He devoted his life to monastic philosophy; and although he received no instruction, he became, contrary to all expectation, so proficient in the learning and language of the Syrians, that he comprehended with ease the most abstruse theorems of philosophy. His style of writing was so replete with splendid oratory and with richness and temperateness of thought that he surpassed the most approved writers of Greece. If the works of these writers were to be translated into Syriac, or any other language, and divested, as it were, of the beauties of the Greek language, they would retain little of their original elegance and value. The productions of Ephraim have not this disadvantage: they were translated into Greek during his life, and translations are even now being made, and yet they preserve much of their original force, so that his works are not less admired when read in Greek than when read in Syriac. Basil, who was subsequently bishop of the metropolis of Cappadocia, was a great admirer of Ephraim, and was astonished at his erudition. The opinion of Basil, who is universally confessed to have been the most eloquent man of his age, is a stronger testimony, I think, to the merit of Ephraim, than anything that could be indited to his praise. It is said that he wrote three hundred thousand verses, and that he had many disciples who were zealously attached to his doctrines. The most celebrated of his disciples were Abbas, Zenobius, Abraham, Maras, and Simeon, in whom the Syrians and whoever among them pursued accurate learning make a great boast. Paulanas and Aranad are praised for their finished speech, although reported to have deviated from sound doctrine. I am not ignorant that there were some very learned men who formerly flourished in Osroëne, as, for instance, Bardasanes, who devised a heresy designated by his name, Cf. Euseb. H. E. iv. 30. and Harmonius, his son. It is related that this latter was deeply versed in Grecian erudition, and was the first to subdue his native tongue to meters and musical laws; these verses he delivered to the choirs, and even now the Syrians frequently sing, not the precise copies by Harmonius, but the same melodies. For as Harmonius was not altogether free from the errors of his father, and"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.core.syriac",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.core.syriac",
+   "source_id": "syr.source.chronicle-of-edessa",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.gospel-harmony",
+   "source_id": "syr.source.diatessaron-arabic-harmony",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.gospel-harmony",
+   "source_id": "syr.source.ephrem-three-homilies",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.reading",
+   "source_id": "syr.source.ephrem-hymns-on-faith-pearl",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.reading",
+   "source_id": "syr.source.ephrem-nativity-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.reading",
+   "source_id": "syr.source.diatessaron-arabic-harmony",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.term.ewangeliyon-da-mhallete",
+   "source_id": "syr.source.diatessaron-arabic-harmony",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.term.ewangeliyon-da-mhallete",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.term.ewangeliyon-da-mhallete",
+   "source_id": "syr.source.petersen-diatessaron",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.term.madrasha",
+   "source_id": "syr.source.ephrem-hymns-on-faith-pearl",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.term.madrasha",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.term.raza-shrara",
+   "source_id": "syr.source.brock-luminous-eye",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.term.raza-shrara",
+   "source_id": "syr.source.murray-symbols",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.term.raza-shrara",
+   "source_id": "syr.source.ephrem-hymns-on-faith-pearl",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The claims match the records, but 'two hundred years' drops the record's 'some', and the pearl 'turning' cannot be checked against any record or located passage."
+    },
+    "contextual_integrity": {
+     "score": 2,
+     "reason": "The raza pairs, the harmony and the madrashe are each used the way their records frame them."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "It overreaches mildly in making one poet's pearl image 'how we read' and in 'Every old word found its answer in him'."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "It gives the approach (reading signs bound to their truth) and the purpose (formation) directly."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "It blurs one line: the poet's method is presented as the whole community's, with no note that his voice dominates the record."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "It talks naturally through the world's own images: Eden and the cross, the Jordan and the font, the pearl, the sung teaching."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "Everything is stated as settled, with no word of the limits the records name, such as the harmony surviving only in fragments and translations or one poet's voice standing for all."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks from inside the world's way of seeing Scripture and worship."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "It is direct and well sized for a broad question."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "Raza, shrara and madrashe are explained, but 'type', 'the font' and 'the covenant's practice' are not, and 'That turning of the pearl' refers to nothing earlier."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "Our own poet showed this in one of his hymns about a pearl. That turning of the pearl was how we read.",
+     "source_words": "A whole chapter's worth of meaning was found in a single pearl.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "Other: the sentence points back to a detail that was never given and cannot be checked. No turning is described, so 'That turning' refers to nothing, as if a quotation had dropped out. No cited record mentions turning the pearl (syr.dw.reading, quoted, says only that meaning was found in it), and the Pearl hymn passage was not located. Calling one poet's image 'how we read' also leans on the voice the world core warns about: 'Ephrem's writings drown out every other voice.'"
+    },
+    {
+     "answer_words": "For two hundred years that one telling was what our churches heard in worship.",
+     "source_words": "For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books.",
+     "type": "flattened uncertainty",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "The syr.term.ewangeliyon-da-mhallete plain_meaning (quoted) gives the span as approximate. The answer drops 'some' and states it as exact."
+    },
+    {
+     "answer_words": "Every old word found its answer in him.",
+     "source_words": "Alongside it stood the Law and the Prophets, read as one long promise pointing to him.",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "The syr.dw.gospel-harmony text (quoted) speaks of the Law and the Prophets as one promise pointing to Christ. 'Every old word' turns that into an absolute that no cited record states."
+    },
+    {
+     "answer_words": "Eden pointed to the cross. Adam pointed to Christ. The Jordan pointed to the font. Type answered type across the whole of Scripture",
+     "source_words": "Type answers type: Eden and the cross, the Jordan and the font.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "Other: unexplained terms. The pairings come from the syr.core.syriac formation_logic (quoted), but the reader is never told what 'type' means in its technical sense (an earlier person or event that foreshadows a later one) or that 'the font' is the baptismal pool."
+    },
+    {
+     "answer_words": "and through the covenant's practice",
+     "source_words": "At the core of the community stands the qyama, the covenant. Its men and women are the bnay and bnat qyama, the sons and daughters of the covenant.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "Other: unexplained term. Here 'the covenant' means the qyama, the vowed order of celibate men and women (syr.core.syriac, quoted; syr.term.qyama). The answer never says so, and a reader will take it as a biblical covenant."
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "Mostly faithful to the records, but the pearl 'turning' detail has no support in any cited record (the pearl source is unresolved), and 'For two hundred years' drops the record's 'some'."
+    },
+    "contextual_integrity": {
+     "score": 2,
+     "reason": "The madrasha, the harmony and the typological pairs are used as the records frame them."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "'The symbol itself held what it was meant to disclose' leans on the 'hidden power' reading, which the record marks as a modern synthesis, and 'Every old word found its answer in him' overreaches."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "It states both approach (reading for raza) and purpose (formation) directly."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "Ephrem's raza/shrara theory is presented as the whole community's way of reading, despite the record's caution that Aphrahat's typology is plainer and that Ephrem's voice drowns the others."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "Vivid and in the world's own imagery (Eden and the cross, the Jordan and the font, keeping the tune)."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "It states no uncertainty at all, even where the record keeps some (raza theory as Ephrem-specific and partly a modern synthesis, the 'some' in two hundred years)."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "Spoken throughout as a member of the world."
+    },
+    "conversational_quality": {
+     "score": 1,
+     "reason": "The pearl reference dangles, and the closing 'that separation' answers a question the visitor did not ask."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "'Type answered type' uses the technical term 'type' without explaining it."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "Our own poet showed this in one of his hymns about a pearl. That turning of the pearl was how we read.",
+     "source_words": "A whole chapter's worth of meaning was found in a single pearl.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "syr.dw.reading text. The answer never describes any turning, so 'That turning of the pearl' has nothing to refer to. The pearl hymn passage is listed under source_passages_unresolved, and no cited record mentions turning the pearl. The detail is a dangling reference and cannot be verified from what was cited."
+    },
+    {
+     "answer_words": "We read to find what the words were bound to. Scripture was not only a record of events; it was full of signs - the raza, we called each one - and each raza carried a truth, the shrara, that it was made to show.",
+     "source_words": "Ephrem's securely genuine hymns perform this method constantly (the Pearl hymns are a sustained example); Aphrahat uses the same typological move more plainly.",
+     "type": "one author as the tradition",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "syr.term.raza-shrara senses.evidential, and its use_note years 337-373 and not_for 'a claim that Aphrahat's plainer typology equals Ephrem's theory'. syr.core.syriac caution 9: 'Ephrem's writings drown out every other voice ... They are not a fair cross-section.' The answer gives Ephrem's theory as how 'we' read."
+    },
+    {
+     "answer_words": "The symbol itself held what it was meant to disclose, and reading meant turning it until the truth it carried showed itself. The mystery was guarded, not solved.",
+     "source_words": "The 'hidden power' articulation is substantially a modern scholarly synthesis of Ephrem specifically, and is cited as such.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "unsure",
+     "evidence": "syr.term.raza-shrara senses.evidential and use_note.not_for: 'a claim that the hidden-power articulation is this world's own stated doctrine'. The answer gives something close to that articulation as the community's own teaching, without marking it."
+    },
+    {
+     "answer_words": "For two hundred years that one telling was what our churches heard in worship.",
+     "source_words": "For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books.",
+     "type": "flattened uncertainty",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "syr.term.ewangeliyon-da-mhallete plain_meaning. The record's approximation 'some two hundred years' becomes an exact span."
+    },
+    {
+     "answer_words": "Every old word found its answer in him.",
+     "source_words": "Alongside it stood the Law and the Prophets, read as one long promise pointing to him.",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.gospel-harmony text. The record says the Law and the Prophets were read as a promise pointing to Christ, not that every word was resolved in him."
+    },
+    {
+     "answer_words": "The book and the community that sang it were never rivals. We would have found that separation strange.",
+     "source_words": "Asked whether the Bible was the only authority, we would have found the question strange.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "syr.dw.reading text. That line answers a question about 'Scripture alone'. This visitor asked no such thing, so 'that separation' has nothing in the conversation to refer to; it is carried over from another question."
+    },
+    {
+     "answer_words": "Type answered type across the whole of Scripture, and we read for those bindings.",
+     "source_words": "Type answers type: Eden and the cross, the Jordan and the font.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "syr.core.syriac formation_logic. 'Type' (typology) is a technical term that is never explained for a general reader."
+    }
+   ]
+  }
+ ]
+}

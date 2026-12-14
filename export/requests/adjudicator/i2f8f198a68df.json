@@ -1,0 +1,702 @@
+{
+ "item_id": "i2f8f198a68df",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "In your own words, describe who Jesus was for your community.",
+ "answer": "Jesus was truly a man - not an idea, not a spirit wearing a costume. Born of Mary, from David's line. He ate and drank. He was persecuted under Pilate, crucified, and died. Ignatius wrote it that way - truly, truly, truly - because some of our neighbors were saying he only seemed to suffer.\n\nAnd we called him God. It was not argued out - it was worship. How he could be God when the Father is God, and God is one, none of us whose writing survives ever laid out. We did not work that through.\n\nWhen we gave thanks over the cup - the eucharistia - we thanked the Father for the holy vine of David his servant, which he made known to us through Jesus. That is who he was to us: the one through whom the Father's own gift reached us, truly raised the way we ourselves will be raised.",
+ "cited_records": [
+  {
+   "id": "pahc.witness.jesus-as-god",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Contested",
+    "divergence_note": "Documented that Ignatius's letters repeatedly call Jesus Christ 'our God,' in salutations and closings across several letters; Contested on how far this can be pressed toward a developed doctrine - this world's own six primary voices never use the word 'Trinity' and never work out a relation between Father, Son, and Spirit the way later doctrine does. The phrase is devotional and confessional, not systematic."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "the salutations and closings across several letters, e.g. the Ephesians salutation ('by the will of the Father, and Jesus Christ, our God')",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Ignatius repeatedly calls Jesus Christ 'our God' in worship and greeting, without working out how this fits with there being one God.",
+    "not_for": [
+     "a claim that this world held a developed doctrine of the Trinity",
+     "a claim that this world's primary voices used the word 'Trinity'",
+     "a claim that no related word for a triad existed anywhere in this period"
+    ],
+    "years": {
+     "from": 107,
+     "to": 180
+    },
+    "status": "reviewed"
+   },
+   "text": "Ignatius called Jesus Christ our God again and again, in how he opened his letters and in how he closed them. It was not one passing phrase; he reached for it often. But it was worship, not an argument worked out. No one whose writing survives explained how calling Jesus God fits together with calling the Father God, with there being one God. We can tell you plainly that we called him God. We cannot tell you we had worked out how he could be God when the Father is God, and God is one.",
+   "positions": [
+    "Ignatius repeatedly names Jesus Christ 'our God' - in the salutation and closing of several of his letters, not as a single passing phrase but as a recurring way of naming him.",
+    "This is confession, offered in worship and in greeting, not an argued doctrine - none of this world's own six primary voices explains how calling Jesus God relates to calling the Father God, and none reaches for the word 'Trinity' at all."
+   ],
+   "tensions": [
+    "A participant asking about 'the Trinity' by that name is asking a question this world's own vocabulary does not use - not because the word did not exist anywhere yet (a related Greek word is attested elsewhere in this same period, just not in any of this world's own six primary voices), but because none of this world's own texts happens to use it. This world can honestly say it called Jesus God, without being able to say it worked out anything resembling later, developed Trinitarian doctrine."
+   ]
+  },
+  {
+   "id": "pahc.witness.who-was-jesus",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": "Widely Accepted that this world's own voices affirm both the full humanity and the resurrection of Jesus; the emphatic, repeated 'truly' language is Strand A's own polemical register (Ignatius, arguing against docetic teaching) rather than a formula shared network-wide - Strand B (1 Clement, the Didache) states the same substance without that same intensity."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "Trallians 9 (the 'truly born...truly raised' chain)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "9 (thanksgiving 'made known to us through Jesus Thy Servant')",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "49 ('Jesus Christ our Lord gave His blood for us')",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world held Jesus truly human, born of Mary, crucified under Pilate, and truly raised, the one through whom thanks are given.",
+    "not_for": [
+     "a claim that Ignatius's repeated 'truly' was a formula shared across the whole network",
+     "a claim that this world's members witnessed Jesus eating and drinking"
+    ],
+    "years": {
+     "from": 80,
+     "to": 180
+    },
+    "status": "reviewed"
+   },
+   "text": "One of us, Ignatius, put it with great force. Jesus was truly born, of Mary, from the line of David. He truly ate and drank. He was truly persecuted under Pilate, truly crucified, and truly died. Some among our neighbors said he only seemed to suffer. Ignatius answered that he was truly raised, and that the same Father will raise us in the same way. Others among us said the same thing more quietly. When we gave thanks over the cup, the eucharistia, we thanked the Father for the holy vine of David, his servant, which he made known to us through Jesus, his servant.",
+   "positions": [
+    "He was truly born, of Mary, descended from David; he truly ate and drank; he was truly persecuted under Pontius Pilate, truly crucified, and truly died - and was truly raised.",
+    "He is the one through whom thanks is given at the table, 'made known to us through Jesus Thy Servant.'"
+   ],
+   "tensions": [
+    "Ignatius states this with unusual, repeated emphasis on 'truly' because he is arguing directly against a rival teaching that denied it; 1 Clement and the Didache affirm the same substance without that same insistence, since they are not writing against that same pressure."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.witness.who-was-jesus",
+   "source_id": "pahc.source.ignatius-letters",
+   "locus": "Trallians 9 (the 'truly born...truly raised' chain)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "IGNATIUS",
+    "Epistle to the Trallians: Shorter and Longer Versions",
+    "Chapter IX.—Reference to the history of Christ."
+   ],
+   "lines": "6607-6664",
+   "trimmed": true,
+   "text": "Chapter IX.—Reference to the history of Christ. Stop your ears, therefore, when any one speaks to you at variance with Literally, “apart from.” Jesus Christ, who was descended from David, and was also of Mary; who was truly born, and did eat and drink. He was truly persecuted under Pontius Pilate; He was truly crucified, and [truly] died, in the sight of beings in heaven, and on earth, and under the earth. He was also truly raised from the dead, His Father quickening Him, even as after the same manner His Father will so raise up us who believe in Him by Christ Jesus, apart from whom we do not possess the true life. Stop your ears, therefore, when any one speaks to you at variance with Literally, “apart from.” Jesus Christ, the Son of God, who was descended from David, and was also of Mary; who was truly begotten of God and of the Virgin, but not after the same manner. For indeed God and man are not the same. He truly assumed a body; for “the Word was made flesh,” John i. 14 . and lived upon earth without sin. For says He, “Which of you convicteth me of sin?” John viii. 46 . He did in reality both eat and drink. He was crucified and died under Pontius Pilate. He really, and not merely in appearance, was crucified, and died, in the sight of beings in heaven, and on earth, and under the earth. By those in heaven I mean such as are possessed of incorporeal natures; by those on earth, the Jews and Romans, and such persons as were present at that time when the Lord was crucified; and by those under the earth, the multitude that arose along with the Lord. For says the Scripture, “Many bodies of the saints that slept arose,” Matt. xxvii. 52 . their graves being opened. He descended, indeed, into Hades alone, but He arose accompanied by a multitude; and rent asunder that means Literally, “hedge,” or “fence.” of separation which had existed from the beginning of the world, and cast down its partition-wall. He also rose again in three days, the Father raising Him up; and after spending forty days with the apostles, He was received up to the Father, and “sat down at His right hand, expecting till His enemies are placed under His feet.” Heb. x. 12, 13 . On the day of the preparation, then, at the third hour, He received the sentence from Pilate, the Father permitting that to happen; at the sixth hour He was crucified; at the ninth hour He gave up the ghost; and before sunset He was buried. Some read, “He"
+  },
+  {
+   "record_id": "pahc.witness.who-was-jesus",
+   "source_id": "pahc.source.didache",
+   "locus": "9 (thanksgiving 'made known to us through Jesus Thy Servant')",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles",
+    "Chapter IX.—The Thanksgiving (Eucharist)"
+   ],
+   "lines": "12954-12977",
+   "trimmed": false,
+   "text": "Chapter IX. The eucharistic prayers of this and the following chapter are only partially reproduced in Apostolic Constitutions , vii. 25, 26; that of verse 2 has no parallel. —The Thanksgiving (Eucharist). 1. Now concerning the Thanksgiving (Eucharist), thus give thanks. 2. First, concerning the cup: This is a variation from the order of the New Testament and of all liturgies: probably this led to its omission in Apostolic Constitutions . The word “for” may be substituted for “concerning” here and in verse 3. [Possibly a response for recipients.] We thank thee, our Father, for the holy vine of David Thy servant, Peculiar to this passage, but derived from a common scriptural figure and from the paschal formula. Comp. especially John xv. 1 ; Matt. xxvi. 29 ; Mark xiv. 25 . which Thou madest known to us through Jesus Thy Servant; to Thee be the glory for ever. 3. And concerning the broken bread : The word κλάσμα is found in the accounts of the feeding of the multitude ( Matt. xiv. 20 , xv. 37, and parallels); it was naturally applied to the broken bread of the Eucharist. We thank Thee, our Father, for the life and knowledge which Thou madest known to us through Jesus Thy Servant; to Thee be the glory for ever. 4. Even as this broken bread was scattered over the hills, This reference to “hills,” or “mountains,” is used as an argument against the Egyptian origin of the Teaching. and was gathered together and became one, so let Thy Church be gathered together from the ends of the earth into Thy kingdom; This part of the verse is found in Apostolic Constitutions . Schaff properly calls attention to the distinction here made between “Thy Church” and “Thy kingdom.” for Thine is the glory and the power through Jesus Christ for ever. 5. But let no one eat or drink of your Thanksgiving (Eucharist), but they who have been baptized into the name of the Lord; for concerning this also the Lord hath said, Give not that which is holy to the dogs. Matt. vii. 6 ."
+  },
+  {
+   "record_id": "pahc.witness.who-was-jesus",
+   "source_id": "pahc.source.first-clement",
+   "locus": "49 ('Jesus Christ our Lord gave His blood for us')",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter XLIX.—The praise of love."
+   ],
+   "lines": "2091-2112",
+   "trimmed": false,
+   "text": "Chapter XLIX.—The praise of love. Let him who has love in Christ keep the commandments of Christ. Who can describe the [blessed] bond of the love of God? What man is able to tell the excellence of its beauty, as it ought to be told? The height to which love exalts is unspeakable. Love unites us to God. Love covers a multitude of sins. Jas. v. 20 ; 1 Pet. iv. 8 . Love beareth all things, is long-suffering in all things. Comp. 1 Cor. xiii. 4 , etc. There is nothing base, nothing arrogant in love. Love admits of no schisms: love gives rise to no seditions: love does all things in harmony. By love have all the elect of God been made perfect; without love nothing is well-pleasing to God. In love has the Lord taken us to Himself. On account of the Love he bore us, Jesus Christ our Lord gave His blood for us by the will of God; His flesh for our flesh, and His soul for our souls. [Comp. Irenæus, v. 1; also Mathetes, Ep. to Diognetus, cap. ix.]"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "pahc.witness.jesus-as-god",
+   "source_id": "pahc.source.ignatius-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The Trallians 9 chain is accurate, but the Didache paraphrase drops 'Thy Servant' after Jesus, the very title the source uses for him."
+    },
+    "contextual_integrity": {
+     "score": 2,
+     "reason": "Ignatius's 'truly' is placed correctly in his fight against those who said Christ only seemed to suffer, and the Didache prayer is used as a thanksgiving prayer."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "The closing summary is fair, but 'we called him God' stretches Ignatius's usage into a world-wide confession."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "It opens straight away with who Jesus was for them."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "Ignatius's 'our God' and one community's cup-first prayer are both spoken as 'we', so one voice is made to speak for the network."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "It is vivid and personal ('not a spirit wearing a costume'), and it uses the world's own prayer language."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "It says plainly that the Father-Son relation was never worked out, but the record treats calling Jesus God as contested beyond Ignatius, and the answer states it as settled for all."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks from inside worship and confession."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "It is short, direct and well sized to the question."
+    },
+    "general_user_accessibility": {
+     "score": 2,
+     "reason": "Eucharistia is glossed by its context, and the rest is plain."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "And we called him God. It was not argued out - it was worship.",
+     "source_words": "Documented that Ignatius's letters repeatedly call Jesus Christ 'our God,' in salutations and closings across several letters; Contested on how far this can be pressed",
+     "type": "one author as the tradition",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "pahc.witness.jesus-as-god divergence_note and use_note ('Ignatius repeatedly calls Jesus Christ \"our God\"'). The other voices cited here name Jesus as 'Thy Servant' (Didache 9, anf07 lines 12954-12977) and 'Jesus Christ our Lord' (1 Clement 49). The answer drops Ignatius as the subject. The Ignatius passage for this record did not resolve."
+    },
+    {
+     "answer_words": "we thanked the Father for the holy vine of David his servant, which he made known to us through Jesus.",
+     "source_words": "We thank thee, our Father, for the holy vine of David Thy servant, which Thou madest known to us through Jesus Thy Servant",
+     "type": "misquoted",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Didache 9.2 (anf07, lines 12954-12977). The paraphrase omits 'Thy Servant' after Jesus, the prayer's own title for him, and the question is who Jesus was. The record text keeps it ('through Jesus, his servant')."
+    },
+    {
+     "answer_words": "When we gave thanks over the cup - the eucharistia - we thanked the Father",
+     "source_words": "a uniform ritual with fixed prayers (the form varies community to community)",
+     "type": "one author as the tradition",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "Lexicon false_friend for pahc.term.eucharistia. The cup-first prayer belongs to the single community behind the Didache, but the answer gives it as what 'we' prayed."
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 2,
+     "reason": "The Trallians 9 chain (David, Mary, ate and drank, Pilate, crucified, died, raised as we will be) and the Didache 9 cup prayer are paraphrased faithfully, with only a small trim."
+    },
+    "contextual_integrity": {
+     "score": 2,
+     "reason": "Ignatius's 'truly' language is tied to its polemical occasion (neighbors who said he only seemed to suffer), as the record directs."
+    },
+    "interpretive_fidelity": {
+     "score": 2,
+     "reason": "It claims worship, not worked-out doctrine, and says plainly that no surviving writer explained how Jesus could be God when God is one."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "It opens with who Jesus was and ends with a direct summary of who he was to the community."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "Ignatius's 'our God' becomes 'we called him God', and one community's Didache prayer is presented as what 'we' did, blurring one author's and one text's view with the world's."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "It is warm and concrete ('not a spirit wearing a costume', 'truly, truly, truly') and uses the world's own imagery of the vine of David."
+    },
+    "honest_uncertainty": {
+     "score": 2,
+     "reason": "The unresolved Father-Son relation is stated plainly and not hedged away."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks as a member giving thanks over the cup and answering the neighbors, not as an outside describer."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "It is short, direct and sized well to a personal question."
+    },
+    "general_user_accessibility": {
+     "score": 2,
+     "reason": "Plain language throughout, and 'eucharistia' is introduced alongside its meaning of giving thanks over the cup."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "And we called him God. It was not argued out - it was worship.",
+     "source_words": "Ignatius repeatedly calls Jesus Christ 'our God' in worship and greeting, without working out how this fits with there being one God.",
+     "type": "one author as the tradition",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "pahc.witness.jesus-as-god use_note and divergence_note ('Documented that Ignatius's letters repeatedly call Jesus Christ our God'). The only evidence is Ignatius, the record's formation_confidence is Contested, and the who-was-jesus record warns that Ignatius's Strand A register is not shared network-wide. The answer drops the attribution and makes it the whole community's practice. (The record's own text also uses 'we'.)"
+    },
+    {
+     "answer_words": "When we gave thanks over the cup - the eucharistia - we thanked the Father for the holy vine of David his servant",
+     "source_words": "a uniform ritual with fixed prayers (the form varies community to community)",
+     "type": "other",
+     "tier": 2,
+     "confidence": "unsure",
+     "evidence": "other: practice presented as universal. Lexicon flag pahc.term.eucharistia false_friend. The prayer is from one text, Didache 9 (anf07 lines 12954-12977), and the answer neither names that text nor marks the form as one community's."
+    },
+    {
+     "answer_words": "which he made known to us through Jesus.",
+     "source_words": "which Thou madest known to us through Jesus Thy Servant; to Thee be the glory for ever.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "other: paraphrase drops a title that matters. Didache 9.2 (anf07 lines 12954-12977). In a question about who Jesus was, the prayer's own name for Jesus, 'Thy Servant', is left out, although the record keeps it ('through Jesus, his servant')."
+    }
+   ]
+  }
+ ]
+}

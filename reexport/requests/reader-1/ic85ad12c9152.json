@@ -1,0 +1,685 @@
+{
+ "item_id": "ic85ad12c9152",
+ "kind": "blind",
+ "reader": "reader-1",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Would your community describe conversion using language like being 'born again'?",
+ "answer": "We did speak of birth, but the one time our surviving words do it, birth is what the teacher already had before he met us, not what he gained from us. Justin says he had already gone looking through other philosophies. Then an old man spoke with him, and, in his own phrase, a flame was kindled in his soul. What changed was where his search ended, not that a new life began from nothing.\n\nThe water itself - the baptisma - was given after teaching and fasting. It marked entry into the community. Only after it could a person come to the table. Whether we called that being born again, our own words do not say. We taught the Two Ways before the water: a way of life and a way of death, with a great difference between them. That is the language we used for what happened at that threshold - choosing one road over another, not being made new from nothing.\n\nThis is Justin's own account. We should say plainly, though: this is the testimony of a man with the time and learning to go looking for it. We do not have the same account from someone without what he had. Most of us could not read. Most of us left no letters because we could not have written one. When we tell you what we taught and how we gathered, know that you are hearing our writers, and our cities. The quiet majority of us never made it onto the page.",
+ "cited_records": [
+  {
+   "id": "pahc.limit.ordinary-majority",
+   "record_type": "honest_limit",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.core.house-church",
+     "locus": "the world's own source ecology as the core record carries it: every registered text literary and urban in origin (Antioch, the Asia Minor circuit, Rome, Corinth), with no rural provenance and no non-literate authorship anywhere in the registry",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Most believers could not read and left no letters, so the surviving record is the voice of a few writers in the cities.",
+    "not_for": [
+     "a claim about what an ordinary village believer made of the teaching",
+     "a claim about how the gospel traveled where no letters went"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "statement": "Most of us could not read. Most of us left no letters because we could not have written one. Everything we left behind was written by the few among us who could write - and it is a city record: Antioch, the towns of Asia Minor, Rome. What an ordinary believer made of the teaching as it was read aloud, what faith sounded like in a village rather than a city street, how the gospel traveled where no letters went - our own words cannot show you. When we tell you what we taught and how we gathered, know that you are hearing our writers, and our cities. The quiet majority of us never made it onto the page.",
+   "why_sources_cannot_answer": "The corpus is wholly literary and wholly urban in origin: every text traces to literate authors writing in or between cities (Antioch, the Asia Minor circuit, Rome, Corinth), and no source registers rural provenance or non-literate authorship - a structural property of what survives from c. 70-200, not a gap this build declined to fill. The registry thinness_statement has always named 'the non-literate majority' among this world's silences; the first live participant conversation and the craft-cycle-2 admission run both reached this silence ('the record we left is urban; we cannot show you what a gathering in the countryside looked like') with no record to cite - the run's invented id ('pahc.limit.rural-thin-ground') was assembled for exactly this statement's content. Presence of ordinary and rural believers is not in doubt (the movement's spread presupposes them); their own testimony is what is absent.",
+   "nearest_material": [
+    "pahc.core.house-church",
+    "pahc.witness.outside-our-community",
+    "pahc.limit.material-remains"
+   ]
+  },
+  {
+   "id": "pahc.term.baptisma",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "7 (living water; the fallback ladder; threefold pouring; pre-baptismal fasting)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.justin-first-apology",
+     "locus": "61 (the washing called illumination; 'except ye be born again'), 65-66 (baptism before the table)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "Smyrnaeans 8 (not lawful without the bishop to baptize - institutional only, no procedure)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The washing in water that marks entry into the community, given after teaching and fasting and before a person may come to the table.",
+    "not_for": [
+     "a uniform rite with one fixed mode",
+     "later debates over mode and timing"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "world_word": "baptisma",
+   "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table.",
+   "quick_meaning": "The water - the washing into the community, after teaching and fasting. It opens the way to the table.",
+   "senses": {
+    "informational": "Before the water, teaching (the Two Ways) and fasting - the one baptizing, the one baptized, and any who can. Then the water itself: living water if it can be had; if not, other water; if not cold, warm; and if none of that, water poured three times over the head, in the name of Father, Son, and Holy Spirit. In Rome a generation later the same basic shape holds - prayer and fasting, water under the threefold name - and there the rite carries a further name of its own: illumination. After the water, and only after, the table.",
+    "evidential": "The procedural detail is the Didache's alone (one community, one manuscript chain); Justin's Rome independently corroborates the basic sequence without matching the wording; Ignatius's Asia Minor attests only that baptism existed and belonged under the bishop - no method, formula, or sequence. Two independent accounts and one institutional witness - never harmonized into one composite rite.",
+    "personal": "The water was a threshold with a taught road leading to it. Nobody stumbled into it, and what it opened was a place at the table.",
+    "translational": "'Were you born again - is that how you'd put it?' Justin's Rome comes strikingly close: his account quotes the saying 'except ye be born again, ye shall not enter into the kingdom of heaven' as the reason for the washing, and calls the washed one illuminated. The words are near; the later revival-culture freight is not."
+   },
+   "false_friend": [
+    "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+    "later mode-and-timing debates read backward"
+   ],
+   "distortion_risk": "high"
+  },
+  {
+   "id": "pahc.term.two-ways",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": "Documented that this schema exists and is used this way in the Didache; single-source within this world's Native base (Didache-only for the sequence itself), the same maximal author-gravity calibration the approved lexicon gives this term - not a live scholarly contest, so no CT tag."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "1-6 (the schema itself; 'There are two ways, one of life and one of death')",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.barnabas",
+     "locus": "18-20 (independent witness that the schema circulated more widely than the Didache's own redaction)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The teaching given before the water that there are two ways, one of life and one of death, with a great difference between them.",
+    "not_for": [
+     "a philosophical dualism of two cosmic powers"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "world_word": "the Two Ways",
+   "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them.",
+   "quick_meaning": "The teaching given before baptism: there are two ways, one of life and one of death.",
+   "senses": {
+    "informational": "Those preparing for baptism are taught two roads: the way of life - love of God and neighbor, the golden rule in its restraining form, concrete instruction on generosity and restraint - and the way of death, a catalog of what that way rejects. Taught household by household, adaptable to whoever is receiving it, answering to no central office.",
+    "evidential": "The full sequence is the Didache's - one community's manual, resting almost entirely on a single medieval manuscript. That the underlying schema circulated more widely is independently attested (the epistle called Barnabas carries its own two-ways section, as does a separate Latin witness), but how widely it was actually used as catechesis, no source says.",
+    "personal": "The teaching's heart was a choice. The way of life included seeking out the faces of the saints day by day.",
+    "translational": "Modern hearing reaches for 'confirmation class' or a fixed curriculum. This is older and looser: a shared, adaptable moral teaching, given before baptism, with no diocese or curriculum board behind it."
+   },
+   "false_friend": [
+    "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+   ],
+   "distortion_risk": "medium"
+  },
+  {
+   "id": "pahc.witness.coming-to-belief",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Inferential-Thin",
+    "divergence_note": "Documented that Justin's own Dialogue with Trypho gives a first-person account of his own path to belief; Inferential-Thin on how representative that account is - Justin was an educated philosopher with the leisure to seek out teachers and debate them, and this world's own evidentiary base preserves no comparable first-person account from anyone without his own social and educational standing."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.justin-dialogue",
+     "locus": "8 (the philosopher's own account of his path toward belief)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Justin describes coming to belief as the end of a long philosophical search, kindled by an old man's words, not a sudden certainty.",
+    "not_for": [
+     "a claim that belief came as a sudden moment of certainty",
+     "a claim that Justin's path was typical for those without his education or leisure"
+    ],
+    "years": {
+     "from": 150,
+     "to": 165
+    },
+    "status": "reviewed"
+   },
+   "text": "We cannot promise you a moment of sudden certainty. For the one among us who wrote about it, belief came at the end of a long search. Justin said he had already gone looking through other philosophies. Then an old man spoke with him, and, in his own phrase, a flame was kindled in his soul. As he turned the old man's words over in his mind, he found this to be the one safe and worthwhile path. He said it was open to anyone who truly cared what became of them, who was genuinely looking for salvation, and who already believed there was a God. We should say plainly, though: this is the account of a man with the time and learning to go looking for it. We do not have the same account from someone without what he had.",
+   "positions": [
+    "One of this world's own voices, Justin, describes coming to belief not as a sudden certainty but as the end of a long search - he had already tried other philosophies before an old man's conversation left him with 'a flame was kindled in my soul,' and he calls what followed 'this philosophy alone... safe and profitable.'",
+    "He frames it as open to anyone who truly cares what becomes of them, who is genuinely looking for salvation, and who already believes there is a God."
+   ],
+   "tensions": [
+    "This is the account of one philosopher, with the education and free time to seek out a teacher and argue with him at length. This world's own texts do not preserve how someone without Justin's standing - working, non-literate, without leisure for that kind of search - came to believe, if they did at all."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.term.baptisma",
+   "source_id": "pahc.source.didache",
+   "locus": "7 (living water; the fallback ladder; threefold pouring; pre-baptismal fasting)",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles",
+    "Chapter VII.—Concerning Baptism"
+   ],
+   "lines": "12906-12927",
+   "trimmed": false,
+   "text": "Chapter VII.—Concerning Baptism. 1. And concerning baptism, Verse 1 is found, well-nigh entire, in Apostolic Constitutions vii. 22, but besides this only a few words of verses 2 and 4. The chapter has naturally called out much discussion as to the mode of baptism. thus baptize ye: [ -->Elucidation I -->.] Having first said all these things, baptize into the name of the Father, and of the Son, and of the Holy Spirit, Matt. xxviii. 19 . in living water. Probably running water . 2. But if thou have not living water, baptize into other water; and if thou canst not in cold, in warm. 3. But if thou have not either, pour out water thrice The previous verses point to immersion; this permits pouring in certain cases, which indicates that this mode was not unknown. The trine application of the water, and its being poured on the head, are both significant. upon the head into the name of Father and Son and Holy Spirit. 4. But before the baptism let the baptizer fast, and the baptized, and whatever others can; but thou shalt order the baptized to fast one or two days before. The fasting of the baptized is enjoined in Apostolic Constitutions , but that of the baptizer (and others) is peculiar to this document."
+  },
+  {
+   "record_id": "pahc.term.baptisma",
+   "source_id": "pahc.source.justin-first-apology",
+   "locus": "61 (the washing called illumination; 'except ye be born again'), 65-66 (baptism before the table)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "JUSTIN MARTYR",
+    "The First Apology",
+    "Chapter LXI.—Christian baptism."
+   ],
+   "lines": "16225-16271",
+   "trimmed": true,
+   "text": "Chapter LXI.—Christian baptism. I will also relate the manner in which we dedicated ourselves to God when we had been made new through Christ; lest, if we omit this, we seem to be unfair in the explanation we are making. As many as are persuaded and believe that what we teach and say is true, and undertake to be able to live accordingly, are instructed to pray and to entreat God with fasting, for the remission of their sins that are past, we praying and fasting with them. Then they are brought by us where there is water, and are regenerated in the same manner in which we were ourselves regenerated. For, in the name of God, the Father and Lord of the universe, and of our Saviour Jesus Christ, and of the Holy Spirit, they then receive the washing with water. For Christ also said, “Except ye be born again, ye shall not enter into the kingdom of heaven.” John iii. 5 . Now, that it is impossible for those who have once been born to enter into their mothers’ wombs, is manifest to all. And how those who have sinned and repent shall escape their sins, is declared by Esaias the prophet, as I wrote above; Chap. xliv. he thus speaks: “Wash you, make you clean; put away the evil of your doings from your souls; learn to do well; judge the fatherless, and plead for the widow: and come and let us reason together, saith the Lord. And though your sins be as scarlet, I will make them white like wool; and though they be as crimson, I will make them white as snow. But if ye refuse and rebel, the sword shall devour you: for the mouth of the Lord hath spoken it.” Isa. i. 16–20 . And for this [rite] we have learned from the apostles this reason. Since at our birth we were born without our own knowledge or choice, by our parents coming together, and were brought up in bad habits and wicked training; in order that we may not remain the children of necessity and of ignorance, but may become the children of choice and knowledge, and may obtain in the water the remission of sins formerly committed, there is pronounced over him who chooses to be born again, and has repented of his sins, the name of God the Father and Lord of the universe; he who leads to the laver the person that is to be washed calling him by this name alone. For no one can utter the name of the ineffable God; and if any one dare to say that there is a name, he raves with a"
+  },
+  {
+   "record_id": "pahc.term.baptisma",
+   "source_id": "pahc.source.ignatius-letters",
+   "locus": "Smyrnaeans 8 (not lawful without the bishop to baptize - institutional only, no procedure)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "IGNATIUS",
+    "Epistle to the Smyrnæans: Shorter and Longer Versions",
+    "Chapter VIII.—Let nothing be done without the bishop."
+   ],
+   "lines": "8269-8311",
+   "trimmed": false,
+   "text": "Chapter VIII.—Let nothing be done without the bishop. See that ye all follow the bishop, even as Jesus Christ does the Father, and the presbytery as ye would the apostles; and reverence the deacons, as being the institution Or, “command.” of God. Let no man do anything connected with the Church without the bishop. Let that be deemed a proper Or, “firm.” Eucharist, which is [administered] either by the bishop, or by one to whom he has entrusted it. Wherever the bishop shall appear, there let the multitude [of the people] also be; even as, wherever Jesus Christ is, there is the Catholic Church. It is not lawful without the bishop either to baptize or to celebrate a love-feast; but whatsoever he shall approve of, that is also pleasing to God, so that everything that is done may be secure and valid. Or, “firm.” See that ye all follow the bishop, even as Christ Jesus does the Father, and the presbytery as ye would the apostles. Do ye also reverence the deacons, as those that carry out [through their office] the appointment of God. Let no man do anything connected with the Church without the bishop. Let that be deemed a proper Or, “firm.” Eucharist, which is [administered] either by the bishop, or by one to whom he has entrusted it. Wherever the bishop shall appear, there let the multitude [of the people] also be; even as where Christ is, there does all the heavenly host stand by, waiting upon Him as the Chief Captain of the Lord’s might, and the Governor of every intelligent nature. It is not lawful without the bishop either to baptize, or to offer, or to present sacrifice, or to celebrate a love-feast. Some refer the words to the Lord’s Supper. But that which seems good to him, is also well-pleasing to God, that everything ye do may be secure and valid."
+  },
+  {
+   "record_id": "pahc.term.two-ways",
+   "source_id": "pahc.source.didache",
+   "locus": "1-6 (the schema itself; 'There are two ways, one of life and one of death')",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles"
+   ],
+   "lines": "12696-12904",
+   "trimmed": true,
+   "text": "Chapter I.—The Two Ways; The First Commandment. 1. There are two ways, This phrase connects the book with the Duæ Viæ ; see Introductory Notice. Barnabas has “light” and “darkness” for “life” and “death.” one of life and one of death; Deut. xxx. 15, 19 ; Jer. xxi. 8 ; Matt. vii. 13, 14 but a great difference between the two ways. 2. The way of life, then, is this: First, thou shalt love God Comp. Deut. vi. 5 , which is fully cited in Apostolic Constitutions , vii. 2, though the verb here is more exactly cited from LXX. who made thee; second, thy neighbour as thyself; Lev. xix. 18 ; Matt. xxii. 37, 39 . Comp. Mark xii. 30, 31 and all things whatsoever thou wouldst should not occur to thee, thou also to another do not do. Comp. Tobit iv. 15 ; and Matt. vii. 12 ; Luke vi. 31 3. And of these sayings These Old-Testament commands are thus taught by the Lord. the teaching is this: Bless them that curse you, and pray for your enemies, and fast for them that persecute you. Matt. v. 44 . But the last clause is added, and is of unknown origin; not found in Apostolic Constitutions For what thank is there , if ye love them that love you? Do not also the Gentiles do the same? Matt. v. 46, 47 ; Luke vi. 32 . The two passages are combined. But do ye love them that hate you; and ye shall not have an enemy. So Apostolic Constitutions . Comp. 1 Pet. iii. 13 4. Abstain thou from fleshly and worldly lusts. 1 Pet. ii. 11 . The Codex has σωματικῶν , “bodily;” but editors correct to κοσμ ικῶν If one give thee a blow upon thy right cheek, turn to him the other also; Matt. v. 39 ; Luke vi. 29. and thou shalt be perfect. If one impress thee for one mile, go with him two. Matt. v. 41 If one take away thy cloak, give him also thy coat. Matt. v. 40 ; Luke vi. 29 If one take from thee thine own, ask it not back, Luke vi. 30 . The last clause is a peculiar addition: “art not able,” since thou art a Christian; otherwise it is a commonplace observation. for indeed thou art not able. 5. Give to every one that asketh thee, and ask it not back; Luke vi. 30 . The rest of the sentence is explained by the parallel passage in Apostolic Constitutions , which cites Matt. v. 45 . for the Father willeth that to all should be given of our own blessings (free gifts). Bryennios finds"
+  },
+  {
+   "record_id": "pahc.term.two-ways",
+   "source_id": "pahc.source.barnabas",
+   "locus": "18-20 (independent witness that the schema circulated more widely than the Didache's own redaction)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "BARNABAS",
+    "The Epistle of Barnabas"
+   ],
+   "lines": "13135-13286",
+   "trimmed": true,
+   "text": "Chapter XVIII.—Second part of the epistle. The two ways. But let us now pass to another sort of knowledge and doctrine. There are two ways of doctrine and authority, the one of light, and the other of darkness. But there is a great difference between these two ways. For over one are stationed the light-bringing angels of God, but over the other the angels Comp. 2 Cor. xii. 7 . of Satan. And He indeed (i.e., God) is Lord for ever and ever, but he (i.e., Satan) is prince of the time Cod. Sin. reads, “of the present time of iniquity.” of iniquity. Chapter XIX.—The way of light. The way of light, then, is as follows. If any one desires to travel to the appointed place, he must be zealous in his works. The knowledge, therefore, which is given to us for the purpose of walking in this way, is the following. Thou shalt love Him that created thee: Cod. Sin. inserts, “Thou shalt fear Him that formed thee.” thou shalt glorify Him that redeemed thee from death. Thou shalt be simple in heart, and rich in spirit. Thou shalt not join thyself to those who walk in the way of death. Thou shalt hate doing what is unpleasing to God: thou shalt hate all hypocrisy. Thou shalt not forsake the commandments of the Lord. Thou shalt not exalt thyself, but shalt be of a lowly mind. Cod. Sin. adds, “in all things.” Thou shalt not take glory to thyself. Thou shalt not take evil counsel against thy neighbour. Thou shalt not allow over-boldness to enter into thy soul. Literally, “shalt not give insolence to thy soul.” Thou shalt not commit fornication: thou shalt not commit adultery: thou shalt not be a corrupter of youth. Thou shalt not let the word of God issue from thy lips with any kind of impurity. “That is, while proclaiming the Gospel, thou shalt not in any way be of corrupt morals.”— Hefele . Thou shalt not accept persons when thou reprovest any one for transgression. Thou shalt be meek: thou shalt be peaceable. Thou shalt tremble at the words which thou hearest. Isa. lxvi. 2 . All the preceding clauses are given in Cod. Sin. in distinct lines. Thou shalt not be mindful of evil against thy brother. Thou shalt not be of doubtful mind Comp. Jas. i. 8 . as to whether a thing shall be or not. Thou shalt not take the name Cod. Sin. has “thy name,” but this is corrected as above. of the Lord in vain. Thou shalt love thy neighbour more than thine own soul. Cod. Sin. corrects to, “as thine own soul.” Thou shalt not slay"
+  },
+  {
+   "record_id": "pahc.witness.coming-to-belief",
+   "source_id": "pahc.source.justin-dialogue",
+   "locus": "8 (the philosopher's own account of his path toward belief)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "JUSTIN MARTYR",
+    "Dialogue with Trypho",
+    "Chapter VIII.—Justin by his colloquy is kindled with love to Christ."
+   ],
+   "lines": "17846-17900",
+   "trimmed": true,
+   "text": "Chapter VIII.—Justin by his colloquy is kindled with love to Christ. “When he had spoken these and many other things, which there is no time for mentioning at present, he went away, bidding me attend to them; and I have not seen him since. But straightway a flame was kindled in my soul; and a love of the prophets, and of those men who are friends of Christ, possessed me; and whilst revolving his words in my mind, I found this philosophy alone to be safe and profitable. Thus, and for this reason, I am a philosopher. Moreover, I would wish that all, making a resolution similar to my own, do not keep themselves away from the words of the Saviour. For they possess a terrible power in themselves, and are sufficient to inspire those who turn aside from the path of rectitude with awe; while the sweetest rest is afforded those who make a diligent practice of them. If, then, you have any concern for yourself, and if you are eagerly looking for salvation, and if you believe in God, you may—since you are not indifferent to the matter According to one interpretation, this clause is applied to God: “If you believe in God, seeing He is not indifferent to the matter,” etc. Maranus says that it means: A Jew who reads so much of Christ in the Old Testament, cannot be indifferent to the things which pertain to Him. —become acquainted with the Christ of God, and, after being initiated, Literally: having become perfect. Some refer the words to perfection of character; some initiation by baptism. live a happy life.” When I had said this, my beloved friends Latin version, “beloved Pompeius.” those who were with Trypho laughed; but he, smiling, says, “I approve of your other remarks, and admire the eagerness with which you study divine things; but it were better for you still to abide in the philosophy of Plato, or of some other man, cultivating endurance, self-control, and moderation, rather than be deceived by false words, and follow the opinions of men of no reputation. For if you remain in that mode of philosophy, and live blamelessly, a hope of a better destiny were left to you; but when you have forsaken God, and reposed confidence in man, what safety still awaits you? If, then, you are willing to listen to me (for I have already considered you a friend), first be circumcised, then observe what ordinances have been enacted with respect to the Sabbath, and the feasts, and the new moons of God; and, in a word, do all things which have been written in the law: and then perhaps you shall obtain mercy"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "pahc.limit.ordinary-majority",
+   "source_id": "pahc.core.house-church",
+   "reason": "passage not located: the cited record is a project record, not a vendored text"
+  }
+ ]
+}

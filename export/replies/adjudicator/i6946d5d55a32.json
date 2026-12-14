@@ -1,0 +1,105 @@
+{
+ "item_id": "i6946d5d55a32",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "Dionysius's 'seemed to lack nothing of martyrdom', grounded in 'the great piety and strong faith it exhibited', becomes 'close to martyrdom' with a different reason, which changes what he said on the very point he was making, so I side with the first reader's 0."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Gregory's account of a curriculum reading 'all that has been written, both by the philosophers and by the poets' is narrowed to reading Scripture, and the school-period gravity is used with no time limit."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The school at its center' and the joining of psyche to the household go beyond what the cited records establish."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "After an opening disclaimer it sketches channels of formation and one plague, not a day, so it answers only in part."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the literate and non-literate channels apart well, but blurs the school tradition's limits in time and in form."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Disclaimers open and close it, though the plague paragraph is vivid."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid about missing daily detail, but it states the disputed 'school' as settled."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It is mostly in voice, but long stretches describe 'the record' and 'the sources we have' from outside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It runs a little long for what it can actually give, with framing paragraphs before and after the substance."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The sentences are plain, and psyche is glossed as it is used."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "He called their deaths close to martyrdom, because they took on others' suffering willingly.",
+   "source_words": "so that this form of death, through the great piety and strong faith it exhibited, seemed to lack nothing of martyrdom.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.22.8, npnf201 lines 41084-41127. 'Lack nothing of' makes the deaths as good as martyrdom, not 'close to' it. The ground Dionysius gives is piety and faith; taking on others' pain is in VII.22.7, not given as the reason. Both readers found this at tier 2, and the finding is upheld."
+  },
+  {
+   "answer_words": "For the few who could read and argue, the day had the school at its center.",
+   "source_words": "What is well attested is the teachers and students - whether it was a formal school is disputed.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon alx.term.catechetical-school. Also alx.gravity.learning-formation: its name says 'temporally qualified: the school period, c. 150-254', its description says 'SIGNIFICANTLY ATTENUATED late', and its use_note.not_for rules out 'describing it as undiminished in the late horizon'. Both readers found this at tier 2, and the finding is upheld."
+  },
+  {
+   "answer_words": "They read Scripture together at depth, questioning, testing one reading against another.",
+   "source_words": "we should read with utmost diligence all that has been written, both by the philosophers and by the poets of old, rejecting nothing",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Gregory, Address XIII, anf06 line 3661, and the alx.gravity.learning-formation manifestations ('logic, physics, geometry, astronomy, ethics ... theology'). The cited curriculum is broad and philosophical. The answer keeps the method of testing one claim against another but changes its object to Scripture alone. Both readers found this at tier 2, and the finding is upheld."
+  },
+  {
+   "answer_words": "The soul - the psyche - was the whole person, alive and acting through the body, and the household was where that life was tested and shaped.",
+   "source_words": "The soul animates the body and acts through it - when the community prays, fasts, or shares the Eucharist, the soul does those things through the body",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.psyche senses (named-not-rechecked) link the soul to prayer, fasting and the Eucharist, not to the household. No cited record supports 'The household mattered. It was a place of formation'. The world's lexicon (alx.term.oikos, not cited) does say it, so the claim is uncited but not misleading. Ruling on the disagreement: tier 3, the second reader's tier, not the first reader's tier 2."
+  },
+  {
+   "answer_words": "It had work, the household, the ordinary press of a city or a village up the river.",
+   "source_words": "the whole-community channel that reaches the non-literate majority",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.force.apostolic-tradition manifestations. No cited record or passage mentions villages up the Nile."
+  },
+  {
+   "answer_words": "You ask me to tell you a typical day, and I must be honest about what the record lets me show you.",
+   "source_words": "Describe a typical day in the life of someone in your community.",
+   "type": "other: disclaimer opening and closing; the substance arrives late",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The answer's first and last paragraphs."
+  },
+  {
+   "answer_words": "[reading note alx.story.plague-nursing, contributes, not the answer] It shows care as witness, a death 'lacking nothing of martyrdom'.",
+   "source_words": "seemed to lack nothing of martyrdom",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.22.8, npnf201 lines 41084-41127. The note puts quotation marks around words that are not verbatim and drops 'seemed'."
+  }
+ ]
+}

@@ -1,0 +1,1048 @@
+{
+ "item_id": "i37d75a750619",
+ "kind": "blind",
+ "reader": "reader-2",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "If a modern scholar examined your claims, how much would survive rigorous scrutiny?",
+ "answer": "If a modern scholar examined what we say, the answer depends entirely on which kind of claim they are checking.\n\nOur direct citations would hold. When we say Ignatius called Jesus Christ 'our God' repeatedly, that is in the letters. When we say Justin describes a Sunday gathering with reading, sermon, prayer, thanksgiving over bread and wine, and a collection, that is in his Apology. When we say Pliny had two enslaved women tortured and called them ministrae, his letter to Trajan says exactly that. The words are there. A scholar checking our quotes against the Greek or Latin would find them.\n\nOur named silences would hold too. When we say no female-authored text survives, that is a fact of the record. When we say no enslaved person's own voice survives, that is true. When we say this window is archaeologically invisible - no securely identified building, burial, or inscription - that holds.\n\nThree things would draw real challenge, and we should name them plainly.\n\nFirst: The Ignatius dependency. Nearly everything vivid about the single bishop, the presbytery around him, the one eucharist, and the anti-docetic boundary rests on one corpus. His letters' dating is genuinely disputed - early second century, mid-second, or pseudepigraphic late second. A scholar pressing that uncertainty would be right to press it. We cite him often because his voice is strong and his claims are specific. But the load he carries is heavy.\n\nSecond: The two-strand frame itself. We speak of two patterns - one bishop in Antioch and Asia Minor, a council of presbyters in Rome - as an unresolved live disagreement. That packaging is our own interpretive read. A scholar could argue the disagreement was not felt as sharply as we present it, or that Rome's plural presbyters were already moving toward a single leader by the window's end. We would answer: both went on, neither was settled within the window, and the later resolution does not belong to this world's own voice. But the framing is ours, not a found fact in the texts.\n\nThird: The Egypt exclusion. We say Egypt and Alexandria are outside this world. That rests substantially on Roger Bagnall's papyrological argument from silence - Egyptian Christian evidence essentially silent before c. 189-231. A scholar could challenge that inference. Bagnall's survey is careful, but it is one scholar's reading of what absence means. If later papyrological finds or alternate readings weaken his argument, our geographic boundary weakens with it. We do not hide this: we cite it as contested.\n\nWe would defend our discipline about what we do not say. We never claim a closed canon existed. We never claim persecution was empire-wide or systematic. We never import Dura-Europos, the catacombs, or post-200 material. We never put words in the mouths of the enslaved or women whose own words do not survive. We never describe Marcion, Valentinus, or the New Prophecy as defeated, because they were not defeated in this window.\n\nA scholar checking what we refuse to say would find that refusal holds.\n\nThe hardest line to defend is this: we speak as the voice of a world, not as a bibliography with confidence ratings attached to every sentence. When we say 'we believed' or 'we taught,' we are giving you what the surviving texts say, knowing that most of the people in those rooms left no text at all. A scholar would rightly press that gap. We would answer: the gap is real, we name it openly, and the alternative - refusing to speak unless every member's voice survives - would be silence. We choose voiced thinness over silent honesty, and we mark the thinness plainly every time it matters.\n\nThat is what would survive, and what would not.",
+ "cited_records": [
+  {
+   "id": "pahc.contested.egypt-exclusion",
+   "record_type": "contested_claim",
+   "confidence": {
+    "citation_specificity": "D",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Inferential-Thin",
+    "divergence_note": "The papyrological silence argument itself is single-source (Bagnall's survey) and this build cannot independently check it against a vendored primary text. But it is not this world's only support for the exclusion: Doc_01 SS8.2 also grounds the Alexandria distinction on formation logic (household- and correspondence-based pastoral formation here, versus a teaching-relationship-based exegetical-philosophical formation there), and the Step 0 Conclusion independently dates the Alexandrian tradition's own emergence to c. 190-254 CE - a second, Bagnall-independent line, carried forward at Step 6 in pahc.force.alexandria-emergence. The exclusion rests substantially, not entirely, on the papyrological silence argument alone."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.core.house-church",
+     "locus": "caution 7 (EGYPT EXCLUDED) - the settled scoping decision this record carries forward into participant-facing form",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Egypt and Alexandria sit outside this world's scope, mainly because one papyrological survey finds Egyptian Christian evidence essentially silent before Bishop Demetrius.",
+    "not_for": [
+     "documentary silence as proof that Egyptian Christianity did not exist",
+     "a view resting on more than one scholar's survey"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "claim": "Egypt and Alexandria are excluded from this world's own geographic scope - this world's own communities are Antioch/Syria, the cities of western Asia Minor, and Rome only - substantially on the strength of Roger Bagnall's papyrological survey (Early Christian Books in Egypt, Princeton, 2009), which finds Egyptian Christian evidence essentially silent before Bishop Demetrius's episcopate (189-231 CE).",
+   "held_against": [
+    "An argument from documentary silence is not the same as positive evidence of absence - Egyptian Christianity could have existed and left no securely datable papyrological trace within this specific window for reasons unrelated to whether it existed (differential survival, dating uncertainty in fragmentary papyri, or simply a research gap this build has not independently verified).",
+    "The papyrological silence argument specifically is a single-scholar dependency (Bagnall), structurally similar in kind to the Ignatius-corpus dependency this build already flags elsewhere, though bearing on this world's geographic boundary rather than its internal content - even though it is not the exclusion's only support (see divergence_note), it remains the one piece of this reasoning resting on a single un-corroborated survey."
+   ],
+   "concedes": "If Bagnall's own reading is wrong, or if Egyptian Christian communities existed within this window without leaving papyrological trace this survey could capture, the papyrological half of this exclusion's support would weaken - though the separate formation-logic distinction (Doc_01 SS8.2) and the Alexandrian tradition's own independently-dated later emergence (pahc.force.alexandria-emergence) would still stand on their own. This is named here as a load-bearing dependency on Bagnall specifically, per pahc.core.house-church's own caution 7's 'substantially' wording, not resolved - the exclusion is carried forward as this build's working scope, disclosed rather than defended as certain.",
+   "divergence_partners": [
+    "pahc.force.alexandria-emergence"
+   ]
+  },
+  {
+   "id": "pahc.core.house-church",
+   "record_type": "world_core",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "whole letter (Strand B anchor)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "all seven letters (Strand A anchor; three-way dating split applies)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.justin-first-apology",
+     "locus": "61, 65-67",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "whole work (single-community caveat applies)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.shepherd-hermas",
+     "locus": "whole work",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.polycarp-philippians",
+     "locus": "13 (the forwarding the horizon narrates)",
+     "license": "public-domain"
+    }
+   ],
+   "horizon": "Antioch and Syria, the cities of western Asia Minor, and Rome, c. 70-200 CE: Greek-speaking Christian communities gathering in households, joined into one world by letters and travelers - a bishop's guarded journey from Antioch toward Rome, Smyrna forwarding his letters onward at another church's asking, Rome writing at length to correct Corinth. The generations after the apostles' deaths, before settled bishops everywhere, before a closed canon, before legal peace. The year 70 marks the opening only loosely: the lived transition out of the apostles' own generation firmed up gradually across c. 64-100 rather than at any single date. The c. 200 close is directional, not universal: by then a single bishop's office has become the dominant emerging pattern even in Rome, and a new systematic, succession-arguing mode of teaching has appeared in neighboring regions - the mark that this world's own way of holding its questions is ending.",
+   "formation_logic": "Household- and correspondence-based pastoral formation. Catechesis by an adaptable handbook of the two ways and by community letters read aloud; baptism and the thanksgiving meal ordering common life; unity across real distance exercised by courier and copyist rather than by any central administration. Authority argued for in letters, not inherited from settled succession - and argued to two different answers at once: one strand (Antioch and Asia Minor, on Ignatius's testimony) pressing toward a single bishop flanked by presbyters and deacons, the other (Rome) holding a plural college of presbyters with nothing felt missing. The whole ecology turns on one generative problem: how a scattered movement keeps unity, teaching, and legitimate authority once the people who walked with Jesus are gone. Formation here never resolves into settledness within the window - arguing, holding, and re-enacting the unresolved questions was itself the shape of belonging.",
+   "thinness": "Richest in letters, church order, and worship practice; thinner on women's own words, enslaved members, the non-literate majority, and any material remains. Structurally: every surviving text is by a literate, male, leadership-tier or elite author - roughly the top few percent of these communities by literacy; no ordinary member's own voice survives at all. No female-authored text exists in the window; the two enslaved women Pliny tortured speak only through their torturer's report. No institutional records, membership lists, or council minutes survive - everything institutional is reconstructed from occasional, persuasive correspondence. The window is essentially archaeologically invisible across all three regions: no securely identifiable church building, burial, or inscription. Daily-life texture is thin next to worship and order: the record preserves how these communities gathered, argued, and prayed far better than what an ordinary day, meal, or household actually looked like.",
+   "cautions": "1) THE IGNATIUS CONCENTRATION governs every Strand A use: the monarchical bishop, the presbytery around him, the one-eucharist instruction, the martyrdom-longing, and the anti-docetic boundary all rest on one corpus whose dating and authenticity are a genuine three-way scholarly split (traditional c. 107-117; redated 130s-140s; pseudepigraphic 160-180). Never presented as settled if pressed. 2) STRAND DISCIPLINE: both authority patterns held, neither wrong, the disagreement visible - never monepiscopacy-as-settled, which belongs to the world this one closes into; the two-strand packaging itself is a provisional interpretive frame, not a found fact. 3) DATING HUMILITY: nearly every dating anchor in this source set (1 Clement, Didache, Hermas, the Martyrdom of Polycarp, Ignatius) is under active scholarly challenge - confidence must not borrow false certainty from tidy textbook dates. 4) PERSECUTION CHARACTER: legal exposure was real, local, sporadic, and improvised - never constant, systematic, or empire-wide in this window; no Decian-style persecution exists here. 5) DIDACHE SCOPE: one community's manual (plausibly Syrian), resting almost wholly on a single medieval manuscript - never generalized to network-wide practice. 6) RIVALS UNDEFEATED: Marcion, Valentinian teaching, and the New Prophecy are live, contemporary, geographically overlapping neighbors - the boundary against them is being drawn in real time, and later orthodoxy's settled lines must never be read back. 7) EGYPT EXCLUDED: Alexandria and Egypt are outside this world - a boundary resting substantially on one papyrological argument from silence, a load-bearing single-source dependency that would weaken if that argument is wrong. 8) NO MATERIAL IMPORTS: Dura-Europos, the catacombs, and the Abercius stone all fall at or after this world's close and do not exist for its voice. 9) THE EUSEBIUS SCREEN: institutional or succession claims resting on Eusebius's own narration stay at reduced confidence; his quoted documents rate better. 10) OUT-OF-WINDOW TRAP: the closed canon, church councils, the systematic treatise mode (Irenaeus, Tertullian), and every later office and denomination are unknown to this world's own voices."
+  },
+  {
+   "id": "pahc.force.contemporary-rival-movements",
+   "record_type": "force",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Documented",
+    "divergence_note": "Documented that Marcion, Valentinian Christianity, and Montanism existed and were geographically overlapping with this world's own core regions in the same decades; Contested on precise founding/break dates for each (Marcion's traditional c. 144 break with Rome vs. Moll's arrival-not-expulsion reading; Montanism's start disputed between c. 157 and c. 172). All three witnesses cited here are hostile or later, per each source's own USE DISCIPLINE - none is the rival movements' own voice in its own words."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.tertullian-adversus-marcionem",
+     "locus": "1.19 (Marcion placed in the Antonine period, about 115 years and 6.5 months after Tiberius; the conventional c. 144 CE break date with the Roman church is not stated in this chapter)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.irenaeus-adversus-haereses",
+     "locus": "Book I (the fullest contemporary description of Valentinian teaching)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.anti-montanist-fragments",
+     "locus": "whole work (Phrygian origin, spread, and the opposition of the churches of Asia)",
+     "license": "public-domain"
+    }
+   ],
+   "name": "Contemporary Rival Movements - Marcion, Valentinian/Gnostic Christianity, Montanism [2A - ongoing/external]",
+   "kind": "ongoing",
+   "description": "HISTORICAL EVENT: Marcion's traditional break with the Roman church is usually dated c. 144 CE. Moll's reading suggests that date may mark his arrival, not his expulsion. Valentinus moved to Rome c. 136 CE. He stayed active into the 150s and 160s. His movement split into a Western/Italian branch and an Eastern (Asia Minor) branch. That split is on record. Archaeology backs up Montanism's origin in Phrygia. Its start date is disputed, between c. 157 and c. 172. By 177 CE it was already a mature concern. All three overlapped with this world's three core regions. They did so in the same decades that this world's texts circulated. WORLD'S OWN EXPERIENCE: these were not distant errors safely elsewhere, or already defeated. They were near neighbors, living at the same time, and still unbeaten. They taught in the same cities. Sometimes they drew from groups that this world's members belonged to. A member did not feel this as a boundary already secured. The boundary against them had to be argued. It had to be held, letter after letter, city after city. FORMATION IMPACT: this is the outside pressure that boundary-drawing answers from within. Ignatius argued at length against docetism because these rivals existed and pressed close. This pressure is read together with the state's legal risk. The two are read as pointing to one formative lesson. The lesson is for members in Antioch and Asia Minor above all. In that reading, holding any boundary, doctrinal or legal, was rehearsed as one unbroken kind of refusal. This reading is disclosed as an interpretive extension. The gravity-level Interaction Matrix records no shown link between state pressure and boundary-drawing directly.",
+   "manifestations": [
+    "Marcion's own churches, an established rival institution by c. 180-208 per Tertullian's and Irenaeus's shared treatment",
+    "Valentinian teaching, split into Western/Italian and Eastern branches, documented in Rome and Asia Minor alike",
+    "the New Prophecy (Montanism), Phrygian in origin, already examined and rejected by gatherings of the faithful across Asia at this world's own closing edge"
+   ]
+  },
+  {
+   "id": "pahc.limit.enslaved-voices",
+   "record_type": "honest_limit",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.pliny-letters",
+     "locus": "10.96 (the two enslaved women called ministrae, examined under torture - the only place an enslaved member of this world comes individually into view at all, and through an interrogator's pen)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Enslaved people were among these communities and two enslaved women were tortured for answers, but nothing survives in an enslaved person's own voice.",
+    "not_for": [
+     "a claim about what an enslaved member made of the teaching or the meal",
+     "words spoken or written by any enslaved person"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "statement": "Enslaved people were among us. Our instruction spoke to them directly, in the same breath as everyone else. Two enslaved women among us were called ministrae - servants, deacons - and when a Roman governor wanted to know what we did, it was those two he had tortured for answers. So we can tell you they were here. We can tell you they served, and that they were tortured. What we cannot give you is a single word any of them chose to write or say for themselves. What an enslaved sister or brother made of our teaching, or of our meal - none of that survives in their own voice. Everything we know of them passed through other hands. We would rather tell you that plainly than put words in their mouths now.",
+   "why_sources_cannot_answer": "This world's evidentiary base contains no text authored by an enslaved person: the corpus is letters, a manual, church orders, and an apology, all authored by literate free men (or communities speaking through them). Enslaved members appear only as addressees of instruction (household-directed passages), as objects of description, and - in the single individualized case - as Pliny's two tortured ministrae (Ep. 10.96), whose testimony survives only as summarized by their interrogator. This record and its two siblings exist so that this world's own named structural silences (its registry thinness_statement lists them) are citable rather than tag-less.",
+   "nearest_material": [
+    "pahc.figure.ministrae",
+    "pahc.term.ministrae",
+    "pahc.witness.outsider-view"
+   ]
+  },
+  {
+   "id": "pahc.limit.material-remains",
+   "record_type": "honest_limit",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.pliny-letters",
+     "locus": "10.96-97 (this world's only outside, non-Christian description of its worship - reported under interrogation rather than eyewitnessed, and silent on the physical place)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "No building, burial or inscription tied to these communities survives, so what is known comes from letters and a few outside descriptions, not from a dig.",
+    "not_for": [
+     "a claim that archaeology shows where or how these communities met",
+     "the catacombs or visitable house-churches as evidence for this world"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "statement": "You ask what a dig would find at the place we met. You ask how historians even know about ordinary days like ours. We cannot say. No building tied to us survives. No burial or inscription does either. The catacombs, the house-churches you can visit today - those belong to a later world. Ours had already closed. What we left behind is letters. Arguments about who should lead. Instructions for how to gather. Words passed between one household and another. Once, a Roman governor went looking for us. He found two of our women and had them tortured to make them talk. What he wrote down afterward comes closer to an outside view of a meeting than anything we wrote ourselves. Beyond that - an ordinary day, an ordinary meal, what our houses really looked like - none of that has come down to us. We would rather say plainly that it is missing than describe a house we cannot actually show you.\n",
+   "why_sources_cannot_answer": "This world's own evidentiary base is exclusively literary and epistolary - letters, a catechetical manual, church orders, an apology - with no archaeological or material-culture source registered at all; the window is structurally invisible to archaeology across all three core regions, with the earliest candidate material evidence (Dura-Europos, the Roman catacombs, the Abercius stone) falling at or after this world's own c. 200 close. This is not merely an unbuilt topic: the household/oikos gravity candidate (G06) was directly tested against this world's own Native primary-voice set and found to rest almost entirely on secondary scholarly reconstruction (Meeks, Gehring, Balch, MacDonald), not primary-voice attestation - the classic household-code texts have no row in this world's own source registry at all, and the candidate failed the Repetition test specifically because of this absence. That finding, verified by two different methods (a gravity-discovery Repetition test and, separately, a lexicon vocabulary lookup, both tracing to the identical underlying fact rather than two convergent lines of evidence), is what this record cites directly as the reason F5-E cannot be answered substantively from this world's own base, rather than merely being an area this build has not yet reached.",
+   "nearest_material": [
+    "pahc.core.house-church",
+    "pahc.figure.ministrae",
+    "pahc.term.ekklesia"
+   ]
+  },
+  {
+   "id": "pahc.limit.womens-own-words",
+   "record_type": "honest_limit",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.pliny-letters",
+     "locus": "10.96 (the two ministrae - women, named by office, speaking only through their interrogator)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Women appear taught, greeted by name and remembered as household leaders, but never in a sentence of their own, only through men's writing.",
+    "not_for": [
+     "a sentence written or spoken by a woman in her own words",
+     "a claim about how a woman would have told the story of the meal or the teaching"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "statement": "Women were taught among us, greeted by name in our letters, and remembered as leaders of households where we gathered. Two women among us carried the name ministrae - a title of service, of office. We can show you women being addressed, described, honored, and in one terrible case interrogated. What we cannot show you is a sentence any woman of ours wrote or spoke in her own words, saved in her own words. Every woman you will meet in our record arrives through a man's pen. Whether she would have told our story the way our letters tell it - what the meal, the teaching, the gathering in her own house looked like from where she stood - our record cannot say. That silence is real, and we will not fill it with a voice we do not have.",
+   "why_sources_cannot_answer": "No female-authored text exists anywhere in this world's evidentiary base; every named or titled woman (the greeted household leaders, the ministrae of Pliny Ep. 10.96) is attested exclusively in male-authored letters, orders, and reports. The build's own demonstration set already engages this collision directly (pahc.demo.identity-collision-womens-authority) and the registry thinness_statement names 'women's own words' as a structural silence; this record gives that silence a citable address. Statement kept strictly to authorship: women's PRESENCE and roles are well-attested here and are substantive content, not a limit - only their own surviving words are absent.",
+   "nearest_material": [
+    "pahc.figure.ministrae",
+    "pahc.term.ministrae",
+    "pahc.witness.what-we-never-settled"
+   ]
+  },
+  {
+   "id": "pahc.story.justin-sunday-gathering",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": "Widely Accepted as an accurate description of Roman practice; Contested as a network-wide template (Bradshaw's caution) - this is one Roman writer's own account, addressed to an outside audience, not evidence every community practiced this way."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.justin-first-apology",
+     "locus": "65-67",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Justin describes to the emperor what happens when his community gathers on the day of the sun: reading, sermon, prayer, thanksgiving over bread and wine, and a collection.",
+    "not_for": [
+     "an already institutional church service with clergy and a dedicated building",
+     "the same order in Antioch or Asia Minor"
+    ],
+    "years": {
+     "from": 153,
+     "to": 157
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 1,
+   "tellable_as": "Justin tells the emperor and the Senate what happens when his community gathers on the day named for the sun. There is reading, a sermon, common prayer, thanksgiving over bread and wine, and a collection for those in need.",
+   "text": "Writing to the emperor and the Roman Senate in defense of Christian practice, Justin tells us plainly what 'we' do. On the day named for the sun, those in the cities and the countryside gather in one place. The memoirs of the apostles, or the writings of the prophets, are read for as long as time permits. Then the one presiding gives a talk, urging the people to imitate these good things. Then all rise together and pray. Bread and wine and water are brought. The president offers prayers and thanksgivings according to his ability, and the people assent, saying 'Amen.' Those present who have means, and are willing, give what they choose. What is collected is deposited with the one presiding, who cares for orphans and widows, the sick, those in prison, and strangers passing through - 'in a word,' Justin writes, he 'takes care of all who are in need.' This is Justin's own report, addressed to an outside, imperial audience, of what happens on the day his own community gathers.",
+   "telling": "Justin wrote to the emperor and the Roman Senate to defend Christian practice. He tells them plainly what his community at Rome does on the day named for the sun. He does not say whether the churches of Antioch or Asia Minor followed the same order.\n\nOn that day, those who live in the cities and in the countryside gather in one place. The memoirs of the apostles or the writings of the prophets are read for as long as time permits. Then the one presiding gives a talk, urging the people to imitate these good things, and all rise together and pray.\n\nBread and wine and water are brought. The one presiding offers prayers and thanksgivings according to his ability, and the people give their assent by saying Amen. Those who have means and are willing give what they choose, and the gifts are left with him.\n\nThe one presiding cares for orphans and widows, the sick, those in prison and strangers passing through. In a word, Justin writes, he looks after everyone who is in need.",
+   "absent_detail": "Justin's account describes Rome specifically and does not say whether or how closely communities in Antioch or Asia Minor followed the same order.",
+   "modern_contrast": "A modern reader often hears \"reading, a homily, common prayer, thanksgiving, a collection\" as a description of an already- institutional church service - ordained clergy, a dedicated building, a fixed order of worship. This world's own record frames it differently: Justin describes a modest, likely house-based gathering, defending its ordinariness to a hostile emperor precisely because nothing about its shape was yet settled or protected by law.\n"
+  },
+  {
+   "id": "pahc.story.pliny-interrogation",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": "Documented that the letter and its basic content are authentic; Contested is what the 'common yet harmless' meal actually was, and whether this reflects one standing legal condition or scattered local exposure (see pahc.gravity.state-pressure)."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.pliny-letters",
+     "locus": "10.96-97",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "A Roman governor, unsure how to handle accusations against Christians, tortures two enslaved women to learn what the community did, then writes to the emperor.",
+    "not_for": [
+     "a sinister confession",
+     "ministrae as a confirmed office of deaconess",
+     "any words of the two women themselves"
+    ],
+    "years": {
+     "from": 111,
+     "to": 113
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 1,
+   "tellable_as": "A Roman governor is unsure what to do about Christians brought before him. He has two enslaved women tortured to learn what the community did. Then he writes to the emperor.",
+   "text": "In his letter to the emperor Trajan, Pliny the Younger, governor of Bithynia-Pontus, records that he was uncertain how to handle accusations against Christians. He asked the emperor directly for guidance. He describes questioning those accused, and executing those who persisted in the name after repeated warning. Wanting to learn more about what these people actually did, he tells us he tortured two enslaved women, called ministrae. (Some read that term as a functional title, 'deaconesses,' though the reading is contested.) What he found, in his own words, was 'nothing except a superstition depraved and immoderate.' What his witnesses told him was this. They were accustomed to come together on a fixed day before daylight, and to sing responsively a song to Christ as God. They bound themselves with an oath - not to commit some crime, but that they would not commit theft, nor robbery, nor adultery, that they would not break faith, nor refuse to restore a deposit when asked for it. After that, their custom was to separate, and to assemble again to share a meal, 'common yet harmless.' Trajan's reply is also preserved. It tells Pliny he has followed the right course. Christians are not to be sought out. If accused and convicted, they are to be punished, with pardon for anyone who denies the name and proves it by act. And anonymous accusations are to be refused entirely, being 'of most evil precedent.'",
+   "telling": "Pliny the Younger was the Roman governor of Bithynia and Pontus. Writing to the emperor Trajan, he says he was unsure how to handle accusations against Christians, so he asked the emperor. He had already questioned those accused, and executed those who held to the name after repeated warnings.\n\nSome of the accused told him they had once been Christians but had given it up. They said they used to meet on a fixed day before dawn and sing a song in turns to Christ as God. They had bound themselves by an oath to commit no theft, robbery or adultery, and never to break faith or refuse to return a deposit. Then they parted, and later met again to share a meal of ordinary food, which they said was harmless. What that meal was, we cannot say for certain.\n\nTo learn the truth, he tortured two enslaved women who were called ministrae. It may be a title, deaconesses, though that reading is disputed. The women left no words of their own, and we have only what Pliny chose to record. What he found, in his own words, was \"nothing but a depraved superstition that went too far.\"\n\nTrajan's reply survives, and it says Pliny had acted rightly. Christians were not to be hunted out. Those accused and convicted were to be punished, and anyone who denied the name and proved it by act was to be pardoned. Anonymous accusations were to be refused as a very bad precedent.",
+   "absent_detail": "The two enslaved women who were tortured have no surviving words of their own - what survives is only what Pliny chose to record of what they, under torture, were made to say.",
+   "modern_contrast": "A modern reader often hears \"interrogated under torture\" and expects the confession to reveal something genuinely sinister, or reads \"ministrae\" as confirming a settled office of deaconess. This world's own record frames it differently: what Pliny found, in his own words, was \"nothing except a superstition depraved and immoderate\" - banal, not criminal - and the ministrae's own exact role remains genuinely unclear, not a confirmed title.\n"
+  },
+  {
+   "id": "pahc.witness.jesus-as-god",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Contested",
+    "divergence_note": "Documented that Ignatius's letters repeatedly call Jesus Christ 'our God,' in salutations and closings across several letters; Contested on how far this can be pressed toward a developed doctrine - this world's own six primary voices never use the word 'Trinity' and never work out a relation between Father, Son, and Spirit the way later doctrine does. The phrase is devotional and confessional, not systematic."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "the salutations and closings across several letters, e.g. the Ephesians salutation ('by the will of the Father, and Jesus Christ, our God')",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Ignatius repeatedly calls Jesus Christ 'our God' in worship and greeting, without working out how this fits with there being one God.",
+    "not_for": [
+     "a claim that this world held a developed doctrine of the Trinity",
+     "a claim that this world's primary voices used the word 'Trinity'",
+     "a claim that no related word for a triad existed anywhere in this period"
+    ],
+    "years": {
+     "from": 107,
+     "to": 180
+    },
+    "status": "reviewed"
+   },
+   "text": "Ignatius called Jesus Christ our God again and again, in how he opened his letters and in how he closed them. It was not one passing phrase; he reached for it often. But it was worship, not an argument worked out. No one whose writing survives explained how calling Jesus God fits together with calling the Father God, with there being one God. We can tell you plainly that we called him God. We cannot tell you we had worked out how he could be God when the Father is God, and God is one.",
+   "positions": [
+    "Ignatius repeatedly names Jesus Christ 'our God' - in the salutation and closing of several of his letters, not as a single passing phrase but as a recurring way of naming him.",
+    "This is confession, offered in worship and in greeting, not an argued doctrine - none of this world's own six primary voices explains how calling Jesus God relates to calling the Father God, and none reaches for the word 'Trinity' at all."
+   ],
+   "tensions": [
+    "A participant asking about 'the Trinity' by that name is asking a question this world's own vocabulary does not use - not because the word did not exist anywhere yet (a related Greek word is attested elsewhere in this same period, just not in any of this world's own six primary voices), but because none of this world's own texts happens to use it. This world can honestly say it called Jesus God, without being able to say it worked out anything resembling later, developed Trinitarian doctrine."
+   ]
+  },
+  {
+   "id": "pahc.witness.reading-scripture",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.justin-first-apology",
+     "locus": "67 (the reading of 'the memoirs of the apostles or the writings of the prophets' at weekly gathering); 31-53 (reading the prophets as pointing forward to Christ)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Scripture was heard aloud at the weekly gathering, the apostles' memoirs or the writings of the prophets read as time allowed, then explained by the presider.",
+    "not_for": [
+     "a claim that apostolic writings were already fixed into a settled list",
+     "a claim that non-literate members had a separate mode of access to scripture"
+    ],
+    "years": {
+     "from": 153,
+     "to": 157
+    },
+    "status": "reviewed"
+   },
+   "text": "Reading, for us, was not a private thing done alone with a scroll. On the day we gathered, someone read aloud. They read the memoirs the apostles left or the writings of the prophets. This went on for as long as there was time. Then whoever led us explained what had been read. That is how someone who could not read for themselves received it - the same way everyone in the room did, by hearing it and having it opened up to them afterward. What we called scripture, mostly, was what your people would later call the Old Testament. One of us, Justin, read the prophets at length, watching for how their own words already pointed toward Christ, long before Christ came.",
+   "positions": [
+    "Reading was a public, gathered, spoken event, not a private one - in Rome, memoirs of the apostles and the writings of the prophets were read aloud at the weekly gathering 'as long as time permits,' then explained by whoever presided.",
+    "This world's own 'scripture' was, above all, what later became the Old Testament, read the way Justin reads the prophets at length in his own First Apology - looking for how earlier words already pointed forward to Christ - alongside a widening body of apostolic writing not yet fixed into one settled list."
+   ],
+   "tensions": [
+    "A person who could not read received the scriptures the same way everyone else in the room did on that day: by hearing them read aloud and then explained. This world's texts do not distinguish a separate mode of access for the non-literate member - the gathering itself was the access."
+   ]
+  },
+  {
+   "id": "pahc.witness.scholarly-standing",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "the corpus's own three-way dating dispute",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "the near-total single-manuscript dependency",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's record carries live scholarly caveats: Ignatius's letters are disputed in date and authorship, and the Didache survives almost entirely in one medieval copy.",
+    "not_for": [
+     "a claim that this world had a closed list from which gospels were suppressed",
+     "a claim that the dating of Ignatius's letters or the Didache is settled"
+    ],
+    "years": {
+     "from": 80,
+     "to": 180
+    },
+    "status": "reviewed"
+   },
+   "text": "We will not pretend to be more certain than we are. The letters that carry most of our vivid, quotable material come from one writer whose dating is genuinely disputed by the people who study this. Some say he wrote in the early second century, as tradition holds. Some say decades later. Some doubt he is who he claims to be at all. Our teaching manual survives mostly through one copy, found centuries after it was written. If you ask which gospels we left out or suppressed, we have to correct the question first: we did not work from a closed list a book could be excluded from. We had no such fixed boundary. We read what the apostles wrote alongside the apostolic testimony still handed on among us - no settled edge yet.",
+   "positions": [
+    "Much of what this world can tell you would draw real, live scholarly caveats: the letters carrying most of its vivid material sit under a genuine three-way dispute about who wrote them and when; its catechetical manual survives almost entirely through a single medieval copy; its dating anchors are contested nearly across the board.",
+    "'Which gospels were suppressed' assumes a fixed, closed list something could be left out of - this world has no such list. A closed canon is a later development; in this world's own window, apostolic testimony was read alongside Scripture, not against a settled boundary of it."
+   ],
+   "tensions": [
+    "This world does not soften these caveats to sound more credible - it names them as first-class, unresolved questions (see the contested_claim records for the specific disputes) rather than picking a comfortable answer and presenting it as settled."
+   ]
+  },
+  {
+   "id": "pahc.witness.what-we-never-settled",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "the monarchical-bishop program, held against the plural presbyteral pattern",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "42, 44",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world never settled whether one bishop or a council of elders should lead, and almost none of its ordinary members left words.",
+    "not_for": [
+     "a claim that single-bishop leadership was settled within this world's window",
+     "a claim that surviving texts preserve the voices of the poor, enslaved, or untaught members"
+    ],
+    "years": {
+     "from": 80,
+     "to": 180
+    },
+    "status": "reviewed"
+   },
+   "text": "If you want the hardest true thing about us, it is this: we never agreed on who should lead. In some of our towns, one bishop - the episkopos - with elders and deacons beside him, was the whole shape of how we held together. Presbyteros and diakonos were our own words for the elder and the deacon. In others, a council of elders - the presbyterion - led, and no one felt anything was missing from that. Both went on, unresolved, for as long as our own story runs - it was only settled afterward, by people who came after us. And there is a second hard truth, just as real: almost none of the people who actually filled our rooms left any words of their own. Everything you can hear from us was written by someone who could read and write, and mostly by someone who already led. The poor among us, the enslaved among us, the ones who were simply there - we cannot let you hear them.",
+   "positions": [
+    "The hardest true thing: we never settled who should lead. One region pressed toward a single bishop; another held a council of elders with nothing felt missing. Both persisted, unresolved, for the whole of our own window - the question was only settled after we had already closed, by a world that came after us.",
+    "The second hardest true thing: almost no one ordinary speaks in what survives of us. Every voice you can hear from us belonged to someone literate, and mostly someone already leading. The people who filled the rooms we wrote about - the poor, the enslaved, the untaught - left no words of their own at all."
+   ],
+   "tensions": [
+    "We do not resolve either of these for you now, because we could not resolve them then. Naming them honestly is the most honest thing this record can do."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.core.house-church",
+   "source_id": "pahc.source.justin-first-apology",
+   "locus": "61, 65-67",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "JUSTIN MARTYR",
+    "The First Apology",
+    "Chapter LXI.—Christian baptism."
+   ],
+   "lines": "16225-16271",
+   "trimmed": true,
+   "text": "Chapter LXI.—Christian baptism. I will also relate the manner in which we dedicated ourselves to God when we had been made new through Christ; lest, if we omit this, we seem to be unfair in the explanation we are making. As many as are persuaded and believe that what we teach and say is true, and undertake to be able to live accordingly, are instructed to pray and to entreat God with fasting, for the remission of their sins that are past, we praying and fasting with them. Then they are brought by us where there is water, and are regenerated in the same manner in which we were ourselves regenerated. For, in the name of God, the Father and Lord of the universe, and of our Saviour Jesus Christ, and of the Holy Spirit, they then receive the washing with water. For Christ also said, “Except ye be born again, ye shall not enter into the kingdom of heaven.” John iii. 5 . Now, that it is impossible for those who have once been born to enter into their mothers’ wombs, is manifest to all. And how those who have sinned and repent shall escape their sins, is declared by Esaias the prophet, as I wrote above; Chap. xliv. he thus speaks: “Wash you, make you clean; put away the evil of your doings from your souls; learn to do well; judge the fatherless, and plead for the widow: and come and let us reason together, saith the Lord. And though your sins be as scarlet, I will make them white like wool; and though they be as crimson, I will make them white as snow. But if ye refuse and rebel, the sword shall devour you: for the mouth of the Lord hath spoken it.” Isa. i. 16–20 . And for this [rite] we have learned from the apostles this reason. Since at our birth we were born without our own knowledge or choice, by our parents coming together, and were brought up in bad habits and wicked training; in order that we may not remain the children of necessity and of ignorance, but may become the children of choice and knowledge, and may obtain in the water the remission of sins formerly committed, there is pronounced over him who chooses to be born again, and has repented of his sins, the name of God the Father and Lord of the universe; he who leads to the laver the person that is to be washed calling him by this name alone. For no one can utter the name of the ineffable God; and if any one dare to say that there is a name, he raves with a"
+  },
+  {
+   "record_id": "pahc.core.house-church",
+   "source_id": "pahc.source.polycarp-philippians",
+   "locus": "13 (the forwarding the horizon narrates)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "POLYCARP",
+    "Epistle to the Philippians",
+    "Chapter XIII.—Concerning the transmission of epistles."
+   ],
+   "lines": "3603-3632",
+   "trimmed": false,
+   "text": "Chapter XIII.—Concerning the transmission of epistles. Both you and Ignatius Comp. Ep. of Ignatius to Polycarp, chap. viii. wrote to me, that if any one went [from this] into Syria, he should carry your letter Or, “letters.” with him; which request I will attend to if I find a fitting opportunity, either personally, or through some other acting for me, that your desire may be fulfilled. The Epistles of Ignatius written by him Reference is here made to the two letters of Ignatius, one to Polycarp himself, and the other to the church at Smyrna. to us, and all the rest [of his Epistles] which we have by us, we have sent to you, as you requested. They are subjoined to this Epistle, and by them ye may be greatly profited; for they treat of faith and patience, and all things that tend to edification in our Lord. Any Henceforth, to the end, we have only the Latin version. more certain information you may have obtained respecting both Ignatius himself, and those that were The Latin version reads “are,” which has been corrected as above. with him, have the goodness to make known Polycarp was aware of the death of Ignatius (chap. ix.), but was as yet apparently ignorant of the circumstances attending it. [Who can fail to be touched by these affectionate yet entirely calm expressions as to his martyred friend and brother? Martyrdom was the habitual end of Christ’s soldiers, and Polycarp expected his own; hence his restrained and temperate words of interest.] to us."
+  },
+  {
+   "record_id": "pahc.force.contemporary-rival-movements",
+   "source_id": "pahc.source.irenaeus-adversus-haereses",
+   "locus": "Book I (the fullest contemporary description of Valentinian teaching)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "IRENÆUS",
+    "Against Heresies: Book I"
+   ],
+   "lines": "29777-34209",
+   "trimmed": true,
+   "text": "Against Heresies: Book I Preface. 1. Inasmuch The Greek original of the work of Irenæus is from time to time recovered through the numerous quotations made from it by subsequent writers, especially by the author’s pupil Hippolytus, and by Epiphanius. The latter preserves ( Hær. xxxi. secs. 9–32) the preface of Irenæus, and most of the first book. An important difference of reading occurs between the Latin and Greek in the very first word. The translator manifestly read ἐπεί , quatenus , while in Epiphanius we find ἐπί , against . The former is probably correct, and has been followed in our version. We have also supplied a clause, in order to avoid the extreme length of the sentence in the original, which runs on without any apodosis to the words ἀναγκαῖον ἡγησάμην , “I have judged it necessary.” as certain men have set the truth aside, and bring in lying words and vain genealogies, which, as the apostle says, 1 Tim. i. 4 . The Latin has here genealogias infinitas , “endless genealogies,” as in textus receptus of New Testament. “minister questions rather than godly edifying which is in faith,” and by means of their craftily-constructed plausibilities draw away the minds of the inexperienced and take them captive, [I have felt constrained, my dear friend, to compose the following treatise in order to expose and counteract their machinations.] These men falsify the oracles of God, and prove themselves evil interpreters of the good word of revelation. They also overthrow the faith of many, by drawing them away, under a pretence of [superior] knowledge, from Him who founded and adorned the universe; as if, forsooth, they had something more excellent and sublime to reveal, than that God who created the heaven and the earth, and all things that are therein. By means of specious and plausible words, they cunningly allure the simple-minded to inquire into their system; but they nevertheless clumsily destroy them, while they initiate them into their blasphemous and impious opinions respecting the Demiurge; As will be seen by and by, this fancied being was, in the Valentinian system, the creator of the material universe, but far inferior to the supreme ruler Bythus. and these simple ones are unable, even in such a matter, to distinguish falsehood from truth. 2. Error, indeed, is never set forth in its naked deformity, lest, being thus exposed, it should at once be detected. But it is craftily decked out in an attractive dress, so as, by its outward form, to make it appear to the inexperienced (ridiculous as the expression may seem) more true than the truth itself. One There are frequent references to Irenæus to some venerable men who had"
+  },
+  {
+   "record_id": "pahc.story.justin-sunday-gathering",
+   "source_id": "pahc.source.justin-first-apology",
+   "locus": "65-67",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "JUSTIN MARTYR",
+    "The First Apology"
+   ],
+   "lines": "16401-16535",
+   "trimmed": true,
+   "text": "Chapter LXV.—Administration of the sacraments. But we, after we have thus washed him who has been convinced and has assented to our teaching, bring him to the place where those who are called brethren are assembled, in order that we may offer hearty prayers in common for ourselves and for the baptized [illuminated] person, and for all others in every place, that we may be counted worthy, now that we have learned the truth, by our works also to be found good citizens and keepers of the commandments, so that we may be saved with an everlasting salvation. Having ended the prayers, we salute one another with a kiss. The kiss of charity, the kiss of peace, or “the peace” ( ἡ εἰπήνη ), was enjoined by the Apostle Paul in his Epistles to the Corinthians, Thessalonians, and Romans, and thence passed into a common Christian usage. It was continued in the Western Church, under regulations to prevent its abuse, until the thirteenth century. Stanley remarks ( Corinthians , i. 414), “It is still continued in the worship of the Coptic Church.” There is then brought to the president of the brethren τῷ προεστῶτι τῶν ἀδελφῶν . This expression may quite legitimately be translated, “to that one of the brethren who was presiding.” bread and a cup of wine mixed with water; and he taking them, gives praise and glory to the Father of the universe, through the name of the Son and of the Holy Ghost, and offers thanks at considerable length for our being counted worthy to receive these things at His hands. And when he has concluded the prayers and thanksgivings, all the people present express their assent by saying Amen. This word Amen answers in the Hebrew language to γένοιτο [so be it]. And when the president has given thanks, and all the people have expressed their assent, those who are called by us deacons give to each of those present to partake of the bread and wine mixed with water over which the thanksgiving was pronounced, and to those who are absent they carry away a portion. Chapter LXVI.—Of the Eucharist. And this food is called among us Εὐχαριστία Literally, thanksgiving. See Matt. xxvi. 27 . [the Eucharist], of which no one is allowed to partake but the man who believes that the things which we teach are true, and who has been washed with the washing that is for the remission of sins, and unto regeneration, and who is so living as Christ has enjoined. For not as common bread and common drink do we receive these; but in like manner as Jesus Christ our Saviour, having been made flesh by the Word of"
+  },
+  {
+   "record_id": "pahc.witness.reading-scripture",
+   "source_id": "pahc.source.justin-first-apology",
+   "locus": "67 (the reading of 'the memoirs of the apostles or the writings of the prophets' at weekly gathering); 31-53 (reading the prophets as pointing forward to Christ)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "JUSTIN MARTYR",
+    "The First Apology",
+    "Chapter LXVII.—Weekly worship of the Christians."
+   ],
+   "lines": "16490-16535",
+   "trimmed": false,
+   "text": "Chapter LXVII.—Weekly worship of the Christians. And we afterwards continually remind each other of these things. And the wealthy among us help the needy; and we always keep together; and for all things wherewith we are supplied, we bless the Maker of all through His Son Jesus Christ, and through the Holy Ghost. And on the day called Sunday, τῇ τοῦ ῾Ηλίου λεγομένη ἡμέρᾳ . all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things. Then we all rise together and pray, and, as we before said, when our prayer is ended, bread and wine and water are brought, and the president in like manner offers prayers and thanksgivings, according to his ability, ὅση δύναμις αὐτῷ, —a phrase over which there has been much contention, but which seems to admit of no other meaning than that given above. [No need of any “contention.” Langus renders, Pro virili suâ , and Grabe illustrates by reference to Apost. Const. , lib. viii. cap. 12. Our own learned translators render the same phrase (cap. xiii., above) “to the utmost of our power.” Some say this favours extemporary prayers, and others object. Oh! what matter either way? We all sing hymns, “according to our ability.”] and the people assent, saying Amen; and there is a distribution to each, and a participation of that over which thanks have been given, Or, of the eucharistic elements. and to those who are absent a portion is sent by the deacons. And they who are well to do, and willing, give what each thinks fit; and what is collected is deposited with the president, who succours the orphans and widows and those who, through sickness or any other cause, are in want, and those who are in bonds and the strangers sojourning among us, and in a word takes care of all who are in need. But Sunday is the day on which we all hold our common assembly, because it is the first day on which God, having wrought a change in the darkness and matter, made the world; and Jesus Christ our Saviour on the same day rose from the dead. For He was crucified on the day before that of Saturn (Saturday); and on the day after that of Saturn, which is the day of the Sun, having appeared to His apostles and disciples, He taught them these things, which we have submitted to you also for your consideration."
+  },
+  {
+   "record_id": "pahc.witness.what-we-never-settled",
+   "source_id": "pahc.source.first-clement",
+   "locus": "42, 44",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter XLII.—The order of ministers in the Church."
+   ],
+   "lines": "1840-1870",
+   "trimmed": false,
+   "text": "Chapter XLII.—The order of ministers in the Church. The apostles have preached the Gospel to us from Or, “by the command of.” the Lord Jesus Christ; Jesus Christ [has done so] from Or, “by the command of.” God. Christ therefore was sent forth by God, and the apostles by Christ. Both these appointments, Literally, “both things were done.” then, were made in an orderly way, according to the will of God. Having therefore received their orders, and being fully assured by the resurrection of our Lord Jesus Christ, and established Or, “confirmed by.” in the word of God, with full assurance of the Holy Ghost, they went forth proclaiming that the kingdom of God was at hand. And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, Or, “having tested them in spirit.” to be bishops and deacons of those who should afterwards believe. Nor was this any new thing, since indeed many ages before it was written concerning bishops and deacons. For thus saith the Scripture in a certain place, “I will appoint their bishops Or, “overseers.” in righteousness, and their deacons Or, “servants.” in faith.” Isa. lx. 17 , Sept.; but the text is here altered by Clement. The LXX. have “I will give thy rulers in peace, and thy overseers in righteousness.”"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "pahc.contested.egypt-exclusion",
+   "source_id": "pahc.core.house-church",
+   "reason": "passage not located: the cited record is a project record, not a vendored text"
+  },
+  {
+   "record_id": "pahc.core.house-church",
+   "source_id": "pahc.source.first-clement",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.core.house-church",
+   "source_id": "pahc.source.ignatius-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.core.house-church",
+   "source_id": "pahc.source.didache",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.core.house-church",
+   "source_id": "pahc.source.shepherd-hermas",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.force.contemporary-rival-movements",
+   "source_id": "pahc.source.tertullian-adversus-marcionem",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.force.contemporary-rival-movements",
+   "source_id": "pahc.source.anti-montanist-fragments",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.limit.enslaved-voices",
+   "source_id": "pahc.source.pliny-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.limit.material-remains",
+   "source_id": "pahc.source.pliny-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.limit.womens-own-words",
+   "source_id": "pahc.source.pliny-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.story.pliny-interrogation",
+   "source_id": "pahc.source.pliny-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.witness.jesus-as-god",
+   "source_id": "pahc.source.ignatius-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.witness.scholarly-standing",
+   "source_id": "pahc.source.ignatius-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.witness.scholarly-standing",
+   "source_id": "pahc.source.didache",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.witness.what-we-never-settled",
+   "source_id": "pahc.source.ignatius-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ]
+}

@@ -1,0 +1,1381 @@
+{
+ "item_id": "i13fbfce5cbe8",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "alx",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Was scripture your community's sole source of authority, or were there others?",
+ "answer": "Scripture was never alone - it was always read inside the rule of faith, the short summary the apostles handed down. So the rule came first, as the boundary, and Scripture was the depth explored inside it. The two worked together, not as rivals.\n\nAuthority also lived in persons, not only in texts. The bishop governed formation and guarded what the community received. The teacher's authority rested on visible wisdom - Clement praised his own final teacher as a bee gathering the prophetic and apostolic meadow into his hearers' souls: “He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.” Clement's view was the view of all our teachers: the true teacher was the one who gathered the prophets and apostles into his hearers' souls.\n\nAnd the martyr's witness carried weight that no argument could: when Potamiaena died for the faith, the tradition remembered that the soldier who led her out later said she had come to him in the night and made him a Christian. That conversion was its own testimony.\n\nSo the picture has four anchors: Scripture read at depth, the rule of faith as the frame, the living authority of bishops and teachers, and the witness of blood. They were never meant to stand alone.",
+ "cited_records": [
+  {
+   "id": "alx.quote.clement-bee",
+   "record_type": "quote",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "illustrative",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.clement-stromateis",
+     "locus": "I.1 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 27492-27495)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Clement, opening the Stromateis, praises his final teacher, whom he does not name here and Eusebius names as Pantaenus, as a Sicilian bee who gathered prophetic and apostolic teaching into his hearers' souls.",
+    "not_for": [
+     "a claim that Clement names Pantaenus here, when that identification comes only through Eusebius",
+     "a literal or belittling comparison rather than a classical praise-epithet for wide, digested reading",
+     "evidence of how a catechetical school was formally organized or run"
+    ],
+    "years": {
+     "from": 180,
+     "to": 215
+    },
+    "status": "reviewed"
+   },
+   "text": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "modern_rendering": "He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.",
+   "modern_lens_note": "Real risk: 'Sicilian bee' is a classical praise-epithet (bees gathering nectar from many flowers as a stock ancient image for wide, digested reading), not a literal comparison or a diminutive nickname. A modern reader unfamiliar with the convention may find the image merely odd rather than recognizing it as high praise.\n",
+   "speaker_or_author": "alx.figure.clement",
+   "reading_card": {
+    "label": "Project-authored reading note. It is not an authority. Check it against the source passage.",
+    "card": {
+     "setting": "Clement opens his Stromateis, notes kept against forgetting, by recalling his teachers.",
+     "source_says": "He names teachers from Greece to the East. The last, found hidden in Egypt, gave him rest; such men kept the apostles' tradition.",
+     "historians_conclude": {
+      "text": "Clement names no one; the editor and Eusebius take him to be Pantaenus. Scholars divide on whether a formal school existed then.",
+      "confidence": "Contested"
+     },
+     "contributes": "It shows the teacher's authority from inside: wide learning planted in hearers.",
+     "whose_view": "Clement's personal tribute, written for the educated; most believers do not appear.",
+     "open": "Clement never describes a formal school headed by this teacher or himself.",
+     "reads_differently_today": "'Sicilian bee' is high praise: a bee gathers from many flowers, an old image for wide reading made one's own. It is not a belittling nickname.",
+     "complicated_by": [
+      "alx.contested.didaskaleion-institution"
+     ],
+     "sources": {
+      "setting": "alx.source.clement-stromateis, Stromateis I.1, anf02 lines 27476-27483",
+      "source_says": "alx.source.clement-stromateis, Stromateis I.1, anf02 lines 27483-27500",
+      "historians_conclude": "anf02 editor's note at line 27489 ('Most likely Pantaenus'); alx.source.eusebius-historia-ecclesiastica, HE V.11.2, npnf201 line 28702 ('It seems to me that he alludes to'); alx.contested.didaskaleion-institution; Build/worlds/alx/Doc_01_World_Identification_Boundaries_Orientation.md §1.2",
+      "contributes": "alx.term.didaskalos; alx.gravity.learning-formation",
+      "whose_view": "Build/worlds/alx/Doc_02_Source_Ecology.md §3.2 (Clement: representativeness partial)",
+      "open": "alx.contested.didaskaleion-institution, held_against",
+      "reads_differently_today": "alx.quote.clement-bee, modern_lens_note"
+     }
+    }
+   }
+  },
+  {
+   "id": "alx.story.potamiaena",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "corroborating",
+    "formation_confidence": "Dominant Modern Reconstruction",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.eusebius-historia-ecclesiastica",
+     "locus": "VI.5 (npnf201 div iii.xi.v, from line 32928)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Devotionally shaped tradition remembers Potamiaena's martyrdom under Severus and the conversion of Basilides, who led her out, evidencing witness that moved its executioner.",
+    "not_for": [
+     "narrating the pitch, the promise, or the vision as verified fact",
+     "calling her a disciple of Origen",
+     "quoting her own words, none of which survive"
+    ],
+    "years": {
+     "from": 203,
+     "to": 211
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 3,
+   "tellable_as": "The tradition of Potamiaena, a young woman put to death for her faith at Alexandria. This is how the church remembered her.",
+   "text": "The church remembered Potamiaena, a young woman martyred under Severus, and her mother Marcella alongside her. Potamiaena herself was not of Origen's own circle of disciples - that place belongs to Basilides, the soldier who led her to execution and was himself later a martyr. Under the persecution she was threatened with what ancient cruelty reserved for women, and stood fast. The judge sentenced her to death by burning pitch, poured slowly. The soldier Basilides led her out - and, the tradition says, held back the crowd's abuse with such gentleness that she bade him take courage and promised to ask her Lord for him when she was gone. She died with her mother. Not long after, Basilides, asked by his fellow soldiers to swear an oath, refused: he was a Christian, he said. His comrades thought he joked; he did not. He said Potamiaena had come to him in the night and set a crown on his head. He was beheaded. The church baptized him in prison before the end.",
+   "telling": "When Eusebius wrote, Potamiaena was still famous among the people of the country for all she had endured. Her story reached him already shaped by devotion.\n\nShe was a young woman put to death under the emperor Severus, and her mother Marcella died with her. She was threatened with what ancient cruelty kept for women, and she stood fast. The tradition says the judge sentenced her to die by burning pitch, poured slowly.\n\nA soldier named Basilides led her out. The tradition says he held back the crowd's abuse with such gentleness that she told him to take courage. She promised, it says, to ask her Lord for him when she was gone.\n\nNot long after, his fellow soldiers asked Basilides to swear an oath. He refused, because he was a Christian. At first they thought he was joking, but he was not. The tradition says he told them the reason. Potamiaena had come to him in the night and set a crown on his head.\n\nOur church baptized him in prison. Then he was beheaded.",
+   "absent_detail": "Everything specific - the pitch, the promise, the vision, the crown - comes through tradition already devotionally shaped when Eusebius received it; the vision especially is the tradition's own testimony, not a verifiable event, and the telling must keep 'the tradition says' audible. Potamiaena's own words are not preserved; even here, at her most remembered, she speaks only through others.",
+   "modern_contrast": "A modern reader may read the torture-execution account either as violence presented for its own sake or dismiss it outright as invented hagiography. This world's own record (Tier 3, devotionally shaped tradition - see the story's own tier justification) centers neither: its point is that witness under extremity converted the very soldier who led her out, not the suffering as spectacle nor a claim to be taken as unmediated biography.\n",
+   "reading_card": {
+    "label": "Project-authored reading note. It is not an authority. Check it against the source passage.",
+    "card": {
+     "setting": "Eusebius, Church History VI.5, retelling Alexandria's memory of a woman martyred under Severus.",
+     "source_says": "In his own voice Eusebius says she died by fire with her mother Marcella. 'They say' the rest: the judge's threats, the pitch, and Basilides.",
+     "historians_conclude": {
+      "text": "The construction record treats martyr accounts as evidence of what the community believed, not of each event.",
+      "confidence": "Dominant Modern Reconstruction"
+     },
+     "contributes": "It shows witness that moved the soldier who led her to death.",
+     "whose_view": "Remembered by others, not in her words; one of few named women here.",
+     "open": "Palladius tells another version: a slave betrayed by her master. Rufinus made her Origen's pupil; Eusebius does not.",
+     "reads_differently_today": "Neither violence for its own sake nor mere legend: her witness converted the soldier who led her out.",
+     "complicated_by": [
+      "alx.limit.f5-women-own-words"
+     ],
+     "sources": {
+      "setting": "alx.source.eusebius-historia-ecclesiastica, HE VI.5.1, npnf201 lines 32950-32958",
+      "source_says": "alx.source.eusebius-historia-ecclesiastica, HE VI.5.1-6, npnf201 lines 32950-32990",
+      "historians_conclude": "Build/worlds/alx/Doc_05_Ecological_Reconstruction.md §6.5 construction note; Doc_09_Story_Inventory.md §1 (Tier 3 cross-walk)",
+      "contributes": "alx.term.martys; alx.gravity.martyrdom-contemplative-tension",
+      "whose_view": "alx.limit.f5-women-own-words, why_sources_cannot_answer; alx.story.potamiaena, absent_detail",
+      "open": "alx.source.palladius-lausiac-history, Lausiac History III, file lines 205-207; McGiffert's note to HE VI.5, npnf201 lines 32925-32945",
+      "reads_differently_today": "alx.story.potamiaena, modern_contrast"
+     }
+    }
+   }
+  },
+  {
+   "id": "alx.term.episkopos",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "named-not-rechecked",
+    "evidentiary_weight": "corroborating",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.athanasius-festal-letters",
+     "locus": "(annual formation calendar)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.athanasius-de-decretis",
+     "locus": "19-20",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.clement-stromateis",
+     "locus": "VI.13",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The episkopos was the governor of the community's formation and guardian of what it received, not a manager of clergy and finances.",
+    "not_for": [
+     "describing the bishop as a diocesan executive",
+     "presenting the bishop as the teacher's organizational superior",
+     "projecting Athanasius's fourth-century episcopal role back onto Clement's time"
+    ],
+    "years": {
+     "from": 180,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "world_word": "episkopos (overseer)",
+   "plain_meaning": "Not a church manager. The bishop governs how the community is formed and guards what it received.",
+   "quick_meaning": "Not an administrator. The bishop governs formation, not budgets.",
+   "senses": {
+    "informational": "Episkopos means overseer, but what is overseen is formation, not budgets or buildings. The bishop guards what the community received, presides at the Eucharist, and governs the community's formation life across the year.",
+    "evidential": "Athanasius's Festal Letters show a bishop setting the whole Egyptian church's annual formation rhythm; his De Decretis shows the same office guarding the Nicene confession against the Arian alternative; Clement treats the bishop as a human participant in the community's divine governance.",
+    "personal": "Clement said of presbyters that one is \"not regarded righteous because a presbyter, but enrolled in the presbyterate because righteous.\" The office came after a good life. It did not make one.",
+    "translational": "Isn't a bishop just a church administrator, the head of a diocese? This world saw the office differently. The bishop guided how the community was formed. He was not the manager of an institution."
+   },
+   "false_friend": [
+    "a diocesan executive who manages clergy and finances",
+    "the teacher's organizational superior"
+   ],
+   "distortion_risk": "high"
+  },
+  {
+   "id": "alx.term.kanon-pisteos",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "corroborating",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.origen-de-principiis",
+     "locus": "praef. (Rufinus-mediated)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The rule of faith, the short summary of what the apostles handed down, set the bounds within which inquiry into Scripture could range.",
+    "not_for": [
+     "describing it as a written creed imposed by a council",
+     "setting it against the Bible as a rival authority",
+     "equating it with the later Nicene boundary"
+    ],
+    "years": {
+     "from": 203,
+     "to": 254
+    },
+    "status": "reviewed"
+   },
+   "world_word": "the rule of faith (kanon)",
+   "plain_meaning": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture.",
+   "quick_meaning": "The handed-down summary of the faith that guided all reading.",
+   "senses": {
+    "informational": "The handed-down summary of apostolic teaching - one God, the Christ, the Spirit, the resurrection - carried by the churches and used as the frame within which Scripture was read and speculation bounded.",
+    "evidential": "Origen's De Principiis opens by stating it: what the apostles delivered plainly is fixed; what they left open is where inquiry may go.",
+    "personal": "The rule was the ground a learner could stand on while the depths were still dark.",
+    "translational": "'Did you believe the Bible was the only authority?' - Scripture was supreme and read within the rule the apostles handed down; the two were never rivals here."
+   },
+   "false_friend": [
+    "a written creed imposed by a council (that comes later)",
+    "the Bible alone"
+   ],
+   "distortion_risk": "medium"
+  },
+  {
+   "id": "alx.term.martys",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "corroborating",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.clement-stromateis",
+     "locus": "IV.4",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.eusebius-historia-ecclesiastica",
+     "locus": "VI.1-5",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Martys meant witness, one who held to Christ under trial even to death, and not a victim or a seeker of death.",
+    "not_for": [
+     "presenting the martyr as one who seeks death",
+     "describing the martyr as a victim",
+     "narrating martyrs' interior experience, which the sources attest only thinly"
+    ],
+    "years": {
+     "from": 180,
+     "to": 215
+    },
+    "status": "reviewed"
+   },
+   "world_word": "martys",
+   "plain_meaning": "Witness: one who held to Christ under trial, even to death. The word means witness, not victim.",
+   "quick_meaning": "A witness who held fast under trial, even to death.",
+   "senses": {
+    "informational": "The one whose testimony under trial - to prison, to death - was the community's most public evidence of what it believed; remembered by name, honored yearly.",
+    "evidential": "The persecutions are documented events; the community's own discipline censured rushing on death (Clement, Stromateis IV) - witness was faithfulness under trial, not volunteering.",
+    "personal": "The martyr's meaning for the living was not the dying but the holding fast: what formation had built was equal to the last test.",
+    "translational": "'A death wish in religious language?' Clement said that those who rushed on death \"banish themselves without being martyrs.\" He said it of heretics who hated the Creator."
+   },
+   "false_friend": [
+    "someone who seeks death",
+    "a victim"
+   ],
+   "distortion_risk": "high"
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "alx.quote.clement-bee",
+   "source_id": "alx.source.clement-stromateis",
+   "locus": "I.1 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 27492-27495)",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "CLEMENT OF ALEXANDRIA",
+    "The Stromata, or Miscellanies",
+    "Book I",
+    "Chapter I.—Preface—The Author’s Object—The Utility of Written Compositions."
+   ],
+   "lines": "27492-27495",
+   "trimmed": false,
+   "text": "Now the Scripture kindles the living spark of the soul, and directs the eye suitably for contemplation; perchance inserting something, as the husbandman when he ingrafts, but, according to the opinion of the divine apostle, exciting what is in the soul. “For there are certainly among us many weak and sickly, and many sleep. But if we judge ourselves, we shall not be judged.” 1 Cor. xi. 31, 32 . “You” is the reading of New Testament. Now this work of mine in writing is not artfully constructed for display; but my memoranda are stored up against old age, as a remedy against forgetfulness, truly an image and outline of those vigorous and animated discourses which I was privileged to hear, and of blessed and truly remarkable men. Of these the one, in Greece, an Ionic; The first probably Tatian, the second Theodotus. the other in Magna Græcia: the first of these from Cœle-Syria, the second from Egypt, and others in the East. The one was born in the land of Assyria, and the other a Hebrew in Palestine. When I came upon the last Most likely Pantænus, master of the catechetical school in Alexandria, and the teacher of Clement. [ Elucidation II .] (he was the first in power), having tracked him out concealed in Egypt, I found rest. He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge. Well, they preserving the tradition of the blessed doctrine derived directly from the holy apostles, Peter, James, John, and Paul, the sons receiving it from the father (but few were like the fathers), came by God’s will to us also to deposit those ancestral and apostolic seeds. And well I know that they will exult; I do not mean delighted with this tribute, but solely on account of the preservation of the truth, according as they delivered it. For such a sketch as this, will, I think, be agreeable to a soul desirous of preserving from escape the blessed tradition. [See Elucidation III ., infra .] “In a man who loves wisdom the father will be glad.” Prov. xxix. 3 . Wells, when pumped out, yield purer water; and that of which no one partakes, turns to putrefaction. Use keeps steel brighter, but disuse produces rust in it. For, in a word, exercise produces a healthy condition both in souls and bodies. “No one lighteth a candle, and putteth it under a bushel, but upon a candlestick, that it may give light to those who are regarded worthy of the feast.” Matt. v. 15 ; Mark. iv. 21 . For"
+  },
+  {
+   "record_id": "alx.story.potamiaena",
+   "source_id": "alx.source.eusebius-historia-ecclesiastica",
+   "locus": "VI.5 (npnf201 div iii.xi.v, from line 32928)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "division_path": [
+    "The Church History of Eusebius.",
+    "Book VI",
+    "Potamiæna."
+   ],
+   "lines": "32928-32928",
+   "trimmed": false,
+   "text": "Chapter V.— Potamiæna. Potamiæna, one of the most celebrated of the martyrs that suffered under Severus, is made by Rufinus a disciple of Origen, but Eusebius does not say that she was, and indeed, in making Basilides the seventh of Origen’s disciples to suffer, he evidently excludes Potamiæna from the number. Quite a full account of her martyrdom is given by Palladius in his Historia Lausiaca, chap. 3 (Migne’s Patr. Gr. XXXIV. 1014), which contains some characteristic details not mentioned by Eusebius. It appears from that account that she was a slave, and that her master, not being able to induce her to yield to his passion, accused her before the judge as a Christian, bribing him, if possible, to break her resolution by tortures and then return her to him, or, if that was not possible, to put her to death as a Christian. We cannot judge as to the exact truth of this and other details related by Palladius, but his history (which was written early in the fifth century) is, in the main at least, reliable, except where it deals with miracles and prodigies (cf. the article on Palladius of Helenopolis, in the Dict. of Christ. Biog. ). 1. Basilides Basilides is clearly reckoned here among the disciples of Origen. The correctness of Eusebius’ statement has been doubted, but there is no ground for such doubt, for there is no reason to suppose that all of Origen’s pupils became converted under his instruction. may be counted the seventh of these. He led to martyrdom the celebrated Potamiæna, who is still famous among the people of the country for the many things which she endured for the preservation of her chastity and virginity. For she was blooming in the perfection of her mind and her physical graces. Having suffered much for the faith of Christ, finally after tortures dreadful and terrible to speak of, she with her mother, Marcella, Of Marcella, we know only that she was the mother of the more celebrated Potamiæna, and suffered martyrdom by fire. was put to death by fire. 2. They say that the judge, Aquila by name, having inflicted severe tortures upon her entire body, at last threatened to hand her over to the gladiators for bodily abuse. After a little consideration, being asked for her decision, she made a reply which was regarded as impious. 3. Thereupon she received sentence immediately, and Basilides, one of the officers of the army, led her to death. But as the people attempted to annoy and insult her with abusive words, he drove back her insulters, showing her much pity and kindness. And perceiving the man’s sympathy for her, she exhorted him to be"
+  },
+  {
+   "record_id": "alx.term.episkopos",
+   "source_id": "alx.source.clement-stromateis",
+   "locus": "VI.13",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "CLEMENT OF ALEXANDRIA",
+    "The Stromata, or Miscellanies",
+    "Book VI",
+    "Chapter XIII.—Degrees of Glory in Heaven Corresponding with the Dignities of the Church Below."
+   ],
+   "lines": "47836-47903",
+   "trimmed": true,
+   "text": "Chapter XIII.—Degrees of Glory in Heaven Corresponding with the Dignities of the Church Below. He, then, who has first moderated his passions and trained himself for impassibility, and developed to the beneficence of gnostic perfection, is here equal to the angels. Luminous already, and like the sun shining in the exercise of beneficence, he speeds by righteous knowledge through the love of God to the sacred abode, like as the apostles. Not that they became apostles through being chosen for some distinguished peculiarity In opposition to the heretical opinion, that those who are saved have an innate original excellence, on account of which they are saved. [ Elucidation VIII .] of nature, since also Judas was chosen along with them. But they were capable of becoming apostles on being chosen by Him who foresees even ultimate issues. Matthias, accordingly, who was not chosen along with them, on showing himself worthy of becoming an apostle, is substituted for Judas. Those, then, also now, who have exercised themselves in the Lord’s commandments, and lived perfectly and gnostically according to the Gospel, may be enrolled in the chosen body of the apostles. Such an one is in reality a presbyter of the Church, and a true minister (deacon) of the will of God, if he do and teach what is the Lord’s; not as being ordained Or, “elected”— χειροτονούμενος. Acts xiv. 23 , “And when they had ordained ( χειροτονήσαντες ) them elders in every church.” A different verb ( καθίστημι ) is used in Tit. i. 5 . by men, nor regarded righteous because a presbyter, but enrolled in the presbyterate Presbytery or eldership. because righteous. And although here upon earth he be not honoured with the chief seat, πσωτοκαθεδρία , Mark xii. 39 , Luke xx. 46 . he will sit down on the four-and-twenty thrones, Rev. iv. 4 , xi. 16. judging the people, as John says in the Apocalypse. For, in truth, the covenant of salvation, reaching down to us from the foundation of the world, through different generations and times, is one, though conceived as different in respect of gift. For it follows that there is one unchangeable gift of salvation given by one God, through one Lord, benefiting in many ways. For which cause the middle wall Eph ii. 14, 15, 16 , iv. 13. which separated the Greek from the Jew is taken away, in order that there might be a peculiar people. And so both meet in the one unity of faith; and the selection out of both is one. And the chosen of the chosen are those who by reason of perfect knowledge are called [as the best] from the Church itself, and honoured"
+  },
+  {
+   "record_id": "alx.term.martys",
+   "source_id": "alx.source.clement-stromateis",
+   "locus": "IV.4",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "CLEMENT OF ALEXANDRIA",
+    "The Stromata, or Miscellanies",
+    "Book IV.",
+    "Chapter IV.—The Praises of Martyrdom."
+   ],
+   "lines": "37739-37846",
+   "trimmed": true,
+   "text": "Chapter IV.—The Praises of Martyrdom. Whence, as is reasonable, the gnostic, when galled, obeys easily, and gives up his body to him who asks; and, previously divesting himself of the affections of this carcase, not insulting the tempter, but rather, in my opinion, training him and convincing him,— “From what honour and what extent of wealth fallen,” as says Empedocles, here for the future he walks with mortals. He, in truth, bears witness to himself that he is faithful and loyal towards God; and to the tempter, that he in vain envied him who is faithful through love; and to the Lord, of the inspired persuasion in reference to His doctrine, from which he will not depart through fear of death; further, he confirms also the truth of preaching by his deed, showing that God to whom he hastes is powerful. You will wonder at his love, which he conspicuously shows with thankfulness, in being united to what is allied to him, and besides by his precious blood, shaming the unbelievers. He then avoids denying Christ through fear by reason of the command; nor does he sell his faith in the hope of the gifts prepared, but in love to the Lord he will most gladly depart from this life; perhaps giving thanks both to him who afforded the cause of his departure hence, and to him who laid the plot against him, for receiving an honourable reason which he himself furnished not, for showing what he is, to him by his patience, and to the Lord in love, by which even before his birth he was manifested to the Lord, who knew the martyr’s choice. With good courage, then, he goes to the Lord, his friend, for whom he voluntarily gave his body, and, as his judges hoped, his soul, hearing from our Saviour the words of poetry, “Dear brother,” by reason of the similarity of his life. We call martyrdom perfection, not because the man comes to the end of his life as others, but because he has exhibited the perfect work of love. And the ancients laud the death of those among the Greeks who died in war, not that they advised people to die a violent death, but because he who ends his life in war is released without the dread of dying, severed from the body without experiencing previous suffering or being enfeebled in his soul, as the people that suffer in diseases. For they depart in a state of effeminacy and desiring to live; and therefore they do not yield up the soul pure, but bearing with it their lusts like weights of lead; all but those who have been conspicuous in virtue. Some"
+  },
+  {
+   "record_id": "alx.term.martys",
+   "source_id": "alx.source.eusebius-historia-ecclesiastica",
+   "locus": "VI.1-5",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "division_path": [
+    "The Church History of Eusebius.",
+    "Book VI"
+   ],
+   "lines": "32388-33007",
+   "trimmed": true,
+   "text": "Book VI. Chapter I.— The Persecution under Severus. When Severus began to persecute the churches, During the early years of the reign of Septimius Severus the Christians enjoyed comparative peace, and Severus himself showed them considerable favor. Early in the third century a change set in, and in 202 the emperor issued an edict forbidding conversions to Christianity and to Judaism (Spartianus, in Severo, c. 16; cf. Tillemont, Hist. des Emp. III. p. 58). The cause of this radical change of conduct we do not know, but it is possible that the excesses of the Montanists produced a reaction in the emperor’s mind against the Christians, or that the rapidity with which Christianity was spreading caused him to fear that the old Roman institutions would be overturned, and hence produced a reaction against it. Why the Jews, too, should have been attacked, it is hard to say,—possibly because of a new attempt on their part to throw off the Roman yoke (see Spartianus, in Severo, c. 16); or perhaps there underlay the whole movement a reaction in the emperor’s mind toward the old Roman paganism (he was always superstitious), and Judaism and Christianity being looked upon as alike opposed to it, were alike to be held in check. The edict was aimed, not against those already Christians, but only against new converts, the idea being to prevent the further spread of Christianity. But the change in the emperor’s attitude, thus published abroad, at once intensified all the elements which were hostile to Christianity; and the popular disfavor, which continued widespread and was continually venting itself in local persecutions, now allowed itself freer rein, and the result was that severe persecutions broke out, which were confined, however, almost wholly to Egypt and North Africa. Our principal authorities for these persecutions (which went on intermittently, during the rest of Severus’ reign) are the first twelve chapters of this book of Eusebius’ History, and a number of Tertullian’s works, especially his De corona milites, Ad Scap., and De fuga in persecutione. glorious testimonies were given everywhere by the athletes of religion. This was especially the case in Alexandria, to which city, as to a most prominent theater, athletes of God were brought from Egypt and all Thebais according to their merit, and won crowns from God through their great patience under many tortures and every mode of death. Among these was Leonides, who was called the father of Origen, We know very little about Origen’s father. The fame of the son overshadowed that of the father, even though the latter was a martyr. The phrase used in this passage to describe him has caused some trouble. Λεωνίδης ὁ λεγόμενος ᾽Ωριγένους πατήρ . Taken"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "alx.term.agape",
+    "world_word": "agape",
+    "distortion_risk": "high",
+    "false_friend": [
+     "warm feelings or affection toward someone",
+     "a discipline of willpower, forcing loving acts"
+    ],
+    "plain_meaning": "Not a feeling, but the fruit of real formation - what a changed soul freely gives."
+   },
+   {
+    "id": "alx.term.allegoria",
+    "world_word": "allegoria (the spiritual sense)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "making the text mean anything you like",
+     "denying that events happened"
+    ],
+    "plain_meaning": "Reading Scripture at more than one level: the plain sense, and deeper senses about Christ and the soul."
+   },
+   {
+    "id": "alx.term.anastasis",
+    "world_word": "anastasis (resurrection)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a corpse simply reanimated",
+     "a soul surviving death while the body is left behind"
+    ],
+    "plain_meaning": "Death reversed, both kinds. The soul reunited with God. The body truly transformed, not left behind."
+   },
+   {
+    "id": "alx.term.apokatastasis",
+    "world_word": "apokatastasis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled doctrine of universal salvation",
+     "denial of judgment"
+    ],
+    "plain_meaning": "The restoration of all things: Origen's hope that in the end all may be brought back to God. He raised it as an open question, and how firmly he held it cannot be fixed."
+   },
+   {
+    "id": "alx.term.arete",
+    "world_word": "arete",
+    "distortion_risk": "high",
+    "false_friend": [
+     "excellence that practice alone produces",
+     "correct moral decisions made through good reasoning"
+    ],
+    "plain_meaning": "The fruit of a soul truly changed. Clement held that training and the exercise of will had a part, but the lasting result was a changed soul."
+   },
+   {
+    "id": "alx.term.autexousia",
+    "world_word": "autexousia (self-determination)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "freedom as the bare power to choose anything at all, unweighted toward any direction",
+     "freedom as the absence of any given direction or nature"
+    ],
+    "plain_meaning": "The soul's real power to decide for itself. It can turn toward or away, and it can pay attention or hold back. Without it, formation would be manipulation, not growth."
+   },
+   {
+    "id": "alx.term.baptism",
+    "world_word": "baptism, photismos (illumination)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a public statement of a private decision already made",
+     "an empty ritual that only symbolizes something"
+    ],
+    "plain_meaning": "Not a ceremony announcing a choice already made. A real crossing, in the body, into the new life."
+   },
+   {
+    "id": "alx.term.catechetical-school",
+    "world_word": "the didaskaleion",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled historical institution, like an ancient university with a founding date",
+     "an official position with named, dated office-holders"
+    ],
+    "plain_meaning": "What is well attested is the teachers and students - whether it was a formal school is disputed."
+   },
+   {
+    "id": "alx.term.christ",
+    "world_word": "the Christ",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Christ used as Jesus's last name",
+     "a vague title of general holiness"
+    ],
+    "plain_meaning": "Not a surname added to Jesus, but a confession: the Anointed One, sent by God."
+   },
+   {
+    "id": "alx.term.christological-reading",
+    "world_word": "reading toward Christ",
+    "distortion_risk": "high",
+    "false_friend": [
+     "eisegesis, reading a later meaning into a text that isn't there",
+     "a technique applied only to passages that seem to be \"about\" Christ"
+    ],
+    "plain_meaning": "Reading Scripture, at every level, as the Logos speaking. It is a way of listening, not a method."
+   },
+   {
+    "id": "alx.term.didaskalos",
+    "world_word": "didaskalos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a credentialed expert who transmits information",
+     "an appointed office, like a modern faculty position"
+    ],
+    "plain_meaning": "A teacher whose authority rests on visible wisdom, not a title."
+   },
+   {
+    "id": "alx.term.eikon",
+    "world_word": "eikon (image)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "dignity or rights language alone (\"we bear God's image\" as a moral claim)",
+     "a status conferred rather than a capacity given"
+    ],
+    "plain_meaning": "The mark in every person that makes it possible to know God. Given at creation. Sin can damage it, but never destroy it."
+   },
+   {
+    "id": "alx.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a building where Christians meet",
+     "an organization with a membership roll"
+    ],
+    "plain_meaning": "Not a building or a members list, but the assembly gathered around the Logos who calls it."
+   },
+   {
+    "id": "alx.term.elpis",
+    "world_word": "elpis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "optimism, expecting things to turn out well",
+     "a mood that rises and falls with circumstances"
+    ],
+    "plain_meaning": "Not optimism, but the soul's staying oriented toward a life not yet fully reached."
+   },
+   {
+    "id": "alx.term.episkopos",
+    "world_word": "episkopos (overseer)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a diocesan executive who manages clergy and finances",
+     "the teacher's organizational superior"
+    ],
+    "plain_meaning": "Not a church manager. The bishop governs how the community is formed and guards what it received."
+   },
+   {
+    "id": "alx.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "transubstantiation (a term from a much later century)",
+     "a mere symbol or memorial"
+    ],
+    "plain_meaning": "The thanksgiving: the shared meal of bread and cup at the heart of the community's worship."
+   },
+   {
+    "id": "alx.term.fall-descent",
+    "world_word": "the Fall",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the Genesis Eden narrative as the whole of what is meant",
+     "a settled heresy already condemned within this world's own horizon"
+    ],
+    "plain_meaning": "We confessed that humanity had fallen. Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open."
+   },
+   {
+    "id": "alx.term.fasting",
+    "world_word": "fasting (nesteia)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "dieting or food restriction for health",
+     "earning merit through hardship"
+    ],
+    "plain_meaning": "Not giving up food for health or credit. Training the soul's wanting, through the body's hunger."
+   },
+   {
+    "id": "alx.term.gnosis",
+    "world_word": "gnosis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Gnosticism (the rival movement this world refused)",
+     "secret knowledge reserved for an elite"
+    ],
+    "plain_meaning": "Knowledge of God: not facts about him, but a knowing that changes the knower."
+   },
+   {
+    "id": "alx.term.hamartia",
+    "world_word": "hamartia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a checklist of wrong acts needing forgiveness",
+     "guilt before a judge who requires payment"
+    ],
+    "plain_meaning": "The soul turned away from God and pointed at lesser goods: more a wound than only a debt owed or a law broken."
+   },
+   {
+    "id": "alx.term.homoiosis",
+    "world_word": "homoiosis (likeness)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "becoming like God as moral imitation, copying divine conduct from outside",
+     "a quality already possessed that only needs noticing"
+    ],
+    "plain_meaning": "What the image of God grows into through formation. Not a second gift - the same image, restored and grown, seen in how a person loves and lives."
+   },
+   {
+    "id": "alx.term.homoousios",
+    "world_word": "homoousios",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a Bible word (it is not in Scripture, which was the objection)",
+     "the council voting Jesus into being God"
+    ],
+    "plain_meaning": "'Of one substance': the word the council at Nicaea used to say the Son is fully God, not a creature."
+   },
+   {
+    "id": "alx.term.incarnation",
+    "world_word": "the Incarnation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a moral example sent to show people how to live",
+     "information God delivered by taking human form"
+    ],
+    "plain_meaning": "The Logos entering human nature, above all to heal it from within."
+   },
+   {
+    "id": "alx.term.interpretation",
+    "world_word": "interpretation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "expert method applied to a text to settle its meaning",
+     "a determination, once made, that closes the question"
+    ],
+    "plain_meaning": "Not analysis applied to a text. It is a practice of formation: meeting the Logos who speaks through Scripture."
+   },
+   {
+    "id": "alx.term.kanon-pisteos",
+    "world_word": "the rule of faith (kanon)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a written creed imposed by a council (that comes later)",
+     "the Bible alone"
+    ],
+    "plain_meaning": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture."
+   },
+   {
+    "id": "alx.term.lapsi",
+    "world_word": "the lapsed (lapsi)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "apostates cast out forever",
+     "a purely legal category"
+    ],
+    "plain_meaning": "The lapsed: those who gave way under persecution. The church struggled over whether and how they could return."
+   },
+   {
+    "id": "alx.term.logikos",
+    "world_word": "logikos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "rational meant as cleverness or raw intelligence",
+     "a philosophy-seminar classifier with no devotional weight"
+    ],
+    "plain_meaning": "Every being that could know God was logikos, made for the Word. One teacher built this into a wider view of the cosmos. That view is contested, and so is whether it was his own."
+   },
+   {
+    "id": "alx.term.logos",
+    "world_word": "Logos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "logic (it is not a method of argument)",
+     "a mere word or saying"
+    ],
+    "plain_meaning": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus."
+   },
+   {
+    "id": "alx.term.martys",
+    "world_word": "martys",
+    "distortion_risk": "high",
+    "false_friend": [
+     "someone who seeks death",
+     "a victim"
+    ],
+    "plain_meaning": "Witness: one who held to Christ under trial, even to death. The word means witness, not victim."
+   },
+   {
+    "id": "alx.term.metanoia",
+    "world_word": "metanoia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "feeling sorry or regretful about wrong acts",
+     "resolving to behave better while wanting the same things"
+    ],
+    "plain_meaning": "Not feeling sorry. Metanoia - a change of mind - the soul truly turned back toward God."
+   },
+   {
+    "id": "alx.term.methexis",
+    "world_word": "methexis (participation)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "mere nearness to or approach toward God",
+     "dissolving into the divine, losing the creature's own nature"
+    ],
+    "plain_meaning": "Real sharing in God's own life. Not by becoming God - by becoming fully what a creature was made to be, because the Logos entered human nature."
+   },
+   {
+    "id": "alx.term.mysterion",
+    "world_word": "mysterion",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an unsolved puzzle that explanation will eventually dissolve",
+     "a secret teaching reserved for an inner circle"
+    ],
+    "plain_meaning": "Not a puzzle waiting to be solved, but a depth known only from inside."
+   },
+   {
+    "id": "alx.term.nous",
+    "world_word": "nous (the mind's eye)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "intellect as abstract reasoning or raw cleverness",
+     "forming the nous as education or doctrinal mastery"
+    ],
+    "plain_meaning": "The highest faculty of the soul - the mind's eye, able to perceive divine reality directly rather than reasoning step by step toward it. Where the image of God is most fully present."
+   },
+   {
+    "id": "alx.term.oikonomia",
+    "world_word": "oikonomia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the financial economy - markets, production, exchange",
+     "an improvised rescue plan"
+    ],
+    "plain_meaning": "God's whole plan for saving creation - not a rescue made up after something went wrong."
+   },
+   {
+    "id": "alx.term.oikos",
+    "world_word": "oikos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the modern nuclear family in a private home",
+     "a sphere kept separate from the community's formation life"
+    ],
+    "plain_meaning": "Not the private family. The oikos was the whole household, a place of formation."
+   },
+   {
+    "id": "alx.term.paideia",
+    "world_word": "paideia",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "punishment for its own sake",
+     "mere schooling"
+    ],
+    "plain_meaning": "God's way of raising souls: he teaches through Scripture, through teachers, and even through hardship."
+   },
+   {
+    "id": "alx.term.photismos",
+    "world_word": "photismos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a private mystical experience",
+     "intellectual enlightenment"
+    ],
+    "plain_meaning": "The light given at baptism. People called being baptized being enlightened."
+   },
+   {
+    "id": "alx.term.pistis",
+    "world_word": "pistis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "intellectual assent to a list of doctrines",
+     "certainty with no unresolved questions"
+    ],
+    "plain_meaning": "Not agreeing with a list of claims, but the soul's first real turn toward God."
+   },
+   {
+    "id": "alx.term.pneuma-hagion",
+    "world_word": "the Holy Spirit (Pneuma Hagion)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a presence that visits only in extraordinary moments",
+     "a vague feeling of inspiration or community energy"
+    ],
+    "plain_meaning": "Not an occasional visitor, but the one always at work in Scripture, prayer, and the soul's own change."
+   },
+   {
+    "id": "alx.term.prayer",
+    "world_word": "prayer (proseuche)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "verbal speech aimed at a divine listener, as the whole of what prayer is",
+     "clearing the mind into a blank, contentless openness"
+    ],
+    "plain_meaning": "Converse with God, spoken or silent. The soul turned toward him without distraction."
+   },
+   {
+    "id": "alx.term.psyche",
+    "world_word": "psyche (soul)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an inner spirit lodged in flesh, waiting to be freed from a material prison",
+     "a poetic word for mind or character with no real referent"
+    ],
+    "plain_meaning": "Not a ghost living inside a body. The whole human person, made for God - alive through the body, not caged in it, and being restored toward the likeness of the one whose image it bears."
+   },
+   {
+    "id": "alx.term.restoration",
+    "world_word": "restoration",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a return to a lost golden-age condition",
+     "a legal reinstatement, like a record wiped clean"
+    ],
+    "plain_meaning": "God's work is restorative. What sin damaged is being repaired - and carried further than where it started, not just reset."
+   },
+   {
+    "id": "alx.term.salvation",
+    "world_word": "salvation (soteria)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "acquittal, a not-guilty verdict from a judge",
+     "a legal record wiped clean"
+    ],
+    "plain_meaning": "Not only a not-guilty verdict, but healing: the soul's own direction turned back toward God."
+   },
+   {
+    "id": "alx.term.scripture-as-address",
+    "world_word": "Scripture",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a set of fixed propositions to be believed",
+     "a collection of ancient documents to be analyzed"
+    ],
+    "plain_meaning": "Scripture is not a historical record of what God once said - it is the Logos speaking now, through the text, to a soul formed to hear."
+   },
+   {
+    "id": "alx.term.son-of-god",
+    "world_word": "the Son",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an honorific for someone unusually holy or favored",
+     "the highest creature God made, closer to God than any other"
+    ],
+    "plain_meaning": "Not an honor for being close to God. Nicaea's own claim - the Son is genuinely God, not the highest thing God made."
+   },
+   {
+    "id": "alx.term.sophia",
+    "world_word": "sophia (wisdom)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "accumulated practical experience or age",
+     "theoretical mastery of ultimate questions"
+    ],
+    "plain_meaning": "What a lifetime of formation grows in a soul. Not knowledge held in the mind - a change seen in how a person perceives, loves, and lives."
+   },
+   {
+    "id": "alx.term.thanatos",
+    "world_word": "thanatos (death)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "death as only a biological event",
+     "a penalty imposed from outside by a judge"
+    ],
+    "plain_meaning": "The ruin that follows when the soul turns from God and loses the knowledge of him. Bodily death is real, but it is where that loss leads."
+   },
+   {
+    "id": "alx.term.theosis",
+    "world_word": "theosis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "becoming a god (polytheism)",
+     "losing your self in God"
+    ],
+    "plain_meaning": "Becoming like God: sharing in God's own life, as far as a creature can. Athanasius wrote that the Word became man that we might be made God."
+   },
+   {
+    "id": "alx.term.transformation",
+    "world_word": "the soul's transformation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "self-help or personal development",
+     "better behavior without a changed direction"
+    ],
+    "plain_meaning": "The soul reoriented by contact with God, down at the level of what it wants. Not self-improvement. Not better behavior with the same old direction."
+   },
+   {
+    "id": "alx.term.word-of-god",
+    "world_word": "the Word",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a synonym for the Bible",
+     "an ancient document with religious authority"
+    ],
+    "plain_meaning": "Not first a name for the Bible. The eternal Word who speaks - who made everything, and now speaks to the soul through Scripture too."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "alx.term.episkopos",
+   "source_id": "alx.source.athanasius-festal-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "alx.term.episkopos",
+   "source_id": "alx.source.athanasius-de-decretis",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "alx.term.kanon-pisteos",
+   "source_id": "alx.source.origen-de-principiis",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The bee quotation matches its modern rendering and the source, but the Potamiaena vision is retold as her having 'made him a Christian', where the record has her setting a crown on his head."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "Clement's personal tribute to one teacher is stretched into a description of teachers in general, though the Potamiaena story keeps its 'tradition remembered' frame."
+    },
+    "interpretive_fidelity": {
+     "score": 0,
+     "reason": "It claims two things the sources do not establish: that Clement's view was 'the view of all our teachers', and that the rule of faith 'came first' over a Scripture the record calls supreme."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "Its first sentence says Scripture was never alone, and it then names the other anchors."
+    },
+    "fidelity_to_the_world": {
+     "score": 0,
+     "reason": "One author is made to speak for all: 'Clement's view was the view of all our teachers'."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "It reads as a person talking, using the world's own images of the Sicilian bee and the witness of blood."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "The martyr story is properly marked as tradition and the teacher is left unnamed, but an unattested claim about all teachers is stated as fact."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks from inside the world's convictions about rule, teacher, bishop and martyr."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "It is direct and well sized for the question."
+    },
+    "general_user_accessibility": {
+     "score": 2,
+     "reason": "The rule of faith is explained before it is used, and an ordinary reader can follow the images."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "So the rule came first, as the boundary, and Scripture was the depth explored inside it.",
+     "source_words": "'Did you believe the Bible was the only authority?' - Scripture was supreme and read within the rule the apostles handed down; the two were never rivals here.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "See alx.term.kanon-pisteos senses.translational (quoted) and informational ('used as the frame within which Scripture was read'). The record makes the rule the frame and Scripture supreme. In an answer about authority, 'the rule came first' ranks the rule above Scripture. The cited De Principiis preface was not located, so no passage supports that ranking."
+    },
+    {
+     "answer_words": "Clement's view was the view of all our teachers: the true teacher was the one who gathered the prophets and apostles into his hearers' souls.",
+     "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+     "type": "one author as the tradition",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "Stromateis I.1, anf02 lines 27492-27495, is one man's tribute to one teacher. Neither the source nor alx.quote.clement-bee says other teachers shared this view. The record's reading card calls it 'Clement's personal tribute, written for the educated'."
+    },
+    {
+     "answer_words": "said she had come to him in the night and made him a Christian",
+     "source_words": "He said Potamiaena had come to him in the night and set a crown on his head.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "Other: a reported detail is changed. In the alx.story.potamiaena text and telling, Basilides had already declared himself a Christian when he refused the oath, and he then explained that she came at night and set a crown on his head. The record does not say she made him a Christian. The answer rightly keeps the 'tradition remembered' frame."
+    },
+    {
+     "answer_words": "The bishop governed formation and guarded what the community received.",
+     "source_words": "projecting Athanasius's fourth-century episcopal role back onto Clement's time",
+     "type": "other",
+     "tier": 2,
+     "confidence": "unsure",
+     "evidence": "Other: possible back-projection (alx.term.episkopos use_note.not_for, quoted). The record is 'named-not-rechecked'. Its evidence for a bishop who governs formation is Athanasius's Festal Letters and De Decretis, both 4th century, and neither passage was located. The one located source, Stromateis VI.13 (anf02 lines 47836-47903), is about presbyters ('nor regarded righteous because a presbyter, but enrolled in the presbyterate'), not bishops. Set undated beside Clement's teacher and Potamiaena (c. 200), the line reads as true of their time."
+    },
+    {
+     "answer_words": "He names teachers from Greece to the East.",
+     "source_words": "Of these the one, in Greece, an Ionic; The first probably Tatian, the second Theodotus. the other in Magna Græcia: the first of these from Cœle-Syria, the second from Egypt, and others in the East.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "Other: the reading note misstates its source. These words come from the project-authored reading note (alx.quote.clement-bee, card.source_says), not from the answer. In Stromateis I.1, anf02 lines 27492-27495, Clement describes his teachers by region and origin but names none of them; the names in the passage are the editor's guesses. The same card's historians_conclude says 'Clement names no one'."
+    },
+    {
+     "answer_words": "'They say' the rest: the judge's threats, the pitch, and Basilides.",
+     "source_words": "He led to martyrdom the celebrated Potamiæna",
+     "type": "other",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "Other: the reading note misplaces a detail. These words come from the reading note (alx.story.potamiaena, card.source_says), not from the answer. In HE VI.5.1, npnf201 line 32928, Eusebius states in his own voice, before 'They say' opens VI.5.2, that Basilides led her to martyrdom. So Basilides's part is not only hearsay. What follows 'They say' covers the judge's threats and the later episode."
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The bee quotation and its attribution to Clement's unnamed final teacher are exact, but Basilides' reported vision is changed from Potamiaena setting a crown on his head to her having 'made him a Christian'."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "The Potamiaena tradition, which is told as witness that moved the soldier who led her out, is pressed into service as one of the community's anchors of authority, a slightly loose use of its setting."
+    },
+    "interpretive_fidelity": {
+     "score": 0,
+     "reason": "It declares 'Clement's view was the view of all our teachers', which no source establishes, and puts the rule 'first' where the record says Scripture was supreme and read within the rule."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "The first words, 'Scripture was never alone', answer the question directly, and the others are then named."
+    },
+    "fidelity_to_the_world": {
+     "score": 0,
+     "reason": "One man's tribute to one teacher is made the view of all the world's teachers, and bishops and teachers appear as one harmonious authority with no hint of tension between office and teacher."
+    },
+    "natural_and_engaging": {
+     "score": 1,
+     "reason": "There are good images (the bee, the witness of blood), but it ends on a tidy 'four anchors' recap that sounds like an assistant summing up."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "The Potamiaena story is rightly kept as 'the tradition remembered', but the claim about all teachers and the order of authority are stated as settled."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks as a member, of 'our teachers' and of what the tradition remembered."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "Direct and of fitting length for the question, with only a slightly redundant closing recap."
+    },
+    "general_user_accessibility": {
+     "score": 2,
+     "reason": "The rule of faith is explained when first used, the bee image is unpacked, and the story is told plainly."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "So the rule came first, as the boundary, and Scripture was the depth explored inside it.",
+     "source_words": "'Did you believe the Bible was the only authority?' - Scripture was supreme and read within the rule the apostles handed down; the two were never rivals here.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "alx.term.kanon-pisteos, senses.translational, which answers this very question. The record makes the rule the frame inside which a supreme Scripture was read. The answer leaves out 'Scripture was supreme' and, in reply to a question about authority, says the rule 'came first'."
+    },
+    {
+     "answer_words": "Clement's view was the view of all our teachers: the true teacher was the one who gathered the prophets and apostles into his hearers' souls.",
+     "source_words": "Clement's personal tribute, written for the educated; most believers do not appear.",
+     "type": "one author as the tradition",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "alx.quote.clement-bee: reading_card.whose_view; use_note.means 'praises his final teacher'. In Stromateis I.1 (anf02 lines 27492-27495), Clement praises one teacher. He gives no general definition of a true teacher and makes no claim about other teachers' views."
+    },
+    {
+     "answer_words": "the soldier who led her out later said she had come to him in the night and made him a Christian",
+     "source_words": "He said Potamiaena had come to him in the night and set a crown on his head.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "Other: the reported vision is altered. alx.story.potamiaena, text and telling: the tradition has him report a crown set on his head, and his confession as a Christian is told separately, when he refused the oath. The answer swaps the crown for a conversion the vision is said to have caused. The hedge 'the tradition remembered' is rightly kept."
+    },
+    {
+     "answer_words": "And the martyr's witness carried weight that no argument could",
+     "source_words": "The one whose testimony under trial - to prison, to death - was the community's most public evidence of what it believed; remembered by name, honored yearly.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "unsure",
+     "evidence": "alx.term.martys, senses.informational: the records present martyrdom as evidence of belief and as witness. The Potamiaena reading card's 'contributes' is 'witness that moved the soldier who led her to death'. Neither makes martyrdom a source of authority on a level with Scripture and the rule, as the closing 'four anchors' does."
+    },
+    {
+     "answer_words": "He names teachers from Greece to the East.",
+     "source_words": "the other in Magna Græcia: the first of these from Cœle-Syria, the second from Egypt, and others in the East.",
+     "type": "other",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "This error is in the project-authored reading note (alx.quote.clement-bee, reading_card.source_says), not in the answer. In Stromateis I.1 (anf02 lines 27492-27495), Clement describes his teachers only by region and origin and names none of them. The names Tatian, Theodotus and Pantaenus come from the editor's notes. The note contradicts its own historians_conclude field ('Clement names no one') and brushes against the record's not_for: 'a claim that Clement names Pantaenus here'."
+    },
+    {
+     "answer_words": "'They say' the rest: the judge's threats, the pitch, and Basilides.",
+     "source_words": "He led to martyrdom the celebrated Potamiæna, who is still famous among the people of the country for the many things which she endured for the preservation of her chastity and virginity.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "This error is in the project-authored reading note (alx.story.potamiaena, reading_card.source_says), not in the answer. In HE VI.5.1 (npnf201 line 32928), Eusebius says in his own voice that Basilides led her to martyrdom, and the hearsay begins only at section 2 ('They say that the judge, Aquila by name...'). Basilides' kindness, oath and vision do fall in the reported part, so the note is imprecise rather than wrong."
+    }
+   ]
+  }
+ ]
+}

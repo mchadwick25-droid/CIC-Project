@@ -1,0 +1,603 @@
+{
+ "item_id": "i9701d1c20445",
+ "kind": "blind",
+ "reader": "reader-2",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "What evidence connects your rituals to the earliest followers, rather than later invention?",
+ "answer": "We said it plainly, and often: what we do goes back to the apostles. Our own teaching manual carried the apostles' name right in its title. But we will not pretend the claim and the proof are the same thing. The claim is ours, made with full confidence. Whether it holds up - when a text like our manual was actually written, and by whom - is a real, open question we cannot close for you, because we cannot close it for ourselves.\n\nThe teaching of the Two Ways that we gave before baptism may go back earlier than our own time. Our shared meal, our thanksgiving over bread and cup - we received these, we did not invent them. But here is what we cannot give you: a document written by one of the twelve that proves the connection, or a dated manuscript that settles when our manual was compiled. What we have is the handing-on itself - letters moving between churches, teachers appointing others, the same practices repeated in Antioch, in Asia Minor, in Rome. The chain we claimed is real. How far back the proof for any particular practice reaches is something we held with confidence but cannot demonstrate to you the way a preserved scroll from an apostle's own hand would.",
+ "cited_records": [
+  {
+   "id": "pahc.contested.didache-dating",
+   "record_type": "contested_claim",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "named-not-rechecked",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Contested",
+    "divergence_note": "Niederwimmer's composite-redaction reading is the dominant modern position; Milavec's unified-composition case is an explicit minority view. This record does not adjudicate between them."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "the work's own dating note",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The Didache reached its final form about 80 to 120, as a composite of older teaching on the Two Ways and later church-order material.",
+    "not_for": [
+     "a settled date for the Didache",
+     "one unified composition as the established view",
+     "the Didache as practice across the whole network"
+    ],
+    "years": {
+     "from": 80,
+     "to": 120
+    },
+    "status": "reviewed"
+   },
+   "claim": "The Didache reached its final form c. 80-120 CE, per Niederwimmer's standard reconstruction, as a composite document layering older catechetical material (the Two Ways, chs. 1-6) with later church-order material (chs. 7-15) and an eschatological close (ch. 16).",
+   "held_against": [
+    "Niederwimmer's own outer range extends to c. 150 CE, itself already a wide window rather than a fixed date.",
+    "Milavec argues, as a minority position, for a much earlier unified composition, c. 50-70 CE - meaning on his reading the Didache could predate rather than postdate this world's own 70 CE floor, and could be a single-stage composition rather than a layered one.",
+    "The text survives almost entirely via a single 1056 CE manuscript (the Bryennios manuscript, undiscovered until 1873), with only partial independent corroboration (a Coptic fragment, two small P.Oxy. scraps, a disputed Georgian collation) - a thin base for confidently dating compositional layers within the work."
+   ],
+   "concedes": "Whichever dating is right, this world's own use of the Didache is already scoped by a separate, independent caution: it reads as one community's own manual, with no evidence Rome or Asia Minor knew or used it, and must never be generalized to network-wide catechetical practice regardless of exactly when it was composed. Its own provenance is itself unresolved, not merely 'plausibly Syrian': pahc.source.didache's own author field reads 'Syria likely, Egypt argued.' If an Egyptian provenance is right, this world's central catechetical text would trace to the one region this world's own scope (per pahc.contested.egypt-exclusion) excludes entirely - a live tension this build discloses rather than resolves, since resolving it would require settling the provenance question this record itself leaves open. The dating question and the representativeness question are two separate limits, both carried here.",
+   "divergence_partners": [
+    "pahc.source.didache"
+   ]
+  },
+  {
+   "id": "pahc.gravity.translocal-network",
+   "record_type": "gravity",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "whole letter (Rome to Corinth)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "all seven letters, written across a guarded journey",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.polycarp-philippians",
+     "locus": "13 (forwarding Ignatius's letters at the Philippians' own request)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Letters carried between churches hold this world together across cities in place of any central structure.",
+    "not_for": [
+     "a central structure governing the churches"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "name": "Translocal Correspondence Network [PRIMARY]",
+   "description": "Letters carried between churches. They hold this world together across cities in place of any central structure, and they grow stronger under pressure rather than breaking apart.\nThree independent voices or events show it, in both regions. 1 Clement was sent from Rome to step into a dispute at Corinth. Ignatius left a whole set of seven letters. Polycarp forwarded letters on to others (chapter 13). Much depends on this network. Claims to authority are exercised through it. Shared teaching and shared memory depend on letters actually moving. Most of this world's surviving first-hand sources can be explained by what entered this network and survived. It gave members a felt sense of belonging to something larger than their local gathering. It explains a great deal, arguably even the shape of the surviving evidence itself. It appears in all three named regions.\nIt connects with leadership. This is the one link in this whole world that rests on truly independent voices on both sides, not one shared passage doing double duty. Pressure from the state changed how the network was used: Ignatius relied on it precisely because he was under guard. That link is an inference from one episode. It also connects, by inference, with the meaning of martyrdom, since stories of martyrs traveled along this same route. No link is shown with boundary-drawing or with shared worship.\nIt does not depend heavily on any single voice. Here the weight given to the pattern and the strength of the evidence agree: both are high. Voices from Rome (1 Clement) and from Antioch and Asia Minor (Ignatius and Polycarp) independently show churches using letters in the same way. It is the one pattern that does not lean heavily on a single voice.",
+   "manifestations": [
+    "Rome's long letter to Corinth, exercising and publicly demonstrating its own perceived authority to correct another ekklesia",
+    "Ignatius's seven letters, written and dispatched across a guarded journey from Antioch toward Rome",
+    "Polycarp forwarding the collected Ignatius letters onward to Philippi at the Philippians' own request (ch. 13)",
+    "delegations from Ephesus, Magnesia, and Tralles meeting Ignatius at Smyrna"
+   ],
+   "classification": "primary"
+  },
+  {
+   "id": "pahc.witness.apostolic-practice",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Contested",
+    "divergence_note": "Documented that this world's own texts claim apostolic origin for their practices; Contested on whether that claim holds up under scrutiny - the Didache's own title claims apostolic authorship while its actual dating is contested (see pahc.contested.didache-dating), and none of this world's own voices offers independent proof beyond its own assertion of continuity."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "42, 44 (the explicit chain: Christ, the apostles, their own appointed successors)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "its own title, 'The Teaching of the Twelve Apostles'",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world openly claimed its practices came from the apostles, while admitting the claim is its own assertion, not proof.",
+    "not_for": [
+     "proof that this world's practices trace unbroken to the apostles",
+     "a claim that the twelve apostles wrote the Didache",
+     "a claim that the Didache's date and authorship are settled"
+    ],
+    "years": {
+     "from": 80,
+     "to": 150
+    },
+    "status": "reviewed"
+   },
+   "text": "We said it plainly, and often: what we do goes back to the apostles. One of us traced it as a straight line - Christ sent the apostles, the apostles appointed others after them, and so it continued. Our own teaching manual carried the apostles' name right in its title. But we will not pretend the claim and the proof are the same thing. The claim is ours, made with full confidence. Whether it holds up - when a text like our manual was actually written, and by whom - is a real, open question we cannot close for you, because we cannot close it for ourselves.",
+   "positions": [
+    "This world claimed apostolic origin openly and by name - 1 Clement traces a direct chain from Christ to the apostles to their own appointed successors; the Didache carries the apostles' own name in its very title.",
+    "The claim is an assertion this world made about itself, not independent proof. Modern study of these same texts finds their own dating and authorship genuinely disputed - the Didache's own title claims the apostles even though its actual composition is contested to have come decades after them."
+   ],
+   "tensions": [
+    "This world cannot prove its practices trace unbroken to the apostles the way a chain of custody could - what it has is its own claim to that continuity, made confidently and repeatedly, sitting alongside real, unresolved scholarly doubt about exactly how each specific text was actually produced."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.gravity.translocal-network",
+   "source_id": "pahc.source.polycarp-philippians",
+   "locus": "13 (forwarding Ignatius's letters at the Philippians' own request)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "POLYCARP",
+    "Epistle to the Philippians",
+    "Chapter XIII.—Concerning the transmission of epistles."
+   ],
+   "lines": "3603-3632",
+   "trimmed": false,
+   "text": "Chapter XIII.—Concerning the transmission of epistles. Both you and Ignatius Comp. Ep. of Ignatius to Polycarp, chap. viii. wrote to me, that if any one went [from this] into Syria, he should carry your letter Or, “letters.” with him; which request I will attend to if I find a fitting opportunity, either personally, or through some other acting for me, that your desire may be fulfilled. The Epistles of Ignatius written by him Reference is here made to the two letters of Ignatius, one to Polycarp himself, and the other to the church at Smyrna. to us, and all the rest [of his Epistles] which we have by us, we have sent to you, as you requested. They are subjoined to this Epistle, and by them ye may be greatly profited; for they treat of faith and patience, and all things that tend to edification in our Lord. Any Henceforth, to the end, we have only the Latin version. more certain information you may have obtained respecting both Ignatius himself, and those that were The Latin version reads “are,” which has been corrected as above. with him, have the goodness to make known Polycarp was aware of the death of Ignatius (chap. ix.), but was as yet apparently ignorant of the circumstances attending it. [Who can fail to be touched by these affectionate yet entirely calm expressions as to his martyred friend and brother? Martyrdom was the habitual end of Christ’s soldiers, and Polycarp expected his own; hence his restrained and temperate words of interest.] to us."
+  },
+  {
+   "record_id": "pahc.witness.apostolic-practice",
+   "source_id": "pahc.source.first-clement",
+   "locus": "42, 44 (the explicit chain: Christ, the apostles, their own appointed successors)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter XLII.—The order of ministers in the Church."
+   ],
+   "lines": "1840-1870",
+   "trimmed": false,
+   "text": "Chapter XLII.—The order of ministers in the Church. The apostles have preached the Gospel to us from Or, “by the command of.” the Lord Jesus Christ; Jesus Christ [has done so] from Or, “by the command of.” God. Christ therefore was sent forth by God, and the apostles by Christ. Both these appointments, Literally, “both things were done.” then, were made in an orderly way, according to the will of God. Having therefore received their orders, and being fully assured by the resurrection of our Lord Jesus Christ, and established Or, “confirmed by.” in the word of God, with full assurance of the Holy Ghost, they went forth proclaiming that the kingdom of God was at hand. And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, Or, “having tested them in spirit.” to be bishops and deacons of those who should afterwards believe. Nor was this any new thing, since indeed many ages before it was written concerning bishops and deacons. For thus saith the Scripture in a certain place, “I will appoint their bishops Or, “overseers.” in righteousness, and their deacons Or, “servants.” in faith.” Isa. lx. 17 , Sept.; but the text is here altered by Clement. The LXX. have “I will give thy rulers in peace, and thy overseers in righteousness.”"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "pahc.contested.didache-dating",
+   "source_id": "pahc.source.didache",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.gravity.translocal-network",
+   "source_id": "pahc.source.first-clement",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.gravity.translocal-network",
+   "source_id": "pahc.source.ignatius-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "pahc.witness.apostolic-practice",
+   "source_id": "pahc.source.didache",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ]
+}

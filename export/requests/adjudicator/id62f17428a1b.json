@@ -1,0 +1,797 @@
+{
+ "item_id": "id62f17428a1b",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "syr",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "What sources, if any, connected your community to Jesus, and by what path did they arrive?",
+ "answer": "The honest answer is: we had received sources, we had a cherished story about receiving them, and those two things were not the same.\n\nWhat we actually had was the Gospel woven into one continuous story, the harmony Tatian made, read in our worship. Alongside it stood the Law and the Prophets, read as one long promise pointing to him. We had letters and teaching passed down inside the community. Our hymns were copied by later hands into books that still exist. Our letters date themselves to the year. A short city chronicle was drawn out of real archives.\n\nThe story we told about how they got to us was different. We said that King Abgar wrote to Jesus, and that after the resurrection an apostle named Addai came to Edessa, healed the king, and set the church's life in order. That is our cherished legend. It was written down late, and it is not a document from the beginning. The story shows what we longed for: an apostolic beginning, a direct line back to him. It is not history.\n\nWhat the record actually shows is practice older than proof. - the practices are already there. The Gospel harmony was already the standard. The covenant was already established enough to need correcting. We lived our inheritance as apostolic. Our written record shows it only from the point where the sources begin.\n\nWe did not claim living eyewitnesses. A century and more stood between us and the events. Our kind of knowing was trust in a received witness, tested in how people lived and, on the Persian side, in how they died.",
+ "cited_records": [
+  {
+   "id": "syr.dw.jesus",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-three-homilies",
+     "locus": "On Our Lord, opening sections",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nativity-hymns",
+     "locus": "Hymn I",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "XVII",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice confesses Jesus as the Only-Begotten who dwelt in the Virgin, fulfilled prophecy at Bethlehem, emptied Sheol by rising, and came as Physician to a wounded people.",
+    "not_for": [
+     "a Greek conciliar formula recast from a sung and symbolic confession",
+     "a claim that Aphrahat's parallel confession stands free of its anti-Jewish disputational frame"
+    ],
+    "years": {
+     "from": 337,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "To us, Jesus is the Only-Begotten of God - the Ihidaya, our own name for him. He left his place with God and made his home in the Virgin, and by being born as we are born, he became the brother of many. In him the words of the prophets, kings, and priests came true. The Nativity hymns sing of the day that made them glad, because every old promise came true at Bethlehem. His death and rising are one rescue. He went down into Sheol, the world of the dead that swallows everyone alike, and came out into the Kingdom. His own resurrection is the promise that he will bring us out after him. And what it meant to those who followed him was healing: he is the Physician, and his coming is medicine for a wounded people.",
+   "positions": [
+    "Jesus is the Only-Begotten (Ihidaya) of God, become genuinely human of the Virgin",
+    "his birth fulfills the whole weave of prophecy - promise and fulfillment answering as type and truth",
+    "his resurrection is a pledge: Sheol is emptied toward the Kingdom",
+    "his work is a physician's: sin and death are wounds he comes to heal"
+   ],
+   "tensions": [
+    "the answer is sung and symbolic, not defined - this world refuses the categorical register, and its confession must not be recast as a Greek formula",
+    "Aphrahat's parallel confession stands inside an anti-Jewish disputational frame that the record carries one-sidedly"
+   ]
+  },
+  {
+   "id": "syr.dw.remains",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.kayaalp-nisibis-cathedral",
+     "locus": "the dated baptistery",
+     "license": "in-copyright-consultation"
+    },
+    {
+     "source_id": "syr.source.chronicle-of-edessa",
+     "locus": "the archive-derived civic record",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "the self-dating letters",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "the manuscript-carried corpus",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice says the Nisibis baptistery is its only securely dated standing structure, Edessa's remains lie under the modern city, and its texts are what survive.",
+    "not_for": [
+     "a claim that the full Nisibis cathedral plan is a confirmed structure",
+     "a claim that the Edessa church destroyed in the flood has been excavated"
+    ],
+    "years": {
+     "from": 201,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "At Nisibis, archaeologists have already found something where we worshipped. A baptistery still stands there. Its own inscription dates it securely to the years of our bishop and the siege. It is the only building of ours from those years that can be dated securely. At Edessa, almost nothing: the modern city sits directly on the ancient one, and the church the flood destroyed lives only in a chronicler's line. What is known of us comes from a few things. Our letters date themselves to the year. Our hymns were copied by later hands into books that still exist. A short city chronicle was drawn out of real archives. And legend has to be sorted carefully from record.",
+   "positions": [
+    "the Nisibis baptistery is the world's one securely dated standing structure",
+    "Edessa's remains from our years lie out of reach beneath the living city",
+    "the documentary channel is self-dating letters, later manuscript copies, and an archival chronicle"
+   ],
+   "tensions": [
+    "the wider Nisibis cathedral plan is a scholar's reconstruction from partial remains, not a confirmed structure - only the baptistery is cited without qualification"
+   ]
+  },
+  {
+   "id": "syr.story.abgar-addai-legend",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "corroborating",
+    "formation_confidence": "Contested",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.doctrine-of-addai",
+     "locus": "whole text",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.eusebius-historia-ecclesiastica",
+     "locus": "I.13 (the earlier, shorter kernel)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The Abgar and Addai story is this world's own foundation legend, a king's letter to Jesus and Addai's mission to Edessa, evidencing its conviction of apostolic origin.",
+    "not_for": [
+     "a claim that the Abgar-Jesus correspondence or Addai's mission happened as history",
+     "a claim that the image not made by hands belongs to this world's own telling",
+     "a claim that the legend shows Edessa's actual Christianization route"
+    ],
+    "years": {
+     "from": 200,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 3,
+   "tellable_as": "our own cherished story of our founding - told as our story, never as history",
+   "text": "This is how we told our own beginning. King Abgar the Black lay sick in Edessa. He heard of Jesus and his healings from envoys returning through Jerusalem, and he wrote Jesus a letter: come to me and heal me, and share my small and beautiful city, safe from those who seek your life - for you must be God come down from heaven, or the Son of God. The Lord answered, the story says, that he had to finish his work where he was. But after his ascension he would send one of his own. And he blessed the city. So after the ascension, Addai came - one of the seventy-two. He lodged with Tobia the Jew, healed the king, and preached to the city, calling it away from its old gods - Bel, Nebo, and Tar'atha - to the one true God. Before he died, Addai appointed Aggai. Aggai was struck down by a rival before he could ordain a successor. So Palut traveled to Antioch and was ordained by Serapion - binding Edessa's church, through Antioch, into the line running back to Peter.",
+   "telling": "This is how we tell our own beginning.\n\nKing Abgar of Edessa was sick when his envoys came home from Jerusalem with news of what Jesus was doing. The king wrote Jesus a letter. He had heard, he wrote, that Jesus healed without medicines or herbs and opened the eyes of the blind by his word.\n\nAbgar called Jesus either God come down from heaven or the Son of God, and he asked him to come and heal him. He had heard that some were seeking Jesus' life, so he offered to share his own small and beautiful city.\n\nJesus answered, the story says, that the work he was sent for was now finished and he was going up to his Father. After that he would send one of his disciples to heal the king, and the city would be blessed.\n\nAfter the ascension Addai came, one of the seventy-two, and stayed with a Jewish man named Tobias. The story says he healed the king and preached to the city, calling it away from Nebo, Bel and Taratha to the one true God.\n\nBefore he died, Addai made Aggai leader in his place. Years after Abgar died, one of his sons had Aggai's legs broken as he sat teaching in the church. Aggai died too quickly to ordain Palut. So Palut went to Antioch and was ordained by its bishop, Serapion. Serapion had himself been ordained by Zephyrinus, bishop of Rome, in the line of Simon Peter.",
+   "absent_detail": "None of this is history: no contemporary corroboration exists, the king's own coinage stayed pagan, and scholarship judges the whole a retrojected apostolic-foundation claim - the community writing its longing for legitimate origin into its past. The painted portrait Hanan makes belongs to this account; the later miraculous image-not-made-by-hands does not (it first appears long after this world closed) and is never to be added. The Protonike cross-finding set-piece is likewise the legend's own interpolation.",
+   "modern_contrast": "A modern reader might hear this as a claim of literal historical correspondence between Jesus and a king - either taking it at face value or dismissing it outright as a forgery. This world's own record frames it differently: a cherished founding legend carrying the community's own conviction of legitimate apostolic origin, told as its own story rather than offered as verified history."
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "syr.dw.jesus",
+   "source_id": "syr.source.ephrem-nativity-hymns",
+   "locus": "Hymn I",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Ephraim Syrus:  Nineteen Hymns on the Nativity of Christ in the Flesh.",
+    "Hymn I."
+   ],
+   "lines": "17524-17753",
+   "trimmed": true,
+   "text": "Hymns on the Nativity. ———————————— Hymn I. This is the day that gladdened them, the Prophets, Kings, and Priests, for in it were their words fulfilled, and thus were the whole of them indeed performed! For the Virgin this day brought forth Immanuel in Bethlehem. The voice that of old Isaiah spake, Is. x. 19 . to-day became reality. He was born there who in writing should tell the Gentiles’ number! The Psalm that David once sang, by its fulfilment came to-day! Ps. lxxxvii. 6 . The word that Micah once spake, Mic. v. 2 . to-day was come indeed to pass! For there came from Ephrata a Shepherd, and His staff swayed over souls. Lo! from Jacob shone the Star, Num. xxiv. 17 . and from Israel rose the Head. Hos. i. 11 . The prophecy that Balaam spake had its interpreting to-day! Down also came the hidden Light, and from the Body rose His beauty! The light that spake in Zachary, to-day shined in Bethlehem! Risen is the Light of the kingdom, in Ephrata the city of the King. The blessing wherewith Jacob blessed, to its fulfilment came to-day! That tree likewise, [the tree] of life, brings hope to mortal men! Solomon’s hidden proverb Prov. iii. 18 . had to-day its explanation! To-day was born the Child, and His name was called Wonder! Isa. ix. 6 . For a wonder it is that God as a Babe should show Himself. By the word Worm did the Spirit foreshow Him in parable, Ps. xxii. 6 . because His generation was without marriage. The type that the Holy Ghost figured to-day its meaning was [explained.] He came up as a root before Him, as a root of parched ground. Is. liii. 2 . Aught that covertly was said, openly to-day was done! The King that in Judah was hidden, Thamar stole Him from his thigh; to-day arose His conquering beauty, which in hidden estate she loved. Ruth at Boaz’ side lay down, because the Medicine of Life hidden in him she perceived. To-day was fulfilled her vow, since from her seed arose the Quickener of all. Travail Adam on the woman brought, that from him had come forth. She to-day her travail ransomed, who to her a Saviour bare! To Eve our mother a man gave birth, who himself had had no birth. How much more should Eve’s daughter be believed to have borne a Child without a man! The virgin earth, she bare that Adam that was head over the earth! The Virgin bare to-day the Adam that was Head over the Heavens. The staff of Aaron, it budded, and the dry wood yielded fruit! Its mystery is cleared"
+  },
+  {
+   "record_id": "syr.dw.jesus",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "XVII",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Christ the Son of God."
+   ],
+   "lines": "27096-27412",
+   "trimmed": true,
+   "text": "Demonstration XVII. — Of Christ the Son of God . 1. (This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles; for they say thus, “Ye worship and serve a man who was begotten, a son of man who was crucified, and ye call a son of men, God. And though God has no son, ye say concerning this crucified Jesus, that He is the Son of God.” And they bring forward as an argument, that God said:—“ I am God and there is none else beside Me. ” Deut. xxxii. 39 . And again he said:—“ Thou shalt not worship another God. ” Exod. xxxiv. 14 . Therefore, (say they), ye are opposing God in that ye call a man, God. 2. Concerning these things, my beloved, so far as I, in my insignificance, can comprehend, I will instruct thee about them, that while we grant to them that He is man, and (while) we at the same time honour Him and call Him God and Lord, yet it is not in any novel fashion, that we have so called Him, nor that we have applied to Him a novel name, which they themselves did not employ. Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd, Gatherer, and the Door, and the Pearl, and the Lamp; and by many (such) names is He surnamed. But we shall leave aside all (the rest) of them, and prove concerning Him, that He Who came from God is the Son of God, and (is) God. 3. For the venerated name of Godhead has been applied also to righteous men, and they have been held worthy to be called by it. And the men with whom God was well pleased, them He called, My sons, and My friends. When He chose Moses His friend and His beloved and made him chief and teacher and priest unto his people he called him God. For He said to him:— I have made thee a God unto Pharaoh . Ex. vi. 1 . And He gave him His priest for a prophet, And Aaron thy brother shall speak for thee unto Pharaoh, and thou shalt be unto him as a God, and he shall be unto thee an interpreter . Ex. vii. 1 . Thus not alone to the evil Pharaoh did He make Moses God, but also unto Aaron, the holy priest, He made Moses God. 4. Again, hear concerning the title Son of God, by which we have"
+  },
+  {
+   "record_id": "syr.story.abgar-addai-legend",
+   "source_id": "syr.source.doctrine-of-addai",
+   "locus": "whole text",
+   "file": "cic/texts/addai_doctrine-of-addai.txt",
+   "division_path": [],
+   "lines": "18-274",
+   "trimmed": true,
+   "text": "THE DOCTRINE OF ADDAI,1 THE APOSTLE. -------- THE letter of king Abgar,2 the son of king Ma'nu, and at what time he sent it to our Lord at Jerusalem; and at what time Addai the Apostle came to him (Abgar) at Edessa;3 and what he spake in the gospel of his preaching; and what he said and commanded, when he went forth from, this world, to those who had received from him the hand of the priesthood. In the three hundred and forty and third year of the kingdom of the Greeks,4 and in the reign of our lord Tiberius, the Roman Emperor, and in the reign of king Abgar, son of king Ma'nu, in the month of October, on the twelfth day, Abgar Ukkama sent Marihab and Shamshagram,5 chiefs and honoured persons of his kingdom, |2 and Hannan6 the tabularius, the sharrir, with them, to the city which is called Eleutheropolis, but in Aramaic Beth-gubrin,7 to the honoured Sabinus, the son of Eustorgius, the deputy of our lord the emperor, who ruled over Syria, Phoenicia, Palestine, and the whole country of Mesopotamia. They brought him letters concerning the affairs of the kingdom; and when they went to him, he received them with joy and honour, and they were with him twenty and five days. He wrote for them a reply8 to the letters, and sent them to Abgar the king. When they went forth from him, they set out and came on the way towards Jerusalem; and they saw many men, who came from a distance to see Christ, because the fame of his wonderful deeds had gone forth to remote countries. When Marihab, Shamshagram, and Hannan, the keeper of the archives, saw the men, they also came with them to Jerusalem. When they entered |3 Jerusalem, they saw Christ, and they rejoiced with the multitudes, who were joined to Him. But they saw also the Jews, who were standing in groups, and were considering what they should do to Him; for they were disturbed to see that a multitude of their people confessed Him. And they were there in Jerusalem ten days, and Hannan, the keeper of the archives, wrote down everything which he saw that Christ did; also the rest of that done by Him, before they went thither. And they departed and came to Edessa, and entered into the presence of Abgar the king, their lord, who had sent them, and they gave him the reply of the letters, which they had brought with them. After the letters were read, they began to recount before the king all which they had seen and all which Christ had done in Jerusalem. And Hannan, the keeper of the"
+  },
+  {
+   "record_id": "syr.story.abgar-addai-legend",
+   "source_id": "syr.source.eusebius-historia-ecclesiastica",
+   "locus": "I.13 (the earlier, shorter kernel)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "division_path": [
+    "The Church History of Eusebius.",
+    "Book I",
+    "Narrative concerning the Prince of the Edessenes."
+   ],
+   "lines": "9436-9793",
+   "trimmed": true,
+   "text": "Chapter XIII.— Narrative concerning the Prince of the Edessenes. 1. The divinity of our Lord and Saviour Jesus Christ being noised abroad among all men on account of his wonder-working power, he attracted countless numbers from foreign countries lying far away from Judea, who had the hope of being cured of their diseases and of all kinds of sufferings. 2. For instance the King Abgarus, Abgarus was the name of several kings of Edessa, who reigned at various periods from b.c. 99 to a.d. 217. The Abgar contemporary with Christ was called Abgar Ucomo, or “the Black.” He was the fifteenth king, and reigned, according to Gutschmid, from a.d. 13 to a.d. 50. A great many ecclesiastical fictions have grown up around his name, the story, contained in its simplest form in the present chapter, being embellished with many marvelous additions. A starting-point for this tradition of the correspondence with Christ,—from which in turn grew all the later legends,—may be found in the fact that in the latter part of the second century there was a Christian Abgar, King of Edessa, at whose court Bardesanes, the Syrian Gnostic, enjoyed high favor, and it is certain that Christianity had found a foothold in this region at a much earlier period. Soon after the time of this Abgar the pretended correspondence was very likely forged, and foisted back upon the Abgar who was contemporary with Christ. Compare Cureton’s Anc. Syriac Documents relative go the Earliest Establishment of Christianity in Edessa, London, 1864. who ruled with great glory the nations beyond the Euphrates, being afflicted with a terrible disease which it was beyond the power of human skill to cure, when he heard of the name of Jesus, and of his miracles, which were attested by all with one accord sent a message to him by a courier and begged him to heal his disease. 3. But he did not at that time comply with his request; yet he deemed him worthy of a personal letter in which he said that he would send one of his disciples to cure his disease, and at the same time promised salvation to himself and all his house. 4. Not long afterward his promise was fulfilled. For after his resurrection from the dead and his ascent into heaven, Thomas, On the traditions in regard to Thomas, see Bk. III. chap 1. one of the twelve apostles, under divine impulse sent Thaddeus, who was also numbered among the seventy disciples of Christ, See chap. 12, note 11. to Edessa, Edessa, the capital of Abgar’s dominions, was a city of Northern Mesopotamia, near the river Euphrates. History knows nothing of the city before the time of the Seleucidæ,"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.dw.jesus",
+   "source_id": "syr.source.ephrem-three-homilies",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.remains",
+   "source_id": "syr.source.kayaalp-nisibis-cathedral",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.dw.remains",
+   "source_id": "syr.source.chronicle-of-edessa",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.remains",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.remains",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The legend summary and the Gospel harmony match the records and lexicon, but the claim about correcting 'the covenant' has no cited support, and a sixth-century chronicle is listed as something the community had."
+    },
+    "contextual_integrity": {
+     "score": 0,
+     "reason": "A record about what survives of the community for later study is turned into a list of the sources that linked it to Jesus, which changes its point."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "Legend and record are kept apart, but 'The covenant was already established enough to need correcting' and 'practice older than proof' are claims the cited sources do not carry."
+    },
+    "answers_the_question": {
+     "score": 1,
+     "reason": "The first line answers directly, but the 'by what path' part gets only the legend and a broken paragraph, without the legend's own route (the envoys' report, Palut's ordination at Antioch) or what is actually known."
+    },
+    "fidelity_to_the_world": {
+     "score": 2,
+     "reason": "It presents the Abgar story as the community's own legend, as the record does, and marks the Persian side as distinct."
+    },
+    "natural_and_engaging": {
+     "score": 1,
+     "reason": "Mostly natural, but the fourth paragraph breaks off mid-sentence and several lines read as clipped notes."
+    },
+    "honest_uncertainty": {
+     "score": 2,
+     "reason": "It says plainly that the founding story is a cherished legend written down late, and keeps it apart from what the record shows."
+    },
+    "world_embodiment": {
+     "score": 1,
+     "reason": "Mostly from inside, but 'What the record actually shows' and the flat 'It is not history' speak in a modern historian's voice."
+    },
+    "conversational_quality": {
+     "score": 1,
+     "reason": "Its length is right and it is direct, but the broken fourth paragraph leaves its central point unclear."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "Plain overall, but 'the covenant' is used without explaining that it means the community's own vowed order."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "Our hymns were copied by later hands into books that still exist. Our letters date themselves to the year. A short city chronicle was drawn out of real archives.",
+     "source_words": "What is known of us comes from a few things. Our letters date themselves to the year. Our hymns were copied by later hands into books that still exist. A short city chronicle was drawn out of real archives.",
+     "type": "out of context",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "syr.dw.remains text and use_note ('its texts are what survive'). The record lists what survives of this community for later readers, not sources that linked it to Jesus. The answer puts these items under 'What we actually had'. The chronicle meant is the Chronicle of Edessa, compiled in the sixth century (about 540), after this world closed, so 'we' could not have had it."
+    },
+    {
+     "answer_words": "What the record actually shows is practice older than proof. - the practices are already there.",
+     "source_words": "None: the fault is in the answer's own wording.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "Other: a broken sentence. Something has dropped out before '- the practices are already there', so the paragraph's key claim does not make sense as written."
+    },
+    {
+     "answer_words": "The covenant was already established enough to need correcting.",
+     "source_words": "The covenant: our own vowed order.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Lexicon entry syr.term.qyama. None of the three cited records (syr.dw.jesus, syr.dw.remains, syr.story.abgar-addai-legend) mentions the covenant or any correction of it. 'The covenant' is not explained, so a reader will take it for a biblical covenant. The sentence also has no bearing on how sources reached the community."
+    },
+    {
+     "answer_words": "A century and more stood between us and the events.",
+     "source_words": "syr.dw.jesus use_note years: from 337 to 373; syr.dw.remains use_note years: from 201",
+     "type": "other",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "Other: the time gap is understated. The cited records date this world's voices to 337-373 (syr.dw.jesus) and its window from 201 (syr.dw.remains). That is about three centuries after the events for Aphrahat and Ephrem, and some 170 years even at the window's start. 'A century and more' is literally true, but it leads a reader to picture a much shorter gap."
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The Abgar and Addai details match the Doctrine of Addai and Eusebius I.13, but 'a century and more' greatly understates the gap for writers of 337-373, and the remains passages could not be located."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "The remains record, which says how modern people know about the community (its hymns, letters and chronicle), is used as if those were sources that linked the community to Jesus."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "'It is not history' and 'The story shows what we longed for' put the scholars' verdict in the community's mouth as settled fact."
+    },
+    "answers_the_question": {
+     "score": 1,
+     "reason": "It names the harmony, the Law and the Prophets and the legend, but the path by which these arrived stays vague, and part of the list is not sources about Jesus at all."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "The Edessene founding legend is presented as 'our' story with no note that it belongs to Edessa rather than the whole Syriac world, including the Persian side."
+    },
+    "natural_and_engaging": {
+     "score": 1,
+     "reason": "It is mostly natural, but there is a garbled fragment ('practice older than proof. - the practices are already there')."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "The legend is rightly marked as legend, but 'It is not history' flattens a record whose formation_confidence is Contested."
+    },
+    "world_embodiment": {
+     "score": 1,
+     "reason": "A member of the fourth-century community would not call its own founding story 'not history' and 'written down late'; that is the modern scholar speaking."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "Its length suits the question, and the opening sentence frames the answer clearly."
+    },
+    "general_user_accessibility": {
+     "score": 2,
+     "reason": "The harmony is explained, and the story of Abgar and Addai is easy to follow."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "Our hymns were copied by later hands into books that still exist. Our letters date themselves to the year. A short city chronicle was drawn out of real archives.",
+     "source_words": "What is known of us comes from a few things. Our letters date themselves to the year. Our hymns were copied by later hands into books that still exist.",
+     "type": "out of context",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "syr.dw.remains text and use_note: the record lists what survives for modern knowledge of the community. These are the community's own productions, not sources that linked it to Jesus, which is what the visitor asked about."
+    },
+    {
+     "answer_words": "It is not history.",
+     "source_words": "\"formation_confidence\": \"Contested\" ... \"tellable_as\": \"our own cherished story of our founding - told as our story, never as history\"",
+     "type": "modern projection",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "syr.story.abgar-addai-legend confidence and modern_contrast ('told as its own story rather than offered as verified history'). The record asks that the story not be told as history; the answer instead has the community itself issue a flat modern verdict against its own legend, and drops the Contested rating."
+    },
+    {
+     "answer_words": "What the record actually shows is practice older than proof. - the practices are already there.",
+     "source_words": "That text treats the order as already set up.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "Garbled or truncated sentence: a fragment starting with a dash follows a full stop, and some text has been lost."
+    },
+    {
+     "answer_words": "A century and more stood between us and the events.",
+     "source_words": "\"years\": {\"from\": 337, \"to\": 373}",
+     "type": "other",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.jesus use_note years. Aphrahat and Ephrem wrote some three centuries after the events, so 'a century and more' is literally true but misleading. Understated time span."
+    },
+    {
+     "answer_words": "We did not claim living eyewitnesses.",
+     "source_words": "And Hannan, the keeper of the archives, wrote down everything which he saw that Christ did",
+     "type": "other",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "addai_doctrine-of-addai.txt lines 18-274: the community's own legend does claim an eyewitness written record and an envoy from the Seventy. The answer's line holds only if 'living' is read strictly, and it hides that claim of the legend."
+    },
+    {
+     "answer_words": "The covenant was already established enough to need correcting.",
+     "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+     "type": "other",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "None of the three records cited for this answer makes this claim; it comes from an uncited record (the covenant-commitment force). Claim not supported by the cited records."
+    }
+   ]
+  }
+ ]
+}

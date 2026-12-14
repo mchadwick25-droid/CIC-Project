@@ -1,0 +1,105 @@
+{
+ "item_id": "i9bb551289c2a",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The rendered Justin quotation matches First Apology XLIV and the Sunday reading matches LXVII, but 'Neither one stood below the other' has no support in 1 Clement XLII, and 'explained' narrows 'verbally instructs, and exhorts to the imitation'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's Roman account is given without its place, and the chapter XLIV line, which backs Plato's saying on blame and choice, is set as proof of the chapter LIX creation claim."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Neither one stood below the other' and 'not a private thing' claim more than 1 Clement XLII or First Apology LXVII can bear."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "An answer can be pieced together (hearing scripture aloud together, having it opened up, reading it toward Christ), but the reply never says it as an answer, and it opens and closes by declining."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The Sunday gathering Justin describes from Rome is given as 'we' with no place named, although the record's own position says 'in Rome'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The middle is vivid, but the disclaimers at the start and end make it defensive."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Justin's Moses-before-Plato argument is kept as his argument, but two contestable claims (apostolic writing and testimony on a level; reading never private) are stated as settled, so I side with the second reader."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the gathering: reading aloud, the one who led, the prophets pointing to Christ."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It detours into Genesis and science and into the question of authority, neither of which the visitor asked about."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain, and 'memoirs of the apostles' and 'Old Testament' are clear in context."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+   "source_words": "The apostles have preached the Gospel to us from the Lord Jesus Christ; Jesus Christ [has done so] from God. ... they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement XLII (anf01 lines 1840-1870) concerns the apostles appointing bishops and deacons, and its only 'Scripture' is Isaiah. It says nothing about apostolic writings beside oral testimony, or about how they ranked. The project-authored text of pahc.witness.scripture-and-testimony carries the same unsupported claim. Both readers' findings are upheld."
+  },
+  {
+   "answer_words": "Reading, for us, was not a private thing done alone with a scroll.",
+   "source_words": "the memoirs of the apostles or the writings of the prophets are read, as long as time permits ... But by the agency of the devils death has been decreed against those who read the books of Hystaspes, or of the Sibyl, or of the prophets",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "First Apology LXVII (anf01 lines 16490-16535) shows public reading but never rules out private reading, and First Apology XLIV (lines 15608-15613) assumes that individuals read the prophets. The answer turns 'also public' into 'not private'. Both readers' findings are upheld."
+  },
+  {
+   "answer_words": "On the day we gathered, someone read aloud - the memoirs the apostles left, or the writings of the prophets.",
+   "source_words": "And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "First Apology LXVII (anf01 lines 16490-16535) is Justin writing from Rome, and the pahc.witness.reading-scripture position scopes it 'in Rome'. Justin himself speaks broadly, but he is one witness; the answer drops the place and gives the practice as the whole world's. Both readers' findings are upheld."
+  },
+  {
+   "answer_words": "Then the one who led us explained what had been read.",
+   "source_words": "then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things",
+   "type": "other: paraphrase narrows the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "First Apology LXVII (anf01 lines 16490-16535). The presider urged people to imitate what was read, not only explained it, and that bears directly on what a modern reader misses. The record's use_note ('then explained by the presider') has the same narrowing."
+  },
+  {
+   "answer_words": "that Plato himself had drawn on Moses' own account of creation. Justin wrote: “Moses is older than all the Greek writers.",
+   "source_words": "And so, too, Plato, when he says, “The blame is his who chooses, and God is blameless,” took this from the prophet Moses and uttered it. For Moses is more ancient than all the Greek writers.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "First Apology XLIV (anf01 lines 15608-15613): the quoted line backs Plato's saying on free choice and blame, and its list (soul, punishment, heavenly things) does not include creation. Placed straight after the creation claim, which First Apology LIX (lines 16149-16223) does support, it reads as evidence for that claim."
+  },
+  {
+   "answer_words": "When he argued from Genesis, it was not against a later question about nature and science - that fight had not been invented yet.",
+   "source_words": "a claim that this world read Genesis as a rival scientific account of nature",
+   "type": "other: off-question digression",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The visitor asked nothing about science. The aside is carried over from records written for another question (pahc.witness.scripture-and-testimony; the not_for of pahc.quote.moses-is-more-ancient)."
+  },
+  {
+   "answer_words": "If you are asking what makes the scriptures worth returning to - we cannot answer that for you.",
+   "source_words": "n/a (the visitor's question: what would you say they are missing?)",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The answer opens ('We cannot tell you what your own scriptures mean to you') and closes by declining. What the modern reader is missing is only implied."
+  }
+ ]
+}

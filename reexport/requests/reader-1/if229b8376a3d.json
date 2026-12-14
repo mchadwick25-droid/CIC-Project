@@ -1,0 +1,723 @@
+{
+ "item_id": "if229b8376a3d",
+ "kind": "blind",
+ "reader": "reader-1",
+ "world": "syr",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Every community has failed people at times - how did yours respond when it failed someone?",
+ "answer": "Our tools for the fallen were real: confession, the medicine of penitence, restoration. Our teachers talked like field surgeons. Everyone in this war gets wounded. The only fatal mistake is hiding the wound until it gets worse. Confess, to one who can help. The physician must not turn you away, or tell others what you show him. The fallen fighter, healed, goes back into the line.\n\nBut you asked how we responded when the community itself failed someone. That is a different question, and here our record thins. What we kept was teaching about personal sin and its healing. What we did not keep - or perhaps never wrote - was any account of what happened when the failure ran the other way: when a bishop turned harsh, when the congregation shut someone out who should have been received, when someone was used badly by those who should have protected them. We have no letter addressing that. We have no story told from the wounded person's side.\n\nOur Persian sage wrote that the good shepherd gives himself for the flock, and he wrote sternly about pastors who failed that calling. But those are warnings, not records of what actually happened when a shepherd failed and someone got hurt by it. The people our record does not give voice to - the women whose own words were never kept, the enslaved, the ordinary believers who left no writings - are exactly the ones who would have borne that kind of failure hardest.\n\nI will not invent a process we did not document. What we can show you is the repair we taught for individual wrong. What we cannot show you is whether we ever named our own communal failures, or what we did for the ones we failed. That silence is part of what we hand you.",
+ "cited_records": [
+  {
+   "id": "syr.dw.adam-grace",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "XXII (death's rule from Adam); I (faith and its works)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-demonstrations-hallock",
+     "locus": "VII (sin nailed to the cross; the medicine)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-three-homilies",
+     "locus": "On Our Lord",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Aphrahat teaches that death has ruled all since Adam as an inherited wound, that Christ nailed sin to the cross, and that works rise on faith.",
+    "not_for": [
+     "a statement of original guilt or transubstantiation, which are later frames",
+     "a claim of faith without works, or of works without faith",
+     "a detailed eucharistic theology, which the record deliberately does not claim"
+    ],
+    "years": {
+     "from": 337,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "We said that from Adam's transgression, death has ruled over everyone - even over those who had not sinned the way Adam did. What people inherit from Adam, we described as death's rule and sin's wounding, a sickness in the human race. And we preached that our Lord took sin and nailed it to his cross. The sage taught faith with a picture. Christ was the foundation stone, and faith rested on him. On faith the whole house was raised: fasting, prayer, love, almsgiving, meekness. And a house is built FOR someone. The believer becomes a dwelling-place for Christ, and a king's dwelling is not left bare. As for the bread and cup, we received them with reverence as the Lord's own gift; we asked no deeper questions about how they were his gift.",
+   "positions": [
+    "death rules from Adam over all - the race is wounded, and the wound is inherited",
+    "Christ took sin and nailed it to the cross; salvation is healing as much as pardon",
+    "faith is the one foundation, and the works are the house built on it - neither without the other",
+    "the world's sacramental reverence predates the later analytical categories entirely"
+   ],
+   "tensions": [
+    "'original guilt' and 'transubstantiation' are later frames: the record answers beside them, not inside them - the difference is stated, never smoothed"
+   ]
+  },
+  {
+   "id": "syr.dw.authority-lived",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "X (Of Pastors)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "I-XXI (Jacob, Babu, Valgash remembered)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.gedsh",
+     "locus": "the Persian sees",
+     "license": "in-copyright-consultation"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice describes bishops, the vowed covenant, and trusted teachers as parallel paths of authority, and says it never settled which finally outranked the others.",
+    "not_for": [
+     "a claim that the Persian church had a settled hierarchy under one head throughout",
+     "a known office or rank for Aphrahat",
+     "an account of how members experienced plural authority, which is unattested"
+    ],
+    "years": {
+     "from": 300,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "text": "Authority among us lay first with shepherds - bishops. Nisibis sang of its own, Jacob and Babu and Valgash, as the city's fathers and the ones who prayed for it. The Persian church had its bishops too, enough of them to quarrel over precedence. The sage wrote of pastors gently and sternly: the good shepherd gives himself for the flock. But office was not the only path a community's trust ran along. The covenant's vowed men and women carried a standing of their own. And a teacher whose word held could write to bishops in a synod's name. The sage himself did, and no one now knows his rank. Anyone came to have authority by being made a bishop, by taking the vow, or by being found trustworthy over time. Which of these finally outranked the others, we never settled in our own years.",
+   "positions": [
+    "bishops led and were beloved - the episcopal line is part of the community's own memory",
+    "the covenant order and received teachers were real authority pathways beside office",
+    "the hierarchy's reach and ranking stayed genuinely unsettled through the whole window"
+   ],
+   "tensions": [
+    "the lived texture of negotiating plural authority is not attested - the condition is documented, the experience is not, and the difference is held"
+   ]
+  },
+  {
+   "id": "syr.dw.penitence-prayer",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-demonstrations-hallock",
+     "locus": "VII (the whole teaching on penitents)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "XXI.1 (the taunt about unanswered prayer)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-three-homilies",
+     "locus": "On Admonition and Repentance",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy, and unanswered prayer under persecution as endured, not explained.",
+    "not_for": [
+     "techniques for quieting the mind, which are not this world's idiom",
+     "a claim that prayer was believed to have stopped the persecution",
+     "a fixed sacramental rite of private confession"
+    ],
+    "years": {
+     "from": 337,
+     "to": 344
+    },
+    "status": "reviewed"
+   },
+   "text": "For the one who cannot quiet their own head, who prays into silence, who cannot forgive - our pastoral craft was the medicine of penitence. Our teachers talked like field surgeons. Everyone in this war gets wounded. The only fatal mistake is hiding the wound until it gets worse. Confess, to one who can help. The physician must not turn you away, or tell others what you show him. The fallen fighter, healed, goes back into the line. As for prayer that seems to go unanswered: we knew that silence at its harshest. People taunted us to our faces that our prayers had not stopped the killing. And we kept praying, answering that God's faithfulness is longer than one generation's rescue. We did not pretend the silence away. We endured inside it.",
+   "positions": [
+    "penitence is medicine, confession is showing the wound, and the healer is bound to mercy and confidence",
+    "restoration is real: the healed return to the community's full life and struggle",
+    "unanswered prayer was a lived, named question - met with endurance, not explanation"
+   ],
+   "tensions": [
+    "techniques for quieting the mind are not this world's own idiom - its gifts here are the physician's mercy and the long endurance, offered as what they are"
+   ]
+  },
+  {
+   "id": "syr.limit.f5-enslaved",
+   "record_type": "honest_limit",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.chronicle-of-edessa",
+     "locus": "the civic record's silence",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "the corpus's silence",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The record holds no word from or description of enslaved persons in this world's Christian communities; only the surrounding empire's holding of slaves is known.",
+    "not_for": [
+     "a claim that describes enslaved people's lives in these churches",
+     "a claim borrowed from another world's evidence about slavery",
+     "a claim that Christians here did or did not hold slaves"
+    ],
+    "years": {
+     "from": 200,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "statement": "You ask what it was to be enslaved among us. Our record holds no answer at all. No enslaved person among us left a word that was kept, and our writers did not describe their lives. We know the empire around us held slaves. Of their days inside our own churches we can tell you nothing true.",
+   "why_sources_cannot_answer": "No dedicated treatment, surviving voice, or even incidental description of enslaved persons in this world's Christian communities was located - an unfilled gap in the record, named rather than glossed.",
+   "nearest_material": [
+    "syr.limit.f5-women-own-words",
+    "syr.force.transmission-ongoing"
+   ]
+  },
+  {
+   "id": "syr.limit.f5-women-own-words",
+   "record_type": "honest_limit",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": "The absence of any text by a woman of this world is Documented. So are the women's vows and service, as Aphrahat and Ephrem report them. This rating does not cover their singing in the churches. That rests only on later men's accounts."
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "Ephrem's madrashe, which later accounts say women's choirs sang",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.harvey-voiced-silence",
+     "locus": "the structural finding",
+     "license": "in-copyright-consultation"
+    }
+   ],
+   "use_note": {
+    "means": "The surviving writings are all men's: later accounts say the daughters of the covenant sang the teaching in the churches, but no text by any woman of this world survives.",
+    "not_for": [
+     "a quotation or paraphrase presented as a woman's own words",
+     "a claim that the record shows how women felt about their lives",
+     "a claim that no women sang or served in the churches"
+    ],
+    "years": {
+     "from": 200,
+     "to": 410
+    },
+    "status": "reviewed"
+   },
+   "statement": "You ask what the women among us said of their own lives. The writings we have are men's. Later accounts say the daughters of the covenant sang our teaching in the churches. Their voices carried our faith. Yet not one line written by one of them was kept. We can tell you how men praised them. We cannot give you their own words.",
+   "why_sources_cannot_answer": "No text composed by a bnat qyama woman - or any woman of this world - survives from the window. Their vows and service reach us only through Aphrahat's and Ephrem's texts. Their singing in the churches is reported only by later men's accounts.",
+   "nearest_material": [
+    "syr.term.qyama",
+    "syr.term.ihidaya",
+    "syr.force.transmission-ongoing"
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "syr.dw.adam-grace",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "XXII (death's rule from Adam); I (faith and its works)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Death and the Latter Times."
+   ],
+   "lines": "27994-28630",
+   "trimmed": true,
+   "text": "Demonstration XXII. — Of Death and the Latter Times . 1. The upright and righteous and good and wise fear not nor tremble at death, because of the great hope that is before them. And they at every time are mindful of death, their exodus, and of the last day in which the children of Adam shall be judged. They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment; as the Apostle said:— Death ruled from Adam unto Moses even over those who sinned not, so that also upon all the children of Adam it passed , Rom. v. 14, 12 . even as it passed upon Adam. And how did death rule from Adam unto Moses? Clearly, when God laid down the commandment for Adam, He warned him, and said:— On the day that thou shalt eat of the tree of the knowledge of good and evil, thou shalt die the death. Gen. ii. 17 . So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment. 2. And why did he say:— From Adam unto Moses did Death rule? And who is so ill-furnished with knowledge as to imagine that only from Adam to Moses has death had dominion? Yet let him understand from this that he said:— Upon all men it passed. Thus, upon all men it passed from Moses until the world shall end. Yet Moses preached that its kingdom is made void. For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny, Death hoped that he would bind fast all the sons of man and would be king over them for ever. But when Moses came, he proclaimed the resurrection, and Death knew that his kingdom is to be made void. For Moses said:— Reuben shall live and not die, and shall be in number . Deut. xxxiii. 6 . And when the Holy One called Moses from the bush he said thus to him:— I am the God of Abraham, of Isaac, and of Jacob . Ex. iii. 6 . When Death heard this utterance, he trembled and feared and was terrified and was perturbed, and knew that he had not become king for ever over the children of Adam. From the hour that he heard God saying to Moses:— I am the God of Abraham, of Isaac, and of Jacob , Death smote his hands together, for he learned that God is King of the dead and of the living, and that"
+  },
+  {
+   "record_id": "syr.dw.authority-lived",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "X (Of Pastors)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Pastors."
+   ],
+   "lines": "26853-27094",
+   "trimmed": true,
+   "text": "Demonstration X. — Of Pastors. 1. Pastors are set over the flock, and give the sheep the food of life. Whosoever is watchful, and toils in behalf of his sheep, is careful for his flock, and is the disciple of our Good Shepherd, who gave Himself in behalf of His sheep. John x. 11 , sq. And whosoever brings not back his flock carefully, is likened to the hireling who has no care for the sheep. Be ye like, O Pastors, to those righteous Pastors of old. Jacob fed the sheep of Laban, and guarded them and toiled and was watchful, and so received the reward. For Jacob said to Laban:— Lo! twenty years am I with thee. Thy sheep and thy flocks I have not robbed and the males of thy sheep I have not eaten. That which was broken I did not bring unto thee, but thou required it at my hands! In the daytime the heat devoured me and the cold by night. Gen. xxxi. 38, 40 . My sleep departed from my eyes. Observe, ye Pastors, that Pastor, how he cared for his flock. He used to watch in the night-time to guard it and was vigilant; and he used to toil in the daytime to feed it. As Jacob was a pastor, so Joseph was a pastor and his brethren were pastors. Moses was a pastor, and David also was a pastor. So Amos was a pastor. These all were pastors who fed the sheep and led them well. 2. Now, why, my beloved, did these pastors first feed the sheep, and were then chosen to be pastors of men? Clearly that they might learn how a pastor cares for his sheep, and is watchful and toils in behalf of his sheep. And when they had learned the manners of pastors, they were chosen for the pastoral office. Jacob fed the sheep of Laban and toiled and was vigilant and led them well; and then he tended and guided well his sons, and taught them the pattern of pastoral work. And Joseph used to tend the sheep along with his brethren; and in Egypt he became guide to a numerous people, and led them back, as a good pastor does his flock. Moses fed the sheep of Jethro his father-in-law, and he was chosen from (tending) the sheep to tend his people, and as a good pastor he guided them. Moses bore his staff upon his shoulder, and went in front of his people that he was leading, and tended them for forty years; and he was vigilant and toiled on behalf of his sheep, a diligent and good pastor. When his Lord wished to"
+  },
+  {
+   "record_id": "syr.dw.penitence-prayer",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "XXI.1 (the taunt about unanswered prayer)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Persecution."
+   ],
+   "lines": "27414-27992",
+   "trimmed": true,
+   "text": "Demonstration XXI. — Of Persecution. 1. I have heard a reproach, which has greatly vexed me. The unclean (the heathen) say, that this people, which is gathered together out of all nations, has no God. And thus say the impious:—“If they have a God, why does He not avenge His people?” And darkness more exceedingly has thickened upon me, because the Jews also reproach us, and magnify themselves over the children of our people. It happened one day, that a man, who is called wise amongst the Jews, questioned me, saying:—Jesus, Who is called your Teacher, wrote for you, that If there shall be in you faith like one grain of mustard, ye shall say to this mountain, Remove, and it shall remove from before you; and (ye shall say) even, Be lifted up and fall into the sea, and it shall obey you . Matt. xvii. 19; xxi. 22 . So apparently there is in all your people not one wise man, whose prayer is heard, and who asks of God that your persecutors should cease from you. For clearly it is written for you in that passage, There is nothing which ye shall not be able to do. 2. And when I saw that he was blaspheming and speaking much against the Way (the Christian religion), my mind was disturbed, and I understood that he would not admit the interpretation of the words that he quoted to me. Then I also questioned him on sayings from the Law and from the Prophets, and said to him:—Do ye trust that even when ye are dispersed God is with you? And he professed to me, “God is with us, because that God said unto Israel:— Even in the lands of their enemies, I yet did not forsake them, nor did I make void My covenant with them. ” Lev. xxvi. 44 . In answer I said to him:—“Right good is this that I have heard from thee, that God is with you. Against thy words will I also speak unto thee. For I said the Prophet said unto Israel, as from the mouth of God:— If thou shalt pass through the sea, I will be with thee, and the rivers shall not overflow thee; and if thou shalt walk upon fire, thou shalt not be burned, and the flame shall not search thee; because the Lord thy God is with thee . Is. xliii. 2, 3 . Thus there is not one righteous and good and wise man out of all your people, who could pass through the sea and live and not be drowned; or (through) the river without its overflowing him; or who could walk over fire and"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.dw.adam-grace",
+   "source_id": "syr.source.aphrahat-demonstrations-hallock",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.adam-grace",
+   "source_id": "syr.source.ephrem-three-homilies",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.authority-lived",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.authority-lived",
+   "source_id": "syr.source.gedsh",
+   "reason": "passage not located: the source is not vendored"
+  },
+  {
+   "record_id": "syr.dw.penitence-prayer",
+   "source_id": "syr.source.aphrahat-demonstrations-hallock",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.penitence-prayer",
+   "source_id": "syr.source.ephrem-three-homilies",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.limit.f5-enslaved",
+   "source_id": "syr.source.chronicle-of-edessa",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.limit.f5-enslaved",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.limit.f5-women-own-words",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.limit.f5-women-own-words",
+   "source_id": "syr.source.harvey-voiced-silence",
+   "reason": "passage not located: the source is not vendored"
+  }
+ ]
+}

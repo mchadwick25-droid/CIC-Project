@@ -1,0 +1,145 @@
+{
+ "item_id": "iec7e41bdd8a4",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "Twice the answer turns the anti-Montanist source's 'faithful throughout Asia' into 'bishops', a wrong named fact on the very point the visitor asked about (who settled it), though the Melito quotation matches its rendering."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Rome's letter, Ignatius's instruction and the flagged Melito fragment are used in their settings, but the scripture-and-testimony record is stretched into a claim about how disputes were argued, against the cited Irenaeus passage."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Most interpretation is marked, but 'not quite the shape our disagreements took', 'could still be received directly' and 'we do not have an account of doctrine being settled' claim more, or less, than the passages bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Ruling for the second reader: it says at once that no single authority settled disputes, then takes both halves of the question through three channels and what each can prove; the missing referent of 'That account' is scored under accessibility and conversational quality."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Ignatius stays 'one man's urgent instruction', Rome's view stays Rome's, and the answer says practice differed from place to place."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It sounds like a person thinking aloud, but stacked framing lines and an eight-sentence block quotation make it stiff."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid about Corinth, Ignatius's addressees and the hostile source, but it never says why the Melito fragment is weak, overstates access to apostolic testimony, and gives the Ignatian letters' contested setting as fact."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The voice is 'we', but long stretches are a historian weighing evidence bases rather than a member's way of seeing."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is too long for the question, with a Melito digression on Christ's two natures and an opening example whose content is missing."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Anti-docetic' and 'presbyters' go unexplained, and 'That account' in the second paragraph points to nothing."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "But it does show gatherings of bishops meeting to examine a live rival and decide against it.",
+   "source_words": "For when the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject, and subjected those novel doctrines to examination, and declared them to be spurious, and rejected them as heretical",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Upheld at tier 1 (both readers agree; the first reader's type is kept). Anti-Montanist fragment, anf07 line 11308; the gravity record repeats 'the faithful of Asia meeting often, in many places'. The source names no bishops. In an answer to 'who settled it', this puts later episcopal synods into the source. The gravity record's locus label ('the Asia-wide synodical rejection') may have invited the slip, but the source text and the record's own description both say 'the faithful'."
+  },
+  {
+   "answer_words": "Bishops gathering to examine a rival teaching and reject it.",
+   "source_words": "For when the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Upheld as a separate sentence (first reader logged it on its own; the second reader folded it into the finding above). Anti-Montanist fragment, anf07 line 11308. The summary repeats the same misstatement as one of the answer's 'three things'."
+  },
+  {
+   "answer_words": "We cannot tell you which of those three actually settled doctrine, because we do not have an account of doctrine being settled - only of it being argued, urged, examined, and refused.",
+   "source_words": "and declared them to be spurious, and rejected them as heretical, they were in consequence of that expelled from the Church and debarred from communion.",
+   "type": "other: understates the source (a recorded outcome left out)",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from the second reader. Anti-Montanist fragment, anf07 line 11308. This hostile source records a decision and its result: the New Prophecy's adherents were expelled and debarred from communion. That is the clearest evidence in the cited passages that a settling process worked in practice, which is the visitor's second question. The answer leaves the expulsion out and says no such account exists."
+  },
+  {
+   "answer_words": "That means the kind of doctrinal dispute you may be picturing - where two sides open the same Bible and argue from it - is not quite the shape our disagreements took.",
+   "source_words": "Absurd ideas of the disciples of Valentinus as to the origin, name, order, and conjugal productions of their fancied Æons, with the passages of Scripture which they adapt to their opinions.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers agree). Irenaeus, Against Heresies I.1 heading, anf01 lines 29912-30020. pahc.witness.scripture-and-testimony says only that there was no closed Bible, and its use_note concerns authority, not how disputes were argued. The cited hostile witness shows a rival arguing from shared Scripture. So the inference goes past the record and partly against the passage, and it is not marked as interpretation."
+  },
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+   "source_words": "None of this world's own primary voices claims direct personal contact with an eyewitness to Jesus himself - the chain is always at least one remove. / not_for: \"a claim that the direct chain to eyewitnesses stayed secure throughout this world's window\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from the first reader. pahc.witness.how-we-know tensions and use_note.not_for, a record this answer itself cites. The answer copies pahc.witness.scripture-and-testimony word for word, but 'received directly' implies the unmediated, secure chain that how-we-know rules out. The two project records conflict and should be reconciled. The supplied 1 Clement XLII (anf01 lines 1840-1870) grounds order in apostolic appointment and 'the Scripture', and does not rank writings against testimony."
+  },
+  {
+   "answer_words": "Here is the clearest picture we have. That account comes from someone hostile to the movement, so it gives you one side's memory of what happened, not a neutral record.",
+   "source_words": "For when the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject",
+   "type": "other: missing content (the account, the movement and the place are never named)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Ruled at tier 3 (first reader tier 2, second reader tier 3). Anti-Montanist fragment, anf07 line 11308; pahc.gravity.boundary-drawing description. The promised picture is never given, so 'That account' and 'the movement' have no referent. This is a defect of completeness and craft rather than misleading content: what follows about the source being hostile is true, and the wrong fact in the next sentence is logged on its own."
+  },
+  {
+   "answer_words": "whether a member refused a rival's table",
+   "source_words": "In Smyrnaeans 7 he says they stay away from the eucharist and prayer, because they do not confess it to be the flesh of our Savior. He does not say they held a rival eucharist.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ruled at tier 3 (first reader tier 2; the second reader did not log it). pahc.force.boundary-drawing description; the supplied Philadelphians IV text (anf01 lines 7490-7574) mentions no rival eucharist. The phrase sits inside a statement of what is not recorded and follows the story record's absent_detail ('refusing a rival's table'), so its presupposition misleads only slightly. The project records conflict: the gravity record's manifestation ('refusing a rival teacher's separate eucharist') and the story's absent_detail contradict the force record and should be reconciled."
+  },
+  {
+   "answer_words": "That is one man's urgent instruction, written under guard on his way to execution.",
+   "source_words": "Carries the same three-way authenticity/dating dispute as pahc.story.ignatius-guarded-journey, since it draws on the same contested corpus.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ruled at tier 3 (second reader tier 2; the first reader did not log it). pahc.story.one-eucharist-under-bishop confidence.divergence_note. The guarded journey is the letters' own self-presentation and the dominant reading, stated here without the record's flag that authenticity and date are disputed. It is a side detail that does not change the answer's point about who settled doctrine, so it does not reach misleading scope."
+  },
+  {
+   "answer_words": "One fragment attributed to Melito of Sardis makes the same argument decades later - that Christ's soul and body were real, no phantom:",
+   "source_words": "This is not a fragment about a rival group by name - it is a positive statement of the same claim Ignatius's anti-docetic argument makes",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Upheld from the second reader. pahc.quote.melito-no-phantom modern_lens_note. The eight-sentence block quotation is about Christ's two natures, not about who settled disputes or how, yet it is the longest part of the answer. The quotation matches the record's modern_rendering word for word, and that rendering keeps the sense of anf08 lines 71180-71201."
+  },
+  {
+   "answer_words": "So on secure evidence, the anti-docetic argument still rests essentially on one voice.",
+   "source_words": "this fragment survives only via Anastasius of Sinai (The Guide, ch. 13, 7th century), not via Eusebius (4th century) ... a transmission gap of roughly five centuries",
+   "type": "other: weakness asserted without its reason, and an unexplained term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers logged this at tier 3). pahc.quote.melito-no-phantom divergence_note; the passage heading reads 'In Anastasius of Sinai, The Guide, ch. 13'. The answer quotes the fragment at length and then calls it not secure without telling the reader why. 'Anti-docetic' is also never given its plain meaning."
+  },
+  {
+   "answer_words": "When the church at Corinth removed some of its own presbyters, the church at Rome wrote them a long letter insisting those men had served blamelessly and should not have been dismissed.",
+   "source_words": "The apostles have preached the Gospel to us from the Lord Jesus Christ ... they appointed the first-fruits [of their labours] ... to be bishops and deacons of those who should afterwards believe.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Upheld from the first reader at tier 3. The supplied 1 Clement passage is chapter XLII only (anf01 lines 1840-1870), and no cited record states that Corinth dismissed its presbyters. The claim matches 1 Clement 44, which is in the cited locus '42, 44', so it is very likely right, but nothing supplied carries it. 'Presbyters' is also left unexplained."
+  },
+  {
+   "answer_words": "If you are asking us to name the one authority that decided for everyone, we cannot. That authority had not yet appeared.",
+   "source_words": "Reading these movements as 'undefeated' risks importing a retrospective judgment ... into a period when no such outcome was yet visible or assured",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Upheld from the first reader at tier 3. pahc.contested.rivals-undefeated held_against. 'Had not yet appeared' presumes that a later deciding authority was coming, which is the kind of hindsight the record warns against."
+  }
+ ]
+}

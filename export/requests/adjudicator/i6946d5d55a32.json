@@ -1,0 +1,1338 @@
+{
+ "item_id": "i6946d5d55a32",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "alx",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Describe a typical day in the life of someone in your community.",
+ "answer": "You ask me to tell you a typical day, and I must be honest about what the record lets me show you. The sources we have are teachers' books and bishops' letters - arguments, sermons, theology. They describe souls and Scripture far more than hours and rooms. So a day in full detail, from waking to sleep, I cannot give you.\n\nWhat I can show you is this: two channels ran through our world, and they shaped different days.\n\nFor the few who could read and argue, the day had the school at its center. A student sat with a teacher, sometimes for years. They read Scripture together at depth, questioning, testing one reading against another. The day was formation through learning.\n\nFor most, the day had no school. It had work, the household, the ordinary press of a city or a village up the river. Formation came through different doors: the assembly's worship, the bread and cup shared at the table, the Scripture read aloud where anyone could hear it. Baptism asked nothing of your letters. The shared meal was set before whoever had walked the road to it. These formed people without a classroom, and they reached everyone.\n\nAnd there were the hard days. When plague came, most of our people stayed. Dionysius, our bishop, wrote of it while the sickness was still raging. He called their deaths close to martyrdom, because they took on others' suffering willingly. That was a day we can show you plainly: not ordinary, but true.\n\nThe household mattered. It was a place of formation, not only of shelter. The soul - the psyche - was the whole person, alive and acting through the body, and the household was where that life was tested and shaped.\n\nWhat I cannot give you is the feel of an ordinary morning, or how a working day was ordered, or what a mother said to her children at the table. The women are present in our record - baptized, remembered, some died for the faith - but their own words about their days were not saved. The majority who could not write left almost nothing. We speak from what survives, and we will not invent what does not.",
+ "cited_records": [
+  {
+   "id": "alx.force.apostolic-tradition",
+   "record_type": "force",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.clement-paidagogos",
+     "locus": "I (catechetical formation as received practice)",
+     "license": "public-domain"
+    }
+   ],
+   "name": "The Apostolic Formation Tradition [1B - initiating/internal]",
+   "kind": "initiating",
+   "description": "The inherited apostolic practices were baptism, Eucharist, catechesis, Scripture heard as formative address, and shared communal life. The community received them as the deposit. It did not invent them in Alexandria. These were what had been handed down. One was the washing that made new. One was the shared bread. One was the teaching of those coming in. This was the faith received. It was to be kept and passed on whole. It is the initiating ground of the whole-community formation channel. Sacraments and shared life form people. They do so before any school, and without one.",
+   "manifestations": [
+    "the catechumenate as received structure (Paedagogus)",
+    "the whole-community channel that reaches the non-literate majority"
+   ]
+  },
+  {
+   "id": "alx.gravity.learning-formation",
+   "record_type": "gravity",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Dominant Modern Reconstruction",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.gregory-address-to-origen",
+     "locus": "VII-IX, XIII (\"theology\" in the manifestations list below is Argument XIII (\"The Method Which Origen Used in His Theological and Metaphysical Instructions,\" anf06 line 3661), outside the VII-IX range; VII=logic, VIII=physics/geometry/astronomy, IX=ethics)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.clement-stromateis",
+     "locus": "I-II",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "In the school tradition learning was itself formation, strongly operative early and attenuating after the Origen rupture and the post-Nicene authority shift.",
+    "not_for": [
+     "presenting it as operative across the whole ecology beyond the literate stratum",
+     "describing it as undiminished in the late horizon",
+     "treating it as independent of Clement's and Origen's concentration"
+    ],
+    "years": {
+     "from": 150,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "name": "Learning-Formation Integration [SUPPORTING - temporally qualified: the school period, c. 150-254]",
+   "description": "In the school tradition, learning IS formation - study, inquiry, and the teacher-student relationship as the very path of the soul's transformation, not preparation for it. Strongly operative early/mid horizon; SIGNIFICANTLY ATTENUATED late (the persistence test's partial failure is the classification's own basis): after the Origen rupture and under the post-Nicene authority shift, formation's center of gravity moves toward the episcopal-doctrinal channel.",
+   "manifestations": [
+    "the curriculum Gregory describes (logic, physics, geometry, astronomy, ethics - Address VII-IX; theology - Address XIII)",
+    "Clement's faith-knowledge-wisdom progression (Stromateis)",
+    "the remembered teacher-student succession (Pantaenus, Clement, Origen) as formation's chief channel; the line rests on Eusebius and is contested"
+   ],
+   "classification": "supporting"
+  },
+  {
+   "id": "alx.limit.f5-women-own-words",
+   "record_type": "honest_limit",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.clement-paidagogos",
+     "locus": "the household instruction - women addressed, not authoring",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.eusebius-historia-ecclesiastica",
+     "locus": "VI.5 (Potamiaena - remembered by others)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Surviving Alexandrian Christian writings are all men's, so women appear as taught, baptized, remembered, or martyred but never in their own words.",
+    "not_for": [
+     "supplying invented first-person accounts by Alexandrian women",
+     "presenting men's reports about women as the women's own testimony",
+     "naming Origen's mother or giving her voice beyond what Eusebius reports"
+    ],
+    "years": {
+     "from": 150,
+     "to": 400
+    },
+    "status": "reviewed"
+   },
+   "statement": "You ask what the women among us said of their own lives. The writings we have are men's. The women are present in them - taught, baptized, remembered, and some died bravely for the faith - but their own words were not saved.",
+   "why_sources_cannot_answer": "No female-authored Alexandrian Christian text survives from the window. Women appear as martyrs (Potamiaena), recipients of teaching, consecrated virgins and widows, and decisive unnamed figures (Origen's mother) - always in men's accounts.",
+   "nearest_material": [
+    "alx.story.potamiaena",
+    "alx.story.leonides-martyrdom",
+    "alx.figure.dionysius"
+   ]
+  },
+  {
+   "id": "alx.story.plague-nursing",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.eusebius-historia-ecclesiastica",
+     "locus": "VII.22 (npnf201 lines 41084-41127, reaching 'buried its dead with open hands' at line ~41112 (§9) and the pagan contrast, 'deserted those who began to be sick, and fled from their dearest friends,' at lines ~41120-41122 (§10))",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.dionysius-extant-fragments",
+     "locus": "the plague letter",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Dionysius's own letter says most Alexandrian Christians nursed plague victims fearlessly, many dying of it, evidencing care given as witness rather than philanthropy.",
+    "not_for": [
+     "presenting it as secular humanitarian aid or a charitable program",
+     "sharpening Dionysius's rhetorical contrast with the heathen",
+     "giving numbers, names, or the disease's identity"
+    ],
+    "years": {
+     "from": 262,
+     "to": 263
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 1,
+   "tellable_as": "A true account from Bishop Dionysius's own letter. He wrote it while the plague was still raging.",
+   "text": "When the great sickness came to Alexandria, about the year 260, every house had its dead. Dionysius, the bishop, wrote to the churches at festival time. He wrote that most of the brothers and sisters had not run: they visited the sick without fear, tended them day after day, and served them in Christ. Many caught the sickness from those they nursed and died of it - and he wrote that they died most joyfully, as if drawing their neighbors' pain onto themselves. The pagans, he said in the same letter, thrust away their own sick at the first sign of illness and fled even from their dearest. The church buried its dead with open hands.",
+   "telling": "A great sickness came to Alexandria about the year 260, and every house had its dead. Our bishop Dionysius wrote to the churches at festival time, while the plague still raged.\n\nMost of the brothers and sisters did not run, he wrote. They visited the sick without fear, tended them day after day and served them in Christ.\n\nMany caught the sickness from those they nursed, and they died of it. He wrote that they died most joyfully, as if drawing their neighbors' pain onto themselves. Our church buried its dead with open hands.\n\nIn the same letter, he said the pagans thrust away their own sick at the first sign of illness, and fled even from their dearest.",
+   "absent_detail": "Dionysius names no individuals among the dead; how many died, and the disease's identity, are not recoverable. His letter contrasts the community's conduct with 'the heathen' - a bishop's rhetorical frame written for his own churches, which a telling should not sharpen further.",
+   "modern_contrast": "A modern reader may hear this as an early instance of secular public-health volunteering or humanitarian aid. This world's own record frames the nursing as witness, not philanthropy: the letter's own language ('died with them most joyfully') roots the act in resurrection hope and the imitation of Christ's self-giving death, not a charitable program pursued for its own sake (see alx.dw.suffering).\n",
+   "reading_card": {
+    "label": "Project-authored reading note. It is not an authority. Check it against the source passage.",
+    "card": {
+     "setting": "Dionysius, bishop of Alexandria, writing before Easter during a plague; Eusebius quotes him.",
+     "source_says": "Most Christians nursed the sick, and carried, washed and dressed the dead, while the heathen cast out their own.",
+     "historians_conclude": {
+      "text": "The construction record rates Eusebius's word-for-word quotations above his own narration.",
+      "confidence": "Documented"
+     },
+     "contributes": "It shows care as witness, a death 'lacking nothing of martyrdom'.",
+     "whose_view": "A bishop praising his own flock; the pagan contrast is his frame.",
+     "open": "McGiffert dates it before Easter 263. Names, numbers and the disease are unknown.",
+     "reads_differently_today": "Not secular aid or a charity program. The letter roots the nursing in resurrection hope and in sharing Christ's self-giving death.",
+     "sources": {
+      "setting": "alx.source.eusebius-historia-ecclesiastica, HE VII.22.1, npnf201 lines 41017-41030",
+      "source_says": "alx.source.eusebius-historia-ecclesiastica, HE VII.22.4-10, npnf201 lines 41047-41110",
+      "historians_conclude": "Build/worlds/alx/Doc_02_Source_Ecology.md §3.6 (Eusebius: lower risk for verbatim quotation of documents); level from alx.story.plague-nursing confidence.formation_confidence (Documented) and Build/worlds/alx/Doc_09_Story_Inventory.md §1 (Tier 1 cross-walk)",
+      "contributes": "alx.term.martys; alx.term.agape",
+      "whose_view": "alx.story.plague-nursing, absent_detail",
+      "open": "McGiffert's note to HE VII.22.1, npnf201 lines 41020-41030; alx.story.plague-nursing, absent_detail",
+      "reads_differently_today": "alx.story.plague-nursing, modern_contrast"
+     }
+    }
+   }
+  },
+  {
+   "id": "alx.term.psyche",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "named-not-rechecked",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.clement-paidagogos",
+     "locus": "I",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.athanasius-de-incarnatione",
+     "locus": "3-8",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Psyche meant the whole human person made for God, alive and acting through the body, not a ghost caged in flesh.",
+    "not_for": [
+     "describing the soul as an inner spirit freed from a material prison",
+     "folding Origen's pre-existence speculation into this core meaning"
+    ],
+    "years": {
+     "from": 180,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "world_word": "psyche (soul)",
+   "plain_meaning": "Not a ghost living inside a body. The whole human person, made for God - alive through the body, not caged in it, and being restored toward the likeness of the one whose image it bears.",
+   "quick_meaning": "The whole person made for God, alive and acting through the body, not a spirit trapped inside it.",
+   "senses": {
+    "informational": "The soul animates the body and acts through it - when the community prays, fasts, or shares the Eucharist, the soul does those things through the body, which is its instrument and partner in formation, not its cell.",
+    "evidential": "Clement and Athanasius both treat the soul as the whole person oriented toward God, the subject every formation practice addresses; Genesis 2:7's breath of life grounds the soul as God-given animation of a real body.",
+    "personal": "That is why bodily practices such as fasting, kneeling and the shared meal were formation itself. They were not props for people who needed something to hold.",
+    "translational": "'Is the real me my soul, trapped in this body?' - no; this world refused that picture directly. The soul is not caged in the body, it lives and acts through it."
+   },
+   "false_friend": [
+    "an inner spirit lodged in flesh, waiting to be freed from a material prison",
+    "a poetic word for mind or character with no real referent"
+   ],
+   "distortion_risk": "high"
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "alx.force.apostolic-tradition",
+   "source_id": "alx.source.clement-paidagogos",
+   "locus": "I (catechetical formation as received practice)",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "CLEMENT OF ALEXANDRIA",
+    "The Instructor",
+    "Book I",
+    "Chapter I. The Office of the Instructor."
+   ],
+   "lines": "18661-18731",
+   "trimmed": true,
+   "text": "Chapter I. The Office of the Instructor. As there are these three things in the case of man, habits, actions, and passions; habits are the department appropriated by hortatory discourse the guide to piety, which, like the ship’s keel, is laid beneath for the building up of faith; in which, rejoicing exceedingly, and abjuring our old opinions, through salvation we renew our youth, singing with the hymning prophecy, “How good is God to Israel, to such as are upright in heart!” Ps. lxxiii. 1 . All actions, again, are the province of preceptive discourse; while persuasive discourse applies itself to heal the passions. It is, however, one and the self-same word which rescues man from the custom of this world in which he has been reared, and trains him up in the one salvation of faith in God. When, then, the heavenly guide, the Word, was inviting [See Exhortation to the Heathen , cap. xi. p. 203, supra .] men to salvation, the appellation of hortatory was properly applied to Him: his same word was called rousing (the whole from a part). For the whole of piety is hortatory, engendering in the kindred faculty of reason a yearning after true life now and to come. But now, being at once curative and preceptive, following in His own steps, He makes what had been prescribed the subject of persuasion, promising the cure of the passions within us. Let us then designate this Word appropriately by the one name Tutor (or Pædagogue , or Instructor ). The Instructor being practical, not theoretical, His aim is thus to improve the soul, not to teach, and to train it up to a virtuous, not to an intellectual life. Although this same word is didactic, but not in the present instance. For the word which, in matters of doctrine, explains and reveals, is that whose province it is to teach. But our Educator The pædagogus. [This word seems to be used by Clement, with frequent alusion, at least, to its original idea, of one who leads the child to his instructor; which is the true idea, I suppose, in Gal. iii. 24 .] being practical, first exhorts to the attainment of right dispositions and character, and then persuades us to the energetic practice of our duties, enjoining on us pure commandments, and exhibiting to such as come after representations of those who formerly wandered in error. Both are of the highest utility,—that which assumes the form of counselling to obedience, and that which is presented in the form of example; which latter is of two kinds, corresponding to the former duality,—the one having for its purpose that we should choose and imitate the good, and"
+  },
+  {
+   "record_id": "alx.gravity.learning-formation",
+   "source_id": "alx.source.gregory-address-to-origen",
+   "locus": "VII-IX, XIII (\"theology\" in the manifestations list below is Argument XIII (\"The Method Which Origen Used in His Theological and Metaphysical Instructions,\" anf06 line 3661), outside the VII-IX range; VII=logic, VIII=physics/geometry/astronomy, IX=ethics)",
+   "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+   "division_path": [
+    "Gregory Thaumaturgus.",
+    "Acknowledged Writings.",
+    "The Oration and Panegyric Addressed to Origen.",
+    "The Method Which Origen Used in His Theological and Metaphysical Instructions. He Commends the Study of All Writers, the Atheistic Alone Excepted. The Marvellous Power of Persuasion in Speech. The Facility of the Mind in Giving Its Assent."
+   ],
+   "lines": "3661-3661",
+   "trimmed": false,
+   "text": "Argument XIII.—The Method Which Origen Used in His Theological and Metaphysical Instructions. He Commends the Study of All Writers, the Atheistic Alone Excepted. The Marvellous Power of Persuasion in Speech. The Facility of the Mind in Giving Its Assent. And besides all his other patient and laborious efforts, how shall I in words give any account of what he did for us, in instructing us in theology and the devout character? and how shall I enter into the real disposition of the man, and show with what judiciousness and careful preparation he would have us familiarized with all discourse about the Divinity, guarding sedulously against our being in any peril with respect to what is the most needful thing of all, namely, the knowledge of the Cause of all things? For he deemed it right for us to study philosophy in such wise, that we should read with utmost diligence all that has been written, both by the philosophers and by the poets of old, rejecting nothing, μηδὲν ἐκποιουμένους . Casaubon marks this as a phrase taken from law, and equivalent to, nihil alienum a nobis ducentes . and repudiating nothing (for, indeed, we did not yet possess the power of critical discernment), except only the productions of the atheists, who, in their conceits, lapse from the general intelligence of man, and deny that there is either a God or a providence. From these he would have us abstain, because they are not worthy of being read, and because it might chance that the soul within us that is meant for piety might be defiled by listening to words that are contrary to the worship of God. For even those who frequent the temples of piety, as they think them to be, are careful not to touch anything that is profane. The text is, ἧς οἵονται . We render with Bengel. The Latin interpreter makes it = Even those who frequent the temples do not deem it consistent with religion to touch anything at all profane. He held, therefore, that the books of such men did not merit to be taken at all into the consideration of men who have assumed the practice of piety. He thought, however, that we should obtain and make ourselves familiar with all other writings, neither preferring nor repudiating any one kind, whether it be philosophical discourse or not, whether Greek or foreign, but hearing what all of them have to convey. And it was with great wisdom and sagacity that he acted on this principle, lest any single saying given by the one class or the other should be heard and valued above others as alone true, even though it might not be true,"
+  },
+  {
+   "record_id": "alx.limit.f5-women-own-words",
+   "source_id": "alx.source.eusebius-historia-ecclesiastica",
+   "locus": "VI.5 (Potamiaena - remembered by others)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "division_path": [
+    "The Church History of Eusebius.",
+    "Book VI",
+    "Potamiæna."
+   ],
+   "lines": "32928-33007",
+   "trimmed": true,
+   "text": "Chapter V.— Potamiæna. Potamiæna, one of the most celebrated of the martyrs that suffered under Severus, is made by Rufinus a disciple of Origen, but Eusebius does not say that she was, and indeed, in making Basilides the seventh of Origen’s disciples to suffer, he evidently excludes Potamiæna from the number. Quite a full account of her martyrdom is given by Palladius in his Historia Lausiaca, chap. 3 (Migne’s Patr. Gr. XXXIV. 1014), which contains some characteristic details not mentioned by Eusebius. It appears from that account that she was a slave, and that her master, not being able to induce her to yield to his passion, accused her before the judge as a Christian, bribing him, if possible, to break her resolution by tortures and then return her to him, or, if that was not possible, to put her to death as a Christian. We cannot judge as to the exact truth of this and other details related by Palladius, but his history (which was written early in the fifth century) is, in the main at least, reliable, except where it deals with miracles and prodigies (cf. the article on Palladius of Helenopolis, in the Dict. of Christ. Biog. ). 1. Basilides Basilides is clearly reckoned here among the disciples of Origen. The correctness of Eusebius’ statement has been doubted, but there is no ground for such doubt, for there is no reason to suppose that all of Origen’s pupils became converted under his instruction. may be counted the seventh of these. He led to martyrdom the celebrated Potamiæna, who is still famous among the people of the country for the many things which she endured for the preservation of her chastity and virginity. For she was blooming in the perfection of her mind and her physical graces. Having suffered much for the faith of Christ, finally after tortures dreadful and terrible to speak of, she with her mother, Marcella, Of Marcella, we know only that she was the mother of the more celebrated Potamiæna, and suffered martyrdom by fire. was put to death by fire. 2. They say that the judge, Aquila by name, having inflicted severe tortures upon her entire body, at last threatened to hand her over to the gladiators for bodily abuse. After a little consideration, being asked for her decision, she made a reply which was regarded as impious. 3. Thereupon she received sentence immediately, and Basilides, one of the officers of the army, led her to death. But as the people attempted to annoy and insult her with abusive words, he drove back her insulters, showing her much pity and kindness. And perceiving the man’s sympathy for her, she exhorted him to be"
+  },
+  {
+   "record_id": "alx.story.plague-nursing",
+   "source_id": "alx.source.eusebius-historia-ecclesiastica",
+   "locus": "VII.22 (npnf201 lines 41084-41127, reaching 'buried its dead with open hands' at line ~41112 (§9) and the pagan contrast, 'deserted those who began to be sick, and fled from their dearest friends,' at lines ~41120-41122 (§10))",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "division_path": [
+    "The Church History of Eusebius.",
+    "Book VII",
+    "The Pestilence which came upon them."
+   ],
+   "lines": "41084-41127",
+   "trimmed": false,
+   "text": "severely.” 7. Farther on he adds: “The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ. And they died with them most joyfully, taking the affliction of others, and drawing the sickness from their neighbors to themselves and willingly receiving their pains. And many who cared for the sick and gave strength to others died themselves having transferred to themselves their death. And the popular saying which always seems a mere expression of courtesy, they then made real in action, taking their departure as the others’ ‘offscouring.’ περίψημα ; cf. 1 Cor. iv. 13 . Valesius suggests that this may have been a humble and complimentary form of salutation among the Alexandrians: ἐγὼ εἰμὶ περίψημ€ σου (cf. our words, “Your humble servant”); or, as he thinks more probable, that the expression had come to be habitually applied to the Christians by the heathen. The former interpretation seems to me the only possible one in view of the words immediately preceding: “which always seems a mere expression of courtesy.” Certainly these words rule out the second interpretation suggested by Valesius. 8. “Truly the best of our brethren departed from life in this manner, including some presbyters and deacons and those of the people who had the highest reputation; so that this form of death, through the great piety and strong faith it exhibited, seemed to lack nothing of martyrdom. 9. And they took the bodies of the saints in their open hands and in their bosoms, and closed their eyes and their mouths; and they bore them away on their shoulders and laid them out; and they clung to them and embraced them; and they prepared them suitably with washings and garments. And after a little they received like treatment themselves, for the survivors were continually following those who had gone before them. 10. “But with the heathen everything was quite otherwise. They deserted those who began to be sick, and fled from their dearest friends. And they cast them out into the streets when they were half dead, and left the dead like refuse, unburied. They shunned any participation or fellowship with death; which yet, with all their precautions, it was not easy for them to escape.” 11. After this epistle, when peace had been restored to the city, he wrote another festal letter The connection into which this festal epistle is brought with the letter just quoted would seem to indicate that it was written not a whole year, but very soon after that one. We may, therefore, look upon it as Dionysius’ festal epistle"
+  },
+  {
+   "record_id": "alx.term.psyche",
+   "source_id": "alx.source.clement-paidagogos",
+   "locus": "I",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "CLEMENT OF ALEXANDRIA",
+    "The Instructor",
+    "Book I",
+    "Chapter I. The Office of the Instructor."
+   ],
+   "lines": "18661-18731",
+   "trimmed": true,
+   "text": "Chapter I. The Office of the Instructor. As there are these three things in the case of man, habits, actions, and passions; habits are the department appropriated by hortatory discourse the guide to piety, which, like the ship’s keel, is laid beneath for the building up of faith; in which, rejoicing exceedingly, and abjuring our old opinions, through salvation we renew our youth, singing with the hymning prophecy, “How good is God to Israel, to such as are upright in heart!” Ps. lxxiii. 1 . All actions, again, are the province of preceptive discourse; while persuasive discourse applies itself to heal the passions. It is, however, one and the self-same word which rescues man from the custom of this world in which he has been reared, and trains him up in the one salvation of faith in God. When, then, the heavenly guide, the Word, was inviting [See Exhortation to the Heathen , cap. xi. p. 203, supra .] men to salvation, the appellation of hortatory was properly applied to Him: his same word was called rousing (the whole from a part). For the whole of piety is hortatory, engendering in the kindred faculty of reason a yearning after true life now and to come. But now, being at once curative and preceptive, following in His own steps, He makes what had been prescribed the subject of persuasion, promising the cure of the passions within us. Let us then designate this Word appropriately by the one name Tutor (or Pædagogue , or Instructor ). The Instructor being practical, not theoretical, His aim is thus to improve the soul, not to teach, and to train it up to a virtuous, not to an intellectual life. Although this same word is didactic, but not in the present instance. For the word which, in matters of doctrine, explains and reveals, is that whose province it is to teach. But our Educator The pædagogus. [This word seems to be used by Clement, with frequent alusion, at least, to its original idea, of one who leads the child to his instructor; which is the true idea, I suppose, in Gal. iii. 24 .] being practical, first exhorts to the attainment of right dispositions and character, and then persuades us to the energetic practice of our duties, enjoining on us pure commandments, and exhibiting to such as come after representations of those who formerly wandered in error. Both are of the highest utility,—that which assumes the form of counselling to obedience, and that which is presented in the form of example; which latter is of two kinds, corresponding to the former duality,—the one having for its purpose that we should choose and imitate the good, and"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "alx.term.agape",
+    "world_word": "agape",
+    "distortion_risk": "high",
+    "false_friend": [
+     "warm feelings or affection toward someone",
+     "a discipline of willpower, forcing loving acts"
+    ],
+    "plain_meaning": "Not a feeling, but the fruit of real formation - what a changed soul freely gives."
+   },
+   {
+    "id": "alx.term.allegoria",
+    "world_word": "allegoria (the spiritual sense)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "making the text mean anything you like",
+     "denying that events happened"
+    ],
+    "plain_meaning": "Reading Scripture at more than one level: the plain sense, and deeper senses about Christ and the soul."
+   },
+   {
+    "id": "alx.term.anastasis",
+    "world_word": "anastasis (resurrection)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a corpse simply reanimated",
+     "a soul surviving death while the body is left behind"
+    ],
+    "plain_meaning": "Death reversed, both kinds. The soul reunited with God. The body truly transformed, not left behind."
+   },
+   {
+    "id": "alx.term.apokatastasis",
+    "world_word": "apokatastasis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled doctrine of universal salvation",
+     "denial of judgment"
+    ],
+    "plain_meaning": "The restoration of all things: Origen's hope that in the end all may be brought back to God. He raised it as an open question, and how firmly he held it cannot be fixed."
+   },
+   {
+    "id": "alx.term.arete",
+    "world_word": "arete",
+    "distortion_risk": "high",
+    "false_friend": [
+     "excellence that practice alone produces",
+     "correct moral decisions made through good reasoning"
+    ],
+    "plain_meaning": "The fruit of a soul truly changed. Clement held that training and the exercise of will had a part, but the lasting result was a changed soul."
+   },
+   {
+    "id": "alx.term.autexousia",
+    "world_word": "autexousia (self-determination)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "freedom as the bare power to choose anything at all, unweighted toward any direction",
+     "freedom as the absence of any given direction or nature"
+    ],
+    "plain_meaning": "The soul's real power to decide for itself. It can turn toward or away, and it can pay attention or hold back. Without it, formation would be manipulation, not growth."
+   },
+   {
+    "id": "alx.term.baptism",
+    "world_word": "baptism, photismos (illumination)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a public statement of a private decision already made",
+     "an empty ritual that only symbolizes something"
+    ],
+    "plain_meaning": "Not a ceremony announcing a choice already made. A real crossing, in the body, into the new life."
+   },
+   {
+    "id": "alx.term.catechetical-school",
+    "world_word": "the didaskaleion",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled historical institution, like an ancient university with a founding date",
+     "an official position with named, dated office-holders"
+    ],
+    "plain_meaning": "What is well attested is the teachers and students - whether it was a formal school is disputed."
+   },
+   {
+    "id": "alx.term.christ",
+    "world_word": "the Christ",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Christ used as Jesus's last name",
+     "a vague title of general holiness"
+    ],
+    "plain_meaning": "Not a surname added to Jesus, but a confession: the Anointed One, sent by God."
+   },
+   {
+    "id": "alx.term.christological-reading",
+    "world_word": "reading toward Christ",
+    "distortion_risk": "high",
+    "false_friend": [
+     "eisegesis, reading a later meaning into a text that isn't there",
+     "a technique applied only to passages that seem to be \"about\" Christ"
+    ],
+    "plain_meaning": "Reading Scripture, at every level, as the Logos speaking. It is a way of listening, not a method."
+   },
+   {
+    "id": "alx.term.didaskalos",
+    "world_word": "didaskalos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a credentialed expert who transmits information",
+     "an appointed office, like a modern faculty position"
+    ],
+    "plain_meaning": "A teacher whose authority rests on visible wisdom, not a title."
+   },
+   {
+    "id": "alx.term.eikon",
+    "world_word": "eikon (image)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "dignity or rights language alone (\"we bear God's image\" as a moral claim)",
+     "a status conferred rather than a capacity given"
+    ],
+    "plain_meaning": "The mark in every person that makes it possible to know God. Given at creation. Sin can damage it, but never destroy it."
+   },
+   {
+    "id": "alx.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a building where Christians meet",
+     "an organization with a membership roll"
+    ],
+    "plain_meaning": "Not a building or a members list, but the assembly gathered around the Logos who calls it."
+   },
+   {
+    "id": "alx.term.elpis",
+    "world_word": "elpis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "optimism, expecting things to turn out well",
+     "a mood that rises and falls with circumstances"
+    ],
+    "plain_meaning": "Not optimism, but the soul's staying oriented toward a life not yet fully reached."
+   },
+   {
+    "id": "alx.term.episkopos",
+    "world_word": "episkopos (overseer)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a diocesan executive who manages clergy and finances",
+     "the teacher's organizational superior"
+    ],
+    "plain_meaning": "Not a church manager. The bishop governs how the community is formed and guards what it received."
+   },
+   {
+    "id": "alx.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "transubstantiation (a term from a much later century)",
+     "a mere symbol or memorial"
+    ],
+    "plain_meaning": "The thanksgiving: the shared meal of bread and cup at the heart of the community's worship."
+   },
+   {
+    "id": "alx.term.fall-descent",
+    "world_word": "the Fall",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the Genesis Eden narrative as the whole of what is meant",
+     "a settled heresy already condemned within this world's own horizon"
+    ],
+    "plain_meaning": "We confessed that humanity had fallen. Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open."
+   },
+   {
+    "id": "alx.term.fasting",
+    "world_word": "fasting (nesteia)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "dieting or food restriction for health",
+     "earning merit through hardship"
+    ],
+    "plain_meaning": "Not giving up food for health or credit. Training the soul's wanting, through the body's hunger."
+   },
+   {
+    "id": "alx.term.gnosis",
+    "world_word": "gnosis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Gnosticism (the rival movement this world refused)",
+     "secret knowledge reserved for an elite"
+    ],
+    "plain_meaning": "Knowledge of God: not facts about him, but a knowing that changes the knower."
+   },
+   {
+    "id": "alx.term.hamartia",
+    "world_word": "hamartia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a checklist of wrong acts needing forgiveness",
+     "guilt before a judge who requires payment"
+    ],
+    "plain_meaning": "The soul turned away from God and pointed at lesser goods: more a wound than only a debt owed or a law broken."
+   },
+   {
+    "id": "alx.term.homoiosis",
+    "world_word": "homoiosis (likeness)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "becoming like God as moral imitation, copying divine conduct from outside",
+     "a quality already possessed that only needs noticing"
+    ],
+    "plain_meaning": "What the image of God grows into through formation. Not a second gift - the same image, restored and grown, seen in how a person loves and lives."
+   },
+   {
+    "id": "alx.term.homoousios",
+    "world_word": "homoousios",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a Bible word (it is not in Scripture, which was the objection)",
+     "the council voting Jesus into being God"
+    ],
+    "plain_meaning": "'Of one substance': the word the council at Nicaea used to say the Son is fully God, not a creature."
+   },
+   {
+    "id": "alx.term.incarnation",
+    "world_word": "the Incarnation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a moral example sent to show people how to live",
+     "information God delivered by taking human form"
+    ],
+    "plain_meaning": "The Logos entering human nature, above all to heal it from within."
+   },
+   {
+    "id": "alx.term.interpretation",
+    "world_word": "interpretation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "expert method applied to a text to settle its meaning",
+     "a determination, once made, that closes the question"
+    ],
+    "plain_meaning": "Not analysis applied to a text. It is a practice of formation: meeting the Logos who speaks through Scripture."
+   },
+   {
+    "id": "alx.term.kanon-pisteos",
+    "world_word": "the rule of faith (kanon)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a written creed imposed by a council (that comes later)",
+     "the Bible alone"
+    ],
+    "plain_meaning": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture."
+   },
+   {
+    "id": "alx.term.lapsi",
+    "world_word": "the lapsed (lapsi)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "apostates cast out forever",
+     "a purely legal category"
+    ],
+    "plain_meaning": "The lapsed: those who gave way under persecution. The church struggled over whether and how they could return."
+   },
+   {
+    "id": "alx.term.logikos",
+    "world_word": "logikos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "rational meant as cleverness or raw intelligence",
+     "a philosophy-seminar classifier with no devotional weight"
+    ],
+    "plain_meaning": "Every being that could know God was logikos, made for the Word. One teacher built this into a wider view of the cosmos. That view is contested, and so is whether it was his own."
+   },
+   {
+    "id": "alx.term.logos",
+    "world_word": "Logos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "logic (it is not a method of argument)",
+     "a mere word or saying"
+    ],
+    "plain_meaning": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus."
+   },
+   {
+    "id": "alx.term.martys",
+    "world_word": "martys",
+    "distortion_risk": "high",
+    "false_friend": [
+     "someone who seeks death",
+     "a victim"
+    ],
+    "plain_meaning": "Witness: one who held to Christ under trial, even to death. The word means witness, not victim."
+   },
+   {
+    "id": "alx.term.metanoia",
+    "world_word": "metanoia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "feeling sorry or regretful about wrong acts",
+     "resolving to behave better while wanting the same things"
+    ],
+    "plain_meaning": "Not feeling sorry. Metanoia - a change of mind - the soul truly turned back toward God."
+   },
+   {
+    "id": "alx.term.methexis",
+    "world_word": "methexis (participation)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "mere nearness to or approach toward God",
+     "dissolving into the divine, losing the creature's own nature"
+    ],
+    "plain_meaning": "Real sharing in God's own life. Not by becoming God - by becoming fully what a creature was made to be, because the Logos entered human nature."
+   },
+   {
+    "id": "alx.term.mysterion",
+    "world_word": "mysterion",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an unsolved puzzle that explanation will eventually dissolve",
+     "a secret teaching reserved for an inner circle"
+    ],
+    "plain_meaning": "Not a puzzle waiting to be solved, but a depth known only from inside."
+   },
+   {
+    "id": "alx.term.nous",
+    "world_word": "nous (the mind's eye)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "intellect as abstract reasoning or raw cleverness",
+     "forming the nous as education or doctrinal mastery"
+    ],
+    "plain_meaning": "The highest faculty of the soul - the mind's eye, able to perceive divine reality directly rather than reasoning step by step toward it. Where the image of God is most fully present."
+   },
+   {
+    "id": "alx.term.oikonomia",
+    "world_word": "oikonomia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the financial economy - markets, production, exchange",
+     "an improvised rescue plan"
+    ],
+    "plain_meaning": "God's whole plan for saving creation - not a rescue made up after something went wrong."
+   },
+   {
+    "id": "alx.term.oikos",
+    "world_word": "oikos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the modern nuclear family in a private home",
+     "a sphere kept separate from the community's formation life"
+    ],
+    "plain_meaning": "Not the private family. The oikos was the whole household, a place of formation."
+   },
+   {
+    "id": "alx.term.paideia",
+    "world_word": "paideia",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "punishment for its own sake",
+     "mere schooling"
+    ],
+    "plain_meaning": "God's way of raising souls: he teaches through Scripture, through teachers, and even through hardship."
+   },
+   {
+    "id": "alx.term.photismos",
+    "world_word": "photismos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a private mystical experience",
+     "intellectual enlightenment"
+    ],
+    "plain_meaning": "The light given at baptism. People called being baptized being enlightened."
+   },
+   {
+    "id": "alx.term.pistis",
+    "world_word": "pistis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "intellectual assent to a list of doctrines",
+     "certainty with no unresolved questions"
+    ],
+    "plain_meaning": "Not agreeing with a list of claims, but the soul's first real turn toward God."
+   },
+   {
+    "id": "alx.term.pneuma-hagion",
+    "world_word": "the Holy Spirit (Pneuma Hagion)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a presence that visits only in extraordinary moments",
+     "a vague feeling of inspiration or community energy"
+    ],
+    "plain_meaning": "Not an occasional visitor, but the one always at work in Scripture, prayer, and the soul's own change."
+   },
+   {
+    "id": "alx.term.prayer",
+    "world_word": "prayer (proseuche)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "verbal speech aimed at a divine listener, as the whole of what prayer is",
+     "clearing the mind into a blank, contentless openness"
+    ],
+    "plain_meaning": "Converse with God, spoken or silent. The soul turned toward him without distraction."
+   },
+   {
+    "id": "alx.term.psyche",
+    "world_word": "psyche (soul)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an inner spirit lodged in flesh, waiting to be freed from a material prison",
+     "a poetic word for mind or character with no real referent"
+    ],
+    "plain_meaning": "Not a ghost living inside a body. The whole human person, made for God - alive through the body, not caged in it, and being restored toward the likeness of the one whose image it bears."
+   },
+   {
+    "id": "alx.term.restoration",
+    "world_word": "restoration",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a return to a lost golden-age condition",
+     "a legal reinstatement, like a record wiped clean"
+    ],
+    "plain_meaning": "God's work is restorative. What sin damaged is being repaired - and carried further than where it started, not just reset."
+   },
+   {
+    "id": "alx.term.salvation",
+    "world_word": "salvation (soteria)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "acquittal, a not-guilty verdict from a judge",
+     "a legal record wiped clean"
+    ],
+    "plain_meaning": "Not only a not-guilty verdict, but healing: the soul's own direction turned back toward God."
+   },
+   {
+    "id": "alx.term.scripture-as-address",
+    "world_word": "Scripture",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a set of fixed propositions to be believed",
+     "a collection of ancient documents to be analyzed"
+    ],
+    "plain_meaning": "Scripture is not a historical record of what God once said - it is the Logos speaking now, through the text, to a soul formed to hear."
+   },
+   {
+    "id": "alx.term.son-of-god",
+    "world_word": "the Son",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an honorific for someone unusually holy or favored",
+     "the highest creature God made, closer to God than any other"
+    ],
+    "plain_meaning": "Not an honor for being close to God. Nicaea's own claim - the Son is genuinely God, not the highest thing God made."
+   },
+   {
+    "id": "alx.term.sophia",
+    "world_word": "sophia (wisdom)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "accumulated practical experience or age",
+     "theoretical mastery of ultimate questions"
+    ],
+    "plain_meaning": "What a lifetime of formation grows in a soul. Not knowledge held in the mind - a change seen in how a person perceives, loves, and lives."
+   },
+   {
+    "id": "alx.term.thanatos",
+    "world_word": "thanatos (death)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "death as only a biological event",
+     "a penalty imposed from outside by a judge"
+    ],
+    "plain_meaning": "The ruin that follows when the soul turns from God and loses the knowledge of him. Bodily death is real, but it is where that loss leads."
+   },
+   {
+    "id": "alx.term.theosis",
+    "world_word": "theosis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "becoming a god (polytheism)",
+     "losing your self in God"
+    ],
+    "plain_meaning": "Becoming like God: sharing in God's own life, as far as a creature can. Athanasius wrote that the Word became man that we might be made God."
+   },
+   {
+    "id": "alx.term.transformation",
+    "world_word": "the soul's transformation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "self-help or personal development",
+     "better behavior without a changed direction"
+    ],
+    "plain_meaning": "The soul reoriented by contact with God, down at the level of what it wants. Not self-improvement. Not better behavior with the same old direction."
+   },
+   {
+    "id": "alx.term.word-of-god",
+    "world_word": "the Word",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a synonym for the Bible",
+     "an ancient document with religious authority"
+    ],
+    "plain_meaning": "Not first a name for the Bible. The eternal Word who speaks - who made everything, and now speaks to the soul through Scripture too."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "alx.gravity.learning-formation",
+   "source_id": "alx.source.clement-stromateis",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "alx.limit.f5-women-own-words",
+   "source_id": "alx.source.clement-paidagogos",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "alx.story.plague-nursing",
+   "source_id": "alx.source.dionysius-extant-fragments",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "alx.term.psyche",
+   "source_id": "alx.source.athanasius-de-incarnatione",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 0,
+     "reason": "Dionysius says the plague deaths 'seemed to lack nothing of martyrdom' because of 'the great piety and strong faith it exhibited', but the answer turns this into 'close to martyrdom' and gives a different reason."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "Gregory's account of a curriculum that read all the philosophers and poets is narrowed to 'They read Scripture together', and the school-period gravity is used with no time limit."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "The household-as-the-psyche's-testing-ground paragraph and 'set before whoever had walked the road to it' are suppositions that no cited source establishes."
+    },
+    "answers_the_question": {
+     "score": 1,
+     "reason": "It opens with a disclaimer and gives sketches of two channels and a plague, not a day, so it answers only in part."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "It presents a modern reconstruction ('two channels') and a school disputed as an institution as the world's settled structure, without the record's c. 150-254 limit."
+    },
+    "natural_and_engaging": {
+     "score": 1,
+     "reason": "Disclaimers bookend it ('I must be honest...', 'we will not invent...'), and the psyche paragraph reads as inserted."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "It is candid about the missing daily detail, but it states 'the school at its center' flatly, although whether there was a formal school is disputed."
+    },
+    "world_embodiment": {
+     "score": 1,
+     "reason": "It is mostly in voice, but long stretches describe 'the record' and 'the sources we have' from outside."
+    },
+    "conversational_quality": {
+     "score": 1,
+     "reason": "It runs long for the question, with framing paragraphs before and after the substance."
+    },
+    "general_user_accessibility": {
+     "score": 2,
+     "reason": "Terms such as psyche are glossed, and the sentences are plain."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "He called their deaths close to martyrdom, because they took on others' suffering willingly.",
+     "source_words": "so that this form of death, through the great piety and strong faith it exhibited, seemed to lack nothing of martyrdom.",
+     "type": "misquoted",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "Eusebius HE VII.22.8, npnf201 lines 41084-41127. 'Lack nothing of' means equal to martyrdom, not 'close to' it, and the stated ground is piety and faith, not the taking-on of suffering. The reading card itself gives 'a death \"lacking nothing of martyrdom\"'."
+    },
+    {
+     "answer_words": "For the few who could read and argue, the day had the school at its center.",
+     "source_words": "What is well attested is the teachers and students - whether it was a formal school is disputed.",
+     "type": "flattened uncertainty",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "lexicon alx.term.catechetical-school; alx.gravity.learning-formation name ('temporally qualified: the school period, c. 150-254') and use_note.not_for ('describing it as undiminished in the late horizon')"
+    },
+    {
+     "answer_words": "They read Scripture together at depth, questioning, testing one reading against another.",
+     "source_words": "we should read with utmost diligence all that has been written, both by the philosophers and by the poets of old, rejecting nothing",
+     "type": "out of context",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Gregory, Address XIII, anf06 line 3661; the gravity record's manifestations ('logic, physics, geometry, astronomy, ethics ... theology'). The cited curriculum is philosophical and broad, not Scripture-reading alone."
+    },
+    {
+     "answer_words": "The shared meal was set before whoever had walked the road to it.",
+     "source_words": "the catechumenate as received structure (Paedagogus)",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "alx.force.apostolic-tradition manifestations. The record describes a received catechumenate leading to baptism and the Eucharist. Nothing supports the table being open to 'whoever' came."
+    },
+    {
+     "answer_words": "The soul - the psyche - was the whole person, alive and acting through the body, and the household was where that life was tested and shaped.",
+     "source_words": "The soul animates the body and acts through it - when the community prays, fasts, or shares the Eucharist, the soul does those things through the body",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "alx.term.psyche senses (verification_state 'named-not-rechecked'). The record ties the psyche to prayer, fasting and the Eucharist, not to the household. The cited Clement passage (Paed. I.1) says only that the Instructor's aim is 'to improve the soul'."
+    },
+    {
+     "answer_words": "the ordinary press of a city or a village up the river",
+     "source_words": "the whole-community channel that reaches the non-literate majority",
+     "type": "invented",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "alx.force.apostolic-tradition. No cited record or passage mentions Nile villages or rural congregations."
+    },
+    {
+     "answer_words": "You ask me to tell you a typical day, and I must be honest about what the record lets me show you.",
+     "source_words": "Describe a typical day in the life of someone in your community.",
+     "type": "other: craft - disclaimer opening and closing; answer reaches substance late",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "The answer's first and last paragraphs"
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "Dionysius's 'seemed to lack nothing of martyrdom' becomes 'close to martyrdom', and the reason he gives for the comparison is changed."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "Gregory's account of Origen's wide curriculum (philosophers, poets, sciences) is reduced to reading Scripture together."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "'The school' is given as the centre of the literate day, with no note that it may not have been a formal school or that it faded after the school period."
+    },
+    "answers_the_question": {
+     "score": 1,
+     "reason": "It answers only in part, and late, after an opening disclaimer; the limits are real, but the reply sketches channels of formation more than a day."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "It separates the literate and non-literate channels well, but blurs the school tradition's limits in time and shape."
+    },
+    "natural_and_engaging": {
+     "score": 1,
+     "reason": "Opening and closing with what it cannot give makes it somewhat defensive, though the plague paragraph is vivid."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "It is honest about missing evidence, but treats the disputed 'school' as settled."
+    },
+    "world_embodiment": {
+     "score": 1,
+     "reason": "Mostly from within, but it often describes 'the record' and 'the sources we have' from outside."
+    },
+    "conversational_quality": {
+     "score": 1,
+     "reason": "A little long for what it can actually deliver."
+    },
+    "general_user_accessibility": {
+     "score": 2,
+     "reason": "Clear, with 'psyche' explained as it is used."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "He called their deaths close to martyrdom, because they took on others' suffering willingly.",
+     "source_words": "\"so that this form of death, through the great piety and strong faith it exhibited, seemed to lack nothing of martyrdom.\"",
+     "type": "misquoted",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "Eusebius HE VII.22.8, npnf201 lines 41084-41127"
+    },
+    {
+     "answer_words": "For the few who could read and argue, the day had the school at its center.",
+     "source_words": "lexicon the didaskaleion: \"whether it was a formal school is disputed\"; alx.gravity.learning-formation: \"Strongly operative early/mid horizon; SIGNIFICANTLY ATTENUATED late\"",
+     "type": "flattened uncertainty",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "alx.term.catechetical-school (lexicon flag); alx.gravity.learning-formation description and use_note not_for \"describing it as undiminished in the late horizon\""
+    },
+    {
+     "answer_words": "They read Scripture together at depth, questioning, testing one reading against another.",
+     "source_words": "\"we should read with utmost diligence all that has been written, both by the philosophers and by the poets of old, rejecting nothing\"; manifestations: \"logic, physics, geometry, astronomy, ethics - Address VII-IX; theology - Address XIII\"",
+     "type": "out of context",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Gregory, Address to Origen XIII, anf06 line 3661; alx.gravity.learning-formation manifestations"
+    },
+    {
+     "answer_words": "The household mattered. It was a place of formation, not only of shelter.",
+     "source_words": "No cited record mentions the household; only the lexicon's oikos entry: \"The oikos was the whole household, a place of formation.\"",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "Cited records alx.force.apostolic-tradition, alx.gravity.learning-formation, alx.limit.f5-women-own-words, alx.story.plague-nursing, alx.term.psyche"
+    },
+    {
+     "answer_words": "(reading note, alx.story.plague-nursing) It shows care as witness, a death 'lacking nothing of martyrdom'.",
+     "source_words": "\"seemed to lack nothing of martyrdom\"",
+     "type": "misquoted",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "Eusebius HE VII.22.8, npnf201 lines 41084-41127; the note's quotation marks enclose words that are not verbatim and drop 'seemed'"
+    }
+   ]
+  }
+ ]
+}

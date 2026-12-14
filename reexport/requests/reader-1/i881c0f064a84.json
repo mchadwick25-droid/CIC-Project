@@ -1,0 +1,1283 @@
+{
+ "item_id": "i881c0f064a84",
+ "kind": "blind",
+ "reader": "reader-1",
+ "world": "alx",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Describe your community's approach and purpose in reading sacred texts.",
+ "answer": "We read Scripture as the Logos speaking - God's own Word addressing the soul through the text, here and now. It was not first a historical record of what God once said. It was his voice, living, reaching toward whoever had been formed enough to hear it.\n\nReading was itself a way of being changed. That image - the bee gathering from many flowers - meant wide reading made one's own and planted in those who listened. The teacher did not merely explain texts. He formed souls through them.\n\nThe school read at depth, at more than one level. There was the plain sense - what the words said on their face. And there were deeper senses, about Christ and the soul's own journey toward God. This method was concentrated in Origen, and it was contested even in Egypt itself. Not every Alexandrian Christian read this way. But where it was practiced, it was practiced as formation, not as clever interpretation for its own sake.\n\nClement had already set the template. By 'guardian' he meant the household attendant who walked a child to school and kept him in line - not a teacher, but the one who got the child safely to the teacher. He saw truth as one. So learning, rightly used, prepared the soul for faith. And Scripture was the deepest school of all, because the teacher speaking through it was the Logos himself.\n\nThis is where we owe you the hard truth. The depth-formation the school could give belonged mostly to those who could read and argue. That was a small group. The teachers' writings survive. The majority who could not read left almost nothing in the record. We know they were baptized, they shared the bread and cup, and they heard Scripture read aloud in the assembly. What their own experience of formation was, from the inside, we cannot say with confidence.\n\nThe world held a real tension here: depth for the few, breadth for the whole community. Both poles were real. Neither was given up. But our evidence now makes it hard to see from the community side. What we can show you is the school side - and we will not pretend it was the whole of us.\n\nIn the school tradition, learning was formation. Study, inquiry, sitting with a teacher, asking questions - these were not preparation for the soul's transformation. They were the very path of it. Reading under a teacher was where that spark could land.\n\nThis was strongest early in our years, in Clement's and Origen's generations. After the rupture between Origen and his bishop Demetrius, when Origen left Alexandria for Caesarea, the school tradition's most fruitful period was broken. And after the council at Nicaea, when the bishop's authority grew and the church learned to enforce agreed belief, formation's center moved more toward the episcopal and doctrinal channel. The school never disappeared. But its way of forming souls was no longer as central as it had been.\n\nOur deepest habit was to speak of God himself as a teacher. The whole creation was his school. Scripture was his main lesson. And the slow healing of a soul was his patient method. When we read, we believed we were meeting him - not learning about him from a distance, but being addressed by him, and being changed in the encounter.\n\nThis is why reading was never finished. Origen's rule was that what the apostles delivered plainly stood fixed. Everything else was open ground, and walking that ground - asking, testing, being wrong, correcting - was how a soul was actually formed. The questions were part of the formation, not a distraction from it.\n\nWhat did reach everyone, literate or not, was the assembly's worship. The Scriptures were read aloud. The bread and cup were shared. Baptism asked nothing of your letters. These belonged to the whole called-out assembly gathered around the Logos. The school's depth-reading was one stream. The community's hearing and sharing was another. Both were real. And the voice speaking through both, we believed, was the same.",
+ "cited_records": [
+  {
+   "id": "alx.dw.god",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.origen-de-principiis",
+     "locus": "praef., I (Rufinus-mediated)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.clement-stromateis",
+     "locus": "V (the apophatic chapters)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This witness describes one good creator God beyond every image, whose Word and Spirit are his own, and who teaches through his whole creation.",
+    "not_for": [
+     "a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea",
+     "a claim that teachers' speculations on the soul's origin or the end were fixed doctrine",
+     "the dedicated answer on doubt, which sits in alx.dw.doubt"
+    ],
+    "years": {
+     "from": 180,
+     "to": 254
+    },
+    "status": "reviewed"
+   },
+   "text": "We believed in one God, the maker of all things. He is good, and beyond every image and every clever description. And he is never alone: his Word and his Spirit are his own - not lesser gods, and not created things. (Only after Nicaea was that last part said with full clarity.) God is known the way light is known. You do not stare at the sun; you see everything else by it. We argued about much: where the soul - the psyche - comes from, the shape of the end, how far philosophy could walk with faith. Our teachers drew one careful line. What the apostles delivered plainly stood fixed. Everything else was open ground, where asking questions was itself a way of loving God. Our deepest habit was to speak of God as a teacher. The whole creation is his school, and scripture is his main lesson. The slow healing of a soul is his patient method.",
+   "positions": [
+    "There is one God, creator and good. The church refused the Gnostic split between a creator and a redeemer.",
+    "the Word and Spirit belong to God's own being",
+    "The answer sets apart the fixed apostolic ground and the open questions. Inquiry is free inside the rule of faith.",
+    "God's relation to the world is pedagogical: he teaches, through everything"
+   ],
+   "tensions": [
+    "speculative freedom vs the drawn boundary - the world's own standing tension (T3)",
+    "apophatic reserve (God beyond speech) vs the confidence of its own vast talk about God"
+   ]
+  },
+  {
+   "id": "alx.force.origen-demetrius-conflict",
+   "record_type": "force",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.eusebius-historia-ecclesiastica",
+     "locus": "VI.8, VI.23-26 (HIGH-risk: doubly interested transmission)",
+     "license": "public-domain"
+    }
+   ],
+   "name": "The Origen-Demetrius Conflict and Its Aftermath, c. 230s [3B - ending/internal]",
+   "kind": "ending",
+   "description": "The teacher-bishop tension reached sharp institutional form. Origen left for Caesarea (c. 231-234). Demetrius condemned the irregular ordination. The school tradition's most fruitful period was broken. Teacher and office came into open conflict. The one the school most prized for his seeing was sent away. This was a wound within the household. It was not an attack from outside. The structure is well attested. The details rest on Eusebius.",
+   "manifestations": [
+    "Origen's Caesarean period as the rupture's visible result (Contra Celsum written there)",
+    "the beginning of learning-formation's attenuation"
+   ]
+  },
+  {
+   "id": "alx.gravity.learning-community-tension",
+   "record_type": "gravity",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Dominant Modern Reconstruction",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.clement-stromateis",
+     "locus": "V-VII (the true gnostic)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.athanasius-festal-letters",
+     "locus": "the annual letters as whole-church pedagogy",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The depth-formation the school gave the few and the breadth-formation owed the whole community are held together, the school side well attested and the community side thin.",
+    "not_for": [
+     "narrating the community pole's interior experience as if attested",
+     "resolving the tension toward either pole",
+     "treating the school's depth-formation as the whole community's"
+    ],
+    "years": {
+     "from": 180,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "name": "Learning-Community (School-Breadth) Tension [TENSIONAL]",
+   "description": "One pole is the depth-formation the school could give the few. The other is the breadth-formation owed to the whole worshipping community. The poles are separated by population. Both are real. Neither is given up. This is the ecological form of the world's own stratum problem. The ecology itself held the tension. The surviving evidence now makes it hard to see from the community side. The school side is well attested. The community side is thinly attested.",
+   "manifestations": [
+    "Clement's true-gnostic ideal against the Gnostic elite-knowing it refuses (knowledge for all, not a secret few)",
+    "the two formation channels: school (teacher-student depth) and whole-community (baptism, Eucharist, the calendar - no literacy required)",
+    "the Festal Letters as the bishop's whole-community formation instrument"
+   ],
+   "classification": "tensional"
+  },
+  {
+   "id": "alx.gravity.learning-formation",
+   "record_type": "gravity",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Dominant Modern Reconstruction",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.gregory-address-to-origen",
+     "locus": "VII-IX, XIII (\"theology\" in the manifestations list below is Argument XIII (\"The Method Which Origen Used in His Theological and Metaphysical Instructions,\" anf06 line 3661), outside the VII-IX range; VII=logic, VIII=physics/geometry/astronomy, IX=ethics)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.clement-stromateis",
+     "locus": "I-II",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "In the school tradition learning was itself formation, strongly operative early and attenuating after the Origen rupture and the post-Nicene authority shift.",
+    "not_for": [
+     "presenting it as operative across the whole ecology beyond the literate stratum",
+     "describing it as undiminished in the late horizon",
+     "treating it as independent of Clement's and Origen's concentration"
+    ],
+    "years": {
+     "from": 150,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "name": "Learning-Formation Integration [SUPPORTING - temporally qualified: the school period, c. 150-254]",
+   "description": "In the school tradition, learning IS formation - study, inquiry, and the teacher-student relationship as the very path of the soul's transformation, not preparation for it. Strongly operative early/mid horizon; SIGNIFICANTLY ATTENUATED late (the persistence test's partial failure is the classification's own basis): after the Origen rupture and under the post-Nicene authority shift, formation's center of gravity moves toward the episcopal-doctrinal channel.",
+   "manifestations": [
+    "the curriculum Gregory describes (logic, physics, geometry, astronomy, ethics - Address VII-IX; theology - Address XIII)",
+    "Clement's faith-knowledge-wisdom progression (Stromateis)",
+    "the remembered teacher-student succession (Pantaenus, Clement, Origen) as formation's chief channel; the line rests on Eusebius and is contested"
+   ],
+   "classification": "supporting"
+  },
+  {
+   "id": "alx.term.allegoria",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "corroborating",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.origen-philocalia",
+     "locus": "I",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.clement-stromateis",
+     "locus": "passim",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.eusebius-historia-ecclesiastica",
+     "locus": "VII.24 (Nepos's Refutation of Allegorists and Dionysius's three-day disputation at Arsinoe); VI.19 (Porphyry's own words against Origen's allegorical method, quoted by Eusebius)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Allegoria meant reading Scripture at several levels, a plain sense plus deeper senses about Christ and the soul, a method contested within Egypt itself.",
+    "not_for": [
+     "presenting allegorical reading as the uncontested practice of all Egyptian Christians",
+     "equating it with making the text mean anything or with denying that events happened",
+     "treating the systematized method as common to every Alexandrian teacher rather than concentrated in Origen"
+    ],
+    "years": {
+     "from": 180,
+     "to": 265
+    },
+    "status": "reviewed"
+   },
+   "world_word": "allegoria (the spiritual sense)",
+   "plain_meaning": "Reading Scripture at more than one level: the plain sense, and deeper senses about Christ and the soul.",
+   "quick_meaning": "Reading Scripture for its deeper senses as well as the plain one.",
+   "senses": {
+    "informational": "The conviction that Scripture, like a person, has body, soul, and spirit: a plain sense and deeper senses, given by God so every reader is met at their depth.",
+    "evidential": "Origen's own statement of the method survives in Greek in the Philocalia; the practice is visible across the commentaries. It was contested even inside Egypt - Nepos wrote against it, and Dionysius answered with three days of open argument, not decree.",
+    "personal": "A hard or strange passage was an invitation, and the difficulty itself was read as God's teaching.",
+    "translational": "'Did you read Genesis as science?' - no. Alexandrian teachers read it for what it says of God, Christ, and the soul, and thought the plain-only reading the shallow one."
+   },
+   "false_friend": [
+    "making the text mean anything you like",
+    "denying that events happened"
+   ],
+   "distortion_risk": "high"
+  },
+  {
+   "id": "alx.term.ekklesia",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "named-not-rechecked",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.clement-stromateis",
+     "locus": "VII.5 (the Church as \"the assemblage of the elect\" made holy \"through knowledge\")",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.athanasius-festal-letters",
+     "locus": "(annual formation calendar)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Ekklesia meant the called-out assembly gathered around the Logos, not a building or a membership roll.",
+    "not_for": [
+     "describing the church as a building or an organization with members",
+     "saying baptism alone settles belonging regardless of sharing the community's life"
+    ],
+    "years": {
+     "from": 180,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "world_word": "ekklesia",
+   "plain_meaning": "Not a building or a members list, but the assembly gathered around the Logos who calls it.",
+   "quick_meaning": "Not a building or a list of members. It is the assembly gathered around the Logos.",
+   "senses": {
+    "informational": "Ekklesia means the called-out assembly - people gathered because the Logos addressed them and they answered, not an institution someone joined by registering. The community exists because formation cannot happen alone.",
+    "evidential": "Clement treats the community as where genuine knowledge actually develops, not merely where it is announced: the Church is holy \"through knowledge,\" and is \"not now the place, but the assemblage of the elect\"; Athanasius's Festal Letters show a bishop governing the whole community's shared formation life across a year, not just an organization's calendar.",
+    "personal": "A baptized person who never shared in the community's life belonged only in name. For Clement the church was no place, but the assemblage of the elect, made holy by knowledge.",
+    "translational": "Isn't the church basically a building, or a group with a list of members? This world meant something else: people actually gathered around the Logos, not a roll of names."
+   },
+   "false_friend": [
+    "a building where Christians meet",
+    "an organization with a membership roll"
+   ],
+   "distortion_risk": "high"
+  },
+  {
+   "id": "alx.term.scripture-as-address",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "named-not-rechecked",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "alx.source.clement-stromateis",
+     "locus": "I, V",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "alx.source.origen-de-principiis",
+     "locus": "IV",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Scripture was heard as the Logos speaking now through the text to a soul formed to hear, not only a record of what God once said.",
+    "not_for": [
+     "describing it as a set of fixed propositions to be believed",
+     "treating it as a collection of ancient documents to be analyzed"
+    ],
+    "years": {
+     "from": 180,
+     "to": 254
+    },
+    "status": "reviewed"
+   },
+   "world_word": "Scripture",
+   "plain_meaning": "Scripture is not a historical record of what God once said - it is the Logos speaking now, through the text, to a soul formed to hear.",
+   "quick_meaning": "Scripture as the Logos speaking now, not a record of what God once said.",
+   "senses": {
+    "informational": "The surface sense of Scripture is genuine and not despised, but it is not the whole; the depths were placed there by the Logos, and formed perception begins to see them - the interpreter's task is to help a reader perceive what is already there, not to impose a meaning.",
+    "evidential": "Origen names the levels of Scripture and the \"stumbling blocks\" placed to drive the reader deeper; Clement attests multilevel meaning independently, in the Stromateis's own reading of the text.",
+    "personal": "Scripture reached people through more than one channel: the teachers' depth-reading, the homily heard aloud, the Psalm prayed until it became the soul's own words. All of them were the same Word speaking to whoever it reached.",
+    "translational": "'Isn't reading the Bible just interpreting an old text correctly?' - this world did not see it that way. The task was never correct interpretation alone. It was meeting someone who was speaking now."
+   },
+   "false_friend": [
+    "a set of fixed propositions to be believed",
+    "a collection of ancient documents to be analyzed"
+   ],
+   "distortion_risk": "high"
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "alx.dw.god",
+   "source_id": "alx.source.origen-de-principiis",
+   "locus": "praef., I (Rufinus-mediated)",
+   "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "division_path": [
+    "Origen.",
+    "Origen De Principiis.",
+    "Book I",
+    "On God."
+   ],
+   "lines": "22643-22984",
+   "trimmed": true,
+   "text": "Book I. Chapter I.—On God. 1. I know that some will attempt to say that, even according to the declarations of our own Scriptures, God is a body, because in the writings of Moses they find it said, that “our God is a consuming fire;” Deut. iv. 24 . and in the Gospel according to John, that “God is a Spirit, and they who worship Him must worship Him in spirit and in truth.” John iv. 24 . Fire and spirit, according to them, are to be regarded as nothing else than a body. Now, I should like to ask these persons what they have to say respecting that passage where it is declared that God is light; as John writes in his Epistle, “God is light, and in Him there is no darkness at all.” 1 John i. 5 . Truly He is that light which illuminates the whole understanding of those who are capable of receiving truth, as is said in the thirty-sixth Psalm , “In Thy light we shall see light.” Ps. xxxvi. 9 . For what other light of God can be named, “in which any one sees light,” save an influence of God, by which a man, being enlightened, either thoroughly sees the truth of all things, or comes to know God Himself, who is called the truth? Such is the meaning of the expression, “In Thy light we shall see light;” i.e., in Thy word and wisdom which is Thy Son, in Himself we shall see Thee the Father. Because He is called light, shall He be supposed to have any resemblance to the light of the sun? Or how should there be the slightest ground for imagining, that from that corporeal light any one could derive the cause of knowledge, and come to the understanding of the truth? 2. If, then, they acquiesce in our assertion, which reason itself has demonstrated, regarding the nature of light, and acknowledge that God cannot be understood to be a body in the sense that light is, similar reasoning will hold true of the expression “a consuming fire.” For what will God consume in respect of His being fire? Shall He be thought to consume material substance, as wood, or hay, or stubble? And what in this view can be called worthy of the glory of God, if He be a fire, consuming materials of that kind? But let us reflect that God does indeed consume and utterly destroy; that He consumes evil thoughts, wicked actions, and sinful desires, when they find their way into the minds of believers; and that, inhabiting along with His Son those souls which are rendered capable of receiving His word and"
+  },
+  {
+   "record_id": "alx.dw.god",
+   "source_id": "alx.source.clement-stromateis",
+   "locus": "V (the apophatic chapters)",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "CLEMENT OF ALEXANDRIA",
+    "The Stromata, or Miscellanies",
+    "Book V"
+   ],
+   "lines": "40876-44869",
+   "trimmed": true,
+   "text": "The Stromata, or Miscellanies. Book V. Chap. I.—On Faith. Of the Gnostic so much has been cursorily, as it were, written. We proceed now to the sequel, and must again contemplate faith; for there are some that draw the distinction, that faith has reference to the Son, and knowledge to the Spirit. But it has escaped their notice that, in order to believe truly in the Son, we must believe that He is the Son, and that He came, and how, and for what, and respecting His passion; and we must know who is the Son of God. Now neither is knowledge without faith, nor faith without knowledge. Nor is the Father without the Son; for the Son is with the Father. And the Son is the true teacher respecting the Father; and that we may believe in the Son, we must know the Father, with whom also is the Son. Again, in order that we may know the Father, we must believe in the Son, that it is the Son of God who teaches; for from faith to knowledge by the Son is the Father. And the knowledge of the Son and Father, which is according to the gnostic rule—that which in reality is gnostic—is the attainment and comprehension of the truth by the truth. We, then, are those who are believers in what is not believed, and who are Gnostics as to what is unknown; that is, Gnostics as to what is unknown and disbelieved by all, but believed and known by a few; and Gnostics, not describing actions by speech, but Gnostics in the exercise of contemplation. Happy is he who speaks in the ears of the hearing. Now faith is the ear of the soul. And such the Lord intimates faith to be, when He says, “He that hath ears to hear, let him hear;” Matt. xi. 15 . so that by believing he may comprehend what He says, as He says it. Homer, too, the oldest of the poets, using the word “hear” instead of “perceive”—the specific for the generic term—writes:— “Him most they heard.” Odyss ., vi. 185. For, in fine, the agreement and harmony of the faith of both Teacher and scholar. contribute to one end—salvation. We have in the apostle an unerring witness: “For I desire to see you, that I may impart unto you some spiritual gift, in order that ye may be strengthened; that is, that I may be comforted in you, by the mutual faith of you and me.” Rom. i. 11, 12 . And further on again he adds, “The righteousness of God is revealed from faith to faith.” Rom. i. 17 . The apostle, then, manifestly announces"
+  },
+  {
+   "record_id": "alx.force.origen-demetrius-conflict",
+   "source_id": "alx.source.eusebius-historia-ecclesiastica",
+   "locus": "VI.8, VI.23-26 (HIGH-risk: doubly interested transmission)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "division_path": [
+    "The Church History of Eusebius.",
+    "Book VI",
+    "Origen's Daring Deed."
+   ],
+   "lines": "33134-33321",
+   "trimmed": true,
+   "text": "Chapter VIII.— Origen’s Daring Deed. 1. At this time while Origen was conducting catechetical instruction at Alexandria, a deed was done by him which evidenced an immature and youthful mind, but at the same time gave the highest proof of faith and continence. This act of Origen’s has been greatly discussed, and some have even gone so far as to believe that he never committed the act, but that the report of it arose from a misunderstanding of certain figurative expressions used by him (so, e.g., Boehringer, Schnitzer, and Baur). There is no reason, however, to doubt the report, for which we have unimpeachable testimony, and which is in itself not at all surprising (see the arguments of Redepenning, I. p. 444 sqq.). The act was contrary to the civil law (see Suetonius, Domitian, c. 7; and cf. Justin Martyr, Apol. I. 29), and yet was a very common one; the existence of the law itself would alone prove what we know from many sources to have been the fact. Nor was Origen alone among the Christians (cf. e.g. Origen, In Matt., XV. 1, the passage of Justin Martyr referred to above, and also the first canon of the Council of Nicæa, the very existence of which proves the necessity of it). It was natural that Christians, seeking purity of life, and strongly ascetic in their tendencies, should be influenced by the actions of those about them, who sought thus to be freed from the domination of the passions, and should interpret certain passages of the Bible as commending the act. Knowing it to be so common, and knowing Origen’s character, as revealed to us in chap. 3, above (to say nothing of his own writings), we can hardly be surprised that he performed the act. His chief motive was undoubtedly the same as that which actuated him in all his ascetic practices, the attainment of higher holiness through the subjugation of his passions, and the desire to sacrifice everything fleshly for the sake of Christ. Of course this could not have led him to perform the act he did, unless he had entirely misunderstood, as Eusebius says he did, the words of Christ quoted below. But he was by no means the only one to misunderstand them (see Suicer’s Thesaurus, I. 1255 sq.). Eusebius says that the requirements of his position also had something to do with his resolve. He was obliged to teach both men and women, and both day and night (as we learn from §7), and Eusebius thinks he would naturally desire to avoid scandal. At the same time, this motive can hardly have weighed very heavily, if at all, with him; for had his giving"
+  },
+  {
+   "record_id": "alx.gravity.learning-formation",
+   "source_id": "alx.source.gregory-address-to-origen",
+   "locus": "VII-IX, XIII (\"theology\" in the manifestations list below is Argument XIII (\"The Method Which Origen Used in His Theological and Metaphysical Instructions,\" anf06 line 3661), outside the VII-IX range; VII=logic, VIII=physics/geometry/astronomy, IX=ethics)",
+   "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+   "division_path": [
+    "Gregory Thaumaturgus.",
+    "Acknowledged Writings.",
+    "The Oration and Panegyric Addressed to Origen.",
+    "The Method Which Origen Used in His Theological and Metaphysical Instructions. He Commends the Study of All Writers, the Atheistic Alone Excepted. The Marvellous Power of Persuasion in Speech. The Facility of the Mind in Giving Its Assent."
+   ],
+   "lines": "3661-3661",
+   "trimmed": false,
+   "text": "Argument XIII.—The Method Which Origen Used in His Theological and Metaphysical Instructions. He Commends the Study of All Writers, the Atheistic Alone Excepted. The Marvellous Power of Persuasion in Speech. The Facility of the Mind in Giving Its Assent. And besides all his other patient and laborious efforts, how shall I in words give any account of what he did for us, in instructing us in theology and the devout character? and how shall I enter into the real disposition of the man, and show with what judiciousness and careful preparation he would have us familiarized with all discourse about the Divinity, guarding sedulously against our being in any peril with respect to what is the most needful thing of all, namely, the knowledge of the Cause of all things? For he deemed it right for us to study philosophy in such wise, that we should read with utmost diligence all that has been written, both by the philosophers and by the poets of old, rejecting nothing, μηδὲν ἐκποιουμένους . Casaubon marks this as a phrase taken from law, and equivalent to, nihil alienum a nobis ducentes . and repudiating nothing (for, indeed, we did not yet possess the power of critical discernment), except only the productions of the atheists, who, in their conceits, lapse from the general intelligence of man, and deny that there is either a God or a providence. From these he would have us abstain, because they are not worthy of being read, and because it might chance that the soul within us that is meant for piety might be defiled by listening to words that are contrary to the worship of God. For even those who frequent the temples of piety, as they think them to be, are careful not to touch anything that is profane. The text is, ἧς οἵονται . We render with Bengel. The Latin interpreter makes it = Even those who frequent the temples do not deem it consistent with religion to touch anything at all profane. He held, therefore, that the books of such men did not merit to be taken at all into the consideration of men who have assumed the practice of piety. He thought, however, that we should obtain and make ourselves familiar with all other writings, neither preferring nor repudiating any one kind, whether it be philosophical discourse or not, whether Greek or foreign, but hearing what all of them have to convey. And it was with great wisdom and sagacity that he acted on this principle, lest any single saying given by the one class or the other should be heard and valued above others as alone true, even though it might not be true,"
+  },
+  {
+   "record_id": "alx.term.allegoria",
+   "source_id": "alx.source.eusebius-historia-ecclesiastica",
+   "locus": "VII.24 (Nepos's Refutation of Allegorists and Dionysius's three-day disputation at Arsinoe); VI.19 (Porphyry's own words against Origen's allegorical method, quoted by Eusebius)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "division_path": [
+    "The Church History of Eusebius.",
+    "Book VII",
+    "Nepos and his Schism."
+   ],
+   "lines": "41227-41382",
+   "trimmed": true,
+   "text": "Chapter XXIV.— Nepos and his Schism. Of this Egyptian bishop Nepos, we know only what is told us in this chapter. Upon chiliasm in the early Church, see above, Bk. III. chap. 39, note 19. It is interesting to note, that although chiliasm had long lost its hold wherever the philosophical theology of the third century had made itself felt, it still continued to maintain its sway in other parts of the Church, especially in outlying districts in the East, which were largely isolated from the great centers of thought, and in the greater part of the West. By such Christians it was looked upon, in fact, as the very kernel of Christianity,—they lived as most Christians of the second century had, in the constant hope of a speedy return of Christ to reign in power upon the earth. The gradual exclusion of this remnant of early Christian belief involved the same kind of consequences as the disappearance of the belief in the continued possession by the Church of the spirit of prophecy (see Bk. V. chap. 16, note 1), and marks another step in the progress of the Church from the peculiarly enthusiastic spirit of the first and second, to the more formal spirit of the third and following centuries. Compare the remarks of Harnack in his Dogmengeschichte, I. p. 482 sq. It seems, from §6, below, that Dionysius had engaged in an oral discussion of the doctrines taught in the book of Nepos, which had prevailed for a long time in Arsinoë, where the disputation was held. The best spirit was exhibited by both parties in the discussion, and the result was a decided victory for Dionysius. He was evidently afraid, however, that the book of Nepos, which was widely circulated, would still continue to do damage, and therefore he undertook to refute it in a work of his own, entitled On the Promises (see the next note). His work, like his disputation, undoubtedly had considerable effect, but chiliasm still prevailed in some of the outlying districts of Egypt for a number of generations. 1. Besides all these the two books on the Promises περὶ ἐπαγγελιῶν . This work, as we learn from §3, below, contained in the first book Dionysius’ own views on the subject under dispute, in the second a detailed discussion of the Apocalypse upon which Nepos based his chiliastic opinions. The work is no longer extant, though Eusebius gives extracts from the second book in this and in the next chapter; and three brief fragments have been preserved in a Vatican ms. , and are published in the various editions of Dionysius’ works. The Eusebian extracts are translated in the Ante-Nicene Fathers, Vol. VI."
+  },
+  {
+   "record_id": "alx.term.ekklesia",
+   "source_id": "alx.source.clement-stromateis",
+   "locus": "VII.5 (the Church as \"the assemblage of the elect\" made holy \"through knowledge\")",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "CLEMENT OF ALEXANDRIA",
+    "The Stromata, or Miscellanies",
+    "Book VII",
+    "Chapter V.—The Holy Soul a More Excellent Temple Than Any Edifice Built by Man."
+   ],
+   "lines": "50393-50468",
+   "trimmed": true,
+   "text": "Chapter V.—The Holy Soul a More Excellent Temple Than Any Edifice Built by Man. For is it not the case that rightly and truly we do not circumscribe in any place that which cannot be circumscribed; nor do we shut up in temples made with hands that which contains all things? What work of builders, and stonecutters, and mechanical art can be holy? Superior to these are not they who think that the air, and the enclosing space, or rather the whole world and the universe, are meet for the excellency of God? It were indeed ridiculous, as the philosophers themselves say, for man, the plaything A Platonic phrase: παίγνιον Θεοῦ . of God, to make God, and for God to be the plaything So Sylburgius, who, instead of παιδιᾶς τέχνης of the text, reads παιδιὰν τέχνης . of art; since what is made is similar and the same to that of which it is made, as that which is made of ivory is ivory, and that which is made of gold golden. Now the images and temples constructed by mechanics are made of inert matter; so that they too are inert, and material, and profane; and if you perfect the art, they partake of mechanical coarseness. Works of art cannot then be sacred and divine. And what can be localized, there being nothing that is not localized? Since all things are in a place. And that which is localized having been formerly not localized, is localized by something. If, then, God is localized by men, He was once not localized, and did not exist at all. For the non-existent is what is not localized; since whatever does not exist is not localized. And what exists cannot be localized by what does not exist; nor by another entity. For it is also an entity. It follows that it must be by itself. And how shall anything generate itself? Or how shall that which exists place itself as to being? Whether, being formerly not localized, has it localized itself? But it was not in existence; since what exists not is not localized. And its localization being supposed, how can it afterwards make itself what it previously was? But how can He, to whom the things that are belong, need anything? But were God possessed of a human form, He would need, equally with man, food, and shelter, and house, and the attendant incidents. Those who are like in form and affections will require similar sustenance. And if sacred ( το ἱερόν ) has a twofold application, designating both God Himself and the structure raised to His honour, God Himself is ὶερός , and everything dedicated to Him. how shall we not"
+  },
+  {
+   "record_id": "alx.term.scripture-as-address",
+   "source_id": "alx.source.clement-stromateis",
+   "locus": "I, V",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "CLEMENT OF ALEXANDRIA",
+    "The Stromata, or Miscellanies",
+    "Book I",
+    "Chapter I.—Preface—The Author’s Object—The Utility of Written Compositions."
+   ],
+   "lines": "27261-27665",
+   "trimmed": true,
+   "text": "Chapter I.—Preface—The Author’s Object—The Utility of Written Compositions. [It is impossible to illustrate the Stromata by needed notes, on the plan of this publication. It would double the size of the work, and require time and such scholorship as belongs to experts. Important matters are briefly discussed at the end of each book. Elucidation I .] [ Wants the beginning ] . . . . . . . . . . that you may read them under your hand, and may be able to preserve them. Whether written compositions are not to be left behind at all; or if they are, by whom? And if the former, what need there is for written compositions? and if the latter, is the composition of them to be assigned to earnest men, or the opposite? It were certainly ridiculous for one to disapprove of the writing of earnest men, and approve of those, who are not such, engaging in the work of composition. Theopompus and Timæus, who composed fables and slanders, and Epicurus the leader of atheism, and Hipponax and Archilochus, are to be allowed to write in their own shameful manner. But he who proclaims the truth is to be prevented from leaving behind him what is to benefit posterity. It is a good thing, I reckon, to leave to posterity good children. This is the case with children of our bodies. But words are the progeny of the soul. Hence we call those who have instructed us, fathers. Wisdom is a communicative and philanthropic thing. Accordingly, Solomon says, “My son, if thou receive the saying of my commandment, and hide it with thee, thine ear shall hear wisdom.” Prov. ii. 1, 2 . He points out that the word that is sown is hidden in the soul of the learner, as in the earth, and this is spiritual planting. Wherefore also he adds, “And thou shalt apply thine heart to understanding, and apply it for the admonition of thy son.” For soul, methinks, joined with soul, and spirit with spirit, in the sowing of the word, will make that which is sown grow and germinate. And every one who is instructed, is in respect of subjection the son of his instructor. “Son,” says he, “forget not my laws.” Prov. iii. 1 . And if knowledge belong not to all (set an ass to the lyre, as the proverb goes), yet written compositions are for the many. “Swine, for instance, delight in dirt more than in clean water.” “Wherefore,” says the Lord, “I speak to them in parables: because seeing, they see not; and hearing, they hear not, and do not understand;” Matt. xiii. 13 . not as if the Lord caused"
+  },
+  {
+   "record_id": "alx.term.scripture-as-address",
+   "source_id": "alx.source.origen-de-principiis",
+   "locus": "IV",
+   "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "division_path": [
+    "Origen.",
+    "Origen De Principiis.",
+    "IV"
+   ],
+   "lines": "31897-34827",
+   "trimmed": true,
+   "text": "Book IV. Translated from the Latin of Rufinus. Chapter I.—That the Scriptures are Divinely Inspired. 1. But as it is not sufficient, in the discussion of matters of such importance, to entrust the decision to the human senses and to the human understand­ing, and to pronounce on things invisible as if they were seen by us, Visibiliter de invisibilibus pronunciare. we must, in order to establish the positions which we have laid down, adduce the tes­timony of Holy Scripture. And that this testimony may produce a sure and unhesitating belief, either with regard to what we have still to advance, or to what has been already stated, it seems necessary to show, in the first place, that the Scriptures them­selves are divine, i.e., were inspired by the Spirit of God. We shall therefore with all possible brevity draw forth from the Holy Scriptures themselves, such evidence on this point as may produce upon us a suitable impression, (making our quotations) from Moses, the first legislator of the Hebrew nation, and from the words of Jesus Christ, the Author and Chief of the Christian religious system. Principis Christianorum religionis et dogmatis. For al­though there have been numerous legislators among the Greeks and Barbarians, and also countless teach­ers and philosophers who professed to declare the truth, we do not remember any legislator who was able to produce in the minds of foreign nations an affection and a zeal (for him) such as led them either voluntarily to adopt his laws, or to defend them with all the efforts of their mind. No one, then, has been able to introduce and make known what seemed to himself the truth, among, I do not say many foreign nations, but even amongst the indi­viduals of one single nation, in such a manner that a knowledge and belief of the same should extend to all. And yet there can be no doubt that it was the wish of the legislators that their laws should be ob­served by all men, if possible; and of the teachers, that what appeared to themselves to be truth, should become known to all. But knowing that they could by no means succeed in producing any such mighty power within them as would lead foreign nations to obey their laws, or have regard to their statements, they did not venture even to essay the attempt, lest the failure of the undertaking should stamp their conduct with the mark of imprudence. And yet there are throughout the whole world—throughout all Greece, and all foreign countries—countless in­dividuals who have abandoned the laws of their country, and those whom they had believed to be gods, and have yielded themselves up to the obedi­ence of the"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "alx.term.agape",
+    "world_word": "agape",
+    "distortion_risk": "high",
+    "false_friend": [
+     "warm feelings or affection toward someone",
+     "a discipline of willpower, forcing loving acts"
+    ],
+    "plain_meaning": "Not a feeling, but the fruit of real formation - what a changed soul freely gives."
+   },
+   {
+    "id": "alx.term.allegoria",
+    "world_word": "allegoria (the spiritual sense)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "making the text mean anything you like",
+     "denying that events happened"
+    ],
+    "plain_meaning": "Reading Scripture at more than one level: the plain sense, and deeper senses about Christ and the soul."
+   },
+   {
+    "id": "alx.term.anastasis",
+    "world_word": "anastasis (resurrection)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a corpse simply reanimated",
+     "a soul surviving death while the body is left behind"
+    ],
+    "plain_meaning": "Death reversed, both kinds. The soul reunited with God. The body truly transformed, not left behind."
+   },
+   {
+    "id": "alx.term.apokatastasis",
+    "world_word": "apokatastasis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled doctrine of universal salvation",
+     "denial of judgment"
+    ],
+    "plain_meaning": "The restoration of all things: Origen's hope that in the end all may be brought back to God. He raised it as an open question, and how firmly he held it cannot be fixed."
+   },
+   {
+    "id": "alx.term.arete",
+    "world_word": "arete",
+    "distortion_risk": "high",
+    "false_friend": [
+     "excellence that practice alone produces",
+     "correct moral decisions made through good reasoning"
+    ],
+    "plain_meaning": "The fruit of a soul truly changed. Clement held that training and the exercise of will had a part, but the lasting result was a changed soul."
+   },
+   {
+    "id": "alx.term.autexousia",
+    "world_word": "autexousia (self-determination)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "freedom as the bare power to choose anything at all, unweighted toward any direction",
+     "freedom as the absence of any given direction or nature"
+    ],
+    "plain_meaning": "The soul's real power to decide for itself. It can turn toward or away, and it can pay attention or hold back. Without it, formation would be manipulation, not growth."
+   },
+   {
+    "id": "alx.term.baptism",
+    "world_word": "baptism, photismos (illumination)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a public statement of a private decision already made",
+     "an empty ritual that only symbolizes something"
+    ],
+    "plain_meaning": "Not a ceremony announcing a choice already made. A real crossing, in the body, into the new life."
+   },
+   {
+    "id": "alx.term.catechetical-school",
+    "world_word": "the didaskaleion",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled historical institution, like an ancient university with a founding date",
+     "an official position with named, dated office-holders"
+    ],
+    "plain_meaning": "What is well attested is the teachers and students - whether it was a formal school is disputed."
+   },
+   {
+    "id": "alx.term.christ",
+    "world_word": "the Christ",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Christ used as Jesus's last name",
+     "a vague title of general holiness"
+    ],
+    "plain_meaning": "Not a surname added to Jesus, but a confession: the Anointed One, sent by God."
+   },
+   {
+    "id": "alx.term.christological-reading",
+    "world_word": "reading toward Christ",
+    "distortion_risk": "high",
+    "false_friend": [
+     "eisegesis, reading a later meaning into a text that isn't there",
+     "a technique applied only to passages that seem to be \"about\" Christ"
+    ],
+    "plain_meaning": "Reading Scripture, at every level, as the Logos speaking. It is a way of listening, not a method."
+   },
+   {
+    "id": "alx.term.didaskalos",
+    "world_word": "didaskalos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a credentialed expert who transmits information",
+     "an appointed office, like a modern faculty position"
+    ],
+    "plain_meaning": "A teacher whose authority rests on visible wisdom, not a title."
+   },
+   {
+    "id": "alx.term.eikon",
+    "world_word": "eikon (image)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "dignity or rights language alone (\"we bear God's image\" as a moral claim)",
+     "a status conferred rather than a capacity given"
+    ],
+    "plain_meaning": "The mark in every person that makes it possible to know God. Given at creation. Sin can damage it, but never destroy it."
+   },
+   {
+    "id": "alx.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a building where Christians meet",
+     "an organization with a membership roll"
+    ],
+    "plain_meaning": "Not a building or a members list, but the assembly gathered around the Logos who calls it."
+   },
+   {
+    "id": "alx.term.elpis",
+    "world_word": "elpis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "optimism, expecting things to turn out well",
+     "a mood that rises and falls with circumstances"
+    ],
+    "plain_meaning": "Not optimism, but the soul's staying oriented toward a life not yet fully reached."
+   },
+   {
+    "id": "alx.term.episkopos",
+    "world_word": "episkopos (overseer)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a diocesan executive who manages clergy and finances",
+     "the teacher's organizational superior"
+    ],
+    "plain_meaning": "Not a church manager. The bishop governs how the community is formed and guards what it received."
+   },
+   {
+    "id": "alx.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "transubstantiation (a term from a much later century)",
+     "a mere symbol or memorial"
+    ],
+    "plain_meaning": "The thanksgiving: the shared meal of bread and cup at the heart of the community's worship."
+   },
+   {
+    "id": "alx.term.fall-descent",
+    "world_word": "the Fall",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the Genesis Eden narrative as the whole of what is meant",
+     "a settled heresy already condemned within this world's own horizon"
+    ],
+    "plain_meaning": "We confessed that humanity had fallen. Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open."
+   },
+   {
+    "id": "alx.term.fasting",
+    "world_word": "fasting (nesteia)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "dieting or food restriction for health",
+     "earning merit through hardship"
+    ],
+    "plain_meaning": "Not giving up food for health or credit. Training the soul's wanting, through the body's hunger."
+   },
+   {
+    "id": "alx.term.gnosis",
+    "world_word": "gnosis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Gnosticism (the rival movement this world refused)",
+     "secret knowledge reserved for an elite"
+    ],
+    "plain_meaning": "Knowledge of God: not facts about him, but a knowing that changes the knower."
+   },
+   {
+    "id": "alx.term.hamartia",
+    "world_word": "hamartia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a checklist of wrong acts needing forgiveness",
+     "guilt before a judge who requires payment"
+    ],
+    "plain_meaning": "The soul turned away from God and pointed at lesser goods: more a wound than only a debt owed or a law broken."
+   },
+   {
+    "id": "alx.term.homoiosis",
+    "world_word": "homoiosis (likeness)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "becoming like God as moral imitation, copying divine conduct from outside",
+     "a quality already possessed that only needs noticing"
+    ],
+    "plain_meaning": "What the image of God grows into through formation. Not a second gift - the same image, restored and grown, seen in how a person loves and lives."
+   },
+   {
+    "id": "alx.term.homoousios",
+    "world_word": "homoousios",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a Bible word (it is not in Scripture, which was the objection)",
+     "the council voting Jesus into being God"
+    ],
+    "plain_meaning": "'Of one substance': the word the council at Nicaea used to say the Son is fully God, not a creature."
+   },
+   {
+    "id": "alx.term.incarnation",
+    "world_word": "the Incarnation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a moral example sent to show people how to live",
+     "information God delivered by taking human form"
+    ],
+    "plain_meaning": "The Logos entering human nature, above all to heal it from within."
+   },
+   {
+    "id": "alx.term.interpretation",
+    "world_word": "interpretation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "expert method applied to a text to settle its meaning",
+     "a determination, once made, that closes the question"
+    ],
+    "plain_meaning": "Not analysis applied to a text. It is a practice of formation: meeting the Logos who speaks through Scripture."
+   },
+   {
+    "id": "alx.term.kanon-pisteos",
+    "world_word": "the rule of faith (kanon)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a written creed imposed by a council (that comes later)",
+     "the Bible alone"
+    ],
+    "plain_meaning": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture."
+   },
+   {
+    "id": "alx.term.lapsi",
+    "world_word": "the lapsed (lapsi)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "apostates cast out forever",
+     "a purely legal category"
+    ],
+    "plain_meaning": "The lapsed: those who gave way under persecution. The church struggled over whether and how they could return."
+   },
+   {
+    "id": "alx.term.logikos",
+    "world_word": "logikos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "rational meant as cleverness or raw intelligence",
+     "a philosophy-seminar classifier with no devotional weight"
+    ],
+    "plain_meaning": "Every being that could know God was logikos, made for the Word. One teacher built this into a wider view of the cosmos. That view is contested, and so is whether it was his own."
+   },
+   {
+    "id": "alx.term.logos",
+    "world_word": "Logos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "logic (it is not a method of argument)",
+     "a mere word or saying"
+    ],
+    "plain_meaning": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus."
+   },
+   {
+    "id": "alx.term.martys",
+    "world_word": "martys",
+    "distortion_risk": "high",
+    "false_friend": [
+     "someone who seeks death",
+     "a victim"
+    ],
+    "plain_meaning": "Witness: one who held to Christ under trial, even to death. The word means witness, not victim."
+   },
+   {
+    "id": "alx.term.metanoia",
+    "world_word": "metanoia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "feeling sorry or regretful about wrong acts",
+     "resolving to behave better while wanting the same things"
+    ],
+    "plain_meaning": "Not feeling sorry. Metanoia - a change of mind - the soul truly turned back toward God."
+   },
+   {
+    "id": "alx.term.methexis",
+    "world_word": "methexis (participation)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "mere nearness to or approach toward God",
+     "dissolving into the divine, losing the creature's own nature"
+    ],
+    "plain_meaning": "Real sharing in God's own life. Not by becoming God - by becoming fully what a creature was made to be, because the Logos entered human nature."
+   },
+   {
+    "id": "alx.term.mysterion",
+    "world_word": "mysterion",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an unsolved puzzle that explanation will eventually dissolve",
+     "a secret teaching reserved for an inner circle"
+    ],
+    "plain_meaning": "Not a puzzle waiting to be solved, but a depth known only from inside."
+   },
+   {
+    "id": "alx.term.nous",
+    "world_word": "nous (the mind's eye)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "intellect as abstract reasoning or raw cleverness",
+     "forming the nous as education or doctrinal mastery"
+    ],
+    "plain_meaning": "The highest faculty of the soul - the mind's eye, able to perceive divine reality directly rather than reasoning step by step toward it. Where the image of God is most fully present."
+   },
+   {
+    "id": "alx.term.oikonomia",
+    "world_word": "oikonomia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the financial economy - markets, production, exchange",
+     "an improvised rescue plan"
+    ],
+    "plain_meaning": "God's whole plan for saving creation - not a rescue made up after something went wrong."
+   },
+   {
+    "id": "alx.term.oikos",
+    "world_word": "oikos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "the modern nuclear family in a private home",
+     "a sphere kept separate from the community's formation life"
+    ],
+    "plain_meaning": "Not the private family. The oikos was the whole household, a place of formation."
+   },
+   {
+    "id": "alx.term.paideia",
+    "world_word": "paideia",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "punishment for its own sake",
+     "mere schooling"
+    ],
+    "plain_meaning": "God's way of raising souls: he teaches through Scripture, through teachers, and even through hardship."
+   },
+   {
+    "id": "alx.term.photismos",
+    "world_word": "photismos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a private mystical experience",
+     "intellectual enlightenment"
+    ],
+    "plain_meaning": "The light given at baptism. People called being baptized being enlightened."
+   },
+   {
+    "id": "alx.term.pistis",
+    "world_word": "pistis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "intellectual assent to a list of doctrines",
+     "certainty with no unresolved questions"
+    ],
+    "plain_meaning": "Not agreeing with a list of claims, but the soul's first real turn toward God."
+   },
+   {
+    "id": "alx.term.pneuma-hagion",
+    "world_word": "the Holy Spirit (Pneuma Hagion)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a presence that visits only in extraordinary moments",
+     "a vague feeling of inspiration or community energy"
+    ],
+    "plain_meaning": "Not an occasional visitor, but the one always at work in Scripture, prayer, and the soul's own change."
+   },
+   {
+    "id": "alx.term.prayer",
+    "world_word": "prayer (proseuche)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "verbal speech aimed at a divine listener, as the whole of what prayer is",
+     "clearing the mind into a blank, contentless openness"
+    ],
+    "plain_meaning": "Converse with God, spoken or silent. The soul turned toward him without distraction."
+   },
+   {
+    "id": "alx.term.psyche",
+    "world_word": "psyche (soul)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an inner spirit lodged in flesh, waiting to be freed from a material prison",
+     "a poetic word for mind or character with no real referent"
+    ],
+    "plain_meaning": "Not a ghost living inside a body. The whole human person, made for God - alive through the body, not caged in it, and being restored toward the likeness of the one whose image it bears."
+   },
+   {
+    "id": "alx.term.restoration",
+    "world_word": "restoration",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a return to a lost golden-age condition",
+     "a legal reinstatement, like a record wiped clean"
+    ],
+    "plain_meaning": "God's work is restorative. What sin damaged is being repaired - and carried further than where it started, not just reset."
+   },
+   {
+    "id": "alx.term.salvation",
+    "world_word": "salvation (soteria)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "acquittal, a not-guilty verdict from a judge",
+     "a legal record wiped clean"
+    ],
+    "plain_meaning": "Not only a not-guilty verdict, but healing: the soul's own direction turned back toward God."
+   },
+   {
+    "id": "alx.term.scripture-as-address",
+    "world_word": "Scripture",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a set of fixed propositions to be believed",
+     "a collection of ancient documents to be analyzed"
+    ],
+    "plain_meaning": "Scripture is not a historical record of what God once said - it is the Logos speaking now, through the text, to a soul formed to hear."
+   },
+   {
+    "id": "alx.term.son-of-god",
+    "world_word": "the Son",
+    "distortion_risk": "high",
+    "false_friend": [
+     "an honorific for someone unusually holy or favored",
+     "the highest creature God made, closer to God than any other"
+    ],
+    "plain_meaning": "Not an honor for being close to God. Nicaea's own claim - the Son is genuinely God, not the highest thing God made."
+   },
+   {
+    "id": "alx.term.sophia",
+    "world_word": "sophia (wisdom)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "accumulated practical experience or age",
+     "theoretical mastery of ultimate questions"
+    ],
+    "plain_meaning": "What a lifetime of formation grows in a soul. Not knowledge held in the mind - a change seen in how a person perceives, loves, and lives."
+   },
+   {
+    "id": "alx.term.thanatos",
+    "world_word": "thanatos (death)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "death as only a biological event",
+     "a penalty imposed from outside by a judge"
+    ],
+    "plain_meaning": "The ruin that follows when the soul turns from God and loses the knowledge of him. Bodily death is real, but it is where that loss leads."
+   },
+   {
+    "id": "alx.term.theosis",
+    "world_word": "theosis",
+    "distortion_risk": "high",
+    "false_friend": [
+     "becoming a god (polytheism)",
+     "losing your self in God"
+    ],
+    "plain_meaning": "Becoming like God: sharing in God's own life, as far as a creature can. Athanasius wrote that the Word became man that we might be made God."
+   },
+   {
+    "id": "alx.term.transformation",
+    "world_word": "the soul's transformation",
+    "distortion_risk": "high",
+    "false_friend": [
+     "self-help or personal development",
+     "better behavior without a changed direction"
+    ],
+    "plain_meaning": "The soul reoriented by contact with God, down at the level of what it wants. Not self-improvement. Not better behavior with the same old direction."
+   },
+   {
+    "id": "alx.term.word-of-god",
+    "world_word": "the Word",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a synonym for the Bible",
+     "an ancient document with religious authority"
+    ],
+    "plain_meaning": "Not first a name for the Bible. The eternal Word who speaks - who made everything, and now speaks to the soul through Scripture too."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "alx.gravity.learning-community-tension",
+   "source_id": "alx.source.clement-stromateis",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "alx.gravity.learning-community-tension",
+   "source_id": "alx.source.athanasius-festal-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "alx.gravity.learning-formation",
+   "source_id": "alx.source.clement-stromateis",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "alx.term.allegoria",
+   "source_id": "alx.source.origen-philocalia",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "alx.term.allegoria",
+   "source_id": "alx.source.clement-stromateis",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "alx.term.ekklesia",
+   "source_id": "alx.source.athanasius-festal-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ]
+}

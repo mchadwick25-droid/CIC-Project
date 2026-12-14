@@ -1,0 +1,89 @@
+{
+ "item_id": "if63cbdbaec23",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "It mostly restates the honest-limit record, but adds 'lasting' to the attested heart, moves the place of formation from the home to marriage, and has Clement's opponents despise 'the body' where the record says marriage."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Stromateis III is used only as the record allows, as a book that cannot be quoted here, with its heart stated."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'What marriage was for: a bond where two people lived out their formation together' builds a purpose the record does not attest and presents it as what 'we can say'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It takes both halves directly, giving what marriage meant as far as the record attests and saying plainly that how it was marked cannot be said; the thinness is reported under depth."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "What Clement's book defended becomes what 'we held' for the whole community, with no sign that the need to defend marriage points to disagreement around him."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The voice is calm and clear, but it repeats the cannot-quote limit and spends nearly half its length on what cannot be said."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The gap and the unknown way of marking marriage are stated plainly, without inventing ceremonies to fill them."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but it talks mostly about 'our record' and 'the sources' and offers little of the world's own way of seeing marriage."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and sized to what the evidence can support."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain throughout, and context makes clear that the Stromateis is Clement's book."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "We held marriage as lasting, honorable, and a place where souls are formed.",
+   "source_words": "We can tell you the heart of it: marriage was honored, the body was not despised, and the home was a place of formation.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). alx.limit.marriage statement and use_note ('only its heart is attested: marriage honored, the body not despised'; not_for 'stating Clement's views on sexuality beyond the stated heart'). 'Lasting', a claim about permanence, is not part of the attested heart, and the record names the home, not marriage itself, as the place of formation."
+  },
+  {
+   "answer_words": "What we can say is what marriage was for: a bond where two people lived out their formation together, in the body and not against it.",
+   "source_words": "the home was a place of formation",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). alx.limit.marriage statement and use_note. The record attests no purpose for marriage. The answer builds one, two partners forming each other, which reads like modern companionate marriage, and presents it as what 'we can say'. The second reader's further point is correct but lies outside the cited material: Clement's own definition (Stromateis II.23) begins with the procreation of children, which this purpose leaves out. The Stromateis III passage did not resolve."
+  },
+  {
+   "answer_words": "Clement, one of our teachers, wrote a whole book defending it against those who despised the body",
+   "source_words": "Clement wrote a whole book defending marriage against those who despised it, the third of his Stromateis.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "First reader's finding, upheld at tier 3. alx.limit.marriage statement. The record says the opponents despised marriage. The answer shifts this to the body, a small change of the record's words that does not alter the main point."
+  },
+  {
+   "answer_words": "That book has come down in a form we cannot quote to you in your tongue, so the full answer on what marriage meant among us we cannot honestly give you from that book.",
+   "source_words": "Stromateis III - the corpus's most direct treatment of marriage, sexuality, and the body - has no public-domain English translation (ANF left it in Latin; the modern translations are in copyright).",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: the kind of gap is blurred (second reader). alx.limit.marriage why_sources_cannot_answer. The limit is modern, a matter of translation and copyright, yet 'has come down in a form' suggests the book reached us damaged. Because the answer points to no other teaching, it also leans toward the not_for warning against 'presenting the gap as absence of any Alexandrian teaching on marriage'."
+  },
+  {
+   "answer_words": "We held marriage as lasting, honorable, and a place where souls are formed.",
+   "source_words": "Clement's fullest treatment of marriage, Stromateis III, has no public-domain English translation, so only its heart is attested",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "First reader's finding, upheld at tier 3. alx.limit.marriage use_note. The only evidence is one author's book, yet the answer opens with a community-wide 'We held' and names Clement only as the writer of the book, not as the holder of the view."
+  }
+ ]
+}

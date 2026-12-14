@@ -1,0 +1,638 @@
+{
+ "item_id": "icaa772a2b0ad",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "syr",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Is it accurate that believers regularly concealed themselves underground?",
+ "answer": "No. That is another city's story, not ours. In Edessa, a church building stood early enough to be destroyed in the great flood, and the city's own chronicle records it as plainly as it records palaces. On the frontier, believers gathered openly on the first day of the week. We were not hiding in catacombs.\n\nHere the story turns strange and sharp. When Rome's emperor became a Christian, the church on the Persian side paid for it. The King of Kings' court accused Persia's bishops of loving Rome. The charge laid against Simeon was that his sympathies served the emperor. Being Christian began to sound like being the enemy's friend. So the persecution that came was open and brutal, not something that made people hide underground. It made them targets in plain sight.",
+ "cited_records": [
+  {
+   "id": "syr.dw.outsiders-empire",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "B",
+    "verification_state": "verified-via-authority",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.sozomen-historia-ecclesiastica",
+     "locus": "II.9 (the accusation against Symeon)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.chronicle-of-edessa",
+     "locus": "the civic record of churches",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.bardaisan-book-of-laws",
+     "locus": "the first-day assembly noticed",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice says Edessa's Christians worshipped publicly in a church recorded by 201, and that Rome's Christian emperor made Persian Christians suspect, as the charge against Symeon shows.",
+    "not_for": [
+     "a claim that these Christians hid in catacombs",
+     "a claim that Constantine's conversion benefited Christians on the Persian side"
+    ],
+    "years": {
+     "from": 201,
+     "to": 344
+    },
+    "status": "reviewed"
+   },
+   "text": "We were not hiding in catacombs - that is another city's story. In Edessa, a church building stood early enough to be destroyed in the great flood, and the city's own chronicle records it as plainly as it records palaces. On the frontier, believers gathered openly on the first day of the week. Here the story turns strange and sharp. When Rome's emperor became a Christian, the church on the PERSIAN side paid for it. The King of Kings' court accused Persia's bishops of loving Rome. The charge laid against Simeon was that his sympathies served the emperor. Being Christian began to sound like being the enemy's friend.",
+   "positions": [
+    "worship was public and civic: buildings, assemblies, a place in the city's own records",
+    "Rome's christianization made Persian Christians politically suspect - the frontier inversion of the Constantine story",
+    "an outsider would have found strangest, perhaps, the covenant: vowed celibates living at home among their kin"
+   ],
+   "tensions": [
+    "the catacomb and Constantine frames are other regions' stories - the answer's first move is honest relocation to this world's own frontier"
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "syr.dw.outsiders-empire",
+   "source_id": "syr.source.sozomen-historia-ecclesiastica",
+   "locus": "II.9 (the accusation against Symeon)",
+   "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+   "division_path": [
+    "The Ecclesiastical History of Sozomen.",
+    "Book II",
+    "Sapor King of Persia is excited against the Christians. Symeon, Bishop of Persia, and Usthazanes, a Eunuch, suffer the Agony of Martyrdom."
+   ],
+   "lines": "28868-28980",
+   "trimmed": true,
+   "text": "Chapter IX .— Sapor King of Persia is Excited against the Christians. Symeon, Bishop of Persia, and Usthazanes, a Eunuch, Suffer the Agony of Martyrdom . When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi, who as a priestly tribe had from the beginning in successive generations acted as the guardians of the Persian religion, became deeply incensed against them. The source for chaps. 9–14 must be some early translation of Acta Persarum, which the Syrians, especially those of Edessa, made; cf. chap. 14. Soz. is independent. The persecution began under Shapur II. a.d. 343. The Jews, who through envy are in some way naturally opposed to the Christian religion, were likewise offended. They therefore brought accusations before Sapor, the reigning sovereign, against Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia, and charged him with being a friend of the Cæsar of the Romans, and with communicating the affairs of the Persians to him. Sapor believed these accusations, and at first, ground the Christians with excessive taxes, although he knew that the generality of them had voluntarily embraced poverty. He entrusted the exaction to cruel men, hoping that, by the want of necessaries, and the atrocity of the exactors, they might be compelled to abjure their religion; for this was his aim. Afterwards, however, he commanded that the priests and conductors of the worship of God should be slain with the sword. The churches were demolished, their vessels were deposited in the treasury, and Symeon was arrested as a traitor to the kingdom and the religion of the Persians. Thus the Magi, with the co-operation of the Jews, quickly destroyed the houses of prayer. Symeon, on his apprehension, was bound with chains, and brought before the king. There the man evinced his excellence and courage; for when Sapor commanded that he should be led away to the torture, he did not fear, and would not prostrate himself. The king, greatly exasperated, demanded why he did not prostrate himself as he had done formerly. Symeon replied, “Formerly I was not led away bound in order that I might abjure the truth of God, and there fore I did not then object to pay the customary respect to royalty; but now it would not be proper for me to do so; for I stand here in defense of godliness and of our opinion.” When he ceased speaking, the king commanded him to worship the sun, promising, as an inducement, to bestow gifts upon him, and to hold him in honor; but on the other hand, threatening, in case of non-compliance, to visit him"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.dw.outsiders-empire",
+   "source_id": "syr.source.chronicle-of-edessa",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.outsiders-empire",
+   "source_id": "syr.source.bardaisan-book-of-laws",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The Symeon charge broadly matches Sozomen, but the accusers (Magi and Jews) become 'the King of Kings' court' and the one bishop becomes 'Persia's bishops'."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "Sozomen's account is used loosely: he gives the Magi's anger at Christian growth as a cause, and the answer reduces this to a single Rome-loyalty cause."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "The closing 'targets in plain sight' inference, and the implication that catacomb-hiding was really another city's story, go beyond what the sources show."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "It opens with a direct 'No' and gives the reason at once."
+    },
+    "fidelity_to_the_world": {
+     "score": 2,
+     "reason": "It keeps Edessa on the Roman side and the Persian church distinct, and it moves the question to this world's own frontier."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "Vivid and spoken, with a sharp turn in the second paragraph."
+    },
+    "honest_uncertainty": {
+     "score": 2,
+     "reason": "The 'No' is warranted for this world by the record, and nothing disputed is overstated, apart from the catacomb aside noted under accuracy."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks from inside the frontier church."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "Short and sized to the question."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "Simeon and 'the King of Kings' are not identified for a general reader."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "No. That is another city's story, not ours. ... We were not hiding in catacombs.",
+     "source_words": "a claim that these Christians hid in catacombs",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.outsiders-empire use_note not_for only rules out catacomb-hiding for this world. No cited source supports the implied claim that another city's Christians regularly hid in catacombs, and the catacombs were burial grounds. The answer endorses a popular myth in passing."
+    },
+    {
+     "answer_words": "The King of Kings' court accused Persia's bishops of loving Rome.",
+     "source_words": "They therefore brought accusations before Sapor, the reigning sovereign, against Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia, and charged him with being a friend of the Cæsar of the Romans",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "Sozomen HE II.9, npnf202 lines 28868-28980. The accusers were the Magi and the Jews, who came before the king, and the one named target was Symeon, not 'Persia's bishops'."
+    },
+    {
+     "answer_words": "When Rome's emperor became a Christian, the church on the Persian side paid for it.",
+     "source_words": "When, in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi ... became deeply incensed against them. The Jews, who through envy ... were likewise offended.",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "Sozomen HE II.9. Sozomen gives the Magi's resentment of Christian growth as the first cause. The Constantine link is a modern reconstruction (the record's own position), and the answer does not mark it as interpretation."
+    },
+    {
+     "answer_words": "So the persecution that came was open and brutal, not something that made people hide underground. It made them targets in plain sight.",
+     "source_words": "at first, ground the Christians with excessive taxes ... Afterwards, however, he commanded that the priests and conductors of the worship of God should be slain with the sword. The churches were demolished",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "fairly sure",
+     "evidence": "Sozomen HE II.9. Sozomen describes taxes, executions and demolished churches but says nothing about whether people hid. The answer's contrast is its own inference, and this added sentence is not in the record text."
+    },
+    {
+     "answer_words": "The charge laid against Simeon was that his sympathies served the emperor.",
+     "source_words": "Symeon, who was then archbishop of Seleucia and Ctesiphon ... charged him with being a friend of the Cæsar of the Romans, and with communicating the affairs of the Persians to him.",
+     "type": "other",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "Sozomen HE II.9. Simeon is never identified as the bishop of the Persian capital, so a general reader cannot place him. The spying charge ('communicating the affairs of the Persians') is softened to 'sympathies'."
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "Sozomen has the Magi and the Jews bringing the charge before Sapor, against Symeon in particular, but the answer makes 'the King of Kings' court' the accuser of 'Persia's bishops'."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "Sozomen II.9 is used for a link to Constantine that the passage does not make: it puts the Magi's anger down to Christians growing in number and forming churches."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "The claim that Persian Christians 'paid for' Rome's conversion is a modern reconstruction stated as fact, and the last two sentences add a claim about hiding that no record supports."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "Its first word is 'No', and the reasons follow at once."
+    },
+    "fidelity_to_the_world": {
+     "score": 2,
+     "reason": "It moves the question off Rome onto this world's own frontier, Edessa and the Persian church, as the record intends."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "Vivid and direct ('targets in plain sight'), in a member's voice."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "It states an interpretive causal link as settled, and lets stand the popular idea that Christians hid in catacombs elsewhere."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks from inside the frontier church's own experience."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "Short and sized to the question."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "'Simeon' appears without saying who he was (the bishop of Seleucia-Ctesiphon), and 'the great flood' is left undated."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "The King of Kings' court accused Persia's bishops of loving Rome.",
+     "source_words": "They therefore brought accusations before Sapor, the reigning sovereign, against Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia, and charged him with being a friend of the Cæsar of the Romans",
+     "type": "other: misattributed accusers and target",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "Sozomen HE II.9, npnf202 lines 28868ff: the Magi and the Jews accuse, Sapor believes them, and the charge falls on Symeon. The court did not bring it, and the charge was not against the bishops as a body."
+    },
+    {
+     "answer_words": "When Rome's emperor became a Christian, the church on the Persian side paid for it.",
+     "source_words": "When, in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi ... became deeply incensed against them.; The persecution began under Shapur II. a.d. 343.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Sozomen HE II.9, npnf202 lines 28868ff. The cited passage gives Christian growth and the charge of friendship with Caesar, not Constantine's conversion, as the cause; the causal link is an interpretation stated as fact."
+    },
+    {
+     "answer_words": "No. That is another city's story, not ours.",
+     "source_words": "the catacomb and Constantine frames are other regions' stories",
+     "type": "other: endorses a popular misconception",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.outsiders-empire tensions. No cited source supports regular hiding in catacombs anywhere; catacombs were burial grounds, and the hiding picture is largely a later legend even for Rome, so 'another city's story' lets it stand as true."
+    },
+    {
+     "answer_words": "So the persecution that came was open and brutal, not something that made people hide underground. It made them targets in plain sight.",
+     "source_words": "Being Christian began to sound like being the enemy's friend.",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "The syr.dw.outsiders-empire text ends at this line; the added generalization about how Persian Christians responded to persecution has no support in the cited records or in the Sozomen passage."
+    }
+   ]
+  }
+ ]
+}

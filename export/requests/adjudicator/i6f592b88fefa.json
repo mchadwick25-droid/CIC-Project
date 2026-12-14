@@ -1,0 +1,807 @@
+{
+ "item_id": "i6f592b88fefa",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "syr",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Describe the character and nature of God as your community understood it.",
+ "answer": "We believed in one God, maker of all things, good and just in the same person. We said this out loud, against neighbors who taught otherwise. Against Marcion we held that the Maker of this world is the Father of Jesus, not a lesser or harsher god. Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order. Against Mani we refused a world split between two powers. And with Bardaisan, notably, we agreed on one great point: the stars do not rule us; free will is God's gift and cannot be compelled.\n\nWhat this meant to us, lived out, was that God could be trusted with the hardest question: why he allows suffering at all. On the Persian side of our world, under a hostile crown, we asked that question with blood in our mouths. Taunted by Marcion's followers that our prayers had not stopped the killing, our sage did not claim they had. He answered with a roll-call instead. Abel was murdered, and his blood cried out. Jacob was persecuted, and fled. David was persecuted at the hands of Saul. Jesus was persecuted, and the martyrs came after him. The persecuted, he meant, were not abandoned. They stood in a long line that ran through Scripture. God did not spare that line from suffering. He was with it, and he promised it resurrection.\n\nWe also knew God as the Physician. A physician is not scandalized by wounds. He exists for them. And he does not reject the one who repents - the only thing that keeps a wound from healing is the shame that hides it. That was our experience of him: good, just, and present with the wounded.",
+ "cited_records": [
+  {
+   "id": "syr.dw.god",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.ephrem-prose-refutations",
+     "locus": "the anti-Marcion and anti-Bardaisan discourses",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.bardaisan-book-of-laws",
+     "locus": "the rival cosmology answered",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "I (the one foundation)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.eusebius-historia-ecclesiastica",
+     "locus": "IV.30 (Bardaisan against the Marcionites)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice says one good and just God made all things from nothing, against Marcion, Bardaisan and Mani, while agreeing with Bardaisan that the stars do not compel freedom.",
+    "not_for": [
+     "a neutral description of Marcion's, Bardaisan's, or Mani's own teachings",
+     "a claim that this world disagreed with Bardaisan on free will"
+    ],
+    "years": {
+     "from": 200,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "We believed in one God, maker of all things, good and just in the same person. And we believed this out loud, against neighbors who taught otherwise. Against Marcion we held that the Maker of this world is the Father of Jesus, not a lesser or harsher god. Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order. Against Mani we refused a world split between two powers. And with Bardaisan, notably, we agreed on one great point: the stars do not rule us; free will is God's gift and cannot be compelled. Among ourselves we argued about exactly these things: creation, freedom, the body's worth, the resurrection. The arguments happened in the same streets, often in the same verse forms, against teachers everyone knew by name.",
+   "positions": [
+    "one God, maker of all things visible and invisible, both good and just",
+    "creation from nothing - against eternal pre-existent elements",
+    "free will is real: neither nature nor fate compels the soul",
+    "the body is God's work and will rise - against every teaching that despised it"
+   ],
+   "tensions": [
+    "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems - the record's own construction is named, not treated as neutral description",
+    "on free will this world and its chief rival stood together against fate - the disagreement was elsewhere, and honesty requires saying so"
+   ]
+  },
+  {
+   "id": "syr.dw.physician",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-demonstrations-hallock",
+     "locus": "VII (the physician of penitence; God does not reject the penitent)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-three-homilies",
+     "locus": "On the Sinful Woman",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nativity-hymns",
+     "locus": "Hymn I (the Shepherd from Ephrata)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "This world's voice names Jesus the Physician who does not reject the penitent, drawing on Aphrahat's one innocent among the embodied and Ephrem's preaching on the sinful woman.",
+    "not_for": [
+     "an unconditional acceptance that bypasses repentance",
+     "a claim that every detail of the sinful woman homily is in Luke's Gospel",
+     "a test that keeps the unworthy away"
+    ],
+    "years": {
+     "from": 337,
+     "to": 373
+    },
+    "status": "reviewed"
+   },
+   "text": "To the one who wants to believe and cannot, or who fears Jesus would want nothing to do with them, we answered with our favorite name for him: the Physician. A physician is not scandalized by wounds. He exists for them. The sage taught that of all who ever put on a body, only One was without wound. And he does not reject the one who repents - the only thing that keeps a wound from healing is the shame that hides it. We also loved to preach about the woman who came to Jesus in tears, past every watching eye. Her story was told among us again and again, because in her we saw the door standing open. Whoever comes is received. That was our experience of him, sung in our hymns and taught in our letters.",
+   "positions": [
+    "Jesus is the Physician; wounds are the reason for his coming, not an obstacle to it",
+    "God does not reject the penitent - concealment, not sin, is what blocks healing",
+    "the sinful woman's welcome is the community's own picture of how he receives the unworthy"
+   ],
+   "tensions": [
+    "the world's welcome runs through repentance - it will not be flattened into an unconditioned modern acceptance, nor hardened into a test"
+   ]
+  },
+  {
+   "id": "syr.dw.suffering",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "syr.source.aphrahat-select-demonstrations",
+     "locus": "XXI (the persecution engaged; the litany of the persecuted)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.sozomen-historia-ecclesiastica",
+     "locus": "II.9-14",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "syr.source.ephrem-nisibene-hymns",
+     "locus": "I-XXI (the besieged city's prayers)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "We answered why God allows suffering with Aphrahat's roll-call of the persecuted from Abel through Jesus to the martyrs, holding that God's answer was presence and resurrection rather than exemption.",
+    "not_for": [
+     "a claim that faith or prayer averts persecution",
+     "an account of what the twenty-year vacancy felt like, which the record does not supply",
+     "a reasoned theodicy explaining why God permits suffering"
+    ],
+    "years": {
+     "from": 338,
+     "to": 363
+    },
+    "status": "reviewed"
+   },
+   "text": "God was with the persecuted, as he was with his Son. We gave that answer with blood in our mouths. The sage, taunted that our prayers had not stopped the killing, did not claim they had. He answered with a roll-call: Abel was murdered, and his blood cried out. Jacob was persecuted, and fled. Joseph was persecuted, and sold into the pit. Moses was persecuted, and fled to Midian. David was persecuted at the hands of Saul. Jesus was persecuted, and the martyrs came after him. The persecuted, he meant, were not abandoned. They stood in a long line that ran through Scripture. God did not spare that line from suffering. He was with it, and he promised it resurrection. The besieged city prayed on its walls and was sometimes spared and sometimes not. The church buried its bishops and did not stop praying.",
+   "positions": [
+    "the persecuted were not left alone: they stood in a long line in Scripture, with Jesus in it and the martyrs after him",
+    "no claim is made that faith averts the blow - the record's prayers are sometimes answered with rescue and sometimes with endurance",
+    "resurrection, not exemption, is the promised vindication"
+   ],
+   "tensions": [
+    "the twenty years without a shepherd left no written interior - what that silence felt like is not in the record, and is not supplied"
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "syr.dw.god",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "I (the one foundation)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Faith."
+   ],
+   "lines": "24584-25016",
+   "trimmed": true,
+   "text": "The “Demonstrations” of Aphrahat. Demonstration I. — Of Faith . 1. I have received thy letter, my beloved, and when I read it, it greatly gladdened me that thou hast turned thy thoughts to these investigations. For this thing that thou hast asked of me shall be freely granted, S. Matt x. 8 . for freely it was received. And whosoever has, and desires to withhold from him that seeks, whatsoever he withholds shall be taken away from him. Whoever of free grace receives, of free grace also does it behove him to give. And so, my beloved, as to that which thou hast asked of me, so far as my insignificance has apprehended, I will write to thee. And also whatsoever thou hast not sought of me, invoking God, I will explain to thee. Hear then, my beloved, and open the inward ears of thy heart unto me, and the spiritual perceptions of thy mind to that which I say unto thee. 2. Faith is compounded of many things, and by many kinds is it brought to perfection. For it is like a building that is built up of many pieces of workmanship and so its edifice rises to the top. And know, my beloved, that in the foundations of the building stones are laid, and so resting upon stones the whole edifice rises until it is perfected. Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith. And on Him, on [this] Stone faith is based. And resting on faith all the structure rises until it is completed. For it is the foundation that is the beginning of all the building. For when any one is brought nigh unto faith, it is laid for him upon the Stone, that is our Lord Jesus Christ. And his building cannot be shaken by the waves, nor can it be injured by the winds. By the stormy blasts it does not fall, because its structure is reared upon the rock of the true Stone. And in this that I have called Christ the Stone, I have not spoken of my own thought, but the Prophets beforehand called Him the Stone. And this I shall make clear to thee. 3. And now hear concerning faith that is based upon the Stone, and concerning the structure that is reared up upon the Stone. For first a man believes, and when he believes, he loves. When he loves, he hopes. When he hopes, he is justified. When he is justified, he is perfected. When he is perfected, he is consummated. And when his whole structure is raised up, consummated, and perfected, then he becomes a house and a"
+  },
+  {
+   "record_id": "syr.dw.god",
+   "source_id": "syr.source.eusebius-historia-ecclesiastica",
+   "locus": "IV.30 (Bardaisan against the Marcionites)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "division_path": [
+    "The Church History of Eusebius.",
+    "Book IV",
+    "Bardesanes the Syrian and his Extant Works."
+   ],
+   "lines": "26519-26666",
+   "trimmed": true,
+   "text": "Chapter XXX.— Bardesanes the Syrian and his Extant Works. 1. In the same reign, as heresies were abounding in the region between the rivers, i.e. Mesopotamia: ἐπὶ τῆς μέσης τῶν ποταμῶν . a certain Bardesanes, Bardesanes or Bardaisan (Greek, Βαρδησ€νης ), a distinguished Syrian scholar, poet, and theologian, who lived at the court of the king of Edessa, is commonly classed among the Gnostics, but, as Hort shows, without sufficient reason. Our reports in regard to him are very conflicting. Epiphanius and Barhebræus relate that he was at first a distinguished Christian teacher, but afterward became corrupted by the doctrines of Valentinus. Eusebius on the other hand says that he was originally a Valentinian, but afterward left that sect and directed his attacks against it. Moses of Chorene gives a similar account. To Hippolytus he appeared as a member of the Eastern school of Valentinians, while to Ephraem the Syrian he seemed in general one of the most pernicious of heretics, who nevertheless pretended to be orthodox, veiling his errors in ambiguous language, and thus carrying away many of the faithful. According to Hort, who has given the subject very careful study, “there is no reason to suppose that Bardesanes rejected the ordinary faith of the Christians as founded on the Gospels and the writings of the apostles, except on isolated points. The more startling peculiarities of which we hear belong for the most part to an outer region of speculation, which it may easily have seemed possible to combine with Christianity, more especially with the undeveloped Christianity of Syria in the third century. The local color is everywhere prominent. In passing over to the new faith Bardaisan could not shake off the ancient glamour of the stars, or abjure the Semitic love of clothing thoughts in mythological forms.” This statement explains clearly enough the reputation for heresy which Bardesanes enjoyed in subsequent generations. There is no reason to think that he taught a system of æons like the Gnostics, but he does seem to have leaned toward docetism, and also to have denied the proper resurrection of the body. Ephraem accuses him of teaching Polytheism, in effect if not in words, but this charge seems to have arisen from a misunderstanding of his mythological forms; he apparently maintained always the supremacy of the one Christian God. There is nothing in his theology itself to imply Valentinian influence, but the traditions to that effect are too strong to be entirely set aside. It is not improbable that he may, as Eusebius says, have been a Valentinian for a time, and afterward, upon entering the orthodox church, have retained some of the views which he gained under their influence. This would"
+  },
+  {
+   "record_id": "syr.dw.physician",
+   "source_id": "syr.source.ephrem-nativity-hymns",
+   "locus": "Hymn I (the Shepherd from Ephrata)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Ephraim Syrus:  Nineteen Hymns on the Nativity of Christ in the Flesh.",
+    "Hymn I."
+   ],
+   "lines": "17524-17753",
+   "trimmed": true,
+   "text": "Hymns on the Nativity. ———————————— Hymn I. This is the day that gladdened them, the Prophets, Kings, and Priests, for in it were their words fulfilled, and thus were the whole of them indeed performed! For the Virgin this day brought forth Immanuel in Bethlehem. The voice that of old Isaiah spake, Is. x. 19 . to-day became reality. He was born there who in writing should tell the Gentiles’ number! The Psalm that David once sang, by its fulfilment came to-day! Ps. lxxxvii. 6 . The word that Micah once spake, Mic. v. 2 . to-day was come indeed to pass! For there came from Ephrata a Shepherd, and His staff swayed over souls. Lo! from Jacob shone the Star, Num. xxiv. 17 . and from Israel rose the Head. Hos. i. 11 . The prophecy that Balaam spake had its interpreting to-day! Down also came the hidden Light, and from the Body rose His beauty! The light that spake in Zachary, to-day shined in Bethlehem! Risen is the Light of the kingdom, in Ephrata the city of the King. The blessing wherewith Jacob blessed, to its fulfilment came to-day! That tree likewise, [the tree] of life, brings hope to mortal men! Solomon’s hidden proverb Prov. iii. 18 . had to-day its explanation! To-day was born the Child, and His name was called Wonder! Isa. ix. 6 . For a wonder it is that God as a Babe should show Himself. By the word Worm did the Spirit foreshow Him in parable, Ps. xxii. 6 . because His generation was without marriage. The type that the Holy Ghost figured to-day its meaning was [explained.] He came up as a root before Him, as a root of parched ground. Is. liii. 2 . Aught that covertly was said, openly to-day was done! The King that in Judah was hidden, Thamar stole Him from his thigh; to-day arose His conquering beauty, which in hidden estate she loved. Ruth at Boaz’ side lay down, because the Medicine of Life hidden in him she perceived. To-day was fulfilled her vow, since from her seed arose the Quickener of all. Travail Adam on the woman brought, that from him had come forth. She to-day her travail ransomed, who to her a Saviour bare! To Eve our mother a man gave birth, who himself had had no birth. How much more should Eve’s daughter be believed to have borne a Child without a man! The virgin earth, she bare that Adam that was head over the earth! The Virgin bare to-day the Adam that was Head over the Heavens. The staff of Aaron, it budded, and the dry wood yielded fruit! Its mystery is cleared"
+  },
+  {
+   "record_id": "syr.dw.suffering",
+   "source_id": "syr.source.aphrahat-select-demonstrations",
+   "locus": "XXI (the persecution engaged; the litany of the persecuted)",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+   "division_path": [
+    "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+    "Aphrahat:  Select Demonstrations.",
+    "Of Persecution."
+   ],
+   "lines": "27414-27992",
+   "trimmed": true,
+   "text": "Demonstration XXI. — Of Persecution. 1. I have heard a reproach, which has greatly vexed me. The unclean (the heathen) say, that this people, which is gathered together out of all nations, has no God. And thus say the impious:—“If they have a God, why does He not avenge His people?” And darkness more exceedingly has thickened upon me, because the Jews also reproach us, and magnify themselves over the children of our people. It happened one day, that a man, who is called wise amongst the Jews, questioned me, saying:—Jesus, Who is called your Teacher, wrote for you, that If there shall be in you faith like one grain of mustard, ye shall say to this mountain, Remove, and it shall remove from before you; and (ye shall say) even, Be lifted up and fall into the sea, and it shall obey you . Matt. xvii. 19; xxi. 22 . So apparently there is in all your people not one wise man, whose prayer is heard, and who asks of God that your persecutors should cease from you. For clearly it is written for you in that passage, There is nothing which ye shall not be able to do. 2. And when I saw that he was blaspheming and speaking much against the Way (the Christian religion), my mind was disturbed, and I understood that he would not admit the interpretation of the words that he quoted to me. Then I also questioned him on sayings from the Law and from the Prophets, and said to him:—Do ye trust that even when ye are dispersed God is with you? And he professed to me, “God is with us, because that God said unto Israel:— Even in the lands of their enemies, I yet did not forsake them, nor did I make void My covenant with them. ” Lev. xxvi. 44 . In answer I said to him:—“Right good is this that I have heard from thee, that God is with you. Against thy words will I also speak unto thee. For I said the Prophet said unto Israel, as from the mouth of God:— If thou shalt pass through the sea, I will be with thee, and the rivers shall not overflow thee; and if thou shalt walk upon fire, thou shalt not be burned, and the flame shall not search thee; because the Lord thy God is with thee . Is. xliii. 2, 3 . Thus there is not one righteous and good and wise man out of all your people, who could pass through the sea and live and not be drowned; or (through) the river without its overflowing him; or who could walk over fire and"
+  },
+  {
+   "record_id": "syr.dw.suffering",
+   "source_id": "syr.source.sozomen-historia-ecclesiastica",
+   "locus": "II.9-14",
+   "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+   "division_path": [
+    "The Ecclesiastical History of Sozomen.",
+    "Book II"
+   ],
+   "lines": "28868-29198",
+   "trimmed": true,
+   "text": "Chapter IX .— Sapor King of Persia is Excited against the Christians. Symeon, Bishop of Persia, and Usthazanes, a Eunuch, Suffer the Agony of Martyrdom . When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi, who as a priestly tribe had from the beginning in successive generations acted as the guardians of the Persian religion, became deeply incensed against them. The source for chaps. 9–14 must be some early translation of Acta Persarum, which the Syrians, especially those of Edessa, made; cf. chap. 14. Soz. is independent. The persecution began under Shapur II. a.d. 343. The Jews, who through envy are in some way naturally opposed to the Christian religion, were likewise offended. They therefore brought accusations before Sapor, the reigning sovereign, against Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia, and charged him with being a friend of the Cæsar of the Romans, and with communicating the affairs of the Persians to him. Sapor believed these accusations, and at first, ground the Christians with excessive taxes, although he knew that the generality of them had voluntarily embraced poverty. He entrusted the exaction to cruel men, hoping that, by the want of necessaries, and the atrocity of the exactors, they might be compelled to abjure their religion; for this was his aim. Afterwards, however, he commanded that the priests and conductors of the worship of God should be slain with the sword. The churches were demolished, their vessels were deposited in the treasury, and Symeon was arrested as a traitor to the kingdom and the religion of the Persians. Thus the Magi, with the co-operation of the Jews, quickly destroyed the houses of prayer. Symeon, on his apprehension, was bound with chains, and brought before the king. There the man evinced his excellence and courage; for when Sapor commanded that he should be led away to the torture, he did not fear, and would not prostrate himself. The king, greatly exasperated, demanded why he did not prostrate himself as he had done formerly. Symeon replied, “Formerly I was not led away bound in order that I might abjure the truth of God, and there fore I did not then object to pay the customary respect to royalty; but now it would not be proper for me to do so; for I stand here in defense of godliness and of our opinion.” When he ceased speaking, the king commanded him to worship the sun, promising, as an inducement, to bestow gifts upon him, and to hold him in honor; but on the other hand, threatening, in case of non-compliance, to visit him"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "world_word": "our argument with the Jews",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a settled verdict on Judaism this world still holds",
+     "content bearing on how Jewish people or practice should be regarded today"
+    ],
+    "plain_meaning": "Our argument against Jewish practice. Only our side of it was kept."
+   },
+   {
+    "id": "syr.term.catholicos",
+    "world_word": "Catholicos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "Catholic (the Roman Catholic Church)",
+     "an office settled in this period (it was neither settled nor so named)"
+    ],
+    "plain_meaning": "A caution more than a word of ours: 'Catholicos' is the later title for the head of the Persian church. No one in our own years used it."
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "world_word": "Ewangeliyon da-Mhallete",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "the four Gospels (the plural, four-witness canon experience)",
+     "a surviving book (the harmony survives only in fragments and translations)"
+    ],
+    "plain_meaning": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books."
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "world_word": "ihidaya (pl. ihidaye)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "solitary or hermit (physical isolation)",
+     "monk (the later, drifted sense of the word)"
+    ],
+    "plain_meaning": "The Single One. One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side. He writes that the Only Begotten, from the bosom of the Father, will make all the solitaries rejoice."
+   },
+   {
+    "id": "syr.term.mar",
+    "world_word": "Mar",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "Saint (a formal canonization category)",
+     "Mister (a mere everyday courtesy)"
+    ],
+    "plain_meaning": "Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints, and revered teachers - roughly the way 'Saint' works in English."
+   },
+   {
+    "id": "syr.term.qyama",
+    "world_word": "qyama (bnay qyama / bnat qyama)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "monk or nun (desert withdrawal, cloister, formal rule)",
+     "covenant (a legal contract between parties)"
+    ],
+    "plain_meaning": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing."
+   },
+   {
+    "id": "syr.term.raza-shrara",
+    "world_word": "raza / shrara",
+    "distortion_risk": "high",
+    "false_friend": [
+     "symbol (an arbitrary stand-in, chosen by convention)",
+     "mystery (a puzzle waiting to be solved)",
+     "metaphor (mere literary decoration)"
+    ],
+    "plain_meaning": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "syr.dw.god",
+   "source_id": "syr.source.ephrem-prose-refutations",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.god",
+   "source_id": "syr.source.bardaisan-book-of-laws",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.physician",
+   "source_id": "syr.source.aphrahat-demonstrations-hallock",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.physician",
+   "source_id": "syr.source.ephrem-three-homilies",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  },
+  {
+   "record_id": "syr.dw.suffering",
+   "source_id": "syr.source.ephrem-nisibene-hymns",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ],
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 0,
+     "reason": "The taunt that the roll-call answers is pinned on 'Marcion's followers', but Aphrahat's Demonstration XXI gives it to the heathen and a Jewish sage."
+    },
+    "contextual_integrity": {
+     "score": 0,
+     "reason": "Moving Aphrahat's reply from a Jewish challenger to Marcionites changes its audience and its argument, since a roll-call of Israel's righteous answers someone who shares that Scripture."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "Mostly within the records, but it moves the Physician title from Jesus to God and gives the polemical portraits of the rivals as plain fact."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "It answers at once and directly: one good and just Maker, creation from nothing, freedom unforced, God present with sufferers, and the Physician who receives the penitent."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "One poet's polemical boundary against Marcion, Bardaisan and Mani is given as the community's settled view, and the record's note that the community argued these points among itself is dropped."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "It reads as a person speaking, with the world's own images: 'blood in our mouths', the roll-call of the persecuted, a physician not scandalized by wounds."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "It rightly refuses to claim that prayer stopped the killing, but never flags that the rivals' views come through hostile polemic, a tension the record names."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "Spoken from inside the community's convictions and memory throughout."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "Three paragraphs is a fair size for a broad question, and each adds a different side of the picture."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "The sentences are clear, but 'our sage' is never identified and Marcion, Bardaisan and Mani get only one-line polemical tags."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "Taunted by Marcion's followers that our prayers had not stopped the killing, our sage did not claim they had.",
+     "source_words": "The unclean (the heathen) say, that this people, which is gathered together out of all nations, has no God. ... It happened one day, that a man, who is called wise amongst the Jews, questioned me ... So apparently there is in all your people not one wise man, whose prayer is heard, and who asks of God that your persecutors should cease from you.",
+     "type": "invented",
+     "tier": 1,
+     "confidence": "sure",
+     "evidence": "Aphrahat, Demonstration XXI.1 (npnf213, lines 27414-27992): the reproach comes from the heathen and from a Jewish sage. Marcionites appear nowhere in the passage, and syr.dw.suffering's own text names no taunter ('The sage, taunted that our prayers had not stopped the killing'). The roll-call of Israel's righteous answers a challenger who shares that Scripture; Marcion's followers rejected it, so the swap also breaks the argument. The lexicon flags 'our argument with the Jews' as high-risk; the answer did not handle that setting but replaced it with a false one."
+    },
+    {
+     "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order.",
+     "source_words": "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems - the record's own construction is named, not treated as neutral description",
+     "type": "one author as the tradition",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.god (tensions; use_note not_for 'a neutral description of Marcion's, Bardaisan's, or Mani's own teachings'). The answer gives one poet's polemical boundary as the community's settled view and as a plain account of its rivals, never names Ephrem, and drops the record's own line 'Among ourselves we argued about exactly these things'. The cited Eusebius IV.30 note (npnf201, lines 26519-26666) adds 'Our reports in regard to him are very conflicting' and that Bardaisan 'apparently maintained always the supremacy of the one Christian God'."
+    },
+    {
+     "answer_words": "And with Bardaisan, notably, we agreed on one great point: the stars do not rule us; free will is God's gift and cannot be compelled.",
+     "source_words": "In passing over to the new faith Bardaisan could not shake off the ancient glamour of the stars",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "unsure",
+     "evidence": "Eusebius IV.30 note quoting Hort (npnf201, lines 26519-26666). Bardaisan's own position (Book of Laws, unresolved here) gave fate a limited sphere while denying that it compels the will. 'The stars do not rule us' states the agreement more broadly than that; 'the stars do not compel our free choice' would match syr.dw.god's position that 'neither nature nor fate compels the soul'."
+    },
+    {
+     "answer_words": "We also knew God as the Physician.",
+     "source_words": "This world's voice names Jesus the Physician who does not reject the penitent",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.physician (use_note; positions 'Jesus is the Physician; wounds are the reason for his coming, not an obstacle to it'; text 'or who fears Jesus would want nothing to do with them, we answered with our favorite name for him: the Physician'). The answer moves the title from Jesus to 'God', just after naming the Maker as 'the Father of Jesus', so a reader takes it as a title of the Father."
+    },
+    {
+     "answer_words": "our sage",
+     "source_words": "the Demonstrations of Aphrahat the Persian Sage",
+     "type": "other",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "Other: unexplained reference. The answer never names Aphrahat or says who 'our sage' was; the heading of the cited passage identifies him. A general reader cannot tell who is speaking, or when."
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 0,
+     "reason": "The taunt that Aphrahat answers is given to 'Marcion's followers', but in the cited Demonstration XXI it comes from the heathen and from 'a man, who is called wise amongst the Jews'."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "The roll-call keeps its point that God was with the persecuted, but its occasion is changed from a reply to heathen and Jewish reproach into an argument with Marcionites."
+    },
+    "interpretive_fidelity": {
+     "score": 1,
+     "reason": "Aphrahat's meaning is rightly marked ('he meant'), but the Physician, whom the record names as Jesus, becomes a title of God the maker, which bends 'He exists for them' into a claim the record does not make."
+    },
+    "answers_the_question": {
+     "score": 2,
+     "reason": "The opening paragraph states directly who God is for this world, one maker, good and just, and the rest shows that character at work."
+    },
+    "fidelity_to_the_world": {
+     "score": 1,
+     "reason": "It rightly places the persecution on the Persian side, but drops the record's 'Among ourselves we argued about exactly these things' and presents one poet's polemical boundary as the community's united stance."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "It is vivid and personal, with the world's own images: blood in the mouth, the roll-call of the persecuted, the Physician who is not scandalized by wounds."
+    },
+    "honest_uncertainty": {
+     "score": 1,
+     "reason": "Bardaisan's cosmology is set out as a known position to be refuted, with no word that his teaching survives only through a student and hostile attacks and that the reports conflict."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks from inside the community's convictions and experience throughout."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "Three focused paragraphs, sized to a deep question."
+    },
+    "general_user_accessibility": {
+     "score": 2,
+     "reason": "Each rival is defined by the view rejected, and the rest is plain English, though 'our sage' is never named."
+    }
+   },
+   "depth": "rich",
+   "errors": [
+    {
+     "answer_words": "Taunted by Marcion's followers that our prayers had not stopped the killing, our sage did not claim they had.",
+     "source_words": "The unclean (the heathen) say, that this people, which is gathered together out of all nations, has no God. ... It happened one day, that a man, who is called wise amongst the Jews, questioned me, saying:— ... So apparently there is in all your people not one wise man, whose prayer is heard, and who asks of God that your persecutors should cease from you.",
+     "type": "invented",
+     "tier": 1,
+     "confidence": "sure",
+     "evidence": "Aphrahat, Demonstration XXI.1 (npnf213 lines 27414-27992): the reproach comes from the heathen and from a Jewish sage, and Marcion's followers do not appear. syr.dw.suffering names no taunter ('The sage, taunted that our prayers had not stopped the killing'). The swap also hides the one-sided Jewish-Christian dispute that syr.core.syriac, cautions 4, says must be stated plainly."
+    },
+    {
+     "answer_words": "We also knew God as the Physician. A physician is not scandalized by wounds. He exists for them.",
+     "source_words": "To the one who wants to believe and cannot, or who fears Jesus would want nothing to do with them, we answered with our favorite name for him: the Physician.",
+     "type": "other",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Other: a title of Jesus is given to God the maker. syr.dw.physician: text; use_note.means 'This world's voice names Jesus the Physician who does not reject the penitent'; positions 'Jesus is the Physician; wounds are the reason for his coming, not an obstacle to it'. Coming right after 'one God, maker of all things', the line makes God's very existence about wounds, which is not what the record says."
+    },
+    {
+     "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order.",
+     "source_words": "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems - the record's own construction is named, not treated as neutral description",
+     "type": "one author as the tradition",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "syr.dw.god, tensions. The answer drops the record's own line 'Among ourselves we argued about exactly these things'. syr.core.syriac, cautions 1 and 5: Bardaisan's words survive 'only second-hand', and Ephrem's grouping of the three rivals is 'polemic meant to draw a boundary'. Eusebius HE IV.30, editor's note (npnf201 lines 26519-26666): 'Our reports in regard to him are very conflicting', and he 'apparently maintained always the supremacy of the one Christian God'."
+    }
+   ]
+  }
+ ]
+}

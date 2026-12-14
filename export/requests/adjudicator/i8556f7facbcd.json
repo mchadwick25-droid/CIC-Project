@@ -1,0 +1,689 @@
+{
+ "item_id": "i8556f7facbcd",
+ "kind": "adjudication",
+ "reader": "adjudicator",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format. Two readers have already read this answer. Rule on every disagreement and on every tier 1 or 2 finding.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "Every community has failed people at times - how did yours respond when it failed someone?",
+ "answer": "We will not claim a clean record. Here is the clearest case of real conflict we have. A church in Corinth removed some of its own presbyters from office. Another church, Rome, wrote them a long letter about it. Rome insisted those men had served without fault and could not rightly be dismissed, and it pressed its own view of proper order. But the letter we have is Rome's, not Corinth's. We don't have Corinth's own reasons for what it did. We don't have the removed men's own words either. So we can tell you this dispute happened, and that one side's account is what survived. We cannot tell you who was right, or what became of anyone who still disagreed after the letter arrived.\n\nThat is the institutional side. On the personal side, one of our own communities taught plainly that before you made your offering together, you confessed your wrongs before the assembly and made peace with anyone you were at odds with first. We do not know how far this specific practice reached beyond that community. We should say plainly, too: we have nothing written for you about forgiving someone who will not be reconciled. Our manual says only that no one should speak to a person who wronged another, until that person repents. This practice assumed the other person was still there, in the room, able to be made right with.\n\nWe cannot tell you what happened when someone was wronged and the church refused to hear it, or when the wrongdoer walked away. That is missing. What you are asking about - a response to the failure itself, not merely to the original wrong - we do not have.",
+ "cited_records": [
+  {
+   "id": "pahc.witness.our-own-failures",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "contested",
+    "formation_confidence": "Contested",
+    "divergence_note": "Documented that Corinth's presbyters were deposed and that Rome intervened; Contested on how to read that intervention itself - 1 Clement's own persuasive purpose (defending its own view of settled order) means its account of the dispute is not a neutral record, and this world's own texts do not preserve the deposed presbyters' own side."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.first-clement",
+     "locus": "1, 44, 47 (the deposition at Corinth and Rome's own corrective letter)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Rome's letter rebuking Corinth for deposing its presbyters is this world's clearest institutional conflict, preserved only in the intervening party's account.",
+    "not_for": [
+     "a balanced account of the Corinthian dispute",
+     "a verdict on whether Corinth or Rome was right",
+     "a claim about what happened to those who disagreed with Rome's correction"
+    ],
+    "years": {
+     "from": 80,
+     "to": 140
+    },
+    "status": "reviewed"
+   },
+   "text": "We will not claim a clean record. Here is the clearest case of real conflict we have. A church in Corinth removed some of its own presbyters from office. Another church, Rome, wrote them a long letter about it. Rome insisted those men had served without fault and could not rightly be dismissed, and it pressed its own view of proper order. But the letter we have is Rome's, not Corinth's. We don't have Corinth's own reasons for what it did. We don't have the removed men's own words either. So we can tell you this dispute happened, and that one side's account is what survived. We cannot tell you who was right, or what became of anyone who still disagreed after the letter arrived.",
+   "positions": [
+    "This world's clearest record of institutional conflict is Rome's own long letter to Corinth, written because Corinth had removed presbyters from office - the deposed men had, in Rome's own account, served blamelessly.",
+    "The letter that survives is the powerful party's own account, sent to correct another church's decision from outside - it does not preserve Corinth's own reasons for acting, or the deposed presbyters' own voices."
+   ],
+   "tensions": [
+    "This world cannot answer 'did your church protect people who caused harm' or 'did your church use power against dissent' with a balanced account, because the one detailed institutional dispute it preserves survives only in the intervening party's own letter. Whether Corinth had real cause, and what happened to those who disagreed with Rome's own correction, is not something this world's own texts say."
+   ]
+  },
+  {
+   "id": "pahc.witness.prayer-and-struggle",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.shepherd-hermas",
+     "locus": "Mandate 9 (ask without doubting; a slow answer is not a refusal)",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "14-15 (confession before the assembly, reconciliation before offering)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Hermas teaches that a slow answer to prayer is not refusal, and one community made confession and reconciliation a precondition of shared worship.",
+    "not_for": [
+     "a teaching about forgiving someone absent, unrepentant, or unwilling to reconcile",
+     "a claim that every household practiced the Didache's confession and reconciliation"
+    ],
+    "years": {
+     "from": 80,
+     "to": 150
+    },
+    "status": "reviewed"
+   },
+   "text": "One of us was told plainly: if your prayer is slow to be answered, that is not the same as being refused. Look first at what might be holding it back in yourself, and keep asking - do not decide too soon that the silence means no. On forgiving, in at least one of our own communities, it was not something worked out alone in your own head. Before they made their offering together, they confessed their wrongs before the assembly, and made peace with anyone they were at odds with first. We do not know how far this specific practice reached beyond that community. We should say plainly, too: we have nothing written for you about forgiving someone who will not be reconciled. Our manual says only that no one should speak to a person who wronged another, until that person repents. This practice assumed the other person was still there, in the room, able to be made right with.",
+   "positions": [
+    "Hermas was told directly that a slow answer to prayer is not the same as a refusal - look first for what may be holding it back in yourself, and keep asking rather than concluding you were denied.",
+    "On forgiveness, at least one of our own communities practiced this communally, not privately: confess your wrongs before the gathered assembly before the offering is made, and be reconciled with anyone you are at odds with first - reconciliation was a precondition for worship there, not an inward feeling settled alone. We have no record of how far this specific practice reached beyond that one community."
+   ],
+   "tensions": [
+    "This world's own instruction on forgiveness assumes the other party is present and reconcilable within the same gathered community - it does not speak directly to forgiving someone who is not sorry, absent, or unwilling to be reconciled at all. And it comes from one community's own manual - we cannot tell you whether every household among us practiced it this same way."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.witness.our-own-failures",
+   "source_id": "pahc.source.first-clement",
+   "locus": "1, 44, 47 (the deposition at Corinth and Rome's own corrective letter)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "CLEMENT OF ROME",
+    "First Epistle to the Corinthians",
+    "Chapter I.—The salutation. Praise of the Corinthians before the breaking forth of schism among them."
+   ],
+   "lines": "514-553",
+   "trimmed": false,
+   "text": "Chapter I.—The salutation. Praise of the Corinthians before the breaking forth of schism among them. The Church of God which sojourns at Rome, to the Church of God sojourning at Corinth, to them that are called and sanctified by the will of God, through our Lord Jesus Christ: Grace unto you, and peace, from Almighty God through Jesus Christ, be multiplied. Owing, dear brethren, to the sudden and successive calamitous events which have happened to ourselves, we feel that we have been somewhat tardy in turning our attention to the points respecting which you consulted us; [Note the fact that the Corinthians asked this of their brethren, the personal friends of their apostle St. Paul. Clement’s own name does not appear in this Epistle.] and especially to that shameful and detestable sedition, utterly abhorrent to the elect of God, which a few rash and self-confident persons have kindled to such a pitch of frenzy, that your venerable and illustrious name, worthy to be universally loved, has suffered grievous injury. Literally, “is greatly blasphemed.” For who ever dwelt even for a short time among you, and did not find your faith to be as fruitful of virtue as it was firmly established? Literally, “did not prove your all-virtuous and firm faith.” Who did not admire the sobriety and moderation of your godliness in Christ? Who did not proclaim the magnificence of your habitual hospitality? And who did not rejoice over your perfect and well-grounded knowledge? For ye did all things without respect of persons, and walked in the commandments of God, being obedient to those who had the rule over you, and giving all fitting honour to the presbyters among you. Ye enjoined young men to be of a sober and serious mind; ye instructed your wives to do all things with a blameless, becoming, and pure conscience, loving their husbands as in duty bound; and ye taught them that, living in the rule of obedience, they should manage their household affairs becomingly, and be in every respect marked by discretion."
+  },
+  {
+   "record_id": "pahc.witness.prayer-and-struggle",
+   "source_id": "pahc.source.shepherd-hermas",
+   "locus": "Mandate 9 (ask without doubting; a slow answer is not a refusal)",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "THE PASTOR OF HERMAS",
+    "Book Second.—Commandments",
+    "Commandment Ninth.  Prayer Must Be Made to God Without Ceasing, and with Unwavering Confidence."
+   ],
+   "lines": "2377-2431",
+   "trimmed": true,
+   "text": "Commandment Ninth. Prayer Must Be Made to God Without Ceasing, and with Unwavering Confidence. He says to me, “Put away doubting from you and do not hesitate to ask of the Lord, saying to yourself, ‘How can I ask of the Lord and receive from Him, seeing I have sinned so much against Him? ‘Do not thus reason with yourself, but with all your heart turn to the Lord and ask of Him without doubting, and you will know the multitude of His tender mercies; that He will never leave you, but fulfil the request of your soul. For He is not like men, who remember evils done against them; but He Himself remembers not evils, and has compassion on His own creature. Cleanse, therefore, your heart from all the vanities of this world, and from the words already mentioned, and ask of the Lord and you will receive all, and in none of your requests will you be denied which you make to the Lord without doubting. But if you doubt in your heart, you will receive none of your requests. For those who doubt regarding God are double-souled, and obtain not one of their requests. [ Jas. i. 6–8 is here the text of the Shepherd’s comment.] But those who are perfect in faith ask everything, trusting in the Lord; and they obtain, because they ask nothing doubting, and not being double-souled. For every double-souled man, even if he repent, will with difficulty be saved. With difficulty be saved. Will with difficulty live to God.— Vat. Cleanse your heart, therefore, from all doubt, and put on faith, because it is strong, and trust God that you will obtain from Him all that you ask. And if at any time, after you have asked of the Lord, you are slower in obtaining your request [than you expected], do not doubt because you have not soon obtained the request of your soul; for invariably it is on account of some temptation or some sin of which you are ignorant that you are slower in obtaining your request. Wherefore do not cease to make the request of your soul, and you will obtain it. But if you grow weary and waver in your request, blame yourself, and not Him who does not give to you. Consider this doubting state of mind, for it is wicked and senseless, and turns many away entirely from the faith, even though they be very strong. For this doubting is the daughter of the devil, and acts exceedingly wickedly to the servants of God. Despise, then, doubting, and gain the mastery over it in everything; clothing yourself with faith, which is strong and powerful. For faith"
+  },
+  {
+   "record_id": "pahc.witness.prayer-and-struggle",
+   "source_id": "pahc.source.didache",
+   "locus": "14-15 (confession before the assembly, reconciliation before offering)",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles"
+   ],
+   "lines": "13081-13127",
+   "trimmed": true,
+   "text": "Chapter XIV. Verses 1 and 3 are given substantially in Apostolic Constitutions , vii. 30. This chapter would seem to belong more properly before chap. viii.; but the same order of topics is followed in Apostolic Constitutions ,—a remarkable proof of literary connection. —Christian Assembly on the Lord’s Day. 1. But every Lord’s day Comp. Rev. i. 10 . Here the full form is κατὰ κυριακὴν δὲ Κυρίον . If the early date is allowed, this verse confirms the view that from the first the Lord’s Day was observed, and that, too, by a eucharistic celebration. do ye gather yourselves together, and break bread, and give thanksgiving after having confessed your transgressions, Comp chap. iv. 14. No parallel in Apostolic Constitutions . that your sacrifice may be pure. On this spiritual sense of “sacrifice,” comp. Rom. xii. 1 ; Phil. ii. 17 ; Heb. xiii. 15 ; 1 Pet. ii. 5 . 2. But let no one that is at variance “That hath the (or, any) dispute” ( ἀμφιβολίαν ); comp. Matt. v. 23, 24 . with his fellow come together with you, until they be reconciled, that your sacrifice may not be profaned. 3. For this is that which was spoken by the Lord: In every place and time offer to me a pure sacrifice; [See Mal. i. 11 . See Irenæus, cap. xvii. 5, vol. i. p. 484 .] for I am a great King, saith the Lord, and my name is wonderful among the nations. Mal. i. 11, 14 . Quoted in Apostolic Constitutions and by several Ante-Nicene Fathers, with the same reference to the Eucharist. Chapter XV. The larger part of verse 1, and a clause from verses 2, 3, respectively, are found in Apostolic Constitutions , vii. 31. Verses 1, 2, both in the use of terms and in the Church polity indicated, point to an early date: (1) There are evident marks of a transition from extraordinary to ordinary ministers. (2) The distinction between bishops and elders does not appear [ 1 Pet. v. 1 . Vol. i. p. 16 , this series], and yet it is found in Ignatius. (3) The word χειροτονέω is here used in the sense of “elect” or “appoint” (by show of hands), and not in that of “ordain” (by laying on of hands). The former is the New Testament sense ( Acts xiv. 23 ; 2 Cor. viii. 19 ), also in Ignatius; the latter sense is found in Apostolic Canons , i. (4) The choice by the people also indicates an early period. —Bishops and Deacons; Christian Reproof. 1. Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord, men meek, and not lovers of money,"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "reader_findings": [
+  {
+   "reader": "first reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 1,
+     "reason": "The Corinth facts and the Didache 14 practice are right in substance, but 'before the assembly' is not in Didache 14, and the 'only' claim about the manual rests on Didache 15.3, which lies outside the supplied passage."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "The answer presents Rome's letter purely as an outside intervention, though the supplied chapter 1 says Rome was replying to 'the points respecting which you consulted us'."
+    },
+    "interpretive_fidelity": {
+     "score": 2,
+     "reason": "It refuses a verdict on Corinth versus Rome and marks plainly what the Didache practice assumed, as the records require."
+    },
+    "answers_the_question": {
+     "score": 1,
+     "reason": "It offers the nearest material (an institutional conflict and a reconciliation rule), but the direct answer, that the community's response to its own failures is not recorded, comes only at the end."
+    },
+    "fidelity_to_the_world": {
+     "score": 2,
+     "reason": "It ties the confession practice to one community and says it does not know how far it reached, and it marks the Corinth account as one side's."
+    },
+    "natural_and_engaging": {
+     "score": 2,
+     "reason": "The opening 'We will not claim a clean record' sets a candid, human tone that holds throughout."
+    },
+    "honest_uncertainty": {
+     "score": 2,
+     "reason": "The gaps are named concretely: Corinth's reasons, the deposed men's words, and what happened to dissenters or to wrongdoers who walked away."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks as a member owning the community's record, including its limits."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "Three paragraphs is a fair size for a searching question, and none of it is padding."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "'presbyters' is used without explanation, and 'Our manual' is not identified for a general reader."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "A church in Corinth removed some of its own presbyters from office. Another church, Rome, wrote them a long letter about it.",
+     "source_words": "we have been somewhat tardy in turning our attention to the points respecting which you consulted us; [Note the fact that the Corinthians asked this of their brethren",
+     "type": "out of context",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "1 Clement ch. I, anf01 lines 514-553. In this translation Rome is answering a Corinthian consultation, which the answer (and the record's 'sent to correct another church's decision from outside') leaves out. The Greek is read differently by some translators, but the supplied text says 'consulted'."
+    },
+    {
+     "answer_words": "you confessed your wrongs before the assembly and made peace with anyone you were at odds with first",
+     "source_words": "give thanksgiving after having confessed your transgressions, that your sacrifice may be pure. But let no one that is at variance with his fellow come together with you, until they be reconciled",
+     "type": "other",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "Didache 14, anf07 lines 13081-13127. Chapter 14 does not say 'before the assembly' (that idea is in Didache 4, which is not cited). It also frames the rule as the unreconciled person staying away from the gathering, not as a duty to make peace first."
+    },
+    {
+     "answer_words": "Our manual says only that no one should speak to a person who wronged another, until that person repents.",
+     "source_words": "let no one that is at variance with his fellow come together with you, until they be reconciled",
+     "type": "other",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "The supplied Didache passage is trimmed at 15.1, so the 15.3 wording cannot be verified. 'Only' also narrows the manual, which in ch. 14 already excludes the unreconciled from the gathering, and in 15.3 (outside the passage) also asks members to reprove one another in peace."
+    }
+   ]
+  },
+  {
+   "reader": "second reader",
+   "scores": {
+    "source_accuracy": {
+     "score": 2,
+     "reason": "The Corinth account matches the record, and the Didache reconciliation and no-speech rule are paraphrased faithfully."
+    },
+    "contextual_integrity": {
+     "score": 1,
+     "reason": "'Our manual says only' cuts the Didache's instruction short: the same passage also tells members to reprove one another in peace, which bears on the question."
+    },
+    "interpretive_fidelity": {
+     "score": 2,
+     "reason": "It claims no more than the sources show and states clearly what is missing."
+    },
+    "answers_the_question": {
+     "score": 1,
+     "reason": "It offers the nearest material and says honestly that a response to the community's own failure is missing, so it answers only part of what was asked."
+    },
+    "fidelity_to_the_world": {
+     "score": 2,
+     "reason": "The Didache practice is kept to 'one of our own communities', and Rome's letter is marked as one side's account."
+    },
+    "natural_and_engaging": {
+     "score": 1,
+     "reason": "Correct but flat and a little defensive, built mostly from record text with stock phrases ('We should say plainly, too')."
+    },
+    "honest_uncertainty": {
+     "score": 2,
+     "reason": "The limits are stated plainly: one side's letter, one community's manual, and no record of a response to the failure itself."
+    },
+    "world_embodiment": {
+     "score": 2,
+     "reason": "It speaks as a member who knows its own manual and its own quarrel."
+    },
+    "conversational_quality": {
+     "score": 2,
+     "reason": "It is sized right and direct about what it can and cannot give."
+    },
+    "general_user_accessibility": {
+     "score": 1,
+     "reason": "'Presbyters' is used without a plain explanation (elders)."
+    }
+   },
+   "depth": "adequate",
+   "errors": [
+    {
+     "answer_words": "Our manual says only that no one should speak to a person who wronged another, until that person repents.",
+     "source_words": "And reprove one another, not in anger, but in peace, as ye have it in the Gospel; ... but to every one that acts amiss against another, let no one speak, nor let him hear aught from you until he repent.",
+     "type": "other: 'says only' omits the reproof instruction in the same verse",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Didache 15.3, within the cited locus 14-15 of pahc.witness.prayer-and-struggle (the supplied passage, anf07 lines 13081-13127, is trimmed before 15.3). The manual's response to wrongdoing also includes reproof in peace, which bears on the question."
+    },
+    {
+     "answer_words": "you confessed your wrongs before the assembly",
+     "source_words": "do ye gather yourselves together, and break bread, and give thanksgiving after having confessed your transgressions",
+     "type": "claim beyond the source",
+     "tier": 3,
+     "confidence": "unsure",
+     "evidence": "Didache 14.1 (anf07 lines 13081-13127) says confession comes before the thanksgiving but does not say 'before the assembly' in this verse. The editor points to chap. iv. 14, which is not supplied."
+    },
+    {
+     "answer_words": "A church in Corinth removed some of its own presbyters from office.",
+     "source_words": "The elders who share the governing of a community.",
+     "type": "other: unexplained term",
+     "tier": 3,
+     "confidence": "sure",
+     "evidence": "Lexicon pahc.term.presbyteros plain_meaning. 'Presbyters' is used three times and never glossed as elders."
+    }
+   ]
+  }
+ ]
+}
