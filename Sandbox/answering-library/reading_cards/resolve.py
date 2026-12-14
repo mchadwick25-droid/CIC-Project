@@ -52,7 +52,7 @@ WORKS: dict[str, Work] = {w.key: w for w in (
     Work("ad_fortunatum", "To Fortunatus, on exhortation to martyrdom (Ad Fortunatum)", "Cyprian", "cyprian_de-exhortatione-martyrii-lat_hartel1868-csel3-tei.txt", "sections"),
     Work("quod_idola", "That Idols Are Not Gods (Quod idola dii non sint)", "attributed to Cyprian", "cyprian_quod-idola-dii-non-sint-lat_hartel1868-csel3-tei.txt", "sections"),
     Work("testimonia", "Testimonies to Quirinus (Ad Quirinum)", "Cyprian", "cyprian_testimoniorum-libri-tres-adversus-judaeos-lat_hartel1868-csel3-tei.txt", "books"),
-    Work("sententiae", "Opinions of the Bishops at the council of 1 September 256 (Sententiae episcoporum)", "the bishops of the council, each in turn", "cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei.txt", "sections"),
+    Work("sententiae", "Opinions of the Bishops (Sententiae episcoporum)", "the bishops, each in turn", "cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei.txt", "sections"),
     Work("pontius_vita", "The Life and Passion of Cyprian", "Pontius the deacon (attributed)", ANF05, "anf_chapters"),
 )}
 
@@ -208,3 +208,19 @@ def same_work(work_key: str, passage: contract.Passage) -> bool:
     if work.kind == "letters":
         return passage.division_locus.startswith("letter")
     return True
+
+
+def edition_title(work_key: str) -> str:
+    """The work's title as its own vendored edition prints it: the file
+    header's Title line up to its first parenthesis, or for Pontius the ANF
+    div title. This, never a project-written title, is what a card writer
+    sees, so no date or fact enters a card through a heading."""
+    work = WORKS[work_key]
+    if work.kind == "anf_chapters":
+        data = (TEXTS_DIR / work.file).read_text(encoding="utf-8")
+        m = re.search(rf'<div2 id="{re.escape(PONTIUS_DIV)}"[^>]*title="([^"]+)"', data)
+        return m.group(1) if m else ""
+    with open(TEXTS_DIR / work.file, encoding="utf-8") as handle:
+        first = handle.readline()
+    title = first.removeprefix("Title:").strip()
+    return title.split(" (")[0].strip()

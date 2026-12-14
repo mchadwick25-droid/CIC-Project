@@ -1,24 +1,28 @@
 """The script check on a passage reading card.
 
-Every name, date and number a card's own lines carry must appear in the text
-the writer was given: the passage, its window, the letter's opening and the
-work's header, as written or as a word that begins with the same six letters
-(Latin inflects names: "Cyprian", "Cypriano"), or a word of the same first two
-letters spelled at least 80% alike (the edition's capitals print MOVSES for
-Moyses). A number word is supported when the text holds its Latin numeral. A
-name in English that the Latin spells otherwise ("Carthage",
-"Carthagine") is traced: the card's `traces` maps the card's form to the form
-in the text, the text form must be found there verbatim, and the two must
-share their first four letters, or the card's form must be a number whose
-Latin numeral the text form is. Words for God, Christ and the church, which
-every passage names in its own Latin, are exempt by a fixed list.
+Anchors: every claim, the "doing" line and a named speaker carry an anchor,
+words copied from the passage (the letter's opening or the edition's title,
+for a speaker). The anchor must appear there word for word, with case,
+accents, j/i and v/u set aside.
 
-The perspective lines are checked the same way against the scholar's page.
-Lengths are capped. A card with a fact fault (a name, date or number not
-supported, a perspective lead that is not the passage's, the wrong work) is
-"flagged": it stays in the log and out of the index. A card whose only faults
-are of form (too long, too many sentences, too few questions) is "form": it is
-counted and reported, and indexed.
+Names and numbers: every name, date and number in a line a voice could ever
+see (speaker, claims, doing, misuse guards) must appear in the text the writer
+was given (the edition's own title, the letter's opening, the passage and its
+neighbors), as written, or as a word that begins with the same six letters
+(Latin inflects names: "Cyprian", "Cypriano"), or as a word of the same first
+two letters spelled at least 80% alike (the edition's capitals print MOVSES
+for Moyses). A number word is supported when the text holds its Latin
+numeral. Words for God, Christ and the church are exempt by a fixed list; a
+capitalized word the vendored English prints in lower case is ordinary
+English, not a name.
+
+Horizon: those same lines carry no present-day framing and no year after the
+world's window.
+
+The perspective line is checked for names against the scholar's page. A card
+with any fact fault is "flagged"; one with only faults of form (counts,
+lengths, an unknown mode) is "form". This check is not the accuracy check:
+every claim is also read against its passage (claimcheck).
 """
 from __future__ import annotations
 
@@ -31,22 +35,14 @@ from functools import lru_cache
 
 from index.catalog import TEXTS_DIR
 
-SAYS_MAX_WORDS = 60
-SAYS_MAX_SENTENCES = 2
-CARD_MAX_WORDS = 240
 QUESTION_MAX_WORDS = 20
-QUESTIONS_MIN, QUESTIONS_MAX = 2, 6
-PERSPECTIVE_MAX_WORDS = 40
-PREFIX = 3
+PERSPECTIVE_MAX_WORDS = 30
 STEM = 6
 
 COMMON_MIN = 3
 COMMON_CORPUS = ("anf05_hippolytus-cyprian-caius-novatian.xml", "benson_cyprian-his-life-his-times-his-work_1897.txt")
-SIMILAR_RATIO = 0.6
 SPELLING_MIN = 4
 SPELLING_RATIO = 0.8
-TEXT_FIELDS = ("who_speaks", "stance", "says", "doing", "read_with_note")
-LIST_FIELDS = ("not_for", "questions")
 
 EXEMPT = frozenset("""
 god god's christ christ's lord lord's jesus church church's spirit holy gospel gospels scripture scriptures father son
@@ -83,7 +79,6 @@ LATIN_NUMERALS = {
     100: ("centum",),
     1000: ("mille", "milia"),
 }
-FACT_REASONS = ("unknown_passage", "untraced", "trace_", "number_trace", "perspective", "wrong_work", "not_text", "not_list")
 _TOKEN = re.compile(r"[^\W_]+(?:['’][^\W_]+)?", re.UNICODE)
 _SENTENCE = re.compile(r"(?<=[.!?])\s+")
 
@@ -172,10 +167,10 @@ def _number_value(token: str) -> int | None:
     return NUMBER_WORDS.get(token.casefold())
 
 
-def _traced(entity: str, traces: dict[str, str], supplied: set[str]) -> str | None:
-    """None when the entity is supported; else the reason it is not."""
+def _traced(entity: str, supplied: set[str]) -> str | None:
+    """None when the entity is supported by the supplied words; else the reason."""
     folded = fold(entity)
-    if folded in supplied:
+    if folded in supplied or (folded.endswith("'s") and folded[:-2] in supplied):
         return None
     stem = folded[:STEM]
     if len(folded) >= STEM and any(w.startswith(stem) for w in supplied):
@@ -185,78 +180,100 @@ def _traced(entity: str, traces: dict[str, str], supplied: set[str]) -> str | No
         return None
     value = _number_value(entity)
     if value is not None and not entity.isdigit():
-        if any(w in supplied for w in LATIN_NUMERALS.get(value, ())) or str(value) in supplied:
+        if any(w in supplied for w in LATIN_NUMERALS.get(value, ())) or any(roman_value(w) == value for w in supplied):
             return None
-    if folded.endswith("'s") and folded[:-2] in supplied:
-        return None
-    trace = traces.get(entity) or traces.get(entity.rstrip("'s"))
-    if not trace:
-        return f"untraced:{entity}"
-    trace_words = [fold(w) for w in _TOKEN.findall(trace)]
-    if not trace_words or not all(w in supplied for w in trace_words):
-        return f"trace_not_in_text:{entity}->{trace}"
-    value = _number_value(entity)
-    if value is not None:
-        if any(w in LATIN_NUMERALS.get(value, ()) or w == str(value) or roman_value(w) == value for w in trace_words):
-            return None
-        return f"number_trace_mismatch:{entity}->{trace}"
-    if any(w[:PREFIX] == folded[:PREFIX] or difflib.SequenceMatcher(None, w, folded).ratio() >= SIMILAR_RATIO
-           for w in trace_words):
-        return None
-    return f"trace_unlike:{entity}->{trace}"
+    return f"untraced:{entity}"
 
 
-def check_card(card: dict, supplied_text: str, scholar_text: str, passage_ids: set[str], lead_ids: set[str]) -> CheckResult:
+STATUSES = ("ok", "form", "flagged")
+CLAIMS_MIN, CLAIMS_MAX = 1, 3
+CLAIM_MAX_WORDS = 25
+QUESTIONS_RANGE = (4, 8)
+PLAIN_WORDS_RANGE = (5, 12)
+NOT_FOR_RANGE = (1, 3)
+ANCHOR_MIN_WORDS = 2
+PRESENT_DAY = re.compile(
+    r"\b(?:today|today's|todays|nowadays|modern|modernity|contemporary|present[- ]day|currently|our time|our day|"
+    r"these days|in our|we now|historians?|scholars?|scholarship|later|latter[- ]day|afterwards? the church|"
+    r"centur(?:y|ies)|medieval|middle ages|reformation|protestant\w*|catholics? today|"
+    r"would (?:later )?(?:become|come to)|came to be|eventually|anachronis\w*|"
+    r"the way (?:a|an|we|people|modern)|much like (?:a|an|our|today)|as we (?:would|do|say)|"
+    r"reads? differently)\b", re.IGNORECASE)
+_YEAR = re.compile(r"\b(\d{3,4})\b")
+
+
+def _norm(text: str) -> str:
+    return " ".join(fold(w) for w in _TOKEN.findall(text))
+
+
+def anchored(anchor: str, text: str, min_words: int = ANCHOR_MIN_WORDS) -> bool:
+    """An anchor holds when its words appear in order, word for word (case,
+    accents, j/i and v/u set aside), in the text. A speaker's anchor may be
+    the one word of their name."""
+    words = _norm(anchor)
+    return len(words.split()) >= min_words and f" {words} " in f" {_norm(text)} "
+
+
+def horizon(text: str, window_end: int) -> list[str]:
+    """Present-day framing, or a year after the world's window."""
+    found = [f"present_day:{m.group(0)}" for m in PRESENT_DAY.finditer(text)]
+    found += [f"after_window:{m.group(1)}" for m in _YEAR.finditer(text) if int(m.group(1)) > window_end]
+    return found
+
+
+def check_card(card: dict, given: dict, scholar_text: str, lead_ids: set[str], window_end: int) -> CheckResult:
+    """given: what the writer was shown (header, opening, before, passage, after)."""
+    from .cards import MODES, voice_fields
     reasons: list[str] = []
-    if card.get("passage_id") not in passage_ids:
-        reasons.append("unknown_passage")
-    supplied = _words(supplied_text)
-    traces = {str(k): str(v) for k, v in (card.get("traces") or {}).items()}
-    words_total = 0
-    for name in TEXT_FIELDS:
-        value = card.get(name) or ""
-        if not isinstance(value, str):
-            reasons.append(f"not_text:{name}")
+    fact: list[str] = []
+    window = "\n".join(given.values())
+    supplied = _words(window)
+    passage = given["passage"]
+    speaker = card.get("speaker") or {}
+    if not isinstance(speaker, dict):
+        fact.append("not_dict:speaker")
+        speaker = {}
+    if speaker.get("name") and not anchored(speaker.get("anchor", ""), given["opening"] + " " + passage + " " + given["header"], 1):
+        fact.append("speaker_anchor_not_in_text")
+    claims = card.get("claims") or []
+    if not CLAIMS_MIN <= len(claims) <= CLAIMS_MAX:
+        reasons.append(f"claims_count:{len(claims)}")
+    for i, claim in enumerate(claims):
+        if not isinstance(claim, dict):
+            fact.append(f"not_dict:claims[{i}]")
             continue
-        words_total += len(_TOKEN.findall(value))
-        for entity in entities(value):
-            problem = _traced(entity, traces, supplied)
+        if not anchored(claim.get("anchor", ""), passage):
+            fact.append(f"claims[{i}]:anchor_not_in_passage")
+        if len(_TOKEN.findall(claim.get("text", ""))) > CLAIM_MAX_WORDS:
+            reasons.append(f"claims[{i}]:too_long")
+    doing = card.get("doing") or {}
+    if doing.get("mode") not in MODES:
+        reasons.append(f"doing_mode:{doing.get('mode')}")
+    if doing.get("toward") and not anchored(doing.get("anchor", ""), passage):
+        fact.append("doing:anchor_not_in_passage")
+    for field, text in voice_fields(card):
+        for entity in entities(text):
+            problem = _traced(entity, supplied)
             if problem:
-                reasons.append(f"{name}:{problem}")
-    for name in LIST_FIELDS:
+                fact.append(f"{field}:{problem}")
+        fact += [f"{field}:{h}" for h in horizon(text, window_end)]
+    for name, (low, high) in (("questions", QUESTIONS_RANGE), ("plain_words", PLAIN_WORDS_RANGE), ("not_for", NOT_FOR_RANGE)):
         items = card.get(name) or []
         if not isinstance(items, list) or not all(isinstance(x, str) for x in items):
-            reasons.append(f"not_list:{name}")
-            continue
-        for item in items:
-            words_total += len(_TOKEN.findall(item))
-            for entity in entities(item):
-                problem = _traced(entity, traces, supplied)
-                if problem:
-                    reasons.append(f"{name}:{problem}")
-    says = card.get("says") or ""
-    if not says.strip():
-        reasons.append("says_empty")
-    if len(_TOKEN.findall(says)) > SAYS_MAX_WORDS:
-        reasons.append("says_too_long")
-    if len([s for s in _SENTENCE.split(says.strip()) if s]) > SAYS_MAX_SENTENCES:
-        reasons.append("says_too_many_sentences")
-    questions = card.get("questions") or []
-    if not QUESTIONS_MIN <= len(questions) <= QUESTIONS_MAX:
-        reasons.append(f"questions_count:{len(questions)}")
-    if any(len(_TOKEN.findall(q)) > QUESTION_MAX_WORDS for q in questions):
+            fact.append(f"not_list:{name}")
+        elif not low <= len(items) <= high:
+            reasons.append(f"{name}_count:{len(items)}")
+    if any(len(_TOKEN.findall(q)) > QUESTION_MAX_WORDS for q in card.get("questions") or []):
         reasons.append("question_too_long")
-    if words_total > CARD_MAX_WORDS:
-        reasons.append(f"card_too_long:{words_total}")
     scholar_words = _words(scholar_text)
     for item in card.get("perspective") or []:
         if item.get("lead_id") not in lead_ids:
-            reasons.append(f"perspective_unknown_lead:{item.get('lead_id')}")
+            fact.append(f"perspective_unknown_lead:{item.get('lead_id')}")
         framing = item.get("framing") or ""
         if len(_TOKEN.findall(framing)) > PERSPECTIVE_MAX_WORDS:
             reasons.append("perspective_too_long")
         for entity in entities(framing):
-            if _traced(entity, {}, scholar_words | supplied):
-                reasons.append(f"perspective:untraced:{entity}")
-    fact = [r for r in reasons if any(k in r for k in FACT_REASONS)]
-    return CheckResult("flagged" if fact else ("form" if reasons else "ok"), reasons)
+            if _traced(entity, scholar_words | supplied):
+                fact.append(f"perspective:untraced:{entity}")
+    status = "flagged" if fact else ("form" if reasons else "ok")
+    return CheckResult(status, fact + reasons)

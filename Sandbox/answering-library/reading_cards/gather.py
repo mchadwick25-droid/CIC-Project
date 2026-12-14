@@ -17,6 +17,18 @@ from . import leads as leads_mod
 from . import resolve, scholars, topic
 
 
+def window_end(world: str) -> int:
+    """The world's own time_window.end, from its world_core record."""
+    import yaml
+    for path in sorted((catalog.REPO_ROOT / "records" / world / "world_core").glob("*.md")):
+        text = path.read_text(encoding="utf-8")
+        if text.startswith("---"):
+            front = yaml.safe_load(text.split("---", 2)[1]) or {}
+            if (front.get("time_window") or {}).get("end"):
+                return int(front["time_window"]["end"])
+    raise SystemExit(f"{world} has no world_core record with a time_window")
+
+
 def work_dir(out_dir: Path) -> Path:
     return out_dir / "reading_cards"
 

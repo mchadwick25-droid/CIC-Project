@@ -5,6 +5,7 @@
   python -m reading_cards.cli verify-import
   python -m reading_cards.cli cards-export
   python -m reading_cards.cli cards-import    # with the script check
+  python -m reading_cards.cli claims-export / claims-import   # the per-claim reader check
   python -m reading_cards.cli reread-export / reread-import
   python -m reading_cards.cli compare-export / compare-import
   python -m reading_cards.cli search --plain-db P --cards-db C
@@ -25,7 +26,7 @@ sys.path[:] = [p for p in sys.path if Path(p or ".").resolve() != _HERE]
 sys.path.insert(0, str(_HERE.parent))
 
 from index.catalog import DEFAULT_OUT_DIR  # noqa: E402
-from reading_cards import cards, gather, review, searchcheck, verify  # noqa: E402
+from reading_cards import cards, claimcheck, gather, review, searchcheck, verify  # noqa: E402
 
 
 def main(argv=None) -> int:
@@ -33,7 +34,7 @@ def main(argv=None) -> int:
     parser.add_argument("--out-dir", default=str(DEFAULT_OUT_DIR))
     parser.add_argument("--world", default="lpc")
     sub = parser.add_subparsers(dest="command", required=True)
-    for name in ("gather", "verify-export", "verify-import", "cards-export", "cards-import", "reread-export",
+    for name in ("gather", "verify-export", "verify-import", "cards-export", "cards-import", "claims-export", "claims-import", "reread-export",
                  "reread-import", "compare-export", "compare-import"):
         sub.add_parser(name)
     p = sub.add_parser("card-contexts")
@@ -53,7 +54,11 @@ def main(argv=None) -> int:
     elif args.command == "cards-export":
         result = [str(p) for p in cards.export(out)]
     elif args.command == "cards-import":
-        result = cards.import_all(out)
+        result = cards.import_all(out, gather.window_end(args.world))
+    elif args.command == "claims-export":
+        result = [str(p) for p in claimcheck.export(out)]
+    elif args.command == "claims-import":
+        result = claimcheck.import_all(out, gather.window_end(args.world))
     elif args.command == "reread-export":
         result = str(review.export_reread(out))
     elif args.command == "reread-import":
