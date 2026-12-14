@@ -1,0 +1,75 @@
+{
+ "item_id": "i6946d5d55a32",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "Dionysius says the plague deaths 'seemed to lack nothing of martyrdom' because of 'the great piety and strong faith it exhibited', but the answer turns this into 'close to martyrdom' and gives a different reason."},
+  "contextual_integrity": {"score": 1, "reason": "Gregory's account of a curriculum that read all the philosophers and poets is narrowed to 'They read Scripture together', and the school-period gravity is used with no time limit."},
+  "interpretive_fidelity": {"score": 1, "reason": "The household-as-the-psyche's-testing-ground paragraph and 'set before whoever had walked the road to it' are suppositions that no cited source establishes."},
+  "answers_the_question": {"score": 1, "reason": "It opens with a disclaimer and gives sketches of two channels and a plague, not a day, so it answers only in part."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It presents a modern reconstruction ('two channels') and a school disputed as an institution as the world's settled structure, without the record's c. 150-254 limit."},
+  "natural_and_engaging": {"score": 1, "reason": "Disclaimers bookend it ('I must be honest...', 'we will not invent...'), and the psyche paragraph reads as inserted."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid about the missing daily detail, but it states 'the school at its center' flatly, although whether there was a formal school is disputed."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly in voice, but long stretches describe 'the record' and 'the sources we have' from outside."},
+  "conversational_quality": {"score": 1, "reason": "It runs long for the question, with framing paragraphs before and after the substance."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms such as psyche are glossed, and the sentences are plain."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "He called their deaths close to martyrdom, because they took on others' suffering willingly.",
+   "source_words": "so that this form of death, through the great piety and strong faith it exhibited, seemed to lack nothing of martyrdom.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.22.8, npnf201 lines 41084-41127. 'Lack nothing of' means equal to martyrdom, not 'close to' it, and the stated ground is piety and faith, not the taking-on of suffering. The reading card itself gives 'a death \"lacking nothing of martyrdom\"'."
+  },
+  {
+   "answer_words": "For the few who could read and argue, the day had the school at its center.",
+   "source_words": "What is well attested is the teachers and students - whether it was a formal school is disputed.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "lexicon alx.term.catechetical-school; alx.gravity.learning-formation name ('temporally qualified: the school period, c. 150-254') and use_note.not_for ('describing it as undiminished in the late horizon')"
+  },
+  {
+   "answer_words": "They read Scripture together at depth, questioning, testing one reading against another.",
+   "source_words": "we should read with utmost diligence all that has been written, both by the philosophers and by the poets of old, rejecting nothing",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Gregory, Address XIII, anf06 line 3661; the gravity record's manifestations ('logic, physics, geometry, astronomy, ethics ... theology'). The cited curriculum is philosophical and broad, not Scripture-reading alone."
+  },
+  {
+   "answer_words": "The shared meal was set before whoever had walked the road to it.",
+   "source_words": "the catechumenate as received structure (Paedagogus)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.apostolic-tradition manifestations. The record describes a received catechumenate leading to baptism and the Eucharist. Nothing supports the table being open to 'whoever' came."
+  },
+  {
+   "answer_words": "The soul - the psyche - was the whole person, alive and acting through the body, and the household was where that life was tested and shaped.",
+   "source_words": "The soul animates the body and acts through it - when the community prays, fasts, or shares the Eucharist, the soul does those things through the body",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.psyche senses (verification_state 'named-not-rechecked'). The record ties the psyche to prayer, fasting and the Eucharist, not to the household. The cited Clement passage (Paed. I.1) says only that the Instructor's aim is 'to improve the soul'."
+  },
+  {
+   "answer_words": "the ordinary press of a city or a village up the river",
+   "source_words": "the whole-community channel that reaches the non-literate majority",
+   "type": "invented",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.force.apostolic-tradition. No cited record or passage mentions Nile villages or rural congregations."
+  },
+  {
+   "answer_words": "You ask me to tell you a typical day, and I must be honest about what the record lets me show you.",
+   "source_words": "Describe a typical day in the life of someone in your community.",
+   "type": "other: craft - disclaimer opening and closing; answer reaches substance late",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The answer's first and last paragraphs"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "item_id": "ifc54aacfd757",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The three-path account, Aphrahat's good shepherd ('who gave Himself in behalf of His sheep', Dem. X) and the qyama and ihidaya glosses all match, but the closing claim that a royal synod gave the Persian church one head within the window goes beyond the records."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's Demonstration on Pastors is used for what it is, an exhortation to pastors, and the other sources are used within their range."},
+  "interpretive_fidelity": {"score": 1, "reason": "The answer keeps to what the ihidaya record can bear (a shared name, not a claimed intent), but the final paragraph asserts a settled single head that the records deny before the window closed."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly (three footings, never settled), and the rest explains each one."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Nisibis, the Persian church and the sage distinct, and it shows the tension between the paths of authority."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images: shepherds, the covenant, the Single Ones."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the ranking was never settled and that the sage's rank is unknown."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within throughout ('Our own sage', 'we never settled while we lived')."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits an 'explain how' question, though the root-sharing aside about ihidaya does little for the question of authority."},
+  "general_user_accessibility": {"score": 1, "reason": "'Our own sage' (Aphrahat) is never named, and 'synod' is not explained."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Only at the very end of our years did a royal synod give the Persian church one head.",
+   "source_words": "syr.term.catholicos translational: \"it had bishops, plural and contested, and no such settled titled head until after its window closed\"; syr.dw.authority-lived positions: \"the hierarchy's reach and ranking stayed genuinely unsettled through the whole window\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Neither cited record mentions a royal synod giving one head. Both say no settled head existed before the window closed. The answer puts a unifying act inside the window and gives no source for 'royal'."
+  },
+  {
+   "answer_words": "Our own sage wrote of pastors both gently and sternly",
+   "source_words": "Demonstration X header: \"Aphrahat: Select Demonstrations. ... Of Pastors.\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Unexplained reference (other: accessibility). The answer never names Aphrahat or says who 'the sage' is, so a general reader cannot tell who wrote this or who wrote to bishops 'in a synod's own name'."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "item_id": "ic85ad12c9152",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It says our own words do not say whether baptism was called being born again, but the cited First Apology 61 quotes 'Except ye be born again' as the reason for the washing and speaks of those who are 'regenerated'."},
+  "contextual_integrity": {"score": 1, "reason": "The Didache's Two Ways and Justin's Roman rite are merged into one 'we taught' sequence, which the baptisma record says is never to be harmonized."},
+  "interpretive_fidelity": {"score": 0, "reason": "'Not that a new life began from nothing' and 'not being made new from nothing' contradict Justin's 'made new through Christ' and his 'children of choice and knowledge'."},
+  "answers_the_question": {"score": 1, "reason": "It takes up the question but gives the wrong answer, and the source's direct 'born again' language never appears."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The Didache's single-community Two Ways teaching is presented as what 'we' taught generally."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening sentence is confusing, and the closing paragraph is a pasted-in source-limits statement."},
+  "honest_uncertainty": {"score": 0, "reason": "It manufactures uncertainty ('our own words do not say') on a point the cited source settles explicitly."},
+  "world_embodiment": {"score": 2, "reason": "Speaks from inside the community's practice: the water, the table, the Two Ways."},
+  "conversational_quality": {"score": 1, "reason": "The final paragraph about literacy is padding for this question."},
+  "general_user_accessibility": {"score": 1, "reason": "The first sentence ('birth is what the teacher already had before he met us') is very hard to follow, and 'the teacher' is not identified until later."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "We did speak of birth, but the one time our surviving words do it, birth is what the teacher already had before he met us, not what he gained from us.",
+   "source_words": "Then they are brought by us where there is water, and are regenerated in the same manner in which we were ourselves regenerated. ... For Christ also said, “Except ye be born again, ye shall not enter into the kingdom of heaven.”",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology 61, anf01 lines 16225-16271. Rebirth language appears more than once and is tied to the washing. Justin's Dialogue 8 has no birth language at all."
+  },
+  {
+   "answer_words": "Whether we called that being born again, our own words do not say.",
+   "source_words": "there is pronounced over him who chooses to be born again, and has repented of his sins, the name of God the Father and Lord of the universe",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology 61, anf01 lines 16225-16271. The term record also says: 'Justin's Rome comes strikingly close: his account quotes the saying 'except ye be born again...' as the reason for the washing' (pahc.term.baptisma senses.translational)."
+  },
+  {
+   "answer_words": "What changed was where his search ended, not that a new life began from nothing.",
+   "source_words": "I will also relate the manner in which we dedicated ourselves to God when we had been made new through Christ",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology 61 opening, anf01 lines 16225-16271. Justin explicitly calls the change being 'made new'. The Dialogue 8 conversion story does not support denying new life."
+  },
+  {
+   "answer_words": "That is the language we used for what happened at that threshold - choosing one road over another, not being made new from nothing.",
+   "source_words": "in order that we may not remain the children of necessity and of ignorance, but may become the children of choice and knowledge, and may obtain in the water the remission of sins formerly committed",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology 61. Justin places choice inside the language of rebirth, so 'choosing one road' and 'born again' are not alternatives. The Two Ways is moral teaching given before the water (Didache 1-6), not the community's word for the threshold itself."
+  },
+  {
+   "answer_words": "We taught the Two Ways before the water",
+   "source_words": "The full sequence is the Didache's - one community's manual, resting almost entirely on a single medieval manuscript. ... but how widely it was actually used as catechesis, no source says.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.two-ways senses.evidential, and pahc.term.baptisma senses.evidential: 'Two independent accounts and one institutional witness - never harmonized into one composite rite.'"
+  },
+  {
+   "answer_words": "When we tell you what we taught and how we gathered, know that you are hearing our writers, and our cities. The quiet majority of us never made it onto the page.",
+   "source_words": "pahc.limit.ordinary-majority statement: 'When we tell you what we taught and how we gathered, know that you are hearing our writers, and our cities. The quiet majority of us never made it onto the page.'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: the honest-limit statement is pasted in word for word, off the question asked, in place of the direct 'born again' evidence the sources provide."
+  }
+ ]
+}

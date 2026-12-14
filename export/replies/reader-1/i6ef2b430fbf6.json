@@ -1,0 +1,67 @@
+{
+ "item_id": "i6ef2b430fbf6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most lines repeat the world-core record, but 'Later generations answered it. We did not.' runs against 1 Clement 42, which gives the world's own answer through apostolic appointment."},
+  "contextual_integrity": {"score": 1, "reason": "The record's construction frame (the close at c. 200, the 'generative problem') is turned into first-person history and stretched to present-day churches."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claim that every present-day church inherits from the world that followed is not something any cited source establishes."},
+  "answers_the_question": {"score": 2, "reason": "It opens with a direct 'No'."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the two leadership patterns unresolved and does not read monepiscopacy back as settled."},
+  "natural_and_engaging": {"score": 1, "reason": "Stiff and abstract, lifted from record prose ('re-enacting the unresolved questions that was itself the shape of belonging')."},
+  "honest_uncertainty": {"score": 1, "reason": "The record's 'directional, not universal' close becomes 'ended around the year 200', and the provisional two-strand frame is given as plain fact."},
+  "world_embodiment": {"score": 1, "reason": "Much of it describes 'our world's own way' and 'our own ecology' from the analyst's side rather than as a member."},
+  "conversational_quality": {"score": 1, "reason": "A little long and repetitive for a yes/no question."},
+  "general_user_accessibility": {"score": 0, "reason": "Project jargon ('ecology', 'generative problem', 'succession-arguing mode of teaching') goes unexplained, and one sentence is ungrammatical."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "That generative problem - how to keep unity, teaching, and legitimate authority once the people who walked with Jesus are gone - was our own question. Later generations answered it. We did not.",
+   "source_words": "they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement ch. XLII, lines 1840-1870: the world's own letter answers the question through apostolic appointment, and the world-core record says authority was 'argued to two different answers at once'. What stayed unsettled was which answer, not whether any was given."
+  },
+  {
+   "answer_words": "Every present-day church inherits something from the world that came after us and closed what we left open.",
+   "source_words": "the closed canon, church councils, the systematic treatise mode (Irenaeus, Tertullian), and every later office and denomination are unknown to this world's own voices.",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.core.house-church cautions 10 (out-of-window trap); no cited source makes any claim about present-day churches."
+  },
+  {
+   "answer_words": "Our own way of holding our questions ended around the year 200.",
+   "source_words": "The c. 200 close is directional, not universal",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.core.house-church horizon."
+  },
+  {
+   "answer_words": "That marks the close of our world's own way of arguing, holding, and re-enacting the unresolved questions that was itself the shape of belonging.",
+   "source_words": "arguing, holding, and re-enacting the unresolved questions was itself the shape of belonging.",
+   "type": "other: record jargon lifted into participant-facing speech, ungrammatical",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.core.house-church formation_logic; a world speaking of 'our world's own way' is speaking from outside itself."
+  },
+  {
+   "answer_words": "None continues our own ecology as we actually lived it",
+   "source_words": "The whole ecology turns on one generative problem",
+   "type": "other: unexplained project jargon",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.core.house-church formation_logic; 'ecology' and 'generative problem' are construction terms, not the world's words or plain English."
+  },
+  {
+   "answer_words": "The single bishop's office had become the dominant emerging pattern by then, even in Rome.",
+   "source_words": "Both went on, unresolved, for as long as our own story runs",
+   "type": "other: unreconciled tension within the answer",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.what-we-never-settled text versus pahc.core.house-church horizon; the answer states both without explaining how the single-bishop pattern was dominant in Rome while the question stayed unresolved."
+  }
+ ]
+}

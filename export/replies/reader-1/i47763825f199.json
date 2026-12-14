@@ -1,0 +1,91 @@
+{
+ "item_id": "i47763825f199",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "Its central claims (Adam's fall shadowing every soul, no talk of guilt at birth, the wound 'ratified', infant baptism) appear in none of the cited records or passages."},
+  "contextual_integrity": {"score": 1, "reason": "Athanasius's anastasis is joined to Clement's baptism, even though the baptism record says no Athanasius locus connects them."},
+  "interpretive_fidelity": {"score": 0, "reason": "Unsourced suppositions about inherited wound, ratification and infant baptism are presented as the community's teaching."},
+  "answers_the_question": {"score": 2, "reason": "It gives a direct answer ('we did not speak of guilt at birth') in the first paragraph."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'Our teachers' blurs Clement, Origen and Athanasius into one view on a question where they need not agree."},
+  "natural_and_engaging": {"score": 1, "reason": "The doctor-not-courtroom image works, but 'That love was what formation grew.' has no antecedent and the closing reads disjointed."},
+  "honest_uncertainty": {"score": 0, "reason": "It settles Origen's disputed pre-cosmic fall as mere 'open inquiry, not doctrine' and denies guilt at birth categorically, with no honest limit on a question the records do not cover."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, using the community's healing and restoration vocabulary."},
+  "conversational_quality": {"score": 2, "reason": "It is appropriately sized for the question."},
+  "general_user_accessibility": {"score": 1, "reason": "Anastasis is glossed, but 'Logos' is used unexplained and the 'ratified' and 'signed onto it' idea is hard to follow."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Adam's fall cast its shadow over every soul. Death and disorder came down to all of us, and no one reached God unwounded.",
+   "source_words": "We confessed that humanity had fallen.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record addresses Adam or inherited fallenness; the only related wording is the alx.term.fall-descent lexicon entry, which says only that humanity had fallen."
+  },
+  {
+   "answer_words": "But we did not speak of guilt at birth.",
+   "source_words": "This work is variously called grace, ... washing, by which we cleanse away our sins",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "None of the cited records or passages (Paed. I.6, anf02 lines 19262ff.; thanatos; restoration; anastasis) addresses guilt at birth, so the categorical denial is unsupported; the vendored Rufinus Latin of Origen on Romans (books I-V) is the obvious place such a claim would need checking, and it was not cited."
+  },
+  {
+   "answer_words": "Origen wondered about the soul's own descent before the world began, but as open inquiry, not doctrine.",
+   "source_words": "Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.term.fall-descent plain_meaning: whether he taught it as his own view is disputed; the answer settles the dispute."
+  },
+  {
+   "answer_words": "What our teachers named was inherited death and weakness - the ruin that follows when the soul turns from God and loses the knowledge of him.",
+   "source_words": "The ruin that follows when the soul turns from God and loses the knowledge of him. Bodily death is real, but it is where that loss leads.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.thanatos plain_meaning describes death as following the soul's own turning; it says nothing about inheritance, which the answer adds."
+  },
+  {
+   "answer_words": "And the wound was also ratified - each soul signed onto it in its own living.",
+   "source_words": "The soul turned away from God and pointed at lesser goods: more a wound than only a debt owed or a law broken.",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or passage speaks of a soul ratifying an inherited wound; the nearest is the hamartia lexicon entry."
+  },
+  {
+   "answer_words": "So when a child came to baptism, we received them into a real crossing in the body into the new life.",
+   "source_words": "Being baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect; being made perfect, we are made immortal.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.baptism and Clement Paed. I.6 (anf02 lines 19262ff.) speak of the baptized generally; no cited record attests infant baptism in this world."
+  },
+  {
+   "answer_words": "What we held was that the anastasis - the reversal of death in both soul and body - had begun when the Logos entered human nature, and that baptism opened the child to share in it.",
+   "source_words": "no Athanasius locus connecting baptism to Christ's victory over death was found in the vendored corpus, so this claim rests on Clement alone",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.term.baptism evidential sense and use_note not_for 'attributing this account to Athanasius'; alx.term.anastasis is Athanasius-only (years 318-373), so linking the two goes against both records."
+  },
+  {
+   "answer_words": "But whether the child carried guilt before the crossing, our teachers did not say in those terms.",
+   "source_words": "But we did not speak of guilt at birth.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Internal contradiction (type: other): the source_words are the answer's own first paragraph, quoted for contrast. The first paragraph denies outright that guilt at birth was spoken of, and this sentence retreats to 'did not say in those terms'."
+  },
+  {
+   "answer_words": "That love was what formation grew.",
+   "source_words": "Not a feeling, but the fruit of real formation - what a changed soul freely gives.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft (type: other, dangling reference): no love is mentioned earlier in the answer, so 'That love' has no antecedent; the agape lexicon entry is the apparent stray origin."
+  }
+ ]
+}

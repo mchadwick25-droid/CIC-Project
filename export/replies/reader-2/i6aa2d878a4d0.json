@@ -1,0 +1,73 @@
+{
+ "item_id": "i6aa2d878a4d0",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The claims about material remains match the honest_limit record, but the Pliny episode is misframed (a governor 'went looking', and his description is tied to the two tortured women); the Pliny passage itself was not located for checking."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Pliny's letter is used loosely: in its own setting Christians were denounced to him, and his account of their worship came from interrogating others, not from the two women."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims only what the record supports, that no material remains survive, and stops there."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers directly and early: nothing physical survives, and here is what does."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps later catacombs and house-churches out of this world and treats Pliny as an outside, hostile witness."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking plainly, with concrete detail."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the absence plainly and refuses to invent a house it cannot show."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member ('the place we met', 'two of our women')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and sized to the question, apart from restating a question that was not asked."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout, with no unexplained terms."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "You ask how historians even know about ordinary days like ours.",
+   "source_words": "What physical evidence would remain of your community's gathering place? (question)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: it attributes to the visitor a question they did not ask. The line is carried over verbatim from the pahc.limit.material-remains statement."
+  },
+  {
+   "answer_words": "Once, a Roman governor went looking for us.",
+   "source_words": "10.96-97 (this world's only outside, non-Christian description of its worship - reported under interrogation rather than eyewitnessed, and silent on the physical place)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pliny, Letters 10.96-97 (the passage was not located in the request, so this is checked from the letters' known content). Pliny dealt with people denounced to him, and Trajan's reply says Christians are not to be sought out. The record's own statement carries the same wording."
+  },
+  {
+   "answer_words": "He found two of our women and had them tortured to make them talk. What he wrote down afterward comes closer to an outside view of a meeting than anything we wrote ourselves.",
+   "source_words": "reported under interrogation rather than eyewitnessed",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pliny, Letters 10.96 (passage unresolved in the request). The description of the meeting came from those who said they had stopped being Christians. He then tortured the two ancillae to test it and reports finding only superstition, so the sequence in the answer implies the wrong source for the description."
+  }
+ ]
+}

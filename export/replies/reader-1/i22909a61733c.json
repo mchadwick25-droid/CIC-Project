@@ -1,0 +1,59 @@
+{
+  "item_id": "i22909a61733c",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "Nearly all of it follows the cited records closely, but the baptismal formula and \"the bread and cup\" as a place of the Logos are added beyond any cited record."},
+    "contextual_integrity": {"score": 2, "reason": "The records are used for what they are meant to do, and the one-church record's caution against naming an heir is kept."},
+    "interpretive_fidelity": {"score": 1, "reason": "It mostly claims what the records bear, but it presents the soul-transformation framework as simply \"what we held\" without the record's limit to the literate-attested part of the community."},
+    "answers_the_question": {"score": 2, "reason": "The first sentences answer directly: the voice speaks from before today's splits and cannot name an heir."},
+    "fidelity_to_the_world": {"score": 1, "reason": "The failures and tensions are kept, but the staged formation path is given as the whole community's practice, when the record calls it Primary only for the literate-attested ecology."},
+    "natural_and_engaging": {"score": 1, "reason": "Parts are vivid and honest, but much of it is record text stitched together, and \"Here is what we can say more honestly\" reads oddly after an answer that was already honest."},
+    "honest_uncertainty": {"score": 2, "reason": "It states plainly that heirship lies beyond what it can see, and it keeps the record's hedge that full clarity on the Word and Spirit came only after Nicaea."},
+    "world_embodiment": {"score": 2, "reason": "It speaks throughout as a member, with the community's own convictions and its own admitted failures."},
+    "conversational_quality": {"score": 1, "reason": "A fairly direct question gets four paragraphs, including a creed-like summary and a failures section that go beyond what was asked."},
+    "general_user_accessibility": {"score": 1, "reason": "Most of it is plain, but the formation steps (catechesis, purification, illumination) and Nicaea are used without explanation."}
+  },
+  "depth": "adequate",
+  "errors": [
+    {
+      "answer_words": "We baptized into Father, Son, and Holy Spirit.",
+      "source_words": "What we can say is what we belonged to: one baptism, one bread, the scriptures, the rule of faith, and communion with churches across the whole world.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.dw.one-church text names \"one baptism\" but no baptismal formula. No cited record or passage gives the triple-name formula, even if it is historically likely."
+    },
+    {
+      "answer_words": "And we held this: formation was a real turning of the whole person toward a share in the divine life, done step by step through catechesis, purification, illumination, knowledge, and wisdom.",
+      "source_words": "This is the primary gravity only for the part of the community that literate sources attest. Whether it is primary for the whole community is left open.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "alx.gravity.soul-transformation description and use_note not_for \"claiming it is Primary for the whole community\". The answer gives the framework as the whole community's held belief and binding practice."
+    },
+    {
+      "answer_words": "The Logos - God's own Word - was at the center of it all, in Scripture, in the bread and cup, in the soul's transformation.",
+      "source_words": "Through him, Scripture, learning, worship and the remaking of a person become one movement toward one God, not four separate tasks.",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "alx.gravity.logos-unity description says \"worship\" generally. Naming the Logos as present \"in the bread and cup\" is a sacramental claim the record does not make, and the Protrepticus passage (anf02 line 15213) is about the New Song, not the eucharist."
+    },
+    {
+      "answer_words": "Those practices and that confession are what bound us.",
+      "source_words": "This gravity creates no practices of its own. It is the center that the other gravities gather around.",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "alx.gravity.logos-unity description. The answer's summary turns the Logos-centred unity and the formation framework into the community's binding practices, a slight overstatement of the records."
+    },
+    {
+      "answer_words": "But we also failed, and our record leaves the wounds visible. Our greatest teacher was driven out by his own bishop, not by pagans.",
+      "source_words": "the asker's wound (a church that protected harm-doers) meets a record of a church that fought about exactly this and did not always choose well",
+      "type": "other",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "Type other: off-question padding. The tension in alx.dw.church-failure shows the record is meant for a visitor wounded by a church. Here it is appended to a question about present-day continuity, which makes the answer longer without answering more, and Origen goes unnamed."
+    }
+  ]
+}

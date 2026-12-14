@@ -1,0 +1,43 @@
+{
+ "item_id": "i1125ec4d1946",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most of it follows syr.limit.marriage closely, but saying the surviving voices are 'men and women', 'sons and daughters of the covenant', contradicts the world's record that not one line by a woman survives."},
+  "contextual_integrity": {"score": 2, "reason": "The honest-limit record and the covenant vow are used as the records intend, and the Bardaisan marriage catalogue is not borrowed as Christian practice."},
+  "interpretive_fidelity": {"score": 2, "reason": "The inference that marriage was 'real enough to be given up' is modest, plainly built on the vow, and does not go beyond the record."},
+  "answers_the_question": {"score": 2, "reason": "It says early and directly what can and cannot be said: how marriage was understood (the state the covenanter gave up) and that how it was marked is not recorded."},
+  "fidelity_to_the_world": {"score": 1, "reason": "By folding women into the surviving voices, it blurs whose view the record actually holds: vowed men's."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear, but the closing paragraph is a defensive disclaimer, and none of the world's own imagery appears."},
+  "honest_uncertainty": {"score": 2, "reason": "The silence on wedding practice is stated plainly and not padded out with borrowed customs."},
+  "world_embodiment": {"score": 1, "reason": "It speaks mostly about 'the record' and 'the texts we kept' and does not use the world's own bridal language for the vowed life, which is in the cited Aphrahat VI."},
+  "conversational_quality": {"score": 2, "reason": "Short and sized to a question the record can only partly answer."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, and the covenant is introduced before 'covenanter' is used."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "The voices that survive are men and women who gave marriage up for good - the sons and daughters of the covenant, bound to a celibate life.",
+   "source_words": "Not one line written by a woman of our own has come down to us - not from the choirs, not from anyone.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.demo.woman-authority (representative turn) and its divergence_note from syr.limit.f5-women-own-words: 'what any one woman made of her own part in it is not attested at all, by any surviving text'. The surviving voices are men's."
+  },
+  {
+   "answer_words": "We will not borrow customs from another place or a later century to fill that silence. What we do not have, we say plainly we do not have.",
+   "source_words": "syr.limit.marriage statement: 'But the texts we kept praise the single life far more than they describe the married one.'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: a defensive disclaimer that repeats a limit already stated, where the record's own statement ends without it."
+  },
+  {
+   "answer_words": "What we can tell you is what marriage meant inside the covenant's own teaching. It was the state the covenanter left behind.",
+   "source_words": "Let us observe the appointed time of the glorious bridegroom, Matt. xxv. 4, 10 . that we may enter with Him into His bride-chamber. ... And let us put away and cast from us all uncleanness, and put on wedding garments.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: an omission that thins the answer. Aphrahat Dem. VI (npnf213 lines 25634-26374), the passage cited for the covenant's vantage, recasts marriage as the bridegroom and bride-chamber of Christ. That is how the vowed voice actually understood marriage, and the answer leaves it out."
+  }
+ ]
+}

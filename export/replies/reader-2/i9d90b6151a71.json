@@ -1,0 +1,59 @@
+{
+ "item_id": "i9d90b6151a71",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No source passage resolved, but every claim matches the cited records, and nothing is quoted or named wrongly."},
+  "contextual_integrity": {"score": 2, "reason": "The Origen-based claim that the rule of faith is the apostolic deposit is used as the record frames it, and the Athanasius book list is rightly left out."},
+  "interpretive_fidelity": {"score": 1, "reason": "'They needed no teacher' goes past what can be shown, since baptism followed teaching in the catechumenate, which the force record itself names."},
+  "answers_the_question": {"score": 2, "reason": "It gives the evidence early (unbroken memory, agreement among churches, the rule of faith matching apostolic writings) and names the gap."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks for the tradition's shared claim without making one teacher's view into everyone's."},
+  "natural_and_engaging": {"score": 1, "reason": "The first sentence is a garbled list, and the last paragraph is a schematic three-part breakdown."},
+  "honest_uncertainty": {"score": 2, "reason": "It states the documentary gap between the apostles and the first witnesses plainly, without hedging the rest away."},
+  "world_embodiment": {"score": 1, "reason": "The last paragraph voices the project's analytic 'transmission force' as if the community were describing itself."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Rule of faith' is never explained, and phrases like 'unobjected practice' and 'formal memory, precise and brittle' are hard going."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Baptism, the bread and cup - the eucharistia, the thanksgiving - the scriptures read aloud were the tradition's general, unobjected practice.",
+   "source_words": "Baptism, the bread and cup - the eucharistia, the thanksgiving - the scriptures read aloud were the tradition's general, unobjected practice. (alx.dw.apostolic text)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: garbled sentence. The list runs into the gloss and the verb, and 'unobjected' is an odd word. The answer copies this from the record."
+  },
+  {
+   "answer_words": "The sacramental practices - baptism, the Eucharist, the calendar - were more robust; they needed no teacher, and they reached everyone.",
+   "source_words": "the catechumenate and calendar as self-transmitting practice (alx.force.transmission-ongoing manifestations)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The force record itself names the catechumenate, and baptism came after instruction there. 'Needed no teacher' overstates this. Both cited sources (Gregory, Eusebius) are unresolved."
+  },
+  {
+   "answer_words": "The passing-on itself we can describe. It worked through three ways.",
+   "source_words": "This force is how the world passed itself on within the horizon. It worked through three mechanisms.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: outside analysis in a member's voice. The project's 'force' record (alx.force.transmission-ongoing) is an outsider's classification, and the answer recites it as the community's self-description."
+  },
+  {
+   "answer_words": "we cannot give you what we did not keep",
+   "source_words": "What we cannot show, and did not think to show, is documentary proof of unbroken practice for each rite.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "In alx.dw.apostolic the proof was never sought. 'Did not keep' suggests records that once existed and were lost."
+  },
+  {
+   "answer_words": "The Rule of Faith, and later the Creed, was formal memory, precise and brittle.",
+   "source_words": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture. (alx.term.kanon-pisteos plain_meaning)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained terms. The rule of faith is never explained, though a plain meaning is available in the lexicon, and 'formal memory, precise and brittle' is abstract."
+  }
+ ]
+}

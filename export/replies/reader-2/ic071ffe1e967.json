@@ -1,0 +1,83 @@
+{
+ "item_id": "ic071ffe1e967",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The answer puts reasoning in the strict party's mouth that no source gives them, and adds specifics no cited record or passage supports: guilds and processions, Clement on the rich, and Gregory's years of study."},
+  "contextual_integrity": {"score": 1, "reason": "Gregory's study with Origen is brought in as 'the school' of this community without its setting, and Clement's teaching on wealth is cut from its demand that the rich let go of their passion for wealth."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Years of your life' turns the record's 'often years long' into a rule for everyone, and the cited Contra Celsum III.51 describes stages and testing but gives no length."},
+  "answers_the_question": {"score": 1, "reason": "It answers, but only after an awkward opening that restates the question, and the clearest answer (the old gods, the lapsed, the long teaching) comes in the second paragraph."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It treats the teaching tradition as 'the school', which the world's lexicon marks as disputed, and makes the catechumenate's length universal."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening line 'The first ask is what people gave up to belong' is stiff, and 'That was one answer' is left hanging, though the later paragraphs read naturally."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that there was no single rule and that the cost to the non-literate majority is not on record."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we', from inside the community's baptism, its quarrel over the lapsed and its teaching."},
+  "conversational_quality": {"score": 1, "reason": "It is somewhat long, and wanders into the Arsinoite villages and Gregory, which add little to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Katechesis' is glossed, but 'the Arsinoite villages' and 'the strict party' arrive without explanation."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The first ask is what people gave up to belong.",
+   "source_words": "What, if anything, did people give up to belong to your community?",
+   "type": "other: garbled opening that restates the question",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The visitor's question. The opening sentence adds nothing and reads as generated."
+  },
+  {
+   "answer_words": "the guilds, the processions, some of the meals, and some of the friends",
+   "source_words": "Under persecution, many gave way. Some sacrificed to the gods.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "None of the cited records (alx.dw.church-failure, alx.force.apostolic-tradition, alx.term.katechesis, alx.term.photismos) or their passages mentions guilds, processions or lost meals or friends. The list may be historically plausible, but nothing in the cited sources grounds it."
+  },
+  {
+   "answer_words": "One of our teachers, Clement, told the rich that their wealth did not doom them. That was one answer.",
+   "source_words": "This witness says the community's own record keeps its failures visible: Demetrius against Origen, the lapsed controversy, and post-Nicene exile and condemnation.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record covers Clement's Quis dives salvetur. In a reply about what people gave up, the line suggests the rich gave up nothing, which leaves out Clement's demand that they give up their passion for wealth. 'That was one answer' also introduces no second answer."
+  },
+  {
+   "answer_words": "The strict party said they had given up too little when it was easy, and now they were out.",
+   "source_words": "The strict party demanded they stay out.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure text. The record gives only the strict party's demand. The reasoning attributed to them ('given up too little when it was easy') is not in any cited source, and it is hard to make sense of."
+  },
+  {
+   "answer_words": "some among us gave way. They sacrificed to the gods to keep their lives and property.",
+   "source_words": "Under persecution, many gave way. Some sacrificed to the gods.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure text. 'Many' becomes 'some', and the motive ('to keep their lives and property') and the threat ('arrest or exile') are added."
+  },
+  {
+   "answer_words": "The long teaching before baptism - the katechesis - was itself a cost: years of your life, step by step",
+   "source_words": "The staged instruction of those coming to baptism - often years long",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.katechesis senses.informational says 'often'. The cited Contra Celsum III.51 (anf04 lines 44833-44868) describes private testing and two classes of candidates but gives no length, so 'years of your life' as the rule is not supported by the source."
+  },
+  {
+   "answer_words": "For those who could read and argue, the school asked still more: the student Gregory said his teacher kindled love in him over years of study.",
+   "source_words": "What is well attested is the teachers and students - whether it was a formal school is disputed.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.catechetical-school lexicon flag. 'The school' presents a disputed institution as settled. Gregory's account is not in any cited record, and he studied with Origen at Caesarea, after Origen left Alexandria, so this is not evidence for the Alexandrian community's practice."
+  },
+  {
+   "answer_words": "We can tell you the cost was high enough that some among us failed it, and we brought them back.",
+   "source_words": "but not placing in any office or post of rank in the Church of God those who, after professing the Gospel, lapsed and fell.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Origen, Contra Celsum III.51 (anf04 lines 44833-44868), together with alx.dw.church-failure ('the community fought bitterly'). The restoration came only after struggle, with a longer interval and a bar from office, and 'we brought them back' smooths both over."
+  }
+ ]
+}

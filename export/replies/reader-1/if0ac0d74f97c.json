@@ -1,0 +1,59 @@
+{
+ "item_id": "if0ac0d74f97c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Justin's names and claim match First Apology 46, but 'even after baptism' misplaces Didache 6:1, which sits inside the teaching given before baptism."},
+  "contextual_integrity": {"score": 1, "reason": "The Didache's moral instruction to candidates for baptism is used as if it were a ruling on the fate of outsiders, and Justin's own contrast clause is left out."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Born before Christ or not' stretches Justin's argument, which concerns those who lived before Christ."},
+  "answers_the_question": {"score": 2, "reason": "It answers directly, with the world's two unreconciled positions."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Justin's view and one community's manual are kept distinct, and the tension between them is shown rather than resolved."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking, with good images such as 'sharp edge' and 'wide reach'."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly how far the teaching reached and that the record does not settle the case of those who never heard of Christ."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, owning both positions as 'ours'."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well to a deep question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Didache' is named without any explanation of what it is."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The Didache warns the reader not to be led astray from this way even after baptism",
+   "source_words": "Having first said all these things, baptize into the name of the Father, and of the Son, and of the Holy Spirit, in living water (Didache 7:1) / Chapter 6 begins by warning the reader not to be led astray from this way.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance. Didache 6:1 closes the Two Ways teaching that 7:1 says comes before baptism, so it is not a warning given after baptism. The record's own 'keeps the choice open afterwards. Chapter 6 begins...' blurs this, so the reading note shares the error."
+  },
+  {
+   "answer_words": "Justin's reach is wide; the Two Ways teaching is a sharp edge.",
+   "source_words": "The way of life, then, is this: First, thou shalt love God who made thee; second, thy neighbour as thyself",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 1 (anf07 12696-12904) is moral instruction to people preparing for baptism, not a statement about the eternal fate of non-Christians. pahc.witness.outside-our-community makes the same move, so the reading note shares the error."
+  },
+  {
+   "answer_words": "was, in a real sense, already a Christian, born before Christ or not.",
+   "source_words": "as though all men who were born before Him were irresponsible--let let us anticipate and solve the difficulty. ... So that even they who lived before Christ",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 46 (anf01 15674-15706): the argument answers a charge about those born before Christ. 'Or not' widens it to later pagans. The phrase is copied from pahc.witness.outside-our-community text, and that record's own positions say only 'born before Christ'."
+  },
+  {
+   "answer_words": "One of us, Justin, argued that anyone who lived reasonably - Socrates among the Greeks, Abraham and others you might not expect him to name together - was, in a real sense, already a Christian",
+   "source_words": "So that even they who lived before Christ, and lived without reason, were wicked and hostile to Christ, and slew those who lived reasonably.",
+   "type": "other: omits the author's own contrast",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "First Apology 46 (anf01 15674-15706). Justin's passage has its own sharp edge, which the answer drops when it sets 'Justin's reach' against the Two Ways."
+  },
+  {
+   "answer_words": "The Didache warns the reader",
+   "source_words": "The Teaching of the Twelve Apostles",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The answer never says what the Didache is. It is the 'Teaching of the Twelve Apostles', a community manual."
+  }
+ ]
+}

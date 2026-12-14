@@ -1,0 +1,59 @@
+{
+ "item_id": "i04d19d219418",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Didache paraphrase matches chapter 1 ('two ways, one of life and one of death', love God, neighbour, the negative golden rule), and the Marcion statements are correctly framed as his opponents' account, though the Irenaeus passage supplied is Book I ch. 1, not ch. 27, so they cannot be checked against the supplied text."},
+  "contextual_integrity": {"score": 1, "reason": "The Two Ways paragraph appears with no link to anything unsettling, so the Didache's catechetical teaching is dropped in loosely, without the contrast with 'difficult narrative' that gave it a point in the record."},
+  "interpretive_fidelity": {"score": 1, "reason": "The scripture material is carefully bounded, but the closing claims that 'our record does not say' whether anyone was unsettled by leadership, and that 'the people who actually wrote are the ones who already led', go beyond the record and, on leadership, conflict with the world's own term records."},
+  "answers_the_question": {"score": 1, "reason": "The visitor asked about the community's own life, and the answer turns, unannounced, to troubling scriptures and catechesis before conceding in the last paragraph that the record is silent."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Marcion is kept apart from 'us' and the Didache is limited to one community, but the closing sweep treats all the world's writers as one class of leaders."},
+  "natural_and_engaging": {"score": 1, "reason": "It is honest, but leans on caveats ('We should say plainly', 'at least as his enemies tell it', 'We cannot promise you') and gives little of the world's own imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "The uncertainty about Marcion and the Didache's reach is stated well, but the silence on leadership and the table is overstated, since the world's own records describe the overseer question as 'still being argued'."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but much of it is talk about the surviving record ('our record does not say', 'never made it onto the page') rather than from inside the community's life."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect: two paragraphs answer an adjacent question before the actual question is addressed."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout, with Marcion and the Two Ways each introduced in terms an ordinary adult can follow."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "None of us wrote down feeling troubled by the harder parts of the older scriptures - that is simply not something that survives from us in our own words.",
+   "source_words": "This world's voices left no word of being troubled by hard scriptures (use_note.means of pahc.witness.hard-texts, a record about the hard-texts question)",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Question: 'Was there a part of your own community's life that unsettled you?' The answer reproduces, almost word for word, a record written for a different question (troubling scriptures) without saying it has narrowed the question, so its first two paragraphs answer an adjacent question."
+  },
+  {
+   "answer_words": "In at least one of our own communities, a new member was taught through the Two Ways. The teaching was direct: two ways lie open, love God, love your neighbor, do not do to another what you would not want done to you.",
+   "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways. 2. The way of life, then, is this: First, thou shalt love God who made thee; second, thy neighbour as thyself",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Didache 1.1-2 (anf07 lines 12696-12904). The paraphrase is accurate. In the record it served as a contrast with 'difficult narrative'. Here it has no stated bearing on what unsettled anyone, and it drops the 'life and death' framing that gives the teaching its weight."
+  },
+  {
+   "answer_words": "Whether any of us was unsettled by our own life - by how we gathered, by who led us, by the thanksgiving meal itself - our record does not say.",
+   "source_words": "Whether every church should have one such man, or the elders should share that trust, was still being argued. (pahc.term.episkopos plain_meaning); Whether it names the thanksgiving itself, a separate meal, or something else again is not settled. (pahc.term.agape-label)",
+   "type": "other: uncertainty overstated / documented tension hedged away",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The world's own term records (lexicon_risk_flags) say that who led the community was a live dispute in this window. The answer says the record is silent on whether anyone was unsettled by 'who led us', which hides a documented internal tension that directly answers the question."
+  },
+  {
+   "answer_words": "The people who actually wrote are the ones who already led.",
+   "source_words": "ministrae (Pliny's word, not the community's own) ... The Latin word a Roman governor used for two enslaved women he had tortured. ... No one wrote down what the women called themselves.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No cited record or passage supports this generalization about the world's writers. The world's evidence includes an outside Roman governor (Pliny) and the anonymous Didache, so 'the ones who already led' is an unsupported sweep."
+  },
+  {
+   "answer_words": "one teacher near us, Marcion, is remembered by his own opponents as finding the God of those older writings harsh and self-contradictory. He is said to have cut apart the Gospel of Luke and Paul's own letters over it.",
+   "source_words": "Chapter I.—Absurd ideas of the disciples of Valentinus as to the origin, name, order, and conjugal productions of their fancied Æons",
+   "type": "other: claim not checkable against the supplied passage",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Irenaeus passage supplied for locus 'Book I, ch. 27' is actually Book I ch. 1 (anf01 lines 29912-30020, on Valentinian Aeons), so the Marcion claim cannot be checked here. It is consistent with Adv. Haer. I.27 as generally known. This is a passage-resolution defect, not a demonstrated error in the answer."
+  }
+ ]
+}

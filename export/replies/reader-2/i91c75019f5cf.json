@@ -1,0 +1,121 @@
+{
+ "item_id": "i91c75019f5cf",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Athanasius rendering and the Clement and Origen points match their records, but the opening claim that 'our teachers' said God's fire heals has no support in any cited record or passage."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's Quis Dives line is stripped of its audience (the prosperous), and Athanasius's argument that death is now despised is set into a question about outsiders' fate, which it does not address."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Several claims go past the records: an internal community dispute over whether healing reaches all, resurrection-as-reversal as the whole world's view, and a link between the bread and cup and 'a depth known from inside'."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The question gets a brief nod at the start and the end, but most of the answer is about the fall, faith and works, formation stages and unrelated tensions rather than the fate of those outside."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It names internal tensions, but it turns Athanasius's account of resurrection and the literate circle's formation stages into what 'we held' as a whole community."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It has some of the world's own imagery (physician over judge), but long stretches run as a recital of records ('We held... We held... we held')."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It rightly says there is no settled map and that the faith-alone quarrel came later, but it states 'his fire heals' as settled teaching and claims a community dispute the records do not show."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world in its own terms (Logos, physician, rule of faith, martyrs)."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "A long lecture that drifts through topics the visitor did not ask about and only flags its return with 'As for your specific question'."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Logos, catechesis, rule of faith and Nicaea are used without explanation, though most sentences are plain."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "But our teachers said something about God's severity that set us apart from the harder voices. They said his fire heals.",
+   "source_words": "Our teachers spoke of inherited death and weakness... The doctor's imagery outweighed the courtroom's. (alx.dw.original-sin); apokatastasis: 'Origen's hope that in the end all may be brought back to God. He raised it as an open question, and how firmly he held it cannot be fixed.'",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or source passage speaks of healing fire or of 'harder voices'. The nearest material, the apokatastasis lexicon flag, makes the hope Origen's own and an open question, not a settled teaching of 'our teachers'."
+  },
+  {
+   "answer_words": "He also said that trusting you will be saved does not itself save you - you must love God and your neighbor and do the Father's will.",
+   "source_words": "Let it teach the prosperous that they are not to neglect their own salvation... nor is by any means saved by trusting and believing that he shall be saved",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Quis Dives Salvetur 27, anf02 lines 56873-56880: the sentence is addressed to the rich man. The record's own statement keeps this ('He also told the rich...'). The answer turns it into a general rule for 'you'."
+  },
+  {
+   "answer_words": "And we held that death had been reversed - not the body left behind, but the body truly transformed.",
+   "source_words": "Anastasis meant the reversal of death in both soul and body, begun by the Logos entering human nature, in Athanasius's account... this claim is sourced to Athanasius alone, and the Clement side is left thin/unsupported",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.anastasis use_note.means and senses.evidential (years 318-373; named-not-rechecked). The answer presents it as the whole community's view."
+  },
+  {
+   "answer_words": "Whether that healing reaches all, or only some, we disputed among ourselves. And the dispute stayed open.",
+   "source_words": "He raised it as an open question, and how firmly he held it cannot be fixed.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record documents a dispute among the community over universal restoration. The apokatastasis lexicon flag describes one teacher's open question, not a recorded quarrel."
+  },
+  {
+   "answer_words": "We held that formation was a real turning of the whole person toward that share, done step by step: catechesis, purification, illumination, knowledge, wisdom.",
+   "source_words": "This is the primary gravity only for the part of the community that literate sources attest. Whether it is primary for the whole community is left open.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.gravity.soul-transformation description and use_note.not_for ('claiming it is Primary for the whole community'). The answer gives the literate circle's staged path as what 'we held'."
+  },
+  {
+   "answer_words": "The bread and the cup were not puzzles to solve but a depth known from inside.",
+   "source_words": "Clement treats mystery as the movement from surface to depth in both Scripture and formation (alx.term.mysterion); Clement read the bread as the Word's flesh, nourishing believers toward immortality, and gave no account of how (alx.term.eucharistia)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The mysterion record concerns Scripture and formation, not the eucharist, and the sentence has no bearing on the question about outsiders."
+  },
+  {
+   "answer_words": "The tradition also held tensions it did not resolve. One was between the speculative freedom our teachers claimed - Origen's daring to explore what Scripture leaves open - and the boundaries the community drew, first in the rule of faith, then at Nicaea.",
+   "source_words": "What did your community hold about the eternal fate of those outside it? (question)",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "This paragraph, the martyr/contemplative tension, the formation stages and the apostolic-deposit paragraph do not address the fate of outsiders. The answer itself has to signal its return with 'As for your specific question about eternal fate'."
+  },
+  {
+   "answer_words": "The quarrel over whether faith alone saves came later than our time, and we cannot say which side we would have taken.",
+   "source_words": "The quarrel over \"saved by faith alone\" came later. We cannot say whether we would have taken a side in it.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.limit.faith-alone-later-frame statement and use_note.not_for ('a claim about whether these teachers would accept the later doctrine'). 'Which side' assumes they would have taken one, where the record leaves open whether they would have taken a side at all."
+  },
+  {
+   "answer_words": "[reading note, historians_conclude] The construction lexicon holds resurrection as reversal, not resuscitation, with the body sharing in it.",
+   "source_words": "historians_conclude: Build/worlds/alx/Lexicon-Chunks/alexlex019_resurrection.md, Key Sources note; alx.term.anastasis verification_state: named-not-rechecked",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: in the project-authored reading note, the 'historians conclude' slot is filled with the project's own lexicon rather than any historian, and it is rated Widely Accepted, though the underlying term record is named-not-rechecked."
+  }
+ ]
+}

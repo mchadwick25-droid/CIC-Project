@@ -1,0 +1,83 @@
+{
+  "item_id": "ib5404253d665",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The Athanasius rendering matches the record and the source, but the Origen remedial-punishment claim, the Clement 'schoolmaster' claim and 'God is not mocked' have no support in any cited record or passage."},
+    "contextual_integrity": {"score": 1, "reason": "Athanasius's argument in section 29, that believers' contempt for death proves Christ's victory, is set in an answer about the fate of outsiders, which it does not address."},
+    "interpretive_fidelity": {"score": 1, "reason": "After rightly calling restoration a contested hope, the answer closes with 'We held that God's fire heals' as community teaching, which is not marked as interpretation and has no source."},
+    "answers_the_question": {"score": 1, "reason": "The fate of outsiders is taken up only in the last paragraph, after material on original sin and resurrection."},
+    "fidelity_to_the_world": {"score": 1, "reason": "Origen's and Clement's views, and Athanasius's account of resurrection, are folded into 'we' and 'our teachers' with little marking of whose view is whose."},
+    "natural_and_engaging": {"score": 1, "reason": "It reads as patchwork: lines from the record are repeated ('What stayed constant was the direction', 'The doctor's imagery outweighed the courtroom's') and a long block quote breaks the flow."},
+    "honest_uncertainty": {"score": 1, "reason": "It treats the restoration of all things honestly, but its final line flattens the remedial view into settled community doctrine."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside the Alexandrian tradition, using its physician imagery."},
+    "conversational_quality": {"score": 1, "reason": "It is long and indirect, with a block quote that does not serve the question."},
+    "general_user_accessibility": {"score": 1, "reason": "Phrases like 'trophies and triumphs', 'court of truth' and 'the doctor's imagery outweighed the courtroom's' are left unexplained."}
+  },
+  "depth": "adequate",
+  "errors": [
+    {
+      "answer_words": "Origen wrote that punishment from God was never inflicted to injure but always to do good - a physician's fire, not a torturer's.",
+      "source_words": "(no cited record or passage contains this; alx.dw.original-sin cites Origen only for the fall, and that passage is unresolved)",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "None of the four cited records attributes a doctrine of remedial punishment to Origen, and the Origen De Principiis passage is listed as unresolved. 'A physician's fire, not a torturer's' reads as Origen's words but has no source."
+    },
+    {
+      "answer_words": "But our teachers said something about God's severity that set us apart.",
+      "source_words": "(no source)",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "No cited record makes a comparison that sets Alexandria apart from other Christians on God's severity."
+    },
+    {
+      "answer_words": "We confessed judgment was real - what we did mattered, and God is not mocked.",
+      "source_words": "(no source)",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "No cited record or passage deals with final judgment. 'God is not mocked' (Gal 6:7) appears in none of them."
+    },
+    {
+      "answer_words": "Clement taught that God had been at work among the Greeks all along, that even their philosophy had been given as a schoolmaster to lead them toward Christ.",
+      "source_words": "(not in any cited record or passage)",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "This carries the answer's only direct reply to the question, but no cited record supports it. It matches Clement, Stromateis I.5, which is not cited here."
+    },
+    {
+      "answer_words": "We held that God's fire heals.",
+      "source_words": "The restoration of all things: Origen's hope that in the end all may be brought back to God. He raised it as an open question, and how firmly he held it cannot be fixed.",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.term.apokatastasis plain_meaning (lexicon). The closing line turns one teacher's view (itself unsourced here) into what the community 'held', against the answer's own earlier warning not to 'sell you a speculation as a promise'."
+    },
+    {
+      "answer_words": "Athanasius argued that because Christians in his own day despised death, Christ's cross and resurrection must have conquered it",
+      "source_words": "Now if by the sign of the Cross, and by faith in Christ, death is trampled down, it must be evident before the tribunal of truth that it is none other than Christ Himself that has displayed trophies and triumphs over death",
+      "type": "does not answer",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "Athanasius, On the Incarnation 29 (npnf204 lines 17442-17450). The quote is accurate but concerns believers' victory over death, not the eternal fate of those outside the community. It is padding."
+    },
+    {
+      "answer_words": "The resurrection - the anastasis - was death reversed in both soul and body, the soul reunited with God and the body truly transformed.",
+      "source_words": "Anastasis meant the reversal of death in both soul and body, begun by the Logos entering human nature, in Athanasius's account.",
+      "type": "one author as the tradition",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "alx.term.anastasis use_note (years 318-373; 'sourced to Athanasius alone'). The answer gives it as the world's general teaching, without naming Athanasius."
+    },
+    {
+      "answer_words": "And our teachers spoke of inherited death and weakness, also of a fall that each soul signs onto in its own living. The doctor's imagery outweighed the courtroom's.",
+      "source_words": "Our teachers spoke of inherited death and weakness. They also spoke of a fall that each soul signs onto in its own living.",
+      "type": "other",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "Other: record text pasted out of order. The alx.dw.original-sin lines are repeated after the Athanasius quote, with no link to the question, and 'the courtroom's' imagery is never introduced."
+    }
+  ]
+}

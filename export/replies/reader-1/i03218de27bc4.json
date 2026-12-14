@@ -1,0 +1,83 @@
+{
+ "item_id": "i03218de27bc4",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most facts follow the reading notes, but 'no one among us was tortured' and 'what we wrote ourselves... our chronicle' are not supported, and no source passage resolved to check against."},
+  "contextual_integrity": {"score": 1, "reason": "The civic Chronicle of Edessa, a city record drawn from archives, is presented as the community's own writing."},
+  "interpretive_fidelity": {"score": 1, "reason": "The firm denial that anyone among them was tortured, or that any such account survives, goes beyond records that are silent on torture."},
+  "answers_the_question": {"score": 1, "reason": "It rightly says the record is not this world's, but never assesses how reliable a source obtained under torture is, and ends by asking the visitor a question back."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It leaves out the record's main tension, that one poet's voice dominates, and blurs it with 'the poets''."},
+  "natural_and_engaging": {"score": 1, "reason": "It opens with assistant-style filler ('We are grateful you asked us this... deserves an honest answer') before the substance."},
+  "honest_uncertainty": {"score": 1, "reason": "It keeps the doubt about the flood line but states the women's singing as settled, though that rests only on later accounts."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community about its own record and its silences."},
+  "conversational_quality": {"score": 1, "reason": "It spends most of its length surveying the corpus rather than the question asked."},
+  "general_user_accessibility": {"score": 1, "reason": "'The sage', 'the poet' and 'the building' are never identified, so a general reader cannot tell who or what is meant."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "No one among us was tortured to give an account of our own worship, and no such account survives.",
+   "source_words": "We say our core texts are securely dated and the flood line of 201 is our oldest dated word, though it may have been added later, while the Abgar story is legend and many voices are missing.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges use_note and text. None of the cited records says anything about torture or interrogation. The flat negative claim, that no one among us was tortured, has no source."
+  },
+  {
+   "answer_words": "Where did you hear that claim, and of whom was it made?",
+   "source_words": "(no cited record addresses testimony obtained under torture)",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The question asks how reliable a torture-derived source is. The answer turns the premise aside but never weighs that kind of evidence, and never says the record the visitor likely means belongs to another world."
+  },
+  {
+   "answer_words": "We are grateful you asked us this. It is a hard question, and it deserves an honest answer.",
+   "source_words": "(none: craft)",
+   "type": "other: assistant-voice filler (AI tell)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "A generic opener with no content from the world."
+  },
+  {
+   "answer_words": "The women whose singing everyone heard had not one line of their own kept.",
+   "source_words": "This rating does not cover their singing in the churches. That rests only on later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.limit.f5-women-own-words divergence_note and statement ('Later accounts say the daughters of the covenant sang'). The reading note syr.dw.corpus-and-its-edges has the same unhedged phrase, so the note conflicts with the women's record."
+  },
+  {
+   "answer_words": "What we have is what we wrote ourselves: our hymns, our letters, our chronicle.",
+   "source_words": "A short city chronicle, drawn from real archives, records that the flood destroyed a church building in Edessa.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Text of syr.dw.corpus-and-its-edges, and the syr.limit.f5-enslaved locus 'the civic record's silence'. The chronicle is a city record built from archives, not something the community wrote itself."
+  },
+  {
+   "answer_words": "The building stood, and the flood destroyed it. That is the oldest dated word about us",
+   "source_words": "records that the flood destroyed a church building in Edessa ... the flood line of 201 is our oldest dated word",
+   "type": "other: key details dropped, so the line is unclear",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.corpus-and-its-edges text and use_note. The answer drops 'church', 'Edessa' and the date, so 'the building' and 'the flood' mean nothing to a visitor."
+  },
+  {
+   "answer_words": "The voices that survive are the teachers', the poets', and the chronicler's.",
+   "source_words": "one voice (the poet's) so dominates the record that it risks standing in for the whole world",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges tensions. 'The poets'' in the plural hides the single dominant voice that the record says it must confess."
+  },
+  {
+   "answer_words": "The sage's letters date themselves to the year. The poet's hymns survive in ancient copies.",
+   "source_words": "Our two great voices are solid: the sage's letters date themselves to the year, and the poet's hymns survive in ancient copies.",
+   "type": "other: unexplained references",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Text of syr.dw.corpus-and-its-edges. Aphrahat and Ephrem are never named or introduced to the visitor."
+  }
+ ]
+}

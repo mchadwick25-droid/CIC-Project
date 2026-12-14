@@ -1,0 +1,35 @@
+{
+ "item_id": "i10859cf07408",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Every claim matches the cited records and the supplied passages from 1 Clement and Justin, including the anonymous Roman letter and the blameless presbyters."},
+  "contextual_integrity": {"score": 2, "reason": "1 Clement is used as one church's letter to another, and no jurisdiction is read into it."},
+  "interpretive_fidelity": {"score": 2, "reason": "It stays within what the records carry and marks clearly where the evidence stops: Corinth's reply and the outcome are lost."},
+  "answers_the_question": {"score": 1, "reason": "It answers the evidence half well, but on 'who settled it' it does not say how the dispute over Christ's flesh was handled or what the gatherings in Asia decided."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Rome's account apart from Corinth's lost side and does not invent councils."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking, plainly and without disclaimers."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the outcome at Corinth is unknown and that only one side survives."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world, about its own letters and quarrels."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a two-part question that needs some depth."},
+  "general_user_accessibility": {"score": 2, "reason": "It is plain throughout, and 'council of elders' comes before 'presbyters', so the later word can be followed."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Rome wrote a long one to Corinth when Corinth removed some of its own presbyters.",
+   "source_words": "we feel that we have been somewhat tardy in turning our attention to the points respecting which you consulted us; [Note the fact that the Corinthians asked this of their brethren ...] (1 Clement 1)",
+   "type": "other: a project reading note conflicts with the vendored source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement ch. 1 (anf01 lines 514-553). The answer itself is accurate, but the reading notes behind it describe the letter as 'an unrequested letter' (pahc.story.first-clement-corinthian-dispute modern_contrast) and as 'sent to correct another church's decision from outside' (pahc.witness.our-own-failures positions). The vendored translation says Corinth consulted Rome. The Greek is debated, but the record should not call the letter unrequested without marking that."
+  },
+  {
+   "answer_words": "But that gathering was about whether to receive a movement. It was not about settling what God is.",
+   "source_words": "churches in Asia did meet, often and in many places, over a new movement of prophecy among them - but that was a decision about whether to receive a movement (pahc.witness.god-and-argument positions)",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked who settled disagreements. The record calls these gatherings in Asia 'a decision', which makes them the world's clearest case of disputes being settled by assembly, but the answer does not say what they decided. It is equally silent on how the dispute over whether Christ truly suffered was handled. The anti-Montanist and Ignatius passages were not resolved."
+  }
+ ]
+}

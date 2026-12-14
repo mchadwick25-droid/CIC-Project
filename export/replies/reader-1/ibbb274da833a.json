@@ -1,0 +1,75 @@
+{
+ "item_id": "ibbb274da833a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "'God the Word' in Clement and Origen and the Athanasius quotation check out, but the sun image goes against the cited Origen passage."},
+  "contextual_integrity": {"score": 1, "reason": "The light image is drawn from a passage that explicitly denies God's light resembles the sun's, and the 'from the beginning' baptismal formula is supported only by a text from c. 369."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Before Nicaea settled the matter' and the flat 'not lesser gods, and not created things' claim more than the sources allow, though the answer does mark the later doctrine of the Trinity as beyond its time."},
+  "answers_the_question": {"score": 2, "reason": "It addresses the Son's divinity and his relation to Father and Spirit directly, through the worship, the baptismal formula and homoousios."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Clement, Origen, Arius and Athanasius are kept distinct, and the development is told as development."},
+  "natural_and_engaging": {"score": 2, "reason": "It is vivid and in the world's own voice, with the 'work and wound' line and the image of God as teacher."},
+  "honest_uncertainty": {"score": 1, "reason": "It names subordinationist-sounding language, but then says Nicaea 'settled the matter', when the conflict went on for decades."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the Alexandrian tradition's worship and convictions."},
+  "conversational_quality": {"score": 1, "reason": "The closing paragraph on light and God as teacher is padding that does not serve the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Subordinationist' is used without explanation."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "God is known the way light is known - you do not stare at the sun; you see everything else by it.",
+   "source_words": "Because He is called light, shall He be supposed to have any resemblance to the light of the sun? Or how should there be the slightest ground for imagining, that from that corporeal light any one could derive the cause of knowledge",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, De Principiis I.1, anf04 lines 22643-22984; the cited passage denies the sun analogy (the same image sits in the project record alx.dw.god text)"
+  },
+  {
+   "answer_words": "before Nicaea settled the matter",
+   "source_words": "those who put forward a host of synods held concerning the Faith, at Ariminum, at Sirmium, in Isauria, in Thrace, those in Constantinople, and the many irregular ones in Antioch",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Athanasius, Ad Afros, npnf204 line 60954 shows Nicaea still contested c. 369; the answer itself calls the wording 'the work, and the wound, of our last years'"
+  },
+  {
+   "answer_words": "his Word and his Spirit are his own - not lesser gods, and not created things.",
+   "source_words": "pre-Nicene subordinationist-sounding language vs the Nicene settlement - the world's own development, told as development",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.was-jesus-god tensions and not_for; offered as what 'we believed' across 180-254, which sits uneasily with Origen's subordinating language (the answer's own later caveat partly repairs this)"
+  },
+  {
+   "answer_words": "sounds subordinationist to ears trained on what came after",
+   "source_words": "(no explanation of the term in the answer)",
+   "type": "other: unexplained technical term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Accessibility standard: terms explained before use"
+  },
+  {
+   "answer_words": "Our deepest habit was to speak of God as a teacher. The whole creation is his school, and scripture is his main lesson. The slow healing of a soul is his patient method.",
+   "source_words": "God's relation to the world is pedagogical: he teaches, through everything",
+   "type": "other: off-question padding",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.god positions; copied over from the record but does not bear on Jesus's divine status or relation to Father and Spirit"
+  },
+  {
+   "answer_words": "Reading note (setting): \"Athanasius, near the end of On the Incarnation of the Word, usually dated in or shortly before 318.\"",
+   "source_words": "§54. The Word Incarnate, as is the case with the Invisible God, is known to us by His works. (the passage gives no date)",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Project-authored reading card on alx.quote.athanasius-made-god; the date of On the Incarnation is disputed (c. 318 against c. 335-337), and 'usually' presents one side as settled"
+  },
+  {
+   "answer_words": "Reading note (reads_differently_today): \"The Greek word means sharing in God's life, as far as a creature can.\"",
+   "source_words": "θεοποιηθῶμεν ... In spite of the last mentioned passage, ‘God’ is far preferable as a rendering, in most places, to ‘gods,’",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf204 lines 18743-18744; the word means 'be made God / deified'; 'sharing in God's life' is a theological reading, not the word's meaning"
+  }
+ ]
+}

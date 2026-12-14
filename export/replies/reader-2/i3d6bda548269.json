@@ -1,0 +1,59 @@
+{
+ "item_id": "i3d6bda548269",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "'Beaten with rods' is invented: the records say only 'tortured' or 'examined under torture'. The answer also calls Pliny's letter 'the only outside account', where the record says 'the clearest'."},
+  "contextual_integrity": {"score": 1, "reason": "Paragraph two keeps Pliny's sequence right (informants first, then torture, then 'nothing but superstition'), but paragraph four loses it."},
+  "interpretive_fidelity": {"score": 0, "reason": "It suggests the worship details came from the tortured women, which the record's not_for forbids, and so it answers the reliability question on a premise the source does not support."},
+  "answers_the_question": {"score": 2, "reason": "It takes up reliability at once and stays on it."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Pliny's word, the community's silence and the women's lost voices distinct."},
+  "natural_and_engaging": {"score": 2, "reason": "It is direct and humane, with no hedging filler."},
+  "honest_uncertainty": {"score": 1, "reason": "It invents doubt about which informants supplied which details, although Pliny's report as given in the record separates them, and it overstates 'the only outside account'."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within ('We have no names for them. We have nothing they said.')."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, and the third paragraph restates the general point about torture."},
+  "general_user_accessibility": {"score": 1, "reason": "'Ministrae' is given as Pliny's word, but the answer never says what it means (women in some known service)."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Pliny ordered two enslaved women beaten with rods to make them speak",
+   "source_words": "pahc.limit.enslaved-voices locus: \"the two enslaved women called ministrae, examined under torture\"; pahc.witness.outsider-view text: \"He also had two enslaved women tortured to find out more.\"",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No cited record names the method of torture. The Pliny passage did not resolve (source_passages_unresolved), so 'beaten with rods' has no support."
+  },
+  {
+   "answer_words": "what he wrote down afterward is the only outside account we have of what one of our gatherings looked like",
+   "source_words": "pahc.witness.outsider-view use_note.means: \"The clearest outsider account is Pliny's report\"; tensions: \"the nearest thing this world has to an outsider's honest description\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The record says 'clearest' and 'nearest', not 'only'. The answer repeats the overclaim later: 'the one outside description we have'."
+  },
+  {
+   "answer_words": "We do not know which parts of his account came from the two women and which came from other informants he does not name.",
+   "source_words": "pahc.witness.outsider-view text: \"A Roman governor wrote down what he was told ... Later, he was told, we met again for a meal ... He also had two enslaved women tortured to find out more. ... He wrote that he found nothing but a depraved and immoderate superstition.\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The record's sequence ties the worship details to the people he questioned first. The torture came afterward and produced only the verdict of 'superstition'. The answer creates uncertainty that the record does not have."
+  },
+  {
+   "answer_words": "It only means the two women, under torture, either told him something close to what was real or told him what matched what he had already heard.",
+   "source_words": "pahc.witness.outsider-view not_for: \"a claim that the worship details came from the tortured ministrae\"",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "This sentence treats the dawn hymn, oath and meal as the women's testimony. That is exactly the use the record forbids. It also accepts the question's premise instead of correcting it: the worship description was not what the torture produced."
+  },
+  {
+   "answer_words": "fits with what our own writers say about themselves, in different words",
+   "source_words": "pahc.witness.outsider-view sources: only \"pahc.source.pliny-letters\"",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or passage gives the community's own description to compare with Pliny's. The corroboration is asserted without a source."
+  }
+ ]
+}

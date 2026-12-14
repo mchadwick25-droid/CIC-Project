@@ -1,0 +1,59 @@
+{
+ "item_id": "id9554fb5060b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The three weak points match the records, but Bagnall's cutoff is given as 'the 190s' rather than Demetrius's episcopate from 189, and 'Ignatius wrote them' is listed as beyond dispute."},
+  "contextual_integrity": {"score": 2, "reason": "The core cautions and the contested_claim are used for what they are, the world's own statement of its evidential weak points."},
+  "interpretive_fidelity": {"score": 1, "reason": "It overstates the Egypt dependency ('our boundary is wrong'), although the record says only the papyrological half would weaken and two independent lines would still stand."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and directly, separating what would survive from where a scholar would press."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ignatius's single-corpus voice distinct from the world's wider witness and says so plainly."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear and candid, but bookkeeping phrases like 'tag it to the record' make it read like an audit memo rather than a person talking."},
+  "honest_uncertainty": {"score": 1, "reason": "Dating and the Ignatius split are stated well, but Ignatius's authorship is first listed as secure, and the Egypt consequence is overstated."},
+  "world_embodiment": {"score": 1, "reason": "Much of it speaks from outside the world, about records, tags, 'traditional dates' and 'our boundary', more than as a member."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a deep question, with a clear three-part structure and a direct close."},
+  "general_user_accessibility": {"score": 1, "reason": "'Papyrological survey' and 'single-source dependency' are used without explanation."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Letters survive. Ignatius wrote them.",
+   "source_words": "all rest on one corpus whose dating and authenticity are a genuine three-way scholarly split (traditional c. 107-117; redated 130s-140s; pseudepigraphic 160-180). Never presented as settled if pressed.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.core.house-church caution 1. The answer lists Ignatius's authorship among things that 'would hold up easily', then later concedes 'Some doubt he is who he claims to be at all', which contradicts itself."
+  },
+  {
+   "answer_words": "If that argument is wrong, our boundary is wrong.",
+   "source_words": "the papyrological half of this exclusion's support would weaken - though the separate formation-logic distinction (Doc_01 SS8.2) and the Alexandrian tradition's own independently-dated later emergence (pahc.force.alexandria-emergence) would still stand on their own.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.contested.egypt-exclusion concedes and divergence_note ('The exclusion rests substantially, not entirely, on the papyrological silence argument alone')."
+  },
+  {
+   "answer_words": "which finds Egyptian Christian evidence essentially silent before the 190s",
+   "source_words": "which finds Egyptian Christian evidence essentially silent before Bishop Demetrius's episcopate (189-231 CE)",
+   "type": "other: date slip",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.egypt-exclusion claim. The record anchors the date to Demetrius's episcopate beginning in 189, not to a decade."
+  },
+  {
+   "answer_words": "Where we tell you what a text says, and tag it to the record it comes from, that would survive scrutiny.",
+   "source_words": "\"formation_confidence\": \"Inferential-Thin\"",
+   "type": "other: breaks world voice with system language, and overclaims",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.contested.egypt-exclusion confidence block. Being tied to a record does not make a claim secure, since some of the world's own records are rated Inferential-Thin or Contested. 'Tag it to the record' is the build's language, not a member's."
+  },
+  {
+   "answer_words": "We use the traditional dates because they are still defensible",
+   "source_words": "confidence must not borrow false certainty from tidy textbook dates",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.core.house-church caution 3. No cited record says the world adopts the traditional dates or calls them defensible."
+  }
+ ]
+}

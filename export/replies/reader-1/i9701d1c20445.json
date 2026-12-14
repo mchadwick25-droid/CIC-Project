@@ -1,0 +1,59 @@
+{
+ "item_id": "i9701d1c20445",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "No quotation is wrong, but the claim that the same practices were repeated in Antioch, Asia Minor and Rome has no support in any cited record and goes against the Didache-dating record."},
+  "contextual_integrity": {"score": 1, "reason": "The letter network is offered as evidence that rituals continued unchanged, although its own record says no link with shared worship is shown, and the Didache is treated as everyone's manual."},
+  "interpretive_fidelity": {"score": 1, "reason": "The answer marks the apostolic claim as an assertion, then undoes this with 'The chain we claimed is real' and 'we received these, we did not invent them'."},
+  "answers_the_question": {"score": 1, "reason": "The visitor asked for evidence, and the answer gives little: it leaves out the clearest evidence in the cited passage, 1 Clement 42's chain from Christ to the apostles to those they appointed."},
+  "fidelity_to_the_world": {"score": 1, "reason": "One community's manual (the Didache) and its Two Ways teaching before baptism are spoken of as the whole world's practice, which the record forbids."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful member speaking plainly, with the world's own images of handing-on and letters between churches."},
+  "honest_uncertainty": {"score": 1, "reason": "The open question of when the Didache was dated and who wrote it is stated well, but the continuity of practice is then partly settled by assertion."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's conviction that its practice is apostolic."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a probing question, and it is direct."},
+  "general_user_accessibility": {"score": 1, "reason": "'The teaching of the Two Ways' is used without explaining what it is."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "the same practices repeated in Antioch, in Asia Minor, in Rome",
+   "source_words": "it reads as one community's own manual, with no evidence Rome or Asia Minor knew or used it, and must never be generalized to network-wide catechetical practice regardless of exactly when it was composed. / No link is shown with boundary-drawing or with shared worship.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.contested.didache-dating, concedes; pahc.gravity.translocal-network, description (third paragraph)"
+  },
+  {
+   "answer_words": "The chain we claimed is real.",
+   "source_words": "not_for: proof that this world's practices trace unbroken to the apostles / This world cannot prove its practices trace unbroken to the apostles the way a chain of custody could - what it has is its own claim to that continuity",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.apostolic-practice, use_note.not_for and tensions"
+  },
+  {
+   "answer_words": "Our shared meal, our thanksgiving over bread and cup - we received these, we did not invent them.",
+   "source_words": "none of this world's own voices offers independent proof beyond its own assertion of continuity",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.apostolic-practice, divergence_note; no cited source covers how the meal began"
+  },
+  {
+   "answer_words": "The teaching of the Two Ways that we gave before baptism may go back earlier than our own time.",
+   "source_words": "not_for: the Didache as practice across the whole network",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.didache-dating, use_note.not_for and concedes"
+  },
+  {
+   "answer_words": "teachers appointing others",
+   "source_words": "And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, ... to be bishops and deacons of those who should afterwards believe.",
+   "type": "other: loose paraphrase (the apostles appointed bishops and deacons, not teachers appointing others)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement XLII, anf01 lines 1840-1870"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "item_id": "i7f7a18685bff",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The seed argument matches Aphrahat's Demonstration VIII, but the answer says Abgar 'received a letter back' while attributing that to 'our own story', where the Doctrine of Addai's reply is spoken to Hannan; only Eusebius's shorter version gives a letter."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's seed argument is used as it works in its own setting, an answer to doubters about how the dead rise, and the Abgar story is kept in its place as a founding legend."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claims about the Law and the Prophets and about the whole community's view of the resurrection as a pledge rest on passages that could not be located, so they stretch past what the shown sources can bear."},
+  "answers_the_question": {"score": 1, "reason": "It names the sources early (the harmony, the Law and the Prophets, preaching), but on 'by what path' it gives only the legend and 'preaching received', with nothing on how the harmony itself reached them."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps Edessa and the Persian side apart, but turns one author's image (Ephrem's resurrection as pledge) into what 'the whole community staked itself on'."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images: the Gospel of the Mixed, the seed and Sheol giving back its dead."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that no living eyewitness is claimed, that the Abgar story is legend and was written down late, and that their certainty rested on trust."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's own way of knowing, received witness tested in living and dying, not as an outside description."},
+  "conversational_quality": {"score": 2, "reason": "Three paragraphs suit a two-part historical question, and none of it reads as a lecture."},
+  "general_user_accessibility": {"score": 1, "reason": "'Our own sage', 'the Apostle', 'Sheol' and 'the Persian side' are all left unexplained for an ordinary reader."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "That story says King Abgar wrote to Jesus and received a letter back",
+   "source_words": "But he did not at that time comply with his request; yet he deemed him worthy of a personal letter (Eusebius I.13); the record's own telling says only 'Jesus answered, the story says'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: two versions of the legend are merged. The written reply belongs to Eusebius, HE I.13 (npnf201 lines 9436-9793). In the Doctrine of Addai, which the answer calls 'our own story', the reply is spoken to Hannan. The shown excerpt (addai_doctrine-of-addai.txt lines 18-274) is cut off before that point."
+  },
+  {
+   "answer_words": "And the whole community staked itself on the risen Lord as the pledge that Sheol gives back its dead.",
+   "source_words": "syr.source.ephrem-three-homilies - passage not located: the locus and the record's words did not resolve in the vendored text",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The only cited source for this is Ephrem's On Our Lord, and its passage could not be located. One author's image is made into the stance of 'the whole community'."
+  },
+  {
+   "answer_words": "Alongside it stood the Law and the Prophets, read as one long promise pointing to him.",
+   "source_words": "locus 'I (the foundation)' of Aphrahat; the resolved passage shows only Demonstration VIII on the resurrection",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No shown passage supports this reading of the Law and the Prophets. The Aphrahat excerpt (npnf213 lines 26376-26851) covers only Demonstration VIII."
+  },
+  {
+   "answer_words": "Our own sage answers the doubter with the Apostle's picture of the seed",
+   "source_words": "Aphrahat the Persian Sage ... hear that which the blessed Apostle said when he was instructing a foolish man like thee",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained references. Neither Aphrahat nor Paul is named, so a general reader cannot tell who 'our own sage' or 'the Apostle' is (npnf213 lines 26376-26851)."
+  }
+ ]
+}

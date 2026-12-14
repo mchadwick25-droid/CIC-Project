@@ -1,0 +1,59 @@
+{
+ "item_id": "i6ef2b430fbf6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The facts about the c. 200 close, the single-bishop trend, and the unresolved split over leadership match the world_core and doctrinal_witness records."},
+  "contextual_integrity": {"score": 1, "reason": "It says this world never answered its own question of authority, although the cited 1 Clement 42 is itself an answer (the apostles appointing bishops and deacons for those who would believe later)."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Not a continuation' and claims about every present-day church go beyond records that speak only of this world closing into the next."},
+  "answers_the_question": {"score": 2, "reason": "It says 'No' first and then explains why."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It shows the split between one bishop and a council of elders, but flattens the world's own early succession argument (Rome's letter to Corinth) into 'We did not' answer it."},
+  "natural_and_engaging": {"score": 1, "reason": "Long phrases lifted from the record ('ecology', 'generative problem', 'the shape of belonging') make it stiff and analytic."},
+  "honest_uncertainty": {"score": 1, "reason": "Continuity between early and later churches is itself contested, yet rupture is stated as settled, and the 'directional, not universal' qualifier on the c. 200 close is dropped."},
+  "world_embodiment": {"score": 1, "reason": "Much of it describes the world from outside, as 'our world's own way' and 'our own ecology', rather than as a member speaking."},
+  "conversational_quality": {"score": 2, "reason": "It is reasonably sized for the question and direct."},
+  "general_user_accessibility": {"score": 1, "reason": "'Succession-arguing mode of teaching', 'ecology' and 'generative problem' are unexplained jargon, and one sentence is ungrammatical."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "What came after us was not a continuation. It was the settling of what we had left unsettled.",
+   "source_words": "never monepiscopacy-as-settled, which belongs to the world this one closes into",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.core.house-church caution 2 and horizon ('The c. 200 close is directional, not universal'). The records describe this world closing into its successor, not a rupture with it. Whether later churches continue it is a contested question, and the answer states rupture as fact."
+  },
+  {
+   "answer_words": "Every present-day church inherits something from the world that came after us and closed what we left open. None continues our own ecology as we actually lived it",
+   "source_words": "the closed canon, church councils, the systematic treatise mode (Irenaeus, Tertullian), and every later office and denomination are unknown to this world's own voices",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.core.house-church caution 10. No cited record supports a sweeping verdict on every present-day church."
+  },
+  {
+   "answer_words": "That generative problem - how to keep unity, teaching, and legitimate authority once the people who walked with Jesus are gone - was our own question. Later generations answered it. We did not.",
+   "source_words": "And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement XLII (anf01 lines 1840-1870). This world's own letter answers the question with apostolic appointment, and Ignatius answers it another way. The record's point is that the answers did not converge, not that none was given."
+  },
+  {
+   "answer_words": "That marks the close of our world's own way of arguing, holding, and re-enacting the unresolved questions that was itself the shape of belonging.",
+   "source_words": "arguing, holding, and re-enacting the unresolved questions was itself the shape of belonging.",
+   "type": "other: record phrasing lifted into an ungrammatical, opaque sentence",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.core.house-church formation_logic."
+  },
+  {
+   "answer_words": "Our own way of holding our questions ended around the year 200.",
+   "source_words": "The c. 200 close is directional, not universal",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.core.house-church horizon."
+  }
+ ]
+}

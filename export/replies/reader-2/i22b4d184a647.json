@@ -1,0 +1,27 @@
+{
+  "item_id": "i22b4d184a647",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "Every fact (catholic as the whole church against the sects, Gnostic schools, Arian churches after 318, exclusion from communion, harder tools after Nicaea) matches the record, and Clement's naming of the followers of Basilides and Valentinus supports 'Gnostic schools'."},
+    "contextual_integrity": {"score": 2, "reason": "'Catholic' is kept in its own sense of wholeness and not read as a later denomination's name, as the record directs."},
+    "interpretive_fidelity": {"score": 2, "reason": "It declines to name an heir, exactly as the record's not_for and tension require."},
+    "answers_the_question": {"score": 2, "reason": "The first paragraph answers directly: we cannot say which present church, if any, carries our exact line."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It speaks for the world's own self-understanding and keeps its real boundaries with rivals in view without softening them."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads naturally, with a fitting image of one household before it broke into rooms."},
+    "honest_uncertainty": {"score": 2, "reason": "The limit of its horizon is stated plainly, neither overclaimed nor hedged into nothing."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside: what we belonged to, what we held, what we handed down."},
+    "conversational_quality": {"score": 2, "reason": "Its length suits the question, and the reply is direct and courteous."},
+    "general_user_accessibility": {"score": 1, "reason": "'Gnostic', 'Arian', 'Nicaea' and 'the rule of faith' are used without a gloss, which an ordinary adult may not know."}
+  },
+  "depth": "adequate",
+  "errors": [
+    {
+      "answer_words": "We knew rival communities that also invoked Christ - Gnostic schools, and after 318 the Arian churches. We argued with them, we excluded them from communion, and after the council at Nicaea harder tools were used.",
+      "source_words": "We knew rival communities that also invoked Christ: Gnostic schools, and, after 318, the Arian churches.",
+      "type": "other",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "other: unexplained terms. alx.dw.one-church text is accurately carried over, but 'Gnostic', 'Arian', 'the council at Nicaea' and (earlier) 'the rule of faith' are not introduced for a general reader."
+    }
+  ]
+}

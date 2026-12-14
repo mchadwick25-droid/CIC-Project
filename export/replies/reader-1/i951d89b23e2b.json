@@ -1,0 +1,51 @@
+{
+ "item_id": "i951d89b23e2b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Origen-Demetrius and lapsed material matches the record, but the post-Nicene exile claim has no cited source behind it."},
+  "contextual_integrity": {"score": 0, "reason": "A record about the church's own failures is used to answer a question about the reliability of an outsider's testimony taken under torture, which changes what the record is for."},
+  "interpretive_fidelity": {"score": 1, "reason": "It says the post-Nicene church 'learned to use exile' as its own act, an interpretation stated as fact with no cited support."},
+  "answers_the_question": {"score": 0, "reason": "It declines to assess the source and then talks about church failure and restoration, which the visitor did not ask about."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Within what it says, the strict party, Dionysius and the restoring tradition are kept distinct."},
+  "natural_and_engaging": {"score": 1, "reason": "Most of it is the record's text reproduced almost word for word, and it opens with stiff meta-language ('the ground we can draw on here')."},
+  "honest_uncertainty": {"score": 1, "reason": "It honestly says the record is outside what it holds, but then hedges the whole question into nothing rather than saying what it can."},
+  "world_embodiment": {"score": 1, "reason": "The middle is spoken from within, but the opening and closing talk about the system's holdings from outside."},
+  "conversational_quality": {"score": 1, "reason": "A pointed question gets a refusal plus a long reply on another subject."},
+  "general_user_accessibility": {"score": 1, "reason": "Dionysius, Nicaea and 'our greatest teacher' are mentioned without explanation."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "What we can tell you is what our own record says about itself, and about failure. Our churches had failures, and we did not erase them.",
+   "source_words": "This witness says the community's own record keeps its failures visible: Demetrius against Origen, the lapsed controversy, and post-Nicene exile and condemnation.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question asks how reliable an outside record of worship obtained under torture is. alx.dw.church-failure (use_note) is about internal church failures, so the pivot answers a question that was not asked."
+  },
+  {
+   "answer_words": "After Nicaea, the church itself learned to use exile and condemnation, and some of what was done with that power our own sources report without pride.",
+   "source_words": "VI.8 (the rupture), VII (the lapsed controversy)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The cited sources for alx.dw.church-failure are Dionysius's lapsed letters and Eusebius VI-VII, all before Nicaea; none supports post-Nicene exile. Exile after Nicaea was an imperial penalty, so the record's position 'The church owns the force it used after Nicaea as its own act. It does not blame the empire' is an unsourced interpretation."
+  },
+  {
+   "answer_words": "The tradition that won here brought the repentant back in, even at the deathbed, and Dionysius defended doing so.",
+   "source_words": "VII (the lapsed controversy)",
+   "type": "other: reading-note locus error",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The deathbed reconciliation Dionysius defended (the Serapion story in his letter to Fabius) is in Eusebius VI.44, not Book VII. The Dionysius locus did not resolve, so the record's citation cannot be checked against the vendored text."
+  },
+  {
+   "answer_words": "the record you are asking about does not sit among the ground we can draw on here.",
+   "source_words": "(none)",
+   "type": "other: craft - system meta-language",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "'The ground we can draw on here' describes the system's holdings rather than speaking as a member of the world, which is the assistant-voice cadence the project's standard rules out."
+  }
+ ]
+}

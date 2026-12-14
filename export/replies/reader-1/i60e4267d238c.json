@@ -1,0 +1,67 @@
+{
+ "item_id": "i60e4267d238c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Trallians 9 quotation is rendered faithfully, but the paraphrase before it gives Ignatius 'truly died', where 'truly' before 'died' is an editor's bracket."},
+  "contextual_integrity": {"score": 2, "reason": "Trallians 9 is placed correctly in Ignatius's argument against those who said Christ only seemed to suffer, and the Didache prayer is placed in its single community."},
+  "interpretive_fidelity": {"score": 1, "reason": "Some unmarked overreach: 'The thanksgiving itself was the story we returned to', and the claim that no writer 'ever worked out' how Jesus and the Father are both God."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with who Jesus was (a real man, raised, the one through whom thanks is given, called God)."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It mostly keeps Ignatius as Ignatius, but it gives the Didache's cup prayer as what 'we' thanked for before narrowing it to one community, and it turns Ignatius's 'our God' into 'We called him God'."},
+  "natural_and_engaging": {"score": 1, "reason": "Vivid in places, but it says the Trallians chain three times (paraphrase, quotation, restatement) and closes with two near-duplicate sentences."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest that no one explained how Jesus and the Father are both God, but it says this more absolutely than the evidence allows."},
+  "world_embodiment": {"score": 2, "reason": "Spoken as a member, using the world's own vine, cup and thanksgiving imagery."},
+  "conversational_quality": {"score": 1, "reason": "A little long for the question because of the repetition."},
+  "general_user_accessibility": {"score": 2, "reason": "'Eucharistia' is glossed, and the rest is plain."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "He was truly persecuted under Pilate, truly crucified, and truly died.",
+   "source_words": "He was truly crucified, and [truly] died",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Trallians IX (anf01, lines 6612-6623): 'truly' before 'died' is an editorial bracket, and the use_note of pahc.quote.ignatius-truly-born forbids 'a claim that the bracketed 'truly' before 'died' is Ignatius's own wording'. The answer gives it to Ignatius as part of how 'he put it'. The record pahc.witness.who-was-jesus carries the same slip in its text and positions."
+  },
+  {
+   "answer_words": "When we gave thanks over the cup - the eucharistia, our own word for that thanksgiving - we thanked the Father for the holy vine of David his servant, made known to us through Jesus.",
+   "source_words": "an order known or adopted outside the Didache's own community",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "This uses the not_for of pahc.story.didache-eucharist and pahc.gravity.liturgical-practice ('any one shape of the meal as the shape everywhere'). The Didache 9 prayer is first given as what 'we' did, and only the next sentence narrows it to 'one of our communities'."
+  },
+  {
+   "answer_words": "The thanksgiving itself was the story we returned to.",
+   "source_words": "We thank Thee, our Father, for the life and knowledge which Thou madest known to us through Jesus Thy Servant",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Didache IX (anf07, lines 12954-13006) gives thanks for the vine, life and knowledge, with no narrative. Calling the thanksgiving 'the story we returned to' is an unmarked interpretive flourish."
+  },
+  {
+   "answer_words": "How calling Jesus God fits with calling the Father God, with there being one God, none of us whose writing survives ever worked out.",
+   "source_words": "No one whose writing survives explained how calling Jesus God fits together with calling the Father God",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The record pahc.witness.jesus-as-god says no one 'explained' this, and limits the claim to 'this world's own six primary voices'; 'ever worked out' is stronger. Justin, one of those voices, does offer an account of the Word as God's first-born (First Apology ch. XLVI), and in ch. LXV he gives praise 'to the Father of the universe, through the name of the Son and of the Holy Ghost'. The Ignatius locus for the record is unresolved."
+  },
+  {
+   "answer_words": "We called him God. We cannot tell you we had explained how he could be God when the Father is God, and God is one.",
+   "source_words": "Documented that Ignatius's letters repeatedly call Jesus Christ 'our God'",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The divergence_note of pahc.witness.jesus-as-god documents this for Ignatius only. Moving from 'Ignatius called him our God' to 'We called him God' makes one writer the world's voice. The second sentence also repeats the one before it (craft)."
+  },
+  {
+   "answer_words": "Ignatius answered that he was truly raised, the same way we ourselves will be raised, by the same Father.",
+   "source_words": "even as after the same manner His Father will so raise up us who believe in Him",
+   "type": "other: craft - repetition",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "This restates what the Trallians IX quotation just above has already said, so the same content appears a third time."
+  }
+ ]
+}

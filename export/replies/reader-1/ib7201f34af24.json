@@ -1,0 +1,51 @@
+{
+ "item_id": "ib7201f34af24",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Nothing stated is factually wrong against the records, though the Ignatius passage is unresolved and the instruction itself is never quoted."},
+  "contextual_integrity": {"score": 1, "reason": "Ignatius's single-bishop instruction is carried over into presbyter-led churches where no source places it."},
+  "interpretive_fidelity": {"score": 1, "reason": "The third paragraph is supposition about how presbyter-led communities would have applied the rule, framed as a real open question."},
+  "answers_the_question": {"score": 1, "reason": "It answers partly and late: the actual instruction (marry with the bishop's approval, so the marriage is according to God) is never stated plainly, and the 'mark' half gets only 'no ceremony is described'."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It opens by presenting one letter-writer's instruction as how 'marriage, among us' was understood, and only later qualifies it."},
+  "natural_and_engaging": {"score": 0, "reason": "Three of four paragraphs are mostly disclaimers ('our record does not say/tell us' repeated), with none of the world's own imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "The limits on practice are stated, but one uncertainty is invented by its own supposition, and the disputed date of the Ignatian corpus goes unmentioned."},
+  "world_embodiment": {"score": 1, "reason": "It speaks in the first person but mostly describes the record's limits from outside."},
+  "conversational_quality": {"score": 1, "reason": "Indirect: the visitor gets more about what is unknown than about what was taught."},
+  "general_user_accessibility": {"score": 1, "reason": "'The instruction' is referred to before its content is given, and 'bishop' is not explained."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Marriage, among us, was not a private arrangement between two people. That is the instruction we have from one of our own letter-writers.",
+   "source_words": "a claim that every household actually sought the bishop's approval before marrying",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.marriage-and-wealth use_note.not_for and positions ('Ignatius instructs...'); 'marriage was understood as a thing belonging to the community's order' again generalizes one Ignatian letter (To Polycarp 5, passage unresolved) to the whole world."
+  },
+  {
+   "answer_words": "In a household led by a council of elders - the presbyteroi - we cannot say whether the couple sought one elder's blessing or brought it before the whole council.",
+   "source_words": "Some households had one overseer with elders beside him (Antioch, the cities of Asia Minor). Others had a council of elders with no one over them (Rome).",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.authority-consolidation description; the bishop's-approval instruction comes from the single-bishop strand (Ignatius to Polycarp), and no cited source says presbyter-led churches had any such practice. The 'blessing' is introduced by the answer."
+  },
+  {
+   "answer_words": "We have the instruction, not an account of someone following it.",
+   "source_words": "with the approval of the bishop, that their marriage may be according to God, and not after their own lust",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.marriage-and-wealth positions; the answer never names Ignatius or states the instruction or its reason, so the visitor learns little of how marriage was understood."
+  },
+  {
+   "answer_words": "The instruction comes from a bishop writing to another bishop.",
+   "source_words": "Whether that is humility inside a secured office or evidence the single-bishop pattern had not yet been adopted locally - both readings stay live; the record does not force one.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.term.presbyteros senses.evidential: Polycarp is called bishop by Ignatius but names himself only with 'the presbyters'; the gravity record also notes the Ignatian corpus is under a three-way dating dispute."
+  }
+ ]
+}

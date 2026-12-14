@@ -1,0 +1,51 @@
+{
+ "item_id": "i7ca82a3fb6a7",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The answer drops the flood line's 'may have been added later' caveat, garbles a 'legend told a century later' label so that it reads as describing the civic chronicle, and repeats a tax-collector refusal the cited Sozomen passage does not contain."},
+  "contextual_integrity": {"score": 1, "reason": "The Simeon hagiography is fairly framed, but the chronicle and the legend material are run together so that their settings blur."},
+  "interpretive_fidelity": {"score": 1, "reason": "It mostly claims what the records hold, but the 'not BY us' framing reads a charge into the question that the visitor never made."},
+  "answers_the_question": {"score": 1, "reason": "It rightly says this world has no torture-obtained record of its worship, but it never addresses how reliable such a source is in principle, and it twice asks the visitor to name the source."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps to this world's own sources and does not import another world's outside witness."},
+  "natural_and_engaging": {"score": 1, "reason": "The tone turns defensive ('we were not the ones holding the instruments', 'What I will not do is invent'), which the question does not call for."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks the Simeon account as hagiography, but it states the flood line as plain archival fact when the record says it may be a later addition."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world about its own sage, poet, chronicle and bishop."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect: it opens and closes by asking the visitor to name the source instead of engaging the question as asked."},
+  "general_user_accessibility": {"score": 1, "reason": "Mostly plain, but 'hagiography' is unexplained and the 'That is legend' sentence is hard to follow because its referent is missing."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "A city chronicle, drawn from real archives, records that the flood destroyed our church building.",
+   "source_words": "That line is the oldest dated word about us, though we cannot be sure it stood in the first record and was not added later.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.corpus-and-its-edges, text: the record makes this caveat explicit, and the answer drops it while using the line as its model of reliable testimony."
+  },
+  {
+   "answer_words": "Those were civic clerks, not prisoners. That is legend told a century later, not testimony under duress.",
+   "source_words": "The beloved story of the king who wrote to Jesus is a legend. It was written down generations later to give our church an apostolic beginning.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "other: garbled attribution. syr.dw.corpus-and-its-edges, text: the 'legend' is the Abgar correspondence, which the answer never mentions. Coming straight after the chronicle, the sentence reads as calling the archival chronicle a legend. 'A century later' also matches neither the Abgar record ('generations later') nor any other cited dating, except Theodoret's Jacob story, which is also unmentioned."
+  },
+  {
+   "answer_words": "our own bishop Simeon refusing, under the King of Kings' hand, to collect the doubled tax or bow to the sun",
+   "source_words": "Sapor believed these accusations, and at first, ground the Christians with excessive taxes ... He entrusted the exaction to cruel men",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen HE II.9, npnf202 lines 28868-29030. The cited passage has Shapur give the collection to 'cruel men'. It does not say Simeon refused to be the collector. That detail is only in the project-authored text of syr.story.simeon-martyrdom, and the record's own 'telling' leaves it out. The cited source does not support it."
+  },
+  {
+   "answer_words": "But the torture was done TO us, not BY us, and we were not the ones holding the instruments.",
+   "source_words": "Given that a key outside record of your worship was obtained under torture, how reliable is that source?",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question (the request's question field) implies members were the ones tortured. It does not accuse them of torturing anyone. The answer defends against a charge nobody made and never addresses how reliable coerced testimony is."
+  }
+ ]
+}

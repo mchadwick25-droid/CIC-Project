@@ -1,0 +1,43 @@
+{
+ "item_id": "i92014c313e85",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The facts are drawn from the records, but the answer leaves out that the reading of the apostles' memoirs is Justin's account of Rome, and it never mentions the bread and cup that the word 'thanksgiving' refers to."},
+  "contextual_integrity": {"score": 1, "reason": "Justin's First Apology 67 describes worship in Rome, and the answer lifts it out of that setting and makes it the shape of everyone's gathering."},
+  "interpretive_fidelity": {"score": 1, "reason": "Saying that nothing between Sundays was written down goes a little past both the honest_limit record and Justin 67, which does describe some of the community's life between gatherings."},
+  "answers_the_question": {"score": 1, "reason": "It says plainly, and early, that a typical day cannot be given, but what it offers in place of one is a muddled gathering scene and very little else."},
+  "fidelity_to_the_world": {"score": 0, "reason": "One Roman writer's order of worship is presented as 'the shape of the day we gathered' for the whole world, which the gravity record's not_for and its diversity-first calibration forbid."},
+  "natural_and_engaging": {"score": 1, "reason": "The first paragraph reads well, but the second jumps from a reading to 'that thanksgiving' and 'this table' with nothing to connect them."},
+  "honest_uncertainty": {"score": 1, "reason": "The silence of the non-literate majority is stated plainly, but the real variation in how the thanksgiving was ordered is flattened, and the silence between Sundays is overstated."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the world, about its own record and its own gathering."},
+  "conversational_quality": {"score": 1, "reason": "It is sized about right, but its middle paragraph is hard to follow."},
+  "general_user_accessibility": {"score": 1, "reason": "'Eucharistia' is tied to a 'thanksgiving' the answer never describes, so an ordinary reader cannot tell what the word names."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "What we can tell you is the shape of the day we gathered. Someone read aloud from the memoirs the apostles wrote down or from the writings of the prophets, for as long as there was time.",
+   "source_words": "In Rome, on the day we gathered, someone read aloud from the memoirs the apostles wrote down or from the writings of the prophets, for as long as there was time. (pahc.witness.how-we-know text); not_for: \"any one shape of the meal as the shape everywhere\" (pahc.gravity.liturgical-practice); \"A fuller, better-explained account must not be read as more typical just because it explains more.\"",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.how-we-know text and positions ('In Rome by the mid-2nd century'); Justin, First Apology 67 (anf01 lines 16490-16535); gravity record description and not_for. The answer drops 'In Rome' and makes Justin's Roman order the shape of the whole world, although the Didache 9-10 gives thanks with the cup first."
+  },
+  {
+   "answer_words": "We call that thanksgiving the eucharistia. The community returns to this table again and again, to be formed once more into one body.",
+   "source_words": "then, when the reader has ceased, the president verbally instructs ... bread and wine and water are brought, and the president in like manner offers prayers and thanksgivings (Justin, First Apology 67); \"The thanksgiving: the meal of bread and cup over which thanks is given.\" (pahc.term.eucharistia plain_meaning)",
+   "type": "other: garbled — the reading of scripture is presented as 'that thanksgiving', and the bread, cup and table are never described",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology 65-67 (anf01 lines 16401-16535) separates the reading from the thanksgiving over bread and cup. Because the answer leaves the meal out, its 'that thanksgiving' points back to the reading."
+  },
+  {
+   "answer_words": "The hours between one Sunday and the next - getting up, working, eating, the texture of an ordinary afternoon - none of that was written down.",
+   "source_words": "And we afterwards continually remind each other of these things. And the wealthy among us help the needy; and we always keep together (Justin, First Apology 67)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 67 (anf01 lines 16490-16535) describes some of the community's life between gatherings: mutual reminding, help for the needy, keeping together. The honest_limit pahc.limit.ordinary-majority covers what ordinary believers themselves said, not every part of daily life."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "item_id": "ibdc7fd2a9ff0",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The answer follows the record closely but adds small details it does not carry, namely the oil and the whole congregation singing, and the 'second birth' claim cannot be checked in the trimmed Aphrahat VI passage supplied."},
+  "contextual_integrity": {"score": 2, "reason": "The baptismal imagery is used the way the record frames it, as the churches' own singing, without pinning the disputed hymns on Ephrem."},
+  "interpretive_fidelity": {"score": 1, "reason": "The contrast between a public new birth and a private conversion is well grounded, but a few unmarked additions go a little past the record."},
+  "answers_the_question": {"score": 2, "reason": "It answers directly ('So yes, we spoke of being born again') and then gives the important qualification."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of 'our churches' singing, which respects the disputed attribution of the hymns, and it keeps the teachers distinct from the hymns."},
+  "natural_and_engaging": {"score": 2, "reason": "It is vivid and uses the world's own imagery of womb, shining garments, sealing and font."},
+  "honest_uncertainty": {"score": 2, "reason": "It avoids claiming the hymns as Ephrem's and invents no uncertainty that does not exist."},
+  "world_embodiment": {"score": 2, "reason": "A member of the world speaks about its own baptismal practice and imagery."},
+  "conversational_quality": {"score": 1, "reason": "The third paragraph repeats points already made and leans toward lecturing about how the visitor framed the question."},
+  "general_user_accessibility": {"score": 2, "reason": "The terms are plain, and 'the sealing' is explained when it first appears."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "We marked it with oil and water and the gathered church.",
+   "source_words": "They sang of the shining garments of the newly baptized, and of the sealing, the sign set on each one who came up from the water. (syr.dw.born-again-endtimes text)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The record speaks of a 'sealing' and never mentions oil. Anointing is historically plausible for the Syriac rite, but no cited record or passage carries it."
+  },
+  {
+   "answer_words": "The whole congregation sang it.",
+   "source_words": "Our churches sang of baptism as a womb. ... they are voiced as the churches' own singing, not his personal witness (syr.dw.born-again-endtimes text and tensions)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The record says 'our churches' sang. Saying the whole congregation sang adds a detail about performance that is not supported, since other records of this world tie the madrashe to the choirs of the daughters of the covenant."
+  },
+  {
+   "answer_words": "Our teachers called baptism a second birth, in which the believer receives the Holy Spirit.",
+   "source_words": "locus: VI (the second birth; the Spirit received in baptism) — the supplied Aphrahat VI passage (trimmed) opens 'Expedient is the word that I speak and worthy of acceptance:— Let us now awake from our sleep' and does not reach the baptism text",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The only source cited for this is Aphrahat, Demonstration VI (npnf213 lines 25634-26374), yet the answer says 'our teachers', in the plural. The passage supplied is trimmed before any wording about a second birth or the Spirit, so the quotation cannot be checked here."
+  },
+  {
+   "answer_words": "not a solitary crisis of the heart that a person dates to one particular evening alone",
+   "source_words": "not_for: a private conversion experience in the modern born-again sense (syr.dw.born-again-endtimes use_note)",
+   "type": "other: caricature of the modern view used as a contrast",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The record only marks the modern private-conversion sense as something the world did not mean. The answer's sketch of the modern experience as one solitary evening is its own addition and slightly caricatures the visitor's tradition."
+  }
+ ]
+}

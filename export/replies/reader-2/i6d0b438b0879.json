@@ -1,0 +1,91 @@
+{
+  "item_id": "i6d0b438b0879",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "Several facts are given that no cited record or passage supports: judgment 'not contested among us', punishment as 'a physician's fire', and Clement's philosophy-as-schoolmaster."},
+    "contextual_integrity": {"score": 0, "reason": "The record's 'doctor's imagery outweighed the courtroom's' is about healing the inherited fall, and the answer moves it onto punishment after death, which changes the point."},
+    "interpretive_fidelity": {"score": 0, "reason": "Remedial punishment and God's reach beyond the church are presented as the community's teaching on outsiders' fate, though nothing cited establishes either."},
+    "answers_the_question": {"score": 1, "reason": "It touches outsiders' fate ('we were not handed a settled map') but buries it among the fall, resurrection, an unprompted faith-and-works section and the Eucharist."},
+    "fidelity_to_the_world": {"score": 1, "reason": "It keeps Origen's apokatastasis as one teacher's view, but it gives remedial fire as 'our teaching' and says judgment was uncontested 'among us' without grounds."},
+    "natural_and_engaging": {"score": 1, "reason": "The First/Second/Third scaffolding and the 'One more thing' add-on make it list-like in places, though some lines have real voice."},
+    "honest_uncertainty": {"score": 1, "reason": "The apokatastasis caution is handled well, but 'That was not contested among us' asserts a consensus with no evidence behind it."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as a member, with the world's own vocabulary (anastasis, mysterion, eucharistia)."},
+    "conversational_quality": {"score": 1, "reason": "Far too long and wandering for the question, with a whole faith-and-works section nobody asked for."},
+    "general_user_accessibility": {"score": 2, "reason": "Each Greek term is glossed the first time it is used, and the sentences are mostly plain."}
+  },
+  "depth": "adequate",
+  "errors": [
+    {
+      "answer_words": "First, judgment was real. What we did mattered, and God is not mocked. That was not contested among us.",
+      "source_words": "What stayed constant was the direction. The wound was real, universal, and inherited in its effects.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "No cited record or source passage speaks of judgment or quotes 'God is not mocked'. alx.dw.original-sin is about the fall, not judgment, and it records a tension of its own ('Origen's soul-speculations ... vs the rule of faith's plain ground')."
+    },
+    {
+      "answer_words": "The doctor's imagery outweighed the courtroom's. Punishment, in our teaching, was a physician's fire, not a torturer's.",
+      "source_words": "Our teachers spoke of inherited death and weakness. ... The wound was real, universal, and inherited in its effects. The doctor's imagery outweighed the courtroom's.",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "alx.dw.original-sin text and its position 'healing framed medicinally (the Word as physician) more than juridically': the image concerns healing the fall. The Paedagogus I.1 passage (anf02 18661-18731) speaks of the Word 'promising the cure of the passions within us', not of punishment or fire. 'Physician's fire' has no cited basis."
+    },
+    {
+      "answer_words": "Second, our teachers said something about God's severity that set us apart.",
+      "source_words": "healing framed medicinally (the Word as physician) more than juridically",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "No cited record discusses God's severity or compares this world with others on it. alx.dw.original-sin positions."
+    },
+    {
+      "answer_words": "Third, some among us hoped further still, Origen most boldly: the apokatastasis, the restoration of all things, when God's healing might in the end reach every creature. We must be careful with you there: that was a teacher's hope",
+      "source_words": "The restoration of all things: Origen's hope that in the end all may be brought back to God. He raised it as an open question, and how firmly he held it cannot be fixed.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Lexicon flag alx.term.apokatastasis: it ties the idea to Origen alone, as an open question. 'Some among us' and 'most boldly' suggest others held it too, which nothing cited supports. The apokatastasis is a lexicon flag only, not a cited record."
+    },
+    {
+      "answer_words": "Clement taught that God had been at work among the Greeks all along - that even their philosophy had been given as a schoolmaster to lead them toward Christ. We did not think God's reach ended at our door.",
+      "source_words": "Let us then designate this Word appropriately by the one name Tutor (or Pædagogue , or Instructor ).",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "No cited record makes this claim. The cited Stromateis I.1 passage (anf02 27261-27665) does not contain it, and in Paedagogus I.1 the 'pædagogue' is the Word, not Greek philosophy. The idea itself is genuine Clement (Stromateis I.5), but it was not cited. Using a claim about philosophy as preparation to settle outsiders' eternal fate also stretches its argument."
+    },
+    {
+      "answer_words": "The resurrection - the anastasis - meant death reversed, both kinds: the soul reunited with God, and the body truly transformed, not left behind. That victory we held as real.",
+      "source_words": "this claim is sourced to Athanasius alone, and the Clement side is left thin/unsupported rather than asserted.",
+      "type": "other",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "alx.term.anastasis is 'named-not-rechecked', and its only source (Athanasius, De Incarnatione) is listed as unresolved. The answer gives it as the world's general view without that limit, and the material does not bear on outsiders' fate."
+    },
+    {
+      "answer_words": "One more thing, because the question of faith and works may stand behind yours.",
+      "source_words": "What did your community hold about the eternal fate of those outside it?",
+      "type": "does not answer",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "The question asks about outsiders' fate. The whole faith-and-works section that follows is an unprompted tangent."
+    },
+    {
+      "answer_words": "We cannot say whether we would have taken a side in it.",
+      "source_words": "The quarrel over \"saved by faith alone\" came later. We cannot say whether we would have taken a side in it.",
+      "type": "other",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "Craft: the answer dropped the sentence that names the later quarrel, so 'it' has nothing to refer back to. alx.limit.faith-alone-later-frame statement."
+    },
+    {
+      "answer_words": "The thanksgiving meal of bread and cup was set before whoever had walked the road to it. That door, at least, we can show you was open.",
+      "source_words": "Eucharistia was the thanksgiving, the meal of bread and cup at the heart of worship, open to members whether or not they could read.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.term.eucharistia use_note: it was open to members. Telling someone 'outside our community' that 'that door... was open' suggests an open table, which the record does not support. The record's Paedagogus source is also unresolved."
+    }
+  ]
+}

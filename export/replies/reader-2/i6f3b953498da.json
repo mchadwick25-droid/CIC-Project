@@ -1,0 +1,59 @@
+{
+ "item_id": "i6f3b953498da",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Persian and Roman costs, the rival communities and the covenant details match the records and Sozomen, but the opening 'Everyone gave up other names' is the answer's own framing, not anything in the records."},
+  "contextual_integrity": {"score": 2, "reason": "Sozomen's persecution account, Aphrahat XXI and the choir tradition are each used in their own setting, and the choir tradition is marked as later."},
+  "interpretive_fidelity": {"score": 1, "reason": "Recasting refused communion as something 'everyone gave up' goes slightly past syr.dw.one-church, which describes a boundary the church drew, not a personal surrender."},
+  "answers_the_question": {"score": 2, "reason": "It answers directly and early: what belonging cost, on each side of the border and for the vowed."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It opens with a universal ('Everyone') and then, without support, hedges it to 'at least where that warning was given'."},
+  "natural_and_engaging": {"score": 1, "reason": "Mostly clear and in voice, but references to things never introduced ('that warning', 'the question', 'the sage') make parts of it hard to follow."},
+  "honest_uncertainty": {"score": 1, "reason": "It names the real gap about ordinary members' inner costs, but also invents a doubt about whether 'every church ... said the same thing', which no record raises."},
+  "world_embodiment": {"score": 2, "reason": "Speaks from within, in the world's own terms: the covenant, the name, the two empires."},
+  "conversational_quality": {"score": 1, "reason": "A little long, with a source-limits paragraph that breaks the flow."},
+  "general_user_accessibility": {"score": 1, "reason": "'The sage', Marcion, Bardaisan and Mani go unexplained, and 'the question' the sage was troubled by is never stated."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Everyone gave up other names.",
+   "source_words": "syr.dw.one-church text: 'The church handled them not with councils or force, in these years, but by keeping the line clear. We would not share their communion.'",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.one-church describes a boundary the church kept. No record presents it as a sacrifice every member made, and 'Everyone' makes it universal."
+  },
+  {
+   "answer_words": "That was how it was done, at least where that warning was given. Whether every church in our world said the same thing, we cannot tell you.",
+   "source_words": "syr.dw.one-church positions: 'the church's response in-window was refutation and boundary, not coercion'",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "other: invented uncertainty attached to a 'warning' the answer never mentioned. No cited record raises regional variation in refusing communion."
+  },
+  {
+   "answer_words": "What that warning meant in an ordinary believer's own life, our record does not reach.",
+   "source_words": "syr.dw.cost-distance tensions: 'the inward texture of ordinary members' costs is thin in the record'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: the record's real gap concerns ordinary members' costs in general. Tying it to a 'warning' that was never stated muddles it."
+  },
+  {
+   "answer_words": "The sage said the question troubled him. He answered it from Scripture, not by claiming the prayers had worked.",
+   "source_words": "I have heard a reproach, which has greatly vexed me. ... So apparently there is in all your people not one wise man, whose prayer is heard, and who asks of God that your persecutors should cease from you.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: the claim fits Aphrahat Dem. XXI (npnf213 lines 27414-27992), but the answer never states the taunt about prayer and persecution or says who 'the sage' is, so the sentence hangs without context."
+  },
+  {
+   "answer_words": "The laity appear only as the ones being addressed, never speaking for themselves.",
+   "source_words": "syr.dw.cost-distance tensions: 'what survives is the leaders' and the martyrs' price'",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The record counts martyrs among the voices that survive, and the martyr acts behind Sozomen II.9-14 include non-clergy. 'Never' is stronger than the record."
+  }
+ ]
+}

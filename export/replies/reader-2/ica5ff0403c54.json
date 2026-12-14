@@ -1,0 +1,59 @@
+{
+ "item_id": "ica5ff0403c54",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The New Song and 'made man that we might be made God' match the records, but placing Athanasius 'near the end of our years' does not fit the record's 'usually dated about 318' in a window that runs to 373."},
+  "contextual_integrity": {"score": 1, "reason": "'We did not think of him first as a teacher of rules or a model to copy' sits badly with Clement's Instructor, who gives 'pure commandments' and examples so that 'we should choose and imitate the good'."},
+  "interpretive_fidelity": {"score": 1, "reason": "The healing-from-within reading follows the witness record, but the psyche paragraph claims more than the cited Paedagogus passage shows, and the record behind it is marked named-not-rechecked."},
+  "answers_the_question": {"score": 2, "reason": "The first line answers directly: the Logos come into our flesh."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Athanasius's sentence is offered as 'what we believed' and 'the heart of everything we held', against the record's warning not to make intellectual sources speak for the whole community."},
+  "natural_and_engaging": {"score": 2, "reason": "Warm and vivid, in the world's own images: the New Song, the physician, life let loose."},
+  "honest_uncertainty": {"score": 1, "reason": "Both tensions the record names (pre-Nicene subordinationist-sounding language, and an intellectual record versus the whole community's faith) are left out."},
+  "world_embodiment": {"score": 2, "reason": "Speaks fully from within the world's convictions."},
+  "conversational_quality": {"score": 1, "reason": "The psyche paragraph is a tangent from the question of who Jesus was."},
+  "general_user_accessibility": {"score": 2, "reason": "Logos, anastasis and psyche are each glossed as they appear."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Athanasius, near the end of our years, said plainly what we believed: the Word became man that we might be made God.",
+   "source_words": "alx.dw.jesus text: 'Athanasius, in a book usually dated about 318, put the same conviction in one sentence' ; use_note years 180-373",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: a dating slip. On the record's own dating, De Incarnatione is mid-window, not 'near the end'."
+  },
+  {
+   "answer_words": "That is the heart of everything we held. ... Athanasius ... said plainly what we believed",
+   "source_words": "not_for: 'the whole community's faith, when the surviving sources are intellectual' ; tensions: 'the intellectual register of the surviving sources vs the whole-community faith the sacraments carried'",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus use_note and tensions. One theologian's formula is presented as the whole community's belief."
+  },
+  {
+   "answer_words": "He is God's own Word - the Logos - come into our flesh.",
+   "source_words": "tensions: 'the pre-Nicene writers speak of the Logos with subordinationist-sounding language later ruled out - the world's own century of clarification, held honestly' ; not_for: 'a claim that pre-Nicene writers spoke with later Nicene precision'",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus tensions and use_note. The answer presents a single settled Christology across 180-373 and never mentions the century of clarification the record says to hold."
+  },
+  {
+   "answer_words": "We did not think of him first as a teacher of rules or a model to copy.",
+   "source_words": "But our Educator being practical, first exhorts to the attainment of right dispositions and character, and then persuades us to the energetic practice of our duties, enjoining on us pure commandments, and exhibiting to such as come after representations of those who formerly wandered in error. ... the one having for its purpose that we should choose and imitate the good",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.1, anf02 lines 18661-18731. Clement's Word is explicitly the Instructor who gives commandments and examples to imitate, though his aim is to heal the soul. Denying that role misstates a source cited in the answer's own records."
+  },
+  {
+   "answer_words": "The soul - the psyche - is the whole person made for God, alive and acting through the body, not a ghost trapped inside it.",
+   "source_words": "The Instructor being practical, not theoretical, His aim is thus to improve the soul, not to teach, and to train it up to a virtuous, not to an intellectual life.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Clement, Paedagogus I.1, anf02 lines 18661-18731, speaks of improving the soul and curing the passions but says nothing about the soul as the whole person acting through the body. The alx.term.psyche record is verification_state 'named-not-rechecked', and its Athanasius 3-8 source did not resolve."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "item_id": "i9d90b6151a71",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Every claim matches the cited records and no quotation is made, though no source passage resolved in vendored text, so nothing could be checked against the sources themselves."},
+  "contextual_integrity": {"score": 2, "reason": "The records are used for what they say: a received deposit, checked against shared practice and scripture, with a documentary gap."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claim that sacramental practices 'needed no teacher' overreaches, since the force record's own manifestations count the catechumenate, an instructional practice, among them."},
+  "answers_the_question": {"score": 2, "reason": "It names the evidence early (memory of continuity, communion with other churches, agreement with apostolic writings) and admits the gap."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Origen's single statement becomes what 'our teachers named outright', one blurring of whose view is whose."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but abstract and a little stiff ('general, unobjected practice', 'formal memory, precise and brittle'), with little of the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that there is a gap between the apostles and the first witnesses, and that no documentary proof was kept."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member describing what 'we received' and 'we kept'."},
+  "conversational_quality": {"score": 1, "reason": "The third paragraph describes ways of passing things on rather than evidence, which drifts from the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'General, unobjected practice' and 'the apostles' deposit' are hard phrases for an ordinary reader."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The rule of faith is the one our teachers named outright as the apostles' deposit, handed down.",
+   "source_words": "Origen says plainly that the church's teaching is 'transmitted in orderly succession from the apostles, and remaining in the Churches to the present day'",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.apostolic text; source alx.source.origen-de-principiis praef. is unresolved in vendored text. The claim rests on Origen alone, but the answer pluralizes it and drops the attribution."
+  },
+  {
+   "answer_words": "The sacramental practices - baptism, the Eucharist, the calendar - were more robust; they needed no teacher, and they reached everyone.",
+   "source_words": "the catechumenate and calendar as self-transmitting practice",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.force.transmission-ongoing description and manifestations; the Gregory and Eusebius sources are unresolved. The reading note itself counts the catechumenate (instruction before baptism) as sacramental transmission, which sits badly with 'needed no teacher'. The answer repeats that note without qualification."
+  },
+  {
+   "answer_words": "The passing-on itself we can describe. It worked through three ways.",
+   "source_words": "This force is how the world passed itself on within the horizon. It worked through three mechanisms.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.transmission-ongoing description. The question asks for evidence linking rituals to the earliest followers, but this paragraph describes channels of transmission and adds no evidence."
+  },
+  {
+   "answer_words": "the scriptures read aloud were the tradition's general, unobjected practice.",
+   "source_words": "Baptism, the bread and cup - the eucharistia, the thanksgiving - the scriptures read aloud were the tradition's general, unobjected practice.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.dw.apostolic text. Other: craft and accessibility. This is a run-on list sentence copied from the record, with an opaque phrase ('general, unobjected')."
+  }
+ ]
+}

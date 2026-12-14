@@ -1,0 +1,35 @@
+{
+ "item_id": "i1125ec4d1946",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It says the surviving voices include women of the covenant, when the records state that not one line written by a woman of this world survives."},
+  "contextual_integrity": {"score": 2, "reason": "It uses the marriage limit and the covenant vow as the records intend, and does not borrow Bardaisan's catalog of customs."},
+  "interpretive_fidelity": {"score": 1, "reason": "It mildly overreaches in drawing from the vow that marriage was 'real enough that giving it up cost something'."},
+  "answers_the_question": {"score": 1, "reason": "It answers honestly that the record does not show wedding practice, but gives little on how marriage was understood."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Making the daughters of the covenant into surviving voices blurs the line between the male writers and the women they describe."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear, but flat and ends on a disclaimer, without the bridal imagery the world's own texts use."},
+  "honest_uncertainty": {"score": 2, "reason": "The silence on wedding customs is stated plainly and not filled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, through the covenant's own vow."},
+  "conversational_quality": {"score": 2, "reason": "It is short and direct, a fit size for the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout, with the covenant explained when it is introduced."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "The voices that survive are men and women who gave marriage up for good - the sons and daughters of the covenant, bound to a celibate life.",
+   "source_words": "Not one line written by a woman of our own has come down to us - not from the choirs, not from anyone. / The daughters of the covenant are heard only through men's texts.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.demo.woman-authority (representative turn) and the syr.core.syriac thinness statement. syr.limit.marriage says only 'The voices that survive are vowed celibates'. The surviving voices are men's."
+  },
+  {
+   "answer_words": "We will not borrow customs from another place or a later century to fill that silence. What we do not have, we say plainly we do not have.",
+   "source_words": "We will not invent a ruling to fill that silence, however much you may want one from us.",
+   "type": "other: disclaimer as closing filler",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The silence was already stated in the second paragraph. The closing repeats it as a disclaimer rather than giving content. The world's own marriage imagery (Aphrahat VI: the bridegroom, the bride-chamber, wedding garments, anf/npnf213 25634-26374) goes unused."
+  }
+ ]
+}

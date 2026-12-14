@@ -1,0 +1,67 @@
+{
+ "item_id": "i3b92438a55ed",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "'The teacher rose early' and 'gathered ... on the Lord's day' are details no cited record or passage supplies, and the Gregory 'love for the Word' line is not in the cited Address passages."},
+  "contextual_integrity": {"score": 1, "reason": "Gregory's account of a curriculum in philosophers, poets and the sciences is narrowed to a day 'spent in the text', and one Arsinoite visit is generalized to all village believers."},
+  "interpretive_fidelity": {"score": 0, "reason": "'We know ... for them it was not a text studied but the Logos speaking' and 'They were spent in love made visible' present suppositions about the non-literate majority as known fact."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once by splitting the day into the teacher/student channel and the majority channel, which is exactly the core record's two-channel frame."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the two strata distinct, but it then projects the literate stratum's view of Scripture onto the majority, against the stratum-bias caution."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking, with the world's own images: the Word, the bread and cup, the water."},
+  "honest_uncertainty": {"score": 1, "reason": "It overclaims about the majority's inner experience while underclaiming the record's daily-life material, which the core record calls strong in Paedagogus II-III."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's convictions about formation, the Logos and the sacraments."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized and direct for an open question."},
+  "general_user_accessibility": {"score": 1, "reason": "'katechesis' is glossed, but 'the Logos speaking' is used without saying what the Logos is."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The teacher rose early. The day was spent in the text - reading it aloud, questioning it, turning it over.",
+   "source_words": "he deemed it right for us to study philosophy in such wise, that we should read with utmost diligence all that has been written, both by the philosophers and by the poets of old, rejecting nothing",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Gregory, Address to Origen XIII, anf06 line 3661, and alx.gravity.learning-formation, manifestations (logic, physics, geometry, astronomy, ethics, theology). No source gives the teacher's hours, and the curriculum was wide reading, not 'the text' alone."
+  },
+  {
+   "answer_words": "Gregory, one student, remembered years spent that way, and said that while he studied, love for the Word was kindled in him.",
+   "source_words": "And besides all his other patient and laborious efforts, how shall I in words give any account of what he did for us, in instructing us in theology and the devout character?",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The cited loci are Address VII-IX and XIII, and only XIII was supplied (anf06 line 3661). It has no 'love for the Word was kindled' line. Gregory's kindling of love comes, if anywhere, from an uncited chapter and at the start of his contact with Origen, not 'while he studied'. It cannot be verified against the cited passages."
+  },
+  {
+   "answer_words": "We know they gathered for the bread and cup on the Lord's day. We know they heard Scripture read aloud in the assembly, and that for them it was not a text studied but the Logos speaking.",
+   "source_words": "Every surviving source is literate, Greek and educated. Each gravity confirmed here is confirmed for that group only. ... Never turn what the sources show into what the whole ecology was.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.core.alexandria, cautions 1. The Scripture-as-Logos view comes from Clement and Origen (alx.term.scripture-as-address, whose own verification_state is 'named-not-rechecked'). Asserting it as known for the non-literate majority, along with an uncited 'Lord's day', breaks the stratum-bias caution."
+  },
+  {
+   "answer_words": "That tells you something true about their days: they were not spent only in survival. They were spent in love made visible.",
+   "source_words": "Others are everyday believers who could not read.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.core.alexandria, thinness: the record is 'thin or silent' on everyday non-literate believers. No source supports 'love made visible' as a description of their days. It is a supposition stated as fact."
+  },
+  {
+   "answer_words": "What we cannot give you is the household's inner rhythm, or the workshop's, or the daybreak and the meal.",
+   "source_words": "It is also strong on teaching for daily life in the city, through the Paedagogus, books II and III.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.core.alexandria, thinness. The record names Clement's daily-life instruction (on eating, the household and so on) as a strength. The answer claims no such material exists, which hedges into nothing what is documented."
+  },
+  {
+   "answer_words": "The village believers appear in our record only when their bishop went out to them, and then only in his own account.",
+   "source_words": "the villagers' own voices survive only in his report of their patience and honesty",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.arsinoite-conference, absent_detail. The record limits this to the one Arsinoite episode. The answer generalizes it to how village believers appear in the record at all."
+  }
+ ]
+}

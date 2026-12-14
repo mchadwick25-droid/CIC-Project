@@ -1,0 +1,59 @@
+{
+ "item_id": "i7368e171d0af",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The answer matches its reading note closely, but none of the three cited sources resolved to a passage, so no claim can be checked against a source, and 'each' word as a raza goes further than the world's own term record."},
+  "contextual_integrity": {"score": 1, "reason": "Ephrem's raza theology and his pearl hymns are used as a general account of how the whole community read Scripture, a little loose for one poet's way of reading."},
+  "interpretive_fidelity": {"score": 1, "reason": "The answer mostly stays inside what the note can bear, but 'Scripture's words were each a raza' and the pearl line say more than the note and lexicon support."},
+  "answers_the_question": {"score": 2, "reason": "The first paragraph answers directly: Scripture was supreme but always received through worship, the harmony, teachers and the covenant."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's own symbol vocabulary (raza/shrara, the pearl) is voiced as 'we', which merges one author's way of reading into the world's."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful speaker and uses the world's own images: singing, the pearl, Eden read toward the cross."},
+  "honest_uncertainty": {"score": 2, "reason": "Nothing here is disputed in a way the answer hides, and it marks plainly that 'sole authority' is a later frame."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world: 'The question assumes a separation we had not made.'"},
+  "conversational_quality": {"score": 1, "reason": "The middle paragraph on Genesis and science is a detour from the authority question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The harmony', 'the covenant's practice' and 'a single pearl' are never explained, so an ordinary reader cannot follow them."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Scripture's words were each a raza: a symbol bound to the truth - the shrara - it carries.",
+   "source_words": "A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Lexicon syr.term.raza-shrara plain_meaning. The term record says a raza is a thing in Scripture or nature, not that every word of Scripture is one. The reading note syr.dw.reading has the same wording. The Ephrem sources are unresolved, so it cannot be checked further."
+  },
+  {
+   "answer_words": "Scripture's words were each a raza: a symbol bound to the truth - the shrara - it carries. So Eden was read toward the cross, Adam toward Christ, the ark toward the church.",
+   "source_words": "syr.source.ephrem-hymns-on-faith-pearl ... syr.source.ephrem-nativity-hymns",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Two of the record's three sources are Ephrem's, and the raza/shrara vocabulary is his. The answer voices this as 'we' for a world whose use_note covers 200 to 373 and doesn't say whose way of reading it was."
+  },
+  {
+   "answer_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "source_words": "the pearl read as mystery",
+   "type": "other: unclear allusion that is not supported",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading, locus for syr.source.ephrem-hymns-on-faith-pearl (unresolved). In Ephrem's hymns the pearl is a natural object read as a symbol. Placed among statements about reading Scripture, the sentence is hard to follow and doesn't say whose reading it was. The reading note has the same sentence."
+  },
+  {
+   "answer_words": "We did not read Genesis the way moderns argue about it - as science. That was not because we doubted the text, but because we read for something else.",
+   "source_words": "'only authority' and 'science' are later frames; the record answers from beside them",
+   "type": "other: off-question detour",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The visitor asked about sources of authority, not Genesis or science. The paragraph is carried over from the reading note's other topic."
+  },
+  {
+   "answer_words": "The harmony that gave the Gospel its shape. Our teachers. The covenant's practice.",
+   "source_words": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. ... The covenant: our own vowed order.",
+   "type": "other: unexplained terms",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Lexicon syr.term.ewangeliyon-da-mhallete and syr.term.qyama. The answer never says that the harmony is Tatian's single woven Gospel or that the covenant is a vowed order, and 'covenant' is a flagged false friend."
+  }
+ ]
+}

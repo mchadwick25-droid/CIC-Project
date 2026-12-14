@@ -1,0 +1,59 @@
+{
+ "item_id": "ica5ff0403c54",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Logos, New Song and Athanasian line follow the record, but 'near the end of our years' misplaces a saying the record dates to about 318 in a window that runs to 373, and the Athanasius passages could not be checked."},
+  "contextual_integrity": {"score": 1, "reason": "Saying the community did not think of him 'as a teacher of rules or a model to copy' cuts against Clement's own Instructor, who enjoins commandments and sets out examples to imitate."},
+  "interpretive_fidelity": {"score": 1, "reason": "The physician and theosis reading is well grounded, but the soul paragraph claims more than its named-not-rechecked record and the quoted Paidagogos passage can bear."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly: the Logos come into our flesh."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Athanasius is made to say 'what we believed' and the Logos theology is called 'the heart of everything we held', despite the record's caution that intellectual sources are not the whole community's faith."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person speaking, with the world's own images: the New Song, the physician, the wound."},
+  "honest_uncertainty": {"score": 1, "reason": "It states no uncertainty at all and leaves out the record's own tension: pre-Nicene subordinationist-sounding language and the century of clarification inside this very world."},
+  "world_embodiment": {"score": 2, "reason": "It is spoken from within, as conviction rather than description."},
+  "conversational_quality": {"score": 1, "reason": "The third paragraph turns to a definition of the soul that the question did not ask for."},
+  "general_user_accessibility": {"score": 2, "reason": "Logos, anastasis and psyche are each glossed, and the theosis line is explained in the next sentence."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Athanasius, near the end of our years, said plainly what we believed",
+   "source_words": "Athanasius, in a book usually dated about 318, put the same conviction in one sentence",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus text and use_note.years (180-373). Other: dating slip. The cited saying comes from about 318, five decades before the window closes. The De Incarnatione passage is unresolved in vendored text."
+  },
+  {
+   "answer_words": "said plainly what we believed: the Word became man that we might be made God.",
+   "source_words": "the whole community's faith, when the surviving sources are intellectual",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus use_note.not_for and tensions ('the intellectual register of the surviving sources vs the whole-community faith the sacraments carried')."
+  },
+  {
+   "answer_words": "We did not think of him first as a teacher of rules or a model to copy.",
+   "source_words": "persuades us to the energetic practice of our duties, enjoining on us pure commandments, and exhibiting to such as come after representations of those who formerly wandered in error ... the one having for its purpose that we should choose and imitate the good",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.1, anf02 lines 18661-18731, cited in this item for alx.term.psyche. Clement's Word-Instructor does heal the passions, but he is also explicitly a giver of commandments and of examples to imitate. The answer's denial contradicts the world's own cited text."
+  },
+  {
+   "answer_words": "That is the heart of everything we held.",
+   "source_words": "the pre-Nicene writers speak of the Logos with subordinationist-sounding language later ruled out - the world's own century of clarification, held honestly",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus tensions and use_note.not_for. The answer presents one settled Logos Christology for 180-373 and never mentions the internal disagreement the record says must be held open."
+  },
+  {
+   "answer_words": "The soul - the psyche - is the whole person made for God, alive and acting through the body, not a ghost trapped inside it.",
+   "source_words": "The Instructor being practical, not theoretical, His aim is thus to improve the soul, not to teach, and to train it up to a virtuous, not to an intellectual life.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.1, anf02 lines 18661-18731; alx.term.psyche confidence (verification_state: named-not-rechecked; the Athanasius 3-8 passage is unresolved). The quoted passage speaks of improving the soul, not of the soul as the whole person. The reading note's 'this world refused that picture directly' also flattens Origen's divergent view, which its own not_for acknowledges. The paragraph is also off the question."
+  }
+ ]
+}

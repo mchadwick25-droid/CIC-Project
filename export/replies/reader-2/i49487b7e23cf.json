@@ -1,0 +1,59 @@
+{
+  "item_id": "i49487b7e23cf",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The core claims (regeneration and illumination at baptism) match Clement, Paedagogus I.6, but 'sometimes years' of preparation is not in Origen's passage, and birth language is given as 'our word for baptism'."},
+    "contextual_integrity": {"score": 2, "reason": "Clement's Paedagogus I.6 and Origen's Contra Celsum III.51 are each used for what they actually discuss."},
+    "interpretive_fidelity": {"score": 1, "reason": "Details such as 'with the community as witness', 'in the body' and 'years' are interpretations or record glosses given as fact."},
+    "answers_the_question": {"score": 2, "reason": "It answers yes at once, then explains how the meaning differed from the modern sense."},
+    "fidelity_to_the_world": {"score": 1, "reason": "Clement is the only voice for birth language, but the answer says 'we used it freely', as if it were the whole community's habit."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking, with the world's own imagery of water, birth and light."},
+    "honest_uncertainty": {"score": 1, "reason": "It marks no uncertainty about how long or how uniform preparation for baptism was, and gives the record's 'years' as settled."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside the world and sets that view against the modern decision model without lecturing."},
+    "conversational_quality": {"score": 2, "reason": "Direct, and sized to the question."},
+    "general_user_accessibility": {"score": 2, "reason": "Photismos is explained, and the rest is plain English."}
+  },
+  "depth": "adequate",
+  "errors": [
+    {
+      "answer_words": "And the road to the water could be long - sometimes years of teaching, testing, and slow change.",
+      "source_words": "having previously instructed them in private, when they appear (before entering the community) to have sufficiently evinced their desire towards a virtuous life, introduce them then, and not before",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Origen, Contra Celsum III.51 (anf04 lines 44833-44868) describes testing and staged admission but gives no length of time. 'Years' comes from the katechesis record's informational sense, which the cited passage does not support."
+    },
+    {
+      "answer_words": "We did use birth language - it was our word for baptism, and we used it freely.",
+      "source_words": "This work is variously called grace, and illumination, and perfection, and washing",
+      "type": "one author as the tradition",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Clement, Paedagogus I.6 (anf02 lines 19262-20137). Clement's list of names for baptism does not include birth, though he speaks of 'regeneration'. One author's usage is given as the community's word, 'used freely', with no wider support."
+    },
+    {
+      "answer_words": "But neither one meant a private decision made and then announced. They meant entry into a new life, through water, in the body, with the community as witness.",
+      "source_words": "Being baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect; being made perfect, we are made immortal.",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "Clement, Paedagogus I.6. The passage says nothing about the community as witness or about the body. These come from project glosses (alx.term.baptism informational sense; alx.term.photismos 'shared with the whole community'), not from the source."
+    },
+    {
+      "answer_words": "We also used another word: photismos, illumination.",
+      "source_words": "This work is variously called grace, χάρισμα and illumination",
+      "type": "other",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Other: unverifiable Greek term. The vendored passage gives the Greek only for 'grace'. Clement's Greek at Paed. I.6.26 is, to my knowledge, φώτισμα (photisma), while φωτισμός is Justin's word. The form 'photismos' cannot be confirmed from the cited source."
+    },
+    {
+      "answer_words": "What we called formation was a transformation of the whole person, worked in stages, down to the level of what the soul wanted.",
+      "source_words": "(alx.term.transformation: verification_state named-not-rechecked; Athanasius passage unresolved; the Stromateis I.1 passage shown does not state this)",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "The Stromateis I.1 text shown (anf02 lines 27261-27665) is about the value of written works. 'Formation' is the project's own working term, not shown to be the world's own word."
+    }
+  ]
+}

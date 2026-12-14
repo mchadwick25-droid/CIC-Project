@@ -1,0 +1,75 @@
+{
+ "item_id": "i9bb551289c2a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The rendered Justin quotation is faithful to First Apology XLIV, but 'explained what had been read' loosens 'the president verbally instructs, and exhorts to the imitation of these good things'."},
+  "contextual_integrity": {"score": 1, "reason": "Justin's account of one place (Rome) is given as the whole world's practice, and the chapter XLIV line is attached to the creation argument when it actually backs Plato's saying on blame and choice."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Neither one stood below the other' and 'not a private thing' claim more than Clement 42 or Justin 67 can bear."},
+  "answers_the_question": {"score": 1, "reason": "The implied answer (hearing scripture aloud together, then having it opened up; reading it toward Christ) never gets said as an answer, and the reply opens and closes by declining to answer."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The Roman Sunday gathering Justin describes is given as 'we' with no place named, so one city's practice stands for the world."},
+  "natural_and_engaging": {"score": 1, "reason": "The middle is lively, but the opening and closing disclaimers make it defensive."},
+  "honest_uncertainty": {"score": 1, "reason": "Contestable claims, that apostolic writing and testimony were equal and that reading was never private, are stated as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the gathering, from inside its practice of hearing and explaining."},
+  "conversational_quality": {"score": 1, "reason": "It wanders into Genesis-and-science and the question of authority, neither of which was asked."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout, and the terms are understandable."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "On the day we gathered, someone read aloud - the memoirs the apostles left, or the writings of the prophets.",
+   "source_words": "And on the day called Sunday ... all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology LXVII (anf01 lines 16490-16535), describes Rome, and the record's own position says 'in Rome'. The answer drops the place and makes it the practice of 'we'."
+  },
+  {
+   "answer_words": "Then the one who led us explained what had been read.",
+   "source_words": "then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: the president's role is changed. In First Apology LXVII (anf01 lines 16490-16535) he instructs and urges people to imitate what was read, which is moral exhortation rather than explaining the text."
+  },
+  {
+   "answer_words": "Reading, for us, was not a private thing done alone with a scroll.",
+   "source_words": "the memoirs of the apostles or the writings of the prophets are read, as long as time permits",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "First Apology LXVII (anf01 lines 16490-16535) shows public reading but never rules out private reading. The answer turns 'also public' into 'not private'."
+  },
+  {
+   "answer_words": "Neither one stood below the other.",
+   "source_words": "The apostles have preached the Gospel to us from the Lord Jesus Christ ... they appointed the first-fruits [of their labours] ... to be bishops and deacons",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement XLII (anf01 lines 1840-1870) is about apostolic preaching and appointment. It says nothing about how apostolic writings ranked against testimony."
+  },
+  {
+   "answer_words": "Plato himself had drawn on Moses' own account of creation. Justin wrote: “Moses is older than all the Greek writers.",
+   "source_words": "And so, too, Plato, when he says, “The blame is his who chooses, and God is blameless,” ... took this from the prophet Moses and uttered it. For Moses is more ancient than all the Greek writers.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "In First Apology XLIV (anf01 lines 15608-15613) the quoted line backs Plato's saying on free choice and blame. The answer places it as support for the creation argument of chapter LIX."
+  },
+  {
+   "answer_words": "When he argued from Genesis, it was not against a later question about nature and science - that fight had not been invented yet.",
+   "source_words": "a claim that this world read Genesis as a rival scientific account of nature (use_note not_for)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: off-question digression. The visitor asked nothing about science, and this material comes from a record made for a different question."
+  },
+  {
+   "answer_words": "If you are asking what makes the scriptures worth returning to - we cannot answer that for you.",
+   "source_words": "A modern reader finds the scriptures confusing or dull - what would you say they are missing?",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The answer opens and closes by declining the question. What the modern reader is missing (hearing scripture read aloud together and opened up, reading it as pointing to Christ) is only implied."
+  }
+ ]
+}

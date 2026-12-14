@@ -1,0 +1,67 @@
+{
+ "item_id": "iefe8ddf7302d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "There are no misquotations, but Justin's 'of greater antiquity than the Greek writers' is inflated to 'the oldest text in the world', and the reading-aloud practice is asserted without any cited source. (The Irenaeus passage supplied is Book I ch. 1 on the Valentinians, not ch. 27, so the Marcion claims could not be checked against it.)"},
+  "contextual_integrity": {"score": 1, "reason": "Justin's apologetic argument to outsiders is presented as how the community read its scriptures, and Marcion's objection to a harsh God is used to answer a question about scripture being confusing or dull."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Age was the real claim' overreaches, because Justin 59-60 is one apologetic argument, while his Apology mostly reads the older scriptures as prophecy fulfilled in Christ."},
+  "answers_the_question": {"score": 1, "reason": "It reaches a partial answer (hearing the text read and explained, and reading for antiquity) only after an opening disclaimer, and says little about what a modern reader is actually missing."},
+  "fidelity_to_the_world": {"score": 1, "reason": "One apologist's argument becomes 'our argument', and a reading practice best attested for Justin's Rome is told as everyone's."},
+  "natural_and_engaging": {"score": 1, "reason": "The defensive opening and closing frame an otherwise clear middle."},
+  "honest_uncertainty": {"score": 1, "reason": "The hostile sourcing for Marcion is stated well, but the reading practice and the claim about Genesis are stated as settled across the whole world."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the gathering: hearing the text read, having it opened up, the argument over Marcion."},
+  "conversational_quality": {"score": 1, "reason": "The preamble about what was never written down delays an answer to a simple, open question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, with Justin, Plato and Marcion each introduced in context."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Then whoever led us explained what had been read. That is how someone who could not read for themselves received it: the same way everyone in the room did, by hearing it and having it opened up to them afterward.",
+   "source_words": "Scripture was read alongside living apostolic testimony, and Genesis served Justin's argument that Moses preceded and taught Plato, not a science debate.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.scripture-and-testimony use_note.means. None of the cited records or passages describes reading followed by exposition. The likely basis, Justin 1 Apology 67, is not cited, and it describes Rome, yet here it is generalized to the whole world."
+  },
+  {
+   "answer_words": "Justin argued that Moses wrote long before Plato. That was our argument: who came first, and who borrowed from whom. Age was the real claim.",
+   "source_words": "And that you may learn that it was from our teachers—we mean the account given through the prophets— that Plato borrowed his statement that God, having altered matter which was shapeless, made the world",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology LIX (anf01 lines 16149-16223). This is an apologetic argument addressed to outsiders, not a description of how members read scripture. Calling antiquity 'the real claim' goes beyond the passage."
+  },
+  {
+   "answer_words": "We read Genesis as the oldest text in the world, not as a rival account of nature.",
+   "source_words": "Moses, who, as above shown, was the first prophet, and of greater antiquity than the Greek writers ... by the word of God the whole world was made out of the substance spoken of before by Moses.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology LIX. Justin claims only that Moses predates the Greek writers, not that Genesis is the oldest text in the world. He also does treat Genesis as the true account of how the world was formed, the account Plato borrowed, so 'not as a rival account of nature' misstates him."
+  },
+  {
+   "answer_words": "But even his opponents' account shows that the problem was real in our own time.",
+   "source_words": "Marcion rejected the Jewish scriptures' own God as a different, harsher figure from the Father Jesus revealed",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.hard-texts divergence_note. Marcion's objection was theological and moral offence at a harsh God, not finding scripture confusing or dull, so reusing it here shifts what 'the problem' was."
+  },
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+   "source_words": "they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe. Nor was this any new thing, since indeed many ages before it was written concerning bishops and deacons.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "1 Clement XLII (anf01 lines 1840-1870), cited by pahc.witness.scripture-and-testimony. The passage is about the apostles appointing ministers, backed by a quotation of Isaiah as Scripture. It does not establish that apostolic writings and oral testimony had equal standing. Chapter 44 is not supplied, so this is unsure."
+  },
+  {
+   "answer_words": "not one of us whose writing survives wrote down finding them confusing or dull",
+   "source_words": "This world's own six primary voices do not directly discuss being troubled by violence in the Jewish scriptures, or confusion in reading them",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.hard-texts divergence_note. The record covers troubling violence and confusion among six voices. The answer extends this to 'dull' and to every surviving writer."
+  }
+ ]
+}

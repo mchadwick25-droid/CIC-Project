@@ -1,0 +1,59 @@
+{
+ "item_id": "i06aaf3c44407",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The answer moves the homily's line about 'the Kingdom' onto 'the Judge' and adds a claim ('the Judge knows who comes gladly') that no record holds."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's 'small fault ... inheritance of life' line comes from his teaching on what a person must do to inherit life, yet here it carries an answer about outsiders' fate."},
+  "interpretive_fidelity": {"score": 1, "reason": "Mild overreach: the opening sentence and the small-fault line suggest a gentler verdict on outsiders than the sources establish."},
+  "answers_the_question": {"score": 2, "reason": "It answers early and directly: judgment is real and just, the reckoning is left to the Judge, and there is no roster of the damned."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's polemical folding of Marcion, Bardaisan and Mani into 'deception' is made the voice of 'we'."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person speaking, with the world's own images of Death's kingdom and the open door."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly what the record does not show, and it names the one-sided anti-Jewish polemic without softening it."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's convictions and its own record."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a weighty question, and the turn to boundaries fits the question about outsiders."},
+  "general_user_accessibility": {"score": 1, "reason": "Marcion, Bardaisan and Mani are named with no word on who they were."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "and that the Judge knows who comes gladly when the door is open",
+   "source_words": "Our certainties were these: death is beaten; judgment is real and just; and the door stands open while life lasts.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.death-judgment text. No record or passage says the Judge knows 'who comes gladly'; it is a new theological claim presented as what 'we held'."
+  },
+  {
+   "answer_words": "the Judge, who repays everyone what is due and admits the invited with distinction",
+   "source_words": "The Kingdom, our homily says, repays everyone what is due and admits the invited with distinction",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.death-judgment text, citing Ephrem's homily On Our Lord ('the Kingdom which requites all'). The answer moves the subject from the Kingdom to the Judge, and the homily passage is unresolved."
+  },
+  {
+   "answer_words": "Those with a small fault the Judge will rebuke, and then he will give them the inheritance of life.",
+   "source_words": "You ask what a person must do to inherit eternal life. ... Those with a small fault the judge will rebuke, and then he will give them the inheritance of life.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.what-must-one-do statement (Aphrahat XXII.18, npnf213 lines 28368-28380, not shown). The line concerns how a person inherits life under judgment, not the fate of those outside the community. Placed here, it implies a mercy toward outsiders that the source does not state. The limit record's not_for also bars 'a verdict on any person's standing at the judgment'."
+  },
+  {
+   "answer_words": "We answered Marcion, Bardaisan, and Mani by name, calling them deception.",
+   "source_words": "Our greatest teacher's gift for poetry was also a gift for scorn. His attacks flattened three different rivals into one 'deception,'",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.failures text; syr.demo.someone-like-me: 'Our sharpest voice folded all three into a single word, deception.' The record calls this one author's polemic, and a fault; the answer makes it the community's verdict."
+  },
+  {
+   "answer_words": "Roughly four of our sage's letters carry that bitterness",
+   "source_words": "passage not located: the source is not vendored",
+   "type": "other",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "other: unverifiable count and tone. The figure rests only on syr.dw.failures, whose Koltun-Fromm source is unresolved. No supplied Aphrahat passage shows the count or the 'bitterness', and his Demonstrations on Jewish practice are usually counted as more than four."
+  }
+ ]
+}

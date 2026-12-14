@@ -1,0 +1,59 @@
+{
+ "item_id": "i0d5759b992f0",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Nothing is misquoted, but the answer says the record cannot show who chose the next elder, when Didache 15:1 and 1 Clement 42 both speak to appointment."},
+  "contextual_integrity": {"score": 1, "reason": "1 Clement is cast as a letter 'correcting' another church, while the record and the letter's own opening present it as an appeal on matters Corinth had consulted Rome about."},
+  "interpretive_fidelity": {"score": 1, "reason": "Calling ministrae 'a title of service, of office' claims more than the term record allows."},
+  "answers_the_question": {"score": 1, "reason": "It describes the two patterns of leadership but says the record cannot show how authority was established, which is the heart of the question and which the sources partly answer."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The two regional patterns are kept distinct, but the single-bishop pattern is stated as fact without noting that it rests almost entirely on Ignatius's disputed letters."},
+  "natural_and_engaging": {"score": 1, "reason": "Parts read well, but one sentence is a garbled fragment and much of the answer is a run of disclaimers."},
+  "honest_uncertainty": {"score": 0, "reason": "A matter the sources address (how leaders were appointed) is hedged into silence, while disputed matters (ministrae as an office, the Ignatian bishop) are stated as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, using the world's own words for its offices."},
+  "conversational_quality": {"score": 1, "reason": "Half the answer is about what the record lacks rather than about how leadership worked."},
+  "general_user_accessibility": {"score": 1, "reason": "Terms are mostly glossed, but 'But that argument was made in a letter correcting another church's dispute' has no antecedent and cannot be followed."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "who decided that this man should be the next elder, how a prophet's claim to speak was tested, what happened when someone disagreed - our record does not show.",
+   "source_words": "Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord, men meek, and not lovers of money, and truthful and proved / they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Didache 15:1 (anf07 13106-13127) tells communities to appoint their own bishops and deacons, and the editor's note reads it as election 'by show of hands' and 'choice by the people'. 1 Clement 42 (anf01 1840-1870) has the apostles appointing bishops and deacons tested by the Spirit. The prophetes gloss says prophets were 'tested where doubtful'. The record does speak to who chose leaders, so the answer's 'our record does not show' is false."
+  },
+  {
+   "answer_words": "Two women among us carried the name ministrae - a title of service, of office.",
+   "source_words": "whether ministrae corresponds to this world's own diakonos office, whether it names a recognized office at all ... are not settled by this world's own evidence. register is emic-unavailable, not emic: the word is Pliny's Latin, not the community's own self-designation",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.term.ministrae divergence_note and not_for ('deaconess as a settled office title'). The sentence is copied from pahc.limit.womens-own-words, whose statement therefore contradicts the term record. The reading note itself is in error. Both omit that the word is the interrogator's and that the women were enslaved and tortured."
+  },
+  {
+   "answer_words": "But that argument was made in a letter correcting another church's dispute.",
+   "source_words": "It appeals - at length, and with real theological seriousness - as one church writing to another out of concern. / the points respecting which you consulted us",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "'That argument' has no antecedent in the answer. pahc.story.first-clement-corinthian-dispute frames the letter as a peer appeal, not a correction. 1 Clement 1 (anf01 514-553) says Corinth had consulted Rome."
+  },
+  {
+   "answer_words": "a letter correcting another church's dispute",
+   "source_words": "A modern reader often hears an unrequested letter correcting another church's leadership choices ... / we have been somewhat tardy in turning our attention to the points respecting which you consulted us; [Note the fact that the Corinthians asked this of their brethren]",
+   "type": "other: reading note contradicts source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The modern_contrast in pahc.story.first-clement-corinthian-dispute calls the letter 'unrequested'. The supplied 1 Clement 1 (anf01 514-553) says the Corinthians consulted Rome, and goes on 'and especially to that shameful and detestable sedition'."
+  },
+  {
+   "answer_words": "In some of our towns, one bishop - the episkopos - with elders and deacons beside him, was the whole shape of how we held together.",
+   "source_words": "The monarchical picture rests almost entirely on Ignatius's letters, whose dating and authenticity are a genuine three-way scholarly split ... Whether Ignatius describes a secured reality or argues for one not yet won is the term's own live contest.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.episkopos evidential sense; pahc.gravity.authority-consolidation is formation_confidence Contested. The answer states the single-bishop pattern as plain fact and never notes that it rests on a single disputed witness."
+  }
+ ]
+}

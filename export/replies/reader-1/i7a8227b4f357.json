@@ -1,0 +1,43 @@
+{
+ "item_id": "i7a8227b4f357",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Marcion summary (a harsh, self-contradictory God; cutting apart Luke and Paul's letters) matches the record and Irenaeus I.27, but the vendored passage supplied is I.1, not I.27, so it cannot be checked word for word here."},
+  "contextual_integrity": {"score": 2, "reason": "Marcion is kept clearly inside his opponents' account, and the leadership and silent-majority points are used as the records frame them."},
+  "interpretive_fidelity": {"score": 1, "reason": "Calling the one-bishop versus council-of-elders pattern 'the fight over who should lead' turns a documented diversity into a contest that the cited Clement passage does not show."},
+  "answers_the_question": {"score": 1, "reason": "The visitor asked about community life, but the answer opens on troubling scripture, which was never raised, and reaches the community's own unsettled matters only in the second paragraph."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Marcion separate from 'us', marks hostile testimony as hostile, and names the silence of the unlettered majority."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a candid person talking, with concrete images ('the ones who were simply there')."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that no one in the world wrote of being troubled and that the account of Marcion comes from his enemies."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the world throughout."},
+  "conversational_quality": {"score": 1, "reason": "The indirect opening and the closing turn toward the visitor's own unease make it a little longer and more roundabout than the question needs."},
+  "general_user_accessibility": {"score": 2, "reason": "There are no unexplained terms, and the sentences are plain."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "None of us wrote down feeling troubled by the harder parts of the older scriptures - that is simply not something that survives from us in our own words.",
+   "source_words": "Was there a part of your own community's life that unsettled you?",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks about the community's life. The answer opens with a record about hard scriptures (pahc.witness.hard-texts) and only reaches community life at 'What we can tell you directly is what troubled our gatherings'."
+  },
+  {
+   "answer_words": "The fight over who should lead - one bishop or a council of elders - was never settled among us.",
+   "source_words": "they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "1 Clement 42 (anf01 lines 1840-1870) describes an orderly apostolic appointment of 'bishops and deacons', not a contest between one bishop and a council. The record says only 'we never agreed', and the Ignatius passage is unresolved."
+  },
+  {
+   "answer_words": "Whether what unsettled you also unsettled them, our record cannot say.",
+   "source_words": "Was there a part of your own community's life that unsettled you?",
+   "type": "other: craft - presumes the visitor was unsettled; the question asked what unsettled the community",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question's wording, compared with the closing sentence of the answer"
+  }
+ ]
+}

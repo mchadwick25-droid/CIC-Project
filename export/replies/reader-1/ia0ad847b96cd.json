@@ -1,0 +1,75 @@
+{
+  "item_id": "ia0ad847b96cd",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "There are no quotations to misquote, but the central claims (teaching 'put before every person', no two versions of it, most members unable to read) come from neither cited record."},
+    "contextual_integrity": {"score": 1, "reason": "The marriage record's tension about seeking the bishop's approval is pulled into an answer that never mentions marriage, which leaves 'that approval' dangling and misleading."},
+    "interpretive_fidelity": {"score": 1, "reason": "Unsupported statements about an even-handed teaching and about who wrote are presented as the community's own record."},
+    "answers_the_question": {"score": 1, "reason": "It says early that it cannot answer, then offers only fragments, and it never draws on what the world did know about outsiders, teaching and the water."},
+    "fidelity_to_the_world": {"score": 1, "reason": "'It is not our place to judge what you are' imposes a modern non-judgmental stance on a world whose own records draw firm lines around the table and the bishop."},
+    "natural_and_engaging": {"score": 0, "reason": "It is disjointed and defensive, built from disclaimers ('We cannot tell you', 'we do not know', 'that we cannot say', 'It is not our place') with a dangling reference in the middle."},
+    "honest_uncertainty": {"score": 1, "reason": "The limit of the written record is stated plainly, but the question is hedged nearly to nothing, even though the world had real teaching about how newcomers were received."},
+    "world_embodiment": {"score": 1, "reason": "'Before the water' gestures at an in-world view, but most of the answer is outside commentary about literacy and authorship."},
+    "conversational_quality": {"score": 1, "reason": "A personal question gets a fragmented, partly incoherent reply."},
+    "general_user_accessibility": {"score": 1, "reason": "'Before the water' is never explained, and 'that approval' refers to nothing the reader has seen."}
+  },
+  "depth": "thin",
+  "errors": [
+    {
+      "answer_words": "What we can tell you is what we taught before the water. That was put before every person.",
+      "source_words": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "The only support is the lexicon flag pahc.term.two-ways, which is not a cited record. Neither pahc.story.day-under-bishop-and-presbyters nor pahc.witness.marriage-and-wealth says the teaching was put before every person. The answer also never says what the teaching was."
+    },
+    {
+      "answer_words": "We did not break the teaching into one version for people we approved of and another for people we did not.",
+      "source_words": "Only after it may a person come to the table.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "No cited record or passage supports this. The baptisma lexicon flag shows that the community did draw lines of access. The sentence reads as reassurance, not testimony."
+    },
+    {
+      "answer_words": "That was the instruction we have. Whether every household actually sought that approval, we do not know.",
+      "source_words": "This world's own record does not say whether every household actually asked the bishop's approval before marrying",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "pahc.witness.marriage-and-wealth tensions. 'That approval' is the bishop's approval of a marriage (Ignatius to Polycarp 5), which the answer never mentions. As written, it suggests the pre-baptismal teaching was a matter of seeking approval."
+    },
+    {
+      "answer_words": "most of us could not read or write, and the people who walked through our teaching left no account in their own words",
+      "source_words": "Marriage here was communal, made with the bishop's approval, and rich and poor were bound together like Hermas's vine on an elm.",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "Neither cited record says anything about literacy rates. The claim is historically plausible but unsupported here."
+    },
+    {
+      "answer_words": "Everything you can hear from us was written by the few among us who could write, and mostly by someone who already led.",
+      "source_words": "But you will read the words in this city, along with the presbyters who preside over the Church.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "Hermas, Vision 2.4.3 (anf02 lines 991-1027). Hermas, one of the cited writers, is set beside the presiding presbyters, not among them, which cuts against 'mostly by someone who already led'."
+    },
+    {
+      "answer_words": "It is not our place to judge what you are.",
+      "source_words": "Let nothing exist among you that may divide you; but be ye united with your bishop",
+      "type": "modern projection",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Ignatius, Magnesians 6 (anf01 lines 5847-5886), and the baptisma lexicon flag ('Only after it may a person come to the table'). The cited world drew boundaries of belonging, and a non-judgmental disclaimer is a modern stance put in its mouth."
+    },
+    {
+      "answer_words": "How any one household would have met you at the door - that we cannot say.",
+      "source_words": "How would your community have regarded a person like the one asking you this?",
+      "type": "does not answer",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "The question. The answer ends without giving what the world held about a newcomer or outsider (teaching, the water, then the table), so it talks around the question."
+    }
+  ]
+}

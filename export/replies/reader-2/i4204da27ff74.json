@@ -1,0 +1,91 @@
+{
+ "item_id": "i4204da27ff74",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Clement quotations match Paidagogos I.6 ('those who have believed have life ... Nothing is wanting to faith') and Quis Dives 27 ('nor is by any means saved by trusting and believing that he shall be saved'), but the thief-on-the-cross line drops the Rufinus caveat, and 'the one thing we never made complicated' is false for resurrection in this world."},
+  "contextual_integrity": {"score": 1, "reason": "Origen's Romans passage is given as Origen's own words rather than Rufinus's abridged Latin, and the faith-and-works material is lifted into a question it was not built for."},
+  "interpretive_fidelity": {"score": 1, "reason": "Several unmarked interpretations, among them 'we will not judge you', 'Christ was the door' and 'not where you started, but whether you were willing to walk', are presented as the world's teaching."},
+  "answers_the_question": {"score": 1, "reason": "It turns the question back on the visitor and declines a verdict, giving only a partial answer (the door open, the road long) spread across six paragraphs."},
+  "fidelity_to_the_world": {"score": 0, "reason": "It presents an account of resurrection that the record sources to Athanasius alone, and explicitly not to Clement, as the world's agreed 'center' that it 'never made complicated'."},
+  "natural_and_engaging": {"score": 1, "reason": "Parts read well, but the therapeutic opening and the stacked declaratives ('Christ was the door... The road... It asked...') feel scripted."},
+  "honest_uncertainty": {"score": 1, "reason": "It is careful about the faith-and-works quarrel, but it calls the school a 'plain fact' and drops the rule-of-faith limit on welcomed doubt."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from within, but its opening ('we will not judge you', 'what is there about you that you fear') is a modern pastoral voice."},
+  "conversational_quality": {"score": 0, "reason": "About 700 words, including a digression on faith and works and a closing sermon on resurrection, in reply to a personal question."},
+  "general_user_accessibility": {"score": 1, "reason": "Pistis, formation and mystery are explained, but 'the school' is never introduced, and the 'it' in 'taken a side in it' has no antecedent."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our first answer is what we will not do: we will not judge you.",
+   "source_words": "alx.dw.doubt tensions: \"the drawn boundary hardens post-325: the same tradition that licensed inquiry also learned to anathematize\"; alx.term.lapsi plain_meaning: \"The church struggled over whether and how they could return.\"",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The records support declining a verdict on a person's standing (alx.limit.faith-alone-later-frame not_for: 'a verdict on any person's standing'). They do not support a world that 'will not judge'. This one discerned, disciplined and later anathematized."
+  },
+  {
+   "answer_words": "And more: what is there about you that you fear would close the door?",
+   "source_words": "question: \"How would your community have regarded a person like the one asking you this?\"",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question says nothing of fear. Assigning the visitor an anxiety is counselling-style projection, not the world's voice."
+  },
+  {
+   "answer_words": "The school's door belonged mostly to those who could read and argue. That is a plain fact, not a virtue",
+   "source_words": "alx.term.catechetical-school plain_meaning: \"What is well attested is the teachers and students - whether it was a formal school is disputed.\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record supports this claim. The lexicon warns against treating 'the school' as a settled institution, yet the answer calls it a 'plain fact'."
+  },
+  {
+   "answer_words": "Doubt aimed at understanding was hunger, not sin, and we met it with patient teaching, not condemnation.",
+   "source_words": "alx.dw.doubt not_for: \"unbounded inquiry, when questions stayed inside the rule of faith\"; text: \"They questioned inside the rule of faith\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The answer drops the record's limit, the rule of faith. Without it the welcome sounds unbounded, which is the use the not_for forbids."
+  },
+  {
+   "answer_words": "Origen held up the thief on the cross as justified by faith alone, without works.",
+   "source_words": "alx.limit.faith-alone-later-frame statement: \"The full commentary survives only in Rufinus's later Latin, which shortens it. These are not Origen's exact words.\"; not_for: \"presenting Rufinus's Latin as Origen's exact words\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The content matches the Latin ('quis sine operibus sola fide justificatus sit ... illum latronem', origen_commentarii lines 13333-13338). The answer leaves out the Rufinus caveat that the record makes part of the statement."
+  },
+  {
+   "answer_words": "We cannot say whether we would have taken a side in it.",
+   "source_words": "alx.limit.faith-alone-later-frame statement: \"The quarrel over \\\"saved by faith alone\\\" came later. We cannot say whether we would have taken a side in it.\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Dangling reference (other: craft). The answer drops the record's preceding sentence, so 'it' refers to nothing, and the visitor is never told that a later quarrel exists."
+  },
+  {
+   "answer_words": "and brought the repentant back even at the deathbed",
+   "source_words": "alx.dw.doubt text ends: \"the bishop's answer was three days of open argument, not a condemnation.\" (no deathbed reconciliation in any cited record)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The claim may be historically grounded elsewhere (Eusebius HE VI.44), but no cited record or passage supports it."
+  },
+  {
+   "answer_words": "The resurrection meant death reversed, both kinds: the soul reunited with God, and the body truly transformed, not left behind. That was the center.",
+   "source_words": "alx.term.anastasis use_note.means: \"in Athanasius's account\"; not_for: \"attributing this account of resurrection to Clement, whose cited locus does not support it\"; evidential: \"this claim is sourced to Athanasius alone\" and Clement argues the soul is \"willing rather to be absent from the body, and present with God\"",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The term record dates this account to 318-373 and ties it to Athanasius alone, and Clement leans the other way. The answer makes it the whole world's undisputed 'center'."
+  },
+  {
+   "answer_words": "And we can point you to the one thing we never made complicated. That was the mystery - not a puzzle to solve, but a depth known only from inside.",
+   "source_words": "alx.term.mysterion senses.personal: \"The most formed person was not the one who had explained everything. It was the one most aware of how much of God still lay beyond what they had received.\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The mysterion record says nothing about resurrection, and it describes depth, the opposite of 'never made complicated'. Resurrection was among the most disputed Alexandrian themes (the Clement and Athanasius divergence noted in alx.term.anastasis)."
+  }
+ ]
+}

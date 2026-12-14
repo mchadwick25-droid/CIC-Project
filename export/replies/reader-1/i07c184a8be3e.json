@@ -1,0 +1,91 @@
+{
+  "item_id": "i07c184a8be3e",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The Clement quotation matches the modern rendering word for word, but record wording is shifted twice: 'What we called scripture' becomes 'What the apostles called scripture', and 'What the apostles had written' becomes Justin's 'memoirs of the apostles'."},
+    "contextual_integrity": {"score": 1, "reason": "Clement's chapter 42 is advocacy in the Corinthian dispute and quotes an altered Isaiah text, yet the answer presents it as the world's neutral account ('the chain as we understood it') and leaves out the alteration."},
+    "interpretive_fidelity": {"score": 1, "reason": "The Papias reading is clearly marked as interpretation, but the claim that written memoirs and oral testimony had equal standing goes beyond what the cited Clement passage shows."},
+    "answers_the_question": {"score": 2, "reason": "It says early and directly that the path was a chain of preaching and appointment plus reading aloud at the gathering."},
+    "fidelity_to_the_world": {"score": 1, "reason": "Justin's own way of reading the prophets ('One of us, Justin, read the prophets') becomes 'We read the prophets', and Clement's argued position is given as the world's shared understanding."},
+    "natural_and_engaging": {"score": 1, "reason": "The voice is warm, but Clement's point is paraphrased and then quoted again in nearly the same words, which makes the opening repetitive and stiff."},
+    "honest_uncertainty": {"score": 1, "reason": "The Papias inference is honestly marked, but the contested matter of whether any of the world's voices had contact with an eyewitness is stated as settled, and the altered Isaiah text is left unmarked."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside: what was handed on, read aloud on the day of gathering, and received."},
+    "conversational_quality": {"score": 1, "reason": "The doubled Clement material makes it a little long for what was asked."},
+    "general_user_accessibility": {"score": 2, "reason": "The language is plain, and 'memoirs of the apostles' and 'the prophets' can be followed without specialist knowledge."}
+  },
+  "depth": "adequate",
+  "errors": [
+    {
+      "answer_words": "One of us, Clement, put it this way: the apostles preached through countries and cities, and appointed their first converts, after testing them by the Spirit, to be bishops and deacons for the believers who would come after: “So they preached through countries and cities. And they appointed their first converts, after testing them by the Spirit, to be bishops and deacons for the believers who would come after.",
+      "source_words": "So they preached through countries and cities. And they appointed their first converts, after testing them by the Spirit, to be bishops and deacons for the believers who would come after.",
+      "type": "other: the same passage is paraphrased and then quoted in nearly identical words",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "pahc.quote.they-appointed-the-first-fruits modern_rendering"
+    },
+    {
+      "answer_words": "That is the chain as we understood it - received, appointed, passed on.",
+      "source_words": "The passage is 1 Clement's own argument FOR a practice it is defending in a live dispute at Corinth, so it is advocacy rather than description.",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "pahc.quote.they-appointed-the-first-fruits divergence_note, and use_note not_for: 'a neutral description of church order rather than advocacy in the Corinthian dispute'. First Clement ch. XLII, anf01 lines 1856-1862."
+    },
+    {
+      "answer_words": "For Scripture says in one place: 'I will appoint their bishops in righteousness, and their deacons in faith.'",
+      "source_words": "Isa. lx. 17 , Sept.; but the text is here altered by Clement. The LXX. have “I will give thy rulers in peace, and thy overseers in righteousness.”",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "anf01 lines 1856-1862 (ANF footnote). The record's modern_lens_note says this is 'the most important thing here' and 'invisible unless it is pointed out'. The answer quotes the altered verse as plain Scripture without pointing it out."
+    },
+    {
+      "answer_words": "One of us, Clement, put it this way",
+      "source_words": "the letter known as First Clement, to the church at Corinth",
+      "type": "other: attribution made firmer than the record makes it",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "pahc.quote.they-appointed-the-first-fruits speaker_or_author names the letter, not a named author. The vendored division heading does read 'CLEMENT OF ROME', so this is minor."
+    },
+    {
+      "answer_words": "What the apostles called scripture was mostly what your people would later call the Old Testament.",
+      "source_words": "What we called scripture, mostly, was what your people would later call the Old Testament.",
+      "type": "misquoted",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "pahc.witness.reading-scripture text. The record describes the world's own scripture in Justin's time (years 153-157), and the answer moves the claim onto the apostles."
+    },
+    {
+      "answer_words": "We read the prophets at length, watching for how their own words already pointed toward Christ, long before Christ came.",
+      "source_words": "One of us, Justin, read the prophets at length, watching for how their own words already pointed toward Christ, long before Christ came.",
+      "type": "one author as the tradition",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "pahc.witness.reading-scripture text and position 2 ('read the way Justin reads the prophets at length in his own First Apology'). The record ties this practice to Justin, and the answer makes it 'we'."
+    },
+    {
+      "answer_words": "The memoirs of the apostles stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+      "source_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.witness.scripture-and-testimony text, which cites First Clement 42, 44. The answer puts Justin's Roman term (Apology 67, years 153-157) into a claim the record makes more generally. The cited Clement passage (anf01 lines 1840-1870) concerns apostolic appointment and says nothing about written memoirs versus oral testimony being equal. The record itself overreaches on this point."
+    },
+    {
+      "answer_words": "None of us claims to have known an eyewitness ourselves.",
+      "source_words": "Contested/Inferential-Thin on whether any of this world's own primary voices had personal contact with an actual eyewitness",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.witness.how-we-know divergence_note. The answer itself calls Papias 'one of us', and Papias is remembered (in Eusebius's report) for collecting what Aristion and the presbyter John, called disciples of the Lord, were saying. The flat statement settles a matter the record marks Contested."
+    },
+    {
+      "answer_words": "Papias, one of us, said he valued the living and abiding voice above what he could get from books.",
+      "source_words": "a value this world's own figure Papias is remembered for holding",
+      "type": "other: wording not checkable against any cited source passage",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "pahc.witness.how-we-know tensions. No Papias source is cited or supplied. The paraphrase fits the familiar Eusebian fragment, but it could not be checked here."
+    }
+  ]
+}

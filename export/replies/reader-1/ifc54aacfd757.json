@@ -1,0 +1,43 @@
+{
+ "item_id": "ifc54aacfd757",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most claims match the records, but the closing 'royal synod' that gave the Persian church one head is in no cited record or passage."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's Of Pastors is used as it works: an exhortation to pastors modelled on the Good Shepherd."},
+  "interpretive_fidelity": {"score": 1, "reason": "The added royal-synod event goes beyond the records, which say only that there was no settled titled head before the window closed; the use of 'the singing' is also mildly overgeneralized."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence names three parallel footings of authority, and the answer then explains each."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Nisibis's bishops, the Persian bishops, the covenant and the sage distinct, and keeps the plurality unsettled."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images: the shepherd, the Single Ones, the city's fathers."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the ranking was never settled, that Aphrahat's rank is unknown, and that 'catholicos' is a later title."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside ('our own sage', 'we never settled while we lived')."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a broad question, and it is clearly organized around the three paths."},
+  "general_user_accessibility": {"score": 2, "reason": "Qyama, ihidaye and catholicos are each explained in place; only 'synod' and 'precedence' are left unexplained, and they are common enough."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Only at the very end of our years did a royal synod give the Persian church one head.",
+   "source_words": "this world had plural, contested bishops and no settled titled head before its window closed",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.catholicos use_note means; translational sense: 'no such settled titled head until after its window closed'. No cited record or passage mentions a royal synod (GEDSH is not vendored)."
+  },
+  {
+   "answer_words": "served the congregation: the fast, the watch, the vigil, the singing",
+   "source_words": "later accounts say the daughters of the covenant were the choirs that performed Ephrem's hymns. The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama evidential sense. The singing rests on later accounts and is attributed to the daughters of the covenant, but the answer presents it as a settled service of the whole order."
+  },
+  {
+   "answer_words": "Our own sage wrote of pastors both gently and sternly: the good shepherd gives himself for the flock.",
+   "source_words": "is the disciple of our Good Shepherd, who gave Himself in behalf of His sheep",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "other: slight shift of referent. Aphrahat Dem. X.1, npnf213 lines 26853-27094. In Aphrahat the self-giving Good Shepherd is Christ, and the watchful pastor is his disciple. The answer folds the two into a generic 'good shepherd'."
+  }
+ ]
+}

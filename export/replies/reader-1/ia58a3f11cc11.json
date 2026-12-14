@@ -1,0 +1,59 @@
+{
+ "item_id": "ia58a3f11cc11",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The three-day Arsinoite conference, the lapsed controversy and the Demetrius-Origen rupture all match the cited records and the visible Eusebius text."},
+  "contextual_integrity": {"score": 1, "reason": "The Nepos dispute, which Dionysius treated as correcting an error, is reframed as an 'open question where Scripture left room'."},
+  "interpretive_fidelity": {"score": 1, "reason": "One episode of patient persuasion is turned into a general rule for how disagreement was met."},
+  "answers_the_question": {"score": 1, "reason": "The lapsed and Origen cases fit, but the Arsinoite episode is about disagreement, not the community failing someone, so the answer partly talks around the question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Dionysius's single conference stands for the usual way of deciding, which alx.dw.councils explicitly warns against."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a candid person talking, with concrete scenes."},
+  "honest_uncertainty": {"score": 2, "reason": "It does not soften the post-Nicene coercion or the rupture with Origen, and it refuses a tidy picture."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, owning the community's record as 'ours'."},
+  "conversational_quality": {"score": 2, "reason": "It is sized appropriately to a weighty question and organized clearly."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, and no specialist terms are left unexplained."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "On open questions, where Scripture left room, disagreement was met with argument.",
+   "source_words": "a claim that Dionysius's patient persuasion was the world's only or usual way of deciding",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils use_note not_for; also Dionysius in HE VII.24.4 (npnf201 lines 41290-41382) treats Nepos's view as something 'to examine and correct what does not seem to have been written soundly', not as an open question where Scripture left room."
+  },
+  {
+   "answer_words": "That was patient public argument. He loved the man, and he honored the truth more.",
+   "source_words": "I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody ... But the truth should be loved and honored most of all.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.24.4, npnf201 lines 41290-41382 (type: other, unclear referent): Nepos is never named in the answer, so 'the man' reads as the just-mentioned leader of the other side (Coracion) rather than the dead Nepos whom Dionysius said he loved."
+  },
+  {
+   "answer_words": "The second answer is what we did when brothers disagreed about the faith itself.",
+   "source_words": "the asker's wound (a church that protected harm-doers) meets a record of a church that fought about exactly this and did not always choose well",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.church-failure tensions: the question asks how the community responded when it failed someone; the Arsinoite conference is a doctrinal dispute, not a failure toward a person."
+  },
+  {
+   "answer_words": "He argued it through, testing the teaching against Scripture, until the leader of the other side was persuaded.",
+   "source_words": "Only Dionysius's side survives; Nepos's book is lost.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.arsinoite-conference reading_card whose_view and absent_detail; the Eusebius editor's note (npnf201 lines 41227ff.) adds that 'chiliasm still prevailed in some of the outlying districts of Egypt for a number of generations'. The answer gives only the winning side's account without saying so."
+  },
+  {
+   "answer_words": "In the villages near Arsinoe, whole churches split over one teacher's reading of the promises.",
+   "source_words": "Of this Egyptian bishop Nepos, we know only what is told us in this chapter.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE VII.24 editor's note, npnf201 lines 41227ff., and alx.story.arsinoite-conference text ('a bishop they loved') (type: other, minor detail slip): Nepos was a bishop, which 'one teacher' leaves out."
+  }
+ ]
+}

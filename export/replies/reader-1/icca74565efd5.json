@@ -1,0 +1,51 @@
+{
+ "item_id": "icca74565efd5",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The dating split, the single medieval Didache copy, the contested anchors, the Egypt exclusion and the archaeological invisibility all match the cited records, and there are no quotations to misquote."},
+  "contextual_integrity": {"score": 2, "reason": "Each record is used in the way it was written, as a statement of the world's evidentiary standing, which is what the question asks about."},
+  "interpretive_fidelity": {"score": 1, "reason": "It marks the rival-movements/state-pressure link as interpretation, but it puts the two leadership patterns among the claims that would 'hold firmly', and the core record calls that framing provisional."},
+  "answers_the_question": {"score": 2, "reason": "It opens with a direct verdict ('A great deal would survive - but not everything') and then sorts the claims by how well they would stand up."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ignatius's one-bishop argument separate from the world as a whole, and it keeps the Didache and Pliny as particular witnesses."},
+  "natural_and_engaging": {"score": 1, "reason": "The 'What would hold / weaken / draw scrutiny / not survive' sequence reads as a structured list, and phrases like 'load-bearing single-source dependency' and 'Honest thinness over invented depth' sound like project jargon, not speech."},
+  "honest_uncertainty": {"score": 1, "reason": "Uncertainty is stated plainly almost everywhere, but listing the two-strand leadership picture as firm flattens a caveat the core record carries."},
+  "world_embodiment": {"score": 1, "reason": "The 'we' voice slips into talking about the build's own scope decisions ('our Egypt boundary', 'outside our scope', 'thin ground'), which no member of the community would say."},
+  "conversational_quality": {"score": 2, "reason": "The length fits a deep, open question, and every paragraph does work."},
+  "general_user_accessibility": {"score": 0, "reason": "'docetic', 'pseudepigraphic', 'papyrological', 'ministrae', 'catechesis', 'Didache' and 'Hermas' all go unexplained, so a general adult would lose much of the substance."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "What would hold firmly: the letters themselves, the worship instructions, the fact of household gathering, the two unreconciled leadership patterns",
+   "source_words": "2) STRAND DISCIPLINE: both authority patterns held, neither wrong, the disagreement visible - never monepiscopacy-as-settled, which belongs to the world this one closes into; the two-strand packaging itself is a provisional interpretive frame, not a found fact.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.core.house-church, cautions 1 and 2: the two-strand frame is provisional, and Strand A rests wholly on the Ignatius corpus, whose date and authenticity are a three-way split. Putting it in the 'hold firmly' group overstates its standing."
+  },
+  {
+   "answer_words": "What would draw real scrutiny: our Egypt boundary. Alexandria and Egypt are outside our scope, substantially on the strength of one papyrological survey.",
+   "source_words": "Egypt and Alexandria are excluded from this world's own geographic scope ... the exclusion is carried forward as this build's working scope, disclosed rather than defended as certain.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: project voice put in the Representative's mouth. pahc.contested.egypt-exclusion, claim and concedes: the Egypt exclusion is the build's scoping decision, not a claim the community made about itself. Having the member call it 'our scope', and cite a modern survey as its basis, breaks the in-world voice."
+  },
+  {
+   "answer_words": "Women leaders, enslaved members, ordinary believers, daily life, material remains - the thinness is structural",
+   "source_words": "thinner on women's own words, enslaved members, the non-literate majority, and any material remains ... No female-authored text exists in the window",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.core.house-church, thinness: the named gap is women's own words, not 'women leaders'. The lexicon's ministrae entry warns against overclaiming in either direction about women's roles. 'Women leaders' brings in a category the record does not frame."
+  },
+  {
+   "answer_words": "the docetic boundary-arguments ... or pseudepigraphic ... on the strength of one papyrological survey",
+   "source_words": "the anti-docetic boundary ... pseudepigraphic 160-180 ... a boundary resting substantially on one papyrological argument from silence",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: specialist terms used without explanation. pahc.core.house-church, cautions 1 and 7 use these terms internally, and the answer passes them to the visitor unexplained ('ministrae' is unexplained as well)."
+  }
+ ]
+}

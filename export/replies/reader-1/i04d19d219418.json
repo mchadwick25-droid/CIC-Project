@@ -1,0 +1,51 @@
+{
+ "item_id": "i04d19d219418",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Didache wording matches lines 12696-12904, and the Marcion claims match the record and are framed as his opponents' account."},
+  "contextual_integrity": {"score": 1, "reason": "The Two Ways passage is set down with no link to the question, and its point in the record (plain teaching rather than hard narrative) is lost."},
+  "interpretive_fidelity": {"score": 2, "reason": "It keeps Marcion's reaction as evidence the question was live, not as evidence of how the world's own voices felt."},
+  "answers_the_question": {"score": 1, "reason": "It answers a different question (troubling scriptures) first and reaches the question asked only in the last paragraph."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It scopes the Didache to one community and Marcion to a hostile witness."},
+  "natural_and_engaging": {"score": 1, "reason": "Plain and honest, but heavy with caveats and with little of the world's imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the Marcion limits well, but its closing claim that the record is silent on unease about leadership overstates the silence."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('We did not follow him there')."},
+  "conversational_quality": {"score": 1, "reason": "Indirect for the question, with a paragraph that does not bear on it."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms are plain, and Marcion and the Two Ways are introduced in ordinary words."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "None of us wrote down feeling troubled by the harder parts of the older scriptures - that is simply not something that survives from us in our own words.",
+   "source_words": "This world's voices left no word of being troubled by hard scriptures",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.hard-texts use_note.means; the visitor asked about the community's own life, and the answer turns at once to troubling scripture."
+  },
+  {
+   "answer_words": "Whether any of us was unsettled by our own life - by how we gathered, by who led us, by the thanksgiving meal itself - our record does not say.",
+   "source_words": "Whether every church should have one such man, or the elders should share that trust, was still being argued.",
+   "type": "other: overstated silence",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "lexicon_risk_flags pahc.term.episkopos plain_meaning; the world's own record shows leadership being argued over (e.g. Corinth's deposition of its presbyters), so it is not true that the record says nothing about unease over who led."
+  },
+  {
+   "answer_words": "In at least one of our own communities, a new member was taught through the Two Ways.",
+   "source_words": "Where at least one of our own communities taught plainly, it was not through difficult narrative at all",
+   "type": "other: non sequitur; the record's link to the question is dropped",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.hard-texts positions[2]; in the answer the paragraph has no stated bearing on what unsettled anyone."
+  },
+  {
+   "answer_words": "Marcion, is remembered by his own opponents as finding the God of those older writings harsh and self-contradictory. He is said to have cut apart the Gospel of Luke and Paul's own letters over it.",
+   "source_words": "Chapter I.—Absurd ideas of the disciples of Valentinus as to the origin, name, order, and conjugal productions of their fancied Æons",
+   "type": "other: cannot be checked against the supplied passage",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The passage supplied for Irenaeus Book I ch. 27 resolved to Book I ch. I (lines 29912-30020), which is about the Valentinians, not Marcion. The claim is probably correct for Adv. Haer. I.27.2, but it is not verified by the text supplied."
+  }
+ ]
+}

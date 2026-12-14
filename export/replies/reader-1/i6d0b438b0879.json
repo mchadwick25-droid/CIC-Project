@@ -1,0 +1,107 @@
+{
+ "item_id": "i6d0b438b0879",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The faith-and-works quotations from Clement and Origen match their passages, but several named claims (Clement on Greek philosophy as a schoolmaster, punishment as a physician's fire) have no support in any cited record or passage."},
+  "contextual_integrity": {"score": 1, "reason": "The record's line that the doctor's imagery outweighed the courtroom's is about the fall and healing, and the answer moves it onto punishment and judgment, where the cited Paedagogus I.1 passage says nothing about fire or penalty."},
+  "interpretive_fidelity": {"score": 0, "reason": "Unsupported positions are presented as the community's teaching: that judgment 'was not contested among us', that punishment was a physician's fire, and that the eucharistic door was open to outsiders."},
+  "answers_the_question": {"score": 1, "reason": "The direct answer (no settled map for persons outside) comes only in the sixth paragraph, after material on original sin, and is followed by a long faith-and-works digression."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Origen's apokatastasis is kept as one teacher's hope, but Athanasius's account of the resurrection, from a later period, is spoken as the whole community's view alongside Clement and Origen."},
+  "natural_and_engaging": {"score": 1, "reason": "It has some vivid lines, but the 'First / Second / Third' scaffold and the appended paragraphs make it read like a list."},
+  "honest_uncertainty": {"score": 1, "reason": "Apokatastasis and the fate of particular persons are handled honestly, but judgment and medicinal punishment are stated as settled without any cited evidence."},
+  "world_embodiment": {"score": 2, "reason": "It speaks throughout as a member, using the world's own terms and imagery."},
+  "conversational_quality": {"score": 1, "reason": "It is long for the question and pads it with original sin and a faith-and-works section the visitor did not ask about."},
+  "general_user_accessibility": {"score": 1, "reason": "Terms are glossed, but sentences such as 'the fate of particular persons outside our communion we were not handed a settled map of' are hard to follow."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "First, judgment was real. What we did mattered, and God is not mocked. That was not contested among us.",
+   "source_words": "We did not speak of guilt at birth, but we believed something real went wrong at the root of humanity.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "None of the cited records (alx.dw.original-sin, alx.limit.faith-alone-later-frame, the three term records) speaks of judgment or says it was uncontested. The nearest record is about the fall."
+  },
+  {
+   "answer_words": "Second, our teachers said something about God's severity that set us apart. The doctor's imagery outweighed the courtroom's. Punishment, in our teaching, was a physician's fire, not a torturer's.",
+   "source_words": "The wound was real, universal, and inherited in its effects. The doctor's imagery outweighed the courtroom's. / persuasive discourse applies itself to heal the passions",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "In alx.dw.original-sin the doctor/courtroom line describes how the fall and its healing were framed (positions: 'healing framed medicinally (the Word as physician) more than juridically'). The cited Paedagogus I.1 (anf02 18661-18731) is about the Instructor healing the passions. Nothing cited mentions fire, punishment, God's severity, or what 'set us apart'."
+  },
+  {
+   "answer_words": "Clement taught that God had been at work among the Greeks all along - that even their philosophy had been given as a schoolmaster to lead them toward Christ.",
+   "source_words": "(no cited record or passage contains this claim)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "No cited record or source passage supports it. The teaching is attested elsewhere (Stromateis I.5), but that is not among the cited material, so the answer carries an unverified attribution."
+  },
+  {
+   "answer_words": "We did not think God's reach ended at our door.",
+   "source_words": "(no cited record speaks of the community's view of God's reach beyond the church)",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The answer turns one uncited claim about Clement into a statement of what 'we', the whole community, thought about outsiders."
+  },
+  {
+   "answer_words": "Third, some among us hoped further still, Origen most boldly: the apokatastasis",
+   "source_words": "Origen's hope that in the end all may be brought back to God. He raised it as an open question, and how firmly he held it cannot be fixed.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The apokatastasis term appears only in lexicon_risk_flags, not among the cited records. That gloss names Origen alone, so 'some among us' (others who held the hope) has no support."
+  },
+  {
+   "answer_words": "The resurrection - the anastasis - meant death reversed, both kinds: the soul reunited with God, and the body truly transformed, not left behind. That victory we held as real.",
+   "source_words": "this claim is sourced to Athanasius alone, and the Clement side is left thin/unsupported rather than asserted.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.anastasis rests on Athanasius alone (years 318-373; verification 'named-not-rechecked'; source passage unresolved). Its own evidential sense notes that Clement's Stromateis IV.26 runs the other way. The answer speaks the account as the view of a 'we' that otherwise means Clement and Origen."
+  },
+  {
+   "answer_words": "One more thing, because the question of faith and works may stand behind yours.",
+   "source_words": "a verdict on any person's standing (not_for)",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The whole faith-and-works paragraph comes from alx.limit.faith-alone-later-frame and was not asked for. It lengthens the answer without bearing on the fate of outsiders."
+  },
+  {
+   "answer_words": "First, judgment was real. ... We believed something real went wrong at the root of humanity - Adam's fall cast its shadow over every soul, and death and disorder came down to all of us. Each soul signs onto that fall in its own living.",
+   "source_words": "We did not speak of guilt at birth, but we believed something real went wrong at the root of humanity. Adam's fall cast its shadow over every soul.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "This accurately reproduces alx.dw.original-sin, but it answers a question about the fall, not the eternal fate of those outside the community."
+  },
+  {
+   "answer_words": "We cannot say whether we would have taken a side in it.",
+   "source_words": "The quarrel over \"saved by faith alone\" came later. We cannot say whether we would have taken a side in it.",
+   "type": "other: dropped antecedent",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.limit.faith-alone-later-frame statement. The answer drops the sentence about the later quarrel, so 'it' refers to nothing, and the reader is never told that the faith-alone dispute is later."
+  },
+  {
+   "answer_words": "and Origen added that forgiveness covers past wrongs, not wrongs still to come.",
+   "source_words": "quis sine operibus sola fide justificatus sit ... sola confessione justificotum comitem sibi eum paradisum ingressurus assumsit.",
+   "type": "other: not verifiable from supplied passage",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The supplied Origen passage (Rufinus's Latin, lines 13333-13338) covers only the thief justified sola fide. The record's second locus (13410-13414), which carries the warning about forgiveness, was not supplied, so the claim could not be checked."
+  },
+  {
+   "answer_words": "The thanksgiving meal of bread and cup was set before whoever had walked the road to it. That door, at least, we can show you was open.",
+   "source_words": "Eucharistia was the thanksgiving, the meal of bread and cup at the heart of worship, open to members whether or not they could read.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "In alx.term.eucharistia the openness is about literacy among members. In an answer about outsiders, 'that door ... was open' suggests access for those outside, which no cited source supports. The record's Clement passages are unresolved."
+  }
+ ]
+}

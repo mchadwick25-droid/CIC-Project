@@ -1,0 +1,35 @@
+{
+  "item_id": "i015b39f6b197",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The details on the harmony, the madrashe, the qyama and plural authority match the records, but the 410 synod is described as giving the Persian side 'a settled head', while the record says only that it organized a structured church with metropolitan provinces."},
+    "contextual_integrity": {"score": 2, "reason": "Each record is used for what it says about the world's own life, and the window limit from the core record is used as the core intends."},
+    "interpretive_fidelity": {"score": 1, "reason": "The 'settled head' phrasing goes beyond the core record and leans toward the later Catholicos picture that the lexicon flags, and the post-window remarks about present-day Syriac churches have no support in the cited records."},
+    "answers_the_question": {"score": 2, "reason": "It opens with a direct, reasoned answer (the world cannot say, because its window closed in 410) and then gives what a visitor would need to judge continuity themselves."},
+    "fidelity_to_the_world": {"score": 2, "reason": "Bishops, covenant and teachers are kept as parallel, unranked paths of authority, as the authority record says, and no single author is made to speak for everyone."},
+    "natural_and_engaging": {"score": 1, "reason": "The second paragraph has real texture, but the first stacks refusals ('not ours to say', 'we will not weigh', 'never to us', 'we will not invent'), which reads as defensive."},
+    "honest_uncertainty": {"score": 2, "reason": "It states plainly that the world cannot trace itself forward and that it never settled which authority ranked highest, without hedging what is known."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as a member describing its own woven Gospel, sung doctrine and in-town covenant."},
+    "conversational_quality": {"score": 2, "reason": "Two paragraphs suit a question about continuity, and the length is reasonable."},
+    "general_user_accessibility": {"score": 2, "reason": "Madrashe and qyama are explained where they first appear, and the sentences are short and clear."}
+  },
+  "depth": "adequate",
+  "errors": [
+    {
+      "answer_words": "Our own years closed in 410, when the Persian side was given a settled head at the synod of Seleucia-Ctesiphon.",
+      "source_words": "closes with the Synod of Seleucia-Ctesiphon in 410, when Persian Christianity was organized into a structured church with metropolitan provinces",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "syr.core.syriac horizon. syr.dw.authority-lived use_note not_for: 'a claim that the Persian church had a settled hierarchy under one head throughout'. Lexicon flag syr.term.catholicos false friend: 'an office settled in this period (it was neither settled nor so named)'. The cited records speak of metropolitan provinces, not of one settled head."
+    },
+    {
+      "answer_words": "After that, communities that carried our name went different directions ... Churches that call themselves Syriac today may claim us as ancestors. They may sing hymns descended from what we sang.",
+      "source_words": "What happened after our window is not ours to say.",
+      "type": "other: post-window claims with no support in the cited records, which also cut against the answer's own stated limit",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "None of the cited records (syr.core.syriac, syr.dw.authority-lived, syr.dw.gospel-harmony, syr.term.madrasha, syr.term.qyama) says anything about later communities or present-day churches. The hedging ('may') keeps this mild."
+    }
+  ]
+}

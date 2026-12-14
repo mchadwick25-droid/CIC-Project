@@ -1,0 +1,59 @@
+{
+ "item_id": "ib7d1711173e9",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The ihidaya and qyama details follow the records, but 'already established early enough to need correcting, not founding' garbles the force record's 'needs correcting more than founding' and drops its 337 dating."},
+  "contextual_integrity": {"score": 1, "reason": "Material about the vowed order is used to answer a question about how the community would regard the visitor, which assumes the visitor is a would-be covenanter."},
+  "interpretive_fidelity": {"score": 1, "reason": "'The one who lived single shared a name with Christ' and 'a name shared with Christ' present the double sense of ihidaya as intended, which the record says comes from modern scholarship, not from Aphrahat or Ephrem."},
+  "answers_the_question": {"score": 0, "reason": "It never says how the community would regard a person like the asker. It talks about the covenant order and what joining it would cost or give."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The covenant's life is described faithfully, but the answer implies the vowed path was the frame for meeting any newcomer."},
+  "natural_and_engaging": {"score": 1, "reason": "It opens with a self-label ('I am a representative of Syriac Christianity (Edessa/Nisibis)') and closes defensively ('we will not judge you'), both of which read as assistant tells."},
+  "honest_uncertainty": {"score": 1, "reason": "It admits the record has no account of everyday reception, but drops the record's uncertainty about whether the double meaning was intended and when the order began."},
+  "world_embodiment": {"score": 1, "reason": "The opening describes the world from outside ('a representative of Syriac Christianity') before shifting into voice."},
+  "conversational_quality": {"score": 1, "reason": "Indirect: two paragraphs of term exposition before it reaches anything near the visitor."},
+  "general_user_accessibility": {"score": 1, "reason": "'Only-Begotten' and 'established early enough to need correcting, not founding' will lose an ordinary reader."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "I am a representative of Syriac Christianity (Edessa/Nisibis), not here to judge you - only to tell you honestly what we held.",
+   "source_words": "(no record supplies this framing)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: an assistant-style self-label and disclaimer that speaks from outside the world before the voice begins."
+  },
+  {
+   "answer_words": "What it would have cost you, plainly: marriage given up for life. What it would have given you: a name shared with Christ, and a place of real standing in the community's own life.",
+   "source_words": "syr.term.qyama senses.personal: 'For someone who feels a calling but not a withdrawal: this world's committed life was lived in the middle of town'",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question is how the community would regard the asker. The answer assumes the asker would join the vowed order and never addresses how an outsider, inquirer or ordinary believer would be received."
+  },
+  {
+   "answer_words": "The two senses shared one root, so the one who lived single shared a name with Christ.",
+   "source_words": "divergence_note: 'Modern scholars read the double hearing of ihidaya (vowed celibate and Only-Begotten) as intended, a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem.' / senses.informational: 'Whether our teachers meant both senses on purpose, they do not say.'",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.term.ihidaya confidence.divergence_note and senses.informational. The answer presents a modern reading as the community's own claim, and repeats it as a promised benefit ('a name shared with Christ')."
+  },
+  {
+   "answer_words": "The order was already established early enough to need correcting, not founding.",
+   "source_words": "Its first datable witness is Demonstration 6, from 337. That text treats the order as already set up. It needs correcting more than founding. No source says how much earlier it began.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: a garbled paraphrase of syr.force.qyama-commitment. It drops the 337 witness and the record's own limit that no source says how much earlier the order began, and the sentence is unclear to a lay reader."
+  },
+  {
+   "answer_words": "And we will not judge you for having asked us this.",
+   "source_words": "(no record supplies this)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: a defensive closing disclaimer that repeats the opening and adds nothing from the world."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "item_id": "i60e4267d238c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The long quotation matches the record's modern_rendering and fairly renders Trallians 9, but the paraphrase gives Ignatius the editor's bracketed '[truly] died', and the bread prayer's 'life and knowledge' and 'scattered people' are credited to the cup prayer."},
+  "contextual_integrity": {"score": 2, "reason": "Trallians 9 is read correctly as an argument against the teaching that Christ's body only seemed real, and the Didache's order is placed in a single community."},
+  "interpretive_fidelity": {"score": 1, "reason": "'The thanksgiving itself was the story we returned to' is an interpretive flourish presented as fact, and 'We called him God' stretches Ignatius's usage to the whole community."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once (a real man, truly raised, the one through whom God is known, called God) and directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It mostly keeps Ignatius and the Didache community apart, but 'When we gave thanks over the cup... we thanked the Father for the holy vine' and 'We called him God' make single voices speak for the whole world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads like a person speaking, with the world's own images of the vine, the cup and the scattered people gathered."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that no surviving writer worked out how calling Jesus God fits with there being one God."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's worship and its argument against rival teaching."},
+  "conversational_quality": {"score": 1, "reason": "The Ignatius material comes twice, as paraphrase and then as a long quotation, followed by a one-line restatement, and the last two sentences repeat each other."},
+  "general_user_accessibility": {"score": 2, "reason": "'Eucharistia' is glossed, and the rest is plain language."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "He was truly persecuted under Pilate, truly crucified, and truly died.",
+   "source_words": "He was truly crucified, and [truly] died",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Trallians 9, anf01 lines 6612-6623. The second 'truly' is the editor's bracket, and pahc.quote.ignatius-truly-born use_note not_for says 'a claim that the bracketed 'truly' before 'died' is Ignatius's own wording'. The answer says this is how Ignatius 'put it'. The record pahc.witness.who-was-jesus makes the same slip."
+  },
+  {
+   "answer_words": "In one of our communities, the prayer over the cup came first, before the bread. It spoke of the vine, of life and knowledge, and of a scattered people gathered into one.",
+   "source_words": "2. First, concerning the cup: ... We thank thee, our Father, for the holy vine of David Thy servant ... 3. And concerning the broken bread : ... We thank Thee, our Father, for the life and knowledge ... 4. Even as this broken bread was scattered over the hills",
+   "type": "other: content attributed to the wrong prayer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 9, anf07 lines 12954-12977. Only 'the vine' belongs to the cup prayer. 'Life and knowledge' and the scattered-and-gathered image belong to the bread prayer, which the answer's 'It' leaves out."
+  },
+  {
+   "answer_words": "When we gave thanks over the cup - the eucharistia, our own word for that thanksgiving - we thanked the Father for the holy vine of David his servant, made known to us through Jesus.",
+   "source_words": "any one shape of the meal as the shape everywhere",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.liturgical-practice use_note not_for, and pahc.story.didache-eucharist use_note not_for 'an order known or adopted outside the Didache's own community'. The unqualified 'we' presents the Didache's cup prayer as the world's practice before the next sentence narrows it to 'one of our communities'."
+  },
+  {
+   "answer_words": "We called him God.",
+   "source_words": "Ignatius repeatedly calls Jesus Christ 'our God' in worship and greeting",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.jesus-as-god use_note and divergence_note ('Documented that Ignatius's letters repeatedly call Jesus Christ 'our God''). The evidence is Ignatius's own usage, and 'we' extends it to the whole world. The record's own text makes the same move."
+  },
+  {
+   "answer_words": "Ignatius answered that he was truly raised, the same way we ourselves will be raised, by the same Father.",
+   "source_words": "He was also truly raised from the dead, His Father quickening Him, even as after the same manner His Father will so raise up us",
+   "type": "other: redundant restatement",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Trallians 9. The point was already made in the quotation just before, so the paragraph only repeats it."
+  },
+  {
+   "answer_words": "The thanksgiving itself was the story we returned to.",
+   "source_words": "Nothing in this text says whether any other community ever adopted this specific order",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.story.didache-eucharist absent_detail, and formation_confidence Inferential-Thin. The line is an interpretation of a reconstructed practice but is presented as fact."
+  }
+ ]
+}

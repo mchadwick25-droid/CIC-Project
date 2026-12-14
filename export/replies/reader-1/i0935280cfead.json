@@ -1,0 +1,67 @@
+{
+ "item_id": "i0935280cfead",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The charge against Symeon is close to Sozomen, but the answer moves the accusation from the Magi and Jews to 'the King of Kings' court' and from Symeon to 'Persia's bishops'."},
+  "contextual_integrity": {"score": 1, "reason": "Sozomen's account of a persecution aimed at making Christians abjure their faith is narrowed to a story of political suspicion only."},
+  "interpretive_fidelity": {"score": 1, "reason": "The link between Constantine's conversion and the Persian persecution is a reconstruction that Sozomen's chapter does not state, yet it is given as plain fact."},
+  "answers_the_question": {"score": 2, "reason": "It opens with 'No' and says why at once."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It relocates the catacomb picture away and keeps Edessa and the Persian church distinct."},
+  "natural_and_engaging": {"score": 2, "reason": "Vivid and conversational, with the world's own sense of the frontier turning."},
+  "honest_uncertainty": {"score": 1, "reason": "A contested causal link is stated as settled, and the Edessa and first-day claims rest on passages that did not resolve."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of this frontier church."},
+  "conversational_quality": {"score": 2, "reason": "Short, direct and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Simeon' and 'the King of Kings' are used without saying who they were."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The King of Kings' court accused Persia's bishops of loving Rome.",
+   "source_words": "The Jews, who through envy are in some way naturally opposed to the Christian religion, were likewise offended. They therefore brought accusations before Sapor, the reigning sovereign, against Symeon",
+   "type": "other: misattribution of accusers and target",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen, Ecclesiastical History II.9, lines 28868-28980: the Magi were incensed and the Jews brought the charge before the king, against Symeon in particular."
+  },
+  {
+   "answer_words": "When Rome's emperor became a Christian, the church on the Persian side paid for it.",
+   "source_words": "When, in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi ... became deeply incensed against them.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen II.9, lines 28868-28980, gives Christian growth and the accusation as causes; the editor dates the persecution to a.d. 343. The tie to Constantine's conversion is a reconstruction, stated here as fact."
+  },
+  {
+   "answer_words": "from being suspected of foreign loyalty under a hostile crown, not from practicing the faith in secret",
+   "source_words": "hoping that, by the want of necessaries, and the atrocity of the exactors, they might be compelled to abjure their religion; for this was his aim",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen II.9: the king aimed at abjuration, demolished churches, and commanded Symeon to worship the sun; Symeon was arrested 'as a traitor to the kingdom and the religion of the Persians'. The danger was religious as well as political."
+  },
+  {
+   "answer_words": "In Edessa, a church building stood early enough to be destroyed in the great flood, and the city's own chronicle records it as plainly as it records palaces.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "type": "other: cannot be checked against a supplied passage",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "source_passages_unresolved, syr.source.chronicle-of-edessa; the claim rests on the record alone."
+  },
+  {
+   "answer_words": "On the frontier, believers gathered openly on the first day of the week.",
+   "source_words": "the first-day assembly noticed",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.outsiders-empire source locus for the Book of Laws; the passage is unresolved, and 'openly' is the answer's addition."
+  },
+  {
+   "answer_words": "The charge laid against Simeon was that his sympathies served the emperor.",
+   "source_words": "Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia",
+   "type": "other: unexplained name",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Sozomen II.9; the answer never says who Simeon was, and 'sympathies' softens the charge of 'communicating the affairs of the Persians to him'."
+  }
+ ]
+}

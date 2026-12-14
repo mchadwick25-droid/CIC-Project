@@ -1,0 +1,51 @@
+{
+ "item_id": "i9531c0ff1703",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The opening follows the honest_limit statement word for word and the hidden-clothes detail matches the record, but 'Origen learned Scripture from his father' is not in the cited record or the provided passage."},
+  "contextual_integrity": {"score": 1, "reason": "The Leonides story, which the record holds as evidence of persecution's cost and a check on zeal, is pressed into service as evidence of the household as a place of formation."},
+  "interpretive_fidelity": {"score": 1, "reason": "'We know' turns Eusebius's report, which the reading note says is carried lightly, into settled knowledge, and a sentence about 'a word to the wealthy' points at a source the answer never names."},
+  "answers_the_question": {"score": 2, "reason": "The first paragraph answers directly: the record cannot say what a dig would find, and it explains why."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Eusebius's narrative is given as what 'we know' rather than as one later author's account."},
+  "natural_and_engaging": {"score": 1, "reason": "Mostly natural, but the stray sentence 'But that is a word to the wealthy...' refers to nothing and breaks the flow."},
+  "honest_uncertainty": {"score": 1, "reason": "It is plain about the missing material evidence, but it states the Leonides particulars as certain."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' throughout, in the world's own terms: ekklesia, eucharistia, oikos."},
+  "conversational_quality": {"score": 1, "reason": "The middle paragraph about self-names drifts from the physical question and ends in a non sequitur."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Logos' is used without explanation, and the unexplained 'word to the wealthy' would puzzle an ordinary reader."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "But that is a word to the wealthy about what they owned at home, not a description of where the community met.",
+   "source_words": "alx.limit.material-remains sources locus: \"II-III (daily-life instruction without architecture)\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Dangling reference (other). 'That' has no antecedent in the answer. It seems to point at Clement's Paidagogos II-III, which the answer never introduces. That passage was not located, so this description of it cannot be checked."
+  },
+  {
+   "answer_words": "We know the boy Origen learned Scripture from his father in his own house",
+   "source_words": "reading_card.historians_conclude: \"The persecutions are documented, but Leonides's particulars rest on Eusebius alone and are carried lightly.\" (confidence \"Contested\"); not_for: \"treating Eusebius's report as first-person testimony\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.leonides-martyrdom: neither its text nor its telling says Leonides taught Origen Scripture. Eusebius HE VI.2 reports it, but the provided passage (npnf201 lines 32388-32663, trimmed) stops in VI.1. 'We know' presents a contested report from one late author as community knowledge."
+  },
+  {
+   "answer_words": "The household - the oikos - was a place of formation for us. We know the boy Origen learned Scripture from his father in his own house",
+   "source_words": "alx.term.oikos plain_meaning: \"Not the private family. The oikos was the whole household, a place of formation.\"; false_friend \"the modern nuclear family in a private home\"",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The answer illustrates oikos with a father-and-son scene, which is close to the private-family picture the term record warns against. The Leonides record serves a different purpose: 'evidencing persecution's cost and a check on zeal'."
+  },
+  {
+   "answer_words": "(reading note, not the answer) \"open\": \"Eusebius praises the boy's zeal and credits Providence for stopping him.\"",
+   "source_words": "alx.story.leonides-martyrdom modern_contrast: \"This world's own record presents it as PREVENTED, not admired\"; not_for: \"presenting the boy's wish to die beside his father as admired rather than prevented\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Inconsistency inside the project's material (other). The reading note says Eusebius praises the zeal, which seems right for HE VI.2.3-6 (not in the provided trimmed passage). The same record's modern_contrast says the zeal is 'not admired'. The record overstates; the note looks sound. The answer itself does not depend on either."
+  }
+ ]
+}

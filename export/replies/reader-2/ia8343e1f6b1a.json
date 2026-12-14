@@ -1,0 +1,59 @@
+{
+ "item_id": "ia8343e1f6b1a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The photismos, lapsed and Origen-rupture claims match their records, but the answer reverses Origen's order of testing (repentance shown before admission, not 'once you were in') and rests its Clement-on-wealth point on a work none of the cited records or passages contains."},
+  "contextual_integrity": {"score": 1, "reason": "Contra Celsum III.51's screening before admission is muddled into a repentance 'visible once you were in', and Clement's treatise on the rich is brought in without being cited, though neither change overturns the overall point."},
+  "interpretive_fidelity": {"score": 1, "reason": "Most claims stay within the records, but 'not all your possessions, but the soul's grip on them' and 'After baptism, we asked that everything you held belong to God first' are stated as the community's terms without any cited support."},
+  "answers_the_question": {"score": 1, "reason": "It opens on the question, but answers mostly in abstractions (the soul's grip, the wanting) and never names the concrete costs the records do support: being screened and examined, the long wait before admission, and the lapsed barred from office."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Clement as 'one teacher', limits restoration to 'where the restoring side won', and separates the teachers' record from ordinary believers' unrecorded experience."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening paragraph is muddled ('we asked the repentance that would be visible once you were in'), though the water-and-light passage and the closing are vivid."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that ordinary believers' own words do not survive, and it hedges the restoration of the lapsed as one side's victory, with only a small flattening of 'often years long' to 'went on for years'."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly from within, but the paragraph about what 'the record that survives' contains steps outside into a historian's description of the evidence."},
+  "conversational_quality": {"score": 1, "reason": "Five paragraphs, some repetitive, is a little long and indirect for the question asked."},
+  "general_user_accessibility": {"score": 1, "reason": "Katechesis and photismos are glossed, but 'the apostles' deposit' and 'the Arsinoite villages' are left unexplained for a general reader."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Before baptism, we asked the repentance that would be visible once you were in - not all your possessions, but the soul's grip on them.",
+   "source_words": "having previously instructed them in private, when they appear (before entering the community) to have sufficiently evinced their desire towards a virtuous life, introduce them then, and not before",
+   "type": "other: source sequence reversed",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Contra Celsum III.51 (anf04 lines 44833-44868). Origen says the changed life had to be shown before admission ('and not before'). The answer has repentance becoming visible after entry, which inverts the screening that was the cost of belonging."
+  },
+  {
+   "answer_words": "One of our teachers, Clement, put it this way. He was preaching to the wealthy, and he meant it: they could keep their wealth if the wealth had been reordered to serve rather than to own.",
+   "source_words": "(no cited record or source passage addresses Clement on wealth; the Clement sources cited are Paedagogus I.1, I.6 and I.8)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "None of the cited records (alx.dw.church-failure, alx.force.apostolic-tradition, alx.gravity.learning-community-tension, alx.term.katechesis, alx.term.metanoia, alx.term.photismos) or passages discusses Clement's teaching on riches. It probably draws on 'Who Is the Rich Man That Shall Be Saved?', which is uncited here, so the claim and its paraphrase cannot be checked. 'Preaching' and 'he meant it' add unverifiable color."
+  },
+  {
+   "answer_words": "After baptism, we asked that everything you held belong to God first, and serve others through you.",
+   "source_words": "The Instructor being practical, not theoretical, His aim is thus to improve the soul, not to teach, and to train it up to a virtuous, not to an intellectual life.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.1 (anf02 lines 18661-18731), and the alx.term.katechesis evidential sense ('Paedagogus addresses the already-baptized'). The cited post-baptismal source concerns training the soul. Nothing cited states a rule about possessions after baptism."
+  },
+  {
+   "answer_words": "The teaching for baptism - the katechesis - went on for years.",
+   "source_words": "The staged instruction of those coming to baptism - often years long, with teaching, testing, prayer, and a changed life expected before the water.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.katechesis informational sense. The record says 'often', and Contra Celsum III.51 gives no length. The answer states years as the rule."
+  },
+  {
+   "answer_words": "What we cannot show you is the peasant farmer in the Arsinoite villages, in his own voice, saying what belonging had asked of him.",
+   "source_words": "narrating the community pole's interior experience as if attested (not_for, alx.gravity.learning-community-tension)",
+   "type": "other: specific uncited detail",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No cited record names the Arsinoite villages. The image correctly marks an absence rather than narrating it, but the place name is unexplained and drawn from outside the cited material."
+  }
+ ]
+}

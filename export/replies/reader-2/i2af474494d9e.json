@@ -1,0 +1,43 @@
+{
+  "item_id": "i2af474494d9e",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "Most lines closely follow the two records, but 'what we called him most often' turns the record's 'our favorite name' into a frequency claim, and the Aphrahat VII and sinful-woman sources behind the Physician material could not be located to check."},
+    "contextual_integrity": {"score": 1, "reason": "The Physician image welcomes the penitent sinner, and the answer stretches it to cover unbelief ('not believing yet is not the same as being shut out'), which is looser than its setting in the sources."},
+    "interpretive_fidelity": {"score": 1, "reason": "The extension from receiving the repentant to receiving the unbeliever is given as 'what we held' and is not marked as the answer's own application."},
+    "answers_the_question": {"score": 1, "reason": "The direct reply to the person ('We cannot make you believe...') only comes in the third paragraph, after two paragraphs about the Physician image."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It keeps the world's own framing (hymns, letters, the Persian martyrs) and holds the record's tension that the welcome runs through repentance."},
+    "natural_and_engaging": {"score": 1, "reason": "The Physician imagery is warm, but 'again and again' repeats in back-to-back sentences and the short declaratives feel stitched together."},
+    "honest_uncertainty": {"score": 2, "reason": "It says plainly that there were no living eyewitnesses and that the Abgar story is legend, not evidence."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's convictions and images throughout."},
+    "conversational_quality": {"score": 1, "reason": "The eyewitness and evidence paragraph reads as a turn into apologetics that the pastoral question did not quite ask for."},
+    "general_user_accessibility": {"score": 2, "reason": "Plain language, with no unexplained specialist terms."}
+  },
+  "depth": "adequate",
+  "errors": [
+    {
+      "answer_words": "We would call him what we called him most often: the Physician.",
+      "source_words": "we answered with our favorite name for him: the Physician.",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "syr.dw.physician record text: 'favorite' is not 'most often'. The Nativity Hymn I passage quoted in the request uses 'Medicine of Life' and 'Shepherd', and no frequency count is given anywhere."
+    },
+    {
+      "answer_words": "We loved to tell, again and again, of a woman who came to him in tears past every watching eye. Her story was told among us again and again",
+      "source_words": "We also loved to preach about the woman who came to Jesus in tears, past every watching eye. Her story was told among us again and again",
+      "type": "other",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "Craft: 'again and again' is said twice in a row. The second sentence is lifted from the record, and the first was reworded to match it. syr.dw.physician record text."
+    },
+    {
+      "answer_words": "What we can tell you is what we held: that not believing yet is not the same as being shut out.",
+      "source_words": "he does not reject the one who repents - the only thing that keeps a wound from healing is the shame that hides it",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "syr.dw.physician: the cited welcome is God's not rejecting the penitent (Aphrahat VII, Ephrem On the Sinful Woman). Neither source passage resolved, and nothing quoted applies the welcome to someone who does not yet believe. Only the project-authored record's opening framing ('To the one who wants to believe and cannot') reaches that far."
+    }
+  ]
+}
