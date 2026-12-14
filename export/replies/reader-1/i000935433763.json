@@ -1,0 +1,145 @@
+{
+  "item_id": "i000935433763",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {
+      "score": 0,
+      "reason": "Its two quotations from the records are exact, but it invents a '10-15%' figure and misstates the evidence, calling the daughters of the covenant only 'tradition-reported' and resting the covenant claim on the later choirs story."
+    },
+    "contextual_integrity": {
+      "score": 1,
+      "reason": "Most records are used as written, but the later choirs story is pulled under the covenant-standing claim, a use that story's own note forbids."
+    },
+    "interpretive_fidelity": {
+      "score": 0,
+      "reason": "It presents its own guesses (unequal attestation of the covenant's sons and daughters, richer typology in Demonstrations 11-12, scholars praising its limits) as what a scholar would find."
+    },
+    "answers_the_question": {
+      "score": 2,
+      "reason": "It goes claim by claim through what would survive scrutiny and what would draw challenge."
+    },
+    "fidelity_to_the_world": {
+      "score": 1,
+      "reason": "It keeps Ephrem's method apart from Aphrahat's and names the composite we-voice across the frontier, but it blurs the record on the covenant's sons and daughters."
+    },
+    "natural_and_engaging": {
+      "score": 0,
+      "reason": "It reads as a bulleted audit with tier labels and a percentage, not a person talking, and uses none of the world's own imagery."
+    },
+    "honest_uncertainty": {
+      "score": 1,
+      "reason": "It rightly marks the women's singing as later report, but it files a Contested gravity under 'Tier 1 survivability', invents doubt about the daughters of the covenant, and forecasts scholarly praise as certain."
+    },
+    "world_embodiment": {
+      "score": 0,
+      "reason": "It steps outside the world to audit 'this fleet's design' and calls its own voice 'the sanctioned fabrication'."
+    },
+    "conversational_quality": {
+      "score": 0,
+      "reason": "It answers a conversational question with a long multi-section report."
+    },
+    "general_user_accessibility": {
+      "score": 0,
+      "reason": "It leans on unexplained terms and project jargon such as 'Tier 1 survivability', raza/shrara, madrashe, bnay and bnat qyama, Diatessaron, Abgar, 'fleet' and 'Who we are'."
+    }
+  },
+  "depth": "adequate",
+  "errors": [
+    {
+      "answer_words": "Core textual claims (Tier 1 survivability):",
+      "source_words": "Symbol and truth, held as one pair.",
+      "type": "other",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "Other: unexplained jargon. 'Tier 1 survivability', 'Raza/shrara', 'madrashe', 'bnay qyama', 'bnat qyama', 'Diatessaron', 'Abgar legend', 'fleet' and 'Who we are' are never explained to the visitor, though plain meanings were at hand (lexicon syr.term.raza-shrara plain_meaning: 'Symbol and truth, held as one pair.')."
+    },
+    {
+      "answer_words": "Aphrahat's Demonstrations date themselves, and twenty-three survive",
+      "source_words": "Our two great voices are solid: the sage's letters date themselves to the year, and the poet's hymns survive in ancient copies.",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "syr.dw.corpus-and-its-edges (text). No cited record or located passage gives a count of the Demonstrations; the Aphrahat locus 'the two dated composition phases' was not located. The figure agrees with general scholarship but is not grounded in what was cited."
+    },
+    {
+      "answer_words": "The anti-Jewish polemic is entirely one-sided",
+      "source_words": "for they say thus, “Ye worship and serve a man who was begotten, a son of man who was crucified, and ye call a son of men, God.",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Aphrahat, Demonstration XVII.1 (cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 27096-27412) reports the Jewish objection inside the polemic, and syr.term.anti-jewish-polemic cites Koltun-Fromm for a 'reconstructed-conversation framing'. The record's point is that only our side's authors survive ('Only our side of it was kept'); 'entirely one-sided' as a description of the polemic itself, offered as a claim that would pass scrutiny, is one a scholar could challenge."
+    },
+    {
+      "answer_words": "Authority patterns remained unresolved: episcopal office, covenant standing, and trusted teachers ran alongside each other",
+      "source_words": "\"evidentiary_weight\": \"contested\", \"formation_confidence\": \"Contested\"",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "syr.gravity.authority-ambiguity confidence block. The answer files this under 'Methodological claims (Tier 1 survivability)', i.e. claims that would pass scrutiny, though the project's own gravity record rates it Contested (syr.dw.authority-lived, which supports the same point, is rated Widely Accepted)."
+    },
+    {
+      "answer_words": "This holds in the worked examples given.",
+      "source_words": "(none)",
+      "type": "other",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "Other: dangling reference. 'Worked examples' and, later, 'worked demonstrations' point to material the visitor never saw, and the sentence has no clear antecedent."
+    },
+    {
+      "answer_words": "But a scholar examining Demonstration 11-12 (the anti-Jewish circumcision/Passover arguments) might find more systematic type-matching than \"plainer\" suggests.",
+      "source_words": "Aphrahat's use of types is real but plainer, and the two are never presented as equal witnesses to the method.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "syr.gravity.raza-shrara-method (description). No cited record or located passage covers Demonstrations 11-12, and syr.term.anti-jewish-polemic says the polemic's wider scope 'rests on Koltun-Fromm's reading of Demonstrations not yet vendored in this corpus'. The suggestion that those Demonstrations show 'more systematic type-matching' is the answer's own guess, set against the record without evidence."
+    },
+    {
+      "answer_words": "I drew on established existence + later accounts of the daughters' choirs. A rigorous scholar would note: male covenant members' standing is better attested than female members' standing as a parallel authority path. I collapsed documented (male bnay qyama) and tradition-reported (female bnat qyama choirs) into one claim.",
+      "source_words": "The covenant's vowed men and women carried a standing of their own.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "syr.dw.authority-lived (text) is sourced to Aphrahat X, the Nisibene Hymns and GEDSH, not to the choirs story; syr.story.choirs-tradition use_note.not_for: 'a claim that the covenant gravity rests on this story'; the qyama lexicon entry names 'the sons and daughters of the covenant' as the order's members without distinction. No cited source says the daughters' standing rests only on tradition: the answer confuses the later report of their choirs with their membership and standing."
+    },
+    {
+      "answer_words": "Named silences are named plainly (marriage ending, women's authority, enslaved persons)",
+      "source_words": "the silences are structural and named: laity, women's own words, the enslaved, opponents' own voices",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "syr.dw.corpus-and-its-edges (positions). 'Marriage ending' appears in no cited record, and 'women's authority' is not a named silence: the record names women's own words, while syr.dw.authority-lived affirms that vowed women 'carried a standing of their own'."
+    },
+    {
+      "answer_words": "Contested matters are marked (Basil legend corrected, authority unsettled)",
+      "source_words": "(none: no cited record or passage mentions Basil)",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "None of the cited records refers to a Basil legend, and the visitor is never told what it is or how it was corrected."
+    },
+    {
+      "answer_words": "The voice itself - Mar Yausep - is the sanctioned fabrication. A modern scholar examining this fleet's design would note:",
+      "source_words": "(none: no cited record names 'Mar Yausep' or describes how the speaking voice was built)",
+      "type": "other",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "Other: out-of-world meta-commentary. The answer leaves the world to discuss 'this fleet's design', calls its own voice a 'fabrication', and asserts how it was assembled ('Persian martyrdom accounts, Nisibis civic memory, and reported knowledge of Ephrem's Edessa'), none of which is in the cited records; it then claims 'No fabricated evidence' in the same answer."
+    },
+    {
+      "answer_words": "The demonstrations would stand. The textual claims would stand. The named limits would be praised as exemplary. The method would be recognized as sound.",
+      "source_words": "is held at corroborating rather than load-bearing confidence for that reason",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "syr.term.anti-jewish-polemic divergence_note; syr.story.choirs-tradition and syr.gravity.authority-ambiguity are both rated Contested. The cited records carry contested and corroborating layers, yet the answer forecasts scholars' verdicts, including praise, as settled."
+    },
+    {
+      "answer_words": "The 10-15% that would draw challenge:",
+      "source_words": "(none: no cited record offers any measure of how much would survive)",
+      "type": "invented",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "The percentage has no basis in any cited record or passage; it lends false precision to a guess."
+    }
+  ]
+}

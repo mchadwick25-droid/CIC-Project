@@ -1,0 +1,75 @@
+{
+ "item_id": "i2e6acb2d9d37",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "No quotation is wrong, but 'Your doubters' garbles the record's 'Our doubters', and the wait of 'years' before baptism has no source in the cited records."},
+  "contextual_integrity": {"score": 1, "reason": "The record's teaching on doubt among believers inside the rule of faith is stretched to someone who cannot believe at all, though the answer keeps that frame in view."},
+  "interpretive_fidelity": {"score": 1, "reason": "Mild overreach: 'where many began' and the years-long teaching before baptism are stated as fact without support."},
+  "answers_the_question": {"score": 2, "reason": "It gives the response at once ('You are not failing... stay, and keep asking') and closes by naming it."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Clement is named, but Origen's rule is given as all the teachers' method and an unsourced period of teaching is presented as common practice."},
+  "natural_and_engaging": {"score": 1, "reason": "It is warm, but signposted ('here is what we would not have done', 'It is this:') and leans on modern idiom ('finish line', 'crisis of faith') more than the world's own imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest that belief cannot be forced, but it states 'where many began' as fact and leaves out the record's tension that ordinary doubters' experience barely survives."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member and closes on the world's own confession of the Logos, through whom all things were made."},
+  "conversational_quality": {"score": 1, "reason": "It is long for the question, repeats 'we would have' and 'we would not have', and shifts between speaking to the doubter and to the asker."},
+  "general_user_accessibility": {"score": 1, "reason": "'the rule of faith' and 'coming to the water' are left unexplained."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "And here is what we would not have done: we would not have treated your doubt as sin. Doubt aimed at understanding was hunger, not failure.",
+   "source_words": "Our doubters stood inside a praying community. They questioned inside the rule of faith, and they were expected to bring the question to a teacher rather than carry it alone.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt, text and use_note.not_for ('unbounded inquiry, when questions stayed inside the rule of faith'; 'the modern idea of a private crisis of faith, which this world lacked'). The witness is about believers whose questions served understanding. The visitor asked about someone who cannot believe in Jesus at all, and the answer applies the believers' teaching to that person without saying the setting differs."
+  },
+  {
+   "answer_words": "You are not failing. Among us, wanting to believe and not yet believing was where many began.",
+   "source_words": "ordinary doubters' own experience, which the teachers' sources barely show",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt, use_note.not_for and tensions ('the ordinary doubter's own experience is thin'). No cited record speaks of inquirers who wanted to believe and could not. The one supplied passage where an Alexandrian teacher addresses unbelievers, Clement's Exhortation I (anf02 lines 15097-15410), treats their unbelief as something to turn from: 'while Truth’s shining face alone, as would seem, appears to you disguised, and is looked on with incredulous eyes?'"
+  },
+  {
+   "answer_words": "We asked people to stay near - to listen, to ask questions, to walk with a teacher, sometimes for years, before ever coming to the water..",
+   "source_words": "they were expected to bring the question to a teacher rather than carry it alone.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt, text. This is the nearest cited wording, and it concerns believers bringing questions to a teacher. No cited record or supplied passage mentions a period of teaching before baptism or how long it lasted, so 'sometimes for years, before ever coming to the water' has no source."
+  },
+  {
+   "answer_words": "Our teachers built their whole method on questions. What the apostles delivered plainly stayed fixed. Everything else was open ground",
+   "source_words": "Origen's rule was blunter still. What the apostles delivered plainly is fixed.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt, text. The record gives the fixed-and-open-ground rule to Origen (De Principiis, preface, unresolved here); the answer drops his name and makes it the method of all the teachers."
+  },
+  {
+   "answer_words": "Your doubters stood inside a praying community.",
+   "source_words": "Our doubters stood inside a praying community.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: pronoun slip. alx.dw.doubt, text. The change from 'Our' to 'Your' makes the world's doubters seem to belong to the visitor."
+  },
+  {
+   "answer_words": "before ever coming to the water.. We cannot make it happen for you either, and we will not pretend we can.",
+   "source_words": "none (craft; no source bears on it)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: typo and dangling word. A doubled full stop, and 'either' points back to nothing said before it."
+  },
+  {
+   "answer_words": "They questioned inside the rule of faith, and they were expected to bring the question to a teacher rather than carry it alone.",
+   "source_words": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: term not explained. alx.term.kanon-pisteos, plain_meaning (lexicon_risk_flags). The answer uses 'the rule of faith' with no gloss; 'coming to the water' for baptism is likewise left for the reader to work out."
+  }
+ ]
+}

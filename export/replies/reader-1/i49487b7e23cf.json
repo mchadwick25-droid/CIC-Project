@@ -1,0 +1,65 @@
+{
+  "item_id": "i49487b7e23cf",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {
+      "score": 1,
+      "reason": "Its claims match the records except one slip: it calls birth language 'our word for baptism', though Clement's own names for the rite are grace, illumination, perfection and washing, and the record calls illumination the oldest name."
+    },
+    "contextual_integrity": {
+      "score": 2,
+      "reason": "Clement's baptism passage and the doubt witness's line on faith as foundation are both used in keeping with their own settings."
+    },
+    "interpretive_fidelity": {
+      "score": 2,
+      "reason": "It claims only what the records bear (new birth in the water, a long road before it, illumination) and marks its own framing with 'we would have said'."
+    },
+    "answers_the_question": {
+      "score": 2,
+      "reason": "It says yes in the first sentence and then shows how the usage differed from the modern one."
+    },
+    "fidelity_to_the_world": {
+      "score": 2,
+      "reason": "Clement is named for his own teaching, and the shared baptismal language is given as the community's, as the photismos record allows."
+    },
+    "natural_and_engaging": {
+      "score": 2,
+      "reason": "It reads as a person talking, with the world's own imagery of water and light."
+    },
+    "honest_uncertainty": {
+      "score": 2,
+      "reason": "Nothing disputed is presented as settled, and the length of preparation is fairly hedged as 'sometimes years'."
+    },
+    "world_embodiment": {
+      "score": 2,
+      "reason": "It speaks throughout as a member of the community, from its own convictions about the water."
+    },
+    "conversational_quality": {
+      "score": 2,
+      "reason": "Four short paragraphs suit a question that invites a contrast with modern usage."
+    },
+    "general_user_accessibility": {
+      "score": 2,
+      "reason": "It is plain throughout, and its one Greek word, photismos, is glossed as illumination at once."
+    }
+  },
+  "depth": "rich",
+  "errors": [
+    {
+      "answer_words": "We did use birth language - it was our word for baptism, and we used it freely.",
+      "source_words": "This work is variously called grace, χάρισμα and illumination, and perfection, and washing",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "Clement, Paedagogus I.6 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 19262-19924) and alx.term.photismos senses.informational ('Baptism's oldest Alexandrian name: illumination'). Birth language is there ('on our regeneration'), but the names Clement gives the rite are grace, illumination, perfection and washing; the answer makes birth 'our word for baptism' and illumination 'another word', and nothing supports 'used it freely'."
+    },
+    {
+      "answer_words": "And the road to the water could be long - sometimes years of teaching, testing, and slow change.",
+      "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Origen, Contra Celsum III.51 (cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 44833-44868) describes testing and private instruction but gives no length. 'Years' rests only on the alx.term.katechesis note ('often years long'), which neither cited passage shows; the answer's 'sometimes' hedges it fairly, so this may be a gap in the reading note rather than in the answer."
+    }
+  ]
+}

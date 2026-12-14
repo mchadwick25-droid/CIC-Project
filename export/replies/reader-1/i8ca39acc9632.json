@@ -1,0 +1,81 @@
+{
+ "item_id": "i8ca39acc9632",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The record's wording and the Clement, Eusebius and Pantaenus details are right, but the bee gloss misdescribes Clement's image."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's praise of a teacher who gathered from 'the prophetic and apostolic meadow' becomes praise of 'wide learning', losing the point that bears most on the question."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Two unmarked additions, the 'wide learning' gloss and the confidence 'sealed by the blood', go beyond the sources."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It names the sources (the rule of faith and the writings read aloud) and the path (succession, with its documentary gap) in the opening paragraphs."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Clement's praise apart from Eusebius's later identification, and holds the tradition's confidence and the historian's gap side by side."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "'We owe you the honest edge' sounds like a person talking, but the answer opens by echoing the question and refers to a 'bee image' it never gives."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The gap between the apostles and the first witnesses is stated plainly and not smoothed over."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within: our teachers, our rule of faith, our confidence in what was received."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and well sized for a two-part question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The rule of faith', Clement and Eusebius are not introduced for a general reader, and 'that bee image' cannot be followed."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "a bee gathers from many flowers, meaning wide learning made one's own",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromateis I.1, inside the cited range (anf02 lines 27261-27665) but beyond the trimmed excerpt, quoted as the ANF translation reads. Clement's bee gathers from the prophets and apostles, that is, from scripture, not from 'wide learning'. The gloss loses the point that bears most on the question: the teacher handed on what he drew from the prophetic and apostolic writings."
+  },
+  {
+   "answer_words": "That bee image was high praise",
+   "source_words": "He, the true, the Sicilian bee",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: orphaned reference. The answer never quotes or describes the bee image before calling it 'that bee image', so a general reader cannot follow it."
+  },
+  {
+   "answer_words": "and sealed by the blood of those who held it even to death",
+   "source_words": "the tradition's confidence in its inheritance vs the historian's gap - held open, not resolved",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.apostolic (text and tensions) bases the world's confidence on memory, communion with the other churches and agreement with the apostolic writings. Martyrdom as a seal on what was handed down is in no cited record or passage, and ending on it tips a tension the record holds open."
+  },
+  {
+   "answer_words": "You ask what sources connected us to Jesus, and by what path they arrived.",
+   "source_words": "No source passage applies: craft error.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: assistant-voice restatement of the question. The record alx.dw.apostolic opens with the answer itself ('We received our practices, and we kept the receiving visible'), while this answer opens by echoing the visitor."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+  "item_id": "i21d34b174c38",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {
+      "score": 1,
+      "reason": "Nothing is misquoted, but several details (everyone renouncing the old gods, bishops dying first and then the vowed, the surviving writers addressing each other) are not in the cited records."
+    },
+    "contextual_integrity": {
+      "score": 2,
+      "reason": "Sozomen and the persecution record are kept to the Persian side, and the choirs report is given as later accounts, as their own settings require."
+    },
+    "interpretive_fidelity": {
+      "score": 1,
+      "reason": "Some suppositions are stated as fact, such as ordinary believers' cost being 'marked out in a city of many religions'."
+    },
+    "answers_the_question": {
+      "score": 2,
+      "reason": "It answers at once and lays out what each kind of member gave up."
+    },
+    "fidelity_to_the_world": {
+      "score": 1,
+      "reason": "It keeps the Persian and Roman sides apart, but it folds 'our people' into one city of many religions and treats all surviving writers as one vowed group."
+    },
+    "natural_and_engaging": {
+      "score": 2,
+      "reason": "It reads as a thoughtful member talking, with the font, the water and the sealing."
+    },
+    "honest_uncertainty": {
+      "score": 2,
+      "reason": "It marks later accounts, thin documentation and the silence of ordinary households plainly, without inventing doubt."
+    },
+    "world_embodiment": {
+      "score": 2,
+      "reason": "It speaks from within, from the community's own two paths of belonging."
+    },
+    "conversational_quality": {
+      "score": 2,
+      "reason": "It is well sized for an open question, moving from the common cost to the vowed cost to the limits of the record."
+    },
+    "general_user_accessibility": {
+      "score": 1,
+      "reason": "It is clear overall and glosses qyama, but 'the sealing' is used without explanation."
+    }
+  },
+  "depth": "rich",
+  "errors": [
+    {
+      "answer_words": "Everyone who came to the font gave up the old gods.",
+      "source_words": "Our churches sang of baptism as a womb. They sang of the shining garments of the newly baptized, and of the sealing, the sign set on each one who came up from the water.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "syr.dw.born-again-endtimes (text). The baptism witness speaks of womb, garments, sealing, second birth and the Spirit; no cited record or passage mentions renouncing gods, and 'Everyone' turns an unsourced point into a universal one, repeated as 'everyone gave up the old worship'."
+    },
+    {
+      "answer_words": "When the persecution came, bishops died first, then the covenant's vowed members.",
+      "source_words": "Sapor believed these accusations, and at first, ground the Christians with excessive taxes, although he knew that the generality of them had voluntarily embraced poverty. ... Afterwards, however, he commanded that the priests and conductors of the worship of God should be slain with the sword.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Sozomen, Ecclesiastical History II.9 (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 28868-29198); syr.gravity.persecution-endurance: 'the martyred bishops and clergy become the community's exemplars'. The cited sources put crushing taxes first and then the killing of clergy; neither says the covenant's members were the next to die."
+    },
+    {
+      "answer_words": "Their cost was being marked out in a city of many religions, with rival teachers at every door.",
+      "source_words": "Roman-side Edessa's window knows doctrinal rivalry, not sustained state persecution - the asymmetry is never generalized away.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "syr.gravity.persecution-endurance (description). No cited record says ordinary believers were 'marked out' or names this as their cost; one city's doctrinal rivalry is made the lot of 'most of our people' on both sides of the frontier, and the answer's next sentence concedes the record does not say what households gave up."
+    },
+    {
+      "answer_words": "The voices that survive are the vowed celibates, and they wrote mostly to each other.",
+      "source_words": "For us, new birth was a public event in the church, celebrated in hymn.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "syr.dw.born-again-endtimes (text) and syr.story.choirs-tradition ('Later accounts say the daughters of the covenant sang the madrashe, our teaching hymns, in the churches'). The cited records place the hymns in the churches' public singing, and Demonstration V (lines 25018-25632) addresses 'my beloved' about the war; only Demonstration VI is plainly addressed to the vowed, and no cited record says all surviving writers were vowed celibates."
+    }
+  ]
+}

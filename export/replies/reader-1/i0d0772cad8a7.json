@@ -1,0 +1,43 @@
+{
+ "item_id": "i0d0772cad8a7",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It states as teaching a fixed rite of private confession to a priest, required before the Eucharist, which the cited record names as a claim it must not support and which no source shows."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's physician imagery is about sin and penitence among the faithful, and the answer turns it to a restless mind without saying the wound is sin, though it does admit it has no technique for quieting the mind."},
+  "interpretive_fidelity": {"score": 0, "reason": "A supposition, the fixed confession rite before the Eucharist, is presented as what 'our teachers' taught."},
+  "answers_the_question": {"score": 2, "reason": "It says 'Yes' at once and names what the practice offered and what it did not."},
+  "fidelity_to_the_world": {"score": 0, "reason": "The invented rite is presented as binding on everyone ('required before anyone could return'), and one author's imagery is given as what 'our teachers' said."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, carried by the world's own image of the wounded fighter, the physician and the line."},
+  "honest_uncertainty": {"score": 1, "reason": "It is plain that this world had no technique for quieting the mind, but it states a thinly attested confession practice as a settled rite."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's conviction that penitence is medicine and the healed go back into the line."},
+  "conversational_quality": {"score": 2, "reason": "Two short paragraphs, direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Short plain sentences built around a single image that any adult can follow."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our teachers also taught private confession to a priest as a fixed rite, required before anyone could return to the Eucharist.",
+   "source_words": "a fixed sacramental rite of private confession",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.dw.penitence-prayer, use_note.not_for lists this exact claim. Nothing in the record's text, positions or tensions mentions a priest, a fixed rite or the Eucharist. The Demonstration VII passage (Hallock) is unresolved, and the supplied Demonstration XXI.1 (npnf213 lines 27414-27992) is about the taunt over unanswered prayer, not confession."
+  },
+  {
+   "answer_words": "Our teachers spoke of this the way an army doctor speaks about wounds.",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer, use_note.means. In the source the wound is sin and the medicine is penitence; the teachers did not speak 'of this', a mind that will not settle. The answer never says the wound is sin, so a visitor with a restless mind is quietly told to treat it as sin needing confession. The record's own text makes the same leap ('For the one who cannot quiet their own head... our pastoral craft was the medicine of penitence'). Demonstration VII itself is unresolved, so its exact setting could not be checked."
+  },
+  {
+   "answer_words": "Everyone in this fight gets wounded, they said.",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.dw.penitence-prayer, use_note.means names Aphrahat alone for the wounded-fighter and bound-physician teaching; the answer never names him and gives it as what 'our teachers' said. Ephrem's On Admonition and Repentance is also cited but unresolved, so it may support a plural; that could not be checked."
+  }
+ ]
+}

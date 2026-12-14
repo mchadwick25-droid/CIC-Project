@@ -1,0 +1,67 @@
+{
+ "item_id": "i54d5ba1a073b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The paraphrases of Commandment Ninth are accurate, but it calls a commandment 'the same vision'."},
+  "contextual_integrity": {"score": 1, "reason": "Hermas's teaching on doubting in prayer, given to a believer burdened by sin, is used to answer a question about struggling to believe, though the answer does name the kind of doubt he meant."},
+  "interpretive_fidelity": {"score": 1, "reason": "'So we held both at once' and the unmarked application to unbelief go a little beyond what one visionary text can bear."},
+  "answers_the_question": {"score": 1, "reason": "It never says plainly whether there was room for someone who struggled to believe."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names Hermas as one voice and ends on an honest limit, but it turns his teaching into 'we held' and gives the Didache's Two Ways as everyone's practice."},
+  "natural_and_engaging": {"score": 1, "reason": "It carries the world's own images (double-souled, the Two Ways, the faces of the saints), but its three paragraphs do not join up."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit on how households handled doubt is stated plainly, but the one-community and one-voice limits of its own sources are not."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' and 'one of us', from inside the world."},
+  "conversational_quality": {"score": 1, "reason": "It is short, but indirect about what was asked."},
+  "general_user_accessibility": {"score": 1, "reason": "'double-souled' is used without saying what it means."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "That kind of doubt - the thought that you have no right to ask - was met with instruction to keep asking anyway.",
+   "source_words": "do not hesitate to ask of the Lord, saying to yourself, ‘How can I ask of the Lord and receive from Him, seeing I have sinned so much against Him?",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Shepherd of Hermas, Commandment Ninth (anf02 lines 2377-2431); pahc.witness.doubt-and-asking, use_note.not_for ('a claim that Hermas mainly addresses doubt about whether to believe') and tensions ('addressed mainly to questions of sin and second repentance rather than doubt about belief itself'). In the source the asking is prayer to God by a believer who fears his sins bar him. The answer drops the sin and offers 'keep asking' as the answer to struggling to believe."
+  },
+  {
+   "answer_words": "The same vision warned how serious doubt is.",
+   "source_words": "Commandment Ninth. Prayer Must Be Made to God Without Ceasing, and with Unwavering Confidence.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: mislabels the part of the work. The supplied passage's division path places it in 'Book Second.—Commandments' (anf02 lines 2377-2431); the Shepherd's Visions are a separate book. The warning comes from a commandment, not a vision."
+  },
+  {
+   "answer_words": "So we held both at once: doubt was something to work against, not an unforgivable failure.",
+   "source_words": "it does not claim to speak for how every member in every household handled doubt, only for how this one figure was taught to answer it.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.doubt-and-asking, tensions and use_note.not_for ('a claim about how every member in every household handled doubt'). The answer moves from what Hermas was told to what 'we held'."
+  },
+  {
+   "answer_words": "Before baptism came the teaching of the Two Ways: a way of life and a way of death.",
+   "source_words": "is not claimed beyond the Didache's own single, likely Syrian, community",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.two-ways-catechumen, confidence.divergence_note (formation_confidence Inferential-Thin); compare pahc.witness.prayer-and-struggle, tensions ('it comes from one community's own manual'). The Two Ways text is the Didache's (anf07 lines 12696-12743). Other sources back teaching before baptism in general, not this teaching, yet the answer gives it as the whole world's practice."
+  },
+  {
+   "answer_words": "We cannot promise you a moment of sudden certainty.",
+   "source_words": "We cannot promise you a moment of sudden certainty. For the one among us who wrote about it, belief came at the end of a long search.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.coming-to-belief, text. The opening line is taken from the Justin record, but the account that gives it meaning (Justin's long search, the old man, 'a flame was kindled in my soul', anf01 lines 17846-17900) is left out. So the reply opens on an answer to a different question and never says whether there was room for the one who struggled."
+  },
+  {
+   "answer_words": "The double-souled, Hermas was told, are saved only with difficulty.",
+   "source_words": "For every double-souled man, even if he repent, will with difficulty be saved.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: term not explained. Commandment Ninth (anf02 lines 2377-2431). The answer does not say that 'double-souled' is Hermas's name for the one who doubts regarding God."
+  }
+ ]
+}

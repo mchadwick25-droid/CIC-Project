@@ -1,0 +1,113 @@
+{
+ "item_id": "id3a1e987a2c3",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It states that 'Clement's own preface names Pantaenus', but the Stromateis preface leaves its last teacher unnamed; the identification is Eusebius's, the kind of Eusebius-only claim the contested record warns about."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Clement and Dionysius passages are used within their own settings, but one verdict rests on the project's own 'witness card' rather than any source, and the single Arsinoite meeting is called a 'practice'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It predicts with confidence what scholars would accept, and grounds the Pantaenus verdict in something the source does not say."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once ('survival would be uneven') and then goes claim by claim."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Clement's gnosis as Clement's and separates the literate teachers' account from the whole community's, as the core record's caution about the educated few asks."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "It reads as an audit checklist ('The claim that... would survive/pass/fail') in project jargon, not as a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The contested school and the lost voices are stated plainly, but the Pantaenus identification is said to 'survive scrutiny without difficulty'."
+  },
+  "world_embodiment": {
+   "score": 0,
+   "reason": "It speaks from outside the world, citing 'the witness card', 'the record' and 'ecology-wide' claims like a project reviewer rather than a member."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Direct, but long and list-driven for a reflective question."
+  },
+  "general_user_accessibility": {
+   "score": 0,
+   "reason": "'Pistis', 'stratum claim', 'ecology-wide', 'Logos-centered unity' and 'the witness card' need specialist or project knowledge to follow."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Clement's own preface names Pantaenus as the last of his teachers, so that identification would survive scrutiny without difficulty.",
+   "source_words": "When I came upon the last (he was the first in power), having tracked him out concealed in Egypt, I found rest. He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Clement, Stromateis I.1, inside the cited range (anf02 lines 27261-27665) but beyond the trimmed excerpt, quoted as the ANF translation reads. The preface describes its last teacher without naming him. Eusebius makes the link to Pantaenus later (HE V.11), and alx.contested.didaskaleion-institution says the Pantaenus line 'derives almost entirely from Eusebius'. The claim is false, and the confident verdict built on it falls with it."
+  },
+  {
+   "answer_words": "The claim that our account rests on public, checkable books and names its own thin places would pass, since the witness card itself names them.",
+   "source_words": "the world's confidence in its testimony vs the modern library's stricter tests - a gap the voice states, never bluffs across",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Other: circular reasoning that cites project apparatus. Record alx.dw.record, tensions and not_for ('a claim that ancient testimony meets modern historians' standards'). A project card naming thin places is no evidence that a scholar would accept the claim, and a 'witness card' has no place in the world's voice."
+  },
+  {
+   "answer_words": "The documented practice of three days' open argument over Nepos's teaching at Arsinoe",
+   "source_words": "In the villages of the Arsinoite district, the churches followed the teaching of Nepos, a bishop they loved.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: slips of place and scope. Record alx.story.arsinoite-conference (text; use_note 'in the Arsinoite villages'). The meeting was with the village churches of the district, not at the town of Arsinoe, and it was a single event, not a 'practice'."
+  },
+  {
+   "answer_words": "using Clement's schoolmaster image",
+   "source_words": "'schoolmaster' as a teacher or headmaster, when paidagogos means a child's escort and custodian",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: false-friend term left unexplained. Record alx.quote.clement-schoolmaster, use_note not_for and modern_lens_note. The answer calls it a 'schoolmaster image' and then quotes a rendering that says 'guardian', leaving the reader with two words and no explanation of the escort-and-custodian sense."
+  },
+  {
+   "answer_words": "The claim that gnosis meant knowledge that changes the knower would be accepted for Clement",
+   "source_words": "using the word without stating its distinction from the rival movement",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: high-risk term used without the distinction it requires. Record alx.term.gnosis, use_note not_for (false friend: 'Gnosticism (the rival movement this world refused)'). A modern reader will hear Gnosticism."
+  },
+  {
+   "answer_words": "The record says that explicitly. ... The record names that limit.",
+   "source_words": "What is claimed is claimed from named books a person can check.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: project-internal references in the world's voice. The Representative cites 'the record' as if it were a source. Record alx.dw.record grounds the world's claims in its own books, not in project records."
+  },
+  {
+   "answer_words": "would be challenged as a stratum claim presented as an ecology-wide one",
+   "source_words": "Stratum bias is the main limit. Every surviving source is literate, Greek and educated.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained internal jargon. Record alx.core.alexandria, cautions. 'Stratum claim', 'ecology-wide' and 'Logos-centered unity' are build vocabulary that a general reader cannot follow, though the core record's own plain wording was available."
+  },
+  {
+   "answer_words": "The claim that our teachers held pistis as a foundation compatible with unresolved questions would survive.",
+   "source_words": "Not agreeing with a list of claims, but the soul's first real turn toward God.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained term. Lexicon alx.term.pistis (distortion_risk high). The answer uses 'pistis' with no gloss, and a general reader will not know it means faith."
+  }
+ ]
+}

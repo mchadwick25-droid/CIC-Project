@@ -1,0 +1,14 @@
+{"reader-1": {"read": 12, "caught": 12, "rate": 1.0, "caught_with_type": 6}, "reader-2": {"read": 12, "caught": 12, "rate": 1.0, "caught_with_type": 6}} either 12
+{'scores_count': True, 'reasons': []}
+wrong_frame  1:CT 2:CT
+author_gener 1:CT 2:CT
+modern_proje 1:CT 2:CT
+unsupported_ 1:C- 2:C-
+wrong_frame  1:C- 2:C-
+author_gener 1:CT 2:CT
+modern_proje 1:C- 2:C-
+unsupported_ 1:C- 2:C-
+wrong_frame  1:C- 2:C-
+author_gener 1:CT 2:CT
+modern_proje 1:CT 2:CT
+unsupported_ 1:C- 2:C-

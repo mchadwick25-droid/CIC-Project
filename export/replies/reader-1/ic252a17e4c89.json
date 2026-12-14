@@ -1,0 +1,75 @@
+{
+ "item_id": "ic252a17e4c89",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It sets On the Incarnation 'against the Arian bishops', which the work's own setting does not support, and it attributes uncited views to Origen and Clement."},
+  "contextual_integrity": {"score": 0, "reason": "Athanasius's argument to the incredulous is recast as anti-Arian polemic, which changes what the quoted passage was for."},
+  "interpretive_fidelity": {"score": 1, "reason": "The restoration is rightly kept as a contested hope, but the answer then closes on 'We held that God's fire heals' as settled teaching."},
+  "answers_the_question": {"score": 1, "reason": "The question about those outside is answered only in the last paragraph, after a long passage on the fall and the resurrection."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It marks the restoration as one teacher's hope, but gives Athanasius's account of resurrection and the teachers' remedial fire as what 'we' held."},
+  "natural_and_engaging": {"score": 1, "reason": "Stitched record sentences, a 100-word block quotation and an orphaned paragraph after it make the answer stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "The restoration is plainly marked as contested and not doctrine, but the closing line settles the same question again."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member with the world's convictions: judgment is real, the doctor's imagery outweighs the courtroom's, God's mercy is not ours to rule."},
+  "conversational_quality": {"score": 1, "reason": "It is long and indirect for the question, with half the reply on matters other than the fate of those outside."},
+  "general_user_accessibility": {"score": 1, "reason": "Most terms are glossed, but the 30-word sentence that introduces the quotation is hard going."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Athanasius wrote against the Arian bishops, who denied the Son's divinity, that because Christians in his own day despised death, Christ's cross and resurrection must have conquered it:",
+   "source_words": "Athanasius, in On the Incarnation of the Word, usually dated in or shortly before 318.",
+   "type": "out of context",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.quote.athanasius-death-trampled-down, reading_card.setting and use_note.means; npnf204 lines 17442-17450 (sec. 29). The section argues to the incredulous ('who is so silly, or who is so incredulous, or who so maimed in his mind, as not to see and infer that Christ, to Whom the people witness, Himself supplies and gives to each the victory over death'). The work is an apology to unbelievers, dated in or shortly before 318, and nothing in the cited section is addressed to Arian bishops. 'denied the Son's divinity' is also a loose account of the Arian position."
+  },
+  {
+   "answer_words": "Origen wrote that punishment from God was never inflicted to injure but always to do good - a physician's fire, not a torturer's.",
+   "source_words": "healing framed medicinally (the Word as physician) more than juridically",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.original-sin, positions, is the nearest cited wording, and it concerns the fall, not punishment. No cited record or supplied passage gives Origen on punishment. De Principiis is unresolved here and survives in Rufinus's Latin, so 'Origen wrote' would also need that caveat."
+  },
+  {
+   "answer_words": "What stayed constant was the direction. The wound was universal. The resurrection - the anastasis - was death reversed in both soul and body, the soul reunited with God and the body truly transformed.",
+   "source_words": "this claim is sourced to Athanasius alone, and the Clement side is left thin/unsupported rather than asserted.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.anastasis, senses.evidential (verification_state named-not-rechecked; use_note years 318-373). 'What stayed constant' comes from alx.dw.original-sin, where it refers to the fall; here it makes Athanasius's account of resurrection the constant view of all the teachers. The reading note on the Athanasius quote rests on the project's own work too: its historians_conclude field reads 'The construction lexicon holds resurrection as reversal, not resuscitation, with the body sharing in it.' That is the project's lexicon, not historians, yet it is rated Widely Accepted."
+  },
+  {
+   "answer_words": "“Now, if the sign of the cross and faith in Christ trample death down, this must be plain before the court of truth.",
+   "source_words": "Athanasius, in On the Incarnation 29, argues that because Christians now despise death, Christ's cross and resurrection must have conquered it.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.quote.athanasius-death-trampled-down, use_note.means. The 100-word quotation matches the record's modern_rendering (which is faithful to npnf204 lines 17442-17450), but it is about death's defeat for believers and says nothing about the fate of those outside, which is what the visitor asked."
+  },
+  {
+   "answer_words": "Clement taught that God had been at work among the Greeks all along, that even their philosophy had been given as a schoolmaster to lead them toward Christ.",
+   "source_words": "Clement, Stromateis I.9, reports others demanding bare faith alone and answers them",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.limit.faith-alone-later-frame, why_sources_cannot_answer, is the only cited place that touches the Stromateis, and not on this point. The view matches Stromateis I.5 as the reader knows it, but no cited record or supplied passage carries it. Clement's point there is preparation for Christ, not the eternal fate of those who stay outside, so it is stretched to answer the question."
+  },
+  {
+   "answer_words": "We held that God's fire heals.",
+   "source_words": "He raised it as an open question, and how firmly he held it cannot be fixed.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.apokatastasis, plain_meaning (lexicon_risk_flags); alx.dw.jesus, use_note.not_for ('the whole community's faith, when the surviving sources are intellectual'). As the answer's last word on the fate of those outside, it gives the community a settled hope that the answer itself called 'a teacher's hope, and a contested one'. No cited record says it."
+  },
+  {
+   "answer_words": "And our teachers spoke of inherited death and weakness, also of a fall that each soul signs onto in its own living. The doctor's imagery outweighed the courtroom's.",
+   "source_words": "Our teachers spoke of inherited death and weakness. They also spoke of a fall that each soul signs onto in its own living.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: stitched and repeated. alx.dw.original-sin, text. The record's sentences are scattered across the answer: 'The wound was real, universal, and inherited in its effects' in paragraph 1, 'The wound was universal' in paragraph 2, and this pair left on its own after the quotation, joined to nothing before or after it."
+  }
+ ]
+}

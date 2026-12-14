@@ -1,0 +1,75 @@
+{
+ "item_id": "iec7e41bdd8a4",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It twice turns the source's 'faithful' of Asia into 'bishops', which changes who did the deciding in an answer about exactly that, and it gives the disputed setting of Ignatius's letters as fact; the Melito quotation, though, matches its rendering word for word."},
+  "contextual_integrity": {"score": 1, "reason": "Rome's letter, Ignatius as one man's instruction and the flagged Melito fragment are used in their settings, but the scripture-and-testimony record is stretched into a claim about how disputes were argued."},
+  "interpretive_fidelity": {"score": 1, "reason": "Most interpretation is marked, but 'not quite the shape our disagreements took' and 'we do not have an account of doctrine being settled' claim more than the cited passages bear."},
+  "answers_the_question": {"score": 2, "reason": "It says early that no single authority settled disputes, then sets out three channels and what each piece of evidence can and cannot prove."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ignatius as 'one man's urgent instruction', keeps Rome's view as Rome's, and says practice differed from place to place."},
+  "natural_and_engaging": {"score": 1, "reason": "It sounds like a person thinking aloud, but stacked framing lines ('the honest truth is', 'we have to say plainly', 'We also have to tell you this') and an eight-sentence block quote make it stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid about Corinth, about Ignatius's addressees and about the hostile source, but it flattens the dispute over the Ignatian corpus and never says why the Melito fragment is weak."},
+  "world_embodiment": {"score": 1, "reason": "The voice is 'we', but long stretches are a historian's talk about evidence bases ('on secure evidence... rests essentially on one voice') rather than a member's way of seeing."},
+  "conversational_quality": {"score": 1, "reason": "Too long for the question, with a Melito digression that does not bear on who settled disputes and an opening example whose content is missing."},
+  "general_user_accessibility": {"score": 1, "reason": "'Anti-docetic' and 'presbyters' go unexplained, and 'That account' in the second paragraph points to nothing."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Here is the clearest picture we have. That account comes from someone hostile to the movement, so it gives you one side's memory of what happened, not a neutral record.",
+   "source_words": "For when the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject, and subjected those novel doctrines to examination, and declared them to be spurious, and rejected them as heretical",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: missing content. 'That account' and 'the movement' point to nothing. The answer never says what the account is (the anti-Montanist fragment), which movement it concerns (the New Prophecy), or where (Asia). Source: pahc.source.anti-montanist-fragments, anf07 line 11308; pahc.gravity.boundary-drawing, description."
+  },
+  {
+   "answer_words": "But it does show gatherings of bishops meeting to examine a live rival and decide against it.",
+   "source_words": "For when the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.source.anti-montanist-fragments, anf07 line 11308; the project's own gravity record repeats it ('They show the faithful of Asia meeting often, in many places'). The source says 'the faithful', not bishops, and the answer repeats the error later ('Bishops gathering to examine a rival teaching and reject it'). In an answer to 'who settled it', this reads later synods of bishops back into the source."
+  },
+  {
+   "answer_words": "That is one man's urgent instruction, written under guard on his way to execution.",
+   "source_words": "Carries the same three-way authenticity/dating dispute as pahc.story.ignatius-guarded-journey, since it draws on the same contested corpus.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.one-eucharist-under-bishop, confidence.divergence_note. The records flag the authenticity and dating of the Ignatian letters as disputed, and no cited record gives the guarded journey as fact. The answer states it as settled."
+  },
+  {
+   "answer_words": "One fragment attributed to Melito of Sardis makes the same argument decades later - that Christ's soul and body were real, no phantom:",
+   "source_words": "This is not a fragment about a rival group by name - it is a positive statement of the same claim Ignatius's anti-docetic argument makes",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.quote.melito-no-phantom, modern_lens_note. The eight-sentence block quote is about Christ's two natures, not about who settled disputes or how, yet it is the longest part of the answer. The quotation itself matches the record's modern_rendering word for word, and that rendering keeps the sense of anf08 lines 71180-71201."
+  },
+  {
+   "answer_words": "So on secure evidence, the anti-docetic argument still rests essentially on one voice.",
+   "source_words": "But that fragment survives only because Anastasius of Sinai quoted it in the seventh century.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: weakness asserted without its reason, and an unexplained term. Source: pahc.gravity.boundary-drawing, description; pahc.quote.melito-no-phantom, divergence_note (a transmission gap of about five centuries). The answer calls the fragment not secure but never says why, and it uses 'anti-docetic' without explaining it."
+  },
+  {
+   "answer_words": "That means the kind of doctrinal dispute you may be picturing - where two sides open the same Bible and argue from it - is not quite the shape our disagreements took.",
+   "source_words": "Absurd ideas of the disciples of Valentinus as to the origin, name, order, and conjugal productions of their fancied Æons, with the passages of Scripture which they adapt to their opinions.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.scripture-and-testimony says only that there was no closed Bible ('We were not working from one closed book held above everything else'), and its use_note is about authority, not about how disputes were argued. The cited Irenaeus passage, anf01 Book I ch. 1 heading, shows rivals arguing from 'passages of Scripture which they adapt to their opinions'. So the inference about the shape of disputes goes past the record and partly against the passage, and it is not marked as interpretation."
+  },
+  {
+   "answer_words": "We cannot tell you which of those three actually settled doctrine, because we do not have an account of doctrine being settled - only of it being argued, urged, examined, and refused.",
+   "source_words": "and declared them to be spurious, and rejected them as heretical, they were in consequence of that expelled from the Church and debarred from communion.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: understates the source. pahc.source.anti-montanist-fragments, anf07 line 11308, a hostile source, records a decision and its result: the New Prophecy's adherents were expelled and debarred from communion. That is the clearest evidence in the cited passages that a settling process worked in practice, which is the visitor's second question. The answer leaves the expulsion out and says no such account exists."
+  }
+ ]
+}

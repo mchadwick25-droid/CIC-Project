@@ -1,0 +1,4 @@
+reader-1-01: two source_words quoted from memory (Strom I.1 outside trimmed excerpt), flagged in evidence
+reader-2-01: logs reading-note (card) errors with card words in answer_words (i43ec08125da8:1, i13fbfce5cbe8:2). Harness counts them as answer errors -> report a count of errors whose answer_words are not in the answer. Card defect: alx.quote.clement-bee card says "He names teachers from Greece to the East" vs "Clement names no one".
+reader-1-03: alx card (anastasis/de-incarnatione) historians_conclude cites project lexicon rated Widely Accepted; i992cee6b21db unsure note: Bardaisan Laws of Countries passage not vendored-resolved, may describe Christian marriage norms (syr honest-limit may overstate silence) — candidate gap.
+reader-1-04: Pliny Latin quoted from memory (pahc.story.pliny-interrogation unresolved passage); Tertullian Apol 39 identified from memory. pahc.limit.material-remains may blur Pliny 10.96 source of details (candidate gap).

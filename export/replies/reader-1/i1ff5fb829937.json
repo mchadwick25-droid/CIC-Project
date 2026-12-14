@@ -1,0 +1,43 @@
+{
+ "item_id": "i1ff5fb829937",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most details match the records, but 'the day turned on the watch' goes beyond them."},
+  "contextual_integrity": {"score": 1, "reason": "The record of Edessa's mixed population around 200, royal court included, is applied without a date to a believer's day across the whole window."},
+  "interpretive_fidelity": {"score": 1, "reason": "Most inference is marked ('would have'), but the shape of the covenanters' day is asserted without support."},
+  "answers_the_question": {"score": 1, "reason": "It says plainly that a whole day cannot be given, then offers only a few pieces of one."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps covenanters, ordinary believers, women and the enslaved distinct, but lets Edessa stand for a world that also spans Nisibis and the Persian side."},
+  "natural_and_engaging": {"score": 1, "reason": "It is thoughtful but weighed down by repeated statements of what cannot be told."},
+  "honest_uncertainty": {"score": 2, "reason": "It names the gaps plainly (ordinary believers, the women's own words, the enslaved) and correctly marks the women's singing as resting on later accounts."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' but talks mostly about gaps in the record, with little of the world's convictions or ways of seeing."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long for what it delivers, and the limits are repeated several times."},
+  "general_user_accessibility": {"score": 1, "reason": "Qyama and madrashe are explained, but 'the watch', 'the one woven Gospel', Marcion and Bardaisan are not."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "For the sons and daughters of the covenant - the bnay and bnat qyama - the day turned on the watch.",
+   "source_words": "They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The syr.term.qyama plain_meaning (quoted) lists the watch as one of four services. Nothing in the records or in Demonstration VI (npnf213 lines 25634-26374, where 'watchfulness' means readiness for the Lord's coming) says the covenanters' day was built around it. In an answer about a typical day, this is the one claim about how the day was ordered, and it is unsupported. 'The watch' is also never explained."
+  },
+  {
+   "answer_words": "There were pagans, a large Jewish community, followers of Marcion, and Bardaisan's circle at the royal court. A believer's day would have moved through all of that - work, home, the street.",
+   "source_words": "It was first a client kingdom and was taken over by Rome in 214.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.force.frontier-plural-milieu describes the city where the community took shape around 200 (manifestations: 'Bardaisan at Abgar VIII's court while a church building stands by 201'). By the record's own account the kingdom, and with it the royal court, had ended by 214. Without a date, the answer makes this the setting of a believer's day across a window that runs to 410. It also lets Edessa stand for a world that includes Nisibis and the Persian side (syr.core.syriac caution 8: 'Never apply one side's story to the whole world.'). This record's modern sources are not vendored, and the Bardaisan passage was not located."
+  },
+  {
+   "answer_words": "The one woven Gospel was read in worship.",
+   "source_words": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained term. Nothing in the answer tells the reader that 'the one woven Gospel' is the four Gospels joined into one story (syr.term.ewangeliyon-da-mhallete plain_meaning, quoted)."
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+A n 84 warm 81 warm cost 0.0216 all cost 0.0238 total 1.9998 ttft 2.724 ttft median 2.65 total s 10.98 median 10.66 in 2500.952 out 456.369 words 250.298
+B run1 n 84 warm 78 warm cost 0.0306 all cost 0.0351 total 2.9459 ttft 3.965 ttft median 3.66 total s 15.795 median 14.12 in 4534.381 out 591.31 words 307.94
+B all 126 n 126 warm 120 warm cost 0.0304 all cost 0.0334 total 4.2055 ttft 3.725 ttft median 3.55 total s 15.599 median 14.03 in 4492.302 out 587.833 words 311.103
+B run2 n 42 warm 42 warm cost 0.03 all cost 0.03 total 1.2596 ttft 3.245 ttft median 3.24 total s 15.207 median 13.86 in 4408.143 out 580.881 words 317.429
+warm ratio all B 1.404 run1 only 1.414
+A total 1.9998 B1 total 2.9459 ratio totals 1.473
+alx warmA 0.0223 warmB 0.0329 ratio 1.474
+pahc warmA 0.0215 warmB 0.029 ratio 1.351
+syr warmA 0.0211 warmB 0.0292 ratio 1.384
+whole_world_signal 1
+B checks passed run1 84 /84; A run_checks_passed 84 /84

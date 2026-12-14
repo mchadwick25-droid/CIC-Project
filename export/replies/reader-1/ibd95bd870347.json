@@ -1,0 +1,99 @@
+{
+ "item_id": "ibd95bd870347",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Clement quotation matches the record's modern rendering and follows Stromateis I.5, and the school and Eusebius points match their records, but the meeting is placed 'at Arsinoe' rather than in the villages of the Arsinoite district."},
+  "contextual_integrity": {"score": 1, "reason": "Sources are mostly used in their own setting, but the single Arsinoite meeting is recast as a 'documented practice'."},
+  "interpretive_fidelity": {"score": 1, "reason": "Most verdicts match the records' own confidence, but the public-books claim is said to 'pass' because 'the witness card itself names them', which is circular."},
+  "answers_the_question": {"score": 2, "reason": "It says at once that survival would be uneven, then sorts the claims into those that hold and those that fail."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Clement's gnosis apart from the wider community, names Eusebius as the only support for the school, and separates the teachers' account from the whole community's."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads like an audit report built on internal labels ('the record', 'witness card') rather than the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "The contested school, the bias toward educated sources and the villagers' lost voices are all stated plainly, and nothing settled is hedged away."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' but keeps stepping outside the world to cite the project's records and cards."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and sized to a demanding question, apart from the promised 'four fronts' not matching what follows."},
+  "general_user_accessibility": {"score": 0, "reason": "Pistis, 'Logos-centered unity', 'stratum claim', 'ecology-wide' and 'witness card' are never explained, so key sentences need specialist knowledge."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "I would expect hard questions on four fronts, and survival would be uneven.",
+   "source_words": "(none: craft error within the answer)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: the framing does not match the body. The answer promises four fronts, then weighs about eight claims (pistis, Arsinoe, the schoolmaster image, public books, gnosis, the formal school, Logos-centered unity, the villagers), and says several of them survive. It also opens as 'I' and later speaks as 'we'."
+  },
+  {
+   "answer_words": "The claim that our teachers held pistis as a foundation compatible with unresolved questions would survive.",
+   "source_words": "Not agreeing with a list of claims, but the soul's first real turn toward God.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained term. 'Pistis' (faith, in the sense of the alx.term.pistis plain_meaning quoted here) is never explained, so an ordinary reader cannot tell which claim is being judged."
+  },
+  {
+   "answer_words": "The documented practice of three days' open argument",
+   "source_words": "Dionysius answered Nepos's book in the Arsinoite villages with three days of open argument until Coracion was persuaded, evidencing authority working by patient reasoning.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.arsinoite-conference use_note.means; Eusebius HE VII.24, npnf201 lines 41290-41382. The record documents one occasion that shows how authority worked. Calling it a 'documented practice' suggests a regular custom that no cited source shows."
+  },
+  {
+   "answer_words": "over Nepos's teaching at Arsinoe",
+   "source_words": "In the villages of the Arsinoite district, the churches followed the teaching of Nepos, a bishop they loved.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: slip of place. The alx.story.arsinoite-conference text, its tellable_as ('village churches near Arsinoe') and its reading card ('the Arsinoite villages') all place the meeting in the district's villages, not at Arsinoe itself."
+  },
+  {
+   "answer_words": "using Clement's schoolmaster image",
+   "source_words": "'schoolmaster' as a teacher or headmaster, when paidagogos means a child's escort and custodian",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: the word changes without explanation. Per alx.quote.clement-schoolmaster use_note.not_for and modern_lens_note, the answer calls it the 'schoolmaster' image, but the rendering it quotes says 'guardian'. It never says the word stands for paidagogos, the household escort, so a reader pictures a headmaster. The quotation itself matches the record's modern_rendering word for word and follows anf02 lines 27890-27894."
+  },
+  {
+   "answer_words": "The claim that our account rests on public, checkable books and names its own thin places would pass, since the witness card itself names them.",
+   "source_words": "the world's confidence in its testimony vs the modern library's stricter tests - a gap the voice states, never bluffs across",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: circular self-certification. See alx.dw.record tensions (quoted) and not_for ('a claim that ancient testimony meets modern historians' standards'). A claim does not survive scholarly scrutiny because the project's own card lists its limits. The same record admits that much survives only through 'one later historian's selection' and through translations by 'men with a stake in the outcome', and a scholar would press on that. 'Witness card' is also internal project vocabulary that a visitor cannot decode."
+  },
+  {
+   "answer_words": "The record says that explicitly.",
+   "source_words": "(none: craft error within the answer)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: this breaks the world's voice. Here and in 'The record names that limit.' the speaker cites the project's own records as an outside authority, which sounds like the build system talking, not a member of the world."
+  },
+  {
+   "answer_words": "would be challenged as a stratum claim presented as an ecology-wide one",
+   "source_words": "Stratum bias is the main limit. Every surviving source is literate, Greek and educated.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained internal jargon. The point is right (alx.core.alexandria cautions, quoted), but 'stratum claim', 'ecology-wide' and 'Logos-centered unity' are build vocabulary that an ordinary reader cannot decode."
+  },
+  {
+   "answer_words": "Before Christ, philosophy helped the Greeks toward righteousness",
+   "source_words": "before the advent of the Lord, philosophy was necessary to the Greeks for righteousness.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: the reading note softens its source. These words come from the project-authored reading note (alx.quote.clement-schoolmaster, card.source_says), not from the answer. In Stromateis I.5, anf02 lines 27890-27894, Clement says philosophy was 'necessary ... for righteousness'. 'Helped ... toward' weakens the very claim that the note's own 'open' field calls long debated."
+  },
+  {
+   "answer_words": "God gave it, as he gave the law.",
+   "source_words": "For God is the cause of all good things; but of some primarily, as of the Old and the New Testament; and of others by consequence, as philosophy. Perchance, too, philosophy was given to the Greeks directly and primarily, till the Lord should call the Greeks.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "These words come from the reading note (card.source_says), not from the answer. In Stromateis I.5, anf02 lines 27890-27894, Clement separates God's giving of the Testaments ('primarily') from his giving of philosophy ('by consequence'), and he hedges 'directly and primarily' with 'Perchance'. The note treats the two gifts as alike and drops the hedge. The answer's own quotation rightly keeps 'Perhaps'."
+  }
+ ]
+}

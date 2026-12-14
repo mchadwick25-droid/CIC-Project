@@ -1,0 +1,65 @@
+{
+ "item_id": "i1ff5fb829937",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The covenant, the first-day assembly, fasting, the one woven Gospel, Edessa's mixed population and the silences all match the cited records, and the daughters' singing is correctly given to later accounts."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The answer uses a snapshot from around 200, Bardaisan at the royal court, as the standing backdrop of a typical day across a window that runs to 410."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It mostly stays within the records, but 'the day turned on the watch' builds a daily rhythm for the covenanters that the records call thinly documented."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at the start that it cannot give a whole day, then gives the pieces the record can support."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the vowed, ordinary believers, women and the enslaved distinct, but lets Edessa stand for the whole world and never mentions the Persian side, where a believer's day looked very different."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "There are some vivid touches, such as the watch, the vigil and the street, but nearly every paragraph closes on what is missing, which makes it stiff and defensive."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The limits are stated plainly and accurately, and nothing settled is hedged away."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but much of it is a keeper of records cataloguing what survives rather than a member describing how life was lived."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It runs a little long and repetitive for a descriptive question, and the turn to enslaved members is an awkward pivot."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Bnay and bnat qyama, madrashe and the woven Gospel are all explained, and context makes clear that Marcion and Bardaisan stand for rival groups."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "the day turned on the watch",
+   "source_words": "The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented - existence and character are solid, structural detail is not.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama, senses.evidential. Its plain_meaning lists the watch as one service among four ('the fast, the watch, the vigil, the singing'), not as the hinge of a day. In the cited Aphrahat Demonstration VI passage (npnf213 lines 25634-26374), watchfulness means readiness for the Lord's coming ('that when He comes He may find us in watchfulness'), not a daily routine."
+  },
+  {
+   "answer_words": "There were pagans, a large Jewish community, followers of Marcion, and Bardaisan's circle at the royal court. A believer's day would have moved through all of that - work, home, the street.",
+   "source_words": "PERSECUTION differs by side. Long state persecution under Shapur II, from the 340s, is what the Persian side lived through. Roman-side Edessa in this window mostly escaped it. Never apply one side's story to the whole world.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Other: one city at one moment stands in for the whole world's typical day. syr.core.syriac, cautions 8, and horizon: Nisibis and the Persian-side communities belong to the world. syr.force.frontier-plural-milieu, manifestations: 'Bardaisan at Abgar VIII's court while a church building stands by 201'; its description says the kingdom 'was taken over by Rome in 214', so the royal court does not run through the window to 410."
+  }
+ ]
+}

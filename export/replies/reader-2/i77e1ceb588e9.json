@@ -1,0 +1,75 @@
+{
+ "item_id": "i77e1ceb588e9",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "There is no direct quotation to misquote, but the answer contradicts the stated purpose of Origen's inquiry into candidates and ties 'mysterion' to baptism with no cited support."},
+  "contextual_integrity": {"score": 1, "reason": "The literate tradition's lifelong formation steps are presented as the steps of joining, and Origen's screening of candidates is softened into encouragement."},
+  "interpretive_fidelity": {"score": 1, "reason": "Unmarked extensions such as 'We called what happened in baptism a mysterion' and 'It was long because it was real' go beyond the records."},
+  "answers_the_question": {"score": 1, "reason": "A sequence is there (teaching and testing, baptism, the table), but it is hard to find among the tangents, and the promised 'short way' never comes."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It shows the school-versus-community tension honestly, but presents the literate tradition's formation steps as everyone's path in."},
+  "natural_and_engaging": {"score": 1, "reason": "It has vivid lines ('the water and the table', 'led as far as you could walk') but also copied record jargon and aphorisms."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly what the record cannot show: what teaching the unlettered received, and the documentary gap back to the apostles."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member describing the road in, in the world's own terms."},
+  "conversational_quality": {"score": 1, "reason": "Too long and diffuse for a step-by-step question, with digressions on apostolic continuity and on mystery."},
+  "general_user_accessibility": {"score": 1, "reason": "The Greek terms are explained, but 'depth-formation', 'breadth-formation' and 'poles separated by population' will lose an ordinary reader."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The answer depends on when you ask it - the long way or the short way - and on what kind of person you were.",
+   "source_words": "The staged instruction of those coming to baptism - often years long, with teaching, testing, prayer, and a changed life expected before the water.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: incoherent set-up that is never resolved. The answer promises a 'short way' and an answer that depends on 'when you ask', and delivers neither. No cited record describes a short way in; alx.term.katechesis (informational sense) describes only the long, staged road."
+  },
+  {
+   "answer_words": "Formation meant healing, step by step, and the steps were catechesis, purification, illumination, knowledge, and wisdom.",
+   "source_words": "Formation is a real turning of the whole person toward a share in the divine life. It is active work, done step by step. The steps are catechesis, purification, illumination, knowledge, and wisdom. It is not the same as theosis.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.soul-transformation, description and use_note.not_for ('claiming it is Primary for the whole community'). These are the steps of a lifelong formation. Illumination is baptism itself (alx.term.photismos: 'The light given at baptism'), and knowledge and wisdom come after joining. Under 'The teaching was gradual', the answer makes them the steps of pre-baptismal teaching for everyone who joined."
+  },
+  {
+   "answer_words": "And you were watched: not to catch you failing, but to see whether the teaching was taking root.",
+   "source_words": "certain persons appointed to make inquiries regard ing the lives and behaviour of those who join them, in order that they may prevent those who commit acts of infamy from coming into their public assembly",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Other: contradicts the purpose the source states. alx.source.origen-contra-celsum III.51, anf04 lines 44833-44868. The source names exclusion as a purpose of the inquiry, and the answer denies it. The same passage sorts candidates into classes ('one class of those who are beginners, and are receiving admission' and another further along), the clearest step-by-step detail on offer, and the answer leaves it out."
+  },
+  {
+   "answer_words": "That is what we hoped the teaching would do: kindle love for the Word himself, through the words taught and the teacher who taught them.",
+   "source_words": "Gregory's first-person account of being re-formed by teaching (Address, Arguments VI-IX)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: dangling reference. 'That' points to nothing, since no quotation or account comes before it. The idea comes from one pupil's praise of his teacher (alx.gravity.soul-transformation, manifestations), presented here unnamed as the hope of all catechesis."
+  },
+  {
+   "answer_words": "One pole was the depth-formation the school could give the few. The other was the breadth-formation owed to the whole worshipping community. The poles were separated by population.",
+   "source_words": "One pole is the depth-formation the school could give the few. The other is the breadth-formation owed to the whole worshipping community. The poles are separated by population.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: construction-record jargon lifted into the voice. alx.gravity.learning-community-tension, description. The answer copies the record's analytic language almost word for word, and 'depth-formation', 'breadth-formation' and 'poles separated by population' are never explained to the visitor."
+  },
+  {
+   "answer_words": "We called what happened in baptism a mysterion",
+   "source_words": "Clement treats mystery as the movement from surface to depth in both Scripture and formation; Origen reads Scripture's depths as genuinely present but received only as far as the reader's formation allows.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.mysterion, evidential sense. Its sources (Stromateis I, V; De Principiis IV) are about Scripture and formation, and no cited record applies the word to baptism. The answer presents the naming as the community's own usage."
+  },
+  {
+   "answer_words": "What we cannot show, and did not think to show, is documentary proof of unbroken practice for each rite back to the apostles.",
+   "source_words": "This witness claims the community received baptism, eucharist, scripture and the rule of faith from the apostles, citing Origen, while conceding a documentary gap.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.apostolic, use_note.means. The paragraph on apostolic continuity is faithful to its record but describes no step in joining. With the tension paragraph and the mysterion coda, it makes a step-by-step answer long and diffuse."
+  }
+ ]
+}

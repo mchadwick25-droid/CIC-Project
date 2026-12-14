@@ -1,0 +1,97 @@
+{
+  "item_id": "if2df563a1c8a",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {
+      "score": 1,
+      "reason": "No quotation is misused, but the count of four letters, their harsh words, the poet's part and the penitential 'tools' are not in the one cited record."
+    },
+    "contextual_integrity": {
+      "score": 2,
+      "reason": "The cited record's line that some arguments survive only from our side is used as it stands."
+    },
+    "interpretive_fidelity": {
+      "score": 1,
+      "reason": "Suppositions such as 'no one among us is on record as troubled' and 'never asked whether that was enough' are stated as fact."
+    },
+    "answers_the_question": {
+      "score": 2,
+      "reason": "It says yes and names the matter in its first words."
+    },
+    "fidelity_to_the_world": {
+      "score": 1,
+      "reason": "It keeps the sage and the poet distinct, but it states world-wide practices and attitudes that no cited record shows."
+    },
+    "natural_and_engaging": {
+      "score": 2,
+      "reason": "It reads as a person reflecting, in the world's own phrase 'our argument with the Jews'."
+    },
+    "honest_uncertainty": {
+      "score": 1,
+      "reason": "It hedges the count with 'roughly', but it states its unsourced details and an argument from silence plainly."
+    },
+    "world_embodiment": {
+      "score": 1,
+      "reason": "It is mostly a member's voice, but it judges from a modern vantage ('looking back', 'blind spots')."
+    },
+    "conversational_quality": {
+      "score": 2,
+      "reason": "It is short and sized to the question."
+    },
+    "general_user_accessibility": {
+      "score": 2,
+      "reason": "Plain words throughout, and 'the sage' and 'our poet' are easy to follow even unnamed."
+    }
+  },
+  "depth": "adequate",
+  "errors": [
+    {
+      "answer_words": "It was real, and it was local, and we saved only our own side of it. Page after page of bitterness survives, with no answering voice kept.",
+      "source_words": "Some of our arguments survive only from our side. The Jewish answers to our teachers were not kept at all.",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "syr.dw.corpus-and-its-edges (text), the only cited record. It says only that some arguments survive from our side and the Jewish answers were not kept; nothing cited calls the argument 'local' or describes 'page after page of bitterness'."
+    },
+    {
+      "answer_words": "The sage wrote roughly four of his letters arguing against Jewish practice, and the words are harsh.",
+      "source_words": "Some of our arguments survive only from our side.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "syr.dw.corpus-and-its-edges (text). The cited record gives no count, no author and no tone, and no Aphrahat passage was located for this item; the four-letter scope and 'harsh' rest on nothing supplied, and are stated without saying whose reading they are."
+    },
+    {
+      "answer_words": "Our poet answered them too.",
+      "source_words": "The Jewish answers to our teachers were not kept at all.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "syr.dw.corpus-and-its-edges (text) speaks only of 'our teachers'; no cited record ties the poet to this argument. 'Answered them' is also unclear: the Jews, or the sage's letters?"
+    },
+    {
+      "answer_words": "What troubles me now, looking back, is that no one among us is on record as troubled by it then.",
+      "source_words": "the silences are structural and named: laity, women's own words, the enslaved, opponents' own voices",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "syr.dw.corpus-and-its-edges (positions). This is an argument from silence that no cited record makes; the record's named silences do not include it."
+    },
+    {
+      "answer_words": "We had tools for the fallen - confession, penitence, restoration - but far fewer ways to see our own blind spots.",
+      "source_words": "(none: no cited record mentions confession, penitence or restoration)",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "No cited record or passage describes penitential practice; the sentence states a world-wide practice without evidence and measures the community by a modern idea of 'blind spots'."
+    },
+    {
+      "answer_words": "not that we argued, but that we kept only our own voice and never asked whether that was enough.",
+      "source_words": "The Jewish answers to our teachers were not kept at all.",
+      "type": "modern projection",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "syr.dw.corpus-and-its-edges (text). The record says the Jewish answers were not kept; it does not say the community chose to keep only its own voice, or that no one asked. Faulting it for not asking 'whether that was enough' applies a modern standard of fair dialogue."
+    }
+  ]
+}

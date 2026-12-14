@@ -1,0 +1,89 @@
+{
+ "item_id": "i6f592b88fefa",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The taunt that the roll-call answers is pinned on 'Marcion's followers', but Aphrahat's Demonstration XXI gives it to the heathen and a Jewish sage."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Moving Aphrahat's reply from a Jewish challenger to Marcionites changes its audience and its argument, since a roll-call of Israel's righteous answers someone who shares that Scripture."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Mostly within the records, but it moves the Physician title from Jesus to God and gives the polemical portraits of the rivals as plain fact."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once and directly: one good and just Maker, creation from nothing, freedom unforced, God present with sufferers, and the Physician who receives the penitent."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One poet's polemical boundary against Marcion, Bardaisan and Mani is given as the community's settled view, and the record's note that the community argued these points among itself is dropped."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images: 'blood in our mouths', the roll-call of the persecuted, a physician not scandalized by wounds."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It rightly refuses to claim that prayer stopped the killing, but never flags that the rivals' views come through hostile polemic, a tension the record names."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside the community's convictions and memory throughout."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three paragraphs is a fair size for a broad question, and each adds a different side of the picture."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The sentences are clear, but 'our sage' is never identified and Marcion, Bardaisan and Mani get only one-line polemical tags."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Taunted by Marcion's followers that our prayers had not stopped the killing, our sage did not claim they had.",
+   "source_words": "The unclean (the heathen) say, that this people, which is gathered together out of all nations, has no God. ... It happened one day, that a man, who is called wise amongst the Jews, questioned me ... So apparently there is in all your people not one wise man, whose prayer is heard, and who asks of God that your persecutors should cease from you.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Aphrahat, Demonstration XXI.1 (npnf213, lines 27414-27992): the reproach comes from the heathen and from a Jewish sage. Marcionites appear nowhere in the passage, and syr.dw.suffering's own text names no taunter ('The sage, taunted that our prayers had not stopped the killing'). The roll-call of Israel's righteous answers a challenger who shares that Scripture; Marcion's followers rejected it, so the swap also breaks the argument. The lexicon flags 'our argument with the Jews' as high-risk; the answer did not handle that setting but replaced it with a false one."
+  },
+  {
+   "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order.",
+   "source_words": "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems - the record's own construction is named, not treated as neutral description",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.god (tensions; use_note not_for 'a neutral description of Marcion's, Bardaisan's, or Mani's own teachings'). The answer gives one poet's polemical boundary as the community's settled view and as a plain account of its rivals, never names Ephrem, and drops the record's own line 'Among ourselves we argued about exactly these things'. The cited Eusebius IV.30 note (npnf201, lines 26519-26666) adds 'Our reports in regard to him are very conflicting' and that Bardaisan 'apparently maintained always the supremacy of the one Christian God'."
+  },
+  {
+   "answer_words": "And with Bardaisan, notably, we agreed on one great point: the stars do not rule us; free will is God's gift and cannot be compelled.",
+   "source_words": "In passing over to the new faith Bardaisan could not shake off the ancient glamour of the stars",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Eusebius IV.30 note quoting Hort (npnf201, lines 26519-26666). Bardaisan's own position (Book of Laws, unresolved here) gave fate a limited sphere while denying that it compels the will. 'The stars do not rule us' states the agreement more broadly than that; 'the stars do not compel our free choice' would match syr.dw.god's position that 'neither nature nor fate compels the soul'."
+  },
+  {
+   "answer_words": "We also knew God as the Physician.",
+   "source_words": "This world's voice names Jesus the Physician who does not reject the penitent",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician (use_note; positions 'Jesus is the Physician; wounds are the reason for his coming, not an obstacle to it'; text 'or who fears Jesus would want nothing to do with them, we answered with our favorite name for him: the Physician'). The answer moves the title from Jesus to 'God', just after naming the Maker as 'the Father of Jesus', so a reader takes it as a title of the Father."
+  },
+  {
+   "answer_words": "our sage",
+   "source_words": "the Demonstrations of Aphrahat the Persian Sage",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained reference. The answer never names Aphrahat or says who 'our sage' was; the heading of the cited passage identifies him. A general reader cannot tell who is speaking, or when."
+  }
+ ]
+}

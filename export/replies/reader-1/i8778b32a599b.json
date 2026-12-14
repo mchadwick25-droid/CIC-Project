@@ -1,0 +1,59 @@
+{
+ "item_id": "i8778b32a599b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The claims match the records, but 'two hundred years' drops the record's 'some', and the pearl 'turning' cannot be checked against any record or located passage."},
+  "contextual_integrity": {"score": 2, "reason": "The raza pairs, the harmony and the madrashe are each used the way their records frame them."},
+  "interpretive_fidelity": {"score": 1, "reason": "It overreaches mildly in making one poet's pearl image 'how we read' and in 'Every old word found its answer in him'."},
+  "answers_the_question": {"score": 2, "reason": "It gives the approach (reading signs bound to their truth) and the purpose (formation) directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It blurs one line: the poet's method is presented as the whole community's, with no note that his voice dominates the record."},
+  "natural_and_engaging": {"score": 2, "reason": "It talks naturally through the world's own images: Eden and the cross, the Jordan and the font, the pearl, the sung teaching."},
+  "honest_uncertainty": {"score": 1, "reason": "Everything is stated as settled, with no word of the limits the records name, such as the harmony surviving only in fragments and translations or one poet's voice standing for all."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's way of seeing Scripture and worship."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and well sized for a broad question."},
+  "general_user_accessibility": {"score": 1, "reason": "Raza, shrara and madrashe are explained, but 'type', 'the font' and 'the covenant's practice' are not, and 'That turning of the pearl' refers to nothing earlier."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our own poet showed this in one of his hymns about a pearl. That turning of the pearl was how we read.",
+   "source_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: the sentence points back to a detail that was never given and cannot be checked. No turning is described, so 'That turning' refers to nothing, as if a quotation had dropped out. No cited record mentions turning the pearl (syr.dw.reading, quoted, says only that meaning was found in it), and the Pearl hymn passage was not located. Calling one poet's image 'how we read' also leans on the voice the world core warns about: 'Ephrem's writings drown out every other voice.'"
+  },
+  {
+   "answer_words": "For two hundred years that one telling was what our churches heard in worship.",
+   "source_words": "For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The syr.term.ewangeliyon-da-mhallete plain_meaning (quoted) gives the span as approximate. The answer drops 'some' and states it as exact."
+  },
+  {
+   "answer_words": "Every old word found its answer in him.",
+   "source_words": "Alongside it stood the Law and the Prophets, read as one long promise pointing to him.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The syr.dw.gospel-harmony text (quoted) speaks of the Law and the Prophets as one promise pointing to Christ. 'Every old word' turns that into an absolute that no cited record states."
+  },
+  {
+   "answer_words": "Eden pointed to the cross. Adam pointed to Christ. The Jordan pointed to the font. Type answered type across the whole of Scripture",
+   "source_words": "Type answers type: Eden and the cross, the Jordan and the font.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: unexplained terms. The pairings come from the syr.core.syriac formation_logic (quoted), but the reader is never told what 'type' means in its technical sense (an earlier person or event that foreshadows a later one) or that 'the font' is the baptismal pool."
+  },
+  {
+   "answer_words": "and through the covenant's practice",
+   "source_words": "At the core of the community stands the qyama, the covenant. Its men and women are the bnay and bnat qyama, the sons and daughters of the covenant.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: unexplained term. Here 'the covenant' means the qyama, the vowed order of celibate men and women (syr.core.syriac, quoted; syr.term.qyama). The answer never says so, and a reader will take it as a biblical covenant."
+  }
+ ]
+}

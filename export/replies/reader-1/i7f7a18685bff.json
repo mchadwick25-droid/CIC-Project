@@ -1,0 +1,51 @@
+{
+ "item_id": "i7f7a18685bff",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The seed quotation matches Demonstration VIII.2, and the Abgar details match the supplied Eusebius and Doctrine of Addai passages."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's seed argument, which answers believers who doubt that the same body will rise, is offered as how the world knew the resurrection really happened."},
+  "interpretive_fidelity": {"score": 1, "reason": "There is mild overreach in the seed framing and in 'What we actually had', though the legend itself is held exactly as the record allows."},
+  "answers_the_question": {"score": 1, "reason": "The 'what sources' half is answered at once, but 'by what path' is answered only by saying the legend is not evidence."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the sage's argument, the community's trust, the Edessene legend and the Persian martyrs distinct."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the world's own images: the Gospel of the Mixed, the seed, Sheol giving back its dead."},
+  "honest_uncertainty": {"score": 2, "reason": "The distance from the events and the legend's late writing are stated plainly, without hedging."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member who loves the founding story and still will not call it evidence."},
+  "conversational_quality": {"score": 2, "reason": "Three paragraphs fit a two-part question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Sheol', 'our own sage', 'the Apostle' and 'the Persian side' are left unexplained."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Asked how we knew the resurrection really happened, we answered from preaching received and from argument. Our own sage answers the doubter with the Apostle's picture of the seed: what you sow does not come to life unless it dies.",
+   "source_words": "And thus say those that reflect on these things:—“We know of course that the dead shall rise; but they will be clothed in a heavenly body and spiritual forms.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Aphrahat, Demonstration VIII.1-3 (npnf213 lines 26376-26851). The 'doubter' accepts that the dead will rise and questions only whether the same body rises. Aphrahat's seed answers 'with what body' ('Thus also the body that was laid in the earth is that which shall rise again'), not how anyone knew the resurrection happened. The framing comes from syr.dw.gospel-harmony's own text."
+  },
+  {
+   "answer_words": "our own story of an apostle sent to our king is our cherished legend, not our evidence.",
+   "source_words": "Tatian wove the four accounts into a single narrative around 172.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.ewangeliyon-da-mhallete, plain_meaning (lexicon_risk_flags); syr.story.abgar-addai-legend, use_note.not_for ('a claim that the legend shows Edessa's actual Christianization route'). The visitor asked by what path the sources came. The answer sets the legend aside but never says where the harmony came from or that the real route is not known, so the second half of the question is left open."
+  },
+  {
+   "answer_words": "What we actually had about Jesus was the Gospel woven into one continuous story.",
+   "source_words": "hear that which the blessed Apostle said when he was instructing a foolish man like thee",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "other: list given as complete. Aphrahat, Demonstration VIII.2 (npnf213 lines 26376-26851). 'What we actually had' names only the harmony and the Law and the Prophets, yet the answer itself later draws on 'the Apostle' (Paul's letters), which the same source quotes as read and taught."
+  },
+  {
+   "answer_words": "And the whole community staked itself on the risen Lord as the pledge that Sheol gives back its dead.",
+   "source_words": "none (craft; the Ephrem homily cited for this line is unresolved)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: terms not explained. 'Sheol' (the realm of the dead) is not glossed, and neither are 'Our own sage' (Aphrahat), 'the Apostle' (Paul) or 'on the Persian side'."
+  }
+ ]
+}
