@@ -1,0 +1,24 @@
+{
+ "unit": "subagent tokens as the harness reports them (whole context per turn, cumulative)",
+ "verify": {
+  "agents": 10,
+  "tokens": 899175,
+  "targets": 173,
+  "leads": 271
+ },
+ "cards": {
+  "agents": 8,
+  "tokens": 771595,
+  "drafted": 245,
+  "stored": 222
+ },
+ "reread_opus": {
+  "tokens": 72285,
+  "cards": 23
+ },
+ "compare_opus": {
+  "tokens": 61251,
+  "pairs": 23
+ },
+ "total_subagents": 1804306
+}

@@ -1022,3 +1022,20 @@ Mark, 2026-12-14, relayed by the project manager thread: option 1, "about 20 pai
 - **Blind.** No arm label on the page. X and Y are assigned to A and B at random for each pair, from a seed drawn for the purpose. The key (SHA-256 `f8a798040a82365ee681098e9be4bf6f5ab80f2256cff1ed705cc4631badae79`) is held off the page, on the V9 backup branch.
 - **What he records**, per pair: which keeps its sources in context better, which reads better, any errors he sees in each with a severity, and a note. The page saves each verdict to its own database, and the decision report reads them back.
 - **The report stays provisional** until his verdicts are in.
+
+## 83. Reading-card pilot: scholarship as signpost, never as source; the gate on salvation (2026-12-14)
+
+Mark, 2026-12-14, through the project manager thread, on the design "Reading-card pilot, draft design": "Converged, auto mode". His words along the way, the same day:
+
+- On how: "I think we can do we modern texts to identify context of a quote, for perspective, but not quote the modern sources. So to build shelfe that lets the system find the answer to a question, like what did the believe about salvation we can use commentary to find the right orugunsk sourses" ("orugunsk" is "original").
+- On which scholarship: "Shelf only for pilot". Only scholarship already vendored on lpc's shelf may signpost. No buying, no unvendored works, and nothing from model memory.
+- On the open choices: "All four recommended". The world is lpc. Sonnet drafts the cards and an Opus reader re-reads a random tenth. The pass lines are as set. The gate starts now, in parallel with the V7 reading.
+
+What this sets:
+- Scholarship finds primary passages and frames them in an analytical perspective line, named and dated. It is never quoted or voiced (consistent with Library-Access-Gate entry 6).
+- The passage reading card describes a passage, not a record. It is not the V7 `reading_card` field. It is built as the successor of the session-written context column (`S1-05_InSystem_Context_Design.md`).
+- The gate covers one question, "What did they believe about salvation?", from Benson's and Duchesne's chapters on Cyprian. It stops for Mark's decision on stage 2.
+- Pass lines for later stages: search from visitor words at 30% or more in the top 20; card accuracy at least 95% free of tier 1 and 2 errors, with tier 1 under 2%; at least 3 of the top 5 on point, with out-of-context readings no higher than lpc's meaning-fit misread rate; and new material for at least half of the 29 empty sub-questions.
+- The project manager thread added a caution the same day, after Mark found a Representative speaking from beyond their time: "the representitive does not speak from their future, they speak only within their tradition". The gate page shows which card fields could reach a voice, whether any carries later knowledge, and that passages are cut clean of editors' notes.
+
+Files: `Reading-Card-Pilot/Design.md`, `Reading-Card-Pilot/Gate_Report.md`, `Reading-Card-Pilot/gate-data/`; code in `Sandbox/answering-library/reading_cards/`.
