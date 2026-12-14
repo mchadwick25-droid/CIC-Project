@@ -8959,3 +8959,9 @@ The brief (332 words, grade 8.6, ease 70.7), `Plan.md` and `Evidence.md` are cop
 **What changed.** The four folders moved by `git mv` to `Archive/Church-Family-Tree-Retired-Homes-2026-12-11/`. Their old paths are in `tools/retired_paths.txt`. Two citations the path check reads were re-pointed: one Open-Gaps entry (the batch 10 launch prompt) and `Short-Descriptions/2026-11-26_built-worlds-v2/Header.md`. Dated audit records and this log keep the paths they cited at the time. `tools/check_standard_lock.py` no longer locks `Stage-Two-Kit/`, which has left the folder; the Brief Kit and `Who-Profiles/bar/` stay locked. `README.md` is rewritten as a map of the folder as it is now.
 
 **Not changed.** The Brief Kit, its lock and its standing in `CLAUDE.md`; every working folder and log; `Code-Notes_2026-11-06.md` and `Handover_era1_2026-11-28.md`.
+
+## 2026-12-14 — How writers are named in stories: judge each story
+
+**Mark:** on how a story names its writers aloud: "Judge each story" (2026-12-14). No engine change and no new rule; `standard/witness-aloud.md` stays as it is.
+
+So he can judge each story, each story's `Open-Questions.md` carries a short list near its top: every writer named aloud in the brief, with the sentence that names them and why (the sources differ, a wonder, a charge, one source). No credit is trimmed to hit any count. His words on the grandsons of Jude stay in view ("so and so says takes more space than the story"), and the planner keeps side differences off the plan where they are not needed. These words reached this thread through the production coordinator.
