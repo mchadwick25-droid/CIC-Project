@@ -1,0 +1,67 @@
+{
+ "item_id": "if4b6c4919627",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Justin's order of worship, Pliny's oath and the baptism sequence match their records, but the ministrae are presented as the community's own title, and Pliny reappears as an unnamed 'magistrate' as if he were someone else."},
+  "contextual_integrity": {"score": 1, "reason": "Justin's account of the Roman gathering, which was written for the emperor, is recast as a general 'we gathered', which loosens its single-city setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "It claims without support that the silent majority were 'the ones who gave up the most', and it gives the Didache's Two Ways teaching as the general way of life."},
+  "answers_the_question": {"score": 1, "reason": "Only the opening lines (the moral demands, sharing, baptism) speak to what was given up; most of the answer describes the liturgy and the gaps in the record."},
+  "fidelity_to_the_world": {"score": 1, "reason": "A single community's manual (the Didache) and a single city's order (Justin's Rome) are each voiced as the whole world's 'we'."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, and the women's paragraph has real weight."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the silence of women's own words plainly but drops the uncertainty over whether 'ministrae' was the community's word at all."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community, voicing its table, its water and its silences."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect for the question asked, spending most of its length on the order of the Sunday gathering."},
+  "general_user_accessibility": {"score": 1, "reason": "'The way of life' is introduced as if the reader knows it is a named teaching, and 'ministrae' is never glossed."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Two enslaved women among us were called ministrae",
+   "source_words": "He called them ministrae, his own Latin word for them. Whether we used that word ourselves, we cannot say.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.outsider-view text, and the lexicon flag 'ministrae (Pliny's word, not the community's own)'. Note that pahc.limit.womens-own-words statement ('Two women among us carried the name ministrae - a title of service, of office') itself conflicts with the term record; the answer follows the weaker record."
+  },
+  {
+   "answer_words": "when a magistrate wanted to know what we did, he had them tortured for it",
+   "source_words": "A Roman governor wrote down what he was told... He also had two enslaved women tortured to find out more.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: inconsistent naming. pahc.witness.outsider-view makes the governor (Pliny) the torturer, and the answer has already called him 'A Roman governor', so 'a magistrate' reads as a second person."
+  },
+  {
+   "answer_words": "The way of life asked something. It said: whatever you would not want done to you, do not do to anyone else. It went further. Share what you have instead of calling it your own.",
+   "source_words": "The procedural detail is the Didache's alone (one community, one manuscript chain)",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.baptisma senses.evidential limits the teaching-before-water detail to the Didache's single community. The Two Ways text (Didache 1-4) is not among this item's cited passages, and the answer voices it as the whole world's demand without naming the source."
+  },
+  {
+   "answer_words": "Justin, in Rome, described it to the emperor: on the day of the sun we gathered, read from the apostles' memoirs or the prophets' writings, heard a sermon, prayed together",
+   "source_words": "not_for: the same order in Antioch or Asia Minor / Contested as a network-wide template (Bradshaw's caution) - this is one Roman writer's own account",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "pahc.story.justin-sunday-gathering use_note.not_for and divergence_note. 'In Rome' is stated, but the speaker's 'we gathered' turns one city's order into the world's."
+  },
+  {
+   "answer_words": "know that you are hearing the voice of the ones who wrote, not the ones who gave up the most to answer.",
+   "source_words": "almost none of the people who actually filled our rooms left any words of their own",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.what-we-never-settled establishes only that the majority left no words; nothing in the cited records says they gave up the most."
+  },
+  {
+   "answer_words": "The table itself was what bound us. The eucharistia - the thanksgiving meal of bread and cup - we returned to it again and again, to be formed once more into one body. Justin, in Rome, described it to the emperor",
+   "source_words": "Justin describes to the emperor what happens when his community gathers on the day of the sun: reading, sermon, prayer, thanksgiving over bread and wine, and a collection.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks what people gave up. This paragraph describes the order of worship from pahc.story.justin-sunday-gathering and says nothing about cost or renunciation."
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "item_id": "i43ec08125da8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The bee quotation matches the record's modern rendering of Stromateis I.1, but the lead-in conflates gathering from the meadow with planting knowledge in souls, and the reading note wrongly says Clement 'names' his teachers."},
+  "contextual_integrity": {"score": 1, "reason": "Clement's tribute to his teacher's wide learning is turned into evidence for a theory of multi-level scripture reading ('The image is not accidental')."},
+  "interpretive_fidelity": {"score": 1, "reason": "'That is the center. Everything else follows from it' and the uncited claim that the eucharist was open go beyond the records."},
+  "answers_the_question": {"score": 2, "reason": "Approach (plain and deeper senses) and purpose (transformation) are both given early."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Allegorical reading, contested inside Egypt and concentrated in Origen, is presented as the community's uncontested approach, though the answer does mark it as the literate circle's practice."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening 'That is the center' reads as a fragment cut from another context, though the rest flows well."},
+  "honest_uncertainty": {"score": 1, "reason": "It states plainly that the depth-reading belonged to the literate, but it omits the record's named contest over allegory (Nepos, Dionysius) and calls it 'the school tradition' without hedging."},
+  "world_embodiment": {"score": 2, "reason": "Speaks from within: 'reading Scripture among us', 'our teachers said'."},
+  "conversational_quality": {"score": 1, "reason": "A detour into the bread and cup, and an opening line that does not connect to the question, make it a little indirect."},
+  "general_user_accessibility": {"score": 1, "reason": "'Logos' appears in the last sentence without explanation."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "That is the center. Everything else follows from it.",
+   "source_words": "Transformation of the Soul Toward God [PRIMARY - literate-attested ecology]",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.soul-transformation name and classification. The world's primary gravity is the soul's transformation, and only for the literate-attested part. The records do not make scripture-reading the centre from which everything follows."
+  },
+  {
+   "answer_words": "Our approach had levels. There was the plain sense - what the words said on the surface. And there were deeper senses, about Christ and the soul, which opened as a person grew.",
+   "source_words": "It was contested even inside Egypt - Nepos wrote against it, and Dionysius answered with three days of open argument, not decree.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.term.allegoria senses.evidential, and use_note.not_for 'presenting allegorical reading as the uncontested practice of all Egyptian Christians' and 'treating the systematized method as common to every Alexandrian teacher rather than concentrated in Origen'"
+  },
+  {
+   "answer_words": "The image is not accidental. Reading Scripture among us was not extracting information.",
+   "source_words": "'Sicilian bee' is a classical praise-epithet (bees gathering nectar from many flowers as a stock ancient image for wide, digested reading)",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.clement-bee modern_lens_note, and reading card whose_view 'Clement's personal tribute'; Stromateis I.1, anf02 lines 27492-27495. The image praises one teacher's breadth. It is not a statement about levels of meaning or about reading as formation."
+  },
+  {
+   "answer_words": "praised his own teacher as a Sicilian bee who gathered prophetic and apostolic teaching into his hearers' souls",
+   "source_words": "gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: paraphrase conflation (also in the record's use_note). Stromateis I.1, anf02 lines 27492-27495: the bee gathers from the meadow and engenders knowledge in souls. It does not gather teaching into souls."
+  },
+  {
+   "answer_words": "[reading note, not the answer] He names teachers from Greece to the East.",
+   "source_words": "Of these the one, in Greece, an Ionic; the other in Magna Græcia: the first of these from Cœle-Syria, the second from Egypt, and others in the East.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Other: error in the project-authored reading note. alx.quote.clement-bee reading_card.source_says against Stromateis I.1, anf02 lines 27492-27495. Clement identifies his teachers only by region and never by name, and the same card's historians_conclude says 'Clement names no one'."
+  },
+  {
+   "answer_words": "The bread and the cup were open to whoever walked the road to them, whether or not they had letters.",
+   "source_words": "Ekklesia meant the called-out assembly gathered around the Logos, not a building or a membership roll.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or passage addresses access to the eucharist (alx.term.ekklesia use_note is the closest). The claim is unsupported and off the question."
+  },
+  {
+   "answer_words": "But Scripture reached everyone through being read aloud in the assembly.",
+   "source_words": "Whether it is primary for the whole community is left open.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.gravity.soul-transformation description. None of this item's cited records or passages supports public reading reaching 'everyone'. It is plausible, but uncited here."
+  },
+  {
+   "answer_words": "So the depth-reading belonged to the school tradition",
+   "source_words": "What is well attested is the teachers and students - whether it was a formal school is disputed.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "lexicon_risk_flags alx.term.catechetical-school (distortion_risk high); reading card 'Scholars divide on whether a formal school existed then.'"
+  },
+  {
+   "answer_words": "God's whole plan for saving creation - we called it the oikonomia - unfolded through graduated teaching, and Scripture was that teaching's main text.",
+   "source_words": "Clement treats this arrangement as unfolding through graduated divine teaching",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.oikonomia senses.evidential. 'Graduated teaching' is Clement's framing, given here as what 'we' held."
+  },
+  {
+   "answer_words": "It was a practice of formation: meeting the Logos at the depth your own formation allowed.",
+   "source_words": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained term. alx.term.logos plain_meaning is never given, so 'Logos' first appears in the closing sentence with no gloss."
+  }
+ ]
+}

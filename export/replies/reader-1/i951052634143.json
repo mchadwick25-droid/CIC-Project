@@ -1,0 +1,67 @@
+{
+ "item_id": "i951052634143",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Didache rendering and the Hermas and Justin details match their passages, but 'One of Justin's communities' misstates Justin's single Roman 'we', and the marriage claim rests on an Ignatius passage that could not be located."},
+  "contextual_integrity": {"score": 1, "reason": "Hermas's elm-and-vine parable is a teaching 'for the servants of God', but the answer presents it as how rich and poor actually lived 'among us', which its own record rules out."},
+  "interpretive_fidelity": {"score": 1, "reason": "The answer claims that the Two Ways was set 'before every person who came looking', which no source establishes."},
+  "answers_the_question": {"score": 1, "reason": "It declines to say how a household would have met the asker and offers the boundary teaching in place of an answer; the marriage and wealth material wanders off the question."},
+  "fidelity_to_the_world": {"score": 0, "reason": "One community's manual is made 'our teaching manual' and its teaching is said to be given to every newcomer, which is exactly the universal claim the record's not_for forbids."},
+  "natural_and_engaging": {"score": 1, "reason": "The Didache line is paraphrased and then quoted again in full, there is a double full stop, and the turn to marriage is abrupt, though the elm-and-vine image gives some life."},
+  "honest_uncertainty": {"score": 1, "reason": "The answer is honest that the texts do not settle whether the asker would be turned away, but it flattens the Didache's single-community scope and treats Hermas's ideal as fact."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, as 'we', through the world's own practices of the water, the two ways and the gathering."},
+  "conversational_quality": {"score": 1, "reason": "The marriage and wealth paragraph is a digression that makes the answer longer and less direct than the question needs."},
+  "general_user_accessibility": {"score": 1, "reason": "'The water' is used before it is explained as baptism, and Hermas and Justin appear without being introduced."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "That was what we set before every person who came looking.",
+   "source_words": "use_note not_for: \"a claim that every household in this world taught newcomers this way\"; term evidential: \"how widely it was actually used as catechesis, no source says.\"",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.quote.two-ways-one-of-life-and-one-of-death use_note; pahc.term.two-ways senses.evidential; Didache ch. I (anf07 lines 12704-12706) says nothing about who received it"
+  },
+  {
+   "answer_words": "The Didache - our teaching manual - put it plainly: there are two ways, one of life and one of death, and there is a great difference between the two: “There are two ways: one of life and one of death, and there is a great difference between the two ways.",
+   "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways.",
+   "type": "other: duplicated quotation (paraphrase immediately followed by the same words quoted)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Didache ch. I.1, anf07 lines 12704-12706"
+  },
+  {
+   "answer_words": "And rich and poor were bound together among us: Hermas was shown a vine on an elm, and told the rich man helped the poor man, and the poor man prayed for him - that prayer was a wealth the rich man needed, and neither stood alone.",
+   "source_words": "This similitude, therefore, is for the servants of God—for the poor man and for the rich.\" / use_note not_for: \"a claim that Hermas's rich-and-poor image describes lived practice rather than teaching\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Shepherd of Hermas, Similitude 2 (anf02 lines 2930-3021); pahc.witness.marriage-and-wealth use_note and tensions"
+  },
+  {
+   "answer_words": "One of Justin's communities, in Rome, gathered on the day named for the sun.",
+   "source_words": "And on the day called Sunday, all who live in cities or in the country gather together to one place",
+   "type": "other: misstated attribution (Justin reports his own community's practice as 'we'; he had no set of communities)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 67 (anf01 lines 16490-16535); story record telling: \"what his community at Rome does\""
+  },
+  {
+   "answer_words": "What we held about marriage you should know too.. Marriage was not simply a private matter between two people.",
+   "source_words": "source_passages_unresolved: pahc.source.ignatius-letters, \"passage not located\"",
+   "type": "other: off-question digression resting on an unlocated source, with a typographic slip",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Ignatius, To Polycarp 5 did not resolve in the vendored text; marriage has no bearing on how the community would regard the asker"
+  },
+  {
+   "answer_words": "Before the water came the teaching of the two ways.",
+   "source_words": "plain_meaning (baptisma): \"The water: the washing that marks entry into the community.\"",
+   "type": "other: term used before it is explained ('the water' is only identified as baptism later)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "lexicon_risk_flags pahc.term.baptisma; the answer says 'After baptism' only two paragraphs later"
+  }
+ ]
+}

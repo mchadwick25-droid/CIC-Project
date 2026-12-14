@@ -1,0 +1,67 @@
+{
+ "item_id": "i96afe7f7e0ce",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It says each of the sage's twenty-three Demonstrations was written to refute a rival teacher by name, which is false; the cited Demonstration X, 'Of Pastors', is a pastoral exhortation that names no rival."},
+  "contextual_integrity": {"score": 1, "reason": "Socrates VII.8 is cited for the closing royal synod, but the passage tells of Maruthas curing the Persian king and exposing the magi and says nothing of a synod."},
+  "interpretive_fidelity": {"score": 1, "reason": "'That much the writings themselves show us plainly' claims more than the record's own tension allows ('thinly: the record is teaching texts and later chronicle, not minutes')."},
+  "answers_the_question": {"score": 2, "reason": "It answers both who settled disputes and what evidence shows it, and the first answer comes early."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's madrashe become the world's general method ('Doctrine was taught by singing it'), which blurs one poet's medium into the whole world's process."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful speaker and uses the world's own image of the sung refrain carrying the argument."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks Nicaea as 'our tradition remembers' but states the twenty-year vacancy and the hierarchy's shape flat, though the record says these are knowable only through later tradition."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the world's bishops, synods, teachers and hymns."},
+  "conversational_quality": {"score": 1, "reason": "Two long paragraphs, with the first copied wholesale from the record, run a little long."},
+  "general_user_accessibility": {"score": 1, "reason": "'The sage', 'Nicaea', 'the chief seat' and 'refused their communion' are left unexplained."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The sage's letters themselves: twenty-three Demonstrations, each one written to refute a rival teacher by name or to correct a wrong turn inside the faith.",
+   "source_words": "Demonstration X. — Of Pastors. 1. Pastors are set over the flock, and give the sheep the food of life. ... Be ye like, O Pastors, to those righteous Pastors of old.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "npnf213 lines 26853-27094 (Dem. X): pastoral exhortation with no rival named. Aphrahat's Demonstrations are mostly on faith, love, fasting, prayer, humility, pastors and the like. None is written to refute a named rival teacher, and no cited record claims it."
+  },
+  {
+   "answer_words": "And only at the very end of our years did a synod under royal protection give the Persian church a settled order.",
+   "source_words": "Socrates VII.8: \"Necessity brought it about at that time that the Roman emperor thought proper to send Maruthas bishop of Mesopotamia ... on a mission to the king of the Persians.\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf202 lines 19126-19205: the cited passage tells of Maruthas, the king's headache and the magi's fraud, and names no synod. The project record cites it for 'the synod's door opened at the close', a looser use than the text supports."
+  },
+  {
+   "answer_words": "The persecution left the chief seat empty for twenty years.",
+   "source_words": "syr.dw.decides tensions: \"the Persian hierarchy's early shape is knowable only through later tradition - both stay open\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The record marks the Persian hierarchy's early shape as known only from later tradition. The answer states the vacancy and its length as plain fact."
+  },
+  {
+   "answer_words": "That much the writings themselves show us plainly.",
+   "source_words": "syr.dw.decides tensions: \"'how do we know how that worked' - thinly: the record is teaching texts and later chronicle, not minutes\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The record answers the visitor's evidence question with 'thinly'. The answer instead says 'plainly'."
+  },
+  {
+   "answer_words": "Doctrine was taught by singing it. The melody and the refrain carried the argument into the body, so the congregation learned the faith by keeping the tune.",
+   "source_words": "syr.term.madrasha use_note: \"Ephrem's chief vehicle for theological argument\"; evidential: \"Genre-level continuity is attested\"",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "In the term record, the madrasha is Ephrem's vehicle. The answer offers it as general evidence of how the world settled disputed belief, and 'into the body' is a project gloss, not a source claim."
+  },
+  {
+   "answer_words": "We never settled who finally spoke for us.",
+   "source_words": "syr.dw.unsettled: \"only at the very end of our years did a royal synod give the Persian church one head.\"",
+   "type": "other: internal inconsistency",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The same answer says a royal synod gave the Persian church a settled order at the close. Ending with 'we never settled' contradicts that unless the claim is limited to the window before the synod."
+  }
+ ]
+}

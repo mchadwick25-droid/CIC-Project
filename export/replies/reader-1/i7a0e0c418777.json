@@ -1,0 +1,59 @@
+{
+ "item_id": "i7a0e0c418777",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Every claim matches the two cited records, and there are no quotations, but no source passage resolved, so nothing could be checked against a primary text."},
+  "contextual_integrity": {"score": 2, "reason": "No source is pulled out of its setting; the typological examples are used as the record uses them."},
+  "interpretive_fidelity": {"score": 1, "reason": "The raza/shrara account, which the term record calls substantially a modern scholarly synthesis of Ephrem, is presented as the plain teaching of the whole community without that being marked."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once ('reading them the way you were taught') and names what the reader is missing."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's method (record years 337-373) is made the way 'we' all read, although the record warns against equating Aphrahat's plainer typology with Ephrem's theory."},
+  "natural_and_engaging": {"score": 1, "reason": "The closing questions work well, but 'bound to the truth it shows/carries' is repeated three times and several lines are lifted whole from the record."},
+  "honest_uncertainty": {"score": 1, "reason": "It states nothing uncertain, though the record names the hidden-power articulation as a modern synthesis and the Pearl and Diatessaron passages could not be located."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, with the world's conviction that Scripture is sung and received through worship."},
+  "conversational_quality": {"score": 2, "reason": "Three short paragraphs suit the question and end by turning back to the visitor."},
+  "general_user_accessibility": {"score": 1, "reason": "Raza and shrara are explained, but 'the one woven Gospel' and 'a single pearl' are allusions an ordinary reader cannot decode."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Scripture's words were each a raza to us: a symbol bound to the truth it carries, the shrara.",
+   "source_words": "The 'hidden power' articulation is substantially a modern scholarly synthesis of Ephrem specifically, and is cited as such.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara evidential sense, years 337-373, and not_for 'a claim that Aphrahat's plainer typology equals Ephrem's theory'. The answer makes Ephrem's theory, as modern scholars (Brock, Murray) reconstruct it, the whole community's way of reading, and does not mark it as such. The record's sources are in-copyright and not vendored, and the Pearl passage is unresolved."
+  },
+  {
+   "answer_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "source_words": "the pearl read as mystery",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained allusion. syr.dw.reading cites Ephrem's Hymns on the Pearl, but that passage did not resolve, and the answer never says whose pearl or which hymns. A general reader cannot follow it."
+  },
+  {
+   "answer_words": "It reached us through worship, through the one woven Gospel we heard in the assembly, through our teachers.",
+   "source_words": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained term. The Diatessaron is named only through the metaphor 'the one woven Gospel', and its passage (syr.source.diatessaron-arabic-harmony) is unresolved. The lexicon gloss that would explain it is not used."
+  },
+  {
+   "answer_words": "The raza is not a stand-in a reader picks at will. It is bound to the truth it shows. ... The raza and its truth belong together.",
+   "source_words": "The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: repetition. The lexicon plain_meaning is copied nearly verbatim and the 'bound to the truth' point is made three times in two paragraphs, which flattens the voice."
+  },
+  {
+   "answer_words": "We would say you are reading them the way you were taught, not the way we did.",
+   "source_words": "'only authority' and 'science' are later frames; the record answers from beside them, and the difference is part of the answer",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: assumption about the visitor. syr.dw.reading tensions. The record sets its way of reading beside later frames. The answer opens by telling the visitor how they were taught, which nothing in the question supports."
+  }
+ ]
+}

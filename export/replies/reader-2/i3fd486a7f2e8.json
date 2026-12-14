@@ -1,0 +1,51 @@
+{
+  "item_id": "i3fd486a7f2e8",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The Athanasius line and the New Song match the records, but 'near the end of our years' is a loose date for a book the record dates about 318 in a window running to 373."},
+    "contextual_integrity": {"score": 2, "reason": "Clement's New Song and Athanasius's incarnation argument are each used for what they argue."},
+    "interpretive_fidelity": {"score": 1, "reason": "Interpretation is marked ('He meant', 'By that we meant'), but 'Everything we believed grew from that one claim' overreaches."},
+    "answers_the_question": {"score": 2, "reason": "The first sentence answers directly: Jesus is the Logos come in flesh to remake what was broken."},
+    "fidelity_to_the_world": {"score": 1, "reason": "The teachers' intellectual theology is given as what 'we believed' and what it 'meant' for all who followed him, though the record warns the sources are intellectual and not the whole community's faith."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking and uses the world's own images: the New Song, the doctor entering the sickness, retuning human lives."},
+    "honest_uncertainty": {"score": 1, "reason": "It guards theosis well ('as far as a creature can'), but it is silent on the record's own tension that pre-Nicene writers spoke of the Logos in subordinationist-sounding terms."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's convictions and does not describe them from outside."},
+    "conversational_quality": {"score": 2, "reason": "It is sized well for a deep question and stays direct."},
+    "general_user_accessibility": {"score": 2, "reason": "Logos is explained in plain words before it is used, and the rest is plain."}
+  },
+  "depth": "rich",
+  "errors": [
+    {
+      "answer_words": "And for those who followed him, it meant nothing less than a shared life - God's own - opened to them.",
+      "source_words": "the whole community's faith, when the surviving sources are intellectual",
+      "type": "one author as the tradition",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.dw.jesus use_note.not_for and tensions ('the intellectual register of the surviving sources vs the whole-community faith the sacraments carried'). The answer gives the teachers' view as the meaning for all who followed him and does not mark the difference."
+    },
+    {
+      "answer_words": "That is the heart of it. Everything we believed grew from that one claim.",
+      "source_words": "the pre-Nicene writers speak of the Logos with subordinationist-sounding language later ruled out - the world's own century of clarification, held honestly",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.dw.jesus tensions[0] and use_note.not_for ('a claim that pre-Nicene writers spoke with later Nicene precision'). The answer presents one unchanging claim from Clement to Athanasius and never mentions the century of clarification."
+    },
+    {
+      "answer_words": "Near the end of our years, Athanasius put our whole hope in one sentence",
+      "source_words": "Athanasius, in a book usually dated about 318, put the same conviction in one sentence",
+      "type": "other: date slip",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "alx.dw.jesus text and years (180-373). A work of about 318 is not near the end of a window that closes in 373."
+    },
+    {
+      "answer_words": "'He was made man that we might be made God'",
+      "source_words": "Athanasius's De incarnatione 54 states it plainly (verified verbatim in the vendored edition)",
+      "type": "other: quotation not checkable against a resolved passage",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "source_passages_unresolved lists alx.source.athanasius-de-incarnatione for both alx.dw.jesus and alx.term.theosis. The theosis record's claim that it was 'verified verbatim' could not be re-confirmed from what was supplied. The wording matches the standard translation as far as this reader knows."
+    }
+  ]
+}

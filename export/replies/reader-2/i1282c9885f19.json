@@ -1,0 +1,67 @@
+{
+ "item_id": "i1282c9885f19",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most claims follow their records, but 'the harmony we called the Ewangeliyon da-Mhallete' asserts a name the term record says is unresolved for the window, and 'Most of our people married' has no cited support."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's teaching on death from Adam (Demonstration XXII) and on faith (Demonstration I) is set out as if it were the content of joining, a setting neither record gives it."},
+  "interpretive_fidelity": {"score": 1, "reason": "It is careful about the missing rite, but it implies that the doctrines and the covenant order it lists were the stages or content of joining, without marking that as inference."},
+  "answers_the_question": {"score": 1, "reason": "The opening honestly explains why no step-by-step sequence can be given, but most of what follows talks around joining rather than drawing on the attested elements (font, sealing, second birth)."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'From Adam's transgression, we said' makes Aphrahat's Demonstration XXII the whole world's voice, though elsewhere 'our sage' is kept distinct."},
+  "natural_and_engaging": {"score": 1, "reason": "The answer reads as stitched-together record texts, with an abrupt shift into the qyama and a clumsy close ('rather hand you ... rather than')."},
+  "honest_uncertainty": {"score": 1, "reason": "It is plain about the lost order of worship, but it presents the disputed name da-Mhallete as the community's own settled usage."},
+  "world_embodiment": {"score": 2, "reason": "It speaks consistently as a member, using the world's own images of the font as a womb and the house built for a king."},
+  "conversational_quality": {"score": 1, "reason": "It is long and indirect for a procedural question, and two of its five paragraphs do not bear on joining."},
+  "general_user_accessibility": {"score": 1, "reason": "'The font', 'the sealing' and 'the water' as rites are named but never explained for a reader who does not know baptismal vocabulary."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "the harmony we called the Ewangeliyon da-Mhallete, the Gospel of the Mixed",
+   "source_words": "Whether the Syriac name 'da-Mhallete' was in use within the window is genuinely unresolved - Ephrem himself just says 'the Gospel'.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.term.ewangeliyon-da-mhallete senses.evidential; use_note not_for 'a claim that the Syriac name da-Mhallete is securely attested within the window'"
+  },
+  {
+   "answer_words": "Not everyone took the vow. Most of our people married and raised children.",
+   "source_words": "The covenant order stood at the heart of the community early on. Its first datable witness is Demonstration 6, from 337.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "None of the cited records (syr.force.qyama-commitment, syr.gravity.covenant-life, syr.term.qyama) says what proportion of the community married; the link between the covenant vow and baptism is a debated area the answer passes over"
+  },
+  {
+   "answer_words": "What we can tell you is this. The Gospel was taught as one continuous story ... From Adam's transgression, we said, death has ruled over everyone",
+   "source_words": "The statement's scope is the SEQUENCE only: the elements themselves (font, sealing, vow, second birth) are attested substance in this world's term and witness records, not limits.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.ritual-sequence why_sources_cannot_answer: the attested joining elements were available to explain, but the answer turns to general doctrine (syr.dw.adam-grace) and the covenant order instead"
+  },
+  {
+   "answer_words": "even those who had not sinned the way Adam did",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment.",
+   "type": "other: qualification added to Aphrahat's wording (carried over from the project-authored record)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XXII.1 (npnf213 lines 27994-28630); syr.dw.adam-grace text has the same addition"
+  },
+  {
+   "answer_words": "From Adam's transgression, we said, death has ruled over everyone",
+   "source_words": "Aphrahat teaches that death has ruled all since Adam as an inherited wound",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.adam-grace use_note.means attributes the teaching to Aphrahat; the answer gives it as 'we said'"
+  },
+  {
+   "answer_words": "What we would rather hand you is the pieces honestly, rather than arrange them into a step-by-step service we cannot show you.",
+   "source_words": "We would rather hand you the pieces honestly than arrange them into a service we cannot show you.",
+   "type": "other: awkward phrasing (doubled 'rather') and a repeat of the opening",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.limit.ritual-sequence statement"
+  }
+ ]
+}

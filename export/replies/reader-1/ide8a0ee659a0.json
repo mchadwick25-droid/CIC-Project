@@ -1,0 +1,75 @@
+{
+ "item_id": "ide8a0ee659a0",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The 1 Clement and Ignatius paraphrases are close, but Magnesians 6 puts the presbyters 'in the place of the assembly of the apostles', not 'in the place of the apostles'."},
+  "contextual_integrity": {"score": 1, "reason": "Ignatius's exhortations to be united with the bishop are reported as a description of how Antioch and Asia Minor were actually run, which loosens their setting as argument."},
+  "interpretive_fidelity": {"score": 1, "reason": "The single-overseer picture and the prophet-testing practice are stated as fact for whole regions, though each rests on one contested or single-source witness."},
+  "answers_the_question": {"score": 1, "reason": "It describes the two shapes of leadership but barely says how leaders were actually established, though the cited passages give appointment by apostles or eminent men with the whole church's consent, and the Didache's 'appoint for yourselves'."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the two regional answers distinct and says neither was called wrong, but Ignatius's picture is made to speak for Antioch and Asia Minor, and the Didache's tests for all of 'us'."},
+  "natural_and_engaging": {"score": 1, "reason": "Mostly a clear speaking voice, but 'But bishops here is plural' is garbled and the closing 'disputed part of the record' paragraph turns stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "It flags the regional difference as disputed but never says what is disputed (Ignatius's contested corpus, description versus aspiration), and paragraph two states the contested monarchical picture as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside ('our own letters', 'we kept both') and carries the world's sense that the apostles' generation had gone."},
+  "conversational_quality": {"score": 2, "reason": "The length suits a broad question, and the answer moves in order from the claim through the two patterns to the open question."},
+  "general_user_accessibility": {"score": 2, "reason": "Episkopos and presbyteroi are glossed as overseer and council of elders, and an ordinary adult can follow the rest."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "In Antioch and the cities of Asia Minor, one overseer - the episkopos - led each household, flanked by a council of elders and those set apart to serve.",
+   "source_words": "the specific resolution (a secured monarchical office in Antioch/Asia Minor) is Contested, resting overwhelmingly on Ignatius's own three-way-disputed corpus",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.gravity.authority-consolidation divergence_note; pahc.term.episkopos senses.evidential: 'Whether Ignatius describes a secured reality or argues for one not yet won is the term's own live contest.'"
+  },
+  {
+   "answer_words": "the presbyters in the place of the apostles",
+   "source_words": "your presbyters in the place of the assembly of the apostles",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Ignatius, Magnesians 6, anf01_apostolic-fathers-justin-irenaeus.xml lines 5847-5886"
+  },
+  {
+   "answer_words": "Where a prophet still spoke among us, the prophet was tested.",
+   "source_words": "Documented within the Didache's own community - the tests are its text, wording-verified against vendored anf07 - but single-source; not established as universal practice across this world's other communities.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.prophetes divergence_note; Didache 11, anf07 lines 13008-13079"
+  },
+  {
+   "answer_words": "Where the offices of overseer and elder had taken root, those offices were taking the prophet's place.",
+   "source_words": "Despise them not therefore, for they are your honoured ones, together with the prophets and teachers.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Didache 15:1-2, anf07 lines 13106-13127: bishops and deacons 'also render to you the service of prophets and teachers' and are honoured 'together with' them, and the editor notes 'the extraordinary ministers were as yet more highly regarded'. The passage shows the offices standing beside the prophets, not replacing them. The term record's 'taking the prophet's place' reads more into it than it holds."
+  },
+  {
+   "answer_words": "Leadership among us was not settled. It was being argued out, household by household, letter by letter, across the whole span of our own years.",
+   "source_words": "those appointed by them, i.e., the apostles. or afterwards by other eminent men, with the consent of the whole Church ... Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 44, anf01 lines 1911-1945; Didache 15:1, anf07 lines 13106-13127. The question asks how leadership was established. The cited passages give the means (appointment, consent of the whole church, choice by the community), and the answer never states them."
+  },
+  {
+   "answer_words": "But bishops here is plural, and nothing in the letter puts one of them over the others.",
+   "source_words": "if we eject from the episcopate those who have blamelessly and holily fulfilled its duties. ... Blessed are those presbyters",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: garbled sentence. The point (1 Clement uses episkopos and presbyteros for one plural college, 1 Clement 42, 44) is right, but the sentence is ungrammatical and never explains the interchangeable terms."
+  },
+  {
+   "answer_words": "We should say plainly: this difference itself is the disputed part of the record.",
+   "source_words": "The monarchical picture rests almost entirely on Ignatius's letters, whose dating and authenticity are a genuine three-way scholarly split",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: vague uncertainty. pahc.term.episkopos senses.evidential names what is disputed, and the answer only says that something is."
+  }
+ ]
+}

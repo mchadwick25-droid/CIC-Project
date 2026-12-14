@@ -1,0 +1,51 @@
+{
+ "item_id": "icca74565efd5",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The dating splits, the Didache's single medieval copy, the Egypt boundary, the ministrae and the interpretive-extension disclosure all match the cited records, and nothing is misquoted."},
+  "contextual_integrity": {"score": 2, "reason": "Each record is used for the caveat it was written to carry, and no source is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "It puts the two leadership patterns among the things that would 'hold firmly', but the core record calls the two-strand packaging a provisional interpretive frame, not a found fact."},
+  "answers_the_question": {"score": 2, "reason": "The second paragraph answers directly ('A great deal would survive - but not everything'), and the rest sorts the claims by how well they would hold."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Didache to one community, Ignatius to one disputed corpus, and the rival-movements link to the build's own reading."},
+  "natural_and_engaging": {"score": 1, "reason": "It is built as a list of labelled bins ('What would hold firmly:', 'What would weaken:', 'What would draw real scrutiny:') and carries little of the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It states the dating disputes, the single-source Egypt dependency and the thin evidence plainly, without hedging them into nothing."},
+  "world_embodiment": {"score": 1, "reason": "The 'we' is present, but much of it speaks in the build's audit vocabulary ('our scope', 'load-bearing single-source dependency', 'interpretive extension'), not as a member of a second-century house church."},
+  "conversational_quality": {"score": 1, "reason": "The question is deep, but the answer is dense and catalogue-like, packing in many named texts without letting any of them breathe."},
+  "general_user_accessibility": {"score": 0, "reason": "'docetic', 'pseudepigraphic', 'papyrological', 'catechesis', 'ministrae', 'Didache' and 'Pliny' are all used without explanation, which an ordinary adult cannot follow."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "What would hold firmly: the letters themselves, the worship instructions, the fact of household gathering, the two unreconciled leadership patterns",
+   "source_words": "the two-strand packaging itself is a provisional interpretive frame, not a found fact.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.core.house-church, cautions 2 (STRAND DISCIPLINE). The record treats the two-pattern framing as the build's provisional frame, but the answer lists it among the claims a scholar would accept firmly."
+  },
+  {
+   "answer_words": "Alexandria and Egypt are outside our scope, substantially on the strength of one papyrological survey. That is a load-bearing single-source dependency. If that argument is wrong, the boundary weakens.",
+   "source_words": "the papyrological half of this exclusion's support would weaken - though the separate formation-logic distinction (Doc_01 SS8.2) and the Alexandrian tradition's own independently-dated later emergence (pahc.force.alexandria-emergence) would still stand on their own.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.contested.egypt-exclusion, concedes and divergence_note. The answer keeps 'substantially', so it is not false, but it leaves out the two independent lines of support the record says remain, and so overstates how much the boundary depends on Bagnall alone."
+  },
+  {
+   "answer_words": "That is a load-bearing single-source dependency.",
+   "source_words": "7) EGYPT EXCLUDED: Alexandria and Egypt are outside this world - a boundary resting substantially on one papyrological argument from silence, a load-bearing single-source dependency",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.core.house-church, cautions 7. The answer lifts the build's internal audit language straight into the Representative's voice ('our scope', 'interpretive extension', 'Honest thinness over invented depth'). This is a craft defect: it is the project talking, not a member of the world."
+  },
+  {
+   "answer_words": "the docetic boundary-arguments",
+   "source_words": "(no source passage; accessibility defect) The answer also uses 'pseudepigraphic', 'papyrological', 'two-ways catechesis' and 'ministrae' without explanation.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "These are specialist terms used without being introduced. The lexicon gives plain meanings for 'the Two Ways' and 'ministrae', and the answer uses neither."
+  }
+ ]
+}

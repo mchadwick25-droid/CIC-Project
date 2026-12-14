@@ -1,0 +1,35 @@
+{
+ "item_id": "i3fd486a7f2e8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Athanasius line matches the records' verified wording, and the Logos and New Song claims match the records, though the trimmed Protrepticus passage does not reach the New Song text."},
+  "contextual_integrity": {"score": 2, "reason": "The Athanasius sentence and Clement's New Song are used as they work in their own settings, Incarnation and exhortation."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Everything we believed grew from that one claim' goes past what intellectual sources can show about the whole community."},
+  "answers_the_question": {"score": 2, "reason": "It answers in the first sentence and then fills the answer out."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Clement and Athanasius are named, but their view is made the faith of the whole 'we', and the world's own tension between pre-Nicene subordinationist-sounding language and the later settlement is left out."},
+  "natural_and_engaging": {"score": 2, "reason": "Vivid and in the world's own imagery: the New Song, retuning, the doctor entering the sickness."},
+  "honest_uncertainty": {"score": 1, "reason": "It presents one smooth picture of Jesus, and neither the record's subordinationist tension nor the gap between the intellectual sources and the whole community surfaces."},
+  "world_embodiment": {"score": 2, "reason": "A member speaking with conviction from inside the world's way of seeing."},
+  "conversational_quality": {"score": 2, "reason": "The length fits a deep question, and the answer stays direct."},
+  "general_user_accessibility": {"score": 2, "reason": "Logos is explained before it is used, and theosis is put in plain words without the term."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "That is the heart of it. Everything we believed grew from that one claim.",
+   "source_words": "the whole community's faith, when the surviving sources are intellectual",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus use_note.not_for, and its tension 'the intellectual register of the surviving sources vs the whole-community faith the sacraments carried'"
+  },
+  {
+   "answer_words": "He is God's own self-expression, entering what he made in order to remake it.",
+   "source_words": "the pre-Nicene writers speak of the Logos with subordinationist-sounding language later ruled out - the world's own century of clarification, held honestly",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus tensions, and use_note.not_for 'a claim that pre-Nicene writers spoke with later Nicene precision, when some sound subordinationist'. The answer gives Clement's and Athanasius's Christology as one seamless view and never mentions the world's own development."
+  }
+ ]
+}

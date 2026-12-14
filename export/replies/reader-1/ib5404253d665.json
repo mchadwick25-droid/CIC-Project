@@ -1,0 +1,83 @@
+{
+ "item_id": "ib5404253d665",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Athanasius rendering is quoted faithfully, but two teachings are attributed to named authors (Origen on punishment that heals, Clement on Greek philosophy as a schoolmaster) that appear in no cited record or source passage."},
+  "contextual_integrity": {"score": 1, "reason": "The long Athanasius passage argues that death is defeated, from the courage of believers; it is used on a question about the fate of outsiders, which it does not address, though its own sense is not distorted."},
+  "interpretive_fidelity": {"score": 1, "reason": "The apokatastasis hope is marked as a contested teacher's hope, but the close ('We held that God's fire heals', 'God's reach' among the Greeks) draws an outsider-fate conclusion that no cited source establishes."},
+  "answers_the_question": {"score": 1, "reason": "Most of the answer is about the fall and the resurrection; those outside the community are addressed only in the last paragraph, briefly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Origen's restoration hope is kept distinct as one teacher's, but the medicinal-fire view credited to Origen is then restated as what 'we held', and Athanasius's account of resurrection is given as the world's."},
+  "natural_and_engaging": {"score": 1, "reason": "Vivid in places (the physician's fire), but stitched from record lines with repetition ('The wound was universal' twice) and a sentence ('What stayed constant was the direction') left without its antecedent."},
+  "honest_uncertainty": {"score": 1, "reason": "The restoration hope is honestly flagged as contested, but the closing line states medicinal punishment as a settled communal conviction."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world in the first person plural, using its physician-over-courtroom imagery."},
+  "conversational_quality": {"score": 1, "reason": "A long block quotation and the digressions on the fall and resurrection make it longer and less direct than the question needs."},
+  "general_user_accessibility": {"score": 2, "reason": "Anastasis and the restoration of all things are glossed, and the modern rendering of Athanasius is readable for an ordinary adult."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Origen wrote that punishment from God was never inflicted to injure but always to do good - a physician's fire, not a torturer's.",
+   "source_words": "We did not speak of guilt at birth, but we believed something real went wrong at the root of humanity. ... The doctor's imagery outweighed the courtroom's.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "No cited record or source passage gives this teaching to Origen. alx.dw.original-sin speaks of the fall and the physician frame only, and its Origen De Principiis passage is unresolved. The words are presented as what Origen wrote, but nothing in the item supports them."
+  },
+  {
+   "answer_words": "Clement taught that God had been at work among the Greeks all along, that even their philosophy had been given as a schoolmaster to lead them toward Christ.",
+   "source_words": "Let us then designate this Word appropriately by the one name Tutor (or Pædagogue , or Instructor ).",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The only Clement passages cited are Paedagogus I.1 (anf02 lines 18661-18731), where the Word is the tutor of believers, and the passages in the faith-alone limit record. None of them says Greek philosophy was a schoolmaster to Christ. That teaching is not in any cited record."
+  },
+  {
+   "answer_words": "We did not think God's reach ended at our door. Whether any stand within his mercy is not ours to rule. We held that God's fire heals.",
+   "source_words": "The restoration of all things: Origen's hope that in the end all may be brought back to God. He raised it as an open question, and how firmly he held it cannot be fixed.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The apokatastasis lexicon entry, and the answer's own earlier hedge, treat the healing end of punishment as one teacher's open question. The closing line turns it into what the community 'held', and the outsider claim rests only on the unsupported Clement attribution above."
+  },
+  {
+   "answer_words": "We confessed judgment was real - what we did mattered, and God is not mocked.",
+   "source_words": "This witness says Alexandria's teachers held a real, universal fall, inherited as death and weakness and ratified by each soul, without speaking of guilt at birth.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record speaks of judgment or uses the Pauline phrase 'God is not mocked'. alx.dw.original-sin is about the fall, not about final judgment."
+  },
+  {
+   "answer_words": "But our teachers said something about God's severity that set us apart.",
+   "source_words": "healing framed medicinally (the Word as physician) more than juridically",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.original-sin positions. The records contrast a medical frame with a courtroom frame. None says this view of God's severity set Alexandria apart from other Christians."
+  },
+  {
+   "answer_words": "The resurrection - the anastasis - was death reversed in both soul and body, the soul reunited with God and the body truly transformed.",
+   "source_words": "Anastasis meant the reversal of death in both soul and body, begun by the Logos entering human nature, in Athanasius's account.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.anastasis use_note, plus the evidential sense: 'this claim is sourced to Athanasius alone'. The record is marked named-not-rechecked and its passage is unresolved. The answer gives it as the world's settled view."
+  },
+  {
+   "answer_words": "Athanasius argued that because Christians in his own day despised death, Christ's cross and resurrection must have conquered it: “Now, if the sign of the cross and faith in Christ trample death down, ...”",
+   "source_words": "Now if by the sign of the Cross, and by faith in Christ, death is trampled down, it must be evident before the tribunal of truth that it is none other than Christ Himself that has displayed trophies and triumphs over death",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: material off the question. On the Incarnation 29 (npnf204 lines 17442-17450) is about believers' victory over death. The quotation is accurate, but it fills a third of an answer about outsiders' eternal fate and says nothing about them."
+  },
+  {
+   "answer_words": "What stayed constant was the direction. The wound was universal.",
+   "source_words": "Origen wondered about the soul's own descent, but as open inquiry, not doctrine. What stayed constant was the direction.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: lifted record sentence left without its antecedent. In alx.dw.original-sin, 'the direction' follows the Origen descent sentence. The answer leaves that sentence out, so the line has no referent, and 'The wound was universal' repeats the first paragraph."
+  }
+ ]
+}

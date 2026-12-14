@@ -1,0 +1,75 @@
+{
+ "item_id": "ide8a0ee659a0",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Ignatius and 1 Clement material is close to the passages, but the claim that 'overseer and elder' took the prophet's place misnames the Didache's offices (bishops and deacons) and misreads 'together with'."},
+  "contextual_integrity": {"score": 1, "reason": "Didache 15 is used as if settled offices were replacing prophets, when the passage sets them alongside prophets and teachers who were still the more honoured."},
+  "interpretive_fidelity": {"score": 1, "reason": "Some unmarked inference: the single-bishop pattern is stated as regional fact, and the line about whether the bishop 'could be trusted' goes beyond what Ignatius says."},
+  "answers_the_question": {"score": 2, "reason": "It says early and directly that leadership was argued out, and gives the two patterns."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the two regional answers apart, but it presents Ignatius's picture as how 'each household' in Antioch and Asia Minor was led, though the record says that picture rests on him alone and notes that Polycarp names himself among the presbyters."},
+  "natural_and_engaging": {"score": 2, "reason": "Reads as someone talking ('household by household, letter by letter'), though it leaves out the world's own harp image."},
+  "honest_uncertainty": {"score": 1, "reason": "It flags the dispute, but only vaguely ('the disputed part of the record'), and does not say what is disputed: whether Ignatius's letters are authentic, and whether he describes a reality or argues for one."},
+  "world_embodiment": {"score": 1, "reason": "Mostly a member's voice, but the closing 'disputed part of the record' slips into describing the world from outside."},
+  "conversational_quality": {"score": 2, "reason": "Well sized for a broad question, and direct."},
+  "general_user_accessibility": {"score": 1, "reason": "'Presbyters' appears before it is explained, and the sentence 'But bishops here is plural' cannot be followed without knowing 1 Clement's interchangeable terms."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Where the offices of overseer and elder had taken root, those offices were taking the prophet's place.",
+   "source_words": "Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Didache 15:1 (anf07 lines 13106-13127) names bishops and deacons, not elders; the editor notes 'The distinction between bishops and elders does not appear'. The error comes from the project-authored reading note pahc.term.prophetes (plain_meaning: 'the settled offices of overseer and elder are taking the prophet's place'), which the answer repeats."
+  },
+  {
+   "answer_words": "those offices were taking the prophet's place",
+   "source_words": "for they also render to you the service Or, “ministry.” This clause and the following verse indicate that the extraordinary ministers were as yet more highly regarded. of prophets and teachers. 2. Despise them not therefore, for they are your honoured ones, together with the prophets and teachers.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 15:1-2 (anf07 lines 13106-13127): bishops and deacons serve alongside ('together with') the prophets, who are still the more honoured. 'Taking the prophet's place' reads a later outcome into a passage caught mid-transition. The same overreach is in the pahc.term.prophetes reading note."
+  },
+  {
+   "answer_words": "In Antioch and the cities of Asia Minor, one overseer - the episkopos - led each household, flanked by a council of elders and those set apart to serve.",
+   "source_words": "the specific resolution (a secured monarchical office in Antioch/Asia Minor) is Contested, resting overwhelmingly on Ignatius's own three-way-disputed corpus",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.authority-consolidation divergence_note. Its own manifestation adds that Polycarp's letter opens 'Polycarp, and the presbyters with him' without a bishop's title. One author's prescription is given as what happened in 'each household' of a whole region."
+  },
+  {
+   "answer_words": "No single bishop is named. But bishops here is plural, and nothing in the letter puts one of them over the others.",
+   "source_words": "to be bishops and deacons of those who should afterwards believe ... if we eject from the episcopate Or, “oversight.” those who have blamelessly and holily fulfilled its duties. ... Blessed are those presbyters",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "1 Clement 42 and 44 (anf01 lines 1840-1870, 1911-1945). The answer never says that 1 Clement uses 'bishop' and 'presbyter' for the same group. The preceding sentence spoke only of presbyters, so 'bishops here is plural' has nothing to refer to, and the 'But' contrasts nothing. The key evidence for the Roman pattern is left out, and the sentence is garbled."
+  },
+  {
+   "answer_words": "Where a prophet still spoke among us, the prophet was tested.",
+   "source_words": "And every prophet that speaketh in the Spirit ye shall neither try nor judge ... But not every one that speaketh in the Spirit is a prophet; but only if he hold the ways of the Lord. Therefore from their ways shall the false prophet and the prophet be known.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 11:7-8 (anf07 lines 13008-13079): a prophet speaking in the Spirit is not to be tried; only his conduct tells true from false. The pahc.term.prophetes divergence_note also says this is single-source and 'not established as universal practice', yet the answer gives it as practice 'among us'."
+  },
+  {
+   "answer_words": "We should say plainly: this difference itself is the disputed part of the record.",
+   "source_words": "The monarchical picture rests almost entirely on Ignatius's letters, whose dating and authenticity are a genuine three-way scholarly split ... Whether Ignatius describes a secured reality or argues for one not yet won is the term's own live contest.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.term.episkopos senses.evidential. The answer says something is disputed but not what, and in an outside, records-office register ('the record') rather than plainly."
+  },
+  {
+   "answer_words": "That shape centered everything on one man's office: who he was, whether he could be trusted, and whether he held the community's unity.",
+   "source_words": "For your justly renowned presbytery, worthy of God, is fitted as exactly to the bishop as the strings are to the harp. Therefore in your concord and harmonious love, Jesus Christ is sung.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Ignatius, Ephesians 4 (anf01 lines 4824-4862) and Magnesians 6 (lines 5847-5886) speak of concord and of being united with the bishop. Nothing in them is about who he was or whether he could be trusted. This is unmarked inference."
+  }
+ ]
+}

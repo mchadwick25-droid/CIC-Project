@@ -1,0 +1,59 @@
+{
+ "item_id": "i5c040d6fd1e8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The first paragraph follows the record closely, but the second adds a detail no source gives: baptism 'in front of the whole congregation'."},
+  "contextual_integrity": {"score": 1, "reason": "'We never made it small or inward' pulls against the cited Aphrahat Demonstration VI, which is an inward call ('Let us cleanse our heart from iniquity') addressed to the covenant members, though it does not overturn the main point."},
+  "interpretive_fidelity": {"score": 1, "reason": "The second paragraph turns the record's public, sung baptism into absolute claims ('never', 'as public as a wedding', 'sang it the same way') that the sources do not establish."},
+  "answers_the_question": {"score": 2, "reason": "It says at once that the words would be recognized and explains that new birth was tied to baptism rather than to a private conversion."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It voices the baptismal hymns as the churches' own, as the record directs, but 'We never made it... inward' presents one picture as universal and erases the world's interior ascetic strand."},
+  "natural_and_engaging": {"score": 2, "reason": "It is warm and concrete and uses the world's own images: womb, shining garments, sealing, coming up wearing light."},
+  "honest_uncertainty": {"score": 1, "reason": "Attributing the hymns to the churches handles the Ephrem dispute well, but the absolute 'never' overstates how certain we can be about practice."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the Syriac churches about their own singing and their own font."},
+  "conversational_quality": {"score": 1, "reason": "The second paragraph mostly repeats the first (public, hymned, not private) without adding substance."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, and 'sealing' is explained in place."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our new birth happened in water, in front of the whole congregation, with hymns sung over it.",
+   "source_words": "For us, new birth was a public event in the church, celebrated in hymn.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.born-again-endtimes text. The record says 'a public event in the church' but says nothing about the whole congregation watching the immersion. That detail has no support in any cited passage."
+  },
+  {
+   "answer_words": "We never made it small or inward or private.",
+   "source_words": "Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration VI (npnf213 lines 25634-26374), which the record cites for the second birth and the Spirit received in baptism. The demonstration is a strongly inward call to the covenant members. The record denies only a 'private moment of conversion', not any inward side."
+  },
+  {
+   "answer_words": "We made it as public as a wedding, and we sang it the same way.",
+   "source_words": "baptism is new birth - sung as womb, light, and robe in the churches' own baptismal hymns",
+   "type": "invented",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.born-again-endtimes positions. No cited record compares baptism's publicness or its singing to a wedding. Bridal imagery is present in Aphrahat VI ('enter with Him into His bride-chamber... put on wedding garments'), but that is not the claim the answer makes."
+  },
+  {
+   "answer_words": "Our teachers called baptism a second birth, in which the believer receives the Holy Spirit.",
+   "source_words": "VI (the second birth; the Spirit received in baptism)",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.born-again-endtimes sources. The only cited witness for this teaching is Aphrahat, Demonstration VI, but the answer makes it 'our teachers' in the plural. The words are carried over from the record text."
+  },
+  {
+   "answer_words": "The way some now use those words - a single moment when everything changes, alone with God - that is not quite how we spoke.",
+   "source_words": "a private conversion experience in the modern born-again sense",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.born-again-endtimes not_for. 'Alone with God' turns modern usage into a caricature. Much modern born-again language is tied to public testimony or baptism, so the contrast is drawn more sharply than needed."
+  }
+ ]
+}

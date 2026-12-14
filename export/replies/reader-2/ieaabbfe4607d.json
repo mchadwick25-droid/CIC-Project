@@ -1,0 +1,51 @@
+{
+ "item_id": "ieaabbfe4607d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Every claim tracks the cited record syr.dw.reading closely and nothing is misquoted, though none of its three sources resolved to a vendored passage, so no claim could be checked against primary text."},
+  "contextual_integrity": {"score": 2, "reason": "The record is used for the question it was built to answer (only authority versus received through community), and nothing is pulled from another setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The answer makes 'every word' of Scripture a raza and adds 'turning the symbol until it showed the truth', which pushes a little past the record and its unresolved sources without marking it as interpretation."},
+  "answers_the_question": {"score": 2, "reason": "The opening sentence answers directly: Scripture was supreme but never alone, and it names the other authorities through which it came."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The raza/shrara way of reading is Ephrem's vocabulary, cited only from Ephrem's hymns, but it is given as how the whole world read ('That was how we read')."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking and uses the world's own images: the woven Gospel, the symbol bound to its truth, the pearl."},
+  "honest_uncertainty": {"score": 2, "reason": "The matter is not seriously disputed and the answer neither invents doubt nor overstates certainty beyond the record."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world and finds the question's either/or frame strange, which is the world's own way of seeing."},
+  "conversational_quality": {"score": 1, "reason": "The second paragraph on Genesis and science answers a question the visitor did not ask, so the reply runs longer than needed."},
+  "general_user_accessibility": {"score": 1, "reason": "'The covenant's practice' and 'a single pearl' are never explained for an ordinary reader."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Every word in Scripture was a raza - a symbol bound to the truth it carried, the shrara. Eden was read toward the cross, Adam toward Christ, the ark toward the church. That was how we read: turning the symbol until it showed the truth bound inside it.",
+   "source_words": "sources: syr.source.ephrem-hymns-on-faith-pearl ('the pearl read as mystery'); syr.source.ephrem-nativity-hymns ('prophecy read as fulfilled type')",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading cites only Ephrem's hymns for the raza/shrara way of reading, and all three of its source passages are unresolved. The answer makes this the method of the whole world ('That was how we read') and widens the record's 'Scripture's words were each a raza' to 'Every word'."
+  },
+  {
+   "answer_words": "We also read differently than the question may expect. We did not read Genesis the way moderns argue about it - as science.",
+   "source_words": "tensions: \"'only authority' and 'science' are later frames; the record answers from beside them\"",
+   "type": "other: brings in material the visitor did not ask about",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question is about sources of authority. The Genesis-as-science frame comes from the record's prepared text, not from the visitor, and it makes the reply longer and less direct."
+  },
+  {
+   "answer_words": "A whole chapter's worth of meaning could be found in a single pearl.",
+   "source_words": "syr.source.ephrem-hymns-on-faith-pearl, locus 'the pearl read as mystery' (passage not located)",
+   "type": "other: unexplained allusion",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The sentence alludes to Ephrem's Hymns on the Pearl but never names or explains them, so an ordinary reader cannot tell what 'a single pearl' means."
+  },
+  {
+   "answer_words": "And the covenant's practice showed what it looked like lived.",
+   "source_words": "syr.term.qyama false_friend: \"covenant (a legal contract between parties)\"; plain_meaning: \"The covenant: our own vowed order.\"",
+   "type": "other: high-risk term used without explanation",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The lexicon flags 'covenant' as high distortion risk. The answer uses it with no gloss, so a reader may take it as a legal or biblical covenant rather than the vowed order."
+  }
+ ]
+}

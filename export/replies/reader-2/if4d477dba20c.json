@@ -1,0 +1,51 @@
+{
+ "item_id": "if4d477dba20c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The answer presents the worship description as what Pliny learned from torturing the two women, which the record expressly rules out ('not_for: a claim that the worship details came from the tortured ministrae')."},
+  "contextual_integrity": {"score": 0, "reason": "It mixes up the two parts of Pliny's report, what informants told him and what he got by torture, so the point about reliability changes."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing judgment that the words are 'his, not theirs' is a fair caution, but it rests on the wrong attribution and so claims more than the record bears."},
+  "answers_the_question": {"score": 1, "reason": "It addresses reliability only partly: it never corrects the visitor's premise, and the second paragraph drifts into the general silence of enslaved members."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Pliny's view as an outsider's, and it marks ministrae as his word and not necessarily the community's."},
+  "natural_and_engaging": {"score": 2, "reason": "Reads as a person speaking with feeling, though some lines repeat."},
+  "honest_uncertainty": {"score": 1, "reason": "Its uncertainty is aimed at the wrong thing: it doubts torture-testimony that is not where the worship details came from, and it leaves the real limits (informants' self-report, Pliny's own framing) under-weighed."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from within ('among us', 'an enslaved sister or brother')."},
+  "conversational_quality": {"score": 1, "reason": "A little long and indirect, because the second paragraph repeats record text on enslaved voices rather than weighing the source."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain throughout, and ministrae is glossed."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "The torture is real, and it gives us the closest thing we have to an outside description of what we actually did.",
+   "source_words": "a claim that the worship details came from the tortured ministrae",
+   "type": "out of context",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.witness.outsider-view use_note.not_for. Its tension says the report 'records what his own informants told him' and that only 'part of what he learned came from two enslaved women he tortured'. Its text says he 'also had two enslaved women tortured to find out more'. The answer credits the torture with the worship description and then moves straight on to 'What he learned, or said he learned, is this: we met before dawn...'"
+  },
+  {
+   "answer_words": "Whether what those two women said under torture is what they would have said freely, we have no way of knowing. The words are his, not theirs.",
+   "source_words": "it records what his own informants told him, not what he personally witnessed - and part of what he learned came from two enslaved women he tortured",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.outsider-view tensions. The answer's verdict on reliability rests on taking the worship account as the women's forced testimony. It accepts the visitor's premise instead of correcting it. Per the record, the before-dawn hymn, the oath and the meal came from informants, and the torture is the separate step after which Pliny found 'nothing but a depraved and immoderate superstition'."
+  },
+  {
+   "answer_words": "Later, he was told, we met again for a meal. He described it as common yet harmless.",
+   "source_words": "then met again later for a meal they themselves called, in his own recorded phrase, 'common yet harmless.'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.outsider-view positions[2]: 'harmless' is the informants' own claim, recorded by Pliny, not his judgment. The record's own text ('He described it as common yet harmless') contradicts its positions field, and the answer copies the text's version. The reading note is inconsistent here too."
+  },
+  {
+   "answer_words": "What an enslaved sister or brother made of our teaching, or of our meal - none of that survives in their own voice. Everything we know of them passed through other hands.",
+   "source_words": "What an enslaved sister or brother made of our teaching, or of our meal - none of that survives in their own voice. Everything we know of them passed through other hands.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Lifted word for word from the pahc.limit.enslaved-voices statement. It is true, but it answers a different question (enslaved members' silence) rather than how reliable Pliny's account of worship is."
+  }
+ ]
+}

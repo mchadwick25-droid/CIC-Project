@@ -1,0 +1,51 @@
+{
+ "item_id": "i998bb4a616b7",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Justin details are right, but the claim that the writers were also the leaders is not in the records, and Hermas, who reads 'along with the presbyters who preside', cuts against it."},
+  "contextual_integrity": {"score": 2, "reason": "The Rome gathering and the honest limit are both used as they work in their own records."},
+  "interpretive_fidelity": {"score": 1, "reason": "It states as fact that the bishop or elders pattern 'made a real difference', when the story record offers this only as a Tier 4 reconstruction."},
+  "answers_the_question": {"score": 1, "reason": "It says plainly why a typical day cannot be shown and gives the Sunday gathering, but it leaves out the reconstructed day and the weekly life its own records offer."},
+  "fidelity_to_the_world": {"score": 2, "reason": "The gathering is marked as Rome's, and the record is named as the voice of the few who could write."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person, and the image of the table re-forming the community into one body is a strong one."},
+  "honest_uncertainty": {"score": 1, "reason": "The silence of the non-literate majority is stated well, but a reconstructed difference between leadership patterns is asserted as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside: 'Most of us could not', 'We returned to that table'."},
+  "conversational_quality": {"score": 1, "reason": "The last paragraph adds a bishop and elders point with no content and stops short, so it reads as a loose end."},
+  "general_user_accessibility": {"score": 2, "reason": "Eucharistia is explained when it first appears, and the rest is plain."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "The writers among us were also the ones who led - the people who wrote letters to other churches, who carried correction across distances, who argued about whether one bishop or a council of elders should govern.",
+   "source_words": "But you will read the words in this city, along with the presbyters who preside over the Church.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Shepherd of Hermas, Vision 2.4 (anf02 lines 991-1027): the writer Hermas is set beside the presiding presbyters, not among them. pahc.limit.ordinary-majority says only that the record was 'written by the few among us who could write'. It does not say they were the leaders."
+  },
+  {
+   "answer_words": "Whether you lived under a single bishop or a council of elders made a real difference.",
+   "source_words": "Inferential-Thin always, per Tier 4. ... Both pictures are reconstructions of what it would have meant to live inside each of our own answers.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.day-under-bishop-and-presbyters, divergence_note and text ('This is how it would have been'). A labelled reconstruction is asserted as fact, and the answer never says what the difference was."
+  },
+  {
+   "answer_words": "After that came prayers, and the thanksgiving meal",
+   "source_words": "then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things. Then we all rise together and pray",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: omission. Justin, First Apology 67 (anf01 lines 16490-16535): the presider's teaching comes between the reading and the prayers, and the answer drops it. That step is how a member who could not read received the text explained."
+  },
+  {
+   "answer_words": "we would rather tell you plainly that those details are missing than invent a day we cannot actually show you.",
+   "source_words": "A member's ordinary day looked different under each of our two answers to 'who leads.' One answer centered on a single, named bishop. The other centered on a council of long-serving elders.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.day-under-bishop-and-presbyters tellable_as. A marked reconstruction was available to offer as such. Justin 67 also gives weekly life ('we afterwards continually remind each other of these things. And the wealthy among us help the needy; and we always keep together'), which the answer leaves out."
+  }
+ ]
+}

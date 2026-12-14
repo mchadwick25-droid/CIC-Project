@@ -1,0 +1,75 @@
+{
+ "item_id": "i07c184a8be3e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Clement and Justin wording matches, but the answer moves a record's 'what we called scripture' onto 'the apostles' and puts words in Papias's mouth that no cited passage contains."},
+  "contextual_integrity": {"score": 1, "reason": "Clement's argument in a live Corinthian dispute, with its altered Isaiah text, is used as a neutral picture of the chain without saying it was advocacy, though the point about transmission still roughly stands."},
+  "interpretive_fidelity": {"score": 1, "reason": "The Papias inference is clearly marked as 'our reading', but the claim that apostolic memoirs and living testimony stood level goes further than the cited passages."},
+  "answers_the_question": {"score": 2, "reason": "It opens with the direct answer: no one saw him, and it came by a chain of handing on and by public reading."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The Roman practice is marked as Rome's, but Justin's own way of reading the prophets becomes 'We read the prophets'."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as a person talking, but the Clement passage is paraphrased and then quoted in full straight after, which is stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "The thinning eyewitness chain is stated plainly, but a passage the record rates Contested is presented as the settled shape of the chain."},
+  "world_embodiment": {"score": 2, "reason": "It speaks throughout as a member of the community ('handed to us', 'on the day we gathered')."},
+  "conversational_quality": {"score": 1, "reason": "Fairly sized for a deep question, but the duplicated Clement passage makes it longer and less direct than it needs to be."},
+  "general_user_accessibility": {"score": 2, "reason": "The terms are plain and Clement, Justin's memoirs and Papias are each placed clearly for an ordinary reader."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "What the apostles called scripture was mostly what your people would later call the Old Testament.",
+   "source_words": "What we called scripture, mostly, was what your people would later call the Old Testament.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.reading-scripture text. The record speaks of the community's scripture, not the apostles'. Justin, First Apology 67 (anf01 lines 16490-16535), speaks only of 'the writings of the prophets' read at the gathering."
+  },
+  {
+   "answer_words": "We read the prophets at length, watching for how their own words already pointed toward Christ, long before Christ came.",
+   "source_words": "One of us, Justin, read the prophets at length, watching for how their own words already pointed toward Christ, long before Christ came.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.reading-scripture text and positions ('read the way Justin reads the prophets at length in his own First Apology'). One author's practice is given to the whole community."
+  },
+  {
+   "answer_words": "For Scripture says in one place: 'I will appoint their bishops in righteousness, and their deacons in faith.'",
+   "source_words": "Isa. lx. 17 , Sept.; but the text is here altered by Clement. The LXX. have “I will give thy rulers in peace, and thy overseers in righteousness.”",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Other: Clement's altered Isaiah text is presented as plain scripture, with the alteration left out. 1 Clement XLII, anf01 lines 1856-1862, editor's footnote. pahc.quote.they-appointed-the-first-fruits not_for: 'a claim that Clement quotes Isaiah as the Septuagint reads it'. Its lens note calls the alteration 'the most important thing here'."
+  },
+  {
+   "answer_words": "That is the chain as we understood it - received, appointed, passed on.",
+   "source_words": "The passage is 1 Clement's own argument FOR a practice it is defending in a live dispute at Corinth, so it is advocacy rather than description.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.they-appointed-the-first-fruits divergence_note (formation_confidence Contested) and not_for: 'a neutral description of church order rather than advocacy in the Corinthian dispute'. The answer offers one letter's case as the community's settled understanding."
+  },
+  {
+   "answer_words": "Papias, one of us, said he valued the living and abiding voice above what he could get from books.",
+   "source_words": "a value this world's own figure Papias is remembered for holding",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.how-we-know tensions. No Papias text is among the source passages. The record says only that he is 'remembered for' the value, yet the answer gives a direct saying, including the contrast with books."
+  },
+  {
+   "answer_words": "The memoirs of the apostles stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+   "source_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.scripture-and-testimony text, sourced to 1 Clement 42, 44. The answer puts Justin's Rome-specific term (153-157) into it. 'Could still be received directly' also pulls against pahc.witness.how-we-know: 'the direct chain was already felt as something ending'."
+  },
+  {
+   "answer_words": "One of us, Clement, put it this way: the apostles preached through countries and cities, and appointed their first converts, after testing them by the Spirit, to be bishops and deacons for the believers who would come after:",
+   "source_words": "So they preached through countries and cities. And they appointed their first converts, after testing them by the Spirit, to be bishops and deacons for the believers who would come after.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: craft. The paraphrase is followed at once by the same words as a quotation (pahc.quote.they-appointed-the-first-fruits modern_rendering), so the passage is given twice."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+  "item_id": "i3e934ba69437",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The core claims are supported, but 'every rational soul could be taught' is given to Origen without support in the cited records, and one sentence assigns a view to 'he' with no clear referent."},
+    "contextual_integrity": {"score": 1, "reason": "The Nepos dispute, a literalist challenge to allegory, is turned into evidence that critics shared the conviction that Scripture is endlessly deep."},
+    "interpretive_fidelity": {"score": 1, "reason": "Several statements (critics' shared conviction, learning as preparation, Origen on every rational soul) go beyond what the sources bear and are not marked as interpretation."},
+    "answers_the_question": {"score": 2, "reason": "Approach and purpose are both answered, the approach in the first paragraph and the purpose in the last."},
+    "fidelity_to_the_world": {"score": 1, "reason": "It does separate the school from the whole assembly, but it presents Origen-centred allegory and the literate ecology's convictions as 'our whole method', and it blurs whose view the learning-as-preparation idea is."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person, with the world's own images: the living teacher, open ground, the door to the table."},
+    "honest_uncertainty": {"score": 1, "reason": "It notes that not everyone agreed with Origen, but it stays vague about who disagreed, and it presents 'the school' as a settled institution although that is disputed."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from within the world's convictions about the Logos speaking through Scripture."},
+    "conversational_quality": {"score": 1, "reason": "At about 600 words it is long, even for a broad question."},
+    "general_user_accessibility": {"score": 1, "reason": "Allegoria, ekklesia and the rule of faith are explained, but the project jargon 'depth-formation' slips in unexplained."}
+  },
+  "depth": "rich",
+  "errors": [
+    {
+      "answer_words": "But even those who questioned the method shared the conviction under it: Scripture is deep. Every honest reading opens more than the last.",
+      "source_words": "It seems, from §6, below, that Dionysius had engaged in an oral discussion of the doctrines taught in the book of Nepos ... a detailed discussion of the Apocalypse upon which Nepos based his chiliastic opinions.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Eusebius HE VII.24 (npnf201 lines 41227-41382). The record alx.term.allegoria says 'Nepos wrote against it' (a 'Refutation of Allegorists'). Nothing cited shows the method's critics sharing a conviction of Scripture's inexhaustible depth."
+    },
+    {
+      "answer_words": "The reading was formative - it changed the reader. By that he meant God had been at work everywhere, and learning rightly used prepared a person for the Word.",
+      "source_words": "We argued about much: where the soul - the psyche - comes from, the shape of the end, how far philosophy could walk with faith.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.dw.god text. 'He' has no clear antecedent (the nearest name is Origen). No cited record or passage states the learning-as-preparation view, and alx.dw.god lists how far philosophy could go with faith as something argued over, not settled."
+    },
+    {
+      "answer_words": "Origen insisted that every rational soul could be taught, and that inquiry was itself a way of loving God.",
+      "source_words": "Our teachers drew one careful line. What the apostles delivered plainly stood fixed. Everything else was open ground, where asking questions was itself a way of loving God.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.dw.god gives 'inquiry as loving God' to 'our teachers', not to Origen alone. alx.dw.doubt gives Origen only the fixed-versus-open rule. 'Every rational soul could be taught' is in no cited record, and alx.term.logikos marks the wider rational-beings view as contested. The De Principiis praef. passage did not resolve."
+    },
+    {
+      "answer_words": "One was the school - the teachers and students, those who could read and argue, working line by line through a text for years.",
+      "source_words": "What is well attested is the teachers and students - whether it was a formal school is disputed.",
+      "type": "flattened uncertainty",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "Lexicon flag alx.term.catechetical-school (false friend: 'a settled historical institution'). 'Line by line ... for years' is detail no cited source supplies."
+    },
+    {
+      "answer_words": "That depth-formation reached the few.",
+      "source_words": "One pole is the depth-formation the school could give the few.",
+      "type": "other: project jargon in participant-facing text",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "alx.gravity.learning-community-tension description. The record's analytic label is carried into the voice without explanation."
+    }
+  ]
+}

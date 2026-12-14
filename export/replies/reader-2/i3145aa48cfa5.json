@@ -1,0 +1,83 @@
+{
+ "item_id": "i3145aa48cfa5",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The bee quotation matches the approved modern_rendering exactly, but 'Origen learned from Clement' rests on no cited source, and the identification with Pantaenus is stated more firmly than Eusebius's own hedged 'It seems to me'."},
+  "contextual_integrity": {"score": 2, "reason": "The Stromateis preface is used as it works in its setting: Clement recalling the teachers through whom apostolic tradition reached him."},
+  "interpretive_fidelity": {"score": 1, "reason": "A settled Pantaenus-Clement-Origen line is presented as fact, though the reading note marks the identification and the school setting as contested."},
+  "answers_the_question": {"score": 2, "reason": "It answers what the sources were (teachers, scriptures, rule of faith) and by what path, early and directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Clement's personal tribute, written for the educated, becomes the path by which 'we' received the faith, which pushes aside the shared practice of baptism, eucharist and public reading that alx.dw.apostolic puts first."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads naturally and uses the world's own image of the Sicilian bee."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the documentary gap plainly, but flattens two contested points: who the teacher was and whether Origen studied with Clement."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly from within, but 'what we now call the Old Testament' steps outside into a modern vantage point."},
+  "conversational_quality": {"score": 2, "reason": "It is sized appropriately for a substantive two-part question."},
+  "general_user_accessibility": {"score": 2, "reason": "The rule of faith is glossed and the bee image is paraphrased, so a general reader can follow it."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "A later historian names him as Pantaenus.",
+   "source_words": "alx.source.eusebius-historia-ecclesiastica, HE V.11.2, npnf201 line 28702 ('It seems to me that he alludes to'); editor's note: Most likely Pantænus",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Reading note on alx.quote.clement-bee, historians_conclude (confidence: Contested) and its cited sources. Eusebius offers a tentative identification ('It seems to me'), and the anf02 editor writes 'Most likely' (line 27489 area). The answer turns this into a plain naming."
+  },
+  {
+   "answer_words": "Origen learned from Clement.",
+   "source_words": "Clement never describes a formal school headed by this teacher or himself.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or located passage says Origen studied with Clement. The claim comes from Eusebius's school succession, which the reading note (open; alx.contested.didaskaleion-institution) treats as contested."
+  },
+  {
+   "answer_words": "The line ran teacher to student, wisdom recognized by those who heard it.",
+   "source_words": "Scholars divide on whether a formal school existed then.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Reading note historians_conclude (Contested) and open field. A continuous Pantaenus-Clement-Origen teaching line is presented as fact. The cited sources support only Clement's own statement that he learned from several teachers."
+  },
+  {
+   "answer_words": "What we received came through the teachers, and the teachers named their line plainly.",
+   "source_words": "Clement's personal tribute, written for the educated; most believers do not appear.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Reading note whose_view; alx.dw.apostolic text says baptism, eucharist and the scriptures read aloud were 'the tradition's general, unobjected practice'. One learned circle's route of transmission is made the whole community's. Also, 'named their line plainly' clashes with the answer's own 'That teacher is not named in Clement's own words' and with the source, where the teachers are described only by region ('Of these the one, in Greece, an Ionic... the other in Magna Græcia'). Only the apostles are named."
+  },
+  {
+   "answer_words": "These were read aloud in the assembly, open to all who came.",
+   "source_words": "Baptism, the bread and cup - the eucharistia, the thanksgiving - the scriptures read aloud were the tradition's general, unobjected practice.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.apostolic text. The record supports public reading but says nothing about the assembly being 'open to all who came'. That addition has no source."
+  },
+  {
+   "answer_words": "what we now call the Old Testament",
+   "source_words": "the scriptures read aloud were the tradition's general, unobjected practice",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Voice slip: 'we now call' speaks from a modern standpoint and breaks the member's voice. alx.dw.apostolic."
+  },
+  {
+   "answer_words": "a Sicilian bee, he calls him, who gathered the flower of prophetic and apostolic meadows into his hearers' souls",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Loose paraphrase, anf02 lines 27492-27495. In the source the bee gathers from the meadow and engenders knowledge in the hearers. It does not gather flowers 'into' souls, and the meadow is singular. The exact quotation that follows is correct."
+  },
+  {
+   "answer_words": "He names teachers from Greece to the East.",
+   "source_words": "Of these the one, in Greece, an Ionic; the other in Magna Græcia: the first of these from Cœle-Syria, the second from Egypt, and others in the East.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The error is in the project-authored reading note on alx.quote.clement-bee (card.source_says), not in the answer. Per anf02 lines 27492-27495, Clement describes his teachers by region but names none, as the same note's historians_conclude admits ('Clement names no one'). The card contradicts itself, and 'names' should read 'recalls' or 'describes'."
+  }
+ ]
+}

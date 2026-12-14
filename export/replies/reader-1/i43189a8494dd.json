@@ -1,0 +1,59 @@
+{
+ "item_id": "i43189a8494dd",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Nothing is misquoted, but 'Our meeting places were known' and 'The church met openly' are named facts that neither cited record nor passage supports."},
+  "contextual_integrity": {"score": 1, "reason": "alx.dw.record's point that the community's books were public and checkable is used as evidence that its worship was open, which is a different claim."},
+  "interpretive_fidelity": {"score": 1, "reason": "'We never hid' goes beyond the sources, and the answer contradicts itself by calling bishops' flight 'courage in the open, not concealment'."},
+  "answers_the_question": {"score": 2, "reason": "Answers directly in the first line and explains why."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The Alexandrian record is generalized into a flat statement that 'the church' met openly, with no room for local or episodic variation."},
+  "natural_and_engaging": {"score": 2, "reason": "Short, plain and spoken."},
+  "honest_uncertainty": {"score": 1, "reason": "A flat 'No, that is not accurate' rests on records that never discuss meeting places, and episodes of hiding and flight are smoothed over."},
+  "world_embodiment": {"score": 2, "reason": "Speaks as a member of the community under intermittent threat."},
+  "conversational_quality": {"score": 2, "reason": "Well sized to a simple factual question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, and Celsus is introduced as a pagan critic."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "No, that is not accurate. We never hid underground as a regular practice. The church met openly.",
+   "source_words": "Our account stands on our own books. They survive, they are public, and they were public from the start.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "records alx.dw.record and alx.dw.empire: neither says anything about where or how openly the church met; 'public' in alx.dw.record refers to the books, not to gatherings"
+  },
+  {
+   "answer_words": "Our meeting places were known.",
+   "source_words": "Before 325 there were three centuries of on-and-off danger. Property was seized. Teachers' fathers were beheaded. Bishops fled.",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or passage mentions meeting places; alx.dw.empire text describes danger, not open assembly"
+  },
+  {
+   "answer_words": "Our teachers taught in the open - Origen answered the pagan critic Celsus by name, point by point, in published books.",
+   "source_words": "And I know not, my pious Ambrosius, ... why you wished me to write a reply to the false charges brought by Celsus against the Christians",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Contra Celsum I praef. 1, anf04 lines 35870-39086: a written reply made at a patron's request, which says nothing about whether believers gathered openly; alx.dw.record uses it for a different point, that the record is public and checkable"
+  },
+  {
+   "answer_words": "Bishops fled. Property was seized. That was courage in the open, not concealment.",
+   "source_words": "Bishops fled.",
+   "type": "other: internal contradiction; flight is counted as 'courage in the open', and the answer itself later concedes that 'some did flee - bishops among them'",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "record alx.dw.empire text; its use_note also points to 'the year Athanasius was hunted and no Festal Letter went out', an episode of concealment the flat 'never hid' passes over"
+  },
+  {
+   "answer_words": "Teachers' fathers were beheaded.",
+   "source_words": "Teachers' fathers were beheaded.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "record alx.dw.empire text; the Eusebius source is unresolved, and the plural seems to generalize from a single case (Origen's father), so it cannot be checked against a passage"
+  }
+ ]
+}

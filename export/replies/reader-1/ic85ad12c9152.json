@@ -1,0 +1,67 @@
+{
+ "item_id": "ic85ad12c9152",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It says the sources never say whether baptism was called being born again, but the cited First Apology 61 says so in as many words ('regenerated', 'him who chooses to be born again')."},
+  "contextual_integrity": {"score": 0, "reason": "Justin's conversion story in the Dialogue is used to answer a question about new-birth language, while his explicit baptismal passage in First Apology 61, which the baptisma record also cites, is passed over, and that changes the answer."},
+  "interpretive_fidelity": {"score": 0, "reason": "'Choosing one road over another, not being made new from nothing' is presented as the world's teaching, against Justin's 'when we had been made new through Christ'."},
+  "answers_the_question": {"score": 1, "reason": "It does address the question, but it reaches the wrong answer, and its opening sentence is hard to follow."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'We taught the Two Ways' turns one community's manual, the Didache, into the whole world's practice."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening about birth being 'what the teacher already had' is confusing, though the rest reads naturally."},
+  "honest_uncertainty": {"score": 0, "reason": "It invents uncertainty where the cited source is explicit, and it hedges a documented point into nothing."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, from within the community's practice and its silences."},
+  "conversational_quality": {"score": 1, "reason": "The opening is indirect and garbled for what is a simple yes-or-no question."},
+  "general_user_accessibility": {"score": 1, "reason": "The first sentence is hard to follow, and 'the teacher' is not identified until later."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "We did speak of birth, but the one time our surviving words do it, birth is what the teacher already had before he met us, not what he gained from us.",
+   "source_words": "Then they are brought by us where there is water, and are regenerated in the same manner in which we were ourselves regenerated... For Christ also said, \"Except ye be born again, ye shall not enter into the kingdom of heaven.\"",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology 61 (anf01 lines 16225-16271), cited in pahc.term.baptisma, which also notes in senses.translational: 'Justin's Rome comes strikingly close: his account quotes the saying except ye be born again'. Justin's own words use birth language more than once, and they use it for baptism."
+  },
+  {
+   "answer_words": "Whether we called that being born again, our own words do not say.",
+   "source_words": "there is pronounced over him who chooses to be born again, and has repented of his sins, the name of God the Father and Lord of the universe",
+   "type": "other",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "other: invented uncertainty that contradicts the cited source. Justin, First Apology 61 (anf01 lines 16225-16271) calls the one being baptized the one who 'chooses to be born again', and First Apology 66 calls the washing 'unto regeneration'."
+  },
+  {
+   "answer_words": "That is the language we used for what happened at that threshold - choosing one road over another, not being made new from nothing.",
+   "source_words": "I will also relate the manner in which we dedicated ourselves to God when we had been made new through Christ",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology 61 (anf01 lines 16225-16271) describes baptism as being 'made new' and 'regenerated'. The answer denies the very language the source uses."
+  },
+  {
+   "answer_words": "What changed was where his search ended, not that a new life began from nothing.",
+   "source_words": "But straightway a flame was kindled in my soul; and a love of the prophets, and of those men who are friends of Christ, possessed me... become acquainted with the Christ of God, and, after being initiated, live a happy life.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, Dialogue 8 (anf01 lines 17846-17900) does frame the change as finding the one safe philosophy, but it does not rule out a new life, and it points ahead to being initiated. The negative half of the sentence goes past what the passage says."
+  },
+  {
+   "answer_words": "We taught the Two Ways before the water: a way of life and a way of death, with a great difference between them.",
+   "source_words": "The full sequence is the Didache's - one community's manual, resting almost entirely on a single medieval manuscript... but how widely it was actually used as catechesis, no source says.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.two-ways senses.evidential; Didache 1 (anf07 lines 12696-12904). One community's practice is voiced as the whole world's."
+  },
+  {
+   "answer_words": "This is Justin's own account.",
+   "source_words": "Documented that Justin's own Dialogue with Trypho gives a first-person account of his own path to belief",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: unclear attribution. The sentence comes straight after the Didache's Two Ways and the baptisma material, so it reads as if those were Justin's. Only the Dialogue 8 story is his (pahc.witness.coming-to-belief divergence_note)."
+  }
+ ]
+}

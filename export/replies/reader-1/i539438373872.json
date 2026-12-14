@@ -1,0 +1,51 @@
+{
+ "item_id": "i539438373872",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Claims follow the records closely, with one slip: 'his exact rank' implies Aphrahat held a rank, when the record says it is unknown whether he held office at all."},
+  "contextual_integrity": {"score": 2, "reason": "Demonstration X's Good Shepherd and the Nisibis bishops are used as the records and the passage present them."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims parallel paths of authority and an unsettled ranking, which is what the records bear, and it does not invent how members lived with this."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once (office, vow, teaching) and closes by restating how authority was gained."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Nisibis bishops, the Persian church and the sage apart, and shows the unsettled tension inside the world."},
+  "natural_and_engaging": {"score": 1, "reason": "Readable and in voice, but 'two footings' later becomes three paths, and the 'But the Persian bishops' quarrel' sentence does not follow from what comes before."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the ranking stayed unsettled, that there was no titled head, and that the sage's standing is unknown."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from within: 'our sage', 'Nisibis sang of its own'."},
+  "conversational_quality": {"score": 1, "reason": "A little long: the covenant paragraph spends its lines on ihidaya and daily service rather than on how the vow gave standing."},
+  "general_user_accessibility": {"score": 1, "reason": "Qyama and Catholicos are explained, but 'synod' and 'precedence' are left for the reader to know."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Authority among us stood on two footings, and we never finished settling which held stronger.",
+   "source_words": "Anyone came to have authority by being made a bishop, by taking the vow, or by being found trustworthy over time.",
+   "type": "other: internal inconsistency",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.authority-lived text names three paths; the answer opens with 'two footings' and then lists three ('office, vow, and teaching')."
+  },
+  {
+   "answer_words": "Our sage did exactly that, and no one now knows his exact rank.",
+   "source_words": "whether the sage himself held office is unknown",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.decides tensions; syr.dw.authority-lived text 'no one now knows his rank'; use_note not_for 'a known office or rank for Aphrahat'. 'Exact rank' presumes he had one."
+  },
+  {
+   "answer_words": "And the Persian church had no titled head in our own years.",
+   "source_words": "Early succession claims (Papa bar Aggai taking the title c. 315) trace partly to the Acts of Mari, a text dated sixth to eighth century; Papa's actual primacy was fiercely contested in his own lifetime",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.term.catholicos senses.evidential, formation_confidence Contested; the record's use_note speaks of 'no settled titled head', and the answer drops 'settled'."
+  },
+  {
+   "answer_words": "The second footing was the covenant - the qyama. Its vowed men and women carried a standing of their own. They were the ihidaye, the Single Ones.",
+   "source_words": "The covenant's vowed men and women carried a standing of their own.",
+   "type": "other: padding that does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.authority-lived; most of the covenant paragraph glosses ihidaya and lists services, and never says how the vow gave authority (the record itself does not say, and the answer could have said that plainly)."
+  }
+ ]
+}

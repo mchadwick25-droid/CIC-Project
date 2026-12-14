@@ -1,0 +1,59 @@
+{
+ "item_id": "ief8f3d78e9dc",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Mostly matches the records, but saying Rome 'pressed its own view of proper order with force' contradicts the story record's point that Rome could only appeal."},
+  "contextual_integrity": {"score": 1, "reason": "1 Clement's peer appeal is recast as a forceful exercise of authority, and Rome's verdict that the elders were 'wrongly removed' is stated as fact."},
+  "interpretive_fidelity": {"score": 1, "reason": "The answer's own count of 'three sources' and 'a fourth' is not marked as its own synthesis, and it silently drops Israel's Scriptures, which the passage itself cites as 'the Scripture'."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly that there was no single closed book, and the rest names the other authorities."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The Didache's single-community practice of testing prophets is spoken as a general 'we'."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear, but the closing tally of three, possibly four, sources reads like a list."},
+  "honest_uncertainty": {"score": 1, "reason": "It does not mark that only Rome's side of the Corinth dispute survives, or that the prophet material comes from one source."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from within the world ('our own word for them', 'the letters that held us together')."},
+  "conversational_quality": {"score": 2, "reason": "Two well-sized paragraphs for a direct question."},
+  "general_user_accessibility": {"score": 2, "reason": "Prophetes is glossed and the rest is plain; 'overseer and elder' are understandable in context."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "When Rome wrote to Corinth about elders wrongly removed, it pressed its own view of proper order with force.",
+   "source_words": "It does not command, in the tone of a later church authority. It appeals - at length, and with real theological seriousness - as one church writing to another out of concern.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.first-clement-corinthian-dispute text and modern_contrast ('Rome had no such authority to compel Corinth - this is a peer appeal'); telling: 'It could only appeal, and it gave no orders'."
+  },
+  {
+   "answer_words": "about elders wrongly removed",
+   "source_words": "Rome's letter says the presbyters had served blamelessly and with honor. Only Rome's letter survives, and Corinth's own side of the dispute is lost.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.first-clement-corinthian-dispute telling and absent_detail; use_note not_for 'Corinth's own side of the dispute'. Rome's judgment is stated as fact."
+  },
+  {
+   "answer_words": "We also listened to those who spoke as the Spirit prompted - the prophetes, our own word for them. They were welcomed where genuine and tested where doubtful.",
+   "source_words": "Documented within the Didache's own community - the tests are its text, wording-verified against vendored anf07 - but single-source; not established as universal practice across this world's other communities.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.prophetes divergence_note and senses.evidential ('All of this is one community's manual ... how it ran elsewhere, no source of this world says')."
+  },
+  {
+   "answer_words": "So you could say we had at least three sources: the apostles' own writings, the testimony still handed on among us, and the letters that held us together across distance.",
+   "source_words": "Nor was this any new thing, since indeed many ages before it was written concerning bishops and deacons. For thus saith the Scripture in a certain place, \"I will appoint their bishops in righteousness, and their deacons in faith.\"",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 42 (anf01 lines 1840-1870); pahc.witness.scripture-and-testimony locus 'apostolic testimony as the measure of legitimacy, alongside Scripture'. In this world 'the Scripture' is above all Israel's Scriptures (here Isaiah); the answer's count leaves them out and treats 'scripture' as the apostles' writings."
+  },
+  {
+   "answer_words": "In places where a prophet still spoke, you could count that as a fourth.",
+   "source_words": "Letters carried between churches hold this world together across cities in place of any central structure.",
+   "type": "other: list-like tally",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.gravity.translocal-network use_note; the network is a medium through which authority was exercised, not a separate source of authority. Counting it alongside apostolic testimony flattens the distinction."
+  }
+ ]
+}

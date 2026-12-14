@@ -1,0 +1,59 @@
+{
+ "item_id": "i21d34b174c38",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most details match the records, but the claim that everyone gave up 'the old gods' and the order 'bishops died first, then the covenant's vowed members' come from no cited source."},
+  "contextual_integrity": {"score": 1, "reason": "'Where we lived under a hostile crown' turns the persecution years into the standing condition of the Persian side, though Sozomen shows Symeon had formerly paid the king the customary honor."},
+  "interpretive_fidelity": {"score": 1, "reason": "Several general claims ('everyone gave up the old worship', 'they wrote mostly to each other') go beyond what the records establish and are not marked as inference."},
+  "answers_the_question": {"score": 2, "reason": "The opening frames the answer directly (two kinds of belonging, two costs) and then gives each."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the Persian and Roman sides apart well, but treats renouncing 'the old gods' as universal even though converts from Judaism and people born into Christian homes had no old gods to give up."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking, with concrete images of the font, the vow and the town."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the order's inner structure is thinly documented, that the choirs rest on later accounts, and that ordinary believers' costs are unrecorded."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the world's baptism, covenant and persecution."},
+  "conversational_quality": {"score": 1, "reason": "Four paragraphs is somewhat long for the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The font' and 'the sealing' are used without explanation."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Everyone who came to the font gave up the old gods. ... That much everyone gave: the old worship, and the willingness to be named publicly as one of us.",
+   "source_words": "syr.dw.born-again-endtimes: \"Our teachers called baptism a second birth, in which the believer receives the Holy Spirit. For us, new birth was a public event in the church, celebrated in hymn.\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record speaks of renouncing old gods. The world included converts from Judaism and Christians born into Christian families, so 'everyone' is an unsupported generalization."
+  },
+  {
+   "answer_words": "When the persecution came, bishops died first, then the covenant's vowed members.",
+   "source_words": "Sozomen II.9: \"Afterwards, however, he commanded that the priests and conductors of the worship of God should be slain with the sword.\"; syr.gravity.persecution-endurance: \"the martyred bishops and clergy become the community's exemplars\"",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf202 lines 28868-29198, and the gravity record: the sources name priests, clergy and bishops. Neither gives an order of 'first bishops, then the covenant's vowed members'."
+  },
+  {
+   "answer_words": "On the Persian side of our world, where we lived under a hostile crown, being known as a Christian could cost you everything.",
+   "source_words": "Sozomen II.9: \"Formerly I was not led away bound in order that I might abjure the truth of God, and there fore I did not then object to pay the customary respect to royalty\"; use_note years 337-350",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The record limits the persecution gravity to 337-350, and Sozomen shows an earlier period of ordinary relations with the king. 'Lived under a hostile crown' widens the persecution years into a general condition."
+  },
+  {
+   "answer_words": "The voices that survive are the vowed celibates, and they wrote mostly to each other.",
+   "source_words": "syr.story.choirs-tradition: \"Later accounts also say the daughters of the covenant sang the madrashe in the churches.\"; syr.dw.born-again-endtimes: \"Our churches sang of baptism\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ephrem's hymns were sung to whole congregations, so they were not written 'mostly to each other'. Other surviving voices, such as the Edessa chronicle, do not come from vowed celibates. No cited record supports the claim."
+  },
+  {
+   "answer_words": "Everyone who came to the font gave up the old gods. Baptism was a public event, sung as a second birth, and the one who came up from the water received the sealing and the Holy Spirit.",
+   "source_words": "syr.dw.born-again-endtimes: \"the sealing, the sign set on each one who came up from the water\"",
+   "type": "other: unexplained terms",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The record glosses 'the sealing' as a sign set on each one baptized. The answer drops the gloss, and 'the font' is never explained either."
+  }
+ ]
+}

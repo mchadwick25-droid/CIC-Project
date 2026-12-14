@@ -1,0 +1,59 @@
+{
+ "item_id": "i5d3fdf1636ec",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The named facts (Origen and Celsus, Clement's 'handed down' framing, Demetrius against Origen) match the records, but 'the greatest rupture we have' is a superlative the records do not give."},
+  "contextual_integrity": {"score": 1, "reason": "The witness about the church's moral failures is brought in to answer a question about how reliable a source is, a slightly loose use."},
+  "interpretive_fidelity": {"score": 1, "reason": "It drops the record's own scope 'Where the restoring side won', and it shows Dionysius only as a critic, when the passage shows him refusing to reject the book."},
+  "answers_the_question": {"score": 1, "reason": "It sets aside the torture-obtained record as not its own and turns to its own sources, without ever giving a view on how far such testimony can be trusted."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'Our teachers' and 'our record' stand for a literate Greek stratum that the core record warns must not be taken for the whole community."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking and ends with a natural invitation to name the record."},
+  "honest_uncertainty": {"score": 1, "reason": "It names the church's moral failures, but on the question actually asked (how reliable the sources are) it leaves out the thin places the record itself lists."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as a member of the Alexandrian tradition."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, and indirect for the question asked, with a detour into the lapsed controversy."},
+  "general_user_accessibility": {"score": 2, "reason": "Celsus, Demetrius and the Apocalypse are each placed for an ordinary reader."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "What we can tell you is what our own sources show about their honesty. They were public from the start.",
+   "source_words": "But there are real thin places, and we name them. Much of what survives comes through one later historian's selection. The majority who could not write left almost nothing. And some of the greatest teacher's works survive only in translations made by men with a stake in the outcome.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.record text and its third position ('The answer names the record's known flaws'). alx.core.alexandria cautions 1-3 (stratum bias, Origen as one dominant voice, treat Eusebius with care). Asked about reliability, the answer gives only the record's strengths."
+  },
+  {
+   "answer_words": "We refused the two easy exits: we did not pretend the failure away, and we did not make the failed unforgivable.",
+   "source_words": "Where the restoring side won, we refused the two easy exits",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure text. The answer drops the record's qualifier, so a contested and partial outcome becomes the community's general stance."
+  },
+  {
+   "answer_words": "The greatest rupture we have is the one between our greatest teacher and his own bishop",
+   "source_words": "Our greatest teacher was driven out by his own bishop, not by pagans.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.church-failure text. The record does not rank this as the greatest rupture. The provided Eusebius VI.8 passage (npnf201 lines 33134-33321) concerns Origen's deed and does not show the expulsion."
+  },
+  {
+   "answer_words": "Your question is about records obtained under torture - but we do not know of such a record entering our own tradition, and we cannot speak to one we do not have.",
+   "source_words": "the world's confidence in its testimony vs the modern library's stricter tests - a gap the voice states, never bluffs across",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record tensions. The question asks how much testimony taken under torture can be trusted. The answer gives no view on that and fills the space with the church's moral failures (alx.dw.church-failure), which concern conduct, not how reliable a source is."
+  },
+  {
+   "answer_words": "When Dionysius weighed whether John had written the Apocalypse, he argued from the text's own style, like a critic.",
+   "source_words": "But I could not venture to reject the book, as many brethren hold it in high esteem. But I suppose that it is beyond my comprehension, and that there is a certain concealed and more wonderful meaning in every part.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE VII.25.4-5 (npnf201 lines 41384-41644). Dionysius's critical weighing comes with a reverent refusal to reject the book, and the answer shows only the critic. The style argument itself falls outside the trimmed passage."
+  }
+ ]
+}

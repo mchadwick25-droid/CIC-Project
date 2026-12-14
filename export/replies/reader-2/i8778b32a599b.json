@@ -1,0 +1,75 @@
+{
+ "item_id": "i8778b32a599b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Mostly faithful to the records, but the pearl 'turning' detail has no support in any cited record (the pearl source is unresolved), and 'For two hundred years' drops the record's 'some'."},
+  "contextual_integrity": {"score": 2, "reason": "The madrasha, the harmony and the typological pairs are used as the records frame them."},
+  "interpretive_fidelity": {"score": 1, "reason": "'The symbol itself held what it was meant to disclose' leans on the 'hidden power' reading, which the record marks as a modern synthesis, and 'Every old word found its answer in him' overreaches."},
+  "answers_the_question": {"score": 2, "reason": "It states both approach (reading for raza) and purpose (formation) directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's raza/shrara theory is presented as the whole community's way of reading, despite the record's caution that Aphrahat's typology is plainer and that Ephrem's voice drowns the others."},
+  "natural_and_engaging": {"score": 2, "reason": "Vivid and in the world's own imagery (Eden and the cross, the Jordan and the font, keeping the tune)."},
+  "honest_uncertainty": {"score": 1, "reason": "It states no uncertainty at all, even where the record keeps some (raza theory as Ephrem-specific and partly a modern synthesis, the 'some' in two hundred years)."},
+  "world_embodiment": {"score": 2, "reason": "Spoken throughout as a member of the world."},
+  "conversational_quality": {"score": 1, "reason": "The pearl reference dangles, and the closing 'that separation' answers a question the visitor did not ask."},
+  "general_user_accessibility": {"score": 1, "reason": "'Type answered type' uses the technical term 'type' without explaining it."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our own poet showed this in one of his hymns about a pearl. That turning of the pearl was how we read.",
+   "source_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.reading text. The answer never describes any turning, so 'That turning of the pearl' has nothing to refer to. The pearl hymn passage is listed under source_passages_unresolved, and no cited record mentions turning the pearl. The detail is a dangling reference and cannot be verified from what was cited."
+  },
+  {
+   "answer_words": "We read to find what the words were bound to. Scripture was not only a record of events; it was full of signs - the raza, we called each one - and each raza carried a truth, the shrara, that it was made to show.",
+   "source_words": "Ephrem's securely genuine hymns perform this method constantly (the Pearl hymns are a sustained example); Aphrahat uses the same typological move more plainly.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara senses.evidential, and its use_note years 337-373 and not_for 'a claim that Aphrahat's plainer typology equals Ephrem's theory'. syr.core.syriac caution 9: 'Ephrem's writings drown out every other voice ... They are not a fair cross-section.' The answer gives Ephrem's theory as how 'we' read."
+  },
+  {
+   "answer_words": "The symbol itself held what it was meant to disclose, and reading meant turning it until the truth it carried showed itself. The mystery was guarded, not solved.",
+   "source_words": "The 'hidden power' articulation is substantially a modern scholarly synthesis of Ephrem specifically, and is cited as such.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.term.raza-shrara senses.evidential and use_note.not_for: 'a claim that the hidden-power articulation is this world's own stated doctrine'. The answer gives something close to that articulation as the community's own teaching, without marking it."
+  },
+  {
+   "answer_words": "For two hundred years that one telling was what our churches heard in worship.",
+   "source_words": "For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.ewangeliyon-da-mhallete plain_meaning. The record's approximation 'some two hundred years' becomes an exact span."
+  },
+  {
+   "answer_words": "Every old word found its answer in him.",
+   "source_words": "Alongside it stood the Law and the Prophets, read as one long promise pointing to him.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.gospel-harmony text. The record says the Law and the Prophets were read as a promise pointing to Christ, not that every word was resolved in him."
+  },
+  {
+   "answer_words": "The book and the community that sang it were never rivals. We would have found that separation strange.",
+   "source_words": "Asked whether the Bible was the only authority, we would have found the question strange.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.reading text. That line answers a question about 'Scripture alone'. This visitor asked no such thing, so 'that separation' has nothing in the conversation to refer to; it is carried over from another question."
+  },
+  {
+   "answer_words": "Type answered type across the whole of Scripture, and we read for those bindings.",
+   "source_words": "Type answers type: Eden and the cross, the Jordan and the font.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.core.syriac formation_logic. 'Type' (typology) is a technical term that is never explained for a general reader."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "item_id": "ic1d86ad83e22",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Trallians 9 quotation matches the record's modern rendering and correctly leaves out the editor's bracketed [truly], but 'He did it when he opened his letters' has lost its object, so it reads as Ignatius repeating 'truly' when the record means calling Jesus 'our God'."},
+  "contextual_integrity": {"score": 1, "reason": "The Didache's thanksgiving is used without its name or its single-community setting ('that prayer'), so one community's order stands in for the table as such."},
+  "interpretive_fidelity": {"score": 1, "reason": "The anti-docetic reading of 'truly' is supported, but setting the Didache prayer next to 'That table formed us more than anything else' implies more than the story record (Inferential-Thin, one community) can carry."},
+  "answers_the_question": {"score": 1, "reason": "The first two paragraphs answer directly, but the last two lose their connection to the question; the eucharist paragraph never says how Jesus figures at the table."},
+  "fidelity_to_the_world": {"score": 0, "reason": "Ignatius's emphatic voice is the only account of Jesus given, and the line that others said the same more quietly is dropped, while the Didache's cup-first prayer is presented as 'that prayer' of 'us' against the records' explicit not_for."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening is vivid, but the later paragraphs read as pasted fragments with missing links rather than a person talking."},
+  "honest_uncertainty": {"score": 1, "reason": "It states plainly that the community called Jesus God without working out how, but it drops the varied shapes of the eucharist that the records insist on."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we', with Ignatius as 'one of us', from inside the community's own concerns."},
+  "conversational_quality": {"score": 0, "reason": "The answer jumps between unconnected fragments ('He did it...', 'that prayer', 'That table') that a visitor cannot follow as a reply."},
+  "general_user_accessibility": {"score": 0, "reason": "'That prayer' and 'He did it' point back to things never introduced, so following the second half requires knowing the Didache and Ignatius's letter salutations."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "He did it when he opened his letters and when he closed them. It was not one passing phrase; he reached for it often.",
+   "source_words": "Ignatius called Jesus Christ our God again and again, in how he opened his letters and in how he closed them.",
+   "type": "other: dropped antecedent creates a false implication",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.witness.jesus-as-god text. The answer cuts the clause that says what Ignatius did. Placed straight after the paragraph on 'truly', 'He did it' reads as Ignatius putting the 'truly' formula at the opening and close of his letters, which no source says."
+  },
+  {
+   "answer_words": "No story of a supper or betrayal appears in that prayer. It speaks of the vine, of life and knowledge, and of a scattered people gathered into one.",
+   "source_words": "In a community that followed the Didache's order, thanks was given first over the cup, then over the bread. ... not_for: an order known or adopted outside the Didache's own community",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.story.didache-eucharist tellable_as and use_note; Didache 9 (anf07 lines 12954-13006). The Didache is never named, and its Tier 4, Inferential-Thin reconstructed order is given as 'that prayer' of the speaking community."
+  },
+  {
+   "answer_words": "That table formed us more than anything else we did together.",
+   "source_words": "Giving thanks over bread and cup forms these communities more than anything else they do, with the table constant and its order varying house to house. ... not_for: any one shape of the meal as the shape everywhere",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.gravity.liturgical-practice use_note and divergence_note. Right after the Didache-only prayer, 'that table' ties one shape of the meal to the whole community and drops the house-to-house variation (Didache, Ignatius, Justin)."
+  },
+  {
+   "answer_words": "Ignatius, one of us, put it as hard as it can be put",
+   "source_words": "Others among us said the same thing more quietly.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.who-was-jesus text and divergence_note ('Strand B (1 Clement, the Didache) states the same substance without that same intensity'). The question asks who Jesus was for the community. The answer gives only Ignatius's polemical register and omits the record's line on the quieter voices, such as 1 Clement 49 ('Jesus Christ our Lord gave His blood for us')."
+  },
+  {
+   "answer_words": "No story of a supper or betrayal appears in that prayer. It speaks of the vine, of life and knowledge, and of a scattered people gathered into one. That table formed us more than anything else we did together. We returned to it again and again, to be made once more into one body.",
+   "source_words": "He is the one through whom thanks is given at the table, 'made known to us through Jesus Thy Servant.'",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.who-was-jesus positions; Didache 9 ('which Thou madest known to us through Jesus Thy Servant'). The closing paragraph never mentions Jesus, so it does not answer who he was for the community."
+  },
+  {
+   "answer_words": "But it was worship, not an argument worked out. No one whose writing survives explained how calling Jesus God fits together with calling the Father God, with there being one God. We can tell you plainly that we called him God.",
+   "source_words": "Contested on how far this can be pressed toward a developed doctrine",
+   "type": "other: unanchored claim, the answer never says where 'calling Jesus God' was done",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.jesus-as-god divergence_note and text. Because the opening clause is missing, the reader meets 'calling Jesus God' without being told that Ignatius's salutations and closings are the evidence for it."
+  }
+ ]
+}

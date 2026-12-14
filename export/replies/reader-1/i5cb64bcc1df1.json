@@ -1,0 +1,91 @@
+{
+ "item_id": "i5cb64bcc1df1",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Justin, Didache and Pliny-record details mostly match, but the Ignatius, Quintus and Justin's-search material has no cited record or passage, and 'not ours' contradicts the record's own uncertainty about the word ministrae."},
+  "contextual_integrity": {"score": 1, "reason": "Justin's voluntary gift by 'they who are well to do, and willing' becomes a giving asked of every member, and Pliny's recurring oath is treated as an entry vow."},
+  "interpretive_fidelity": {"score": 1, "reason": "Several steps go past the sources ('Belonging meant ... giving again', 'Wanting to die was not what we held up'), though most limits are clearly marked."},
+  "answers_the_question": {"score": 1, "reason": "It answers, but late and loosely: much of the material (the liturgy, Pliny's report) is not something given up, and the Justin paragraph ends by saying he does not say."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Rome is marked, but the Didache's Two Ways is given as 'We said', the world's own teaching, which the baptisma record says rests on the Didache alone."},
+  "natural_and_engaging": {"score": 1, "reason": "It has vivid moments (ground like wheat), but repeated 'we cannot say / cannot tell you' disclaimers weigh it down."},
+  "honest_uncertainty": {"score": 1, "reason": "Limits are named often and well, but the ministrae word is flattened to 'not ours', and the tension over martyrdom is resolved too neatly."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside throughout: the water, the table, the ekklesia, 'death for the name'."},
+  "conversational_quality": {"score": 1, "reason": "It is long and lecture-like for the question, with seven paragraphs and several detours."},
+  "general_user_accessibility": {"score": 2, "reason": "The native terms (baptisma, eucharistia, ekklesia, ministrae) are each glossed in plain English when they first appear."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Justin, the one among us who wrote about his own path, said he had already gone looking through other philosophies. What the other philosophies cost him to leave, he does not say.",
+   "source_words": "No cited record or passage mentions Justin's search through the philosophies.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The account is in Justin's Dialogue with Trypho 2-8, which is not cited; the cited Justin passages are First Apology 61 and 65-67. The answer also promises 'what one writer said he gave up' and then says he does not say."
+  },
+  {
+   "answer_words": "Before the water - the baptisma - came the teaching of the Two Ways. We said there were two roads, one of life and one of death.",
+   "source_words": "evidential: \"The procedural detail is the Didache's alone (one community, one manuscript chain)\"",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.term.baptisma senses.evidential; Didache 7 (anf07 lines 12906-12927)"
+  },
+  {
+   "answer_words": "It went all the way down to sharing what you had instead of calling it your own.",
+   "source_words": "No cited passage contains this teaching.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Likely Didache 4.8, which is not among the cited records or passages for this item"
+  },
+  {
+   "answer_words": "That asking for what you had was not once, at the door. It was every time we gathered. We were the ekklesia - the assembly, the people joined by letters and a shared table. Belonging meant returning to that table, and giving again.",
+   "source_words": "And they who are well to do, and willing, give what each thinks fit",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology 67 (anf01 lines 16490-16535): the gift was voluntary and came from those who had the means, not a condition of belonging"
+  },
+  {
+   "answer_words": "What that oath felt like to someone just taking it, we cannot say.",
+   "source_words": "record text: \"that we met before dawn on a set day, sang a song to Christ as God, and bound ourselves by oath\"",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.outsider-view: the oath belongs to the recurring meeting on a set day, not to a one-time entry; Pliny 10.96 passage unresolved"
+  },
+  {
+   "answer_words": "He called them ministrae - his own Latin word, not ours.",
+   "source_words": "\"He called them ministrae, his own Latin word for them. Whether we used that word ourselves, we cannot say.\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.outsider-view text; lexicon plain_meaning: \"No one wrote down what the women called themselves.\" The term record's world_word label 'Pliny's word, not the community's own' is itself inconsistent with this (a reading-note error)"
+  },
+  {
+   "answer_words": "Not one enslaved person among us left words of their own.",
+   "source_words": "record: \"The poor, the enslaved, the untaught - left no words of their own at all.\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas presents himself as having been sold to Rhoda in Rome (Shepherd, Vision 1.1, outside the cited passages), so an author of this world's own corpus describes himself as once enslaved; the record pahc.witness.what-we-never-settled overstates this, and the answer repeats it"
+  },
+  {
+   "answer_words": "One of us, Ignatius, wrote on his way to execution that he wanted to be ground like wheat between the teeth of wild beasts. Another man, Quintus, offered himself up and then grew afraid when he saw the beasts. The community that told his story said plainly they did not commend those who gave themselves up.",
+   "source_words": "No cited record or passage covers Ignatius, Romans 4 or the Martyrdom of Polycarp 4.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The cited records for this item contain no martyrdom material, so these details cannot be checked against them, although they match Ignatius, Romans 4 and Martyrdom of Polycarp 4 as known"
+  },
+  {
+   "answer_words": "Wanting to die was not what we held up to imitate.",
+   "source_words": "No cited source; the Martyrdom of Polycarp faults volunteering for trial, while the answer itself just quoted Ignatius's longing to be 'ground like wheat'.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "This resolves a real tension in the world (Ignatius's honored longing versus the rejection of self-surrender) into a single verdict"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "item_id": "i951052634143",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Didache quotation matches the approved modern_rendering exactly and that rendering is faithful to ch. I.1-2, but 'One of Justin's communities' misdescribes Justin's account of his own community at Rome."},
+  "contextual_integrity": {"score": 1, "reason": "The Hermas image and the marriage line are pulled into an answer about how an inquirer would be regarded, where they do not bear on the question, and the Didache is made the teaching set before everyone."},
+  "interpretive_fidelity": {"score": 1, "reason": "It attributes a modern non-judging stance ('we would not judge', 'not our place to judge') to a world whose cited texts draw clear boundaries, such as the table being only for the washed."},
+  "answers_the_question": {"score": 1, "reason": "It declines the question at the start and gives only part of an answer through the two-ways teaching, then drifts to marriage and wealth."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'What we set before every person' makes one manual's catechesis universal, against the quote record's own not_for."},
+  "natural_and_engaging": {"score": 1, "reason": "It is list-like and padded with disclaimers, has a stray double full stop, and makes an abrupt turn to marriage."},
+  "honest_uncertainty": {"score": 1, "reason": "It hedges a matter the cited texts settle (the unbaptized were not admitted to the table) while overstating the reach of the two-ways teaching."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly from within, but the non-judgment stance is a modern pastoral voice rather than the world's own."},
+  "conversational_quality": {"score": 1, "reason": "It is longer and less direct than the question needs, with off-topic paragraphs on marriage and wealth."},
+  "general_user_accessibility": {"score": 2, "reason": "The Didache is glossed as a teaching manual and the language is plain throughout."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "You have not said who you are, and we would not judge it if you had.",
+   "source_words": "of which no one is allowed to partake but the man who believes that the things which we teach are true, and who has been washed with the washing that is for the remission of sins",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin 1 Apol. 66 (anf01 lines 16401-16535). The world drew a clear boundary between the washed and everyone else. A blanket stance of non-judgment is attributed to the community with no source."
+  },
+  {
+   "answer_words": "It is not our place to judge what you are.",
+   "source_words": "of which no one is allowed to partake but the man who believes that the things which we teach are true, and who has been washed",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin 1 Apol. 66. The same modern non-judging stance is repeated as the community's own view. Neither the two-ways teaching nor Justin's account supports it."
+  },
+  {
+   "answer_words": "That was what we set before every person who came looking.",
+   "source_words": "a claim that every household in this world taught newcomers this way",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The not_for of pahc.quote.two-ways-one-of-life-and-one-of-death, and pahc.term.two-ways senses.evidential: 'how widely it was actually used as catechesis, no source says.'"
+  },
+  {
+   "answer_words": "We cannot tell you whether the person you are asking about would have been turned away. Our own texts do not settle that.",
+   "source_words": "And this food is called among us Εὐχαριστία [the Eucharist], of which no one is allowed to partake but the man who believes that the things which we teach are true, and who has been washed",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "A settled point is hedged into nothing. Justin 1 Apol. 66 (and pahc.term.two-ways: teaching came before the water) shows that an unbaptized inquirer would be taught but kept from the table until washed. The answer has these pieces but declines to apply them."
+  },
+  {
+   "answer_words": "One of Justin's communities, in Rome, gathered on the day named for the sun.",
+   "source_words": "He tells them plainly what his community at Rome does on the day named for the sun.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Misdescription. pahc.story.justin-sunday-gathering telling: Justin describes his own community ('we'), not one of several communities belonging to him."
+  },
+  {
+   "answer_words": "And rich and poor were bound together among us",
+   "source_words": "a claim that Hermas's rich-and-poor image describes lived practice rather than teaching",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The not_for and tensions of pahc.witness.marriage-and-wealth. Hermas's similitude (anf02 lines 2930-3021) is teaching given by the Shepherd, but the answer states it as a fact about the community."
+  },
+  {
+   "answer_words": "What we held about marriage you should know too.. Marriage was not simply a private matter between two people.",
+   "source_words": "Marriage, among us, was not simply a private matter between two people.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.marriage-and-wealth text. The marriage line is irrelevant to how an inquirer would be regarded and is left without the content that gives it meaning (the bishop's approval). It also contains a typo ('too..')."
+  },
+  {
+   "answer_words": "The Didache - our teaching manual - put it plainly: there are two ways, one of life and one of death, and there is a great difference between the two: “There are two ways: one of life and one of death",
+   "source_words": "There are two ways: one of life and one of death, and there is a great difference between the two ways.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: the paraphrase repeats the quotation's opening word for word just before quoting it. The quotation itself matches the pahc.quote.two-ways-one-of-life-and-one-of-death modern_rendering and the anf07 lines 12704-12706 source."
+  }
+ ]
+}

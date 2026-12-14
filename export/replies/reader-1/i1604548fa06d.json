@@ -1,0 +1,67 @@
+{
+ "item_id": "i1604548fa06d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The baptism and illumination claims match Paed. I.6, but 'sometimes years' and the 'wanted to believe but could not' door are not in any supplied passage."},
+  "contextual_integrity": {"score": 1, "reason": "Paed. I.1's 'persuasive discourse ... to heal the passions' is applied to teaching before baptism, though the katechesis record says the Paedagogus addresses the already baptized, and Origen's testing of hearers is reversed into 'we opened the teaching'."},
+  "interpretive_fidelity": {"score": 1, "reason": "Several statements go beyond the sources: faith as 'love for the Word, and for the one who taught him', and the staged path as only 'the school's path' for the literate few."},
+  "answers_the_question": {"score": 1, "reason": "It gives a rough sequence, but the clear stages Origen describes (private instruction and testing, two classes, inquiry into lives, admission) are blurred, and the answer drifts into faith and Scripture."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Gregory's love for the Word and its teacher is made general, and 'the school' is treated as an established institution, though the lexicon flags it as disputed."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, using the world's images of the road, the water and the depth."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid about how the non-literate were prepared, but it treats the disputed 'school' as settled and gives the length in years without support."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's practice throughout."},
+  "conversational_quality": {"score": 1, "reason": "Eight paragraphs, with a closing 'One more thing' digression, are long and indirect for a step-by-step question."},
+  "general_user_accessibility": {"score": 2, "reason": "Pistis, photismos and the rule of faith are all explained in plain words."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "The road to baptism was long - sometimes years - and tested at every turn.",
+   "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Origen, Contra Celsum III.51 (anf04 lines 44833-44868) describes testing and stages but gives no length of time. The 'years' figure appears only in the katechesis record's informational sense, not in a cited passage."
+  },
+  {
+   "answer_words": "We did not open the water to everyone who walked up and asked. We opened the teaching, and let the teaching do its work.",
+   "source_words": "For the philosophers who converse in public do not pick and choose their hearers, but he who likes stands and listens. The Christians, however, having previously, so far as possible, tested the souls of those who wish to become their hearers",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Contra Celsum III.51. Origen contrasts open philosophical teaching with Christians who test people before they even become hearers. The answer reverses this into teaching opened to all."
+  },
+  {
+   "answer_words": "If you came saying you wanted to believe but could not, we did not shut the door.",
+   "source_words": "when they appear (before entering the community) to have sufficiently evinced their desire towards a virtuous life, introduce them then, and not before",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Contra Celsum III.51. No cited source speaks of admitting people who could not believe. The admission criterion given is a shown desire for a virtuous life."
+  },
+  {
+   "answer_words": "It was love for the Word, and for the one who taught him.",
+   "source_words": "Not agreeing with a list of claims, but the soul's first real turn toward God.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.pistis, plain_meaning. Love for the Word and for the teacher is Gregory's account of his own study with Origen, which is not cited here. It is presented as what faith was for every catechumen."
+  },
+  {
+   "answer_words": "It was healing by persuasion, not force.",
+   "source_words": "treating Clement's Paedagogus as pre-baptismal catechesis, since it addresses the already baptized",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The not_for in alx.term.katechesis. The wording echoes Paed. I.1 ('persuasive discourse applies itself to heal the passions', anf02 lines 18661-18731), which describes post-baptismal training, but the answer applies it to the teaching before baptism."
+  },
+  {
+   "answer_words": "What I have told you is the path for those who could read and argue. That was the school's path, and it reached the few.",
+   "source_words": "among these there are certain persons appointed to make inquiries regarding the lives and behaviour of those who join them",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Contra Celsum III.51 describes the tested, staged admission as the path for everyone who joins, not only for the literate. The lexicon flag for the didaskaleion says 'whether it was a formal school is disputed'."
+  }
+ ]
+}

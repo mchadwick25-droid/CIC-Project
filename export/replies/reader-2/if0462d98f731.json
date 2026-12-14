@@ -1,0 +1,59 @@
+{
+ "item_id": "if0462d98f731",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The 1 Clement 42 quotation matches the record's modern_rendering and the source passage, and the Didache's 80 to 120 date matches the contested-claim record."},
+  "contextual_integrity": {"score": 1, "reason": "1 Clement 42 is about the order of ministers, how leaders were appointed, but here it is used as evidence that rituals came from the apostles, a slightly looser use than the passage's own argument."},
+  "interpretive_fidelity": {"score": 1, "reason": "It separates claim from proof well, but 'bishops and deacons' is left to read as fixed offices, and it says the world believed the manual 'came from the apostles' beyond what the title alone shows."},
+  "answers_the_question": {"score": 2, "reason": "It answers directly: the evidence is the world's own claim, made in 1 Clement and the Didache's title, and that claim is not proof."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It calls the Didache 'our own teaching manual' for the whole world's 'we', although the record says it reads as one community's manual and must not be generalized to the network."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear, but the summary of 1 Clement just before the quotation repeats the same content, and the second paragraph reads a little like a disclaimer."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the date is unsettled and that an unbroken chain cannot be proved, though it leaves out the minority early-dating view."},
+  "world_embodiment": {"score": 1, "reason": "The first paragraph speaks from inside the world, but 'dated by scholars' and the layering account are a modern outsider's description."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well for a pointed question and stays direct."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Didache', 'the Two Ways' and 'first-fruits' are used without explanation, and the answer never says outright that the Didache is the 'manual' it mentioned earlier."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our own teaching manual carried the apostles' name right in its title.",
+   "source_words": "it reads as one community's own manual, with no evidence Rome or Asia Minor knew or used it, and must never be generalized to network-wide catechetical practice",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.didache-dating 'concedes' and use_note not_for 'the Didache as practice across the whole network'; the same wording is already in the project-authored pahc.witness.apostolic-practice text"
+  },
+  {
+   "answer_words": "Then they appointed them bishops and deacons of those who would believe later.",
+   "source_words": "Here episkopoi and diakonoi name roles still taking shape, not yet the settled offices later centuries built from this same vocabulary.",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.first-clement-apostolic-chain modern_lens_note and use_note not_for; the answer gives no gloss, so a modern reader hears fixed clerical offices"
+  },
+  {
+   "answer_words": "The church at Rome wrote to Corinth that the apostles had preached the gospel to them from the Lord Jesus Christ",
+   "source_words": "Chapter XLII.—The order of ministers in the Church.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "1 Clement 42 (anf01 lines 1845-1852) argues for the orderly appointment of ministers, not for the apostolic origin of rituals, but the answer offers it as evidence for 'our rituals'"
+  },
+  {
+   "answer_words": "built from older teaching on the Two Ways layered with later material about church order. That dating is not settled.",
+   "source_words": "Milavec argues, as a minority position, for a much earlier unified composition, c. 50-70 CE ... and could be a single-stage composition rather than a layered one.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.didache-dating held_against; the answer hedges the date but presents the layered composition as fact"
+  },
+  {
+   "answer_words": "We can tell you we believed it came from the apostles.",
+   "source_words": "a claim that the twelve apostles wrote the Didache",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.apostolic-practice not_for; the record shows only that the title claims the apostles, not what the community believed about the work's origin"
+  }
+ ]
+}

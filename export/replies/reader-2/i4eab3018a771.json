@@ -1,0 +1,51 @@
+{
+ "item_id": "i4eab3018a771",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Hermas and Didache paraphrases are close, but 'We have nothing written for you' drops the record's own qualification that Didache 15:3 does speak to the unrepentant wrongdoer."},
+  "contextual_integrity": {"score": 1, "reason": "Mandate 9 is a stern command against the doubting, 'double-souled' mind, yet it is offered as gentle comfort to an unsettled mind, with its blame of the waverer left out."},
+  "interpretive_fidelity": {"score": 1, "reason": "It softens Hermas's 'some sin of which you are ignorant' to 'what might be holding it back', and leaves the link between the table and an unsettled mind unstated rather than marked as inference."},
+  "answers_the_question": {"score": 1, "reason": "It gives two things but never ties either to a restless mind, and the third paragraph turns to reconciliation, which was not asked about."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Hermas as 'one of us' and the Didache practice as 'at least one of our own communities'."},
+  "natural_and_engaging": {"score": 2, "reason": "Reads as a person speaking, with the table imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "Scope limits are stated plainly and not inflated."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from within the community's practice."},
+  "conversational_quality": {"score": 1, "reason": "The closing paragraph adds a limitation on reconciliation that the visitor never raised, so the answer is a little indirect."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language; eucharistia is explained in place."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "if your prayer is slow to be answered, that is not the same as being refused. Look first at what might be holding it back in yourself, and keep asking",
+   "source_words": "for invariably it is on account of some temptation or some sin of which you are ignorant that you are slower in obtaining your request ... But if you doubt in your heart, you will receive none of your requests. ... For this doubting is the daughter of the devil",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Hermas, Mandate 9 (anf02 lines 2377-2431). The commandment's subject is the doubting, double-souled mind, the very state the visitor describes, and Hermas condemns it ('wicked and senseless', 'blame yourself'). The answer offers one clause of it as reassurance, softens 'sin' to 'what might be holding it back', and never mentions the commandment's real bearing on an unsettled mind."
+  },
+  {
+   "answer_words": "We have nothing written for you about what to do when the person you need to make peace with will not be reconciled.",
+   "source_words": "but to every one that acts amiss against another, let no one speak, nor let him hear aught from you until he repent.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Didache 15:3 (anf07 lines 13106-13127). The record pahc.witness.prayer-and-struggle itself adds 'Our manual says only that no one should speak to a person who wronged another, until that person repents'. The answer drops that qualification, so the statement is a little too absolute."
+  },
+  {
+   "answer_words": "We should tell you one more thing, though. In at least one of our own communities, before anyone made their offering together, they confessed their wrongs before the assembly and made peace with anyone they were at odds with first.",
+   "source_words": "Hermas teaches that a slow answer to prayer is not refusal, and one community made confession and reconciliation a precondition of shared worship.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.prayer-and-struggle use_note. The record answers a question about forgiveness. The visitor asked about a mind that will not settle, and the answer carries over the forgiveness material without connecting it, which implies a broken relationship the visitor never mentioned."
+  },
+  {
+   "answer_words": "It was not something you worked through once and left behind. We came back to it. The table kept forming us.",
+   "source_words": "The community returns to this table again and again, to be formed once more into one body.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.eucharistia plain_meaning. The paragraph restates what the table is but never says how it bears on a restless mind. The link to the question is left for the visitor to guess."
+  }
+ ]
+}

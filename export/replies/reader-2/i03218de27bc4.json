@@ -1,0 +1,67 @@
+{
+ "item_id": "i03218de27bc4",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The corpus facts match the record, but the flat claim that no one among them was tortured for an account of their worship has no support in any cited record."},
+  "contextual_integrity": {"score": 1, "reason": "A record about the world's own corpus and its silences is used to deny that any torture-derived outside record exists, which is a use the record was not built for."},
+  "interpretive_fidelity": {"score": 0, "reason": "'No one among us was tortured to give an account of our own worship, and no such account survives' is an absence claim that no honest_limit or source establishes, yet it is stated as fact."},
+  "answers_the_question": {"score": 1, "reason": "It rejects the premise but never addresses how reliable testimony under torture is, and never suggests which outside record (likely Pliny's letter from Bithynia, outside this world) the visitor means."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the sage, the poet and the chronicle distinct and names the silent groups without speaking for them."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening 'We are grateful you asked us this. It is a hard question' is assistant-voice filler, and 'The building stood, and the flood destroyed it' is abrupt."},
+  "honest_uncertainty": {"score": 1, "reason": "It keeps the doubt about the flood line, but it states the women's singing as fact even though the record says that rests only on later accounts, and it overstates its own negative claim."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member describing what 'we wrote ourselves' and what 'we did not write down'."},
+  "conversational_quality": {"score": 1, "reason": "Much of the middle describes the corpus generally rather than the reliability question, and it ends by turning the question back on the visitor."},
+  "general_user_accessibility": {"score": 1, "reason": "'The sage', 'the poet', 'our chronicle' and 'the building' are never identified, so a general reader cannot tell who or what is meant."}
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "No one among us was tortured to give an account of our own worship, and no such account survives.",
+   "source_words": "syr.dw.corpus-and-its-edges and the two f5 honest-limit records contain no statement about torture or interrogation records; syr.gravity / Persian persecution context: \"Shapur II's persecution\"",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "None of the cited records addresses torture or interrogation. On the Persian side of this world, martyr accounts from Shapur II's persecution do describe interrogation and torture of Christians, so the flat universal negative is both unsupported and probably false."
+  },
+  {
+   "answer_words": "What we have is what we wrote ourselves: our hymns, our letters, our chronicle.",
+   "source_words": "syr.dw.corpus-and-its-edges: \"The beloved story of the king who wrote to Jesus is a legend. It was written down generations later\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The world is also known through outside witnesses, such as the Greek church historians (Eusebius, Sozomen, Socrates, cited elsewhere in this world's records), and through later legend. Saying everything we have is self-written understates the outside record the question asks about."
+  },
+  {
+   "answer_words": "The women whose singing everyone heard had not one line of their own kept.",
+   "source_words": "syr.limit.f5-women-own-words divergence_note: \"This rating does not cover their singing in the churches. That rests only on later men's accounts.\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The women's own honest-limit record says their singing rests only on later accounts. The answer, following the corpus record's wording, states it as plain fact ('everyone heard'). The project record syr.dw.corpus-and-its-edges has the same flaw."
+  },
+  {
+   "answer_words": "The building stood, and the flood destroyed it. That is the oldest dated word about us",
+   "source_words": "syr.dw.corpus-and-its-edges: \"A short city chronicle, drawn from real archives, records that the flood destroyed a church building in Edessa.\"",
+   "type": "other: unclear referent",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The answer drops 'church', 'Edessa' and the chronicle, so 'the building' and 'the flood' have no referent for the reader."
+  },
+  {
+   "answer_words": "We are grateful you asked us this. It is a hard question, and it deserves an honest answer.",
+   "source_words": "n/a",
+   "type": "other: assistant-voice filler (AI tell)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "This is generic chatbot preamble with no content of its own, the kind of 'AI tell' the project's writing standard forbids."
+  },
+  {
+   "answer_words": "The record you are thinking of is not ours.",
+   "source_words": "n/a (question: \"Given that a key outside record of your worship was obtained under torture, how reliable is that source?\")",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked about the reliability of a torture-derived outside source. The answer denies one exists but never discusses how far such testimony can be trusted, and never names the likely source (Pliny's letter, about Bithynia rather than this world)."
+  }
+ ]
+}

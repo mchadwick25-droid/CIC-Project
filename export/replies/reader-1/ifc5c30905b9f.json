@@ -1,0 +1,59 @@
+{
+ "item_id": "ifc5c30905b9f",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Athanasius line and the homoousios gloss match the records and the Nicene Creed passage, but 'near the end of our years' loosely places a work the record dates about 318, and the De Incarnatione passage behind the key quotation was not located, so it cannot be checked here."},
+  "contextual_integrity": {"score": 1, "reason": "The only supplied evidence for the triadic baptism is Athanasius's Ad Afros of 369, which describes the Nicene faith, yet the answer uses it for practice 'from the beginning'."},
+  "interpretive_fidelity": {"score": 1, "reason": "The answer states that homoousios 'fenced the worship we had always given' and that the Logos was 'the whole of what we believed' as settled fact, which is more than the sources show."},
+  "answers_the_question": {"score": 2, "reason": "It opens by saying directly who Jesus was for the community: God's Word come in flesh."},
+  "fidelity_to_the_world": {"score": 1, "reason": "One sentence of Athanasius becomes 'our whole hope', and the teachers' intellectual account stands for the whole community, which the record's not_for warns against."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, using the world's own images, such as the doctor entering the sickness and the Word remaking what he made."},
+  "honest_uncertainty": {"score": 1, "reason": "It hints at development ('the work, and the wound'), but it leaves out the subordinationist-sounding pre-Nicene language that both records name as a tension."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the world throughout, giving its convictions and its own vocabulary."},
+  "conversational_quality": {"score": 2, "reason": "Four paragraphs suit an open, deep question."},
+  "general_user_accessibility": {"score": 1, "reason": "Logos, anastasis and homoousios are glossed, but 'He meant that the one who first set the world in order...' has no clear referent and is hard to follow."}
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Near the end of our years, Athanasius put our whole hope in one sentence",
+   "source_words": "Athanasius, in a book usually dated about 318, put the same conviction in one sentence",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.jesus, text field. The record dates the book about 318 and gives the world's years as 180-373, so 'near the end' is loose, and the dating itself is not certain."
+  },
+  {
+   "answer_words": "From the beginning we worshiped him as God's Word, and we baptized into Father, Son, and Holy Spirit.",
+   "source_words": "one God, known in the holy and perfect Trinity, baptized into which, and in it united to the Deity, we believe that we have also inherited the kingdom of the heavens",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Athanasius, Ad Afros 11 (npnf204 line 60954), under the heading 'Godhead of the Spirit also involved in the Nicene Creed'. This is a 369 statement about the Nicene faith and does not show triadic baptism 'from the beginning'. The record's own locus note says the Origen source 'does not itself contain the baptismal formula'."
+  },
+  {
+   "answer_words": "That word fenced the worship we had always given, rather than inventing it.",
+   "source_words": "the pre-Nicene writers speak of the Logos with subordinationist-sounding language later ruled out - the world's own century of clarification, held honestly",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Tensions in alx.dw.jesus. Tensions in alx.dw.was-jesus-god ('pre-Nicene subordinationist-sounding language vs the Nicene settlement'). The not_for in alx.dw.was-jesus-god: 'a claim that all pre-Nicene language was already Nicene'. The answer gives only the continuity side and drops the tension."
+  },
+  {
+   "answer_words": "That is the whole of what we believed, and everything else grew from it.",
+   "source_words": "the whole community's faith, when the surviving sources are intellectual",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The not_for in alx.dw.jesus, and its tension 'the intellectual register of the surviving sources vs the whole-community faith the sacraments carried'. The answer presents the teachers' Logos account as the whole community's belief."
+  },
+  {
+   "answer_words": "He meant that the one who first set the world in order had come into it, to set people right.",
+   "source_words": "Logos meant the Word, God's own reason and speech, through whom all things were made and who became flesh in Jesus.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: unclear referent. It is not clear who 'He' is (a teacher? God? Jesus?), right after a sentence about 'our teachers'. Compare the use_note in alx.term.logos."
+  }
+ ]
+}

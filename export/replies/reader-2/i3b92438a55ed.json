@@ -1,0 +1,83 @@
+{
+  "item_id": "i3b92438a55ed",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "'The teacher rose early' and the Lord's-day gathering are not in any cited record or passage, and the Gregory saying cannot be found in the cited passage."},
+    "contextual_integrity": {"score": 1, "reason": "Gregory's account of study is used as an Alexandrian day, though it describes Origen's teaching (at Caesarea, by the usual account), which only loosely fits an Alexandrian community's day."},
+    "interpretive_fidelity": {"score": 0, "reason": "It says 'we know' that for the non-literate majority Scripture was the Logos speaking and that their days were 'spent in love made visible', which the sources do not establish."},
+    "answers_the_question": {"score": 1, "reason": "It gives part of an answer and says honestly that no typical day can be reconstructed, but it gets there after a preamble."},
+    "fidelity_to_the_world": {"score": 1, "reason": "It separates the teachers from the majority well, then projects the teachers' view of Scripture onto the majority."},
+    "natural_and_engaging": {"score": 1, "reason": "Mostly natural, but the opening sentence is garbled and the 'love made visible' line sounds like stock phrasing."},
+    "honest_uncertainty": {"score": 1, "reason": "The closing paragraph states the limits plainly, but earlier sentences claim 'we know' on matters the record calls thin."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from within ('among us', 'our record')."},
+    "conversational_quality": {"score": 1, "reason": "A little long and indirect for a descriptive question."},
+    "general_user_accessibility": {"score": 1, "reason": "'The Logos' is used without explanation, though katechesis is explained."}
+  },
+  "depth": "adequate",
+  "errors": [
+    {
+      "answer_words": "The teacher rose early.",
+      "source_words": "What we cannot give you is the household's inner rhythm, or the workshop's, or the daybreak and the meal.",
+      "type": "invented",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "No cited record or source passage gives a teacher's hours. The answer then contradicts itself in its own fifth paragraph (quoted as source_words), where it says it cannot give the daybreak."
+    },
+    {
+      "answer_words": "Gregory, one student, remembered years spent that way, and said that while he studied, love for the Word was kindled in him.",
+      "source_words": "And besides all his other patient and laborious efforts, how shall I in words give any account of what he did for us, in instructing us in theology and the devout character?",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "The cited Gregory passage (Address, Argument XIII, anf06 line 3661) and the record's loci (VII-IX, XIII) do not contain the 'love kindled' saying. If it exists, it belongs to Address VI, which this item does not cite, so it cannot be checked here."
+    },
+    {
+      "answer_words": "Gregory, one student, remembered years spent that way",
+      "source_words": "The Method Which Origen Used in His Theological and Metaphysical Instructions.",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Gregory's Address describes study under Origen, which standard accounts place at Caesarea after Origen left Alexandria. Offering it as a day in the Alexandrian community stretches its setting. The record itself warns against treating learning-formation as 'independent of Clement's and Origen's concentration'."
+    },
+    {
+      "answer_words": "We know they gathered for the bread and cup on the Lord's day.",
+      "source_words": "One was the washing that made new. One was the shared bread. One was the teaching of those coming in.",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "alx.force.apostolic-tradition gives the shared bread but no day. No cited passage mentions the Lord's day."
+    },
+    {
+      "answer_words": "We know they heard Scripture read aloud in the assembly, and that for them it was not a text studied but the Logos speaking.",
+      "source_words": "Never turn what the sources show into what the whole ecology was.",
+      "type": "one author as the tradition",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "alx.core.alexandria cautions 1. The 'Scripture as address' sense rests on Clement and Origen (alx.term.scripture-as-address sources). The core record says everyday believers who could not read are a group the record is 'thin or silent' on, so their inner experience is not known."
+    },
+    {
+      "answer_words": "That tells you something true about their days: they were not spent only in survival. They were spent in love made visible.",
+      "source_words": "It is thin or silent on several groups, by the nature of the record. ... Others are everyday believers who could not read.",
+      "type": "invented",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "alx.core.alexandria thinness. alx.gravity.learning-community-tension not_for: 'narrating the community pole's interior experience as if attested'."
+    },
+    {
+      "answer_words": "The honest first thing is that whose day matters.",
+      "source_words": "(no source; sentence is ungrammatical)",
+      "type": "other: garbled sentence",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "Opening paragraph of the answer."
+    },
+    {
+      "answer_words": "it was not a text studied but the Logos speaking",
+      "source_words": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus.",
+      "type": "other: unexplained term (Logos)",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "Lexicon entry alx.term.logos, flagged high distortion risk. The answer never explains the term."
+    }
+  ]
+}

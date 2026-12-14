@@ -1,0 +1,59 @@
+{
+ "item_id": "ia7754fb2d074",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Justin paraphrase and the Apology 67 reading practice match the passages, but 'Most of us could not read or write' is stated as fact with no support in any cited record or passage."},
+  "contextual_integrity": {"score": 1, "reason": "Justin's three conditions are spoken to Trypho, a Jew who already believes in God, and are generalised to 'anyone', and a Roman practice is given without its place."},
+  "interpretive_fidelity": {"score": 1, "reason": "It marks the limits of Justin's account well, but the reading-aloud practice and the literacy claim go a little beyond what the sources can bear."},
+  "answers_the_question": {"score": 1, "reason": "It offers Justin's path and how the message was handed on, but never actually responds to the person who cannot believe."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps Justin's view as one man's, which is good, but drops 'In Rome' from the record and so presents one city's weekly reading as the whole world's."},
+  "natural_and_engaging": {"score": 1, "reason": "Two of its three paragraphs are mostly statements of what cannot be known, which makes the answer defensive rather than engaged."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that Justin's account is unrepresentative and that ordinary believers left no first-person record."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' but carries little of the world's own conviction about Christ, and much of it describes the evidence from outside."},
+  "conversational_quality": {"score": 1, "reason": "The visitor asked for a response to a struggling person and gets a lecture on transmission and literacy instead."},
+  "general_user_accessibility": {"score": 1, "reason": "'The old man' appears without introduction, and 'the memoirs the apostles wrote' is not explained."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "He said it was open to anyone who truly cared what became of them, who was genuinely looking for salvation, and who already believed there was a God.",
+   "source_words": "If, then, you have any concern for yourself, and if you are eagerly looking for salvation, and if you believe in God, you may—since you are not indifferent to the matter ... —become acquainted with the Christ of God",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, Dialogue with Trypho 8 (anf01 lines 17846-17900). The conditions are addressed in the second person to Trypho, a Jew, and the editor's note reads 'not indifferent' as 'A Jew who reads so much of Christ in the Old Testament'. The answer turns them into a general rule for 'anyone'. The same move is in the pahc.witness.coming-to-belief record."
+  },
+  {
+   "answer_words": "On the day we gathered, someone read aloud from the memoirs the apostles wrote or from the writings of the prophets, for as long as there was time.",
+   "source_words": "In Rome, on the day we gathered, someone read aloud from the memoirs the apostles wrote down or from the writings of the prophets, for as long as there was time.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.how-we-know text and divergence_note ('in Rome specifically'). Justin, First Apology 67 (anf01 lines 16490-16535), describes his own Roman setting. The answer drops 'In Rome' and so makes one city's practice universal."
+  },
+  {
+   "answer_words": "Most of us could not read or write, so those who walked this road left no account in their own words.",
+   "source_words": "This world's own texts do not preserve how someone without Justin's standing - working, non-literate, without leisure for that kind of search - came to believe, if they did at all.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.coming-to-belief tensions. The record notes that the silence exists. It gives no proportion of literacy, and neither does any cited passage. 'Most of us' is a general historical estimate presented as the world's own fact without a source."
+  },
+  {
+   "answer_words": "He turned the old man's words over in his mind and found this the one safe and worthwhile way.",
+   "source_words": "But straightway a flame was kindled in my soul; and a love of the prophets, and of those men who are friends of Christ, possessed me; and whilst revolving his words in my mind, I found this philosophy alone to be safe and profitable.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: missing antecedent and dropped core. Dialogue 8. The answer never introduces the old man and leaves out the kindled flame, which the record's use_note names as the heart of the account ('kindled by an old man's words'). The reader is left with a stranger and none of Justin's turn."
+  },
+  {
+   "answer_words": "We cannot promise you a moment of sudden certainty.",
+   "source_words": "Moreover, I would wish that all, making a resolution similar to my own, do not keep themselves away from the words of the Saviour.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Dialogue 8. The question asks what the community would say to someone who cannot believe. Justin's own invitation to all is in the cited passage and could answer it. The answer gives no response to the person, only an account of transmission and of the limits of the evidence."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "item_id": "i42cc48f0479d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most lines follow alx.dw.church-failure, but the ordination details for Origen and Demetrius are not in any cited record or located passage, and 'we expected that, and we brought them back' misstates the bitter fight over the lapsed that the record describes."},
+  "contextual_integrity": {"score": 1, "reason": "'We refused the two easy exits' belongs in the record to the restoration of the lapsed, but the answer moves it into the post-Nicene coercion paragraph, where it no longer fits."},
+  "interpretive_fidelity": {"score": 1, "reason": "It frames the Demetrius-Origen break as an unmarked structural clash between bishop's and teacher's authority, which no cited source states, since what Demetrius condemned was the ordination."},
+  "answers_the_question": {"score": 2, "reason": "It names the unsettling wound in its first paragraph and stays on the question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the community's own record of its failures, assigns the post-Nicene coercion to the church rather than the empire, and keeps both Demetrius and Origen in memory."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person reflecting, with real weight ('a wound inside the household')."},
+  "honest_uncertainty": {"score": 1, "reason": "It treats 'the school' as a settled institution, though that is disputed, and smooths the lapsed controversy into something expected and easily resolved."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community, owning its failures in the first person."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized for a personal and reflective question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Nicaea', 'Caesarea' and 'ordained' come with no introduction for a general reader."}
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The hardest thing for us was not that some gave way under persecution - we expected that, and we brought them back.",
+   "source_words": "When peace came, the community fought bitterly over them. The strict party demanded they stay out. The tradition that won here brought the repentant back in, even at the deathbed, and Dionysius defended doing so.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.church-failure text and positions ('restoration of the fallen prevailed over rigorism - with real struggle'). Nothing supports 'we expected that', and 'we brought them back' erases the rigorist party and the bitter fight the record says was there. The ranking 'the hardest thing... was not' is also invented."
+  },
+  {
+   "answer_words": "Origen had been ordained in Palestine without the permission of Demetrius, who was bishop here. Demetrius condemned it. Origen left for Caesarea and never returned.",
+   "source_words": "the detail of the Demetrius-Origen rupture, which sits in alx.quote.demetrius-accused-him-bitterly",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The use_note of alx.dw.church-failure says it is not for the detail of the rupture, and that detail's record is not among those cited. The located passage (Eusebius HE VI.8, npnf201 lines 33134-33321, trimmed) is the editor's note on Origen's self-castration and contains nothing about the ordination, permission, or a move to Caesarea. The details may be historically sound, but nothing cited supports them."
+  },
+  {
+   "answer_words": "The teacher the school most prized for his seeing was sent away - by the bishop, not by pagans.",
+   "source_words": "What is well attested is the teachers and students - whether it was a formal school is disputed.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.catechetical-school plain_meaning and false_friend ('a settled historical institution'). 'The school' is presented as a settled institution. 'Most prized for his seeing' also has no support in the cited records."
+  },
+  {
+   "answer_words": "we held that the bishop governed the community's formation, and we also held that a teacher's authority rested on the wisdom everyone could see in them. When those two pulled against each other, the structure itself did not tell us which one ought to win.",
+   "source_words": "honoring the office vs telling the truth about its holders - the record does both, uncomfortably",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The tension in alx.dw.church-failure is a different one. The bishop-versus-teacher framing is assembled from the definitions of the two terms (alx.term.episkopos, alx.term.didaskalos) and is presented as the community's own experience without being marked as interpretation. No cited source says the rupture turned on this clash rather than on the ordination."
+  },
+  {
+   "answer_words": "We refused the two easy exits: we did not pretend the failure away, and we did not make the failed unforgivable.",
+   "source_words": "Where the restoring side won, we refused the two easy exits: we did not pretend the failure away, and we did not make the failed unforgivable.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure text: in the record this sentence refers to restoring the lapsed and is qualified by 'Where the restoring side won'. The answer drops the qualifier and places the sentence straight after the post-Nicene exile and condemnation, so it reads as a claim about how coercion was handled."
+  },
+  {
+   "answer_words": "After Nicaea, it got harder still.",
+   "source_words": "After Nicaea, the church itself learned to use exile and condemnation",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Accessibility: Nicaea (the council of 325) is never introduced, and an ordinary reader is given no sense of what it was or when."
+  }
+ ]
+}
