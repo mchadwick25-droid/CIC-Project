@@ -88,7 +88,7 @@ narrative_tier_justification: 'Widely Accepted. Tier 1 on the core that Pontius 
   three printings), so it corroborates a named author and does not carry the author test alone. The details
   only Pontius gives are marked as his and carry Contested confidence, or Inferential-Thin where hagiographic
   convention shapes them. The two texts differ on who tied the cloths over Cyprian''s eyes.'
-tellable_as: How two early texts tell the death of our great bishop Cyprian, and where they differ
+tellable_as: How two texts of ours tell the death of our great bishop Cyprian, and where they differ
 text: 'This is how two early texts tell the death of our great bishop Cyprian, executed on 14 September 258. One is by his deacon, Pontius, who wrote it in the form of a saint''s life. The other is the Acta Proconsularia, an early Christian compilation built around the records of his hearings. Where both texts agree, we say so plainly. We say which text tells each part.
 
 
@@ -114,34 +114,51 @@ text: 'This is how two early texts tell the death of our great bishop Cyprian, e
 
 
   Pontius adds details of his own. He says the ground was level, with trees planted thickly all around, so that it gave a fine view. People who could not see had climbed into the branches, so that even this was not lacking to him: as with Zacchaeus, he was gazed at from the trees. He writes that the executioner could barely grip the blade with the trembling fingers of his failing right hand, until the hour of glory came and strengthened the centurion''s hand with power from above. We tell that part as Pontius''s reading. Pontius calls the people blessed because they suffered with their bishop in words spoken aloud, and he says they all wished that the whole congregation might suffer together and share a like glory. The Acta calls the executioner a spiculator.'
-telling: 'Our great bishop Cyprian was put to death on 14 September, in the year 258, and two early texts tell how he died. One is a saint''s life by his deacon, Pontius, and the other is the Acta, a Christian compilation built around the records of his hearings.
+telling: >-
+  Our great bishop Cyprian was put to death on 14 September, in the year 258, and two texts of ours tell
+  how he died. One is a saint's life by his deacon, Pontius, and the other is the Acta, a Christian compilation
+  built around the records of his hearings.
 
 
-  On his last night he was held in an officer''s house, and Pontius and his other friends stayed with him. Outside, all his people kept watch before the officer''s door.
+  On his last night he was held in an officer's house, and Pontius and his other friends stayed with him.
+  Outside, all his people kept watch before the officer's door.
 
 
-  In the morning a great crowd went with him to the proconsul, whose sentence both texts give in nearly the same words. It called Cyprian a standard-bearer of the Christian sect and an enemy of the gods, who would be a warning to his own people. His blood, it said, would uphold the law, and Cyprian answered, Thanks be to God.
+  In the morning a great crowd went with him to the proconsul, whose sentence both texts give in nearly
+  the same words. It called Cyprian a standard-bearer of the Christian sect and an enemy of the gods,
+  who would be a warning to his own people. His blood, it said, would uphold the law, and Cyprian answered,
+  Thanks be to God.
 
 
-  At that, the believers kept crying out to be beheaded with him too. Pontius calls them blessed, because they shared in their bishop''s suffering by speaking out.
+  At that, the believers kept crying out to be beheaded with him too. Pontius calls them blessed, because
+  they shared in their bishop's suffering by speaking out.
 
 
-  He was led out to the field of Sextus, where, Pontius says, people climbed trees to see him, as in the story of Zacchaeus. Cyprian took off his cloak and knelt in prayer, and when the executioner came, Cyprian had his people give the man twenty-five gold pieces.
+  He was led out to the field of Sextus, where, Pontius says, people climbed trees to see him, as in the
+  story of Zacchaeus. Cyprian took off his cloak and knelt in prayer, and when the executioner came, Cyprian
+  had his people give the man twenty-five gold pieces.
 
 
-  Here our two texts differ, and we do not choose between them: Pontius says Cyprian blindfolded himself with his own hands. The Acta says he covered his eyes with his hand but could not tie the cloth strips. So the presbyter Julianus and the subdeacon Julianus tied them for him.
+  Here our two texts differ, and we do not choose between them: Pontius says Cyprian blindfolded himself
+  with his own hands. The Acta says he covered his eyes with his hand but could not tie the cloth strips.
+  So the presbyter Julianus and the subdeacon Julianus tied them for him.
 
 
-  Pontius tells the last moment his own way: the executioner''s fingers shook so that he could barely grip the sword. Then the time came for Cyprian''s glorious death, and power from above steadied the man''s hand.
+  Pontius tells the last moment his own way: the executioner's fingers shook so that he could barely grip
+  the sword. Then the time came for Cyprian's glorious death, and power from above steadied the man's
+  hand.
 
 
-  And so the blessed Cyprian suffered martyrdom.'
+  And so the blessed Cyprian suffered martyrdom.
 absent_detail: 'What cannot be told is what any one person in the crowd made of it, because no spectator
   left an account of his own. What the crowd said as a body, the Acta records: Et nos cum ipso decollemur.'
 modern_contrast: A modern listener asking "did that really happen?" deserves three things at once. Cyprian
   was executed under Valerian and Gallienus on 14 September. Two early texts agree on the core of
   how it happened. And they disagree on one detail, who tied the cloths over his eyes.
-heart: Our great bishop Cyprian was executed on 14 September, and his people kept watch and cried out to die with him. Two early texts tell his death; they agree on the core and differ on who tied the cloths over his eyes.
+heart: >-
+  Our great bishop Cyprian was executed on 14 September, and his people kept watch and cried out to die
+  with him. Two texts of ours tell his death; they agree on the core and differ on who tied the cloths
+  over his eyes.
 events:
 - line: Cyprian was executed on 14 September 258.
   rests_on: executed on 14 September 258
@@ -170,19 +187,23 @@ events:
 - line: So, the Acta says, the blessed Cyprian suffered martyrdom.
   rests_on: So the blessed Cyprian suffered martyrdom.
   essential: true
-telling_short: 'Two early texts tell how our great bishop Cyprian was put to death on 14 September: a life by his deacon Pontius, and the Acta.
+telling_short: >-
+  Two texts of ours tell how our great bishop Cyprian was put to death on 14 September: a life by his
+  deacon Pontius, and the Acta.
 
 
   On his last night all his people kept watch at the door of the house where he was held.
 
 
-  Sentenced as an enemy of the gods, Cyprian said, Thanks be to God, and the believers cried out to be beheaded with him.
+  Sentenced as an enemy of the gods, Cyprian said, Thanks be to God, and the believers cried out to be
+  beheaded with him.
 
 
-  The texts differ on the cloth over his eyes: Pontius says he bound it himself, while in the Acta two clergy named Julianus tied it.
+  The texts differ on the cloth over his eyes: Pontius says he bound it himself, while in the Acta two
+  clergy named Julianus tied it.
 
 
-  And so the blessed Cyprian suffered martyrdom.'
+  And so the blessed Cyprian suffered martyrdom.
 telling_medium: 'Our great bishop Cyprian was executed on 14 September. His deacon Pontius told it in a saint''s life, and the Acta, built on his hearing records, tells it too.
 
 
@@ -202,42 +223,69 @@ telling_medium: 'Our great bishop Cyprian was executed on 14 September. His deac
 
 
   And so the blessed Cyprian suffered martyrdom.'
-telling_long: 'Our great bishop Cyprian was put to death on 14 September, in the year 258, and two early texts tell how he died. One is a saint''s life by his deacon, Pontius, who was with him on his last night. The other is the Acta, a Christian compilation built around the records of his hearings.
+telling_long: >-
+  Our great bishop Cyprian was put to death on 14 September, in the year 258, and two texts of ours tell
+  how he died. One is a saint's life by his deacon, Pontius, who was with him on his last night. The other
+  is the Acta, a Christian compilation built around the records of his hearings.
 
 
-  The proconsul sent an officer with soldiers to take Cyprian at his gardens, but the hearing was put off until the next day. So Cyprian spent one night under guard in the officer''s house, and his friends stayed with him as usual, with Pontius among them.
+  The proconsul sent an officer with soldiers to take Cyprian at his gardens, but the hearing was put
+  off until the next day. So Cyprian spent one night under guard in the officer's house, and his friends
+  stayed with him as usual, with Pontius among them.
 
 
-  Outside, all his people kept watch before the officer''s door, because they wanted nothing done in the night without their knowing. When Cyprian learned that all the believers were out in the street, he had the young women guarded.
+  Outside, all his people kept watch before the officer's door, because they wanted nothing done in the
+  night without their knowing. When Cyprian learned that all the believers were out in the street, he
+  had the young women guarded.
 
 
-  The next day dawned bright and clear, and as Cyprian came out of the house, a crowd closed in around him on every side. A great crowd also gathered at the place of Sextus, as the proconsul Galerius Maximus had ordered.
+  The next day dawned bright and clear, and as Cyprian came out of the house, a crowd closed in around
+  him on every side. A great crowd also gathered at the place of Sextus, as the proconsul Galerius Maximus
+  had ordered.
 
 
-  At the court the proconsul had not yet come out, so Cyprian sat down to wait. He was soaked with sweat after the long journey, and an officer who had once been a Christian offered him dry clothes. Cyprian replied that there was no point easing a discomfort that would probably be gone that day.
+  At the court the proconsul had not yet come out, so Cyprian sat down to wait. He was soaked with sweat
+  after the long journey, and an officer who had once been a Christian offered him dry clothes. Cyprian
+  replied that there was no point easing a discomfort that would probably be gone that day.
 
 
-  He was brought in and asked if he was Thascius Cyprian, and he said he was. In the Acta, the proconsul told him the emperors had ordered him to worship the gods, but Cyprian said he would not. When he was told to think of his own good, he said the matter was so clearly just that there was nothing to decide.
+  He was brought in and asked if he was Thascius Cyprian, and he said he was. In the Acta, the proconsul
+  told him the emperors had ordered him to worship the gods, but Cyprian said he would not. When he was
+  told to think of his own good, he said the matter was so clearly just that there was nothing to decide.
 
 
-  Both texts give the sentence in nearly the same words. The proconsul spoke with his council, then named Cyprian a standard-bearer of the Christian sect and an enemy of the gods. He would be a warning to his own people, and his blood would uphold the law. The proconsul read from a tablet that Thascius Cyprian must die by the sword, and Cyprian said, Thanks be to God.
+  Both texts give the sentence in nearly the same words. The proconsul spoke with his council, then named
+  Cyprian a standard-bearer of the Christian sect and an enemy of the gods. He would be a warning to his
+  own people, and his blood would uphold the law. The proconsul read from a tablet that Thascius Cyprian
+  must die by the sword, and Cyprian said, Thanks be to God.
 
 
-  At that, the crowd of believers kept crying out to be beheaded with him too. An uproar rose, and a great crowd followed him. Pontius calls these people blessed, because they shared in their bishop''s suffering by speaking out.
+  At that, the crowd of believers kept crying out to be beheaded with him too. An uproar rose, and a great
+  crowd followed him. Pontius calls these people blessed, because they shared in their bishop's suffering
+  by speaking out.
 
 
-  He was led out to the field of Sextus, where the ground was level, with trees planted thickly all around. People at the back could not see, so they climbed into the branches. Pontius says Cyprian was watched from the trees, as in the story of Zacchaeus.
+  He was led out to the field of Sextus, where the ground was level, with trees planted thickly all around.
+  People at the back could not see, so they climbed into the branches. Pontius says Cyprian was watched
+  from the trees, as in the story of Zacchaeus.
 
 
-  In the Acta, Cyprian took off his cloak, knelt, and bowed down in prayer to the Lord. He gave his tunic to the deacons and stood in his linen garment, waiting for the executioner. When the executioner came, Cyprian had his people give the man twenty-five gold pieces. The believers laid linen cloths and hand towels in front of Cyprian.
+  In the Acta, Cyprian took off his cloak, knelt, and bowed down in prayer to the Lord. He gave his tunic
+  to the deacons and stood in his linen garment, waiting for the executioner. When the executioner came,
+  Cyprian had his people give the man twenty-five gold pieces. The believers laid linen cloths and hand
+  towels in front of Cyprian.
 
 
-  Here our two texts differ, and we do not choose between them: Pontius says Cyprian blindfolded himself with his own hands. The Acta says he covered his eyes with his hand but could not tie the cloth strips himself. So the presbyter Julianus and the subdeacon Julianus tied them for him.
+  Here our two texts differ, and we do not choose between them: Pontius says Cyprian blindfolded himself
+  with his own hands. The Acta says he covered his eyes with his hand but could not tie the cloth strips
+  himself. So the presbyter Julianus and the subdeacon Julianus tied them for him.
 
 
-  Pontius tells the last moment his own way. Cyprian tried to hurry the slow executioner, whose fingers shook so that he could barely grip the sword. Then the time came for Cyprian''s glorious death, and power from above steadied the man''s hand.
+  Pontius tells the last moment his own way. Cyprian tried to hurry the slow executioner, whose fingers
+  shook so that he could barely grip the sword. Then the time came for Cyprian's glorious death, and power
+  from above steadied the man's hand.
 
 
-  And so the blessed Cyprian suffered martyrdom.'
+  And so the blessed Cyprian suffered martyrdom.
 ---
 Derived from Story-Chunks/lpcstory006_the-death-of-cyprian.md, recast into first-person register. Quotations from Pontius are in cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 28160-28303, and the English renderings of the Acta are this build's own.

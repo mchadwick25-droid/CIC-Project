@@ -28,13 +28,8 @@ relations:
 name: The Illegal-to-Established Shift in the Office's Political Capacity
 kind: ongoing
 description: >-
-  Between the two phases, the bishop's office changed its legal position. At first it had no legal
-  standing at all. Later it could ask the state to act against a rival communion.
-
-
-  The outside change itself is documented. One element is contested: not whether the shift happened,
-  but whether its consequence belongs among the world's inner forces or its outside pressures. Placing
-  it as an inner force follows a judgment we made earlier, not a settled finding.
+  Between the two phases, the bishop's office changed its legal position. At first it had no legal standing
+  at all. Later it could ask the state to act against a rival communion.
 
 
   The shift is the old condition of illegality turned upside down, the same fact appearing at both ends
@@ -43,11 +38,8 @@ description: >-
   could be asked, and eventually were.
 
 
-  We considered whether the shift itself was one of this world's own central concerns. It is not,
-  because nothing in this world actually organizes itself around the shift. It changes the tools a
-  bishop has, not what a bishop is. A separate look from the ethical and legal side reached the same
-  conclusion. So it is kept as a real force, with an impact deliberately limited in proportion to its
-  weight. A rival communion, the Donatist church, is what made the new state power worth using.
+  It changes the tools a bishop has, not what a bishop is. A rival communion, the Donatist church, is
+  what made the new state power worth using.
 manifestations:
 - Cyprian never asking the magistrate for anything, set against Augustine's later recourse to state action
   against the Donatist schism a century and a half afterward

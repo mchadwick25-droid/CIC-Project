@@ -66,17 +66,19 @@ relations:
 - type: associated-with
   target: lpc.quote.they-went-out-from-us-but-were-not-of-us
 name: Collegial Communion Preserved Despite Disagreement
-description: 'Few things mattered more to this world than staying in communion despite real disagreement.
-  Bishops here disagree, sometimes sharply. But they work to keep communion rather than break it and build
-  a rival hierarchy.
+description: >-
+  Few things mattered more to us than staying in communion despite real disagreement. Our bishops disagree,
+  sometimes sharply. But they work to keep communion rather than break it and build a rival hierarchy.
 
 
-  The pattern recurs across both phases. Cyprian''s preface to the Council of 256 states it directly: no bishop sets himself up as a bishop of bishops, and each bishop has his own right of judgment. Augustine''s On Baptism argues at length against Cyprian''s own ruling on rebaptism.
-  Yet it never treats him as outside communion. Letter 185 takes the same tone with the Donatist split:
-  a pastor''s tone, meant to correct.
+  The pattern recurs across both phases. Cyprian's preface to the Council of 256 states it directly: no
+  bishop sets himself up as a bishop of bishops, and each bishop has his own right of judgment. Augustine's
+  On Baptism argues at length against Cyprian's own ruling on rebaptism. Yet it never treats him as outside
+  communion. Letter 185 takes the same tone with the Donatist split: a pastor's tone, meant to correct.
+  That these are one concern across both bishops, and not two separate facts, is our own reading of their
+  words.
 
 
-  Our own case for this world''s coherence across the century between its two bishops rests on this concern.
   A bishop who disagrees has two paths. He can work to keep communion, or he can break it and set up a
   parallel hierarchy. Both bishops take the first path. Over rebaptism, the sharpest dispute between them,
   neither breaks fellowship with a fellow bishop. The fight over grace went another way. African councils
@@ -84,23 +86,16 @@ description: 'Few things mattered more to this world than staying in communion d
   among bishops in communion. It does not reach teaching a council judged heresy.
 
 
-  This explains why Augustine''s long, respectful argument with a bishop he disputes reads as a son arguing
-  with a father, not a rejection. It also explains where this world draws its line against Donatism. The
-  pattern shows in both phases, in how both bishops act, not just in a shared word. It supports four other
-  concerns: the pastor''s office, the discipline of penance, the weight of councils, and whether a sacrament
-  is valid. That last question is where it is tested hardest.
-
-
-  The confidence split is named, not resolved. The facts beneath it are well attested. The 256 preface''s
-  own words and On Baptism''s long argument are directly quoted and checked. But to read them as one concern
-  across both phases, not two separate facts, is our own reading. That reading stands at Widely Accepted.
-  The record carries this more cautious rating rather than hide the split.
+  This explains why Augustine's long, respectful argument with a bishop he disputes reads as a son arguing
+  with a father, not a rejection. It also explains where we draw our line against Donatism. It supports
+  four other concerns: the pastor's office, the discipline of penance, the weight of councils, and whether
+  a sacrament is valid. That last question is where it is tested hardest.
 
 
   Every force linked to this concern tested it rather than created it. The organized church at Carthage
   gave it colleagues who could meet and who already disagreed. The Donatist schism tested it at its hardest
-  edge. Augustine''s reading of Cyprian''s council acts tested it across the century gap. This world''s own
-  bishops kept it each time. It is this world''s own way of adapting, tested three times from three directions.'
+  edge. Augustine's reading of Cyprian's council acts tested it across the century between the two bishops.
+  Our bishops kept it each time.
 manifestations:
 - 'Cyprian''s preface to the Council of 256: "neither does any of us set himself up as a bishop of bishops...
   every bishop... has his own proper right of judgment"'

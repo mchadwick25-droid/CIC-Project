@@ -5,6 +5,7 @@ record_type: quote
 schema_version: 2
 status: ready
 register: emic
+voice: analytic
 canon_cells:
 - F5-I
 use_note:

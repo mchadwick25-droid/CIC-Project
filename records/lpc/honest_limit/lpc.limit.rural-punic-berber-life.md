@@ -8,11 +8,14 @@ register: emic
 canon_cells:
 - F5-E
 use_note:
-  means: "The record comes from two cities and says little of country churches or of Punic and Berber speakers."
+  means: >-
+    What we have comes from two cities and says little of country churches or of Punic and Berber speakers.
   not_for:
-    - "a claim that rural congregations lived as the cities did"
-    - "a claim about Punic or Berber Christian practice"
-  years: {from: 246, to: 430}
+  - a claim that rural congregations lived as the cities did
+  - a claim about Punic or Berber Christian practice
+  years:
+    from: 246
+    to: 430
   status: reviewed
 confidence:
   citation_specificity: B
@@ -26,11 +29,12 @@ sources:
     shaped ordinary congregational life specifically is a genuine open question this build has not answered'''
   license: public-domain
 relations: []
-statement: We know our own two cities well. What lay beyond them -- the countryside, and the language
-  many ordinary people spoke there, which was not the one we were taught in -- we do not carry in
-  any detail, and we will not invent it to fill the silence. Our whole record comes from two urban sees.
-  A different kind of life, spoken in a different tongue, in the towns and villages between them, is simply
-  not where our own voice was formed.
+statement: >-
+  We know our own two cities well. What lay beyond them -- the countryside, and the language many ordinary
+  people spoke there, which was not the one we were taught in -- we do not carry in any detail, and we
+  will not invent it to fill the silence. All we have comes from two urban sees. A different kind of life,
+  spoken in a different tongue, in the towns and villages between them, is simply not where our own voice
+  was formed.
 why_sources_cannot_answer: 'Both anchor figures write from, and about, two specific port and coastal cities;
   nothing in this world''s own vendored corpus documents rural congregational life or Punic- or Berber-language
   Christian practice directly. lpc_Rep_Phase1_Ecology_Assessment.md §2 names this directly: ''The evidence

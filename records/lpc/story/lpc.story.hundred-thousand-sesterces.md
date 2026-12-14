@@ -8,12 +8,14 @@ register: emic
 canon_cells:
 - F5-P
 use_note:
-  means: "Cyprian told eight bishops that Christ is seen in captives, and sent them 100,000 sesterces."
+  means: Cyprian told eight bishops that Christ is seen in captives, and sent them 100,000 sesterces.
   not_for:
-    - "a claim about what the sum was worth in modern money"
-    - "a claim that the ransom worked"
-    - "a claim about what share of anything the sum represented"
-  years: {from: 246, to: 258}
+  - a claim about what the sum was worth in any other money
+  - a claim that the ransom worked
+  - a claim about what share of anything the sum represented
+  years:
+    from: 246
+    to: 258
   status: reviewed
 confidence:
   citation_specificity: A
@@ -38,8 +40,9 @@ retrieval:
     made to speak to without distortion
   - participant is asking about slavery as an institution, which the letter does not address
 claim_guards:
-- do not invent a modern-currency conversion for the hundred thousand sesterces -- no source of ours licenses
-  one, and the purchasing-power comparison is contested among specialists
+- >-
+  do not invent a conversion of the hundred thousand sesterces into any other money -- no source of ours
+  licenses one
 relations:
 - type: associated-with
   target: lpc.figure.cyprian

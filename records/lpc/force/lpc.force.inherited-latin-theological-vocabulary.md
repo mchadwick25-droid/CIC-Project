@@ -27,23 +27,20 @@ relations:
 name: The Inherited Latin Theological Vocabulary
 kind: initiating
 description: >-
-  Before this world begins, North African Latin Christianity already had a vigorous local literary
-  culture, along with a Latin theological vocabulary that Tertullian is credited with forging. This
-  is widely accepted.
+  Before our years begin, North African Latin Christianity already had a lively local literary culture.
+  It had a Latin theological vocabulary too, already at work in Tertullian's writings at Carthage.
 
 
-  The words were already to hand. What had to be argued could be argued in Latin, the church's own
-  language of preaching. Latin was not every hearer's tongue, though. For one country town, Augustine
-  looked for a bishop who knew Punic.
+  The words were already to hand. What had to be argued could be argued in Latin, the church's own language
+  of preaching. But Latin was not every hearer's tongue. For one country town, Augustine looked for a
+  bishop who knew Punic.
 
 
-  This made preaching and catechesis possible as the main way of forming people, since that depends on
-  a theological language able to carry the content.
+  This made preaching and teaching possible as the main way of forming people. That work needs a language
+  able to carry the content.
 
 
-  The force is treated briefly, in proportion to its weight. It is real and enabling. But it is not
-  contested and not tied to one phase. It does not shape what the world's central concerns say, only the
-  medium they are said in. No link to any other force is named for it.
+  The vocabulary does not shape what we hold. It shapes only how we say it.
 manifestations:
 - the Latin theological vocabulary Tertullian is credited with forging, already available to this world's
   bishops without needing to be invented

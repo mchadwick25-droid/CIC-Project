@@ -8,13 +8,17 @@ register: emic
 canon_cells:
 - F4-T
 use_note:
-  means: "Cyprian wrote that the baptized are prepared by divine regeneration to be born of both sacraments, citing John 3:5."
+  means: >-
+    Cyprian wrote that the baptized are prepared by divine regeneration to be born of both sacraments,
+    citing John 3:5.
   not_for:
-    - "a claim that Cyprian says what the two sacraments of the birth are"
-    - "a claim that Augustine and Cyprian disagreed about whether baptism is a new birth"
-    - "a claim about what a baptized infant or a catechumen understood by the birth"
-    - "a claim that either bishop used the modern phrase born again as a slogan"
-  years: {from: 246, to: 258}
+  - a claim that Cyprian says what the two sacraments of the birth are
+  - a claim that Augustine and Cyprian disagreed about whether baptism is a new birth
+  - a claim about what a baptized infant or a catechumen understood by the birth
+  - a claim that either bishop used the phrase born again as a slogan
+  years:
+    from: 246
+    to: 258
   status: reviewed
 confidence:
   citation_specificity: A

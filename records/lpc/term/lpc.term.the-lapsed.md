@@ -27,12 +27,16 @@ relations:
 - type: associated-with
   target: lpc.term.the-flock
 use_note:
-  means: "The lapsed were church members who gave way, by sacrifice or by a bought certificate, and then asked to return."
+  means: >-
+    The lapsed were church members who gave way, by sacrifice or by a bought certificate, and then asked
+    to return.
   not_for:
-    - "a claim that they drifted away gradually, as a modern believer might"
-    - "a claim that a lapsed believer's own account survives"
-    - "a claim that their standing was a private matter with no public consequence"
-  years: {from: 246, to: 258}
+  - a claim that they drifted away gradually
+  - a claim that a lapsed believer's own account survives
+  - a claim that their standing was a private matter with no public consequence
+  years:
+    from: 246
+    to: 258
   status: reviewed
 confidence:
   citation_specificity: B

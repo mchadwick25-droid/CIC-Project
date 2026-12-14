@@ -21,13 +21,17 @@ relations:
 - type: associated-with
   target: lpc.term.the-lapsed
 use_note:
-  means: "In Augustine's teaching, grace means that no effort of ours is enough alone, and any good we do was given to us first."
+  means: >-
+    In Augustine's teaching, grace means that no effort of ours is enough alone, and any good we do was
+    given to us first.
   not_for:
-    - "a claim that it means general benevolence or grace under pressure"
-    - "a claim that Pelagius himself held the position Augustine reports"
-    - "a claim that Cyprian taught it as an organizing concern"
-    - "a claim that it settles the Catholic and Protestant disagreements over grace"
-  years: {from: 391, to: 430}
+  - a claim that it means general benevolence or grace under pressure
+  - a claim that Pelagius himself held the position Augustine reports
+  - a claim that Cyprian taught it as an organizing concern
+  - a claim that it settles any disagreement about grace
+  years:
+    from: 391
+    to: 430
   status: reviewed
 confidence:
   citation_specificity: B

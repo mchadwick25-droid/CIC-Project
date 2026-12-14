@@ -43,28 +43,28 @@ name: Augustine's Engagement with Cyprian's Conciliar Acts
 kind: ongoing
 description: >-
   Augustine read the ruling on rebaptism made by Cyprian's council of 256, and argued at length that it
-  was wrong. He did this in On Baptism, Against the Donatists. The engagement is documented.
+  was wrong. He did this in On Baptism, Against the Donatists.
 
 
-  From inside this world, Cyprian was a predecessor who belonged to them. They did not disown him, and yet he
-  had decided this question wrongly. Augustine gave the principle that let him say so: even among plenary councils, the earlier are often corrected by the later.
+  From inside our church, Cyprian was a predecessor who belonged to us. We did not disown him, and yet
+  he had decided this question wrongly. Augustine gave the principle that let him say so: even among plenary
+  councils, the earlier are often corrected by the later.
 
 
-  No other force carries as much of the world's formation logic across the 133 years between the two
-  phases, which this build has assessed as a silence in the world's pastoral voice (Contested). It is also the only one in which this world itself reads and answers Cyprian's council acts. The crossing happens
-  through texts, not through a line of living successors. It happens more than once. Possidius quotes
-  Cyprian's De Mortalitate. Augustine also cites Cyprian on grace against the Pelagians.
+  No other force carries as much of our formation across the 133 years between the two bishops. From those
+  years we have read no pastoral voice of our own. This is also the one force in which we ourselves read
+  and answer Cyprian's council acts. The crossing happens through texts, not through a line of living
+  successors. It happens more than once: Augustine also cites Cyprian on grace against the Pelagians.
 
 
-  This engagement produces the second of the world's two accounts of what councils can decide:
-  Augustine's view that later councils correct earlier ones. It tests, across the long gap, whether
-  communion can hold despite disagreement. It also reopens the question of whether sacraments are valid
-  outside the church's boundary.
+  This engagement produces the second of our two accounts of what councils can decide: Augustine's view
+  that a council which follows can correct an earlier one. It tests, across the long gap, whether communion
+  can hold despite disagreement. It also reopens the question of whether sacraments are valid outside
+  the church's boundary.
 
 
-  The Donatists prompted it by citing Cyprian for themselves, so the prompt came from outside. But the
-  reading, the argument, and the conclusion were this world's own acts. The outside prompt decided only
-  the timing. For that reason it counts as an internal force.
+  The Donatists prompted it by citing Cyprian for themselves, so the push came from outside. But the reading,
+  the argument, and the conclusion were our own acts. The outside push decided only the timing.
 
 
   It also depended on an earlier condition. Cyprian's councils met and left written acts, and those acts

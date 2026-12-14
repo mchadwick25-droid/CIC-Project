@@ -63,46 +63,46 @@ relations:
   target: lpc.quote.the-word-is-added-to-the-element
 name: Sacramental and Ordination Validity Across the Boundary of the Church
 description: >-
-  Few questions mattered more to this world than this one. Is a baptism or an ordination given
-  outside the church's boundary valid? The two bishops answer it in opposite ways.
+  Few questions mattered more to this world than this one. Is a baptism or an ordination given outside
+  the church's boundary valid? The two bishops answer it in opposite ways.
 
 
-  It comes up again and again. Cyprian's letters on rebaptism raise it, and so does the ruling of the Council of 256. Augustine's On Baptism argues it through seven books. Unlike conciliar
-  authority, it is not thin. Two separate bishops argue it at length, more than a century apart.
+  It comes up again and again. Cyprian's letters on rebaptism raise it, and so does the ruling of the
+  Council of 256. Augustine's On Baptism argues it through seven books. Unlike conciliar authority, it
+  is not thin. Two separate bishops argue it at length, more than a century apart.
 
 
-  Other concerns in this world lean on it. Collegial communion is tested hardest here, because the
-  two bishops reach opposite answers and still stay in communion. The confessor tension is a close
-  cousin of it: it asks who may grant standing in the church.
+  Other concerns in this world lean on it. Collegial communion is tested hardest here, because the two
+  bishops reach opposite answers and still stay in communion. The confessor tension is a close cousin
+  of it: it asks who may grant standing in the church.
 
 
-  It shapes practice directly. Cyprian's demand for rebaptism is a working pastoral rule.
-  Augustine's opposite ruling decides whether Donatist clergy come back in their own orders or are
-  ordained again. It explains the whole dispute between Stephen and Cyprian. Augustine wrote a whole
-  treatise on it. It also explains why the Donatists could cite Cyprian himself for their rebaptism.
+  It shapes practice directly. Cyprian's demand for rebaptism is a working pastoral rule. Augustine's
+  opposite ruling decides whether Donatist clergy come back in their own orders or are ordained again.
+  It explains the whole dispute between Stephen and Cyprian. Augustine wrote a whole treatise on it. It
+  also explains why the Donatists could cite Cyprian himself for their rebaptism.
 
 
-  The question lasts across both phases, even as the answer changes. That in itself shows how much
-  it mattered. It strengthens pastoral office, penitential discipline, collegial communion, and
-  conciliar authority.
+  The question lasts across both phases, even as the answer changes. That in itself shows how much it
+  mattered. It strengthens pastoral office, penitential discipline, collegial communion, and conciliar
+  authority.
 
 
-  Both sides are well grounded. Each is quoted and checked: On Baptism I.1.2, the 256 preface, and
-  Book III, chapter 2. Neither side runs short of evidence.
+  Both sides are well grounded in our writings: On Baptism I.1.2, the 256 preface, and Book III, chapter
+  2. Neither side runs short of evidence.
 
 
-  The Donatist schism, a steady push from outside, makes the question urgent for the church as a
-  whole, not just for single converts. Augustine's reading of Cyprian's council acts reopens it
-  across the century gap. It also ties to the recurring contest over the failed member, because
-  Cyprian reasons about both questions in the same way.
+  The Donatist schism, a steady push from outside, makes the question urgent for the church as a whole,
+  not just for single converts. Augustine's reading of Cyprian's council acts reopens it across the century
+  gap. It also ties to the recurring contest over the failed member, because Cyprian reasons about both
+  questions in the same way.
 
 
-  That last link runs one way only. In the first phase, the discipline of penance strengthens this
-  concern, since both ask about the boundary and about coming back. But penance relates to grace and
-  human incapacity in a different way: that later concern reshapes it rather than carrying it on. So
-  this record's tie to the contest over the failed member is its own, and it belongs to the first
-  phase. It does not rest on the later family likeness, which runs toward grace and human incapacity
-  instead.
+  That last link runs one way only. In the first phase, the discipline of penance strengthens this concern,
+  since both ask about the boundary and about coming back. But penance relates to grace and human incapacity
+  in a different way: that later concern reshapes it rather than carrying it on. So the tie between this
+  question and the contest over the failed member is its own, and it belongs to the first phase. It does
+  not rest on the later family likeness, which runs toward grace and human incapacity instead.
 manifestations:
 - the Council of 256's ruling on rebaptism
 - On Baptism, Against the Donatists in full, argued at book length (citing I.1.2 and Book III, chapter
