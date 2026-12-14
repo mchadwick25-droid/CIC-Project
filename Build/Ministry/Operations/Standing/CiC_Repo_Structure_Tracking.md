@@ -1053,3 +1053,9 @@ Mark's to change.
 **Action.** The root `README.md` map changed first: a line under the four kinds names `LICENSE`. Then `LICENSE` itself, stating the terms the published license policy (`cft-website/license.html`, sections 2, 7, 8 and 10) already sets: software, methods and the Archive's construction all rights reserved; data, writing and recordings as that policy allows; vendored old texts keep their own status; names and marks for truthful credit only.
 
 **Noted, not touched.** Three screenshots (`shot-desktop.png`, `shot-ipad.png`, `shot-phone.png`) are tracked at the root, which the map does not allow. They are not this thread's; flagged for whoever added them.
+
+## 2026-12-11 — The Church Family Tree's retired homes go to the archive
+
+**Context.** Mark: "Can we clean up and get organized", and "Yes" to the folder plan (Church Family Tree Decision-Log, "The folder's retired homes go to the archive", 2026-12-11).
+
+**Action.** `Build/Ministry/Features/Church-Family-Tree/Kit-3/`, `Brief-Engine/`, `Stage-Two-Kit/` and `Launch-Prompts/` moved to `Archive/Church-Family-Tree-Retired-Homes-2026-12-11/`, and their old paths were added to `tools/retired_paths.txt`. The root `README.md` map is unchanged: it does not list folders inside `Build/Ministry/Features/`.

@@ -113,6 +113,12 @@ def source_faults(path: Path) -> tuple[list[str], set[int]]:
     return lines, bars(head.get("bars", "")) if lines else set()
 
 
+def stops(folder: Path, names: tuple[str, ...]) -> list[str]:
+    """Each report's stops: a scene the plan sent to the card that a check holds must come back (Bar.md, How findings are given)."""
+    return [f"{name}: stops {header(folder / name)['stops']}, for Mark" for name in names
+            if (folder / name).exists() and header(folder / name).get("stops", "0") != "0"]
+
+
 def report_faults(folder: Path, names: tuple[str, ...]) -> tuple[list[str], set[int]]:
     lines: list[str] = []
     cited: set[int] = set()
@@ -171,6 +177,9 @@ def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
         alarms = beside_seats(alarms, reports)
         lines += seat_lines + broken
         lists = sum(1 for line in seat_lines if line.endswith("hears a list (bar 14)"))
+        held = stops(folder, SOURCE_REPORTS)
+        if held:
+            return "MARK", held + lines + alarms
         if not lines:
             return "PASS", alarms
         return ("MARK" if 26 in seat_bars or lists >= SEVERAL else "MEND"), lines + alarms
@@ -181,12 +190,15 @@ def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
         lines = report_faults(folder, ("Outside-Check.md",))[0] if answered else []
     else:
         lines, _ = report_faults(folder, ("Recheck.md",))
+    held = stops(folder, ("Recheck.md", "Outside-Check.md"))
     broken, alarms = script_faults(folder)
     alarms = beside_seats(alarms, latest_hearing(folder))
     lines += broken
     if stage == "outside":
-        return ("MARK" if lines else "PASS"), lines + alarms
+        return ("MARK" if lines or held else "PASS"), held + lines + alarms
     seats = seat_faults(needed(folder, "recheck", objectors(folder)))[0]
+    if held:
+        return "MARK", held + seats + lines + alarms
     if seats:
         return "MARK", seats + lines + alarms
     return ("OPEN" if lines else "PASS"), lines + alarms

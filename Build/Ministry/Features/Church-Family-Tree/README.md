@@ -1,25 +1,35 @@
 # Church Family Tree — workstream
 
-**What this is:** the Church Family Tree as Faithways Studio's second product, on its own
-domain, `https://www.churchfamilytree.com`. It stands alone, and it opens a second door into
-Church in Conversation for every world that is open to the public.
+**What this is:** the Church Family Tree, Faithways Studio's second product, on its own domain, `https://www.churchfamilytree.com`. It is a narrated tree of Christian traditions, people, councils and stories, and it opens a second door into Church in Conversation for every world that is open to the public. The site deploys from `main`.
 
-**Status (2026-11-15):** live at churchfamilytree.com, which deploys from `main`. Eras 1 to 10
-have their traditions and stories. Eras 1 to 4 have Who profiles, and eras 1 to 3 have major
-councils. The first milestone is eras 1 to 7 complete for public release (Mark, 2026-11-15). The
-work runs in three threads under one coordinator: live fixes, the Library, and writing. The Who
-writing standard is being re-set from Mark's rulings of 2026-11-15 (`Decision-Log.md`). No new
-Who or council text is written until he approves it.
+## Start here
 
-## What is in this folder
-
-- **`Decision-Log.md`** — every ruling, with its reasoning. Start here.
+- **`Decision-Log.md`** — every ruling, with Mark's words and the reasoning.
 - **`Open-Gaps.md`** — known gaps and open items, numbered and append-only.
-- **`Engine/`** — how every narrated brief is made and checked, from the design Mark signed on 2026-12-04. Start with its `README.md`. In its first trial; no brief has run on it.
-- **`Brief-Kit/`, `Stage-Two-Kit/`, `Kit-3/`, `Brief-Engine/`** — the four earlier homes of the brief rules. Untouched until the engine's trial passes, then archived together. The Brief Kit governs any fix to a live text until then.
+- **`PM-Status.md`** — where the work stands now, kept by the project manager.
+- **`Build-Plan.md`** — the chunks of work, in order, and their state.
+
+## How briefs are made
+
+- **`Engine/`** — the one brief engine, from the design Mark converged on 2026-12-04. Every new brief, story and card runs on it. Start with its `README.md`.
+- **`Brief-Kit/`** — the earlier kit. It still governs any fix to a live text written under it, and `CLAUDE.md` names it for the tree's texts.
 - **`Lessons.md`** — the engine's running list of findings, ruled on by batch.
-- **`Launch-Prompts/CFT_Build_Launch_2026-11-06.md`** — the prompt that starts the build
-  thread, with the build steps in order.
+
+## The work
+
+| folder or file | what it holds |
+|---|---|
+| `Tradition-Briefs/` | Research, plans, checks and records behind each tradition brief, and its stories |
+| `Who-Profiles/`, `Council-Profiles/` | The people and council profiles, and the bar they are written to |
+| `World-Narration/` | The narrator texts for the 11 built worlds, rewritten into the tree's voice |
+| `Briefs/` | The Scattered Households brief's earlier research and records |
+| `Short-Descriptions/` | The built worlds' short descriptions, 2026-11-26 |
+| `Story-Ledger.md` | Which stories are on the tree, and where each stands |
+| `Earlier-Approved.yaml` | Stories Mark approved before the Brief Kit whose text has not reached the census |
+| `Further-Support.md` | What a brief's research found that the brief does not carry, for Mark to develop or not |
+| `Screenshots/`, `Voice-Research/` | Screenshots and voice notes kept as record |
+
+The retired homes of the brief rules (Kit 3, the first brief engine, the Stage Two Kit) and the November launch prompts are in `Archive/Church-Family-Tree-Retired-Homes-2026-12-11/`.
 
 ## Where the tree's parts live
 

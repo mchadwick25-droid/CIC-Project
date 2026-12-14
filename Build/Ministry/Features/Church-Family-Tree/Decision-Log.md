@@ -8848,3 +8848,93 @@ Applied word for word by a Haiku hand in the card and the census line, under `En
 **Mark:** on which years win for the Latin apologists' map entry, after release found the entry is also the built world `latap`, whose record sets its window at 197 to 320 and syncs it to the census: "World's 197 to 320 (Recommended)".
 
 The census start and end go back to 197 and 320 by `python -m engine.m6.cli sync`; the 200 and 317 of 2026-12-09 no longer apply to this entry. Arnobius's people year stays 300.
+
+## 2026-12-10 — The writers and literature briefs recorded
+
+**Mark:** on 35,863 characters (Greek apologists 8,972; Latin apologists 8,896; Tertullian's voice 8,969; the apocrypha 9,026; Daniel, the approved settings, one attempt each, each run capped at 25,000): "Approve record all four". On main the count was 35,862: "travellers" became "travelers" in Tertullian's voice after the dry-run.
+
+Then, because the census lists Tertullian's voice as a person, and a person records in Alice's approved person settings (`Brief-Kit/Recording_Settings.md`): "Alice, as a person (Recommended)".
+
+Each passed on its first attempt, every minute within the voice check. Credits: Greek 4,350; Latin 4,313; the apocrypha 4,376; Tertullian 4,348 (17,387 in all). Read-back by local speech-to-text found no missing or added word. A second, closer pass heard "informers", "twenty-four percent" and "Tertullian complains" as written. What remains are sound-alikes (pardon/pardoned, wholly/holy, threw/through, describe/described, a/the) and British and American spellings of the same word.
+
+## 2026-12-10 — The Easter quarrel is a story of its own
+
+**Mark:** on where the quarrel over the Easter fast under Victor goes (the Scattered Households handover lists it as "waiting list (a story brief), or polycrates-of-ephesus and irenaeus-of-lyon as now"): "I think the easter is its own story that can be mentioned in person briefs but it should be told focused as a story too".
+
+The quarrel gets its own story brief. The portraits of Polycrates, Irenaeus and Polycarp may name it and tell what it did to them, without retelling it (change order M29, below).
+
+## 2026-12-10 — Brief engine change order M29: portrait or story
+
+**Mark's words.** Reached by discussion (divergent, then converged): "It's ok to have multiple perspectives of a event."; "I think in a profile we can reference a story and not retell it, just how it impacted the person, it's one event in a larger profile."; "If it's a single person event like the death of polycarp that is His story, so it stays in the profile and told well"; "A story is told to the impact of the event. Profile is impact with regards to the person"; "Yes but polycarp impact in the church"; "For story we can include examples, like example of faithfulness that shaped how people understood"; "Only if originals sources call it out, otherwise we read it as they did"; "We may classify it for search but not told"; "Yrs". On the wording: "This is how to select what is prrofile and story, it should impact the brief engine"; "Yes, but we still need to monitor quality impact". On the page limits: "1".
+
+**What changed.**
+- New page `Engine/kinds/home.md`, "Portrait or story": every happening has one home, chosen by whose happening it is. A happening that is one person's alone, such as Polycarp's death, is told in full in that person's portrait. A happening shared by more than one person is a story, told for what it changed. A portrait names a shared happening and tells only what it did to that person. Several tellings are welcome; only the home tells the happening whole. It is locked, since every plan reads it.
+- `steps/plan.md`, item 9, points to it.
+- `Focus.md`: the person's center adds "what their life's events did to them, and what they did for the church"; the story's center is "What happened, and what it changed".
+- `kinds/person.md`: the same center, and a line under The main things on a happening theirs alone and a shared one.
+- `kinds/story.md`: scope and center told for what it changed; an example it set for later believers is told only where an original source calls it out, otherwise the happening is told as those who lived and recorded it read it; the kind is a label for finding the story and claims no impact the sources do not give.
+- Limits, by Mark's choice 1: `Focus.md` 610, `steps/plan.md` 410, `kinds/person.md` and `kinds/story.md` 550. The README's limits line now names the page exceptions by pointing to `checks/check_pages.py`, to stay within its own 400.
+- Ruling C91's phrase follows the new person line ("What they gave their life to, what they taught or wrote"); its substance, personal and theological, is unchanged.
+
+**Checks.** Rulings 137/137, 124 locked files match, both standards replay as locked, 66 tests pass, no page over its limit.
+
+**Not changed.** Someone known only for one happening is still a story (`kinds/person.md`, Who is a person). Bar 29 already allows a short mention. The engine keeps the word "person"; the site's word is a separate question.
+
+**Watch.** Mark asked that the quality impact be monitored (Open-Gaps, "M29: watching its effect on quality", 2026-12-10).
+
+## 2026-12-10 — The Edessa flood story judged, and compared with published history
+
+**Mark:** on the Edessa flood story, the first story brief made on the engine (`Tradition-Briefs/syriac-edessa-nisibis/stories/edessa-flood-201/`): "Looks good to me, but compare it to the most successful historical briefs online".
+
+An agent read six published pieces (National Geographic twice, Smithsonian twice, Aeon, and one history podcast transcript; History Extra and World History Encyclopedia refused it). The flood story matched or bettered them on quotation, honest absence, the order of its scene and its ending on what changed. It fell short in five ways that need no new fact: the night is told twice (paragraph 2 sums it up, paragraph 4 tells it); the paragraph on the scribes, archive and chronicler is heavy; nothing marks the return to the scene after it; quotations carry no spoken credit, which `standard/witness-aloud.md` already asks for; and it opens on regnal dating rather than the moment.
+
+## 2026-12-10 — Brief engine change order M30: story shapes
+
+**Mark's words.** "What about story structure,"; "Can we have a few structures that fit different stories and give variety"; on the four shapes drafted: "Yes"; on the wording: "Yes".
+
+**What changed.** A new page, `Engine/kinds/story-shapes.md`: four shapes (the arc; the trial; two sides; the moment, then back), each with how it runs and the record it fits, and the ring as a finish any shape may use where the record gives an image to return to. The record picks the shape; the plan names it and says why; nothing is added to make a shape work; a shared shape in a batch is no fault. `kinds/story.md`, The telling, points to it. No limit changed (`kinds/story.md` 550 of 550).
+
+**Checks.** Rulings 138/138, 124 locked files match, both standards replay as locked, 66 tests pass, no page over its limit.
+
+**Next.** The flood story is mended in the arc shape for the five shortfalls above, under `Engine/steps/changes.md`, and comes back to Mark as the first story model.
+
+## 2026-12-10 — The Edessa flood is a card line; brief engine change order M31: a story is about Christians
+
+**Mark's words.** On the mended flood story's paragraph 2: "You can't say the prince gave orders and not say what they are" (offered: cut the line, recommended, or name the orders there): "1". Then: "how is this a Christian story if the heart is he moved the workshops". Offered: keep it as a card line, not a story (recommended); retell it around the church; keep it as it is: "1". Then: "It must be about Christians in it, not just a mention, yes" and "Lyon is now the story to work on".
+
+**What follows.** The flood is no longer a story brief and is not a story model; it stays a line on the Syriac card's timeline, and the story coordinator (claude/story-batch-1) takes the brief off the tree at its next pull request. The cut to paragraph 2 is not applied, since the brief is withdrawn. The first story model is the witnesses of Lyon and Vienne, about 177.
+
+**Change order M31.** `Engine/kinds/home.md` gains: "A story is about the Christians in it: they act, speak or suffer at its center. A happening that only mentions them is not a story; it may be a line on a card." Rulings 139/139, 124 locked files match, both standards replay as locked, 66 tests pass.
+
+## 2026-12-11 — Brief engine change order M32: Fable writes the story briefs
+
+**Mark's words.** After Lyon and Vienne, rewritten by a Fable author, was approved as the first story model ("This reads much better"): "Can opus reach this level with the example, or will fable be that much better". The coordinator said the earlier versions differed in author, brief and example at once, and proposed a blind test at the write step on the Scillitan martyrs: "Yes". Two fresh authors, one Opus and one Fable, wrote from the same plan, research, storyteller's brief and the Lyon model, shown to Mark as A and B by a coin flip: "A reads smoother". The key (`Tradition-Briefs/post-apostolic-house-church/stories/scillitan-martyrs-180/blind-test/KEY.md`): A was Fable. Then, asked whether Fable writes the rest of the stories with Opus doing the fixes: "Yes".
+
+**What changed.** `Engine/steps/write.md`: the writer of a story is a fresh Fable hand; the plan and the mend stay with the Opus author who planned it (`steps/coordinator.md`, items 4 and 6). `CLAUDE.md`, Usage/credit discipline: Fable also writes the Church Family Tree's story briefs, with Opus planning and mending them. Each draft cost about 185,000 tokens on either model in the test.
+
+**Checks.** Rulings 140/140, 124 locked files match, both standards replay as locked, 66 tests pass, no page over its limit.
+
+## 2026-12-11 — The folder's retired homes go to the archive (Mark)
+
+**What came to Mark.** The project manager's clean-up plan on one page (https://claude.ai/artifact/RbVBW3ZDhjuvV6e82jBuzS): move `Kit-3/`, `Brief-Engine/`, `Stage-Two-Kit/` and `Launch-Prompts/` (51 files) to the archive, keep the Brief Kit and every working folder where they are, and rewrite the README as a map of the folder today.
+
+**Decided (Mark).** "Can we clean up and get organized"; on which clean-up goes first: "The folder (Recommended)"; on the plan: "Yes".
+
+**What changed.** The four folders moved by `git mv` to `Archive/Church-Family-Tree-Retired-Homes-2026-12-11/`. Their old paths are in `tools/retired_paths.txt`. Two citations the path check reads were re-pointed: one Open-Gaps entry (the batch 10 launch prompt) and `Short-Descriptions/2026-11-26_built-worlds-v2/Header.md`. Dated audit records and this log keep the paths they cited at the time. `tools/check_standard_lock.py` no longer locks `Stage-Two-Kit/`, which has left the folder; the Brief Kit and `Who-Profiles/bar/` stay locked. `README.md` is rewritten as a map of the folder as it is now.
+
+**Not changed.** The Brief Kit, its lock and its standing in `CLAUDE.md`; every working folder and log; `Code-Notes_2026-11-06.md` and `Handover_era1_2026-11-28.md`.
+
+## 2026-12-14 — Brief engine change orders M33 and M34: the plan binds the checks; a chain blocks (Mark)
+
+**What came to Mark.** Open-Gaps 530 and 531, through the project manager's thread, then the wording on one page (https://claude.ai/artifact/Gtv2DgADDQvLGjXwagAhvC).
+
+**Decided (Mark).** "All six recommended" (items 5 and 6, relayed by the project manager's thread); on the wording and the two limits: "Approve both".
+
+**What changed.**
+- M33: `Bar.md`, How findings are given: "A scene or row the plan sent to the card is no finding. A check that holds a listener would be misled without it gives it as a stop, for Mark to rule." The source and claims reports gain a `stops: <n>` line, and `checks/tally.py` sends any stop at the full check, the recheck or the outside check to Mark. Two new tests. `Bar.md`'s limit goes from 1,100 to 1,140 words.
+- M34: `steps/claims-check.md` gains question 8, a chain of three sentences or more that each tell the next act with nothing to join them, which blocks as bar 23; `steps/listen.md` treats a chain as a break for the last check, or for Mark. The claims check's limit goes to 460 words. A grade under 8.0 stays an alarm.
+- M32, completed: `steps/coordinator.md`, Who runs what, gains "A story's writing: Fable".
+
+**Why a reader and not a script.** Sentence length, linking words and runs of short sentences did not separate the flat second Lyon draft from the three models. A fresh Opus reader, given the question blind, blocked only the flat draft and passed the Lyon, Scillitan and Jude models and the Opus Scillitan telling.
+
+**Checks.** Rulings 142/142, 124 locked files match, both standards replay as locked, 68 tests pass, no page over its limit.
