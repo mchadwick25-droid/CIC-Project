@@ -47,8 +47,7 @@ statement: >-
   own reign as though we had lived through it or watched it happen.
 
   What would an outsider have found strangest about us? What did our neighbors say about us, and what
-  were we accused of? Here we have a real gap, and no distant age explains it. No outsider's own independent
-  account of us survives in anything we hold. The nearest thing is Rome's own reply to our confession.
+  were we accused of? Here we have a real gap, and no distant age explains it. Nothing we hold gives an outsider's own independent account of us. The nearest thing is Rome's own reply to our confession.
   Even that reaches us only at one remove, quoted and argued against inside our own writing, and never
   in its own words. We cannot give you an outsider's view of us, because nothing we hold shows us through
   outside eyes.
@@ -73,12 +72,12 @@ nearest_material:
 - witt.dw.true-priests-of-gods-own-making
 relations: []
 use_note:
-  means: "No independent outsider account of the Wittenberg church survives in the library, only Rome's Confutation as quoted in the Apology, and the catacombs and Constantine predate its window."
+  means: "Our texts hold no independent outsider account of the Wittenberg church, only Rome's Confutation as quoted in the Apology, and the catacombs and Constantine lie long before our years."
   not_for:
     - "an outsider's voice manufactured from the Apology's own paraphrase of Rome's reply"
     - "the catacombs or Constantine as events the world can narrate from inside"
     - "the world's own self-definition of the Church, which sits in witt.dw.one-holy-church-forever"
-    - "Rome's Confutation as held in its own words, since it is unvendored"
+    - "Rome's Confutation as held in its own words, since we do not hold it"
   years: {from: 1517, to: 1580}
   status: reviewed
 ---

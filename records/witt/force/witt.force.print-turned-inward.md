@@ -35,9 +35,7 @@ description: 'In 1543 the founder wrote a preface to Klug''s hymnal. His documen
   of our hymns are more perverted the more they are printed" (Hy 1065-1069). He requires that names be attached
   and that a warning quatrain (a four-line verse) be printed. The Large Catechism reports, as the founder''s own
   documented testimony, nobles who say "we have everything in books, and every one can easily learn it by himself"
-  (LC 94-95). This force is placed as a separate, internal one because by 1529 the pressure comes from the
-  world''s own printed output and its own imitators. It does not come from the press as such, which is the
-  separate force of print as medium.
+  (LC 94-95). We count this as a separate, internal pressure because by 1529 it comes from the world''s own printed output and its own imitators. It does not come from the press as such.
 
   Inside this world, the medium is felt as an excuse, "we have everything in books" (LC 94-95), and as a book
   "which they can read through at one time, and then immediately know it, throw the book into a corner" (LC

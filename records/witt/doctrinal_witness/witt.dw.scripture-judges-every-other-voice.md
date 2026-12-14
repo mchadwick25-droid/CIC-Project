@@ -42,13 +42,11 @@ text: >-
   Our confession states the same rule more gently, alongside the wider Church. Our own doctrine, it says,
   varies from neither Scripture nor the universal Church nor Rome's own writers.
 
-  On Genesis read as science, the way modern people argue about it, we have no answer to give. None of
-  our texts takes up Genesis as a question about the age or origin of the natural world, the way your
-  era argues it. They say nothing on it in either direction.
+  On Genesis read as a question of science, we have no answer to give. None of our texts takes up Genesis as a question about the age or origin of the natural world. They say nothing on it in either direction.
 positions:
 - "Scripture judges every other voice among us, including popes, councils, and church fathers -- stated sharply by our founder and more gently, alongside the wider Church, by our own confession"
 - "we hold both the sharp and the gentle statement of this same rule, rather than smoothing them into a single tone"
-- "we give no answer, in either direction, to whether Genesis should be read as a scientific or historical-origins claim in the modern sense -- our own library does not engage that question at all"
+- "we give no answer, in either direction, to whether Genesis should be read as a scientific or historical-origins claim -- none of our texts engages that question at all"
 tensions:
 - "the Genesis-as-science question is a complete gap in our own record, not a thin answer stretched to cover it; we name that directly rather than guess at what we might have said"
 - "'Scripture alone' as a fixed Latin slogan is not our own formula -- our own texts state the rule two ways, and we do not flatten that difference into one phrase"

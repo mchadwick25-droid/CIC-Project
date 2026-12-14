@@ -74,17 +74,21 @@ text: >-
   The singer beneath the window has no name, only a description: "a wanderer from Prussia." So we tell
   only this much. An unnamed wanderer from Prussia sang Speratus's hymn under Luther's window, and the
   tradition remembers that it moved Luther.
-telling: "Wittenberg's first hymn-book was printed in 1524, and it held eight hymns. Four of them were Luther's own, and three were by Paul Speratus. One of those three was \"Es ist das Heil uns kommen her.\"\n\nBacon, a later editor of Luther's hymns, notes a detail of the same book, the 1524 \"Eight Songs.\" There, he says, Luther's three versions of Psalms are all set to this hymn's tune.\n\nBacon's Introduction relates a tradition about the hymn. An unnamed wanderer came down from Prussia, the tradition says. He stood beneath Luther's window and sang Speratus's hymn, and the singing moved Luther deeply."
+telling: 'Wittenberg''s first hymn-book was printed in 1524, and it held eight hymns. Four of them were Luther''s
+  own, and three were by Paul Speratus. One of those three was "Es ist das Heil uns kommen her."
+
+
+  A tradition tells of an unnamed wanderer who came down from Prussia. He stood beneath Luther''s window and sang
+  Speratus''s hymn, and the singing moved Luther deeply.'
 absent_detail: No date, no name for the singer, and no independent confirmation that the scene happened
-  at all - only Bacon's own word that it is "related," twice, in his Introduction. The vendored text nowhere
-  states that the wanderer and Speratus were the same person.
+  at all - only the tradition itself. No text of ours states that the wanderer and Speratus were the same person.
 modern_contrast: A modern reader given this story as "Speratus sang under Luther's window" would be hearing
   a tidier tale than the source actually tells. The source's own wanderer is anonymous; only the hymn
   is Speratus's. What the tradition actually preserves is smaller and more honest about its own limits
   than that tidier version - a hymn's felt power on one unnamed listener's account, not a meeting between
   two named men.
 use_note:
-  means: "Bacon's introduction relates, without date, name or confirmation, that a Prussian wanderer sang Speratus's hymn under Luther's window and moved him deeply."
+  means: "A tradition relates, without date, name or confirmation, that a Prussian wanderer sang Speratus's hymn under Luther's window and moved him deeply."
   not_for:
     - "verified fact about a specific dated encounter"
     - "a claim that the singer was Speratus himself, since the text names only 'a wanderer from Prussia'"

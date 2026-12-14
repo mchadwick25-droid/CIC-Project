@@ -50,14 +50,13 @@ name: 'The papal force, ongoing: the Confutation, the persecution of married pri
 kind: ongoing
 matrix_cell: 2A
 description: 'After the bull, the papal force continues in three documented forms. The first is the Roman Confutation of 1530,
-  which was read before the Emperor while the Lutheran party was refused a written copy: "they were unwilling to
-  exhibit to us a copy of their Apology" (Ap 8447-8449). The Lutheran side cites it again and again as "the
+  which was read before the Emperor while our party was refused a written copy: "they were unwilling to
+  exhibit to us a copy of their Apology" (Ap 8447-8449). Our side cites it again and again as "the
   adversaries." The second is the confession''s own report that "men, and that, priests, are cruelly put to
   death... for no other cause than marriage" (AC 765-766). That the confession makes this argument is documented,
   while the practice the argument takes for granted is widely accepted. The third is the Easter communion law, the
   fast, and the seven hours, which the world remembers as compulsions it had left behind. The Roman side of this
-  period appears in the library only as the answering side quotes it. That limit comes with a library built on the
-  founder''s own writings, and it is disclosed here rather than corrected.
+  period appears in our texts only as the answering side quotes it. We say so rather than correct it.
 
   Inside this world, the name for this force changes with the kind of writing. The sermons call it "the pope...
   the Antichrist," the catechism calls it "the old way under the Pope" (LC 4327), and the confession speaks of

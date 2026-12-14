@@ -67,7 +67,7 @@ use_note:
     - "'Catholic' or 'one holy Church' as a name for the church of Rome"
     - "a claim that agreement on Gospel and sacraments meant indifference to doctrine"
     - "the claim that our own teaching departs from neither Scripture nor the Church Catholic, which sits in witt.quote.nothing-that-varies"
-    - "the boundary with the Reformed cities and Marburg, which sits in witt.force.reformed-rival-by-absence"
+    - "the boundary with the cities who read the Supper differently, and Marburg, which sits in witt.limit.record-thinnest"
   years: {from: 1530, to: 1530}
   status: reviewed
 ---

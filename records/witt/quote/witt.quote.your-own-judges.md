@@ -80,7 +80,7 @@ use_note:
   not_for:
     - "a claim that Luther denied the peasants' grievances were real"
     - "a paraphrase that goes beyond these lines, or this passage offered as the whole of Luther's view of 1525"
-    - "a claim that these are Luther's own German words -- they are a plain modern rendering of the 1931 English translation"
+    - "a claim that these are Luther's own German words -- they are a plain English rendering"
     - "the princes' share of the blame, which sits in witt.quote.the-sword-is-at-your-throats"
   years: {from: 1525, to: 1525}
   status: provisional

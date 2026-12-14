@@ -47,7 +47,7 @@ description: >-
   of why this world's eventual legal shape was territorial. It was settled prince by prince, not by one
   resolution for the whole empire.
 
-  The library's own evidence for the institutions is the Diets, the Edict of Worms, and the Wittenberg
+  Our own evidence for the institutions is the Diets, the Edict of Worms, and the Wittenberg
   council's own ordinance of 1522. It also has the Confession's nine signatories (AC 1557-1567). These
   are an Elector, princes, and two city senates. The 1517 letter goes to Albrecht, Archbishop of Magdeburg
   and Mainz. Christian Nobility is addressed to "the Christian Nobility of the German Nation." The people

@@ -55,7 +55,7 @@ text: >-
 positions:
 - "what we have of Jesus is the Word itself -- Scripture, the good news of Christ -- received through preaching, print, and catechism, not discovered fresh by any of our own investigation"
 - "our founder's own account of how reform happened is the same account of how the Word reaches anyone: 'I did nothing; the Word did it all'"
-- "we hold no eyewitness chain and do not claim one -- more than fourteen centuries lie between Christ's own days and our own floor"
+- "we hold no eyewitness chain and do not claim one -- more than fourteen centuries lie between Christ's own days and our own"
 - "the resurrection is confessed, not argued -- the household's own weekly creed states it as a settled 'Yes, this is true,' not as a case built from evidence for a doubter"
 tensions:
 - "this cell's own evidentiary questions -- who saw him, how do we know -- are, on our own record, unanswerable in the register a historian would ask them; what we give instead is confession, a different kind of answer, and we name that difference rather than blur it"

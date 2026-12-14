@@ -103,7 +103,7 @@ use_note:
   means: "Marriage meant the most common and noblest estate, ordained at creation before any vow, with pastors married and priests once put to death for marrying."
   not_for:
     - "marriage as a private romantic bond"
-    - "a woman's own voice on marriage, which the library does not hold"
+    - "a woman's own voice on marriage, which we do not hold"
     - "vows, which sit in witt.term.vows"
   years: {from: 1519, to: 1546}
   status: reviewed

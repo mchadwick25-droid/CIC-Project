@@ -109,7 +109,7 @@ use_note:
   not_for:
     - "the Supper as a memorial meal only"
     - "'consubstantiation' as a word or theory the world used"
-    - "the Marburg Colloquy or the Reformed controversy, which the library does not narrate"
+    - "the argument at Marburg with those who read the Supper differently, which we do not narrate"
     - "the thinness of the evidence for this doctrine's boundary role, which sits in witt.gravity.bodily-presence"
   years: {from: 1519, to: 1531}
   status: reviewed

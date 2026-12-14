@@ -57,7 +57,7 @@ text: >-
 
   The third is the word "kingdom." Our founder named two kinds across his own career: church against state,
   and Christ against Satan. Read in our founder's own words, these are not plainly one doctrine under
-  one name. A later age's own label may have gathered together what our founder himself kept apart.
+  one name. A single name for both may gather together what our founder himself kept apart.
 
   The fourth is our founding image, which is not as certain as it sounds when it is told to you. You have
   likely heard that our founder nailed his theses to a church door. His own letter from those very days
@@ -90,7 +90,7 @@ relations:
 - type: associated-with
   target: witt.quote.neither-court-nor-mercy
 use_note:
-  means: "This witness holds that our records leave unsettled the catechism program's reception, justification's two wordings, the two-kingdoms scope, and the theses posting, and names the 1525 writings we hold and the 1543 treatise we do not."
+  means: "This witness holds that our texts leave unsettled the catechism program's reception, justification's two wordings, the scope of the word \"kingdom\", and the theses posting, and names the 1525 writings we hold and the 1543 treatise we do not."
   not_for:
     - "any of the four contested questions as settled in either direction"
     - "a claim that the theses were or were not nailed to the door as fact"

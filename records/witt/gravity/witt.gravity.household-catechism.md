@@ -87,60 +87,33 @@ relations:
   target: witt.contested.household-catechism-reception
 name: The household catechism as this world's prescribed formation mechanism [PRIMARY]
 classification: primary
-description: 'The three parts every Christian must know are to be taught by the father, examined weekly, and sung and prayed
-  morning and evening. ''the ordinary Christian, who cannot read the Scriptures, is required to learn and know the
-  Ten Commandments, the Creed, and the Lord''s Prayer... these three contain fully and completely everything that
-  is in the Scriptures'' (v2 13182-13186). ''it is the duty of every father of a family to question and examine
+description: 'The three parts every Christian must know are to be taught by the father, examined weekly, and sung
+  and prayed morning and evening. ''the ordinary Christian, who cannot read the Scriptures, is required to learn
+  and know the Ten Commandments, the Creed, and the Lord''s Prayer... these three contain fully and completely everything
+  that is in the Scriptures'' (v2 13182-13186). ''it is the duty of every father of a family to question and examine
   his children and servants at least once a week'' (LC 241-243). ''The Simple Way a Father Should Present Them to
   His Household'' (SC 45).
 
-  This gravity is deliberately limited: it is a claim about the program, and it never claims that any household
-  actually held to it.
+  This is a claim about the program only. It never claims that any household actually held to it.
 
-  The program recurs widely, appearing in catechism teaching, in sermons by implication, in a hymnal preface, and
-  in conversation. It also appears in the confession and the Apology and in one participant''s witness, and other
-  gravities depend on it broadly.
+  As a prescribed program it holds fully. It is the most fully specified way of forming people in all we hold, reaching
+  down to reciting at mealtimes and to food withheld until the lessons are repeated (LC 333-336). As formation actually
+  achieved, we cannot say, because no visitation record, parish register, or lay witness confirms that any household
+  did it.
 
-  Its shaping power splits in two, and that split is the central tension in how this gravity is judged. As a
-  prescribed program it holds fully. It is the most fully specified way of forming people in the whole library,
-  reaching down to reciting at mealtimes and to food withheld until the lessons are repeated (LC 333-336). As
-  formation actually achieved, it rests only on thin inference, because no visitation record, parish register, or
-  lay witness confirms that any household did it.
+  It persists across kinds of writing from 1520 to 1543. Nothing shows the program in any household or parish outside
+  Wittenberg.
 
-  Its explanatory reach is broad, and it persists across kinds of writing from 1520 to 1543. Across regions,
-  though, it fails, since nothing shows any household or parish outside Wittenberg, so its persistence holds only
-  in part.
+  The mechanism of the father in the household is Luther''s alone. We have no evidence of how it was received.
 
-  It reinforces nearly every other gravity: justified by faith alone, the Word, promise and sign, and the
-  terrified and comforted conscience. It also reinforces the two governments; estate, office, and calling; vows,
-  chastity, and marriage; German for the people; and embattled Christendom. Its support for the bodily presence is
-  only thin. It reshapes "must" and "free", and it competes with only one: hearers and repeaters of words.
-
-  The written prescriptions are well documented, and Walter''s witness is widely accepted. Any household''s actual
-  practice rests only on thin inference. Scholars contest how reception should even be read, in the debate that
-  follows Strauss.
-
-  This record covers the program as defined above, where the evidence is well attested: the bulk of the 1529
-  writings, plus the two confessional texts. Read more broadly, to include reception as well as the program, the
-  evidence would place it lower. This record states that alternative openly rather than hiding it.
-
-  This is the highest-stakes case in this world where how strongly a pattern organizes it and how well that is
-  evidenced pull apart. As a program, it organizes at the highest level this account recognizes, and the program is
-  well attested, but the evidence for how it was received is thin. That thinness is not smoothed over; it is named
-  as sitting outside what this record actually claims.
-
-  The program appears in all four kinds of writing and voice, but the mechanism of the father in the household is
-  Luther''s alone. Evidence of how it was received is absent, the largest single gap of this kind in this world.
-
-  It arose in response to a question: what would replace indulgence, confession, and sacrament as the way lay
-  people were formed? That question itself arose from the laity''s need for assurance. Between 1520 and 1529 its
-  audience shifted from "the ordinary Christian, who cannot read" to the negligent pastor and the father of the
-  household. That shift came from the territorial church''s own need to inspect.
+  It arose in response to a question: what would replace indulgence, confession, and sacrament as the way lay people
+  were formed? That question itself arose from the laity''s need for assurance. Between 1520 and 1529 its audience
+  shifted from "the ordinary Christian, who cannot read" to the negligent pastor and the father of the household.
+  That shift came from the territorial church''s own need to inspect.
 
   The state of the parishes, as the founder reported it, intensified it. By its own account, the Large Catechism
-  preface exists because pastors are negligent. Because it is the printed object in the household, print as a
-  medium carried it. It was held within the confessional writings and entered the Book of Concord in 1580 by
-  reference. That links it to the confessional-territorial change and to transmission at the edge of the window.
+  preface exists because pastors are negligent. Because it is the printed object in the household, print as a medium
+  carried it. It was held within the confessional writings and entered the Book of Concord in 1580 by reference.
   It also carries the household''s own daily prayer for the prince, which ties it to the imperial frame.'
 manifestations:
 - '"the ordinary Christian, who cannot read the Scriptures, is required to learn and know the Ten Commandments,

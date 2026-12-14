@@ -73,7 +73,7 @@ use_note:
   not_for:
     - "a claim that Luther told the peasants they might overthrow or punish their lords"
     - "a paraphrase that goes beyond these lines, or this passage offered as the whole of Luther's view of 1525"
-    - "a claim that these are Luther's own German words -- they are a plain modern rendering of the 1931 English translation"
+    - "a claim that these are Luther's own German words -- they are a plain English rendering"
     - "the rebuke of the peasants itself, which sits in witt.quote.your-own-judges"
   years: {from: 1525, to: 1525}
   status: provisional

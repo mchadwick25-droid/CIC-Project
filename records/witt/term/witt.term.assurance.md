@@ -98,7 +98,7 @@ use_note:
   means: "Assurance meant a certainty of having a gracious God, grounded in God's promise rather than in oneself, set against the old way's conditional, doubting prayer."
   not_for:
     - "assurance as self-confidence or presumption, when the word names a certainty grounded outside the self"
-    - "the Table Talk line about praying 'conditionaliter' as a settled verbatim quotation, since the record marks it Contested as verbatim"
+    - "the Table Talk line about praying 'conditionaliter' as a settled verbatim quotation, since it is contested as verbatim"
     - "comfort for a troubled conscience in general, which sits in witt.term.comfort rather than here"
   years: {from: 1517, to: 1546}
   status: reviewed

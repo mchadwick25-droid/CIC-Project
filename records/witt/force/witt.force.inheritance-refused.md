@@ -46,10 +46,9 @@ description: '"The Augustinian Hermits are its seedbed (Luther''s own order)... 
   this story". This world refuses two things it inherited: the medieval church''s structure of seven sacraments,
   and the papacy''s claim to authority over doctrine. Neither is simply missing; both are refused openly and
   often, and argued against by name. It is well documented that the seven sacraments are cut "to but three" and
-  then "but two". The Teutonic Order was turned into a hereditary duchy, and Albert married in 1526, which is
-  widely accepted and rests on the editor''s word. One named question stays open and is not settled. The world
+  then "but two". The Teutonic Order was turned into a hereditary duchy, and Albert married in 1526, which we have only at one remove. One named question stays open and is not settled. The world
   refuses its inheritance in words like vows, "false chastity," the Hours and the saints, but are those words this
-  world''s own, or the inheritance''s? This library cannot answer that.
+  world''s own, or the inheritance''s? We cannot answer that.
 
   Inside this world, the refusal was felt in the body, as a person''s own former vow and cowl: "wearing a cowl
   will not kill him" (v2 15026). Pastors were "delivered from the unprofitable and burdensome babbling of the

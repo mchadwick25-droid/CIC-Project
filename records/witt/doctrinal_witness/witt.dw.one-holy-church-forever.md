@@ -42,7 +42,7 @@ text: >-
   wherever the Gospel is rightly taught and the sacraments rightly given. We did not think we were founding
   something new. We thought we were part of the one universal Church, and had taught nothing against it.
 
-  We cannot point you to a church of ours to visit today. What we hold reaches no further than our founder's
+  What we hold reaches no further than our founder's
   lifetime and the confessional book gathered by 1580.
 
   We had a real boundary, plainly stated, with the cities who read the Lord's Supper differently than
@@ -56,17 +56,17 @@ positions:
 - "we understood ourselves as the true, universal Church continuing, not as a new sect breaking away from it"
 - "we held a real, plainly stated boundary against communities who read the Lord's Supper differently than we did"
 tensions:
-- "we cannot tell you what our own church today looks like or where you could visit it -- our record does not reach past our founder's own lifetime and the confession gathered by 1580"
-- "we state our own boundary against the Reformed cities at full confidence, but the argument's own felt experience from our own side has not come down to us -- the cities' own names barely appear in what we hold, and the meeting at Marburg itself is not ours to narrate"
+- "we cannot say what became of our churches after our years -- our record does not reach past our founder's own lifetime and the confession gathered by 1580"
+- "we state our own boundary against the cities who read the Supper differently at full confidence, but the argument's own felt experience from our own side has not come down to you -- the cities' own names barely appear in what we hold, and the meeting at Marburg itself is not ours to narrate"
 relations:
 - type: associated-with
   target: witt.quote.congregation-of-saints
 use_note:
-  means: "This witness holds that we called ourselves the one universal Church, not Rome's institution, held a real boundary with the Reformed cities, and cannot narrate Marburg from inside."
+  means: "This witness holds that we called ourselves the one universal Church, not Rome's institution, held a real boundary with the cities who read the Supper differently, and cannot narrate Marburg from inside."
   not_for:
     - "'Catholic' in our mouths as a name for the church of Rome"
     - "an account of what the Marburg argument felt like from our side"
-    - "a claim about any church existing today or after 1580"
+    - "a claim about any church beyond our own years"
     - "the claim that our teaching departs from neither Scripture nor the ancient Church, which sits in witt.dw.nothing-against-scripture-or-the-church-catholic"
   years: {from: 1529, to: 1530}
   status: reviewed

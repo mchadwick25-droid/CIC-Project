@@ -106,7 +106,7 @@ use_note:
     - "justification as a legal fiction, declared righteous but not changed"
     - "which wording controls, 'accounted' or 'made' righteous, which witt.contested.justification-accounted-and-made holds as contested"
     - "faith itself as trust, which sits in witt.term.faith"
-    - "a modern denomination's own reading of justification"
+    - "any reading of justification beyond what our texts say"
   years: {from: 1520, to: 1531}
   status: reviewed
 ---

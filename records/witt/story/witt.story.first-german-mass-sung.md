@@ -76,10 +76,8 @@ text: >-
   had taken it from Praetorius. It is the one account of Wittenberg's worship we have from someone other
   than Luther himself.
 telling: "Walter remembered Luther choosing the Sixth Tone for the Gospel. \"Our Lord Christ is a good Friend,\" Luther said, \"and his words are full of love,\" and so he chose it.\n\nJohann Walter, Luther's partner in music, set down those words in his old age, some forty years later.\n\nLuther had written to the Elector of Saxony and to Duke Johannsen, Walter recalled. He asked them to send Walter and the old musician Conrad Rupff to Wittenberg. They were to help decide how the church's tones should be set. Luther chose the Eighth Tone for the Epistle.\n\nHe set the notes himself over the Epistles, the Gospels and the Words of Institution. Then he sang them over for Walter's judgment. Luther kept him at Wittenberg for three weeks, Walter wrote. Walter wrote out the notes for some of the Gospels and Epistles. He stayed until the first German Mass was sung in the parish church.\n\nWalter had to stay and hear it. Then he was to carry a copy of the Mass to the Elector at Torgau, from Doctor Luther."
-absent_detail: This library does not hold Walter's letter as a document in its own right - only as quoted
-  inside Bacon's introduction, itself drawing on Rambach's 1813 printing of Praetorius. No exact date
-  for the first German Mass's own singing is given beyond Walter's own "some forty years ago," and no
-  vendored order of service confirms what else, if anything, that first German Mass contained.
+absent_detail: We do not hold Walter's letter as a document in its own right - only as others quote it. No exact date
+  for the first German Mass's own singing is given beyond Walter's own "some forty years ago," and no order of service of ours confirms what else, if anything, that first German Mass contained.
 modern_contrast: A modern reader might expect the story of a new form of worship to come with an eyewitness
   order of service, a program, or a precise date. What survives instead is one man's late-life memory
   of the working sessions behind it - the tone-by-tone decisions, the poor students singing for bread
@@ -88,9 +86,9 @@ modern_contrast: A modern reader might expect the story of a new form of worship
 use_note:
   means: "Johann Walter later remembered being kept at Wittenberg three weeks while Luther worked out German chant for the Gospel and Epistle, until the first German Mass was sung."
   not_for:
-    - "Walter's words as an unmediated eyewitness account, since they pass through Praetorius, Rambach and Bacon"
+    - "Walter's words as an unmediated eyewitness account, since we have them only as others quote them"
     - "an exact date for the first German Mass beyond Walter's own 'some forty years ago'"
-    - "a full order of service, none being vendored"
+    - "a full order of service, none being held"
     - "the wider vernacular teaching, which sits in witt.gravity.german-for-the-people"
   years: {from: 1526, to: 1526}
   status: reviewed

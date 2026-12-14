@@ -65,7 +65,7 @@ use_note:
   not_for:
     - "a claim that the catechism names anyone among us as rich or condemns wealth as such"
     - "a claim that this one locus represents a full survey of our teaching on money and poverty"
-    - "a claim that this is the sharpest warning in the whole household book, which no record has checked"
+    - "a claim that this is the sharpest warning in the whole household book, which we have not checked"
     - "the marriage-as-estate material, which sits in witt.dw.the-poor-man-at-the-door and witt.term.marriage"
   years: {from: 1529, to: 1529}
   status: reviewed

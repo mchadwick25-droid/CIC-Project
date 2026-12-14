@@ -61,8 +61,8 @@ use_note:
   means: "This witness holds that our 1530 belief dispute was carried by a corporately signed confession, Rome's written reply, and our written Apology, not by a vote."
   not_for:
     - "a narrated eyewitness account of the Diet's proceedings, the Emperor's reaction, or what was said in the room"
-    - "the Roman Confutation's own words, which survive here only as quoted inside our Apology"
-    - "a claim about what happened at the early ecumenical councils, which this world's records do not narrate"
+    - "the Roman Confutation's own words, which we hold only as quoted inside our Apology"
+    - "a claim about what happened at the early ecumenical councils, which we do not narrate"
     - "the confession's own signing story, which sits in witt.story.diet-of-augsburg-1530"
   years: {from: 1530, to: 1531}
   status: reviewed

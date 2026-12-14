@@ -87,10 +87,7 @@ text: >-
   in the moment of death - is the ballad's own telling, in its own commemorative voice, not an independent
   eyewitness report.
 telling: "Luther's ballad opens by calling itself \"a new and wondrous story,\" sung \"to his great praise and glory,\" the glory of God.\n\nOn the first of July, 1523, two young monks named John and Henry were burned at Brussels. Theologians from Louvain had examined them and pressed them to give up the evangelical teaching, and they refused. Word reached Wittenberg quickly, and within months Luther had written his song.\n\nIt calls them \"two youths, highly gifted with rich and heavenly graces.\" In the song, the Louvain theologians try every device to make them recant, and the two stand firm \"like rocks.\" In its words, \"for God's dear Word they shed their blood,\" and \"they won the crown of martyrs.\"\n\nThe ballad says their monks' habits were stripped from them before the burning. They answered, it says, with \"a cheerful Amen,\" glad to be free of \"Satan's mock and masquerade.\""
-absent_detail: The vendored text does not give either man's family name, age, or any biographical detail
-  beyond "John" and "Henry," and does not call them "Augustinian" anywhere in its own wording - that identification,
-  where it appears elsewhere, is a historical identification made outside this text, not this text's own
-  word. No source in this library reports the martyrdom independently of Luther's own ballad; there is
+absent_detail: The ballad does not give either man's family name, age, or any biographical detail beyond "John" and "Henry," and does not call them "Augustinian" anywhere in its own wording. No source of ours reports the martyrdom independently of Luther's own ballad; there is
   no second witness, evangelical or Catholic, to check the ballad's details against.
 modern_contrast: A modern reader may expect a martyr story to read as reportage - names, dates, an account
   of legal proceedings written by an observer. What this library actually holds is a song, written by
@@ -99,7 +96,7 @@ modern_contrast: A modern reader may expect a martyr story to read as reportage 
   documented single event of persecution - but it means the vivid details most likely to move a modern
   reader are exactly the details the ballad supplies rather than an independent record confirms.
 use_note:
-  means: "Two young monks named John and Henry were burned at Brussels, a burning the song's editor dates to 1 July 1523, and Luther's ballad about them is the library's only account of it."
+  means: "Two young monks named John and Henry were burned at Brussels on 1 July 1523, and Luther's ballad about them is the only account we hold of it."
   not_for:
     - "the stake-side dialogue or last words as verified reportage rather than the ballad's commemorative voice"
     - "the two men as named Augustinians, which the ballad's own text never says"

@@ -69,56 +69,29 @@ relations:
   target: witt.gravity.hearers-and-repeaters-of-words
 name: 'The terrified and comforted conscience: assurance against despair [PRIMARY]'
 classification: primary
-description: 'Assurance against despair is what the doctrine is for. ''If you should ask them whether they are sure that what
-  they do pleases God, they say, "No"; they do not know, or they doubt'' (v1 6845-6856). The commands ''teach a
-  man to know himself... and may despair of his powers.'' And then ''the second part of the Scriptures stands
-  ready -- the promises of God'' (v2 11786-11807). ''So that I shall not and cannot despair: I cannot doubt I have
-  a gracious God'' (v2 15709-15724).
+description: 'Assurance against despair is what the doctrine is for. ''If you should ask them whether they are sure
+  that what they do pleases God, they say, "No"; they do not know, or they doubt'' (v1 6845-6856). The commands
+  ''teach a man to know himself... and may despair of his powers.'' And then ''the second part of the Scriptures
+  stands ready -- the promises of God'' (v2 11786-11807). ''So that I shall not and cannot despair: I cannot doubt
+  I have a gracious God'' (v2 15709-15724).
 
-  This theme runs through seven separate lines of evidence and appears in both of this world''s voices, from the
-  first Theses to the Apology. Other gravities depend on it, and they say so unusually plainly. The Confession
-  itself ties justified by faith alone back to it: ''neither can it be understood apart from that conflict'' (AC
-  552-553). The absolutions of promise and sign exist for its sake, and the liberty of "must" and "free" is
-  preached "only to poor, humble, captive consciences." The two governments, too, draw their line between church
-  and state "for the comforting of men''s consciences."
+  The Confession itself ties justified by faith alone back to it: ''neither can it be understood apart from that
+  conflict'' (AC 552-553). The absolutions of promise and sign exist for its sake, and the liberty of "must" and
+  "free" is preached "only to poor, humble, captive consciences." The two governments, too, draw their line between
+  church and state "for the comforting of men''s consciences."
 
-  Every register states it as the goal of lived experience, but how people actually received it is only a thin
-  inference. The one filtered trace from a household is a negative report from Katharina von Bora, and whether
-  that report gives her exact words is contested.
-
-  It explains why the 1517 protest was about penalty and fear rather than abstract doctrine, why private
-  confession was kept, and why liberty is limited for the sake of the weak.
+  It explains why the 1517 protest was about penalty and fear rather than abstract doctrine, why private confession
+  was kept, and why liberty is limited for the sake of the weak.
 
   It lasts from 1517 to 1531 in every register and carries on into the 1524 hymn, before thinning out by the 1540s
   to the Table Talk.
 
-  It strengthens many other gravities: justified by faith alone, the Word, promise and sign, and the household
-  catechism, along with "must" and "free," vows, chastity, and marriage, and embattled Christendom. It strengthens
-  estate, office, and calling, and German for the people as well, though only thinly. It reshapes the two
-  governments and competes with hearers and repeaters of words. As read, it shows no link at all to the bodily
-  presence in the Supper, the only gap in an otherwise complete set of links.
-
-  It is well documented, and the reasoning for its place here is laid out on both sides rather than smoothed over.
-  The Confession makes justified by faith alone depend on the conscience, not the other way round, and three more
-  candidates state in their own texts that they depend on it. Against that, the conscience could be read as the
-  place where justified by faith alone and promise and sign land, not as something that generates content of its
-  own. But the sources state the dependence, and they state it in the direction that decides the question, which
-  outweighs the counter-case.
-
-  That placement rests on firm ground, since it is well documented in both voices, with no gap between what is
-  claimed and what is recorded. It appears across most of this world''s kinds of writing and in both voices, and
-  Kate''s sentence supplies the voice from outside the founders. That sentence is negative, and whether it gives
-  her exact words is contested.
-  On how the teaching was received, we have one filtered household sentence, and it reports coldness.
-
   It grew from what the world was responding to: the laity had been taught to rely on indulgences, confession, and
-  the sacramental system for assurance. Here that is counted as a positive force that organized the world, coming
-  from the friar''s own conviction together with the laity''s need for assurance. Papal pressure intensified it,
-  as the pope is named "a mere tormentor of the conscience" and monastic life is treated as bondage. It
-  intensified again in 1522, when the reform''s own radicals moved so fast that they terrified the weak on their
-  deathbeds. Under the Emperor''s ongoing pressure, it became the most repeated word in the confessional writings,
-  with "terrified" occurring 29 times in the Apology. The Reformed rival and the Turk do not visibly touch it. It
-  held, and in what was read it never broke.'
+  the sacramental system for assurance. Papal pressure intensified it, as the pope is named "a mere tormentor of
+  the conscience" and monastic life is treated as bondage. It intensified again in 1522, when the reform''s own
+  radicals moved so fast that they terrified the weak on their deathbeds. Under the Emperor''s ongoing pressure,
+  it became the most repeated word in the confessional writings, with "terrified" occurring 29 times in the Apology.
+  It held, and in what was read it never broke.'
 manifestations:
 - '"if you should ask them whether they are sure that what they do pleases God, they say, ''No''; they
   do not know, or they doubt" (v1 6845-6856)'

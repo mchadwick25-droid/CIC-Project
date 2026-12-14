@@ -75,7 +75,7 @@ text: >-
   This is the one story here where the people being formed are not Luther alone, and not his students,
   but the gathered congregation itself, called together and addressed. Even so, the account reaches us
   only through Luther's own recorded prayer, not through any one congregant's voice.
-absent_detail: No vendored source independently confirms the drought's severity, the prayer's exact wording,
+absent_detail: No source of ours independently confirms the drought's severity, the prayer's exact wording,
   or the rain's precise timing beyond this one Table Talk account - there is no second witness, and no
   weather record, to check any of it against. The account does not name a single member of the congregation
   present that day.

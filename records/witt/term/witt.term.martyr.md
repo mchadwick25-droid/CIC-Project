@@ -51,7 +51,7 @@ senses:
 quick_meaning: Two young monks burned for their faith, made priests by God alone.
 distortion_risk: medium
 use_note:
-  means: "Martyr meant the two young monks burned at Brussels, the world's one martyrology, remembered as 'true priests of God's own making' in a ballad."
+  means: "Martyr meant the two young monks burned at Brussels, our one martyr-song, remembered as 'true priests of God's own making' in a ballad."
   not_for:
     - "a broader account of persecution among the Wittenberg people, since only this one ballad is held"
     - "a martyr-cult, or a bare fact record, in place of the ballad's commemorative voice"

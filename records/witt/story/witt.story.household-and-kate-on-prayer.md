@@ -34,8 +34,7 @@ retrieval:
   - a participant wants a typical household's catechism practice, not Luther's own specifically (retrieve
     witt.story.household-catechism-lesson-typical-practice instead)
 claim_guards:
-- expanding Katharina's voice or role beyond the one recorded question - this is the only trace of her
-  own speech this library holds, and it must not be elaborated into a fuller portrait than the source
+- expanding Katharina's voice or role beyond the one recorded question - this is the only trace of her own speech we hold, and it must not be elaborated into a fuller portrait than the source
   supports
 relations:
 - type: associated-with
@@ -76,11 +75,9 @@ text: >-
   Katharina von Bora's words are recorded here and nowhere else we hold: one question, set down by a student
   and passed through later editors. It tells us little about her. It is a single sentence.
 telling: "His students wrote down what Luther said one day at table about patience. \"I must have patience with the Pope,\" he told them. He went on to heretics and seducers, to the roaring courtiers, and to his own servants. \"I must have patience with Kate my wife; to conclude, the patiences are so many, that my whole life is nothing but patience.\"\n\nIn another conversation, Luther told how his wife had been sick, and how he had prayed for her to recover. He believed God answered that prayer, and gave the household a good farm and a fruitful year besides.\n\nAt that time, Katharina herself is remembered asking him a question. She asked him why, under the Pope, people prayed so often and so hard, while their own household was cold and careless in prayer.\n\nLuther answered, as his students recorded it, that the devil drives his own servants on continually. They are diligent in their false worship, while we are ice cold and negligent in prayer."
-absent_detail: This library holds no other recorded words from Katharina von Bora anywhere - no letter
+absent_detail: We hold no other recorded words from Katharina von Bora anywhere - no letter
   of her own, no second conversation, nothing beyond this one question. The exchange's exact date is not
-  given, and it reaches this library through several hands (a student's own notes, Aurifaber's collection,
-  Bell's translation, Morley's edition, with a reviser Morley himself names but does not identify), none
-  of them independently checkable against Katharina's own account of the moment.
+  given, and it reaches us through several hands (a student's own notes, then Aurifaber's collection), none of them checkable against Katharina's own account of the moment.
 modern_contrast: A modern reader might expect a founder's household to be either fully documented or entirely
   silent. What this library actually holds is one sentence - a single question, asked by one woman, about
   their own household's own coldness in prayer, recorded because a student happened to write it down.
@@ -90,7 +87,7 @@ use_note:
   means: "At table Luther said his whole life was patience, and Katharina von Bora is remembered asking why the old church prayed fervently while their own household prayed cold."
   not_for:
     - "Katharina's one remembered question as evidence of women's voices or prayer practice generally"
-    - "a dated, verified transcript, since the exchange reaches the library through several hands"
+    - "a dated, verified transcript, since the exchange reaches us through several hands"
     - "typical household practice, which sits in witt.story.household-catechism-lesson-typical-practice"
     - "the doctrine of prayer, which sits in witt.term.prayer"
   years: {from: 1531, to: 1546}

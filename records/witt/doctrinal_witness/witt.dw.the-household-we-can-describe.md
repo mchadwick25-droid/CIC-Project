@@ -33,35 +33,29 @@ retrieval:
   prefer_instead:
   - "participant asks about a specific archaeological site or excavation -- our library engages none"
 text: >-
-  We cannot say what someone would find if they dug up the place we met. None of our texts describes a
-  building, a site, or an object recovered from the ground. We are not the right voice to guess at what
-  an excavation would turn up.
+  We cannot say what someone would find if they dug up the place we met. None of our texts describes a building, a site, or an object taken from the ground. We are not the right voice to guess.
 
-  Historians know about daily life like ours mostly by reading what we were told to do, not by watching
-  us do it. Our own catechism states the household's program to the hour. It says what a father was to
+  What we know of daily life like ours comes mostly from what we were told to do, not from watching us do it. Our own catechism states the household's program to the hour. It says what a father was to
   ask his children and servants each week, and what was said at rising, at the table, and at night. It
   says that food was withheld from a child until the words were said back correctly. That is not a household's
   own diary. It is the instruction manual.
 
-  A scene built from it is real in the sense that every piece of it can be pointed to in the instruction
-  itself. Such a scene would show a father questioning his children and servants on the words, and holding
-  them to it until they could say them. It is also honest in naming what it is: a composite built from
-  prescription, not a single witnessed evening any of us actually saw. Whether any household kept the
+  Every piece of the household's day can be pointed to in the instruction itself. A father would question his children and servants on the words, and hold them to it until they could say them. But that is the program, not a single evening any of us actually saw. Whether any household kept the
   program the way the book asks is a separate question. Nothing we hold answers that from the inside.
 positions:
-- "we hold no archaeological material at all -- no site, no object, no excavation is named anywhere in our library"
-- "what historians can reconstruct of our own daily life comes chiefly from the household catechism's own prescriptive program, stated to the hour"
-- "a scene built from that program is honest only if it is named as reconstruction from prescription, not as a witnessed household's own testimony -- and we name it that way"
+- "we describe no building, site or object taken from the ground -- none is named anywhere in our texts"
+- "what we can say of our own daily life comes chiefly from the household catechism's own prescriptive program, stated to the hour"
+- "a picture drawn from that program is the program only, not a witnessed household's own testimony -- and we name it that way"
 tensions:
 - "the archaeology question is a complete gap in our own record, not merely a thin one; we do not have a nearest answer to reach for"
 - "everything we can say about daily life describes what was commanded, not what was done -- and our own record cannot close that gap from the inside"
 relations: []
 use_note:
-  means: "This witness holds that daily life among us is reconstructed from the catechisms' prescribed household program, not from any household's own account, and that no archaeology is held."
+  means: "This witness holds that daily life among us is told from the catechisms' prescribed household program, not from any household's own account, and that no site or object of ours is described."
   not_for:
-    - "a claim about what any excavated site or recovered object shows"
+    - "a claim about what any site or object of ours shows"
     - "the prescribed household program as a description of what households actually did"
-    - "the composite catechism scene as a single witnessed evening, when it sits as a Tier 4 reconstruction in witt.story.household-catechism-lesson-typical-practice"
+    - "the catechism lesson as a single witnessed evening, when it sits as typical practice in witt.story.household-catechism-lesson-typical-practice"
   years: {from: 1529, to: 1546}
   status: reviewed
 ---

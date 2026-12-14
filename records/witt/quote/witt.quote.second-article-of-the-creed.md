@@ -84,9 +84,9 @@ use_note:
   means: "The Small Catechism's Second Article (1529) has the household confess Christ truly God and truly man, who redeemed each believer with his blood and his death, and who rose from death."
   not_for:
     - "a remembered personal saying of any individual, when this is recited household text"
-    - "'He is my Lord' as the modern phrase 'personal Lord and Savior'"
+    - "'He is my Lord' as the phrase 'personal Lord and Savior'"
     - "an argued or eyewitness case for the resurrection, when this is confession only"
-    - "an argued defense of the Trinity as a formula, which no record holds and witt.dw.truly-god-and-truly-man names as absent"
+    - "an argued defense of the Trinity as a formula, which we do not hold and witt.dw.truly-god-and-truly-man names as absent"
   years: {from: 1529, to: 1529}
   status: reviewed
 ---

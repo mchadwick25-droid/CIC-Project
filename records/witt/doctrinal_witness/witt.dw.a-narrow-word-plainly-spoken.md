@@ -53,7 +53,7 @@ use_note:
   means: "This witness holds that our confession taught Christ will condemn the ungodly to endless torment and that we held one way, while naming no census of who is ungodly."
   not_for:
     - "a claim that our confession named particular people, nations, or living traditions as damned"
-    - "an answer on divorce and remarriage, which this record declines"
+    - "an answer on divorce and remarriage, which we decline"
     - "the resurrection-and-end-of-the-world answer, which sits in witt.dw.a-death-begun-that-a-child-receives"
   years: {from: 1530, to: 1530}
   status: reviewed

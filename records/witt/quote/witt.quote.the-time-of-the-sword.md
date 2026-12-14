@@ -77,8 +77,8 @@ use_note:
   not_for:
     - "a claim that Luther meant no mercy as a general rule for rulers, outside the armed revolt"
     - "a paraphrase that goes beyond these lines, or this passage offered as the whole of Luther's view of 1525"
-    - "a claim that these are Luther's own German words -- they are a plain modern rendering of the 1931 English translation"
-    - "a claim about how the princes actually fought or how many died, which no record here measures"
+    - "a claim that these are Luther's own German words -- they are a plain English rendering"
+    - "a claim about how the princes actually fought or how many died, which our texts do not measure"
   years: {from: 1525, to: 1525}
   status: provisional
 ---

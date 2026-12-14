@@ -118,7 +118,7 @@ use_note:
   not_for:
     - "the 'two kingdoms doctrine' as a settled technical term the world taught"
     - "the Christ-against-Satan pairing as the same doctrine, which witt.contested.two-governments-historical-scope holds as contested"
-    - "a modern political-theology reading of 'two kingdoms'"
+    - "a reading of the word 'kingdom' beyond what our texts say"
   years: {from: 1522, to: 1530}
   status: reviewed
 ---

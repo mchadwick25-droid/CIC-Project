@@ -73,8 +73,7 @@ use_note:
   - patience as mere temperament
   - bearing with the weak inside liberty, which sits in witt.term.must-and-free
   - >-
-    Luther's remark as a first-hand record, since it reaches the library through Table Talk's collection
-    history
+    Luther's remark as a first-hand account, since it reaches us through the Table Talk's collection
   years:
     from: 1522
     to: 1546

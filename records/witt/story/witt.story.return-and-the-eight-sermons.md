@@ -78,10 +78,9 @@ text: >-
   fastest wing rather than driving it forward. He returned, against the Elector's instruction, to slow
   down a change he himself had set in motion.
 telling: "In March of 1522, Luther left the Wartburg, where he had been hidden since Worms. The Elector had told him to stay, and he came back to Wittenberg anyway.\n\nWhile he was away, the reform had run ahead of him under his colleague Karlstadt and others. The town had fallen into disorder over how fast the old forms of worship should be swept away.\n\nLuther preached eight days running. A witness named Kessler was there, and he said Luther first explained the day's Gospel. Then he \"dropped the text and took up the present affair.\"\n\n\"And here, dear friends,\" Luther said, \"have you not grievously failed? I see no signs of love among you.\" They had learned the doctrine, he told them plainly, without living it. \"Let us beware lest Wittenberg become Capernaum.\"\n\nThe kingdom of God, he said, lies in deeds and works. \"God does not want hearers and repeaters of words, but doers and followers,\" he said. They were to practice the faith that works by love. A faith without love, he told them, was no faith at all. It was \"a counterfeit of faith.\""
-absent_detail: The printed sermon text this library holds begins mid-address, missing its own opening
+absent_detail: The printed sermon text we hold begins mid-address, missing its own opening
   exposition - Kessler's own eyewitness note is what tells us that omission exists, not the sermon text
-  itself. This library does not independently document Karlstadt's own account of the same events, only
-  the editor's characterization of his conduct and trajectory.
+  itself. We do not hold Karlstadt's own account of the same events.
 modern_contrast: 'A modern reader might expect the founder of a reform movement to keep pushing it forward
   as fast and as far as it will go. This story shows the opposite instinct at the movement''s own most
   documented turning point: Luther returning, against his prince''s wishes, specifically to slow his own
@@ -90,9 +89,9 @@ modern_contrast: 'A modern reader might expect the founder of a reform movement 
 use_note:
   means: "In March 1522 Luther returned unbidden from the Wartburg and preached eight days in disordered Wittenberg, saying they had reform's words but not its love."
   not_for:
-    - "Karlstadt's own account or fuller trajectory, which the library holds only through an editor's characterization"
+    - "Karlstadt's own account or fuller trajectory, which we do not hold in his own words"
     - "the printed sermon text as complete, since it begins mid-address"
-    - "the Peasants' War of 1525, a later and different episode which no story covers (Luther's 1525 writings sit in the 1525 quote records)"
+    - "the Peasants' War of 1525, a different episode which no story covers (Luther's 1525 writings sit in the 1525 quote records)"
     - "the teaching on 'must' and 'free' in full, which sits in witt.term.must-and-free"
   years: {from: 1522, to: 1522}
   status: reviewed

@@ -55,23 +55,17 @@ description: 'Some of this force is documented. The first item is An Earnest Exh
   our enemies" quelled by prayer (LC 3190-3196); the text is documented, but it does not name the event.
 
   The 1525 writings are held. They are the Admonition to Peace (1525), Against the Robbing and Murdering
-  Hordes of Peasants (1525), and the Open Letter Concerning the Hard Book Against the Peasants (1525), in the
-  1931 English of the Philadelphia Edition. Six checked passages sit in their own quote records, and this
-  record gives no wording beyond them. The war itself, its course and its timing, is known only from a source
-  several steps removed, not from these texts. Blickle''s "revolution of the common man" is the leading
-  modern scholarly account.
+  Hordes of Peasants (1525), and the Open Letter Concerning the Hard Book Against the Peasants (1525). Six checked passages sit in their own quote records, and we give no wording beyond them. The war itself, its course and its timing, is known to us only from a source several steps removed, not from these texts.
 
   Inside this world, 1522 is remembered as bloodshed the Word made unnecessary: "I could have brought great
   bloodshed upon Germany... I did nothing; I left it to the Word" (v2 14932-14935). The wrong had a real cause,
   yet the Word forbids answering it with "flails and cudgels" (v3 10665-10672). By 1529 it is remembered as a
   tragedy averted by prayer: "the prayer of a few godly men intervened like a wall of iron on our side" (LC
-  3190-3196). The text names no event, and this record supplies none for 1525. In this library, the world''s own
-  memory of 1525 is an unnamed "riot" answered by prayer, and that is all that can be said about how the world
+  3190-3196). The text names no event, and we supply none for 1525. In our texts, the world''s own memory of 1525 is an unnamed "riot" answered by prayer, and that is all that can be said about how the world
   itself lived it.
 
   This force strengthened the teaching of the two governments in 1521-22, and the high point of that strengthening
-  came in 1525. What the founder wrote then is held and sits in the 1525 quote records; this record does not
-  retell it. The force also gave the
+  came in 1525. What the founder wrote then is held and sits in the 1525 quote records; we do not retell it here. The force also gave the
   teaching on "must" and "free" a second object, turning the restraint built for the reform''s own haste on the
   peasants'' haste too.'
 manifestations:

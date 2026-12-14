@@ -98,9 +98,9 @@ use_note:
     The household meant father, wife, children and servants as the catechism's own site, where our books
     told the father to teach, question and lead daily prayer.
   not_for:
-  - '''household'' as the modern nuclear family'
+  - '''household'' as a family of parents and children alone, without servants'
   - >-
-    the father's examination and withholding of food as domestic abuse, which is a modern sense
+    the father's examination and withholding of food as domestic abuse
   - >-
     the catechism's content apart from its household setting, which sits in witt.term.catechism
   - >-

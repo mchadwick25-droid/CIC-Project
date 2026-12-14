@@ -30,7 +30,7 @@ relations:
 - type: associated-with
   target: witt.term.justification
 claim: >-
-  In the confessional voice's own doctrine of justification, "accounted righteous" (imputed, forensic)
+  In the confessional voice's own doctrine of justification, "accounted righteous"
   names the term's real and controlling sense, and "the making of a righteous man out of an unrighteous"
   is the same single act described a second, looser way - not an independent claim standing beside the
   first, but a paraphrase of it, subordinate to it.

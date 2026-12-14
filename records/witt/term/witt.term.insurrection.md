@@ -61,7 +61,7 @@ relations:
 - type: associated-with
   target: witt.quote.neither-court-nor-mercy
 plain_meaning: In 1522, common people were angry, and we understood their anger. Still, we refused violence and
-  trusted God to watch over his own Word. This describes only that one year, not our later history.
+  trusted God to watch over his own Word. This describes only that one year.
 world_word: insurrection -- 'the common man,' 1522's own vocabulary, bound to that year
 false_friend:
 - the 1525 writings, and what is said of them, read back onto this 1522 vocabulary -- they are a later
@@ -85,8 +85,8 @@ distortion_risk: high
 use_note:
   means: "Insurrection meant the vocabulary of 1522, in which the angry common man was restrained by refusing violence and trusting God to guard his Word, bound to that year."
   not_for:
-    - "the 1525 Peasants' War writings projected back onto 1522, which is a later and different text"
-    - "a claim about the world's later history of resistance"
+    - "the 1525 Peasants' War writings projected back onto 1522, which is a different text"
+    - "this 1522 word as a name for resistance in any other year"
     - "the civil ruler's power, which sits in witt.term.the-sword"
   years: {from: 1520, to: 1522}
   status: reviewed
