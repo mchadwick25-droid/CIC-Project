@@ -34,7 +34,7 @@ relative_time:
   - label: "a later council, church, age or name"
     pattern: '\blater\s+(?:councils?|centuries|church(?:es)?|generations|ages?|christians|theolog\w+|traditions?|denominations?|world|times|readers|writers|creeds?|controvers(?:y|ies)|debates?|arguments?|disputes?|eras?|periods?|words?|names?|titles?|frames?|canons?|settlements?|scholars?|historians?|orthodoxy|offices?)\b'
   - label: "what would later be"
-    pattern: '\bwould\s+(?:later|one\s+day|eventually|in\s+time|afterwards?)\b|\bwould\s+come\s+to\s+be\s+(?:called|known|named)\b|\bwould\s+come\s+after\b'
+    pattern: '\bwould\s+(?:later|one\s+day|eventually|in\s+time|afterwards?)\b|\bwould\s+come\s+to\s+be\s+(?:called|known|named)\b|\bwould\s+come\s+after\s+(?:us|you|our)\b'
   - label: "centuries or generations later"
     pattern: '\b(?:centuries|generations|ages)\s+(?:later|afterwards?|after\s+us)\b|\b(?:two|three|four|five|six|seven|eight|nine|ten|several|many|some|\d+)\s+centuries\s+(?:later|afterwards?)\b'
   - label: "between us and you"
@@ -166,3 +166,4 @@ planted:
     - "John the Baptist was named among us as the one who came before the Lord."
     - "The grain fleet left Alexandria each spring."
     - "Eutychus fell from a window while Paul spoke."
+    - "They appointed their first converts to be bishops and deacons for the believers who would come after."
