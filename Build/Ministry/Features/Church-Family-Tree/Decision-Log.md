@@ -8965,3 +8965,14 @@ The brief (332 words, grade 8.6, ease 70.7), `Plan.md` and `Evidence.md` are cop
 **Mark:** on how a story names its writers aloud: "Judge each story" (2026-12-14). No engine change and no new rule; `standard/witness-aloud.md` stays as it is.
 
 So he can judge each story, each story's `Open-Questions.md` carries a short list near its top: every writer named aloud in the brief, with the sentence that names them and why (the sources differ, a wonder, a charge, one source). No credit is trimmed to hit any count. His words on the grandsons of Jude stay in view ("so and so says takes more space than the story"), and the planner keeps side differences off the plan where they are not needed. These words reached this thread through the production coordinator.
+
+## 2026-12-14 — Six rulings on the story models
+
+**Mark:** "All six recommended" (2026-12-14), on the six points the project manager put to him. The four that reach the story models:
+
+- **Lyon, the letter's reason (F2): B.** The reason goes into Blandina's last-day scene: she and Ponticus were pressed to swear by the idols, refused, and the crowd grew furious (about 12 words, in the letter's wording). That sentence alone is rechecked, and the model copy in `Engine/models/story/lyon-vienne-177/` is updated.
+- **Lyon, length: A.** The brief stays at about 1,198 words. No new plan.
+- **The census stories `blandina-and-the-martyrs-of-lyon` and `scillitan-martyrs`** are replaced by the new models at release. Neither is removed until its replacement is live (ruling N17).
+- **Outside reviews for all three models** (Lyon, Scillitan, Jude), as `steps/outside-review.md` sets out. The three paste-ready texts go to Mark through the production coordinator.
+
+The other two rulings are the production coordinator's engine work (change orders 530 and 531, and the "Who runs what" line for M32).
