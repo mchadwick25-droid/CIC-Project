@@ -56,3 +56,22 @@ The one place where a link loosened is 12.3/12.4 (note 1). It is a single break,
 1. Splitting 12.3 from 12.4 leaves the letter's "because" between the cross shape and the seeing to juxtaposition alone (27295-27299: "because she appeared as if hanging on a cross, and because of her earnest prayers"). The "cross" and "crucified" are next to each other, so a listener makes the link. A joining word would carry the letter's reason in the narrator's voice. 12.3 also stacks two "as" phrases ("as if on a cross, as food for the beasts").
 2. The center sentence (2.5) now runs from about word 138 to word 167. That is 5 words later than in the checked version, and it starts inside the first 150 words (bar 11). Paragraph 2 now has five sentences, the record and the center together. check_brief.py flags it.
 3. In 6.1/6.2, the brief goes straight from the list of four to "Her mistress". It holds on one hearing, because "her" follows the last name and 6.3 names Blandina. A listener still gets no signal that the telling has turned to one of the four.
+
+## Lyon F2 mend, 2026-12-14
+
+```
+sentences: 3
+not_held: 0
+findings: 0
+bars: none
+```
+
+Mark's ruling B ("Lyon F2: B") puts the letter's reason into Blandina's last-day scene. The old 17.1 is now three sentences; 17.1 and 17.3 keep their words, with "who" become "Ponticus". Each was read with the sentence on either side (16.4 and 17.4), against the vendored file word for word, and tested against bars 1 to 9, 15, 18, 22 and 25, bars 4, 6 and 17 as the claims check reads them, and bars 20 and 23.
+
+| Part | Para | Sent | Opens | Held? | Finding |
+|---|---|---|---|---|---|
+| 1 | 17 | 1 | On the last day of the games Blandina was brought in again | held | `npnf201_eusebius-church-history-life-of-constantine.xml` 27401-27403: "on the last day of the contests, Blandina was again brought in, with Ponticus, a boy about fifteen years old". Unchanged but for its end. |
+| 1 | 17 | 2 | Pressed to swear by the idols, they refused, so the crowd grew furious. | held | 27403-27406: "had been pressed to swear by the idols. But because they remained steadfast and despised them, the multitude became furious". Gebhardt 2194-2196: ἠναγκάζοντο ὀμνύναι κατὰ τῶν εἰδώλων αὐτῶν, καὶ διὰ τὸ ἐμμένειν εὐσταθῶς καὶ ἐξουθενεῖν αὐτοὺς ἠγριώθη ... τὸ πλῆθος. "Refused" carries "remained steadfast and despised them", and the pressing on that day is held by 27411-27412 ("repeatedly urging them to swear"). "So" stands on the letter's "because" (bar 1). Bar 15 is met: the act now has its reason. 13 words, cause and consequence joined (bar 23). |
+| 1 | 17 | 3 | Ponticus bore every torture with her urging him on, and died. | held | 27409-27414: "Ponticus, encouraged by his sister ... having nobly endured every torture, gave up the ghost". Naming him clears who bears and who urges, which the pastor seat could not hear in the old "who" (bar 20). |
+
+No row was taken out; `checks/check_record.py` still lists only R46 and R69, weighed above. The brief is 1,199 words, grade 8.3, ease 72.2. Source check F2 is settled. Card-Handover.md's Ponticus row still sends "pressed to swear by the gods" and the crowd's lack of pity to the card; the brief now tells the oath once, so the card keeps the pity and the daily watching (note, never blocking).
