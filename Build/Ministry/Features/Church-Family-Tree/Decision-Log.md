@@ -8993,4 +8993,4 @@ The other two rulings are the production coordinator's engine work (change order
 
 ## 2026-12-14 — Rome's martyrs is the third story in batch 1 (Mark)
 
-**Mark:** on which story is third in batch 1: "Rome's martyrs for the third story" (2026-12-14). The third story is Rome's martyrs of the apostles' generation, which completes the Scattered Households set. Potamiaena and Basilides stays paused, with her research kept in `Tradition-Briefs/alexandria-catechetical/stories/potamiaena-and-basilides/`, for a later batch. Rome's martyrs runs as the others do: Opus research and plan, home from the census, a fresh Fable hand writes, and the full checks under M33 and M34.
+**Mark:** on which story is third in batch 1: "Rome's martyrs for the third story" (2026-12-14). The third story is Rome's martyrs of the apostles' generation, which completes the Scattered Households set. Potamiaena and Basilides stays paused for a later batch; her research hand was stopped before it wrote a file, so no research folder exists yet. Rome's martyrs runs as the others do: Opus research and plan, home from the census, a fresh Fable hand writes, and the full checks under M33 and M34.
