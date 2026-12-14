@@ -1,5 +1,7 @@
 # V7 controlled test: decision report (V10)
 
+**Provisional** until Mark's review verdicts are in (Decision-Log 82).
+
 Written 2026-12-14 by the V7 lead. It reports the V9 reading, redone in full on Mark's ruling of 2026-12-14 (Answering-From-Sources Decision-Log 80). It answers Mark's eight questions (`Test_Plan.md` §9).
 
 Every finding carries one of three labels:
@@ -106,8 +108,8 @@ The plan's cross-world readings (§3) do not apply. B did not help in any world,
 **Not yet known.** Mark's review has not happened.
 
 - The review data is built: `mark-pack`, 72 answers, 12 probes per world in both arms, with the arm hidden. The key's SHA-256 is `fbb4106edbec1b132c6a98b4a4433e1ac7ffb11cba1cd2931fc9044e38d3f357`, filed with the data on the backup branch below.
-- The project manager will put the sample size to Mark (about 20 paired answers are suggested).
-- When his entries are saved, this section gets: his findings beside the readers' for the same answers, the errors he found that they missed, and the reverse.
+- Mark chose about 20 pairs, chosen on purpose (Decision-Log 82). The page holds 22: every pair with a tier 1 error in either arm, the disputed Aphrahat pairs, and two alx pairs for balance. It is blind, with X and Y assigned at random for each pair, and the key is held off the page.
+- When his verdicts are saved, this section gets: his findings beside the readers' for the same answers, the errors he found that they missed, and the reverse.
 - The human review is the project lead's own, not an independent historian's. A sample of this size can find problems but cannot show that serious errors are gone.
 
 ### 8. What is the smallest next change the evidence justifies?

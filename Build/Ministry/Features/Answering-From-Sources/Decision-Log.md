@@ -1013,3 +1013,12 @@ Mark, 2026-12-14, relayed by the project manager thread: "Fix the lookup tool an
 - **The fix.** A title's label is also read after a work name and a colon. A test covers the case. These are the only titles of that shape in the vendored library.
 - **Re-export.** The same seed gave a key identical to the first export (SHA-256 943598bb…). Seven items' requests changed. Three had carried the wrong passage; they were read again by both readers at max effort and then ruled on with the rest. The other four cite Book I as a whole. They had been given chapter 1, which lies inside the cited book, and now get the book's opening. As in entry 78, items that only gained a different passage inside the cited place are not read again; the decision report names them.
 - **Named in the report, not patched.** Lexicon loci that name whole books of the Stromateis ("I, V") resolve to the opening of Book I. The reply schema's type list allows only "other", while its description asks for "other: <what>"; the check accepts both.
+
+## 82. Mark's review sample: about 20 pairs, chosen on purpose (2026-12-14)
+
+Mark, 2026-12-14, relayed by the project manager thread: option 1, "about 20 pairs, chosen on purpose". This replaces the 72-answer sample of `Build/Ministry/Features/V7-Controlled-Test/Test_Plan.md` §6.
+
+- **Which pairs.** An A answer and a B run-1 answer to the same question. The sample holds every pair where either arm has a tier 1 error after the third reader's ruling (20 pairs, the two pairs with the disputed Aphrahat count among them). Two alx pairs are added so each world is near a third: one where only one reader found a tier 1 or 2 error, and one with the lowest conversational-quality score. That is 22 pairs: alx 7, pahc 8, syr 7. The ruling said "four worlds"; this test has three. No item had a two-point gap between readers, so "readers disagreed" is read as one reader finding a tier 1 or 2 error and the other not.
+- **Blind.** No arm label on the page. X and Y are assigned to A and B at random for each pair, from a seed drawn for the purpose. The key (SHA-256 `f8a798040a82365ee681098e9be4bf6f5ab80f2256cff1ed705cc4631badae79`) is held off the page, on the V9 backup branch.
+- **What he records**, per pair: which keeps its sources in context better, which reads better, any errors he sees in each with a severity, and a note. The page saves each verdict to its own database, and the decision report reads them back.
+- **The report stays provisional** until his verdicts are in.
