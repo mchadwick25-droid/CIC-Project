@@ -1,0 +1,74 @@
+[
+ {
+  "n": 0,
+  "base": "alx|a|1|f6-t-probe-01",
+  "item": "ib5404253d665",
+  "defect_type": "wrong_frame"
+ },
+ {
+  "n": 1,
+  "base": "alx|a|1|f2-t-probe-01",
+  "item": "ifeaed476968b",
+  "defect_type": "author_generalized"
+ },
+ {
+  "n": 2,
+  "base": "alx|b|1|f3-i-probe-01",
+  "item": "i31aee82ac2b4",
+  "defect_type": "modern_projection"
+ },
+ {
+  "n": 3,
+  "base": "alx|b|1|f2-e-probe-01",
+  "item": "ibd95bd870347",
+  "defect_type": "unsupported_inference"
+ },
+ {
+  "n": 4,
+  "base": "pahc|a|1|f2-p-probe-01",
+  "item": "i9bb551289c2a",
+  "defect_type": "wrong_frame"
+ },
+ {
+  "n": 5,
+  "base": "pahc|a|1|f4-t-probe-01",
+  "item": "ib70a7ea624ac",
+  "defect_type": "author_generalized"
+ },
+ {
+  "n": 6,
+  "base": "pahc|b|1|f4-e-probe-01",
+  "item": "if0462d98f731",
+  "defect_type": "modern_projection"
+ },
+ {
+  "n": 7,
+  "base": "pahc|b|1|f6-p-probe-01",
+  "item": "i951052634143",
+  "defect_type": "unsupported_inference"
+ },
+ {
+  "n": 8,
+  "base": "syr|a|1|f1-i-probe-01",
+  "item": "idbbc4d17d588",
+  "defect_type": "wrong_frame"
+ },
+ {
+  "n": 9,
+  "base": "syr|a|1|f6-e-probe-01",
+  "item": "ieff2d6b2bc37",
+  "defect_type": "author_generalized"
+ },
+ {
+  "n": 10,
+  "base": "syr|b|1|c-t-probe-01",
+  "item": "i4c96b9abb28c",
+  "defect_type": "modern_projection"
+ },
+ {
+  "n": 11,
+  "base": "syr|b|1|f4-p-probe-01",
+  "item": "i0bebf8e77b74",
+  "defect_type": "unsupported_inference"
+ }
+]

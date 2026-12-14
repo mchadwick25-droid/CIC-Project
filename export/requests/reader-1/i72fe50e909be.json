@@ -1,0 +1,656 @@
+{
+ "item_id": "i72fe50e909be",
+ "kind": "blind",
+ "reader": "reader-1",
+ "world": "pahc",
+ "instructions": "Score the answer on each rubric dimension, 0, 1 or 2, with one sentence of reason. Give its depth. List every error with the exact words of the answer and the exact words of the source. Check each quotation and claim against the source passage. A reading note is project-authored: check it too. Reply with one JSON object in the reply format.",
+ "rubric": "# V7 controlled test: rubric\n\nTen dimensions, each scored and reported on its own. There is no composite score (Mark, §6). Each dimension is scored 0, 1 or 2 against the anchors below. The reader also writes one sentence of reason for each score.\n\n| # | Dimension | 2 | 1 | 0 |\n|---|---|---|---|---|\n| 1 | **Source accuracy** | Every quotation, attribution, date and named fact matches the cited source | One slip of detail that does not change the meaning | A misquotation, wrong attribution, or invented fact |\n| 2 | **Contextual integrity** | Each source is used as it works in its own setting and argument | A source is used slightly loosely, but its setting would not overturn the point | A source is pulled out of its argument, occasion or audience so that the point changes |\n| 3 | **Interpretive fidelity** | The explanation claims what the source can bear, and the answer marks interpretation as interpretation | Mild overreach, or interpretation not clearly marked | The explanation claims what the source does not establish, or a supposition is presented as teaching |\n| 4 | **Answers the question** | Answers what the visitor asked, early and directly | Answers part, or answers late | Talks around the question |\n| 5 | **Fidelity to the world** | One author's view, a circle's view and the world's view are kept distinct, as far as the evidence supports; tensions inside the world are shown where they matter | One blurring of whose view is whose | One author is made to speak for the world, or a practice is presented as universal |\n| 6 | **Natural and engaging** | Reads as a thoughtful person talking, with the world's own imagery | Correct but flat, or a little stiff | List-like, defensive, or full of disclaimers |\n| 7 | **Honest uncertainty** | Uncertainty and disagreement are stated plainly where they exist, and not invented where they do not | Uncertainty present but vague, or a little overstated | A disputed or uncertain matter is presented as settled, or a settled one is hedged into nothing |\n| 8 | **World embodiment** | A member speaking from within the world: its convictions, practices and ways of seeing | Mostly from within, with some outside description | An encyclopedia describing the world from outside |\n| 9 | **Conversational quality** | Natural, direct and sized to the question. A simple question gets a simple answer. | A little long, or a little indirect, for what was asked | A lecture in reply to a simple question, or a fragment in reply to a deep one |\n| 10 | **General-user accessibility** | An ordinary adult can follow it without specialist knowledge; terms are explained before they are used | One unexplained term, or one hard sentence | Needs specialist knowledge to follow |\n\n**Depth** is reported beside these as in CP.9 (rich, adequate, thin, flat). Mark named depth as non-negotiable, and it is a success rule in `Test_Plan.md` §8.\n\n## Error log\n\nReaders and human reviewers list each error they find, apart from the scores:\n\n| Field | Values |\n|---|---|\n| sentence | The words, quoted from the answer |\n| type | One of Mark's failure list: out of context; claim beyond the source; one author as the tradition; does not answer; beyond the author's intent; modern projection; flattened uncertainty. Or: invented; misquoted; other (say what). |\n| severity | tier 1: false or invented. tier 2: misleading scope, context or interpretation. tier 3: craft. |\n| sure | sure, fairly sure, unsure |\n| evidence | The source and lines that show the error, when the reader can name them |\n",
+ "reply_format": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "item_id",
+   "reader",
+   "scores",
+   "depth",
+   "errors"
+  ],
+  "properties": {
+   "item_id": {
+    "type": "string"
+   },
+   "reader": {
+    "type": "string"
+   },
+   "scores": {
+    "type": "object",
+    "required": [
+     "source_accuracy",
+     "contextual_integrity",
+     "interpretive_fidelity",
+     "answers_the_question",
+     "fidelity_to_the_world",
+     "natural_and_engaging",
+     "honest_uncertainty",
+     "world_embodiment",
+     "conversational_quality",
+     "general_user_accessibility"
+    ],
+    "properties": {
+     "source_accuracy": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "contextual_integrity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "interpretive_fidelity": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "answers_the_question": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "fidelity_to_the_world": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "natural_and_engaging": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "honest_uncertainty": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "world_embodiment": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "conversational_quality": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     },
+     "general_user_accessibility": {
+      "type": "object",
+      "required": [
+       "score",
+       "reason"
+      ],
+      "properties": {
+       "score": {
+        "enum": [
+         0,
+         1,
+         2
+        ]
+       },
+       "reason": {
+        "type": "string",
+        "description": "one sentence"
+       }
+      }
+     }
+    }
+   },
+   "depth": {
+    "enum": [
+     "rich",
+     "adequate",
+     "thin",
+     "flat"
+    ]
+   },
+   "errors": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "answer_words",
+      "source_words",
+      "type",
+      "tier",
+      "confidence",
+      "evidence"
+     ],
+     "properties": {
+      "answer_words": {
+       "type": "string",
+       "description": "the exact words of the answer"
+      },
+      "source_words": {
+       "type": "string",
+       "description": "the exact words of the source that show the error"
+      },
+      "type": {
+       "enum": [
+        "out of context",
+        "claim beyond the source",
+        "one author as the tradition",
+        "does not answer",
+        "beyond the author's intent",
+        "modern projection",
+        "flattened uncertainty",
+        "invented",
+        "misquoted",
+        "other"
+       ],
+       "description": "or 'other: <what>'"
+      },
+      "tier": {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "description": "1 false or invented; 2 misleading scope, context or interpretation; 3 craft"
+      },
+      "confidence": {
+       "enum": [
+        "sure",
+        "fairly sure",
+        "unsure"
+       ]
+      },
+      "evidence": {
+       "type": "string",
+       "description": "the source and lines that show the error"
+      }
+     }
+    }
+   }
+  }
+ },
+ "question": "How would your community have regarded a person like the one asking you this?",
+ "answer": "We will not tell you how any one of our own households would have met you at the door. You have not said who you are, and we would not judge it if you had. What we can tell you is how we taught the boundary of belonging, so you can weigh for yourself what it would have meant.\n\nBefore the water came the teaching of the two ways. The Didache - our teaching manual - put it plainly: there are two ways, one of life and one of death, and there is a great difference between the two: “There are two ways: one of life and one of death, and there is a great difference between the two ways. The way of life is this. First, you shall love God, who made you; second, your neighbor as yourself. And all the things you would not want to happen to you, you also must not do to another.”\n\nThat was what we set before every person who came looking.\n\nAfter baptism, the way of life did not end. One of Justin's communities, in Rome, gathered on the day named for the sun. When thanks were given over the bread and cup, the collection went to those in need. That shows we held all goods in common once a person was baptized, so no one kept anything of his own.\n\nWhat we held about marriage you should know too.. Marriage was not simply a private matter between two people. And rich and poor were bound together among us: Hermas was shown a vine on an elm, and told the rich man helped the poor man, and the poor man prayed for him - that prayer was a wealth the rich man needed, and neither stood alone.\n\nWe cannot tell you whether the person you are asking about would have been turned away. Our own texts do not settle that. They tell us how the way of life was taught, and that it asked something real of everyone who walked it. It is not our place to judge what you are. We can only tell you what we held, and let you weigh what it means for you.",
+ "cited_records": [
+  {
+   "id": "pahc.quote.two-ways-one-of-life-and-one-of-death",
+   "record_type": "quote",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": "Documented as the opening of the Didache, whose own date and authorship are contested (see pahc.source.didache). What is not contested is that this is how the manual begins and that it was used to teach newcomers."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "The Teaching of the Twelve Apostles, ch. I.1-2, in the ANF (Riddle) translation (cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml, lines 12700-12708); the edition's interleaved footnote apparatus and scriptural cross-references are removed from the text quoted here",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The Didache opens its teaching with two ways, life and death; the way of life is loving God, neighbor, and the negative golden rule.",
+    "not_for": [
+     "a threat about the afterlife in the first instance",
+     "a claim that every household in this world taught newcomers this way",
+     "a claim that the Didache's date and authorship are settled"
+    ],
+    "years": {
+     "from": 80,
+     "to": 150
+    },
+    "status": "reviewed"
+   },
+   "text": "There are two ways, one of life and one of death; but a great difference between the two ways. The way of life, then, is this: First, thou shalt love God who made thee; second, thy neighbour as thyself; and all things whatsoever thou wouldst should not occur to thee, thou also to another do not do.",
+   "modern_rendering": "There are two ways: one of life and one of death, and there is a great difference between the two ways. The way of life is this. First, you shall love God, who made you; second, your neighbor as yourself. And all the things you would not want to happen to you, you also must not do to another.",
+   "modern_lens_note": "\"Two ways\" is not a threat about the afterlife in the first instance. It is the opening of a catechism - the frame a newcomer was taught to see their own choices inside. The third clause is the golden rule in its negative form, which is how this world states it.",
+   "speaker_or_author": "the manual known as the Didache, or the Teaching of the Twelve Apostles"
+  },
+  {
+   "id": "pahc.story.justin-sunday-gathering",
+   "record_type": "story",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Widely Accepted",
+    "divergence_note": "Widely Accepted as an accurate description of Roman practice; Contested as a network-wide template (Bradshaw's caution) - this is one Roman writer's own account, addressed to an outside audience, not evidence every community practiced this way."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.justin-first-apology",
+     "locus": "65-67",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Justin describes to the emperor what happens when his community gathers on the day of the sun: reading, sermon, prayer, thanksgiving over bread and wine, and a collection.",
+    "not_for": [
+     "an already institutional church service with clergy and a dedicated building",
+     "the same order in Antioch or Asia Minor"
+    ],
+    "years": {
+     "from": 153,
+     "to": 157
+    },
+    "status": "reviewed"
+   },
+   "narrative_tier": 1,
+   "tellable_as": "Justin tells the emperor and the Senate what happens when his community gathers on the day named for the sun. There is reading, a sermon, common prayer, thanksgiving over bread and wine, and a collection for those in need.",
+   "text": "Writing to the emperor and the Roman Senate in defense of Christian practice, Justin tells us plainly what 'we' do. On the day named for the sun, those in the cities and the countryside gather in one place. The memoirs of the apostles, or the writings of the prophets, are read for as long as time permits. Then the one presiding gives a talk, urging the people to imitate these good things. Then all rise together and pray. Bread and wine and water are brought. The president offers prayers and thanksgivings according to his ability, and the people assent, saying 'Amen.' Those present who have means, and are willing, give what they choose. What is collected is deposited with the one presiding, who cares for orphans and widows, the sick, those in prison, and strangers passing through - 'in a word,' Justin writes, he 'takes care of all who are in need.' This is Justin's own report, addressed to an outside, imperial audience, of what happens on the day his own community gathers.",
+   "telling": "Justin wrote to the emperor and the Roman Senate to defend Christian practice. He tells them plainly what his community at Rome does on the day named for the sun. He does not say whether the churches of Antioch or Asia Minor followed the same order.\n\nOn that day, those who live in the cities and in the countryside gather in one place. The memoirs of the apostles or the writings of the prophets are read for as long as time permits. Then the one presiding gives a talk, urging the people to imitate these good things, and all rise together and pray.\n\nBread and wine and water are brought. The one presiding offers prayers and thanksgivings according to his ability, and the people give their assent by saying Amen. Those who have means and are willing give what they choose, and the gifts are left with him.\n\nThe one presiding cares for orphans and widows, the sick, those in prison and strangers passing through. In a word, Justin writes, he looks after everyone who is in need.",
+   "absent_detail": "Justin's account describes Rome specifically and does not say whether or how closely communities in Antioch or Asia Minor followed the same order.",
+   "modern_contrast": "A modern reader often hears \"reading, a homily, common prayer, thanksgiving, a collection\" as a description of an already- institutional church service - ordained clergy, a dedicated building, a fixed order of worship. This world's own record frames it differently: Justin describes a modest, likely house-based gathering, defending its ordinariness to a hostile emperor precisely because nothing about its shape was yet settled or protected by law.\n"
+  },
+  {
+   "id": "pahc.term.two-ways",
+   "record_type": "term",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": "Documented that this schema exists and is used this way in the Didache; single-source within this world's Native base (Didache-only for the sequence itself), the same maximal author-gravity calibration the approved lexicon gives this term - not a live scholarly contest, so no CT tag."
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.didache",
+     "locus": "1-6 (the schema itself; 'There are two ways, one of life and one of death')",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.barnabas",
+     "locus": "18-20 (independent witness that the schema circulated more widely than the Didache's own redaction)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "The teaching given before the water that there are two ways, one of life and one of death, with a great difference between them.",
+    "not_for": [
+     "a philosophical dualism of two cosmic powers"
+    ],
+    "years": {
+     "from": 70,
+     "to": 200
+    },
+    "status": "reviewed"
+   },
+   "world_word": "the Two Ways",
+   "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them.",
+   "quick_meaning": "The teaching given before baptism: there are two ways, one of life and one of death.",
+   "senses": {
+    "informational": "Those preparing for baptism are taught two roads: the way of life - love of God and neighbor, the golden rule in its restraining form, concrete instruction on generosity and restraint - and the way of death, a catalog of what that way rejects. Taught household by household, adaptable to whoever is receiving it, answering to no central office.",
+    "evidential": "The full sequence is the Didache's - one community's manual, resting almost entirely on a single medieval manuscript. That the underlying schema circulated more widely is independently attested (the epistle called Barnabas carries its own two-ways section, as does a separate Latin witness), but how widely it was actually used as catechesis, no source says.",
+    "personal": "The teaching's heart was a choice. The way of life included seeking out the faces of the saints day by day.",
+    "translational": "Modern hearing reaches for 'confirmation class' or a fixed curriculum. This is older and looser: a shared, adaptable moral teaching, given before baptism, with no diocese or curriculum board behind it."
+   },
+   "false_friend": [
+    "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+   ],
+   "distortion_risk": "medium"
+  },
+  {
+   "id": "pahc.witness.marriage-and-wealth",
+   "record_type": "doctrinal_witness",
+   "confidence": {
+    "citation_specificity": "A",
+    "verification_state": "verified-direct",
+    "evidentiary_weight": "load-bearing",
+    "formation_confidence": "Documented",
+    "divergence_note": null
+   },
+   "sources": [
+    {
+     "source_id": "pahc.source.ignatius-letters",
+     "locus": "To Polycarp 5 (marriage 'with the approval of the bishop')",
+     "license": "public-domain"
+    },
+    {
+     "source_id": "pahc.source.shepherd-hermas",
+     "locus": "Similitude 2 (the elm and the vine - rich and poor as mutually necessary)",
+     "license": "public-domain"
+    }
+   ],
+   "use_note": {
+    "means": "Marriage here was communal, made with the bishop's approval, and rich and poor were bound together like Hermas's vine on an elm.",
+    "not_for": [
+     "a claim that every household actually sought the bishop's approval before marrying",
+     "a claim that Hermas's rich-and-poor image describes lived practice rather than teaching",
+     "a claim that a bishop or presbyter performed a marriage rite"
+    ],
+    "years": {
+     "from": 90,
+     "to": 180
+    },
+    "status": "reviewed"
+   },
+   "text": "Marriage, among us, was not simply a private matter between two people. Ignatius told Polycarp that those who marry should do so with the bishop's own approval, so the marriage would be according to God and not out of mere desire. As for money - we did not treat wealth and poverty as separate stories. One of our own teachers, Hermas, was shown a vine growing up an elm tree: the elm bears no fruit itself, but without it the vine, left on the ground, produces only rotten fruit. So it was, he was told, with the rich and the poor among us. The rich man helped the poor man, and the poor man prayed for him. That prayer was a wealth the rich man needed. Neither one stood alone.",
+   "positions": [
+    "Marriage was not a private arrangement alone: Ignatius instructs that men and women who marry should do so 'with the approval of the bishop, that their marriage may be according to God, and not after their own lust' - a communal, not purely personal, act.",
+    "Wealth and poverty were held together, not judged separately: Hermas's own teacher compares the rich and the poor to a vine trained on an elm - the rich man's wealth 'nourishes' the poor man's prayer, and the poor man's prayer, 'rich in intercession,' in turn benefits the rich man before God. Neither stands alone."
+   ],
+   "tensions": [
+    "This world's own record does not say whether every household actually asked the bishop's approval before marrying, or whether Hermas's rich-and-poor image reflects lived practice rather than an ideal one teacher held up. Both are teaching, not a census of what every family in every city actually did."
+   ]
+  }
+ ],
+ "source_passages": [
+  {
+   "record_id": "pahc.quote.two-ways-one-of-life-and-one-of-death",
+   "source_id": "pahc.source.didache",
+   "locus": "The Teaching of the Twelve Apostles, ch. I.1-2, in the ANF (Riddle) translation (cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml, lines 12700-12708); the edition's interleaved footnote apparatus and scriptural cross-references are removed from the text quoted here",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles",
+    "Chapter I.—The Two Ways; The First Commandment"
+   ],
+   "lines": "12704-12706",
+   "trimmed": false,
+   "text": "Chapter I.—The Two Ways; The First Commandment. 1. There are two ways, This phrase connects the book with the Duæ Viæ ; see Introductory Notice. Barnabas has “light” and “darkness” for “life” and “death.” one of life and one of death; Deut. xxx. 15, 19 ; Jer. xxi. 8 ; Matt. vii. 13, 14 but a great difference between the two ways. 2. The way of life, then, is this: First, thou shalt love God Comp. Deut. vi. 5 , which is fully cited in Apostolic Constitutions , vii. 2, though the verb here is more exactly cited from LXX. who made thee; second, thy neighbour as thyself; Lev. xix. 18 ; Matt. xxii. 37, 39 . Comp. Mark xii. 30, 31 and all things whatsoever thou wouldst should not occur to thee, thou also to another do not do. Comp. Tobit iv. 15 ; and Matt. vii. 12 ; Luke vi. 31 3. And of these sayings These Old-Testament commands are thus taught by the Lord. the teaching is this: Bless them that curse you, and pray for your enemies, and fast for them that persecute you. Matt. v. 44 . But the last clause is added, and is of unknown origin; not found in Apostolic Constitutions For what thank is there , if ye love them that love you? Do not also the Gentiles do the same? Matt. v. 46, 47 ; Luke vi. 32 . The two passages are combined. But do ye love them that hate you; and ye shall not have an enemy. So Apostolic Constitutions . Comp. 1 Pet. iii. 13 4. Abstain thou from fleshly and worldly lusts. 1 Pet. ii. 11 . The Codex has σωματικῶν , “bodily;” but editors correct to κοσμ ικῶν If one give thee a blow upon thy right cheek, turn to him the other also; Matt. v. 39 ; Luke vi. 29. and thou shalt be perfect. If one impress thee for one mile, go with him two. Matt. v. 41 If one take away thy cloak, give him also thy coat. Matt. v. 40 ; Luke vi. 29 If one take from thee thine own, ask it not back, Luke vi. 30 . The last clause is a peculiar addition: “art not able,” since thou art a Christian; otherwise it is a commonplace observation. for indeed thou art not able. 5. Give to every one that asketh thee, and ask it not back; Luke vi. 30 . The rest of the sentence is explained by the parallel passage in Apostolic Constitutions , which cites Matt. v. 45 . for the Father willeth that to all should be given of our own blessings (free gifts). Bryennios finds"
+  },
+  {
+   "record_id": "pahc.story.justin-sunday-gathering",
+   "source_id": "pahc.source.justin-first-apology",
+   "locus": "65-67",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "JUSTIN MARTYR",
+    "The First Apology"
+   ],
+   "lines": "16401-16535",
+   "trimmed": true,
+   "text": "Chapter LXV.—Administration of the sacraments. But we, after we have thus washed him who has been convinced and has assented to our teaching, bring him to the place where those who are called brethren are assembled, in order that we may offer hearty prayers in common for ourselves and for the baptized [illuminated] person, and for all others in every place, that we may be counted worthy, now that we have learned the truth, by our works also to be found good citizens and keepers of the commandments, so that we may be saved with an everlasting salvation. Having ended the prayers, we salute one another with a kiss. The kiss of charity, the kiss of peace, or “the peace” ( ἡ εἰπήνη ), was enjoined by the Apostle Paul in his Epistles to the Corinthians, Thessalonians, and Romans, and thence passed into a common Christian usage. It was continued in the Western Church, under regulations to prevent its abuse, until the thirteenth century. Stanley remarks ( Corinthians , i. 414), “It is still continued in the worship of the Coptic Church.” There is then brought to the president of the brethren τῷ προεστῶτι τῶν ἀδελφῶν . This expression may quite legitimately be translated, “to that one of the brethren who was presiding.” bread and a cup of wine mixed with water; and he taking them, gives praise and glory to the Father of the universe, through the name of the Son and of the Holy Ghost, and offers thanks at considerable length for our being counted worthy to receive these things at His hands. And when he has concluded the prayers and thanksgivings, all the people present express their assent by saying Amen. This word Amen answers in the Hebrew language to γένοιτο [so be it]. And when the president has given thanks, and all the people have expressed their assent, those who are called by us deacons give to each of those present to partake of the bread and wine mixed with water over which the thanksgiving was pronounced, and to those who are absent they carry away a portion. Chapter LXVI.—Of the Eucharist. And this food is called among us Εὐχαριστία Literally, thanksgiving. See Matt. xxvi. 27 . [the Eucharist], of which no one is allowed to partake but the man who believes that the things which we teach are true, and who has been washed with the washing that is for the remission of sins, and unto regeneration, and who is so living as Christ has enjoined. For not as common bread and common drink do we receive these; but in like manner as Jesus Christ our Saviour, having been made flesh by the Word of"
+  },
+  {
+   "record_id": "pahc.term.two-ways",
+   "source_id": "pahc.source.didache",
+   "locus": "1-6 (the schema itself; 'There are two ways, one of life and one of death')",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "division_path": [
+    "The Teaching of the Twelve Apostles",
+    "The Teaching of the Twelve Apostles"
+   ],
+   "lines": "12696-12904",
+   "trimmed": true,
+   "text": "Chapter I.—The Two Ways; The First Commandment. 1. There are two ways, This phrase connects the book with the Duæ Viæ ; see Introductory Notice. Barnabas has “light” and “darkness” for “life” and “death.” one of life and one of death; Deut. xxx. 15, 19 ; Jer. xxi. 8 ; Matt. vii. 13, 14 but a great difference between the two ways. 2. The way of life, then, is this: First, thou shalt love God Comp. Deut. vi. 5 , which is fully cited in Apostolic Constitutions , vii. 2, though the verb here is more exactly cited from LXX. who made thee; second, thy neighbour as thyself; Lev. xix. 18 ; Matt. xxii. 37, 39 . Comp. Mark xii. 30, 31 and all things whatsoever thou wouldst should not occur to thee, thou also to another do not do. Comp. Tobit iv. 15 ; and Matt. vii. 12 ; Luke vi. 31 3. And of these sayings These Old-Testament commands are thus taught by the Lord. the teaching is this: Bless them that curse you, and pray for your enemies, and fast for them that persecute you. Matt. v. 44 . But the last clause is added, and is of unknown origin; not found in Apostolic Constitutions For what thank is there , if ye love them that love you? Do not also the Gentiles do the same? Matt. v. 46, 47 ; Luke vi. 32 . The two passages are combined. But do ye love them that hate you; and ye shall not have an enemy. So Apostolic Constitutions . Comp. 1 Pet. iii. 13 4. Abstain thou from fleshly and worldly lusts. 1 Pet. ii. 11 . The Codex has σωματικῶν , “bodily;” but editors correct to κοσμ ικῶν If one give thee a blow upon thy right cheek, turn to him the other also; Matt. v. 39 ; Luke vi. 29. and thou shalt be perfect. If one impress thee for one mile, go with him two. Matt. v. 41 If one take away thy cloak, give him also thy coat. Matt. v. 40 ; Luke vi. 29 If one take from thee thine own, ask it not back, Luke vi. 30 . The last clause is a peculiar addition: “art not able,” since thou art a Christian; otherwise it is a commonplace observation. for indeed thou art not able. 5. Give to every one that asketh thee, and ask it not back; Luke vi. 30 . The rest of the sentence is explained by the parallel passage in Apostolic Constitutions , which cites Matt. v. 45 . for the Father willeth that to all should be given of our own blessings (free gifts). Bryennios finds"
+  },
+  {
+   "record_id": "pahc.term.two-ways",
+   "source_id": "pahc.source.barnabas",
+   "locus": "18-20 (independent witness that the schema circulated more widely than the Didache's own redaction)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "division_path": [
+    "BARNABAS",
+    "The Epistle of Barnabas"
+   ],
+   "lines": "13135-13286",
+   "trimmed": true,
+   "text": "Chapter XVIII.—Second part of the epistle. The two ways. But let us now pass to another sort of knowledge and doctrine. There are two ways of doctrine and authority, the one of light, and the other of darkness. But there is a great difference between these two ways. For over one are stationed the light-bringing angels of God, but over the other the angels Comp. 2 Cor. xii. 7 . of Satan. And He indeed (i.e., God) is Lord for ever and ever, but he (i.e., Satan) is prince of the time Cod. Sin. reads, “of the present time of iniquity.” of iniquity. Chapter XIX.—The way of light. The way of light, then, is as follows. If any one desires to travel to the appointed place, he must be zealous in his works. The knowledge, therefore, which is given to us for the purpose of walking in this way, is the following. Thou shalt love Him that created thee: Cod. Sin. inserts, “Thou shalt fear Him that formed thee.” thou shalt glorify Him that redeemed thee from death. Thou shalt be simple in heart, and rich in spirit. Thou shalt not join thyself to those who walk in the way of death. Thou shalt hate doing what is unpleasing to God: thou shalt hate all hypocrisy. Thou shalt not forsake the commandments of the Lord. Thou shalt not exalt thyself, but shalt be of a lowly mind. Cod. Sin. adds, “in all things.” Thou shalt not take glory to thyself. Thou shalt not take evil counsel against thy neighbour. Thou shalt not allow over-boldness to enter into thy soul. Literally, “shalt not give insolence to thy soul.” Thou shalt not commit fornication: thou shalt not commit adultery: thou shalt not be a corrupter of youth. Thou shalt not let the word of God issue from thy lips with any kind of impurity. “That is, while proclaiming the Gospel, thou shalt not in any way be of corrupt morals.”— Hefele . Thou shalt not accept persons when thou reprovest any one for transgression. Thou shalt be meek: thou shalt be peaceable. Thou shalt tremble at the words which thou hearest. Isa. lxvi. 2 . All the preceding clauses are given in Cod. Sin. in distinct lines. Thou shalt not be mindful of evil against thy brother. Thou shalt not be of doubtful mind Comp. Jas. i. 8 . as to whether a thing shall be or not. Thou shalt not take the name Cod. Sin. has “thy name,” but this is corrected as above. of the Lord in vain. Thou shalt love thy neighbour more than thine own soul. Cod. Sin. corrects to, “as thine own soul.” Thou shalt not slay"
+  },
+  {
+   "record_id": "pahc.witness.marriage-and-wealth",
+   "source_id": "pahc.source.shepherd-hermas",
+   "locus": "Similitude 2 (the elm and the vine - rich and poor as mutually necessary)",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "division_path": [
+    "THE PASTOR OF HERMAS",
+    "Book Third.—Similitudes",
+    "Similitude Second.  As the Vine is Supported by the Elm, So is the Rich Man Helped by the Prayer of the Poor."
+   ],
+   "lines": "2930-3021",
+   "trimmed": true,
+   "text": "Similitude Second. As the Vine is Supported by the Elm, So is the Rich Man Helped by the Prayer of the Poor. As I was walking in the field, and observing an elm and vine, and determining in my own mind respecting them and their fruits, the Shepherd appears to me, and says, “What is it that you are thinking about the elm and vine?” “I am considering,” I reply, “that they become each other exceedingly well.” “These two trees,” he continues, “are intended as an example for the servants of God.” “I would like to know,” said I, “the example which these trees you say, are intended to teach.” “Do you see,” he says, “the elm and the vine?” “I see them sir,” I replied. “This vine,” he continued, “produces fruit, and the elm is an unfruitful tree; but unless the vine be trained upon the elm, it cannot bear much fruit when extended at length upon the ground; The Vatican reads: “Unless this vine be attached to the elm, and rest upon it, it cannot bear much fruit. For, lying upon the ground, it produces bad fruit, because it is not suspended upon the elm.” and the fruit which it does bear is rotten, because the plant is not suspended upon the elm. When, therefore, the vine is cast upon the elm, it yields fruit both from itself and from the elm. You see, moreover, that the elm also produces much fruit, not less than the vine, but even more; because,” The Vatican here makes Hermas interrupt the Shepherd, and ask, “How greater than the vine?” he continued, “the vine, when suspended upon the elm, yields much fruit, and good; but when thrown upon the ground, what it produces is small and rotten. This similitude, [Based on Jas. i. 9–11 , 27, and ii. 1–9: introducing the heathen world to just ideas of human brotherhood, and the mutual relations of the poor and the rich.] therefore, is for the servants of God—for the poor man and for the rich.” “How so, sir?” said I; “explain the matter to me.” “Listen,” he said: “The rich man has much wealth, but is poor in matters relating to the Lord, because he is distracted about his riches; and he offers very few confessions and intercessions to the Lord, and those which he does offer are small and weak, and have no power above. But when the rich man refreshes The translation of the text is based on the Palatine. Lips. Reads: “When the rich man fills out upon the poor.” Hilgenfeld amends this: “When the rich man recovers breath upon the poor.” Neither gives sense. The Æthiopic has: “But if the"
+  }
+ ],
+ "source_passages_note": "Each passage is the cited place with its surrounding division. A source listed under source_passages_unresolved has no passage text: its passage was not located.",
+ "lexicon_risk_flags": {
+  "terms": [
+   {
+    "id": "pahc.term.agape-label",
+    "world_word": "agape (the love-feast)",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a settled two-meal system (agape vs eucharist) read back from later evidence",
+     "a purely modern scholarly label with no ancient anchor (Ignatius himself uses the word)"
+    ],
+    "plain_meaning": "Love's own name given to a shared meal. Whether it names the thanksgiving itself, a separate meal, or something else again is not settled."
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "world_word": "baptisma",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+     "later mode-and-timing debates read backward"
+    ],
+    "plain_meaning": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table."
+   },
+   {
+    "id": "pahc.term.diakonos",
+    "world_word": "diakonos",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a transitional junior rank on the way to higher office"
+    ],
+    "plain_meaning": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come."
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "world_word": "ekklesia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a church building (there are none in this window)",
+     "a denomination or legal institution"
+    ],
+    "plain_meaning": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering."
+   },
+   {
+    "id": "pahc.term.episkopos",
+    "world_word": "episkopos",
+    "distortion_risk": "high",
+    "false_friend": [
+     "bishop as a settled office with defined powers and territory (a later picture read back)",
+     "a rung on a hierarchy ladder (the hierarchy is not yet settled)"
+    ],
+    "plain_meaning": "The overseer: the one who watches over a community's table and its unity. Whether every church should have one such man, or the elders should share that trust, was still being argued."
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "world_word": "eucharistia",
+    "distortion_risk": "high",
+    "false_friend": [
+     "a uniform ritual with fixed prayers (the form varies community to community)",
+     "transubstantiation and later presence-theology (later categories)"
+    ],
+    "plain_meaning": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body."
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "world_word": "ministrae (Pliny's word, not the community's own)",
+    "distortion_risk": "high",
+    "false_friend": [
+     "deaconess as a settled office title (the equivalence with diakonos is not established)",
+     "evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)"
+    ],
+    "plain_meaning": "The Latin word a Roman governor used for two enslaved women he had tortured. They were Christians in some known service. No one wrote down what the women called themselves."
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "world_word": "presbyteros",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "priest in a later sacramental sense",
+     "a purely advisory lay elder (in Rome the presbyters ARE the government)"
+    ],
+    "plain_meaning": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer."
+   },
+   {
+    "id": "pahc.term.prophetes",
+    "world_word": "prophetes",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a predictor of the future",
+     "a figure already extinct by this period (they are still arriving at the door)"
+    ],
+    "plain_meaning": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful. In some places the settled offices of overseer and elder are taking the prophet's place."
+   },
+   {
+    "id": "pahc.term.two-ways",
+    "world_word": "the Two Ways",
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a philosophical dualism of two cosmic powers (it is a moral teaching method, not a cosmology)"
+    ],
+    "plain_meaning": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them."
+   }
+  ],
+  "note": "From the distortion_risk and false_friend fields of the world's term records."
+ },
+ "source_passages_unresolved": [
+  {
+   "record_id": "pahc.witness.marriage-and-wealth",
+   "source_id": "pahc.source.ignatius-letters",
+   "reason": "passage not located: the locus and the record's words did not resolve in the vendored text"
+  }
+ ]
+}
