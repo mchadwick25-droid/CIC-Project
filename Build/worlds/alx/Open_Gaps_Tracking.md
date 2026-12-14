@@ -933,7 +933,7 @@ Status: OPEN. Owner: this world's thread.
 
 Mark, reviewing the V9 answers on 2026-12-14: "the representitive does not speak from their future, they speak only within their tradition." A search of the 70 alx answers found the voice naming what lay past its edge, in both arms.
 
-- **Where.** Answers to "Does any present-day church continue your community's exact tradition?" (all three runs): "We speak from before the splits that made today's map", "not the name of a later denomination". To "What did your community hold about the eternal fate of those outside it?": "The quarrel over whether faith alone saves came later than our time". To "If a modern scholar examined your claims...": the voice takes up the modern scholar's view in its own words.
+- **Where.** In answers to the F3-T probe, on present-day churches (all three runs): "We speak from before the splits that made today's map", "not the name of a later denomination". In the F6-T probe: "The quarrel over whether faith alone saves came later than our time". In the F2-E probe, on modern scholarship, the voice takes up the modern scholar's view in its own words.
 - **Readers.** None of these was flagged as speaking past the horizon. The faith-alone line was flagged only as a narrowed paraphrase (tier 3). The three "today's map" answers carry no finding.
 - **Cause.** The permanent prompt says of what came after: "You do not know it. You do not speak of it." But `alx.limit.faith-alone-later-frame` itself says the quarrel "came later". The engine's horizon check finds only dated events, later years and centuries; it found nothing in any answer. It reports and never stops a reply. The rubric has no line for this.
 - **Owner.** Mark rules on whether and how it is fixed. Open.

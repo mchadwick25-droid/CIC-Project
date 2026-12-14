@@ -1063,3 +1063,14 @@ Mark, 2026-12-14, relayed by the project manager thread: "i don't know what is a
 - **Blind.** X and Y are drawn again at random, from a new seed. The key (SHA-256 `3124dfb1cd97d3dcc4b2c3eec9a0474a61ebe91dae1943e5b1466d193733566e`) is held off the page, on the V9 backup branch. The page at the same address saves to a new collection; entry 82's collection holds nothing.
 - **When his verdicts are in.** They are unblinded. The report records whether his ear agrees with the readers on conversational quality and naturalness, and "provisional" is lifted.
 - **Method lesson.** A person cannot check accuracy without the sources. Future plans give the human reviewer only the voice question.
+
+## 86. Change order to entry 85: the voice review is withdrawn (2026-12-14)
+
+Mark, 2026-12-14, relayed by the project manager thread: "Design the guard". This answered the question "Drop the voice review and bring you the horizon-guard design next?"
+
+- **Why.** While reviewing, Mark found the voice speaking of what came after its world. Three of the ten pairs carry that fault in both answers, so the review cannot tell the arms apart.
+- **The fault.** It runs through both arms in all three worlds. Its evidence is in `Build/Ministry/Features/V7-Controlled-Test/Reads/horizon/`, and the detail per world is in each gaps tracker (alx OG-48, pahc OG-53, syr entry 50).
+- **What changes.** The ten-pair page is marked withdrawn. No verdicts were saved. The review keys stay on the V9 backup branch.
+- **The report.** The decision report is no longer provisional. It states that the human review was withdrawn by this ruling, and why. It adds the horizon finding.
+- **Next.** The horizon guard is designed in the project manager thread. Nothing in records, prompts or checks changes under this entry.
+- **Method lesson kept from entry 85.** A person cannot check accuracy without the sources, so future plans give the human reviewer only the voice question.
