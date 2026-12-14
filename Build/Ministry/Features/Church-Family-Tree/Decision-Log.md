@@ -8950,3 +8950,12 @@ Its brief, `Plan.md` and `Evidence.md` are copied to `Engine/models/story/scilli
 On the short telling (326 words, grade 8.3): "Yes" (2026-12-11), with the one source line reworded to cover both quotes ("Hegesippus, a Christian writing about eighty years later, is our only source, and his account reaches us through Eusebius of Caesarea, who quotes it and retells it."). He left the other conflicts with his ruling as the cost of it: "despised" told as fact, the decree and the order against David's line on the card, and no separate center in the first minute.
 
 The brief (332 words, grade 8.6, ease 70.7), `Plan.md` and `Evidence.md` are copied to `Engine/models/story/grandsons-of-jude/` (`Engine/steps/batch.md`). The story models are now Lyon and Vienne (the arc), the Scillitan martyrs (the trial) and the grandsons of Jude (the thin record, told straight). These words reached this thread through the production coordinator.
+## 2026-12-11 — The folder's retired homes go to the archive (Mark)
+
+**What came to Mark.** The project manager's clean-up plan on one page (https://claude.ai/artifact/RbVBW3ZDhjuvV6e82jBuzS): move `Kit-3/`, `Brief-Engine/`, `Stage-Two-Kit/` and `Launch-Prompts/` (51 files) to the archive, keep the Brief Kit and every working folder where they are, and rewrite the README as a map of the folder today.
+
+**Decided (Mark).** "Can we clean up and get organized"; on which clean-up goes first: "The folder (Recommended)"; on the plan: "Yes".
+
+**What changed.** The four folders moved by `git mv` to `Archive/Church-Family-Tree-Retired-Homes-2026-12-11/`. Their old paths are in `tools/retired_paths.txt`. Two citations the path check reads were re-pointed: one Open-Gaps entry (the batch 10 launch prompt) and `Short-Descriptions/2026-11-26_built-worlds-v2/Header.md`. Dated audit records and this log keep the paths they cited at the time. `tools/check_standard_lock.py` no longer locks `Stage-Two-Kit/`, which has left the folder; the Brief Kit and `Who-Profiles/bar/` stay locked. `README.md` is rewritten as a map of the folder as it is now.
+
+**Not changed.** The Brief Kit, its lock and its standing in `CLAUDE.md`; every working folder and log; `Code-Notes_2026-11-06.md` and `Handover_era1_2026-11-28.md`.
