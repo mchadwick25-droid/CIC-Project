@@ -1,0 +1,6 @@
+- started 20:37 : brief read
+- 20:43 : roster, gap stories, names files, earlier sweep and rulings, Who scan read; Library mined (Panama 1916, Montevideo 1925, Braga, Padilla 1929, AAS 18, Leger 1907, IRM, Orate Fratres, Wright 1916). Network: archive.org and vatican.va refused by the session proxy; no online item opened.
+- 20:48 : candidates.md written (21 candidates)
+- 20:49 : names.md written (55 names)
+- 20:50 : candidates.json written
+- 20:51 : summary.md written; pass complete

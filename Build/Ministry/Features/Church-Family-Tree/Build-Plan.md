@@ -121,6 +121,14 @@ applied to every shared file, not only the census.
 | E79-4 | Named, no source held yet (Q9 b): the 48 items as data, and a list per era on the method or data page | Mark approves the page's wording | done: Mark approved the page's wording on 2026-12-05; 47 of 48 now have a source held, S-89 has none; data release 60 (`Build/Ministry/Operations/Audits/2026-12-05_e79-4-named-no-source/Record.md`) |
 | E79-5 | The ruled stories, gap stories and people whose sources are held, as change orders to the frozen eras | none (3-round cap) | todo; waits on E79-3 for gap stories and on the writing standard (Open-Gaps, "Eras 7 to 9 sweep ruled", 2026-12-04) |
 | E79-6 | The ruled traditions, as change orders, in slices by region; the order entries under one change order (Q4 a) | none (3-round cap per slice) | todo; waits on E79-2 and on the writing standard |
+| E10S-0 | Era 10 completeness sweep at the eras 7 to 9 detail, option (a) (Mark, 2026-12-10): full passes for North America and Western, Southern and Northern Europe; a pass each for stories, people, names and the unsourced in the four regions swept on 2026-11-09; the merged record; three review rounds | Mark's gate (https://claude.ai/artifact/5LV4zHnQ8d4Pf5zNNTMDjj) | ruled (Mark, 2026-12-14, "Era 10 gate questions all recommended"); outcomes in `Build/Ministry/Operations/Audits/2026-12-10_era10-sweep/Outcomes.json`; carried out as E10S-1 to E10S-7 |
+| E10S-1 | Library intake (Q6 b, Q8 a): vendor the texts the online follow-up opened for ruled candidates, before entry; the NYPL renewal check for every R7 item; borrow the four loan-only studies (a person, on archive.org) | none (the Library thread, one batch per fresh session) | todo |
+| E10S-2 | Era 10 Who-scan supplement (Q1 a): re-score the 27, score the 19 new people with held own words | none | todo |
+| E10S-3 | Era 10 search names (Q9 a), each on its row's own words | none | todo |
+| E10S-4 | Named, no source held (Q10 b): the 66 group F items into `named-no-source.json` and the per-era list | none | todo |
+| E10S-5 | The ruled stories, gap stories, lines and people whose sources are held, as change orders to frozen era 10 | none (3-round cap) | todo; waits on E10S-1 for the items Q6 sends to vendoring first |
+| E10S-6 | The ruled traditions, as change orders in slices by region; register rows (Q4 b); successors for the ruled era 9 rows (Q2 a) and the era 9 rows with none (Q11 a); contested_claim records as each item enters (Q12 a) | none (3-round cap per slice) | todo; waits on E10S-1 |
+| E10S-7 | Flags for other threads (record section 9): IX.63 Panama dates and source note; the Mikhail header line range; country lists of IX.52 and IX.48; misleading Library file names | owners as named | todo |
 
 ### R1–R3 — the rivers (one pull request, three commits)
 

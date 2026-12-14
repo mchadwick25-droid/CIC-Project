@@ -1,0 +1,1346 @@
+{
+ "pass": "EM",
+ "type": "complementary",
+ "era": 10,
+ "date": "2026-12-10",
+ "states": {
+  "V": "Library file opened raw and read",
+  "V-s": "a study's details only (none in this pass)",
+  "S": "search summary, snippet, unopened or background knowledge"
+ },
+ "candidates": [
+  {
+   "id": "EM-01",
+   "rank": 1,
+   "title": "Catholics under communism in Hungary, Czechoslovakia and Yugoslavia, 1945 to 1989",
+   "kind": "named, no source held (would be a tradition)",
+   "span": "1945-1989, tail to c. 2010",
+   "region": "Central Europe and the western Balkans",
+   "countries": [
+    "Hungary",
+    "Czech Republic",
+    "Slovakia",
+    "Croatia",
+    "Slovenia",
+    "Bosnia and Herzegovina"
+   ],
+   "river": "Catholic",
+   "rows_overlapping": [
+    "IX.70 (Poland, with Lithuania)",
+    "IX.21 (Prešov 1950)",
+    "IX.12",
+    "gap story: Ludmila Javorová, Priest in Secret (1970)"
+   ],
+   "evidence": [
+    {
+     "item": "Balogh, Victim of History: Cardinal Mindszenty, a Biography (CUA Press, 2021/2022)",
+     "state": "S"
+    },
+    {
+     "item": "Alexander, The Triple Myth: A Life of Archbishop Alojzije Stepinac (1987)",
+     "state": "S"
+    },
+    {
+     "item": "Operation K, 13-14 April 1950 (Czech press and a catalog record, search results)",
+     "state": "S"
+    },
+    {
+     "item": "Candle demonstration 25 March 1988; Mindszenty 1949 and 1956-71; Beran; Tomášek; Bulányi; Apor",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "every own text",
+    "every study"
+   ],
+   "reach": "cite-and-link only",
+   "earlier_ruling": "G-123 ruled (a), a Polish row; the composite bloc row (b) was not taken because four of five legs were [S]. The rest stayed 'Held, not ranked' and 'Not swept' (2026-11-09).",
+   "recommendation": "Name now; enter as one row once one study is opened. A contested_claim record on Stepinac first.",
+   "question": {
+    "text": "How should these churches enter?",
+    "options": [
+     "(a) one row with three national legs",
+     "(b) three national rows",
+     "(c) lines in IX.70"
+    ],
+    "recommended": "a"
+   },
+   "tier": 2,
+   "sectionA": "no floor question (Catholic)"
+  },
+  {
+   "id": "EM-02",
+   "rank": 2,
+   "title": "The Old Believers after 1906",
+   "kind": "tradition",
+   "span": "1905-c. 2010",
+   "region": "Russia, the Baltic, Romania",
+   "countries": [
+    "Russia",
+    "Latvia",
+    "Lithuania",
+    "Estonia",
+    "Romania",
+    "Ukraine"
+   ],
+   "river": "Orthodox",
+   "rows_overlapping": [
+    "VIII.57 (predecessor, ends 1906)",
+    "VII.7"
+   ],
+   "evidence": [
+    {
+     "item": "Decree of 17 April 1905: conybeare_russian-dissenters_1921.txt line 10641",
+     "state": "V"
+    },
+    {
+     "item": "October 1925 count, 1,647 Old Ritualist congregations of 34,597 (4.8 per cent): emhardt_religion-in-soviet-russia-anarchy_1929.txt lines 13340-13347",
+     "state": "V"
+    },
+    {
+     "item": "Decree of 24 August [1918] naming Old Ritualists: emhardt lines 1850-1863",
+     "state": "V"
+    },
+    {
+     "item": "Robson, Old Believers in Modern Russia (NIU Press, 1995)",
+     "state": "S"
+    },
+    {
+     "item": "Journal Церковь (Moscow, 1908-14), Слово Церкви (1915-17)",
+     "state": "S"
+    },
+    {
+     "item": "1971 council lifts the condemnations; Alimpy metropolitan, July 1988",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "conybeare_russian-dissenters_1921.txt",
+    "passing lines in Emhardt, Spinka, The Christian East"
+   ],
+   "library_lacks": [
+    "any Old Believer text after 1905",
+    "Robson 1995"
+   ],
+   "reach": "inside reach for 1905-1930; cite-and-link after",
+   "earlier_ruling": "Held, not researched (2026-11-09, section 6, 'Held, not ranked').",
+   "recommendation": "Enter as Tier 2 once a 1905-17 own text or Robson is opened.",
+   "question": {
+    "text": "Enter, extend VIII.57, or name only?",
+    "options": [
+     "(a) enter once one item is opened",
+     "(b) extend VIII.57 to 1917 and name the rest",
+     "(c) named item only"
+    ],
+    "recommended": "a"
+   },
+   "tier": 2,
+   "sectionA": "no new floor question (same bodies as VII.7 and VIII.57)"
+  },
+  {
+   "id": "EM-03",
+   "rank": 3,
+   "title": "The Czechoslovak (Hussite) Church, 1920",
+   "kind": "tradition (region-born)",
+   "span": "1920-c. 2010",
+   "region": "Bohemia, Moravia, Slovakia",
+   "countries": [
+    "Czech Republic",
+    "Slovakia"
+   ],
+   "river": "Independent, region-born",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "Gorazd Pavlík, memorandum to the Episcopal Church: christian-east_v4-no2-may-1923.txt lines 4358-4372, 4425-4430",
+     "state": "V"
+    },
+    {
+     "item": "Karel Farský at Stockholm 1925: life-and-work_stockholm-conference-1925-official-report_bell1926.txt lines 26317-26337",
+     "state": "V"
+    },
+    {
+     "item": "Gorazd, 'The Czecho-Slovak Church and the Serbs': christian-east_v2-no4-december-1921.txt lines 3572-3600",
+     "state": "V"
+    },
+    {
+     "item": "Founding date 8 January 1920; 523,232 members in 1921 (search summary)",
+     "state": "S"
+    },
+    {
+     "item": "Nemec, The Czechoslovak Heresy and Schism (1975), from memory",
+     "state": "S"
+    },
+    {
+     "item": "1922 catechism and the 1924 Orthodox split, background knowledge",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "The Christian East 1921 and 1923",
+    "Stockholm 1925 report",
+    "Lausanne 1927 proceedings (mentions)"
+   ],
+   "library_lacks": [
+    "the church's own Czech texts",
+    "any study"
+   ],
+   "reach": "inside reach for 1920-1930",
+   "earlier_ruling": "None; not named on 2026-11-09.",
+   "recommendation": "Enter once Section A is assessed on a dated text (the 1922 catechism). Name it meanwhile.",
+   "question": {
+    "text": "Hold for Section A, enter the Orthodox wing first, or name only?",
+    "options": [
+     "(a) hold until the 1922 catechism is read, then enter with Gorazd's church as a line",
+     "(b) enter the Orthodox wing as a line now",
+     "(c) name both, no row"
+    ],
+    "recommended": "a"
+   },
+   "tier": 2,
+   "sectionA": "not yet assessable; a real question",
+   "four_marks": "1920; Farský and Gorazd; 'Czecho-Slovak National Church'; study not verified"
+  },
+  {
+   "id": "EM-08",
+   "rank": 4,
+   "title": "The Phanar, 1922 to 1925: lines for IX.72 (E3b's held lines)",
+   "kind": "story inside a tradition",
+   "span": "1922-1925 held; 1955 and 1971 not held",
+   "region": "Istanbul, Smyrna",
+   "countries": [
+    "Turkey",
+    "Greece"
+   ],
+   "river": "Orthodox",
+   "rows_overlapping": [
+    "IX.72"
+   ],
+   "evidence": [
+    {
+     "item": "Meletios IV on the loss of Asia Minor and Chrysostom of Smyrna: christian-east_v3-no4-december-1922.txt lines 300-322",
+     "state": "V"
+    },
+    {
+     "item": "Letter on Chrysostom's death, and a French eyewitness: same file lines 538-548, 650-761",
+     "state": "V"
+    },
+    {
+     "item": "Expulsion of Constantine VI, 30 January 1925: christian-east_v6-no1-march-1925.txt lines 296-312, 2118-2126",
+     "state": "V"
+    },
+    {
+     "item": "The new calendar and the Pan-Orthodox Conference: christian-east_v10-no1-spring-1929.txt lines 2688-2693",
+     "state": "V"
+    },
+    {
+     "item": "ecumenical-patriarchate_mavri-vivlos-ell_1920.txt (held, not read in this pass)",
+     "state": "S"
+    },
+    {
+     "item": "6 September 1955; Halki closed 1971; Alexandris 1983",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "The Christian East 1920-1930",
+    "Mavri Vivlos 1920"
+   ],
+   "library_lacks": [
+    "anything for 1955 or 1971",
+    "Alexandris 1983"
+   ],
+   "reach": "1922-30 inside reach and held; 1955 and 1971 cite-and-link",
+   "earlier_ruling": "G-124 (b) entered E3b and held 'the Phanar's 1923-71 lines for sources'.",
+   "recommendation": "Condition met for 1922-25. Add those lines and two stories (Smyrna; the train of 30 January 1925) to IX.72; keep 1955 and 1971 held.",
+   "question": {
+    "text": "Add now or wait?",
+    "options": [
+     "(a) add the 1922-25 lines and both stories; hold 1955 and 1971",
+     "(b) lines only",
+     "(c) wait for all"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "EM-05",
+   "rank": 5,
+   "title": "The Persian-speaking church of Iran (SUP-2, re-test)",
+   "kind": "tradition",
+   "span": "1912-c. 2010",
+   "region": "Iran and diaspora",
+   "countries": [
+    "Iran"
+   ],
+   "river": "Protestant and Evangelical",
+   "rows_overlapping": [
+    "IX.19 (Urmia Assyrians only)"
+   ],
+   "evidence": [
+    {
+     "item": "Bishop Linton on the Hamadan and Isfahan conferences and the Persian Christians' findings: international-missionary-council_jerusalem-meeting-1928-v8_1928.txt lines 4697-4737",
+     "state": "V"
+    },
+    {
+     "item": "Persian converts as evangelists; 'the Persian Church is earnestly seeking the way to unity': international-review-of-missions_v19_1930.txt lines 2195-2197, 21816",
+     "state": "V"
+    },
+    {
+     "item": "Waterfield 1973; Dehqani-Tafti; the 1994 killings",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "Jerusalem 1928 vol. 8",
+    "International Review of Missions 1914-30"
+   ],
+   "library_lacks": [
+    "any Persian text",
+    "anything after 1930"
+   ],
+   "reach": "to 1930 inside reach; later cite-and-link",
+   "earlier_ruling": "SUP-2 'enter once' (G-137 a): Anglican formularies plus one dated Persian-language statement; a contested_claim record on numbers and the 1994 killings.",
+   "recommendation": "Put the condition back to Mark: a held 1928 text now gives the Persian church's own findings at one remove, in English.",
+   "question": {
+    "text": "Is the held 1928 text enough?",
+    "options": [
+     "(a) enter now as Tier 2, told to 1930, named after",
+     "(b) keep the condition as worded",
+     "(c) a gap story on the union talks, row waits"
+    ],
+    "recommended": "a"
+   },
+   "tier": 2
+  },
+  {
+   "id": "EM-06",
+   "rank": 6,
+   "title": "The Arab Evangelical churches after 1906, with Iraq, Jordan and Turkey (SUP-6, re-test)",
+   "kind": "tradition",
+   "span": "1906-c. 2010",
+   "region": "The Levant, Iraq, Turkey",
+   "countries": [
+    "Lebanon",
+    "Syria",
+    "Jordan",
+    "Iraq",
+    "Israel",
+    "Palestine",
+    "Turkey"
+   ],
+   "river": "Protestant and Evangelical",
+   "rows_overlapping": [
+    "VIII.61 (predecessor, ends 1906)",
+    "IX.46 (MECC line ruled)",
+    "gap story: As'ad Shidyaq (1830)"
+   ],
+   "evidence": [
+    {
+     "item": "Synod of Syria and Lebanon: 1920 and 1959 (own page) against 1921 and 1956 (archive guide)",
+     "state": "S"
+    },
+    {
+     "item": "United Mission in Mesopotamia 1924, dissolved 1970",
+     "state": "S"
+    },
+    {
+     "item": "Malatya, 18 April 2007",
+     "state": "S"
+    },
+    {
+     "item": "Brousa trial 1928: international-review-of-missions_v18_1929.txt lines 1279-1284",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "jessup_fifty-three-years-in-syria (1910)",
+    "International Review of Missions 1914-30",
+    "Jerusalem 1928 volumes"
+   ],
+   "library_lacks": [
+    "an Arabic own text",
+    "a Levant study",
+    "anything after 1930"
+   ],
+   "reach": "1906-30 inside reach; later cite-and-link",
+   "earlier_ruling": "SUP-6 hold (G-141 a): one Arabic own text and a Levant study; MECC as a line in IX.46.",
+   "recommendation": "Hold stays. Iraq, Jordan and Syria are lines in the row, not rows.",
+   "question": {
+    "text": "Keep the hold?",
+    "options": [
+     "(a) keep the hold; lines when it enters",
+     "(b) thin row for 1906-30 now",
+     "(c) one 'Protestants of the Near East' row with EM-05 and EM-07"
+    ],
+    "recommended": "a"
+   },
+   "tier": 3
+  },
+  {
+   "id": "EM-16",
+   "rank": 7,
+   "title": "The Maronite Church after 1906 (E6, re-test), and the Melkites after 1911",
+   "kind": "tradition",
+   "span": "1906-c. 2010",
+   "region": "Lebanon, Syria",
+   "countries": [
+    "Lebanon",
+    "Syria",
+    "Cyprus"
+   ],
+   "river": "Eastern Catholic",
+   "rows_overlapping": [
+    "VIII.55 (ends 1906)",
+    "VIII.52 (ends 1911)"
+   ],
+   "evidence": [
+    {
+     "item": "christian-east_v10-no1-spring-1929.txt line 2615",
+     "state": "V"
+    },
+    {
+     "item": "Patriarchal Synod texts in English on a Maronite heritage site; June 2003 to 11 June 2006",
+     "state": "S"
+    },
+    {
+     "item": "Proche-Orient Chrétien article on Maronite synods 1736 to 2003-06",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "debs (1905), shartuni (1904), al-Duwayhi (Arabic, before the era)"
+   ],
+   "library_lacks": [
+    "Hoayek's letters",
+    "the synod texts",
+    "a modern history",
+    "anything Melkite after 1911"
+   ],
+   "reach": "1906-30 inside reach; later cite-and-link",
+   "earlier_ruling": "E6 hold (G-128 b): the synod's Arabic texts and a 20th-century Maronite history.",
+   "recommendation": "Hold stays; send the located synod texts to the hand-fetch list; name the Melkites after 1911 separately.",
+   "question": {
+    "text": "Next step?",
+    "options": [
+     "(a) keep the hold, hand-fetch the synod texts",
+     "(b) name the Melkites after 1911",
+     "(c) both"
+    ],
+    "recommended": "c"
+   },
+   "tier": 2
+  },
+  {
+   "id": "EM-17",
+   "rank": 8,
+   "title": "The Antiochian Orthodox Youth Movement (E5, re-test)",
+   "kind": "tradition",
+   "span": "1942-c. 2010",
+   "region": "Lebanon, Syria",
+   "countries": [
+    "Lebanon",
+    "Syria"
+   ],
+   "river": "Orthodox",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "First principle and founding date, from a council of churches page (search summary)",
+     "state": "S"
+    },
+    {
+     "item": "Studies by Raymond Rizk and Georges Massouh named on blogs",
+     "state": "S"
+    },
+    {
+     "item": "Patriarch Gregory IV in The Christian East 1920-28 (background)",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "The Christian East on Antioch, 1920-28"
+   ],
+   "library_lacks": [
+    "everything of the movement"
+   ],
+   "reach": "cite-and-link only",
+   "earlier_ruling": "E5 hold (G-127 b): one dedicated study and the founding texts in Arabic.",
+   "recommendation": "Hold stays; nothing new verified.",
+   "question": {
+    "text": "Keep the hold?",
+    "options": [
+     "(a) keep the hold",
+     "(b) enter on the three verified marks",
+     "(c) a wider Antiochian Orthodox row"
+    ],
+    "recommended": "a"
+   },
+   "tier": 2
+  },
+  {
+   "id": "EM-09",
+   "rank": 9,
+   "title": "The Petrograd trial and Metropolitan Benjamin, 1922",
+   "kind": "story inside a tradition",
+   "span": "1922",
+   "region": "Petrograd",
+   "countries": [
+    "Russia"
+   ],
+   "river": "Orthodox",
+   "rows_overlapping": [
+    "IX.22"
+   ],
+   "evidence": [
+    {
+     "item": "emhardt_religion-in-soviet-russia-anarchy_1929.txt lines 9204-9210, 3256-3291",
+     "state": "V"
+    },
+    {
+     "item": "spinka_church-and-the-russian-revolution_1927.txt lines 8198-8200",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "Emhardt 1929",
+    "Spinka 1927",
+    "The Christian East 1922-23"
+   ],
+   "library_lacks": [
+    "a Russian record of the trial"
+   ],
+   "reach": "inside reach and held",
+   "earlier_ruling": "None.",
+   "recommendation": "Add as a documented story in IX.22.",
+   "question": {
+    "text": "Add?",
+    "options": [
+     "(a) story",
+     "(b) one line",
+     "(c) leave"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "EM-12",
+   "rank": 10,
+   "title": "The Moscow trial of Archbishop Cieplak and Monsignor Budkiewicz, 1923",
+   "kind": "gap story",
+   "span": "1923",
+   "region": "Moscow",
+   "countries": [
+    "Russia"
+   ],
+   "river": "Catholic",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "emhardt lines 3312-3326, 750",
+     "state": "V"
+    },
+    {
+     "item": "christian-east_v4-no2-may-1923.txt line 600",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "Emhardt 1929",
+    "The Christian East May 1923"
+   ],
+   "library_lacks": [
+    "a Catholic account"
+   ],
+   "reach": "inside reach",
+   "earlier_ruling": "None.",
+   "recommendation": "Add as a gap story, with the source's limit stated.",
+   "question": {
+    "text": "Where?",
+    "options": [
+     "(a) gap story",
+     "(b) a line in IX.70",
+     "(c) wait for a Catholic source"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "EM-10",
+   "rank": 11,
+   "title": "The Living Church (Renovationists), 1922",
+   "kind": "story inside a tradition",
+   "span": "1922-1946",
+   "region": "Russia",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "river": "Orthodox",
+   "rows_overlapping": [
+    "IX.69",
+    "IX.22"
+   ],
+   "evidence": [
+    {
+     "item": "emhardt line 752",
+     "state": "V"
+    },
+    {
+     "item": "vvedensky_tserkov-i-gosudarstvo-rus_1923.txt (held own voice; not read through)",
+     "state": "S"
+    },
+    {
+     "item": "Roslof, Red Priests (2002)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "Vvedensky 1923",
+    "Spinka 1927",
+    "Emhardt 1929",
+    "The Christian East"
+   ],
+   "library_lacks": [],
+   "reach": "inside reach and held",
+   "earlier_ruling": "None.",
+   "recommendation": "Add as a story or line in IX.69.",
+   "question": {
+    "text": "Where?",
+    "options": [
+     "(a) story in IX.69",
+     "(b) line in IX.22",
+     "(c) both"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "EM-04",
+   "rank": 12,
+   "title": "The Mariavites, 1906",
+   "kind": "tradition (region-born)",
+   "span": "1906-c. 2010",
+   "region": "Russian Poland",
+   "countries": [
+    "Poland"
+   ],
+   "river": "Independent",
+   "rows_overlapping": [
+    "VIII.33 (nearest)"
+   ],
+   "evidence": [
+    {
+     "item": "Holy Office decree, December 1906, naming Kowalski and Kozłowska: acta-sanctae-sedis_v40-lat_1907.txt lines 3193-3226",
+     "state": "V"
+    },
+    {
+     "item": "Utrecht 1909; women ordained 1929; split 1935; Peterkiewicz 1975",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "Acta Sanctae Sedis 40"
+   ],
+   "library_lacks": [
+    "any Mariavite text",
+    "any study"
+   ],
+   "reach": "own prints to 1930 inside reach",
+   "earlier_ruling": "None.",
+   "recommendation": "Name now; enter when its own text is held.",
+   "question": {
+    "text": "Shape?",
+    "options": [
+     "(a) name; row when sourced",
+     "(b) gap story from Rome's decree now",
+     "(c) a line with the Old Catholics"
+    ],
+    "recommended": "a"
+   },
+   "tier": 3,
+   "sectionA": "not yet assessable"
+  },
+  {
+   "id": "EM-07",
+   "rank": 13,
+   "title": "The Armenian Evangelical churches of the Near East",
+   "kind": "named, no source held",
+   "span": "1915-c. 2010",
+   "region": "Lebanon, Syria",
+   "countries": [
+    "Lebanon",
+    "Syria",
+    "Turkey",
+    "Greece",
+    "Iran",
+    "Iraq",
+    "Egypt"
+   ],
+   "river": "Protestant and Evangelical",
+   "rows_overlapping": [
+    "VIII.32 (1846 founding)",
+    "IX.27"
+   ],
+   "evidence": [
+    {
+     "item": "Union formed 1924 (partner-church and encyclopedia pages)",
+     "state": "S"
+    },
+    {
+     "item": "Haigazian College, 17 October 1955",
+     "state": "S"
+    },
+    {
+     "item": "Tootikian, The Armenian Evangelical Church (1982)",
+     "state": "S"
+    },
+    {
+     "item": "christian-east_v1-no3-september-1920.txt lines 4307-4311 (the 1846 origin only)",
+     "state": "V"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "the union's constitution",
+    "Tootikian",
+    "any Armenian text"
+   ],
+   "reach": "1915-30 inside reach; later cite-and-link",
+   "earlier_ruling": "Not swept (Open-Gaps 138).",
+   "recommendation": "Name now; no row until a source is held.",
+   "question": {
+    "text": "Where when sourced?",
+    "options": [
+     "(a) a line in IX.27",
+     "(b) its own Tier 2 row",
+     "(c) a leg of EM-06"
+    ],
+    "recommended": "a"
+   },
+   "would_be": "named line or Tier 2 row"
+  },
+  {
+   "id": "EM-15",
+   "rank": 14,
+   "title": "The Gulf's migrant churches",
+   "kind": "named, no source held",
+   "span": "c. 1890-2010",
+   "region": "The Gulf",
+   "countries": [
+    "Bahrain",
+    "Kuwait",
+    "Qatar",
+    "United Arab Emirates",
+    "Oman"
+   ],
+   "river": "Many (migrant)",
+   "rows_overlapping": [
+    "IX.38",
+    "IX.39",
+    "the Catholic rows"
+   ],
+   "evidence": [
+    {
+     "item": "Harrison, 'Among Arabs near the Persian Gulf': international-review-of-missions_v6_1917.txt from line 25776",
+     "state": "V"
+    },
+    {
+     "item": "Arabian Mission in Oman and Kuwait: international-review-of-missions_v18_1929.txt lines 1405-1418",
+     "state": "V"
+    },
+    {
+     "item": "Scudder, The Arabian Mission's Story (1998)",
+     "state": "S"
+    },
+    {
+     "item": "St Joseph's Abu Dhabi 1965; Doha church 14 March 2008",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "mission surveys 1914-30"
+   ],
+   "library_lacks": [
+    "anything on the migrant congregations"
+   ],
+   "reach": "mission to 1930 inside reach; migrant churches cite-and-link",
+   "earlier_ruling": "Not swept (Open-Gaps 138).",
+   "recommendation": "Name it; no row (fails the uniqueness test). Lines in the home churches' rows.",
+   "question": {
+    "text": "Shape?",
+    "options": [
+     "(a) no row; lines when sourced",
+     "(b) one gap story (Doha 2008) when sourced",
+     "(c) a regional row"
+    ],
+    "recommended": "a"
+   },
+   "would_be": "lines, and perhaps one gap story"
+  },
+  {
+   "id": "EM-11",
+   "rank": 15,
+   "title": "The new Orthodox churches of Poland, Estonia and Finland, 1922 to 1927",
+   "kind": "story inside a tradition",
+   "span": "1922-1927",
+   "region": "Poland, the Baltic",
+   "countries": [
+    "Poland",
+    "Estonia",
+    "Finland"
+   ],
+   "river": "Orthodox",
+   "rows_overlapping": [
+    "IX.72"
+   ],
+   "evidence": [
+    {
+     "item": "christian-east_v3-no4-december-1922.txt lines 1028-1033, 1096-1099",
+     "state": "V"
+    },
+    {
+     "item": "christian-east_v8-no4-winter-1927.txt lines 1099-1104",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "The Christian East"
+   ],
+   "library_lacks": [],
+   "reach": "held",
+   "earlier_ruling": "None.",
+   "recommendation": "Add as lines in IX.72.",
+   "question": {
+    "text": "Where?",
+    "options": [
+     "(a) IX.72",
+     "(b) IX.69",
+     "(c) both"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "EM-13",
+   "rank": 16,
+   "title": "Ukrainian autocephaly (E9's ruled line): status",
+   "kind": "story inside a tradition",
+   "span": "1921-c. 2010",
+   "region": "Ukraine",
+   "countries": [
+    "Ukraine"
+   ],
+   "river": "Orthodox",
+   "rows_overlapping": [
+    "IX.69"
+   ],
+   "evidence": [
+    {
+     "item": "The 1925 (Renovationist) Ukrainian church: spinka lines 13771-13781; emhardt lines 13432-13435",
+     "state": "V"
+    },
+    {
+     "item": "The 1921 Kyiv council and Lypkivsky: not in any held file",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "Spinka 1927",
+    "Emhardt 1929"
+   ],
+   "library_lacks": [
+    "a 1921 own text"
+   ],
+   "reach": "1921 texts inside reach",
+   "earlier_ruling": "G-130 (b): a named line in E1 (IX.69) now, row held; the line is held in Open-Gaps 139.",
+   "recommendation": "Line still waits for a 1921 text; do not confuse the 1925 church with it.",
+   "question": {
+    "text": "Carry now?",
+    "options": [
+     "(a) wait",
+     "(b) carry on the 1925 evidence, saying which church"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "EM-14",
+   "rank": 17,
+   "title": "Soviet and post-Soviet evangelicals (E4): status",
+   "kind": "tradition",
+   "span": "1906-c. 2010",
+   "region": "Soviet Union",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "river": "Protestant and Evangelical",
+   "rows_overlapping": [
+    "VIII.51",
+    "IX.12"
+   ],
+   "evidence": [
+    {
+     "item": "spinka lines 14279-14298",
+     "state": "V"
+    },
+    {
+     "item": "emhardt lines 13347-13349",
+     "state": "V"
+    },
+    {
+     "item": "the 1985 confession",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "Spinka 1927",
+    "Emhardt 1929",
+    "Conybeare 1921"
+   ],
+   "library_lacks": [
+    "the 1985 confession",
+    "a pre-1931 confession"
+   ],
+   "reach": "1906-30 inside reach",
+   "earlier_ruling": "E4 'enter once' (G-125 a): after the 1985 confession is read.",
+   "recommendation": "Still 'enter once'.",
+   "question": {
+    "text": "Change the condition?",
+    "options": [
+     "(a) keep it",
+     "(b) assess Section A on a pre-1931 confession"
+    ],
+    "recommended": "b"
+   }
+  },
+  {
+   "id": "EM-18",
+   "rank": 18,
+   "title": "Who: Velimirović, Meletios IV, Gorazd, Farský, Zankov, Vvedensky",
+   "kind": "who",
+   "span": "1915-1930 (held words)",
+   "region": "Serbia, Constantinople, Czechoslovakia, Bulgaria, Russia",
+   "countries": [
+    "Serbia",
+    "Turkey",
+    "Czech Republic",
+    "Bulgaria",
+    "Russia"
+   ],
+   "river": "Orthodox; independent",
+   "rows_overlapping": [
+    "IX.71",
+    "IX.72",
+    "IX.69"
+   ],
+   "evidence": [
+    {
+     "item": "Five books by Velimirović, 1915-17 (e.g. velimirovic_agony-of-the-church_1917.txt)",
+     "state": "V"
+    },
+    {
+     "item": "Meletios IV's speech: christian-east_v3-no4-december-1922.txt lines 300-322",
+     "state": "V"
+    },
+    {
+     "item": "Gorazd and Farský: see EM-03",
+     "state": "V"
+    },
+    {
+     "item": "zankov_eastern-orthodox-church_lowrie1929.txt (header only)",
+     "state": "S"
+    },
+    {
+     "item": "vvedensky_tserkov-i-gosudarstvo-rus_1923.txt (header only)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "all six people's own words"
+   ],
+   "library_lacks": [
+    "later lives"
+   ],
+   "reach": "held",
+   "earlier_ruling": "Not in the Who scan of 2026-11-12 (files vendored 2026-11-15).",
+   "recommendation": "Score the six in a Who-scan supplement.",
+   "question": {
+    "text": "Scope?",
+    "options": [
+     "(a) all six",
+     "(b) Velimirović and Meletios only",
+     "(c) wait for the next full scan"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "EM-19",
+   "rank": 19,
+   "title": "Labels and search names (14)",
+   "kind": "label or search name",
+   "span": "era 10",
+   "region": "the region",
+   "countries": [],
+   "river": "all",
+   "rows_overlapping": [
+    "IX.12",
+    "IX.19",
+    "IX.21",
+    "IX.22",
+    "IX.27",
+    "IX.69",
+    "IX.70",
+    "IX.71",
+    "IX.72",
+    "IX.73"
+   ],
+   "evidence": [
+    {
+     "item": "Each name checked against the row's text in world-census.json",
+     "state": "V"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [],
+   "reach": "n/a",
+   "earlier_ruling": "None.",
+   "recommendation": "Add 14 search names.",
+   "question": {
+    "text": "Scope?",
+    "options": [
+     "(a) all 14",
+     "(b) only names that are not a row's own wording"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "EM-20",
+   "rank": 20,
+   "title": "Kolbe, Popiełuszko and Faustina",
+   "kind": "named, no source held",
+   "span": "era 10",
+   "region": "the region",
+   "countries": [],
+   "river": "see candidates.md",
+   "rows_overlapping": [
+    "IX.70"
+   ],
+   "evidence": [
+    {
+     "item": "background knowledge",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "any source"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "Popiełuszko ruled a named line (G-123 a); not yet carried.",
+   "recommendation": "Name all three.",
+   "question": {
+    "text": "Scope?",
+    "options": [
+     "(a) all three",
+     "(b) Popiełuszko only"
+    ],
+    "recommended": "a"
+   },
+   "would_be": "stories inside IX.70"
+  },
+  {
+   "id": "EM-21",
+   "rank": 21,
+   "title": "Medjugorje, 1981",
+   "kind": "named, no source held",
+   "span": "era 10",
+   "region": "the region",
+   "countries": [],
+   "river": "see candidates.md",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "background knowledge",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "any source"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "None.",
+   "recommendation": "Name; wait for EM-01.",
+   "question": {
+    "text": "Name it?",
+    "options": [
+     "(a) name and wait",
+     "(b) leave out"
+    ],
+    "recommended": "a"
+   },
+   "would_be": "story or label inside EM-01"
+  },
+  {
+   "id": "EM-22",
+   "rank": 22,
+   "title": "Protestants under communism outside the Soviet Union",
+   "kind": "named, no source held",
+   "span": "era 10",
+   "region": "the region",
+   "countries": [],
+   "river": "see candidates.md",
+   "rows_overlapping": [
+    "IX.12",
+    "IX.46"
+   ],
+   "evidence": [
+    {
+     "item": "background knowledge",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "any source"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "Christian Peace Conference ruled a line in IX.46; not yet carried.",
+   "recommendation": "Name as one item and hold.",
+   "question": {
+    "text": "Shape?",
+    "options": [
+     "(a) name and hold",
+     "(b) widen IX.12 when sourced"
+    ],
+    "recommended": "a"
+   },
+   "would_be": "tradition or lines"
+  },
+  {
+   "id": "EM-23",
+   "rank": 23,
+   "title": "Palestinian Christians (E7): status",
+   "kind": "tradition",
+   "span": "1948-c. 2010",
+   "region": "Israel-Palestine",
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "river": "Orthodox / Catholic / Protestant",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "nothing new",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "Jerusalem 1928 volumes (background)"
+   ],
+   "library_lacks": [
+    "Kairos Palestine 2009",
+    "Ateek 1989"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "E7 'enter once' (G-126 a), with a contested_claim record first.",
+   "recommendation": "Still 'enter once'.",
+   "question": {
+    "text": "None new.",
+    "options": [],
+    "recommended": ""
+   }
+  },
+  {
+   "id": "EM-24",
+   "rank": 24,
+   "title": "The Chambésy agreement of Eastern and Oriental Orthodox, 1989-90",
+   "kind": "named, no source held",
+   "span": "era 10",
+   "region": "the region",
+   "countries": [],
+   "river": "see candidates.md",
+   "rows_overlapping": [
+    "IX.72",
+    "IX.10",
+    "IX.19",
+    "IX.27",
+    "IX.39"
+   ],
+   "evidence": [
+    {
+     "item": "background knowledge",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "any source"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "None.",
+   "recommendation": "Name; gap story when a text is opened.",
+   "question": {
+    "text": "Where?",
+    "options": [
+     "(a) gap story",
+     "(b) a line in IX.46"
+    ],
+    "recommended": "a"
+   },
+   "would_be": "gap story"
+  },
+  {
+   "id": "EM-25",
+   "rank": 25,
+   "title": "The Chaldean line, and Baghdad, 31 October 2010",
+   "kind": "named, no source held",
+   "span": "era 10",
+   "region": "the region",
+   "countries": [],
+   "river": "see candidates.md",
+   "rows_overlapping": [
+    "IX.19",
+    "VIII.40"
+   ],
+   "evidence": [
+    {
+     "item": "background knowledge",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "any source"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "G-131 (a): a line in IX.19; held in Open-Gaps 139.",
+   "recommendation": "Name 'the Chaldean Church after 1906' so VIII.40 has a named successor.",
+   "question": {
+    "text": "Name it?",
+    "options": [
+     "(a) keep waiting",
+     "(b) name it"
+    ],
+    "recommended": "b"
+   },
+   "would_be": "line and story in IX.19"
+  },
+  {
+   "id": "EM-26",
+   "rank": 26,
+   "title": "Four gap stories: Gorazd and the paratroopers (1942); the Bulgarian Synod and the Jews (1943); Brother Daniel (1962); Tőkés at Timișoara (1989)",
+   "kind": "named, no source held",
+   "span": "era 10",
+   "region": "the region",
+   "countries": [],
+   "river": "see candidates.md",
+   "rows_overlapping": [
+    "IX.71"
+   ],
+   "evidence": [
+    {
+     "item": "Yad Vashem recognition of Stefan and Kiril, 2001 (search summary)",
+     "state": "S"
+    },
+    {
+     "item": "background knowledge",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "any source"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "None.",
+   "recommendation": "Name all four.",
+   "question": {
+    "text": "Name all four?",
+    "options": [
+     "yes",
+     "no"
+    ],
+    "recommended": "yes"
+   },
+   "would_be": "gap stories (the Bulgarian one inside IX.71)"
+  },
+  {
+   "id": "EM-27",
+   "rank": 27,
+   "title": "Musa Dagh and Pastor Dikran Andreasian, 1915",
+   "kind": "named, no source held",
+   "span": "era 10",
+   "region": "the region",
+   "countries": [],
+   "river": "see candidates.md",
+   "rows_overlapping": [
+    "IX.27"
+   ],
+   "evidence": [
+    {
+     "item": "search summary naming him a leader of the resistance",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "any source"
+   ],
+   "reach": "inside reach",
+   "earlier_ruling": "None.",
+   "recommendation": "Send his 1915-16 narrative to the source thread.",
+   "question": {
+    "text": "Send as a want?",
+    "options": [
+     "yes",
+     "no"
+    ],
+    "recommended": "yes"
+   },
+   "would_be": "story inside IX.27 or EM-07"
+  },
+  {
+   "id": "EM-28",
+   "rank": 28,
+   "title": "The Brousa school trial, 1928",
+   "kind": "gap story (story inside EM-06 once it has a row)",
+   "span": "1928",
+   "region": "Bursa",
+   "countries": [
+    "Turkey"
+   ],
+   "river": "Protestant and Evangelical",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "international-review-of-missions_v18_1929.txt lines 1279-1284, 28078-28082",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "International Review of Missions 1929"
+   ],
+   "library_lacks": [
+    "the girls' or a Turkish account"
+   ],
+   "reach": "held",
+   "earlier_ruling": "None.",
+   "recommendation": "Hold with EM-06.",
+   "question": {
+    "text": "When?",
+    "options": [
+     "(a) hold with EM-06",
+     "(b) gap story now"
+    ],
+    "recommended": "a"
+   }
+  }
+ ]
+}
