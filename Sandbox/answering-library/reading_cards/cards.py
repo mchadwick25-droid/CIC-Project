@@ -5,13 +5,25 @@ letter, the sections its reader named), and, to widen past the scholar's
 choices, the passage just before and just after each one in the same letter
 or treatise.
 
-The card's lines that a writer composes (who speaks, what it says, what it is
-doing, misuses, visitor questions, perspective) come back in a JSON reply.
-The lines that are facts about the file (work, division, vendored file and
-lines, the English counterpart where held) are written by code, never by the
-writer. Import refuses a reply that names a passage not in its packet, leaves
-one out, or echoes a text hash that differs; each card then gets the script
-check (cardcheck) and is stored with its status.
+A card holds only what its passage says. Every claim the writer makes carries
+an anchor: words copied from the passage that show it. The speaker is named
+only as the text names them. There is no free characterization line.
+
+Fields and who writes them:
+  where         code: work, division, vendored file and lines, English counterpart
+  read_with     code: the neighboring passages' ids
+  speaker       writer: {"name", "anchor"}; "" when the passage does not name one
+  claims        writer: 1 to 3 of {"text", "anchor"}: what the passage says
+  doing         writer: {"mode", "toward", "anchor"}: what it is doing in its argument
+  not_for       writer: 1 to 3 misuses it invites
+  questions     writer: 4 to 8 visitor questions in everyday words (search only)
+  plain_words   writer: 5 to 12 everyday words a visitor might use (search only)
+  perspective   writer: the scholar's framing, build-time only, never indexed
+
+Packets group a run of neighboring passages of one work, each printed once,
+so a window is never sent twice. Import refuses a reply that names a passage
+not in its packet, leaves one out, or echoes a text hash that differs; each
+card then gets the script check (cardcheck).
 """
 from __future__ import annotations
 
@@ -24,36 +36,35 @@ from index.catalog import TEXTS_DIR
 
 from . import cardcheck, gather, resolve, scholars, verify
 
-BATCH = 10
-EXCERPT_LINES = 5
-CARD_FIELDS = ("passage_id", "text_hash", "who_speaks", "stance", "says", "doing", "not_for", "questions",
-               "read_with_note", "perspective", "traces", "left_out")
+BATCH = 28
+EXCERPT_LINES = 4
+CARD_FIELDS = ("passage_id", "text_hash", "speaker", "claims", "doing", "not_for", "questions", "plain_words",
+               "perspective", "left_out")
+MODES = ("narrating", "arguing", "refuting", "exhorting", "instructing", "ruling", "voting", "praying",
+         "greeting", "reporting", "quoting scripture", "lamenting", "praising")
 
-INSTRUCTION = """You are writing passage reading cards for a library of early Christian sources. A card describes one passage of a primary source so that a search can find it and a later reader can use it in its right place. Cards are never shown as the source and never spoken as the source's own words.
+INSTRUCTION = """You are writing passage reading cards for a library of early Christian sources. A card describes one passage so that a search can find it and a later reader can use it in its right place. A card is never shown as the source and never spoken as the source's words.
 
-Rules, all of them strict:
-- Write only from the texts in this packet: the passage, its window (the passages just before and after), the letter's opening, and the work header. Never add a fact, name, date, number, place or event that is not in them. If you cannot support a line from the texts, leave it empty and say so in "left_out". Never guess.
-- Every name, date or number you write must either appear in the texts in the same spelling, or be listed in "traces" as {{"your form": "the exact word(s) in the text"}} (for example {{"Carthage": "Carthagine"}}, {{"three": "tres"}}). A script checks this.
-- Plain modern American English, short sentences, no jargon, no hedging filler. Do not quote the passage at length; describe it.
-- The scholar's pages are a signpost only. Never quote the scholar and never carry the scholar's claims into the card's own lines. The scholar appears only in "perspective".
+The one rule above all: the card says only what its passage says. No characterization, relationship, role, title, epithet, motive or feeling that the passage does not state. Not "a fellow bishop", not "a friend", not "angry", not "imagined", not "famous", unless the passage itself says so. Where the passage is silent, the card is silent. No date, place, number or name that is not in the passage. Nothing from after the passage's own time, and no present-day framing ("today", "modern", "now", "still", "we").
+
+Each PASSAGE below gets one card. Passages marked CONTEXT ONLY get no card; they are there so you can see the argument around a passage.
 
 Fields:
-- "who_speaks": who is speaking in this passage: the author, a quoted opponent, a bishop giving his vote, scripture being cited, a character. Name them as the texts do.
-- "stance": the speaker's position toward the matter, from the texts (for example "writing to his own clergy as their bishop", "a bishop voting at the council", "writing in praise of his bishop; not an outside witness").
-- "says": what the passage says, 1 or 2 sentences, at most 60 words.
-- "doing": what the passage is doing in its argument (narrating, arguing, refuting, exhorting, instructing, ruling...) and toward what, one sentence.
-- "not_for": 1 to 3 things this passage must not be used for (misreadings it invites, claims it does not support).
-- "questions": 2 to 5 questions a modern visitor might ask in their own everyday words that this passage helps answer. Plain, short, first or second person is fine. No technical terms unless a visitor would use them.
-- "read_with_note": one sentence on which neighboring passage it should be read with and why, or "".
-- "perspective": for each LEAD listed under the passage: {{"lead_id": "...", "framing": "how the scholar uses this passage, in your own words, at most 30 words"}}. Use [] when the passage has no leads.
-- "traces": as above. {{}} when every name and number appears as written.
-- "left_out": list of field names you left empty and why, or [].
-- "passage_id" and "text_hash": copy exactly from the packet.
+- "speaker": {"name": the speaker exactly as the passage or the letter's opening names them (for example "Cyprian", "Firmilian", "Felix of Bamaccora"), or "" if the passage does not say, "anchor": the words in the passage or opening that name them, copied exactly}.
+- "claims": 1 to 3 short sentences on what the passage says, each {"text": "...", "anchor": "3 to 12 words copied exactly from the passage that show it"}. Plain modern American English, at most 25 words each.
+- "doing": {"mode": one of %(modes)s, "toward": "toward what, at most 12 words", "anchor": "words copied exactly from the passage"}.
+- "not_for": 1 to 3 misuses the passage invites, each one short sentence, stated as what the passage does NOT show (for example "It does not say who laid on hands.").
+- "questions": 4 to 8 questions a visitor might ask in their own everyday words that this passage helps answer. Use the plain words people really use (saved, forgiven, heaven, hell, sin, lose, earn, pay, church, baptism, born again, second chance), varied and short. These are for search only.
+- "plain_words": 5 to 12 single everyday words or short phrases a visitor might type when looking for this passage (search only).
+- "perspective": for each LEAD listed under the passage: {"lead_id": "copied exactly", "framing": "how the scholar uses this passage, your words, at most 25 words"}. [] if the passage has no leads. The scholar's page is a signpost only: never quote it, never carry its claims into the other fields.
+- "left_out": field names you left empty because the passage gives nothing for them, or [].
+- "passage_id" and "text_hash": copied exactly.
+
+Anchors are checked by a script: they must appear word for word in the passage (or the letter's opening, for the speaker). Every claim is then checked by a reader against the passage; a claim the passage does not support is deleted.
 
 Reply with one JSON object and nothing else, written to the reply path you were given:
-{{"cards": [{{"passage_id": "...", "text_hash": "...", "who_speaks": "...", "stance": "...", "says": "...", "doing": "...", "not_for": ["..."], "questions": ["..."], "read_with_note": "...", "perspective": [], "traces": {{}}, "left_out": []}}]}}
-One card per PASSAGE below, in any order, each exactly once.
-"""
+{"cards": [{"passage_id": "...", "text_hash": "...", "speaker": {"name": "", "anchor": ""}, "claims": [{"text": "...", "anchor": "..."}], "doing": {"mode": "arguing", "toward": "...", "anchor": "..."}, "not_for": ["..."], "questions": ["..."], "plain_words": ["..."], "perspective": [], "left_out": []}]}
+""" % {"modes": ", ".join(MODES)}
 
 
 def text_hash(text: str) -> str:
@@ -70,8 +81,12 @@ def _family(passage) -> str:
     return locus.split(".")[0] if locus.startswith("letter") else passage.file
 
 
+def _sequence(out_dir: Path, file: str) -> list:
+    return resolve.body(resolve.file_passages(str(out_dir), file))
+
+
 def neighbors(out_dir: Path, file: str, passage_id: str) -> tuple:
-    seq = resolve.body(resolve.file_passages(str(out_dir), file))
+    seq = _sequence(out_dir, file)
     index = next(i for i, p in enumerate(seq) if p.passage_id == passage_id)
     here = seq[index]
     before = seq[index - 1] if index > 0 and _family(seq[index - 1]) == _family(here) else None
@@ -79,10 +94,28 @@ def neighbors(out_dir: Path, file: str, passage_id: str) -> tuple:
     return before, here, after
 
 
+_OXFORD = re.compile(r"Oxford ed\.?[:;,]?\s*Ep\.?\s*([ivxlc]+)", re.IGNORECASE)
+
+
+def anf_oxford_letters() -> dict[str, int]:
+    """ANF 5 letter div -> the Oxford (Hartel) number its own note gives."""
+    if hasattr(anf_oxford_letters, "_cache"):
+        return anf_oxford_letters._cache
+    from .leads import roman
+    data = (TEXTS_DIR / resolve.ANF05).read_text(encoding="utf-8")
+    out = {}
+    for m in re.finditer(r'<div3 id="(iv\.iv\.[ivxlc]+)"', data):
+        note = _OXFORD.search(data[m.end():m.end() + 2500])
+        if note and roman(note.group(1).upper()):
+            out[m.group(1)] = roman(note.group(1).upper())
+    anf_oxford_letters._cache = out
+    return out
+
+
 def english_counterpart(work_key: str, locus: str) -> str | None:
-    """Where the English of a letter is held: ANF 5 prints each letter in its
-    own order and notes the Oxford (Hartel) number. Letter level only: the
-    ANF chapter breaks are not matched to Hartel's sections."""
+    """Where the English of a letter is held, at letter level only: ANF 5
+    prints the letters in its own order and notes each one's Oxford number;
+    its chapter breaks are not matched to Hartel's sections."""
     if work_key != "epistulae" or not locus.startswith("letter"):
         return None
     number = int(re.match(r"letter(\d+)", locus).group(1))
@@ -92,29 +125,8 @@ def english_counterpart(work_key: str, locus: str) -> str | None:
     return None
 
 
-_ROMAN_LOWER = re.compile(r"\b(?:Ep|Epistle)\.?\s*([ivxlc]+)\b", re.IGNORECASE)
-
-
-def anf_oxford_letters() -> dict[str, int]:
-    """ANF 5 letter div -> the Oxford number its note gives ("Oxford ed.: Ep. viii")."""
-    if hasattr(anf_oxford_letters, "_cache"):
-        return anf_oxford_letters._cache
-    from .leads import roman
-    data = (TEXTS_DIR / resolve.ANF05).read_text(encoding="utf-8")
-    out = {}
-    for m in re.finditer(r'<div3 id="(iv\.iv\.[ivxlc]+)"', data):
-        chunk = data[m.end():m.end() + 2500]
-        note = re.search(r"Oxford ed\.?[:;,]?\s*Ep\.?\s*([ivxlc]+)", chunk, re.IGNORECASE)
-        if note:
-            value = roman(note.group(1).upper())
-            if value:
-                out[m.group(1)] = value
-    anf_oxford_letters._cache = out
-    return out
-
-
 def selection(out_dir: Path) -> dict[str, dict]:
-    """passage_id -> {file, work, role ('cited' or 'neighbor'), targets, leads}."""
+    """passage_id -> {file, work, role ('cited' or 'neighbor'), targets, leads, bears_on}."""
     rows = gather.read_leads(out_dir)
     all_targets = gather.targets(rows)
     chosen: dict[str, dict] = {}
@@ -145,7 +157,7 @@ def selection(out_dir: Path) -> dict[str, dict]:
     return chosen
 
 
-def where(out_dir: Path, passage, work_key: str) -> dict:
+def where(passage, work_key: str) -> dict:
     work = resolve.WORKS[work_key]
     first, last = _line_span(passage.file, passage.byte_start, passage.byte_end)
     return {"work": work.title, "author": work.author, "division": passage.division_locus,
@@ -153,25 +165,50 @@ def where(out_dir: Path, passage, work_key: str) -> dict:
             "english": english_counterpart(work_key, passage.division_locus)}
 
 
-def supplied_text(out_dir: Path, pid: str, entry: dict) -> tuple[str, dict]:
+def supplied(out_dir: Path, pid: str, entry: dict) -> dict:
+    """What the writer was given for one passage: the edition's own title,
+    the letter's opening, the passage, and its neighbors."""
     before, here, after = neighbors(out_dir, entry["file"], pid)
-    work = resolve.WORKS[entry["work"]]
     opening = verify.letter_opening(out_dir, entry["file"], here.division_locus.split("/")[0])
-    parts = {"header": f"{work.title}. {work.author}. {here.division_title}",
-             "opening": opening or "", "before": " ".join(before.text.split()) if before else "",
-             "passage": " ".join(here.text.split()), "after": " ".join(after.text.split()) if after else ""}
-    return "\n".join(parts.values()), parts
+    return {"header": f"{resolve.edition_title(entry['work'])}. {here.division_title}",
+            "opening": opening or "", "before": " ".join(before.text.split()) if before else "",
+            "passage": " ".join(here.text.split()), "after": " ".join(after.text.split()) if after else ""}
 
 
-def scholar_text(lead_rows: dict[str, dict], lead_ids: list[str]) -> str:
-    texts = []
-    for lead_id in lead_ids:
-        lead = lead_rows[lead_id]
-        first, last = scholars.page_span(lead["scholar_file"], lead["line"])
-        s = scholars.SCHOLARS[lead["scholar"]]
-        texts.append(f"{s.name} {s.title} {s.year}")
-        texts.append("\n".join(scholars.lines_of(lead["scholar_file"])[first - 1:last]))
-    return "\n".join(texts)
+def _runs(out_dir: Path, chosen: dict[str, dict]) -> list[list[tuple[str, bool]]]:
+    """Runs of neighboring passages, in file order: (passage_id, gets_card).
+    A run holds every chosen passage of one letter or treatise stretch and the
+    unchosen passage just outside each end, as context only."""
+    by_file: dict[str, list[str]] = {}
+    for pid, entry in chosen.items():
+        by_file.setdefault(entry["file"], []).append(pid)
+    runs = []
+    for file in sorted(by_file):
+        seq = _sequence(out_dir, file)
+        index = {p.passage_id: i for i, p in enumerate(seq)}
+        wanted = sorted(by_file[file], key=lambda pid: index[pid])
+        current: list[tuple[str, bool]] = []
+        last = None
+        for pid in wanted:
+            i = index[pid]
+            if last is not None and (i != last + 1 or _family(seq[i]) != _family(seq[last])):
+                runs.append(current)
+                current = []
+            if not current and i > 0 and _family(seq[i - 1]) == _family(seq[i]) and seq[i - 1].passage_id not in chosen:
+                current.append((seq[i - 1].passage_id, False))
+            current.append((pid, True))
+            last = i
+        if current:
+            runs.append(current)
+    closed = []
+    for run in runs:
+        last_id = run[-1][0]
+        file = chosen[last_id]["file"]
+        _, _, after = neighbors(out_dir, file, last_id)
+        if after is not None and after.passage_id not in chosen:
+            run = run + [(after.passage_id, False)]
+        closed.append(run)
+    return closed
 
 
 def export(out_dir: Path) -> list[Path]:
@@ -182,33 +219,40 @@ def export(out_dir: Path) -> list[Path]:
     (directory / "selection.json").write_text(json.dumps(chosen, indent=1), encoding="utf-8")
     cited_for = {l["lead_id"]: l["cited_for"] for item in json.loads(
         (gather.work_dir(out_dir) / "verify" / "verified.json").read_text(encoding="utf-8")) for l in item["leads"]}
-    ordered = sorted(chosen, key=lambda pid: (chosen[pid]["file"], pid))
+    batches: list[list[list[tuple[str, bool]]]] = [[]]
+    for run in _runs(out_dir, chosen):
+        if batches[-1] and sum(g for r in batches[-1] for _, g in r) + sum(g for _, g in run) > BATCH:
+            batches.append([])
+        batches[-1].append(run)
     paths = []
-    for number, start in enumerate(range(0, len(ordered), BATCH), 1):
-        batch = ordered[start:start + BATCH]
+    for number, batch in enumerate(batches, 1):
         parts = [INSTRUCTION]
         manifest = []
-        for pid in batch:
-            entry = chosen[pid]
-            _, parts_text = supplied_text(out_dir, pid, entry)
-            passage = neighbors(out_dir, entry["file"], pid)[1]
-            parts.append(f"\n## PASSAGE {pid}\ntext_hash: {text_hash(passage.text)}\n"
-                         f"Work header: {parts_text['header']}\nDivision: {passage.division_locus}")
-            if parts_text["opening"]:
-                parts.append(f"Opening of this letter (who writes to whom): {parts_text['opening']}")
-            parts.append(f"WINDOW BEFORE: {parts_text['before'] or '(none in this work)'}")
-            parts.append(f"PASSAGE: {parts_text['passage']}")
-            parts.append(f"WINDOW AFTER: {parts_text['after'] or '(none in this work)'}")
-            for lead_id in entry["leads"]:
-                lead = lead_rows[lead_id]
-                text = scholars.lines_of(lead["scholar_file"])
-                lo, hi = max(1, lead["line"] - EXCERPT_LINES), min(len(text), lead["line"] + EXCERPT_LINES)
-                excerpt = "\n".join(t.strip() for t in text[lo - 1:hi] if t.strip())
-                s = scholars.SCHOLARS[lead["scholar"]]
-                parts.append(f"LEAD {lead_id}: {s.name}, {s.year}, page {lead['page'] or '?'}, citation \"{lead['raw']}\". "
-                             f"What the checker found the scholar cites it for: {cited_for.get(lead_id, 'unclear')}. "
-                             f"Scholar's lines near the citation (OCR, signpost only, never quote):\n{excerpt}")
-            manifest.append({"passage_id": pid, "text_hash": text_hash(passage.text), "leads": entry["leads"]})
+        for run in batch:
+            file = chosen[next(pid for pid, g in run if g)]["file"]
+            work = chosen[next(pid for pid, g in run if g)]["work"]
+            seq = {p.passage_id: p for p in _sequence(out_dir, file)}
+            first = seq[run[0][0]]
+            parts.append(f"\n# RUN: {resolve.edition_title(work)}")
+            opening = verify.letter_opening(out_dir, file, first.division_locus.split("/")[0])
+            if opening and not first.division_locus.endswith(".section1"):
+                parts.append(f"Opening of this letter (who writes to whom): {opening}")
+            for pid, gets_card in run:
+                p = seq[pid]
+                text = " ".join(p.text.split())
+                if not gets_card:
+                    parts.append(f"\n[CONTEXT ONLY, no card] {p.division_locus}: {text}")
+                    continue
+                parts.append(f"\n## PASSAGE {pid}\ntext_hash: {text_hash(p.text)}\nDivision: {p.division_locus}\n{text}")
+                for lead_id in chosen[pid]["leads"]:
+                    lead = lead_rows[lead_id]
+                    lines = scholars.lines_of(lead["scholar_file"])
+                    lo, hi = max(1, lead["line"] - EXCERPT_LINES), min(len(lines), lead["line"] + EXCERPT_LINES)
+                    excerpt = " / ".join(t.strip() for t in lines[lo - 1:hi] if t.strip())
+                    s = scholars.SCHOLARS[lead["scholar"]]
+                    parts.append(f"LEAD {lead_id}: {s.name}, {s.year}, page {lead['page'] or '?'}, \"{lead['raw']}\". "
+                                 f"Cited for: {cited_for.get(lead_id, 'unclear')}. Scholar's lines (OCR, signpost only): {excerpt}")
+                manifest.append({"passage_id": pid, "text_hash": text_hash(p.text), "leads": chosen[pid]["leads"]})
         packet = directory / f"batch{number:02d}.in.md"
         packet.write_text("\n".join(parts) + "\n", encoding="utf-8")
         (directory / f"batch{number:02d}.manifest.json").write_text(json.dumps(manifest, indent=1), encoding="utf-8")
@@ -216,9 +260,20 @@ def export(out_dir: Path) -> list[Path]:
     return paths
 
 
-def import_all(out_dir: Path) -> dict:
-    """Cards drafted for a passage the current selection no longer holds are
-    not stored; they are counted as drafted_then_deselected."""
+def scholar_text(lead_rows: dict[str, dict], lead_ids: list[str]) -> str:
+    texts = []
+    for lead_id in lead_ids:
+        lead = lead_rows[lead_id]
+        s = scholars.SCHOLARS[lead["scholar"]]
+        first, last = scholars.page_span(lead["scholar_file"], lead["line"])
+        texts.append(f"{s.name} {s.title} {s.year}")
+        texts.append("\n".join(scholars.lines_of(lead["scholar_file"])[first - 1:last]))
+    return "\n".join(texts)
+
+
+def import_all(out_dir: Path, window_end: int) -> dict:
+    """Cards for passages the selection no longer holds are not stored; they
+    are counted as drafted_then_deselected."""
     directory = gather.work_dir(out_dir) / "cards"
     chosen = selection(out_dir)
     lead_rows = {r["lead_id"]: r for r in gather.read_leads(out_dir)}
@@ -235,8 +290,7 @@ def import_all(out_dir: Path) -> dict:
         except (json.JSONDecodeError, KeyError, TypeError) as error:
             refused[stem] = [f"unreadable reply: {error}"]
             continue
-        deselected = [c for c in cards if c.get("passage_id") not in chosen]
-        dropped += [c.get("passage_id") for c in deselected]
+        dropped += [c.get("passage_id") for c in cards if c.get("passage_id") not in chosen]
         cards = [c for c in cards if c.get("passage_id") in chosen]
         manifest = {k: v for k, v in manifest.items() if k in chosen}
         ids = [c.get("passage_id") for c in cards]
@@ -255,27 +309,29 @@ def import_all(out_dir: Path) -> dict:
         for c in cards:
             pid = c["passage_id"]
             entry = chosen[pid]
-            supplied, _ = supplied_text(out_dir, pid, entry)
-            result = cardcheck.check_card(c, supplied, scholar_text(lead_rows, entry["leads"]), set(manifest),
-                                          set(manifest[pid]["leads"]))
-            passage = neighbors(out_dir, entry["file"], pid)[1]
+            given = supplied(out_dir, pid, entry)
+            result = cardcheck.check_card(c, given, scholar_text(lead_rows, entry["leads"]), set(manifest[pid]["leads"]),
+                                          window_end)
+            _, passage, _ = neighbors(out_dir, entry["file"], pid)
             if not resolve.same_work(entry["work"], passage):
                 result.status, result.reasons = "flagged", result.reasons + ["wrong_work"]
+            before, _, after = neighbors(out_dir, entry["file"], pid)
             perspective = []
             for item in c.get("perspective") or []:
                 lead = lead_rows.get(item.get("lead_id"))
-                if lead:
+                if lead and lead["lead_id"] in manifest[pid]["leads"]:
                     s = scholars.SCHOLARS[lead["scholar"]]
                     perspective.append({"scholar": s.name, "work": s.title, "year": s.year, "page": lead["page"],
                                         "dated": s.dated, "lead_id": lead["lead_id"], "framing": item.get("framing", "")})
             stored.append({**{k: c.get(k) for k in CARD_FIELDS if k != "perspective"}, "perspective": perspective,
-                           "where": where(out_dir, passage, entry["work"]), "role": entry["role"],
-                           "bears_on": entry["bears_on"], "batch": stem, "status": result.status,
-                           "reasons": result.reasons})
+                           "where": where(passage, entry["work"]),
+                           "read_with": [n.passage_id for n in (before, after) if n is not None],
+                           "role": entry["role"], "bears_on": entry["bears_on"], "batch": stem,
+                           "status": result.status, "reasons": result.reasons})
     with open(directory / "cards.jsonl", "w", encoding="utf-8") as handle:
         for card in stored:
             handle.write(json.dumps(card, ensure_ascii=False) + "\n")
-    return {"cards": len(stored), "status": {k: sum(c["status"] == k for c in stored) for k in ("ok", "form", "flagged")},
+    return {"cards": len(stored), "status": {k: sum(c["status"] == k for c in stored) for k in cardcheck.STATUSES},
             "refused": refused, "drafted_then_deselected": dropped}
 
 
@@ -284,8 +340,27 @@ def read_cards(out_dir: Path) -> list[dict]:
     return [json.loads(l) for l in path.read_text(encoding="utf-8").splitlines() if l.strip()]
 
 
+def voice_fields(card: dict) -> list[tuple[str, str]]:
+    """The card lines a voice could ever be shown: speaker, claims, doing and
+    the misuse guards. Questions and plain words are search only; perspective
+    is build-time only."""
+    out = []
+    speaker = card.get("speaker") or {}
+    if speaker.get("name"):
+        out.append(("speaker", speaker["name"]))
+    for i, claim in enumerate(card.get("claims") or []):
+        out.append((f"claims[{i}]", claim.get("text", "")))
+    doing = card.get("doing") or {}
+    if doing.get("toward"):
+        out.append(("doing", f"{doing.get('mode', '')} {doing['toward']}"))
+    for i, item in enumerate(card.get("not_for") or []):
+        out.append((f"not_for[{i}]", item))
+    return out
+
+
 def card_text(card: dict) -> str:
-    """The card's searchable column: never source text."""
-    parts = [card.get("who_speaks") or "", card.get("stance") or "", card.get("says") or "", card.get("doing") or "",
-             " ".join(card.get("questions") or [])]
+    """The card's searchable column: never source text, never perspective."""
+    parts = [text for _, text in voice_fields(card) if not _.startswith("not_for")]
+    parts += card.get("questions") or []
+    parts += card.get("plain_words") or []
     return " ".join(p for p in parts if p)

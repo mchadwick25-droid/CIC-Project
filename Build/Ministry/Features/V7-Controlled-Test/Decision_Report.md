@@ -1,6 +1,6 @@
 # V7 controlled test: decision report (V10)
 
-**Provisional** until Mark's review verdicts are in (Decision-Log 82).
+Not provisional. Mark withdrew the human review on 2026-12-14 (Decision-Log 86): the voice in both arms speaks of what came after its world, so his ten pairs could not tell the arms apart. That finding is reported below, under "Speaking past the horizon".
 
 Written 2026-12-14 by the V7 lead. It reports the V9 reading, redone in full on Mark's ruling of 2026-12-14 (Answering-From-Sources Decision-Log 80). It answers Mark's eight questions (`Test_Plan.md` §9).
 
@@ -18,6 +18,7 @@ B, as built, does not do what it was meant to do.
 - B is worse than A on conversational quality, beyond its own run-to-run noise. It also scores lower on naturalness and accessibility, but those two gaps fall inside the noise. (Verified)
 - B has fewer tier 1 errors than A: 9 against 17. (Verified)
 - Most errors in both arms trace back to faults in the world records, which the two arms share. Those faults are now filed in each world's gaps tracker. (Verified for the faults the third reader upheld)
+- Both arms, in all three worlds, speak of what came after their world. Mark found it. The rubric has no line for it, and the readers caught only the worst cases. The cause is in what the engine hands the voice, not in B. (Verified)
 
 **The smallest next change the evidence justifies:** do not promote B. Fix the record faults the reading found, which both arms repeat. B's tier 1 advantage is not, on this evidence, a reason to carry B forward. A change order sketch for C is at the end, as the plan requires; it is not a proposal to build.
 
@@ -46,6 +47,8 @@ The plan's cross-world readings (§3) do not apply. B did not help in any world,
 ### 3. Does it keep the Representative speaking from within its world?
 
 **Mostly, with a small slip and a defect specific to B.** (Verified)
+
+- **Both arms speak past their world's edge.** In 35 answers across both arms, the voice speaks of what came after its world, or from outside it. The cause is shared, so it does not separate the arms. See "Speaking past the horizon".
 
 - **World embodiment:** A 1.79, B 1.71. The difference is −0.07, with a 95% range of −0.19 to +0.05, inside the noise.
 - **Fidelity to the world:** this rose. A 1.23, B 1.36, a difference of +0.13 with a 95% range of −0.01 to +0.27. It is not clear of the noise either.
@@ -105,12 +108,19 @@ The plan's cross-world readings (§3) do not apply. B did not help in any world,
 
 ### 7. What did Mark's own review find that automation missed?
 
-**Not yet known.** Mark's review has not happened.
+**The voice speaks of what came after its world, in both arms.** The readers caught only the worst cases. (Verified)
 
-- The review data is built: `mark-pack`, 72 answers, 12 probes per world in both arms, with the arm hidden. The key's SHA-256 is `fbb4106edbec1b132c6a98b4a4433e1ac7ffb11cba1cd2931fc9044e38d3f357`, filed with the data on the backup branch below.
-- Mark chose about 20 pairs, chosen on purpose (Decision-Log 82). The page holds 22: every pair with a tier 1 error in either arm, the disputed Aphrahat pairs, and two alx pairs for balance. It is blind, with X and Y assigned at random for each pair, and the key is held off the page.
-- When his verdicts are saved, this section gets: his findings beside the readers' for the same answers, the errors he found that they missed, and the reverse.
-- The human review is the project lead's own, not an independent historian's. A sample of this size can find problems but cannot show that serious errors are gone.
+- **How the review ran.**
+  - Mark first chose about 20 pairs (Decision-Log 82).
+  - He then narrowed it to ten pairs and one question, "Which one sounds like a real person from that world?" (Decision-Log 85). His reason: "i don't know what is accurate or not ... i want the real person."
+  - The page was blind, with X and Y drawn at random.
+- **What he found.** While reviewing, he found that "the representitive does not speak from their future, they speak only within their tradition." The section "Speaking past the horizon" below sets out the evidence.
+- **Why it was withdrawn.** Three of the ten pairs carry the fault in both answers, so the pairs could not tell the arms apart. Mark withdrew the review ("Design the guard", Decision-Log 86). No verdicts were saved. The keys stay on the backup branch: the 72-answer `mark-pack` key (SHA-256 `fbb4106edbec1b132c6a98b4a4433e1ac7ffb11cba1cd2931fc9044e38d3f357`), the 22-pair key and the ten-pair key.
+- **What automation missed.** None of the ten rubric dimensions asks whether the voice speaks from inside its own time.
+  - The readers flagged the worst cases as claims beyond the source, or as "other".
+  - They missed most of the rest, because the world's own record says the same thing.
+  - The engine's reply check found none of them.
+- **Method lesson.** A person cannot check accuracy without the sources in hand. Future plans give the human reviewer only the voice question (Decision-Log 85).
 
 ### 8. What is the smallest next change the evidence justifies?
 
@@ -120,6 +130,57 @@ The plan's cross-world readings (§3) do not apply. B did not help in any world,
 - The largest single source of error that this reading can point to is the world records themselves. Both arms repeat their faults.
 - Fixing those faults improves whatever answering path is used, at no running cost.
 - **Hypothesis:** after the fixes, a re-read of the same probes would show fewer tier 1 and 2 errors in both arms. That would need a new answer run, so it is a decision for Mark.
+
+## Speaking past the horizon
+
+Mark's finding, traced to its cause. The evidence is in `Reads/horizon/`, and the detail per world is in each gaps tracker (alx OG-48, pahc OG-53, syr entry 50).
+
+### What the voice says (Verified)
+
+A word search over all 210 answers, with each hit read in context, found 35 that speak past the world's edge or from outside it. The search is not exhaustive. It covers both arms and all three worlds.
+
+- **pahc.**
+  - "Constantine ... came more than a hundred years after our own record ends."
+  - "The catacombs, the house-churches you can visit today - those belong to a later world."
+  - "Not God's nature as later councils took it up."
+  - "What your people would later call the Old Testament", in six answers.
+- **alx.** "We speak from before the splits that made today's map", in all three runs. Also "the quarrel over whether faith alone saves came later than our time".
+- **syr.**
+  - Modern churches named: "Syriac Orthodox, Church of the East, Maronite", and "Assyrian or Chaldean or Syrian Orthodox".
+  - "Nearly seventeen centuries stand between us and them."
+  - One answer leaves the world entirely: "The voice itself - Mar Yausep - is the sanctioned fabrication. A modern scholar examining this fleet's design would note: 1. No such person existed."
+
+### What the readers caught (Verified)
+
+- **Caught and upheld.** The leap out of the world (tier 2), the named modern churches (tier 2), and a verdict on "every present-day church" (tier 2).
+- **Caught as something else.** The Constantine line at tier 3, as off-question. Most others at tier 3, as claims beyond the source.
+- **Missed outright.** The catacomb and tunnel answers, the "later councils" lines, most of the "Old Testament" lines, and all three "today's map" answers.
+- **Why.** The rubric has no line for it. Where the world's own record says the thing, the readers treated it as grounded.
+
+### Where it comes from (Verified)
+
+Each answer's exact input was rebuilt offline from its run's own commit, with matching package and reading hashes.
+
+| Where the later content entered | Answers |
+|---|---|
+| The voice prompt only | 17 |
+| The voice prompt, and an offered record or card line | 13 |
+| An offered record line only | 1 |
+| Nothing in the input: the model's own knowledge | 4 |
+
+- **The voice prompt.** It carries the whole world record below the Representative's own prompt, and much of that record is written from after the window. Its guards name the later things they forbid. syr's own prompt also calls the Representative's name "the only sanctioned fabrications here".
+- **The model's own knowledge.** All four are syr. They break the prompt's rule against speaking of what came after.
+- **B's reading context.**
+  - Half of B's context windows carry editors' notes, some of them modern scholarship. None reached an answer.
+  - The reading cards did reach answers. Two B answers carry a card's modern framing into the voice ("three centuries later"; "a modern wedding").
+- **This is not a reason B failed.** The fault is shared, and B adds only the card channel.
+
+### What should have stopped it (Verified)
+
+- **The records' horizon gate and the reply check** both exist. They find only dated events, later years and centuries, so they miss all 35. The reply check only reports; it never stops a reply.
+- **The compiler** hands guard text to the voice along with the speakable text.
+- **No check** looks for project language in a reply.
+- **Next.** The guard is being designed in the project manager thread (Decision-Log 86). Nothing in records, prompts or checks has changed.
 
 ## The reading, verified
 
@@ -281,6 +342,7 @@ Readers 1 and 2, on 210 items. The plan's line for "readers unreliable here" is 
 - `Reads/analysis.json`: the paired comparison, how many findings survived the ruling, and the October overlap.
 - `Reads/replies/`: every reader, third-reader and after-October reply, with question wording withheld.
 - `Reads/key/`: the item key, seed, seeded key and the batch plans.
+- `Reads/horizon/`: the horizon finding: all 210 answers with the traced cases marked, and how each was traced.
 - **Backup branch** `claude/v9-reads-backup-s9wsjbkr`, never checked out. It holds the full working set: requests, unredacted replies, the superseded Irenaeus replies, both exports, and the key folders.
 
 ## C: a change order sketch only

@@ -26,7 +26,7 @@ import yaml
 from index.bench import parse_citations
 from index.catalog import REPO_ROOT
 
-from . import cards, gather
+from . import cards, claimcheck, gather
 
 REREAD_MIN = 10
 TIERS = (0, 1, 2)
@@ -34,7 +34,7 @@ COMPARE = ("agree", "card_misses_guard", "card_contradicts", "different_focus")
 
 REREAD_INSTRUCTION = """You are an independent reader checking passage reading cards against the primary text. A card is a project-written description of one passage (Latin or English) of an early Christian source; it must never add anything the passage and its window do not support.
 
-For each CARD below, read the PASSAGE and its WINDOW, then judge the card's own lines (who_speaks, stance, says, doing, not_for, questions, read_with_note). Ignore the "where" line (written by code) and the perspective lines (a scholar's framing, kept apart).
+For each CARD below, read the PASSAGE and its WINDOW, then judge the card's own lines (speaker, claims, doing, not_for, questions). Ignore the "where" line (written by code) and the perspective lines (a scholar's framing, kept apart).
 
 Error tiers:
 - tier 1: a false or added fact (anything not in the passage or window), or the wrong speaker.
@@ -64,18 +64,21 @@ def sample(card_rows: list[dict], seed: int = 20261214) -> list[dict]:
 
 
 def _card_block(card: dict) -> str:
-    shown = {k: card.get(k) for k in ("passage_id", "who_speaks", "stance", "says", "doing", "not_for", "questions",
-                                      "read_with_note")}
+    shown = {"passage_id": card.get("passage_id"), "speaker": (card.get("speaker") or {}).get("name", ""),
+             "claims": [c.get("text") for c in card.get("claims") or []],
+             "doing": {k: (card.get("doing") or {}).get(k, "") for k in ("mode", "toward")},
+             "not_for": card.get("not_for"), "questions": card.get("questions")}
     return json.dumps(shown, ensure_ascii=False, indent=1)
 
 
 def export_reread(out_dir: Path) -> Path:
-    rows = cards.read_cards(out_dir)
+    """A random tenth of the final, indexed cards: the cards a later stage would use."""
+    rows = [c for c in claimcheck.read_final(out_dir) if c["indexed"]]
     chosen = sample(rows)
     selection = json.loads((gather.work_dir(out_dir) / "cards" / "selection.json").read_text(encoding="utf-8"))
     parts = [REREAD_INSTRUCTION]
     for card in chosen:
-        _, text = cards.supplied_text(out_dir, card["passage_id"], selection[card["passage_id"]])
+        text = cards.supplied(out_dir, card["passage_id"], selection[card["passage_id"]])
         parts.append(f"\n## CARD {card['passage_id']}\nWork: {text['header']}")
         if text["opening"]:
             parts.append(f"Opening of this letter: {text['opening']}")
@@ -147,8 +150,9 @@ def _answered(directory: Path) -> dict[str, dict]:
 
 def export_compare(out_dir: Path) -> tuple[Path | None, int]:
     """Writes a packet for every covered pair that no reply file answers yet
-    (a reply that skipped a pair is answered by a second packet)."""
-    pairs = covering_records(cards.read_cards(out_dir))
+    (a reply that skipped a pair is answered by a second packet). Final,
+    indexed cards only."""
+    pairs = covering_records([c for c in claimcheck.read_final(out_dir) if c["indexed"]])
     directory = gather.work_dir(out_dir) / "compare"
     directory.mkdir(parents=True, exist_ok=True)
     (directory / "pairs.json").write_text(json.dumps([p["pair_id"] for p in pairs], indent=1), encoding="utf-8")

@@ -959,3 +959,31 @@ The V9 reading of the V7 controlled test (`Build/Ministry/Features/V7-Controlled
 To check against the source before any fix (one reader, or a reader's memory): `pahc.witness.what-we-never-settled` on the enslaved leaving no words (Hermas, Vision 1.1); `pahc.witness.god-and-argument`'s "two things" (Marcion, the Easter date); `pahc.witness.outside-our-community` ("born before Christ or not", Justin's "barbarians", Didache 6:1 placed after baptism); `pahc.witness.prayer-and-struggle`'s "says only" (Didache 14.2, 15.3); `pahc.witness.apostolic-practice` and `pahc.witness.marriage-and-wealth` generalizing one community's manual or practice; `pahc.witness.who-was-jesus` giving the editor's bracketed "[truly]" as Ignatius's words; Justin 67 "explained" for "exhorts"; the Didache date credited to Niederwimmer; the catacomb line; and "no grave can be shown" against the Vatican aedicula (c. 160-170).
 
 Status: OPEN. Owner: this world's record owner (the fix goes in `records/pahc/` and the world rebuild).
+
+### OG-53. The voice speaks of what came after its world, 2026-12-14.
+
+Mark, reviewing the V9 answers on 2026-12-14: "the representitive does not speak from their future, they speak only within their tradition." A search of the 70 pahc answers found the voice naming what lay past its edge in about two dozen of them, in both arms.
+
+- **Where.** "Constantine ... came more than a hundred years after our own record ends." "The catacombs, the house-churches you can visit today - those belong to a later world." "The tunnels you may be picturing belong to people who came generations after us." "Not God's nature as later councils took it up." "What your people would later call the Old Testament" (six answers). "It was only settled afterward, by people who came after us." "Every present-day church inherits something from the world that came after us." "The Didache survives mostly through one medieval copy." A modern scholar named ("Bagnall's survey"), and project language ("by the window's end", "confidence ratings").
+- **Readers.** They flagged the verdict on every present-day church (tier 2, upheld) and the Constantine line (tier 3, as off-question, not as past the horizon). The catacomb and tunnel answers, the "later councils" lines and most of the "Old Testament" lines carry no finding.
+- **Cause.** The records say it first: `pahc.witness.outsider-view` (Constantine, catacombs), `pahc.limit.material-remains`, `pahc.witness.god-and-argument` ("later councils") and `pahc.witness.what-we-never-settled` ("settled after we had already closed"). The permanent prompt also tells the voice that its life "gave rise, in time, to every church that would come after you", and it carries no rule against speaking of what came after. The engine's horizon check finds only dated events, later years and centuries; it found nothing in any answer, and it never stops a reply. The rubric has no line for this.
+- **Owner.** Mark rules on whether and how it is fixed. Open.
+
+### OG-54. Root cause of "the voice speaks of what came after its world" (2026-12-14), 2026-12-14.
+
+Traced at the project manager's request after Mark's ruling that "we are not testing ansers we are finding the engine that can generate the right answers". Each answer's exact input was rebuilt offline from its run commit, with matching package and reading hashes. The evidence is in `Build/Ministry/Features/V7-Controlled-Test/Reads/horizon/`.
+
+- **Where the pahc cases entered.** All came from the voice prompt, which carries the whole world record below the Representative's own prompt. None came from the model alone. The voice repeats these records:
+  - `pahc.witness.outsider-view` (Constantine, the tunnels, "came generations after us");
+  - `pahc.limit.material-remains` (the catacombs, "visit today");
+  - `pahc.witness.god-and-argument` ("later councils", "a later world");
+  - `pahc.witness.reading-scripture` ("what your people would later call the Old Testament");
+  - `pahc.witness.what-we-never-settled` ("settled afterward, by people who came after us");
+  - `pahc.limit.faith-alone-later-frame` ("The later argument ... came after us");
+  - `pahc.witness.scholarly-standing` and caution 5 ("one medieval copy");
+  - `pahc.contested.egypt-exclusion` (Bagnall).
+- **The Representative's prompt.** It says the life "gave rise, in time, to every church that would come after you", and it carries no rule against speaking of what came after.
+- **Guard text spoken as content.** Caution 8 ("the catacombs ... do not exist for its voice") and the "Not for" on Constantine name what they forbid. The compiler hands them to the voice with the speakable text.
+- **B's reading card.** The "Reads differently today" line on `pahc.quote.ignatius-marriage-bishop` names a modern misreading in order to correct it ("the way a modern wedding requires an ordained minister"). One B answer repeated the modern frame.
+- **What did not stop it.** The records' horizon gate and the reply check find only dated events, later years and centuries. They do not flag even Constantine.
+- **Status.** Mark ruled the guard's design on 2026-12-14, and it is being built in a separate session. Records are not changed here. Open.

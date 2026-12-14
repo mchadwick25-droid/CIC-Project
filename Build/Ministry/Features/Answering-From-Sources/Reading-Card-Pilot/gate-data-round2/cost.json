@@ -1,0 +1,28 @@
+{
+ "unit": "subagent tokens as the harness reports them (whole context per turn, cumulative)",
+ "verify": {
+  "tokens": 0,
+  "note": "round 1 verification reused unchanged"
+ },
+ "cards": {
+  "agents": 10,
+  "tokens": 665084,
+  "note": "includes one refused batch redrafted",
+  "stored": 222
+ },
+ "claim_check": {
+  "agents": 9,
+  "tokens": 478986,
+  "note": "includes one refused batch read again",
+  "items": 1502
+ },
+ "reread_opus": {
+  "tokens": 73681,
+  "cards": 23
+ },
+ "compare_opus": {
+  "tokens": 46254,
+  "pairs": 23
+ },
+ "total_subagents": 1264005
+}

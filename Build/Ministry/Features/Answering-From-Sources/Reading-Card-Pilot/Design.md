@@ -33,6 +33,20 @@ A card describes a passage, not a record. It is project-authored and never spoke
 
 Rules: every name, date and number on a card must appear in the passage or its window, checked by script. Keep a length cap. Leave out a line that cannot be traced; never guess. Curated records win: where a record covers a passage, the card is compared with its `use_note` and `not_for`, and any disagreement is logged. Where scholars disagree, a `contested_claim` candidate goes in the report, not a card line.
 
+## The card as revised for round 2 (Decision-Log entry 84)
+
+| Field | Written by | Content |
+|---|---|---|
+| where, read with | code | work, division, file and lines; the neighboring passages |
+| speaker | writer | the speaker as the text names them, with an anchor copied from the text; empty when it names none |
+| claims | writer | 1 to 3 short sentences, each with an anchor copied word for word from the passage |
+| doing | writer | a mode from a fixed list, toward what, with an anchor |
+| not for | writer | 1 to 3 misuses, stated as what the passage does not show |
+| questions, plain words | writer | visitor language; search only, never voice-visible |
+| perspective | writer | the scholar's framing; build-time only, never indexed |
+
+Writers see only the edition's own title. A script checks anchors, names, numbers and horizon on every field a voice could see. A reader then checks every item against the passage, and unsupported items are deleted.
+
 ## Infrastructure
 
 The card is built as the richer successor of the session-written context column in `S1-05_InSystem_Context_Design.md`: packets on disk, replies validated at import, flagged lines kept out of the index, no API call. Code: `Sandbox/answering-library/reading_cards/`. Run output stays in the answering library's gitignored output folder, never in the repository. Reports and the gate's data stay in this folder.

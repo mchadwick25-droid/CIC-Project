@@ -3,11 +3,16 @@ gate's passages from a visitor's own words, where plain text did not?
 
 Two indexes of the world's shelf, built by index.store from the same
 segmenter output: "plain" (context column empty) and "cards" (the context
-column holds the card text of every card with no fact fault (status "ok" or
-  "form"); never
+column holds the text of every final card, after the per-claim reader
+check (claimcheck); never
 source text). Queries are the visitor wordings of the topic's sub-questions,
 as the repository holds them, scored with the bench's own ranking
 (index.bench.ranked).
+
+Rankings: the bench's own (index.bench.ranked: bm25 over both columns,
+equal weight) and one declared variant, set before any score was read: the
+card column weighted CARD_WEIGHT to the text's 1, since a card is a short
+description of its passage and the text is long. Both are reported.
 
 Two gold sets, scored separately:
 - gate: for a sub-question, the cited passages the verify reader said bear on
@@ -24,15 +29,32 @@ from pathlib import Path
 
 from index import bench, catalog, generate
 
-from . import cards, gather, verify
+from . import cards, claimcheck, gather, verify
 
 DEPTHS = (5, 10, 20)
+CARD_WEIGHT = 3.0
+
+
+def ranked_weighted(db: Path, wording: str, world: str, depth: int = 100, weight: float = CARD_WEIGHT) -> list[str]:
+    import sqlite3
+    from index.retrieve import fts_query
+    match = fts_query(" ".join(bench.query_terms(wording)))
+    if not match:
+        return []
+    connection = sqlite3.connect(db)
+    try:
+        sql = ("SELECT p.passage_id FROM passage_fts JOIN passages p ON p.id = passage_fts.rowid "
+               "WHERE passage_fts MATCH ? AND EXISTS (SELECT 1 FROM shelf_files s WHERE s.file = p.file AND s.world = ?) "
+               f"ORDER BY bm25(passage_fts, {float(weight)}, 1.0) LIMIT ?")
+        return [r[0] for r in connection.execute(sql, (match, world, depth))]
+    finally:
+        connection.close()
 
 
 def write_card_contexts(out_dir: Path, ctx_dir: Path) -> int:
     """Context records for build-index, one file per source file."""
     from index.store import CONTEXT_OK
-    rows = [c for c in cards.read_cards(out_dir) if c["status"] != "flagged"]
+    rows = [c for c in claimcheck.read_final(out_dir) if c["indexed"]]
     by_file: dict[str, list[dict]] = {}
     hashes = {}
     for c in rows:
@@ -76,14 +98,16 @@ def gate_gold(out_dir: Path) -> dict[str, set[str]]:
     return gold
 
 
-def score(db: Path, world: str, wordings: dict[str, list[tuple[str, str]]], gold: dict[str, set[str]]) -> list[dict]:
+def score(db: Path, world: str, wordings: dict[str, list[tuple[str, str]]], gold: dict[str, set[str]],
+          rank=None) -> list[dict]:
+    rank = rank or (lambda d, text: bench.ranked(d, text, world, depth=100))
     cases = []
     for sid, items in wordings.items():
         targets = gold.get(sid) or set()
         if not targets:
             continue
         for wid, text in items:
-            ranked = bench.ranked(db, text, world, depth=100)
+            ranked = rank(db, text)
             ranks = [i + 1 for i, pid in enumerate(ranked) if pid in targets]
             cases.append({"sub_question": sid, "wording_id": wid, "wording": text, "gold": len(targets),
                           "best_rank": min(ranks) if ranks else None,
@@ -114,8 +138,9 @@ def run(out_dir: Path, plain_db: Path, cards_db: Path, world: str = "lpc") -> di
     result = {}
     for name, gold_fn in (("gate", lambda db: gate_gold(out_dir)), ("records", lambda db: record_gold(db, world))):
         per = {}
-        for label, db in (("plain", plain_db), ("cards", cards_db)):
-            cases = score(db, world, wordings, gold_fn(db))
+        weighted = lambda d, text: ranked_weighted(d, text, world)
+        for label, db, rank in (("plain", plain_db, None), ("cards", cards_db, None), ("cards_weighted", cards_db, weighted)):
+            cases = score(db, world, wordings, gold_fn(db), rank)
             per[label] = {"cases": len(cases), **{f"at{k}": round(recall(cases, k), 3) for k in DEPTHS},
                           "items": cases}
         result[name] = per

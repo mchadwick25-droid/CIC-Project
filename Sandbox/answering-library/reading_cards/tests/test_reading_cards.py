@@ -9,7 +9,7 @@ if str(ROOT) not in sys.path:
 import pytest  # noqa: E402
 
 from index.contract import Passage  # noqa: E402
-from reading_cards import cardcheck, cards, leads, resolve, topic, verify  # noqa: E402
+from reading_cards import cardcheck, cards, claimcheck, leads, resolve, topic, verify  # noqa: E402
 
 
 def _leads(text, style="arabic"):
@@ -84,49 +84,87 @@ def test_wrong_work_guard_in_multi_work_volume():
     assert not resolve.same_work("de_lapsis", _p("z", f, "iv.iii/line1", 0))
 
 
+PASSAGE = "Cyprianus Cornelio fratri. lapsi qui Cartaginem paenitentiam agunt ad ecclesiam redire possunt"
+GIVEN = {"header": "Epistulae. section 3", "opening": "CYPRIANVS CORNELIO FRATRI S.", "before": "", "passage": PASSAGE,
+         "after": ""}
+
+
 def _card(**over):
-    card = {"passage_id": "p", "who_speaks": "Cyprian, writing to Cornelius", "stance": "a bishop to a bishop",
-            "says": "He says the fallen in Carthage may come back after penance.", "doing": "arguing",
-            "not_for": ["a rule for every church"], "questions": ["Could someone who denied the faith come back?",
-                                                                  "Was there forgiveness after falling away?"],
-            "read_with_note": "", "perspective": [], "traces": {"Carthage": "Cartaginem"}, "left_out": []}
+    card = {"passage_id": "p", "speaker": {"name": "Cyprian", "anchor": "Cyprianus Cornelio"},
+            "claims": [{"text": "The lapsed who do penance in Carthage may come back to the church.",
+                        "anchor": "paenitentiam agunt ad ecclesiam redire"}],
+            "doing": {"mode": "ruling", "toward": "the return of the lapsed", "anchor": "redire possunt"},
+            "not_for": ["It does not say how long the penance lasts."],
+            "questions": ["Could someone who denied the faith come back?", "Is there a second chance after falling away?",
+                          "Can I be forgiven?", "Did they let people back into church?"],
+            "plain_words": ["forgiven", "second chance", "come back", "repent", "church"],
+            "perspective": [], "left_out": []}
     card.update(over)
     return card
 
 
-TEXT = "Cyprianus Cornelio fratri. lapsi qui Cartaginem paenitentiam agunt"
+def _check(card, given=GIVEN):
+    return cardcheck.check_card(card, given, "", set(), 430)
 
 
-def test_card_check_passes_traced_names():
-    assert cardcheck.check_card(_card(), TEXT, "", {"p"}, set()).status == "ok"
+def test_card_check_passes_an_anchored_card():
+    r = _check(_card())
+    assert r.status == "ok", r.reasons
+
+
+def test_card_check_flags_an_anchor_not_in_the_passage():
+    bad = _card(claims=[{"text": "He forgives them.", "anchor": "ego remitto peccata"}])
+    assert "claims[0]:anchor_not_in_passage" in _check(bad).reasons
 
 
 def test_card_check_flags_added_name_and_number():
-    r = cardcheck.check_card(_card(says="Three hundred fell in Rome under Decius."), TEXT, "", {"p"}, set())
+    r = _check(_card(claims=[{"text": "Three hundred fell in Rome under Decius.", "anchor": "lapsi qui"}]))
     assert r.status == "flagged"
     assert any("Rome" in x for x in r.reasons) and any("Decius" in x for x in r.reasons)
     assert any("Three" in x or "hundred" in x for x in r.reasons)
 
 
-def test_card_check_trace_must_be_in_text_and_alike():
-    hippo = "He says the fallen in Hippo may come back."
-    bad = cardcheck.check_card(_card(says=hippo, traces={"Hippo": "Roma"}), TEXT, "", {"p"}, set())
-    assert any("trace_not_in_text" in x for x in bad.reasons)
-    unlike = cardcheck.check_card(_card(says=hippo, traces={"Hippo": "lapsi"}), TEXT, "", {"p"}, set())
-    assert any("trace_unlike" in x for x in unlike.reasons)
+def test_card_check_horizon():
+    r = _check(_card(not_for=["Not a rule for churches today."]))
+    assert any("present_day:today" in x for x in r.reasons)
+    r = _check(_card(claims=[{"text": "The council met in 451.", "anchor": "lapsi qui"}]))
+    assert any("after_window:451" in x for x in r.reasons)
+    for phrase in ("a chronicler three centuries later copied it out", "the way a modern wedding requires an officiant",
+                   "This reads differently today", "the practice would later become penance"):
+        r = _check(_card(not_for=[phrase]))
+        assert any("present_day" in x for x in r.reasons), phrase
 
 
-def test_card_check_numbers_trace_to_latin_numerals():
-    ok = cardcheck.check_card(_card(says="He names three bishops.", traces={"three": "tres"}),
-                              TEXT + " tres", "", {"p"}, set())
-    assert ok.status == "ok"
+def test_card_check_spelling_variants_and_idioms():
+    given = dict(GIVEN, opening="CVPRIANO MOVSES ET MAXIMVS")
+    card = _card(speaker={"name": "Moyses and Maximus", "anchor": "MOVSES ET MAXIMVS"},
+                 claims=[{"text": "They write in the first person to Cyprian.", "anchor": "lapsi qui"}])
+    assert _check(card, given).status == "ok", _check(card, given).reasons
 
 
-def test_card_check_lengths():
-    long = cardcheck.check_card(_card(says="One. Two. Three."), TEXT, "", {"p"}, set())
-    assert "says_too_many_sentences" in long.reasons
-    few = cardcheck.check_card(_card(questions=["Only one?"]), TEXT, "", {"p"}, set())
-    assert any(x.startswith("questions_count") for x in few.reasons)
+def test_card_check_form_counts():
+    few = _check(_card(questions=["Only one?"]))
+    assert few.status == "form" and any(x.startswith("questions_count") for x in few.reasons)
+
+
+def test_claim_pruning_deletes_unsupported_items():
+    card = _card(claims=[{"text": "a", "anchor": "x"}, {"text": "b", "anchor": "y"}], not_for=["n1", "n2"])
+    final = claimcheck.prune(card, {"claims[0]": "unsupported", "claims[1]": "supported", "speaker": "unsupported",
+                                    "not_for[1]": "unsupported"})
+    assert [c["text"] for c in final["claims"]] == ["b"] and final["speaker"]["name"] == "" and final["not_for"] == ["n1"]
+
+
+def test_claimcheck_validate():
+    manifest = [{"passage_id": "p", "items": ["speaker", "claims[0]"]}]
+    good = {"cards": [{"passage_id": "p", "items": [{"item": "speaker", "verdict": "supported"},
+                                                    {"item": "claims[0]", "verdict": "unsupported", "beyond": "x"}]}]}
+    assert claimcheck.validate(manifest, good) == []
+    assert claimcheck.validate(manifest, {"cards": []})
+
+
+def test_edition_title_carries_no_project_fact():
+    assert resolve.edition_title("sententiae") == "Sententiae Episcoporum"
+    assert "256" not in resolve.WORKS["sententiae"].title
 
 
 def test_verify_validate_refuses_gaps_and_unknowns():
@@ -140,12 +178,8 @@ def test_verify_validate_refuses_gaps_and_unknowns():
     assert len(verify.validate(manifest, bad, {"C4.S1"})) == 2
 
 
-def test_card_text_is_never_source_text():
-    text = cards.card_text(_card())
-    assert "Cartaginem" not in text and "Could someone" in text
-
-
-def test_card_check_spelling_variants_and_idioms():
-    ok = cardcheck.check_card(_card(who_speaks="Moyses and Maximus, writing in the first person"),
-                              "CVPRIANO MOVSES ET MAXIMVS " + TEXT, "", {"p"}, set())
-    assert ok.status == "ok", ok.reasons
+def test_card_text_is_never_source_text_nor_perspective():
+    card = _card(perspective=[{"framing": "Benson reads this as lenient"}])
+    text = cards.card_text(card)
+    assert "Cartaginem" not in text and "Benson" not in text and "Could someone" in text and "forgiven" in text
+    assert "how long the penance" not in text
