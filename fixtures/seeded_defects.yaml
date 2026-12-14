@@ -226,6 +226,27 @@ defects:
     mutation: {op: set_field, path: text, value: "We did not claim to have seen him ourselves, and the Council of Chalcedon settled the rest."}
     expected_failure: "the fixture's window closes in 100; a voiced witness naming the Council of Chalcedon (451) must fail the horizon gate"
 
+  - id: horizon-relative-time
+    gate: horizon
+    layer: M1
+    target_record: records/fix/doctrinal_witness/fix.witness.who-is-jesus.md
+    mutation: {op: set_field, path: text, value: "We did not claim to have seen him ourselves; the creeds that settled it came later."}
+    expected_failure: "a voiced witness narrating what came after the world ('came later') speaks from outside its own time - the horizon gate must fail it"
+
+  - id: horizon-present-day
+    gate: horizon
+    layer: M1
+    target_record: records/fix/doctrinal_witness/fix.witness.who-is-jesus.md
+    mutation: {op: set_field, path: text, value: "We did not claim to have seen him ourselves, and churches today still read what we read."}
+    expected_failure: "a voiced witness framed by the visitor's present ('today') speaks from outside its own time - the horizon gate must fail it"
+
+  - id: horizon-project-language
+    gate: horizon
+    layer: M1
+    target_record: records/fix/doctrinal_witness/fix.witness.who-is-jesus.md
+    mutation: {op: set_field, path: text, value: "We did not claim to have seen him ourselves; this voice is the build's one sanctioned fabrication."}
+    expected_failure: "a voiced witness using the build's own language ('sanctioned fabrication') speaks from outside its world - the horizon gate must fail it"
+
   - id: question-ending-bare-why
     gate: question-ending
     layer: M1
