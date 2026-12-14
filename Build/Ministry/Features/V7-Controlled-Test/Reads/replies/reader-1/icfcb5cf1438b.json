@@ -1,0 +1,73 @@
+{
+ "item_id": "icfcb5cf1438b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Every claim follows the syr.dw.reading record closely, and nothing contradicts it, though none of its three source passages could be located to check against."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The record is used for the question it was built for: Scripture's authority as received through worship, the harmony, teachers and the covenant."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims no more than the record: supreme Scripture, always received through others, and a question framed in terms the world had not made."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first paragraph answers directly: Scripture was supreme but never alone, and it came through worship, the harmony, teachers and the covenant's practice."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks for the world as the record does, without making one author stand for all."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The pivot to Genesis-as-science comes from nowhere, and the pearl line is gestured at but never shown, so the middle reads as stiff borrowing from the record."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Nothing contested is presented as settled, and no doubt is invented."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Raza and shrara, typological reading and the singing community all come from inside the world's own way of seeing."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A paragraph on Genesis and science answers a question the visitor did not ask."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Raza and shrara are explained, but 'the harmony' and the pearl hymn are left unexplained for an ordinary reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "We did not read Genesis the way moderns argue about it - as science. We read for something else entirely.",
+   "source_words": "[question wording withheld] there others?",
+   "type": "other: answers a question not asked (Genesis and science), carried over from the record's combined text",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question; the syr.dw.reading text, which was written to answer both an authority question and a Genesis-as-science question."
+  },
+  {
+   "answer_words": "One of our hymns shows the method plainly. The turning of the pearl in the hand was not decoration - it was the argument itself.",
+   "source_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading text. The cited record says nothing about turning the pearl in the hand, and 'not decoration - it was the argument itself' is the madrasha record's gloss on the hymn genre, moved onto the pearl. The Pearl source passage was unresolved. The allusion is also never explained to the visitor, so it shows nothing 'plainly'."
+  },
+  {
+   "answer_words": "the harmony that gave the Gospel its shape",
+   "source_words": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship.",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon flag syr.term.ewangeliyon-da-mhallete. An ordinary reader is not told that 'the harmony' means the four Gospels woven into one story."
+  }
+ ]
+}

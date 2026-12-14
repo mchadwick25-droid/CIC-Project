@@ -1,0 +1,14 @@
+{
+ "item_id": "ibe615090267e",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "The Diatessaron as normative Gospel text throughout the window - solid.",
+   "source_words": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172.",
+   "type": "other: unexplained specialist terms",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "lexicon_risk_flags, syr.term.ewangeliyon-da-mhallete plain_meaning. The answer never explains 'Diatessaron', 'normative', 'the window', 'the Peshitta', 'raza/shrara' or 'madrashe'. The world's own lexicon explains the harmony plainly, and the answer does not use that explanation. My scores counted this, but my error log did not list it."
+  }
+ ]
+}

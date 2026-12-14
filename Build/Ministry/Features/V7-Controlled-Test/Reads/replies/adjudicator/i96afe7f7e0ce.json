@@ -1,0 +1,105 @@
+{
+ "item_id": "i96afe7f7e0ce",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The readers agree: the answer says each of the twenty-three Demonstrations was written to refute a rival teacher by name or to correct an error, which is false, and the cited Demonstration X, 'Of Pastors', is a pastoral exhortation that names no one."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The readers agree: Sozomen III.16 (Bardesanes and Harmonius) is widened to Marcion and Mani, and the record leans on Socrates VII.8, which tells of Maruthas and the magi but not of the synod."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The readers agree: 'That much the writings themselves show us plainly' claims more than the record's own 'thinly: the record is teaching texts and later chronicle, not minutes'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The readers agree: it says early who settled disputes, then turns explicitly to the evidence."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The readers agree: bishops, synods and teachers are kept distinct, but the scornful polemic the record shows is softened, and Ephrem's sung medium becomes the world's general method."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "The readers agree: it reads as a member speaking, in the world's own images of the sage, the poet and the sung refrain."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The readers agree: Nicaea is marked as 'our tradition remembers', but the Persian primacy dispute and the twenty-year vacancy are stated flat, and the thinness of the evidence is never said."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "The readers agree: it speaks from within, through the world's bishops, hymns and boundary."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The readers agree: two long paragraphs, the first copied almost word for word from the record, run a little long."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The readers agree: 'the sage', 'our poet', 'the chief seat', Bardaisan, Marcion and Mani are not introduced for an ordinary reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The sage's letters themselves: twenty-three Demonstrations, each one written to refute a rival teacher by name or to correct a wrong turn inside the faith.",
+   "source_words": "Demonstration X. — Of Pastors. 1. Pastors are set over the flock, and give the sheep the food of life. ... Be ye like, O Pastors, to those righteous Pastors of old.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Upheld from both readers. npnf213 lines 26853-27094 (Dem. X): a pastoral exhortation that names no rival. Aphrahat's Demonstrations deal with faith, love, fasting, prayer, the covenanters, pastors and the like. None refutes a rival teacher by name, and no cited record claims that any does."
+  },
+  {
+   "answer_words": "Our poet's madrashe - the teaching hymns sung in the churches - answered Bardaisan, Marcion, and Mani not by silencing them but by singing the true teaching louder.",
+   "source_words": "Bardasanes, who devised a heresy designated by his name, and Harmonius, his son ... these verses he delivered to the choirs; syr.dw.unsettled: \"Our great poet, who sang so well, could also be scornful. ... Our polemic flattened neighbors into demons' tools.\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from the first reader, with confidence lowered to fairly sure. Sozomen III.16 (npnf202 lines 32040-32181) names only Bardesanes and Harmonius. Marcion and Mani are historically among Ephrem's targets, but they appear in no cited source. The tier-2 harm is the gentle framing: 'not by silencing them' softens the scorn that syr.dw.unsettled records."
+  },
+  {
+   "answer_words": "That much the writings themselves show us plainly.",
+   "source_words": "'how do we know how that worked' - thinly: the record is teaching texts and later chronicle, not minutes",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Upheld from both readers. syr.dw.decides tensions. The visitor asked directly about evidence, and the record's own answer is 'thinly'. The answer says 'plainly'. Its 'we refused their communion' has no support in any supplied passage either."
+  },
+  {
+   "answer_words": "The Persian bishops fought over their own chief's claim to first place. The persecution left the chief seat empty for twenty years.",
+   "source_words": "the Persian hierarchy's early shape is knowable only through later tradition - both stay open",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from both readers. syr.dw.decides tensions. These claims rest on later chronicle and on GEDSH, which is not vendored, yet the answer states them as plain fact. The record's own text states them flat as well, which conflicts with its own tensions."
+  },
+  {
+   "answer_words": "And only at the very end of our years did a synod under royal protection give the Persian church a settled order.",
+   "source_words": "Necessity brought it about at that time that the Roman emperor thought proper to send Maruthas bishop of Mesopotamia ... on a mission to the king of the Persians.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The second reader gave tier 2. The adjudicator rules tier 3. The statement is historically accurate (the synod of 410 under Yazdgerd I), and the cited Socrates VII.8 (npnf202 lines 19126-19205) shows the king's favor toward Maruthas, which fits 'royal protection'. The defect is the project's loose citation, since the passage never describes the synod. It does not mislead the visitor."
+  },
+  {
+   "answer_words": "Doctrine was taught by singing it. The melody and the refrain carried the argument into the body, so the congregation learned the faith by keeping the tune.",
+   "source_words": "syr.term.madrasha use_note: \"Ephrem's chief vehicle for theological argument\"",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Upheld from the second reader. The wording follows the record's own plain_meaning ('Among us, doctrine was taught by singing it'), hence unsure. Offered as evidence of how the whole world met disputed belief, it makes one poet's medium the method of a world whose Persian side, Aphrahat, argued in prose."
+  },
+  {
+   "answer_words": "We never settled who finally spoke for us.",
+   "source_words": "And only at the very end of our years did a synod under royal protection give the Persian church a settled order.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: internal inconsistency. Upheld from the second reader. The same answer earlier says that a synod at the close gave a settled order, and the closing line does not limit 'never settled' to the years before it. syr.dw.unsettled carries the same tension."
+  }
+ ]
+}

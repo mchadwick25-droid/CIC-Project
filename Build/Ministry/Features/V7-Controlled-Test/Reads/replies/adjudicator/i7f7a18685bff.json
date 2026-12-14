@@ -1,0 +1,97 @@
+{
+ "item_id": "i7f7a18685bff",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "I side with the first reader: the seed paraphrase matches Demonstration VIII.2, and the letter Abgar 'received back' is in Eusebius HE I.13, which the legend record cites and calls 'the Abgar correspondence', so the second reader's slip is not upheld."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "I side with the first reader: Aphrahat's seed answers believers who already hold that the dead will rise and ask 'with what body', but the answer offers it as how the world knew the resurrection really happened."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Both readers agree: there is mild overreach in the seed framing and in the opening's 'What we actually had', though the legend is held exactly as its record allows."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "Both readers agree: the sources are named at once, but on 'by what path' the answer says only that the legend is not evidence, and nothing on how the harmony or the faith actually arrived."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "I side with the first reader: the sage's argument, the Edessene legend and the Persian martyrs are kept distinct, and the community's resurrection hope is a shared conviction, not one author's private view."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's own images: the Gospel of the Mixed, the seed, Sheol giving back its dead."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The distance from the events, the claim of no eyewitnesses and the legend's late writing are all stated plainly without hedging."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member who loves the founding story and still will not call it evidence."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three paragraphs suit a two-part historical question, and none of it reads as a lecture."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Our own sage', 'the Apostle', 'Sheol' and 'the Persian side' are all left unexplained."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Asked how we knew the resurrection really happened, we answered from preaching received and from argument. Our own sage answers the doubter with the Apostle's picture of the seed: what you sow does not come to life unless it dies.",
+   "source_words": "And thus say those that reflect on these things:—“We know of course that the dead shall rise; but they will be clothed in a heavenly body and spiritual forms.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Aphrahat, Demonstration VIII.1-3 (npnf213 lines 26376-26851). The 'doubter' already grants that the dead will rise and questions only whether the same body rises. The seed answers that ('Thus also the body that was laid in the earth is that which shall rise again'). It concerns the general resurrection, not evidence that Christ's resurrection happened. Ruling for the first reader against the second reader's contextual score of 2. The framing comes from the syr.dw.gospel-harmony record's own text, which should be checked too."
+  },
+  {
+   "answer_words": "What we actually had about Jesus was the Gospel woven into one continuous story.",
+   "source_words": "hear that which the blessed Apostle said when he was instructing a foolish man like thee",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: the list is given as complete. Aphrahat, Demonstration VIII.2 (npnf213 lines 26376-26851) shows Paul's letters read and taught. The first reader rated this tier 2. Downgraded: the sentence reads naturally as about the Gospel narrative, and the answer itself names 'the Apostle' two paragraphs later, so a reader is not left with a false picture."
+  },
+  {
+   "answer_words": "our own story of an apostle sent to our king is our cherished legend, not our evidence.",
+   "source_words": "a claim that the legend shows Edessa's actual Christianization route",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.abgar-addai-legend use_note not_for; syr.term.ewangeliyon-da-mhallete plain_meaning ('Tatian wove the four accounts into a single narrative around 172'). The answer sets the legend aside but never says where the harmony came from, or that the real route is not known. The 'by what path' half is left open. First reader's tier 3 finding confirmed."
+  },
+  {
+   "answer_words": "And the whole community staked itself on the risen Lord as the pledge that Sheol gives back its dead.",
+   "source_words": "syr.source.ephrem-three-homilies - passage not located: the locus and the record's words did not resolve in the vendored text",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: the image cannot be checked because its cited passage was not located. The second reader rated this tier 2 'one author as the tradition'. Downgraded: hope in the risen Lord is the community's shared conviction (syr.dw.gospel-harmony position 3: 'held by trust'), not one author's private view. Only the Sheol image is Ephrem's, and it cannot be verified here."
+  },
+  {
+   "answer_words": "Alongside it stood the Law and the Prophets, read as one long promise pointing to him.",
+   "source_words": "locus 'I (the foundation)' of Aphrahat; the resolved passage shows only Demonstration VIII on the resurrection",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: cannot be checked against the supplied passages. The second reader rated this tier 2 claim beyond the source. Downgraded: the claim is in the reviewed, Widely Accepted record syr.dw.gospel-harmony, it is not contradicted by anything shown, and it misleads on nothing. It is simply unverifiable here, because the Aphrahat excerpt (npnf213 lines 26376-26851) covers only Demonstration VIII."
+  },
+  {
+   "answer_words": "Our own sage answers the doubter with the Apostle's picture of the seed",
+   "source_words": "Aphrahat the Persian Sage ... hear that which the blessed Apostle said when he was instructing a foolish man like thee",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained references. Neither Aphrahat nor Paul is named, and 'Sheol' and 'on the Persian side' are not glossed either (npnf213 lines 26376-26851). Both readers agree. Not upheld: the second reader's tier 3 finding on 'received a letter back', because Eusebius HE I.13 (npnf201 lines 9436-9793), cited by syr.story.abgar-addai-legend, has Jesus send Abgar 'a personal letter', and the record's own tensions call it 'the Abgar correspondence'."
+  }
+ ]
+}

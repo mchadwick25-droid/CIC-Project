@@ -1,0 +1,81 @@
+{
+ "item_id": "i5c040d6fd1e8",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The first paragraph follows the record closely, but the second adds practice details the record does not hold: the whole congregation watching, and baptism sung like a wedding."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The baptismal hymns are kept as the churches' own singing, as the record's authorship tension requires, and the overreach in the second paragraph is an interpretive excess, not a source pulled from its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We never made it ... inward' and the wedding comparison turn the record's 'not a private moment of conversion' into absolutes the sources do not establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that the words would be recognized and explains how the world's new birth differs from the modern sense."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A sweeping 'We never' and baptism 'in front of the whole congregation' present one picture of practice as everyone's and leave out the world's inward ascetic strand."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is warm and concrete, in the world's own images of womb, shining garments, sealing and light."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It handles the disputed authorship of the hymns well, but states thinly attested details of practice ('never', 'the whole congregation') as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It is a member's voice throughout, speaking of 'our churches' and 'our new birth'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and direct, and the second paragraph, though partly repetitive, adds the modern contrast the question invites."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain, and 'the sealing' is explained where it appears."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our new birth happened in water, in front of the whole congregation, with hymns sung over it.",
+   "source_words": "For us, new birth was a public event in the church, celebrated in hymn. It was not a private moment of conversion.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). syr.dw.born-again-endtimes text. The record says the event was public and celebrated in hymn, not that the whole congregation watched the washing, and no cited passage says who was present. In this period baptism was often done in a separate baptistery, with the newly baptized then led into the assembly."
+  },
+  {
+   "answer_words": "We never made it small or inward or private.",
+   "source_words": "Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). Aphrahat, Demonstration VI (npnf213 lines 25634-26374), which the record cites for the second birth and the Spirit received in baptism, keeps turning to the heart. The record denies only 'a private moment of conversion', and receiving the Spirit is itself inward, so 'never ... inward' overcorrects."
+  },
+  {
+   "answer_words": "We made it as public as a wedding, and we sang it the same way.",
+   "source_words": "baptism is new birth - sung as womb, light, and robe in the churches' own baptismal hymns",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ruled tier 2 (first reader tier 3 invented, second reader tier 2). syr.dw.born-again-endtimes positions. No cited record compares baptism's publicness or its singing to a wedding. The only wedding language in the cited passages is Aphrahat's bridegroom of the last day (Dem. VI), which is not about baptism. 'We sang it the same way' asserts a practice, not just a figure."
+  },
+  {
+   "answer_words": "The way some now use those words - a single moment when everything changes, alone with God - that is not quite how we spoke.",
+   "source_words": "a private conversion experience in the modern born-again sense",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Upheld as tier 3 (first reader). syr.dw.born-again-endtimes not_for. 'Alone with God' draws modern usage more narrowly than needed, since much modern born-again language is tied to public testimony or baptism. 'Not quite' softens it. The first reader's further finding against 'Our teachers called baptism a second birth' (one author as the tradition) is rejected: the record's text says 'our teachers', and the womb imagery of the churches' hymns carries the same teaching alongside Aphrahat."
+  }
+ ]
+}

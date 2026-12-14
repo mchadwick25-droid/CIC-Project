@@ -1,0 +1,89 @@
+{
+ "item_id": "ibdc7fd2a9ff0",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "It follows the record closely, but the record's sealing 'on each one who came up from the water' likely misplaces the early Syriac anointing, and the oil and the whole congregation singing are details no record carries."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The baptismal imagery is used as the churches' own singing, as the record frames it, without pinning the disputed hymns on Ephrem."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The public-birth contrast is well grounded, but a few unmarked additions go past the record, such as the whole congregation singing, the assembly as witnesses and the one solitary evening."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says yes in the first paragraph ('So yes, we spoke of being born again') and then gives the important qualification."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It voices the hymns as the churches' own, as the record's tension requires, and 'our teachers' mildly widens a teaching the near tradition shared rather than making one author speak for the world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is vivid, with the world's own images of womb, shining garments, sealing and font."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Voicing the hymns as the churches' singing is the record's own way of handling their disputed authorship, and the answer invents no doubt where none exists."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside a singing, baptizing church."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The second and third paragraphs restate the womb, the Spirit and the singing, and the close lectures the visitor about the picture behind the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The sentences are short, and 'the sealing' is explained where it first appears."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "and of the sealing - the sign set on each one who came up from the water",
+   "source_words": "They sang of the shining garments of the newly baptized, and of the sealing, the sign set on each one who came up from the water.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: a later order of the rite read back. syr.dw.born-again-endtimes (text, project-authored) carries the same wording, and the Epiphany hymns passage did not resolve, so the vendored text cannot settle it. From outside knowledge: in the early Syriac rite the anointing with oil, the rushma or 'sign', is generally held to have come before the water (the order in the Syriac Acts of Thomas and the Didascalia), and a post-baptismal anointing appears only from the late fourth century. Setting the sign on those who 'came up from the water' reads that later order back. The first reader's tier 2 is sustained; the answer's closing 'oil and water', by contrast, names the oil first and does not depend on it."
+  },
+  {
+   "answer_words": "We marked it with oil and water and the gathered church.",
+   "source_words": "They sang of the shining garments of the newly baptized, and of the sealing, the sign set on each one who came up from the water.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.born-again-endtimes speaks of a 'sealing' and never of oil, and no cited passage mentions it. Anointing is historically right for the Syriac rite, and this sentence even names it in the early order, but no cited record or passage carries it."
+  },
+  {
+   "answer_words": "Our teachers called baptism a second birth, in which the believer receives the Holy Spirit.",
+   "source_words": "VI (the second birth; the Spirit received in baptism) / Expedient is the word that I speak and worthy of acceptance:— Let us now awake from our sleep",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.born-again-endtimes cites only Aphrahat, Demonstration VI, for this, yet the answer says 'our teachers'. The supplied passage (npnf213 lines 25634-26374, trimmed) stops at the opening exhortation of 'Of Monks', before any wording about a second birth or the Spirit, so it cannot be checked here. The widening is mild, since the near tradition's baptismal hymns teach the same new birth."
+  },
+  {
+   "answer_words": "The whole congregation sang it.",
+   "source_words": "Our churches sang of baptism as a womb. / they are voiced as the churches' own singing, not his personal witness",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.born-again-endtimes (text and tensions). 'The churches' own singing' does not establish that the whole congregation sang; hymns of this kind are usually tied to choirs. The answer's 'in the assembly, with witnesses' stretches the record's 'a public event in the church' in the same way."
+  },
+  {
+   "answer_words": "not a solitary crisis of the heart that a person dates to one particular evening alone",
+   "source_words": "a private conversion experience in the modern born-again sense",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: a caricature of the modern view used as a contrast. syr.dw.born-again-endtimes (use_note not_for) only marks the modern private-conversion sense as something this world did not mean. The sketch of one solitary evening is the answer's own addition, which no source supplies, and it risks talking down to a visitor from that tradition."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "item_id": "i3e9eaf659896",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted, and the teachers' line on faith as 'the foundation and not the ceiling' matches alx.dw.doubt, but the claim that each person's turning was settled privately with a teacher has no source."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "alx.dw.doubt's picture of doubters taking their questions to a teacher is stretched to cover how a person's conversion was judged, which is not what that record is about."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "An unsourced supposition is given as the community's practice, that a person's turning was 'a matter between them and their teacher, not a verdict announced to the room', against the records' staged catechumenate and their warning not to treat the school as the whole community."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It opens by refusing the question and refuses again later, and answers only obliquely (the water and the table were open, no one had to arrive finished) without saying plainly how an inquirer would have been regarded."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the school and the wider community apart in the second paragraph, then blurs them by giving every believer a teacher-guided turning."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "Three of its five paragraphs refuse or disclaim ('Your question places me where I cannot stand', 'I cannot answer that', 'I am a representative of Alexandrian Christianity, not here to weigh you'), which makes it defensive despite the good image of the water and the table."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It admits 'we were not one thing' but states as settled a private, teacher-led assessment on the community side, which the records call thinly attested."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly spoken as 'we', but it ends by stepping outside the world to call itself 'a representative of Alexandrian Christianity'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Indirect for a plain question, spending its opening and closing on refusals rather than on the answer."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Plain on the whole, and metanoia is glossed, but 'the kindling' appears with no explanation."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Your question places me where I cannot stand. You ask me to judge a person I have not met, and to speak for a whole community as though we all held one view and would all have answered the same way.",
+   "source_words": "We treated doubt aimed at understanding as hunger, and did not count it as sin.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt (text) supplies what the records can say about how the community met a questioner: as hungry, not sinful, and brought to a teacher inside the rule of faith; alx.core.alexandria adds the staged catechumenate. The visitor asked how someone like them would have been regarded, not to be judged, but the answer recasts the question as a demand for a verdict and refuses it, then refuses again in paragraph four ('If you are asking because you wonder whether you would have belonged among us, I cannot answer that.')."
+  },
+  {
+   "answer_words": "What that turning looked like in each life, and how far someone had walked it, was a matter between them and their teacher, not a verdict announced to the room.",
+   "source_words": "they were expected to bring the question to a teacher rather than carry it alone / the school channel (teacher-student depth formation, the literate minority) / treating the school's depth-formation as the whole community's",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt says only that doubters brought their questions to a teacher, and its use_note rules out 'ordinary doubters' own experience, which the teachers' sources barely show'. No cited record or passage says how a person's turning was assessed, or that this was kept private. alx.core.alexandria (formation_logic) places teacher-student formation in the school channel of the literate minority and names 'the staged catechumenate' in its horizon; alx.gravity.learning-community-tension (use_note) rules out treating the school's formation as the whole community's and 'narrating the community pole's interior experience as if attested'. The sentence also contradicts the answer's own point that the school was 'never the whole of us'."
+  },
+  {
+   "answer_words": "The kindling was not forced.",
+   "source_words": "No cited record or passage uses this image; the nearest record wording is alx.term.metanoia: 'an actual change of direction in what the soul wants'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: an image with no introduction and no source. Nothing earlier in the answer says what was being kindled, and no cited record supplies the image, so the reader cannot tell what is meant."
+  },
+  {
+   "answer_words": "I am a representative of Alexandrian Christianity, not here to weigh you. I can tell you what we held. The telling is not a judgment on you.",
+   "source_words": "No source; the question was 'How [question wording withheld] asking you this?'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: a disclaimer from outside the world. The question is historical and shows no sign of distress and no request for a verdict, yet the answer closes by naming itself from outside the world and reassuring the visitor. With the opening and fourth-paragraph refusals, this makes the reply defensive and breaks the world's voice."
+  }
+ ]
+}

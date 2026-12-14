@@ -1,0 +1,89 @@
+{
+ "item_id": "ifdd73abd44c4",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is wrong and the Justin paraphrase is fair, but the Didache thanksgiving is paraphrased with a changed object and 'Jesus Christ our God' has no cited ground."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Didache's one-community thanksgiving becomes 'our' prayers and is slightly re-aimed, though its setting would not overturn the point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Mostly within what the records bear, but it makes the leadership question 'the question that drove us', which its own record ranks as supporting, not central."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It opens with one God, the maker, and Justin's Word, then turns to 'what we argued about', a question not asked, and says little of God's character."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Justin is marked as one voice, but Ignatius's 'Jesus Christ our God' becomes what 'we' called him, hiding the Didache's 'Jesus Thy Servant'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Plain and calm, with one good line ('That is worship, not an argument worked out'), but flat and with little of the world's own imagery for God."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid that no gathering settled God's nature and that the three claims were never fitted together, but it states the contested one-bishop-or-elders contrast as a settled fight."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we' and from the thanksgiving meal, but describes God's nature mostly by contrast with 'later councils' and 'a later world'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A fair length, but indirect: a whole paragraph on leadership, Christ's suffering and the prophetic movement before it returns to God."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language with episkopos glossed, so an ordinary adult can follow it."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "But if you are asking what we argued about among ourselves, the honest answer is not God's nature as later councils took it up.",
+   "source_words": "and he taking them, gives praise and glory to the Father of the universe, through the name of the Son and of the Holy Ghost, and offers thanks at considerable length for our being counted worthy to receive these things at His hands.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The visitor asked about God's character and nature, not about disputes. The answer turns to a question not asked and gives most of its length to leadership, the suffering of Christ and the prophetic movement. God's character gets a few lines, and material on God in the cited passages goes unused, such as the prayer to 'the Father of the universe' through the Son and the Holy Spirit (Justin, First Apology LXV, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml, lines 16401-16535)."
+  },
+  {
+   "answer_words": "What we actually argued about, letter after letter, was two things. One was who should lead us: one bishop - the episkopos - or a council of elders.",
+   "source_words": "Both patterns appear in the same letters, and neither is called wrong. ... the specific resolution (a secured monarchical office in Antioch/Asia Minor) is Contested, resting overwhelmingly on Ignatius's own three-way-disputed corpus",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.authority-consolidation, description and divergence_note (formation_confidence Contested). The supplied passages show no fight between the two patterns: 1 Clement 42 (anf01 lines 1840-1870) has the apostles appointing 'bishops and deacons', and Hermas, Vision 2.4 (anf02 lines 991-1027) has 'the presbyters who preside over the Church'. The answer states a contested modern contrast as the community's own fight."
+  },
+  {
+   "answer_words": "In those prayers we thanked the Father for making himself known to us through Jesus.",
+   "source_words": "We thank thee, our Father, for the holy vine of David Thy servant, ... which Thou madest known to us through Jesus Thy Servant; to Thee be the glory for ever. ... We thank Thee, our Father, for the life and knowledge which Thou madest known to us through Jesus Thy Servant",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Didache 9 (cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml, lines 12954-13006). The thanks is for the vine of David and for 'life and knowledge' made known, not for the Father making himself known. It is also one community's prayer, which pahc.gravity.liturgical-practice says must not stand for 'any one shape of the meal as the shape everywhere'."
+  },
+  {
+   "answer_words": "We called Jesus Christ our God.",
+   "source_words": "which Thou madest known to us through Jesus Thy Servant (Didache 9) ... His beloved Son Jesus Christ our Lord (Ignatius, Ephesians 4)",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or supplied passage calls Christ 'our God'. The phrase is Ignatius's idiom, made the whole world's here. The supplied Ignatius passage (Ephesians 4, anf01 lines 4824-4862) has 'Jesus Christ our Lord', and the Didache prayer the answer draws on calls Jesus the Father's 'Servant' (anf07 lines 12954-13006). That is a real difference of idiom inside this world, and the answer hides it."
+  },
+  {
+   "answer_words": "The question that drove us was not God's nature in itself. It was how we stay his people once the apostles are gone, and whether the one who leads us can be trusted.",
+   "source_words": "So this is treated as an important supporting pattern, not a central one. Stating the uncertainty openly is not a reason to rank it higher.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.gravity.authority-consolidation is classed [SUPPORTING]; pahc.gravity.liturgical-practice is the [PRIMARY] pattern ('It forms this world more than anything else its communities do'). 'The one who leads us' assumes a single leader, where Hermas has 'the presbyters who preside over the Church' (anf02 lines 991-1027), and 'can be trusted' is in no source."
+  }
+ ]
+}

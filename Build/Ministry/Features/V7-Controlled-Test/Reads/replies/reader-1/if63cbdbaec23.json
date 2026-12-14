@@ -1,0 +1,81 @@
+{
+ "item_id": "if63cbdbaec23",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Mostly faithful to the honest_limit record, but it adds \"lasting\" and says Clement's opponents despised \"the body\" where the record says they despised marriage."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Stromateis III is used only as the record allows, as a book that cannot be quoted, with its heart stated."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "\"a bond where two people lived out their formation together, in the body and not against it\" stretches the record's \"the home was a place of formation\" into a claim about the married pair that the record does not make."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers the \"understand\" half thinly and honestly declines the \"mark\" half, so the visitor gets only part of an answer."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A single author's book (Clement's) becomes \"We held marriage as...\" for the whole community, with no note that this is one teacher's view."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The voice is clear, but it repeats the cannot-quote disclaimer three times and reads somewhat defensive."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The gap is stated plainly, without hiding it or inventing ceremony details."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the world (\"one of our teachers\", \"among us\") and not as an outside description."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and sized to the question, though the closing line repeats what was already said."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain and easy to follow, and Stromateis is glossed as Clement's book."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "We held marriage as lasting, honorable, and a place where souls are formed.",
+   "source_words": "We can tell you the heart of it: marriage was honored, the body was not despised, and the home was a place of formation.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.limit.marriage statement. Nothing in the record says \"lasting\", and the use_note forbids \"stating Clement's views on sexuality beyond the stated heart\"."
+  },
+  {
+   "answer_words": "Clement, one of our teachers, wrote a whole book defending it against those who despised the body",
+   "source_words": "Clement wrote a whole book defending marriage against those who despised it, the third of his Stromateis.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.limit.marriage statement. The record names the opponents as those who despised marriage. The answer moves it to the body, a small shift of the record's words."
+  },
+  {
+   "answer_words": "What we can say is what marriage was for: a bond where two people lived out their formation together, in the body and not against it.",
+   "source_words": "the home was a place of formation",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "In alx.limit.marriage, the record speaks of the home as a place of formation. It does not define marriage's purpose as two partners forming each other, and the source passage (Stromateis III) did not resolve."
+  },
+  {
+   "answer_words": "We held marriage as lasting, honorable, and a place where souls are formed.",
+   "source_words": "Clement's fullest treatment of marriage, Stromateis III, has no public-domain English translation, so only its heart is attested",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.limit.marriage use_note. The only evidence is one author's book, yet the answer opens with a community-wide \"We held\" and never marks it as Clement's view."
+  }
+ ]
+}

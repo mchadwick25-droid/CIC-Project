@@ -1,0 +1,73 @@
+{
+ "item_id": "i2f8f198a68df",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Trallians 9 chain (David, Mary, ate and drank, Pilate, crucified, died, raised as we will be) and the Didache 9 cup prayer are paraphrased faithfully, with only a small trim."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Ignatius's 'truly' language is tied to its polemical occasion (neighbors who said he only seemed to suffer), as the record directs."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims worship, not worked-out doctrine, and says plainly that no surviving writer explained how Jesus could be God when God is one."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with who Jesus was and ends with a direct summary of who he was to the community."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ignatius's 'our God' becomes 'we called him God', and one community's Didache prayer is presented as what 'we' did, blurring one author's and one text's view with the world's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is warm and concrete ('not a spirit wearing a costume', 'truly, truly, truly') and uses the world's own imagery of the vine of David."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The unresolved Father-Son relation is stated plainly and not hedged away."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member giving thanks over the cup and answering the neighbors, not as an outside describer."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct and sized well to a personal question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout, and 'eucharistia' is introduced alongside its meaning of giving thanks over the cup."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "And we called him God. It was not argued out - it was worship.",
+   "source_words": "Ignatius repeatedly calls Jesus Christ 'our God' in worship and greeting, without working out how this fits with there being one God.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.jesus-as-god use_note and divergence_note ('Documented that Ignatius's letters repeatedly call Jesus Christ our God'). The only evidence is Ignatius, the record's formation_confidence is Contested, and the who-was-jesus record warns that Ignatius's Strand A register is not shared network-wide. The answer drops the attribution and makes it the whole community's practice. (The record's own text also uses 'we'.)"
+  },
+  {
+   "answer_words": "When we gave thanks over the cup - the eucharistia - we thanked the Father for the holy vine of David his servant",
+   "source_words": "a uniform ritual with fixed prayers (the form varies community to community)",
+   "type": "other",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "other: practice presented as universal. Lexicon flag pahc.term.eucharistia false_friend. The prayer is from one text, Didache 9 (anf07 lines 12954-12977), and the answer neither names that text nor marks the form as one community's."
+  },
+  {
+   "answer_words": "which he made known to us through Jesus.",
+   "source_words": "which Thou madest known to us through Jesus Thy Servant; to Thee be the glory for ever.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: paraphrase drops a title that matters. Didache 9.2 (anf07 lines 12954-12977). In a question about who Jesus was, the prayer's own name for Jesus, 'Thy Servant', is left out, although the record keeps it ('through Jesus, his servant')."
+  }
+ ]
+}

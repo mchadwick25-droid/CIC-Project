@@ -1,0 +1,105 @@
+{
+ "item_id": "if004ef80d448",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No misquotation, but it states as fact that the ihidaya name 'bound them to Christ', which the term record says the teachers never state."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Aphrahat's teaching on penitents (sin and confession) is recast as teaching about unbelief, and set inside Edessa c. 200 although its record is Persian-side, 337-344."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'Our teachers did not expect anyone to start out certain' and 'The question was whether they were willing to be helped' are presented as teaching, but no cited source contains them."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says 'Yes' at once, but the covenant paragraph and the closing paragraph on the order of a typical morning do not address struggling to believe."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Persian-side Aphrahat and early Edessa are merged into one 'city', blurring which place and which voice each claim belongs to."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening image is vivid, but the answer turns stiff and patched together ('That was the life they were called to.')."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The ihidaya double sense is presented as intended, though the record marks that as modern scholarship's reading; the honest limit it does offer answers a different question."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world as a member."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "It is disjointed: roughly half the answer is about the covenant order and service sequence, not the visitor's question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Qyama and ihidaye are glossed, but Marcion and Bardaisan are named without explanation."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "They talked about belief the way field surgeons talked about wounds",
+   "source_words": "For the one who cannot quiet their own head, who prays into silence, who cannot forgive - our pastoral craft was the medicine of penitence. Our teachers talked like field surgeons.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.penitence-prayer text and use_note ('Aphrahat teaches penitence as medicine, confession as showing a wound to a physician'). The surgeon image belongs to penitence for sin, not to unbelief."
+  },
+  {
+   "answer_words": "Our teachers did not expect anyone to start out certain.",
+   "source_words": "No cited record or passage carries this.",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Not in syr.dw.penitence-prayer, syr.force.frontier-plural-milieu or any other cited record."
+  },
+  {
+   "answer_words": "Edessa was a city of many religions. ... No single 'orthodox' identity had formed yet. So the one who struggled to believe was not alone in the city. The question was whether they were willing to be helped.",
+   "source_words": "Edessa, where the community took shape, lay inside Roman rule. It was first a client kingdom and was taken over by Rome in 214.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.force.frontier-plural-milieu describes Edessa c. 200-214, while syr.dw.penitence-prayer is Aphrahat on the Persian side, years 337-344. The answer welds the two into one scene and draws a conclusion that neither source states."
+  },
+  {
+   "answer_words": "The covenant order - our vowed celibates, the sons and daughters of the qyama - lived right in the middle of that city.",
+   "source_words": "Aphrahat's Demonstration 6 (337 CE) is the earliest firmly dated source and addresses the order as already established",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama senses.evidential and years 337-410. 'That city' is the early Edessa of the force record, but the covenant's attestation is fourth-century and Persian-side (Aphrahat)."
+  },
+  {
+   "answer_words": "We called them the ihidaye, the Single Ones, and that name bound them to Christ the Only-Begotten.",
+   "source_words": "Modern scholars read the double hearing of ihidaya (vowed celibate and Only-Begotten) as intended, a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.term.ihidaya divergence_note, and senses.informational: 'Whether our teachers meant both senses on purpose, they do not say.' The project-authored syr.gravity.covenant-life description ('a name that binds their undivided life to Christ') states the same reading without that caution and conflicts with the term record."
+  },
+  {
+   "answer_words": "What we cannot tell you is exactly how a typical morning among us went, step by step. No order of worship survives from our own years",
+   "source_words": "We cannot walk you through our services step by step. No order of worship survives from us",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.limit.ritual-sequence answers a question about the order of worship, not whether there was room for someone struggling to believe. It is closing the answer to a different question, while the directly relevant material in syr.dw.penitence-prayer (enduring unanswered prayer) goes unused."
+  },
+  {
+   "answer_words": "The word ihidaya means both at once: the vowed celibate, and the title of Christ himself. The one who lives single shares a name with Christ. That was the life they were called to.",
+   "source_words": "No cited record ties the covenant or ihidaya to doubt or struggle in belief.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The covenant paragraph restates syr.term.qyama and syr.term.ihidaya but never links them to the visitor's question."
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "item_id": "i71e6c1c490a2",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Arsinoite details and the shift from teacher to bishop to council match the records, but the answer calls Dionysius's account a 'letter' when Eusebius quotes it from his books On the Promises, a slip of detail that leaves the meaning standing."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen's reply to the pagan Celsus and Demetrius's condemnation of an ordination are offered as evidence for how internal doctrinal disputes were decided, which is a loose use of both, though neither setting overturns the main point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'He settled the Arsinoite dispute' claims more of an outcome than the source note bears, since the editor says chiliasm persisted in outlying Egypt for generations and Dionysius still feared the book's damage."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The 'who settled it' half is answered in the first sentence, but the evidence half only lists surviving texts, one of which (Contra Celsum) does not bear on internal decisions, and never says what they show or how far."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the change across periods distinct and shows the world's unresolved tension between persuasion and imperial force."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Correct but clipped, with runs of very short declarative sentences, though the closing images of the best and harder pictures work."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Asked for evidence, it never says that the Arsinoite account is the winning bishop's own report, that Nepos's book is lost, or that it survives through Eusebius's selection."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member weighing its own history ('our teachers', 'our best picture of deciding well')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length and directness suit a two-part question; the stray rule-of-faith line is a craft flaw counted under natural flow and accessibility rather than a sizing problem."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Arsinoite', 'presbyters', 'the disputed confession' and 'That rule' come with no explanation for an ordinary reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Dionysius's own letter tells the Arsinoite story.",
+   "source_words": "Dionysius opposes this in his books on the Promises. In the first he gives his own opinion of the dogma; and in the second he treats of the Revelation of John, and mentioning Nepos at the beginning, writes of him in this manner",
+   "type": "other",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Other: wrong genre of work. Eusebius HE VII.24.3, npnf201 lines 41290-41382; the editor's headnote (lines 41227ff.) also says the work On the Promises is 'no longer extant, though Eusebius gives extracts from the second book'. The story record's own telling says 'He told the story himself, in his book On the Promises, and Eusebius later quoted it.' Both readers rated this tier 1; upheld. It is false as stated, though it does not change the point that the account is Dionysius's own."
+  },
+  {
+   "answer_words": "The evidence sits in the books themselves. Origen answers Celsus point by point in the open, and he names his opponent. Dionysius's own letter tells the Arsinoite story.",
+   "source_words": "Only Dionysius's side survives; Nepos's book is lost.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.story.arsinoite-conference reading_card whose_view and absent_detail ('the villagers' own voices survive only in his report'); HE VII.24.2, npnf201 lines 41290ff.: 'This work of Nepos has entirely perished.' alx.dw.record: 'Much of what survives comes through one later historian's selection.' The visitor asked what evidence shows the process worked that way, and the answer leaves out that its main example is the winning bishop's own report, preserved by Eusebius. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "He settled the Arsinoite dispute by sitting with the village presbyters and teachers, and any of the brethren who wished to come, from morning to evening for three days.",
+   "source_words": "His work, like his disputation, undoubtedly had considerable effect, but chiliasm still prevailed in some of the outlying districts of Egypt for a number of generations.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.24, editor's headnote, npnf201 lines 41227-41382, which also says Dionysius 'was evidently afraid, however, that the book of Nepos, which was widely circulated, would still continue to do damage'. The record supports a local result (Coracion persuaded). But on a question about whether the process 'actually worked', a flat 'settled' claims more of an outcome than the source allows. Both readers rated it tier 2; upheld, with type set to claim beyond the source."
+  },
+  {
+   "answer_words": "Origen answers Celsus point by point in the open, and he names his opponent.",
+   "source_words": "why you wished me to write a reply to the false charges brought by Celsus against the Christians, and to his accusations directed against the faith of the Churches in his treatise",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Contra Celsum praef. 1, anf04 lines 35870ff.: a defence against an outside pagan critic, written at Ambrosius's request. In alx.dw.record it shows that the books are public and checkable. Here it is offered as evidence for how disputes over doctrine inside the church were decided, which it does not show. Only the second reader raised this; upheld."
+  },
+  {
+   "answer_words": "In the middle years, the bishop's judgment grew. Demetrius condemned Origen's ordination.",
+   "source_words": "a claim that Demetrius ruled on a doctrine, when what he condemned was Origen's ordination",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils use_note not_for; the HE VI.8 passage (npnf201 lines 33134-33321) concerns Origen's act and ordination, not doctrine. Both readers rated this tier 2. Lowered to tier 3: the answer names exactly what Demetrius condemned, so it does not claim a doctrinal ruling and respects the not_for literally. The fault is in placement, a discipline case used as an instance of a bishop's growing judgment in an answer about disputed belief."
+  },
+  {
+   "answer_words": "At Nicaea, bishops from everywhere ruled on the disputed confession for all. The emperor called it. He backed it with force.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.councils; the De Decretis passage is unresolved, so no supplied passage checks these claims. That the emperor convened the council and enforced it with exile is standard history, and the sentence copies the reviewed record. 'Bishops from everywhere' overstates an assembly drawn mainly from the East. The first reader rated this tier 2 (unsure); lowered to tier 3, since only the scope word is doubtful."
+  },
+  {
+   "answer_words": "Our teachers also marked what they received as fixed ground. That rule set the bounds; inside them, inquiry ranged free.",
+   "source_words": "They questioned inside the rule of faith, and they were expected to bring the question to a teacher rather than carry it alone.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained term and non sequitur. alx.dw.doubt text; lexicon alx.term.kanon-pisteos. 'That rule' has no antecedent, because the rule of faith is never named. The lines sit in the evidence paragraph without being tied to how disputes were decided. Both readers flagged this at tier 3; upheld."
+  }
+ ]
+}

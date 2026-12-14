@@ -1,0 +1,97 @@
+{
+ "item_id": "i13fbfce5cbe8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The bee quotation matches its modern rendering and the source, but the Potamiaena vision is retold as her having 'made him a Christian', where the record has her setting a crown on his head."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's personal tribute to one teacher is stretched into a description of teachers in general, though the Potamiaena story keeps its 'tradition remembered' frame."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It claims two things the sources do not establish: that Clement's view was 'the view of all our teachers', and that the rule of faith 'came first' over a Scripture the record calls supreme."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Its first sentence says Scripture was never alone, and it then names the other anchors."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "One author is made to speak for all: 'Clement's view was the view of all our teachers'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, using the world's own images of the Sicilian bee and the witness of blood."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The martyr story is properly marked as tradition and the teacher is left unnamed, but an unattested claim about all teachers is stated as fact."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions about rule, teacher, bishop and martyr."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is direct and well sized for the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The rule of faith is explained before it is used, and an ordinary reader can follow the images."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "So the rule came first, as the boundary, and Scripture was the depth explored inside it.",
+   "source_words": "'Did you believe the Bible was the only authority?' - Scripture was supreme and read within the rule the apostles handed down; the two were never rivals here.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "See alx.term.kanon-pisteos senses.translational (quoted) and informational ('used as the frame within which Scripture was read'). The record makes the rule the frame and Scripture supreme. In an answer about authority, 'the rule came first' ranks the rule above Scripture. The cited De Principiis preface was not located, so no passage supports that ranking."
+  },
+  {
+   "answer_words": "Clement's view was the view of all our teachers: the true teacher was the one who gathered the prophets and apostles into his hearers' souls.",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Stromateis I.1, anf02 lines 27492-27495, is one man's tribute to one teacher. Neither the source nor alx.quote.clement-bee says other teachers shared this view. The record's reading card calls it 'Clement's personal tribute, written for the educated'."
+  },
+  {
+   "answer_words": "said she had come to him in the night and made him a Christian",
+   "source_words": "He said Potamiaena had come to him in the night and set a crown on his head.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: a reported detail is changed. In the alx.story.potamiaena text and telling, Basilides had already declared himself a Christian when he refused the oath, and he then explained that she came at night and set a crown on his head. The record does not say she made him a Christian. The answer rightly keeps the 'tradition remembered' frame."
+  },
+  {
+   "answer_words": "The bishop governed formation and guarded what the community received.",
+   "source_words": "projecting Athanasius's fourth-century episcopal role back onto Clement's time",
+   "type": "other",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Other: possible back-projection (alx.term.episkopos use_note.not_for, quoted). The record is 'named-not-rechecked'. Its evidence for a bishop who governs formation is Athanasius's Festal Letters and De Decretis, both 4th century, and neither passage was located. The one located source, Stromateis VI.13 (anf02 lines 47836-47903), is about presbyters ('nor regarded righteous because a presbyter, but enrolled in the presbyterate'), not bishops. Set undated beside Clement's teacher and Potamiaena (c. 200), the line reads as true of their time."
+  },
+  {
+   "answer_words": "He names teachers from Greece to the East.",
+   "source_words": "Of these the one, in Greece, an Ionic; The first probably Tatian, the second Theodotus. the other in Magna Græcia: the first of these from Cœle-Syria, the second from Egypt, and others in the East.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: the reading note misstates its source. These words come from the project-authored reading note (alx.quote.clement-bee, card.source_says), not from the answer. In Stromateis I.1, anf02 lines 27492-27495, Clement describes his teachers by region and origin but names none of them; the names in the passage are the editor's guesses. The same card's historians_conclude says 'Clement names no one'."
+  },
+  {
+   "answer_words": "'They say' the rest: the judge's threats, the pitch, and Basilides.",
+   "source_words": "He led to martyrdom the celebrated Potamiæna",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: the reading note misplaces a detail. These words come from the reading note (alx.story.potamiaena, card.source_says), not from the answer. In HE VI.5.1, npnf201 line 32928, Eusebius states in his own voice, before 'They say' opens VI.5.2, that Basilides led her to martyrdom. So Basilides's part is not only hearsay. What follows 'They say' covers the judge's threats and the later episode."
+  }
+ ]
+}

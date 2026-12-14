@@ -1,0 +1,97 @@
+{
+ "item_id": "i0d5759b992f0",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says the record does not show who chose the next elder, which is false against the cited Didache 15:1 and 1 Clement 42, and it calls ministrae a title 'of office' that the term record says is not established."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Pliny's outside word, taken from a report produced under torture, is presented as a name two women 'carried' among us, stripped of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The ministrae-as-office reading goes beyond Inferential-Thin evidence, and the single-bishop pattern is stated as a secured reality, though the overall one-bishop/council split is held correctly."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says who led, but on how leaders were established it claims silence, when the cited sources speak to exactly that."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The two regional patterns are kept distinct, but a Roman governor's word is blurred into the community's own voice."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Parts read well, but one sentence is a dangling fragment and half the answer is a run of stated silences; I side with the first reader."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "Both failures in the anchor occur: a matter the sources address (how leaders were appointed) is hedged into silence, and disputed matters (ministrae as an office, the Ignatian single bishop) are stated as settled; I side with the first reader."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks consistently from within, using the world's own words for its offices."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The last two paragraphs turn from the question to the record's general silences, and one sentence has no referent."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The Greek terms are glossed, but 'But that argument was made in a letter correcting another church's dispute' cannot be followed."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "How authority actually moved from hand to hand in an ordinary household - who decided that this man should be the next elder, how a prophet's claim to speak was tested, what happened when someone disagreed - our record does not show.",
+   "source_words": "Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord, men meek, and not lovers of money, and truthful and proved / they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+   "type": "other: false claim of silence",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Didache 15:1 (anf07 lines 13106-13127), with the editor's note on choice 'by show of hands' and '(4) The choice by the people also indicates an early period'. 1 Clement 42 (anf01 lines 1840-1870). Both are cited by pahc.gravity.authority-consolidation and pahc.term.episkopos. The record does show who chose leaders, the community itself and, before it, the apostles. The 'ordinary household' qualifier does not rescue the claim: the question asks how leadership was established, and the answer gives none of the cited evidence. Both readers rule tier 1; upheld."
+  },
+  {
+   "answer_words": "how a prophet's claim to speak was tested",
+   "source_words": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful.",
+   "type": "other: false claim of silence",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Lexicon pahc.term.prophetes plain_meaning says the world's record shows prophets being tested. The Didache's tests (ch. 11) are not among the supplied passages, so how far the record shows the method cannot be confirmed here. Second reader's finding upheld at the same confidence."
+  },
+  {
+   "answer_words": "Two women among us carried the name ministrae - a title of service, of office.",
+   "source_words": "whether ministrae corresponds to this world's own diakonos office, whether it names a recognized office at all ... are not settled by this world's own evidence. register is emic-unavailable, not emic: the word is Pliny's Latin, not the community's own self-designation",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.term.ministrae divergence_note, world_word and not_for ('deaconess as a settled office title'). The answer also omits that the women were enslaved and interrogated under torture. The sentence is copied from the project record pahc.limit.womens-own-words, whose statement contradicts the term record, so the reading note is in error too. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "In some of our towns, one bishop - the episkopos - with elders and deacons beside him, was the whole shape of how we held together.",
+   "source_words": "The monarchical picture rests almost entirely on Ignatius's letters, whose dating and authenticity are a genuine three-way scholarly split ... Whether Ignatius describes a secured reality or argues for one not yet won is the term's own live contest.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.episkopos senses.evidential; pahc.gravity.authority-consolidation is formation_confidence Contested ('That difference is exactly the disputed part'). The answer copies pahc.witness.what-we-never-settled, which states the pattern plainly at Widely Accepted, so the reading notes disagree with each other. The answer gives the single bishop as a secured reality and never says it rests on one disputed witness. First reader's finding upheld; the second reader did not list it."
+  },
+  {
+   "answer_words": "But that argument was made in a letter correcting another church's dispute.",
+   "source_words": "Rome's own letter tells us Rome believed a dispute in a sister church was its business to address, even without any power to force a result.",
+   "type": "other: unclear referent",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.story.first-clement-corinthian-dispute text. 'That argument' points to nothing in the preceding sentences. The readers split on tier (2 and 3); I rule tier 3. The story record itself says the letter 'addresses the removal directly' and argues that Corinth 'broke proper order', so 'correcting' is fair. Its modern_contrast warns against reading the letter as jurisdiction, and the answer does not claim that. The fault is craft."
+  },
+  {
+   "answer_words": "a letter correcting another church's dispute",
+   "source_words": "we feel that we have been somewhat tardy in turning our attention to the points respecting which you consulted us; [Note the fact that the Corinthians asked this of their brethren",
+   "type": "other: reading note at odds with the supplied edition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.story.first-clement-corinthian-dispute modern_contrast calls the letter 'unrequested', while the supplied 1 Clement 1 (anf01 lines 514-553) says Corinth consulted Rome. The first reader ruled this tier 2; I lower it to tier 3 and mark it unsure. The Greek phrase is also rendered 'the matters in dispute among you' by other translators, so 'unrequested' is a defensible reading. It should not stand unflagged against the vendored edition, but the answer does not repeat it."
+  }
+ ]
+}

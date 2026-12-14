@@ -1,0 +1,121 @@
+{
+ "item_id": "i4c96b9abb28c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Basil passage is set in quotation marks as Basil's words but matches neither the vendored translation nor the record's approved modern_rendering."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's confession is lifted from its anti-Jewish disputational frame, and Basil's own anti-'air' argument is credited to the Syrian community."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'That is how we read' turns one unnamed Syrian's reading of one verb, reported by a Greek bishop, into the world's reading."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It confesses Jesus as God and links the Spirit to baptism, but it says little about how the Son relates to the Father and closes on a tangential anecdote."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'We stood with the great council's faith' speaks for the whole world, although the records limit Nicene communion to the Roman-side church."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is warm and vivid, with the world's own imagery of the font and the brooding Spirit."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The Jacob-at-Nicaea tradition is properly hedged, but the Syrian is implicitly claimed for the community and the one-sided polemic is not flagged."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, saying the community sang more than it defined."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is long, and the Basil digression adds length without answering the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Sheol is glossed, but Marcion, Nicaea and 'Light of light' are used without explanation."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "The explanation I am about to give you is not my own. It comes from a Syrian, who knew little of this world's wisdom but much of the knowledge of the Truth.",
+   "source_words": "The explanation that I am about to give you is not an original one, but that of a Syrian, ... who was as ignorant in the wisdom of this world as he was versed in the knowledge of the Truth.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Basil, Hexaemeron II.6, npnf208 lines 16726-16739; the quoted wording also differs from syr.quote.basil-credits-a-syrian modern_rendering ('He was as unschooled in this world's wisdom as he was learned in the knowledge of the Truth')."
+  },
+  {
+   "answer_words": "It is the way a bird covers her eggs with her body and gives them life from her own warmth.",
+   "source_words": "it cherished the nature of the waters as one sees a bird cover the eggs with her body and impart to them vital force from her own warmth.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Basil, Hexaemeron II.6, npnf208 lines 16726-16739; the record's modern_rendering reads 'give them vital force from her own warmth'. The words inside the quotation marks match neither."
+  },
+  {
+   "answer_words": "That is how we read: the Spirit was not an impersonal force. The Spirit was already cherishing what would come to life.",
+   "source_words": "Does this spirit mean the diffusion of air? ... or rather, that which is truer and confirmed by the authority of the ancients, by the Spirit of God, he means the Holy Spirit.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Basil, Hexaemeron II.6, npnf208 lines 16726-16739: the 'not air' argument is Basil's own, and the Syrian's point was only that one Syriac verb sat nearer the Hebrew. syr.quote.basil-credits-a-syrian divergence_note says the Syrian stays unnamed (Eusebius of Samosata, Ephrem or Eusebius of Emesa), so 'how we read' claims him for the world."
+  },
+  {
+   "answer_words": "So we held both truths at once: that Jesus was with God before Bethlehem, and that he entered our world by ordinary birth.",
+   "source_words": "By the word Worm did the Spirit foreshow Him in parable, because His generation was without marriage.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ephrem, Nativity Hymn I, npnf213 lines 17524-17753 ('For a wonder it is that God as a Babe should show Himself'); syr.dw.jesus says 'by being born as we are born' and 'made his home in the Virgin', so 'ordinary birth' misleads."
+  },
+  {
+   "answer_words": "Our teacher put it plainly: Jesus our Lord is God, the Son of God, the King, the King's Son, Light of light.",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XVII.1-2, npnf213 lines 27096-27412; syr.dw.was-jesus-god not_for 'a claim that the confession stands free of its anti-Jewish disputational frame'. The quotation itself is accurate."
+  },
+  {
+   "answer_words": "He wrote it as a chain of Scripture's own names, each one a title the prophets had already given.",
+   "source_words": "yet it is not in any novel fashion, that we have so called Him, nor that we have applied to Him a novel name, which they themselves did not employ.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XVII.2-3, npnf213 lines 27096-27412: Aphrahat's point is that names like 'God' were already applied to righteous men such as Moses; he does not claim that every title (e.g. 'Light of light', 'the Pearl', 'the Lamp') was a prophetic title."
+  },
+  {
+   "answer_words": "We stood with the great council's faith.",
+   "source_words": "a claim that the Persian-side church formally received Nicaea in this window",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.was-jesus-god use_note not_for and positions ('the world's Roman-side church stood inside the Nicene communion'); syr.story.jacob-nicaea not_for 'a claim that Jacob's Nicaea attendance speaks for all Syriac Christianity'."
+  },
+  {
+   "answer_words": "Our great poet sang the same truth differently.",
+   "source_words": "The poet confesses the Only-Begotten who was with Deity and came to dwell among us.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.was-jesus-god text (type: other, empty gesture): the answer drops what Ephrem actually confessed and leaves an empty reference to an unnamed poet."
+  },
+  {
+   "answer_words": "Against Marcion we held that the Maker of this world is the Father of Jesus, not a lesser or harsher god.",
+   "source_words": "Against Marcion we held that the Maker of this world is the Father of Jesus, not a lesser or harsher god.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.god text (type: other, unexplained name): Marcion is named with no introduction for a general reader, and the record's tension that 'his polemic flattens three distinct systems' is not carried."
+  }
+ ]
+}

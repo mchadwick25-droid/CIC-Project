@@ -1,0 +1,97 @@
+{
+ "item_id": "ia7754fb2d074",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Justin paraphrase and the First Apology LXVII reading match the passages, but 'if you believe in God' becomes 'already believed there was a God', and the literacy claim rests on no cited record."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's conditions are spoken to Trypho, a Jew who already believes in God, and are turned into a general rule offered to a modern doubter; a Roman practice is also given without its place."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It marks the limits of Justin's account well, but the general claims about literacy and about Justin being the one who wrote of his path go a little past the records."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives Justin's path and how the teaching was handed on, but it never speaks to the person who cannot believe, and it ends on what cannot be known."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps Justin's view as one educated man's, but it drops the record's 'In Rome' and so makes one city's weekly reading the whole world's."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Two of its three paragraphs are mostly about what cannot be known, which makes the answer defensive rather than engaged."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that Justin's account is unrepresentative and that ordinary believers left no first-person record, matching the record's Inferential-Thin rating; the length of those limits is a conversational fault, not an overstatement, so I side with the first reader."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but it carries little of the world's own conviction about Christ and spends most of its length describing the evidence, so I side with the first reader."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "For a pastoral question it is indirect, and the last paragraph is spent on the limits of the evidence."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The old man' appears with no introduction, so the reader cannot tell who he is; otherwise the language is plain."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "He said it was open to anyone who truly cared what became of them, who was genuinely looking for salvation, and who already believed there was a God.",
+   "source_words": "If, then, you have any concern for yourself, and if you are eagerly looking for salvation, and if you believe in God, you may—since you are not indifferent to the matter ... —become acquainted with the Christ of God",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, Dialogue with Trypho VIII (anf01 lines 17846-17900). The conditions are addressed in the second person to Trypho, and the editor's note reads 'not indifferent' as 'A Jew who reads so much of Christ in the Old Testament'. The answer turns them into an entry condition for 'anyone', put to a modern doubter, and shifts 'believe in God' (trust) to 'believed there was a God'. Justin's wider wish that 'all ... do not keep themselves away from the words of the Saviour' softens this but does not remove it. The project-authored pahc.witness.coming-to-belief record makes the same move. Both readers' findings are upheld."
+  },
+  {
+   "answer_words": "On the day we gathered, someone read aloud from the memoirs the apostles wrote or from the writings of the prophets, for as long as there was time.",
+   "source_words": "In Rome, on the day we gathered, someone read aloud from the memoirs the apostles wrote down or from the writings of the prophets, for as long as there was time.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.how-we-know, text and divergence_note ('in Rome specifically'); First Apology LXVII (anf01 lines 16490-16535). The answer copies the record sentence and deletes only 'In Rome', which makes one city's practice universal. Both readers' findings are upheld."
+  },
+  {
+   "answer_words": "Most of us could not read or write, so those who walked this road left no account in their own words.",
+   "source_words": "This world's own texts do not preserve how someone without Justin's standing - working, non-literate, without leisure for that kind of search - came to believe, if they did at all.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.coming-to-belief, tensions. The cited records name non-literate members and their silence but give no proportion. 'Most of us' agrees with the widely accepted reconstruction of ancient literacy and does not mislead in substance, but nothing cited in this item grounds it. Both readers' tier 2 findings are reduced to tier 3."
+  },
+  {
+   "answer_words": "Justin, the one among us who wrote about his own path",
+   "source_words": "Documented that Justin's own Dialogue with Trypho gives a first-person account of his own path to belief",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.coming-to-belief, divergence_note. The record establishes that Justin wrote such an account, not that he alone did; the record's text ('the one among us who wrote about it') has the same wording. Any other conversion accounts inside the window would also come from educated writers, so the record's main point stands. The second reader's tier 2 (unsure) is reduced to tier 3."
+  },
+  {
+   "answer_words": "He turned the old man's words over in his mind and found this the one safe and worthwhile way.",
+   "source_words": "But straightway a flame was kindled in my soul; and a love of the prophets, and of those men who are friends of Christ, possessed me; and whilst revolving his words in my mind, I found this philosophy alone to be safe and profitable.",
+   "type": "other: unintroduced figure and dropped core",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Dialogue VIII (anf01 lines 17846-17900). The answer drops the record's sentence 'Then an old man spoke with him', so 'the old man' comes from nowhere. It also leaves out the kindled flame, which the record's use_note names as the heart of the account."
+  },
+  {
+   "answer_words": "Whether belief came slowly or all at once for someone without Justin's learning, our own words cannot show you.",
+   "source_words": "Moreover, I would wish that all, making a resolution similar to my own, do not keep themselves away from the words of the Saviour.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Dialogue VIII. The question asks for a response to a person who cannot believe. Justin's own invitation to all, in the cited passage, could have answered it, but the answer opens with what it cannot promise and closes on the limits of the evidence."
+  }
+ ]
+}

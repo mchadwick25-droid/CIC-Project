@@ -1,0 +1,97 @@
+{
+ "item_id": "i9cf960cbdf68",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The paraphrases of Didache 1:1, 6 and 16, First Clement 32-33 and Polycarp 1 are accurate, but Polycarp's line is a quotation of Ephesians given as his own, and the Didache becomes 'our' manual."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The Two Ways moral teaching and the First Clement and Polycarp faith-and-works passages are used to answer a question about inherited guilt, which none of them addresses, so their point is changed."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "The flat denial of original guilt has no support in the cited records, and the record's self-declared modern reading ('That contrast is the record's own reading') is voiced as the community's own."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers in the first sentence, but the whole second paragraph answers a different question, about faith and works."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The Didache, probably one Syrian community's document, is called 'our teaching manual' as if it spoke for the whole network."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The prose is correct but stitched together from record sentences, with little of the world's own voice."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "Whether these writers held any idea of inherited sin or guilt is not addressed by the sources, yet the answer settles it with a flat 'We did not teach'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks in the first person as a member of the network."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is short, but half of it is beside the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'At the water' and 'the later argument' (faith alone) are never explained to a general reader."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "We did not teach what you are calling original guilt.",
+   "source_words": "This record reads that as a continuing choice and not a nature settled once at baptism. That contrast is the record's own reading.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Neither cited record (pahc.force.two-ways-catechetical-inheritance, pahc.limit.faith-alone-later-frame) addresses inherited guilt. None of the passages (Didache 1, Barnabas 18-19, First Clement 32-33, Polycarp 1) says anything about it. The denial is asserted, not sourced."
+  },
+  {
+   "answer_words": "We read that as a live moral fork that continues, not a nature settled once at the water.",
+   "source_words": "This record reads that as a continuing choice and not a nature settled once at baptism. That contrast is the record's own reading.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "other: project interpretation voiced as the world's own. The force record marks this contrast as its own modern reading, but the answer puts it in the community's mouth ('We read that') and uses it as evidence against original guilt."
+  },
+  {
+   "answer_words": "What our teaching manual said was this: there are two ways, one of life and one of death.",
+   "source_words": "Its evidence comes from one community, so it cannot be assumed to hold across the whole network.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance description and divergence_note: 'Inferential-Thin on how widely it was actually adopted as network-wide catechetical practice, given the Didache's own single-manuscript-dependent, single-community-attested evidentiary base'."
+  },
+  {
+   "answer_words": "One of us, Clement of Rome, said we are justified not by our own wisdom or works, but by the faith through which God has justified all people from the beginning. In the next chapter he asked whether we should then grow lazy in doing good, and answered, God forbid. Polycarp wrote that you are saved by grace, not by works, but by the will of God through Jesus Christ. Our writers hold faith, grace, and the way of life side by side. The later argument that sets one against the other came after us.",
+   "source_words": "First Clement, Polycarp and the Didache speak of faith, grace, good works and love of God and neighbor, and none of them gives the later faith-alone argument.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The pahc.limit.faith-alone-later-frame use_note is about faith alone versus works, not inherited guilt. The visitor asked whether [question wording withheld] carrying guilt."
+  },
+  {
+   "answer_words": "Polycarp wrote that you are saved by grace, not by works, but by the will of God through Jesus Christ.",
+   "source_words": "knowing that “by grace ye are saved, not of works,” Eph. ii. 8, 9 . but by the will of God through Jesus Christ.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: quotation not marked as quotation. Polycarp, Philippians 1 (anf01 lines 3256-3258) is quoting Ephesians 2:8-9, and the record's statement says so ('taking up Paul's words from Ephesians'). The answer presents the words as Polycarp's own."
+  },
+  {
+   "answer_words": "The later argument that sets one against the other came after us.",
+   "source_words": "We did not use the words \"faith alone.\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: unexplained reference. The answer never names the 'later argument' (faith alone), so a general reader cannot tell what is meant. 'At the water' (baptism) is also left unexplained."
+  }
+ ]
+}

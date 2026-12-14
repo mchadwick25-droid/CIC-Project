@@ -1,0 +1,105 @@
+{
+ "item_id": "ic85ad12c9152",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says 'our own words do not say' whether the water was called being born again, but the cited First Apology 61 says 'regenerated', quotes 'Except ye be born again' as the reason for the washing, and speaks of 'him who chooses to be born again'."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Ruling for the first reader: Justin's Dialogue 8 conversion story, which has no birth language at all, is made 'the one time our surviving words' speak of birth, while First Apology 61, cited by the same answer's baptisma record, is passed over, and that changes the answer to the question."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'Choosing one road over another, not being made new from nothing' is given as the world's own language, against Justin's 'when we had been made new through Christ' and his placing of choice inside rebirth."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It takes up the question, but reaches the wrong answer and its opening sentence is hard to follow."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The Didache's single-community Two Ways teaching is voiced as what 'we' taught, merged with Justin's Roman rite into one sequence."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening sentence is confusing, though much of the rest reads naturally."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It invents uncertainty ('our own words do not say') on a point the cited source settles explicitly."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's practice: the water, the fasting, the table."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The opening is indirect and garbled for a near yes-or-no question, and the closing paragraph is only partly to the point."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The first sentence is very hard to follow, and 'the teacher' is not identified as Justin until later."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "We did speak of birth, but the one time our surviving words do it, birth is what the teacher already had before he met us, not what he gained from us.",
+   "source_words": "Then they are brought by us where there is water, and are regenerated in the same manner in which we were ourselves regenerated. For, in the name of God ... they then receive the washing with water. For Christ also said, “Except ye be born again, ye shall not enter into the kingdom of heaven.”",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers). Justin, First Apology 61 (anf01 lines 16225-16271), cited by pahc.term.baptisma, uses rebirth language several times and ties it to the washing. pahc.term.baptisma senses.translational says Justin's account 'quotes the saying except ye be born again ... as the reason for the washing'. Justin's Dialogue 8 (anf01 lines 17846-17900) contains no birth language at all."
+  },
+  {
+   "answer_words": "Whether we called that being born again, our own words do not say.",
+   "source_words": "there is pronounced over him who chooses to be born again, and has repented of his sins, the name of God the Father and Lord of the universe",
+   "type": "other",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Other: invented uncertainty that contradicts the cited source (the second reader's 'flattened uncertainty' names the reverse failure). Justin, First Apology 61 (anf01 lines 16225-16271) calls the one baptized the one who 'chooses to be born again'. Upheld at tier 1 by both readers."
+  },
+  {
+   "answer_words": "That is the language we used for what happened at that threshold - choosing one road over another, not being made new from nothing.",
+   "source_words": "I will also relate the manner in which we dedicated ourselves to God when we had been made new through Christ ... in order that we may not remain the children of necessity and of ignorance, but may become the children of choice and knowledge",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Ruling for the first reader (tier 1, against the second reader's tier 2). The sentence makes a false statement about what language the community used at the water. Justin, First Apology 61 (anf01 lines 16225-16271) calls it being 'made new' and 'regenerated', and puts choice inside the rebirth, not against it. The Two Ways (Didache 1-6, anf07 lines 12696-12904) is moral teaching given before the water, not the community's word for the threshold."
+  },
+  {
+   "answer_words": "What changed was where his search ended, not that a new life began from nothing.",
+   "source_words": "But straightway a flame was kindled in my soul; and a love of the prophets, and of those men who are friends of Christ, possessed me ... become acquainted with the Christ of God, and, after being initiated, live a happy life.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld at tier 2 (both readers). Justin, Dialogue 8 (anf01 lines 17846-17900) does frame the change as finding the one safe philosophy, but it does not deny a new life and points ahead to being initiated. First Apology 61 calls the change being 'made new through Christ'. The negative half of the sentence goes past both passages."
+  },
+  {
+   "answer_words": "We taught the Two Ways before the water: a way of life and a way of death, with a great difference between them.",
+   "source_words": "The full sequence is the Didache's - one community's manual, resting almost entirely on a single medieval manuscript. ... but how widely it was actually used as catechesis, no source says.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). pahc.term.two-ways senses.evidential; Didache 1 (anf07 lines 12696-12904). pahc.term.baptisma senses.evidential also warns: 'Two independent accounts and one institutional witness - never harmonized into one composite rite.' The answer voices one community's catechesis as the whole world's and blends it into Justin's Roman sequence."
+  },
+  {
+   "answer_words": "This is Justin's own account.",
+   "source_words": "Documented that Justin's own Dialogue with Trypho gives a first-person account of his own path to belief",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: unclear attribution. Kept at tier 3. Coming straight after the Didache's Two Ways and the baptisma material, the sentence reads as if those were Justin's; only the Dialogue 8 story is his (pahc.witness.coming-to-belief divergence_note)."
+  },
+  {
+   "answer_words": "When we tell you what we taught and how we gathered, know that you are hearing our writers, and our cities. The quiet majority of us never made it onto the page.",
+   "source_words": "When we tell you what we taught and how we gathered, know that you are hearing our writers, and our cities. The quiet majority of us never made it onto the page.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: honest-limit text pasted word for word from pahc.limit.ordinary-majority. Kept at tier 3. It is loosely tied to the point that Justin was educated, but it takes the place of the direct 'born again' evidence the cited sources give."
+  }
+ ]
+}

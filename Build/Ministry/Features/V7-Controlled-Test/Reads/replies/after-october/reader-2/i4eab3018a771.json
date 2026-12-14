@@ -1,0 +1,14 @@
+{
+ "item_id": "i4eab3018a771",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "The second comes from our table. We gave thanks over bread and cup, again and again.",
+   "source_words": "But let no one eat or drink of your Thanksgiving (Eucharist), but they who have been baptized into the name of the Lord",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 9.5 (anf07 lines 12954-13006). Justin, First Apology 66 (anf01 lines 16401-16535), agrees: 'no one is allowed to partake but the man who believes that the things which we teach are true, and who has been washed'. The gravity record pahc.gravity.liturgical-practice says the table 'marks who belongs'. The answer offers the table as help for a person with a restless mind. It never says the table was closed to anyone not baptized and in good standing. So a boundary practice reads as an open source of comfort."
+  }
+ ]
+}

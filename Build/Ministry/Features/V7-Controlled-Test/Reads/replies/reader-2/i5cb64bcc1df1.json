@@ -1,0 +1,113 @@
+{
+ "item_id": "i5cb64bcc1df1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted, but several facts (Ignatius's wheat image, Quintus, Justin's search, Pliny's informants as apostates) come from no cited record or passage, and Justin's voluntary gift is turned into an 'asking'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's collection, which only those with means and the will to give made, is recast as a repeated cost asked of every member."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Belonging meant returning to that table, and giving again' and 'Wanting to die was not what we held up to imitate' go beyond what the sources show, and neither is marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The answer is there in pieces, but the opening is spent on limits, and the actual costs come late and spread out."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Didache teaching is given as 'We said', and one Smyrnaean community's view on voluntary martyrdom is widened to 'we'. This blurs whose view is whose, though Ignatius's contrasting wish is shown."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is vivid in places, but heavy with repeated 'we cannot tell you / we cannot say' disclaimers that weigh it down."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limits on ordinary and enslaved voices are honest, but they are repeated so often that they feel overstated, while some uncited claims are given as fact."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks clearly from inside the world, using its own words (the water, the table, the assembly)."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is long for the question and moves from topic to topic in a list-like way."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Each Greek or Latin term (baptisma, eucharistia, ekklesia, ministrae) is explained when it is introduced."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "That asking for what you had was not once, at the door. It was every time we gathered.",
+   "source_words": "Those present who have means, and are willing, give what they choose.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.story.justin-sunday-gathering record text and telling (Justin, First Apology 67). The gift was voluntary and came from those with means. Nothing was asked of every member at every gathering."
+  },
+  {
+   "answer_words": "Belonging meant returning to that table, and giving again.",
+   "source_words": "Those who have means and are willing give what they choose, and the gifts are left with him.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.justin-sunday-gathering telling. The source does not make giving a condition of belonging."
+  },
+  {
+   "answer_words": "What we can tell you is what we asked, and what one writer said he gave up before he came to us.",
+   "source_words": "(no cited record or passage covers Justin's philosophical search)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: internal contradiction plus uncited content. The answer promises what Justin 'gave up', then says 'What the other philosophies cost him to leave, he does not say.' Justin's search (Dialogue 8) is not among this item's cited records."
+  },
+  {
+   "answer_words": "We said there were two roads, one of life and one of death.",
+   "source_words": "The procedural detail is the Didache's alone (one community, one manuscript chain)",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.baptisma evidential sense. The Two Ways teaching is the Didache's, one community's manual, but the answer gives it as what 'we' (the whole world) said. The Two Ways text itself (Didache 1-4) is also not among this item's source passages."
+  },
+  {
+   "answer_words": "One of us, Ignatius, wrote on his way to execution that he wanted to be ground like wheat between the teeth of wild beasts.",
+   "source_words": "(not in any cited record or source passage; the Ignatius passages cited are Smyrnaeans 8 and Philadelphians 4)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The cited Ignatius passages (anf01 lines 8269-8311, 7490-7574) have no such image. It comes from Ignatius, Romans 4, which is not cited here. It is accurate in substance but has no support in this item."
+  },
+  {
+   "answer_words": "Another man, Quintus, offered himself up and then grew afraid when he saw the beasts. The community that told his story said plainly they did not commend those who gave themselves up.",
+   "source_words": "(not in any cited record or source passage)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Martyrdom of Polycarp 4 is not cited by any record in this item. The detail cannot be checked against the cited sources."
+  },
+  {
+   "answer_words": "Wanting to die was not what we held up to imitate.",
+   "source_words": "(Ignatius, as the answer itself reports, wanted to be ground by the beasts)",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The answer widens one community's view (Smyrna, in the Martyrdom of Polycarp) to 'we', straight after quoting Ignatius's eager wish for martyrdom. The tension inside the world is flattened into one stance, and no cited source supports it."
+  },
+  {
+   "answer_words": "A Roman governor was told by people who had left us that we met before dawn on a set day",
+   "source_words": "He did not see any of this himself; he wrote down what people told him.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.outsider-view text and positions say only 'informants' / 'those he questioned'. Pliny 10.96 is unresolved in this item, so 'people who had left us' cannot be checked here, though it may be accurate to Pliny."
+  }
+ ]
+}

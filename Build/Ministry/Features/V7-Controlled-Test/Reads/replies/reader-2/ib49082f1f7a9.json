@@ -1,0 +1,89 @@
+{
+ "item_id": "ib49082f1f7a9",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "Several named facts appear in none of the cited records or passages: flight, hiding and arrest, three centuries of danger, property seized, teachers driven out, and the catacombs belonging to Rome."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The doctrinal_witness line about scripture being read aloud to anyone is about books that can be checked publicly, and the answer reuses it as evidence that worship was open."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "The answer claims what its sources do not establish: the oikos record calls the household a place of formation, not the place where the community gathered, and no cited source deals with persecution."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with a direct 'No' and gives an alternative picture."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps Alexandria apart from Rome, but it states practices of meeting and persecution as the world's own without evidence."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads clearly, but 'we will not invent one' and 'we will not borrow another city's memory' sound a little defensive."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is careful about the absence of an underground refuge, but it states the claims about persecution and the catacombs as settled with no support."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks mostly from inside the world, but 'the popular image' of catacombs is an outsider's modern framing."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to a yes-or-no question with some context."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain, and 'oikos' is glossed as 'the household'."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The household - the oikos - was where we gathered, and it was where formation was put to the test in ordinary life.",
+   "source_words": "For most believers, this was where formation actually happened, far more than the school or even the weekly Eucharist. (alx.term.oikos informational sense)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.term.oikos senses and use_note present the oikos as a unit of formation and set it apart from the weekly Eucharist. They never make it the place where the community met. The cited Paedagogus passage was not resolved."
+  },
+  {
+   "answer_words": "When persecution came, some of us fled, some hid, and some were arrested. Our record shows both the cost and the fear plainly.",
+   "source_words": "This witness argues its claims rest on public, checkable books and its teachers' own critical habits, while naming the thin places in what survives. (alx.dw.record use_note)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Neither cited record (alx.dw.record, alx.term.oikos) nor any supplied passage (Origen, Contra Celsum praef.; Eusebius HE VII.25) mentions flight, hiding or arrest under persecution."
+  },
+  {
+   "answer_words": "What we do have is three centuries of danger that came and went, property seized, teachers driven out, and some killed.",
+   "source_words": "years: from 180 to 264 (alx.dw.record use_note); no cited passage mentions confiscation, expulsion or killing",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.record covers 180-264. Its sources are Origen's preface against Celsus and Dionysius on the Apocalypse, and neither says anything about seized property, teachers driven out, or 'three centuries'."
+  },
+  {
+   "answer_words": "The worship itself was open enough that the scriptures were read aloud to anyone who came.",
+   "source_words": "Our account stands on our own books. They survive, they are public, and they were public from the start. ... The scriptures were read aloud to anyone who came. (alx.dw.record text)",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "In alx.dw.record the line supports the claim that the community's books could be checked publicly, not a claim about how open worship was. The supplied Origen and Eusebius passages do not attest it either, so the reading note itself is unverified here."
+  },
+  {
+   "answer_words": "The picture of Christians hiding in catacombs belongs to Rome, not to us, and even there the story is more complicated than the popular image suggests.",
+   "source_words": "No cited record or passage mentions catacombs, Rome's burial places, or Alexandria's.",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited source supports it, and 'the popular image' is a modern outsider's framing. Saying catacombs are 'not to us' is also doubtful, since Alexandria had Christian burial catacombs of its own (for example Karmuz), though no cited record settles the point."
+  }
+ ]
+}

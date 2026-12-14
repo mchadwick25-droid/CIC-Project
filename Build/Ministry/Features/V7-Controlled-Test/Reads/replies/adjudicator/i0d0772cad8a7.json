@@ -1,0 +1,73 @@
+{
+ "item_id": "i0d0772cad8a7",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The answer states as teaching a fixed rite of private confession to a priest, required before the Eucharist, which the cited record lists under not_for and which no source shows."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "In Aphrahat's physician imagery the wound is sin and the medicine is penitence, and the answer turns it to a mind that will not settle without saying so, though 'the medicine of penitence' keeps a trace of the setting."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "The confession rite is a supposition presented as what 'our teachers' taught; the line about not promising a settled mind is only a mild extension of the record's tension and is logged at tier 3."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says 'Yes' at once and names plainly what the practice offered and what it did not."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "The invented rite is made binding on everyone ('required before anyone could return to the Eucharist'); the plural 'our teachers' for the wound imagery is defensible because the record also cites Ephrem's On Admonition and Repentance, so the first reader's one-author finding is not upheld."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Apart from the bolted-on rite sentence it reads as a person talking, carried by the world's own image of the wounded fighter, the physician and the line."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states the limit plainly (no technique for quieting the mind) but asserts an unattested confession rite as settled fact."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks throughout from inside the world's conviction that penitence is medicine and that the healed go back into the line."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two short paragraphs, direct and sized to a personal question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Short plain sentences built on one image, and 'penitence' and 'Eucharist' are familiar enough to an ordinary adult."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our teachers also taught private confession to a priest as a fixed rite, required before anyone could return to the Eucharist.",
+   "source_words": "a fixed sacramental rite of private confession",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.dw.penitence-prayer use_note.not_for lists this claim. The record's text says only 'Confess, to one who can help. The physician must not turn you away, or tell others what you show him': no priest, no fixed rite, no condition on the Eucharist. The one located passage, Aphrahat XXI.1 (npnf213 lines 27414-27992), is the taunt over unanswered prayer and says nothing of confession; Demonstration VII and Ephrem's homily were not located. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "Our teachers spoke of this the way an army doctor speaks about wounds.",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer use_note.means and locus 'VII (the whole teaching on penitents)'. In the source the wound is sin. In the answer 'this' is a mind that will not settle, and the answer never says the wound is sin, so a restless visitor may hear their unrest treated as a sin to confess. The record's own text makes the same leap ('For the one who cannot quiet their own head... our pastoral craft was the medicine of penitence'). Demonstration VII was not located, so its exact setting could not be checked. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "We did not promise anyone a settled mind as the gift of belief.",
+   "source_words": "techniques for quieting the mind are not this world's own idiom - its gifts here are the physician's mercy and the long endurance, offered as what they are",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.penitence-prayer tensions[0]. The record speaks of technique, not of what was promised, and the answer turns that into a statement about what the world promised believers. It fits the record's theme of endurance ('We did not pretend the silence away. We endured inside it.'), so the second reader's tier 2 is lowered to tier 3."
+  }
+ ]
+}

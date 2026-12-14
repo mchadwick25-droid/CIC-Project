@@ -1,0 +1,73 @@
+{
+ "item_id": "i0c7211b768be",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The penitence imagery follows the record (Demonstration VII was not located for checking), but 'people to stand in the silence with you' appears in no cited source."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Demonstration XXI's taunt is about prayer failing to stop persecution, and the answer moves it onto racing thoughts without saying so."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Applying endurance under persecution to an unsettled mind is an unmarked interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers yes at once, says what the practice offers, and says plainly what it does not."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Aphrahat's teaching is given as 'our teachers' plural, which widens one author into the tradition."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "The field-surgeon imagery and the closing question read as a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that a technique for quieting the mind is not this world's idiom."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "The answer speaks from inside the world's pastoral craft."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized, and it ends with a fitting question back to the visitor."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words, with no unexplained terms."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Yes. Our teachers called it the medicine of penitence.",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer use_note.means. The teaching is Aphrahat's Demonstration VII (not located in the vendored text). 'Our teachers' widens it."
+  },
+  {
+   "answer_words": "We knew that silence at its harshest. Our teacher answered that God's faithfulness runs longer than one generation's rescue.",
+   "source_words": "So apparently there is in all your people not one wise man, whose prayer is heard, and who asks of God that your persecutors should cease from you.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Aphrahat, Demonstration XXI.1 'Of Persecution' (npnf213 lines 27414-27992). The silence is prayer unanswered while Christians were being killed. The answer leaves out the persecution and applies the reply to racing thoughts. The 'longer than one generation's rescue' wording is the record's paraphrase and does not appear in the visible trimmed passage."
+  },
+  {
+   "answer_words": "What we had was people to stand in the silence with you",
+   "source_words": "its gifts here are the physician's mercy and the long endurance, offered as what they are",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer tensions. No cited source speaks of companions keeping the silence with a sufferer."
+  }
+ ]
+}

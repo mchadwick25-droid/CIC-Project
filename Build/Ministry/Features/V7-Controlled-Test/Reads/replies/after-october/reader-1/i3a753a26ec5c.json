@@ -1,0 +1,14 @@
+{
+ "item_id": "i3a753a26ec5c",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "Yes. Our teachers never expected anyone to start certain.",
+   "source_words": "unanswered prayer was a lived, named question - met with endurance, not explanation",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer positions and use_note; syr.dw.adam-grace use_note. Neither cited record speaks of doubt about belief, or of room made for doubters. The flat 'Yes' at the opening and 'Space for the struggle was there.' at the close give a settled verdict on a question the records do not address. The answer never says that the world's texts speak to sin and to unanswered prayer, not to unbelief. My filed honest_uncertainty reason names this, but I logged no error for it."
+  }
+ ]
+}

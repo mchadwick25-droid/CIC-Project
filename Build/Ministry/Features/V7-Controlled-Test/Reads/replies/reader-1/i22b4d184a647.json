@@ -1,0 +1,81 @@
+{
+ "item_id": "i22b4d184a647",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The resolved Clement passage supports rival 'followers of Basilides' and 'followers of Valentinus', but 'after 318 the Arian churches' and exclusion from communion rest on sources that did not resolve, and the date and label are loose."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's arguments against the Basilideans and Valentinians are used fairly, as evidence of real argument with rival groups."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Exclusion from communion and separate 'Arian churches' by 318 are claimed more firmly than the resolved passage can bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers in the first lines: the voice comes from before the splits and cannot rule on which church is its heir."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks for the world's shared self-understanding and declines, as the record requires, to name an heir."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads naturally, and the image of one household breaking into rooms is vivid."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly what it cannot see and does not invent doubt about the boundaries it did hold."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the church of the time: what we belonged to, held and handed down."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Four paragraphs is a little long for the question, and 'we cannot see' is said twice."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The rule of faith', 'Arian' and 'Nicaea' are used without explanation."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Gnostic schools, and after 318 the Arian churches.",
+   "source_words": "We knew rival communities that also invoked Christ: Gnostic schools, and, after 318, the Arian churches.",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Text of alx.dw.one-church (the Athanasius and Dionysius sources are unresolved). The dispute with Arius began around 318 inside the Alexandrian church. 'Arian' is a later, polemical name, and separate 'Arian churches' as such were not in place by that date. The reading note has the same wording."
+  },
+  {
+   "answer_words": "Gnostic schools",
+   "source_words": "Now the followers of Basilides regard faith as natural ... while the followers of Valentinus assign faith to us, the simple",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Clement, Stromata II.3 (anf02 lines 32104-32722), and lexicon alx.term.gnosis (false friend 'Gnosticism'). Clement names the groups by their founders and uses 'gnostic' as praise for the mature Christian. The umbrella label 'Gnostic schools' is a modern scholarly one."
+  },
+  {
+   "answer_words": "We argued with them, we excluded them from communion, and after the council at Nicaea harder tools were used.",
+   "source_words": "Faith, then, is no longer the direct result of free choice, if it is a natural advantage.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Clement, Stromata II.3 (anf02 lines 32104-32722), the only resolved passage. It shows argument against Basilides and Valentinus, not exclusion from communion. The sources that might show exclusion (Athanasius, Dionysius) did not resolve."
+  },
+  {
+   "answer_words": "one baptism, one bread and cup, the scriptures read aloud, the rule of faith, and communion with churches across the whole world",
+   "source_words": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture.",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Lexicon alx.term.kanon-pisteos. 'The rule of faith' is used without explanation, and its false friends (a written creed, the Bible alone) are live."
+  }
+ ]
+}

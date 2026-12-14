@@ -1,0 +1,22 @@
+{
+ "item_id": "ifcd27f0756af",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "We could not make that happen. But we kept the door open while it might.",
+   "source_words": "he studied by all means to associate us closely with him, contriving all kinds of arguments, and putting every rope in motion (as the proverb goes), and bringing all his powers to bear on that object.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.source.gregory-address-to-origen, Address VI, anf06 lines 2912-3083. The division heading reads 'The Arts by Which Origen Studies to Keep Gregory and His Brother Athenodorus with Him, Although It Was Almost Against Their Will'. The two brothers 'were bent on leaving him', and 'the stimulus of friendship was also brought to bear upon us' (lines 3017-3021). The love the answer quotes is where a teacher's active, almost forceful persuasion ended up. The answer turns this into a passive open door that waits, which is the opposite of what the passage describes."
+  },
+  {
+   "answer_words": "Faith - pistis - was the floor you stood on, not the ceiling that closed over your head.",
+   "source_words": "Not agreeing with a list of claims, but the soul's first real turn toward God.",
+   "type": "other: unsourced imagery in assistant cadence, presented as the world's own",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "lexicon_risk_flags, alx.term.pistis plain_meaning. No cited record or passage uses a floor-and-ceiling image. The neat antithesis reads as generic phrasing, not the world's voice. Calling faith 'the floor you stood on' also assumes the very faith the asker says they struggle to hold, so it does not quite meet the question."
+  }
+ ]
+}

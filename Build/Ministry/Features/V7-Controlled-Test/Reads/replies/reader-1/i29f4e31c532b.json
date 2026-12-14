@@ -1,0 +1,97 @@
+{
+ "item_id": "i29f4e31c532b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It sets Justin's 'Moses is older than all the Greek writers' passage after a colon as his words on baptismal regeneration, and it gives a saying of Jesus to 'the one who walked with Jesus'."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The Moses passage, an argument that Greek thinkers borrowed from the prophets, is pulled entirely out of its argument and made to speak about baptism."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It claims Justin's word was every congregation's word, which no cited source establishes and the honest-limit record denies."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says yes at once, but then claims the water 'was not usually spoken of with that phrase', which leaves the answer muddled."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "Its conclusion makes Justin speak for 'every congregation' and 'all of us'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Parts read naturally, but the flow breaks into non sequiturs and an unrelated block quotation."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It names the limit on ordinary believers' words and then erases it with a settled universal claim."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, of gathering, reading aloud, the water and the table."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is reasonably sized but muddled and contradicts itself."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Baptisma is glossed as the water, but 'the table' is not, and the misplaced quotation would confuse a general reader."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "The one who walked with Jesus said it first: a person must be born of water and Spirit.",
+   "source_words": "But we will not pretend the claim and the proof are the same thing.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: wrong attribution, not in the cited sources. No cited record or passage holds this saying; in the Gospel it is Jesus's own word to Nicodemus, not a companion's. The answer also states the saying's apostolic origin flatly, where pahc.witness.apostolic-practice (text) treats such claims as the community's own assertion, not proof."
+  },
+  {
+   "answer_words": "What we called the water - the baptisma - was not usually spoken of with that phrase.",
+   "source_words": "The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Other: unsupported and self-contradicting. No cited record says this (lexicon pahc.term.baptisma plain_meaning shown), and the answer itself goes on to have Justin call baptism regeneration and to call his word 'every congregation's word'."
+  },
+  {
+   "answer_words": "Then came the water. Then came the table.",
+   "source_words": "It is given after teaching and fasting. Only after it may a person come to the table.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: incoherent sequence. 'Then' follows nothing, and the teaching and fasting that the lexicon entry pahc.term.baptisma puts first are dropped."
+  },
+  {
+   "answer_words": "Justin, one of us, wrote that those who were persuaded and believed what we taught were brought to where there was water, and regenerated in the same way we ourselves were regenerated:",
+   "source_words": "(none in the cited material: the only Justin passage supplied is First Apology ch. XLIV)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "This paraphrases First Apology ch. LXI, which no cited record or passage contains; the supplied passage is ch. XLIV (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml, lines 15608-15613). The paraphrase fits the well-known text, but it is not grounded in what was cited, and the same goes for the later 'letter written for the emperor and the Senate'."
+  },
+  {
+   "answer_words": "Moses is older than all the Greek writers. Philosophers and poets have spoken of the undying soul, of punishment after death, of the study of heavenly things, and of teachings like these. Whatever they said, they received such hints from the prophets. Those hints let them understand and explain these things.",
+   "source_words": "For Moses is more ancient than all the Greek writers. And whatever both philosophers and poets have said concerning the immortality of the soul, or punishments after death, or contemplation of things heavenly, or doctrines of the like kind, they have received such suggestions from the prophets as have enabled them to understand and interpret these things.",
+   "type": "out of context",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.quote.moses-is-more-ancient (use_note.means: 'Justin argues Moses predates all Greek writers, so philosophers and poets took their ideas on the soul and judgment from the prophets'); First Apology ch. XLIV (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml, lines 15608-15613), a chapter on prophecy and free choice. The answer sets this after a colon as Justin's words on baptismal regeneration; it says nothing of water or new birth, and the 'phrase of his - regenerated' that the answer then discusses is not in it."
+  },
+  {
+   "answer_words": "Justin's word for baptism was every congregation's word, and all of us taught new birth exactly as he did.",
+   "source_words": "What an ordinary believer made of the teaching as it was read aloud, what faith sounded like in a village rather than a city street, how the gospel traveled where no letters went - our own words cannot show you.",
+   "type": "one author as the tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.limit.ordinary-majority statement, and use_note.not_for: 'a claim about what an ordinary village believer made of the teaching'. It also contradicts the answer's own previous paragraph: 'We cannot tell you whether that is how an ordinary believer in one of our own households would have named it.'"
+  }
+ ]
+}

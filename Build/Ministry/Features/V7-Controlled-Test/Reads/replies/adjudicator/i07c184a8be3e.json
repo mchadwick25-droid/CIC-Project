@@ -1,0 +1,121 @@
+{
+ "item_id": "i07c184a8be3e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Both readers agree, and I confirm: the Clement quotation matches the modern rendering word for word and Justin 67 is right, but 'What we called scripture' is moved onto the apostles and 'What the apostles had written' is swapped for Justin's term."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Both readers agree: 1 Clement 42 is advocacy in the Corinthian dispute and quotes an altered Isaiah, yet it is used as the world's neutral account, though the basic point about transmission still roughly stands."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The Papias inference is clearly marked as 'our reading', but the claim that apostolic writings and living testimony stood level goes beyond the cited Clement and Justin passages."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with the direct answer: no one saw him, and it came by a chain of preaching and appointment and by public reading."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Both readers agree: the Roman practice is marked as Rome's, but Justin's reading of the prophets at length becomes 'We read', and one letter's argued case becomes 'the chain as we understood it'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads as a person talking, but the Clement passage is paraphrased and then quoted again in nearly the same words."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The thinning chain and the Papias inference are stated honestly, but a quote record rated Contested is offered as the settled shape of the chain and the altered Isaiah text goes unmarked."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks throughout as a member: handed to us, read aloud on the day we gathered, received and passed on."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Fair in size for a deep question, but the doubled Clement passage makes it longer and less direct than it needs to be."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout, and Clement, the memoirs of the apostles and Papias are each placed clearly enough for an ordinary reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "One of us, Clement, put it this way: the apostles preached through countries and cities, and appointed their first converts, after testing them by the Spirit, to be bishops and deacons for the believers who would come after:",
+   "source_words": "So they preached through countries and cities. And they appointed their first converts, after testing them by the Spirit, to be bishops and deacons for the believers who would come after.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: the same passage is paraphrased and then quoted at once in nearly the same words (pahc.quote.they-appointed-the-first-fruits modern_rendering). Both readers agree."
+  },
+  {
+   "answer_words": "That is the chain as we understood it - received, appointed, passed on.",
+   "source_words": "The passage is 1 Clement's own argument FOR a practice it is defending in a live dispute at Corinth, so it is advocacy rather than description.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.they-appointed-the-first-fruits divergence_note (formation_confidence Contested) and not_for: 'a neutral description of church order rather than advocacy in the Corinthian dispute'. Both readers flagged this at tier 2; confirmed. 'Fairly sure' rather than 'sure', because pahc.witness.how-we-know itself voices the apostolic chain as the community's own understanding."
+  },
+  {
+   "answer_words": "For Scripture says in one place: 'I will appoint their bishops in righteousness, and their deacons in faith.'",
+   "source_words": "Isa. lx. 17 , Sept.; but the text is here altered by Clement. The LXX. have “I will give thy rulers in peace, and thy overseers in righteousness.”",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: an altered scripture text given without flagging the change. 1 Clement XLII, anf01 lines 1856-1862, ANF footnote. The record's modern_lens_note calls the alteration 'the most important thing here' and 'invisible unless it is pointed out'. Both readers flagged this at tier 2; confirmed. 'Fairly sure', because the words are correctly given as Clement's own."
+  },
+  {
+   "answer_words": "One of us, Clement, put it this way",
+   "source_words": "the letter known as First Clement, to the church at Corinth",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: the attribution is firmer than the record's. pahc.quote.they-appointed-the-first-fruits speaker_or_author names the letter, not a known author. The vendored division heading reads 'CLEMENT OF ROME', so this is minor. First reader's tier 3 finding confirmed."
+  },
+  {
+   "answer_words": "What the apostles called scripture was mostly what your people would later call the Old Testament.",
+   "source_words": "What we called scripture, mostly, was what your people would later call the Old Testament.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.reading-scripture text (years 153-157). The record describes the community's own scripture, and the answer moves the claim onto the apostles, losing the point about this world's scripture. Both readers flagged this at tier 2 (one as misquoted, one as claim beyond the source). Confirmed as claim beyond the source, because it is a paraphrase, not a marked quotation."
+  },
+  {
+   "answer_words": "We read the prophets at length, watching for how their own words already pointed toward Christ, long before Christ came.",
+   "source_words": "One of us, Justin, read the prophets at length, watching for how their own words already pointed toward Christ, long before Christ came.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.reading-scripture text, which names Justin. Both readers flagged this at tier 2; confirmed. 'Fairly sure' rather than 'sure', because the record's position 2 itself partly generalizes ('read the way Justin reads the prophets'). But 'at length' is explicitly Justin's, and the answer makes it 'we'."
+  },
+  {
+   "answer_words": "The memoirs of the apostles stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+   "source_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.scripture-and-testimony text cites 1 Clement 42, 44, but the supplied chapter XLII (anf01 lines 1840-1870) speaks only of apostolic preaching and appointment. Nothing in it sets written apostolic memoirs and oral testimony as equals. Justin 67 (anf01 lines 16490-16535) speaks only of the memoirs being read. The parity claim is therefore unsupported by the cited passages; the project record itself overreaches here and should be checked. It also sits against the answer's own Papias point that the living voice was valued above books. Ruling between the first reader (tier 2) and the second (tier 3): tier 2, because a flatly stated equal-authority claim misleads on a point the visitor asked about."
+  },
+  {
+   "answer_words": "None of us claims to have known an eyewitness ourselves.",
+   "source_words": "Contested/Inferential-Thin on whether any of this world's own primary voices had personal contact with an actual eyewitness - none claims to",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: possibly stated too firmly. The first reader rated this tier 2 flattened uncertainty. Downgraded: the record's divergence_note itself states the documented half, 'none claims to', and the answer repeats that, not the contested question of actual contact. The first reader's point, that Eusebius reports Papias as a hearer of Aristion and the presbyter John, rests on material not among the cited sources. If that report is counted, the sentence may be too strong, so it is kept at tier 3."
+  },
+  {
+   "answer_words": "Papias, one of us, said he valued the living and abiding voice above what he could get from books.",
+   "source_words": "a value this world's own figure Papias is remembered for holding",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.how-we-know tensions. No Papias text is cited or supplied. The record says he is 'remembered for' the value, while the answer gives it as his own saying and adds the contrast with books. That fits the familiar fragment but cannot be checked here. Both readers rated this tier 3; confirmed."
+  }
+ ]
+}

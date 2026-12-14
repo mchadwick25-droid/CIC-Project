@@ -1,0 +1,81 @@
+{
+ "item_id": "i7368e171d0af",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and every claim matches syr.dw.reading, although none of its three sources resolved to a vendored passage, so nothing could be checked against source text."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The record is used for the question it was written for, and nothing is pulled out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Scripture's words were each a raza' and 'never rivals' are stated as flat teaching where the term record is narrower."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers in the first lines: Scripture was supreme but always received through worship, the harmony, teachers and the covenant."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem's symbolic reading, the only voice behind the cited sources besides the harmony, is given as how 'we' read Scripture."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It has the world's own imagery, but the closing repeats the opening point."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states everything flatly and does not mark that the reading method rests mainly on one poet's corpus."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world and calls the question's frame foreign to it."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The paragraph on Genesis and science answers a question nobody asked."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Raza and shrara are explained, but 'the harmony' and the 'single pearl' allusion are not."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "We did not read Genesis the way moderns argue about it - as science.",
+   "source_words": "Asked whether the Bible was the only authority, we would have found the question strange.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.reading text. The Genesis-as-science material belongs to a different question that the record also covers, and here it adds a digression the visitor did not ask about."
+  },
+  {
+   "answer_words": "Scripture's words were each a raza: a symbol bound to the truth - the shrara - it carries. So Eden was read toward the cross, Adam toward Christ, the ark toward the church.",
+   "source_words": "A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara plain_meaning (lexicon flags); syr.dw.reading's sources are Ephrem's Pearl and Nativity hymns plus the Arabic harmony, all unresolved. Ephrem's symbolic method is given as the whole world's way of reading, and 'each' word widens the term's own 'a thing in Scripture or in nature'."
+  },
+  {
+   "answer_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "source_words": "syr.source.ephrem-hymns-on-faith-pearl, locus: the pearl read as mystery",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unexplained allusion. syr.dw.reading sources. The sentence alludes to Ephrem's hymns on the Pearl without naming them, so a general reader cannot tell what pearl or what chapter is meant."
+  },
+  {
+   "answer_words": "The harmony that gave the Gospel its shape.",
+   "source_words": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: unexplained term. syr.term.ewangeliyon-da-mhallete plain_meaning (lexicon flags). 'The harmony' is used as if the reader already knew of the single woven Gospel."
+  }
+ ]
+}

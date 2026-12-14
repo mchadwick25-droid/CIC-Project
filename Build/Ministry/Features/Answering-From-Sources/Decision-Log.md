@@ -996,3 +996,20 @@ Coordination for Mark, 2026-11-04: "option 1".
 - **Which items get a ruling.** Every item where either reader found a tier 1 or 2 error, or where the readers' scores on any dimension differ by two points or more: 217 of 222. The other 5 keep the mean of their two blind scores. `engine/m3/v7_read.py` uses this rule both for exporting rulings and for scoring.
 - **At what effort.** Max for the 10 items where only one reader found a tier 1 or 2 error and for the 12 seeded copies. The 30 items ruled on at max before the hold are kept. All other rulings are at high effort. Split: 30 kept, 20 at max, 167 at high.
 - **Added to the decision report.** How harsh the readers are: per arm, how many tier 1 and 2 findings survive the ruling. The readers' tier 1 and 2 findings on A set against the October second-pass and outside-referee reviews of the same answers: how many each found, and how many overlap. A few surviving tier 1 findings quoted with their source lines, so Mark can judge whether "serious" means serious.
+
+## 80. The V9 reading is redone in full (2026-12-14)
+
+Mark, 2026-12-14, in the project manager thread: "A Full reading".
+
+- **Why.** The November reading of the V7 answers was lost. The harness writes requests, replies and the key outside the repository, so readers can never see the key. In November those files lived in a temporary folder and were lost with the session, partway through the third reader's rulings.
+- **What he chose.** The method exactly as he approved it, with no reduction: entries 78 and 79 bind the redo unchanged.
+- **How it is kept this time.** The working folders stay outside the working tree, as the harness requires. After each batch round, the export (requests and replies), the key and the seeded copies are committed to a side branch that is never checked out, built with git plumbing. After scoring, the replies and score tables are filed in `Build/Ministry/Features/V7-Controlled-Test/Reads/`, and the key's SHA-256 is kept in the decision report.
+
+## 81. V9 change order: the passage lookup fixed for a book titled after its work, and three items read again (2026-12-14)
+
+Mark, 2026-12-14, relayed by the project manager thread: "Fix the lookup tool and re-read the 3 items".
+
+- **What was wrong.** `pahc.witness.hard-texts` cites Irenaeus, Against Heresies "Book I, ch. 27" (Marcion). Readers were given Book I, chapter 1 (the Valentinian aeons). The edition titles its books "Against Heresies: Book I", with the label after the work's name. `engine/m4/source_windows.py` read a label only at the start of a title, so no division matched "Book I". Its fallback then treated "Book" as a work name and searched the first division titled with that word, Book I's first chapter.
+- **The fix.** A title's label is also read after a work name and a colon. A test covers the case. These are the only titles of that shape in the vendored library.
+- **Re-export.** The same seed gave a key identical to the first export (SHA-256 943598bb…). Seven items' requests changed. Three had carried the wrong passage; they were read again by both readers at max effort and then ruled on with the rest. The other four cite Book I as a whole. They had been given chapter 1, which lies inside the cited book, and now get the book's opening. As in entry 78, items that only gained a different passage inside the cited place are not read again; the decision report names them.
+- **Named in the report, not patched.** Lexicon loci that name whole books of the Stromateis ("I, V") resolve to the opening of Book I. The reply schema's type list allows only "other", while its description asks for "other: <what>"; the check accepts both.

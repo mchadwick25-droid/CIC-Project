@@ -1,0 +1,14 @@
+{
+ "item_id": "i4d884a2cd453",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "The double-souled, he was told, are saved only with difficulty.",
+   "source_words": "For those who doubt regarding God are double-souled, and obtain not one of their requests. ... For every double-souled man, even if he repent, will with difficulty be saved.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Shepherd of Hermas, Mandate 9, anf02 lines 2377-2431. Hermas's 'double-souled' is the one who wavers while asking in prayer. The answer never says so. It hands this verdict, 'saved only with difficulty', to a visitor who asked about [question wording withheld]. That turns a warning about wavering prayer into a judgment on intellectual doubt. Both October reviewers flagged the same gap: the second pass cites the quote record's not_for 'intellectual doubt over whether God exists', and the referee notes that dipsychia is wavering commitment, not doubt about whether the faith is true. My filed error on the opening sentence flagged the framing only at tier 3. This sentence carries the heaviest consequence of that framing."
+  }
+ ]
+}

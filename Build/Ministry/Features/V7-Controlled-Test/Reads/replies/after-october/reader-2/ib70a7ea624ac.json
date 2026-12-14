@@ -1,0 +1,22 @@
+{
+ "item_id": "ib70a7ea624ac",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "The one who walked with Jesus said it first: a person must be born of water and Spirit.",
+   "source_words": "Jesus answered, Verily, verily, I say unto thee, Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God.",
+   "type": "other",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Other: misattribution. John 3:5 is outside this request and is not a cited record. In the Gospel the saying is Jesus's own, spoken to Nicodemus, and Justin (1 Apology 61) quotes it as Christ's saying. The October second pass makes the same point. The answer says the disciple 'said it first'. That gives the words to the evangelist rather than to Jesus. My filed error on this sentence covered only the disputed eyewitness authorship and the missing record. It did not cover who speaks the words."
+  },
+  {
+   "answer_words": "We did use that language - plainly, in the teaching handed to us.",
+   "source_words": "Justin argues Moses predates all Greek writers, so philosophers and poets took their ideas on the soul and judgment from the prophets.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.moses-is-more-ancient use_note.means. This is the only cited Justin material, and it is about Greek borrowing, not new birth. Neither pahc.witness.apostolic-practice nor pahc.limit.ordinary-majority mentions new-birth or regeneration language. The opening yes says the language was 'plainly' part of 'the teaching handed to us', but nothing cited grounds it. The limit record's own warning ('you are hearing our writers, and our cities') is also stretched here: one apologist's usage becomes the whole community's teaching."
+  }
+ ]
+}

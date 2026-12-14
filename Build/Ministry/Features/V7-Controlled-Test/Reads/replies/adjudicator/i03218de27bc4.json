@@ -1,0 +1,113 @@
+{
+ "item_id": "i03218de27bc4",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The facts about the corpus follow the reading note, but the chronicle, which the record calls a city chronicle drawn from archives, is presented as something 'we wrote ourselves'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A record about the world's own corpus and its silences is used to deny that any outside record extracted by torture exists, which is not what the record was built for."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'No one among us was tortured to give an account of our own worship' is a universal negative that no cited record or honest_limit establishes, yet it is stated as fact."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It rightly sets aside a premise that does not fit this world, but it never weighs how reliable testimony under torture is, and it ends by turning the question back on the visitor."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "On a question about how reliable the sources are, it leaves out the record's main tension, that one poet's voice dominates, and blurs it with a plural 'poets''."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It opens with assistant-voice filler ('We are grateful you asked us this'), and 'The building stood, and the flood destroyed it' is abrupt."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It keeps the doubt about the flood line, but it states the women's singing as fact although that rests only on later accounts, and it overstates its own negative claim about torture."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member about its own record and its own silences."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Most of the middle surveys the corpus in general rather than the reliability question, and it closes by putting a question back to the visitor."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The sage', 'the poet' and 'the building' are never identified, so a general reader cannot tell who or what is meant."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "No one among us was tortured to give an account of our own worship, and no such account survives.",
+   "source_words": "We say our core texts are securely dated and the flood line of 201 is our oldest dated word, though it may have been added later, while the Abgar story is legend and many voices are missing.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges use_note and text; syr.limit.f5-enslaved; syr.limit.f5-women-own-words. None of them says anything about torture or interrogation, so the flat universal negative has no source. The second reader's tier 1 is ruled down to tier 2. Its argument rests on Persian persecution material outside this item's cited records. Even there, the torture was meant to force apostasy, not to extract an outside account of worship, so the claim is unsupported and overconfident but not shown to be false."
+  },
+  {
+   "answer_words": "What we have is what we wrote ourselves: our hymns, our letters, our chronicle.",
+   "source_words": "A short city chronicle, drawn from real archives, records that the flood destroyed a church building in Edessa.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges text; the locus 'the civic record's silence' in syr.limit.f5-enslaved. Upheld at tier 2 (both readers). The chronicle is a civic record drawn from archives, not something the community wrote itself. The answer leans on this sentence for its central contrast ('our own record, not extracted from us'), so the mislabel distorts the very matter the visitor asked about, which is outside versus inside records."
+  },
+  {
+   "answer_words": "The women whose singing everyone heard had not one line of their own kept.",
+   "source_words": "This rating does not cover their singing in the churches. That rests only on later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.limit.f5-women-own-words divergence_note and statement ('Later accounts say the daughters of the covenant sang'). Upheld at tier 2 (both readers). The project reading note syr.dw.corpus-and-its-edges carries the same unhedged phrase, so the defect starts there and conflicts with the women's own honest_limit record. The reading note needs the same correction."
+  },
+  {
+   "answer_words": "Where did you hear that claim, and of whom was it made?",
+   "source_words": "(no cited record addresses testimony obtained under torture or any outside record of this world's worship)",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Both readers had this at tier 2; it is ruled tier 3. The premise does not fit this world: the record the visitor probably means, Pliny's letter, is about Bithynia, long before and far from this window. Rejecting the premise is therefore a legitimate, substantive reply, and none of the cited records gives the voice a basis for judging that letter. Leaving reliability unweighed is a craft shortfall, already counted in the answers_the_question score, not misleading content."
+  },
+  {
+   "answer_words": "We are grateful you asked us this. It is a hard question, and it deserves an honest answer.",
+   "source_words": "(none: craft)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: assistant-voice filler (an AI tell). It is a generic opener with no content from the world. Upheld at tier 3 (both readers)."
+  },
+  {
+   "answer_words": "The building stood, and the flood destroyed it. That is the oldest dated word about us",
+   "source_words": "A short city chronicle, drawn from real archives, records that the flood destroyed a church building in Edessa.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: the referent is unclear. syr.dw.corpus-and-its-edges text and use_note. The answer drops 'church', 'Edessa' and the year 201, so 'the building' and 'the flood' mean nothing to a visitor. Upheld at tier 3."
+  },
+  {
+   "answer_words": "The voices that survive are the teachers', the poets', and the chronicler's.",
+   "source_words": "one voice (the poet's) so dominates the record that it risks standing in for the whole world - a distortion the record itself cannot correct, only confess",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges tensions. The plural 'poets'' hides the single dominant voice that the record says must be confessed, on a question about how reliable the sources are. Upheld at tier 3."
+  },
+  {
+   "answer_words": "The sage's letters date themselves to the year. The poet's hymns survive in ancient copies.",
+   "source_words": "Our two great voices are solid: the sage's letters date themselves to the year, and the poet's hymns survive in ancient copies.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained references. syr.dw.corpus-and-its-edges text. Aphrahat and Ephrem are never named or introduced to the visitor. Upheld at tier 3."
+  }
+ ]
+}

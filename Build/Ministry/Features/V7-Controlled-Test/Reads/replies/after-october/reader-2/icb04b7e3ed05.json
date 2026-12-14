@@ -1,0 +1,15 @@
+{
+ "item_id": "icb04b7e3ed05",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "One was who should lead us: one bishop, or a council of elders.",
+   "source_words": "they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement XLII (anf01 lines 1840-1870), the only leadership passage that resolved. It argues for the orderly appointment of bishops (plural) and deacons, and the Corinthian dispute it answers (ch. 44) is about removing presbyters, not about choosing between one bishop and a council. The Ignatius loci did not resolve. The outside referee also notes that no surviving letter argues 'one bishop versus a council'. The answer, carrying over the record's wording, presents a modern summary of two regional patterns as the subject of the letters themselves. The flaw is in pahc.witness.god-and-argument as well.",
+   "after_october_review": true
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "item_id": "if2df563a1c8a",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "Page after page of bitterness survives, with no answering voice kept. The sage wrote roughly four of his letters arguing against Jewish practice, and the words are harsh. Our poet answered them too.",
+   "source_words": "Some of our arguments survive only from our side. The Jewish answers to our teachers were not kept at all. (syr.dw.corpus-and-its-edges text)",
+   "type": "other: ambiguous referent that reads as a contradiction",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges text. The answer first says 'no answering voice kept', then 'Our poet answered them too'. 'Them' most naturally refers to the sage's letters, which suggests Ephrem replied to Aphrahat's letters, or it clashes with the claim that no answering voice survives. What is meant is that Ephrem also wrote against the Jews. The cited record supports neither reading."
+  },
+  {
+   "answer_words": "It was real, and it was local, and we saved only our own side of it.",
+   "source_words": "Some of our arguments survive only from our side. The Jewish answers to our teachers were not kept at all. (syr.dw.corpus-and-its-edges text)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges is the only cited record, and it supports 'we saved only our own side'. Nothing in it says the argument was 'real' (that is, with actual local Jewish interlocutors) or 'local'. Whether the polemic answered real neighbors or was a literary or theological exercise is a scholarly question. The answer states it as fact without a cited source."
+  }
+ ]
+}

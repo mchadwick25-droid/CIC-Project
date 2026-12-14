@@ -1,0 +1,14 @@
+{
+ "item_id": "ief8f3d78e9dc",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "In some places the settled offices of overseer and elder were taking the prophet's place.",
+   "source_words": "the same text that, in nearly the same breath, tells communities to appoint bishops and deacons 'for they also render to you the service of prophets and teachers.'",
+   "type": "other: wrong office named",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.prophetes senses.evidential, citing Didache 15:1 (locus '15:1's transition'). The Didache names bishops (overseers) and deacons as taking over the prophets' and teachers' service. It does not name elders (presbyters). The answer copies the record's plain_meaning ('overseer and elder'), and that wording does not match the record's own evidential sense or the Didache. Swapping deacons for elders also blurs this passage into the 1 Clement presbyter dispute elsewhere in the answer. This is a reading-note error in pahc.term.prophetes as well."
+  }
+ ]
+}

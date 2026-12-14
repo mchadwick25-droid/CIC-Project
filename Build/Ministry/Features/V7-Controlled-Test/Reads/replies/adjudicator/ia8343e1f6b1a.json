@@ -1,0 +1,97 @@
+{
+ "item_id": "ia8343e1f6b1a",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Baptism as illumination, the testing of candidates and the failure material match their sources, but the Clement-on-wealth point rests on a work none of the cited records or passages contains."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The screening before admission in Contra Celsum III.51 is muddled into a repentance 'visible once you were in', a loose use that does not overturn the overall point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The before-and-after rule on possessions is stated as the community's terms without support, and 'went on for years' hardens the record's 'often years long'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Ruling for the first reader: it opens on what was given up and names concrete costs the records support (years of teaching, a community that 'watched how you lived', a changed life), returning to them at the close."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Clement as 'one of our teachers', limits restoration to 'where the restoring side won', and separates the teachers' record from ordinary believers' unrecorded experience."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Ruling for the first reader: apart from a muddled first paragraph (counted under accessibility), it reads as a person talking, with the world's images of light, water and a life remade."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that ordinary believers' own words do not survive, and shows the failures without smoothing them."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Ruling for the first reader: even the paragraph on what survives is spoken as the world naming its own silence in the first person ('we cannot tell you from their own words'), which is how this world's honest limits are meant to be voiced."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little long for the question, with a detour into the Origen rupture and the lapsed controversy."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Katechesis and photismos are glossed, but 'the apostles' deposit' and 'the Arsinoite villages' are left unexplained and the opening sentence on repentance is hard to follow."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "One of our teachers, Clement, put it this way. He was preaching to the wealthy, and he meant it: they could keep their wealth if the wealth had been reordered to serve rather than to own.",
+   "source_words": "The Instructor being practical, not theoretical, His aim is thus to improve the soul, not to teach, and to train it up to a virtuous, not to an intellectual life.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "None of the cited records or supplied passages addresses Clement on wealth. The Clement passages given are Paedagogus I.1, I.6 and I.8 (anf02 lines 18661-18731, 19262-19924, 20139-20813). The point matches 'Who is the Rich Man that shall be saved?', which is not cited here, so neither the claim nor the paraphrase can be checked. 'Preaching' and 'he meant it' add unverifiable colour. Both readers agree on tier 2."
+  },
+  {
+   "answer_words": "Before baptism, we asked the repentance that would be visible once you were in - not all your possessions, but the soul's grip on them.",
+   "source_words": "having previously instructed them in private, when they appear (before entering the community) to have sufficiently evinced their desire towards a virtuous life, introduce them then, and not before",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Contra Celsum III.51 (anf04 lines 44833-44868). Origen says the changed life had to be shown before admission ('and not before'). The answer has repentance becoming visible after entry, which blurs the screening that was the real cost of belonging. 'Not all your possessions, but the soul's grip on them' has no cited support. Both readers rate this tier 2."
+  },
+  {
+   "answer_words": "After baptism, we asked that everything you held belong to God first, and serve others through you.",
+   "source_words": "The Instructor being practical, not theoretical, His aim is thus to improve the soul, not to teach, and to train it up to a virtuous, not to an intellectual life.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Paedagogus I.1 (anf02 lines 18661-18731), and alx.term.katechesis evidential ('Paedagogus addresses the already-baptized'). The cited post-baptismal source is about training the soul, and nothing cited states a rule about possessions. The first reader folded this into a tier 2 finding and the second rated it tier 3. I rule tier 3, because the sentence is unsupported but does not mislead about the world's general direction."
+  },
+  {
+   "answer_words": "The teaching for baptism - the katechesis - went on for years.",
+   "source_words": "The staged instruction of those coming to baptism - often years long, with teaching, testing, prayer, and a changed life expected before the water.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.katechesis informational sense says 'often', and Contra Celsum III.51 gives no length of time. Both readers agree on tier 3."
+  },
+  {
+   "answer_words": "We can show you the practices everyone shared - the water, the bread, the scriptures read aloud - and that these were received as the apostles' deposit, not our own invention.",
+   "source_words": "Clement's Paedagogus addresses the already-baptized, not pre-baptismal catechesis ... so it shows the shape of post-baptismal formation and training, not pre-baptismal catechesis",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The first reader rated this tier 2, and I rule tier 3 for the answer but uphold the record defect. alx.force.apostolic-tradition cites only Paedagogus I for 'catechetical formation as received practice' and 'the catechumenate as received structure (Paedagogus)'. The supplied passage (anf02 lines 18661-18731) is about the Instructor's office and says nothing of an apostolic deposit, and alx.term.katechesis contradicts that use of the Paedagogus. The force record's sourcing needs correcting. The answer's own claim, that baptism, Eucharist and Scripture were received as apostolic, is uncontroversial and misleads no one, but 'We can show you' promises evidence the cited material does not give."
+  },
+  {
+   "answer_words": "What we cannot show you is the peasant farmer in the Arsinoite villages, in his own voice, saying what belonging had asked of him.",
+   "source_words": "The surviving evidence now makes it hard to see from the community side. The school side is well attested. The community side is thinly attested.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: specific uncited detail. alx.gravity.learning-community-tension supports the point, and the image rightly marks an absence rather than telling the story of it (it keeps that record's not_for). But no cited record names the Arsinoite villages, and the place name is not explained. Both readers agree on tier 3."
+  }
+ ]
+}

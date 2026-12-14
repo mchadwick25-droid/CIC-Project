@@ -1,0 +1,105 @@
+{
+ "item_id": "i37d75a750619",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The core citations (Justin, Pliny, Ignatius, the named silences) match the records, but the Bagnall date is garbled and the 'never import post-200 material' claim is loose against the world's own sources."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Justin is kept to his own gathering and Pliny to his letter, and neither is generalized."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It rightly marks the two-strand frame as interpretation, but it rebuts as a scholar's hypothetical a point that the world's own horizon concedes."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers directly: citations and named silences would survive, and three named dependencies would draw challenge."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Ignatius's strand, Rome's strand and the world's frame distinct, and it names the single-corpus dependency."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The 'First/Second/Third' structure and the litany of 'We never...' read list-like and somewhat defensive."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid about Ignatius and Bagnall, but it understates the wider dating challenge (Didache, 1 Clement, Hermas) and self-certifies that its refusals 'hold'."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Much of it speaks about the project from outside ('this window', 'a bibliography with confidence ratings') rather than from within the community."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is long, though the question invites a fuller answer."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Anti-docetic', 'pseudepigraphic' and 'papyrological' are used without explanation."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Our direct citations would hold.",
+   "source_words": "DATING HUMILITY: nearly every dating anchor in this source set (1 Clement, Didache, Hermas, the Martyrdom of Polycarp, Ignatius) is under active scholarly challenge - confidence must not borrow false certainty from tidy textbook dates.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.core.house-church cautions 3 and 5, and pahc.witness.scholarly-standing ('its catechetical manual survives almost entirely through a single medieval copy; its dating anchors are contested nearly across the board'); the answer names only three challenges and omits these."
+  },
+  {
+   "answer_words": "A scholar could argue the disagreement was not felt as sharply as we present it, or that Rome's plural presbyters were already moving toward a single leader by the window's end. We would answer: both went on, neither was settled within the window",
+   "source_words": "The c. 200 close is directional, not universal: by then a single bishop's office has become the dominant emerging pattern even in Rome",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.core.house-church horizon: the world's own record concedes the movement toward a single bishop in Rome, yet the answer treats it as an outside objection to rebut (type: other, the record's own concession treated as an outsider's challenge)."
+  },
+  {
+   "answer_words": "Egyptian Christian evidence essentially silent before c. 189-231.",
+   "source_words": "finds Egyptian Christian evidence essentially silent before Bishop Demetrius's episcopate (189-231 CE)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.egypt-exclusion claim (type: other, garbled date): 189-231 is the span of Demetrius's episcopate, not the date before which evidence is silent; the answer drops the anchor."
+  },
+  {
+   "answer_words": "If later papyrological finds or alternate readings weaken his argument, our geographic boundary weakens with it.",
+   "source_words": "the papyrological half of this exclusion's support would weaken - though the separate formation-logic distinction (Doc_01 SS8.2) and the Alexandrian tradition's own independently-dated later emergence (pahc.force.alexandria-emergence) would still stand on their own.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.egypt-exclusion concedes and divergence_note: the answer leaves out the second, Bagnall-independent line of support."
+  },
+  {
+   "answer_words": "We never import Dura-Europos, the catacombs, or post-200 material.",
+   "source_words": "Marcion's own churches, an established rival institution by c. 180-208 per Tertullian's and Irenaeus's shared treatment",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.force.contemporary-rival-movements cites Tertullian's Adversus Marcionem (c. 207-208), and caution 9 manages reliance on Eusebius; 'post-200 material' overstates unless it means material remains only (caution 8) (type: other, overstated self-description)."
+  },
+  {
+   "answer_words": "Nearly everything vivid about the single bishop, the presbytery around him, the one eucharist, and the anti-docetic boundary rests on one corpus.",
+   "source_words": "the monarchical bishop, the presbytery around him, the one-eucharist instruction, the martyrdom-longing, and the anti-docetic boundary all rest on one corpus",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Accurate to caution 1, but 'anti-docetic' (like 'pseudepigraphic' and 'papyrological' elsewhere) is never explained for a general reader (type: other, unexplained specialist term)."
+  },
+  {
+   "answer_words": "We choose voiced thinness over silent honesty, and we mark the thinness plainly every time it matters.",
+   "source_words": "the window is essentially archaeologically invisible across all three regions",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft (type: other, misleading phrasing): the antithesis implies that speaking is the less honest choice, and 'every time it matters' is a self-certifying claim the answer cannot support."
+  }
+ ]
+}

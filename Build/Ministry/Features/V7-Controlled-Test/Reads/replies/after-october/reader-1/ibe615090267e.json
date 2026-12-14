@@ -1,0 +1,22 @@
+{
+ "item_id": "ibe615090267e",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "Any claim about what it felt like to be a woman in the covenant, or how ordinary members experienced the authority ambiguity.",
+   "source_words": "n/a",
+   "type": "other: sentence fragment that breaks the answer's own pattern",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft. The earlier paragraphs each end in a verdict ('- solid'). This one is a verbless fragment and never says it would fail. The reader learns only in the next sentence that this is the part that would not hold. The October second pass rated it understandable POOR."
+  },
+  {
+   "answer_words": "The scholar confirms: Aphrahat's rank unknown, Papa contested, covenant and office both attested.",
+   "source_words": "the Persian hierarchy's one claimed head, Papa, was contested by his own bishops",
+   "type": "other: unexplained name and terms",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.gravity.authority-ambiguity description. The answer never says who Papa was or what 'office' means, and it leaves 'Peshitta' unexplained too. An ordinary reader cannot follow it without the record. This adds to the October craft note on system talk and jargon."
+  }
+ ]
+}

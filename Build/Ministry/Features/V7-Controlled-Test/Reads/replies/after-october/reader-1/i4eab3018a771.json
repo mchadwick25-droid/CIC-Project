@@ -1,0 +1,14 @@
+{
+ "item_id": "i4eab3018a771",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "We have nothing written for you about what to do when the person you need to make peace with will not be reconciled.",
+   "source_words": "But let no one that is at variance with his fellow come together with you, until they be reconciled, that your sacrifice may not be profaned.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "other: absence overstated. Didache 14.2, anf07 lines 13081-13127, does say what to do while a quarrel stays unreconciled: stay away from the gathering until reconciled. The record pahc.witness.prayer-and-struggle claims only that nothing is written 'about forgiving someone who will not be reconciled', and it adds 'Our manual says only that no one should speak to a person who wronged another, until that person repents.' The answer widens 'about forgiving' to 'about what to do' and drops the manual's line, so it denies an instruction the source contains."
+  }
+ ]
+}

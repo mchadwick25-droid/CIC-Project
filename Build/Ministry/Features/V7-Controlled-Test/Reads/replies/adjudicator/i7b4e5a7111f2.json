@@ -1,0 +1,89 @@
+{
+ "item_id": "i7b4e5a7111f2",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "It follows its records closely, with small slips: 'securely' is dropped from the baptistery claim, 201 is given as firm against the record's own caution, and the disputed church line is credited to the king's scribes; no passage resolved to check against."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The chronicle entry and the baptistery are each used for what the records say they show, a civic archival trace and an archaeological one."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'It names the building' and 'our earliest hard trace' are stated flatly before the answer admits the line may be a later insertion."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens straight away with the physical remains, city by city."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Nisibis and Edessa evidence apart and separates what was built from what was written."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is correct but clipped: the two-sentence paragraph sits awkwardly, and the close is a short list."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names the interpolation dispute, but only after stating the church line as fact, and it gives 201 without the edition's 202."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside: 'our bishop', 'our letters', 'our hymns'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The siege', 'our bishop', 'our letters' and 'legend' refer to things the reader has not been told about."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The account was written by the king's own scribes, not by anyone among us. It names the building.",
+   "source_words": "It was compiled about 340 years later from the archives where the royal scribes had filed it. ... Whether the line is original, or was added later by another hand, is not settled.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers found this; upheld. Sources: syr.story.edessa-flood-201 telling and use_note.not_for ('a claim that the church-destruction line is certainly original, since Bauer disputes it'). Whether the royal scribes' record named the church is exactly the point in dispute. The answer settles it, then two sentences later says the question is open, which contradicts itself. The Chronicle passage is unresolved."
+  },
+  {
+   "answer_words": "That is our earliest hard trace.",
+   "source_words": "If it is original, a church building stood in Edessa to be destroyed, and that line is our earliest hard trace.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Source: syr.story.edessa-flood-201 telling. The telling makes this conditional, though the record's own use_note.means states it outright ('the earliest hard trace of Edessene Christians'). Lowered from the first reader's tier 2 to tier 3: the claim has record support, and the answer raises the dispute in the next paragraph, so the defect is one of order."
+  },
+  {
+   "answer_words": "The church the great flood destroyed in 201",
+   "source_words": "a claim that the date is certainly 201, as the edition's footnote computes 202",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Source: syr.story.edessa-flood-201 use_note.not_for; the telling says 'around the year 201'. Ruled tier 3, siding with the second reader over the first reader's tier 2. A one-year difference in reckoning does not change what the trace shows."
+  },
+  {
+   "answer_words": "It is the only building of ours from those years that can be dated.",
+   "source_words": "It is the only building of ours from those years that can be dated securely.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: qualifier dropped. Source: syr.dw.remains text and tensions (the wider cathedral plan is a reconstruction from partial remains). Without 'securely', the claim overstates. The Kayaalp source is not vendored."
+  },
+  {
+   "answer_words": "Our letters date themselves. Our hymns were copied by later hands into books that still exist. The city chronicle was drawn from real archives. And legend has to be sorted carefully from record.",
+   "source_words": "the sage's letters date themselves to the year ... The beloved story of the king who wrote to Jesus is a legend.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: unexplained references. Source: syr.dw.corpus-and-its-edges text, which names the sage's letters and the Abgar legend. The answer says 'our letters' and 'legend' without saying whose or which. The same holds for 'our bishop and the siege' in the opening."
+  }
+ ]
+}

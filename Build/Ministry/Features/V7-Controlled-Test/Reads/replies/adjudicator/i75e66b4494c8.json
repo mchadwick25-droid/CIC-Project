@@ -1,0 +1,113 @@
+{
+ "item_id": "i75e66b4494c8",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The raza/shrara account matches the term record almost word for word, but the Pearl hymn line is given as the author's own words with no speaker named and no resolved passage to check it against."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Pearl hymn is used with no setting at all (author, collection, purpose), though the use fits the method the record says it performs."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Specific type pairs and 'singing the text' are given as the world's practice, though the one cited record names none of them."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once (reading for information instead of for the raza) and ends on the visitor's experience of dullness."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem, whose hymns carry the theory and the pearl, is never named, so his voice blurs into 'we', though the record itself calls raza/shrara this world's way of reading."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The pearl image is vivid, but 'He held one pearl' has no subject and 'A whole chapter's worth of meaning' is awkward."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It does not take up the 'hidden power' synthesis the record marks as modern, and it invents no doubt; the plain_meaning's 'hidden truth' is the record's own wording."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's way of seeing: type answering type, and connections found rather than invented."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized to a reflective question and comes back directly to what the reader is missing."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Raza and shrara are glossed, but 'He', 'Type answers type', 'the font' and 'Golgotha' are left unexplained."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "He held one pearl and looked at it from one side, and it showed faces on every side.",
+   "source_words": "Ephrem's securely genuine hymns perform this method constantly (the Pearl hymns are a sustained example)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unattributed paraphrase; the pronoun has no antecedent. Ruled tier 3 (second reader) over tier 2 (first reader). syr.term.raza-shrara senses.evidential names the Pearl hymns as Ephrem's sustained example of the method, so the image fits the record's own account. The defect is that Ephrem is never named and the passage is unresolved (source_passages_unresolved), so the reader cannot tell who 'He' is."
+  },
+  {
+   "answer_words": "Later in that same hymn he says the pearl fills him in the place of books, and the reading of them, and the explanations of them.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers flag this at tier 2; upheld, with confidence set at 'fairly sure'. The sentence is a near-quotation given as the author's own words ('he says'). syr.source.ephrem-hymns-on-faith-pearl did not resolve, and the cited record holds nothing that confirms the line. Under the project's rule that every quotation is checked word for word against the vendored source, this cannot pass. 'That same hymn' also refers to a hymn the answer never introduced."
+  },
+  {
+   "answer_words": "We read Eden toward the cross, Adam toward Christ, the ark toward the church.",
+   "source_words": "the raza (symbol, mystery) in Scripture or creation is bound to the shrara (truth) it discloses, and carries its hidden power - so reading rightly is perceiving real connections, not inventing clever ones",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ruled tier 3 (first reader) over tier 2 (second reader). syr.term.raza-shrara names no particular type pairs. Its senses.evidential says both Ephrem and Aphrahat use the typological move, so typological pairs as the community's practice fit the record. The specific pairs are standard and plausible but have no support in this item's cited record or passages."
+  },
+  {
+   "answer_words": "Type answers type. The Jordan answers the font. Eden answers Golgotha.",
+   "source_words": "reading rightly is perceiving real connections, not inventing clever ones",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ruled tier 3 (first reader) over tier 2 (second reader), for the same reason as the pairs above: the method is in syr.term.raza-shrara senses.informational, but the specific correspondences are not. 'Type', 'the font' and 'Golgotha' are also left unexplained."
+  },
+  {
+   "answer_words": "You are reading for what it says plainly, and we read for what it carries beneath.",
+   "source_words": "Ephrem's securely genuine hymns perform this method constantly (the Pearl hymns are a sustained example); Aphrahat uses the same typological move more plainly. / not_for: a claim that Aphrahat's plainer typology equals Ephrem's theory",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Both readers flag this at tier 2; downgraded to tier 3. syr.term.raza-shrara senses.informational itself calls the raza/shrara pair 'the pair at the center of this world's way of reading', and senses.personal gives the answer's point ('the connections are already there, and the formed eye learns to see them') as what 'this world would answer'. So the communal 'we' is supported by the record. The answer does not equate Aphrahat with Ephrem, so the not_for is not breached. What remains is a blur: Ephrem's articulated theory and his pearl are given without naming him, which is scored under fidelity to the world."
+  },
+  {
+   "answer_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "source_words": "Ephrem's securely genuine hymns perform this method constantly (the Pearl hymns are a sustained example)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: vague and unsupported phrasing (first reader logged it as 'invented'). Nothing in syr.term.raza-shrara speaks of 'a whole chapter's worth', and it is unclear what is meant."
+  },
+  {
+   "answer_words": "It takes singing the text, not skimming it.",
+   "source_words": "Ephrem's securely genuine hymns perform this method constantly",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Both readers agree on tier 3; upheld. The cited record says the hymns perform the method, but not that the community read Scripture by singing it."
+  },
+  {
+   "answer_words": "We cannot give you that habit in a single answer.",
+   "source_words": "reading is closer to meeting than decoding",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: assistant-voice tell (first reader; upheld). 'In a single answer' is the system speaking about its own reply, not the world's voice (syr.term.raza-shrara senses.personal gives the register the answer should keep)."
+  }
+ ]
+}

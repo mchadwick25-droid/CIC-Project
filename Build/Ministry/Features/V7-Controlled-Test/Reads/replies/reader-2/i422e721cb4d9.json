@@ -1,0 +1,73 @@
+{
+ "item_id": "i422e721cb4d9",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The 1 Clement quotation matches both the record's modern rendering and the source, but the answer invents a position the world 'held', that each believer could accept only what his own conscience judged apostolic."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "1 Clement 42, Rome's argument for the order of ministers, is offered as proof that the rituals are apostolic, and the Didache, one community's manual, becomes 'our own'."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "The private-conscience sentence, found in no cited record, is a supposition presented as the world's teaching."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers the general question of claim versus proof early, but offers no evidence about the rituals the visitor asked about."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "It makes the Didache the whole world's manual, against the dating record's explicit caution, and attributes an invented principle to the world as a whole."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a candid, thoughtful speaker and keeps the source's own image of first-fruits."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It separates the claim from proof plainly and says outright that the Didache's dating is not settled."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly in the world's own voice, but the dating sentence ('dated by scholars... final form... layered with later material') is outside scholarly description."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and reasonably sized for a substantive question, though the long quotation slows it."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The Didache' is never explicitly tied to 'our teaching manual', and 'the Two Ways' goes unexplained."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Each believer, we held, had the right to weigh that chain for himself and accept only what his own conscience judged to be apostolic.",
+   "source_words": "The claim is ours, made with full confidence. Whether it holds up - when a text like our manual was actually written, and by whom - is a real, open question",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.witness.apostolic-practice, text. The answer otherwise follows this record almost word for word, and inserts the sentence between these two record sentences; no cited record, position or passage contains it. It projects a modern principle of private judgment onto the world. The cited 1 Clement XLII (anf01 lines 1845-1852) runs the other way, toward ministers appointed by apostolic order, which it says 'were made in an orderly way, according to the will of God.'"
+  },
+  {
+   "answer_words": "Our own teaching manual carried the apostles' name right in its title.",
+   "source_words": "it reads as one community's own manual, with no evidence Rome or Asia Minor knew or used it, and must never be generalized to network-wide catechetical practice",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.didache-dating, concedes, and use_note.not_for ('the Didache as practice across the whole network'). In the world-wide 'our', the Didache becomes the whole network's manual, and the next sentence, 'The church at Rome wrote to Corinth', implies Rome shared it. The wording comes from pahc.witness.apostolic-practice's text, which carries the same generalization."
+  },
+  {
+   "answer_words": "One of us traced it as a straight line - Christ sent the apostles, the apostles appointed others after them, and so it continued.",
+   "source_words": "Chapter XLII.—The order of ministers in the Church. ... to be bishops and deacons of those who should afterwards believe.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "1 Clement XLII (anf01 lines 1845-1852). The passage traces the sending and appointing of ministers, part of Rome's case for the standing of the Corinthian elders. The answer offers it, with 'it' meaning 'what we do', as evidence that the rituals the visitor asked about are apostolic. Clement does tie ministry to ordered worship and the record frames it this way, so the stretch is moderate."
+  }
+ ]
+}

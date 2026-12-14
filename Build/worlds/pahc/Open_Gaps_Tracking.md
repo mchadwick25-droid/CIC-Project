@@ -941,3 +941,21 @@ The review of the tree's narrator rewrites (`Build/Ministry/Features/Church-Fami
 - `pahc.story.ignatius-guarded-journey` telling: "he pressed the point hard because that unity was still being argued over" and "He believed his coming death gave his words unusual weight." Both give motive and belief as fact; boundary-drawing is Inferential-Thin beyond his addressees, and authority-consolidation is Contested. Tree text: "he pressed the point hard, which suggests that unity was still being argued over", with the belief sentence cut.
 
 Status: OPEN. Owner: this world's record owner (the fix goes in `records/pahc/` and the world rebuild).
+
+### OG-52. Record faults found in the V9 reading, 2026-12-14.
+
+The V9 reading of the V7 controlled test (`Build/Ministry/Features/V7-Controlled-Test/Reads/`, Decision report "Faults in the records") found faults in pahc records that answers in both arms repeated. Upheld by the third reader, or found by both readers on their own:
+- `pahc.story.first-clement-corinthian-dispute` ("unrequested letter") and `pahc.witness.our-own-failures` ("from outside"): the vendored 1 Clement 1 has Rome answering "the points respecting which you consulted us". The third reader notes the Greek can also read "the matters in dispute among you"; mark the reading as debated rather than settled either way.
+- `pahc.term.prophetes`: "overseer and elder" taking the prophet's place; Didache 15:1 names bishops and deacons, "together with" the prophets.
+- `pahc.witness.outsider-view`: "common yet harmless" given as Pliny's own judgment in its text and as the informants' claim in its positions.
+- `pahc.limit.material-remains`: "went looking for us" (Trajan's reply says Christians are not to be sought out); the worship account placed after the torture (it came from former Christians); "the only outside description" (Lucian's Peregrinus is another).
+- `pahc.witness.scripture-and-testimony`: cites 1 Clement 42 for apostolic writings and spoken testimony standing level; the chapter is about appointing bishops and deacons.
+- `pahc.witness.jesus-as-god`: "no voice explained" how Jesus and the Father are both God, against Justin, First Apology 46 and 65; and widens Ignatius's "our God" to the whole world.
+- Ministrae: `pahc.limit.womens-own-words` (a title two women carried), `pahc.term.ministrae` (not the community's own) and `pahc.witness.outsider-view` (cannot say) disagree.
+- Rival eucharist: `pahc.gravity.boundary-drawing` and `pahc.story.one-eucharist-under-bishop` speak of one; `pahc.force.boundary-drawing` says Ignatius never claims one.
+- `pahc.witness.what-we-never-settled`: names the elders-only council "presbyterion", where Ignatius, Ephesians 4 uses it for the council that sits with the bishop; states the single-bishop pattern plainly where the authority and episkopos records rate it Contested.
+- `pahc.witness.how-we-know`: says no one in this world claims an eyewitness; Papias does.
+
+To check against the source before any fix (one reader, or a reader's memory): `pahc.witness.what-we-never-settled` on the enslaved leaving no words (Hermas, Vision 1.1); `pahc.witness.god-and-argument`'s "two things" (Marcion, the Easter date); `pahc.witness.outside-our-community` ("born before Christ or not", Justin's "barbarians", Didache 6:1 placed after baptism); `pahc.witness.prayer-and-struggle`'s "says only" (Didache 14.2, 15.3); `pahc.witness.apostolic-practice` and `pahc.witness.marriage-and-wealth` generalizing one community's manual or practice; `pahc.witness.who-was-jesus` giving the editor's bracketed "[truly]" as Ignatius's words; Justin 67 "explained" for "exhorts"; the Didache date credited to Niederwimmer; the catacomb line; and "no grave can be shown" against the Vatican aedicula (c. 160-170).
+
+Status: OPEN. Owner: this world's record owner (the fix goes in `records/pahc/` and the world rebuild).

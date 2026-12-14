@@ -1,0 +1,81 @@
+{
+ "item_id": "i27b2cea1ccd7",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The claims about raza and shrara, the typologies, the pearl, the madrashe and the later accounts of the covenant daughters all match the cited records, and nothing is misquoted."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The choirs story is kept as later accounts and the doctrinal witness on reading is used as it is meant, as the world's answer to a modern frame."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It presents the raza/shrara theory as the way everyone read, without marking it as Ephrem's own method, which is how the term record frames it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It names what the modern reader is missing at once, then gives three clear points."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem's particular symbolic theory, together with a sweeping 'we never did' about private reading, is made to stand for the whole community."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It sounds like a person talking, with the world's own images: the pearl, the refrain, the woven Gospel."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The choirs are marked plainly as later accounts, and nothing settled is hedged away."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's practice of sung, communal, symbolic reading."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is direct, and its length suits an open question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Raza, shrara and madrashe are glossed, but 'the daughters of the covenant' and 'the covenant's practice' are not explained."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "You are reading for information, and we read for hidden truth. That is the first difference, and it is everything. A raza is a symbol in Scripture or in creation that is bound to the truth - the shrara - it shows.",
+   "source_words": "A raza is a symbol in Scripture or creation bound to the truth (shrara) it discloses, the pair at the center of Ephrem's method of reading. / not_for: a claim that Aphrahat's plainer typology equals Ephrem's theory",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara use_note.means and not_for, and the evidential sense ('Ephrem's securely genuine hymns perform this method... Aphrahat uses the same typological move more plainly'). The answer never names Ephrem and presents the raza/shrara pair as 'we'. The voice of syr.dw.reading softens this, but the term record limits the theory to Ephrem."
+  },
+  {
+   "answer_words": "Our people did not read Genesis silently at home the way you do.",
+   "source_words": "Scripture was supreme and everywhere: sung, quoted, woven into every argument. But it always reached us through others",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading speaks of reception through others, not of whether anyone read privately. No cited record addresses private or silent reading, and 'the way you do' assumes a habit the visitor never mentioned."
+  },
+  {
+   "answer_words": "You are trying to read it the way we never did, by yourself and for facts.",
+   "source_words": "it was received through worship, harmony, and teachers - never as a bare book alone",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.reading positions[2] supports 'never as a bare book alone', meaning Scripture was never cut off from the church. It does not support 'never... by yourself', which is a broader claim about how individuals read."
+  },
+  {
+   "answer_words": "What feels dull on a page was alive in a voice, with a melody you kept all week.",
+   "source_words": "this world taught its deepest convictions as songs you could keep - the refrain does the remembering for you.",
+   "type": "invented",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.term.madrasha senses.personal. The 'all week' detail is an added specific that no cited record carries."
+  }
+ ]
+}

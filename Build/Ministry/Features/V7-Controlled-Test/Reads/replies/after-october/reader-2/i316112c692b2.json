@@ -1,0 +1,33 @@
+{
+ "item_id": "i316112c692b2",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "Our native tongue for Jesus was hymn and symbol, not formula.",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XVII.2 (npnf213 lines 27096-27412). The world's other main witness confesses Jesus in a prose argument written as a reply in a dispute, not in hymn or symbol, and 'Light of light' reads like a formula. The record's tension says 'Aphrahat especially argues by naming'. Making 'hymn and symbol' the world's one native tongue puts Ephrem's register over the whole world, and the answer has already cut the Aphrahat confession that would show otherwise.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "In baptism's second birth, our teachers said, the believer received the Holy Spirit.",
+   "source_words": "VI (the second birth and the receiving of the Spirit)",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.was-jesus-god sources[4]: the only locus for this point is Aphrahat, Demonstration VI. 'Our teachers' makes one author plural. The trimmed passage (npnf213 lines 25634-26374) does not reach the second-birth section, so the wording cannot be checked against it.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "The poet sang of the Only-Begotten who was with Deity and came to dwell among us.",
+   "source_words": "On Our Lord (the Only-Begotten from Deity)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "other: wrong genre. The cited locus is Ephrem's homily On Our Lord (syr.source.ephrem-three-homilies), which is generally taken as a prose sermon, not a hymn. The record says the poet 'confesses'; the answer changes this to 'sang' to fit its opening line, 'We sang him more than we defined him'. The passage did not resolve in the vendored text, so this cannot be checked here.",
+   "after_october_review": true
+  }
+ ]
+}

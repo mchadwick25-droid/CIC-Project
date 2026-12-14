@@ -1,0 +1,89 @@
+{
+ "item_id": "if0ac0d74f97c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The names (Socrates, Abraham) and the Didache 16:2 wording match, but two small additions go past the text: 'born before Christ or not' and 'even after baptism'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin 46 answers a charge about people born before Christ, and the Two Ways is moral teaching for those preparing for baptism; the answer uses both as answers about outsiders' eternal fate, which is a little loose for both."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The record says that reading the Two Ways as a choice kept open after baptism is its own interpretation, but the answer states it as plain fact."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens by giving both of the world's answers about outsiders and ends by saying plainly what the record does not settle."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Justin's view and one community's catechesis are kept apart, and the tension between them is shown, not smoothed over."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images of the two roads and the sharp edge."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the two answers are not reconciled and that the Two Ways' reach is unknown, though it may slightly understate the witness of Barnabas."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we', holding both texts as its own."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The length fits a hard question, and the answer is direct."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The Didache' and 'the Two Ways teaching' are named without saying what they are."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "was, in a real sense, already a Christian, born before Christ or not.",
+   "source_words": "lest some should ... cry out against us as though all men who were born before Him were irresponsible ... So that even they who lived before Christ, and lived without reason, were wicked",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706): the argument covers people born before Christ. 'Or not' stretches it to people born after Christ who never heard of him. The record pahc.witness.outside-our-community has the same wording in its text field, but its positions field says only 'born before Christ'."
+  },
+  {
+   "answer_words": "The Didache warns the reader not to be led astray from this way even after baptism",
+   "source_words": "Chapter 6 begins by warning the reader not to be led astray from this way. (record); locus '6:1 (not to be led astray from this way); 7:1 (baptism after the teaching)'",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance description and locus. The 6:1 warning closes the teaching given before baptism (ch. 7: 'Having first said all these things, baptize'). Neither the text nor the record says 'even after baptism'."
+  },
+  {
+   "answer_words": "The Two Ways teaching put the choice before every person and kept it open afterward.",
+   "source_words": "This record reads that as a continuing choice and not a nature settled once at baptism. That contrast is the record's own reading.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance description. The record marks this as its own interpretation, but the answer states it as what the teaching did. 'Every person' also widens a teaching that was addressed to those preparing for baptism."
+  },
+  {
+   "answer_words": "Justin's reach is wide; the Two Ways teaching is a sharp edge.",
+   "source_words": "Having first said all these things, baptize ... (Didache 7:1); lexicon: 'it is a moral teaching method, not a cosmology'",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The Didache's Two Ways (chapters 1-6) is moral instruction for those preparing for baptism. It does not rule on the eternal fate of outsiders, so setting it against Justin as a rival verdict on outsiders shifts what it is about. The record frames it this way too."
+  },
+  {
+   "answer_words": "We do not know how far that teaching reached beyond that one community.",
+   "source_words": "Barnabas 18 to 20 gives the same pattern as light and darkness. A separate Latin witness shows it too. So the pattern was known more widely than the Didache's own version.",
+   "type": "other: understates what the cited record shows about the schema's spread",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance description; Barnabas XVIII (anf01 lines 13135-13286): 'There are two ways of doctrine and authority, the one of light, and the other of darkness.' What remains uncertain is how widely it was used for catechesis, not whether it reached beyond one community."
+  }
+ ]
+}

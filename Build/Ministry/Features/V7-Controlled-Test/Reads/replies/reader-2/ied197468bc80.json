@@ -1,0 +1,113 @@
+{
+ "item_id": "ied197468bc80",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The quoted rendering of the anti-Montanist passage is altered so that 'they' who were expelled reads as the faithful, and the rivals are said to be present 'the whole time' of a 70-200 window they entered only part-way through."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "1 Clement is framed as Rome correcting 'a church that clearly thought otherwise', when the letter answers points Corinth consulted Rome on and blames 'a few rash and self-confident persons'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Rome had to write at all shows the process was not settled' and 'even the wording ... is not secure' are inferences the cited sources do not support."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers early and directly that no single authority settled disputes, and it gives the evidence for each mode: letters, one man's letters, and gatherings."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Ignatius is kept as one voice, the anonymous anti-Montanist writer is marked hostile, and the bishop-versus-elders split is kept open."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Mostly natural, but the second paragraph announces content it never gives, and the block quotation sits stiffly."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Strong on what the record cannot show, but it adds an uncertainty about the wording of the succession claim that no cited source raises."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member who knows the letters and the quarrels from inside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Long, with a broken paragraph that makes it read less directly than the question needs."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Most terms are explained in plain words, but 'eucharist' is used without explanation."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "It is one side's account of how succession should work, written to correct a church that clearly thought otherwise.",
+   "source_words": "we have been somewhat tardy in turning our attention to the points respecting which you consulted us; ... and especially to that shameful and detestable sedition ... which a few rash and self-confident persons have kindled",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 1 (anf01 lines 514-553). The letter answers a consultation and blames a few persons, not the Corinthian church as a whole."
+  },
+  {
+   "answer_words": "The very fact that Rome had to write at all shows the process was not settled.",
+   "source_words": "the points respecting which you consulted us; [Note the fact that the Corinthians asked this of their brethren",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 1 (anf01 lines 514-553). Rome wrote in reply to being consulted. The reading note pahc.story.first-clement-corinthian-dispute (modern_contrast: 'an unrequested letter') is contradicted by the same passage."
+  },
+  {
+   "answer_words": "Here is what that letter says about how authority was supposed to pass on. That is advocacy, not proof.",
+   "source_words": "they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+   "type": "other: announced content missing",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "1 Clement 42 (anf01 lines 1840-1870). The answer promises what the letter says about succession and never gives it, so 'That is advocacy' refers to nothing."
+  },
+  {
+   "answer_words": "So even the wording of this earliest succession-claim is not secure.",
+   "source_words": "Contested on the exact date (traditional c. 96 CE, Welborn's broadened range 80-140 CE",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.first-clement-corinthian-dispute divergence_note. The cited records contest the date and the attribution, not the wording. No cited source says the succession wording is insecure."
+  },
+  {
+   "answer_words": "Because of that, they were thrown out of the Church and shut out of communion.",
+   "source_words": "Because of that, those who had been led astray were thrown out of the Church and shut out of communion.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.quote.asia-rejected-new-prophecy modern_rendering. The answer puts this in quotation marks but drops 'those who had been led astray'. In the answer's wording, 'they' points back to 'the faithful', so the people expelled seem to be those who rejected the teaching."
+  },
+  {
+   "answer_words": "Marcion, the followers of Valentinus, and the New Prophecy were live, contemporary neighbors the whole time.",
+   "source_words": "live, contemporary, geographically overlapping presences alongside this world's own communities within this world's own 70-200 CE window ... Contested on precise founding/break dates for each.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.contested.rivals-undefeated claim and divergence_note. 'Within' the window does not mean 'the whole time'. None of these movements is present from 70."
+  },
+  {
+   "answer_words": "whether anyone actually refused a rival's table the way Ignatius told them to",
+   "source_words": "They abstain from the Eucharist and from prayer, because they confess not the Eucharist to be the flesh of our Saviour Jesus Christ ... He does not say they held a rival eucharist.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.boundary-drawing description (Smyrnaeans 7). The reading notes pahc.gravity.boundary-drawing (manifestation: 'refusing a rival teacher's separate eucharist') and pahc.story.one-eucharist-under-bishop contradict the force record, and the answer follows the unsupported version. The Ignatius passages did not resolve."
+  },
+  {
+   "answer_words": "He tied refusal of their teaching directly to keeping one eucharist under the bishop.",
+   "source_words": "The thanksgiving: the meal of bread and cup over which thanks is given.",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Lexicon pahc.term.eucharistia plain_meaning. The answer uses 'eucharist' twice and never gives the plain meaning first."
+  }
+ ]
+}

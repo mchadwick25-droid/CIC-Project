@@ -9,6 +9,8 @@ The reassessment that led here: https://claude.ai/artifact/EuKJQj3kEgvS2kDLkQvjC
 | [Test_Plan.md](Test_Plan.md) | A (the saved answers of fleet graded run 1), B and its definition, the questions, human review, the paid run and its cap, logging |
 | [Rubric.md](Rubric.md) | The ten dimensions, the error log, and how the readers work |
 | [Specs/](Specs/README.md) | One spec per chunk, in dependency order |
+| [Decision_Report.md](Decision_Report.md) | V10: the answers to Mark's eight questions, from the V9 reading |
+| [Reads/](Reads/README.md) | The V9 reader replies and score tables, filed after scoring |
 
 **Worlds:** alx, pahc and syr. Mark chose pahc as the third world.
 

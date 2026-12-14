@@ -1,0 +1,73 @@
+{
+ "item_id": "ibb6dba4f7e0f",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The answer quotes nothing, and its claims follow the alx.dw.apostolic record, though the Origen passage behind that record was not located and cannot be checked here."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A Gregory-style formation relationship is brought in as 'how the receiving worked', though the story record limits it to one gifted pupil at Caesarea."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'That shows how the receiving worked ... through souls formed' does not follow from the evidence just listed (memory, communion, agreement with the writings)."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers directly: the evidence is unbroken memory, agreement among churches and the rule of faith matching the apostolic writings, and it admits the documentary gap."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One pupil's experience of formation is made into the world's general way of passing on its rites."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Phrases such as 'the tradition's general, unobjected practice' and the repeated list of proofs make it stiff."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The gap between the apostles and the first witnesses is stated plainly and kept open."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It is mostly an inside voice, but 'the tradition's general, unobjected practice' describes the world from outside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The last paragraph repeats the coherence list already given in the second."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Rule of faith', 'the apostles' deposit', 'in communion with' and 'unobjected' are used without explanation."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "That shows how the receiving worked: not only through rites kept, but through souls formed, step by step, in a relationship that passed understanding on.",
+   "source_words": "This is one gifted pupil's experience at Caesarea after the Alexandrian rupture - not the ordinary Alexandrian catechumen's, and a telling must not relocate it to Alexandria.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.story.gregory-formation, absent_detail. The not_for also excludes 'treating it as the ordinary Alexandrian catechumen's experience'. Gregory's account concerns a philosophical curriculum, not how rites were handed down, and the evidence listed just before it does not show this."
+  },
+  {
+   "answer_words": "were the tradition's general, unobjected practice",
+   "source_words": "Baptism, the bread and cup - the eucharistia, the thanksgiving - the scriptures read aloud were the tradition's general, unobjected practice.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft. The text of alx.dw.apostolic is copied word for word, including its outside, scholarly phrasing ('the tradition's', 'unobjected'), which breaks the member's voice and is hard for a general reader."
+  },
+  {
+   "answer_words": "The proof we offered was coherence - with the other churches, with the apostolic writings, and with our own unbroken memory",
+   "source_words": "Our practice ran unbroken as far back as our own memory reached. We agreed with the other churches we were in communion with. And our rule of faith matched the apostolic writings we read.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: repetition. This restates the second paragraph's list. The record's one named witness (Origen's succession statement) is dropped, so a question about evidence gets no named source."
+  }
+ ]
+}

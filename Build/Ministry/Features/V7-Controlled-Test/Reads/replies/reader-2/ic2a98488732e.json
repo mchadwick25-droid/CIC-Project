@@ -1,0 +1,81 @@
+{
+ "item_id": "ic2a98488732e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nearly everything matches the cited records, but the description of Aphrahat's letters ('dated to the year, addressed sometimes to one person and sometimes to many') is not in any cited record or passage."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Aphrahat's synodal letter, Ephrem's madrashe and the refusal of communion are each used as the records place them."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims no standing court, names no office for Aphrahat, and says outright what the evidence does not show."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Both halves of the question, who decided and what evidence shows it, are answered directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Bishops, synods, teachers and the covenant are kept as distinct paths, and the unresolved ranking among them is shown."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member speaking, with the world's own images of the sung madrashe and the held line."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid that the outcome was unsettled, but it states Papa's contested primacy and the twenty-year vacancy as plain fact, when the record says the hierarchy's early shape is known only through later tradition."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It is spoken throughout from inside the community's memory and practice."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized to a two-part historical question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Madrashe is explained, but 'the covenant's own members' is used with no gloss for a general reader."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "The Persian bishops fought over their own chief's claim to first place. The persecution left the chief seat empty for twenty years.",
+   "source_words": "whether the sage himself held office is unknown, and the Persian hierarchy's early shape is knowable only through later tradition - both stay open",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.decides tensions (and 'thinly: the record is teaching texts and later chronicle, not minutes'). The Persian-sees source (syr.source.gedsh) is not vendored. The answer flags the Nicaea attendance as 'our tradition remembers', but these two claims get no such flag."
+  },
+  {
+   "answer_words": "letters answering error, dated to the year, addressed sometimes to one person and sometimes to many",
+   "source_words": "There were synods: the sage himself drafted a letter in the name of assembled bishops and clergy.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "None of the cited records (syr.dw.authority-lived, syr.dw.decides, syr.dw.one-church, syr.term.madrasha) or passages says the Demonstrations are dated to the year or addressed to one or to many. It is likely true of Aphrahat, but uncited here."
+  },
+  {
+   "answer_words": "And only at the very end of our years did a synod under royal protection give the Persian church a settled order.",
+   "source_words": "When Isdigerdes—for that was the king’s name—heard these words, he determined to dismiss Maruthas",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The cited Socrates HE VII.8 passage (npnf202 19126-19205) tells of Maruthas's mission and the magi. The quoted part has no synod, though the passage is trimmed. The claim rests on the project record's gloss ('the synod's door opened at the close')."
+  },
+  {
+   "answer_words": "the covenant's own members whose vow carried weight of its own",
+   "source_words": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Accessibility: 'the covenant' (qyama) is used with no explanation, though the lexicon flag rates it a high distortion risk (false friend: monk/nun, legal contract)."
+  }
+ ]
+}

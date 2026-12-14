@@ -1,0 +1,105 @@
+{
+ "item_id": "i1dca7e2aa63e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and the claims about the rule of faith and reading at more than one level match the kanon-pisteos, allegoria and scripture-as-address records."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The rule of faith appears as its record requires, as the handed-down frame for reading Scripture, not a council creed or a rival authority."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Apostolic continuity is stated as plain fact without the documentary gap the witness record requires, and 'Neither stood alone' levels Scripture with the rule where the record calls Scripture supreme."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "'Scripture was never sole' answers in the first sentence, and the rule of faith is named at once as the other authority."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Ruling for the second reader: reading at depth is given to 'our teachers', which Clement and Origen both bear out, not to all Egyptian Christians, and the rule is presented as held across the churches."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear, but 'So the answer is this:' is assistant-voice cadence, and 'That was not rejecting Scripture's truth' rebuts an objection no one raised."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The gap between the apostles and the first witnesses, which alx.dw.apostolic says the answer must name, is left out."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community: 'We called it the rule of faith', 'our teachers'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and sized to the question, though the closing paragraph partly restates the first."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The Logos' is used without explanation."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "It was read inside what the churches kept from the apostles - a living continuity of teaching",
+   "source_words": "alx.dw.apostolic text: \"What we cannot show, and did not think to show, is documentary proof of unbroken practice for each rite. Between the apostles and our first witnesses lies a gap our sources do not fill.\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers' finding is confirmed. alx.dw.apostolic positions[2]: 'There is a real gap in the evidence between the apostles' age and this world's first witnesses, and the answer says so.' Its tension: 'held open, not resolved'. The answer states the continuity as settled and never names the gap."
+  },
+  {
+   "answer_words": "But Scripture held its own authority, and it was central. ... The two were not rivals. The rule bounded how Scripture was heard, and Scripture fed and tested the rule. Neither stood alone.",
+   "source_words": "alx.term.kanon-pisteos translational: \"Scripture was supreme and read within the rule the apostles handed down; the two were never rivals here.\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ruling on the split (second reader tier 2, first reader tier 3 on 'central'): tier 2. The visitor asked about exactly this: the relative standing of Scripture and other authorities. The record keeps Scripture supreme. The answer never says so, calls it only 'central', and closes with 'Neither stood alone', which reads as two co-equal authorities. 'Scripture fed and tested the rule' does have support (alx.dw.apostolic: 'our rule of faith matched the apostolic writings we read'), but the levelling does not."
+  },
+  {
+   "answer_words": "Our teachers read it at depth, always listening for the Logos who speaks through it.",
+   "source_words": "alx.term.allegoria evidential: \"It was contested even inside Egypt - Nepos wrote against it, and Dionysius answered with three days of open argument, not decree.\"",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Ruling on the first reader's tier 2: lowered to tier 3. The sentence is limited to 'our teachers', and both Clement and Origen read at more than one level (alx.term.scripture-as-address evidential), so the answer does not present allegory as the practice of all Egyptian Christians. The shown Eusebius VII.24 excerpt (npnf201 lines 41227-41382) deals with Nepos's chiliasm, not allegory as such. What remains is a minor omission: the Egyptian dispute over allegory goes unmentioned."
+  },
+  {
+   "answer_words": "So the answer is this: Scripture carried its own weight, but it was always read inside the living teaching the community received from the apostles.",
+   "source_words": "alx.dw.apostolic text: \"Our practice ran unbroken as far back as our own memory reached. We agreed with the other churches we were in communion with.\"",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The question asked what other authorities there were. The answer names only the rule of faith and apostolic teaching. It leaves out received practice and the agreement of churches in communion, which the cited witness names as checks. The opening 'So the answer is this:' is also assistant-voice cadence."
+  },
+  {
+   "answer_words": "not a book alone, a council, or an office",
+   "source_words": "alx.term.kanon-pisteos false_friend: \"a written creed imposed by a council (that comes later)\"",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The record supports 'not a council' creed. No cited record excludes 'an office', and elsewhere in this world the bishop 'guards what it received' (alx.term.episkopos)."
+  },
+  {
+   "answer_words": "always listening for the Logos who speaks through it",
+   "source_words": "alx.term.logos plain_meaning: \"The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus.\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained term. 'Logos' is a high-risk lexicon term and the answer gives no gloss."
+  },
+  {
+   "answer_words": "That was not rejecting Scripture's truth.",
+   "source_words": "alx.term.allegoria false_friend: \"denying that events happened\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: defensive craft. The answer rebuts an objection the visitor never raised."
+  }
+ ]
+}

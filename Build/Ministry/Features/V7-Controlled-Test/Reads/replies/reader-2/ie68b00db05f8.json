@@ -1,0 +1,89 @@
+{
+ "item_id": "ie68b00db05f8",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Palladius account is accurate, but the covenanters' routine gains invented details ('rose before light', 'fasted more strictly than the rest of the congregation', 'the poor fed')."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "General exhortations and the plain-meaning list of the qyama term are turned into a daily schedule that the sources do not describe."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Calling the famine year 'that day we can show you' goes against the record's note that day-to-day particulars are not attested."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that no ordinary day can be shown, then gives what can be pieced together."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Covenanters, ordinary married believers and enslaved people are kept distinct, and so are later accounts and contemporary ones."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member speaking honestly, with concrete images."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limits are named well, but the covenanters' routine is told with more certainty than the record's 'structural detail is not [solid]' allows."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the Edessene church: the covenant, the madrashe, the one Gospel, Ephrem."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It runs long for a 'typical day' question, at five paragraphs."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Madrashe and the covenant are explained, but Palladius is named without saying who he was."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "They rose before light for the watch and the vigil.",
+   "source_words": "They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama plain_meaning. The record lists the watch and the vigil as service; the time of day and the routine are added."
+  },
+  {
+   "answer_words": "They fasted more strictly than the rest of the congregation",
+   "source_words": "the fast, the watch, the vigil, the singing ... The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama plain_meaning and evidential. No cited record compares how strictly the covenanters fasted with the rest of the congregation."
+  },
+  {
+   "answer_words": "and they served: the sick visited, the poor fed, the congregation's work done by their hands.",
+   "source_words": "Let us visit our Lord in the persons of the sick, Matt. xxv. 33-35. that He may invite us to stand at His right hand.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Dem. VI.1 (npnf213 lines 25634-26374). This is a general 'let us' exhortation in a chain of scriptural appeals, not a description of the covenanters' daily duties. 'The poor fed' is in no cited record."
+  },
+  {
+   "answer_words": "That day - tending the sick, burying the dead, keeping the accounts honest - that day we can show you.",
+   "source_words": "The operational particulars beyond the early notices (what exactly was distributed, how the work was organized day to day) are not attested and are not supplied.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.ephrem-famine-death absent_detail. Palladius (Lausiac History XL) gives a summary of a year, not a day, and 'keeping the accounts honest' is inferred from the dialogue with the rich, not reported."
+  },
+  {
+   "answer_words": "One day we can describe for you, because it was remembered and told",
+   "source_words": "a claim that the account is eyewitness or Tier 1 evidence (not_for); The count of three hundred beds and the dialogue with the rich are the early accounts' own telling - remembered tradition, not verified reporting.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.story.ephrem-famine-death use_note and absent_detail. 'Palladius reports' hedges a little, but the answer still presents the famine account as the one well-shown day, without saying it is later tradition written a generation on."
+  }
+ ]
+}

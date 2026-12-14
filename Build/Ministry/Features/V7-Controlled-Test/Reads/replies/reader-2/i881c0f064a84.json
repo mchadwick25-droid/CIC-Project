@@ -1,0 +1,97 @@
+{
+ "item_id": "i881c0f064a84",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most claims track the cited records, but the bee image, the Clement 'guardian' gloss and 'truth as one' appear in no cited record or passage, so they rest on nothing the answer cites."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The records are used in their own sense: allegoria as Origen-centred and contested, the Origen-Demetrius rupture as an internal wound, and the community channels as needing no literacy."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It has mild overreach: Clement is said to see learning as preparing the soul for faith, which the cited Stromateis V passage frames as mutual ('neither is knowledge without faith, nor faith without knowledge') and which the learning-formation record denies is 'preparation'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The opening paragraph states the purpose of reading directly: Scripture as the Logos addressing the soul now, and reading as a way of being changed."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the school's depth-reading distinct from the whole assembly's hearing, ties allegory to Origen, and notes it was contested in Egypt."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The voice is thoughtful, but two images are introduced with no antecedent ('That image', 'By guardian he meant'), and the both-poles point is restated several times."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states the thinness of the community-side evidence plainly, but it speaks of 'the school' as a lasting institution without noting that a formal school is disputed."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions about the Logos, God as teacher, and the assembly."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The question is broad, but at about 750 words with repeated points the answer is longer than it needs to be."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Logos' is used from the first sentence without explanation, and phrases like 'the episcopal and doctrinal channel' will lose an ordinary reader."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "That image - the bee gathering from many flowers - meant wide reading made one's own and planted in those who listened.",
+   "source_words": "He points out that the word that is sown is hidden in the soul of the learner, as in the earth, and this is spiritual planting.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "other: unsupported by any cited record and introduced as 'That image' with no antecedent. No cited record or source passage mentions a bee; the Stromateis I.1 passage (anf02 lines 27261-27665, trimmed) has only the sowing and planting image."
+  },
+  {
+   "answer_words": "Clement had already set the template. By 'guardian' he meant the household attendant who walked a child to school and kept him in line - not a teacher, but the one who got the child safely to the teacher.",
+   "source_words": "Scripture was heard as the Logos speaking now through the text to a soul formed to hear, not only a record of what God once said.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "No cited record or passage for this item mentions Clement's Paedagogus, a 'guardian', or the household attendant. The term is introduced with no antecedent. The scripture-as-address and learning-formation records cite Stromateis I and V only."
+  },
+  {
+   "answer_words": "He saw truth as one. So learning, rightly used, prepared the soul for faith.",
+   "source_words": "Now neither is knowledge without faith, nor faith without knowledge.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromateis V.1 (anf02 lines 40876-44869) holds faith and knowledge together and does not treat learning as preparation for faith. The alx.gravity.learning-formation description says learning is 'the very path of the soul's transformation, not preparation for it', and the answer itself says this later. 'Truth as one' is in no cited record."
+  },
+  {
+   "answer_words": "The school never disappeared. But its way of forming souls was no longer as central as it had been.",
+   "source_words": "What is well attested is the teachers and students - whether it was a formal school is disputed.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon flag alx.term.catechetical-school (false friend: 'a settled historical institution'). The alx.gravity.learning-formation manifestation says the teacher line 'rests on Eusebius and is contested'. The answer treats 'the school' throughout as a settled, continuing institution."
+  },
+  {
+   "answer_words": "We read Scripture as the Logos speaking - God's own Word addressing the soul through the text, here and now.",
+   "source_words": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: unexplained term. 'Logos' is used repeatedly with only the partial gloss 'God's own Word'; it is never explained as the person who became flesh in Jesus (alx.term.logos plain_meaning)."
+  },
+  {
+   "answer_words": "The world held a real tension here: depth for the few, breadth for the whole community. Both poles were real. Neither was given up.",
+   "source_words": "The poles are separated by population. Both are real. Neither is given up.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: repetition and outside-the-world register. The answer copies the gravity record's analytic wording ('poles', 'The world held a real tension'), which steps outside the first-person voice. It then repeats the same point at the close ('Both were real')."
+  }
+ ]
+}

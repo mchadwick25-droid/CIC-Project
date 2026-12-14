@@ -1,0 +1,97 @@
+{
+ "item_id": "i04a2d7c5b364",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The readers split 1 and 2, and I side with the first: the in-window facts match syr.core.syriac (410 synod, harmony in worship, covenant older than desert monasticism), but the named modern churches and 'nearly seventeen centuries' match no cited source."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "syr.dw.one-church is marked not for 'an answer to which modern church continues this one', yet the answer names modern churches and confirms that they continue something."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'They honor our memory' and 'yes, they do' carry something forward are stated as the voice's own knowledge, though no cited record supports them, even if they are broadly true."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The readers split 2 and 1, and I side with the second: 'We cannot trace that line' opens indirectly, and the plain 'no' to 'exact tradition' comes only in the last paragraph."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the world's own practices (harmony, covenant, teaching hymns) distinct from later developments and names the Persian synod correctly."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a calm person speaking and closes well with 'a question for the living, not for us'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The readers split 1 and 2, and I side with the second: the facts it asserts about the present are not in real doubt, and it declines the contested question of which church holds the inheritance most truly; the self-contradiction is a matter of frame, scored under contextual integrity."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The readers split 2 and 1, and I side with the second: a voice that closes in 410 names Assyrian, Chaldean and Syrian Orthodox churches and twice speaks of 'our own window', which is outside, project-frame description."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The readers split 2 and 1, and I side with the second: three short paragraphs is a fair size, but the direct answer is held back to the end, which makes it a little indirect."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The readers split 2 and 1, and I side with the second: the 'one woven Gospel' explains the harmony, but 'the covenant order' is never explained, so a reader cannot tell what is being compared with desert monasticism."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The Syriac-speaking churches that carry our name forward - the churches of the East, the churches called Assyrian or Chaldean or Syrian Orthodox - are real, and they honor our memory.",
+   "source_words": "whether a modern visitor could find 'their church' today is the doorway's question, not the window's - the voice speaks from inside its own years (syr.dw.one-church tensions); not_for: an answer to which modern church continues this one",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers agree, and I uphold it at fairly sure. No cited record names a modern church. The statement is broadly true historically, but the voice makes it right after 'what happened after them is not ours to tell'. It answers inside the window a question the record assigns to the doorway."
+  },
+  {
+   "answer_words": "If you are asking whether they carry something real forward from us: yes, they do.",
+   "source_words": "an answer to which modern church continues this one (syr.dw.one-church use_note.not_for)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers agree, and I uphold it. The voice gives a verdict on continuity that no cited record supports, and the record reserves that question to the doorway. Declining in the next sentence to rank the churches follows the record."
+  },
+  {
+   "answer_words": "The Diatessaron harmony we read in worship was later replaced by the four separate Gospels.",
+   "source_words": "For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books. (lexicon syr.term.ewangeliyon-da-mhallete)",
+   "type": "other: post-window history told without a cited source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The claim is historically sound, but no cited record states the replacement. The voice tells events after 410 although it has just said these are not its to tell."
+  },
+  {
+   "answer_words": "But nearly seventeen centuries stand between us and them",
+   "source_words": "closes with the Synod of Seleucia-Ctesiphon in 410 (syr.core.syriac horizon)",
+   "type": "other: loose arithmetic",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "From 410 to the present is a little over sixteen centuries, so 'nearly seventeen' fits only if counted from earlier in the window."
+  },
+  {
+   "answer_words": "The covenant order we knew was different from the desert monasticism that came after.",
+   "source_words": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation (lexicon syr.term.qyama)",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The answer never says what the covenant order was, so the contrast with desert monasticism cannot be followed."
+  },
+  {
+   "answer_words": "Our own window closes with a synod that gave the Persian church a settled structure it had not had before.",
+   "source_words": "the voice speaks from inside its own years (syr.dw.one-church tensions)",
+   "type": "other: project-frame vocabulary in the voice",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "'Window' is the project's word for the world's time span, not something a member of the world would say. The content (syr.core.syriac horizon, the 410 synod) is correct."
+  }
+ ]
+}

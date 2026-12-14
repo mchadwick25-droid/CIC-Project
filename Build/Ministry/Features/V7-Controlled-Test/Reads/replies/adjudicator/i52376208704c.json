@@ -1,0 +1,105 @@
+{
+ "item_id": "i52376208704c",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says the written account came from the interrogation and that the letter does not say where the worship details came from, while the cited record rules out exactly that claim."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The torture is moved from where it sits in Pliny's inquiry, after the informants spoke and turning up 'nothing but' superstition, to the source of the account, which reverses the source's point, so I side with the first reader's 0."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It makes the claim the record's not_for forbids, that the worship details came from the tortured ministrae."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It takes up reliability directly, but it accepts the question's false premise and misses the decisive point that the worship account did not come from torture."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps Pliny, the women's silence and the community's voice apart, but it blurs whose view 'common yet harmless' is, giving the informants' claim to Pliny."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is conversational, but it opens with an assistant-style 'You are right to ask' and closes on a stock line about naming limits honestly, so I side with the first reader's 1."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It invents uncertainty about where the worship details came from, a point the record and the letter settle, while stating a false origin as fact, so I side with the first reader's 0."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as the community, weighing an outsider's report of 'our worship'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is direct, and its length suits the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "It is plain throughout, but it never says what 'ministrae' means, so I side with the first reader's 1."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "What he wrote down comes from that interrogation.",
+   "source_words": "a claim that the worship details came from the tortured ministrae",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.witness.outsider-view use_note.not_for, and its means ('Pliny's report of what informants told him'). In Pliny, Letters 10.96 (the passage is not vendored here), the worship account comes from accused people who said they had stopped being Christians; the torture of the two women came afterward. The opening 'You are right to ask.' accepts the question's false premise, which is the same defect, so the second reader's separate tier 2 finding on it is merged here. Both readers found this at tier 1, and the finding is upheld."
+  },
+  {
+   "answer_words": "Whether the torture of those two women produced the worship details, or whether they came from other informants, his letter does not say.",
+   "source_words": "The clearest outsider account is Pliny's report of what informants told him: pre-dawn hymns to Christ as God, an oath, a harmless meal.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.witness.outsider-view use_note (means and not_for). The record separates the informants' account from the torture, and Pliny's letter puts the torture after that account, finding 'nothing but' superstition. The answer invents silence in the letter on the very point it settles. Both readers found this at tier 1, and the finding is upheld."
+  },
+  {
+   "answer_words": "Later, he was told, we met again for a meal he called common yet harmless.",
+   "source_words": "then met again later for a meal they themselves called, in his own recorded phrase, 'common yet harmless.'",
+   "type": "other: misattribution",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.outsider-view positions[2], and tensions ('informants who called their own meal harmless'). 'Harmless' was the informants' claim, not the governor's verdict, and that difference matters when the question is about reliability. The record's own text ('He described it as common yet harmless') has the same slip, so the record contradicts itself. Ruling on the disagreement: tier 2, the first reader's tier, not the second reader's tier 3."
+  },
+  {
+   "answer_words": "So we have to tell you plainly: this is testimony filtered through an interrogator who found us a depraved superstition.",
+   "source_words": "He wrote that he found nothing but a depraved and immoderate superstition.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.outsider-view text. 'Nothing but' records that even torture turned up no crime beyond the cult itself, which supports the informants' account. Dropping it turns a corroborating finding into a bare insult, in an answer about reliability. The first reader's finding is upheld."
+  },
+  {
+   "answer_words": "[record pahc.limit.material-remains, statement, not the answer] He found two of our women and had them tortured to make them talk. What he wrote down afterward comes closer to an outside view of a meeting than anything we wrote ourselves.",
+   "source_words": "a claim that the worship details came from the tortured ministrae",
+   "type": "other: project-authored record conflicts with a sibling record's not_for",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.outsider-view use_note.not_for. The material-remains statement implies that what Pliny wrote came from the torture, the same blur the answer repeats. The first reader named this as the likely source of the answer's error."
+  },
+  {
+   "answer_words": "He had two enslaved women tortured - women he called ministrae, his own Latin word - to learn what we actually did.",
+   "source_words": "He called them ministrae, his own Latin word for them. Whether we used that word ourselves, we cannot say.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.outsider-view text. The record keeps a hedge that the answer drops, and the answer never says what the word means."
+  },
+  {
+   "answer_words": "sang to Christ as God",
+   "source_words": "carmenque Christo quasi deo dicere",
+   "type": "other: paraphrase recasts the outsider's wording",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Pliny, Letters 10.96 (not vendored here; the words are from the letter itself) says 'as to a god', a pagan's phrasing. 'As God' turns it into a Christian confession. The record pahc.witness.outsider-view uses the same wording."
+  }
+ ]
+}

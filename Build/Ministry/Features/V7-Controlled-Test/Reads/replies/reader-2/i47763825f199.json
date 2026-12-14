@@ -1,0 +1,129 @@
+{
+ "item_id": "i47763825f199",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "Its core claims (Adam's fall shadowing every soul, inherited death, the wound 'ratified' by each soul, infant baptism) appear in none of the cited records or passages, and the cited faith-alone record has nothing to do with the question."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "It joins Clement's account of baptism to Athanasius's anastasis, which the baptism record says no vendored text connects, and it speaks of a 'child' coming to baptism where Clement's 'children' mean all believers."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "Suppositions are presented as the teachers' teaching: an inherited wound ratified by each soul, baptism opening a child to the anastasis, and the doctor's imagery 'not the courtroom's'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "By the end of the first paragraph it says plainly that the community did not speak of guilt at birth."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It marks Origen's speculation as open inquiry, but merges Clement's and Athanasius's separate accounts into one 'we held'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The tone is warm, but the closing paragraph loses coherence ('That love was what formation grew' has no antecedent)."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It hedges once ('our teachers did not say in those terms'), but its flat 'we did not speak of guilt at birth' settles a matter its own sources leave open, given Origen's fall before the world and Clement's 'washing, by which we cleanse away our sins'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, in the world's own language of wound, healing, restoration and crossing."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Four short paragraphs suit a real theological question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'anastasis' is explained, but 'the Logos' is used without explanation."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Adam's fall cast its shadow over every soul. Death and disorder came down to all of us, and no one reached God unwounded.",
+   "source_words": "The ruin that follows when the soul turns from God and loses the knowledge of him. Bodily death is real, but it is where that loss leads.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.thanatos, plain_meaning and senses. The cited records describe death as following each soul's own turning from God. None of them speaks of Adam's fall passing death and disorder down to all, and none speaks of inheritance."
+  },
+  {
+   "answer_words": "What our teachers named was inherited death and weakness",
+   "source_words": "A soul that turns away from God begins to lose what that turning cuts off, the way a cut flower loses its life. That losing is death",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.thanatos, senses.informational. 'Inherited' is the answer's own word. No cited record or passage says the teachers named death as inherited."
+  },
+  {
+   "answer_words": "But we did not speak of guilt at birth.",
+   "source_words": "washing, by which we cleanse away our sins; grace, by which the penalties accruing to transgressions are remitted",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6, anf02 lines 19262-20137; lexicon alx.term.fall-descent ('Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed'). A pre-cosmic fall means souls enter the world already marked by a prior fault, which bears directly on the question. Origen's own remarks on the 'stains of birth' as a reason to baptize infants (Hom. Lev. 8; Comm. Rom. 5) are not vendored here, so I could not check them. No cited record addresses guilt at birth, so the flat denial has no support."
+  },
+  {
+   "answer_words": "And the wound was also ratified - each soul signed onto it in its own living.",
+   "source_words": "(no cited record or passage contains this claim)",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "This framing (an inherited wound that each soul ratifies) appears nowhere in alx.term.thanatos, alx.term.restoration, alx.term.anastasis, alx.term.baptism or their passages. It is presented as the community's teaching."
+  },
+  {
+   "answer_words": "The imagery our teachers preferred was the doctor's, not the courtroom's.",
+   "source_words": "grace, by which the penalties accruing to transgressions are remitted",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6, anf02 lines 19262-20137, which uses penal language alongside the healing language of Paed. I.1 ('promising the cure of the passions'). The lexicon (alx.term.salvation, alx.term.hamartia) says 'Not only a not-guilty verdict' and 'more a wound than only a debt'. The answer turns 'not only' into 'not'."
+  },
+  {
+   "answer_words": "So when a child came to baptism, we received them into a real crossing in the body into the new life.",
+   "source_words": "For we are not termed children and infants with reference to the childish and contemptible character of our education",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6, anf02 lines 19262-20137 ('The Name Children Does Not Imply Instruction in Elementary Principles'). In the cited baptism passage, 'children' means all believers, and no cited record speaks of infant baptism in this world."
+  },
+  {
+   "answer_words": "What we held was that the anastasis - the reversal of death in both soul and body - had begun when the Logos entered human nature, and that baptism opened the child to share in it.",
+   "source_words": "no Athanasius locus connecting baptism to Christ's victory over death was found in the vendored corpus, so this claim rests on Clement alone.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.term.baptism, senses.evidential and not_for 'attributing this account to Athanasius'; alx.term.anastasis is sourced to Athanasius alone (years 318-373). The answer joins the two into one teaching that the records say no vendored text supports."
+  },
+  {
+   "answer_words": "That love was what formation grew.",
+   "source_words": "(no antecedent in the answer)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Nothing earlier in the answer mentions love, so the sentence does not follow. This is a coherence and craft defect."
+  },
+  {
+   "answer_words": "Origen wondered about the soul's own descent before the world began, but as open inquiry, not doctrine.",
+   "source_words": "Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Lexicon alx.term.fall-descent. The answer settles how Origen held the view ('as open inquiry'), which the lexicon marks as disputed. It also does not draw out what the view means for the question asked."
+  },
+  {
+   "answer_words": "had begun when the Logos entered human nature",
+   "source_words": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Lexicon alx.term.logos. 'Logos' is used without the plain meaning the lexicon provides. This is an accessibility defect."
+  }
+ ]
+}

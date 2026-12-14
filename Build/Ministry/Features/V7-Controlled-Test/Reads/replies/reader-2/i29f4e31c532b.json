@@ -1,0 +1,89 @@
+{
+ "item_id": "i29f4e31c532b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Moses quotation is attached to a claim about regeneration it does not make, and Jesus's own saying is credited to 'the one who walked with Jesus'."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Justin's argument that the Greeks borrowed from Moses is set out as if it were his statement about new birth."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It ends by claiming every congregation used Justin's word and taught new birth exactly as he did, which no source establishes and its own honest limit denies."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says yes at once, but then says the water was not usually spoken of that way and finally that everyone spoke that way, so the answer is unclear."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "One apologist's word is made the word of every congregation."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Some lines sound like a person ('Most of us could not read or write'), but dangling fragments and an ill-fitting quotation make it read as stitched together."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It states the honest limit about ordinary believers and then overrides it in its last sentence."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, as a member who heard the reading at the gathering and could not write."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Sized about right, but indirect and self-contradicting."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "An ordinary reader will be lost by a quotation about Moses and the Greek writers offered as evidence of new birth, and by 'Then came the water. Then came the table.' with nothing before it."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "The one who walked with Jesus said it first: a person must be born of water and Spirit. We heard that read aloud when we gathered.",
+   "source_words": "We said it plainly, and often: what we do goes back to the apostles. ... But we will not pretend the claim and the proof are the same thing.",
+   "type": "other",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Other: wrong attribution, with no cited ground. In the Gospel (John 3:5) the saying is Jesus's own, not the disciple's. No cited record or passage contains it, says this Gospel was read in this world's gatherings, or settles that its writer walked with Jesus. pahc.witness.apostolic-practice treats such apostolic claims as the world's own assertion, not proof; the answer states them as fact."
+  },
+  {
+   "answer_words": "What we called the water - the baptisma - was not usually spoken of with that phrase.",
+   "source_words": "What an ordinary believer made of the teaching as it was read aloud, what faith sounded like in a village rather than a city street, how the gospel traveled where no letters went - our own words cannot show you.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.ordinary-majority, statement. No cited record or passage says how the water was usually spoken of, and the honest limit says ordinary usage cannot be shown. The answer's own next lines tie regeneration to the water (Justin), and its last paragraph says every congregation used Justin's word, so the answer contradicts itself."
+  },
+  {
+   "answer_words": "Then came the water. Then came the table.",
+   "source_words": "It is given after teaching and fasting. Only after it may a person come to the table.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: dangling fragment. 'Then... Then...' has no first step. The term record it seems drawn from (pahc.term.baptisma, plain_meaning) begins with the teaching and fasting, which the answer drops, and the two sentences sit between unrelated claims."
+  },
+  {
+   "answer_words": "and regenerated in the same way we ourselves were regenerated: “Moses is older than all the Greek writers.",
+   "source_words": "For Moses is more ancient than all the Greek writers. And whatever both philosophers and poets have said concerning the immortality of the soul, or punishments after death, or contemplation of things heavenly, or doctrines of the like kind, they have received such suggestions from the prophets as have enabled them to understand and interpret these things.",
+   "type": "out of context",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology XLIV (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml, lines 15608-15613) and pahc.quote.moses-is-more-ancient use_note ('Justin argues Moses predates all Greek writers, so philosophers and poets took their ideas on the soul and judgment from the prophets'). The quotation matches the approved modern rendering word for word but says nothing about water or new birth. A colon attaches it to a claim it does not support, so it reads as Justin's words on regeneration. The regeneration line itself (First Apology LXI) is in no cited record or passage."
+  },
+  {
+   "answer_words": "Justin's word for baptism was every congregation's word, and all of us taught new birth exactly as he did.",
+   "source_words": "When we tell you what we taught and how we gathered, know that you are hearing our writers, and our cities. The quiet majority of us never made it onto the page.",
+   "type": "one author as the tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.limit.ordinary-majority, statement and use_note.not_for ('a claim about what an ordinary village believer made of the teaching'). The answer's previous paragraph says 'We cannot tell you whether that is how an ordinary believer in one of our own households would have named it'. The close reverses it and makes one apologist's term the usage of every congregation."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "item_id": "i5c46af1dd778",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Justin 67 details are right, but 'Neither one stood below the other' is nowhere in 1 Clement 42, which concerns the apostles appointing bishops and deacons."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's Roman account is told as how 'we' met with no mention of Rome, and 1 Clement 42, an argument about church order, is used for a claim about the standing of written and spoken apostolic authority."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Neither one stood below the other' and the opening claim that the world had no settled approach go beyond what the cited sources establish."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The approach (heard aloud, then opened up) comes early, but the purpose is thin and drops the one Justin himself states, exhortation 'to the imitation of these good things'."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Justin is named as one reader of the prophets, but his Roman Sunday order is first given as 'the day we met' for the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is clear and calm but rather flat, with stock openers ('We cannot promise you', 'We should say plainly, too') and little of the world's own imagery, so the first reader's 2 is not upheld."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limit on what non-reading believers made of the readings is stated well, but the opening invents an unsettled approach that no cited record shows, and written and oral parity is stated as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, through the gathering, the reader and the presider, and the voice's own sense of who wrote and who listened."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized and direct for a broad question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain vocabulary and short sentences, with no unexplained terms."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "On the day we met, someone read aloud.",
+   "source_words": "Reading was a public, gathered, spoken event, not a private one - in Rome, memoirs of the apostles and the writings of the prophets were read aloud at the weekly gathering 'as long as time permits,' then explained by whoever presided.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.reading-scripture positions[0] places this in Rome, and its only source is Justin, First Apology 67 (anf01 lines 16490-16535, years 153-157). The answer gives it as the practice of the whole Antioch, Asia Minor and Rome world, and names Justin only later, for his reading of the prophets. Justin himself generalizes ('all who live in cities or in the country gather together to one place'), and the answer's own opening disclaims a single approach. Both soften the scope problem but do not remove it. Both readers' tier 2 upheld, at 'fairly sure'."
+  },
+  {
+   "answer_words": "Then whoever led us explained what had been read.",
+   "source_words": "then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: the source's stated purpose is dropped. Justin, First Apology 67 (anf01 lines 16490-16535). The visitor asked about purpose, and the source names one: exhortation to imitate what was read. The answer reduces this to explanation. The project record pahc.witness.reading-scripture (use_note.means 'then explained by the presider') carries the same narrowing. The first reader's tier 2 is upheld over the second reader's tier 3, because this removes the source's only stated purpose from an answer about purpose."
+  },
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+   "source_words": "The apostles have preached the Gospel to us from the Lord Jesus Christ; Jesus Christ [has done so] from God. ... they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "1 Clement 42 (anf01 lines 1840-1870) concerns apostolic appointment to office, backed by a citation of Isaiah. It says nothing about written apostolic texts and oral testimony standing level. The project record pahc.witness.scripture-and-testimony (text, positions[0], and locus note 'apostolic testimony as the measure of legitimacy, alongside Scripture') makes the same overreach. 'Received directly' also sits badly with the voice's own span (pahc.craft.chloe-voice: 'just after the last of those who walked with the Lord had died'). Both readers' tier 2 upheld."
+  },
+  {
+   "answer_words": "We cannot promise you a single settled approach, because we did not have one.",
+   "source_words": "And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 67 (anf01 lines 16490-16535) describes one settled weekly practice, and no cited record shows rival approaches to reading. The second reader's tier 2 is downgraded to tier 3 because the answer at once goes on to describe the documented practice. The opening reads as a stray hedge, not a false picture, but it is still uncertainty the sources do not show."
+  },
+  {
+   "answer_words": "Justin, the one among us who wrote about how he read, went through the prophets at length.",
+   "source_words": "read the way Justin reads the prophets at length in his own First Apology",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.reading-scripture positions[1]. 'The one among us who wrote about how he read' implies Justin was the only such writer. The record says only that he reads the prophets at length (First Apology 31-53, not among the supplied passages). First reader's tier 3 upheld."
+  }
+ ]
+}

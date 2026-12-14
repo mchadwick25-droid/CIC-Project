@@ -1,0 +1,73 @@
+{
+ "item_id": "i1ff5fb829937",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Every named fact (the vow, staying in town, first-day assembly, fasting, the woven Gospel, Edessa's mixed population, the silences, the later accounts of the daughters' singing) matches the cited records; 'the day turned on the watch' is an unsupported interpretive claim and is scored under interpretive fidelity, not here."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Edessa's milieu around 200, royal court included, is used without a date as the standing setting of a believer's day across a window that runs to 410, though the point that the city was mixed survives."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Most inference is marked ('would have'), but 'the day turned on the watch' asserts a daily rhythm for the covenanters that the qyama record lists only as one service among four and calls structurally thin."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once and accurately that no full day survives, then gives the pieces the record supports; the gap is the record's, not an evasion."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps covenanters, ordinary believers, women and the enslaved distinct, but Edessa is the only setting offered for a world that also includes Nisibis and the Persian side."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is thoughtful, but nearly every paragraph ends on what cannot be told, which makes it stiff."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The silences (ordinary believers, the women's own words, the enslaved) are named plainly and the daughters' singing is correctly given to later accounts."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but much of it catalogues what the record holds rather than showing the world's convictions from inside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long and repetitive for what it delivers, with the limit restated in almost every paragraph."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Qyama and madrashe are explained, but 'the watch' and 'the one woven Gospel' are left for the reader to work out."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "For the sons and daughters of the covenant - the bnay and bnat qyama - the day turned on the watch.",
+   "source_words": "They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing. / The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented - existence and character are solid, structural detail is not.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers agree; upheld at tier 2. syr.term.qyama plain_meaning lists the watch as one of four services, and senses.evidential calls the order's structure thinly documented. In Aphrahat, Demonstration VI (npnf213 lines 25634-26374), 'watchfulness' is readiness for the Lord's coming ('that when He comes He may find us in watchfulness'), not a daily routine. In an answer about a typical day, this is the one claim about how the day was ordered, and nothing cited supports it. 'The watch' is also never explained."
+  },
+  {
+   "answer_words": "There were pagans, a large Jewish community, followers of Marcion, and Bardaisan's circle at the royal court. A believer's day would have moved through all of that - work, home, the street.",
+   "source_words": "It was first a client kingdom and was taken over by Rome in 214. / Bardaisan at Abgar VIII's court while a church building stands by 201 / Never apply one side's story to the whole world.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers flag this at tier 2; upheld, with confidence raised from the second reader's 'unsure' to 'fairly sure'. syr.force.frontier-plural-milieu describes Edessa as the community took shape around 200; by its own description the kingdom, and with it the royal court, had ended by 214. The answer gives no date and makes this the setting of a typical day in a world whose window (syr.core.syriac horizon) runs to 410 and includes Nisibis and the Persian-side communities (caution 8). The modern sources for the force record are not vendored and the Bardaisan passage did not resolve."
+  },
+  {
+   "answer_words": "The one woven Gospel was read in worship.",
+   "source_words": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained term. The answer never says that the 'woven' Gospel is the four Gospels joined into one story (syr.term.ewangeliyon-da-mhallete plain_meaning). The claim itself is accurate."
+  }
+ ]
+}

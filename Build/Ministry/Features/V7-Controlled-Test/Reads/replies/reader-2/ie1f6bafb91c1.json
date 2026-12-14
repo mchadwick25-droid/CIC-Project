@@ -1,0 +1,89 @@
+{
+ "item_id": "ie1f6bafb91c1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The photismos and katechesis material matches Paedagogus I.6 and Contra Celsum III.51, but the categorical 'that language we did not have' about sudden conversion is in no cited record."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The doubt record's point that this world had no modern 'private crisis of faith' is moved over to conversion, which is a different subject."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'It stood at the end of formation's long road' suggests formation ends at baptism, against the records' picture of formation going on after the water."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says yes, new birth, in the first sentence, then shows how the world's version differs."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Clement's single statement that faith is the foundation and not the ceiling becomes what 'our teachers said'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is warm and spoken, with the world's own image of new birth as new sight."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It firmly denies that this world had language of personal conversion, with no hedge, though the records do not establish that."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside Alexandria's practice of baptism and catechesis."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the question and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Photismos and katechesis are explained as they come up."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "What you might be asking about - a sudden moment of personal conversion, spoken of as a private crisis resolved - that language we did not have.",
+   "source_words": "What we did not have is the modern language of a private crisis of faith. Our doubters stood inside a praying community.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt text and use_note. The record is about doubt, not conversion. No cited source says this world lacked language for a decisive turn or conversion."
+  },
+  {
+   "answer_words": "But it stood at the end of formation's long road, not instead of it.",
+   "source_words": "saying the baptized come up from the water already fully formed (not_for); Clement's Paedagogus addresses the already-baptized ... so it shows the shape of post-baptismal formation and training",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.baptism use_note; alx.term.katechesis evidential. Baptism came after catechesis, but formation went on after it. The phrase 'the end of formation's long road' blurs that."
+  },
+  {
+   "answer_words": "Our teachers said faith was the foundation, not the ceiling: something to stand on while the rest is still dark.",
+   "source_words": "Clement insisted that faith is the foundation and not the ceiling.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt text. The record gives this to Clement alone. 'While the rest is still dark' is the answer's own addition."
+  },
+  {
+   "answer_words": "We did speak of new birth, and we spoke of it constantly",
+   "source_words": "Straightway, on our regeneration, we attained that perfection after which we aspired. For we were illuminated, which is to know God.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Clement, Paedagogus I.6 (anf02 lines 19262-19924). Regeneration language is attested, but 'constantly' claims more than one author's usage shows."
+  },
+  {
+   "answer_words": "We cannot make that happen by decision alone.",
+   "source_words": "The believer is meant to grow from faith into understanding, and growing means asking.",
+   "type": "other: unclear referent and unsupported claim",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt text. The sentence's referent is unclear, and no cited record makes a statement about decision."
+  }
+ ]
+}

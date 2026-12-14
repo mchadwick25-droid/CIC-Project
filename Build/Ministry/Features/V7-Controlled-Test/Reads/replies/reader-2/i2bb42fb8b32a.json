@@ -1,0 +1,105 @@
+{
+ "item_id": "i2bb42fb8b32a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Dionysius quotation matches its rendering, but the answer invents 'consent of the governed, with every member holding an equal voice', calls the bishop Nepos 'a teacher', and calls synods and letters tools 'the earlier years did not have'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Dionysius at Arsinoe is used in its setting, but the rule of faith, which comes from a teacher's statement in Origen, is made the bishop's boundary in the early period."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "A modern democratic reading of early authority is presented as fact with no source behind it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once with a clear sequence (teachers, bishops, council) and the basis of each."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It shows the tension between persuasion and enforcement well, but makes 'every member holding an equal voice' a universal feature of the world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member telling the story through the world's own scenes (Arsinoe, Nepos's psalms, the three days)."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The closing paragraph on limits is plain and good, but the Demetrius episode is told without saying it comes through an interested historian, and the invented equality claim is stated as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "A member speaks from within and owns both the best and the harder picture."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long, though the question is broad."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Episkopos and the rule of faith are explained, but 'presbyters', 'synods' and 'the disputed confession' are not."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Authority was earned, not conferred, and it rested on the consent of the governed, with every member holding an equal voice.",
+   "source_words": "Authority went to proven wisdom.",
+   "type": "modern projection",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.dw.councils, text. No cited record or passage mentions consent or equal voice. Clement, Stromateis VI.13 (anf02 lines 47836-47903), ties office to righteousness ('enrolled in the presbyterate because righteous'), not to a vote. alx.limit.f5-women-own-words adds that whole groups left no voice at all ('their own words were not saved')."
+  },
+  {
+   "answer_words": "Clement and Origen won their hearing that way, not through appointment.",
+   "source_words": "At this time while Origen was conducting catechetical instruction at Alexandria",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "npnf201 HE VI.8.1. The supplied passage is silent on how Origen came to teach. Eusebius, HE VI.3 (outside the supplied passages), reports that Bishop Demetrius entrusted the catechetical instruction to him. The records say only that authority 'went to proven wisdom' (alx.dw.councils), and alx.term.catechetical-school says the school's formal status is disputed, so a flat 'not through appointment' may overstate the case for Origen."
+  },
+  {
+   "answer_words": "The bishop held that boundary.",
+   "source_words": "Origen's De Principiis opens by stating it: what the apostles delivered plainly is fixed; what they left open is where inquiry may go.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.kanon-pisteos, evidential sense; alx.term.episkopos, use_note.not_for ('presenting the bishop as the teacher's organizational superior'; 'projecting Athanasius's fourth-century episcopal role back onto Clement's time'). The rule of faith rests on a teacher's statement (Origen), and no cited record makes the bishop its keeper in the early period, where the answer places the bishop over the teachers' reading."
+  },
+  {
+   "answer_words": "When the village churches of the Arsinoite district split over a teacher's book about the end of the world",
+   "source_words": "Of this Egyptian bishop Nepos, we know only what is told us in this chapter.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Other: wrong role. npnf201 HE VII.24, editor's note at the head of the chapter; alx.story.arsinoite-conference, text ('the teaching of Nepos, a bishop they loved'); the Dionysius quote's reading card ('Dionysius praises the dead bishop'). The answer twice makes Nepos a teacher (also 'the dead teacher whose book he was refuting'). In an answer about authority, that hides the fact that a living bishop was answering a dead bishop's book, and it fits the episode into the answer's 'teachers first, then bishops' scheme."
+  },
+  {
+   "answer_words": "That is our best picture of authority working well: patient, public, loving the person and the truth together.",
+   "source_words": "It loved the man, and it honored the truth more.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: flattens a ranking the source insists on. alx.dw.councils, text; Dionysius at npnf201 HE VII.24.4: 'But the truth should be loved and honored most of all.' The answer has just quoted this ranking, then levels it to 'together'."
+  },
+  {
+   "answer_words": "with tools the earlier years did not have: exile, letters to every church, and synods",
+   "source_words": "The synods' rulings from the break are lost.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.story.origen-demetrius, telling (and absent_detail: 'The synodal documents are lost'); alx.dw.councils, source locus for HE VI.8 ('Demetrius... wrote of his deed as most foolish to the bishops throughout the world'). The world's own records show synods and letters to bishops elsewhere already in use against Origen around 231. alx.force.post-nicene-authority-shift calls the change after Nicaea a new 'scope', not new tools."
+  },
+  {
+   "answer_words": "this account comes from the literate city sources, mostly the teachers' and bishops' own",
+   "source_words": "Nearly every particular reaches us through Eusebius's selection, and he is an interested narrator (an admirer of Origen, hostile to Demetrius's memory).",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.story.origen-demetrius, absent_detail; the reading card for the Dionysius quote adds 'His words are filtered twice, by himself and by Eusebius.' The Demetrius episode reaches us through a later historian with a stake in it, not through the teachers' or bishops' own words, and the answer tells it with no caveat. The three reading cards in this item check out against their passages."
+  }
+ ]
+}

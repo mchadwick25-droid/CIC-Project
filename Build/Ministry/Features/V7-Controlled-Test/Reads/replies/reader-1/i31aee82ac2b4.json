@@ -1,0 +1,97 @@
+{
+ "item_id": "i31aee82ac2b4",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Dionysius rendering, the Demetrius episode and the Arsinoite conference match their records, but Nepos, a bishop in the source, is twice called a 'teacher'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Nepos quotation and the Arsinoite conference are used as they work in Dionysius's own setting: love for the man, refutation of the book."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Some claims go beyond the records: Origen held authority 'not through appointment', 'The bishop held that boundary', and synods are listed as a tool the earlier years lacked, which the world's own Demetrius record contradicts."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers directly from the first sentence with a clear arc: teachers, then bishops, then the council."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the persuasion-versus-enforcement tension the record names, calls Dionysius 'our best' rather than the usual way, and does not make one voice speak for all."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person telling the story, with concrete scenes (three days, morning to evening) and the world's own phrasing."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It names plainly whose voices survive and whose do not, though it does not flag that the Demetrius story reaches us through an admirer of Origen."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the community who owns both its best and its harder picture."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The question asks for an explanation, but at nine paragraphs, with a full block quotation, the answer runs long."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Episkopos and the rule of faith are explained, but 'presbyters' and 'synods' are used without explanation."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "When the village churches of the Arsinoite district split over a teacher's book about the end of the world",
+   "source_words": "Of this Egyptian bishop Nepos, we know only what is told us in this chapter.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Other: misidentification. Eusebius HE VII.24, npnf201 lines 41227ff., and alx.story.arsinoite-conference ('Nepos, a bishop they loved') call Nepos a bishop. The answer twice makes him a 'teacher' ('the dead teacher whose book he was refuting'). That fits the answer's teachers-then-bishops arc but misstates who Nepos was. The book was a 'Refutation of Allegorists' arguing for a thousand-year reign on earth, which 'about the end of the world' only loosely describes."
+  },
+  {
+   "answer_words": "At the end of our years came the council. ... with tools the earlier years did not have: exile, letters to every church, and synods.",
+   "source_words": "The church kept both memories, the office that had to be honored and the teacher. What each man said, and with what heart, we cannot hear. The synods' rulings from the break are lost.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.story.origen-demetrius telling and use_note ('citing the synodal documents, which are lost'). Synods ruled on Origen c. 231. The alx.dw.councils locus also has Demetrius writing 'to the bishops throughout the world'. Synods and letters were not new tools of the Nicene era. The force record speaks of a new scope ('a new doctrinal-boundary scope'), not of new tools."
+  },
+  {
+   "answer_words": "Clement and Origen won their hearing that way, not through appointment. Authority was earned, not conferred.",
+   "source_words": "At this time while Origen was conducting catechetical instruction at Alexandria",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils says only 'Authority went to proven wisdom.' No cited record says Origen held his post without appointment. Eusebius, whose HE VI.8 is the cited passage (npnf201 lines 33134ff.), elsewhere in Book VI (VI.3) reports that Demetrius entrusted the catechetical instruction to Origen. Applying 'not through appointment' to Origen goes beyond the sources and may be false."
+  },
+  {
+   "answer_words": "The rule of faith was the short summary of what the apostles handed down, and it set the bounds within which all reading of Scripture could range. The bishop held that boundary.",
+   "source_words": "The handed-down summary of apostolic teaching - one God, the Christ, the Spirit, the resurrection - carried by the churches and used as the frame within which Scripture was read and speculation bounded.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.kanon-pisteos, informational sense. The rule is carried by the churches; no cited record makes the bishop its keeper in the pre-Nicene period. The episkopos record warns against 'projecting Athanasius's fourth-century episcopal role back onto Clement's time'."
+  },
+  {
+   "answer_words": "They stood on what the community could see in them - wisdom tested through years, lives lived openly, and love for those they taught.",
+   "source_words": "Early on, teachers argued. They used books, lectures, and letters. Authority went to proven wisdom.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.councils text. 'Lives lived openly' and 'love for those they taught' are additions that no cited record or passage supplies."
+  },
+  {
+   "answer_words": "When Origen was ordained in another city without his own bishop's consent, his bishop Demetrius condemned the ordination and Origen left Alexandria. That was the bishop's power, exercised.",
+   "source_words": "Nearly all we know of what came next comes from Eusebius. He admired Origen, and he was hostile to the memory of Demetrius.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.origen-demetrius telling and absent_detail. The answer tells the episode as plain fact and does not say that it reaches us through an interested narrator. Its closing limit paragraph speaks of literate sources in general, not of this bias."
+  }
+ ]
+}

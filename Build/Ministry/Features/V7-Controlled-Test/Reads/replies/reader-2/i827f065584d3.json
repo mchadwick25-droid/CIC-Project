@@ -1,0 +1,105 @@
+{
+ "item_id": "i827f065584d3",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is wrong, but several statements of practice ('wanting to believe ... was not failure', 'we did not ask anyone to force belief', 'sometimes for years, before ever coming to the water') appear in none of the cited records or passages."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Gregory's experience as one gifted pupil of Origen at Caesarea is recast as the ordinary path of an unbeliever toward baptism, which the story record's not_for expressly forbids."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The school tradition's 'learning is formation' is offered as a pastoral reply to unbelief without being marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The answer gives its response at once: stay, keep asking, the door is not shut."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "The school tradition, which the gravity record says belongs to the literate stratum and the period around 150-254, and one pupil's experience are both presented as what 'we' did for everyone."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The tone is warm, but the orphan sentence 'It was love for the Holy Word, and for the man who taught him' breaks the flow."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that faith cannot be forced, but it says nothing about the limits of the evidence: one pupil, one teacher, a school tradition that later faded."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "The answer speaks from inside the world's convictions about formation and the assembly."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A fitting length, but one sentence refers to a story the reader has never been told."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Pistis and ekklesia are glossed, but a reader cannot tell who 'him' and 'the man who taught him' are."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "That is where many of us began. Among us, wanting to believe and not yet believing was not failure.",
+   "source_words": "In the school tradition, learning IS formation - study, inquiry, and the teacher-student relationship as the very path of the soul's transformation",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or passage speaks of members who began without belief, or of how unbelief was regarded (alx.gravity.learning-formation, alx.story.gregory-formation, alx.term.ekklesia)."
+  },
+  {
+   "answer_words": "And we did not ask anyone to force belief.",
+   "source_words": "Gregory describes the curriculum and the relationship, not daily logistics",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited source states a community policy on belief. alx.story.gregory-formation absent_detail."
+  },
+  {
+   "answer_words": "We asked them to stay near - to listen, to ask questions, to walk with a teacher, sometimes for years, before ever coming to the water.",
+   "source_words": "relocating the account to Alexandria or treating it as the ordinary Alexandrian catechumen's experience",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.story.gregory-formation use_note.not_for and absent_detail ('This is one gifted pupil's experience at Caesarea ... not the ordinary Alexandrian catechumen's'). The years come from Gregory's stay with Origen (Address heading, anf06 line 2288: 'after many years' instruction under that teacher'), not from any pre-baptismal path."
+  },
+  {
+   "answer_words": "It was love for the Holy Word, and for the man who taught him.",
+   "source_words": "It was love for the holy Word, and for this man who was the Word's friend.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: a dangling fragment. It is lifted from the Gregory story's telling (alx.story.gregory-formation) without naming Gregory or Origen, so 'It' and 'him' have no antecedent in the answer."
+  },
+  {
+   "answer_words": "Our teachers said faith - pistis - was a foundation, not a finish line: something to stand on while the rest is still dark.",
+   "source_words": "Clement's faith-knowledge-wisdom progression (Stromateis)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.gravity.learning-formation manifestations. The Stromateis passage was not located (source_passages_unresolved), so the wording cannot be checked. 'Something to stand on while the rest is still dark' is the answer's own image, and 'our teachers' widens Clement into a group."
+  },
+  {
+   "answer_words": "Walking toward that gathering, with your questions still open, was itself part of the path.",
+   "source_words": "the Church is holy \"through knowledge,\" and is \"not now the place, but the assemblage of the elect\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.ekklesia senses.evidential. Clement's ekklesia is the assembly of the elect made holy through knowledge. The record does not make seekers who still have open questions part of it."
+  },
+  {
+   "answer_words": "And for us the path itself was formation: learning was not preparation for a life with God, it was that life beginning.",
+   "source_words": "presenting it as operative across the whole ecology beyond the literate stratum",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-formation use_note.not_for and name ('temporally qualified: the school period, c. 150-254'). The answer presents the school tradition as what 'us' as a whole held, without its limits of class and time."
+  }
+ ]
+}

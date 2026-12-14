@@ -1,0 +1,97 @@
+{
+ "item_id": "i4d884a2cd453",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most paraphrases of Mandate 9 are close, but the commandment is called 'the vision', and 'a thing with no power' cannot be checked in the supplied passage."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A commandment about doubting in prayer is used, somewhat loosely, as an answer about people who struggled to believe at all."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The answer softens the source: Hermas presses against doubt itself ('daughter of the devil'), not mainly against 'the refusal to ask', and the slowness in the source is God's answer, not the believer's."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It turns to the question at once, and its 'there was space, yes' with qualifications gives a direct answer."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It says plainly that 'Hermas is one voice, from Rome', but earlier writes 'and we were taught to do the same', which blurs one author into the community."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and spoken, with the source's own 'double-souled' image."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly the limits of one Roman voice and of how unlettered hearers received it."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, from inside the community's teaching."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized to a personal question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout, and 'double-souled' is clear from context."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The vision assumes God's patience toward those who ask.",
+   "source_words": "Book Second.—Commandments ... Commandment Ninth. Prayer Must Be Made to God Without Ceasing, and with Unwavering Confidence.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Shepherd of Hermas, anf02 lines 2377-2431. The teaching is a Commandment (Mandate 9), not one of the Visions."
+  },
+  {
+   "answer_words": "So there was space, yes - space to keep asking, space to be slow.",
+   "source_words": "And if at any time, after you have asked of the Lord, you are slower in obtaining your request [than you expected], do not doubt",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Mandate 9, anf02 lines 2377-2431. The slowness is in receiving an answer to prayer. Hermas grants no space for the believer to be slow to believe."
+  },
+  {
+   "answer_words": "What it presses against is the refusal to ask at all, the turning away.",
+   "source_words": "But if you doubt in your heart, you will receive none of your requests. ... For this doubting is the daughter of the devil, and acts exceedingly wickedly to the servants of God.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Mandate 9, anf02 lines 2377-2431. The commandment presses hardest against doubting itself. Moving the target to 'the refusal to ask' softens it."
+  },
+  {
+   "answer_words": "He was told to master doubt through faith, and we were taught to do the same.",
+   "source_words": "Hermas teaches that a slow answer to prayer is not refusal (use_note.means); Hermas is one voice, from Rome (the answer's own later words)",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.prayer-and-struggle. The record attributes the teaching to Hermas, and nothing cited shows the wider community was taught it. The answer contradicts its own later caveat."
+  },
+  {
+   "answer_words": "It was called wicked and senseless, a thing with no power.",
+   "source_words": "Consider this doubting state of mind, for it is wicked and senseless, and turns many away entirely from the faith, even though they be very strong. For this doubting is the daughter of the devil",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Mandate 9, anf02 lines 2377-2431 (trimmed). 'With no power' cannot be checked in the supplied passage, which ends at 'For faith'. The answer also leaves out the passage's own strongest words about doubt."
+  },
+  {
+   "answer_words": "One of us, Hermas, was told plainly: put doubting away from yourself.",
+   "source_words": "Commandment Ninth. Prayer Must Be Made to God Without Ceasing, and with Unwavering Confidence. He says to me, 'Put away doubting from you and do not hesitate to ask of the Lord'",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Mandate 9, anf02 lines 2377-2431. The doubting addressed is double-mindedness in prayer. The answer applies it, without saying so, to the visitor's broader question about struggling to believe."
+  }
+ ]
+}

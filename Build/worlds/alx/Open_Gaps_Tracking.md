@@ -911,3 +911,20 @@ Status: OPEN. Owner: this world's thread.
   - `alx.story.plague-nursing`: "The church buried its dead with open hands" is told in the narrator's voice. Only Dionysius reports it, and in his letter it is literal: they handled the bodies with their own hands.
   - `alx.story.potamiaena`: "he told them the reason" has the soldiers hear of the vision. In Eusebius it was fellow Christians who visited him in prison.
 - **Owner.** This world's record owner (the fix goes in `records/alx/` and the world rebuild). Open.
+
+### OG-47. Record and reading-card faults found in the V9 reading, 2026-12-14.
+
+- **What.** The V9 reading of the V7 controlled test (`Build/Ministry/Features/V7-Controlled-Test/Reads/`, Decision report "Faults in the records") found faults in alx records and reading cards that answers in both arms repeated. Upheld by the third reader, or found by both readers on their own:
+  - `alx.quote.clement-bee` card: says Clement "names teachers", while the same card says "Clement names no one". He gives only their regions.
+  - `alx.quote.clement-schoolmaster` card: softens Stromateis I.5's "necessary to the Greeks for righteousness" to "helped toward", and states "God gave it" without Clement's "Perchance".
+  - `alx.story.leonides-martyrdom`: the card rates it Contested and says Eusebius praises the boy's zeal; the record rates it Widely Accepted and says the zeal is not admired.
+  - `alx.term.methexis`: the plain meaning says "Not by becoming God"; the Athanasius line the record cites says "that we might be made God".
+  - Cards whose `historians_conclude` line cites the project's own lexicon or construction documents and rates it Widely Accepted (the De Incarnatione card, the Gregory Address card).
+  - `alx.dw.suffering`: years 203-260, while its Eusebius VII.22 letter is dated c. 263.
+  - `alx.force.apostolic-tradition`: cites the Paedagogus for teaching before baptism; `alx.term.katechesis` says that book addresses the baptized.
+  - `alx.term.baptism`: a `not_for` entry argues against Clement's own point in Paedagogus I.6 that the baptized are already made perfect.
+  - `alx.dw.church-failure`: claims exile and condemnation after Nicaea, beyond sources that end before it; cites Book VII for the lapsed, where the deathbed story is VI.44.
+  - `alx.story.arsinoite-conference` card: "settled by patient argument", where the editor's note says chiliasm persisted.
+  - Demetrius loci: quotes about Origen's self-castration applied to his ordination; Clement's "presbyterate" passage, on the perfected believer, read as church office.
+- **To check against the source before any fix** (one reader, or a reader's memory of a text the request did not hold): the De Incarnatione card's date "318" not marked as disputed; `alx.dw.god`'s sun image against De Principiis I.1 (the third reader split on it); `alx.term.oikos` contradicting itself; `alx.dw.jesus` and `alx.term.logos` against their own scope rules; `alx.demo.marriage-ending` giving the wrong cause for Stromateis III being unquotable; `alx.dw.was-jesus-god` resting triadic baptism "from the beginning" on Ad Afros (c. 369) alone; `alx.term.theosis` claiming a verbatim check whose passage did not resolve.
+- **Owner.** This world's record owner (the fix goes in `records/alx/` and the world rebuild). Open.

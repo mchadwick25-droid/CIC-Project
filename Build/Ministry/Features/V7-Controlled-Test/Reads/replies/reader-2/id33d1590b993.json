@@ -1,0 +1,97 @@
+{
+ "item_id": "id33d1590b993",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Nothing is quoted, and the named ideas (body of Scripture, Logos speaking now, the simple built up by the plain sense) match the Philocalia passage and the term records."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen's systematic levels of Scripture are given as the whole community's practice, which the gravity record's use_note forbids."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It drops the gravity record's scope limit and says Scripture was 'the primary instrument by which we formed people' with no qualification."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers what the reader is missing: community, a teacher, and formation."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One teacher's scheme stands for the world, and the dispute over allegory inside Egypt (Nepos's Refutation of Allegorists, a cited record) goes unmentioned."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Mostly warm, but fragments like 'One more thing. Not a rulebook.' and the out-of-voice 'formation language, not study tips' read as stiff and generated."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It treats allegorical depth-reading and its primacy as settled, though the records hold both open or contested."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions about the Logos and formation."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long and repetitive for the question, with the same point made three times."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Logos' is used repeatedly and never explained."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Scripture read at depth was the primary instrument by which we formed people.",
+   "source_words": "\"CLASSIFICATION SCOPE: confirmed Primary for the literate-attested ecology only; ecology-wide primacy held open\"; not_for: \"asserting that it shaped the non-literate rural majority\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.gravity.scripture-formative description and use_note"
+  },
+  {
+   "answer_words": "The plain sense - the body - is there for everyone, and it builds up the simple believers. What you find dull may be the plain sense meeting you where you are. What you find confusing may be a depth your formation has not yet reached.",
+   "source_words": "Philocalia I: \"that the simple may be edified by, as it were, the flesh of Scripture (for thus we designate the primary sense), the more advanced by its soul, and the perfect by the spiritual law\"; gravity not_for: \"presenting Origen's systematized allegorical method as ecology-wide\"",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "origen_philocalia_lewis1911.txt line 76; alx.gravity.scripture-formative use_note"
+  },
+  {
+   "answer_words": "And we read it all as the Logos speaking. Not just the verses that mention Jesus by name, but the whole of it - every story, every hard command, every genealogy",
+   "source_words": "Eusebius HE VII.24: \"he wrote a book on this subject, entitled Refutation of Allegorists\"; gravity not_for: \"treating allegorical reading as uncontested\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 lines 41290-41382; alx.story.arsinoite-conference; alx.gravity.scripture-formative use_note"
+  },
+  {
+   "answer_words": "Scripture among us was never a closed book you sat down with by yourself.",
+   "source_words": "Clement, Stromata I.1: \"that you may read them under your hand, and may be able to preserve them ... yet written compositions are for the many\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "anf02 lines 27261-27665: the literate tradition also expected private reading of written works"
+  },
+  {
+   "answer_words": "That is formation language, not study tips.",
+   "source_words": "n/a (craft)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: a meta, out-of-voice sentence that sounds like a generated aside, not the world's own speech"
+  },
+  {
+   "answer_words": "One more thing. Not a rulebook. Not a reference work.",
+   "source_words": "n/a (craft)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: verbless fragments with no stated subject; the reader has to guess that 'Scripture' is meant"
+  }
+ ]
+}

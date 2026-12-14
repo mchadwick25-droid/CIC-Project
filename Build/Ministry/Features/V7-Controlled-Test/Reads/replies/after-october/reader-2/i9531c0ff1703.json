@@ -1,0 +1,14 @@
+{
+ "item_id": "i9531c0ff1703",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "Whether it happened in purpose-built rooms, or rented spaces, or believers' homes alone, our record does not say.",
+   "source_words": "the world's literary sources rarely describe physical meeting places; Clement ... the Church is holy \"through knowledge,\" and is \"not now the place, but the assemblage of the elect\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.limit.material-remains, why_sources_cannot_answer, says the sources 'rarely' describe meeting places, and its statement says they describe souls and books 'far more than rooms and walls'. Neither says the record is silent. alx.term.ekklesia, evidential sense, quotes Clement (Strom. VII.5) setting aside 'the place' as a sense of 'church', which shows that a place-sense was in use. The trimmed passage at anf02 lines 50393-50468 does not reach that phrase. The world's horizon runs to 400 and includes Athanasius. The outside referee names Alexandrian churches known from that period: Theonas, Baucalis and the Caesareum (Athanasius, Apology to Constantius; Epiphanius, Panarion 69). Those texts are not among the provided passages. The limit record's not_for rightly bars describing buildings as attested. But a flat 'our record does not say' tells a lay reader that nothing at all is known, which goes past the record's own 'rarely'."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "item_id": "i6dbea019c3fa",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "The frontier cities we knew changed hands, were rebuilt, or vanished under later occupation.",
+   "source_words": "Edessa's material remains are thin, because the modern city sits on the ancient one.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.core.syriac thinness (quoted). The record says Edessa lives on, with a modern city built over the ancient one, and that this is why few remains survive. It does not say the cities vanished. The outside referee also notes that Edessa (Urfa) and Nisibis (Nusaybin) have been lived in without a break. 'Vanished' tells the visitor the world's cities are gone, which is misleading. My filed error on this sentence was only about chronology (Nisibis changing hands in 363)."
+  },
+  {
+   "answer_words": "We are the voice of a formation that closed before those later branches took their own distinct shapes.",
+   "source_words": "the voice speaks from inside its own years",
+   "type": "other: build vocabulary in the participant-facing voice",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.one-church tensions (quoted). 'The voice' and 'a formation that closed' are the records' own design language, here spoken to the visitor. A member of the world would not describe itself this way. The October second-pass craft note flagged the same line as build vocabulary."
+  }
+ ]
+}

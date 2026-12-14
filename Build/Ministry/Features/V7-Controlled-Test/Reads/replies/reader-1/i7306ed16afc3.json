@@ -1,0 +1,89 @@
+{
+ "item_id": "i7306ed16afc3",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The teaching, water ladder, threefold pouring and Lord's-day confession all match the records, but the one-or-two-day fast is moved onto the baptizer too, and the claim that most members could not read rests on no cited record."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Didache's baptismal instructions are used as they work in their own setting, but they are told as the general path of 'you' and of 'our teaching manual', not as one community's handbook."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It mostly claims what the records can bear, but the literacy claim and the closing speculation ('whether anyone froze') go past anything the sources establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives the steps in order straight away: teaching, fasting, water, then the table."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The confession practice is marked as 'at least one of our own communities', but the Didache's baptism sequence, which the record limits to one likely Syrian community, is presented as everyone's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's own images of the road, the water and the table."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states plainly what the manual does not record, but it leaves out the record's Inferential-Thin, single-community limit on the baptismal sequence itself."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community throughout ('our own word', 'what held us together')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the question and moves directly through the steps."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'That road' is used without the Two Ways ever being named, so the second sentence is hard to follow, though eucharistia is explained."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Then came fasting - a day or two, for you and for the one who would baptize you.",
+   "source_words": "Before the baptism, both the one baptizing and the one being baptized were told to fast, along with any others who were able. The one being baptized fasted one or two days beforehand.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.two-ways-catechumen text (Didache 7). Other: detail conflated. The 'one or two days' applies to the one being baptized only, not to the baptizer."
+  },
+  {
+   "answer_words": "You were baptized in running water where it could be found, other water if not, or water poured three times over your head ... Our teaching manual says what to teach and how to baptize.",
+   "source_words": "the specific procedural detail (water-type fallback sequence, threefold pouring) is not claimed beyond the Didache's own single, likely Syrian, community ... this story's own specific sequence remains Didache-only.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.story.two-ways-catechumen divergence_note (Inferential-Thin). The answer tells this sequence as the path for everyone and calls the Didache 'our teaching manual', but it marks only the confession practice as one community's."
+  },
+  {
+   "answer_words": "most of us could not read or write, so the people who actually walked this road left no account in their own words.",
+   "source_words": "No source names a single person who actually walked this path - every element is instructional, drawn from what the Didache tells a community to do",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.two-ways-catechumen absent_detail. The record explains the silence by the Didache's instructional genre. None of the cited records makes a claim about literacy rates."
+  },
+  {
+   "answer_words": "It never says what the person in the water was feeling, whether anyone froze, or what got said to someone who did.",
+   "source_words": "every element is instructional, drawn from what the Didache tells a community to do, never a record of one specific catechumen doing it.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.story.two-ways-catechumen absent_detail. Other: an unmotivated, oddly specific scenario ('froze') that no record raises. It reads as an imported prompt rather than the world's own absence."
+  },
+  {
+   "answer_words": "Before anything else, you were taught. That road went all the way down to sharing what you had instead of calling it your own.",
+   "source_words": "Before anything else, one of us preparing for baptism was taught the Two Ways: a way of life and a way of death.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.story.two-ways-catechumen tellable_as; pahc.term.two-ways. Other: craft. 'That road' has no antecedent because the Two Ways teaching is never named or explained."
+  }
+ ]
+}

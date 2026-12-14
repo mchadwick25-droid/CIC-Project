@@ -1,0 +1,97 @@
+{
+ "item_id": "ia58a3f11cc11",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Arsinoe conference, the lapsed controversy and the Demetrius-Origen rupture match the records and the visible Eusebius text, but the post-Nicene 'our own sources report without pride' rests on no cited source and 'He loved the man' blurs Nepos with the persuaded leader."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The closing recasts the Nepos dispute as an open question 'where Scripture left room', though Dionysius treated it as an error to 'examine and correct'; the setting loosens the point without overturning the episode itself."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "One conference of patient persuasion becomes a general rule for how disagreement was met, the overreach alx.dw.councils warns against."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The lapsed and Origen cases fit, but the Arsinoe episode is a dispute handled well, not a failure toward a person, so the answer partly talks beside the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It shows the persuasion-versus-force tension, but makes Dionysius's practice the world's way on open questions."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Candid and concrete, but built as 'the first answer... the second... the third' with a closing paragraph that restates all three."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is frank about the church's failures, but tells the Arsinoe outcome as plain fact without saying only the winning bishop's account survives."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we' and 'our record', owning the community's memory from inside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A weighty question deserves room, but the schematic three-part structure and recap make it a little long."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The promises' is never explained and 'presbyters' is left unglossed, so an ordinary reader cannot tell what was disputed at Arsinoe."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "On open questions, where Scripture left room, disagreement was met with argument.",
+   "source_words": "a claim that Dionysius's patient persuasion was the world's only or usual way of deciding",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers agree; upheld. alx.dw.councils use_note.not_for. The sentence makes the Arsinoe conference the rule for a class of questions, and it treats that case as one 'where Scripture left room', though Dionysius says 'we ought to examine and correct what does not seem to have been written soundly' (Eusebius HE VII.24.4, npnf201 lines 41290-41382) and the reading card's 'open' line records 'schisms and apostasies of entire churches'."
+  },
+  {
+   "answer_words": "And after the council at Nicaea, the church itself learned to use exile and condemnation, and some of what was done with that power our own sources report without pride.",
+   "source_words": "VI.8 (the rupture), VII (the lapsed controversy)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Second reader's finding upheld. alx.dw.church-failure sources: Dionysius's lapsed letters (unresolved) and Eusebius HE VI.8 and VII are all pre-Nicene; no supplied passage touches post-Nicene exile, and Athanasius De Decretis (alx.dw.councils) did not resolve. That exiles followed Nicaea is historically sound, but 'our own sources report without pride' asserts an unnamed self-critical source that cannot be checked. The record's own text carries the same unsourced sentence, so the gap is the record's as well as the answer's."
+  },
+  {
+   "answer_words": "He loved the man, and he honored the truth more.",
+   "source_words": "I approve and love Nepos, for his faith and industry and diligence in the Scriptures ... and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: unclear referent. Both readers agree. Eusebius HE VII.24.4, npnf201 lines 41290-41382: the man Dionysius loved is Nepos, already dead. The answer names neither Nepos nor Coracion, and right after 'the leader of the other side was persuaded' the sentence reads as love for the persuaded leader."
+  },
+  {
+   "answer_words": "He argued it through, testing the teaching against Scripture, until the leader of the other side was persuaded.",
+   "source_words": "Nepos's book itself is lost - it is known only through the man who refuted it, and a telling should say so.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Readers split (tier 3 / tier 2); ruled tier 3. alx.story.arsinoite-conference absent_detail and reading card whose_view ('Only Dionysius's side survives'). The core events are rated Documented and the answer does not claim the split was fully healed, so nothing stated misleads; the fault is the omitted one-sidedness the record asks a telling to name."
+  },
+  {
+   "answer_words": "The second answer is what we did when brothers disagreed about the faith itself.",
+   "source_words": "This witness says the community's own record keeps its failures visible: Demetrius against Origen, the lapsed controversy, and post-Nicene exile and condemnation.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Both readers agree on tier 3. alx.dw.church-failure use_note.means lists the record's failures and the Arsinoe conference is not among them; it comes from alx.dw.councils as 'Our best picture of deciding well', a success story offered as one of three answers about failing someone."
+  },
+  {
+   "answer_words": "In the villages near Arsinoe, whole churches split over one teacher's reading of the promises.",
+   "source_words": "there would be a certain millennium of bodily luxury upon this earth",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: unexplained term. Eusebius HE VII.24.1 (npnf201 lines 41290-41382) and alx.story.arsinoite-conference: 'the promises' are the scriptural promises Nepos read as a thousand-year earthly kingdom; the answer never says so. The first reader's point that 'one teacher' omits Nepos's office is not upheld as an error: Nepos taught, and the reading card itself speaks of 'Nepos's teaching'."
+  }
+ ]
+}

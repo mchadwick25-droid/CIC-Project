@@ -1,0 +1,73 @@
+{
+ "item_id": "iaae0209af8fa",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The womb, garments, sealing and second-birth claims match the record and its Aphrahat locus, though the Epiphany hymns did not resolve and the trimmed Demonstration VI excerpt stops before the second-birth passage."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The hymns are voiced as the churches' own singing, as the record's attribution caution asks, and the new-birth language stays tied to baptism."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The public-versus-private contrast is the record's own, but 'all of it happening before the assembly' is a mild overreach that no cited source shows."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once that they would recognize the words, then says what those words named for them."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'Our teachers called baptism a second birth' turns the one cited teacher, Aphrahat, into a plural body of teachers, though the record itself words it that way."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is warm and concrete, with the world's own images of womb, shining garments and seal."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It voices the hymns as the churches' singing rather than claiming them for the poet, and it invents no doubt."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's own worship."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is direct, but the second paragraph mostly restates the first, so it runs a little long for the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain, and 'sealing' is explained as the sign set on each new believer."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "all of it happening before the assembly, not hidden away in one person's private turning",
+   "source_words": "For us, new birth was a public event in the church, celebrated in hymn. It was not a private moment of conversion.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.born-again-endtimes, text and use_note.not_for ('a private conversion experience in the modern born-again sense'). The public-versus-private contrast is the record's own, so in substance the answer stays within it. What goes past it is that the water, the seal and the Spirit were all given 'before the assembly': the cited sources attest hymns sung in church, not the whole rite done before the gathering. Aphrahat's call to awake and cleanse the heart (Demonstration VI.1, npnf213 lines 25634ff.) is addressed to the vowed ascetics (the Demonstration is titled 'Of Monks') and is not about new birth, so it does not undercut the record. Ruled tier 3, with the second reader, not the first reader's tier 2."
+  },
+  {
+   "answer_words": "Our teachers called baptism a second birth, in which the believer receives the Holy Spirit.",
+   "source_words": "VI (the second birth; the Spirit received in baptism)",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.born-again-endtimes, sources: the only witness given for this claim is Aphrahat, Demonstration VI, and the trimmed excerpt (npnf213 lines 25634-26374) stops before the passage, so it could not be checked word for word. The plural comes from the record's own text, which the answer repeats. Confirms both readers."
+  },
+  {
+   "answer_words": "What we meant by it was something sung and visible: the water, the garments, the seal, the Spirit received",
+   "source_words": "For us, new birth was a public event in the church, celebrated in hymn.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: repetition. The second paragraph restates the first paragraph's point that new birth was public, not private; only the closing line adds anything. Confirms the first reader; the second reader notes the same under conversational quality."
+  }
+ ]
+}

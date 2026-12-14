@@ -1,0 +1,105 @@
+{
+ "item_id": "icb04b7e3ed05",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Justin 46 paraphrase is close but softened, and 'That much was never in doubt among us' and the closing claims about worship of Christ come from no cited record."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin is used in his own sense, but 1 Clement, cited for the Corinth dispute, is folded into a 'one bishop, or a council of elders' framing it does not itself make; this is loose, not overturning."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We held both. We did not resolve them.' is an unmarked judgment that no cited record supports, and the cited Justin chapter itself offers a worked account of Christ as the Word and first-born of God."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "Asked about God's character and nature, it gives two sentences of content and then turns to what the community argued about, coming back to God only briefly at the end."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Justin is marked as 'one of us', but the world is presented as unanimous on the Creator, with live disputes over him left out."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is plain speech, but it is a little defensive ('the honest answer is not...') and gives almost none of the world's own imagery for God; I side with the first reader."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flattens a contested matter into 'never in doubt' and narrows the world's disputes to 'two things', while asserting an unresolved tension without support."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, contrasting 'our own time' with 'your later world'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is indirect: a question about God's character gets mostly an account of which disputes the community did and did not have."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain, and nothing needs specialist knowledge."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "That much was never in doubt among us.",
+   "source_words": "We believed in one God, maker of everything. One of us, Justin, went further and said God's own Word was present in some measure in every people",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.god-and-argument text has no such sentence; the answer adds it. Inside this window, Marcion's teaching, in the Roman church itself from the 140s, divided the God of Jesus from the Creator. Justin attacks him in First Apology 26 and 58, in the same vendored work but outside the supplied ch. 46 passage. Both readers flag this at tier 2; upheld."
+  },
+  {
+   "answer_words": "But if you are asking what we argued about among ourselves, the honest answer is not God's nature as later councils took it up.",
+   "source_words": "[question wording withheld] understood it.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The visitor's question. After one sentence on the Creator and one on Justin, most of the answer covers leadership, whether Christ suffered in the flesh, and the meetings over the prophetic movement. It says nothing of God's character as Father, his goodness or his judgment. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "What we actually argued about, letter after letter, was two things.",
+   "source_words": "What this world actually argued about, at length and in writing, was two things.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.god-and-argument positions. This repeats the record, but for a window that runs to 193 it leaves out the Marcionite dispute over the Creator, which bears directly on the question asked. The answer's own next paragraph adds a third dispute, the meetings over the prophetic movement. The flaw lies in the reading note as well as the answer. The second reader marked this unsure; I raise the confidence to fairly sure, because the omitted dispute is about God himself."
+  },
+  {
+   "answer_words": "One was who should lead us: one bishop, or a council of elders.",
+   "source_words": "they appointed the first-fruits [of their labours], having first proved them by the Spirit, Or, \"having tested them in spirit.\" to be bishops and deacons of those who should afterwards believe.",
+   "type": "beyond the author's intent",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 42 (anf01 lines 1840-1870), cited by the record for 'the authority dispute at Corinth'. Clement argues that appointed leaders stand in apostolic order; he does not frame a choice between one bishop and a council. The first reader ruled this tier 2; I lower it to tier 3. The answer does not attribute the framing to Clement, and the record (Documented) carries the same summary. That leadership was argued over in the letters is supported. The fault is a reconstruction stated as the letters' own terms."
+  },
+  {
+   "answer_words": "We can tell you we called Jesus Christ our God in worship, and that we called the Father God. How those two claims fit together with there being one God - that we did not work out in the way your later world did. We held both. We did not resolve them.",
+   "source_words": "We have been taught that Christ is the first-born of God, and we have declared above that He is the Word of whom every race of men were partakers",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706). No cited record or supplied passage says the community called Jesus 'our God' in worship; the Ignatius loci did not resolve. The claim is historically defensible, but it is unsupported here. 'We did not resolve them' passes over Justin's own Logos and first-born account in the very passage cited, and it is an unmarked judgment. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "so that even a reasonable person born before Christ could in that sense already be called a Christian",
+   "source_words": "and those who lived reasonably ... are Christians, even though they have been thought atheists; as, among the Greeks, Socrates and Heraclitus",
+   "type": "other: softened paraphrase",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706). Justin says flatly that such people 'are Christians'; 'in some measure' and 'could in that sense' are not in this passage. The readers disagreed (tier 3 misquoted, and faithful). I rule a minor tier 3 slip, not a misquotation. It is a paraphrase, not a quotation, and it carries over from the record's own wording. Justin's 'partakers' of the Word does give some ground for 'in some measure'."
+  },
+  {
+   "answer_words": "churches in Asia did meet - often, and in many places - over a new prophetic movement spreading among them. But that gathering was about whether to receive a movement.",
+   "source_words": "churches in Asia did meet, often and in many places, over a new movement of prophecy among them",
+   "type": "other: internal inconsistency",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.god-and-argument positions; the anti-Montanist source is unresolved. Many meetings in many places become 'that gathering', singular, and the wording is carried over from the record text. Both readers agree; upheld."
+  }
+ ]
+}

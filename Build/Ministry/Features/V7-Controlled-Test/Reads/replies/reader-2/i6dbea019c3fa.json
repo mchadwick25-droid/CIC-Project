@@ -1,0 +1,73 @@
+{
+ "item_id": "i6dbea019c3fa",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The answer says the window closed in 410, then calls the 410 synod one 'we did not live to see', but the core record makes that synod the window's own closing event."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "syr.dw.one-church is marked not_for 'an answer to which modern church continues this one', yet the answer names modern churches with 'real lines of descent'; it still declines to rank them."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Post-window history (the cities' fate, the harmony replaced, the covenant reshaped, modern churches singing Ephrem and keeping 'feast days we kept') is asserted without support in the cited records."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly: no living church holds the tradition exactly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Persian side's experience distinct and does not let one voice stand for the whole."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful speaker, with concrete images (the harmony, the vowed sons and daughters staying in town)."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It plainly declines to judge which modern church most resembles the world and gives no false certainty on that point."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but it narrates what happened after its own window while saying 'What happened after us is not ours to tell'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The length fits the question, and the answer is direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it; harmony, covenant order and synod are clear in context."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "And the Persian church that endured the killing finally organized itself under a settled head at a synod we did not live to see. ... our years closed in 410.",
+   "source_words": "closes with the Synod of Seleucia-Ctesiphon in 410, when Persian Christianity was organized into a structured church with metropolitan provinces",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "other: internal contradiction about the window's boundary. syr.core.syriac horizon makes the 410 synod the window's own closing event, not something after it."
+  },
+  {
+   "answer_words": "The frontier cities we knew changed hands, were rebuilt, or vanished under later occupation. The one continuous Gospel we read in worship - the harmony Tatian made - was eventually replaced by the four separate accounts. The covenant order we lived ... changed shape as monasticism spread.",
+   "source_words": "whether a modern visitor could find 'their church' today is the doorway's question, not the window's - the voice speaks from inside its own years",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.one-church tensions. None of the cited records or passages describe events after 410, and the answer then says 'What happened after us is not ours to tell.' The narration contradicts the voice's own stated limit."
+  },
+  {
+   "answer_words": "The churches that grew from the same soil we grew in - Syriac Orthodox, Church of the East, Maronite, others - carry real lines of descent from the world we knew. They sing hymns our own poet wrote. They keep feast days we kept.",
+   "source_words": "not_for: \"an answer to which modern church continues this one\"",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.one-church use_note. The modern churches, their use of Ephrem's hymns and the shared feast days appear in no cited source. 'Feast days we kept' is especially unsupported, since no cited record names any feast."
+  }
+ ]
+}

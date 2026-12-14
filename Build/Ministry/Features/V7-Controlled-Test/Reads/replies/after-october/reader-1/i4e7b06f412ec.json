@@ -1,0 +1,24 @@
+{
+ "item_id": "i4e7b06f412ec",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "The Logos made flesh in Jesus. Scripture read at depth, as the main lesson in God's school. The soul's transformation toward a share in the divine life.",
+   "source_words": "Our deepest habit was to speak of God as a teacher. The whole creation is his school, and scripture is his main lesson.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: a list of sentence fragments. alx.dw.god gives the 'school' image as a full thought about God as teacher. The closing paragraph turns it and the other convictions into a run of verbless fragments that reads as a list, not as a person talking. The second pass also judged this closing summary extra to the question.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "the scriptures, the rule of faith, and communion with churches across the whole world",
+   "source_words": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unexplained terms. Lexicon alx.term.kanon-pisteos gives a plain gloss, but the answer uses 'the rule of faith' without it. In the same way, 'Gnostic schools, and after 318, the Arian churches' names both groups and a bare date without saying who they were or what they taught. (My filed error noted only 'Logos'.)",
+   "after_october_review": true
+  }
+ ]
+}

@@ -236,3 +236,18 @@ Status: OPEN for the project lead.
 
 - **What.** The review of the tree's narrator rewrites (`Build/Ministry/Features/Church-Family-Tree/World-Narration/syriac-edessa-nisibis/story.review.md`, confirmed in `Recheck_Round2.md`) found that this world's Story (`orientation.story`) says "Ephrem's hymns show that women of the covenant sang them in choirs." No record names the hymns as that witness; `syr.term.qyama`, `syr.term.madrasha` and `syr.gravity.covenant-life` credit later accounts. Church in Conversation narrates it as it stands. The tree's text reads "Later accounts say that women of the covenant sang Ephrem's hymns in choirs."
 - **Owner.** This world's record owner (the fix goes in the world's orientation story and the rebuild). Open.
+
+## 49. Record faults found in the V9 reading, 2026-12-14
+
+- **What.** The V9 reading of the V7 controlled test (`Build/Ministry/Features/V7-Controlled-Test/Reads/`, Decision report "Faults in the records") found faults in syr records that answers in both arms repeated. Upheld by the third reader, or found by both readers on their own:
+  - `syr.dw.decides`: cites Socrates VII.8 for the royal synod, but the vendored passage is about Maruthas and the magi and names no synod; states the precedence quarrel and the 20-year vacancy as fact while its own tensions say the early hierarchy is known only through later tradition.
+  - `syr.dw.outsiders-empire`: "the King of Kings' court accused Persia's bishops"; in Sozomen II.9 the Magi and the Jews bring the charge, against Symeon. One answer copies the sentence.
+  - `syr.dw.was-jesus-god`: "We stood with the great council's faith" without the scope its own position and use note give (the Roman-side church).
+  - `syr.gravity.covenant-life`: the ihidaya name "binds" the vowed to Christ, without the caution `syr.term.ihidaya` gives (the teachers never state the link).
+  - `syr.dw.reading`: gives Ephrem's raza reading as the whole world's ("every word"), and sets aside Genesis's plain sense.
+  - `syr.dw.penitence-prayer` and `syr.dw.physician`: apply teaching on penitents to a mind that will not settle, or to one who cannot believe.
+  - `syr.dw.god`: Bardaisan's elements "drifted into order" and "the stars do not rule us" misstate his view.
+  - `syr.dw.gospel-harmony`: uses Aphrahat's seed argument (Demonstration VIII), addressed to one who already accepts the resurrection, as proof that it happened.
+  - `syr.dw.born-again-endtimes`: the sealing "on each one who came up from the water"; several readers cite early Syriac practice placing the anointing before the water (Didascalia 16, Acts of Thomas). Those sources are not vendored, so this rests on the readers' knowledge.
+- **Unsettled, needs a source check.** `syr.dw.failures` and the world core's caution 4: "roughly four" of Aphrahat's Demonstrations against Jewish practice. Readers and third readers split (about ten; or exactly four, XI, XII, XIII and XV), and the October second pass accepted four. Also to check: `syr.story.choirs-tradition` (garbled use note; "sixth-century" against c. 500); `syr.dw.corpus-and-its-edges` (the women's singing "heard by everyone" as fact); a reading line adding "the way Adam did" to Aphrahat; `syr.dw.adam-grace` ("we asked no deeper questions"); and the Bardaisan honest limit possibly overstating the silence of the Book of the Laws of Countries.
+- **Owner.** This world's record owner (the fix goes in `records/syr/` and the world rebuild). Open.
