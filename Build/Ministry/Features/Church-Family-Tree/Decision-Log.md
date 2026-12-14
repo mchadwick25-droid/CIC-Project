@@ -8941,3 +8941,35 @@ An agent read six published pieces (National Geographic twice, Smithsonian twice
 **At the gate.** https://claude.ai/artifact/5LV4zHnQ8d4Pf5zNNTMDjj — the twelve questions, then each candidate (E-01 to E-157) with options and a recommendation.
 
 **Not changed.** The census, the map and the search names. Era 10 is frozen, so every item Mark admits is a change order, drafted and reviewed after his ruling.
+## 2026-12-11 — Brief engine change order M32: Fable writes the story briefs
+
+**Mark's words.** After Lyon and Vienne, rewritten by a Fable author, was approved as the first story model ("This reads much better"): "Can opus reach this level with the example, or will fable be that much better". The coordinator said the earlier versions differed in author, brief and example at once, and proposed a blind test at the write step on the Scillitan martyrs: "Yes". Two fresh authors, one Opus and one Fable, wrote from the same plan, research, storyteller's brief and the Lyon model, shown to Mark as A and B by a coin flip: "A reads smoother". The key (`Tradition-Briefs/post-apostolic-house-church/stories/scillitan-martyrs-180/blind-test/KEY.md`): A was Fable. Then, asked whether Fable writes the rest of the stories with Opus doing the fixes: "Yes".
+
+**What changed.** `Engine/steps/write.md`: the writer of a story is a fresh Fable hand; the plan and the mend stay with the Opus author who planned it (`steps/coordinator.md`, items 4 and 6). `CLAUDE.md`, Usage/credit discipline: Fable also writes the Church Family Tree's story briefs, with Opus planning and mending them. Each draft cost about 185,000 tokens on either model in the test.
+
+**Checks.** Rulings 140/140, 124 locked files match, both standards replay as locked, 66 tests pass, no page over its limit.
+
+## 2026-12-11 — The folder's retired homes go to the archive (Mark)
+
+**What came to Mark.** The project manager's clean-up plan on one page (https://claude.ai/artifact/RbVBW3ZDhjuvV6e82jBuzS): move `Kit-3/`, `Brief-Engine/`, `Stage-Two-Kit/` and `Launch-Prompts/` (51 files) to the archive, keep the Brief Kit and every working folder where they are, and rewrite the README as a map of the folder today.
+
+**Decided (Mark).** "Can we clean up and get organized"; on which clean-up goes first: "The folder (Recommended)"; on the plan: "Yes".
+
+**What changed.** The four folders moved by `git mv` to `Archive/Church-Family-Tree-Retired-Homes-2026-12-11/`. Their old paths are in `tools/retired_paths.txt`. Two citations the path check reads were re-pointed: one Open-Gaps entry (the batch 10 launch prompt) and `Short-Descriptions/2026-11-26_built-worlds-v2/Header.md`. Dated audit records and this log keep the paths they cited at the time. `tools/check_standard_lock.py` no longer locks `Stage-Two-Kit/`, which has left the folder; the Brief Kit and `Who-Profiles/bar/` stay locked. `README.md` is rewritten as a map of the folder as it is now.
+
+**Not changed.** The Brief Kit, its lock and its standing in `CLAUDE.md`; every working folder and log; `Code-Notes_2026-11-06.md` and `Handover_era1_2026-11-28.md`.
+
+## 2026-12-14 — Brief engine change orders M33 and M34: the plan binds the checks; a chain blocks (Mark)
+
+**What came to Mark.** Open-Gaps 530 and 531, through the project manager's thread, then the wording on one page (https://claude.ai/artifact/Gtv2DgADDQvLGjXwagAhvC).
+
+**Decided (Mark).** "All six recommended" (items 5 and 6, relayed by the project manager's thread); on the wording and the two limits: "Approve both".
+
+**What changed.**
+- M33: `Bar.md`, How findings are given: "A scene or row the plan sent to the card is no finding. A check that holds a listener would be misled without it gives it as a stop, for Mark to rule." The source and claims reports gain a `stops: <n>` line, and `checks/tally.py` sends any stop at the full check, the recheck or the outside check to Mark. Two new tests. `Bar.md`'s limit goes from 1,100 to 1,140 words.
+- M34: `steps/claims-check.md` gains question 8, a chain of three sentences or more that each tell the next act with nothing to join them, which blocks as bar 23; `steps/listen.md` treats a chain as a break for the last check, or for Mark. The claims check's limit goes to 460 words. A grade under 8.0 stays an alarm.
+- M32, completed: `steps/coordinator.md`, Who runs what, gains "A story's writing: Fable".
+
+**Why a reader and not a script.** Sentence length, linking words and runs of short sentences did not separate the flat second Lyon draft from the three models. A fresh Opus reader, given the question blind, blocked only the flat draft and passed the Lyon, Scillitan and Jude models and the Opus Scillitan telling.
+
+**Checks.** Rulings 142/142, 124 locked files match, both standards replay as locked, 68 tests pass, no page over its limit.

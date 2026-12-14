@@ -259,6 +259,21 @@ def test_a_claims_finding_sends_the_brief_to_a_mend(tmp_path):
     assert tally.judge(folder, "brief")[0] == "MEND"
 
 
+STOPPED_SOURCE = CLEAN_SOURCE.replace("findings: 0\nbars:", "findings: 0\nstops: 1\nbars:")
+
+
+def test_a_check_that_would_restore_a_scene_the_plan_sent_to_the_card_stops_for_mark(tmp_path):
+    tally, folder = brief_folder(tmp_path, source=STOPPED_SOURCE)
+    word, lines = tally.judge(folder, "brief")
+    assert word == "MARK" and lines[0] == "Source-Check.md: stops 1, for Mark"
+
+
+def test_a_stop_at_the_recheck_goes_to_mark(tmp_path):
+    tally, folder = brief_folder(tmp_path)
+    (folder / "Recheck.md").write_text(STOPPED_SOURCE, encoding="utf-8")
+    assert tally.judge(folder, "recheck")[0] == "MARK"
+
+
 def test_a_brief_with_no_claims_check_is_not_counted(tmp_path):
     tally, folder = brief_folder(tmp_path)
     (folder / "Claims-Check.md").unlink()

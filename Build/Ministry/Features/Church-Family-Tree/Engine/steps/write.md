@@ -1,6 +1,6 @@
 # Step: write
 
-**Run by** the author who made the plan. **Reads** what the plan step read, the plan, the plan test's reports, `Bar.md` and `templates/Evidence.md`. **Makes** the brief, `Evidence.md` and `Card-Handover.md`.
+**Run by** the author who made the plan; for a story, a fresh Fable hand. **Reads** what the plan step read, the plan, the plan test's reports, `Bar.md` and `templates/Evidence.md`. **Makes** the brief, `Evidence.md` and `Card-Handover.md`.
 
 ## Write
 

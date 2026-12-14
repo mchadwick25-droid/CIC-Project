@@ -7,7 +7,7 @@ Every change is tested one sentence at a time. This step hears the changed parts
 **Run by** a fresh Opus hand that has seen no draft or report. **Reads** this page, `Bar.md`, the brief's part files and the list of sentences changed in the round.
 
 1. Hear each part that holds a changed sentence once, whole and straight through, as a first-time listener. Each part must stand alone.
-2. Note only what a listener would stumble on: a jump in time, place or subject; a pronoun or credit that lost its person; a word or shape repeated close by; a matter told twice; a line that sounds pasted in. An older stumble counts too.
+2. Note only what a listener would stumble on: a jump in time, place or subject; a pronoun or credit that lost its person; a word or shape repeated close by; a matter told twice; a line that sounds pasted in. An older stumble counts too. A chain (`steps/claims-check.md`, item 8) is no stumble but a break: the last check words it, or it goes to Mark.
 3. For each, give the sentence and the fewest words that settle it, held by the same rows. Write `Listen.md`.
 
 The author applies them and keeps the record in step (`steps/write.md`, Write).
