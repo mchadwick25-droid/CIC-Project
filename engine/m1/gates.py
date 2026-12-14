@@ -1692,6 +1692,27 @@ def horizon_fields(record_type: str) -> list[str]:
     return [f for f in fields if (record_type, f) not in _GUARD_FIELDS | _UNVOICED_FIELDS]
 
 
+# Fields the evidence block reads to the voice beside a record's head
+# (engine.m4.evidence): a world's thin-topic notes, a story's unknown detail,
+# a quote's setting.
+_EVIDENCE_RIDERS = {
+    "world_core": ("thin_topics.note",),
+    "story": ("absent_detail",),
+    "quote": ("setting",),
+}
+
+
+def _voiced_texts(record: dict, field: str) -> list[str]:
+    if record.get("record_type") == "demonstration" and field == "exchange":
+        return [t.get("text") or "" for t in record.get("exchange") or [] if isinstance(t, dict) and t.get("speaker") == "representative"]
+    if field == "thin_topics.note":
+        return [t.get("note") or "" for t in record.get("thin_topics") or [] if isinstance(t, dict)]
+    if field == "setting":
+        setting = record.get("setting")
+        return [str(v) for v in setting.values() if isinstance(v, str)] if isinstance(setting, dict) else []
+    return field_texts(record, field)
+
+
 def gate_horizon(records, fleet, registry) -> list[str]:
     """A voiced record speaks only from inside the world's own time: no
     dated event, modern term, year or century after the window's end, no
@@ -1708,11 +1729,8 @@ def gate_horizon(records, fleet, registry) -> list[str]:
         rtype = r.get("record_type")
         if rtype == "fleet_voice":
             continue
-        for field in horizon_fields(rtype):
-            if rtype == "demonstration" and field == "exchange":
-                texts = [t.get("text") or "" for t in r.get("exchange") or [] if isinstance(t, dict) and t.get("speaker") == "representative"]
-            else:
-                texts = field_texts(r, field)
+        for field in horizon_fields(rtype) + list(_EVIDENCE_RIDERS.get(rtype, ())):
+            texts = _voiced_texts(r, field)
             breaches = [b for text in texts for b in horizon_breaches(text, end, terms)
                         if (rtype, field) not in _SOURCE_VOICE_FIELDS or b["family"] in _SOURCE_VOICE_FAMILIES]
             if breaches:
