@@ -117,11 +117,11 @@ project_language:
   - label: "the floor line"
     pattern: '\bfloor\s+line\b|\bfrom\s+our\s+(?:own\s+)?floor\b'
   - label: "the window"
-    pattern: '\bwindow(?:''s)?\s+(?:end|ends|close|closes|closed|opens|edge|start)\b|\b(?:inside|within|outside|before|after|past|beyond|by|at)\s+(?:the|our|this|its)\s+(?:own\s+)?window\b|\b(?:our|this)\s+window\b'
+    pattern: '\bwindow(?:''s)?\s+(?:end|ends|close|closes|closed|opens|edge|start)\b|\b(?:in|inside|within|outside|before|after|past|beyond|by|at)\s+(?:the|our|this|its)\s+(?:own\s+)?window\b|\b(?:our|this)\s+window\b'
   - label: "confidence ratings"
     pattern: '\bconfidence\s+(?:ratings?|levels?|grades?|tags?|vocabulary)\b|\bformation[_ ]confidence\b|\bInferential-Thin\b|\bDominant\s+Modern\s+Reconstruction\b'
   - label: "the build's own terms"
-    pattern: '\bhonest[_ ]limits?\b|\brecord\s+ids?\b|\bcanon\s+cells?\b|\bOpen\s+Gaps\b|\bthis\s+build\b|\bthe\s+build\b|\bregistry\s+data\b|\bworld\s+records?\b|\bChurch\s+in\s+Conversation\b'
+    pattern: '\bhonest[_ ]limits?\b|\brecord\s+ids?\b|\bcanon\s+cells?\b|\bOpen\s+Gaps\b|\bthis\s+build\b|\bthe\s+build\b|\bregistry\b|\bsearch\s+records?\b|\bthis\s+record\b|\bworld\s+records?\b|\b(?:the|this|our)\s+ecology(?:''s)?\b|\becology-wide\b|\bChurch\s+in\s+Conversation\b'
   - label: "the machine"
     pattern: '\blanguage\s+model\b|\bchatbot\b|\bAI\b|\bsimulat(?:ion|ed|ing)\b|\bpersona\b|\b(?:the|my|this|our)\s+(?:system\s+)?prompt\b|\bthe\s+Facilitator\b'
   - label: "a composite voice"
@@ -153,6 +153,7 @@ planted:
     - {text: "The Didache survives mostly through one medieval copy.", families: [gazetteer]}
     - {text: "A chronicler three centuries later copied it out.", families: [relative_time]}
     - {text: "That title came later.", families: [relative_time]}
+    - {text: "Little of what women wrote survives in the window, and this record does not say more.", families: [project_language]}
     - {text: "Our churches gave rise, in time, to every church that would come after us.", families: [relative_time]}
   clean:
     - "We read the scriptures aloud when we gathered, and the letters of the apostles with them."
