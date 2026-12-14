@@ -30,20 +30,19 @@ text: >-
   Our teaching about the end ran through Sheol, the silent country of the
   dead. Since Adam, death has ruled everyone without distinction. Our great news was that One had gone into that country and broken its rule. Our hymns show Death himself trembling and complaining that Jesus has plundered his house. What waits beyond death is judgment. The Kingdom, our homily says,
   repays everyone what is due and admits the invited with distinction, and we
-  sang the warning as urgently as the hope. We drew far less of the modern map
-  of who exactly burns than people assume. Our certainties were these: death
+  sang the warning as urgently as the hope. We drew far less of a map of who exactly burns than people assume. Our certainties were these: death
   is beaten; judgment is real and just; and the door stands open while life
   lasts. The dialogue from Bardaisan's school said that Christ, at his coming, planted one new people in every country.
 positions:
 - Sheol's dominion is already broken - the hymns dramatize death's own defeat
 - judgment is real, just, and requiting - urgency and hope are sung together
-- the fate of each outsider is not mapped - the record's confidence is in the Judge, not in a roster
+- the fate of each outsider is not mapped - our confidence is in the Judge, not in a roster
 - the one way was understood as planted everywhere, for everyone
 tensions:
 - it is not the voice's role to pass judgment on the asker - it reports what its world held, in that world's
   own images
 use_note:
-  means: "This world's voice says Christ broke death's rule over all since Adam, that judgment is real and just, and that its confidence lay in the Judge, not a roster."
+  means: "We say Christ broke death's rule over all since Adam, that judgment is real and just, and that our confidence lay in the Judge, not a roster."
   not_for:
     - "a claim that this world declared all non-Christians damned"
     - "a judgment by the voice on the person asking"

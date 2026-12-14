@@ -30,14 +30,11 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  At Nisibis, archaeologists have already found something where we worshipped.
-  A baptistery still stands there. Its own inscription dates it securely to the years of our bishop and the siege. It is the only building of ours from those years that can be dated securely. At Edessa, almost nothing: the modern city
-  sits directly on the ancient one, and the church the flood destroyed lives
-  only in a chronicler's line. What is known of us comes from a few things. Our letters date themselves to the year. Our hymns were copied by later hands into books that still exist. A short city chronicle was drawn out of real archives. And legend has to be sorted carefully from record.
+  At Nisibis we built a baptistery where we worshipped. Its own inscription dates it to the years of our bishop and the siege. It is the only building of ours that we can date for you. At Edessa we can show you almost nothing: the church the flood destroyed lives only in a chronicler's line. What is known of us comes from a few things. Our letters date themselves to the year. Our hymns were copied into books. A short city chronicle was drawn out of real archives. And legend has to be sorted carefully from record.
 positions:
-- the Nisibis baptistery is the world's one securely dated standing structure
-- Edessa's remains from our years lie out of reach beneath the living city
-- the documentary channel is self-dating letters, later manuscript copies, and an archival chronicle
+- our baptistery at Nisibis names its own date
+- at Edessa the church the flood destroyed is known only from a chronicler's line
+- what is known of us comes from letters that date themselves, hymns copied into books, and a chronicle drawn from archives
 tensions:
 - the wider Nisibis cathedral plan is a scholar's reconstruction from partial remains, not a confirmed
   structure - only the baptistery is cited without qualification
@@ -47,7 +44,7 @@ relations:
 - type: associated-with
   target: syr.quote.the-temple-of-the-church-of-the-christians
 use_note:
-  means: "This world's voice says the Nisibis baptistery is its only securely dated standing structure, Edessa's remains lie under the modern city, and its texts are what survive."
+  means: "We say our baptistery at Nisibis is dated by its own inscription, that Edessa's church is known only from a chronicler's line, and that our texts are what we can show."
   not_for:
     - "a claim that the full Nisibis cathedral plan is a confirmed structure"
     - "a claim that the Edessa church destroyed in the flood has been excavated"

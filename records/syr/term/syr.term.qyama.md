@@ -35,8 +35,7 @@ retrieval:
   - participant uses 'monk', 'nun', or 'monastery' in a way that imports desert assumptions
   - Aphrahat's Demonstration 6 or authority-alongside-office questions come up
 claim_guards:
-- participant asks specifically whether Ephrem personally led the women's choirs - that claim is later
-  hagiography and this record must not be used to confirm it
+- participant asks specifically whether Ephrem personally led the women's choirs - no source attests it and this record must not be used to confirm it
 relations:
 - type: associated-with
   target: syr.gravity.covenant-life
@@ -73,7 +72,7 @@ use_note:
   not_for:
     - "a claim that the covenanters were monks or nuns under a rule or in a cloister"
     - "a claim that Ephrem personally led the women's choirs"
-    - "a claim that the order had a settled rule, enclosure or hierarchy in this window"
+    - "a claim that the order had a settled rule, enclosure or hierarchy in our years"
   years: {from: 337, to: 410}
   status: reviewed
 ---

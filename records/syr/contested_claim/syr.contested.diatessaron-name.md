@@ -22,8 +22,7 @@ sources:
 relations:
 - type: associated-with
   target: syr.term.ewangeliyon-da-mhallete
-claim: The Syriac name 'Ewangeliyon da-Mhallete' (Gospel of the Mixed) was in use for the harmony within
-  this world's own 200-410 window.
+claim: The Syriac name 'Ewangeliyon da-Mhallete' (Gospel of the Mixed) was in use for the harmony in our own years.
 held_against:
 - Ephrem's own commentary never uses 'Mixed'/Diatessaron-type terminology at all - he says simply 'the
   Gospel'
@@ -37,11 +36,11 @@ concedes: The harmony's normative use inside the window is Documented and does n
   later designation and says so.
 divergence_partners: []
 use_note:
-  means: "The claim that the name Ewangeliyon da-Mhallete was in use within the window is contested, since Ephrem says only 'the Gospel' and the earliest secure Syriac witness may be later."
+  means: "The claim that the name Ewangeliyon da-Mhallete was in use in our years is contested, since Ephrem says only 'the Gospel'."
   not_for:
-    - "a claim that the Syriac name was certainly in use in the window"
+    - "a claim that the Syriac name was certainly in use in our years"
     - "a claim that the harmony's normative use depends on its name"
-    - "a claim that Theodoret's account attests the Syriac name"
+    - "a claim that any outside account attests the Syriac name"
   years: {from: 200, to: 410}
   status: reviewed
 ---

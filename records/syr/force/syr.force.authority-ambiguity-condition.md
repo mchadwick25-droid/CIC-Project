@@ -28,7 +28,7 @@ relations:
   target: syr.force.shapur-persecution
 name: The Persistent Unresolved Plurality of Authority [2B-1 - ongoing/internal]
 kind: ongoing
-description: 'Throughout the window more than one channel of authority runs without a settled hierarchy
+description: 'Throughout our years more than one channel of authority runs without a settled hierarchy
   subordinating the rest: episcopal office (real but fragile - Papa''s contested primacy, the long vacancy),
   the covenant''s vowed-ascetic standing, and the received textual authority of a teacher like Aphrahat,
   whose own rank remains unknown. What this plurality felt like to negotiate day to day is not attested;

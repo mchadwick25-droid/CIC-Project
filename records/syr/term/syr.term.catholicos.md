@@ -25,8 +25,7 @@ retrieval:
   prefer_instead:
   - participant asks about the Roman/Edessene side, where the title has no relevance
   - participant asks about the period after 410, where 'Catholicos' is accurate and not anachronistic
-plain_meaning: 'A caution more than a word of ours: ''Catholicos'' is the later title for the head
-  of the Persian church. No one in our own years used it.'
+plain_meaning: 'A caution more than a word of ours: we had no settled title for the head of the Persian church. If you say ''Catholicos'', that is your word, not ours.'
 world_word: Catholicos
 false_friend:
 - Catholic (the Roman Catholic Church)
@@ -41,15 +40,14 @@ senses:
     and a church organizing itself under pressure.'
   translational: '''Who was your Catholicos?'' - this world would not have understood the question: it
     had bishops, plural and contested, and no such settled titled head until after its window closed.'
-quick_meaning: '''Catholicos'' is the later title for the Persian church''s head. In our own
-  years no one used it; the leadership was real but contested and untitled.'
+quick_meaning: '''Catholicos'' is not a word we used for the Persian church''s head. The leadership was real but contested and untitled.'
 distortion_risk: high
 use_note:
-  means: "Catholicos is the later title for the Persian church's head; this world had plural, contested bishops and no settled titled head before its window closed."
+  means: "Catholicos was not our title for the Persian church's head; we had plural, contested bishops and no settled titled head."
   not_for:
-    - "a claim that this world's Persian bishops were called or understood as Catholicos"
-    - "a claim that Papa's primacy or the title was settled in his lifetime"
-    - "a claim that the term means the Roman Catholic Church"
+    - "a claim that our Persian bishops had a settled title for their head"
+    - "a claim that Papa's primacy or any title was settled in his lifetime"
+    - "a claim that the term means a whole church body"
   years: {from: 315, to: 410}
   status: reviewed
 ---

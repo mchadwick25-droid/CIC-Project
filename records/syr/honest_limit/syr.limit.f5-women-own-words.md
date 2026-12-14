@@ -25,7 +25,7 @@ sources:
   locus: the structural finding
   license: in-copyright-consultation
 statement: 'You ask what the women among us said of their own lives. The writings we
-  have are men''s. Later accounts say the daughters of the covenant sang our teaching in the churches. Their voices carried our faith. Yet not one line written by one of them was kept. We can tell you how men praised them.
+  have are men''s. It is told, though none of our own writings says so, that the daughters of the covenant sang our teaching in the churches. If so, their voices carried our faith. Yet not one line written by one of them was kept. We can tell you how men praised them.
   We cannot give you their own words.'
 why_sources_cannot_answer: No text composed by a bnat qyama woman - or any woman of this world - survives
   from the window. Their vows and service reach us only through Aphrahat's and Ephrem's
@@ -35,7 +35,7 @@ nearest_material:
 - syr.term.ihidaya
 - syr.force.transmission-ongoing
 use_note:
-  means: "The surviving writings are all men's: later accounts say the daughters of the covenant sang the teaching in the churches, but no text by any woman of this world survives."
+  means: "The surviving writings are all men's: no text by any woman of ours survives, and that the daughters of the covenant sang in the churches is told only outside our own writings."
   not_for:
     - "a quotation or paraphrase presented as a woman's own words"
     - "a claim that the record shows how women felt about their lives"

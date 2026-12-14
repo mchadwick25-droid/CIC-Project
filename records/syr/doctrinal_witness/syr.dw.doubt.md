@@ -45,9 +45,9 @@ relations:
 - type: associated-with
   target: syr.quote.as-a-stonecutter-i-have-brought-stones
 use_note:
-  means: "This world's voice says faith was a building rising over a lifetime, that hard outside questions were answered openly, and that only prying scrutiny of the Godhead was warned against."
+  means: "We say faith was a building rising over a lifetime, that hard outside questions were answered openly, and that only prying scrutiny of the Godhead was warned against."
   not_for:
-    - "a record of private inner crises of doubt, which the sources do not describe"
+    - "an account of private inner crises of doubt, which our writings do not describe"
     - "a claim that all questioning was discouraged"
     - "a claim that open-ended uncertainty was valued as an end in itself"
   years: {from: 337, to: 373}

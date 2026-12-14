@@ -39,21 +39,20 @@ relations:
 - type: illustrated-by
   target: syr.quote.tatian-barbaric-writings
 name: The Diatessaron as Normative Harmonized Gospel [SUPPORTING - C5]
-description: 'For this whole window, ''the Gospel'' is one continuous woven story: Tatian''s harmony is
+description: 'In all our years, ''the Gospel'' is one continuous woven story: Tatian''s harmony is
   the lectionary text both anchor voices know - Aphrahat quotes it, Ephrem comments on it - so the normative
-  devotional experience of the Gospel is narrative unity, not four-witness plurality. Its displacement
-  by the separated Gospels belongs to the world''s own closing edge, not to its life.'
+  devotional experience of the Gospel is narrative unity, not four-witness plurality.'
 manifestations:
 - Aphrahat's Gospel citations following the harmony's mixed text
 - Ephrem's dedicated commentary on the harmonized Gospel - an unusual textual investment
 - the harmony as the shared narrative spine of worship across both empires
 classification: supporting
 use_note:
-  means: "For the whole window the Gospel was one continuous woven story, Tatian's harmony, which Aphrahat quotes and Ephrem comments on; its displacement belongs to the world's closing edge."
+  means: "For all our years the Gospel was one continuous woven story, Tatian's harmony, which Aphrahat quotes and Ephrem comments on."
   not_for:
     - "a claim that this world read four separate Gospels"
-    - "a claim that the Diatessaron's Syriac name is securely dated to the window"
-    - "a claim that the Peshitta was this world's normative text"
+    - "a claim that the Diatessaron's Syriac name is securely dated to our years"
+    - "a claim that the four separate Gospels were our normative text"
   years: {from: 200, to: 410}
   status: reviewed
 ---

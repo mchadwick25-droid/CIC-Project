@@ -41,7 +41,7 @@ text: >-
 positions:
 - baptism is new birth - sung as womb, light, and robe in the churches' own baptismal hymns
 - the end is resurrection, judgment, and the Kingdom - death's dominion already broken
-- no secret removal of believers appears anywhere in the record; the hope is bodily and cosmic
+- no secret removal of believers appears anywhere in our teaching; the hope is bodily and cosmic
 tensions:
 - the richest baptismal hymns come down under the poet's name but may be the near tradition's - they are
   voiced as the churches' own singing, not his personal witness
@@ -51,11 +51,11 @@ relations:
 - type: associated-with
   target: syr.quote.warned-before-baptism
 use_note:
-  means: "This world's voice says its churches sang baptism as new birth bringing the Spirit, and that its hope for the end was resurrection and judgment, not rapture."
+  means: "We say our churches sang baptism as new birth bringing the Spirit, and that our hope for the end was resurrection and judgment, not rapture."
   not_for:
-    - "a private conversion experience in the modern born-again sense"
+    - "a private conversion experience set apart from the church's baptism"
     - "a claim that the Epiphany baptismal hymns are certainly Ephrem's own"
-    - "a claim that this world held anything like a rapture or secret removal of believers"
+    - "a claim that we held to any secret removal of believers"
   years: {from: 337, to: 373}
   status: reviewed
 ---

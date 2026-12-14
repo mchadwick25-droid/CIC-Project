@@ -38,11 +38,11 @@ concedes: Jacob's episcopate from c. 309, his presence at Nicaea in 325, and his
   date is to be silently adopted.
 divergence_partners: []
 use_note:
-  means: "The claim that Jacob of Nisibis's death year is settled is contested, since the Chronicle of Edessa gives 338 and the Chronicon Paschale places him defending the city in 350."
+  means: "The claim that Jacob of Nisibis's death year is settled is contested, since our sources give 338 in one account and 350 in another."
   not_for:
     - "a claim that Jacob died in 338"
     - "a claim that Jacob died in 350"
-    - "a claim that Theodoret's siege tradition fixes the date"
+    - "a claim that the tale of the siege fixes the date"
     - "a claim that all of the city's sieges fell in Jacob's lifetime"
   years: {from: 338, to: 350}
   status: reviewed

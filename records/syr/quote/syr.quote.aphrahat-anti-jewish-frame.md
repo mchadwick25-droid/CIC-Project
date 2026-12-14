@@ -45,8 +45,8 @@ use_note:
   means: "Aphrahat opens Demonstration XVII, written in Persia in 344, by framing it as a reply against Jews who, he says, blaspheme the church gathered from the Gentiles."
   not_for:
     - "a claim that Jewish neighbors actually said what Aphrahat alleges, since no Jewish reply survives"
-    - "a verdict on Jewish people or Jewish practice today"
-    - "a claim that this one verified line establishes the full extent of the polemic across his other Demonstrations"
+    - "a verdict on Jewish people or Jewish practice"
+    - "a claim that this one line establishes the full extent of the polemic across his other Demonstrations"
   years: {from: 344, to: 344}
   status: reviewed
 ---

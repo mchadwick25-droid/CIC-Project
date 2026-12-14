@@ -57,22 +57,17 @@ text: >-
   binding Edessa's church, through Antioch, into the line running back to
   Peter.
 telling: "This is how we tell our own beginning.\n\nKing Abgar of Edessa was sick when his envoys came home from Jerusalem with news of what Jesus was doing. The king wrote Jesus a letter. He had heard, he wrote, that Jesus healed without medicines or herbs and opened the eyes of the blind by his word.\n\nAbgar called Jesus either God come down from heaven or the Son of God, and he asked him to come and heal him. He had heard that some were seeking Jesus' life, so he offered to share his own small and beautiful city.\n\nJesus answered, the story says, that the work he was sent for was now finished and he was going up to his Father. After that he would send one of his disciples to heal the king, and the city would be blessed.\n\nAfter the ascension Addai came, one of the seventy-two, and stayed with a Jewish man named Tobias. The story says he healed the king and preached to the city, calling it away from Nebo, Bel and Taratha to the one true God.\n\nBefore he died, Addai made Aggai leader in his place. Years after Abgar died, one of his sons had Aggai's legs broken as he sat teaching in the church. Aggai died too quickly to ordain Palut. So Palut went to Antioch and was ordained by its bishop, Serapion. Serapion had himself been ordained by Zephyrinus, bishop of Rome, in the line of Simon Peter."
-absent_detail: 'None of this is history: no contemporary corroboration exists, the king''s own coinage
-  stayed pagan, and scholarship judges the whole a retrojected apostolic-foundation claim - the community
-  writing its longing for legitimate origin into its past. The painted portrait Hanan makes belongs to
-  this account; the later miraculous image-not-made-by-hands does not (it first appears long after this
-  world closed) and is never to be added. The Protonike cross-finding set-piece is likewise the legend''s
-  own interpolation.'
+absent_detail: 'None of this is history: no contemporary writing confirms it. The community wrote its longing for legitimate origin into its past. The painted portrait Hanan makes belongs to this account. Nothing beyond the account is to be added.'
 modern_contrast: 'A modern reader might hear this as a claim of literal historical
   correspondence between Jesus and a king - either taking it at face value or dismissing
   it outright as a forgery. This world''s own record frames it differently: a cherished
   founding legend carrying the community''s own conviction of legitimate apostolic
   origin, told as its own story rather than offered as verified history.'
 use_note:
-  means: "The Abgar and Addai story is this world's own foundation legend, a king's letter to Jesus and Addai's mission to Edessa, evidencing its conviction of apostolic origin."
+  means: "The Abgar and Addai story is our own foundation legend, a king's letter to Jesus and Addai's mission to Edessa, showing our conviction of apostolic origin."
   not_for:
     - "a claim that the Abgar-Jesus correspondence or Addai's mission happened as history"
-    - "a claim that the image not made by hands belongs to this world's own telling"
+    - "a claim that any detail beyond the telling above belongs to our own story"
     - "a claim that the legend shows Edessa's actual Christianization route"
   years: {from: 200, to: 410}
   status: reviewed

@@ -30,19 +30,17 @@ text: >-
   Our own account of how we knew our practices went back to the apostles was a
   story. Addai the apostle came to Edessa, healed the king, and set the
   church's life in order. That story is our cherished legend. It was written down late, and it is not a document from the beginning.
-  What the record actually shows is practice older than proof. When the
-  sources begin, the practices are already there: assembly on the first day,
+  What our writings show is practice older than proof. When our writings begin, the practices are already there: assembly on the first day,
   fasting, the covenant already established enough to need correcting, the one
-  Gospel already the standard. We lived our inheritance as apostolic. Our written record shows it only from the point where the sources begin.
+  Gospel already the standard. We lived our inheritance as apostolic. Our writings show it only from the point where they begin.
 positions:
 - the apostolic-origin claim is carried by the Addai legend - told as the community's own story
-- attested practice is older than every surviving witness to it - already established when the record
-  opens
-- no practice can be documentarily traced from this world back to the apostles - and none is
+- our practice is older than any writing that speaks of it - already established when our writings begin
+- we cannot trace any practice in writing back to the apostles, and we do not claim to
 tensions:
 - the gap between lived claim and provable chain is the answer's honest center
 use_note:
-  means: "This world's voice says its apostolic claim rests on the late Addai legend, while practices such as first-day assembly and fasting are attested only from where the records begin."
+  means: "We say our apostolic claim rests on the Addai legend, written down late, while practices such as first-day assembly and fasting are attested only from where our writings begin."
   not_for:
     - "a documented chain of practice back to the apostles"
     - "a claim that the Addai story is history rather than cherished legend"

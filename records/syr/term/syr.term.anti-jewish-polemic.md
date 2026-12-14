@@ -67,9 +67,9 @@ distortion_risk: high
 use_note:
   means: "Our argument with the Jews names a real, one-sided thread of argument against Jewish practice in Aphrahat's Demonstrations and Ephrem, answered by no surviving Jewish voice."
   not_for:
-    - "a claim that this world's polemic is a live verdict on Jewish people or practice today"
+    - "a claim that our polemic is a verdict on Jewish people or practice"
     - "a re-argued case for the polemic, or an invented Jewish reply that was never kept"
-    - "a claim that the full four-Demonstration scope is directly verified rather than scholarship's reading"
+    - "a claim that the full four-Demonstration scope is directly verified rather than inferred"
   years: {from: 336, to: 373}
   status: reviewed
 ---

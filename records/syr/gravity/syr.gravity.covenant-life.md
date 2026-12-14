@@ -41,10 +41,7 @@ relations:
 name: Covenanted Ascetic Life (qyama / ihidaya) [PRIMARY - C2]
 description: 'The community''s ascetic core is the covenant: men and women vowed to lifelong celibacy
   and service who remain inside the town congregation - the bnay and bnat qyama, also called ihidaye,
-  ''single ones'', a name that binds their undivided life to Christ the Only-Begotten. Evidentiary basis
-  deliberately narrowed to what both authors'' own surviving text attests inside the window: Aphrahat''s
-  Demonstration 6 and the dual-attested ihidaya material. The later claim that Ephrem personally organized
-  the women''s choirs is excluded from this gravity''s basis entirely.'
+  ''single ones'', a name that binds their undivided life to Christ the Only-Begotten. We rest this on what both authors'' own texts say: Aphrahat''s Demonstration 6 and the ihidaya material both of them give.'
 manifestations:
 - 'Aphrahat''s Demonstration 6: practical instruction to an order already established'
 - 'the ihidaya double sense heard in both voices: the single life joined to the Single One'

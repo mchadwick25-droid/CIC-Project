@@ -48,7 +48,7 @@ use_note:
   not_for:
     - "a proposition merely decorated with an image, as if the turning of the pearl were incidental"
     - "a definition of the Son's nature that resolves what the hymn says cannot be grasped"
-    - "a claim that Morris's English reproduces Ephrem's Syriac verse exactly"
+    - "a claim that a translation reproduces Ephrem's Syriac verse exactly"
   years: {from: 340, to: 373}
   status: reviewed
 ---

@@ -43,8 +43,8 @@ use_note:
   means: "Ephrem opens his first Pearl hymn seeing mysteries of the Kingdom and the Son in a pearl, then looking at it from one side to find faces on every side."
   not_for:
     - "a doctrinal definition of the Son drawn from a poetic image"
-    - "a claim that this excerpt states the hymn's conclusion about the Son, which follows the cut"
-    - "a claim that Morris's 1847 English reproduces Ephrem's Syriac verse exactly"
+    - "a claim that this excerpt states the hymn's conclusion about the Son, which comes after these lines"
+    - "a claim that a translation reproduces Ephrem's Syriac verse exactly"
   years: {from: 340, to: 373}
   status: reviewed
 ---

@@ -29,7 +29,7 @@ relations:
 - type: associated-with
   target: syr.gravity.covenant-life
 claim: The covenant order had a settled formal organization - a rule, enclosure, an internal hierarchy
-  - within this world's own window.
+  - in our own years.
 held_against:
 - the institution's formal organizational structure is thinly and contestedly documented; only existence,
   vowed celibacy, and the communal-liturgical character are solidly evidenced
@@ -44,11 +44,11 @@ concedes: 'The order itself is not in doubt: vowed, celibate, town-resident, lit
   cannot see.'
 divergence_partners: []
 use_note:
-  means: "The claim that the covenant order had a settled rule, enclosure and hierarchy within the window is contested, though the order's existence and character are not in doubt."
+  means: "The claim that the covenant order had a settled rule, enclosure and hierarchy in our years is contested, though the order's existence and character are not in doubt."
   not_for:
     - "a claim that the covenanters lived under a settled rule or enclosure"
     - "a claim that the order's existence is doubtful"
-    - "a claim that fifth- to eighth-century material describes this window"
+    - "a claim that material from outside our own years describes our years"
   years: {from: 337, to: 410}
   status: reviewed
 ---

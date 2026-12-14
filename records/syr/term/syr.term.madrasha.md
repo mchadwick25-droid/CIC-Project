@@ -63,7 +63,7 @@ use_note:
   not_for:
     - "a claim that the hymn was mere decoration beside the real teaching"
     - "a claim that Ephrem matched a specific rival's meter"
-    - "a claim that madrasha means the later Islamic school"
+    - "a claim that madrasha means a school"
   years: {from: 200, to: 373}
   status: reviewed
 ---

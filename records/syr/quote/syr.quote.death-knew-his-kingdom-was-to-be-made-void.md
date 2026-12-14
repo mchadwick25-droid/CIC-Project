@@ -43,7 +43,7 @@ relations:
 use_note:
   means: "Aphrahat, in Demonstration XXII, likens Death to a man who vomits poisoned food yet is slowly dissolved by the drug, so that through Jesus Death is abolished."
   not_for:
-    - "a description of a rapture or sudden removal of believers"
+    - "a description of a sudden removal of believers"
     - "a claim that Death is only a natural process rather than a personified ruler"
     - "a timetable for the end of the world"
   years: {from: 344, to: 344}

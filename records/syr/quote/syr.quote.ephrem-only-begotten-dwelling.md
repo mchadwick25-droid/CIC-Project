@@ -34,7 +34,7 @@ retrieval:
 use_note:
   means: "Ephrem's homily On Our Lord says the Only-Begotten left his dwelling with Deity for the Virgin, to become by ordinary birth the brother of many."
   not_for:
-    - "a later conciliar definition of Christ's natures"
+    - "a formal definition of Christ's natures"
     - "a claim about Mary beyond the virgin birth the line states"
   years: {from: 340, to: 373}
   status: reviewed

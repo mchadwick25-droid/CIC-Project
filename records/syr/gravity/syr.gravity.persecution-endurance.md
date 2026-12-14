@@ -39,8 +39,7 @@ relations:
 name: Endurance Under State Persecution as a Formation Ideal [SUPPORTING - C6]
 description: 'On the Persian side, faithfulness takes the shape of endurance: Aphrahat writes his later
   Demonstrations inside Shapur II''s persecution, the martyred bishops and clergy become the community''s
-  exemplars, and holding fast under a hostile crown becomes itself a way the faith forms people. This
-  is the Persian context''s gravity: Roman-side Edessa''s window knows doctrinal rivalry, not sustained
+  exemplars, and holding fast under a hostile crown becomes itself a way the faith forms people. This belongs to the Persian side: Roman-side Edessa in our years knew doctrinal rivalry, not sustained
   state persecution - the asymmetry is never generalized away.'
 manifestations:
 - 'Demonstration 5 ''Of Wars'': the frontier community reading its danger through Daniel'

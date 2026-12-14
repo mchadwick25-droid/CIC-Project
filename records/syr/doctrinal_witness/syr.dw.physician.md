@@ -45,7 +45,7 @@ tensions:
 - the world's welcome runs through repentance - it will not be flattened into an unconditioned modern
   acceptance, nor hardened into a test
 use_note:
-  means: "This world's voice names Jesus the Physician who does not reject the penitent, drawing on Aphrahat's one innocent among the embodied and Ephrem's preaching on the sinful woman."
+  means: "We name Jesus the Physician who does not reject the penitent, drawing on Aphrahat's one innocent among the embodied and Ephrem's preaching on the sinful woman."
   not_for:
     - "an unconditional acceptance that bypasses repentance"
     - "a claim that every detail of the sinful woman homily is in Luke's Gospel"

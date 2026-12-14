@@ -46,7 +46,7 @@ text: >-
 positions:
 - 'episcopal authority was real: local bishops, occasional synods, one bishop at Nicaea'
 - teaching authority ran alongside office - the sage's letters were received as weighty
-- no settled adjudicating structure existed across the whole world until the synod at its close
+- no settled structure for deciding disputes stood over the whole church until the synod at the end of our years
 - refutation and communal boundary, not trial, were how false teaching was actually met
 tensions:
 - whether the sage himself held office is unknown, and the Persian hierarchy's early shape is knowable
@@ -54,11 +54,11 @@ tensions:
 - '''how do we know how that worked'' - thinly: the record is teaching texts and later chronicle, not
   minutes'
 use_note:
-  means: "This world's voice says the right to settle disputed belief lay unsettled among bishops, occasional synods and trusted teachers until a royally protected synod at the window's close."
+  means: "We say the right to settle disputed belief lay unsettled among bishops, occasional synods and trusted teachers until a royally protected synod at the end of our years."
   not_for:
     - "a claim that a standing court or council adjudicated doctrine for the whole world"
     - "a claim that Aphrahat held a known church office"
-    - "a detailed account of how decisions were made, since the record is teaching texts and later chronicle"
+    - "a detailed account of how decisions were made, since what we have is teaching texts and a chronicle"
   years: {from: 315, to: 410}
   status: reviewed
 ---
