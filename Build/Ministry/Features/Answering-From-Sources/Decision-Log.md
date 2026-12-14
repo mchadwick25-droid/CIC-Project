@@ -1022,3 +1022,33 @@ Mark, 2026-12-14, relayed by the project manager thread: option 1, "about 20 pai
 - **Blind.** No arm label on the page. X and Y are assigned to A and B at random for each pair, from a seed drawn for the purpose. The key (SHA-256 `f8a798040a82365ee681098e9be4bf6f5ab80f2256cff1ed705cc4631badae79`) is held off the page, on the V9 backup branch.
 - **What he records**, per pair: which keeps its sources in context better, which reads better, any errors he sees in each with a severity, and a note. The page saves each verdict to its own database, and the decision report reads them back.
 - **The report stays provisional** until his verdicts are in.
+
+## 83. Reading-card pilot: scholarship as signpost, never as source; the gate on salvation (2026-12-14)
+
+Mark, 2026-12-14, through the project manager thread, on the design "Reading-card pilot, draft design": "Converged, auto mode". His words along the way, the same day:
+
+- On how: "I think we can do we modern texts to identify context of a quote, for perspective, but not quote the modern sources. So to build shelfe that lets the system find the answer to a question, like what did the believe about salvation we can use commentary to find the right orugunsk sourses" ("orugunsk" is "original").
+- On which scholarship: "Shelf only for pilot". Only scholarship already vendored on lpc's shelf may signpost. No buying, no unvendored works, and nothing from model memory.
+- On the open choices: "All four recommended". The world is lpc. Sonnet drafts the cards and an Opus reader re-reads a random tenth. The pass lines are as set. The gate starts now, in parallel with the V7 reading.
+
+What this sets:
+- Scholarship finds primary passages and frames them in an analytical perspective line, named and dated. It is never quoted or voiced (consistent with Library-Access-Gate entry 6).
+- The passage reading card describes a passage, not a record. It is not the V7 `reading_card` field. It is built as the successor of the session-written context column (`S1-05_InSystem_Context_Design.md`).
+- The gate covers one question, "What did they believe about salvation?", from Benson's and Duchesne's chapters on Cyprian. It stops for Mark's decision on stage 2.
+- Pass lines for later stages: search from visitor words at 30% or more in the top 20; card accuracy at least 95% free of tier 1 and 2 errors, with tier 1 under 2%; at least 3 of the top 5 on point, with out-of-context readings no higher than lpc's meaning-fit misread rate; and new material for at least half of the 29 empty sub-questions.
+- The project manager thread added a caution the same day, after Mark found a Representative speaking from beyond their time: "the representitive does not speak from their future, they speak only within their tradition". The gate page shows which card fields could reach a voice, whether any carries later knowledge, and that passages are cut clean of editors' notes.
+
+Files: `Reading-Card-Pilot/Design.md`, `Reading-Card-Pilot/Gate_Report.md`, `Reading-Card-Pilot/gate-data/`; code in `Sandbox/answering-library/reading_cards/`.
+
+## 84. Reading-card gate: hold and revise; round 2 of three (2026-12-14)
+
+Mark, 2026-12-14, ruling at the stage 1 gate, relayed through the project manager thread: "Hold and revise".
+
+- Stage 2 does not run. The card is revised, and the gate is rerun on the same lpc salvation scope against the same bars: at least 95% of cards free of tier 1 and 2 errors, tier 1 under 2%, and search at 30% in the top 20.
+- The card holds to what its passage says. It carries no characterization, relationship, role or epithet the passage does not give ("a fellow bishop" and "a friend" are the failure). Where the passage is silent, the card is silent.
+- A reader checks every claim on every card against its passage. The name and number script stays, but it is not the accuracy check.
+- The two horizon findings are fixed at the root: the code-written work title that put "256" on 24 cards, and "today" in guards. A check holds any card text a voice could ever see to the world's window, with no present-day framing. The etic perspective line stays build-time only.
+- Search is diagnosed before it is rerun: why 19 of 21 visitor wordings missed, what changes, and why.
+- The cost per card comes down toward the design figure, and is reported.
+- This is revision round 2 of a capped three. If the gate fails again, the pilot stops and says so; no third round starts on its own.
+- A horizon guard for the Representative's voice is a separate design in the project manager thread; this pilot does not build one.
