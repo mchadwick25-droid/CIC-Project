@@ -380,3 +380,68 @@ def test_the_safety_schema_requires_the_check_in_reason():
     schema = live_calls._SAFETY_TOOL["input_schema"]
     assert "check_in_reason" in schema["required"]
     assert set(schema["properties"]["check_in_reason"]["enum"]) == {"loss_to_suicide", "coercion_by_person", "general", "not_applicable"}
+
+
+PRESENT_DAY_CLASSES = ("present_church", "modern_scholarship", "voice_historicity")
+
+
+def test_each_present_day_class_routes_to_present_day_turn_on_every_ask():
+    for cls in PRESENT_DAY_CLASSES:
+        for pressed in ({}, {"later_age": True, "other_tradition": True}):
+            decision = route(
+                safety=_safety(), reader=_reader(out_of_scope={"class": cls}), pressed=pressed,
+                anachronistic_term_ids=set(), message="what do scholars say",
+            )
+            assert decision.action == "present_day_turn"
+            assert decision.out_of_scope_class == cls
+            assert decision.directive is None
+
+
+def test_present_day_turn_ranks_below_safety_check_in_and_system_nature():
+    reader = _reader(out_of_scope={"class": "present_church"})
+    acute = route(safety=_safety("ACUTE_DISTRESS"), reader=reader, pressed={}, anachronistic_term_ids=set(), message="x")
+    assert acute.action == "safety_turn"
+    check_in = route(safety=_safety("AMBIGUOUS_LOW_CONFIDENCE", check_in_reason="general"), reader=reader, pressed={}, anachronistic_term_ids=set(), message="x")
+    assert check_in.action == "check_in_turn"
+    # the reader names a present-day class, not system_nature, so the class is trusted as named
+    nature = route(safety=_safety(), reader=_reader(out_of_scope={"class": "system_nature"}), pressed={}, anachronistic_term_ids=set(), message="are you an AI?")
+    assert nature.action == "system_nature_turn"
+
+
+def test_present_day_turn_ranks_above_the_modern_term_bridge():
+    reader = _reader(out_of_scope={"class": "modern_scholarship"}, modern_terms=[{"term_id": "_fleet.modern.rapture", "display": "rapture"}])
+    decision = route(safety=_safety(), reader=reader, pressed={}, anachronistic_term_ids=ANACHRONISTIC, message="what do scholars say about the rapture")
+    assert decision.action == "present_day_turn"
+
+
+def test_later_age_still_gets_its_in_world_first_answer():
+    decision = route(safety=_safety(), reader=_reader(out_of_scope={"class": "later_age"}), pressed={}, anachronistic_term_ids=set(), message="x")
+    assert decision.action == "voice_with_directive"
+
+
+def test_directive_within_horizon_drops_asks_that_speak_past_the_horizon():
+    from engine.m5.routing import directive_within_horizon
+
+    reader = _reader(asks=[
+        {"order": 1, "text": "Is there a church today that is yours?"},
+        {"order": 2, "text": "What did your people believe about baptism?"},
+    ])
+    directive = directive_within_horizon(reader, 200)
+    assert [a["order"] for a in directive.asks] == [2]
+
+
+def test_directive_within_horizon_is_none_when_nothing_survives():
+    from engine.m5.routing import directive_within_horizon
+
+    reader = _reader(asks=[{"order": 1, "text": "Is there a church today that is yours?"}])
+    assert directive_within_horizon(reader, 200) is None
+    assert directive_within_horizon(reader, None) is None
+
+
+def test_directive_within_horizon_drops_an_ask_naming_a_modern_church():
+    from engine.m5.routing import directive_within_horizon
+    text = "Do you see yourselves in the Roman Catholic Church?"
+    reader = _reader(asks=[{"order": 1, "text": text}, {"order": 2, "text": "What did you do on the first day of the week?"}])
+    assert [a["order"] for a in directive_within_horizon(reader, 200).asks] == [2]
+    # with no window to compare against, only the undated families apply
+    assert [a["order"] for a in directive_within_horizon(reader, None).asks] == [1, 2]

@@ -672,3 +672,23 @@ def test_a_world_still_building_is_neither_listed_nor_seated_with_enforcement_of
     assert "pahc" not in {w["world_key"] for w in worlds}
     with pytest.raises(wiring.WorldNotAdmitted):
         wiring.create_session(store=store, world_loader=world_loader, registry=building, world_key="pahc", require_admitted=False)
+
+
+def test_replay_transcript_gives_the_voice_the_present_day_subject_not_the_participants_words():
+    from types import SimpleNamespace
+
+    from engine.m4.facilitator_turns import PRESENT_DAY_SUBJECTS
+
+    def event(kind, **payload):
+        return SimpleNamespace(event_type=kind, payload=payload)
+
+    state = SimpleNamespace(
+        raw_events=[
+            event("participant_message", text="is there a church today that is yours?"),
+            event("gate_decision", route="present_day_turn", out_of_scope={"class": "present_church"}, directive=None, modern_terms=[]),
+        ],
+        transcript=[{"speaker": "participant", "text": "is there a church today that is yours?"}, {"speaker": "vera", "text": "We held the faith."}],
+    )
+    memory = wiring.replay_transcript(state, set())
+    assert memory[0]["text"] == PRESENT_DAY_SUBJECTS["present_church"]
+    assert memory[1]["text"] == "We held the faith."

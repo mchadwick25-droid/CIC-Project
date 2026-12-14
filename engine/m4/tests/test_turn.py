@@ -1687,3 +1687,83 @@ def test_check_in_reasons_reach_the_participant_and_skip_the_voice():
         assert result.facilitator_events[0]["resources_appended"] is False
         assert result.voice_event is None
         assert "voice_call" not in {r.call_kind for r in result.usage_records}
+
+
+def _present_day_world(**frame_extra):
+    from dataclasses import replace
+
+    world = _world()
+    return replace(world, frame={**world.frame, "display_name": "Fixture World", "time_window": {"start": 100, "end": 200}, **frame_extra})
+
+
+def _present_day_run(cls, asks, *, explained=frozenset(), message="is there a church today that is yours?", world=None, tradition_name=None):
+    client = FakeBedrockClient(
+        safety_response=_safety("NO_SIGNAL"),
+        reader_response=_reader(asks=asks, out_of_scope={"class": cls}),
+        stream_chunks=["We held what was handed to us [[fix.witness.who-is-jesus]]."],
+    )
+    result = run_turn(
+        session_id="test-session", voice_client=client, voice_model_id="m", safety_client=client, safety_model_id="m",
+        world=world or _present_day_world(), participant_message=message, pressed={}, anachronistic_term_ids=set(),
+        present_day_explained=explained, tradition_name=tradition_name,
+    )
+    return client, result
+
+
+def test_a_present_day_turn_hands_the_voice_the_in_window_subject_not_the_participants_wording():
+    import json as _json
+
+    message = "is there a church today that is yours?"
+    client, result = _present_day_run("present_church", [{"order": 1, "text": message}], message=message, tradition_name="Church and Empire")
+    assert result.routing_action == "present_day_turn"
+    [facilitator] = result.facilitator_events
+    assert facilitator["kind"] == "threshold"
+    assert facilitator["text"].startswith("That question is about churches in our own day")
+    assert "Church and Empire" in facilitator["text"] and "Vera" in facilitator["text"]
+    assert result.voice_event is not None
+    sent = _json.dumps(client.messages.captured_stream_calls[-1][1])
+    assert facilitator_turns.PRESENT_DAY_SUBJECTS["present_church"] in sent
+    assert message not in sent
+    assert result.gate["directive"] is None
+
+
+def test_a_present_day_turn_keeps_only_the_asks_inside_the_horizon():
+    import json as _json
+
+    asks = [
+        {"order": 1, "text": "Is there a church today that is yours?"},
+        {"order": 2, "text": "What did your people believe about baptism?"},
+        {"order": 3, "text": "Do you count the Roman Catholic Church as your heir?"},
+    ]
+    client, result = _present_day_run("present_church", asks)
+    sent = _json.dumps(client.messages.captured_stream_calls[-1])
+    assert "What did your people believe about baptism?" in sent
+    assert "Is there a church today" not in sent
+    assert "Roman Catholic" not in sent
+    assert [a["order"] for a in result.gate["directive"]["asks"]] == [2]
+
+
+def test_the_first_ask_of_a_class_gets_the_full_text_and_a_later_ask_the_short_one():
+    asks = [{"order": 1, "text": "What do scholars say about your sources?"}]
+    _, first = _present_day_run("modern_scholarship", asks)
+    _, again = _present_day_run("modern_scholarship", asks, explained=frozenset({"modern_scholarship"}))
+    _, other_class = _present_day_run("voice_historicity", asks, explained=frozenset({"modern_scholarship"}))
+    assert first.facilitator_events[0]["text"].startswith("That question is about modern scholarship")
+    assert again.routing_action == "present_day_turn"
+    assert again.facilitator_events[0]["text"].startswith("As before, modern scholarship")
+    assert again.voice_event is not None
+    assert other_class.facilitator_events[0]["text"].startswith("I'll answer that one myself")
+
+
+def test_a_present_day_turn_speaks_the_worlds_living_traditions_only_from_the_frame():
+    spoken = "The Roman and Eastern churches each keep part of it."
+    world = _present_day_world(living_traditions_facilitator=spoken)
+    client, result = _present_day_run("present_church", [{"order": 1, "text": "Is there a church today that is yours?"}], world=world)
+    assert spoken in result.facilitator_events[0]["text"]
+    import json as _json
+    assert spoken not in _json.dumps(client.messages.captured_stream_calls[-1])
+
+
+def test_the_tradition_name_falls_back_to_the_frames_display_name():
+    _, result = _present_day_run("voice_historicity", [{"order": 1, "text": "Did you exist?"}])
+    assert "Fixture World" in result.facilitator_events[0]["text"]

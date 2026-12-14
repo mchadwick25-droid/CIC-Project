@@ -858,6 +858,7 @@ def build_frame_json(records: dict, fleet: dict, registry_entry: dict) -> bytes:
         if question:
             starters.append({"cell": cell, "text": question["text"]})
 
+    living_traditions = (core or {}).get("living_traditions")
     payload = {
         "representative": registry_entry.get("representative"),
         "display_name": registry_entry.get("display_name"),
@@ -868,6 +869,9 @@ def build_frame_json(records: dict, fleet: dict, registry_entry: dict) -> bytes:
         "living_tradition_flag": registry_entry.get("living_tradition_flag", False),
         "frames": {"general_seeker": {"starters": starters}},
     }
+    # The Facilitator's present-day turn speaks this; the voice never sees it.
+    if isinstance(living_traditions, str) and living_traditions.strip():
+        payload["living_traditions_facilitator"] = living_traditions.strip()
     # Written only for a world that turns story placement on, so every other
     # world's frame.json stays byte-identical (engine.m4.quote_placement).
     if registry_entry.get("story_placement"):

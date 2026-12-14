@@ -48,11 +48,11 @@ def _records(quotes=3, living=None, anchor=ANCHOR, entries=tuple(ENTRIES)):
     return records
 
 
-def _prompt(gravities=1, living=None, self_reference=HARDENING, quotation="Every quote record offered in this turn's ground qualifies.", anchor=ANCHOR):
+def _prompt(gravities=1, self_reference=HARDENING, quotation="Every quote record offered in this turn's ground qualifies.", anchor=ANCHOR, voiced_living=None):
     parts = ([f"## Where our images come from\n\n{anchor}\n"] if anchor else []) + ["## How we word things", f"- [self-reference] Strict we-voice. {self_reference}", f"- [quotation] {quotation}", "",
              "## Gravities (cite as [[w.core.w]])"] + [f"- [[w.gravity.g{i}]] Name" for i in range(1, gravities + 1)] + [""]
-    if living:
-        parts += ["## Living traditions (cite as [[w.core.w]])", "", living, ""]
+    if voiced_living:
+        parts += ["## Living traditions (cite as [[w.core.w]])", "", voiced_living, ""]
     return "\n".join(parts) + "\n"
 
 
@@ -143,14 +143,29 @@ def test_the_loader_every_battery_uses_refuses_a_legacy_directory():
 
 def test_a_complete_prompt_passes():
     living = "We do not adjudicate among the living communions."
-    findings, notes = check_prompt_content("w", _prompt(living=living), _records(living=living), {}, "p")
+    findings, notes = check_prompt_content("w", _prompt(), _records(living=living), {}, "p", {"living_traditions_facilitator": living})
     assert findings == []
     assert any(n.startswith("telos") for n in notes)
 
 
-def test_confirmed_living_traditions_missing_from_prompt_fails():
-    findings, _ = check_prompt_content("w", _prompt(), _records(living="We do not adjudicate among the living communions."), {}, "p")
+def test_living_traditions_in_the_voice_prompt_fails():
+    living = "We do not adjudicate among the living communions."
+    findings, _ = check_prompt_content("w", _prompt(voiced_living=living), _records(living=living), {}, "p", {"living_traditions_facilitator": living})
     assert _ids(findings) == ["k:living-traditions"]
+    assert "voice prompt" in findings[0].reason
+
+
+def test_living_traditions_missing_from_the_frame_fails():
+    living = "We do not adjudicate among the living communions."
+    for frame in (None, {}, {"living_traditions_facilitator": "Something else."}):
+        findings, _ = check_prompt_content("w", _prompt(), _records(living=living), {}, "p", frame)
+        assert _ids(findings) == ["k:living-traditions"]
+
+
+def test_living_traditions_in_the_frame_match_ignores_spacing():
+    living = "We do not adjudicate\namong the living communions."
+    findings, _ = check_prompt_content("w", _prompt(), _records(living=living), {}, "p", {"living_traditions_facilitator": "We do not adjudicate among the living communions."})
+    assert findings == []
 
 
 def test_registry_living_flag_without_text_is_a_note_for_a_grandfathered_world():

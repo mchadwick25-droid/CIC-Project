@@ -905,7 +905,7 @@ def replay_transcript(state: SessionState, anachronistic_term_ids: set) -> list[
                 # Nothing read this message for risk, so no voice is ever handed it: not on its own turn, and not
                 # later as part of what was said since its last turn.
                 continue
-            if gate and gate.get("route") == "bridge_turn":
+            if gate and gate.get("route") in ("bridge_turn", "present_day_turn"):
                 substitute, _directive = voice_message_for_round(gate, entry.get("text") or "", anachronistic_term_ids)
                 if substitute:
                     entry = {**entry, "text": substitute}
@@ -1109,6 +1109,8 @@ def handle_message(
             track_b_accumulator=state.safety.track_b_accumulator,
             track_a_last=state.safety.track_a_last,
             check_ins_shown=state.safety.check_ins_shown,
+            present_day_explained=state.present_day_explained,
+            tradition_name=registry[state.world_key].get("card_name") or world.frame["display_name"],
             already_told_ids=already_told_ids,
             already_bridged_figure_ids=already_bridged_figure_ids,
             already_bridged_gloss_ids=already_bridged_gloss_ids,

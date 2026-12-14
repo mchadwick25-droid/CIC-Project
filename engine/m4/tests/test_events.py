@@ -35,3 +35,10 @@ def test_bad_enum_rejected():
 def test_guidance_events_always_rejected():
     with pytest.raises(EventValidationError):
         validate("guidance_anything", {})
+
+
+def test_facilitator_turn_present_day_class_is_validated():
+    validate("facilitator_turn", {"kind": "threshold", "text": "t", "present_day_class": "present_church"})
+    validate("facilitator_turn", {"kind": "threshold", "text": "t"})
+    with pytest.raises(EventValidationError):
+        validate("facilitator_turn", {"kind": "threshold", "text": "t", "present_day_class": "later_age"})

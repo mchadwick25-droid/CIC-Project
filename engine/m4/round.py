@@ -27,7 +27,7 @@ from dataclasses import dataclass
 from engine.m1.loader import load_fleet_records
 from engine.m4 import crisis_resources, facilitator_turns
 from engine.m4.turn import SAFETY_ROUTES, GateRun
-from engine.m5.routing import QUESTION_KINDS, Directive, check_in_reason_for, directive_without_terms
+from engine.m5.routing import QUESTION_KINDS, Directive, check_in_reason_for, directive_within_horizon, directive_without_terms
 
 
 @dataclass(frozen=True)
@@ -164,6 +164,8 @@ def open_table_round(
     anachronistic_term_ids: set,
     round_cap: int | None = None,
     limit_text: str | None = None,
+    present_day_explained: frozenset[str] | set[str] = frozenset(),
+    window_ends: list[int | None] | None = None,
 ) -> RoundOpening:
     """Resolve one gated participant message into the round it opens.
     Mirrors engine.m4.turn.run_turn's branches with the table's own
@@ -254,6 +256,19 @@ def open_table_round(
         gate_run.gate["directive"] = _directive_payload(bridge_directive)
         return RoundOpening(routing_action=action, **common, facilitator_events=[facilitator_event], voices_speak=True)
 
+    if action == "present_day_turn":
+        # The Facilitator answers the present-day part once for the table;
+        # every voice then answers the class's in-window subject, with only
+        # the asks that stay inside the earliest seat's horizon.
+        out_of_scope_class = gate_run.reader_outcome.value["out_of_scope"]["class"]
+        facilitator_event, _subject = facilitator_turns.table_present_day_turn(
+            out_of_scope_class, representative_names=representative_names, explained=out_of_scope_class in present_day_explained,
+        )
+        ends = [e for e in (window_ends or []) if e is not None]
+        present_day_directive = directive_within_horizon(gate_run.reader_outcome.value, min(ends) if ends else None)
+        gate_run.gate["directive"] = _directive_payload(present_day_directive)
+        return RoundOpening(routing_action=action, **common, facilitator_events=[facilitator_event], voices_speak=True)
+
     if action in ("voice_with_directive", "voice_pass_through"):
         return RoundOpening(routing_action=action, **common, facilitator_events=[], voices_speak=True)
 
@@ -314,9 +329,14 @@ def voice_message_for_round(gate_payload: dict, participant_message: str, anachr
     gate_decision + the participant's message - used identically at round
     open and on every continue so the two cannot disagree. For the bridge
     route the voices receive the term-free underlying subject and never see
-    the participant's modern word (Program-Spec SS77); for every other
+    the participant's modern word (Program-Spec SS77); for a present-day
+    turn the voices receive the class's in-window subject; for every other
     voice-speaking route, the message itself."""
     directive = directive_from_payload(gate_payload.get("directive"))
+    if gate_payload.get("route") == "present_day_turn":
+        subject = facilitator_turns.PRESENT_DAY_SUBJECTS.get((gate_payload.get("out_of_scope") or {}).get("class"))
+        if subject:
+            return subject, directive
     if gate_payload.get("route") == "bridge_turn":
         fired = _fired_terms(gate_payload, anachronistic_term_ids)
         subjects = " ".join(t["underlying_subject"].strip() for t in fired if t.get("underlying_subject"))

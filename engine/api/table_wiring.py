@@ -1218,6 +1218,8 @@ def _handle_table_message_unlocked(
         anachronistic_term_ids=anachronistic_ids,
         round_cap=grant.cap,
         limit_text=grant.limit_text,
+        present_day_explained=state.present_day_explained,
+        window_ends=[(worlds[k].frame.get("time_window") or {}).get("end") for k in state.world_keys],
     )
 
     # The gate payload is written AFTER open_table_round - the bridge branch
