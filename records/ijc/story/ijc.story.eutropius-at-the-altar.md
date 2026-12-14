@@ -63,7 +63,7 @@ use_note:
   means: "Eutropius, who abolished sanctuary, took the altar, and Chrysostom sheltered him while preaching that his ruin was a warning he brought on himself."
   not_for:
     - "a claim that the bishop was defying the state's law rather than invoking a legal immunity"
-    - "a claim that Chrysostom's mercy was of the modern kind"
+    - "a claim that Chrysostom sheltered Eutropius without also rebuking him in public"
   years: {from: 399, to: 399}
   status: reviewed
 ---

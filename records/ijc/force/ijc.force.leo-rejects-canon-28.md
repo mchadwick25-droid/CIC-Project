@@ -29,12 +29,7 @@ relations:
 name: Leo's Rejection of Canon 28 - the Strand A/B Fracture [3B - ending/internal]
 kind: ending
 matrix_cell: 3B
-description: 'The world''s two never-reconciled grounds of authority collide directly, on the documentary
-  record, at the world''s own close: Chalcedon grants Constantinople rank on the political-geographic
-  ground, over the Roman legates'' objection; Leo refuses to ratify, in letters to emperor, empress, and
-  the see itself. From Rome''s side this is not one disputed canon among many but a challenge to the very
-  ground its claim rests on - if rank can be granted for a city''s nearness to the throne, then rank is
-  not secured by apostolic inheritance alone. The strand-plural finding made visible as a single event.'
+description: "The world's two never-reconciled grounds of authority collide directly, on the documentary record, at the world's own close: Chalcedon grants Constantinople rank on the political-geographic ground, over the Roman legates' objection; Leo refuses to ratify, in letters to emperor, empress, and the see itself. From Rome's side this is not one disputed canon among many but a challenge to the very ground its claim rests on - if rank can be granted for a city's nearness to the throne, then rank is not secured by apostolic inheritance alone."
 manifestations:
 - the legates' recorded objection at the council itself
 - Canon 28 passing anyway - the claim contested at the very council Leo is remembered for dominating

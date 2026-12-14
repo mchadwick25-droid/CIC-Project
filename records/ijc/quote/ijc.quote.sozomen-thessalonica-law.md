@@ -47,7 +47,7 @@ use_note:
   means: "Sozomen reports that Theodosius's law of 380 reserved the name 'Catholic Church' for Trinitarian believers and ordered dissenters punished as heretics."
   not_for:
     - "a claim that this is the law's own text rather than a historian's report of it"
-    - "a claim that 'Catholic Church' here carries its later denominational sense"
+    - "a claim that 'Catholic Church' here names one church body among others"
   years: {from: 443, to: 448}
   status: reviewed
 ---

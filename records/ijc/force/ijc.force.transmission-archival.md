@@ -25,14 +25,7 @@ relations:
 name: Transmission - Archival and Documentary Preservation [2B - ongoing/internal, transmission]
 kind: ongoing
 matrix_cell: 2B
-description: 'How this world transmitted itself, as its own force: conciliar acts, decretals, and episcopal
-  correspondence were preserved disproportionately by the institutions with the strongest archival
-  culture - Rome''s developing chancery, conciliar record-keeping, the canon-law compilers, and Damasus''s
-  deliberate program of commissioned public inscription. The world''s institutions did not experience
-  record-keeping as neutral: what is written down and preserved is itself part of how a claim endures.
-  This is the named mechanism behind the record''s structural shape - juridical self-presentation kept,
-  ordinary-believer experience and the losing side''s testimony not - and behind what a participant can
-  and cannot be shown.'
+description: "How this world transmitted itself, as its own force: conciliar acts, decretals, and episcopal correspondence were preserved disproportionately by the institutions with the strongest archival culture - Rome's developing chancery, conciliar record-keeping, and Damasus's deliberate program of commissioned public inscription. The world's institutions did not experience record-keeping as neutral: what is written down and preserved is itself part of how a claim endures. This is the mechanism behind the structural shape of what survives - juridical self-presentation kept, ordinary-believer experience and the losing side's testimony not."
 manifestations:
 - Leo's corpus surviving through his own see's record-keeping - the archive as the claim's instrument
 - Damasus commissioning inscription in a lettering made for permanence and public reading

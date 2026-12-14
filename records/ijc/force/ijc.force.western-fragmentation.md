@@ -26,13 +26,7 @@ relations:
 name: Western Political and Military Fragmentation [2A - ongoing/external]
 kind: ongoing
 matrix_cell: 2A
-description: 'The Western empire''s administrative and military coherence weakening progressively across
-  the later 4th and 5th centuries - visible inside the window at Alaric''s sack of Rome (410). In the
-  world''s own experience: the city whose bishop claims to guard an unbroken apostolic memory is, within
-  living memory of that claim''s consolidation, sacked by a foreign army - a direct, visible sign that
-  the political order the alliance was built alongside is not permanent. The force does not produce a
-  new gravity; it transforms what the alliance comes to MEAN for Rome: favor becomes something Rome must
-  actively substitute for, in juridical currency, as its political partner weakens.'
+description: "The Western empire's administrative and military coherence weakening progressively across the later 4th and early 5th centuries - visible at Alaric's sack of Rome (410). In the world's own experience: the city whose bishop claims to guard an unbroken apostolic memory is, within living memory of that claim's consolidation, sacked by a foreign army - a direct, visible sign that the political order the alliance was built alongside is not permanent. It does not create a new ground of authority; it transforms what the alliance comes to MEAN for Rome: favor becomes something Rome must actively substitute for, in juridical currency, as its political partner weakens."
 manifestations:
 - the imperial court's residence moving away from Rome - Milan, then Ravenna and Constantinople
 - Alaric's sack (410) - the claim-guarding city itself taken

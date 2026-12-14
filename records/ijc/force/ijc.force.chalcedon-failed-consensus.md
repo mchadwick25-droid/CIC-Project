@@ -27,13 +27,7 @@ relations:
 name: Chalcedon's Verdict Fails to Produce Lasting Consensus [3A - ending/external]
 kind: ending
 matrix_cell: 3A
-description: 'The mechanism this world trusted across the whole window - gather, argue, settle, and expect
-  the settlement to bind - visibly fails at the moment when the stakes are highest: Chalcedon''s settlement
-  is rejected immediately by communities that will not accept it, beginning in Egypt at the council itself,
-  and the rejection hardens into durable division rather than passing like earlier disputes. In the
-  world''s own experience: the last council of the window legislates as though universal consensus were
-  achievable, and its own aftermath shows this was no longer true. The community''s own interpretation of
-  what began here is not recoverable from this world''s sources - the window closes as the fracture opens.'
+description: "The mechanism we trusted across all our years - gather, argue, settle, and expect the settlement to bind - visibly fails to bind everyone at the moment when the stakes are highest: Chalcedon's settlement is rejected immediately by communities that will not accept it, beginning in Egypt at the council itself. In the world's own experience: the last council of our years legislates as though universal consensus were achievable, and the refusal at the council itself shows this was no longer so. We cannot say how the communities that refused understood what began here; our years close as the fracture opens."
 manifestations:
 - a settlement intended as universal received, from its first days, as partisan by whole regions (the
   Egyptian resistance beginning at the council itself - in the complete acts, carried here via the

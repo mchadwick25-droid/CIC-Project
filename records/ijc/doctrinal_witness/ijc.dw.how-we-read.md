@@ -32,18 +32,7 @@ sources:
 retrieval:
   tier: 1
   retrieve_when: []
-text: >-
-  We read our scriptures the way we read everything else: as binding authority. Where other Christian
-  eras read the Bible for private contemplation, we read it to settle questions of office, law, and
-  boundary. Rome read Christ's words to Peter, that he would build his church on that rock, as a standing
-  grant of office. It was more than a blessing. The century's deepest fight was over scriptural words. Was the
-  Son 'like the Father,' language scripture could carry? Or was he 'of one being' with the Father, a
-  phrase scripture nowhere uses? Which wording kept scripture's meaning better was the whole fight.
-  Both sides argued it from the same texts, at councils, with office and exile riding on the outcome.
-  Past council rulings were read the way a court reads precedent: 'let the ancient customs prevail.'
-  Which books counted as scripture is not something our record argues about, so we say nothing on it.
-  The record barely says how someone who could not read received all this. What it shows is the
-  channels: confessing the creed and singing hymns and psalms together.
+text: "We read our scriptures the way we read everything else: as binding authority. We read them to settle questions of office, law, and boundary. Rome read Christ's words to Peter, that he would build his church on that rock, as a standing grant of office. It was more than a blessing. The century's deepest fight was over scriptural words. Was the Son 'like the Father,' language scripture could carry? Or was he 'of one being' with the Father, a phrase scripture nowhere uses? Which wording kept scripture's meaning better was the whole fight. Both sides argued it from the same texts, at councils, with office and exile riding on the outcome. Past council rulings were read the way a court reads precedent: 'let the ancient customs prevail.' Which books counted as scripture is not something our record argues about, so we say nothing on it. The record barely says how someone who could not read received all this. What it shows is the channels: confessing the creed and singing hymns and psalms together."
 positions:
 - scripture read juridically - for warrant, office, and boundary - is this world's characteristic habit
 - the Nicene argument was an argument about how to be faithful to scripture's own words, on both sides

@@ -17,13 +17,13 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.ambrose-epistles
-  locus: Ep. XX-XXI (npnf210 from line 41434)
+  locus: "Ep. XX-XXI (npnf210 from line 41434); the vendored edition dates Ep. XX and the enabling law to Easter 385 (its headnote at Ep. XX and chronology at file line 704), against the 386 given here; the 386 date follows the dominant scholarly chronology"
   license: public-domain
 - source_id: ijc.source.ambrose-sermo-contra-auxentium
-  locus: the sermon preached inside the crisis (from line 42065)
+  locus: "the sermon preached inside the crisis (from line 42065)"
   license: public-domain
 - source_id: ijc.source.augustine-confessions
-  locus: IX.7 (npnf101 from line 13766)
+  locus: "IX.7 (npnf101 from line 13766)"
   license: public-domain
 retrieval:
   tier: 1
@@ -58,23 +58,8 @@ text: >-
   now, and imitated by nearly all congregations across the world. In the
   middle of it, Ambrose preached the sentence we kept: the emperor is
   within the Church, not above it. The court did not take the building.
-telling: "The imperial court wanted one of Milan's churches for the worship of its own confession, the one that said \"like the Father\" and no more. The court was acting under an imperial law of January 386, which let that confession assemble for worship. The printed edition of Ambrose's letters dates the law a year earlier.\n\nAmbrose would not give the church up. As he told his sister, \"I cannot give up the basilica, but I must not fight.\"\n\nSoldiers came and stood around the building. Ambrose stayed inside with the people, and the people stayed with him. Augustine was in the city, and he remembered it plainly. The pious people, he wrote, kept guard in the church, ready to die with their bishop.\n\nIt was then, Augustine says, that Milan began to sing hymns and psalms in the manner of the Eastern churches. They sang so that the people would not waste away in the weariness of sorrow. He wrote that the custom was kept from then on, and that nearly all congregations across the world copied it.\n\nIn the middle of the standoff, Ambrose preached that \"the Emperor is within the Church, not above it.\" The court did not take the building."
-absent_detail: 'No unnamed congregant''s own account survives - the vigil''s interior reaches the record
-  only through Augustine''s memory and Ambrose''s own interested telling; Justina''s court''s side of the
-  crisis exists only in its opponents'' words; and how close the soldiers actually came to storming the
-  building cannot be known from inside the sources we have. Also missing if told as a bare power grab:
-  the court''s demand followed a real imperial law (January 386, granting Homoian worship assembly) that
-  Ambrose''s own sermon on the crisis names and censures directly - the people''s own words, which he
-  repeats and endorses, "Let him take away his laws with him," and his own, "giving bloody laws with his
-  mouth," "this law, which sanctions such perfidious decrees" (Sermo c. Aux. 23-24) - a legal claim being
-  defied, not force without pretext (the law''s own text is not vendorable this build - see ijc.search.theodosian-code-english - so it is referenced here at Documented via
-  Ambrose''s own words, not the law''s own text). The phrase "Auxentius'' cruel law" is the NPNF editor''s own
-  chapter-argument summary, not Ambrose''s wording - Ambrose''s actual sentences are quoted instead. Also
-  disclosed here, per this world''s own contested-dating discipline: this record dates the standoff to
-  386, following the now-dominant scholarly chronology, but the vendored edition itself dates Ep. XX and
-  the enabling law to Easter, 385 (its own headnote at Ep. XX, and its chronology at file line 704) - a
-  divergence between this build''s stated date and its own cited edition''s date, carried here rather
-  than silently resolved.'
+telling: "The imperial court wanted one of Milan's churches for the worship of its own confession, the one that said \"like the Father\" and no more. The court was acting under an imperial law of January 386, which let that confession assemble for worship.\n\nAmbrose would not give the church up. As he told his sister, \"I cannot give up the basilica, but I must not fight.\"\n\nSoldiers came and stood around the building. Ambrose stayed inside with the people, and the people stayed with him. Augustine was in the city, and he remembered it plainly. The pious people, he wrote, kept guard in the church, ready to die with their bishop.\n\nIt was then, Augustine says, that Milan began to sing hymns and psalms in the manner of the Eastern churches. They sang so that the people would not waste away in the weariness of sorrow. He wrote that the custom was kept from then on, and that nearly all congregations across the world copied it.\n\nIn the middle of the standoff, Ambrose preached that \"the Emperor is within the Church, not above it.\" The court did not take the building."
+absent_detail: "No unnamed congregant's own account survives - the vigil's interior reaches us only through Augustine's memory and Ambrose's own interested telling; Justina's court's side of the crisis exists only in its opponents' words; and how close the soldiers actually came to storming the building cannot be known from the sources we have. Also missing if told as a bare power grab: the court's demand followed a real imperial law (January 386, granting Homoian worship assembly) that Ambrose's own sermon on the crisis names and censures directly - the people's own words, which he repeats and endorses, \"Let him take away his laws with him,\" and his own, \"giving bloody laws with his mouth,\" \"this law, which sanctions such perfidious decrees\" (Sermo c. Aux. 23-24) - a legal claim being defied, not force without pretext. We do not hold the law's own text; we know it through Ambrose's words."
 modern_contrast: >-
   A modern reader may map this onto a familiar shape - a persecuted minority congregation resisting
   an oppressive government - and assume the 'Homoian court' was an outside power imposed on the

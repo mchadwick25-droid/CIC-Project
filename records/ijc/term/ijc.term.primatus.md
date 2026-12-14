@@ -68,7 +68,7 @@ quick_meaning: Rome's claim to lead all the churches, because Peter led first fr
 use_note:
   means: "Primatus is Rome's claim to first standing among the churches: what was given to Peter passes to each bishop who sits in his seat."
   not_for:
-    - "a claim that this is the developed medieval or modern papacy read back into the window"
+    - "a claim that this was already a developed office accepted by all"
     - "a claim that this was mere seniority or honorary precedence with no binding force"
   years: {from: 341, to: 451}
   status: reviewed

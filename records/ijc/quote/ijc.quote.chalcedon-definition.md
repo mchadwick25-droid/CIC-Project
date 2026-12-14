@@ -46,7 +46,7 @@ relations:
 use_note:
   means: "Chalcedon defines Christ as one Person confessed in two natures without confusion, change, division, or separation, each nature keeping its own property."
   not_for:
-    - "a claim that 'nature' and 'person' carry their modern psychological or temperamental senses"
+    - "a claim that 'nature' and 'person' carry the everyday senses of those words"
     - "a claim that this settlement held the whole church"
   years: {from: 451, to: 451}
   status: reviewed

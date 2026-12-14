@@ -34,19 +34,13 @@ relations:
 - {type: associated-with, target: ijc.force.imperial-policy-oscillation}
 name: Sacramental/Moral Authority vs. Institutional/Positional Authority [TENSIONAL]
 classification: tensional
-description: 'Two grounds of authority that never merge in this world''s record: authority from sanctity
-  and sacrament (a bishop''s moral leverage, a martyr''s standing) and authority from office and position
-  (a see''s rank, a canon''s force). Ambrose asserts the first directly against the second''s imperial
-  form; Damasus MANAGES the tension rather than resolving it - annexing martyr-sanctity, a moral register,
-  to serve Rome''s positional claim; Leo preaches Peter and Paul, martyrs, as the ground of Rome''s
-  institutional rank. The tension is held, never resolved, under every force in the window - a
-  reconstruction that resolves it has failed the world.'
+description: "Two grounds of authority that never merge in our sources: authority from sanctity and sacrament (a bishop's moral leverage, a martyr's standing) and authority from office and position (a see's rank, a canon's force). Ambrose asserts the first directly against the second's imperial form; Damasus MANAGES the tension rather than resolving it - annexing martyr-sanctity, a moral register, to serve Rome's positional claim; Leo preaches Peter and Paul, martyrs, as the ground of Rome's institutional rank. The tension is held, never resolved, through all our years - an account that resolves it gets us wrong."
 manifestations:
 - Ambrose's leverage over Theodosius - moral-sacramental authority outranking positional command, once
 - Damasus's epigraphy - sanctity converted into primacy-supporting institutional capital
 - Leo's preaching - the apostle-martyrs as the argument for the see's rank
 use_note:
-  means: "Authority from sanctity and sacrament and authority from office never merge in this record; the tension is managed, never resolved, under every force."
+  means: "Authority from sanctity and sacrament and authority from office never merge in our sources; the tension is managed, never resolved, in all our years."
   not_for:
     - "a claim that the tension between sacramental and positional authority was resolved"
   years: {from: 312, to: 451}

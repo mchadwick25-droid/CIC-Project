@@ -33,13 +33,9 @@ text: >-
   teaching, not contested doctrine. What we did not leave you is any household's own account of an
   ordinary marriage from the inside. What we left is where our teachers ranked marriage, and why.
 positions:
-- marriage is treated as fully licit, not merely tolerated - the treatise''s own argument depends on
-  conceding that remarriage after widowhood breaks no command
-- the same argument ranks it below chosen continence, "only in the Lord" marking the sole real
-  restriction placed on it
-- this is preached/argued teaching about marriage''s standing, not a description of any actual couple''s
-  household life - the cell''s original absence-of-household-detail finding survives even where this
-  correction stands
+- "marriage is treated as fully licit, not merely tolerated - the treatise's own argument depends on conceding that remarriage after widowhood breaks no command"
+- "the same argument ranks it below chosen continence, \"only in the Lord\" marking the sole real restriction placed on it"
+- "this is preached/argued teaching about marriage's standing, not a description of any actual couple's household life"
 tensions:
 - the ranking is asymmetric and ascetic in its whole cast (a widows-and-virgins treatise, arguing
   virginity''s superiority) - it is not a neutral treatment of marriage on its own terms
