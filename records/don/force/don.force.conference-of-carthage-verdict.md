@@ -40,13 +40,13 @@ description: >-
 
   Sustained penal legislation followed the verdict.
 
-  The acts of the conference record Emeritus of Caesarea and the other Donatist bishops present speaking at length for their own side. Their words on the verdict itself can be read directly. We cannot say how ordinary Donatists back home received the verdict.
+  The acts record Emeritus of Caesarea and the other Donatist bishops there speaking at length for their own side. We can read their words on the verdict directly. We cannot say how ordinary Donatists back home took it.
 
-  What the acts do show is a conviction. A council's verdict does not settle who the true church is, even a council this large and this formally convened. We held that conviction throughout. Here it met its sharpest test.
+  What the acts do show is a conviction. A council's verdict does not settle who the true church is, however large the council or formal its calling. We held to it throughout. Here it met its sharpest test.
 
-  The verdict struck at our refusal to grant the state authority in religion. It also reshaped our structure of bishops, basilicas and councils, which now bore its legal consequences. It was where the consequences of the Maximianist split were pressed one last time.
+  The verdict struck at our refusal to give the state authority in religion. It also reshaped our bishops, basilicas and councils, which now bore its legal weight. Here the effects of the Maximianist split were pressed one last time.
 
-  Those consequences had been live as late as about 405-406. The verdict and its laws pressed our institutional life for nearly three decades. Then the Vandal capture of Carthage removed the enforcing power. Our institutions wore down under this pressure.
+  Those effects were still live as late as about 405-406. The verdict and its laws pressed on our institutions for nearly three decades. Then the Vandal capture of Carthage removed the enforcing power. Our institutions wore down under this pressure.
 manifestations:
 - 279 Donatist against 286 Catholic bishops seated
 - Emeritus of Caesarea speaking at length on the Donatist side of the exchange (don.figure.emeritus, don.quote.emeritus-magno-argumento)

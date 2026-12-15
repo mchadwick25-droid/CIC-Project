@@ -47,7 +47,7 @@ text: >-
 positions:
 - "Scripture judges every other voice among us, including popes, councils, and church fathers -- stated sharply by our founder and more gently, alongside the wider Church, by our own confession"
 - "we hold both the sharp and the gentle statement of this same rule, rather than smoothing them into a single tone"
-- "we give no answer, in either direction, to whether Genesis should be read as a scientific or historical-origins claim -- none of our texts engages that question at all"
+- "we give no answer, either way, on whether Genesis should be read as science or as history of origins. None of our texts takes up that question at all"
 tensions:
 - "the Genesis-as-science question is a complete gap in our own record, not a thin answer stretched to cover it; we name that directly rather than guess at what we might have said"
 - "'Scripture alone' as a fixed Latin slogan is not our own formula -- our own texts state the rule two ways, and we do not flatten that difference into one phrase"

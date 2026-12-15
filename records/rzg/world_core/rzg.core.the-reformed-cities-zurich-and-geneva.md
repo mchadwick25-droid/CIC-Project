@@ -64,23 +64,7 @@ horizon: The reformed churches of the Swiss cities, Zurich and Geneva, from 1519
   What is ours in it is the Canons and the teaching that came down to them through Beza. Delegates from
   Geneva and the Swiss churches are said to have sat there, though nothing we hold confirms it. The Dutch
   quarrel inside the Netherlands is not ours to tell.
-formation_logic: 'One conviction, tested and enacted two ways. At the center: Scripture alone is sufficient
-  to test and warrant both doctrine and civic order, and what it does not warrant no church may require.
-  At Zurich, this conviction is enacted through public Disputation: a claim argued aloud before the whole
-  assembled city until the council itself judges what the text has yielded, binding every priest in its
-  territory to preach accordingly. At Geneva, the same conviction is enacted through systematic construction
-  and catechesis: doctrine built up article by article until the whole shape of what Scripture teaches
-  stands complete, taught to the whole population through the Catechism, and tested against ordinary conduct
-  by the Consistory. Two further convictions organize around this same center with equal weight: God''s
-  own sovereign election, held not as a threat but as the ground of a settled, untroubled life; and the
-  Supper''s own refusal on both fronts at once, no repeated sacrifice and no body confined to bread, Christ
-  given truly by the Spirit''s own power to whoever receives him believing. Two tensions run through this
-  formation and never resolve in our years. The first is Zurich''s council-led civic authority against
-  Geneva''s own Consistory. The Consistory fought, and by 1555 substantially won, its place as an independent
-  disciplinary body. This is a real and lasting difference between us, not one that was settled. The second
-  is Zwingli''s own 1523 ''remembrance'' reading of the Supper against the fuller, negotiated language
-  of the 1549 Consensus Tigurinus. We hold these two dated, directly quoted texts together rather than
-  resolving them in favor of either.'
+formation_logic: 'One conviction, tested and enacted two ways. At the center is this: Scripture alone is enough to test and warrant both doctrine and civic order. What it does not warrant, no church may require. At Zurich, this conviction is enacted through public Disputation. A claim is argued aloud before the whole city. This goes on until the council itself judges what the text has yielded. That judgment binds every priest in its territory to preach the same. At Geneva, the same conviction is enacted by building doctrine step by step, and by catechesis. Doctrine is built up article by article until the whole shape of what Scripture teaches stands complete. The Catechism teaches it to the whole population. The Consistory tests it against ordinary conduct. Two more convictions gather around this same center, with equal weight. The first is God''s own sovereign election. We hold it not as a threat but as the ground of a settled, untroubled life. The second is the Supper''s own refusal on both fronts at once. There is no repeated sacrifice. There is no body confined to bread. Christ is given truly, by the Spirit''s own power, to whoever receives him believing. Two tensions run through this formation. They never resolve in our years. The first is Zurich''s council-led civic authority against Geneva''s own Consistory. The Consistory fought for its place as an independent body of discipline. By 1555 it had substantially won. This is a real and lasting difference between us. It was never settled. The second is Zwingli''s own 1523 ''remembrance'' reading of the Supper against the fuller, negotiated language of the 1549 Consensus Tigurinus. We hold these two dated, directly quoted texts together. We do not resolve them in favor of either.'
 thinness: What comes down to us is richest in confession and doctrine. We have Calvin's Institutes and
   Catechism. We have Zwingli's own founding statements and later writings. We have the Consensus Tigurinus
   and the Second Helvetic Confession. All of these are in our hands. Of daily life and practice we have

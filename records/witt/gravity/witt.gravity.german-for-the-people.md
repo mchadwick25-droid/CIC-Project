@@ -80,28 +80,17 @@ relations:
   target: witt.figure.speratus
 name: 'German for the people: vernacular teaching and singing, Latin retained for the learned [SUPPORTING]'
 classification: supporting
-description: '''the parts sung in Latin are interspersed here and there with German hymns, which have been added
-  to teach the people'' (AC 789-794). ''we retain the Latin language on account of those who are learning and understand
-  Latin, and we mingle with it German hymns, in order that the people also may have something to learn'' (Ap 8512-8515).
+description: '''the parts sung in Latin are interspersed here and there with German hymns, which have been added to teach the people'' (AC 789-794). ''we retain the Latin language on account of those who are learning and understand Latin, and we mingle with it German hymns, in order that the people also may have something to learn'' (Ap 8512-8515).
 
-  The household catechism exists in this medium, promise and sign depends on it for its examined communicants and
-  German hymns, and the Word reaches "the ordinary Christian" only this way. It shaped people, as the movement claimed,
-  and Johann Walter is the one participant who confirms it.
+  The household catechism exists in this medium. Promise and sign depends on it for its examined communicants and German hymns. The Word reaches "the ordinary Christian" only this way. It shaped people, as the movement claimed, and Johann Walter is the one participant who confirms it.
 
-  Its effects run wide: the two-language Confession traces to it, as do the body of hymns, Karsthans''s demand,
-  and Duke George''s ban on the German Testament. It lasts from 1520 to 1545, across registers and in both voices,
-  but regionally it belongs to Wittenberg only. There is a single trace beyond it, in Prussia, from Polentz''s letter.
+  Its effects run wide. The two-language Confession traces to it, as do the body of hymns, Karsthans''s demand, and Duke George''s ban on the German Testament. It lasts from 1520 to 1545, across registers and in both voices, but regionally it belongs to Wittenberg only. There is a single trace beyond it, in Prussia, from Polentz''s letter.
 
-  It is a medium that lets the Word and the household catechism do their work, and it does not generate formation
-  content of its own.
+  It is a medium that lets the Word and the household catechism do their work. It does not generate formation content of its own.
 
-  It grew from print as a medium, together with the laity''s need for assurance. It grew sharper when the German
-  Testament became the target of Duke George''s ban, which was the territorial-princely force at work. Under the
-  imperial force, it shifted into the Apology''s explicit two-level rule: Latin for learners, German for the people.
+  It grew from print as a medium, together with the laity''s need for assurance. It grew sharper when the German Testament became the target of Duke George''s ban, which was the territorial-princely force at work. Under the imperial force, it shifted into the Apology''s explicit two-level rule: Latin for learners, German for the people.
 
-  By 1543 it was corrupted at its own edge, as the hymns were "perverted the more they are printed" and had to be
-  fenced in. That was print turned inward, the same force that first carried it. It was also the state of the parishes,
-  an inner force the founder''s own testimony records late in this world''s life.'
+  By 1543 it was corrupted at its own edge, as the hymns were "perverted the more they are printed" and had to be fenced in. That was print turned inward, the same force that first carried it. It was also the state of the parishes, an inner force the founder''s own testimony records late in this world''s life.'
 manifestations:
 - '"the parts sung in Latin are interspersed here and there with German hymns, which have been added to
   teach the people" (AC 789-794)'

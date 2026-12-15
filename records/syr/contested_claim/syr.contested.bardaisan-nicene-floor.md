@@ -35,8 +35,7 @@ sources:
 relations:
 - type: associated-with
   target: syr.figure.bardaisan
-claim: Bardaisan of Edessa stands within our common faith - a churchman whose theology,
-  followed to its own conclusion, lands inside the creed's content.
+claim: Bardaisan of Edessa stands within our common faith. He was a churchman, and his theology, followed through, ends inside what the creed holds.
 held_against:
 - 'On bodily resurrection, the best modern non-hostile reconstruction (Possekel) concludes his cosmology
   of an accidental primordial mixture plausibly entails - and that he argued exegetically for - the soul''s

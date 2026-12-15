@@ -56,12 +56,10 @@ text: >-
   own teachers of a kind of dishonesty. He said they taught classical texts they did not, in his own
   eyes, actually believe.
 positions:
-- hiding from persecution belonged to the generation before ours; our memory of persecution is a generation's
-  distance, not our daily condition
-- the imperial church's arrival is honestly mixed in our own writings - real peace after real persecution,
-  followed by decades of a hostile court backing a rival creed
-- outsiders and our own preachers alike noticed how far doctrinal argument had spread into ordinary daily
-  transactions
+- hiding from persecution was a thing of the generation before ours. For us it is memory, not daily life
+- our own writings call the imperial church's arrival mixed. It brought real peace after real persecution.
+  Then came decades of a hostile court backing a rival creed
+- outsiders and our own preachers both saw it. Doctrinal argument had spread into daily trade
 tensions:
 - what this world's own leaders did with power once establishment finally arrived, in the years before
   this world's own evidentiary horizon, is thinly documented in our own record - we do not fill that

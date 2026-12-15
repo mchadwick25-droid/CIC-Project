@@ -32,7 +32,7 @@ description: "The Melitians were a rival ascetic movement, separate from the Nic
   Our Nicene sources say almost nothing about Melitian ascetics as a live, named rival. We read that silence as possibly meaningful, not neutral. The reason is Athanasius. He was the Melitian schism's most powerful opponent in the church.
 
 
-  Much of our written picture of ourselves was produced under his influence. He wrote the Life of Antony for his own purposes, and in it Antony will have nothing to do with the Melitians. From both points we draw our own conclusion: this writing had reason not to dwell on Melitian ascetic communities as legitimate partners in the same way of forming a life."
+  Much of our written picture of ourselves was produced under his influence. He wrote the Life of Antony for his own purposes, and in it Antony will have nothing to do with the Melitians. From both points we draw a conclusion of our own. This writing had reason not to dwell on Melitian ascetic communities as rightful partners in the same way of forming a life."
 matrix_cell: 2A
 manifestations:
 - "the Nepheros archive's own Melitian community, documented in the same period and region as the Nicene-communion material this world otherwise centers"

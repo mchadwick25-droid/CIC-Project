@@ -19,12 +19,7 @@ relations:
   target: rzg.gravity.spiritual-presence-rejection-of-corporeal-sacrificial-mediation
 name: The late-medieval Latin sacramental and clerical order
 kind: initiating
-description: The Western church's inherited sacramental system, with the Mass as a repeated propitiatory
-  sacrifice, image veneration, and a clerical hierarchy claiming sole mediating authority, was the order
-  that we and Lutheran Wittenberg both contested. We met it within the Swiss Confederacy's own decentralized
-  city-state structure rather than a princely territorial settlement. This is the deep external root of
-  our teaching on the Supper, which is built in refusal of that system, and, at one remove, of our method
-  that licensed testing the inherited order at all.
+description: "The Western church had an order of sacraments. The Mass was a repeated sacrifice for sin. Images were honored. A hierarchy of clergy claimed to be the only go-between. We and Lutheran Wittenberg both contested this order. We met it in the Swiss Confederacy, a loose set of city-states. Wittenberg met it in a settlement led by princes. This is the deep outside root of our teaching on the Supper. That teaching is built in refusal of that order. At one remove, it is also the root of our method. That method allowed us to test the inherited order at all."
 manifestations:
 - a repeated sacrifice where Christ himself declared his own offering finished, once
 - images bowed to where nothing in Scripture licensed it

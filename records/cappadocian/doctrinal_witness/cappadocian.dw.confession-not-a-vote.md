@@ -50,9 +50,10 @@ text: >-
   prayer already said. It did so under real pressure, and at real cost to
   some of its own members.
 positions:
-- baptism, doxology, and confession preceded and outran any council in our own experience of the faith
-- the councils we lived through wrote down a worship-and-confession that already existed and defended
-  it; they were not free to invent a different one
+- baptism, doxology and confession came first. They ran ahead of any council in our own experience of
+  the faith
+- the councils we lived through wrote down a worship and confession that already existed. They defended
+  it. They were not free to invent another
 - changing the church's own worship-wording was treated as itself a doctrinal claim, which is why one
   preposition could cost a bishop his safety
 tensions:

@@ -49,8 +49,8 @@ text: >-
   moment of assent separated from a life spent being formed by what you had already begun to
   believe.
 positions:
-- inherited guilt, a technical account of the bread and cup, and salvation by faith alone are not our
-  own developed vocabulary, and we say so rather than force a fit
+- inherited guilt, a technical account of the bread and cup, and salvation by faith alone are not words
+  we worked out. We say so rather than force a fit
 - salvation was framed as theosis - a lifelong, grace-carried process of becoming like God, inseparable
   from formation and practice
 tensions:

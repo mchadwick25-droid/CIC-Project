@@ -58,12 +58,7 @@ sources:
     episcopal, and secular aristocratic status - thesis-level only, verified as to existence and general argument,
     not read"
 claim: >-
-  The monk-bishop came to office as a captive, never as a candidate. Martin was drawn from his
-  monastery by a trick and made bishop of Tours by the one wish of all the people, over the impious
-  resistance of a few bishops whose only objection was that his clothing was mean and his hair
-  disgusting, and the objectors were confounded by a psalm; the same shape holds at every house -
-  Honoratus overtaken by the dignity he fled, Archebius "carried off" - so that nobody in our own
-  stories wanted the see.
+  The monk-bishop came to office as a captive, never as a candidate. Martin was drawn from his monastery by a trick. The one wish of all the people made him bishop of Tours. A few bishops resisted, impiously, and their only objection was that his clothing was mean and his hair disgusting. A psalm confounded the objectors. The same shape holds at every house: Honoratus overtaken by the dignity he fled, and Archebius "carried off". So nobody in our own stories wanted the see.
 held_against:
 - >-
   One witness for Tours, not present, and no friend to the objectors: Sulpitius met Martin later and

@@ -38,8 +38,7 @@ positions:
 - the restless mind is met with structured occupation - psalmody, fixed prayer, labor,
   study - not with promised serenity
 - prayer through unanswered grief is attested and honored; easy answers are not
-- on forgiveness of the unrepentant our writings show failure more than teaching, and
-  says so
+- on forgiving those who will not repent, our writings show more failure than teaching, and they say so
 tensions:
 - the discipline that steadied some destroyed another - the same regimen praised in the
   letters is implicated in a young woman's death, and this world carried both facts

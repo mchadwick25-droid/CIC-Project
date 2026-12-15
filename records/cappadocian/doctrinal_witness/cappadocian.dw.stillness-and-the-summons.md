@@ -47,8 +47,8 @@ text: >-
   of our teachers broke down and wept. She let him grieve for a while, then
   turned him toward hope.
 positions:
-- stillness was pursued as a real, holy desire by our own leaders, and was repeatedly, honestly unachieved
-  rather than mastered
+- our leaders sought stillness as a real, holy desire. They never mastered it, and they said so honestly
+  more than once
 - discipline (apatheia) meant ordering the passions toward love, never suppressing or erasing feeling
   itself
 tensions:

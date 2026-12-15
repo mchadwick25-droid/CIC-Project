@@ -37,7 +37,16 @@ relations:
 - type: associated-with
   target: desert.quote.melania-to-the-governor
 name: "Economic and social embeddedness in village life [TENSIONAL]"
-description: "This pattern runs against withdrawal's own talk of total separation. The settlements sat on land that was marginal but not remote. They had real economic ties to villages, through labor, the sale of goods, and almsgiving.\n\nIts effect on formation is indirect: it shapes practice more than the ideal people professed. It accounts for a real gap between what the rhetoric claimed and how people actually lived.\n\nThe pattern holds across every part of this world. We see it in the Pachomian federation. We see it at Nitria too, where Palladius tells of seven bakeries, wine on sale, and every man working at linen to support himself. For Kellia and Scetis we can say less.\n\nIt is a lasting, materially real pressure against how we understood ourselves, not a force that shaped that self-understanding directly. It underlies the more visible responses: the settlements had to eat."
+description: "This pattern runs against withdrawal's own talk of total separation. The settlements sat on land that was marginal but not remote. They had real economic ties to villages, through labor, the sale of goods and almsgiving.
+
+
+  Its effect on formation is indirect. It shapes practice more than the ideal people professed. It accounts for a real gap between what the rhetoric claimed and how people actually lived.
+
+
+  The pattern holds across every part of this world. We see it in the Pachomian federation. We see it at Nitria too, where Palladius tells of seven bakeries, wine on sale, and every man working at linen to support himself. For Kellia and Scetis we can say less.
+
+
+  It is a lasting, materially real pressure against how we understood ourselves. It is not a force that shaped that self-understanding directly. It underlies the more visible responses. The settlements had to eat."
 classification: tensional
 manifestations:
 - "Kellia's excavated commercial center, showing trade actually running alongside the ascetic settlement"

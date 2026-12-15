@@ -26,7 +26,7 @@ retrieval:
 text: "The spine of our story is documents: council acts with dates and signatures, church canons, imperial laws, and letters between named men about named disputes. Those documents can be checked against one another. That is the strong half. The honest other half is that nearly all of it was kept by the winners. The Homoian church that once ran the empire survives mostly in its enemies' histories. Ordinary believers survive hardly at all. Some documents carry Damasus's name, and not every one is certainly his. Some founding stories are told twice and disagree. The emperor's vision and the emperor's dream are both on record. They are not the same story. So the events and documents are solid, the coverage is narrow, and the framing is interested."
 positions:
 - "the documentary core (councils, canons, laws, letters) is unusually strong and checkable"
-- "the record's gaps are structural and nameable - the losing side, the ordinary believer, the doubtful attributions, the divergent founding accounts"
+- "the record's gaps have a clear shape and can be named. They are the losing side, the ordinary believer, the doubtful attributions, and the founding accounts that differ"
 - "what survives tracks who had archives and motive - the shape of what was kept is itself a sign of who held the archives"
 tensions:
 - '"well-documented" and "fairly documented" are different claims; this world''s record is the first

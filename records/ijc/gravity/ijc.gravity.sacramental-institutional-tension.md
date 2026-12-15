@@ -34,7 +34,7 @@ relations:
 - {type: associated-with, target: ijc.force.imperial-policy-oscillation}
 name: Sacramental/Moral Authority vs. Institutional/Positional Authority [TENSIONAL]
 classification: tensional
-description: "Two grounds of authority that never merge in our sources: authority from sanctity and sacrament (a bishop's moral leverage, a martyr's standing) and authority from office and position (a see's rank, a canon's force). Ambrose asserts the first directly against the second's imperial form; Damasus MANAGES the tension rather than resolving it - annexing martyr-sanctity, a moral register, to serve Rome's positional claim; Leo preaches Peter and Paul, martyrs, as the ground of Rome's institutional rank. The tension is held, never resolved, through all our years - an account that resolves it gets us wrong."
+description: "Two grounds of authority never merge in our sources. One is authority from holiness and sacrament: a bishop's moral hold, a martyr's standing. The other is authority from office and position: a see's rank, a canon's force. Ambrose sets the first directly against the imperial form of the second. Damasus MANAGES the tension rather than resolving it. He takes martyr-holiness, a moral register, into service for Rome's claim of rank. Leo preaches Peter and Paul, martyrs, as the ground of Rome's rank. The tension is held through all our years. It is never resolved. An account that resolves it gets us wrong."
 manifestations:
 - Ambrose's leverage over Theodosius - moral-sacramental authority outranking positional command, once
 - Damasus's epigraphy - sanctity converted into primacy-supporting institutional capital

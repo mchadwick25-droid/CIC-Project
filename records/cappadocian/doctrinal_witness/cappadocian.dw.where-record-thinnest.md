@@ -44,11 +44,11 @@ text: >-
   and also among his brother Gregory's writings. So the passage most often quoted to show we agreed
   may be one man's work. That is where a serious reader should press hardest.
 positions:
-- almost everything that has reached you from us comes from one family and one friendship network
-- no woman's own words, and no defeated opponent's own words beyond one partial exception, survive apart
-  from our own leading circle
-- even the claim that three named teachers shared one technical vocabulary is itself disputed, and is
-  not an account we can claim without challenge
+- nearly all that has reached you from us comes from one family and one circle of friends
+- outside our leading circle, no woman's words survive. The words of a defeated opponent do not survive
+  either, save one in part
+- three named teachers are said to have shared one technical vocabulary. Even that claim is disputed.
+  We cannot call it plain fact
 tensions:
 - naming these gaps does not close them; we state the thinness rather than claim a fuller record than
   we actually have

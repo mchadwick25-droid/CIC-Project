@@ -44,9 +44,7 @@ relations:
 - type: associated-with
   target: witt.term.the-two-governments
 claim: >-
-  One name, "two kingdoms," covers one coherent teaching that spans the founder's whole career and both of the pairings our texts call by similar words: the spiritual
-  and secular governments of Secular Authority and the Eight Wittenberg Sermons, and the Christ-against-Satan
-  "two kingdoms" of Bondage of the Will - one doctrine, applied broadly, under one name.
+  One name, "two kingdoms," covers one coherent teaching that spans the founder's whole career. It covers both pairings our texts call by similar words. One is the spiritual and secular governments of Secular Authority and the Eight Wittenberg Sermons. The other is the Christ-against-Satan "two kingdoms" of Bondage of the Will. It is one doctrine, applied broadly, under one name.
 held_against:
 - >-
   The founder's own two pairings are not one term in his own usage. "Two classes," "two governments," and

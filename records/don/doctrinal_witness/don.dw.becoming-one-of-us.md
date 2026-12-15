@@ -136,9 +136,9 @@ positions:
 - the rite was necessarily public and was named specifically in imperial legislation, because washing
   a Catholic again was the plainest refusal of the settlement being imposed
 - entry was not always chosen. Specific, dated charges say that a leader of ours forced it. We say that such charges exist and go no further
-- our own laity's own reluctance to rebaptize, and one of our own bishops' own words naming fear as what
-  held his own congregation, are the closest we come to hearing what the choice actually felt
-  like from inside, and even those are read through an opponent's argument or a hostile courtroom
+- our laity's dislike of rebaptizing, and one bishop's words naming fear as what held his congregation,
+  are the closest we come to hearing how the choice felt from inside. Both reach us through an
+  opponent's argument or a hostile court
 - 'our handling of wrongdoing does not resolve into a rule: one council left an unanswerable charge to God,
   another condemned a party and then received two of its bishops back with nothing repeated, and a dissenting
   interpreter was cut off permanently'

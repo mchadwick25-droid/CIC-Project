@@ -64,8 +64,8 @@ positions:
 - one ousia, three hypostaseis - not merely like the Father, but fully what the Father is
 - his death was framed as ransom, debt, and healing, near the thought of a death in our place without
   being identical to it
-- personal devotion is present throughout in our own idiom (a purified conscience, whole-life reverence)
-  even though "Lord and Savior" was not our own phrase
+- personal devotion runs through our writings in our own terms, such as a purified conscience and reverence
+  of the whole life. "Lord and Savior" was not our phrase
 tensions:
 - the precision fought for in public was matched, at least once, by a deliberate public reserve - Basil
   measured his words about the Spirit's own plain divinity for the church's peace, and his own allies

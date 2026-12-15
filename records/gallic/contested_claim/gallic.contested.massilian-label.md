@@ -60,9 +60,7 @@ sources:
   locus: "the standard English monograph on the controversy, which carries 'the Semi-Pelagian Controversy' in its
     own title - named here for that fact only; not read"
 claim: >-
-  The monks and clergy of Marseilles and Lerins were "the Massilians" - "the remnants of the
-  Pelagians" - a school of one doctrine, opposed to predestination, that Cassian and Vincent alike
-  held and that Rome condemned.
+  The monks and clergy of Marseilles and Lerins were "the Massilians" - "the remnants of the Pelagians". They were a school of one doctrine, opposed to predestination. Cassian and Vincent alike held it, and Rome condemned it.
 held_against:
 - >-
   Neither name is this world's own. "Massilians" is a period-contemporary but hostile outsider's

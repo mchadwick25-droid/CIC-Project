@@ -26,7 +26,7 @@ relations:
   target: hal.story.attack-416
 name: The 416 attack on the Bethlehem monasteries [3A - ending/external]
 kind: ending
-description: "A theological argument that had stayed on paper until then came instead as fire at the community's door. The monasteries were attacked and partly burned, deaths were reported, and the aging community was scattered from its buildings. The attackers came from outside the community. Our own earlier stand in the argument is part of why they came to us."
+description: "An argument over doctrine that had stayed on paper until then now came as fire at the community's door. The monasteries were attacked and partly burned. Deaths were reported, and the aging community was driven from its buildings. The attackers came from outside the community. Our own earlier stand in the argument is part of why they came to us."
 manifestations:
 - the ravages, murders, and fires of Innocent's summary (Ep. 137, to John of Jerusalem) -
   reported to him by Eustochium and the younger Paula, whose own letter is lost

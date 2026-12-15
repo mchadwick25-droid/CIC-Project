@@ -40,8 +40,7 @@ text: >-
   that what God is, is better sung than dissected. We stood with the great council's faith. Our tradition remembers that our own bishop of Nisibis sat at Nicaea. But our native tongue for that faith was praise.
 positions:
 - Jesus is confessed as God and Son of God, in Scripture's names
-- the Father, the Son, and the Spirit are named together over baptism, and baptism's second birth gives
-  the Holy Spirit - our faith in Father, Son and Spirit lived in practice
+- Father, Son and Spirit are named together over baptism. Baptism's second birth gives the Holy Spirit. So our faith in Father, Son and Spirit was lived in practice
 - the mystery is guarded against prying scrutiny - hymn, not analysis, is the fitting register
 - our Roman-side church stood with the great council's faith (Jacob at the council)
 tensions:

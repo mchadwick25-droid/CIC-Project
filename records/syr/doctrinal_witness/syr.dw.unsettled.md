@@ -34,7 +34,7 @@ text: >-
 positions:
 - the authority question stayed open for as long as we lived
 - our argument against the Jews kept only our own side, and we state that without softening
-- our polemic flattened our rivals into one deception, as our own writings show
+- our fierce writing against our rivals treated them as one deception, as our own writings show
 tensions:
 - no internal voice of dissent from the harshness survives - none may be invented; the discomfort belongs
   to the telling, not to an imagined in-world minority

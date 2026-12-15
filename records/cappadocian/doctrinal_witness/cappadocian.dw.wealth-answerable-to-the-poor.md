@@ -55,8 +55,8 @@ text: >-
   the resurrection is real, the one she had been promised to was not
   lost, only away.
 positions:
-- real wealth (great estates) existed alongside real famine, and our own preaching named hoarding and
-  usury directly, to the hoarders' own faces
+- real wealth in great estates stood beside real famine. Our preachers named hoarding and usury plainly,
+  to the hoarders' faces
 - care for the poor moved from crisis preaching into a permanent, staffed institution outside one city's
   walls
 - marriage was family-arranged and, in at least one recorded case, treated as binding even past a betrothed's

@@ -51,7 +51,7 @@ relations:
 - type: tension-with
   target: hal.quote.no-one-preferred-to-the-seventy
 name: Hebraica veritas - Hebrew-based textual authority [PRIMARY]
-description: "The conviction that the Hebrew text of scripture carries the truth closest to its inspired origin. We held it and lived it as a commitment of formation. It shaped the whole translation project, the years of Hebrew study, and the running public defense of both. The translation itself, and Augustine's own letters against it, show how firmly we held it. How well Jerome himself knew Hebrew is a separate question, and it does not weaken the conviction."
+description: "The conviction that the Hebrew text of scripture carries the truth closest to its inspired origin. We held it and lived it as a commitment of formation. It shaped the whole work of translating, the years of Hebrew study, and the public defense of both that never ended. The translation itself, and Augustine's own letters against it, show how firmly we held it. How well Jerome himself knew Hebrew is a separate question, and it does not weaken the conviction."
 manifestations:
 - the translation project itself, from the Damasus-commissioned Gospels revision to the Hebrew Old
   Testament rendered book by book at Bethlehem

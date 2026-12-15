@@ -127,84 +127,47 @@ formation_logic: >-
   openly, inside the same conviction. It was stated plainly in the same texts that state the
   doctrine at its most absolute. Naming it was never thought to require closing it.
 thinness: >-
-  One pattern repeats at every scale. The less directly a claim can be checked, free of a hostile
-  hand, the better this world's evidence survives for it.
+  One pattern repeats at every scale. The less a claim can be checked without a hostile hand, the better this world's evidence survives for it.
 
-  Nearly all the writing we hold about our life passed through Catholic hands before reaching us. Those hands were Optatus of Milevis and Augustine of Hippo. This narrow authorship is the central problem of our evidence, not a side caveat. Donatist literature survives almost entirely as quotation embedded inside its
-  own refutations.
+  Nearly all the writing we hold about our life passed through Catholic hands before reaching us. Those hands were Optatus of Milevis and Augustine of Hippo. This narrow authorship is the central problem of our evidence, not a side caveat. Donatist writing survives almost only as quotation inside the books written to refute it.
 
-  What we hold is richest in what the opponents argued about at length. That means the purity
-  doctrine and its rebaptism consequence. It also means the legal and institutional shape of the
-  schism, the conciliar and imperial documentary record, and the martyr narratives.
+  What we hold is richest where the opponents argued at length. That means the purity doctrine and its rebaptism consequence. It also means the legal and institutional shape of the schism, the documents of councils and emperors, and the martyr narratives.
 
-  Unusually, one stratum of material escaped that mediation entirely: the Deo laudes acclamation
-  cut in stone. What we hold is rich there too. It is this world's strongest single anchor,
-  precisely because it was never textual to begin with.
+  Unusually, one layer of material escaped that mediation entirely. It is the Deo laudes acclamation cut in stone. What we hold is rich there too. It is this world's strongest single anchor, precisely because it was never a text to begin with.
 
-  The skew is not the usual one. For substantial regions and periods, Donatism was the numerically
-  dominant church, not an elite minority current. Its ordinary members are not a separate, thin
-  population. They are the bulk of the movement itself. They are unreachable in their own words
-  because of institutional loss, not social marginality.
+  The skew is not the usual one. In large regions and periods, Donatism was the church with the most members, not an elite minority current. Its ordinary members are not a separate, thin group. They are the bulk of the movement. We cannot reach them in their own words because the institutions were lost, not because they lived on the margins of society.
 
   Some things are thin to silent, by the very structure of what we hold.
 
-  The ordinary believer's own interior life is known mostly through what opponents chose to argue
-  against.
+  We know the ordinary believer's inner life mostly through what opponents chose to argue against.
 
-  A hostile-mediated record does not preserve certain feelings: fear, doubt, quiet defection, a
-  traditor's own interior life. Vindication and defiant joy, by contrast, do survive. They survive
-  because they sit in the martyr texts that no opponent filtered.
+  A record kept by hostile hands does not preserve certain feelings: fear, doubt, quiet defection, a traditor's own inner life. Vindication and defiant joy do survive. They survive because they sit in the martyr texts that no opponent filtered.
 
-  Speculative and hermeneutical theology is thin beyond Tyconius's single case.  
+  Speculative theology and the method of reading scripture are thin beyond Tyconius's single case.
 
-  The physical rooms are thin. Nothing we hold describes the rooms where we met in Numidia. So this world knows its own
-  acclamation far better than the room it was spoken in.
+  The physical rooms are thin. Nothing we hold describes the rooms where we met in Numidia. So this world knows its own acclamation far better than the room it was spoken in.
 
-  Women are thin, save for two. One is a named wealthy Carthaginian laywoman. She is preserved
-  only inside the founding hostile narrative's explanation for why the schism happened at all. The
-  other is a woman behind the Maximianist schism, whom Augustine parallels to the first and never
-  names.
+  Women are thin, save for two. One is a named laywoman, wealthy and from Carthage. She survives only inside the founding hostile story, which uses her to explain why the schism began. The other is a woman behind the Maximianist schism. Augustine compares her to the first and never names her.
 
-  Last, there is no Donatist-authored institutional record of this world's own external forces. No
-  Donatist chronicle of Arles survives, and no Donatist administrative account of the Macarian
-  repression. There is only the martyr-cult narrative response to it.
+  Last, no Donatist-written record of the outside forces on this world survives. No Donatist chronicle of Arles survives. No Donatist official account of the Macarian repression survives. There is only the martyr-cult narrative that answered it.
 cautions: >-
-  1) The concentration of authorship is named as the central problem. Nearly the whole textual
-  record is this communion's own opponents writing against it. Never convert Optatus's or
-  Augustine's narrative richness or documentary specificity into independent corroboration. That
-  includes the Maximianist episode. It reaches us almost entirely through Augustine's own
-  quotation and must be marked as such. Even the documentary dossier appended to Optatus sits
-  inside that concentration. Its items are genuine court and conciliar acts, but the selection is
-  his own act.
+  1) The central problem is how few hands wrote our record. Nearly all the written record comes from this communion's opponents, who wrote against it. Never treat Optatus's or Augustine's rich story or documents as separate proof. The Maximianist episode is no exception. It reaches us almost wholly through Augustine's quotation, so mark it that way. The documents added to Optatus sit inside it too. They are genuine court and council acts, but he chose them himself.
 
-  2) The four corrections are real but bounded. Four texts speak as Donatists, rather than being
-  spoken about. They are the Passio Donati sermon, the Passio Marculi, Macrobius's own letter, and
-  Tyconius's Liber Regularum. The 411 conference transcript also records Donatist bishops' own
-  words, without an adversary selecting them for refutation. Every one is short or occasional
-  against the scale of the opposing corpus. 
+  2) The four corrections are real but limited. Four texts speak as Donatists, not just about them. They are the Passio Donati sermon, the Passio Marculi, Macrobius's own letter, and Tyconius's Liber Regularum. The 411 conference transcript also records Donatist bishops' own words. No adversary picked them out for refutation. Every one is short or occasional beside the vast opposing corpus.
 
-  3) Whether our rural strength and the Circumcellions were a protest of the poor is contested, not settled. Never give it as fact.
+  3) Whether our rural strength and the Circumcellions were a protest by the poor is contested, not settled. Never state it as fact.
 
-  4) The Circumcellion split must be held. The group's existence is independently attested outside
-  hostile polemic. Codex Theodosianus 16.5.52 fines circumcelliones ten pounds of silver, the only
-  rank of ten fined in silver rather than gold. But the group's characterization is substantially
-  shaped by that polemic, and the two must never be merged. Their own name, agonistici, is not found in the Theodosian Code.
+  4) The Circumcellion split must be held. Sources outside hostile polemic show that the group existed. Codex Theodosianus 16.5.52 fines circumcelliones ten pounds of silver. Of ten ranks, only that one is fined in silver rather than gold. But hostile polemic shapes much of how the group is described. Never merge the two. Their own name, agonistici, is not in the Theodosian Code.
 
   5) The sources give no settled date or author for the Passio Donati. Never cite one.
 
   6) The martyr passiones do not date themselves. The Passio Marculi's own heading gives a day and no year.
 
-  7) Homonyms are easily conflated. One is Maximian: a deposed deacon (393) behind the Maximianist
-  schism, a different person from the martyr Maximian of the Passio Isaac et Maximiani. The other
-  is Optatus: the Donatist bishop of Thamugadi is not Optatus of Milevis, the Catholic polemicist.
+  7) Names that match are easily confused. One is Maximian. The deposed deacon (393) behind the Maximianist schism is not the martyr Maximian. That martyr is in the Passio Isaac et Maximiani. The other is Optatus. The Donatist bishop of Thamugadi is not Optatus of Milevis. He was the Catholic writer against us.
 
-  8) The refusal is dominant, not absolute. This communion turned to imperial or proconsular
-  machinery at three points: 313, 361, and the 390s. That last turn was against its own
-  Maximianist dissidents. Its councils also received returning Maximianist clergy without
-  reordination or rebaptism at all. These are not embarrassments to manage. This world's own record states them
-  plainly, in the same texts that state the doctrine at its most absolute.
+  8) The refusal is dominant, not absolute. This communion turned to the power of emperors and proconsuls at three points: 313, 361 and the 390s. The last turn was against its own Maximianist dissidents. Its councils also took back Maximianist clergy. They did not reordain or rebaptize them. These are not embarrassments to manage. This world's own record states them plainly, in the same texts that state the doctrine at its most absolute.
 
-  9) This communion is one movement, not several. Tyconius was a condemned individual dissenting voice, with no attested following or distinct communal practice. The Maximianist dispute was over who should hold a see, not a distinct pattern of communal life. Tyconius's own formal standing within the communion is left open.
+  9) This communion is one movement, not several. Tyconius was one condemned voice of dissent. No following or separate communal practice is attested for him. The Maximianist dispute was over who should hold a see. It was not over a separate way of life. Tyconius's own formal place in the communion is left open.
 
   10) Some writings by us or about us are not before us in full. Never describe what such a writing says.
 thin_topics:

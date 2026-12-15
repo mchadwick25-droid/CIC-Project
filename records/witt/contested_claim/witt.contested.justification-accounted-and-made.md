@@ -30,10 +30,7 @@ relations:
 - type: associated-with
   target: witt.term.justification
 claim: >-
-  In the confessional voice's own doctrine of justification, "accounted righteous"
-  names the term's real and controlling sense, and "the making of a righteous man out of an unrighteous"
-  is the same single act described a second, looser way - not an independent claim standing beside the
-  first, but a paraphrase of it, subordinate to it.
+  In the confessional voice's own doctrine of justification, "accounted righteous" names the real and controlling sense of the term. "The making of a righteous man out of an unrighteous" is the same single act, put a second, looser way. It is not a separate claim standing beside the first. It is a paraphrase of it, and it ranks below it.
 held_against:
 - >-
   The Apology's own bracketed gloss states the two as coordinate uses, not one primary and one derivative:

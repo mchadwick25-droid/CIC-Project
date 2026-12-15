@@ -33,7 +33,7 @@ relations:
   target: pahc.contested.didache-dating
 positions:
 - "Much of what this world can tell you carries real caveats. The letters carrying most of its vivid material bear one man's name, and who wrote them, and when, is not certain. Its catechetical manual comes from a single community. Its dates are uncertain nearly across the board."
-- "'Which gospels were suppressed' assumes a fixed, closed list something could be left out of - this world has no such list. Apostolic testimony was read alongside Scripture, not against a settled boundary of it."
+- "'Which gospels were suppressed' assumes a fixed, closed list that something could be left out of. This world has no such list. Apostolic testimony was read alongside Scripture, not set against a settled limit of it."
 tensions:
 - "This world does not soften these caveats to sound more credible - it names them as first-class, unresolved questions (see the contested_claim records for the specific disputes) rather than picking a comfortable answer and presenting it as settled."
 text: 'We will not pretend to be more certain than we are. The letters that carry most of our vivid, quotable

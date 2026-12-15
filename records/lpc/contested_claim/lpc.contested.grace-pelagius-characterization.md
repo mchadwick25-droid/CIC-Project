@@ -35,8 +35,7 @@ relations:
 - type: associated-with
   target: lpc.gravity.grace-and-human-incapacity
 claim: >-
-  Augustine's writings against the Pelagians state accurately what Pelagius himself held. On that reading,
-  Pelagius held that a believer's own effort, with no help, is enough to obey what God commands.
+  Augustine's writings against the Pelagians are right about what Pelagius himself held. On that reading, Pelagius held that a believer can keep God's commands by their own effort. They need no help.
 held_against:
 - This world's own build record names, without adjudicating it, a live modern scholarly reassessment of
   'whether the position we argue against is the one Pelagius himself actually held' (records/lpc/term/lpc.term.grace.md,

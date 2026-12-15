@@ -71,7 +71,7 @@ description: "Who leads, and how leadership is secured once those who walked wit
   who presides at worship, who disciplines, and how lines are drawn around the community. It shapes
   whom members obey and who leads the rites. It also explains why most of the surviving writing is
   letters about disputes over authority. The question stays visible in both regions across the whole
-  period. But its specific shape keeps changing, and that is part of why it stays open rather than
+  period. But its shape keeps changing, and that is part of why it stays open rather than
   settled.
 
   This question is linked to every other major pattern in this world. Its link to the letter network

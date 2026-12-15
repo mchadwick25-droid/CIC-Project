@@ -26,10 +26,7 @@ time_window:
   start: 150
   end: 400
 horizon: >-
-  Alexandria and Egypt, c. 150-400 CE. Alexandrian Christians were formed by a tradition of
-  catechetical teaching. It held learned teaching, allegorical reading of Scripture, the staged
-  catechumenate, and confident use of Greek thought. Its people include Clement, Origen and
-  Didymus, and the bishops through Athanasius.
+  Alexandria and Egypt, c. 150-400 CE. Christians there were formed in a tradition of catechetical teaching. That is the teaching given to those who are preparing for baptism. It held learned teaching. It read Scripture by allegory. It took those who came to be baptized through set stages. This was the catechumenate. It used Greek thought with confidence. Its people include Clement, Origen and Didymus. The bishops up to and including Athanasius are among them.
 formation_logic: 'Formation as transformation of the whole person toward God, with Scripture read at depth
   as its primary instrument and the Logos as the center that makes reading, learning, worship, and transformation
   one movement rather than four activities. Two channels: the school channel (teacher-student depth formation,

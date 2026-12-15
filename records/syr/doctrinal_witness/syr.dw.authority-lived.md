@@ -42,7 +42,7 @@ text: >-
 positions:
 - bishops led and were beloved - the episcopal line is part of the community's own memory
 - the covenant order and received teachers were real authority pathways beside office
-- the hierarchy's reach and ranking stayed genuinely unsettled through all our years
+- who ranked above whom, and how far each one's reach went, stayed unsettled through all our years
 tensions:
 - the lived texture of negotiating plural authority is not attested - the condition is documented, the
   experience is not, and the difference is held

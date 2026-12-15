@@ -39,7 +39,13 @@ relations:
 - type: associated-with
   target: desert.story.kellia-day
 name: "Manual labor as ascetic discipline [PRIMARY]"
-description: "Cheironaxia is hand-work, done both to make a living and as a discipline in its own right, against idleness. This world understood it as the discipline itself, not merely as economic necessity.\n\nOur texts show it, among them Athanasius and Palladius. Material survival, almsgiving, and the discipline against idleness all depend on it directly. It was understood as formation in itself. It holds across every part of this world.\n\nIt reinforces withdrawal. It also reinforces the pattern of economic ties to villages. The tension carried by that pattern is with withdrawal's rhetoric specifically, not with manual labor itself. There is also some tension with a purely contemplative reading of Evagrius's systematic teaching, but only a soft one. Manual labor grew stronger as martyrdom ended. It is a direct response to that pressure, not something that merely existed alongside it."
+description: "Cheironaxia is hand-work. People did it to make a living. They also did it as a discipline in its own right, against idleness. This world saw it as the discipline itself, not just a need of the economy.
+
+
+  Our texts show it, Athanasius and Palladius among them. Survival, almsgiving and the fight against idleness all depend on it directly. It was seen as formation in itself. It holds in every part of this world.
+
+
+  It strengthens withdrawal and the pattern of economic ties to villages. The tension in that pattern is with withdrawal's rhetoric, not with manual labor itself. There is also a soft tension, and only a soft one, with a purely contemplative reading of Evagrius's systematic teaching. Manual labor grew stronger as martyrdom ended. It answers that pressure directly. It was not something that merely sat beside it."
 classification: primary
 manifestations:
 - "Antony working with his hands from the start of his withdrawal (Vita SS3)"

@@ -55,17 +55,17 @@ relations:
   target: don.contested.maximianist-reception
 name: Rebaptism as Boundary-Marking Practice [PRIMARY]
 description: >-
-  Rebaptism was the rite by which a person crossed into our church, and by which membership was marked. It was central to our life.
+  Rebaptism was the rite by which a person crossed into our church and was marked as a member. It was central to our life.
 
-  Two works, On Baptism and Answer to the Letters of Petilian, are given largely to this practice. Rebaptism marks who truly belongs.
+  Two works, On Baptism and Answer to the Letters of Petilian, deal largely with this practice. Rebaptism marks who truly belongs.
 
-  Much depended on it. A person's membership depended on it. So did the canons of the Council of Carthage in 419 on receiving Donatist clergy. So did the Maximianist precedent, when clergy were received back without rebaptism. That precedent matters only because rebaptism was the normal rule it departed from.
+  Much depended on it. A person's membership did. So did the canons of the Council of Carthage in 419 on receiving Donatist clergy. So did the Maximianist precedent, when clergy were taken back without rebaptism. That precedent matters only because the rite was the normal rule it broke.
 
-  It was the act of worship by which a person entered, or re-entered, so it formed people directly and strongly. Of all our marks of belonging, it was the most concretely enacted and the most personally felt.
+  A person entered, or re-entered, through this act of worship, so it formed people directly and strongly. Of all our marks of belonging, it was the most plainly enacted and the most personally felt.
 
-  It drew sustained attention from imperial law. Rebaptizing Catholics was itself a targeted offense. It also shaped the concerns of the 411 Conference. It held from our beginning through the 411 Conference.
+  Imperial law paid it sustained attention. Rebaptizing Catholics was itself a targeted offense. It also shaped the concerns of the 411 Conference. It held from our beginning through 411.
 
-  Petilian argues for the practice in his own words, as Augustine quotes them. His words reach us inside a hostile text, and Augustine's own writing attests the practice directly and repeatedly.
+  Petilian argues for the practice in his own words, as Augustine quotes them. His words reach us inside a hostile text. Augustine's own writing attests the practice directly and repeatedly.
 
   Its roots lie in the rebaptism theology of Cyprian of Carthage.
 manifestations:

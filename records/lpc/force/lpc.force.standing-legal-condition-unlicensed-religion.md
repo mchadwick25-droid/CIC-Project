@@ -27,26 +27,19 @@ relations:
 name: The Standing Legal Condition of an Unlicensed Religion in Romanized Provincial North Africa
 kind: initiating
 description: >-
-  Throughout our first phase, Christianity had no legal standing. It lived in a Roman provincial society,
-  among Punic people and, inland, Berber people. Persecution came and went, but the exposure never stopped.
+  Throughout our first phase, Christianity had no legal standing. It lived in a Roman provincial society, among Punic people and, inland, Berber people. Persecution came and went, but the exposure never stopped.
 
 
-  It meant that a bishop could be taken, and was. The office carried no protection, and the community
-  had no recourse. What it had was each other, and whatever a man would do for the people in his charge
-  while he still could.
+  So a bishop could be taken, and was. The office carried no protection. The community had no recourse. It had each other, and whatever a man would do for the people in his charge while he still could.
 
 
-  This condition is why the pastoral office grew as personal answerability rather than as rule over a
-  district. An office with nothing outside to enforce it is held by the bond between one man and one congregation.
+  This is why the pastoral office grew as personal answerability, not as rule over a district. An office with nothing outside to enforce it is held by the bond between one man and one congregation.
 
 
-  In the second phase, the condition was removed. It shaped what the office could be. Our life did not
-  organize itself around it.
+  In the second phase, the condition was removed. It shaped what the office could be. Our life did not organize itself around it.
 
 
-  An office with no legal protection is one a sensible man declines. That is why congregations had to
-  overcome a chosen man's reluctance by acclamation. The same fact appears at both ends of our story,
-  with opposite sign. The later shift from illegal to established religion removes exactly this condition.
+  An office with no legal protection is one a sensible man declines. So a congregation had to overcome a chosen man's reluctance by acclamation. The same fact appears at both ends of our story, with opposite sign. Later, the faith went from illegal to established, and that ended exactly this condition.
 manifestations:
 - the continuous legal exposure of an unlicensed religion in a Romanized provincial society with real
   underlying Punic and Berber populations; persecution came only in episodes

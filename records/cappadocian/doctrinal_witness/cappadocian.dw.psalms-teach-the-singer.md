@@ -37,8 +37,8 @@ text: >-
   it was the only path there was, and we did not treat it as second-best. We
   cannot give you our teachers' answer on the violence in our scriptures.
 positions:
-- reception before analysis, practiced through repeated psalm-singing at fixed hours, was our own actual
-  method of scriptural formation for most believers
+- reception before analysis was how most of us were formed in scripture. We sang psalms over and over,
+  at set hours
 - the psalms interpreting the singer, rather than the reverse, was treated as real theological education,
   not a lesser substitute for it
 tensions:

@@ -60,6 +60,7 @@ text: >-
   would not accept. One of our own preachers turned their own word back on them, saying it named the place where
   wrong is done and nobody is punished for it.
 
+
   What you call denominations - separate bodies agreeing to differ - we did not have and could not have had. There was one church, and the
   only question was which building held it. When a party broke from us,
   we did not treat it as another body agreeing to differ. We condemned it in a
@@ -76,8 +77,8 @@ positions:
 - our counter-name for the rival was Caecilianist, taken from the consecration we would not accept, and
   withholding the title was a boundary act rather than a description
 - we held there was one church, and the only question was which building held it
-- 'we had no concept of parallel bodies agreeing to differ: a party breaking from us was condemned and suppressed, and our
-  one dissenting interpreter was cut off and never received back'
+- we had no idea of parallel bodies agreeing to differ. A party that broke from us was condemned and
+  suppressed. Our one dissenting interpreter was cut off and never taken back
 tensions:
 - the counter-pun on catholicus reaches this telling through a modern editor's annotation of a sermon
   whose own full Latin has not been read here, and is attributed to that editor rather than voiced as

@@ -40,17 +40,17 @@ name: Sustained purity doctrine and rebaptism practice as founding logic [2B - o
 kind: ongoing
 matrix_cell: 2B
 description: >-
-  From 311/312 through the Conference of 411, the purity doctrine and the rite that enacted it were our established institutional pattern. It was a contested pattern the whole time.
+  From 311/312 through the Conference of 411, the purity doctrine and the rite that enacted it were our settled institutional pattern. It was a contested pattern the whole time.
 
-  Augustine's own writing attests it directly, rather than merely characterizing it. Petilian's own argument, quoted in Augustine's reply, attests it too.
+  Augustine's own writing attests it directly, and does not merely describe it. Petilian's own argument, quoted in Augustine's reply, attests it too.
 
   To belong among us was to have been washed again, on purpose, by a hand of unbroken standing. This was not a repeat of something already valid. It was the first true baptism a person had ever received.
 
-  No one held this doctrine quietly. It was lived every day, in the concrete choice of which minister's hands to receive from.
+  No one held this doctrine quietly. People lived it every day, in the choice of which minister's hands to receive from.
 
-  This was our central internal force, and it never stopped working. Across our whole life, it sustained two defining commitments: the doctrine of ministerial purity, and rebaptism, the rite that marks our boundary.
+  This was our central internal force, and it never stopped working. Across our whole life, it upheld two defining commitments. One was the doctrine of ministerial purity. The other was rebaptism, the rite that marks our boundary.
 
-  The Maximianist affair puts this force to a specific test. The force comes through it without fracturing.
+  The Maximianist affair put this force to a specific test. The force came through it without breaking.
 manifestations:
 - the doctrine and its rite operating as an established institutional pattern from 311/312 through the 411
   Conference

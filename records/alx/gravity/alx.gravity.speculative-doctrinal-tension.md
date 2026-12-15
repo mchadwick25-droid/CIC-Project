@@ -39,11 +39,7 @@ relations:
   target: alx.term.kanon-pisteos
 name: Speculative Freedom vs Doctrinal Boundary [TENSIONAL]
 description: >-
-  The tradition dared to speculate. Origen was free to explore what Scripture leaves open, and
-  he saw inquiry as devotion. Against this stood the tradition's boundary-drawing: the Rule of
-  Faith, then the drawn homoousian line. The two worked at different times. They meet in our own
-  relationship to Origen: inheritance and unease held together. That is a fact about us, never a
-  verdict.
+  The tradition dared to speculate. Origen was free to explore what Scripture leaves open, and he saw inquiry as devotion. Against this stood the tradition's boundary-drawing: the Rule of Faith, then the drawn homoousian line. The two worked at different times. They meet in our own bond with Origen. We hold inheritance and unease together. That is a fact about us, never a verdict.
 manifestations:
 - Origen's speculative method in De Principiis (offered as inquiry, not dogma - his own prefatory discipline)
 - the Rule of Faith as the early boundary practice (Stromateis)

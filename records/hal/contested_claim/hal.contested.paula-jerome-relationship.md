@@ -21,8 +21,7 @@ sources:
 - source_id: hal.source.palladius-lausiac
   locus: ch. 41 (the hostile counter-telling, verbatim collated)
   license: public-domain
-claim: The Jerome-Paula relationship was the partnership Jerome's own account presents -
-  her devotion and his direction in willing concert, her foundations and his work on scripture one shared project.
+claim: The bond between Jerome and Paula was a partnership, as Jerome's own account presents it. Her devotion and his guidance met in free agreement. Her foundations and his work on scripture were one shared task.
 held_against:
 - 'Palladius, the one independent near-contemporary to describe the relationship, says
   the opposite: Paula "was hindered by a certain Jerome from Dalmatia. For though she was

@@ -18,11 +18,7 @@ relations:
   target: rzg.gravity.consistorial-church-discipline
 name: Geneva's refugee inflow and Bernese dependence
 kind: ongoing
-description: 'Geneva became a print and refugee center in these years, sheltering French Huguenots and,
-  under Mary I, English Marian exiles, while remaining dependent on Bernese support in ways that both
-  stressed and internationalized the city. This is the direct external pressure the weekly Consistory
-  discipline was specifically built to address: genuine civic disorder and moral laxity arising in real
-  part from sustained refugee inflow, not from Geneva''s own settled population alone.'
+description: 'Geneva became a center of printing and a haven for refugees in these years. It took in French Huguenots. Under Mary I, it took in English Marian exiles. It also depended on Bernese support. This both strained the city and opened it to the wider world. It is the direct outside pressure that the weekly Consistory discipline was built to meet. Real civic disorder and loose morals arose in part from the steady flow of refugees. They did not arise from Geneva''s settled people alone.'
 manifestations:
 - every new household arriving under threat is one more soul this city's own discipline must answer for
 matrix_cell: 2A

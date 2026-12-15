@@ -161,3 +161,41 @@ Result: `scan.py rzg` 0; readability 76, cells-required 7, horizon 0 (TOTAL 83, 
 | 9 | contested.sign-and-the-thing-signified.claim | The two scholars' labels replaced with the reviewer's wording. The earlier note calling claim fields unvoiced was wrong. |
 
 Not applied: none. Not touched, as the review directs the coordinator: Servetus gap and the refugee-chronology issue for `Open_Gaps_Tracking.md`; participant-label names carrying build words.
+
+
+## Readability pass (regate)
+
+Every field the regate graded was rewritten in shorter sentences and plainer words, keeping each claim, hedge, name, date and confidence level. Result: `regate rzg` PASS, `scan.py rzg` total 0. FK / FRE shown before and after.
+
+| Record | Field | Before (FK / FRE) | After (FK / FRE) |
+|---|---|---|---|
+| rzg.ambient.consensus-single-page | detail | 23.7 / 24.6 | 6.5 / 72.1 |
+| rzg.contested.sign-and-the-thing-signified | claim | 32.3 / -6.3 | 8.2 / 65.1 |
+| rzg.core.the-reformed-cities-zurich-and-geneva | formation_logic | 13.7 / 39.1 | 7.2 / 61.9 |
+| rzg.force.1541-ecclesiastical-ordinances-consistory-founding | description | 10.2 / 44.8 | 6.5 / 63.0 |
+| rzg.force.anabaptist-schism | description | 11.0 / 42.7 | 6.8 / 61.4 |
+| rzg.force.augustinian-inheritance-predestination-grace | description | 15.4 / 12.1 | 6.4 / 61.6 |
+| rzg.force.bolsec-controversy | description | 15.0 / 26.8 | 6.4 / 64.2 |
+| rzg.force.consensus-tigurinus-force | description | 11.9 / 47.2 | 7.3 / 62.2 |
+| rzg.force.counter-reformation-sustained-pressure | description | 14.0 / 39.3 | 6.5 / 64.5 |
+| rzg.force.genevas-1526-bern-alliance-1536-break-calvins-arrival | description | 10.8 / 50.6 | 6.5 / 63.7 |
+| rzg.force.genevas-refugee-inflow-bernese-dependence | description | 20.9 / 8.8 | 7.2 / 62.7 |
+| rzg.force.late-medieval-sacramental-clerical-order | description | 17.4 / 21.8 | 5.9 / 69.2 |
+| rzg.force.marburg-colloquy | description | 12.1 / 39.2 | 6.9 / 62.5 |
+| rzg.force.perrinist-crisis | description | 10.5 / 41.9 | 7.4 / 64.1 |
+| rzg.force.second-helvetic-confession-heidelberg-catechism | description | 15.3 / 33.2 | 6.3 / 64.6 |
+| rzg.force.synod-of-dort-international-dimension | description | 8.6 / 57.4 | 6.6 / 63.9 |
+| rzg.force.wars-of-kappel-zwinglis-death | description | 12.4 / 38.2 | 6.7 / 62.4 |
+| rzg.force.zwinglis-1519-preaching-sausage-affair | description | 11.8 / 46.4 | 7.9 / 63.5 |
+| rzg.gravity.consistorial-church-discipline | description | 16.7 / 32.1 | 6.1 / 67.4 |
+| rzg.gravity.council-led-authority-vs-consistorial-independence | description | 11.9 / 50.1 | 6.0 / 68.2 |
+| rzg.gravity.scripture-sole-authority-disputation-catechesis | description | 18.5 / 32.0 | 6.5 / 66.3 |
+| rzg.gravity.sovereignty-of-god-predestination-election | description | 14.7 / 35.4 | 6.4 / 66.8 |
+| rzg.gravity.spiritual-presence-rejection-of-corporeal-sacrificial-mediation | description | 14.9 / 34.8 | 7.0 / 61.8 |
+| rzg.gravity.zwinglis-remembrance-reading-vs-negotiated-consensus | description | 11.2 / 51.5 | 6.6 / 67.7 |
+| rzg.witness.what-we-have-not-agreed | positions[0] | 13.6 / 44.1 | 6.2 / 71.5 |
+| rzg.witness.what-we-have-not-agreed | positions[1] | 13.5 / 46.3 | 6.0 / 69.8 |
+
+### Round 1 revisions
+
+- `rzg.gravity.sovereignty-of-god-predestination-election` description: "It is present in seed form" now reads "This teaching is present in seed form" (finding 1).

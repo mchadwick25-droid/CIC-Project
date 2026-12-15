@@ -102,3 +102,38 @@ Applied all 16 findings of `reviews/ijc_R1_review.md` with the reviewer's text.
 | 16 | dw.record-under-question positions[2] | "the shape of what was kept is itself a sign of who held the archives" |
 
 Per the coordinator's ruling, `quote.leo-things-secular`, `demo.never-settled` and `force.leo-rejects-canon-28` (Leo, Ep. 104, May 452) are left unchanged and go to the project lead. Scan: `ijc 0`. Gates at or under baseline (readability 109, cells-required 3, use-note-present 1).
+
+
+## Readability pass (regate)
+
+Every field the regate graded was rewritten in shorter sentences and plainer words, keeping each claim, hedge, name, date and confidence level. Result: `regate ijc` PASS, `scan.py ijc` total 0. FK / FRE shown before and after.
+
+| Record | Field | Before (FK / FRE) | After (FK / FRE) |
+|---|---|---|---|
+| ijc.contested.damasine-decretals | claim | 18.5 / -3.9 | 4.3 / 77.7 |
+| ijc.contested.office-holder-scope | claim | 17.4 / 24.1 | 6.7 / 65.4 |
+| ijc.contested.primacy-reception | claim | 15.0 / 26.8 | 6.8 / 67.8 |
+| ijc.core.imperial-juridical | horizon | 22.4 / 2.4 | 7.0 / 61.9 |
+| ijc.core.imperial-juridical | formation_logic | 23.6 / 13.8 | 6.9 / 66.9 |
+| ijc.core.imperial-juridical | thinness | 29.6 / -15.8 | 6.9 / 62.8 |
+| ijc.core.imperial-juridical | cautions | 14.5 / 35.5 | 7.1 / 61.1 |
+| ijc.dw.marriage-ranked | positions[0] | 16.5 / 18.0 | 6.5 / 67.3 |
+| ijc.dw.marriage-ranked | positions[2] | 12.6 / 35.3 | 4.8 / 79.3 |
+| ijc.dw.record-under-question | positions[1] | 15.2 / 21.6 | 8.0 / 62.7 |
+| ijc.dw.women-authority-cost | positions[0] | 22.2 / 16.4 | 7.3 / 62.1 |
+| ijc.dw.women-authority-cost | positions[2] | 15.1 / 36.4 | 6.6 / 64.4 |
+| ijc.force.chalcedon-failed-consensus | description | 16.8 / 33.2 | 6.7 / 67.0 |
+| ijc.force.imperial-policy-oscillation | description | 18.6 / 23.9 | 6.2 / 66.9 |
+| ijc.force.leo-rejects-canon-28 | description | 21.7 / 19.1 | 7.2 / 61.8 |
+| ijc.force.transmission-archival | description | 19.6 / 6.9 | 7.0 / 62.9 |
+| ijc.force.western-fragmentation | description | 19.6 / 15.9 | 7.6 / 61.6 |
+| ijc.gravity.church-state-alliance | description | 18.9 / 25.0 | 7.3 / 62.2 |
+| ijc.gravity.orthodoxy-enforcement | description | 15.3 / 30.4 | 6.7 / 62.6 |
+| ijc.gravity.sacramental-institutional-tension | description | 17.0 / 29.2 | 7.1 / 62.5 |
+| ijc.voice.craft | flavor_notes[homoian-recentering].note | 9.7 / 53.3 | 7.1 / 64.2 |
+| ijc.voice.craft | flavor_notes[office-holder-scope].note | 7.8 / 52.6 | 7.7 / 61.5 |
+
+### Round 1 revisions
+
+- `ijc.gravity.orthodoxy-enforcement` description: "proof of the mechanism" replaced with "evidence for the mechanism, not against it" (finding 1).
+- `ijc.force.western-fragmentation` description: "will not last" replaced with "the political order the alliance was built beside is not permanent" (finding 2).

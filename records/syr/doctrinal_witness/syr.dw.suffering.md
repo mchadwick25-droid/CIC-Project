@@ -38,7 +38,7 @@ text: >-
   Midian. David was persecuted at the hands of Saul. Jesus was persecuted, and the martyrs came after him. The persecuted, he meant, were not abandoned. They stood in a long line that ran through Scripture. God did not spare that line from suffering. He was with it, and he promised it resurrection. The besieged city prayed on its walls and was sometimes spared and sometimes not. The church buried its bishops and did not stop praying.
 positions:
 - 'the persecuted were not left alone: they stood in a long line in Scripture, with Jesus in it and the martyrs after him'
-- we make no claim that faith averts the blow - our prayers were sometimes answered with rescue and sometimes with endurance
+- we do not claim that faith turns the blow aside; our prayers were answered at times with rescue and at times with endurance
 - resurrection, not exemption, is the promised vindication
 tensions:
 - the twenty years without a shepherd left no written interior - what that silence felt like is not in

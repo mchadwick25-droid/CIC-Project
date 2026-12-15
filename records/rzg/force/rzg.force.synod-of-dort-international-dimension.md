@@ -18,11 +18,7 @@ relations:
   target: rzg.gravity.sovereignty-of-god-predestination-election
 name: The Synod of Dort's international Reformed dimension (1618-19)
 kind: ongoing
-description: The Synod of Dort (1618-19) seated an international Reformed delegation. Delegates from Geneva
-  and the Swiss Reformed cantons are said to have been among them, though nothing we hold confirms it.
-  If that holds, both our strands were represented in person. The specifically Dutch controversy is not
-  ours to tell. The Synod sharpens rather than closes our teaching on election, which came down to it through Beza, at one remove. It carries our teaching forward and closes nothing, thirty-two years before
-  1650.
+description: "The Synod of Dort (1618-19) seated an international Reformed delegation. Delegates from Geneva and the Swiss Reformed cantons are said to have been among them. Nothing we hold confirms it. If that holds, both our strands were represented in person. The specifically Dutch controversy is not ours to tell. The Synod sharpens our teaching on election. It does not close it. That teaching came down to Dort through Beza, at one remove. Dort carries our teaching forward and closes nothing, thirty-two years before 1650."
 manifestations:
 - what was decided at Dort was not a new question; it was the same conviction about God's own free election,
   pressed to its sharpest statement yet

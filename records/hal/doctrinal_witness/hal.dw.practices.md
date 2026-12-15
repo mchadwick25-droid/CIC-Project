@@ -49,7 +49,7 @@ text: >-
   prophets' words. We did not calculate the end. We grieved what looked
   like the end arriving, and kept praying and writing anyway.
 positions:
-- baptism and datable conversion carry what "born again" carries, in our own words
+- baptism and a conversion we can date carry what "born again" carries, in our own words
 - giving was directional and total-tending, never a tithe system
 - no end-of-the-world scheme; the fall of Rome was read through the prophets as judgment, and
   answered with continued work

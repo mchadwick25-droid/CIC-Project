@@ -181,3 +181,33 @@ Applied from the round 2 recheck (hal_R2_recheck.md), with the reviewer's text w
 Result: scan 0. Gates are listed in the report; no readability finding on a (record, field) pair is new.
 
 One departure from the reviewer's text: the `use_note.means` of gravity.epistolary-formation must be one sentence (use-note-shape gate), so the two sentences are joined as "The letter held a community split between Rome and Bethlehem together, and letters fill what has reached you partly because letters are what came down." Gate result after round 3: readability 71 (baseline 94), cells-required 4 (baseline 5), horizon 0, use-note-shape 0.
+
+## Readability pass (regate)
+
+Every field the regate grades was rewritten in shorter sentences and plainer words to reach FK 10 or under and FRE 60 or over. No claim, hedge, name, date or confidence level changed. FK / FRE shown.
+
+| record id | field | before (FK / FRE) | after (FK / FRE) |
+|---|---|---|---|
+| hal.contested.chronology | claim | 9.7 / 50.6 | 5.0 / 71.6 |
+| hal.contested.origenist-substance | claim | 20.9 / 0.7 | 7.1 / 60.5 |
+| hal.contested.paula-jerome-relationship | claim | 16.5 / 28.6 | 6.8 / 66.9 |
+| hal.dw.church-failure | positions[1] | 10.4 / 52.3 | 9.5 / 64.7 |
+| hal.dw.inner-life | positions[2] | 9.1 / 56.3 | 7.2 / 75.8 |
+| hal.dw.one-church | positions[0] | 10.5 / 50.2 | 8.7 / 68.1 |
+| hal.dw.practices | positions[0] | 8.5 / 57.0 | 6.9 / 74.3 |
+| hal.dw.was-jesus-god | positions[1] | 9.1 / 58.4 | 8.5 / 66.4 |
+| hal.dw.was-jesus-god | positions[2] | 9.4 / 50.5 | 6.7 / 70.0 |
+| hal.force.augustine-dispute | description | 10.4 / 49.2 | 7.4 / 63.5 |
+| hal.force.jerome-arrival | description | 8.4 / 58.3 | 8.0 / 61.4 |
+| hal.force.pagan-backlash | description | 12.0 / 39.6 | 7.6 / 61.5 |
+| hal.force.pelagian-attack | description | 9.2 / 55.6 | 7.4 / 63.5 |
+| hal.force.roman-ascetic-movement | description | 10.7 / 46.0 | 6.8 / 65.8 |
+| hal.gravity.ascetic-renunciation | description | 8.1 / 54.3 | 6.0 / 70.4 |
+| hal.gravity.hebraica-veritas | description | 8.8 / 59.4 | 8.8 / 60.5 |
+| hal.gravity.patronage-authority | description | 9.6 / 45.9 | 6.8 / 62.1 |
+| hal.voice.craft | characteristic_concerns[4] | 8.0 / 49.6 | 5.7 / 68.0 |
+| hal.core.hieronymian | horizon | 10.9 / 40.3 | 6.9 / 61.4 |
+
+### Round 1 revisions
+
+- `hal.core.hieronymian` horizon: replaced with the reviewer's text, which restores "network" and "the charities Fabiola founded" and folds the repeated "It includes" sentences (minor finding 1).

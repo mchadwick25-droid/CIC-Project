@@ -21,16 +21,10 @@ sources:
   locus: "the named modern authority this build uses on top of the vendored one-remove witnesses (Palladius, Sozomen) for Rule-content and Lives-incident claims, per this source's own stated role - matching desert.gravity.authority-tension's own citation of this source for the identical claim; not itself the authority Doc_02 SS1.2/SS3 cite, which state the Latin-transmission claim and the office names (housemaster, steward) on their own authority"
 name: "The unresolved, ongoing tension between person-based and office-based authority [2B - ongoing/internal]"
 kind: ongoing
-description: "The Pachomian Rule had its own offices, such as housemaster and steward. These existed side by side with the sayings
-  tradition's own authority of elder over disciple. We know the offices as the Latin Rule passes them on. Both models lived in the same decades and the same broader region. This was
-  not an abstract question about how to organize a group. It was two genuinely different ways of understanding what it
-  means to obey a legitimate spiritual authority.
+description: "The Pachomian Rule had its own offices, such as housemaster and steward. They stood side by side with the authority of elder over disciple that the sayings describe. We know the offices as the tradition hands them down. Both models lived in the same decades and the same wider region. This was not an abstract question about how to run a group. It was two different ways of understanding what it means to obey a rightful spiritual authority.
 
 
-  Even Pachomius, who founded the office-based model, is remembered in the language of elder authority. He is a father
-  whose personal example, not only his Rule, forms his community. This suggests the people of this world did not feel
-  the two models as cleanly opposed teachings. They lived with both at once, only partly reconciled, as two answers to
-  the same underlying question."
+  Even Pachomius, who founded the office-based model, is remembered in the language of elder authority. He is a father whose own example, and not only his Rule, forms his community. This suggests the people of this world did not feel the two models as clean opposites. They lived with both at once, only partly reconciled, as two answers to one question."
 matrix_cell: 2B
 manifestations:
 - "the sayings tradition's own vocabulary of submission to a named elder's own specific counsel - the compilers' own later arrangement, not a transcript of authority's shape in real time, per that source's own compiler screen"

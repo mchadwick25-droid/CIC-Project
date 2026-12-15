@@ -245,3 +245,51 @@ Not applied: none.
 ### Round 3 and the cap ruling
 
 Round 3 (`reviews/cappadocian_guard_R3_review.md`) found 11 `not_for` lines that said their own record is never a ground for something the record states. Mark ruled on 2026-12-15: "Delete, no 4th review". The 11 lines are deleted as listed. Only those lines changed, and each affected record keeps its `prefer_instead` entries.
+
+
+## Readability pass (regate)
+
+Rewrote the 33 fields the regate graded, for short sentences and plain words. Every claim, hedge, name, date and confidence level is kept. FK grade must be 10 or under and FRE 60 or over. Figures are FK / FRE.
+
+| record id | field | before | after |
+|---|---|---|---|
+| contested.agennetos-transmission | claim | 19.9 / 13.1 | 6.4 / 68.0 |
+| contested.settlement-historiography | claim | 11.5 / 55.9 | 8.4 / 64.2 |
+| dw.a-stranger-weather | positions[0] | 16.8 / 12.3 | 6.7 / 63.6 |
+| dw.a-stranger-weather | positions[1] | 15.5 / 32.2 | 6.7 / 63.0 |
+| dw.a-stranger-weather | positions[2] | 14.6 / 20.4 | 6.2 / 63.9 |
+| dw.authority-and-spread | positions[1] | 18.5 / 12.2 | 6.3 / 66.1 |
+| dw.authority-and-spread | positions[2] | 12.5 / 48.5 | 7.4 / 62.7 |
+| dw.baptism-and-new-birth | positions[0] | 14.0 / 39.3 | 5.8 / 76.5 |
+| dw.confession-not-a-vote | positions[0] | 12.0 / 37.3 | 6.7 / 63.6 |
+| dw.confession-not-a-vote | positions[1] | 12.7 / 50.3 | 6.2 / 64.8 |
+| dw.cost-and-the-letters-that-held-us | positions[1] | 16.2 / 16.3 | 5.7 / 66.8 |
+| dw.cost-and-the-letters-that-held-us | text | 12.5 / 49.8 | 6.7 / 66.7 |
+| dw.customs-from-the-apostles | positions[0] | 14.8 / 40.3 | 8.0 / 67.7 |
+| dw.holy-spirit-honored | positions[0] | 11.1 / 49.5 | 9.1 / 61.7 |
+| dw.not-later-formulas | positions[0] | 14.6 / 43.8 | 6.3 / 75.4 |
+| dw.ordinary-day | positions[0] | 15.1 / 36.4 | 8.0 / 62.7 |
+| dw.ordinary-day | positions[1] | 12.3 / 46.1 | 8.3 / 76.8 |
+| dw.power-and-its-discipline | positions[0] | 15.6 / 33.4 | 6.9 / 62.8 |
+| dw.power-and-its-discipline | positions[1] | 11.2 / 59.6 | 6.6 / 65.6 |
+| dw.power-and-its-discipline | positions[2] | 16.0 / 10.4 | 5.4 / 75.3 |
+| dw.psalms-teach-the-singer | positions[0] | 15.5 / 23.0 | 5.9 / 71.3 |
+| dw.reading-scripture | text | 16.1 / 43.9 | 7.4 / 68.3 |
+| dw.stillness-and-the-summons | positions[0] | 13.5 / 34.3 | 5.4 / 75.3 |
+| dw.was-jesus-god | positions[2] | 13.0 / 46.1 | 6.7 / 71.8 |
+| dw.wealth-answerable-to-the-poor | positions[0] | 13.4 / 38.4 | 7.2 / 61.3 |
+| dw.where-record-thinnest | positions[0] | 9.8 / 53.1 | 7.0 / 75.1 |
+| dw.where-record-thinnest | positions[1] | 11.1 / 52.6 | 6.4 / 68.8 |
+| dw.where-record-thinnest | positions[2] | 13.4 / 41.5 | 6.0 / 64.8 |
+| gravity.triune-confession | description | 17.2 / 21.7 | 7.4 / 60.6 |
+| core.cappadocian | cautions | 19.3 / 22.4 | 7.5 / 60.5 |
+| core.cappadocian | formation_logic | 23.3 / 8.5 | 7.2 / 61.3 |
+| core.cappadocian | horizon | 12.2 / 42.8 | 7.0 / 60.3 |
+| core.cappadocian | thinness | 45.5 / -53.3 | 7.1 / 60.1 |
+
+### Round 1 revisions
+
+- `cappadocian.gravity.triune-confession` description: "hostile proof" restored to "hostile witness to how far talk of doctrine had spread among the people" (review finding 1).
+- `cappadocian.core.cappadocian` thinness: "Our writings name two places with material remains. One is" replaced with "For material culture, our writings name just two things. One is" (finding 2).
+- `cappadocian.core.cappadocian` cautions: caution 1 now reads "Never treat their rich narrative or their weight in the church as independent witness", and caution 5 "Never cite them as evidence of real contact" (finding 3).
+- `cappadocian.core.cappadocian` horizon and formation_logic: single-quoted YAML style restored, text unchanged (note 4).

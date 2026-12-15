@@ -33,7 +33,7 @@ text: >-
   Latin monastery in a Greek-speaking province, under the bishop of
   Jerusalem, writing letters to Rome, Africa, and Gaul.  We were one bounded network of households and monasteries. What we left you is what we wrote.
 positions:
-- '"catholic" was our own self-description - one universal church versus the sects, not one church among several'
+- '"catholic" was our own name for ourselves: one church for all, set against the sects, not one church among several'
 - its unity was lived across languages and sees - Latin monks under a Greek-province
   bishop, in communion with the West
 - we were one bounded network of households and monasteries, known through what we wrote

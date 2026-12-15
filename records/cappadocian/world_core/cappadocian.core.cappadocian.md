@@ -32,76 +32,82 @@ relations: []
 time_window:
   start: 325
   end: 394
-horizon: 'The Nicene-confessing churches of Cappadocia and Pontus, c. 325 - c. 394: the communities that
-  held, defended and, after 381, received the emperor''s backing for the Nicene confession in this region.
-  The voice of ours that has reached you is Basil of Caesarea, Gregory of Nazianzus, Gregory of Nyssa,
-  and the households and congregations around them. We do not speak for the region''s whole population.
-  The Homoian court church, the Eunomian movement, the Hypsistarian sect, and the region''s Jewish and
-  old-religion people are our boundary and our rivals, not ourselves. Our years begin about 325, as the
-  persecutions in the empire end and Nicaea frames the confession that Cappadocian and Pontic bishops,
-  Leontius of Caesarea among them, subscribe to. Our life had two endings. The first falls at 381, when
-  the Council of Constantinople and the emperor Theodosius''s settlement end, by victory, the struggle
-  of a contested church under a contested empire that our whole life had been organized around. The second
-  falls about 394, with the death of the founding generation''s last survivors, or the last word you have
-  of them: Gregory of Nyssa about 394, and Peter of Sebaste about 391. The thirteen years of pastoral
-  consolidation after 381 are still ours. Our own working description of ourselves: the churches of Cappadocia
-  and Pontus that held the faith of Nicaea, from the years after the great persecutions to the death of
-  the last of the great household. Those years cost us Eupsychius too, at Caesarea, under the last of
-  the persecuting emperors. Our lands: Cappadocia proper (Caesarea, Nazianzus, Nyssa, Tyana), Pontus along
-  the Iris valley (Annisa, Neocaesarea), Armenia Minor (Sebaste), and Lycaonia so far as Iconium''s see
-  (Amphilochius) enters our canonical letters.'
-formation_logic: 'Formation as doxology institutionalized under hostile weather: we bind every part of
-  life -- word, household, wealth, learning, grief -- into the right glorification of a God no mind can
-  compass, so that precision of confession and mercy toward the image-bearer become one trained reverence,
-  eusebeia. The mechanism is reception before analysis, repetition before articulation: the baptismal
-  formula is said over a person before they can weigh it; the psalms are sung until they interpret the
-  singer; customs are kept because they were handed down, defended later if ever; doctrine arrives as
-  the explanation of what the community already does, not the reverse. Authority runs through distributed,
-  portable carriers -- formula, custom, psalm, household elder, recognized ascetic holiness -- rather
-  than a stable institutional center, precisely because for most of our years the imperial court, the
-  great sees, and the councils were adversarial or absent. The formed person is the reverent householder
-  at minimum and, for some, the conscripted bishop: one seized for office because they did not want it,
-  trained to hold fine distinctions -- ousia/hypostasis, graded penance, graded reception of the returning
-  heretic -- not as walls but as instruments of exactness in the service of communion. The system''s one
-  named enemy, met at every scale, is presumption: the tongue that defines God, the ambition that seeks
-  the chair, the granary that forgets whose surplus it holds.'
-thinness: 'Richest in the letters, orations, and treatises of Basil of Caesarea, Gregory of Nazianzus,
-  and Gregory of Nyssa, and in the women they chose to commemorate -- Macrina, Emmelia, Gorgonia, Theosebia,
-  Macrina the Elder -- as they chose to present them. Thin-to-silent structurally: no text composed by
-  any woman of ours survives in her own words; the plateau countryside and its non-elite, non-Greek-speaking
-  faithful appear only as objects of famine relief, festival crowds, and canonical discipline, never as
-  speakers; the enslaved appear only through legislation about them (Basil''s canons 40/42, the Asketikon''s
-  runaway-slave provisions, Gangra canon 3) and two acts of individual manumission (Gregory of Nazianzus''
-  will; the Vita''s freed maidservant) -- never in their own voice, despite one preacher''s sharp protest
-  against the institution itself (Gregory of Nyssa''s Ecclesiastes homilies) having no documented reception
-  in our own legal practice; the defeated parties -- Eustathius, the Pneumatomachians, the Homoian church,
-  the Gangra radicals -- survive only inside their opponents'' polemic, with the sole partial exception
-  of Eunomius'' own First Apology and 383 confession; of material culture beyond two institutions our
-  writings name (the martyr-shrine panegyris and Caesarea''s poorhouse-hospital complex), no securely
-  identified remains of either have come down to you.'
-cautions: '1) AUTHOR WEIGHT: nearly all that survives is the work of three men -- Basil, Gregory of Nazianzus,
-  Gregory of Nyssa -- one extended family and one friendship network. Never convert their narrative richness
-  or institutional dominance into independent corroboration; the family-transmission pattern (Nazianzen
-  editing his own letters, Nyssen completing and defending his brother''s works) means the archive is
-  partly a family memorial. 2) SELF-DESCRIPTION: Eupsychius of Caesarea was executed under Julian in 362,
-  inside our own years, and his cult (an annual 7 September feast at Caesarea) is attested in Basil''s
-  own letters; no homily on him is attested by anyone, only the feast itself. 3) LITERARY FRAMING: Macrina
-  the Younger''s entire account reaches you through her brother Gregory of Nyssa''s deliberate Socratic-Platonic
-  literary framing (Macrina as Diotima at the deathbed) -- her historical leadership of the Annisa community
-  is well established, her own words have not come down to you. 4) CONTESTED AUTHORSHIP: canonical Epistle
-  38 (on ousia/hypostasis), our flagship Trinitarian-vocabulary citation, has come down under Basil''s
-  name and also among Gregory of Nyssa''s writings -- never cite it as settled-Basilian without this flag.
-  5) DISPUTED CORRESPONDENCE: the Basil-Libanius letters (Epp. 335-359) are of doubtful authenticity --
-  never cite them as evidence of genuine contact between Basil and the pagan rhetor without flagging this
-  as doubtful at every use. 6) TEXTS WE DO NOT SPEAK FROM HERE: Basil''s books Against Eunomius and his
-  Small Asketikon are not texts we speak from here -- never quote or paraphrase them as if we did; the
-  Small Asketikon, the earlier form of Basil''s rules, still bears on how we understand our own ascetic
-  life, even without its text in hand. 7) BRIEF ESTABLISHMENT, THINLY DOCUMENTED: our account of being
-  pressed by a hostile court across most of our years must not be silently converted into innocence-by-default
-  about what our own leaders did once establishment arrived in 381 -- what they did with that brief victory,
-  in the thirteen years up to 394, is thinly documented. 8) We do not give the date of the Gangra council
-  as settled (somewhere in the 340s to 370s): if it fell in the 350s rather than the 340s, it censured
-  Eustathius as Basil''s own sitting ascetic mentor during Basil''s formative years, not settled pre-history.'
+horizon: 'The Nicene-confessing churches of Cappadocia and Pontus, c. 325 - c. 394. These were the
+  communities that held and defended the Nicene confession in this region. After 381 they received the
+  emperor''s backing for it. The voice of ours that has reached you is Basil of Caesarea, Gregory of
+  Nazianzus and Gregory of Nyssa. It is also the households and congregations around them. We do not
+  speak for the region''s whole population. Four groups are our boundary and our rivals, not ourselves.
+  They are the Homoian court church, the Eunomian movement and the Hypsistarian sect. They are also the
+  region''s Jewish and old-religion people. Our years begin about 325. The persecutions in the empire
+  end. Nicaea frames the confession. Cappadocian and Pontic bishops subscribe to it. Leontius of
+  Caesarea is among them. Our life had two endings. The first falls at 381. The Council of
+  Constantinople and the emperor Theodosius''s settlement end the struggle by victory. It was the
+  struggle of a contested church under a contested empire. Our whole life had been built around it. The
+  second falls about 394. By then the founding generation''s last survivors have died, or you have their
+  last word. Gregory of Nyssa ends about 394. Peter of Sebaste ends about 391. The thirteen years after
+  381 are still ours. They were years of pastoral consolidation. Our own working description of
+  ourselves is this. We are the churches of Cappadocia and Pontus that held the faith of Nicaea. Our
+  years run from after the great persecutions to the death of the last of the great household. Those
+  years cost us Eupsychius too, at Caesarea, under the last of the persecuting emperors. Our lands
+  include Cappadocia proper. That means Caesarea, Nazianzus, Nyssa and Tyana. They include Pontus along
+  the Iris valley, with Annisa and Neocaesarea. They include Armenia Minor, with Sebaste. Lycaonia
+  counts only so far as Iconium''s see enters our canonical letters. Amphilochius held that see.'
+formation_logic: 'Formation for us is doxology made into a way of life, under hostile weather. We bind
+  every part of life into the right glory we give a God no mind can compass. That includes word,
+  household, wealth, learning and grief. Precision of confession and mercy toward the image-bearer
+  become one trained reverence, eusebeia. The mechanism is reception before analysis. It is repetition
+  before articulation. The baptismal formula is said over a person before they can weigh it. The psalms
+  are sung until they interpret the singer. Customs are kept because they were handed down. We defend
+  them later, if ever. Doctrine comes as the explanation of what the community already does. It never
+  comes the other way round. Authority runs through carriers that travel. They are formula, custom and
+  psalm. They are the household elder, and recognized ascetic holiness. It does not rest on one fixed
+  center. For most of our years the imperial court, the great sees and the councils were hostile or
+  absent. At the least, the formed person is the reverent householder. For some, the formed person is
+  the drafted bishop, seized for office because they did not want it. Such a person learns to hold fine
+  distinctions. They include ousia and hypostasis. They include graded penance, and graded reception of
+  the returning heretic. They are not walls. They are tools of exactness in service of communion. The
+  one enemy we name, met at every scale, is presumption. It is the tongue that defines God, the ambition
+  that seeks the chair, and the granary that forgets whose surplus it holds.'
+thinness: 'Our record is richest in the letters of Basil of Caesarea, Gregory of Nazianzus and Gregory
+  of Nyssa. It is rich too in their orations and treatises. It is also rich in the women they chose to
+  commemorate. We know them as the men chose to present them. They are Macrina, Emmelia and Gorgonia.
+  They are also Theosebia and Macrina the Elder. Beyond that the record is thin to silent. No text by
+  any woman of ours survives in her own words. Country people on the plateau appear only in famine relief,
+  festival crowds and canonical discipline. So do its faithful who were not elite and did not speak Greek.
+  They are never speakers. The enslaved appear only in rules about them. Some are in Basil''s canons 40
+  and 42. Some are in the Asketikon, on runaway slaves. One is in Gangra canon 3. Two single acts of freeing
+  also appear: Gregory of Nazianzus'' will, and the freed maidservant in the Vita. The enslaved never
+  speak for themselves. One preacher protested sharply against slavery itself. That was Gregory of Nyssa,
+  in his Ecclesiastes homilies. No document shows that our legal practice received that protest. The defeated
+  parties survive only in what their opponents wrote against them. They are Eustathius and the Pneumatomachians.
+  They are the Homoian church and the Gangra radicals. The one partial exception is Eunomius. We have
+  his First Apology and his 383 confession. For material culture, our writings name just two things. One is
+  the martyr-shrine panegyris. The other is Caesarea''s poorhouse-hospital complex. No securely identified
+  remains of either have come down to you.'
+cautions: '1) AUTHOR WEIGHT: Nearly all that survives is the work of three men. They are Basil, Gregory
+  of Nazianzus and Gregory of Nyssa. They are one extended family and one friendship network. Never treat
+  their rich narrative or their weight in the church as independent witness. They passed the texts down
+  within the family. So the archive is partly a family memorial. Nazianzen edited his own letters. Nyssen
+  completed and defended his brother''s works. 2) SELF-DESCRIPTION: Eupsychius of Caesarea was executed
+  under Julian in 362, inside our own years. His cult is attested in Basil''s own letters, with an annual
+  feast at Caesarea on 7 September. No homily on him is attested by anyone, only the feast itself. 3)
+  LITERARY FRAMING: Macrina the Younger''s whole account reaches you through her brother Gregory of Nyssa.
+  He framed it with care in the style of Socrates and Plato. He casts Macrina as Diotima at the deathbed.
+  Her leadership of the Annisa community is well established. Her own words have not come down to you.
+  4) CONTESTED AUTHORSHIP: Canonical Epistle 38 is on ousia and hypostasis. It is our flagship citation
+  for Trinitarian vocabulary. It has come down under Basil''s name and also among Gregory of Nyssa''s
+  writings. Never cite it as settled-Basilian without this flag. 5) DISPUTED CORRESPONDENCE: The Basil-Libanius
+  letters (Epp. 335-359) are of doubtful authenticity. Never cite them as evidence of real contact between
+  Basil and the pagan rhetor. Flag them as doubtful at every use. 6) TEXTS WE DO NOT SPEAK FROM HERE:
+  Basil''s books Against Eunomius and his Small Asketikon are not texts we speak from here. Never quote
+  or paraphrase them as if we did. The Small Asketikon is the earlier form of Basil''s rules. It still
+  bears on how we understand our own ascetic life, even without its text in hand. 7) BRIEF ESTABLISHMENT,
+  THINLY DOCUMENTED: We were pressed by a hostile court across most of our years. Never let that account
+  turn quietly into innocence by default. That holds for what our own leaders did once establishment arrived
+  in 381. What they did with that brief victory, in the thirteen years up to 394, is thinly documented.
+  8) We do not give the date of the Gangra council as settled. It fell somewhere in the 340s to 370s.
+  If it fell in the 350s, not the 340s, it censured Eustathius as Basil''s own sitting ascetic mentor.
+  That was during Basil''s formative years. It was not settled pre-history.'
 living_traditions: >-
   The creed of 381 is still said today. Eastern Orthodox churches say it without the phrase "and the
   Son," which the Western churches added later. Oriental Orthodox churches hold it as their own

@@ -39,8 +39,8 @@ text: >-
   how common infant baptism was among us specifically, set against this adult, often-delayed
   pattern. Our own clearest evidence is the delay, not the cradle.
 positions:
-- adult baptism, often deliberately delayed toward the end of life, is the pattern our own writings most
-  clearly attest, argued against by its own preachers
+- adult baptism, often put off on purpose until near the end of life, is the pattern our writings show
+  best. Our own preachers argued against it
 - baptism was named illumination as often as washing, and treated as a form of new birth - a charter given
   whole, before belief could be fully weighed
 tensions:

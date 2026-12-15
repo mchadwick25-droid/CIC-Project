@@ -135,7 +135,7 @@ description: >-
 
   This same standard also became a battleground. Prosper reports that the Massilians defended their
   own obstinacy by antiquity; Celestine, as Vincent quotes him, answered that novelty must cease to
-  assail antiquity; and Vincent read that same letter for his own side (Comm. ch. 32). The rule that
+  assail antiquity. Vincent read that same letter for his own side (Comm. ch. 32). The rule that
   was meant to settle disputes became, in the grace controversy, one more thing both sides claimed
   for themselves.
 manifestations:

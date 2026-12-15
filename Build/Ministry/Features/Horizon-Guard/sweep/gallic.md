@@ -326,3 +326,19 @@ Drafter: Sonnet. Date: 2026-12-15. `scan.py gallic` went from 341 findings (216 
 ### Round 3 and the cap ruling
 
 Round 3 (`reviews/gallic_guard_R3_review.md`) found 7 `not_for` lines that said their own record is never a ground for something the record states. Mark ruled on 2026-12-15: "Delete, no 4th review". The 7 lines are deleted as listed. Only those lines changed, and each affected record keeps its `prefer_instead` entries.
+
+## Readability pass (regate)
+
+Fields graded by `engine/m10/regate.py` after the horizon sweep, rewritten to FK grade 10 or under and FRE 60 or over. Meaning, hedges, names, dates and quotes kept.
+
+| Record id | Field | FK before | FRE before | FK after | FRE after |
+|---|---|---|---|---|---|
+| gallic.contested.election-as-capture | claim | 19.7 | 35.1 | 7.1 | 66.1 |
+| gallic.contested.massilian-label | claim | 16.8 | 35.5 | 7.8 | 60.7 |
+| gallic.contested.who-holds-antiquity | claim | 27.0 | -16.4 | 6.8 | 60.6 |
+| gallic.dw.one-person-two-substances | positions[2] | 15.7 | 50.3 | 5.4 | 84.8 |
+| gallic.gravity.received-not-invented | description | 7.8 | 59.9 | 7.6 | 60.3 |
+
+### Round 1 revisions
+
+- `gallic.contested.who-holds-antiquity` claim: the Celestine quotation restored verbatim as "let novelty cease to assail antiquity", followed by "Those words of his made plain which side was antiquity's" (finding 1).

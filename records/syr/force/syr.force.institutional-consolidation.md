@@ -24,7 +24,7 @@ relations:
   target: syr.force.synod-410
 name: 'Consolidation: the Ambiguity Resolved Only From Without [3B-1 - ending/internal]'
 kind: ending
-description: Our own authority plurality was never resolved from our own resources at any point in our years - it is resolved, if at all, only by the structure brokered from outside in 410. That decades-long unresolvedness is part of why 410 changed the church and did not merely rename it.
+description: Our several authorities were never brought under one order from our own resources at any point in our years. They are brought under one, if at all, only by the structure brokered from outside in 410. That long stretch of unsettledness is part of why 410 changed the church and did not merely rename it.
 manifestations:
 - no internal settlement of the office/covenant/teacher plurality anywhere in the record
 - the synod supplying, from outside, what the world had not produced from within

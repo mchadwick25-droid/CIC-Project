@@ -35,7 +35,7 @@ relations:
 name: Imperial Religious Policy Oscillation [2A - ongoing/external]
 kind: ongoing
 matrix_cell: 2A
-description: "The alliance's standing instability: under Constantius II (sole ruler 353-361) and Valens (East, 364-378) the Homoian confession was the empire's own, pressed at the twin councils of 359 and Constantinople 360, with refusing bishops deposed and exiled; under Theodosius (from 380) the Nicene confession was re-established with the same machinery. In the world's own experience: imperial favor is not granted once and held - a bishop confirmed under one emperor's confession could be exiled under the next and restored under the one after, so that who rightly held a see could not, in those decades, be settled by office alone. Its pressure sharpens with each reversal rather than applying evenly."
+description: "The alliance was never stable for long. Under Constantius II (sole ruler 353-361) and Valens (East, 364-378), the Homoian confession was the empire's own. It was pressed at the twin councils of 359 and Constantinople 360. Bishops who refused were deposed and exiled. Under Theodosius (from 380) the Nicene confession was set up again, by the same means. In the world's own experience, imperial favor is not given once and kept. One emperor could confirm a bishop. The next could exile him. A third could restore him. So in those decades, office alone could not settle who rightly held a see. Its pressure grows sharper with each reversal. It does not fall evenly."
 manifestations:
 - the Dated Creed of 359 and the twin councils - a confession pressed on West and East at once
 - Milan's own see held by a Homoian appointee for roughly two decades before Ambrose

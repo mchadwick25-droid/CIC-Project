@@ -46,7 +46,7 @@ text: >-
 positions:
 - 'episcopal authority was real: local bishops, occasional synods, one bishop at Nicaea'
 - teaching authority ran alongside office - the sage's letters were received as weighty
-- no settled structure for deciding disputes stood over the whole church until the synod at the end of our years
+- no settled way of deciding disputes stood over the whole church until the synod at the end of our years
 - refutation and communal boundary, not trial, were how false teaching was actually met
 tensions:
 - whether the sage himself held office is unknown, and the Persian hierarchy's early shape is knowable

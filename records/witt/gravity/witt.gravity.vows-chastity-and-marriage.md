@@ -68,35 +68,21 @@ relations:
   target: witt.figure.luther
 name: Vows, "false chastity," and marriage [SUPPORTING]
 classification: supporting
-description: 'This world refuses the monastic estate and affirms the married household and the married pastor. The
-  Teutonic Knights are told to ''give up your unchaste chastity and to marry'' (v3 20887-20908). Marriage is ''the
-  most common and noblest estate, which pervades all Christendom'' (LC 1687-1727). ''Men, and that, priests, are
-  cruelly put to death, contrary to the intent of the Canons, for no other cause than marriage'' (AC 751-767).
+description: 'This world refuses the monastic estate and affirms the married household and the married pastor. The Teutonic Knights are told to ''give up your unchaste chastity and to marry'' (v3 20887-20908). Marriage is ''the most common and noblest estate, which pervades all Christendom'' (LC 1687-1727). ''Men, and that, priests, are cruelly put to death, contrary to the intent of the Canons, for no other cause than marriage'' (AC 751-767).
 
-  The Teutonic Order was turned into a secular state, which we have only at one remove. Other gravities rest on it. The household catechism''s setting
-  is the married household. Estate, office, and calling speaks of "the most common and noblest estate," and under
-  the two governments, magistrates punish "the scandals" of impure celibacy.
+  The Teutonic Order was turned into a secular state, which we have only at one remove. Other gravities rest on it. The household catechism''s setting is the married household. Estate, office, and calling speaks of "the most common and noblest estate," and under the two governments, magistrates punish "the scandals" of impure celibacy.
 
-  It shaped the world through teaching and through the founder''s own household, which we see only at one remove,
-  through Kate.
+  It shaped the world through teaching and through the founder''s own household, which we see only at one remove, through Kate.
 
   It lasts from 1520 to 1531 and on into the Table Talk of the 1530s and 1540s. By region, though, it reaches only Wittenberg and the knights of the Teutonic Order to whom our founder wrote.
 
-  It organizes the household and the refusal of monastic life, but it works inside three of this world''s other
-  convictions. Under justified by faith alone, vows are refused as works done to earn merit, and under estate, office,
-  and calling, marriage is an estate. Under the Word, "no man''s law, no vow, can annul the commandment and ordinance
-  of God" (AC 726-727).
+  It organizes the household and the refusal of monastic life, but it works inside three of this world''s other convictions. Under justified by faith alone, vows are refused as works done to earn merit. Under estate, office, and calling, marriage is an estate. Under the Word, "no man''s law, no vow, can annul the commandment and ordinance of God" (AC 726-727).
 
-  Where this vocabulary first grew is a question we cannot answer. Is it this world''s own, or inherited from the
-  Augustinian order?
+  Where this vocabulary first grew is a question we cannot answer. Is it this world''s own, or inherited from the Augustinian order?
 
-  It grew from the refusal of the monastic system this world inherited: the founder was a friar, the world''s martyrs
-  were monks, and the "unchaste chastity" it names was its own former estate.
+  It grew from the refusal of the monastic system this world inherited. The founder was a friar, the world''s martyrs were monks, and the "unchaste chastity" it names was its own former estate.
 
-  Papal and territorial-princely pressure intensified it, pushing from both sides, and married priests "cruelly
-  put to death" is the Confession''s own report of persecution. The Teutonic Order''s change into a hereditary duchy, which we have only at one remove, is this gravity''s largest effect on institutions. Under the Emperor''s ongoing pressure, it held firm in the
-  Confession, in Articles XXIII and XXVII, though we do not hold the treatise that argued it in full, On Monastic
-  Vows.'
+  Papal and territorial-princely pressure intensified it, pushing from both sides. Married priests "cruelly put to death" is the Confession''s own report of persecution. The Teutonic Order''s change into a hereditary duchy, which we have only at one remove, is this gravity''s largest effect on institutions. Under the Emperor''s ongoing pressure, it held firm in the Confession, in Articles XXIII and XXVII. We do not hold the treatise that argued it in full, On Monastic Vows.'
 manifestations:
 - the Teutonic Knights told to "give up your unchaste chastity and to marry" (v3 20887-20908)
 - marriage as "the most common and noblest estate, which pervades all Christendom" (LC 1687-1727)

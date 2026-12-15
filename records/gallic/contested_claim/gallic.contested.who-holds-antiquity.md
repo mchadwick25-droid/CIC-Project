@@ -58,10 +58,7 @@ sources:
     leaning'; known in this build only as a clause quoted inside the editorial apparatus, licensed for general
     reference only (Registry row 39)"
 claim: >-
-  Vincent's rule - "universality, antiquity, consent" against "profane novelties" - was a neutral
-  instrument our houses applied consistently: it settled the case for the ancient faith against
-  every innovator from Novatian to Nestorius, and Celestine's own sentence, "let novelty cease to
-  assail antiquity," confirmed which side was antiquity's.
+  Vincent had a rule. It was "universality, antiquity, consent", set against "profane novelties". It was a neutral tool. Our houses used it, and used it the same way each time. It settled the case for the ancient faith. It did so against every innovator, from Novatian to Nestorius. Celestine wrote, "let novelty cease to assail antiquity." Those words of his made plain which side was antiquity's.
 held_against:
 - >-
   Inside the window the same instrument was being turned the other way, in the same words. Prosper

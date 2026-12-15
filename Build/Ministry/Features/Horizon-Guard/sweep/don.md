@@ -203,3 +203,27 @@ Applied with the reviewer's text.
 - Finding 5: last sentence of `force.diocletianic-traditio-demand` and of its twin `force.diocletianic-persecution-traditio-demand` replaced.
 - Classification wording in restored `means` lines, as the coordinator directed: `gravity.church-of-the-martyrs`, `circumcellion-agonistici`, `ministerial-purity` and `parallel-hierarchy` now use plain wording ("stood at the center of Donatist life", "the agonistici matter", "the structure around the central practices"). The meaning is unchanged. The unrestored twin `parallel-institutional-hierarchy` was not touched.
 - Counts: `scan.py don` 0; reciprocity 52, readability 206 (baseline 221), status-ready 25, cells-required 28 (baseline 30). No new finding.
+
+## Readability pass (regate)
+
+Fields graded by `engine/m10/regate.py` after the horizon sweep, rewritten to FK grade 10 or under and FRE 60 or over. Meaning, hedges, names, dates and quotes kept.
+
+| Record id | Field | FK before | FRE before | FK after | FRE after |
+|---|---|---|---|---|---|
+| don.core.donatism | thinness | 9.5 | 49.5 | 7.7 | 60.9 |
+| don.core.donatism | cautions | 9.8 | 44.3 | 7.1 | 60.2 |
+| don.craft.fidelis-voice | identity | 8.9 | 58.1 | 8.2 | 61.5 |
+| don.craft.fidelis-voice | flavor_notes[consistency-pressure].note | 9.7 | 53.9 | 8.7 | 61.5 |
+| don.dw.becoming-one-of-us | positions[4] | 21.4 | 32.3 | 9.6 | 61.8 |
+| don.dw.the-word-catholic-and-no-door-today | positions[3] | 15.9 | 36.2 | 7.1 | 62.6 |
+| don.dw.written-by-our-opponents | positions[1] | 13.0 | 46.1 | 5.2 | 75.4 |
+| don.force.conference-of-carthage-verdict | description | 8.3 | 54.6 | 7.3 | 60.8 |
+| don.force.sustained-purity-and-rebaptism | description | 8.8 | 53.7 | 7.5 | 60.6 |
+| don.force.sustained-purity-rebaptism-practice | description | 9.3 | 50.0 | 7.5 | 60.7 |
+| don.gravity.parallel-hierarchy | description | 8.7 | 54.4 | 7.6 | 60.5 |
+| don.gravity.parallel-institutional-hierarchy | description | 8.7 | 54.4 | 7.6 | 60.5 |
+| don.gravity.principled-refusal-vs-pragmatic-recourse | description | 9.2 | 51.7 | 7.5 | 60.7 |
+| don.gravity.purity-rigor-vs-institutional-reception | description | 8.9 | 52.4 | 6.9 | 61.4 |
+| don.gravity.rebaptism-boundary-marking | description | 8.2 | 56.6 | 7.4 | 60.6 |
+| don.gravity.refusal-against-recourse | description | 9.2 | 51.7 | 7.5 | 60.7 |
+| don.gravity.rigor-against-reception | description | 8.9 | 52.4 | 6.9 | 61.4 |

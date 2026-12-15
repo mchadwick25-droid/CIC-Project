@@ -44,7 +44,7 @@ text: 'Our failures are not hidden in our writings. Our churches had clergy who 
   you will not find it here.'
 positions:
 - clergy corruption was named openly from inside, not concealed
-- we both wielded and suffered Christian-against-Christian power, and our writings show both without making them equal
+- we both used power against fellow Christians and felt it from them, and our writings show both without calling them equal
 - no claim of a clean church is available from our own testimony
 tensions:
 - the record's honesty about failure is itself mostly one combative man's honesty about

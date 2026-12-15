@@ -21,12 +21,7 @@ relations:
   target: rzg.gravity.scripture-sole-authority-disputation-catechesis
 name: The Second Helvetic Confession (1566) and the Heidelberg Catechism (1563)
 kind: ongoing
-description: 'Bullinger''s Second Helvetic Confession (1566), written decades after Zwingli''s death,
-  and the Heidelberg Catechism (1563, a third Reformed voice, from the German lands and neither Zurich
-  nor Geneva), together fix our shared confessional core in written form that can be handed on. This is
-  how our teaching was passed on: a named successor put it in fixed text once a founding generation''s
-  oral method needed a fixed text to outlive it. Beza''s own Tabula praedestinationis (1555) does the
-  same succession-proofing work for Geneva.'
+description: 'Bullinger wrote the Second Helvetic Confession (1566) decades after Zwingli''s death. The Heidelberg Catechism (1563) is a third Reformed voice. It came from the German lands. It came from neither Zurich nor Geneva. Both texts fix our shared core of belief in writing. That writing can be handed on. This is how our teaching was passed on. A named successor put it in fixed text. A founding generation''s oral method needed fixed text to outlive it. Beza''s own Tabula praedestinationis (1555) does the same job for Geneva. It keeps the line going.'
 manifestations:
 - a confession is not written to say something new; it is written so that what is already believed can
   be tested, taught, and handed to the next generation without drift

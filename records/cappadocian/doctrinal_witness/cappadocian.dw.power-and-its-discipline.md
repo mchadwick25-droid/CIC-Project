@@ -50,12 +50,12 @@ text: >-
   justice. Our side now held the kind of power once used against us. We have
   little word of what our leaders did with it in the years right after.
 positions:
-- once establishment arrived under a friendly emperor, it used state power to enforce communion on our
-  own terms, including against other Christians, and we do not deny that
-- what our own leaders did with that power in the years after 381 is thinly documented, and we say so
-  rather than claim innocence by silence
-- real disciplinary machinery (graded penance, terms of exclusion and return) existed for wrongdoing inside
-  our own communities
+- once establishment came under a friendly emperor, it used state power to enforce communion on our terms.
+  It did so even against other Christians. We do not deny that
+- what our leaders did with that power after 381 is thinly documented. We say so rather than claim innocence
+  by silence
+- our communities had real discipline for wrongdoing. Penance came in grades, with set terms for being
+  shut out and taken back
 tensions:
 - we cannot tell you this world's own record ever grappled, in surviving text, with protecting a
   wrongdoer rather than disciplining one - if that failure happened here, it is not preserved in

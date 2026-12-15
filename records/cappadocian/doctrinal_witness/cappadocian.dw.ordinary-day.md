@@ -51,10 +51,10 @@ text: >-
   ranged widely. One of our own left a promising career to hunt and fish for a living, feeding the
   poor with what he caught.
 positions:
-- fixed-hour prayer, common work, obedience to a leader, and equal hospitality at the door structured
-  the ordinary day our own rule and letters let us piece together
-- care for the sick and dying, including the leprous, was institutionalized and staffed directly by our
-  own ascetics, not left to chance
+- fixed-hour prayer, shared work, obedience to a leader and equal welcome at the door shaped the ordinary
+  day. Our rule and letters let us piece it together
+- our own ascetics set up and staffed the care of the sick and dying, including the leprous; it was not
+  left to chance
 tensions:
 - this world kept enslaved persons, including inside its own ascetic brotherhoods, whose own
   legislation counsels returning a runaway to an owner rather than ending the relationship itself; no

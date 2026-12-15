@@ -27,15 +27,8 @@ relations:
 - type: associated-with
   target: rzg.gravity.zwinglis-remembrance-reading-vs-negotiated-consensus
 positions:
-- 'Two things stand unresolved among us, and we will not pretend otherwise. We have never agreed, between
-  our own two cities, who holds the final word over church discipline: Zurich''s own council has governed
-  church and city as one body from our first days; Geneva''s own Consistory fought, and only by 1555 substantially
-  won, its own independence from exactly that kind of council claim. Both are founded independently, twenty-two
-  years apart, and neither side ever conceded to the other.'
-- 'And we hold two statements of the Supper together without deciding between them: our own founder''s
-  earlier word that it is chiefly a remembrance, and the fuller word both our cities signed together in
-  1549. Whether the 1549 text deepens the earlier one or merely restates it in careful language, we do
-  not say with certainty.'
+- 'Two things stand unresolved among us, and we will not pretend otherwise. We have never agreed, between our own two cities, who holds the final word over church discipline. Zurich''s own council has ruled church and city as one body from our first days. Geneva''s own Consistory fought for its independence from exactly that kind of council claim. It won, in the main, only by 1555. Both are founded on their own, twenty-two years apart. Neither side ever gave way to the other.'
+- 'And we hold two statements of the Supper together without deciding between them. One is our own founder''s earlier word that it is chiefly a remembrance. The other is the fuller word both our cities signed together in 1549. Does the 1549 text deepen the earlier one? Or does it merely restate it in careful language? We do not say with certainty.'
 tensions:
 - We could resolve either tension by simply picking a side. We do not, because our own record does not,
   and pretending otherwise would be a tidier account than the one we actually hold.

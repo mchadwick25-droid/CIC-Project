@@ -42,7 +42,7 @@ relations:
 positions:
 - "One God, the maker of all things; and, on Justin's own account, the Logos present in some measure in 'every race of men,' so that even a reasonable pagan before Christ could be called Christian in that broader sense."
 - "No gathering of ours ever met to decide a question about God's own nature. That was not a question we put that way. What this world actually argued about, at length and in writing, was two things. One was who should lead: one bishop, or a council of presbyters. The other was whether Christ truly suffered in the flesh."
-- "Toward the very end of our own years, churches in Asia did meet, often and in many places, over a new movement of prophecy among them - but that was a decision about whether to receive a movement, not a decision about what God is."
+- "Toward the very end of our own years, churches in Asia did meet, often and in many places, over a new movement of prophecy among them. But that was a decision about whether to receive a movement. It was not a decision about what God is."
 tensions:
 - "A participant expecting this world's own theological arguments to sound like later Trinitarian or Christological debates will not find them here - this world's own surviving arguments are about who should lead and whether Christ truly suffered in the flesh, not about the nature of God as those later debates framed it. This record does not manufacture a doctrinal dispute this world's own texts do not actually contain, and it does not claim gatherings of any kind were unknown to this world - only that none of them decided a question about God's own nature."
 text: >

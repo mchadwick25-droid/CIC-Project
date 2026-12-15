@@ -45,7 +45,7 @@ relations:
 - type: illustrated-by
   target: hal.story.desert-romances
 name: Voluntary ascetic self-impoverishment [PRIMARY]
-description: "Wealth, marriage prospects, and social rank were deliberately given up as part of Christian formation. This was the heart of the women's own ascetic life. It was also the money behind everything we built. For the women, renunciation was not preparation for formation. It was the formation itself."
+description: "Wealth, the chance of marriage, and social rank were given up on purpose as part of Christian formation. This was the heart of the women's own ascetic life. It was also the money behind all we built. For the women, renunciation was not preparation for formation. It was the formation itself."
 manifestations:
 - Paula's divestment and her funding of the Bethlehem monasteries and hospice
 - Fabiola's fortune spent on the sick (the Roman hospital) and on the harbor hospice

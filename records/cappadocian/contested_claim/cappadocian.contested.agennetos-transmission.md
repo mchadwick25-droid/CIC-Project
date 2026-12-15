@@ -29,9 +29,9 @@ sources:
     by Conception'), which carry Basil's side of the argument here"
   license: public-domain
 claim: >-
-  Eunomius' agennētos ("unbegotten") argument - that this single word names God's own essence
-  exhaustively, delivering knowledge of God as God knows himself - is fairly represented by our own
-  working summary and refutation of it.
+  Eunomius argued from the word agennētos ("unbegotten"). He held that this one word names God's own
+  essence in full. It would give us knowledge of God as God knows himself. Our own working summary
+  and refutation of that argument represents it fairly.
 held_against:
 - Beyond Eunomius' one intact surviving work, the First Apology, his position reaches this world's own
   record almost entirely through his refuters - the Apology for the Apology survives only as quoted

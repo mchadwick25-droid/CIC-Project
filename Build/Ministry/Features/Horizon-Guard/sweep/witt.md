@@ -275,3 +275,26 @@ Scan before: 155 findings (154 `use_note.not_for` lines, 1 voiced force descript
 
 - Deleted five `not_for` lines that contradicted their own record once the pointer was cut: `term.baptism` ("the claim that every Christian is a priest"), `term.saints` ("Christ's unique role"), `term.conscience` ("the comfort given to a conscience"), `term.patience` ("bearing with the weak inside liberty"), and `dw.one-holy-church-forever` ("the claim that our teaching departs from neither Scripture nor the ancient Church"). Each line's redirect already stands in the record's `prefer_instead`.
 - Engine: "whether" no longer counts toward a `prefer_instead` condition (`engine/m4/evidence.py`), so an "asks whether ..." trigger is not demoted by every "whether" note.
+
+## Readability pass (regate)
+
+Fields graded by `engine/m10/regate.py` after the horizon sweep, rewritten to FK grade 10 or under and FRE 60 or over. Meaning, hedges, names, dates and quotes kept.
+
+| Record id | Field | FK before | FRE before | FK after | FRE after |
+|---|---|---|---|---|---|
+| witt.contested.justification-accounted-and-made | claim | 24.7 | 14.2 | 7.8 | 66.1 |
+| witt.contested.two-governments-historical-scope | claim | 25.3 | 15.4 | 7.7 | 61.9 |
+| witt.core.witt | horizon | 17.4 | 41.5 | 7.0 | 69.9 |
+| witt.dw.scripture-judges-every-other-voice | positions[2] | 14.4 | 43.2 | 6.3 | 75.4 |
+| witt.dw.the-household-we-can-describe | positions[1] | 10.7 | 57.6 | 9.8 | 65.8 |
+| witt.dw.the-household-we-can-describe | positions[2] | 10.7 | 57.6 | 4.3 | 84.8 |
+| witt.force.inheritance-refused | description | 9.5 | 58.1 | 8.6 | 60.5 |
+| witt.gravity.german-for-the-people | description | 10.2 | 60.0 | 8.3 | 64.6 |
+| witt.gravity.household-catechism | description | 8.8 | 59.3 | 8.2 | 60.8 |
+| witt.gravity.justified-by-faith-alone | description | 9.2 | 59.5 | 8.7 | 60.7 |
+| witt.gravity.vows-chastity-and-marriage | description | 9.8 | 57.4 | 8.6 | 60.2 |
+| witt.voice.craft | identity | 8.7 | 57.8 | 7.9 | 61.0 |
+
+### Round 1 revisions
+
+- `witt.dw.the-household-we-can-describe` positions[1]: "program of orders" replaced with "program of what to do" (note 1).

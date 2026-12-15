@@ -39,9 +39,7 @@ relations:
 - type: illustrated-by
   target: syr.quote.tatian-barbaric-writings
 name: The Diatessaron as Normative Harmonized Gospel [SUPPORTING - C5]
-description: 'In all our years, ''the Gospel'' is one continuous woven story: Tatian''s harmony is
-  the lectionary text both anchor voices know - Aphrahat quotes it, Ephrem comments on it - so the normative
-  devotional experience of the Gospel is narrative unity, not four-witness plurality.'
+description: 'In all our years, ''the Gospel'' is one continuous woven story. Tatian''s harmony is the text read aloud in worship, and both our main voices know it. Aphrahat quotes it. Ephrem comments on it. So the Gospel as we lived it in devotion is one story, not four witnesses side by side.'
 manifestations:
 - Aphrahat's Gospel citations following the harmony's mixed text
 - Ephrem's dedicated commentary on the harmonized Gospel - an unusual textual investment

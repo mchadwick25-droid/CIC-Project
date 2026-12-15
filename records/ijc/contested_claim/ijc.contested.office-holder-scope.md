@@ -21,7 +21,7 @@ sources:
 - source_id: ijc.source.sozomen-he
   locus: VII.4 (law addressed to whole populations, experienced how - unrecorded)
   license: public-domain
-claim: "The juridical, office-centered Christianity our sources preserve was also what ordinary Christians of Rome, Milan, and Constantinople lived - the shape of our sources mirrors the shape of the church."
+claim: "Our sources keep a Christianity of office and law. Ordinary Christians in Rome, Milan, and Constantinople lived that same faith. The shape of our sources matches the shape of the church."
 held_against:
 - Every Native voice in the record is a bishop, an emperor, a court, or their circle; no ordinary
   believer's own testimony to ANY event in this window survives in this world's base

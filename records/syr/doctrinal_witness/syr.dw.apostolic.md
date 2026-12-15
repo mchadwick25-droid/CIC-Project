@@ -35,7 +35,7 @@ text: >-
   Gospel already the standard. We lived our inheritance as apostolic. Our writings show it only from the point where they begin.
 positions:
 - the apostolic-origin claim is carried by the Addai legend - told as the community's own story
-- our practice is older than any writing that speaks of it - already established when our writings begin
+- our practice is older than any writing about it, and was already set when our writings begin
 - we cannot trace any practice in writing back to the apostles, and we do not claim to
 tensions:
 - the gap between lived claim and provable chain is the answer's honest center

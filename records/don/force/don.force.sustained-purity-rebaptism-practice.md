@@ -31,19 +31,19 @@ relations:
 name: Sustained Purity Doctrine and Rebaptism Practice as Founding Logic
 kind: ongoing
 description: >-
-  From 311/312 through the Conference of 411, the doctrine of ministerial purity and its enacted rite, rebaptism, were our established institutional pattern. It was a contested pattern the whole time.
+  From 311/312 through the Conference of 411, the doctrine of ministerial purity and its enacted rite, rebaptism, were our settled pattern of church life. It was a contested pattern the whole time.
 
-  Augustine's own writing attests it directly, rather than merely characterizing it. Petilian's own argument, quoted in Augustine's reply, attests it too.
+  Augustine's own writing attests it directly, and does not merely describe it. Petilian's own argument, quoted in Augustine's reply, attests it too.
 
   To belong among us was to have been washed again, on purpose, by a hand of unbroken standing. This was not a repeat of something already valid. It was the first true baptism a person had ever received.
 
-  No one held this doctrine quietly. It was lived every day, in the concrete choice of which minister's hands to receive from.
+  No one held this doctrine quietly. People lived it every day, in the choice of which minister's hands to receive from.
 
-  This was our central internal force, and it never stopped working. Across our whole life, it sustained two defining commitments: ministerial purity, and rebaptism as the rite that marks our boundary.
+  This was our central internal force, and it never stopped working. Across our whole life, it upheld two defining commitments. One was ministerial purity. The other was rebaptism, the rite that marks our boundary.
 
-  The Maximianist affair, our own internal split, put this force to a specific test. It came through without fracturing.
+  The Maximianist affair, our own internal split, put this force to a specific test. It came through without breaking.
 
-  It grew out of the founding rupture: the accusation of traditio against Felix of Aptungi and the rival consecration of Majorinus. That rupture produced the ongoing rite. Rebaptism was repeated, and each person experienced it for themselves. It lasted across our whole life, not as a single founding act.
+  It grew out of the founding rupture. That rupture was the accusation of traditio against Felix of Aptungi and the rival consecration of Majorinus. It gave rise to the rite we kept. Rebaptism was repeated, and each person lived it for themselves. It lasted all our life and was never a single founding act.
 manifestations:
 - the concrete, daily, individually-experienced choice of which minister's hands to receive rebaptism
   from

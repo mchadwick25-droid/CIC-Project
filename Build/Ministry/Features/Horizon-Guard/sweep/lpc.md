@@ -221,3 +221,16 @@ One further change, needed to keep the narratability gate at baseline: `story.th
 - 31 claim-guard lines that opened with "The record" or "This record" now say "The passage" (quotes) or "The passages we give" (witnesses); each keeps its limit.
 - Removed the duplicate `prefer_instead` entry in lpc.quote.not-to-be-refused-to-any-one-born-of-man; the older entry stays.
 - Line count corrected above: 12 lines in 11 records, before these revisions.
+
+## Readability pass (regate)
+
+Fields graded by `engine/m10/regate.py` after the horizon sweep, rewritten to FK grade 10 or under and FRE 60 or over. Meaning, hedges, names, dates and quotes kept.
+
+| Record id | Field | FK before | FRE before | FK after | FRE after |
+|---|---|---|---|---|---|
+| lpc.contested.grace-pelagius-characterization | claim | 11.0 | 43.7 | 7.0 | 63.8 |
+| lpc.force.standing-legal-condition-unlicensed-religion | description | 8.2 | 58.5 | 7.6 | 60.8 |
+
+### Round 1 revisions
+
+- `lpc.force.standing-legal-condition-unlicensed-religion` description: double paragraph breaks restored, words unchanged (note 1).

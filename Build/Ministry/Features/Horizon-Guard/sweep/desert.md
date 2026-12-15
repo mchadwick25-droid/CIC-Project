@@ -114,3 +114,31 @@ Applied the round 2 recheck (desert_R2_recheck.md): 2 blocking and 3 minor findi
 
 - Removed the trailing space inside the quotes on three guard lines (desert.dw.god, desert.story.angel-hands-the-tablet, desert.story.pachomius-founding).
 - Line count corrected above: 22 lines in 22 records, before these revisions.
+
+## Readability pass (regate)
+
+Fields graded by `engine/m10/regate.py` after the horizon sweep, rewritten to FK grade 10 or under and FRE 60 or over. Meaning, hedges, names, dates and quotes kept.
+
+| Record id | Field | FK before | FRE before | FK after | FRE after |
+|---|---|---|---|---|---|
+| desert.contested.alexandria-continuity | claim | 16.8 | 24.3 | 7.2 | 61.3 |
+| desert.contested.antony-literacy | claim | 24.3 | 4.3 | 7.1 | 60.5 |
+| desert.contested.strand-porousness | claim | 26.1 | -11.8 | 6.6 | 62.8 |
+| desert.core.desert | horizon | 16.3 | 23.8 | 6.5 | 63.0 |
+| desert.core.desert | thinness | 15.8 | 36.9 | 7.3 | 66.7 |
+| desert.core.desert | cautions | 13.9 | 40.4 | 7.9 | 60.1 |
+| desert.dw.melitian-power | positions[2] | 12.9 | 38.5 | 6.7 | 61.2 |
+| desert.force.authority-tension-ongoing | description | 9.6 | 51.5 | 8.3 | 60.3 |
+| desert.force.evagrian-intensification | description | 27.4 | -24.7 | 7.8 | 61.3 |
+| desert.force.melitian-rivalry | description | 8.6 | 59.3 | 7.9 | 62.3 |
+| desert.gravity.authority-tension | description | 10.0 | 47.7 | 7.6 | 60.3 |
+| desert.gravity.economic-embeddedness | description | 8.6 | 56.9 | 7.5 | 60.3 |
+| desert.gravity.evagrian-systematization | description | 9.6 | 49.9 | 7.6 | 60.6 |
+| desert.gravity.koinonia | description | 8.6 | 56.1 | 7.8 | 60.4 |
+| desert.gravity.manual-labor | description | 9.9 | 44.5 | 7.3 | 60.4 |
+| desert.gravity.withdrawal | description | 10.5 | 55.0 | 7.9 | 62.7 |
+
+### Round 1 revisions
+
+- `desert.contested.antony-literacy` claim: restored the literacy clause ("the plain country man ... who never learned his letters") (finding 1).
+- `desert.gravity.authority-tension` description: third paragraph now opens "This tension is why the federation needed a written Rule" and says "The tension is never settled in this world's span" (finding 2).

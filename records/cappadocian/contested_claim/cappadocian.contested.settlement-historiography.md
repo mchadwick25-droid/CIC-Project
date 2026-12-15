@@ -35,8 +35,8 @@ sources:
     own essay in the same volume ('On Not Three People') makes the argument directly"
 claim: >-
   Our three teachers, Basil, Gregory of Nazianzus and Gregory of Nyssa, all used the words ousia and
-  hypostasis, and argued over them under real pressure. Whether they shared one agreed scheme for
-  those words, or each worked the pair in his own way, our own writings do not settle.
+  hypostasis. They argued over them under real pressure. Whether they shared one agreed scheme for
+  those words, or each used the pair in his own way, our own writings do not settle.
 held_against:
 - Lewis Ayres reads "pro-Nicene" as a set of shared argumentative strategies converging across a wider
   field than three men between roughly 360 and 380, not one settled formula the Cappadocians alone

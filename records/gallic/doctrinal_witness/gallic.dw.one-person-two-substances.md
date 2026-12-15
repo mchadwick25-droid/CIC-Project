@@ -74,7 +74,7 @@ text: >-
 positions:
 - one substance and three Persons in God; two substances and one Person in Christ - Vincent's own statement of what the Church believes, given as his model case of antiquity refusing a novelty
 - Christ is truly God - the mother of Christ is the mother of God, as the bishops at Ephesus held three years before Vincent wrote
-- "his death - the sixth-hour offering to the Father, atonement for the sins of mankind, the unpayable debt taken away and nailed to his cross - close to taking our punishment in our place, but not the same thing"
+- "his death was the sixth-hour offering to the Father. It made atonement for the sins of mankind and took away the debt that could not be paid, nailing it to his cross. That is close to taking our punishment in our place, but not the same thing"
 - Savior and Helper - God calls the unwilling and helps the striving, the double name the fathers taught us to give him in prayer
 tensions:
 - the fine arguments about the two natures were not where our life pressed; Vincent's formula is a proof-case for his rule of antiquity and consent, and our formation books dwell on it nowhere else

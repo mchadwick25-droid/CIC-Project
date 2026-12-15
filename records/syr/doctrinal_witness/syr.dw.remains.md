@@ -34,7 +34,7 @@ text: >-
 positions:
 - our baptistery at Nisibis names its own date
 - at Edessa the church the flood destroyed is known only from a chronicler's line
-- what is known of us comes from letters that date themselves, hymns copied into books, and a chronicle drawn from archives
+- what is known of us comes from letters that give their own dates, hymns copied into books, and a chronicle drawn from archives
 tensions:
 - the wider Nisibis cathedral plan is a scholar's reconstruction from partial remains, not a confirmed
   structure - only the baptistery is cited without qualification

@@ -49,10 +49,7 @@ relations:
 - type: associated-with
   target: syr.story.jacob-nicaea
 name: 'Authority-Structure Ambiguity: Covenant Standing and Episcopal Office [TENSIONAL - C4]'
-description: 'Who carried authority here, and by what right, never resolves in our years: vowed-ascetic
-  standing (the covenant''s charismatic pathway) and episcopal office run alongside each other; Aphrahat
-  - who drafts a synodal letter in the bishops'' name - may or may not have been a bishop himself; and
-  the Persian hierarchy''s one claimed head, Papa, was contested by his own bishops. The ambiguity is plain in what we have; how it was LIVED is much thinner - a gap we name and do not fill.'
+description: 'Who carried authority here, and by what right, is never settled in our years. The standing of the vowed ascetics (the covenant''s charismatic path) and the bishop''s office run side by side. Aphrahat drafts a letter for a synod in the bishops'' name, yet he may or may not have been a bishop himself. Papa, the one claimed head of the Persian hierarchy, was contested by his own bishops. The ambiguity is plain in what we have. How it was LIVED is much thinner, a gap we name and do not fill.'
 manifestations:
 - 'Aphrahat''s Demonstration 14: a circular letter written for a synod of bishops and clergy, by a man
   whose own rank is unknown'

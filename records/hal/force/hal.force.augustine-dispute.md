@@ -35,7 +35,7 @@ relations:
   target: hal.quote.no-one-preferred-to-the-seventy
 name: The Jerome-Augustine correspondence and the Latin scriptural-authority contest [2A - ongoing/external]
 kind: ongoing
-description: "A running argument, carried by letter across the sea, with a respected fellow scholar who would not give way. Augustine held that giving up the Septuagint's received authority risked the church's unity. The argument was tested when a congregation at Oea rose up over one changed word in Jonah. Under this pressure Jerome spelled out, sharpened, and defended his commitment to the Hebrew text."
+description: "A running argument, carried by letter across the sea, with a respected fellow scholar who would not give way. Augustine held that giving up the Septuagint's long-held authority put the church's unity at risk. A congregation at Oea rose up over one changed word in Jonah. That tested the argument. Under this pressure Jerome had to say plainly what he held. He sharpened his commitment to the Hebrew text and defended it."
 manifestations:
 - Augustine's Ep. 71 - the Oea incident and the plea for the Septuagint
 - Jerome's Ep. 112 - the point-by-point defense

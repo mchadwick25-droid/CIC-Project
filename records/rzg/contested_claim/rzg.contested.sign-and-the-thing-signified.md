@@ -22,11 +22,7 @@ relations:
   target: rzg.term.sign-and-the-thing-signified
 - type: associated-with
   target: rzg.gravity.spiritual-presence-rejection-of-corporeal-sacrificial-mediation
-claim: The Consensus Tigurinus's own 1549 formula - 'though we distinguish, as we ought, between the signs
-  and the things signified, yet we do not disjoin the reality from the signs' - represents a genuine theological
-  synthesis of Zwingli's earlier teaching that the Supper is a remembrance and Calvin's own teaching that
-  Christ is truly given by the Spirit into one coherent position, not merely a form of words both parties
-  could sign without either fully conceding.
+claim: "The Consensus Tigurinus's own 1549 formula says, 'though we distinguish, as we ought, between the signs and the things signified, yet we do not disjoin the reality from the signs.' It is a true synthesis. It joins Zwingli's earlier teaching that the Supper is a remembrance with Calvin's teaching that Christ is truly given by the Spirit. The two become one coherent position. It is not merely a form of words that both parties could sign without either fully giving way."
 held_against:
 - A live contest in Reformation historiography reads the same formula as deliberately elastic language
   - careful enough that Zurich's own more Zwingli-shaped signatories and Calvin could each sign it while

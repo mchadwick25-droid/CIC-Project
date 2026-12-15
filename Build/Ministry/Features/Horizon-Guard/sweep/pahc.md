@@ -183,3 +183,24 @@ Not applied: none apart from finding 2.
 
 - 1 voiced rider rewritten: pahc.story.one-eucharist-under-bishop `absent_detail`, "No source records ..." became "Nothing we hold records ...". No guard lines changed, no pointers moved.
 - `scan.py pahc` prints 0; no gate above baseline.
+
+## Readability pass (regate)
+
+Every field the regate grades was rewritten in shorter sentences and plainer words to reach FK 10 or under and FRE 60 or over. No claim, hedge, name, date or confidence level changed. FK / FRE shown.
+
+| record id | field | before (FK / FRE) | after (FK / FRE) |
+|---|---|---|---|
+| pahc.witness.god-and-argument | positions[2] | 19.5 / 33.4 | 8.1 / 64.4 |
+| pahc.witness.jesus-as-god | positions[1] | 18.0 / 39.4 | 5.9 / 71.3 |
+| pahc.witness.reading-scripture | positions[1] | 22.3 / 25.7 | 8.9 / 63.6 |
+| pahc.witness.scholarly-standing | positions[1] | 10.5 / 50.2 | 7.8 / 60.7 |
+| pahc.witness.scripture-and-testimony | positions[1] | 11.4 / 60.2 | 7.8 / 71.1 |
+| pahc.gravity.authority-consolidation | description | 8.2 / 59.8 | 8.1 / 60.3 |
+| pahc.core.house-church | cautions | 13.1 / 38.8 | 8.1 / 60.3 |
+| pahc.core.house-church | formation_logic | 17.8 / 19.9 | 7.3 / 63.2 |
+| pahc.core.house-church | horizon | 9.3 / 54.4 | 7.2 / 61.1 |
+| pahc.core.house-church | thinness | 15.3 / 28.3 | 8.0 / 61.6 |
+
+### Round 1 revisions
+
+- `pahc.core.house-church` formation_logic: last sentence replaced with "To argue over the open questions, to hold them, and to act them out again and again was itself the shape of belonging." (note 1).

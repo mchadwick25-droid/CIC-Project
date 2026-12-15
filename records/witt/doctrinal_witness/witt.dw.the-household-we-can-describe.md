@@ -45,8 +45,8 @@ text: >-
   program the way the book asks is a separate question. Nothing we hold answers that from the inside.
 positions:
 - "we describe no building, site or object taken from the ground -- none is named anywhere in our texts"
-- "what we can say of our own daily life comes chiefly from the household catechism's own prescriptive program, stated to the hour"
-- "a picture drawn from that program is the program only, not a witnessed household's own testimony -- and we name it that way"
+- "what we can say of our daily life comes mainly from the household catechism's own program of what to do, set out to the hour"
+- "a picture drawn from that program shows the program only. It is not a household's own witness -- and we name it that way"
 tensions:
 - "the archaeology question is a complete gap in our own record, not merely a thin one; we do not have a nearest answer to reach for"
 - "everything we can say about daily life describes what was commanded, not what was done -- and our own record cannot close that gap from the inside"

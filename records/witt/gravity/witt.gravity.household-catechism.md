@@ -87,34 +87,19 @@ relations:
   target: witt.contested.household-catechism-reception
 name: The household catechism as this world's prescribed formation mechanism [PRIMARY]
 classification: primary
-description: 'The three parts every Christian must know are to be taught by the father, examined weekly, and sung
-  and prayed morning and evening. ''the ordinary Christian, who cannot read the Scriptures, is required to learn
-  and know the Ten Commandments, the Creed, and the Lord''s Prayer... these three contain fully and completely everything
-  that is in the Scriptures'' (v2 13182-13186). ''it is the duty of every father of a family to question and examine
-  his children and servants at least once a week'' (LC 241-243). ''The Simple Way a Father Should Present Them to
-  His Household'' (SC 45).
+description: 'The three parts every Christian must know are to be taught by the father, examined weekly, and sung and prayed morning and evening. ''the ordinary Christian, who cannot read the Scriptures, is required to learn and know the Ten Commandments, the Creed, and the Lord''s Prayer... these three contain fully and completely everything that is in the Scriptures'' (v2 13182-13186). ''it is the duty of every father of a family to question and examine his children and servants at least once a week'' (LC 241-243). ''The Simple Way a Father Should Present Them to His Household'' (SC 45).
 
   This is a claim about the program only. It never claims that any household actually held to it.
 
-  As a prescribed program it holds fully. It is the most fully specified way of forming people in all we hold, reaching
-  down to reciting at mealtimes and to food withheld until the lessons are repeated (LC 333-336). As formation actually
-  achieved, we cannot say, because no visitation record, parish register, or lay witness confirms that any household
-  did it.
+  As a prescribed program it holds fully. It is the most fully specified way of forming people in all we hold. It reaches down to reciting at mealtimes and to food withheld until the lessons are repeated (LC 333-336). As formation actually achieved, we cannot say. No visitation record, parish register, or lay witness confirms that any household did it.
 
-  It persists across kinds of writing from 1520 to 1543. Nothing shows the program in any household or parish outside
-  Wittenberg.
+  It persists across kinds of writing from 1520 to 1543. Nothing shows the program in any household or parish outside Wittenberg.
 
   The mechanism of the father in the household is Luther''s alone. We have no evidence of how it was received.
 
-  It arose in response to a question: what would replace indulgence, confession, and sacrament as the way lay people
-  were formed? That question itself arose from the laity''s need for assurance. Between 1520 and 1529 its audience
-  shifted from "the ordinary Christian, who cannot read" to the negligent pastor and the father of the household.
-  That shift came from the territorial church''s own need to inspect.
+  It arose in response to a question: what would replace indulgence, confession, and sacrament as the way lay people were formed? That question itself arose from the laity''s need for assurance. Between 1520 and 1529 its audience shifted from "the ordinary Christian, who cannot read" to the negligent pastor and the father of the household. That shift came from the territorial church''s own need to inspect.
 
-  The state of the parishes, as the founder reported it, intensified it. By its own account, the Large Catechism
-  preface exists because pastors are negligent. Because it is the printed object in the household, print as a medium
-  carried it. It was held within the confessional writings and entered the Book of Concord in 1580 by reference.
-  It also carries the household''s own daily prayer for the prince, which ties it to the imperial frame.'
+  The state of the parishes, as the founder reported it, intensified it. By its own account, the Large Catechism preface exists because pastors are negligent. Because it is the printed object in the household, print as a medium carried it. It was held within the confessional writings and entered the Book of Concord in 1580 by reference. It also carries the household''s own daily prayer for the prince, which ties it to the imperial frame.'
 manifestations:
 - '"the ordinary Christian, who cannot read the Scriptures, is required to learn and know the Ten Commandments,
   the Creed, and the Lord''s Prayer... these three contain fully and completely everything that is in

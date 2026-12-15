@@ -35,7 +35,7 @@ text: >-
   Mostly, we did not see these things as failures. That is itself the honest,
   uncomfortable answer. Our tools for the fallen were real: confession, the medicine of penitence, restoration. We had far fewer ways to see our own blind spots.
 positions:
-- our teacher's polemic was harsh and flattened three different rivals into one deception, as our own writings show
+- our teacher wrote harshly, and he treated three different rivals as one deception, as our own writings show
 - the anti-Jewish material is real, bitter, and preserved with no other side - stated plainly
 - our bishops fought over who was first, and this began before the persecution
 - penitence and restoration existed for named sins; the age's blind spots went unnamed like every age's

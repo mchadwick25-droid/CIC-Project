@@ -61,15 +61,15 @@ relations:
 name: The parallel institutional hierarchy [SUPPORTING - integrating/institutional center]
 classification: supporting
 description: >-
-  We built a complete rival church, with our own bishops, basilicas and councils. It was the structure within which our central practices worked.
+  We built a complete rival church, with our own bishops, basilicas and councils. Our central practices worked within this structure.
 
-  From the outset there were two rival bishoprics, and the contest was repeated town for town. Much depended on it. The Maximianist split inside our communion was possible only because a complex hierarchy already stood, with its own councils and means of discipline. The 411 Conference took its shape from it: 279 bishops seated against 286. So did the disputes over property and basilicas.
+  From the start there were two rival bishoprics, and the contest was repeated town for town. Much depended on it. The Maximianist split inside our communion could happen only because a full hierarchy already stood, with its own councils and ways to discipline. The 411 Conference took its shape from it, with 279 bishops seated against 286. So did the disputes over property and basilicas.
 
-  It shaped people only moderately. It decided which bishop a person answered to and which basilica they attended. The purity doctrine, rebaptism and the memory of the martyrs formed people more deeply, and the hierarchy was the structure around them.
+  It shaped people only to a moderate degree. It decided which bishop a person answered to and which basilica they attended. The purity doctrine, rebaptism and the memory of the martyrs formed people more deeply. The church structure was the frame around them.
 
-  Even our opponents report that this hierarchy existed. What they say of individual bishops, and why those bishops acted, comes through hostile hands.
+  Even our opponents report that it existed. What they say of any one bishop, and why he acted, comes through hostile hands.
 
-  It held town for town from 311/312 to 439. The verdict of the 411 Conference and the penal laws that followed struck it as a legal target. The Vandal capture of Carthage in 439 removed the imperial power it had been contesting.
+  It held town for town from 311/312 to 439. The 411 verdict and the penal laws that followed made it a legal target. The Vandal capture of Carthage in 439 removed the imperial power it had contested.
 manifestations:
 - two rival bishoprics at Carthage from the outset, the contest replicated town for town across Africa Proconsularis,
   Numidia, Byzacena and Mauretania

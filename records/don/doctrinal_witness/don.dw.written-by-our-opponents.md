@@ -91,7 +91,8 @@ text: >-
 positions:
 - nearly the entire textual record of us was produced by our opponents, and our own writers survive mostly
   as quotation inside their own refutations
-- exactly four texts speak as us rather than about us, each of them short or occasional, plus a conference transcript that preserves our bishops verbatim
+- exactly four texts speak as us, not about us. Each is short or written for one occasion. A conference
+  transcript also keeps our bishops' words exactly as they spoke them
 - the one wholly unmediated witness is epigraphic - a two-word acclamation cut in stone - so we are better
   attested in what we shouted than in anything we explained
 - our martyr accounts were written to be read at a graveside and should not be weighed as reporting, while

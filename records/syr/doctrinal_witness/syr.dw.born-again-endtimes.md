@@ -41,7 +41,7 @@ text: >-
 positions:
 - baptism is new birth - sung as womb, light, and robe in the churches' own baptismal hymns
 - the end is resurrection, judgment, and the Kingdom - death's dominion already broken
-- no secret removal of believers appears anywhere in our teaching; the hope is bodily and cosmic
+- our teaching nowhere speaks of a secret removal of believers; our hope is for the body and for all creation
 tensions:
 - the richest baptismal hymns come down under the poet's name but may be the near tradition's - they are
   voiced as the churches' own singing, not his personal witness

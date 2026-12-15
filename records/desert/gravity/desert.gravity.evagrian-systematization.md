@@ -36,7 +36,13 @@ relations:
 - type: associated-with
   target: desert.quote.god-is-not-a-body
 name: "Evagrian systematized interior psychology [SUPPORTING]"
-description: "This is the systematic form that the general theme of spiritual combat takes in Evagrius's writing. Spiritual combat is a person's struggle against tempting or destructive thoughts. Evagrius sorted those thoughts into eight logismoi, or kinds of tempting thought. He laid out a path from praktike (ascetic practice) to apatheia (freedom from passion) to theoria (contemplation). And he applied it through antirrhesis, the technique of 'talking back' to the thoughts. This system belongs to one author's writings and his learned circle at Kellia. It was not the vocabulary of the wider movement.\n\nIt directly formed a narrower group: the more educated ascetics in the settlements of Nitria, Kellia, and Scetis. It explains a great deal about how those ascetics were formed. But it does not explain formation among the solitary hermits or in the Pachomian federation. Within its own reach, diakrisis, or discernment, held it back from excess. Nothing comparable existed among the hermits or in the Pachomian federation.\n\nAs we read it, it ties to two further matters. One is the growing intellectual intensification centered at Kellia. The other is the Origenist controversy, the intervention by bishops. That intervention fell on the same narrowness, because a system held by one circle made a clear target that could be singled out."
+description: "Evagrius gave the general theme of spiritual combat a systematic form. Spiritual combat is a person's struggle against tempting or destructive thoughts. Evagrius sorted those thoughts into eight logismoi, or kinds of tempting thought. He laid out a path from praktike (ascetic practice) to apatheia (freedom from passion) to theoria (contemplation). He applied it through antirrhesis, the technique of 'talking back' to the thoughts. This system belongs to one author's writings and his learned circle at Kellia. It was not the vocabulary of the wider movement.
+
+
+  It directly formed a narrower group. These were the better educated ascetics in the settlements of Nitria, Kellia and Scetis. It explains a great deal about how they were formed. It does not explain how the solitary hermits or the Pachomian monks were formed. Within its own reach, diakrisis, or discernment, held it back from excess. Neither the hermits nor the federation had anything like it.
+
+
+  As we read it, it ties to two further matters. One is the growing intellectual push at Kellia. The other is the Origenist controversy, when bishops stepped in. That step fell on the same narrowness. A system held by one circle made a clear target that could be singled out."
 classification: supporting
 manifestations:
 - "the eight-logismoi taxonomy as a named, systematic scheme, distinct from the general combat theme's looser attestation"

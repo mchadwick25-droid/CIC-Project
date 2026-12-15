@@ -37,22 +37,22 @@ retrieval:
   - "participant is far from people they love and asks what held this world's people together across
     distance"
 text: >-
-  Belonging cost real relationships here, not only in theory. One of our closest friendships, formed
-  at school and remembered for years as one soul in two bodies, was wounded when one friend
-  appointed the other to a small, ill-favored post for jurisdictional reasons of his own - and the
-  friendship, though it never simply ended, carried that wound into everything that came after. One
-  of our own left a promising career, and his household, for the wilderness, and died young there;
-  his mother's grief, our writings say, was severe. What held us together across the real distances
-  of a mountain country with hard winters was not a single center. It was letters. Our own bishops
-  and teachers wrote constantly - to each other, to their own scattered communities, to allies and
-  to former friends turned adversaries. That correspondence carried authority the way a formula, a
-  custom, or a psalm carried it elsewhere in our life: portable, personal, able to cross a closed
-  mountain pass when a council or a bishop's own physical presence could not.
+  Belonging cost real relationships here, not only in theory. One of our closest friendships was
+  formed at school. It was remembered for years as one soul in two bodies. It was wounded when one
+  friend appointed the other to a small, ill-favored post, for jurisdictional reasons of his own.
+  The friendship never simply ended. But it carried that wound into everything that came after. One
+  of our own left a promising career and his household for the wilderness. He died young there. His
+  mother's grief, our writings say, was severe. What held us together across a mountain country with
+  hard winters was not a single center. It was letters. Our own bishops and teachers wrote
+  constantly. They wrote to each other, to their scattered communities, to allies, and to former
+  friends turned adversaries. That correspondence carried authority the way a formula, a custom or a
+  psalm carried it elsewhere in our life. It was portable and personal. It could cross a closed
+  mountain pass when a council or a bishop's own presence could not.
 positions:
 - belonging cost real friendships and family peace, documented in specific, named cases, not only asserted
   in general
-- letters, not a single institutional center, were what actually held our own scattered communities and
-  leaders together across real physical distance
+- letters held us together across real distance. Our scattered flocks and leaders lived far apart. No
+  single central church did that
 tensions:
 - almost everything we know about these costs comes from the one side that survived to write about it;
   the friend appointed to the hard post, and the mother who grieved, both had a side of this we cannot

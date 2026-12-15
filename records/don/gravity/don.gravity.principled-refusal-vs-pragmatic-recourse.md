@@ -42,13 +42,13 @@ name: Principled Refusal vs. Pragmatic Recourse to Imperial Power [TENSIONAL]
 description: >-
   This is an unresolved tension in our own life, between a principle and what we did.
 
-  The principle is that the state has no standing to judge who the true church is. Donatus voiced it in his reported retort: Quid est imperatori cum ecclesia? Optatus reports the words in Against the Donatists, Book III.
+  The principle is that the state has no standing to say who the true church is. Donatus voiced it in his reported retort: Quid est imperatori cum ecclesia? Optatus gives the words in Against the Donatists, Book III.
 
-  Yet we also turned to that same imperial machinery for our own advantage, at three points. In 313 we petitioned Constantine, through Anulinus's report, known as a relatio. In 361 we petitioned Julian to restore basilicas that had been seized. In the 390s we used existing imperial and proconsular laws against heretics on our own Maximianist dissidents.
+  Yet at three points we also turned to that same imperial power for our own gain. In 313 we petitioned Constantine, through Anulinus's report, called a relatio. In 361 we asked Julian to give back basilicas that had been seized. In the 390s we used the laws against heretics on our own Maximianist dissidents. Those laws were imperial and proconsular.
 
-  These are three separate, documented acts at three separate moments. Anulinus's report is part of the Appendix of Documents in Optatus's work. Augustine's own writing confirms the legal moves of the Maximianist years.
+  These are three separate, documented acts. Each came at a separate moment. Anulinus's report sits in the Appendix of Documents in Optatus's work. Augustine's own writing confirms the legal moves of the Maximianist years.
 
-  No text of ours describes these three acts as a tension. They look more like refusal under pressure than a refusal held without exception.
+  No text of ours calls these acts a tension. They look more like refusal under pressure. They do not look like a refusal held without exception.
 manifestations:
 - the 313 petition to Constantine, forwarded through the governor Anulinus's own relatio (Optatus, Appendix
   of Documents)

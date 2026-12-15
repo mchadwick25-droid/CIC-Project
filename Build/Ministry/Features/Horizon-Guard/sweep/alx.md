@@ -83,3 +83,16 @@ Could not apply: nothing. Not touched: `thin_topics` entries other than the two 
 - alx.story.john-young-robber `absent_detail` (voiced rider) rewritten from inside: the vendored text and the ANF editor's "Said to be Smyrna" note are gone; what stays is that Clement names no city, says only that some give a name, and gives none himself.
 - Scope change: none for the guards. In alx.dw.suffering the universalism line now reads "which stays contested" in place of naming the quote that carries it as contested.
 - `scan.py alx` prints 0; no gate above baseline.
+
+## Readability pass (regate)
+
+Fields graded by `engine/m10/regate.py` after the horizon sweep, rewritten to FK grade 10 or under and FRE 60 or over. Meaning, hedges, names, dates and quotes kept.
+
+| Record id | Field | FK before | FRE before | FK after | FRE after |
+|---|---|---|---|---|---|
+| alx.core.alexandria | horizon | 10.9 | 32.5 | 6.0 | 61.5 |
+| alx.gravity.speculative-doctrinal-tension | description | 8.1 | 55.9 | 6.9 | 62.1 |
+
+### Round 1 revisions
+
+- `alx.core.alexandria` horizon: replaced with the reviewer's full text, restoring "catechetical teaching" with its gloss, "catechumenate", "read Scripture by allegory" and "up to and including Athanasius" (finding 1).

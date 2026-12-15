@@ -274,3 +274,29 @@ Not applied: nothing. The six quote renderings and Sozomen/Theodoret/Socrates/Pa
 
 - 1 `claim_guards` line rewritten: syr.term.qyama, "this record must not be used to confirm it" became "we must not confirm it" (the guard phrase "no source" and "must not" kept). No pointers moved; guard meaning unchanged.
 - `scan.py syr` prints 0; no gate above baseline.
+
+## Readability pass (regate)
+
+Every field the regate grades was rewritten in shorter sentences and plainer words to reach FK 10 or under and FRE 60 or over. No claim, hedge, name, date or confidence level changed. FK / FRE shown.
+
+| record id | field | before (FK / FRE) | after (FK / FRE) |
+|---|---|---|---|
+| syr.contested.bardaisan-nicene-floor | claim | 12.8 / 42.2 | 6.9 / 66.4 |
+| syr.contested.qyama-structure | claim | 13.7 / 28.8 | 7.5 / 61.1 |
+| syr.dw.apostolic | positions[1] | 10.5 / 50.2 | 9.1 / 60.2 |
+| syr.dw.authority-lived | positions[2] | 8.8 / 53.7 | 6.3 / 80.1 |
+| syr.dw.born-again-endtimes | positions[2] | 11.3 / 42.5 | 9.3 / 63.9 |
+| syr.dw.decides | positions[2] | 9.9 / 59.6 | 9.3 / 63.9 |
+| syr.dw.failures | positions[0] | 11.1 / 47.6 | 9.1 / 61.7 |
+| syr.dw.remains | positions[2] | 10.0 / 60.6 | 9.8 / 65.8 |
+| syr.dw.suffering | positions[1] | 10.5 / 55.4 | 8.8 / 73.1 |
+| syr.dw.unsettled | positions[2] | 9.4 / 50.5 | 7.6 / 69.0 |
+| syr.dw.was-jesus-god | positions[1] | 14.2 / 46.7 | 6.6 / 64.4 |
+| syr.force.authority-ambiguity-condition | description | 18.5 / 20.3 | 7.0 / 66.8 |
+| syr.force.institutional-consolidation | description | 12.7 / 46.8 | 8.4 / 66.0 |
+| syr.force.rival-movements | description | 19.4 / 21.8 | 7.1 / 61.4 |
+| syr.gravity.authority-ambiguity | description | 18.8 / 34.2 | 6.9 / 72.6 |
+| syr.gravity.covenant-life | description | 16.4 / 34.2 | 7.3 / 61.3 |
+| syr.gravity.diatessaron-normative | description | 22.3 / 11.7 | 5.5 / 74.3 |
+| syr.gravity.persecution-endurance | description | 19.7 / 14.3 | 7.3 / 61.7 |
+| syr.core.syriac | horizon | 15.2 / 31.7 | 7.6 / 60.7 |

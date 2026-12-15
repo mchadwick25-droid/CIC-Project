@@ -42,8 +42,8 @@ text: >-
   unwritten. None of it was written down as law anywhere we can point to,
   and every church we knew kept it anyway.
 positions:
-- practices we could not trace to any written document (facing east, standing at prayer, threefold baptism,
-  the words over the water and the bread) were kept everywhere as apostolic
+- we could not trace some practices to any written document, yet all kept them as apostolic. They were
+  facing east, standing at prayer, threefold baptism, and the words over the water and the bread
 - Our teachers held that their authority came from the apostles. It was handed down unwritten, in a mystery,
   with the same force as the written. No one could show a written chain back to them.
 tensions:

@@ -42,15 +42,15 @@ relations:
   target: don.contested.maximianist-reception
 name: Purity-Rigor vs. Institutional Reception (the Maximianist precedent) [TENSIONAL]
 description: >-
-  This is an unresolved tension in our own life, between a stated rule and what our party did.
+  This is an unresolved tension in our own life. It lies between a stated rule and what our party did.
 
-  The rule is absolute. Clergy who were schismatic or invalidly ordained must be rebaptized and reordained. It comes from the purity doctrine and from rebaptism as the rite that marks our boundary.
+  The rule is absolute. Clergy who were schismatic or invalidly ordained must be rebaptized and reordained. It comes from the purity doctrine and from rebaptism, the rite that marks our boundary.
 
-  What our main party actually did is different. When the Maximianist clergy returned, it received them back into office and communion. It repeated neither their ordination nor their baptism.
+  What our main party did was different. When the Maximianist clergy came back, it took them back into office and communion. It did not repeat their ordination or their baptism.
 
-  Augustine quotes this fact directly and often, from material close to us. He makes it his central argument against our rebaptism.
+  Augustine quotes this fact directly and often, from material close to us. He makes it his main argument against our rebaptism.
 
-  It was one dated episode: the Maximianist schism of 393, its condemnation at Bagai in 394, and the reception that followed. It has its own documents, the sentences of Bagai and Cebarsussi. The strain came from inside our councils, not from any outside force.
+  It was one dated episode. It began with the Maximianist schism of 393. Bagai condemned it in 394, and the reception followed. Its own documents are the sentences of Bagai and Cebarsussi. The strain came from inside our councils. No outside force caused it.
 manifestations:
 - the mainstream Donatist party's own council at Bagai (394) receiving the Maximianist clergy back without
   repeating either ordination or baptism

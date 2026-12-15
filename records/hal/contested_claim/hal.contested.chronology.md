@@ -16,9 +16,7 @@ sources:
 - source_id: hal.source.jerome-ep77
   locus: (Fabiola's death - the letter's own dating is the contest's input)
   license: public-domain
-claim: 'The received precise dates for our people are settled facts: Jerome born
-  c. 347 and died 30 September 420; Eustochium died 419; Fabiola died 399; Marcella''s
-  household a formation site from the 340s.'
+claim: 'The exact dates handed down for our people are settled facts. Jerome was born c. 347 and died on 30 September 420. Eustochium died in 419, and Fabiola in 399. Marcella''s household was a place of formation from the 340s.'
 held_against:
 - 'Jerome''s birth year is split between two standard reconstructions (c. 331 Kelly, c.
   347 Rebenich - the age-at-death dispute)'

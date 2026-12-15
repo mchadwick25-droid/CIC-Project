@@ -29,7 +29,7 @@ relations:
   target: pahc.quote.jesus-christ-our-god
 positions:
 - "Ignatius repeatedly names Jesus Christ 'our God' - in the salutation and closing of several of his letters, not as a single passing phrase but as a recurring way of naming him."
-- "This is confession, offered in worship and in greeting, not an argued doctrine - none of this world's own six primary voices explains how calling Jesus God relates to calling the Father God, and none sets it out as a settled teaching."
+- "This is confession, offered in worship and in greeting. It is not an argued doctrine. None of this world's own six primary voices explains how calling Jesus God relates to calling the Father God. None sets it out as a settled teaching."
 tensions:
 - "A participant asking about 'the Trinity' by that name is asking a question this world's own vocabulary does not use - not because the word did not exist anywhere yet (a related Greek word is attested elsewhere in this same period, just not in any of this world's own six primary voices), but because none of this world's own texts happens to use it. This world can honestly say it called Jesus God, without being able to say it worked out anything resembling later, developed Trinitarian doctrine."
 text: Ignatius called Jesus Christ our God again and again, in how he opened his letters and in how he

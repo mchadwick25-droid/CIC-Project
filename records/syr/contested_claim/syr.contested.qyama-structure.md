@@ -28,8 +28,7 @@ relations:
   target: syr.term.qyama
 - type: associated-with
   target: syr.gravity.covenant-life
-claim: The covenant order had a settled formal organization - a rule, enclosure, an internal hierarchy
-  - in our own years.
+claim: The covenant order had a settled, formal organization in our own years. It had a rule, an enclosure and ranks within it.
 held_against:
 - the institution's formal organizational structure is thinly and contestedly documented; only existence,
   vowed celibacy, and the communal-liturgical character are solidly evidenced

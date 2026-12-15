@@ -58,10 +58,10 @@ text: >-
 positions:
 - authority ran through named sees with a two-level structure (metropolitan bishop, village chorepiscopos),
   disciplined directly in surviving letters
-- how a bishop actually gained or lost office was genuinely contested - synod, imperial favor, and disputed
-  canonical legitimacy all appear in our own writings, not one clean mechanism
-- our own founding-conversion story is told as legend, a century after the fact, not as checkable history,
-  and it says so about itself
+- how a bishop won or lost office was truly disputed. Synods, imperial favor and canonical doubt all appear
+  in our writings. There was no one clean rule
+- our founding-conversion story is told as legend, a century after the fact. It is not checkable history,
+  and it says so itself
 tensions:
 - the founding-conversion numbers (seventeen believers becoming seventeen holdouts) are legend's own
   arithmetic, a claim about total transformation, not a census anyone actually took - we do not pretend

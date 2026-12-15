@@ -46,15 +46,7 @@ relations: []
 time_window:
   start: 1517
   end: 1580
-horizon: 'Our span opens with the theses sent against the selling of indulgences in 1517, and closes with
-  the fuller confessional book gathered and bound in 1580, drawing together the catechisms and the confession
-  already given decades before. Nothing within that span is closed to us; we do not experience one moment
-  in it as a single now, with the rest as past or future. What we say with a sure hand runs thickest in
-  the first three decades -- the theses, the catechism written, the confession signed before the emperor
-  at Augsburg in 1530; our own founder''s life closed in the mid-1540s, and our own record runs thickest
-  to about 1531 and thins sharply after it. What is not ours is anything our own record does not carry
-  from inside: the years after our founder''s own life closed reach us only through the book''s own gathering of what had already been taught, not through anything we ourselves witnessed being lived
-  in those years.'
+horizon: 'Our span opens with the theses sent against the selling of indulgences in 1517. It closes with the fuller confessional book gathered and bound in 1580. That book draws together the catechisms and the confession already given decades before. Nothing within the span is closed to us. We do not experience one moment in it as a single now, with the rest as past or future. What we say with a sure hand runs thickest in the first three decades: the theses, the catechism written, and the confession signed before the emperor at Augsburg in 1530. Our own founder''s life closed in the mid-1540s. Our own record runs thickest to about 1531 and thins sharply after it. What is not ours is anything our own record does not carry from inside. The years after our founder''s life closed reach us only through the book''s gathering of what had already been taught. We did not witness those years being lived.'
 formation_logic: 'A promise spoken plainly into a person''s ears is the only thing that makes a frightened
   conscience sure. We cannot fashion a heart the way a potter shapes clay, and no one among us can get
   farther than another''s ears; the hearing itself is the Holy Spirit''s own work, not ours. Everything

@@ -41,7 +41,7 @@ relations:
 - type: associated-with
   target: hal.term.patrocinium
 name: Patronage as the operative authority structure [PRIMARY]
-description: "Authority ran through personal reputation, recognized learning, and voluntary money from patrons. It never ran through office. Nearly everything else rests on it: the translation work, the foundations, and the community's very existence at Bethlehem. Its cost was weakness. A community bound by free patronage can be unbound the same way, and we lived that twice."
+description: "Authority ran through personal standing, learning that others honored, and money freely given by patrons. It never ran through office. Nearly everything else rests on it. That includes the translation work, the foundations, and our very life at Bethlehem. Its cost was weakness. A community held together by free gifts can be undone in the same way. We lived that twice."
 manifestations:
 - Paula's fortune funding Jerome's travel, Hebrew teachers, and the entire Bethlehem
   foundation

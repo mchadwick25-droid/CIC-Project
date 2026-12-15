@@ -38,8 +38,8 @@ text: >-
   widow greeted his birthplace by name. The devotion in those words was personal.
 positions:
 - fully Nicene - Jesus is God the Son; the Trinity is the church's settled faith
-- his death understood as redemption and healing, with no exact formula for the manner of it
-- personal devotion to Christ is everywhere in our letters, in our own idioms
+- his death was seen as redemption and healing, and no exact formula was given for how it worked
+- personal devotion to Christ fills our letters, in our own ways of speaking
 tensions:
 - this world's trinitarian faith is held as inheritance and defended in polemic; it wrote
   no treatise of its own on the doctrine - its witness is practice and profession, not

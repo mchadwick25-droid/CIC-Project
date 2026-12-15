@@ -24,7 +24,7 @@ sources:
 - source_id: ijc.source.athanasius-apologia-contra-arianos
   locus: Apol. c. Ar. 21-35 (the claim's earliest instance, already argued against opponents)
   license: public-domain
-claim: "Rome's primacy claim was, in our years, generally received by the wider church as binding - a settled office already functioning and acknowledged."
+claim: "In our years, the wider church generally took Rome's primacy claim as binding. It was a settled office, already at work and in place."
 held_against:
 - The claim's own strongest window-internal evidence records its contestation - Canon 28 passed over the
   legates' objection at the very council that received the Tome; Julius's letter already argues against
