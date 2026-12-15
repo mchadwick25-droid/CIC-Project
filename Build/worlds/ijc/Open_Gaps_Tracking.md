@@ -453,3 +453,10 @@ Status: OPEN for the project lead to schedule.
 52. **"Constantine stopped hunting the church" in the narrated Story and alliance story, 2026-11-20.** The review of the tree's narrator rewrites (`Build/Ministry/Features/Church-Family-Tree/World-Narration/imperial-juridical-christianity/story.review.md` and `docstory-ijc.story.vision-and-alliance.review.md`, confirmed in `Recheck_Round2.md`) found that this world's Story (`orientation.story`, "The emperor stopped hunting the church") and the `ijc.story.vision-and-alliance` telling and `text` ("Constantine stopped hunting the church", line 51) say Constantine had persecuted the church. Lactantius has him restoring Christian worship from his accession (`cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` line 10337), and `ijc.force.constantine-alliance` dates the legal end of persecution from Galerius's edict of 311. Church in Conversation narrates it as it stands. The tree's texts read "The empire stopped hunting the church, and within a year toleration was law."
 
    Status: OPEN. Owner: this world's record owner (the fix goes in `records/ijc/` and the world rebuild).
+
+53. **Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23).** These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count still matched exactly:
+   - `m9:emic-vendored-only/ijc`: 2 (emic records that cite a source the Library does not hold)
+   - `m1:readability/ijc`: 113 (spoken lines above the reading-level ceiling)
+   **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+
+   Status: OPEN. Owner: this world's own build thread.

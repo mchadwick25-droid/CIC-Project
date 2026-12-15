@@ -2195,3 +2195,12 @@ Status: CLOSED. Owner: Library record-defects thread.
 The review of the tree's narrator rewrites (`Build/Ministry/Features/Church-Family-Tree/World-Narration/donatism/Review_Round1.md`, "Coercion on both sides") found that this world's Story (`orientation.story`) tells coercion and violence only as done to the Donatists. The records also hold the Donatists' own coercion (`don.dw.what-we-did-with-the-power-we-had`). The documented stories keep both sides' force where their originals hold it (the Maximianists and imperial law, Optatus Gildonianus's soldiers at Bagai). The tree's rewrite, under Mark's ruling of 2026-11-20 ("change the voice, and link the prose"), keeps the Story's content, so the tree's Story has the same gap. Church in Conversation narrates it as it stands.
 
 Status: OPEN. Owner: this world's record owner (the fix goes in the world's orientation story and the rebuild; the tree's text would then be redone to match).
+
+### OG-62. Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23).
+
+- **What.** These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count below still matched exactly:
+- `m9:emic-vendored-only/don`: 16 (emic records that cite a source the Library does not hold)
+- `m1:reciprocity/don`: 52 (records whose links to each other do not run both ways)
+- `m1:readability/don`: 221 (spoken lines above the reading-level ceiling)
+- **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+- **Owner.** This world's own build thread. Open.

@@ -987,3 +987,11 @@ Traced at the project manager's request after Mark's ruling that "we are not tes
 - **B's reading card.** The "Reads differently today" line on `pahc.quote.ignatius-marriage-bishop` names a modern misreading in order to correct it ("the way a modern wedding requires an ordained minister"). One B answer repeated the modern frame.
 - **What did not stop it.** The records' horizon gate and the reply check find only dated events, later years and centuries. They do not flag even Constantine.
 - **Status.** Mark ruled the guard's design on 2026-12-14, and it is being built in a separate session. Records are not changed here. Open.
+
+### OG-55. Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23).
+
+- **What.** These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count below still matched exactly:
+- `m1:reciprocity/pahc`: 2 (records whose links to each other do not run both ways)
+- `m1:readability/pahc`: 93 (spoken lines above the reading-level ceiling)
+- **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+- **Owner.** This world's own build thread. Open.
