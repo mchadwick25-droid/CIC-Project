@@ -9088,3 +9088,15 @@ The brief stays as it is on all five.
 - **Questions 3 to 7**, asked together as "Should all five stay out of the story?": "Yes". They are the leadership credit ("every church"), the decree and "No Roman account confirms", Jude's relationship, "their names have not survived", and "no formal title".
 
 All seven leave the brief as it is.
+
+## 2026-12-15 — Lyon and Vienne: five rulings after its outside review, and a re-plan (Mark)
+
+**Mark** (2026-12-15), one at a time on the page https://claude.ai/artifact/9RLkQiqoXpmbrYyHXiyPZM (relayed by the production coordinator):
+
+1. **How Blandina died (the bull sentence):** "A", the checker's words: "…which tossed her about, and then she too was killed."
+2. **The number of the dead:** "A". It stays on the card.
+3. **How Vettius died:** "Leave Vettius on the card".
+4. **Why Alexander is in the arena:** "A". Add "who had told the governor he too was a Christian".
+5. **Re-plan around the community:** "B", re-plan.
+
+**What this means.** Lyon and Vienne is planned again around its two strands: the sufferings, and the church that nearly lost its ten deniers, held on to them, and saw most of them come back. An Opus hand plans, a fresh Fable hand writes, and the full checks run; Mark runs the outside review. Answers 1 and 4 are carried into the new plan, with his earlier rulings (the letter's reason in Blandina's last-day scene, length near 1,200, Alexander and Vettius in a line). His note on the Jude brief ("watch how many times it says he write or other references to source in the story") applies here first: the count found 18 source references in the current Lyon brief, 12 of which could go, so the new plan holds far fewer "the letter says" credits. The resolution is not announced early. Until the new brief is approved, the approved model text stays the model: `Engine/models/story/lyon-vienne-177/` is put back to the text approved with his ruling B of 2026-12-14 (1,199 words), before the outside-review round.
