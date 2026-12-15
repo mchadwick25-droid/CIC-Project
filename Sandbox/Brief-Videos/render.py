@@ -27,18 +27,46 @@ def render(ep, out, t0, t1):
     print('done', out)
 
 
-def mux(ep, video, out):
+def soundtrack(ep, folder):
+    """ffmpeg inputs and a filter giving [snd]: the brief's recording, with each patch
+    (file, start, length, end) taking the place of the recording from start to end."""
+    patches = ep.get('AUDIO_PATCHES', [])
+    inputs = ['-i', os.path.join(REPO, ep['AUDIO'])]
+    spans, at = [], 0.0
+    for name, start, length, end in patches:
+        if start > at:
+            spans.append(('rec', at, start))
+        inputs += ['-i', os.path.join(folder, 'audio', name)]
+        spans.append(('patch', len(inputs) // 2, length, end - start))
+        at = end
+    spans.append(('rec', at, None))
+    recs = [k for k, sp in enumerate(spans) if sp[0] == 'rec']
+    filters = [f"[1:a]aresample=44100,asplit={len(recs)}{''.join(f'[r{k}]' for k in recs)}"]
+    for k, sp in enumerate(spans):
+        if sp[0] == 'rec':
+            trim = f'atrim=start={sp[1]}' + (f':end={sp[2]}' if sp[2] is not None else '')
+            filters.append(f'[r{k}]{trim},asetpts=N/SR/TB[s{k}]')
+        else:
+            filters.append(f'[{sp[1]}:a]atrim=0:{sp[2]},aresample=44100,asetpts=N/SR/TB,apad=whole_dur={sp[3]}[s{k}]')
+    filters.append(f"{''.join(f'[s{k}]' for k in range(len(spans)))}concat=n={len(spans)}:v=0:a=1,"
+                   'aformat=channel_layouts=mono[snd]')
+    return inputs, ';'.join(filters)
+
+
+def mux(ep, folder, video, out):
     end = ep['DURATION']
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', video, '-i', os.path.join(REPO, ep['AUDIO']),
-                    '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k',
-                    '-af', f'apad,afade=t=out:st={end - 4}:d=3', '-t', str(end), out], check=True)
+    inputs, graph = soundtrack(ep, folder)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', video, *inputs,
+                    '-filter_complex', f'{graph};[snd]apad,afade=t=out:st={end - 4}:d=3[a]',
+                    '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', str(end), out],
+                   check=True)
     print('done', out)
 
 
 if __name__ == '__main__':
     ep = bv.load_episode(sys.argv[1])
     if sys.argv[2] == '--mux':
-        mux(ep, sys.argv[3], sys.argv[4])
+        mux(ep, sys.argv[1], sys.argv[3], sys.argv[4])
     else:
         t0 = float(sys.argv[3]) if len(sys.argv) > 3 else 0.0
         t1 = float(sys.argv[4]) if len(sys.argv) > 4 else ep['DURATION']
