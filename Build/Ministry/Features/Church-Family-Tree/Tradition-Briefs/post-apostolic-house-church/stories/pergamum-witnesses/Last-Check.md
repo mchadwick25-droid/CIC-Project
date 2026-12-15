@@ -1,5 +1,35 @@
 # The last check: the witnesses of Pergamum
 
+## After the outside review
+
+Read: `steps/listen.md` (The last check), `Bar.md`, `Listen.md` ("After the outside review"), and in `pergamum-witnesses.brief.txt` the seven sentences that listen changed, each with the one on either side. Also read: their rows in `Evidence.md` (per-sentence lines, Quotes, and "The listen after the outside review (2026-12-15)"), the rows in `Research.md` (R12, R16, R18, R19, R24, R37, R38 and the Do not say list), and the cited lines of the vendored sources:
+
+- S1: `acta-martyrum-selecta_gebhardt1902.txt` 1200-1258
+- S2: `knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt` 1218-1224, 1292-1340
+- S3: `npnf201_eusebius-church-history-life-of-constantine.xml` 23700-23705
+
+Paragraphs and sentences are counted as the brief now stands (19 paragraphs). The listen changed paragraphs 3, 10, 12, 13, 15, 16 and 19. Paragraph 5 ("True worshipers ...") was not changed by it and was not tested; the listen's item 5 sits at paragraph 15.
+
+**Breaks found: none.** Every changed sentence holds for truth and fits its neighbours. Nothing needs applying to the brief.
+
+| # | Paragraph, sentence | The sentence now | Truth | Fit |
+|---|---|---|---|---|
+| 1 | 3, 3 | "The Latin account puts the two men's deaths under Decius too, and the old sources do not settle which is right." | Holds. S2 1222-1223, "comprehensi tempore Decii imperatoris", and 1338-1340, "sub Decio imperatore", for all three. The two men's deaths are among them, so nothing false is said. Agathonice is not yet met, and her Latin arrest with them is told at 15.1. | Holds. "The two men" can no longer be heard as the chapter's deaths, Pionius's among them. It echoes "the two men" of 2.2 and 4.1, the brief's name for the pair. |
+| 2 | 10, 1 | "When the governor called on him to sacrifice, Papylus said he had served God from his youth and had never sacrificed to an idol." | Holds. S1 1205-1207, "Θύεις; ἢ τί λέγεις;" and "ἀπὸ νεότητος θεῷ δουλεύω καὶ οὐδέποτε εἰδώλοις ἔθυσα". | Holds. "Turned to Papylus" (9.1) has already told the listener whose turn it is, so nothing is lost with "in turn", and "took turns" (10.3) no longer jars. |
+| 3 | 12, 3 | "He told the onlookers he was rid of them now and had no part in their evils." | Holds. S1 1234-1235, "ὑμῶν ἀπηλλάγην καὶ οὐκ εἰμὶ μέτοχος τῶν ὑμετέρων κακῶν": μέτοχος is a partaker, one who has a part. The Latin has "amplius non ero particeps malorum vestrorum" (S2 1297), "partaker" again. "No part in" says what both say. This is reported speech, not a quote, so R16's "no share" rendering does not bind it. | Holds. "Share" is now heard twice, at 13.3 and 16.1, and those two carry the same sense, a portion given. The sentence before (12.2) sets the bystanders, and "the onlookers" is heard as them. |
+| 4 | 13, 3 | "With the flames close, he blessed the Lord Jesus Christ, the Son of God, for counting even him, a sinner, worthy of this share in Christ." | Holds. S1 1241-1243, "Εὐλογητὸς εἶ, κύριε Ἰησοῦ Χριστέ, υἱὲ τοῦ θεοῦ, ὅτι κατηξίωσας καὶ ἐμὲ τὸν ἁμαρτωλὸν ταύτης σου τῆς μερίδος". The σου is the one he addresses, Jesus Christ. R18 renders "this share in you". Turned into report, "you" becomes "Christ", and nothing else moves. | Holds. One "him" now, Carpus. "Christ" twice in one sentence is the plainest way to name the second person, and the name, not a pronoun, is what removes the stumble. "With that prayer he died" follows cleanly. |
+| 5 | 15, 2 | "In the Greek, which tells of no trial for her, she stands among the onlookers." | Holds. S1 1246, "Ἀγαθονίκη δέ τις ἑστῶσα", standing, at the burning, where "οἱ παρεστῶτες" (1232), those standing by, watch. R19's Confidence: "in the Greek she is a bystander". The Do not say row on her: "she stood watching". "Among the onlookers" places her where the Greek's standing places her, and claims nothing of her faith before that moment, on which the Greek is silent. | Holds. The listener now sets her at the burning just told, not back at the hearing of 15.1. "The onlookers" points back to 12.3; Carpus's words to them there are his, and the sentence does not make her one who shares their evils. 15.3 ("It says that she sees the glory ... that Carpus had spoken of") follows on. |
+| 6 | 16, 1 | 'At once she called out, "This meal has been made ready for me," and said she must take her share and eat of the glorious meal.' | Holds. The quote is R19's rendering word for word: "This meal has been made ready for me." It says what the Greek says. S1 1250, "Τὸ ἄριστον τοῦτο ἐμοὶ ἡτοίμασται" (the scan prints τυῦτο): "this meal" (τὸ ἄριστον τοῦτο), "for me" (ἐμοὶ), "has been made ready" (ἡτοίμασται, perfect passive). Nothing is dropped or added in the quoted clause. The report that follows is 1250-1251, "δεῖ οὖν με μεταλαβοῦσαν φαγεῖν τοῦ ἐνδόξου ἀρίστου": she must take her share and eat of the glorious meal. "At once" is εὐθέως, "called out" is ἐπῆρεν τὴν φωνήν (1248). The Quotes table in `Evidence.md` carries the line, with its file and line. No other brief on the tree uses it. | Holds. Her own words in quotation marks make the meal plainly her figure, which settles the stumble without a gloss. The sentence before ends on the call from heaven, and "At once" joins her cry to it. The next sentence turns to the crowd. |
+| 7 | 19, 1 | "Records of the three were still being read early in the fourth century, and in later centuries the Greek, Armenian and Coptic churches kept their feast on 13 October." | Holds. S3 23701-23705, "records extant ... of Carpus and Papylus, and a woman named Agathonice". All three, plural records, none named. The feast stands on R45, R47, R49 and R54, unchanged. | Holds. "The three" gathers the two men and Agathonice after three paragraphs on her alone. The listener has met all three by now, so the count lands, and "their feast" is heard as the same three. |
+
+### Notes (not blocking)
+
+1. 16.1 drops the Greek's "οὖν", "so" (S1 1250): "she must take her share" follows from the meal being made ready for her, and R19 renders it "So I must take my share". The sentence still holds the link by order, and a listener does not take it differently. If it is wanted, the wording is: 'and said that she must, then, take her share and eat of the glorious meal.' This is a note only.
+2. In the record, not the brief: the `Evidence.md` line for paragraph 13, sentence 3 (Witness column) still says '"this share in him", R18's "this share in you"'. The sentence now says "this share in Christ". Bring that line into step. The same holds for paragraph 12, sentence 3, where R16's "no share" stands in the Research rendering beside the brief's "no part"; the per-sentence line could cite μέτοχος and "particeps", as the listen row in `Evidence.md` already does.
+3. In the record, not the brief: the `Evidence.md` line for paragraph 19, sentence 1 (Witness column) still says '"Records of them", plural'. The sentence now says "Records of the three". Bring that line into step.
+
+## The earlier round
+
 Read: `steps/listen.md` (The last check), `Bar.md`, `Listen.md`, and in `pergamum-witnesses.brief.txt` the ten changed sentences, each with the one on either side. Also read: their rows in `Evidence.md` (Changed in the mend, and the per-sentence lines), and the cited lines of the vendored sources:
 
 - S1: `acta-martyrum-selecta_gebhardt1902.txt` 1089-1273
@@ -23,6 +53,6 @@ Paragraphs are counted as in `Evidence.md`.
 | 9 | 17, 1 (recheck finding 1) | "At once she called out that this meal had been made ready for her, and that she must take her share and eat of the glorious meal." | Holds. S1 1248-1251 has "This meal has been prepared for me; I must therefore partake and eat of the glorious meal." The narrator's gloss on the meal is gone, so nothing the Greek does not join to it is added. "Glorious" keeps the Greek's own tie to the glory she saw (ἐνδόξου, δόξα). | Holds. The sentence before ends on the glory and the call from heaven. "At once" (εὐθέως) brings the listener back to the scene, and the past tense resumes there. "Meal" twice is the Greek's own wording, which keeps its voice. |
 | 10 | 17, 2-3 | "The crowd shouted to her, a mother, 'Have pity on your son!' 'He has God, who is able to have pity on him,' Agathonice answered, 'for he is the one who provides for all.'" | Holds. S1 1251-1254. | Holds. This is now the only telling of her child. |
 
-## Notes (not blocking)
+### Notes (not blocking)
 
 1. In the record, not the brief: the `Evidence.md` line for paragraph 3, sentence 2 (Witness column) still says '"of that time" points back to the early fourth century of paragraph 2'. The sentence now names the time itself. Bring that line into step with the sentence as it stands.

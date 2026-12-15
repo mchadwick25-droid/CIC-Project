@@ -1,5 +1,15 @@
 # Last check: the Easter quarrel under Victor of Rome
 
+## After the outside review
+
+The one sentence the listen changed, heard with the sentence on either side and tested against its row and the cited lines of `npnf201_eusebius-church-history-life-of-constantine.xml`. No breaks.
+
+| Part | Paragraph | Sentence | As it stands | Truth | Fit | Break | Settle it with |
+|---|---|---|---|---|---|---|---|
+| 1 | 14 | 1 | Then he set before Victor one example from those days, the blessed Polycarp, bishop of Smyrna, who had stayed at Rome in Anicetus's time, a generation or more earlier. | Held. R22, 31591-31597: "And when the blessed Polycarp was at Rome in the time of Anicetus". Eusebius brings it in as part of what Irenaeus "adds" in his letter (31524-31525), addressed to Victor ("the church which thou now rulest", 31528), so "set before Victor" stands on the text. "Those days" are those of "Anicetus, and Pius, and Hyginus, and Telesphorus, and Xystus" (31528-31530), and Polycarp's stay falls in Anicetus's own time, so the phrase is true where "older" was not. "The blessed" is Irenaeus's word; Smyrna from R8; the time in the Dates table's wording. No purpose is given for the journey. | Holds. "He" is Irenaeus: the paragraph before names him and then has only "those bishops", in the plural. "From those days" reaches back to Anicetus and the four before him, just heard, and then "in Anicetus's time" narrows it to one of them, so the listener hears no false order. "A generation or more earlier" keeps the scene apart from Victor's quarrel, and the next sentence, "Anicetus could not persuade Polycarp", follows on cleanly. "Those bishops" closing the paragraph before and "those days" here sit close, but they point at the same men and carry the listener across; that is no repeat. | none | none |
+
+## The round before
+
 The four sentences the listen changed, each heard with the sentence on either side and tested against its rows and the cited lines of `npnf201_eusebius-church-history-life-of-constantine.xml`. No breaks.
 
 | Part | Paragraph | Sentence | As it stands | Truth | Fit | Break | Settle it with |

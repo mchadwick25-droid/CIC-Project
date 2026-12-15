@@ -32,7 +32,7 @@ Lopsided, said once: every word comes through Eusebius more than a century later
 
 **Rows** (in telling order): R12, R6, R1, R2, R29, R14, R3, R4, R26, R27, R5, R9, R7, R8, R10, R11, R15, R16, R25, R17, R19, R20, R21, R22, R23, R31, R36, R39.
 
-**Order changed by Mark's ruling of 2026-12-15** (outside review 3.6, "Move it to the end"): the center keeps Victor's attempt as the stakes; the silence on how the break ended and Nicaea in 325 close the brief, after Irenaeus's older example of Polycarp and Anicetus.
+**Order changed by Mark's ruling of 2026-12-15** (outside review 3.6, "Move it to the end"): the center keeps Victor's attempt as the stakes; the silence on how the break ended and Nicaea in 325 close the brief, after Irenaeus's example of Polycarp and Anicetus, from the days of Rome's earlier bishops.
 
 **Scenes** (all in full; words):
 
@@ -46,7 +46,7 @@ Lopsided, said once: every word comes through Eusebius more than a century later
 | Victor's attempt; the pleas and sharp rebukes | R14, R15 | 60 |
 | Irenaeus: keeps the Sunday, warns Victor, writes to most leaders; the fast differs; his quote | R16, R25, R17, R19 | 100 |
 | Rome's bishops: Anicetus and the four before him; none cast out; the thanksgiving sent | R20, R21 | 70 |
-| Polycarp and Anicetus, set before Victor as Irenaeus's older example: neither persuaded; the quote | R22, R23 | 90 |
+| Polycarp and Anicetus, set before Victor as Irenaeus's "one example from those days": neither persuaded; the quote | R22, R23 | 90 |
 | The close: how Victor's break ended, no source of the time says; at Nicaea in 325 Asia kept the one day, though some kept the fourteenth long after (Mark, 2026-12-15) | R14, R31, R36, R39 | 40 |
 
 About 805.

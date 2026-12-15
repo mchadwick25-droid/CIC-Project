@@ -8995,15 +8995,6 @@ The other two rulings are the production coordinator's engine work (change order
 
 **Mark:** on which story is third in batch 1: "Rome's martyrs for the third story" (2026-12-14). The third story is Rome's martyrs of the apostles' generation, which completes the Scattered Households set. Potamiaena and Basilides stays paused for a later batch; her research hand was stopped before it wrote a file, so no research folder exists yet. Rome's martyrs runs as the others do: Opus research and plan, home from the census, a fresh Fable hand writes, and the full checks under M33 and M34.
 
-## 2026-12-15 — Two stops on batch 1 ruled: the Pamfilus clause and the Nicaea clause (Mark)
-
-**Mark:** "Add Pamfilus clause and the Nicaea clause" (2026-12-15), on the two stops the full checks sent him (https://claude.ai/artifact/KWMbkukzKqnzhGw4hrQT5E).
-
-- **Pergamum:** one clause comes back, "to Papylus, whom it calls Pamfilus". The rest of the Latin-only pieces stay on the card.
-- **The Easter quarrel:** a short clause is added to the line on Nicaea in 325, saying some churches still kept the fourteenth day long after. The three later sources stay on the card.
-
-Each brief is mended once, with its other findings, by the author who planned it.
-
 ## 2026-12-15 — Potamiaena is the third story in batch 1; Rome's martyrs waits (Mark)
 
 **Mark:** on the home for Rome's martyrs of the apostles' generation, answering the production coordinator's recommendation: "Potamiaena third now" (2026-12-15).
