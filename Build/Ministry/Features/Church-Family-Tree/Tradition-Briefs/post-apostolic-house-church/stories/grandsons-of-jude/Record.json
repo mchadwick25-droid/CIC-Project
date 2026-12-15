@@ -19,7 +19,7 @@
       "result": "PASS"
     }
   ],
-  "outcome": "exception",
+  "outcome": "released",
   "usage": {
     "author": 66000,
     "seat-plan-seeker": 79101,
