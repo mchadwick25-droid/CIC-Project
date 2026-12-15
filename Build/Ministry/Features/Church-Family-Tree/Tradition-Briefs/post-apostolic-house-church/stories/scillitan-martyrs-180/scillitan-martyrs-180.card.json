@@ -4,7 +4,7 @@
   "tier": "1",
   "verification": "checked directly against the primary text",
   "teaser": "Six Christians stand before the Roman governor at Carthage, who offers them pardon and then thirty days to think. They answer that they are Christians, and when twelve are sentenced to the sword, all of them give thanks to God.",
-  "caveat": "There is one account of the hearing. A Christian whose name and date are not known set it down in the form of a court record. It survives in three Latin copies that differ in places, and in a Greek version that follows the Latin closely and adds to it. We read printed editions of them, not the manuscripts. The telling follows the printed Latin text and credits the Greek where it differs. Both versions fix the day, 17 July. The year is worked out from the two consuls the record names. The Greek and one Latin copy give both names, the oldest Latin copy names one, and an old list of consuls sets the pair at the year its editor numbers 180. The record names no emperor. The Latin title calls them Scillitans, people of Scilli, a town whose site is not known. The Greek version says they came from Ischle in Numidia, and no other source we hold names that place. Two later Latin copies add a call to sacrifice to the gods and longer speeches, and later retellings add a night in prison and name the books. The oldest Latin and the Greek tell one hearing, an oath by the emperor's guardian spirit, and a sentence. What came afterward is known only from writers two and three hundred years later.",
+  "caveat": "There is one account of the hearing. A Christian whose name and date are not known set it down in the form of a court record. It survives in three Latin copies that differ in places, and in a Greek version that follows the Latin closely and adds to it. We read printed editions of them, not the manuscripts. The telling follows the printed Latin text and names the Greek once, for where they came from. Both versions fix the day, 17 July. The year is worked out from the two consuls the record names. The Greek and one Latin copy name two consuls, the oldest Latin copy names one, and an old list of consuls sets the pair at the year its editor numbers 180. The record names no emperor. The Latin title calls them Scillitans, people of Scilli, a town whose site is not known. The Greek version says they came from Ischle in Numidia, and no other source we hold names that place. Two later Latin copies add a call to sacrifice to the gods and longer speeches, and later retellings add a night in prison and name the books. The oldest Latin and the Greek tell one hearing, an oath by the emperor's guardian spirit, and a sentence. What came of them afterward is known only from later writers: Augustine about two hundred years on, Victor of Vita about three hundred, and others whose dates are not known.",
   "sources": [
     {
       "work": "The Passion of the Scillitan Martyrs, in Latin",
@@ -97,7 +97,7 @@
       "original": "Ego imperium huius saeculi non cognosco, sed magis illi deo seruio quem nemo hominum uidit nec uidere his oculis potest. furtum non feci; sed si quid emero theloneum reddo",
       "originalFile": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
       "originalLines": "1498-1501",
-      "secondReading": "same",
+      "secondReading": "minor",
       "uncertain": "The Latin is printed in Gebhardt (lines 1498-1501) without the line numbers that break Robinson's page (lines 7399-7403); the words are the same apart from spelling. The printed English goes on, because I know my Lord, the King of kings and Emperor of all nations. The telling gives that part in its own words, because the copies word the title differently: the oldest Latin copy reads Emperor of kings (lines 7493-7497)."
     },
     {
@@ -109,7 +109,7 @@
       "original": "Mala est persuasio homicidium facere, falsum testimonium dicere.",
       "originalFile": "cic/texts/perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
       "originalLines": "7508-7509",
-      "secondReading": "same",
+      "secondReading": "minor",
       "uncertain": "The Greek (lines 1554-1556) reads the same in sense."
     },
     {
