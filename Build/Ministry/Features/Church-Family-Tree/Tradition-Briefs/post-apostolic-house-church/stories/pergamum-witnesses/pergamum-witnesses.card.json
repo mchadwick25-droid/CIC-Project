@@ -1,0 +1,195 @@
+{
+  "title": "The witnesses of Pergamum: Carpus, Papylus and Agathonice",
+  "when": "second or third century, date disputed",
+  "tier": "1",
+  "verification": "checked directly against the primary text",
+  "teaser": "Carpus and Papylus are brought before the Roman governor at Pergamum, refuse to sacrifice, and are burned alive. Agathonice, a mother, dies by fire after them, crying to the Lord for help.",
+  "caveat": "There are two accounts of the hearing and the burning, one in Greek and one in Latin. No one knows who wrote either, or when. We read printed editions of them, not the manuscripts. The Greek names Pergamum, and names no emperor, no governor and no day. The Latin calls Carpus a bishop and the second man Pamfilus, a deacon, names a governor, Optimus, and sets the deaths on 13 April under the emperor Decius. The telling follows the Greek and says where the Latin parts from it. The two accounts tell the hearing in the same order. They part over who smiled and spoke at the stake, over Carpus's last words, and over how Agathonice came to the fire. In the Greek she stands among the onlookers, sees the glory the Greek says Carpus saw, and goes to the stake, and the Greek tells of no trial for her. In the Latin she is arrested with the men, tried and sentenced. The date is Contested. Eusebius, writing in the early fourth century, says records of the three were still current. He tells of them in his chapter on the reign of Marcus Aurelius and gives no year. That chapter also holds Pionius of Smyrna, whose own record says he was arrested under Decius, about 250. We read Eusebius in English. The Greek ends by saying the Christians secretly kept the remains, and an earlier editor set that closing in brackets. Later calendars and books add more than either account holds: physicians and kin in the Greek and Armenian calendars, a march to Sardis, a speaking lion and death by the sword in the Greek calendars, a virgin in a Syriac chronicle of the ninth century, and many other women in a Dutch martyr book of 1660.",
+  "sources": [
+    {
+      "work": "The Martyrdom of the holy Carpus, Papylus and Agathonice, the shorter Greek account",
+      "type": "primary",
+      "note": "An unnamed Christian's account of the hearing and the burning, set at Pergamum. It gives no date and names no emperor or governor. Who wrote it, and when, is not known. Gebhardt prints it from the texts Harnack and Aubé published.",
+      "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "lines": "1080-1282"
+    },
+    {
+      "work": "The Passion of the holy martyrs Carpus, Pamfilus and Agathonice, the Latin account",
+      "type": "primary",
+      "note": "The same hearing and burning in a Latin version, which leaves out some exchanges of the Greek and adds others. It gives titles to the two men, names a governor and dates the deaths under the emperor Decius. Who wrote it, and when, is not known. Knopf and Krüger print it after Franchi de' Cavalieri and Lietzmann, with the numbers of the Greek paragraphs in brackets.",
+      "file": "cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt",
+      "lines": "1215-1357"
+    },
+    {
+      "work": "Eusebius of Caesarea, Church History IV.14.10 and IV.15, in English",
+      "type": "primary",
+      "note": "A church historian writing in Palestine early in the fourth century. He says records of Carpus, Papylus and a woman named Agathonice, who bore witness at Pergamum, were still current. He tells of them in his chapter headed Under Verus and gives no year. His Greek for this book is not in our Library, so we read the English translation.",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "23030-23046, 23675-23705"
+    },
+    {
+      "work": "The Martyrdom of Pionius, in Greek",
+      "type": "primary",
+      "note": "The record of a Smyrna martyr, whom Eusebius sets in the same chapter as the witnesses of Pergamum. It says Pionius was arrested during the persecution under Decius. It does not speak of Pergamum.",
+      "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "lines": "4800-4810, 5650-5662"
+    },
+    {
+      "work": "The Synaxaristes of Nikodemos the Hagiorite, notice for 13 October, in Greek",
+      "type": "primary",
+      "note": "The Greek church's book of the saints for each day, compiled about 1800. It names a longer life by Metaphrastes as its source. Its notice for 13 October names Carpus, Papylus, Agathodorus and Agathonice, and adds a date under Decius, physicians, a march to Sardis, a speaking lion and death by the sword.",
+      "file": "cic/texts/nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+      "lines": "18064-18136"
+    },
+    {
+      "work": "The Great Horologion, notice for 13 October, in Greek",
+      "type": "primary",
+      "note": "The Greek church's book of daily prayers, in the Venice edition of 1851. Its short notice for 13 October names Carpus, Papylus, Agathodorus and Agathonice and gives the year 250.",
+      "file": "cic/texts/horologion-to-mega_venice-edition-grc_koutloumousianos1851.txt",
+      "lines": "12666-12672"
+    },
+    {
+      "work": "The Armenian Synaxary of Ter Israel, notice for 4 Sahmi, French by Bayan",
+      "type": "primary",
+      "note": "The Armenian church's book of the saints. Its notice for 4 Sahmi, which it also dates 13 October, tells the martyrdom of Carpus and Babylas, and follows the shorter Greek account more closely than the Latin. The passage gives no date for the notice itself.",
+      "file": "cic/texts/patrologia-orientalis-tomus15_petit-documents-concile-de-florence-purgatoire-grc-fra_graffin-nau1927.txt",
+      "lines": "36581-36662"
+    },
+    {
+      "work": "The Arabic Jacobite (Coptic) Synaxary, 16 Babeh, French by Basset",
+      "type": "primary",
+      "note": "The Coptic church's book of the saints. Its notice for 16 Babeh, which is 13 October, is a short commemoration of Carpus and Papylus with another saint. It does not name Agathonice. The editor notes that these commemorations are missing from the synaxaries of Ludolf, Assemani and Malan. The passage gives no date for the notice.",
+      "file": "cic/texts/synaxaire-arabe-jacobite_po1-thout-babeh-synaxaire-ethiopien-fra_basset-guidi1907.txt",
+      "lines": "19351, 19410-19418"
+    }
+  ],
+  "quotationOriginals": [
+    {
+      "modern": "My first and finest name is Christian,",
+      "printed": "Τὸ πρῶτον καὶ ἐξαίρετον ὄνομα Χριστιανός",
+      "work": "The Martyrdom of the holy Carpus, Papylus and Agathonice, in Greek (Gebhardt, Acta martyrum selecta, 1902)",
+      "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "lines": "1092-1093",
+      "secondReading": "same",
+      "uncertain": "Carpus's answer to the proconsul's first question. The Latin account has no such exchange."
+    },
+    {
+      "modern": "But if you ask for my name in the world, it is Carpus.",
+      "printed": "ζητεῖς, Κάρπος",
+      "work": "The Martyrdom of the holy Carpus, Papylus and Agathonice, in Greek (Gebhardt, Acta martyrum selecta, 1902)",
+      "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "lines": "1094",
+      "secondReading": "minor",
+      "uncertain": "The rest of Carpus's answer, on the name he bears in the world. The scan garbles the words between, which it reads as ei. δὲ τὸ dv τῷ xóouo, so only the last two words are given as printed."
+    },
+    {
+      "modern": "I am a Christian,",
+      "printed": "Χριστιανός εἶμι",
+      "work": "The Martyrdom of the holy Carpus, Papylus and Agathonice, in Greek (Gebhardt, Acta martyrum selecta, 1902)",
+      "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "lines": "1182-1183",
+      "secondReading": "same",
+      "uncertain": "Carpus's cry under the hooks. The scan garbles the word before it, so only these two words are given as printed. In the Latin account he says, as he is tortured, that he is a Christian and that, because of his faith and the name of his Lord Jesus Christ, he cannot share in what is theirs."
+    },
+    {
+      "modern": "In every province and city I have children according to God.",
+      "printed": "ἐν πάση ἐπαρχίᾳ καὶ πόλει εἰσίν μου τέχνα κατὰ ϑεόν",
+      "work": "The Martyrdom of the holy Carpus, Papylus and Agathonice, in Greek (Gebhardt, Acta martyrum selecta, 1902)",
+      "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "lines": "1199-1202",
+      "secondReading": "same",
+      "uncertain": "Papylus's answer to the proconsul and to the man in the crowd. The scan prints τέχνα with a chi for τέκνα, children. The Latin account has its narrator say that he declared he had spiritual children in every province and city."
+    },
+    {
+      "modern": "I saw the glory of the Lord, and I was glad.",
+      "printed": "Εἶδον τὴν δόξαν κυρίου καὶ ἐχάρην",
+      "work": "The Martyrdom of the holy Carpus, Papylus and Agathonice, in Greek (Gebhardt, Acta martyrum selecta, 1902)",
+      "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "lines": "1233-1234",
+      "secondReading": "same",
+      "uncertain": "Carpus's answer at the stake, in the Greek account. The Latin account gives the smile and these words to Pamfilus. The scan prints ἐχάρην with a chi for ἐκάρην."
+    },
+    {
+      "modern": "We too were born of the same mother, Eve, and we have the same flesh. But we look to the true judgment seat, and so we endure everything.",
+      "printed": "Εὔας καὶ τὴν αὐτὴν σάρκα ἔχομεν, ἀλλ᾽ ἀφορῶντες εἰς τὸ δικαστήριον τὸ ἀληϑινὸν πάντα",
+      "work": "The Martyrdom of the holy Carpus, Papylus and Agathonice, in Greek (Gebhardt, Acta martyrum selecta, 1902)",
+      "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "lines": "1238-1239",
+      "secondReading": "minor",
+      "uncertain": "Carpus's words at the stake, in the Greek account. The Latin account gives a longer speech to Pamfilus, with born of women where the Greek has born of the same mother, Eve. We endure is the printed correction of the manuscript, which reads let us endure; the editor's note stands at lines 1259-1262. The scan garbles the words before and after these, so the printed wording stops at them."
+    },
+    {
+      "modern": "This meal has been made ready for me,",
+      "printed": "Τὸ ἄριστον τυῦτο ἐμοὶ ἡτοίμασται",
+      "work": "The Martyrdom of the holy Carpus, Papylus and Agathonice, in Greek (Gebhardt, Acta martyrum selecta, 1902)",
+      "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "lines": "1250",
+      "secondReading": "minor",
+      "uncertain": "Agathonice's first words, in the Greek account, where she stands among the onlookers. The Greek tells of no trial for her; the Latin account has her tried and sentenced and gives her other words. The scan prints τυῦτο for τοῦτο."
+    },
+    {
+      "modern": "Have pity on your son!",
+      "printed": "᾿Ελέησόν σου τὸν υἱόν",
+      "work": "The Martyrdom of the holy Carpus, Papylus and Agathonice, in Greek (Gebhardt, Acta martyrum selecta, 1902)",
+      "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "lines": "1252",
+      "secondReading": "same",
+      "uncertain": "The crowd's cry to Agathonice, in the Greek account: your son. The Latin account has the crowd say your children."
+    },
+    {
+      "modern": "He has God, who is able to have pity on him, ... for he is the one who provides for all.",
+      "printed": "Θεὸν ἔχει τὸν δυνάμενον αὐτὸν ἐλεῆσαι, ὅτε αὐτός ἐστιν ὁ πάντων προνοητής",
+      "work": "The Martyrdom of the holy Carpus, Papylus and Agathonice, in Greek (Gebhardt, Acta martyrum selecta, 1902)",
+      "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "lines": "1253-1254",
+      "secondReading": "minor",
+      "uncertain": "Agathonice's answer about her son, in the Greek account. The Latin account has her say that her children have God, who keeps them. In the Greek a short, broken phrase follows, partly an editor's correction, and the telling does not give it."
+    },
+    {
+      "modern": "A terrible judgment, and unjust decrees!",
+      "printed": "κρίσις καὶ ἄδικα προστάγματα",
+      "work": "The Martyrdom of the holy Carpus, Papylus and Agathonice, in Greek (Gebhardt, Acta martyrum selecta, 1902)",
+      "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "lines": "1269-1270",
+      "secondReading": "same",
+      "uncertain": "What the onlookers cry as Agathonice lies on the stake, in the Greek account. The scan garbles the Greek for terrible, so the printed wording gives the rest. In the Latin account the crowd lament her beauty."
+    },
+    {
+      "modern": "Lord, Lord, Lord, help me, for I have fled to you.",
+      "printed": "Κύριε, κύριε, κύριε, βοήϑει μοι, πρὸς σὲ γὰρ κατέφυγα",
+      "work": "The Martyrdom of the holy Carpus, Papylus and Agathonice, in Greek (Gebhardt, Acta martyrum selecta, 1902)",
+      "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "lines": "1271-1272",
+      "secondReading": "same",
+      "uncertain": "Agathonice's last cry, in the Greek account. The Latin account has her cry three times, Lord Jesus Christ, help me, for I bear these things for you."
+    }
+  ],
+  "modernWorks": [
+    {
+      "title": "Acta martyrum selecta: Ausgewählte Märtyrerakten und andere Urkunden aus der Verfolgungszeit der christlichen Kirche",
+      "author": "Oscar von Gebhardt (editor)",
+      "year": "1902",
+      "publisher": "Alexander Duncker, Berlin",
+      "note": "The Greek account of the three, printed from the texts Harnack and Aubé published, with the editor's notes; the quotations are rendered from it. It also prints the Martyrdom of Pionius and the Acts of Maximus."
+    },
+    {
+      "title": "Ausgewählte Märtyrerakten, third edition",
+      "author": "Rudolf Knopf (editor of the earlier editions); Gustav Krüger (editor of the third)",
+      "year": "1929",
+      "publisher": "J. C. B. Mohr (Paul Siebeck), Tübingen",
+      "note": "The Latin account of the three, printed after Franchi de' Cavalieri and Lietzmann, with the numbers of the Greek paragraphs in brackets and notes on the manuscript's readings."
+    },
+    {
+      "title": "Nicene and Post-Nicene Fathers, series 2, volume 1: Eusebius, Church History, Life of Constantine, Oration in Praise of Constantine",
+      "author": "Arthur Cushman McGiffert (translator); Philip Schaff (editor)",
+      "note": "The English of Eusebius's Church History, from which the dating lines are read; his Greek for this book is not in our Library."
+    },
+    {
+      "title": "Les passions des martyrs et les genres littéraires",
+      "author": "Hippolyte Delehaye",
+      "year": "1921",
+      "publisher": "Société des Bollandistes, Brussels",
+      "note": "Quotes the Greek of Eusebius's sentence on the three, Church History IV.15.48, in a footnote; that quotation guided the reading of the sentence."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "title": "The grandsons of Jude before the emperor Domitian",
+  "when": "in Domitian's reign, 81 to 96; no year is given",
+  "tier": "1",
+  "verification": "checked directly against the primary text",
+  "teaser": "Two grandsons of Jude, who is said to have been the Lord's brother, are denounced as descendants of King David and brought before the emperor Domitian. He asks about their property and about Christ's kingdom, looks at their calloused hands, and lets them go.",
+  "caveat": "Hegesippus is the only source for the hearing. He wrote about eighty years after the hearing and names no one he heard it from. His books are lost, and of this story only what Eusebius of Caesarea copied survives. We read Hegesippus's passages in the Greek and Eusebius's own sentences in English. Hegesippus's own words run through the two men's answer about their land. From the showing of the hands to the release, Eusebius retells him in his own words. In Hegesippus's own words, Domitian feared the coming of Christ, as Herod had. In Eusebius's retelling, the release ended the persecution by a decree. No Roman record is held of the hearing, of a decree, or of an end to the persecution. Tertullian gives another reason why Domitian stopped, and Michael the Syrian, in the twelfth century, tells the hearing differently and adds a philosopher's word. The order to put David's descendants to death is Eusebius's word, and the Latin Chronicle that carries his reckoning gives it too, with a reason; Hegesippus's quoted words do not. Eusebius says an ancient tradition names some heretics as the accusers, where Hegesippus's own words say only that information was given. The Chronicle says a writer named Bruttius recorded many Christian martyrdoms under Domitian; that work is not held. The record gives no names for the two men, no home, no place for the hearing and no year. Later writers disagree on what brother means for Jude, so that point is Contested. The record gives the two men no title in the churches. Witnesses is the Greek word that also gives martyrs, but these two lived on.",
+  "sources": [
+    {
+      "work": "Hegesippus, Memoirs, in the passages Eusebius of Caesarea quotes and retells (Church History III.20 and III.32), in English",
+      "type": "primary",
+      "note": "Hegesippus wrote about eighty years after the hearing. Eusebius quotes his words on the two men's answer about their land and again on their leading the churches, and retells the rest in his own words.",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "16867-16940, 19380-19394"
+    },
+    {
+      "work": "Hegesippus, the same passages in Greek, in Routh's Reliquiae Sacrae",
+      "type": "primary",
+      "note": "The Greek of the hearing and of the leading of the churches. The scan is poor and the columns are mixed. The brief's quotations are rendered from it.",
+      "file": "cic/texts/apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+      "lines": "11820-12010"
+    },
+    {
+      "work": "Eusebius of Caesarea, Church History III.18 to III.20 and III.32, his own words around the quotations, in English",
+      "type": "primary",
+      "note": "Written in Caesarea in Palestine early in the fourth century. Gives Domitian's order against David's descendants, the old tradition that heretics accused the grandsons, the two men's testimony before Domitian, and Tertullian's lines set beside the account.",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "16778-16781, 16845-16857, 16942-16949, 19352-19354, 19374-19377"
+    },
+    {
+      "work": "Eusebius's Chronicle in Jerome's Latin, at the end of Domitian's reign",
+      "type": "primary",
+      "note": "Written late in the fourth century. Says Domitian persecuted the Christians and ordered those of David's line killed, so that no one of the Jewish royal line would be left. Says a writer named Bruttius recorded many Christian martyrdoms under him. It carries Eusebius's reckoning and is not a second witness apart from him.",
+      "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt",
+      "lines": "42028-42055"
+    },
+    {
+      "work": "Tertullian, Apology 5",
+      "type": "primary",
+      "note": "Written at Carthage about a century after Domitian. Says Domitian tried his hand at persecution and soon stopped it, because he had something of the human in him.",
+      "file": "cic/texts/anf03_tertullian.xml",
+      "lines": "1838-1846"
+    },
+    {
+      "work": "Michael the Syrian, Chronicle VI.3, in Chabot's French",
+      "type": "primary",
+      "note": "A Syriac Orthodox patriarch of Antioch writing in the late twelfth century. He names Hegesippus as his teller of the hearing and tells it differently, and he gives a second reason why Domitian stopped. Only the French translation is held, not the Syriac.",
+      "file": "cic/texts/michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899.txt",
+      "lines": "13272-13324, 13348-13352, 13392-13395"
+    },
+    {
+      "work": "Origen, Commentary on Matthew X.17",
+      "type": "primary",
+      "note": "Written at Caesarea in Palestine in the middle of the third century. Reports that some hold the Lord's brothers to be Joseph's sons by an earlier wife.",
+      "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+      "lines": "30595-30607"
+    },
+    {
+      "work": "Epiphanius of Salamis, Panarion 78",
+      "type": "primary",
+      "note": "Written in Cyprus about 375. Reads the brothers of the Lord in the Gospels as sons of Joseph, not of Mary. The Greek is held in a poor scan.",
+      "file": "cic/texts/epiphanius_panarion-haer-65-80-pg42-grc-lat_migne1863.txt",
+      "lines": "54175-54190"
+    },
+    {
+      "work": "Jerome, Against Helvidius",
+      "type": "primary",
+      "note": "Written at Rome about 383. Reads the brothers of the Lord as kinsmen, against Helvidius, who held them to be Mary's sons.",
+      "file": "cic/texts/npnf206_jerome-principal-works.xml",
+      "lines": "33401-33403, 33675-33690"
+    }
+  ],
+  "quotationOriginals": [
+    {
+      "modern": "Then they showed their own hands. The hardness of their bodies, and the calluses that constant work had pressed into their hands, were the proof that they worked the land themselves.",
+      "printed": "Then they showed their hands, exhibiting the hardness of their bodies and the callousness produced upon their hands by continuous toil as evidence of their own labor.",
+      "work": "Eusebius, Church History III.20.5, English by Arthur Cushman McGiffert (Nicene and Post-Nicene Fathers, second series, volume 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "16919-16922",
+      "secondReading": "minor",
+      "uncertain": "These words are Eusebius's close retelling of Hegesippus in indirect speech, not Hegesippus's own quoted words. The brief renders them from the Greek in Routh's edition (lines 11897-11917), whose scan is too poor to set here as one run. The phrase worked the land themselves narrows the Greek, which says only that the hands were the proof of their own labor."
+    },
+    {
+      "modern": "they came and led every church, as witnesses and as the Lord's own family.",
+      "printed": "They came, therefore, and took the lead of every church as witnesses and as relatives of the Lord.",
+      "work": "Eusebius, Church History III.32.6, Hegesippus's own words, English by Arthur Cushman McGiffert (Nicene and Post-Nicene Fathers, second series, volume 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "19380-19394",
+      "secondReading": "minor",
+      "uncertain": "These are Hegesippus's own words, as Eusebius quotes them. The Greek (Routh, lines 12004-12010) says they come and lead every church as witnesses and from the Lord's family; the scan is too poor to set here as one run. The brief leaves out the Greek's linking word and begins with Once released. The word own is the brief's."
+    }
+  ],
+  "modernWorks": [
+    {
+      "title": "Eusebius Pamphilius: Church History, Life of Constantine, Oration in Praise of Constantine (Nicene and Post-Nicene Fathers, second series, volume 1)",
+      "author": "Arthur Cushman McGiffert (tr.)",
+      "year": "1890",
+      "note": "The English of Church History III.18 to III.20 and III.32, with the translator's notes, beside which the quotations were checked."
+    },
+    {
+      "title": "Reliquiae sacrae, sive Auctorum fere jam perditorum secundi tertiique saeculi post Christum natum quae supersunt, volume 1, second edition",
+      "author": "Martin Joseph Routh (editor)",
+      "year": "1846",
+      "publisher": "Oxford: e typographeo academico",
+      "note": "The Greek of the Hegesippus passages that Eusebius keeps, with a Latin version and the editor's Latin notes."
+    },
+    {
+      "title": "Eusebii Pamphili Chronici canones, Latine vertit, adauxit, ad sua tempora produxit S. Eusebius Hieronymus",
+      "author": "John Knight Fotheringham (editor)",
+      "year": "1923",
+      "publisher": "Humphrey Milford, London",
+      "note": "The Latin of Jerome's version of the Chronicle, with its entries for Domitian's reign."
+    },
+    {
+      "title": "Chronique de Michel le Syrien, patriarche jacobite d'Antioche (1166-1199), tome premier",
+      "author": "J.-B. Chabot (editor and translator)",
+      "year": "1899",
+      "publisher": "Ernest Leroux, Paris",
+      "note": "The French translation of Michael the Syrian's Chronicle, with the chapter that tells the hearing."
+    }
+  ]
+}
