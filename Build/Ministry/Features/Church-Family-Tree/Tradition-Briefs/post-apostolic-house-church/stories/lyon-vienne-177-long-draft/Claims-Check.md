@@ -1,0 +1,21 @@
+sentences: 97
+findings: 9
+bars: 1, 2, 6, 17
+
+| Sentence | Bar | Witness or table row it rests on | What a listener would wrongly take or hear |
+|---|---|---|---|
+| "Crowds came at them in the streets with shouts, blows and stones." | 17; 1 | S1, R5: the letter lists shouting, blows, dragging, robbery, stoning and being shut in, and gives no place for it | The letter's list of six is cut to a list of three for rhythm. "In the streets" is a place the letter does not give. |
+| "Through those who held, they wrote, most of those who had denied came back to life and confessed." | 17 | — (the sentence before ends "God's grace, they wrote, …") | "They wrote" is said again in back-to-back sentences, where the writing is not the act. The narrator's credit phrase is heard twice in a row. |
+| "Eusebius of Caesarea copied the parts he needed into his history more than a century later and left out their list of names, so what survives is mostly what they suffered." | 1 | S3, R49, R51: Eusebius says he kept "such portions … as may be needful" and left out the catalogue of names; he does not say the rest held anything other than suffering | The "so" stands on no old line. The listener takes it that the names list was the part that was not about suffering, so leaving it out made the record lopsided. Eusebius says he chose what he needed, and that is all the record holds on why. |
+| "Everyone was afraid of the end more than the pain, since no one knew who else might fall." | 6 | S1, R10: the letter's own word about its own side, "not because we dreaded the sufferings" | The writers' claim that they did not dread the pain is their praise of their own courage. Here the narrator vouches for it as fact, for "everyone". |
+| "When that spread, even neighbors who had been friendly turned on them like wild animals." | 6 | S1, R13: "all the people raged like wild beasts against us" | The letter's blame, comparing the pagans to beasts, is told as the narrator's own picture. The listener hears the narrator calling the people of Lyon animals. |
+| "Sanctus was a deacon from Vienne, and Maturus was newly baptized but fought bravely." | 6 | S1, R14: "a noble combatant", the letter's praise of Maturus | The letter's praise is told as the narrator's own judgment of Maturus. |
+| "Attalus, born at Pergamum in Asia, had long been a pillar of their church." | 6 | S1, R14: "a pillar and foundation", the letter's praise of Attalus | The letter's praise is told as the narrator's fact. |
+| "When the prisoners were led out, the confessors went rejoicing, their chains like a bride's ornaments, while the others went with their heads down, mocked by the pagans as cowards." | 6 | S1, R26: the letter's own picture of its two kinds of prisoner, with "glory and grace … blended in their faces" for one and "downcast and humble and dejected" for the other | The letter sets its confessors in praise and its fallen in blame. Here the narrator paints both pictures in his own voice, as if he had seen them. |
+| "Those who had denied were questioned apart, as people about to be released, and to the pagans' surprise, they confessed." | 2 | S1, R34: "Some stayed outside, who had never had a trace of faith. All the others were added to the church." | The listener hears that every one who had denied now confessed. The letter says some held out, and the brief itself said "most" earlier. |
+
+## Notes (not blocking)
+
+1. "…and then forbidden to show themselves anywhere at all." The letter's "not only … but" (R3) builds up the ban; it does not set the two in time. "Then" turns it into two steps. "And even" would keep it as the letter has it.
+2. "The prisoners shared what they had with the fallen, with a mother's tenderness, and wept for them before the Father." "With a mother's tenderness" is the letter's praise of its own witnesses (R44). It is close to bar 6 and could carry the letter's voice. "What they had" may also be heard as goods, when the letter's next lines make it life and grace ("they asked for life … and shared it").
+3. "The letter says" or "it says" comes eight times and "they wrote" or "the survivors wrote" three times. Most of these are needed for wonders and readings. Where a nearby credit already carries the voice, some could go, and "wrote" could become "says" (`standard/witness-aloud.md`).

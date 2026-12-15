@@ -1840,7 +1840,6 @@
   "_pieces": [
    "story",
    "docstory-syr.story.abgar-addai-legend",
-   "docstory-syr.story.edessa-flood-201",
    "docstory-syr.story.jacob-nicaea",
    "docstory-syr.story.ephrem-roll-and-vine",
    "docstory-syr.story.qyama-morning",
@@ -1882,22 +1881,6 @@
     "use_speaker_boost": true
    },
    "text": "This is the story the Syriac-speaking church of Edessa told of its own beginning.\n\nKing Abgar of Edessa was sick when his envoys came home from Jerusalem with news of what Jesus was doing. The king wrote Jesus a letter, saying that he had heard Jesus healed without medicines or herbs and opened the eyes of the blind by his word.\n\nAbgar called Jesus either God come down from heaven or the Son of God, and he asked him to come and heal him. He had also heard that some were seeking Jesus' life, so he offered to share his own small and beautiful city with him.\n\nJesus answered, the story says, that the work he was sent for was now finished and he was going up to his Father. After that he would send one of his disciples to heal the king, and the city would be blessed.\n\nAfter the ascension, Addai came. He was one of the seventy-two, and he stayed with a Jewish man named Tobias. The story says he healed the king and preached to the city, calling it away from Nebo, Bel and Taratha to the one true God.\n\nIn the story, Addai made Aggai leader in his place before he died. Years after Abgar died, one of his sons had Aggai's legs broken as he sat teaching in the church. Aggai died too quickly to ordain Palut, so Palut went to Antioch and was ordained by its bishop, Serapion. Serapion had himself been ordained by Zephyrinus, bishop of Rome, in the line of Simon Peter."
-  },
-  "docstory-syr.story.edessa-flood-201": {
-   "file": "syriac-edessa-nisibis/docstory-syr.story.edessa-flood-201.mp3",
-   "chars": 1047,
-   "voiceId": "onegjDE2z0mQtp1g0HK7",
-   "model": "eleven_v4",
-   "apiSpeed": 1,
-   "tempo": 1,
-   "outputFormat": "mp3_44100_64",
-   "settings": {
-    "stability": 0.95,
-    "similarity_boost": 0.68,
-    "style": 0,
-    "use_speaker_boost": true
-   },
-   "text": "In November of the year 513 of the Greeks, around the year 201, the river Daisan rose against Edessa in the night. King Abgar stood on the great tower and watched the water by torchlight. That same hour the waters broke down the western wall and swept through the city, overthrowing the king's palace.\n\nThe Chronicle of Edessa sets down this account. It was compiled about 340 years later from the archives where the royal scribes had filed it, and no bishop or believer is named in it.\n\nOne line among the losses matters most for the history of the church. \"And they destroyed the temple of the church of the Christians.\" Whether the line is original, or was added later by another hand, is not settled. If it is original, a church building stood in Edessa to be destroyed, and that line is the earliest hard trace of a church there.\n\nThe entry goes on. \"More than two thousand men were killed in that event. The waters came upon many of them suddenly as they slept in the night, and they drowned. The city was filled with the sound of mourning.\""
   },
   "docstory-syr.story.jacob-nicaea": {
    "file": "syriac-edessa-nisibis/docstory-syr.story.jacob-nicaea.mp3",

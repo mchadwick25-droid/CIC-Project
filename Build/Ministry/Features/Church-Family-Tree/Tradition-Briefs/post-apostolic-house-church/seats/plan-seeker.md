@@ -1,18 +1,11 @@
 seat: seeker
 story_or_list: story
-match: partly
+match: yes
 
-1. **Whose story is this?**
-The Christians of the second century who met in small house churches across the Roman Empire. I heard it through people: Justin and his friends at Rome, the new believer coming up from the water, and the Christians of Lyon and Vienne, Pothinus, Blandina and Biblias.
+1. Whose story is this? Two grandsons of Jude, said to be the Lord's brother. A soldier brings them to the emperor Domitian because they come from King David's family. I heard it from one source only, Hegesippus, through Eusebius.
 
-2. **What did these people care about most?**
-Meeting together on Sunday to give thanks over bread and cup. Feeding widows, orphans, strangers and prisoners from what they shared. Saying "I am a Christian" and holding firm even under torture and death. Taking back the ones who fell, like a mother getting back her children alive. Calling their slaves brothers.
+2. What did these people care about most? Being honest about who they were, and about what they had: a small farm, taxes paid, food from their own work. They also cared about telling the emperor that Christ's kingdom is not an earthly one. It comes at the end of the age. Afterward they kept leading the churches in peace.
 
-3. **Is it a story or a list?**
-A story. Parts 2 and 3 are people acting, and I could follow them. Part 1 is mostly story, but in the middle I heard a short summary run of facts: houses across the empire, the Lord's day, the common fund, letters and messengers, the governor in Bithynia. Then it went back to Justin's death. For me as a second-language listener, the governor in Bithynia came with no name and no time, and I was not sure if he was part of Justin's story or a different one.
+3. Story or list? A story. Something happens: they are accused, questioned, answer, and are let go. The first two sentences on the source are a little heavy for a second-language ear ("informed against", "kept only by Eusebius"), and "ended the persecution" arrives quickly with no explanation. Even so, the sequence of events holds.
 
-4. **Does it match Center.txt?**
-Partly. My answers hold the houses, the Lord's day, bread and cup, sharing with those in need, and dying rather than deny Christ. Two things in the center I did not carry away as strongly:
-- "Strangers in each city": I heard "strangers in their own homelands" once in Part 1, but it passed quickly and I did not understand it as something they called themselves.
-- "Held their scattered churches together by letters and their elders": the text said "letters and messengers" in one sentence, and "quarrels". I did not hear elders at all, except Pothinus as an "overseer". This part of the center did not stay with me.
-I also carried away the taking back of the fallen at Lyon, which the center does not hold.
+4. Center.txt matches my answers to 1 and 2. It names the same two men, the farm and hard hands, the heavenly kingdom, the release, and the peace. My answer to 2 stressed honesty and poverty a bit more. The center stresses the heavenly kingdom and their later leadership.

@@ -1,0 +1,53 @@
+{
+  "kind": "story",
+  "parts": 1,
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "PASS"
+    }
+  ],
+  "outcome": "",
+  "usage": {
+    "research": 277149,
+    "research-check": 254447,
+    "research-mend": 207634,
+    "planner": 302973,
+    "plan-seats": 326212,
+    "writer-fable": 237168,
+    "source-check": 190846,
+    "claims-check": 146999,
+    "seats": 506025,
+    "recheck": 145044,
+    "listen": 86686,
+    "last-check": 119666,
+    "x": 0
+  },
+  "reported": {
+    "research": 277149,
+    "research-check": 254447,
+    "research-mend": 207634,
+    "planner": 302973,
+    "plan-seats": 326212,
+    "writer-fable": 237168,
+    "source-check": 190846,
+    "claims-check": 146999,
+    "seats": 506025,
+    "recheck": 145044,
+    "listen": 86686,
+    "last-check": 119666,
+    "x": 0
+  }
+}
