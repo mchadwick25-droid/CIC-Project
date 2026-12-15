@@ -9112,3 +9112,9 @@ All seven leave the brief as it is.
 **Mark:** in reply to "Should Pergamum's last sentence say the Coptic church remembers only the two men?": "A" (2026-12-15, relayed by the production coordinator).
 
 The brief's last paragraph takes the card checker's words: "Records of the three were still being read early in the fourth century. In later centuries the Greek and Armenian churches kept their feast on 13 October, and the Coptic church remembered the two men that day." Reason: the Coptic notice names only Carpus, Papylus and Saint Peter, so "the Greek, Armenian and Coptic churches kept their feast" would let a listener believe the Coptic church keeps a feast of Agathonice. A last check follows on that change.
+
+## 2026-12-15 — "All recommended" on the five question pages (Mark)
+
+**Mark:** shown the five question pages (Pergamum 6 questions, Easter quarrel 5, Lyon and Vienne 5, Grandsons of Jude 7, Scillitan martyrs 4) and asked whether to send "all recommended" for all five: "All recommended" (2026-12-15, relayed by the PM thread).
+
+Every question on the five pages takes the recommended option. This matches the rulings already logged above for each story, including Lyon's bull sentence ("…which tossed her about, and then she too was killed.") and the Alexander clause ("who had told the governor he too was a Christian"), and Easter's illustration left out with no change order. Where a Scillitan question had an earlier answer from Mark, that answer stands.
