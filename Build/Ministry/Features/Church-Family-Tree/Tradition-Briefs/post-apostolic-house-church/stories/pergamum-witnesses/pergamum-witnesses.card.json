@@ -107,7 +107,7 @@
       "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
       "lines": "1233-1234",
       "secondReading": "same",
-      "uncertain": "Carpus's answer at the stake, in the Greek account. The Latin account gives the smile and these words to Pamfilus. The scan prints ἐχάρην with a chi for ἐκάρην."
+      "uncertain": "Carpus's answer at the stake, in the Greek account. The Latin account gives the smile and these words to Pamfilus."
     },
     {
       "modern": "We too were born of the same mother, Eve, and we have the same flesh. But we look to the true judgment seat, and so we endure everything.",
@@ -120,7 +120,7 @@
     },
     {
       "modern": "This meal has been made ready for me,",
-      "printed": "Τὸ ἄριστον τυῦτο ἐμοὶ ἡτοίμασται",
+      "printed": "ἐμοὶ ἡτοίμασται",
       "work": "The Martyrdom of the holy Carpus, Papylus and Agathonice, in Greek (Gebhardt, Acta martyrum selecta, 1902)",
       "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
       "lines": "1250",
