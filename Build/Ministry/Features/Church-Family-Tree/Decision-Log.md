@@ -9003,3 +9003,12 @@ The other two rulings are the production coordinator's engine work (change order
 - **The Easter quarrel:** a short clause is added to the line on Nicaea in 325, saying some churches still kept the fourteenth day long after. The three later sources stay on the card.
 
 Each brief is mended once, with its other findings, by the author who planned it.
+
+## 2026-12-15 — Potamiaena is the third story in batch 1; Rome's martyrs waits (Mark)
+
+**Mark:** on the home for Rome's martyrs of the apostles' generation, answering the production coordinator's recommendation: "Potamiaena third now" (2026-12-15).
+
+- **Potamiaena, her mother Marcella and the soldier Basilides** (Alexandria, about 202; Eusebius, Church History VI.5) resumes as the third story in batch 1, on the usual chain: Opus research and plan, home from the census, a fresh Fable hand writes, and the full checks under M33 and M34.
+- **Rome's martyrs of the apostles' generation** waits for an apostolic-era census entry (about 30 to 70, Rome and the eastern churches). That entry would also hold Antipas of Pergamum and Antioch's first bishops. Adding it is a separate census decision and nothing is decided on it yet. The census has no entry whose window holds Nero's persecution (about 64 to 68).
+
+Recorded in `Open-Gaps.md` (Rome's martyrs, no home).
