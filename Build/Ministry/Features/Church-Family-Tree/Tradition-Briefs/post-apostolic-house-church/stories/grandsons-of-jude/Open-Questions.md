@@ -57,7 +57,7 @@ Mark approved the brief as the third story model and the thin-record one: "Yes" 
 
 ## The outside review (ChatGPT, 2026-12-15), mended
 
-25 points: 5 taken (2.1, 3.3, 3.4, 3.11, and the closing's stakes), 13 disputed, 7 stops below. AI-Skeptic flagged none; the recheck left none open. Each point and its ruling is in `Evidence.md`, The outside review. Now 343 words, grade 8.3, ease 71.4.
+25 points: 5 taken (2.1, 3.3, 3.4, 3.11, and the closing's stakes), 13 disputed, 7 stops below. AI-Skeptic flagged none; the recheck left none open. Each point and its ruling is in `Evidence.md`, The outside review. After the mend: 343 words, grade 8.3, ease 71.4. The outside check passed; the listen's three fixes were then applied as worded: 334 words, grade 8.1, ease 72.0.
 
 ### Ruled: the order against David's descendants (the missing stakes)
 

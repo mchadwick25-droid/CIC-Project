@@ -9036,3 +9036,9 @@ One plain sentence goes in before the questioning: Domitian had ordered the desc
 **Mark:** on point 3.2 of the outside review of the witnesses of Pergamum, in reply to "Should the summary of the deaths come out of Pergamum's opening?": "Take it out" (2026-12-15).
 
 The three sentences after the opening exchange ("Told to sacrifice…" through "…crying to the Lord for help") come out in the outside mend. Nothing they carried is lost: the deaths are told at the stake. This is the same question he answered the other way round for the Scillitan martyrs on the same day ("i would change it, that was a bad ruling on my part").
+
+## 2026-12-15 — The Easter quarrel: the outcome moves to the end (Mark)
+
+**Mark:** on point 3.6 of the outside review of the Easter quarrel, in reply to "Should the Easter quarrel's outcome move from the opening to the end?": "Move it to the end" (2026-12-15).
+
+Victor's threat to cut off Asia's churches stays in the opening, since it sets the stakes. Two things move to the close: the line that no source of the time says whether the break took hold or how it ended, and the Nicaea 325 sentence. The Polycarp and Anicetus meeting is marked as Irenaeus's earlier example, so a listener does not take it as the outcome of Victor's quarrel. This follows his rulings of the same day on the Scillitan martyrs and Pergamum.
