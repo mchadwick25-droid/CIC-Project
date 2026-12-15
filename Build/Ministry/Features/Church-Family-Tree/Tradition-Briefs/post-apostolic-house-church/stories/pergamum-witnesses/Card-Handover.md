@@ -6,7 +6,8 @@ For the card writer: what this brief's work turned up that the card may not hold
 
 - The home rests on Eusebius's placing of the record in his chapter on Marcus Aurelius, which gives no year. The Latin's date under Decius would put the happening outside the home's window (70-200). Mark to confirm the home at the card (R37, R39, R40, R41).
 - The Greek speaks of "the Augusti", more than one emperor, and names none (R3). That this points to 161-169 is a modern argument and enters neither brief nor card.
-- The Latin's titles and names: Carpus "bishop of Gurdos", "Pamfilus, deacon of Thyatira", the proconsul Optimus, and 13 April (R24, R37).
+- The Latin's titles and names: Carpus "bishop of Gurdos", "Pamfilus, deacon of Thyatira", the proconsul Optimus, and 13 April (R24, R37). The brief now says once, by Mark's ruling of 2026-12-15, that the Latin calls Papylus Pamfilus; the titles stay on the card.
+- The Coptic notice's caveat: its editor says these commemorations are missing from the synaxaries of Ludolf, Assemani and Malan (S10 19416-19418).
 - The Latin's own scenes: the dogs and crows, "have pity on yourself", Pamfilus's "Are you rich? Very", his words that he felt no pain, the proconsul's pity, the thanks on the steps and the threat of rain, the speech on the two fires, and Carpus's last words in the Latin (R25, R27, R29, R30, R32, R33).
 - The other questions the governor puts to Papylus, where the accounts differ: "Are you a councillor?" in the Greek, "Are you one of the leading men?" in the Latin (R10, R27).
 - The Greek's closing, that the Christians took up the remains secretly and kept them, which Harnack set in brackets (R23).
@@ -21,8 +22,8 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 
 | A piece of the record | Rows | Its one home | Home exists? |
 |---|---|---|---|
-| The Latin's own scenes: the dogs and crows, Pamfilus's rank, wealth and "spiritual children", his words after the torture, the thanks on the steps and the rain, the speech on the two fires, Carpus's last words in the Latin | R25, R27, R29, R30, R32, R33 | the card: this story's item in post-apostolic-house-church `documentedStories` | made at the card step |
-| The Latin's titles and names: bishop, deacon, Pamfilus, Gurdos, Optimus, 13 April | R24, R37 | the card: this story's item in post-apostolic-house-church `documentedStories` | made at the card step |
+| The Latin's own scenes: the dogs and crows, Pamfilus's rank, wealth and "spiritual children", his words after the torture, the thanks on the steps and the rain, the speech on the two fires, Carpus's last words in the Latin, and Agathonice's answer there ("My children have God, who keeps them"), where the Greek has one son | R25, R27, R29, R30, R32, R33, R35 | the card: this story's item in post-apostolic-house-church `documentedStories` | made at the card step |
+| The Latin's titles and names: bishop, deacon, Gurdos, Optimus, 13 April (the name Pamfilus is told once in the brief) | R24, R37 | the card: this story's item in post-apostolic-house-church `documentedStories` | made at the card step |
 | The remains taken up and kept, in the closing its editor brackets | R23 | the card: this story's item in post-apostolic-house-church `documentedStories` | made at the card step |
 | The wording of the Greek and Latin texts as printed | R51, R52 | the card: this story's item in post-apostolic-house-church `documentedStories` | made at the card step |
 | The later retellings, past the feast: Decius and the year 250 in the Greek calendars, physicians, a servant Agathodorus, Agathonice as a sister, the march to Sardis, the lion and the sword; the Armenian notice; the Syriac chronicle; the Martyrs Mirror | R45, R46, R47, R48, R50, R53, R54 | the card: this story's item in post-apostolic-house-church `documentedStories` | made at the card step |

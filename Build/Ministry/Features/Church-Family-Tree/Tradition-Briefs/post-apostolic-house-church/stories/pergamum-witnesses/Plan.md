@@ -74,7 +74,7 @@ Other speech in report.
 
 **Ending** (R22): her three cries and her death.
 
-**Traps:** no "bishop", "deacon", Pamfilus, Optimus, Gurdos, 13 April or "in 250"; Eusebius never "dates it"; no beheading, lion, Sardis, physicians, servant, sister or virgin; Agathonice never "volunteered", "abandoned her son" or "beautiful", and never judged; "idols", "demons" and "Gehenna" only in their mouths; not "Do what you will" (R4) or "that for which I am here" (R20); no "transcript" or "eyewitness"; the governor unnamed; "emperors" plural; not "the first martyrs of Pergamum".
+**Traps:** no "bishop", "deacon", Optimus, Gurdos, 13 April or "in 250"; Eusebius never "dates it"; no beheading, lion, Sardis, physicians, servant, sister or virgin; Agathonice never "volunteered", "abandoned her son" or "beautiful", and never judged; "idols", "demons" and "Gehenna" only in their mouths; not "Do what you will" (R4) or "that for which I am here" (R20); no "transcript" or "eyewitness"; the governor unnamed; "emperors" plural; not "the first martyrs of Pergamum".
 
 **Out, and where it goes**
 

@@ -4,7 +4,7 @@ For the card writer: what this brief's work turned up that the card may not hold
 
 ## Sent to the card by the plan
 
-- The late accounts of how the quarrel ended, each with its writer and each Contested: the Latin Paschal Canon under Anatolius's name (Irenaeus settled it, and each side kept its custom, R51); Sozomen (the sides agreed to keep their customs in communion, though he names Victor and Polycarp, R48, R60); Michael the Syrian (Victor lifted the ban, R49; Irenaeus decreed with Victor, R61). The brief says once that no one at the time recorded the ending, and tells none of these.
+- The late accounts of how the quarrel ended, each with its writer and each Contested: the Latin Paschal Canon under Anatolius's name (Irenaeus settled it, and each side kept its custom, R51); Sozomen (the sides agreed to keep their customs in communion, though he names Victor and Polycarp, R48, R60); Michael the Syrian (Victor lifted the ban, R49; Irenaeus decreed with Victor, R61). The brief says once that no source of the time says how it ended, and tells none of these.
 - Socrates's account that Victor sent out a sentence of excommunication "in too hot a zeal", and Jerome's account that the other bishops did not agree with Victor (R40, R41). Whether the break took effect is Contested: Eusebius says Victor "attempted" and "declared" (R14).
 - Victor's years as bishop, which the sources set differently (R28, R42, R47, R57), and Jerome's word that Victor wrote on the question (R57).
 - The other bishops' names: Pius, Hyginus, Telesphorus and Xystus at Rome (R20); Thraseas, Sagaris, Papirius and Melito in Asia (R8); Cassius of Tyre and Clarus of Ptolemais in Palestine (R26); Palmas in Pontus and Bacchylus of Corinth, with Osrhoene (R4, R44).
@@ -15,6 +15,9 @@ For the card writer: what this brief's work turned up that the card may not hold
 - The sense of the thanksgiving sent, and of Anicetus giving way to Polycarp in the thanksgiving (R21, R23). The brief keeps the words.
 - Eusebius's play on Irenaeus's name (R25), and the heading of Church History V.25, "How all came to agree about the Passover" (R31).
 - No source from outside the church is held on the quarrel.
+- The brief's one clause on those who held on after 325 ("some Christians still kept the fourteenth day long after", Mark's ruling of 2026-12-15) stands on Epiphanius alone (the 370s), who lists the fourteenth-day keepers among heresies, and names no place. The canon of Antioch (341) never says the fourteenth day, so it is no witness for the clause. Who they were and where (Hippolytus a generation after Victor, the canon of 341, Epiphanius's list) is for the card.
+- The spelling of the feast: the brief says "Easter" only. The tree already spells the Greek name two ways ("Pascal", "Pasha"); the card rules once on "Pascha" before it uses the word.
+- No source of the time says whether the break took hold or how it ended; the brief says it in those words.
 
 ## Told elsewhere
 
@@ -42,7 +45,8 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Irenaeus, bishop of Lyon, letter to Victor in the name of the brothers in Gaul, in the passages Eusebius copies (S2) | Gaul, in Victor's time | A bishop who kept the Sunday and pleaded for Asia | The fast's differences, the peace kept across them, Rome's earlier bishops, and Polycarp with Anicetus at Rome | `npnf201_eusebius-church-history-life-of-constantine.xml` 31459-31657 |
 | The letter of the bishops gathered in Palestine under Theophilus of Caesarea and Narcissus of Jerusalem, its closing words as Eusebius copies them (S3) | Palestine, in Victor's time | The Sunday side, in its own words | The request that the letter go to every church, and that Alexandria kept the same day | `npnf201_eusebius-church-history-life-of-constantine.xml` 31691-31696 |
 | Eusebius of Caesarea, Church History, book 5, chapters 22 to 25 (S4) | Caesarea in Palestine, more than a century later | The one later writer who holds the whole happening, and who copied the letters | The two customs, the meetings and their decree, Victor's attempt to cut Asia off, the bishops' pleas, and what Irenaeus did | `npnf201_eusebius-church-history-life-of-constantine.xml` 31074-31125, 31136-31298, 31310-31312, 31415-31441, 31659-31687 |
-| Constantine's letter to the churches after the council of Nicaea, in Eusebius's Life of Constantine (S12) | 325 | The emperor, writing to the churches | That by 325 the churches of Asia kept the same day as the rest | `npnf201_eusebius-church-history-life-of-constantine.xml` 64677-64681; `eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt` 11416-11421 |
+| Constantine's letter to the churches after the council of Nicaea, in Eusebius's Life of Constantine (S12) | 325 | The emperor, writing to the churches | That by 325 the churches of Asia kept the same day as the rest | `npnf201_eusebius-church-history-life-of-constantine.xml` 64606-64614, 64677-64681; `eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt` 11416-11421 |
+| Epiphanius, Panarion 50 (S15) | Cyprus, the 370s | A hostile list of heresies | That some still kept the fourteenth day long after 325: his heresy of the fourteenth-day keepers, who keep the Pascha on whatever day the fourteenth falls | `epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt` 18900, 18905, 18906-18911, 18978 |
 
 ## Qualifications and disputes the brief left out
 
@@ -69,7 +73,8 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 |---|---|---|---|
 | Near the end of the second century | Eusebius: Victor became bishop "in the tenth year of the reign of Commodus"; Jerome's Chronicle sets the letters "in the fourth year of Severus" | No old source dates the quarrel more closely than Victor's time. Counting from the start of Commodus's reign in 180, Victor became bishop about 189 | R3, R14, R28, R43 |
 | more than a century later | no year in Eusebius's own work for this book | Eusebius wrote his Church History more than a hundred years after Victor's time | R1 |
-| by the council of Nicaea in 325 | none | The year of the council is not in dispute. Constantine's letter after it lists Asia among the places that already kept the one day | R35, R36 |
+| By 325, when bishops met at Nicaea | none | The year of the council is not in dispute. Constantine's letter after it lists Asia among the places that kept the one day | R35, R36 |
+| long after | Epiphanius, the 370s | Epiphanius, writing some fifty years after 325, still lists the fourteenth-day keepers | R39 |
 | a generation or more earlier | Irenaeus: "in the time of Anicetus"; Jerome adds "under Antoninus Pius" | Anicetus led the church at Rome several bishops before Victor | R22, R46 |
 | sixty-five years in the Lord | Polycrates's own words | He does not say whether he counts from birth or from baptism | R11 |
 

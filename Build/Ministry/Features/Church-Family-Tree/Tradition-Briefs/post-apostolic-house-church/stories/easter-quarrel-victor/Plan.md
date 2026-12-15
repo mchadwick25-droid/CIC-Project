@@ -30,14 +30,14 @@ Lopsided, said once: every word comes through Eusebius more than a century later
 
 **Told short:** see `Short-Telling.txt` (145 words).
 
-**Rows** (in telling order): R12, R6, R1, R2, R29, R14, R31, R36, R3, R4, R26, R27, R5, R9, R7, R8, R10, R11, R15, R16, R25, R17, R19, R20, R21, R22, R23.
+**Rows** (in telling order): R12, R6, R1, R2, R29, R14, R31, R36, R39, R3, R4, R26, R27, R5, R9, R7, R8, R10, R11, R15, R16, R25, R17, R19, R20, R21, R22, R23.
 
 **Scenes** (all in full; words):
 
 | Scene | Rows | Words |
 |---|---|---|
 | Opening: Polycrates calls Asia's bishops at Victor's asking; they agree to his letter, seeing his gray hair; "We keep the day…" | R12, R6 | 70 |
-| Center: Victor's time; the two customs; Victor tried to cut Asia off; no one at the time says whether the break took hold or how it ended; at Nicaea in 325 Asia kept the one day; the sourcing line | R1, R2, R29, R14, R31, R36 | 125 |
+| Center: Victor's time; the two customs; Victor tried to cut Asia off; no source of the time says whether the break took hold or how it ended; at Nicaea in 325 Asia kept the one day, though some kept the fourteenth long after (Mark, 2026-12-15); the sourcing line | R1, R2, R29, R14, R31, R36, R39 | 125 |
 | The Sunday side: synods decree the Lord's day; the places; Theophilus and Narcissus claim the apostles; their quote | R3, R4, R26, R27 | 110 |
 | Asia holds: by the Gospel and the rule of faith; Philip and his daughters, John, Polycarp, bishops and martyrs by city | R5, R9, R7, R8 | 105 |
 | Polycrates: seven relatives; sixty-five years in the Lord; not frightened | R10, R11 | 75 |
@@ -62,7 +62,7 @@ About 805.
 
 **Ending** (R22, R23): Polycarp and Anicetus parting in peace, keeping the peace of the whole church, the last words of Irenaeus's letter the record keeps.
 
-**Confidence, spoken plainly:** Victor's letters declaring the break: Documented, as Eusebius tells it (R14). Whether it took hold, and how it ended: Contested, late and differing (R40, R49, R51, R60); the brief says once that no one at the time recorded it, and never that it took effect or was lifted. "Forty" (R17, R18): Contested; say "one day, others two, others more". The thanksgiving (R21, R23): Contested sense; keep the words.
+**Confidence, spoken plainly:** Victor's letters declaring the break: Documented, as Eusebius tells it (R14). Whether it took hold, and how it ended: Contested, late and differing (R40, R49, R51, R60); the brief says once that no source of the time says, and never that it took effect or was lifted. "Forty" (R17, R18): Contested; say "one day, others two, others more". The thanksgiving (R21, R23): Contested sense; keep the words.
 
 **Names:** ten act or speak (Polycrates, Victor, Eusebius, Theophilus, Narcissus, Philip, John, Polycarp, Irenaeus, Anicetus), past the six warning. The rest by count, office or city. Constantine unnamed: 325 told plain, as no source differs on Asia.
 

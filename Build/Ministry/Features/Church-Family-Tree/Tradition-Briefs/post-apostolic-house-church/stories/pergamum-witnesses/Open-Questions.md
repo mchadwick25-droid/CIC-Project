@@ -1,16 +1,17 @@
 # Open questions for Mark — the witnesses of Pergamum: Carpus, Papylus and Agathonice (story)
 
-## Writers named aloud (planned), and why
+## Writers named aloud in the brief (after the mend, 2026-12-15), and why
 
-Your ruling (2026-12-14): judge each story. Your words on the grandsons of Jude stay in view ("so and so says takes more space than the story"). The plan names three writers, in two places. After those places the telling runs as the Greek tells it, with no "he says". The sentences below are the planner's wording; the Fable author may phrase them otherwise, but not add a credit.
+Your ruling (2026-12-14): judge each story. Your words on the grandsons of Jude stay in view ("so and so says takes more space than the story"). Three writers are named, plus Pionius's own record in one clause. Outside the places below, the telling runs as the Greek tells it, with no "he says".
 
-| Writer | Where | Planned sentence | Why |
+| Writer | Paragraph | Sentence in the brief | Why |
 |---|---|---|---|
-| The Greek account and the Latin account, writers unknown | Scene 3, just after the center | "Their story comes down in two accounts of the same hearing, one in Greek and one in Latin, and no one knows who wrote either, or when. The Greek, which names Pergamum as Eusebius does, is the one followed here." | The sources differ; the whole telling rests on one of two versions, said once, early (`standard/witness-aloud.md`). |
-| Eusebius, writing early in the fourth century (with Pionius's own record, in a clause) | Scene 3, the same paragraph | "Eusebius, a church historian writing early in the fourth century, knew their record as one still read. He tells of it in his chapter on the reign of Marcus Aurelius, from 161 to 180, but gives no year, and that chapter also holds Pionius of Smyrna, whose own record says he was arrested under Decius. The Latin account puts their deaths under the emperor Decius, about 250, and the old sources do not settle which is right." | The sources differ on the date (Contested), and Eusebius wrote long after. The research's Do not say bars "Eusebius dates it to Marcus"; the fair wording gives no year and the Pionius point. |
-| The Latin account again | Scene 12, where Agathonice comes in | "Up to the fire, the two accounts run much alike. The Latin gives Carpus's smile and his words on the true judgment to Papylus, and in it Agathonice is arrested with the two men, questioned after they die, answers that her children have God to keep them, and is sentenced to the same death. In the Greek, she is standing in the crowd." | The sources differ on who spoke at the stake and on how she came to the fire (Contested). This is the one place the differences are told; the card carries the rest. |
+| The Greek account and the Latin account, writers unknown | 3 | "Their story comes down in two accounts of the same hearing, one in Greek and one in Latin, and no one knows who wrote either, or when. The Greek, followed here, names Pergamum, as does Eusebius of Caesarea, a church historian of the early fourth century who knew their record." | The sources differ; the whole telling rests on one of two versions, said once, early (`standard/witness-aloud.md`). |
+| Eusebius (with Pionius's own record, in a clause) | 4 | "Eusebius tells of their record in his chapter on the reign of the emperor Marcus Aurelius, from 161 to 180, but gives no year. That chapter also holds the death of Pionius of Smyrna, though his own record says he was arrested under a later emperor, Decius, about 250. The Latin account puts these three deaths under Decius too, and the old sources do not settle which is right." | The sources differ on the date (Contested), and Eusebius wrote long after; the Do not say bars "Eusebius dates it". |
+| The Greek account, for one motive | 12 | "Both men hurried down to the amphitheater, the open-air arena, to be freed, the Greek says, from the world the sooner." | Added in the mend: three seats heard the motive as the narrator's; the Latin gives another ("to finish their contest"), so the sources differ. |
+| The Latin account again, then the Greek | 15, 16 | "Up to the fire the two accounts tell the hearing in the same order, though often in different words. At the stake, the Latin gives the smile and the words on the true judgment to Papylus, whom it calls Pamfilus. In the Latin, Agathonice is arrested with the two men, and after they die she too is questioned and sentenced to the same death." Then: "In the Greek she stands by, untried, and it says that she sees the glory of the Lord that Carpus had spoken of and knows that the call is from heaven." | The sources differ on who spoke at the stake and on how she came to the fire (Contested); her vision is a wonder, kept in the Greek's voice ("it says", added in the mend, since four seats heard it as the narrator's). "Whom it calls Pamfilus" is your ruling of 2026-12-15. |
 
-Voices that speak in the story, not writers: Carpus's own "I saw the glory of the Lord, and I was glad" (a vision, kept in his voice); the governor's charge of blasphemy against the gods and the emperors (his voice); the onlookers' "a terrible judgment, and unjust decrees" (their blame, in their voice). That Agathonice saw the same glory is the Greek's claim: the last sentence of scene 12 ("In the Greek…") carries it, with no second credit. If the source check asks for one there, it comes to you as a conflict with your ruling, not as a mend.
+Voices that speak in the story, not writers: Carpus's own "I saw the glory of the Lord, and I was glad" (a vision, kept in his voice); the governor's charge of blasphemy (his voice); the onlookers' "a terrible judgment, and unjust decrees" (their blame, in their voice).
 
 ## 1. Tell it from the Greek, with the Latin spoken once? (recommended)
 
@@ -39,6 +40,8 @@ The home, the second-century churches (70-200), rests on Eusebius's placing. Und
 ## 6. Titles, and the name Pamfilus
 
 Planned for the card: the Latin's "bishop" and "deacon", "Pamfilus", Gurdos, Optimus and 13 April. Many listeners may know them as "Bishop Carpus" from later calendars. Alternative: one clause in scene 12 ("which makes Carpus a bishop and calls Papylus Pamfilus, a deacon"), at the cost of a heavier paragraph.
+
+**Your ruling (2026-12-15):** the Pamfilus clause is in paragraph 15 ("whom it calls Pamfilus"); the titles stay on the card.
 
 ## 7. The kept remains
 

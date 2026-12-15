@@ -9,8 +9,45 @@
     {
       "stage": "brief",
       "result": "MARK"
+    },
+    {
+      "stage": "recheck",
+      "result": "OPEN"
     }
   ],
   "outcome": "",
-  "usage": {}
+  "usage": {
+    "research": 336608,
+    "research-check": 210375,
+    "research-mend": 164814,
+    "planner": 324375,
+    "plan-seats": 165061,
+    "writer-fable": 284208,
+    "source-check": 193549,
+    "claims-check": 157709,
+    "seats": 513000,
+    "recheck": 194453,
+    "recheck-seat": 85298,
+    "listen": 90523,
+    "last-check": 120910,
+    "ai-skeptic": 87144,
+    "x": 0
+  },
+  "reported": {
+    "research": 336608,
+    "research-check": 210375,
+    "research-mend": 164814,
+    "planner": 324375,
+    "plan-seats": 165061,
+    "writer-fable": 284208,
+    "source-check": 193549,
+    "claims-check": 157709,
+    "seats": 513000,
+    "recheck": 194453,
+    "recheck-seat": 85298,
+    "listen": 90523,
+    "last-check": 120910,
+    "ai-skeptic": 87144,
+    "x": 0
+  }
 }
