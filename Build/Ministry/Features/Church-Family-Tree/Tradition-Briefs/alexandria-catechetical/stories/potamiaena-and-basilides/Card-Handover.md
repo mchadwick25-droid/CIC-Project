@@ -15,7 +15,7 @@ The card is this story's item in the `documentedStories` of `alexandria-catechet
 - Palladius past the one sentence: the accuser and his bribe, her answer to the judge, her oath by the emperor's head, the hour in the cauldron, the chain of tellers through Isidore to Antony, and his "time of Maximianus" (R28, R29, R31, R34, R35).
 - The Syriac version of Palladius, with her plea not to be stripped and the pitch growing cold (R33, R44); the Acts of the Forty-Five Martyrs of Nicopolis (R45-R47); the History of the Patriarchs (R36, R37); the Synaxaristes (R39); Chemnitz and van Braght (R48, R49).
 - The census's "young woman" and "celebrated for her courage", set against the record (see Census leads).
-- For the source check and the card: the Greek of her promise most naturally makes Potamiaena herself the one who would repay Basilides. The story uses Research.md's rendering, "he would be repaid" (see `Evidence.md`, Quotes).
+- Her promise: in the Greek, Potamiaena herself is the one who will repay Basilides. The story's rendering says "she would repay him", as the mended Research.md does. McGiffert's "he would soon receive a reward" is the printed English's paraphrase.
 
 ## Told elsewhere
 
@@ -66,7 +66,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 |---|---|---|---|
 | "about 202", for the beginning of the persecution | "the tenth year of the reign of Severus", while Laetus governed Alexandria and Egypt and Demetrius was newly bishop | Severus's reign began in 193, so its tenth year is about 202. Her death has no year | R2, R38 |
 | "about a century later", of Eusebius | none given at these lines | Eusebius wrote his Church History early in the 300s | R6, R40 |
-| "More than two centuries later", of Palladius | "the twentieth year of my episcopate, and the fifty-sixth of my whole life" | His own count puts his book about 420 | R31 |
+| "More than two centuries after these events", of Palladius | "the twentieth year of my episcopate, and the fifty-sixth of my whole life" | His own count puts his book about 420 | R31 |
 | "Not long after her death" | "not long after" | The record gives no count of days | R15 |
 | "three days after her martyrdom" | "three days after her martyrdom"; the old Syriac and Armenian translations: three days before | The Greek copies' reading | R17 |
 | "The next day" | "on the next day" | Fixed by the source, without a year | R18 |

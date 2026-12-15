@@ -1,13 +1,13 @@
 # Open questions: Potamiaena, her mother Marcella and the soldier Basilides
 
-## Writers named aloud (planned)
+## Writers named aloud (as the brief stands after the mend)
 
-This list follows Mark's ruling of 2026-12-14: judge each story. Two writers are named, once each. No other sentence carries a credit verb.
+This list follows Mark's ruling of 2026-12-14: judge each story. Two writers are named. Eusebius is named once, and "he" carries him into the next sentence. Palladius is named once. No other sentence carries a credit verb.
 
-| Writer | The sentence that names them (planned; the writer words it) | Why |
+| Writer | The sentences that name them | Why |
 |---|---|---|
-| Eusebius of Caesarea | In the short place after the opening: "Eusebius of Caesarea, who wrote her story down about a century later from what Alexandria's people still sang of her, counts the soldier who led her to her death among the pupils of Origen who died for the faith." | One source, written long after. The whole happening rests on him, at second hand. The same sentence carries the center's change (the soldier became a martyr) and the tie to the home tradition. |
-| Palladius | After her death, once: "More than two centuries later Palladius, a bishop who gathered the desert's stories, heard a different telling at Alexandria, in which she was a slave who refused her master and was lowered slowly into a cauldron of pitch." | The sources differ: rows R27 and R30 are Contested against Eusebius (R14) on who she was and how she died. The cauldron version is the one most later tellings carry, so a listener who knows it would otherwise hear a contradiction. |
+| Eusebius of Caesarea | ¶3, right after the background on the persecution: "Eusebius of Caesarea wrote her story down about a century later, from what the people of her own country still told and sang of her. He names seven pupils of Origen, the Christian teacher at Alexandria. All seven died as martyrs, people killed for their faith. Only the seventh belongs to her story: Basilides, the soldier who escorted her to her death." | One source, written long after. The whole happening rests on him, at second hand. The same place carries the center's change (the soldier became a martyr) and the tie to the home tradition. |
+| Palladius | ¶7, after her death, once: "Palladius, a bishop who wrote down stories of the desert monks more than two centuries after these events, gave a different telling of her death. In his, she is a slave who refused her master, and she dies lowered little by little into a cauldron of pitch." | The sources differ: rows R27 and R30 are Contested against Eusebius (R14) on who she was and how she died. The cauldron version is the one most later tellings carry, so a listener who knows it would otherwise hear a contradiction. |
 
 Not writers, and not credits:
 - The wonders stay in the record's own hedges, not in a named writer's mouth. For the vision (R17), "he is said to have told them": the speaker is Basilides, a person in the story. For the dreams (R19), "it was said".
@@ -27,6 +27,10 @@ Not writers, and not credits:
 4. **Length: about 600 words.** This is under the 700 flag and needs no ruling. It is noted only because it is nearer the Scillitan model than the Jude model.
 
 ## Planner's reasoning, for the mend
+
+- **The mend (after the full check).** Three seats heard the Palladius paragraph as a jump in the middle of the story. It stays where the plan put it, after her death. Moving it into the short place would tell her death before its scene. Moving it to the end would end the story on a later writer. So it is now marked as "a different telling of her death" before any of its content is heard. "More than two centuries later" now describes Palladius himself, not the start of the sentence, so the story is not heard to jump ahead in time. "In his" keeps the cauldron his. The next paragraph opens on "her death" and Basilides, who is in no telling but Eusebius's.
+- The Severus background now opens "All this was in the persecution…", so it is heard as the setting of the scene just told, not as a step back.
+- Basilides's reason for refusing the oath is the only one the record gives, "for he was a Christian" (R15). No gods or emperor are added. A seat's wish to hear why a Christian could not swear is answered as far as the rows allow.
 
 - **Plan round 2** (after the first plan test). The weights gain a "What came of them" row: Basilides's baptism and death (R18, R6), the others drawn by her appearing in dreams, in Eusebius's voice (R19), and the song and Palladius's telling. Its share is 21%. The seats' notes are taken in plain words the rows allow: "impious" becomes "an offense against their religion" (R10), with a clause saying her words are not kept; "outrage her body" becomes "men who would violate her" (R9); the crown is "a martyr's crown" (R17); and the oath is refused because "as a Christian he could not swear at all" (R15). The short telling is 146 words. The planned "gladiators" choice below now reads "men who would violate her".
 
