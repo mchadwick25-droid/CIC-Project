@@ -9,7 +9,7 @@ if str(ROOT) not in sys.path:
 import pytest  # noqa: E402
 
 from index.contract import Passage  # noqa: E402
-from reading_cards import cardcheck, cards, claimcheck, leads, resolve, topic, verify  # noqa: E402
+from curation_cards import cardcheck, cards, claimcheck, leads, resolve, topic, verify  # noqa: E402
 
 
 def _leads(text, style="arabic"):

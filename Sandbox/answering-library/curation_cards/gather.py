@@ -1,7 +1,7 @@
 """Steps 1 to 3 up to the reading: find the scholar's sections on the topic,
 read their leads, resolve each lead to primary passages on the shelf.
 
-Output, in <out>/reading_cards/:
+Output, in <out>/curation_cards/:
   sections.json   every scholar section with its topic score and whether chosen
   leads.jsonl     every lead read in a chosen section, with its resolution
 """
@@ -30,7 +30,7 @@ def window_end(world: str) -> int:
 
 
 def work_dir(out_dir: Path) -> Path:
-    return out_dir / "reading_cards"
+    return out_dir / "curation_cards"
 
 
 def shelf_files(world: str) -> frozenset[str]:
