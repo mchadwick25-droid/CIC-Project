@@ -1,0 +1,222 @@
+{
+  "title": "The Easter quarrel under Victor of Rome",
+  "when": "Near the end of the 2nd century, in Victor's time",
+  "tier": "1",
+  "verification": "checked against the primary text in translation",
+  "teaser": "The bishops of Asia tell Victor, bishop of Rome, that they will keep the custom handed down to them and obey God rather than men. Victor tries to cut their churches off, and Irenaeus of Lyon, who keeps Sunday as Victor does, writes to him for peace.",
+  "caveat": "The words of this quarrel reach us through Eusebius of Caesarea, who copied parts of three letters into his Church History more than a century later: Polycrates's for Asia, Irenaeus's for the Christians of Gaul, and the close of the Palestinian bishops' letter. We read them in English, with a few Greek phrases from editors' notes. Jerome also copies part of Polycrates's letter. The record is lopsided. Asia, the side whose custom gave way, speaks most, in Polycrates's own words. The Sunday side speaks for itself only in the last lines of the Palestinian letter, and Rome's own custom comes through Irenaeus, who kept the Sunday and still pleaded for Asia. None of Victor's own words survives. Eusebius gives his act and his charge, that the churches of Asia held another teaching, and no motive. That Victor tried to cut Asia off and wrote letters to that effect is Documented, as Eusebius tells it. No source of the time says whether the break took hold or how it ended. Three later accounts do, and they differ, so each is Contested. A Latin Easter canon under Anatolius's name says Irenaeus settled it and each side kept its custom. Sozomen, in the fifth century, says the two sides agreed to keep their customs in communion, though he names Victor and Polycarp. Michael the Syrian, in the twelfth, says Victor lifted the ban, though he names Polycarp of Ephesus where Eusebius has Polycrates. The sense of the thanksgiving in Irenaeus's letter, the leaven in Polycrates's, and the number forty in Irenaeus's are each read two ways, and the card sets out both readings.",
+  "sources": [
+    {
+      "work": "Polycrates, bishop of Ephesus, letter to Victor and the church of Rome, in the passages Eusebius copies in Church History V.24",
+      "type": "primary",
+      "note": "Asia's case in its bishop's own words: the day kept without tampering, the dead and their graves, his relatives, his sixty-five years, and the bishops who agreed to his letter. We read it in English. The Greek of this book is not held.",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "31310-31413"
+    },
+    {
+      "work": "Polycrates's letter to Victor, in the English of Ante-Nicene Fathers 8, with the Greek words in its notes",
+      "type": "primary",
+      "note": "The same letter in another English. The notes print the Greek of the words for without tampering and for put away the leaven.",
+      "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+      "lines": "72575-72637"
+    },
+    {
+      "work": "Jerome, Lives of Illustrious Men 45, which copies part of Polycrates's letter",
+      "type": "primary",
+      "note": "A Latin version of the letter with a Greek version printed beside it, written about two hundred years later. It makes the priest's plate gold and has Polycrates himself always keeping Easter when the Jewish people made unleavened bread, where the English has his relatives.",
+      "file": "cic/texts/jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+      "lines": "55125-55204"
+    },
+    {
+      "work": "Irenaeus, bishop of Lyon, letter to Victor in the name of the brothers in Gaul, in the passages Eusebius copies in Church History V.24",
+      "type": "primary",
+      "note": "That the fast has always differed and the churches have kept peace across the difference, that Rome's own earlier bishops did, and that Anicetus and Polycarp did at Rome. We read it in English. The Greek is held only in a few words in notes.",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "31459-31657"
+    },
+    {
+      "work": "Irenaeus's letter to Victor, Fragment 3, in the English of Ante-Nicene Fathers 1",
+      "type": "primary",
+      "note": "Another English of the same passages. It punctuates the words on the length of the fast differently from the first English.",
+      "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+      "lines": "54604-54669"
+    },
+    {
+      "work": "The letter of the bishops gathered in Palestine under Theophilus of Caesarea and Narcissus of Jerusalem, its closing words as Eusebius copies them in Church History V.25",
+      "type": "primary",
+      "note": "The Sunday side in its own words: copies to every church, and Alexandria keeping the same day. The rest of the letter is lost.",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "31691-31696"
+    },
+    {
+      "work": "Eusebius of Caesarea, Church History V.22 to V.25, his own account around the letters",
+      "type": "primary",
+      "note": "Written more than a century later. The one account that holds the whole happening: the two customs, the meetings and their decree, Victor's attempt to cut Asia off, the bishops' pleas, and what Irenaeus did.",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "31074-31125, 31136-31298, 31310-31312, 31415-31441, 31659-31687"
+    },
+    {
+      "work": "Constantine's letter to the churches after the council of Nicaea, in Eusebius, Life of Constantine III, in English",
+      "type": "primary",
+      "note": "Written in 325. It says the question of Easter was settled for all on one day, and lists Asia among the places that keep that day.",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "64606-64614, 64677-64681"
+    },
+    {
+      "work": "Constantine's letter to the churches after the council of Nicaea, in Eusebius, Life of Constantine III, in Greek",
+      "type": "primary",
+      "note": "The Greek of the list of places that keep the one day, among them the dioceses of Asia.",
+      "file": "cic/texts/eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+      "lines": "11416-11421"
+    },
+    {
+      "work": "Epiphanius of Salamis, Panarion 50, on the fourteenth-day keepers",
+      "type": "primary",
+      "note": "Written in the 370s, some fifty years after Nicaea. A hostile list of heresies that still names the keepers of the fourteenth day.",
+      "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
+      "lines": "18900-18911, 18978"
+    },
+    {
+      "work": "The Latin Easter canon under the name of Anatolius, chapter 10",
+      "type": "primary",
+      "note": "Held only in a later Latin version, so where and when its words were written is not fixed. It says Irenaeus settled the quarrel and each side kept its custom.",
+      "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+      "lines": "14744-14749, 15096-15127"
+    },
+    {
+      "work": "Sozomen, Church History VII.19",
+      "type": "primary",
+      "note": "Written at Constantinople in the fifth century. It says the sides agreed to keep their customs without breaking communion, and names Victor and Polycarp.",
+      "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+      "lines": "41766-41782"
+    },
+    {
+      "work": "Michael the Syrian, Chronicle, book 6",
+      "type": "primary",
+      "note": "Written in Syriac in the late twelfth century; read here in Chabot's French. It says Victor lifted the ban after a serious quarrel arose.",
+      "file": "cic/texts/michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899.txt",
+      "lines": "14841-14866"
+    }
+  ],
+  "quotationOriginals": [
+    {
+      "modern": "We keep the day without tampering, adding nothing and taking nothing away.",
+      "printed": "We observe the exact day; neither adding, nor taking away.",
+      "work": "Polycrates's letter to Victor, in Eusebius, Church History V.24, English by Arthur Cushman McGiffert (Nicene and Post-Nicene Fathers, series 2, volume 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "31324-31325",
+      "original": "Ἀρραδιούργητον ἄγομεν τὴν ἡμέραν",
+      "originalFile": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+      "originalLines": "72579-72581",
+      "secondReading": "same",
+      "uncertain": "The Greek is the first words only, as the translators' note in Ante-Nicene Fathers 8 prints them. The rest is rendered from the printed English. The printed English has the exact day where the Greek word means not tampered with."
+    },
+    {
+      "modern": "Letters go from us to them and from them to us, so that we keep the holy day in the same way and at the same time.",
+      "printed": "letters are carried from us to them and from them to us, so that in the same manner and at the same time we keep the sacred day.",
+      "work": "The letter of the bishops gathered in Palestine, in Eusebius, Church History V.25, English by Arthur Cushman McGiffert (Nicene and Post-Nicene Fathers, series 2, volume 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "31694-31696",
+      "secondReading": "same",
+      "uncertain": "The Greek of this letter is not held, so the wording is rendered from the printed English. It leaves out the printed For at the start of the sentence."
+    },
+    {
+      "modern": "Seven of my relatives were bishops, and I am the eighth,",
+      "printed": "seven of my relatives were bishops; and I am the eighth.",
+      "work": "Polycrates's letter to Victor, in Eusebius, Church History V.24, English by Arthur Cushman McGiffert (Nicene and Post-Nicene Fathers, series 2, volume 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "31387",
+      "secondReading": "same",
+      "uncertain": "The Greek of this sentence is not held. Jerome's Latin version of the letter has the same words, septem siquidem fuerunt propinqui mei episcopi, et ego octavus, at lines 55144-55145 of the Jerome file."
+    },
+    {
+      "modern": "I am not frightened by those who try to terrify us. For those greater than I have said, We must obey God rather than men.",
+      "printed": "am not affrighted by terrifying words. For those greater than I have said ‘We ought to obey God rather than man.’",
+      "work": "Polycrates's letter to Victor, in Eusebius, Church History V.24, English by Arthur Cushman McGiffert (Nicene and Post-Nicene Fathers, series 2, volume 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "31398-31400",
+      "secondReading": "minor",
+      "uncertain": "The Greek of this sentence is not held in Eusebius. A Greek version printed beside Jerome's Latin (lines 55154-55156 of the Jerome file) has the same words, but its scan is too damaged to give as the original. The Greek gives no object after terrify. Us stands on Jerome's Latin, qui nobis minantur, at lines 55199-55200 of the Jerome file. The letter does not say whose the terrifying words were."
+    },
+    {
+      "modern": "The difference over the fast confirms our agreement in the faith.",
+      "printed": "the disagreement in regard to the fast confirms the agreement in the faith.",
+      "work": "Irenaeus's letter to Victor, in Eusebius, Church History V.24, English by Arthur Cushman McGiffert (Nicene and Post-Nicene Fathers, series 2, volume 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "31521-31522",
+      "secondReading": "minor",
+      "uncertain": "The Greek of this passage is not held, so the wording is rendered from the printed English. It says difference where the print says disagreement, and our where it says the. Our takes up the print's we also live in peace with one another, just before."
+    },
+    {
+      "modern": "They shared communion, and in the church Anicetus gave way to Polycarp in the thanksgiving, plainly out of respect. And they parted in peace.",
+      "printed": "they communed together, and Anicetus conceded the administration of the eucharist in the church to Polycarp, manifestly as a mark of respect. And they parted from each other in peace",
+      "work": "Irenaeus's letter to Victor, in Eusebius, Church History V.24, English by Arthur Cushman McGiffert (Nicene and Post-Nicene Fathers, series 2, volume 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "31610-31656",
+      "original": "παρεχώρησεν ὁ Ἀνίκητος τὴν εὐχαριστίαν",
+      "originalFile": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "originalLines": "31616-31619",
+      "secondReading": "minor",
+      "uncertain": "The Greek is held only in the translator's note, which prints the whole clause (lines 31613-31623; the scan garbles two letters in it) and the words for they shared communion (lines 31637-31638). What gave way in the thanksgiving means is disputed: that Polycarp led the thanksgiving, or that he only took part in it. The wording keeps the words and settles neither. The printed English has the eucharist where this has the thanksgiving, and has an administration where this has gave way."
+    }
+  ],
+  "modernWorks": [
+    {
+      "title": "Eusebius Pamphilius: Church History, Life of Constantine, Oration in Praise of Constantine (Nicene and Post-Nicene Fathers, second series, volume 1)",
+      "author": "Arthur Cushman McGiffert (tr.)",
+      "year": "1890",
+      "note": "The English of Eusebius's Church History, with the translator's notes, which print Greek words of the letters and tell where their sense is disputed."
+    },
+    {
+      "title": "The Twelve Patriarchs, Excerpts and Epistles, the Clementina, Apocrypha, Decretals, Memoirs of Edessa and Syriac Documents, Remains of the First Ages (Ante-Nicene Fathers, volume 8)",
+      "author": "Alexander Roberts and James Donaldson (eds.), revised by A. Cleveland Coxe",
+      "note": "Another English of Polycrates's letter and of the closing words of the Palestinian letter, with the Greek of some of its words in the notes."
+    },
+    {
+      "title": "The Apostolic Fathers with Justin Martyr and Irenaeus (Ante-Nicene Fathers, volume 1)",
+      "author": "Alexander Roberts and James Donaldson (eds.)",
+      "year": "1885",
+      "note": "Another English of Irenaeus's letter to Victor, with a different punctuation of the words on the length of the fast."
+    },
+    {
+      "title": "Patrologiae cursus completus, series Latina, volume 23: Sancti Eusebii Hieronymi Opera omnia, tomus secundus",
+      "author": "J.-P. Migne (ed.)",
+      "year": "1883",
+      "publisher": "Garnier, Paris",
+      "note": "The Latin of Jerome's Lives of Illustrious Men, with a Greek version beside it, among them his notices of Victor, Polycrates, Theophilus and Bacchylus."
+    },
+    {
+      "title": "Eusebius Werke, Erster Band: Über das Leben Constantins; Constantins Rede an die heilige Versammlung; Tricennatsrede an Constantin",
+      "author": "Ivar A. Heikel (ed.)",
+      "year": "1902",
+      "publisher": "J. C. Hinrichs, Leipzig",
+      "note": "The Greek of Constantine's letter after Nicaea, with its list of the places that keep the one day."
+    },
+    {
+      "title": "Epiphanius, zweiter Band: Panarion haer. 34-64 (Die griechischen christlichen Schriftsteller 31)",
+      "author": "Karl Holl (ed.)",
+      "year": "1922",
+      "publisher": "J. C. Hinrichs, Leipzig",
+      "note": "The Greek of the Panarion, with chapter 50 on the fourteenth-day keepers."
+    },
+    {
+      "title": "Fathers of the Third Century: Gregory Thaumaturgus, Dionysius the Great, Julius Africanus, Anatolius and Minor Writers, Methodius, Arnobius (Ante-Nicene Fathers, volume 6)",
+      "author": "S. D. F. Salmond (tr.)",
+      "year": "1886",
+      "note": "The English of the Latin Easter canon under Anatolius's name, with a notice of the work."
+    },
+    {
+      "title": "Socrates and Sozomenus: Ecclesiastical Histories (Nicene and Post-Nicene Fathers, second series, volume 2)",
+      "author": "A. C. Zenos and Chester D. Hartranft (tr.)",
+      "year": "1890",
+      "note": "The English of Socrates's and Sozomen's Church Histories, with notes that set their accounts of the Easter quarrel beside Eusebius's."
+    },
+    {
+      "title": "Chronique de Michel le Syrien, tome premier",
+      "author": "Jean-Baptiste Chabot (ed. and French tr.)",
+      "year": "1899",
+      "publisher": "Ernest Leroux, Paris",
+      "note": "Chabot's French of Michael the Syrian's chronicle, books I to VII, with the passage on the Easter dispute."
+    }
+  ]
+}
