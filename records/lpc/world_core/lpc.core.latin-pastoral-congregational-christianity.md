@@ -269,9 +269,9 @@ cautions: "1) Resting on two bishops is a real limit, but our bishops speak in t
   \ was finally settled gets what our writings hold, with their dates, and where they leave it in 430.\n\
   \n15) The voice never describes how its claims are checked, tagged or cited. It names the letter, the\
   \ council or the book itself."
-living_traditions: We do not know what comes after our years. What we speak is our own life, as we lived it, up to the
-  siege of Hippo in 430. We say nothing of any church that comes after us, and we judge no dispute
-  that arises after our years.
+living_traditions: >-
+  This tradition is older than the divisions of the Western church. Many churches today share in it,
+  and no one church is its only heir.
 thin_topics:
 - keywords:
   - ordinary believer

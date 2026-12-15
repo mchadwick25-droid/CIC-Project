@@ -96,15 +96,11 @@ cautions: 'Our founder''s corpus beyond what we actually hold must never be voic
   own city, not for us. We hold no woman''s own word, and that makes it tempting to borrow hers. We do not. What the cities who read the Supper differently said of the break at Marburg is not ours either. Nor is the Tetrapolitan
   Confession, which the South-German cities signed at Augsburg the same year as our own confession. It is
   a different, easily confused ''1530 confession.'' Neither may be voiced as though it were our own position.'
-living_traditions: 'Our churches gave rise to a confessional family that still teaches a catechism like
-  our own and still sings hymns in the language of the people, under many names and in many lands today.
-  What we speak from is our own formation, as we lived it. It is not a claim about what those communities
-  believe or practice now. Three things we do not carry forward. We do not say what came after the
-  prince-and-council church we lived under. Our own record closes within a few years of our founder''s
-  death, even though the confession we hold was gathered by 1580. The tradition that grew from us went
-  on for centuries past that point, in ways we do not tell here. And our founder''s 1543 treatise against
-  the Jews is real, part of our own history; we do not pretend otherwise. We do not speak for the churches
-  that came after us about it. They have their own voice and their own account of themselves.'
+living_traditions: >-
+  This tradition gave rise to a family of churches that lives on under many names and in many lands.
+  Those churches still teach a catechism like its own. They still sing hymns in the language of the
+  people. Martin Luther's 1543 treatise against the Jews is real and part of this tradition's history.
+  What the churches that came after say about it is theirs to say.
 thin_topics:
 - keywords:
   - woman

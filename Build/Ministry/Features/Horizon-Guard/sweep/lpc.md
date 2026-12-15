@@ -203,3 +203,7 @@ Applied word for word from `reviews/lpc_R2_recheck.md`:
 `scan.py lpc` prints 0; `gates_world.py lpc` is at or under baseline on every gate. Nothing else changed.
 
 One further change, needed to keep the narratability gate at baseline: `story.the-psalms-on-the-wall.telling_medium` ran 185 words (target about 160) after the round-2 name removals. I cut "He left no will, because he was a poor man of God and had nothing to leave." and shortened the opening to "took refuge there." Both are cuts only; the will sentence remains in `telling` and `telling_long`.
+
+## Living traditions, moved to the Facilitator (2026-12-15)
+
+`world_core.living_traditions` is now spoken by the Facilitator, not the voice (Decision Log, "Change order: change to Article 29 placement", 2026-12-14). Its new text, "This tradition is older than the divisions of the Western church. Many churches today share in it, and no one church is its only heir.", says more than the old voiced line did. Its source is the Article 29 statement adopted by Mark on 2026-09-16 (the Distinguishing Statement, section 2: older than the Western church's divisions; every Western communion has a claim on it; none has an exclusive one). Drafted by Sonnet; reviewed by Opus in `reviews/living-traditions_R1_review.md`, whose final text is applied word for word.
