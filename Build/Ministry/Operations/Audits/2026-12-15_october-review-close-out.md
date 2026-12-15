@@ -146,6 +146,8 @@ Each October report ended with five questions. Answered or overtaken: the fixed 
 - **Render, Environment.** Are `CIC_DEEPER_PRODUCTS`, `CIC_DEEPER_GIFT_LINKS` and `CIC_DEEPER_PILOT_LINKS` set? Is each Payment Link id a key in the products map?
 - **Cloudflare, GitHub branch protection, R2 backups.** The current settings.
 
+**Mark's answer, 2026-12-15:** "We are good on all 4." That covers the four checks above: AWS, Stripe, Render, and Cloudflare with branch protection and backups. The repo holds no figures or screenshots for them. The reviewers take these four as confirmed by Mark and do not list them as gaps. Where a finding depends on a figure, the reviewer asks for it.
+
 ## Free local checks, run on `main` on 2026-12-15
 
 | Check | Result |
