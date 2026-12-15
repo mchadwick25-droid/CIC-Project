@@ -1,5 +1,7 @@
 # Reading-card pilot: the converged design
 
+**Status: closed 2026-12-15 (Decision-Log entry 85).** Passage cards stopped after two gate rounds; the lead finder (steps 1 to 3) is kept, in `Sandbox/answering-library/lead_finder/`. The card-stage code is in `Archive/Superseded-Engine-Code/reading-cards-2026-12-15/`.
+
 Approved to proceed by Mark on 2026-12-14 ("Converged, auto mode"), through the project manager thread. Decision-Log entry 83 records his words. The design page he reviewed is the artifact "Reading-card pilot, draft design".
 
 ## The problem it tests
@@ -49,7 +51,7 @@ Writers see only the edition's own title. A script checks anchors, names, number
 
 ## Infrastructure
 
-The card is built as the richer successor of the session-written context column in `S1-05_InSystem_Context_Design.md`: packets on disk, replies validated at import, flagged lines kept out of the index, no API call. Code: `Sandbox/answering-library/reading_cards/`. Run output stays in the answering library's gitignored output folder, never in the repository. Reports and the gate's data stay in this folder.
+The card is built as the richer successor of the session-written context column in `S1-05_InSystem_Context_Design.md`: packets on disk, replies validated at import, flagged lines kept out of the index, no API call. Code: the lead finder in `Sandbox/answering-library/lead_finder/`; the card stage, archived. Run output stays in the answering library's gitignored output folder, never in the repository. Reports and the gate's data stay in this folder.
 
 ## Stages
 
