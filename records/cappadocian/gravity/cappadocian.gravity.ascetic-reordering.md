@@ -94,7 +94,6 @@ use_note:
     - "the radicals' own aims, which survive only through their censors"
     - "the ordered brotherhood as an unchallenged ideal, when it was one side of a quarrel"
     - "the Rules as a record of any one house's actual daily life"
-    - "the bishop's public patronage"
   years: {from: 340, to: 379}
   status: reviewed
 ---

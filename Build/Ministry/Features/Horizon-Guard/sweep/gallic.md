@@ -322,3 +322,7 @@ Drafter: Sonnet. Date: 2026-12-15. `scan.py gallic` went from 341 findings (216 
 - gravity.soldier-of-christ, gravity.virtus: "the word's lexicon entry" became "the meaning of the word itself".
 - term.catholic: "treated elsewhere" became "the Roman see itself is a different matter".
 - term.theotocos: removed the redirect to the unread source record from `prefer_instead`.
+
+### Round 3 and the cap ruling
+
+Round 3 (`reviews/gallic_guard_R3_review.md`) found 7 `not_for` lines that said their own record is never a ground for something the record states. Mark ruled on 2026-12-15: "Delete, no 4th review". The 7 lines are deleted as listed. Only those lines changed, and each affected record keeps its `prefer_instead` entries.

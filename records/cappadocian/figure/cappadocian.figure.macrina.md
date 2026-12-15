@@ -41,7 +41,7 @@ relations:
 carried here rather than softened. Every story naming her is a Gregory-
 text; this figure record and its two story records (macrina-deathbed,
 macrina-refusal) carry the mediation IN the telling itself ("her brother
-wrote it, and we hear her through him"), per Critic Finding 6, rather
+wrote it, and we hear her through him"), rather
 than treating the mediation as a reason to omit her - this is deliberately
 NOT a boundary-figure ("no-story") case; see cappadocian.story.macrina-
 deathbed's own body note for why. Distinct from Macrina the Elder

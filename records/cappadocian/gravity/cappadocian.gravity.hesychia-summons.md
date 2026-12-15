@@ -76,7 +76,6 @@ use_note:
   not_for:
     - "the plateau farmer's concern, since the tension belongs to the formed core"
     - "a settled reading of the Sasima appointment, whose telling is Gregory's alone"
-    - "the teaching on stillness and the summons"
   years: {from: 329, to: 390}
   status: reviewed
 ---

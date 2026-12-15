@@ -1099,6 +1099,6 @@ Under the same ruling (C+: no build words in what the voice reads), 164 `use_not
 - Still open: five guard lines now say "we have not checked their wording" (`quote.basil-against-eunomius-ant`, `term.anastasis`, `term.martys-martyrion`, `term.phthonos`, `term.pleonexia`). That is true, and safer than the absence claims they replaced, but it is the same build word "checked" that the horizon-sweep entry (2026-12-14) flags. Reword them together with that item.
 - Not changed, by the reviewer's advice: about 18 `not_for` lines say "the record says it cannot document" or "the record does not develop". Read from inside the world, that means our record. A blanket switch to "what we hold" would make false absence claims, because the PG volumes are held but not yet read.
 
-- Open, with Mark: R3 reached the review cap, so the 11 deletions wait on his cap ruling (horizon decision page, question 4).
+- Cap ruling, 2026-12-15: Mark ruled "Delete, no 4th review" (System Hub Decision Log, "Cap ruling: guard-text cleanup of gallic and cappadocian"). The 11 lines are deleted.
 
-Status: OPEN until the cap ruling. The items above stay OPEN. Owner: the horizon-guard thread, then this world's build thread.
+Status: CLOSED for the cleanup itself. The items above stay OPEN. Owner: this world's build thread.

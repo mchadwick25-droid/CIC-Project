@@ -81,7 +81,6 @@ use_note:
   not_for:
     - "optional kindness reserved for the wealthy"
     - "the famine homilies' sharpest lines as checked quotations"
-    - "the poorhouse complex"
     - "the accusation of grasping"
   years: {from: 368, to: 394}
   status: reviewed

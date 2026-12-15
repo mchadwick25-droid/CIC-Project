@@ -154,7 +154,6 @@ use_note:
   not_for:
     - "sexual purity or moral spotlessness"
     - "sincerity or good intentions"
-    - "the end, the kingdom"
     - "the south's own chastity teaching, since we do not speak from Conference XII"
   years: {from: 415, to: 426}
   status: reviewed

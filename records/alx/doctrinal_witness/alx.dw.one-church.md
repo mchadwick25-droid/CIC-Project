@@ -44,7 +44,7 @@ positions:
 - One baptism, one bread, the scriptures and the rule of faith held the whole church together
 tensions:
 - the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure,
-  ruled by Mark - never to the voice's own claims
+  never to the voice's own claims
 use_note:
   means: "This witness says 'catholic' meant the whole church everywhere as against the sects, and that it was held together by one baptism, one bread, the scriptures, the rule of faith and communion across the world."
   not_for:

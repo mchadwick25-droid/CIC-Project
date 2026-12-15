@@ -107,7 +107,6 @@ modern_contrast: >-
 use_note:
   means: "Cassian relays that a cook who left three lentils on the floor was judged a pilferer of sacred property and barred from prayer, because the house's goods are the Lord's."
   not_for:
-    - "the common property of Martin's monastery"
     - "the sanction of suspension from prayer as doctrine"
     - "a Gallic house's practice, when it describes the coenobia of the East"
   years: {from: 415, to: 426}

@@ -75,7 +75,6 @@ use_note:
   not_for:
     - "the schooling of plateau congregations, which never saw Athens"
     - "the Basil and Libanius letters as genuine contact, since on the majority view they are a forgery"
-    - "the inner impatience with dialectic"
     - "Julian's edict itself"
   years: {from: 361, to: 379}
   status: reviewed

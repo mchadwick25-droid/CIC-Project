@@ -1276,6 +1276,6 @@ Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice rea
 
 341 `not_for` lines across 216 records were rewritten, and 341 redirects moved to `prefer_instead`. Reviews: `Build/Ministry/Features/Horizon-Guard/reviews/gallic_guard_R1_review.md` (REVISE, 5 findings), `gallic_guard_R2_review.md` (PASS), `gallic_guard_R3_review.md` (REVISE). R3 found seven bare-topic lines that deny what their own record states. They are listed in that review.
 
-- Open, with Mark: R3 reached the review cap, so the seven deletions wait on his cap ruling (horizon decision page, question 4).
+- Cap ruling, 2026-12-15: Mark ruled "Delete, no 4th review" (System Hub Decision Log, "Cap ruling: guard-text cleanup of gallic and cappadocian"). The seven lines are deleted.
 
-Status: OPEN. Owner: the horizon-guard thread, after the cap ruling.
+Status: CLOSED. Owner: this world's build thread.

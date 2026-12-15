@@ -131,7 +131,6 @@ use_note:
     - "an abbot with jurisdiction and a crozier, or a church officer"
     - "the Fathers as the source of received teaching"
     - "the bishop's office"
-    - "the practice of laying each thought bare"
   years: {from: 397, to: 426}
   status: reviewed
 ---

@@ -29,7 +29,7 @@ names:
   tag: scholarly
 dates:
   born: unknown
-  died: '461 - a decade past this world''s own 451 close; his death is outside the window and nothing
+  died: '461 - nine years past this world''s own 452 close; his death is outside the window and nothing
     after Chalcedon''s immediate aftermath is this world''s to narrate'
   floruit: bishop of Rome 440-461; the Tome to Flavian 449; Chalcedon and the Canon 28 rejection 451-452
 narratable: true

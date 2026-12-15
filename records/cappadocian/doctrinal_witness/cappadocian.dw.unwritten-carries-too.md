@@ -61,7 +61,6 @@ use_note:
   not_for:
     - "scripture and tradition set against each other as rival powers"
     - "a settled answer on whether the argument was inherited conviction or Basil's own forensic invention"
-    - "the catalog of facing east and standing at prayer"
   years: {from: 375, to: 375}
   status: reviewed
 ---

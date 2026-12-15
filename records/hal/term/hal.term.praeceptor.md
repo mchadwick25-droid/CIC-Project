@@ -54,9 +54,4 @@ use_note:
   status: reviewed
 ---
 Imported from the old system's fuller lexicon development document (Doc_06, Tier-2 entry 3,
-"Praeceptor / teacher-disciple formation bond") at Mark's direction, as a draft, not a final version.
-This term had no standalone record in the new system though four other Tier-2/Tier-3 entries from the
-same document (Monasterium duplex, Xenodochium, Peregrinatio, Epitaphium) had already been migrated -
-its absence was not documented anywhere as a deliberate exclusion, unlike Exegesis-as-practiced-authority,
-Bibliotheca, Scriptorium, and Propositum, which remain excluded here pending Mark's judgment call on
-whether that earlier decision should stand.
+"Praeceptor / teacher-disciple formation bond").

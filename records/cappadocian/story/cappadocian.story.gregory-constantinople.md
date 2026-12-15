@@ -91,8 +91,8 @@ earlier, uncorrected assignment of this exact caution to McGuckin as one
 of the very misattributions its own revision fixed. Doc_09's text was
 apparently not updated to match. This record's sources[] cites McLynn's
 own record for the caution-content, per Doc_02's corrected attribution,
-rather than repeating Doc_09's own now-superseded phrase; flagged here and
-in this step's own final report rather than silently harmonized.
+rather than repeating Doc_09's own now-superseded phrase; flagged here rather
+than silently harmonized.
 
 FEC / GRAVITY LINKAGE (parked for B-5; see cappadocian.story.famine-open-
 barns's body note for the full statement of this project precedent):

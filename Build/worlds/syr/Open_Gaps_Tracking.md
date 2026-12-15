@@ -301,3 +301,12 @@ Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice rea
 One claim guard in `syr.term.qyama` changed: "this record must not be used to confirm it" became "we must not confirm it". The guard phrase is kept. Review: `Build/Ministry/Features/Horizon-Guard/reviews/syr_guard_R1_review.md` (PASS).
 
 Status: CLOSED. Owner: this world's build thread.
+
+
+## 55. The scope of the anti-Jewish polemic rests on Demonstrations the Library does not hold, 2026-12-15.
+
+`syr.term.anti-jewish-polemic` says the polemic runs across roughly four Demonstrations of Aphrahat, with further strands in Ephrem, as a sustained thread. Only Demonstration XVII.1 is directly verified from a vendored source. The wider scope rests on Koltun-Fromm's reading of Demonstrations that are not yet vendored in the Library. The record holds that scope at corroborating, not load-bearing, confidence. The note that the material is not yet vendored was removed from the record's `divergence_note` and `senses.evidential`, which now state only the confidence.
+
+To close it, vendor the other Demonstrations Koltun-Fromm reads and the relevant Ephrem passages, check the scope claim against them, and then raise or correct the confidence.
+
+Status: Open. Owner: this world's build thread.

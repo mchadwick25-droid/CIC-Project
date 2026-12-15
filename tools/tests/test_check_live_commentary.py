@@ -1010,10 +1010,10 @@ def _new_pattern_hits_for(text: str, tmp_path: Path, rel: str):
 
 def test_real_fleet_true_positives_still_match_on_main():
     # Confirms the patterns fire against real, currently-unfixed files on
-    # disk (not just synthetic examples): the two records whose "Strand"
-    # labels are not defined anywhere the cleanup could rewrite them from.
-    assert _new_pattern_hits("records/ijc/force/ijc.force.leo-rejects-canon-28.md")
-    assert _new_pattern_hits("records/pahc/world_core/pahc.core.house-church.md")
+    # disk (not just synthetic examples): source records that still carry
+    # internal matrix-cell codes.
+    assert _new_pattern_hits("records/desert/source/desert.source.pachomian-corpus.md")
+    assert _new_pattern_hits("records/ijc/source/ijc.source.ambrose-sermo-contra-auxentium.md")
 
 
 def test_real_editorial_numbered_labels_not_flagged_as_headers():
@@ -1487,12 +1487,12 @@ HAND_LABELS: list[tuple[str, int, str]] = [
     # 2026-10-04 and no longer carries a hit (the intended outcome), so
     # this entry moved to a cappadocian force record whose Doc_08 cell
     # tag is still unremediated.
-    ("records/ijc/force/ijc.force.leo-rejects-canon-28.md", 29, "REWRITE"),
+    ("records/alx/term/alx.term.agape.md", 57, "REWRITE"),
     ("engine/m4/reports/live-table-battery-seat-identity-guard-2026-09-22.json", 4464, "PROTECTED"),
-    ("fixtures/seeded_defects.yaml", 279, "PROTECTED"),
+    ("fixtures/seeded_defects.yaml", 300, "PROTECTED"),
     ("fixtures/seeded_defects.yaml", 162, "PROTECTED"),
-    ("fixtures/seeded_defects.yaml", 287, "PROTECTED"),
-    ("fixtures/seeded_defects.yaml", 249, "PROTECTED"),
+    ("fixtures/seeded_defects.yaml", 308, "PROTECTED"),
+    ("fixtures/seeded_defects.yaml", 270, "PROTECTED"),
     ("fixtures/seeded_defects.yaml", 199, "PROTECTED"),
     ("records/don/source/don.source.npnf104-prolegomena-analysis.md", 27, "PROTECTED"),
     ("records/alx/source/alx.source.origen-comm-matthew.md", 23, "PROTECTED"),

@@ -466,3 +466,7 @@ Status: OPEN for the project lead to schedule.
    - Still open: The id `ijc.limit.earlier-windows` carries the build word "windows"; renaming an id is outside a field sweep.
 
    Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.
+
+55. **The window end moves from 451 to 452, 2026-12-15.** Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page"), ijc's years now close at 452, so that Leo's Ep. 104 of May 452 lies inside them. The registry, the core's `time_window.end` and its caution, and `ijc.figure.leo`'s `died` note are changed. The package is rebuilt (System Hub Decision Log, "Change order: ijc's window end moves from 451 to 452").
+   - Still open: the public page `cic-website/traditions/imperial-juridical-christianity.html` still reads "a decade past this world's own 451 close" in Leo's dates. The site's owner updates it from the figure record.
+   Status: OPEN for the site line. Owner: the public-site thread.

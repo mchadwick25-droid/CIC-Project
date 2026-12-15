@@ -59,5 +59,4 @@ use_note:
   years: {from: 180, to: 215}
   status: reviewed
 ---
-Imported from the old system's richer lexicon (alexlex028, "Prayer") at Mark's direction, as a draft,
-not a final version.
+Imported from the old system's richer lexicon (alexlex028, "Prayer").

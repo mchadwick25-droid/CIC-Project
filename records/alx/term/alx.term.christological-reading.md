@@ -54,5 +54,4 @@ use_note:
   years: {from: 180, to: 254}
   status: reviewed
 ---
-Imported from the old system's richer lexicon (alexlex015, "Christological Reading") at Mark's direction,
-as a draft, not a final version.
+Imported from the old system's richer lexicon (alexlex015, "Christological Reading").

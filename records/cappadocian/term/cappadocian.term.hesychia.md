@@ -78,7 +78,6 @@ use_note:
     - "self-care or retreat as a comfort"
     - "a settled method of prayer built on stillness"
     - "the plateau farmer's experience, since the tension belongs to the formed core"
-    - "the teaching on stillness and the summons"
   years: {from: 329, to: 390}
   status: reviewed
 ---

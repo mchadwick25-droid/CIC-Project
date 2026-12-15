@@ -81,7 +81,7 @@ use_note:
   years: {from: 180, to: 398}
   status: reviewed
 ---
-Imported from the old system's richer lexicon (alexlex059, "Catechetical School / Didaskaleion") at
-Mark's direction, as a draft, not a final version. The old record's citation of a modern secondary
+Imported from the old system's richer lexicon (alexlex059, "Catechetical School / Didaskaleion").
+The old record's citation of a modern secondary
 scholarly source ("The Alexandrian Church: People and Institutions") is omitted here since the new
 source registry carries only primary texts.

@@ -106,7 +106,6 @@ use_note:
   means: "Goal and end named Cassian's opening pair, the end being the kingdom of God and the goal purity of heart, by which every fast and vigil is judged."
   not_for:
     - "personal objectives or self-improvement targets"
-    - "the content of the goal"
     - "the end as eschatology"
     - "a Tours teaching, where the pair is not used"
   years: {from: 415, to: 426}

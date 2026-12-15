@@ -54,7 +54,7 @@ grief, the shaping into On the Soul and Resurrection, and the
 hers-or-his mediation ("in words he gives her, so far as any of them
 can be called hers rather than his") are
 cappadocian.story.macrina-deathbed. The mediation is told IN the
-telling per Critic Finding 6 as those records carry it - never a reason
+telling as those records carry it - never a reason
 to omit her, never smoothed into direct access. The
 brothers-two-bishops link is cappadocian.story.forty-sebaste's own
 family naming (Gregory, Basil, and Macrina born of one household).

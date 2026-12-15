@@ -43,7 +43,7 @@ The new record supports what `force.contest-over-antiquity` now says. In lines 2
 | 3 | force.contest-over-antiquity.sources[celestine].locus; source.celestine-letter-to-the-gallic-bishops.discovery_channel | minor | The cited range (21219-21240) ends at "sunt apud nos prosecuti". The blame laid on the bishops (21253), "desinat ... incessere novitas vetustatem" (21269) and "Recurrerunt ... conquerentes" (21274-21276) are all outside it, and the force rests on them. | Change "lines 21219-21240" to `lines 21219-21277` in both, and add to the locus: `; the blame laid on the bishops; 'let novelty cease to assail antiquity'; their running back to the apostolic see` |
 | 4 | force.africa-and-rome-pressure, force.power-displayed-disowned, force.renunciation-that-stays, force.named-exemplar, force.transmission (descriptions) | minor | R1 finding 15 was not finished. Five project-sense uses of "world" remain. "What the world could not conceive" stands next to the monks' own word for the saeculum, which is the very collision R1 named. | `What we held was Cassian's view.` / `This tension runs through both our houses.` / `What we could not conceive was the monk who was his own master.` / `It gives both literatures their form. That was also the form in which we were handed on: a Life, a reported conference, an aid to memory.` / `The brethren did not think of themselves as makers of what they handed on.` |
 
-Every replacement scores FK 10 or under and FRE 60 or over with `engine/m7/turn_readability.score_turn`. The lines too short to score are single clauses.
+Every replacement scores FK 10 or under and FRE 60 or over with `score_turn` in `engine/m7/turn_readability.py`. The lines too short to score are single clauses.
 
 ## Sampled beyond the round 2 edits
 

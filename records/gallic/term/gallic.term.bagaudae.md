@@ -141,9 +141,9 @@ finding from this world's own Doc_05 (Ecological Reconstruction) §10A Proportio
 reconstructable without inferring from silence." This term does not contradict that finding (the
 material remains single-voice and thin relative to the historical scale of the collapse, disclosed
 in divergence_note rather than smoothed) - it gives the one real, sourced piece of that thinness a
-retrievable shape, following the project lead's own instruction to expand this world's use of
-Salvian specifically because he is "the one Native voice... addressed outward to the lapsed
-layperson rather than inward to the monk" (per this session's own prior turn).
+retrievable shape, and it expands this world's use of
+Salvian specifically because he is the one Native voice addressed outward to the lapsed
+layperson rather than inward to the monk.
 
 Licensing check: gallic.source.salvian-on-the-government-of-god restricts Salvian from the
 grace/free-will controversy only. This term draws on Book V's own social material, unrelated to that

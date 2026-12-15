@@ -91,8 +91,8 @@ use_note:
   years: {from: 372, to: 379}
   status: reviewed
 ---
-Derived from Doc_09 entry #4 (Tier 1, one-sided). Critic Finding 7 is
-carried forward as Doc_09 itself requires: the power-politics reading (a
+Derived from Doc_09 entry #4 (Tier 1, one-sided). As Doc_09 requires,
+the power-politics reading (a
 jurisdictional move in a provincial fight) is stated plainly alongside the
 friendship's wound, not softened into mere pathos or reduced to a single
 cause.

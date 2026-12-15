@@ -79,7 +79,6 @@ use_note:
     - "a claim that Macrina's own words survive, when they reach us only inside her brother's writing"
     - "a claim that any woman of this world left a line in her own hand"
     - "the dispute over how fairly Eunomius is represented"
-    - "the dispute over whether the three teachers agreed"
   years: {from: 325, to: 394}
   status: reviewed
 ---

@@ -54,7 +54,6 @@ use_note:
   - the whole circle's shared vocabulary, when it is mainly Gregory of Nyssa's development
   - distance or absence of God
   - the endless growth itself
-  - the incomprehensibility of God's being
   years:
     from: 372
     to: 394

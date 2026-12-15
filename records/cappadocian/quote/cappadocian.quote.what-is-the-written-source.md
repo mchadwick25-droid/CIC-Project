@@ -62,7 +62,6 @@ modern_rendering: >-
 use_note:
   means: "Basil, in On the Holy Spirit, challenges critics who demand written authority for his doxology to produce written authority for the baptismal confession itself."
   not_for:
-    - "the baptize-believe-glorify sequence argument"
     - "a claim that this world set tradition against scripture as rival authorities"
     - "unwritten tradition as license to defend whatever a bishop preferred"
   years: {from: 375, to: 375}

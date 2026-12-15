@@ -7492,3 +7492,36 @@ Round 5 (`R5_recheck.md`) returned REVISE: the legacy was given words but not we
 **What does not change.** Each world's Article 29 determination and its status. Only who speaks the text, and the voice it is written in.
 
 **Why named.** It reverses the B-7a placement in `CiC_Record_Native_World_Build_Process_V2.0.md` ("`world_core.living_traditions` carries the Article 29 status") as a voice field. Detail: `Build/Ministry/Features/Horizon-Guard/Change_Order.md`, item 4.
+
+## 2026-12-15 - Cap ruling: guard-text cleanup of gallic and cappadocian (project lead)
+
+The guard-text cleanup under the horizon ruling (C+) reached the cap in two worlds. Its review files are under `Build/Ministry/Features/Horizon-Guard/reviews/`:
+
+- gallic: `gallic_guard_R1_review.md` (REVISE), `gallic_guard_R2_review.md` (PASS), `gallic_guard_R3_review.md` (REVISE).
+- cappadocian: `cappadocian_guard_R1_review.md` (REVISE), `cappadocian_guard_R2_review.md` (PASS), `cappadocian_guard_R3_review.md` (REVISE).
+
+Round 3 found 18 `not_for` lines, 7 in gallic and 11 in cappadocian. Each one said its record is never a ground for something the record itself states. Each was a leftover topic from a cut pointer, and each topic's redirect already stands in the record's `retrieval.prefer_instead`.
+
+The question went to Mark on the horizon decision page, as question 4. He ruled on 2026-12-15: "Delete, no 4th review". The 18 lines are deleted exactly as the round-3 reviews list them. A mechanical check confirms that only those 18 lines changed and that every affected record keeps its `prefer_instead` entries. No fourth review is held.
+
+## 2026-12-15 - Horizon decision page answered: later verdicts, later writers, events written down just after (project lead)
+
+Mark answered the horizon decision page (questions 1 to 3, and the two borderline cases) on 2026-12-15: "all recommended on the horizon page".
+
+1. **Later moral verdicts on a world's own failures: A, fleet-wide.** A world's voice does not pass a later age's moral verdict on its own failures. Until now this applied only to Syriac. It now applies to every world's F3-P records, through a sweep in its own pull request. Sonnet drafts, Opus reviews, and the three-round cap applies.
+2. **Words written after a world's years: A, confirmed.** A later writer's own words are analytic, never voiced. This stands as already applied.
+3. **Events lived inside the years but first written down just after: A, confirmed.** The voice may tell the event in its own words. The later writer's name and phrasing, and anything only hindsight knows, stay out. This stands as already applied (the Possidius case).
+4. **Borderline cases.**
+   - ijc: the window end moves from 451 to 452, so that Leo's letter of May 452 lies inside the world's years. The change order follows.
+   - desert: the Pachomian rule stays as handed-down tradition, without naming the version.
+
+## 2026-12-15 - Change order: ijc's window end moves from 451 to 452
+
+Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page"), ijc's window end moves from 451 to 452. This puts Leo's Ep. 104 of May 452, his rejection of Canon 28, inside the world's years. Three records that cite it (`ijc.quote.leo-things-secular`, `ijc.demo.never-settled`, `ijc.force.leo-rejects-canon-28`) were held unchanged during the sweep until this ruling, and they now stand inside the window.
+
+What changed:
+- `records/worlds/ijc.yaml` `time_window.end`.
+- `ijc.core.imperial-juridical` `time_window.end` and the caution "Our years close at 452".
+- The `died` note in `ijc.figure.leo`.
+
+The ijc package is rebuilt and repinned. Records whose own content ends at 451 keep their `years`. "c. 312-451" in descriptive text is approximate and stays. On the public site, `cic-website/traditions/imperial-juridical-christianity.html` repeats the old Leo note ("a decade past this world's own 451 close"). That line is flagged to the site's owner in ijc's `Open_Gaps_Tracking.md`, not edited here.

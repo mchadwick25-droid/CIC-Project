@@ -241,3 +241,7 @@ Not applied: none.
 - dw.holy-spirit-honored: "Basil's letter" became "the opening of On the Holy Spirit".
 - quote.basil-against-eunomius-ant, term.anastasis, term.martys-martyrion, term.phthonos, term.pleonexia: "we do not hold" became "we have not checked" wording.
 - Pointer count corrected from 127 to 128.
+
+### Round 3 and the cap ruling
+
+Round 3 (`reviews/cappadocian_guard_R3_review.md`) found 11 `not_for` lines that said their own record is never a ground for something the record states. Mark ruled on 2026-12-15: "Delete, no 4th review". The 11 lines are deleted as listed. Only those lines changed, and each affected record keeps its `prefer_instead` entries.

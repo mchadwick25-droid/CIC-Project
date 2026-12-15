@@ -17,8 +17,8 @@ confidence:
     world_core level (caution 4) and by a directly verified primary-source quote (Aphrahat, Demonstration
     XVII.1). The fuller scope claim - that it runs across roughly four Demonstrations, with further
     strands in Ephrem, as a sustained thread rather than an isolated remark - rests on Koltun-Fromm's
-    reading of Demonstrations not yet vendored in this corpus, and is held at corroborating rather than
-    load-bearing confidence for that reason.
+    reading of the Demonstrations, and is held at corroborating rather than
+    load-bearing confidence.
 sources:
 - source_id: syr.source.aphrahat-select-demonstrations
   locus: XVII.1
@@ -51,7 +51,7 @@ senses:
   evidential: One line of it is directly attested and verified - Aphrahat's Demonstration XVII opens
     "a reply against the Jews, who blaspheme the people gathered from among the Gentiles." The fuller
     shape of the argument - that it spans roughly four Demonstrations, with further strands in Ephrem's
-    own corpus - is scholarship's reading of material this corpus has not yet vendored in full, held at
+    own corpus - is scholarship's reading of the wider material, held at
     a lower confidence than the directly attested line.
   personal: The Representative owns this as a real fault in the record left behind, not a case still
     worth arguing - named honestly, without inventing a voice on the other side that was never actually

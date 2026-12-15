@@ -93,7 +93,6 @@ use_note:
   means: "Angels meant, at Tours, Martin's frequent visitors and messengers, and at Marseilles chiefly the devil's counterfeit angel of light."
   not_for:
     - "one angel piety shared symmetrically by both houses"
-    - "the devil's counterfeit angel"
     - "the angel who fixed the twelve psalms"
     - "angelology as doctrine, which our books do not hold"
   years: {from: 397, to: 426}

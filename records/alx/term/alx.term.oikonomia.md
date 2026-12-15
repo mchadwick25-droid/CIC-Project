@@ -60,6 +60,6 @@ use_note:
   years: {from: 180, to: 373}
   status: reviewed
 ---
-Imported from the old system's richer lexicon (alexlex041, "Oikonomia") at Mark's direction, as a draft,
-not a final version. The old record's citation of Irenaeus of Lyon is omitted here since no corresponding
+Imported from the old system's richer lexicon (alexlex041, "Oikonomia").
+The old record's citation of Irenaeus of Lyon is omitted here since no corresponding
 source record exists yet in the new registry.

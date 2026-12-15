@@ -44,5 +44,5 @@ Doc_09 actually delivered, and this record does not paper over it: no
 story is invented for him here (Doc_09 itself supplies no tellable
 episode, and the only narrative source available would be Sozomen, an
 out-of-window external historian, not this world's own voice), but the
-gap itself is named, both here and in this step's own final report,
+gap itself is named here,
 rather than treated as though Doc_09's silence settled the question.

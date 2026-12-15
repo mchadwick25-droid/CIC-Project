@@ -72,7 +72,6 @@ use_note:
     - "a developed doctrine of divine energies"
     - "concepts as human inventions with no tie to God"
     - "Basil's three-book Against Eunomius as a checked text"
-    - "the claim that God's being exceeds every mind"
   years: {from: 335, to: 394}
   status: reviewed
 ---
