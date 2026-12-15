@@ -342,3 +342,13 @@ Fields graded by `engine/m10/regate.py` after the horizon sweep, rewritten to FK
 ### Round 1 revisions
 
 - `gallic.contested.who-holds-antiquity` claim: the Celestine quotation restored verbatim as "let novelty cease to assail antiquity", followed by "Those words of his made plain which side was antiquity's" (finding 1).
+
+## Moral-verdict sweep
+
+2026-12-15. One field changed.
+
+| Record | Field | Before | After |
+|---|---|---|---|
+| demo.power-against-dissent | exchange (representative, closing lines) | "We do not defend it, and the man at the center of it never called it right." | "The man at the center of it never called it right." |
+
+Read and left unchanged: quote.gallus-on-the-forced-communion-and-the-angel, quote.gallus-on-the-tribunes-for-the-spains, quote.sulpitius-on-the-secular-judge-in-an-ecclesiastical-cause, story.trier-and-the-ithacian-communion, term.communion, term.council-synod, term.heretic-heresy, term.monk-bishop, voice.craft.

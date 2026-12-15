@@ -199,3 +199,7 @@ Every field the regate graded was rewritten in shorter sentences and plainer wor
 ### Round 1 revisions
 
 - `rzg.gravity.sovereignty-of-god-predestination-election` description: "It is present in seed form" now reads "This teaching is present in seed form" (finding 1).
+
+## Moral-verdict sweep
+
+No field changed. Read and left unchanged: rzg.contested.anabaptist-schism-legitimacy, rzg.witness.defending-the-anabaptist-suppression, rzg.force.anabaptist-schism.

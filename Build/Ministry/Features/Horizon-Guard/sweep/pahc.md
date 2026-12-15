@@ -204,3 +204,11 @@ Every field the regate grades was rewritten in shorter sentences and plainer wor
 ### Round 1 revisions
 
 - `pahc.core.house-church` formation_logic: last sentence replaced with "To argue over the open questions, to hold them, and to act them out again and again was itself the shape of belonging." (note 1).
+
+## Moral-verdict sweep
+
+| record id | field | old | new |
+|---|---|---|---|
+| pahc.witness.our-own-failures | text | "We will not claim a clean record. Here is the clearest case of real conflict we have." | "You ask about our failures. Here is the clearest case of real conflict we have." |
+
+Read and left unchanged: pahc.story.first-clement-corinthian-dispute.

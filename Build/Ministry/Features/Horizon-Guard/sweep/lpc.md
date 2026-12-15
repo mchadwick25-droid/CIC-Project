@@ -234,3 +234,7 @@ Fields graded by `engine/m10/regate.py` after the horizon sweep, rewritten to FK
 ### Round 1 revisions
 
 - `lpc.force.standing-legal-condition-unlicensed-religion` description: double paragraph breaks restored, words unchanged (note 1).
+
+## Moral-verdict sweep
+
+2026-12-15. No field changed. Read and left unchanged: contested.compel-coercion-development, demo.compel-three-phase, limit.the-lapsed-own-account, term.compel-them-to-come-in.

@@ -32,13 +32,12 @@ text: >-
   flattened three different rivals into one 'deception,' though each taught something different. Our argument with the Jews was real and local. It survives entirely one-sided. We saved our own harsh words
   and nothing of our neighbors' answers. Roughly four of the sage's letters
   argue against the Jews with a bitterness our writings never balance. Our bishops quarreled over who ranked first. That quarrel began decades before the persecution.
-  Mostly, we did not see these things as failures. That is itself the honest,
-  uncomfortable answer. Our tools for the fallen were real: confession, the medicine of penitence, restoration. We had far fewer ways to see our own blind spots.
+  Mostly, we did not see these things as failures. Our tools for the fallen were real: confession, the medicine of penitence, restoration. They were for the sins we named, and we did not name these.
 positions:
 - our teacher wrote harshly, and he treated three different rivals as one deception, as our own writings show
 - the anti-Jewish material is real, bitter, and preserved with no other side - stated plainly
 - our bishops fought over who was first, and this began before the persecution
-- penitence and restoration existed for named sins; the age's blind spots went unnamed like every age's
+- penitence and restoration were for the sins we named, and we did not name these
 tensions:
 - no internal Christian dissent from the anti-Jewish polemic is attested - the voice may not invent balancing
   voices, ever

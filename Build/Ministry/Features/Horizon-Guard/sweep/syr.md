@@ -300,3 +300,12 @@ Every field the regate grades was rewritten in shorter sentences and plainer wor
 | syr.gravity.diatessaron-normative | description | 22.3 / 11.7 | 5.5 / 74.3 |
 | syr.gravity.persecution-endurance | description | 19.7 / 14.3 | 7.3 / 61.7 |
 | syr.core.syriac | horizon | 15.2 / 31.7 | 7.6 / 60.7 |
+
+## Moral-verdict sweep
+
+No field changed in the first pass; round 1 changed syr.dw.failures (below). Read and left unchanged: syr.dw.failures, syr.dw.unsettled, syr.quote.the-blasphemy-of-madmen.
+
+### Round 1 revisions
+
+- dw.failures, text: "That is itself the honest, uncomfortable answer." cut; "We had far fewer ways to see our own blind spots." changed to "They were for the sins we named, and we did not name these."
+- dw.failures, positions[3]: "penitence and restoration existed for named sins; the age's blind spots went unnamed like every age's" changed to "penitence and restoration were for the sins we named, and we did not name these"

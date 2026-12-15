@@ -211,3 +211,14 @@ Every field the regate grades was rewritten in shorter sentences and plainer wor
 ### Round 1 revisions
 
 - `hal.core.hieronymian` horizon: replaced with the reviewer's text, which restores "network" and "the charities Fabiola founded" and folds the repeated "It includes" sentences (minor finding 1).
+
+## Moral-verdict sweep
+
+| record id | field | old | new |
+|---|---|---|---|
+| hal.dw.church-failure | text | "Our failures are not hidden in our writings." | "You ask about our failures. Here is what our own writings show." |
+| hal.dw.church-failure | text | "Asked to defend all this, we cannot." | cut; "We can only report that the wounds..." now follows directly |
+| hal.dw.church-failure | text | "If you want a church that never failed, you will not find it here." | cut |
+| hal.dw.church-failure | use_note.means | "openly name church failures, including clergy corruption" | "openly name clergy corruption" |
+
+Read and left unchanged: hal.quote.those-of-my-own-order.

@@ -2825,3 +2825,9 @@ Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice rea
 - Still open: "The passages we give name no year for the letter on certificates; they say only that summer had begun." states a gap without saying what the speaker must not do. Adding a limit would be new content, for a later pass.
 
 Status: CLOSED for the cleanup itself. The item above stays OPEN. Owner: this world's build thread.
+
+## OG-169. The moral-verdict sweep of this world's failure answers, 2026-12-15.
+
+Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. No field needed changing; the records already keep the facts and the rebukes made at the time. Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/lpc.md`.
+
+Status: CLOSED. Owner: this world's build thread.

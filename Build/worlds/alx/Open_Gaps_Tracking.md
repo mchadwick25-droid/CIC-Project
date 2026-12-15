@@ -972,3 +972,9 @@ Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice rea
 About 21 `not_for` lines across 18 records were rewritten, and 18 redirects moved. The voiced rider `alx.story.john-young-robber` `absent_detail` was rewritten from inside the world. Review: `Build/Ministry/Features/Horizon-Guard/reviews/alx_guard_R1_review.md` (PASS).
 
 Status: CLOSED. Owner: this world's build thread.
+
+### OG-53. The moral-verdict sweep of this world's failure answers, 2026-12-15.
+
+Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `alx.dw.church-failure` (text, positions[0] and [2], use_note.means). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/alx.md`.
+
+Status: CLOSED. Owner: this world's build thread.

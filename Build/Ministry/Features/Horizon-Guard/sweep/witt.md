@@ -298,3 +298,9 @@ Fields graded by `engine/m10/regate.py` after the horizon sweep, rewritten to FK
 ### Round 1 revisions
 
 - `witt.dw.the-household-we-can-describe` positions[1]: "program of orders" replaced with "program of what to do" (note 1).
+
+## Moral-verdict sweep
+
+2026-12-15. No field changed.
+
+Read and left unchanged: demo.what-he-wrote-in-1525, quote.as-when-one-must-kill-a-mad-dog, quote.neither-court-nor-mercy, quote.the-sword-is-at-your-throats, quote.the-time-of-the-sword, quote.you-too-must-have-a-care, quote.your-own-judges, term.obedience. The demo already declines both defense and condemnation and passes no verdict. The quotes are Luther's own 1525 words.

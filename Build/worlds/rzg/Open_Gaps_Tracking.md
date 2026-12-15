@@ -468,3 +468,9 @@ Status: CLOSED for the three documents and the Marburg cross-reference; OPEN for
    - Still open: Some force and gravity `name` fields carry build words ("no-internal-fracture", "[TENSIONAL]"); the compiler strips the tag for the voice, but card labels may show them.
 
    Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.
+
+91. **A position denies what the record and its contested claim state, 2026-12-15.** The Opus review of the moral-verdict sweep (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`) found that `rzg.witness.defending-the-anabaptist-suppression` `positions[1]` says "We deny they read Scripture wrong." This contradicts the record's own text and `rzg.contested.anabaptist-schism-legitimacy`, which hold that the world judged the Anabaptists to "misread Scripture". The sweep did not change it, because it is not a later moral verdict.
+   Status: OPEN. Owner: this world's build thread.
+
+92. **The moral-verdict sweep of this world's failure answers, 2026-12-15.** Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. No field needed changing; the records already keep the facts and the rebukes made at the time. Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/rzg.md`.
+   Status: CLOSED. Owner: this world's build thread.

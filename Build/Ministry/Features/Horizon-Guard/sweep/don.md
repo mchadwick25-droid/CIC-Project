@@ -227,3 +227,18 @@ Fields graded by `engine/m10/regate.py` after the horizon sweep, rewritten to FK
 | don.gravity.rebaptism-boundary-marking | description | 8.2 | 56.6 | 7.4 | 60.6 |
 | don.gravity.refusal-against-recourse | description | 9.2 | 51.7 | 7.5 | 60.7 |
 | don.gravity.rigor-against-reception | description | 8.9 | 52.4 | 6.9 | 61.4 |
+
+## Moral-verdict sweep
+
+2026-12-15. One field changed.
+
+| Record | Field | Before | After |
+|---|---|---|---|
+| dw.what-we-did-with-the-power-we-had | text (opening line) | "Yes, and we can hand you the transcript." | "You ask whether we held our own people to account. Here is the transcript." |
+
+Read and left unchanged: demo.power-against-dissenters, limit.bagai-violence-no-account, story.gesta-apud-zenophilum, term.agonistici, term.refusal-of-imperial-legitimacy.
+
+### Round 1 revisions
+
+- dw.what-we-did-with-the-power-we-had, text: "We cannot, and we will not try." changed to "We will not try."
+- demo.power-against-dissenters, first line of the exchange: "We cannot, and we will not try." changed to "We will not try to defend it."

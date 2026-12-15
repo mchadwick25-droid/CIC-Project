@@ -46,8 +46,7 @@ text: >-
   creed on us finally backed our own instead. The law it wrote named our own
   bishops as the touchstones for who counted as in communion with the wider
   church. So Christians who held a different confession, not only pagans,
-  now found the state's weight leaning against them. That was not simple
-  justice. Our side now held the kind of power once used against us. We have
+  now found the state's weight leaning against them. Our side now held the kind of power once used against us. We have
   little word of what our leaders did with it in the years right after.
 positions:
 - once establishment came under a friendly emperor, it used state power to enforce communion on our terms.

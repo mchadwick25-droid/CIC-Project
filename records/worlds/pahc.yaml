@@ -21,8 +21,8 @@ state: admitted
 census_id: "post-apostolic-house-church"
 public_open: true
 package:
-  manifest_hash: "sha256:a7da3fd37201c4043a33e0f0889b4a2ec0c70104c57176f27741da02254fd637"
-  location: "packages/pahc/2026-12-15T17-30-12Z"
+  manifest_hash: "sha256:705cb2d7b3245ee1ef0defd15405a2a304aa9b06b4f35b79f18ca504e3874716"
+  location: "packages/pahc/2026-12-15T18-52-27Z"
 thinness_statement: "Richest in letters, church order, and worship practice; thinner on women's own words, enslaved members, the non-literate majority, and any material remains."
 living_tradition_flag: true
 story_placement: false

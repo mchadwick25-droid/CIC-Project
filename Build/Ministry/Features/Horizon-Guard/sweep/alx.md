@@ -96,3 +96,19 @@ Fields graded by `engine/m10/regate.py` after the horizon sweep, rewritten to FK
 ### Round 1 revisions
 
 - `alx.core.alexandria` horizon: replaced with the reviewer's full text, restoring "catechetical teaching" with its gloss, "catechumenate", "read Scripture by allegory" and "up to and including Athanasius" (finding 1).
+
+## Moral-verdict sweep
+
+| record id | field | old | new |
+|---|---|---|---|
+| alx.dw.church-failure | text | "Our churches had failures, and our record leaves the wounds visible." | "You ask about our failures. Here is what our own record shows, and it leaves the wounds visible." |
+| alx.dw.church-failure | text | "At our worst, we did what churches with power do. That, too, is in our record." | cut; the post-Nicaea force is already told earlier in the text |
+| alx.dw.church-failure | positions[0] | "The community's own writings record its failures." | "The community's own writings record these conflicts." |
+| alx.dw.church-failure | use_note.means | "keeps its failures visible" | "keeps the wounds visible" |
+
+Read and left unchanged: alx.quote.demetrius-accused-him-bitterly, alx.term.lapsi.
+
+### Round 1 revisions
+
+- dw.church-failure, text: "and some of what was done with that power our own sources report without pride." changed to "and our own sources tell it as the church's own act."
+- dw.church-failure, positions[2]: "The church owns the force it used after Nicaea as its own act. It does not blame the empire." changed to "The force used after Nicaea was the church's own act, not the empire's alone."

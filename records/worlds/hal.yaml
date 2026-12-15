@@ -20,8 +20,8 @@ state: admitted
 census_id: "hieronymian-ascetic-literary"
 public_open: true
 package:
-  manifest_hash: "sha256:b9fee348326c873560dae2abe2a1c88f93c1cd05ba872f44a604c1a973f60e06"
-  location: "packages/hal/2026-12-15T17-31-11Z"
+  manifest_hash: "sha256:5bb0afe967160a3e3859b6813eabc8b4943f0b4baaab4ebee368d83fd5d97fb8"
+  location: "packages/hal/2026-12-15T18-52-16Z"
 thinness_statement: "Richest in Jerome's own letters, translation prefaces, and the remembered lives of the Roman women who sustained the work; thinner on the women's own words (none survive), ordinary monastery residents, and daily-life detail beyond one letter."
 living_tradition_flag: false
 story_placement: false
