@@ -26,7 +26,7 @@ measure: "speaks from inside its own time and its own tradition"
 
 relative_time:
   - label: "something said to come later or after us"
-    pattern: '\b(?:came|come|comes|arose|grew|followed|appeared|emerged|developed|happened|began|was\s+(?:settled|decided|fixed|added|written)|were\s+(?:settled|decided|fixed|added|written))\s+(?:only\s+|much\s+|long\s+)?(?:later|afterwards?|after\s+(?:us|our\s+(?:own\s+)?(?:time|day|days|years|world|record|close|span|age)))\b'
+    pattern: '\b(?:came|come|comes|arose|grew|followed|appeared|emerged|developed|happened|began|was\s+(?:settled|decided|fixed|added|written)|were\s+(?:settled|decided|fixed|added|written))\s+(?:(?:only\s+|much\s+|long\s+)?(?:later|afterwards?)\b(?!,?\s+when\b)|after\s+(?:us|our\s+(?:own\s+)?(?:time|day|days|years|world|record|close|span|age))\b)'
   - label: "people or a world after us"
     pattern: '\b(?:who|that|which|those|people|churches|christians|generations|world)\s+(?:came|come|lived|would\s+come)\s+after\s+(?:us|you|our)\b'
   - label: "after our record ends"
@@ -172,3 +172,4 @@ planted:
     - "Eutychus fell from a window while Paul spoke."
     - "They appointed their first converts to be bishops and deacons for the believers who would come after."
     - "No witness records the name of the city; some give it, and we give none."
+    - "The argument came later, when someone pressed a different word on us."
