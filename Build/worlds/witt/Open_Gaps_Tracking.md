@@ -2924,3 +2924,9 @@ Status: OPEN. Owner: the project lead, through the coach thread.
   - Legacy (`orientation.legacy`): the 1543 treatise is not named for what it is. `witt.limit.1543-treatise-not-held` names it; the tree's text reads "His 1543 treatise against the Jews is real and part of this history…".
   - `witt.story.household-and-kate-on-prayer` and `witt.dw.cold-and-careless-among-us` read the "we" of "while we are ice cold" differently. Table Talk sets it against "Popedom" (lines 3149-3151); the tree's text reads "his own side". The two records should agree.
 - **Owner.** This world's record owner (the fix goes in `records/witt/` and the world rebuild). Open.
+
+## OG-99. The horizon sweep of this world's voiced records, 2026-12-14.
+
+Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/witt.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/witt_R*.md`. The M1 horizon gate finds nothing in this world.
+
+Status: CLOSED for the sweep itself. Owner: horizon guard build session.

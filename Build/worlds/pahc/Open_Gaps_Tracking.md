@@ -993,3 +993,11 @@ Traced at the project manager's request after Mark's ruling that "we are not tes
 The root-cause entry says the Representative's prompt tells the voice its life "gave rise, in time, to every church that would come after you". Checked by rebuilding the compiled prompts offline: the line is in neither pahc's live package (`packages/pahc/2026-11-18T23-05-02Z`, rebuilt from the `live` branch) nor main's package (`packages/pahc/2026-12-07T22-00-14Z`), and in no pahc record at either package's records commit. It exists only in the legacy file `Build/worlds/pahc/CiC_W1_Representative_Permanent_Prompt_Chloe.txt`, which the engine does not load (`engine.m10.deployed.assert_compiled_target` refuses legacy prompt files). The file is left as it is; whether it moves to `Archive/` is a separate decision. The rest of the root-cause entry stands.
 
 Status: CLOSED. Owner: horizon guard build session.
+
+### OG-56. The horizon sweep of this world's voiced records, 2026-12-14.
+
+Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/pahc.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/pahc_R*.md`. The M1 horizon gate finds nothing in this world. This closes "The voice speaks of what came after its world" and its root-cause entry (2026-12-14).
+
+- Still open: Force and gravity descriptions keep the build's analytic register (labels, evidence-weight talk); only the clauses that breached were cut.
+
+Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.

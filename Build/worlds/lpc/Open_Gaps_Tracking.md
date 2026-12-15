@@ -2796,3 +2796,9 @@ Mark accepted Stage 4 as the shadow proof on lpc (Decision-Log 49). These two it
 - **Done.** Each locus now cites the full passage, first word to last: ANF 5 lines 32371-32375, 56871-56884 and 43724-43730, and Weiskotten's Possidius lines 1808-1817. No quote text changed. Each record's body note now gives the same lines. Process notes were removed from those notes. The `m1:quote-locus/lpc` waiver is removed; the gate reports 0 for lpc.
 - **Review.** An independent Opus review checked each text at its span by two methods and tested that each span is tight. It found the shepherd span one line too long, which is now corrected, and a body-note slip in `clamour-and-tears`, also corrected. A targeted second Opus read rechecked the fixes.
 - **Owner.** Library record-defects thread. Closed.
+
+## OG-166. The horizon sweep of this world's voiced records, 2026-12-14.
+
+Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/lpc.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/lpc_R*.md`. The M1 horizon gate finds nothing in this world. Three quotes in Possidius's and Prosper's words are now `voice: analytic`. The psalms-on-the-wall story stays voiced, told in our own words, under the coordinator ruling that an event we lived may be told though first written down just after our close.
+
+Status: CLOSED for the sweep itself. Owner: horizon guard build session.

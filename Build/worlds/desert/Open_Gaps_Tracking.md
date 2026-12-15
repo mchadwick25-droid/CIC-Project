@@ -1091,3 +1091,12 @@ Status: OPEN. Owner: this world's thread.
 The review of the tree's narrator rewrites (`Build/Ministry/Features/Church-Family-Tree/World-Narration/desert-monasticism/story.review.md`, confirmed in `Recheck_Round2.md`) found that this world's own Story (`orientation.story`) sets the end of persecution beside "Now the fight was…" against demons, so the listener hears that the desert struggle took martyrdom's place, as the tradition's own claim. `desert.force.martyrdom-unavailable` rates that equivalence Inferential-Thin: Athanasius links the struggle to martyrdom once, for Antony alone, and the wider link is the record's inference. Church in Conversation narrates it as it stands. The tree's text keeps the attested combat language and drops the implied succession (wording in `story.review.md`).
 
 Status: OPEN. Owner: this world's record owner (the fix goes in the world's orientation story and the rebuild).
+
+### OG-52. The horizon sweep of this world's voiced records, 2026-12-14.
+
+Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/desert.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/desert_R*.md`. The M1 horizon gate finds nothing in this world. Two quotes in later words (a 7th-century Syriac compiler; a late Ethiopic homily) are now `voice: analytic`. The Pachomian rule stays voiced as "the rule handed down under Pachomius's name", pending Mark's ruling.
+
+- Still open: `desert.story.kellia-day` source text voices multi-room cells known only from the Kellia excavations; `story.text` is source wording and the sweep may not edit it.
+- Still open: `desert.quote.no-one-seize-the-hand` has no `use_note` (before the sweep); `Build/Ministry/Features/Horizon-Guard/reviews/desert_R3_recheck.md` gives text, but its `years` value was copied from a sibling and needs confirming.
+
+Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.

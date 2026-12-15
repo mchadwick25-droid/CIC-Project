@@ -455,3 +455,10 @@ Status: CLOSED for the three documents and the Marburg cross-reference; OPEN for
 88. **Hegenwald's hearsay dropped from the narrated disputation story, 2026-11-20.** The review of the tree's narrator rewrites (`Build/Ministry/Features/Church-Family-Tree/World-Narration/the-reformed-cities-zurich-and-geneva/docstory-rzg.story.first-zurich-disputation.review.md`, confirmed in `Recheck_Round2.md`) found that the `rzg.story.first-zurich-disputation` telling says "Enemies of the new preaching mocked the gathering." Hegenwald reports it as hearsay: "certain enemies of the Gospel truth (as I hear) ridiculed the matter" (`cic/texts/zwingli_selected-works_jackson1901.txt` line 1617). Church in Conversation narrates it without the marker. The tree's text reads "Enemies of the new preaching, Hegenwald heard, mocked the gathering."
 
    Status: OPEN. Owner: this world's record owner (the fix goes in `records/rzg/` and the world rebuild).
+
+89. **The horizon sweep of this world's voiced records, 2026-12-14.** Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/rzg.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/rzg_R*.md`. The M1 horizon gate finds nothing in this world.
+   - Still open: The 1553 execution of Servetus at Geneva, an in-window event, is now carried by no voiced record (a scope note naming it was cut).
+   - Still open: `rzg.force.genevas-refugee-inflow-bernese-dependence` says the 1541 Consistory was built for disorder from a refugee wave it dates 1553-58 (before the sweep).
+   - Still open: Some force and gravity `name` fields carry build words ("no-internal-fracture", "[TENSIONAL]"); the compiler strips the tag for the voice, but card labels may show them.
+
+   Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.

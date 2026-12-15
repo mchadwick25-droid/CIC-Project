@@ -1250,3 +1250,11 @@ All 110 gallic verbatim quotes with no line span in their locus now name one: `c
 - `salvian-on-the-unburied-dead` failed both the verbatim gate and this one at "successive captures,”". The closing quotation mark is this scan's rendering of footnote reference 52; the note on the same page reads "This phrase offers some support for the adoption of dates for the first three captures of the city". The record's `text` was right. The edition's apparatus list in `cic/texts/REGISTRY.yaml` now names the marker (`footnote-glyph-closing-quote-at-line-end`: a closing quotation mark glued to a comma at a line end, which occurs once in the file). Both gates pass, and the `m1:quote-verbatim/gallic` waiver is removed. An independent Opus reader checked the reading and the rule.
 
 Status: CLOSED. Owner: Library record-defects thread.
+
+### OG-53. The horizon sweep of this world's voiced records, 2026-12-14.
+
+Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/gallic.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/gallic_R*.md`. The M1 horizon gate finds nothing in this world. Seven quotes in later or modern words (Gennadius; the editors Gibson and Heurtley) are now `voice: analytic`. Celestine's letter of 431 is a new source record, `gallic.source.celestine-letter-to-the-gallic-bishops`.
+
+- Still open: Several `not_for` lines still route by record id ("which sits in gallic.term.monk-solitary"), before the sweep.
+
+Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.

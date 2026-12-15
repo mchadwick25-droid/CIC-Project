@@ -938,3 +938,11 @@ Status: CLOSED for the live-reply claim check findings.
 - **Finding.** The promotion of `main` to `live` (pull request 1720) failed `regate hal` on `pairing_guidance.text` of `surface/facilitator_brief/hal.facilitator_brief.hieronymian-ascetic-literary.md`: FK grade 21.7 against a ceiling of 10, FRE 11.8 against a floor of 60. The field was edited on 3 November (the CL7 cleanup), so regate held it to the limits; it read below them before that edit too.
 - **Done.** Mark chose to fix it before promoting (2026-11-18: "1"). The field is rewritten in plain sentences with every claim and qualifier kept: FK 8.2, FRE 62.8, `regate hal` and `records hal` PASS. An independent Opus check of the meaning returned three wordings ("never ... rule over a land", "bodily self-denial", "a plausible reading"), applied verbatim.
 - **Owner.** The coordinator. Closed.
+
+## OG-35. The horizon sweep of this world's voiced records, 2026-12-14.
+
+Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/hal.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/hal_R*.md`. The M1 horizon gate finds nothing in this world. Two quotes in later words (Augustine's City of God, c. 426; a later Syriac Palladius) are now `voice: analytic`.
+
+- Still open: `hal.story.day-at-monastery` source text says "nothing that was written survived"; `story.text` is source wording and the sweep may not edit it.
+
+Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.

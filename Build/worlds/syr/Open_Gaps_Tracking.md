@@ -278,3 +278,9 @@ Traced at the project manager's request after Mark's ruling that "we are not tes
 - **B's reading card.** The "Reads differently today" line on `syr.quote.the-scribes-and-the-prefects-over-the-archives` gave "centuries later". One B answer repeated it: "a chronicler three centuries later copied it out".
 - **What did not stop it.** The records' horizon gate and the reply check find only dated events, later years and centuries. They do not flag the modern church names. Nothing checks a reply for project language.
 - **Status.** Mark ruled the guard's design on 2026-12-14, and it is being built in a separate session. Records and prompts are not changed here. Open.
+
+## 52. The horizon sweep of this world's voiced records, 2026-12-14.
+
+Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/syr.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/syr_R*.md`. The M1 horizon gate finds nothing in this world. This closes "The voice speaks of what came after its world" and its root-cause entry (2026-12-14). Six quotes in the words of writers after 410 (Sozomen, Theodoret, Socrates, Palladius) and the roll-and-vine story are now `voice: analytic`, pending Mark's confirmation of that ruling.
+
+Status: CLOSED for the sweep itself. Owner: horizon guard build session.

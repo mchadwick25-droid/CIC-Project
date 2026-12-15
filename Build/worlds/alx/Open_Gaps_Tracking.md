@@ -948,3 +948,11 @@ Traced at the project manager's request after Mark's ruling that "we are not tes
 - **Guard text spoken as content.** Use notes that forbid a later frame also name it, for example `alx.term.eucharistia`'s "Not for: ... framing it through later denominational dispute". The compiler hands these to the voice with the speakable text.
 - **What did not stop it.** The records' horizon gate and the reply check (`engine/m1/horizon.py`, `check_horizon`) find only dated events, later years and centuries. They flag none of these sentences.
 - **Status.** Mark ruled the guard's design on 2026-12-14, and it is being built in a separate session. Records are not changed here. Open.
+
+### OG-50. The horizon sweep of this world's voiced records, 2026-12-14.
+
+Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/alx.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/alx_R*.md`. The M1 horizon gate finds nothing in this world. This closes "The voice speaks of what came after its world" and its root-cause entry (2026-12-14).
+
+- Still open: The id `alx.limit.faith-alone-later-frame` still says "later-frame"; its voiced text no longer does. Renaming an id is outside a field sweep.
+
+Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.
