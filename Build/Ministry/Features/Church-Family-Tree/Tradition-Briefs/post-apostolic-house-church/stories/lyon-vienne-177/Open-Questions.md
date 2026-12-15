@@ -8,7 +8,7 @@ The brief has one source, the churches' letter, and one later writer who kept it
 - **Eusebius of Caesarea (a later writer, for what he did with the text).** 2.3 "it survives in the parts that Eusebius of Caesarea copied into his Church History"; 2.4 "He left out its list of names".
 - **The letter's writers, for their reading of God's work or a wonder.** 2.5 "God's grace, the writers say"; 5.4 "for Satan, as its writers saw it"; 6.3 "Blandina was filled with such power, the letter says"; 7.5 "Christ was suffering in him, the letter says"; 8.2 "by the same account, his body straightened"; 12.4 "Her fellow prisoners, the letter says, looked at their sister praying"; 14.1 "The wait was not wasted, the letter says"; 15.2 "In the letter's picture, the church was a virgin mother".
 - **The letter's writers, for a charge or blame.** 4.1 "like children born dead, in the letter's words"; 5.3 "like wild animals, the letter says".
-- **The letter's writers, for their own feeling or praise.** 3.2 "The letter uses that word for all who held to Christ" (its own word); 4.2 "The churches say they had not feared the punishments"; 15.1 "The churches say of them"; 17.4 "She came last, glad, the letter says".
+- **The letter's writers, for their own feeling or praise.** 3.2 "The letter uses that word for all who held to Christ" (its own word); 4.2 "The churches say they had not feared the punishments"; 15.1 "The churches say of them"; 17.5 "She was glad to go, the letter says".
 
 ## 1. Approve it as the first story model?
 
@@ -32,7 +32,9 @@ Your ruling asked for about 1,000. The new plan held it; the Fable draft came to
 
 ## 4. The outside review (ChatGPT, 2026-12-15) and its mend
 
-Your paste is saved as `Outside-Review.md`. Every point is ruled in `Evidence.md`, The outside review: 25 taken in whole or in part, 12 disputed with reasons from the letter, 1 agreeing with the plan, and the 4 below stopped for you. The brief is now **1,252 words, grade 8.4, ease 71.7** (from 1,199, 8.3, 72.2). Each change was held at its lines in the letter (Eusebius, Church History V.1-2, and the Greek where it matters). No card scene came back, and nothing the plan sent out was brought in.
+Your paste is saved as `Outside-Review.md`. Every point is ruled in `Evidence.md`, The outside review: 25 taken in whole or in part, 12 disputed with reasons from the letter, 1 agreeing with the plan, and the 4 below stopped for you. The outside check then held every changed sentence but one, and the listen after it found five stumbles (`Listen.md`, After the outside review), applied as given at 4.2, 11.1, 13.1, 17.4-5 and 18.2; the last check's two breaks were applied as given at 13.1 ("waited for the emperor's ruling") and 17.5 ("glad to go"). The brief is now **1,260 words, grade 8.3, ease 71.9** (from 1,199, 8.3, 72.2). Each change was held at its lines in the letter (Eusebius, Church History V.1-2, and the Greek where it matters). No card scene came back, and nothing the plan sent out was brought in.
+
+**Your choice on 17.6 (the outside check's one open finding, bar 1).** The sentence reads "Finally she was tied in a net and thrown to a bull, which tossed her about until she too was killed." The letter says the bull tossed her about, she felt nothing, and "she also was sacrificed" (`npnf201_eusebius-church-history-life-of-constantine.xml` 27425-27429; Gebhardt 2225-2229); it does not say the bull killed her. The checker's words: "Finally she was tied in a net and thrown to a bull, which tossed her about, and then she too was killed." The sentence is left as it stands for your choice (`Outside-Check.md`).
 
 ## Stops for Mark
 

@@ -1,5 +1,19 @@
 # Listen: the witnesses of Vienne and Lyon, about 177
 
+## After the outside review
+
+Part 1, heard once, whole and straight through, by a fresh hand. Five stumbles. No chain of three or more acts left unjoined (bar 23). Three of the five are the outside check's hearing notes (4.2, 11.1, 17.4), each taken in its suggested wording. Two are new: a credit that loses its letter (13.1 into 14.1) and a pronoun that loses its person (18.2). Sentence 17.5 is not ruled on: its open finding goes to Mark. Stumbles the review already disputed under the plan (2.5 telling of the deniers' return before their denial; the three mother images) are not raised again.
+
+| Part | Paragraph | Sentence | The sentence | The stumble | The fewest words that settle it | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 4 | 2 | "The churches say they had not feared the punishments; what they dreaded now was that more of the prisoners would fall away in the end." | The sentence before ends on the ten who denied, so "they" is heard for a moment as the ten: as if the deniers had not feared the punishments. | "The churches say they themselves had not feared the punishments; …" (Only "themselves" is added.) | R10 |
+| 1 | 11 | 1 | "Those who had denied gained nothing by it even then, for they stayed in prison, …" | Coming straight after Pothinus's death, "even then" has no moment to point to and is heard as "even so". The letter's sense is "not even in the short run". | "Those who had denied gained nothing by it even for the moment, for …" (The letter's "even for the present".) | R25 |
+| 1 | 13 | 1 | "Attalus proved to be a Roman citizen, so he was held until the emperor should answer the governor's letter about the prisoners." | The next sentence opens "The wait was not wasted, the letter says". Heard straight after "the governor's letter", that credit lands for a moment on the governor's letter, not the churches'. The only other letter in the brief is this one. | "Attalus proved to be a Roman citizen, so he was held while the governor wrote to the emperor about the prisoners." (14.1's "The wait" and 16.1's "Then the emperor's answer came" carry the waiting for a reply.) | R31 |
+| 1 | 17 | 4 | "She came last, like a noble mother who had sent her children ahead to the King and now hurried after them, glad, the letter says, as if called to a wedding feast." | At about 35 words it runs past what one hearing holds, and "glad" comes straight after "them", so it can attach to the children. | "She came last, like a noble mother who had sent her children ahead to the King and now hurried after them. She was glad, the letter says, as if called to a wedding feast." (The letter's order kept: the children sent ahead, the mother following, glad.) | R38 |
+| 1 | 18 | 2 | "Then they were burned to ashes and swept into the Rhône, so that no trace of them would be left on the earth." | The sentence before ends "the Christians … could not bury them", so "they" is heard as the Christians: for a moment the living are burned. | "Then the bodies were burned to ashes and swept into the Rhône, …" (Only "they" changes.) | R39, R41 |
+
+## The first listen
+
 Part 1, heard once, whole and straight through. Two stumbles. No run of flat one-act sentences and no stretch that turns to report (C02, C01) beyond what the plan sets in paragraph 2.
 
 | Part | Paragraph | Sentence | The sentence | The stumble | The fewest words that settle it | Rows |

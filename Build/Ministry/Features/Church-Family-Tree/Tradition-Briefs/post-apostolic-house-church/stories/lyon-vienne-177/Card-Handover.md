@@ -18,7 +18,7 @@ A story has no card of its own (`kinds/story.md`). "The card" below is this stor
 - Spelling of the bishop of Rome: the research and its rows have "Eleutherus"; the census data holds both "Eleutherus" and "Eleutherius". The brief does not name him. The card should use the census's spelling for his own entry, one way throughout.
 - Spelling: "Biblias", as the census has it; Gregory of Tours has "Biblis" (R21, R60). "Pothinus", not Gregory's and Jerome's "Photinus" (R58, R67, R68).
 - Waiting list: `Tradition-Briefs/Waiting-List.md` holds no line for this story, though the tradition's handover sends it there ("a story brief, Gaul, about 177"). Its home is now this folder; the list wants the line added and closed, for the record.
-- Flags the plan raised for Mark: the length (about 1,250 words after the outside review's mend, against a target of about 1,000 and a story flag of 700; Mark kept it at about 1,198, ruling A, 2026-12-14); nine names that act, past the six-name warning.
+- Flags the plan raised for Mark: the length (about 1,260 words after the outside review's mend, the listen and the last check after it, against a target of about 1,000 and a story flag of 700; Mark kept it at about 1,198, ruling A, 2026-12-14); nine names that act, past the six-name warning.
 - The outside review (2026-12-15) asked the brief to take back three pieces the plan sends here: the number of the dead, how Vettius Epagathus died, and why Alexander was in the arena. They stay here until Mark rules (Open-Questions.md, Stops for Mark).
 
 ## Told elsewhere
