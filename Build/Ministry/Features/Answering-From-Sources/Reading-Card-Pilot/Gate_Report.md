@@ -1,6 +1,6 @@
 # Reading-card pilot, stage 1 gate: report (2026-12-14)
 
-The question: "What did they believe about salvation?" The world: lpc. The signposts: Benson, *Cyprian* (1897), and Duchesne, *Histoire ancienne de l'Église*, tome 1, chapter XX (1907). Both are dated (before 1930). The design is in `Design.md`. The data behind every figure is in `gate-data/`. The code is `Sandbox/answering-library/reading_cards/`. Mark's page, with nine card/passage pairs: https://claude.ai/artifact/6CnRB8tzkeiqVHbgudTp5W
+The question: "What did they believe about salvation?" The world: lpc. The signposts: Benson, *Cyprian* (1897), and Duchesne, *Histoire ancienne de l'Église*, tome 1, chapter XX (1907). Both are dated (before 1930). The design is in `Design.md`. The data behind every figure is in `gate-data/`. The code is `Sandbox/answering-library/curation_cards/` (renamed from `reading_cards`, Decision-Log entry 87). Mark's page, with nine card/passage pairs: https://claude.ai/artifact/6CnRB8tzkeiqVHbgudTp5W
 
 **Verdict: the chain works end to end, but the gate does not meet its lines.** Card accuracy is far below the line, the search lift is small, and the cost per passage is about five times the design's estimate. Stage 2 is Mark's call. It is not recommended as written; see "What stage 2 would need" at the end.
 

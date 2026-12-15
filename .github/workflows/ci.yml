@@ -413,6 +413,29 @@ jobs:
       - run: node tools/build_tree_site.mjs
       - run: node --test cic-worker/worker.test.mjs Build/tools/generate_tree_pages.test.mjs tools/tests/slim_map_data.test.mjs
 
+  card-containment:
+    name: Curation cards stay out of packages, voice and reading context
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Curation cards are a build-time search aid for record builders. This
+      # gate fails if any card is named by served code or its text appears in
+      # a record, world document or package. It reads Markdown, code and JSON,
+      # never the vendored texts or the audio, which are left out.
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/cic/texts/
+            !/cic-website/audio/
+            !/cft-website/audio/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python tools/check_card_containment.py
+
   check-paths:
     name: Cited paths resolve; retired paths absent
     runs-on: ubuntu-latest
@@ -1158,7 +1181,7 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install pytest pyyaml
-      - run: python -m pytest tools/tests/test_check_live_commentary.py tools/tests/test_check_live_commentary_scope.py tools/tests/test_check_paths.py tools/tests/test_live_watch.py tools/tests/test_check_spelling.py -q
+      - run: python -m pytest tools/tests/test_check_live_commentary.py tools/tests/test_check_live_commentary_scope.py tools/tests/test_check_paths.py tools/tests/test_live_watch.py tools/tests/test_check_spelling.py tools/tests/test_check_card_containment.py -q
 
   docker-build:
     needs: changes

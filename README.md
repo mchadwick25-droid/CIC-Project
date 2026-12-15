@@ -92,3 +92,6 @@ display names.
   cleanup moved is in `Build/Ministry/Operations/Audits/CiC_Repo_Structure_Move_Ledger_2026-09.md`.
 - `tools/check_paths.py` runs in CI and fails on any cited path that no longer
   resolves, or any retired path that reappears (`tools/retired_paths.txt`).
+- `tools/check_card_containment.py` runs in CI and fails if a curation card (the
+  build-time search aid for record builders) is named by served code, or its text
+  appears in a record, world document or package.

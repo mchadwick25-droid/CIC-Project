@@ -2,6 +2,8 @@
 
 Mark ruled "Hold and revise" at the first gate (Decision-Log entry 84). This round revised the card and reran the gate on the same lpc salvation scope: the same 124 cited passages and 98 neighbors, 222 cards, and the same bars. The data is in `gate-data-round2/`. Round 1 is in `Gate_Report.md`. Mark's page: https://claude.ai/artifact/4QU3o7pa6TtWy2U2bX8HPc
 
+**Outcome (Decision-Log entry 87, 2026-12-15):** cards are kept for lpc as a build-time search aid for record builders only; see `Card_Use.md`. The primary search figure is the unweighted one, 29% in the top 20, with 48% under the 3:1 card weight beside it.
+
 **Verdict: the gate fails again, and the pilot stops here.** Search now clears its bar. Card accuracy does not, and it is worse than round 1. This was round 2 of a capped three. No third round starts on its own.
 
 ## The bars
