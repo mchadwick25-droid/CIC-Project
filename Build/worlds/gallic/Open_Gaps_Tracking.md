@@ -1250,3 +1250,13 @@ All 110 gallic verbatim quotes with no line span in their locus now name one: `c
 - `salvian-on-the-unburied-dead` failed both the verbatim gate and this one at "successive captures,”". The closing quotation mark is this scan's rendering of footnote reference 52; the note on the same page reads "This phrase offers some support for the adoption of dates for the first three captures of the city". The record's `text` was right. The edition's apparatus list in `cic/texts/REGISTRY.yaml` now names the marker (`footnote-glyph-closing-quote-at-line-end`: a closing quotation mark glued to a comma at a line end, which occurs once in the file). Both gates pass, and the `m1:quote-verbatim/gallic` waiver is removed. An independent Opus reader checked the reading and the rule.
 
 Status: CLOSED. Owner: Library record-defects thread.
+
+### OG-53. Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23).
+
+- **What.** These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count below still matched exactly:
+- `m9:source-kind/gallic`: 2 (absence records still needing their editorial pass)
+- `m9:emic-vendored-only/gallic`: 8 (emic records that cite a source the Library does not hold)
+- `m1:reciprocity/gallic`: 14 (records whose links to each other do not run both ways)
+- `m1:readability/gallic`: 44 (spoken lines above the reading-level ceiling)
+- **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+- **Owner.** This world's own build thread. Open.

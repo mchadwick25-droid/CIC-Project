@@ -1070,3 +1070,12 @@ The review of the tree's narrator rewrites (`Build/Ministry/Features/Church-Fami
 - `cappadocian.story.doxology-stand` telling: "More urgent voices wanted the plain word spoken, while his friends defended his restraint." The records put the quarrel among Basil's own allies (`cappadocian.gravity.precision-reserve`). Tree text: "Some of his own allies wanted the plain word spoken, while other friends defended his restraint."
 
 Status: OPEN. Owner: this world's record owner (the fix goes in `records/cappadocian/` and the world rebuild).
+
+### OG-66. Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23).
+
+- **What.** These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count below still matched exactly:
+- `m9:emic-vendored-only/cappadocian`: 43 (emic records that cite a source the Library does not hold)
+- `m1:voice-perspective/cappadocian`: 1 (lines not written from the Representative's own perspective)
+- `m1:readability/cappadocian`: 181 (spoken lines above the reading-level ceiling)
+- **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+- **Owner.** This world's own build thread. Open.

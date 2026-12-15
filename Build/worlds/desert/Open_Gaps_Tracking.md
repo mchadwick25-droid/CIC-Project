@@ -1091,3 +1091,12 @@ Status: OPEN. Owner: this world's thread.
 The review of the tree's narrator rewrites (`Build/Ministry/Features/Church-Family-Tree/World-Narration/desert-monasticism/story.review.md`, confirmed in `Recheck_Round2.md`) found that this world's own Story (`orientation.story`) sets the end of persecution beside "Now the fight was…" against demons, so the listener hears that the desert struggle took martyrdom's place, as the tradition's own claim. `desert.force.martyrdom-unavailable` rates that equivalence Inferential-Thin: Athanasius links the struggle to martyrdom once, for Antony alone, and the wider link is the record's inference. Church in Conversation narrates it as it stands. The tree's text keeps the attested combat language and drops the implied succession (wording in `story.review.md`).
 
 Status: OPEN. Owner: this world's record owner (the fix goes in the world's orientation story and the rebuild).
+
+### OG-52. Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23).
+
+- **What.** These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count below still matched exactly:
+- `m9:emic-vendored-only/desert`: 20 (emic records that cite a source the Library does not hold)
+- `m1:reciprocity/desert`: 1 (records whose links to each other do not run both ways)
+- `m1:readability/desert`: 112 (spoken lines above the reading-level ceiling)
+- **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+- **Owner.** This world's own build thread. Open.

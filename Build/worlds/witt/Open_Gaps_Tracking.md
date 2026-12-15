@@ -2924,3 +2924,10 @@ Status: OPEN. Owner: the project lead, through the coach thread.
   - Legacy (`orientation.legacy`): the 1543 treatise is not named for what it is. `witt.limit.1543-treatise-not-held` names it; the tree's text reads "His 1543 treatise against the Jews is real and part of this history…".
   - `witt.story.household-and-kate-on-prayer` and `witt.dw.cold-and-careless-among-us` read the "we" of "while we are ice cold" differently. Table Talk sets it against "Popedom" (lines 3149-3151); the tree's text reads "his own side". The two records should agree.
 - **Owner.** This world's record owner (the fix goes in `records/witt/` and the world rebuild). Open.
+
+## OG-99. Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23).
+
+- **What.** These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count below still matched exactly:
+- `m1:readability/witt`: 98 (spoken lines above the reading-level ceiling)
+- **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+- **Owner.** This world's own build thread. Open.

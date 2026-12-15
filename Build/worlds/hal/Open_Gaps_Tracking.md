@@ -938,3 +938,10 @@ Status: CLOSED for the live-reply claim check findings.
 - **Finding.** The promotion of `main` to `live` (pull request 1720) failed `regate hal` on `pairing_guidance.text` of `surface/facilitator_brief/hal.facilitator_brief.hieronymian-ascetic-literary.md`: FK grade 21.7 against a ceiling of 10, FRE 11.8 against a floor of 60. The field was edited on 3 November (the CL7 cleanup), so regate held it to the limits; it read below them before that edit too.
 - **Done.** Mark chose to fix it before promoting (2026-11-18: "1"). The field is rewritten in plain sentences with every claim and qualifier kept: FK 8.2, FRE 62.8, `regate hal` and `records hal` PASS. An independent Opus check of the meaning returned three wordings ("never ... rule over a land", "bodily self-denial", "a plausible reading"), applied verbatim.
 - **Owner.** The coordinator. Closed.
+
+## OG-35. Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23).
+
+- **What.** These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count below still matched exactly:
+- `m1:readability/hal`: 94 (spoken lines above the reading-level ceiling)
+- **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+- **Owner.** This world's own build thread. Open.
