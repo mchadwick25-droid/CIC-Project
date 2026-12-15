@@ -9018,3 +9018,9 @@ Recorded in `Open-Gaps.md` (Rome's martyrs, no home).
 **Mark:** on stop (a) from the outside review of the Scillitan martyrs, which asks to take the verdict and the thanks out of the opening: "i would change it, that was a bad ruling on my part" (2026-12-15).
 
 This is a change to his ruling "A" of 2026-12-11 (bar 11 against bar 17: keep the center in the first minute), for this brief only. In the outside mend the verdict and the thanks leave the opening, and the hearing reaches them in order. Bar 11 is not changed. Whether it should be is a separate question the production coordinator will take to him.
+
+## 2026-12-15 — The Scillitan echo is shown, not signposted (Mark)
+
+**Mark:** on stop (b) from the outside review of the Scillitan martyrs, the cut line "Speratus took up the governor's word": "Show the echo" (2026-12-15).
+
+In the outside mend Saturninus's "our religion is simple" (R3) is set close beside Speratus's "the mystery of simplicity" (R4), so the echo carries itself. No signpost line is added and nothing the Acts do not hold.
