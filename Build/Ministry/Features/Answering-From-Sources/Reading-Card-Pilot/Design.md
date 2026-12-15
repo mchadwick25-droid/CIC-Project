@@ -1,5 +1,7 @@
 # Reading-card pilot: the converged design
 
+**Status: closed 2026-12-15 (Decision-Log entry 87).** Cards are kept for lpc only, as a build-time search aid for record builders: never compiled into a package, offered to a voice or shown to a visitor, held in CI by `tools/check_card_containment.py`. What they may be used for: `Card_Use.md`. Code: `Sandbox/answering-library/curation_cards/`.
+
 Approved to proceed by Mark on 2026-12-14 ("Converged, auto mode"), through the project manager thread. Decision-Log entry 83 records his words. The design page he reviewed is the artifact "Reading-card pilot, draft design".
 
 ## The problem it tests
@@ -49,7 +51,7 @@ Writers see only the edition's own title. A script checks anchors, names, number
 
 ## Infrastructure
 
-The card is built as the richer successor of the session-written context column in `S1-05_InSystem_Context_Design.md`: packets on disk, replies validated at import, flagged lines kept out of the index, no API call. Code: `Sandbox/answering-library/reading_cards/`. Run output stays in the answering library's gitignored output folder, never in the repository. Reports and the gate's data stay in this folder.
+The card is built as the richer successor of the session-written context column in `S1-05_InSystem_Context_Design.md`: packets on disk, replies validated at import, flagged lines kept out of the index, no API call. Code: `Sandbox/answering-library/curation_cards/`. Run output stays in the answering library's gitignored output folder, never in the repository. Reports and the gate's data stay in this folder.
 
 ## Stages
 

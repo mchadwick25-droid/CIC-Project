@@ -2,6 +2,7 @@ from briefvideo import *
 
 SERIES = 'Scattered Households'
 AUDIO = 'cft-website/audio/tree/post-apostolic-house-church.mp3'
+AUDIO_PATCHES = [('opening-sentence.mp3', 0.0, 7.95, 8.29)]
 DURATION = 790.0
 
 CITY.update({

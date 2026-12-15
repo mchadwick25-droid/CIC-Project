@@ -1074,3 +1074,22 @@ Mark, 2026-12-14, relayed by the project manager thread: "Design the guard". Thi
 - **The report.** The decision report is no longer provisional. It states that the human review was withdrawn by this ruling, and why. It adds the horizon finding.
 - **Next.** The horizon guard is designed in the project manager thread. Nothing in records, prompts or checks changes under this entry.
 - **Method lesson kept from entry 85.** A person cannot check accuracy without the sources, so future plans give the human reviewer only the voice question.
+
+## 87. Reading-card pilot closed: cards for search only, a build-time aid for record builders (2026-12-15)
+
+The round-2 gate stopped under the three-round cap (entry 84; `Reading-Card-Pilot/Gate_Report_Round2.md`). Mark gave two answers on 2026-12-15:
+
+- In the pilot's own session, to its closing question: "Keep lead finder only". A pull request for that (#1988, which logged it as an entry of its own) was held and never merged.
+- To the project manager thread, asked to confirm: "Cards for search only".
+- The project manager thread put the conflict to him in plain words: (1) keep the reading notes only as a search aid for record builders, never reaching a visitor or the voice, enforced in code; (2) drop the notes and keep only the lead-following. He answered "1".
+
+This entry is the correction: "Cards for search only" replaces "Keep lead finder only".
+
+What it sets:
+- Cards are a build-time finding aid for the people building records. They are indexed to help find passages, and are never compiled into a package, offered to a voice or shown to a visitor. A card error costs a missed or wrong lead, which a curator catches by reading the passage itself.
+- This is mechanical, not a promise. `tools/check_card_containment.py` runs in CI on every push and pull request. It fails if any live tree names the card code, if any record, world document or fixture holds a 14-word run of a stored card's text, or if any package manifest lists a card file. Every stored card carries `use: curation-search-only`.
+- The lead finder stays: scholar sections, citations, resolution with the wrong-work guard, and the reader's check.
+- Search is reported on the unweighted ranking first, with the 3:1 card weight beside it: 29%, and 48% weighted, in the top 20 on the round-2 gate passages.
+- What cards may and may not be used for is in `Reading-Card-Pilot/Card_Use.md`, with the error kinds from both rounds as the reason cards are not trusted as readings.
+- Scope is lpc only. The card command refuses any other world. Rolling cards out to other worlds is a separate decision for Mark.
+- The code is `Sandbox/answering-library/curation_cards/`, renamed from `reading_cards` so that it is not confused with V7's `reading_card` record field.

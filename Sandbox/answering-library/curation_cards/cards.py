@@ -1,4 +1,9 @@
-"""Step 4 and 5: passage reading cards, written in-session from packets.
+"""Step 4 and 5: passage cards, written in-session from packets.
+
+A card is a build-time search aid for the people building records: it helps
+them find a passage and read it in its place. It is never compiled into a
+package, offered to a voice or shown to a visitor; every stored card carries
+use = USE, and tools/check_card_containment.py holds that line in CI.
 
 Which passages get a card: every passage of a kept target (for a whole
 letter, the sections its reader named), and, to widen past the scholar's
@@ -36,6 +41,7 @@ from index.catalog import TEXTS_DIR
 
 from . import cardcheck, gather, resolve, scholars, verify
 
+USE = "curation-search-only"
 BATCH = 28
 EXCERPT_LINES = 4
 CARD_FIELDS = ("passage_id", "text_hash", "speaker", "claims", "doing", "not_for", "questions", "plain_words",
@@ -323,7 +329,7 @@ def import_all(out_dir: Path, window_end: int) -> dict:
                     s = scholars.SCHOLARS[lead["scholar"]]
                     perspective.append({"scholar": s.name, "work": s.title, "year": s.year, "page": lead["page"],
                                         "dated": s.dated, "lead_id": lead["lead_id"], "framing": item.get("framing", "")})
-            stored.append({**{k: c.get(k) for k in CARD_FIELDS if k != "perspective"}, "perspective": perspective,
+            stored.append({**{k: c.get(k) for k in CARD_FIELDS if k != "perspective"}, "use": USE, "perspective": perspective,
                            "where": where(passage, entry["work"]),
                            "read_with": [n.passage_id for n in (before, after) if n is not None],
                            "role": entry["role"], "bears_on": entry["bears_on"], "batch": stem,

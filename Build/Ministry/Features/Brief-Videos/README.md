@@ -15,6 +15,7 @@ Videos of the Church Family Tree audio briefs, for a YouTube channel of their ow
     - `shots.py`, the picture script: every shot, its start time and its caption;
     - `framings.json`, the camera moves;
     - `words.json`, the word timings;
+    - `audio/`, any take that replaces part of the recording in the video's sound, placed by `AUDIO_PATCHES` in `shots.py`;
     - `pictures/` and `pictures.json`, the pictures with their source, credit and licence, and any change made to them;
     - `description.txt`, the YouTube description.
 - On the tree: `cft-website/video/manifest.json` and each video's still beside it. `Build/tools/generate_tree_pages.mjs` adds the player to the page.

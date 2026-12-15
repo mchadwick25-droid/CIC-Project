@@ -1059,3 +1059,11 @@ Mark's to change.
 **Context.** Mark: "Can we clean up and get organized", and "Yes" to the folder plan (Church Family Tree Decision-Log, "The folder's retired homes go to the archive", 2026-12-11).
 
 **Action.** `Build/Ministry/Features/Church-Family-Tree/Kit-3/`, `Brief-Engine/`, `Stage-Two-Kit/` and `Launch-Prompts/` moved to `Archive/Church-Family-Tree-Retired-Homes-2026-12-11/`, and their old paths were added to `tools/retired_paths.txt`. The root `README.md` map is unchanged: it does not list folders inside `Build/Ministry/Features/`.
+
+## 2026-12-15 — `tools/check_card_containment.py` joins the CI scripts at root `tools/`
+
+**Context.** Mark ruled that curation cards are a build-time search aid for record builders only, enforced in code (Answering-From-Sources Decision-Log entry 87, 2026-12-15).
+
+**Action.** The root `README.md` map changed first: a bullet under the rules names `tools/check_card_containment.py`. Then the script, its tests in `tools/tests/`, and a CI job that runs it on every push and pull request.
+
+**Noted, not touched.** The map's sentence on root `tools/` counts "the 6 scripts GitHub workflows actually run" and names six. CI also runs `check_spelling.py` and others not named there, so the count was already stale before this change. Flagged for whoever owns the map.

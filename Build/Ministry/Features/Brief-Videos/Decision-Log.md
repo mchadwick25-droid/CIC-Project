@@ -56,3 +56,16 @@ All six seats (scholar, pastor, teacher, reassessing, seeker, AI skeptic) were r
   - The privacy page's "Other services" section says so.
   - `cft-website/video/manifest.json` holds each video's YouTube id, its still, its length, and the text hash and file size of the recording it was made from. The video shows only once it has a YouTube id, and only while the page plays that same recording: if the brief is recorded again, the video drops off until it is remade.
 - Still open: how people find the videos from elsewhere (the home page, and each video's description and end card pointing back to its tree page), and the video's licence line.
+
+## 2026-12-15: the "teachen" slip, fixed in the video's sound (Mark chose B, then take 1)
+
+- The recording of 2026-12-07 says "a Christian teachen named Justin" at 0:05. Mark first heard this on 2026-12-06; the pronunciation library that followed fixes names, not slips in an ordinary phrase.
+- The options were: A, record the whole brief again; B, record only the opening sentence and splice it into the video's sound; C, leave it. I leaned toward A. Mark: "b lets try b and if it doesnt work we will move to a".
+- Two takes of the opening sentence were recorded:
+  - Voice `onwK4e9ZLuTAKqWW03F9` (Daniel), model `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, `mp3_44100_64`, with the next sentence sent as `next_text`.
+  - Take 1, the same words: 114 characters, 50 credits, request `7TEGT7E8DxB84adNuoaP`.
+  - Take 2, with commas around "named Justin": 116 characters, 51 credits, request `sBXpfnpCAi5Pax5SDnkb`.
+  - A request for `pcm_44100` was refused first ("only available on the Pro tier"), at no charge.
+- Mark heard both in place and said: "Take 1 works".
+- Take 1 is `episodes/post-apostolic-house-church/audio/opening-sentence.mp3`. `AUDIO_PATCHES` in `shots.py` puts it in place of the recording's first 8.29 seconds, padded with silence to the same length, so nothing after it moves. It measures −23.5 LUFS, the same as the recording.
+- After the splice, the soundtrack matches the recording sample for sample from 8.29 seconds on.
