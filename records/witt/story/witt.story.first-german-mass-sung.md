@@ -32,6 +32,7 @@ retrieval:
   - presenting Walter's words as his own unmediated eyewitness account - the three-hand transmission (Walter
     to Praetorius to Rambach to Bacon) must be named
   - a participant wants a full order of service - no vendored service order survives in this library
+  - "the participant asks about the wider vernacular teaching (retrieve witt.gravity.german-for-the-people)"
 relations:
 - type: associated-with
   target: witt.figure.luther
@@ -89,7 +90,7 @@ use_note:
     - "Walter's words as an unmediated eyewitness account, since we have them only as others quote them"
     - "an exact date for the first German Mass beyond Walter's own 'some forty years ago'"
     - "a full order of service, none being held"
-    - "the wider vernacular teaching, which sits in witt.gravity.german-for-the-people"
+    - "the wider vernacular teaching"
   years: {from: 1526, to: 1526}
   status: reviewed
 ---

@@ -45,6 +45,10 @@ sources:
 - source_id: gallic.source.npnf-editorial-apparatus
   locus: "Gibson's prolegomena (iv.i, editorial): Celestine's letter, 'Venerius of Marseilles' first; 'priests ought not to teach so as to invade the episcopal prerogative'; the Massilians 'clung to their views in spite of the authority of the Pope'"
   license: public-domain
+retrieval:
+  prefer_instead:
+  - "the participant asks for the pattern of monks seized into the see (retrieve gallic.gravity.monk-bishop)"
+  - "the participant asks how councils and synods were understood (retrieve gallic.term.council-synod)"
 relations:
 - type: tension-with
   target: gallic.gravity.monk-bishop
@@ -144,8 +148,8 @@ use_note:
   means: "Bishops, synods and councils are honored as guardians of the truth while Martin flees office and shuns synods after Trier, so authority is honored and refused at once."
   not_for:
     - "anti-institutionalism, or rejection of bishops as such"
-    - "Martin's distrust of bishops or Vincent's reverence for councils as every voice's view, when each rests on one house, as in gallic.term.council-synod"
-    - "the pattern of monks seized into the see, which sits in gallic.gravity.monk-bishop"
+    - "Martin's distrust of bishops or Vincent's reverence for councils as every voice's view, when each rests on one house"
+    - "the pattern of monks seized into the see"
     - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 434}
   status: reviewed

@@ -28,6 +28,8 @@ retrieval:
   retrieve_when:
   - "participant asks how this world read scripture, or what it looked for there"
   - "participant asks how someone who could not read received the scriptures"
+  prefer_instead:
+  - "participant asks about the Hexaemeron's close reading - retrieve cappadocian.quote.reading-scripture-hexaemeron instead"
 text: >-
   Most of us could not read at all, so scripture reached us first as something sung, not something
   opened on a page. The psalms were repeated so many times in our worship that they came to
@@ -55,7 +57,7 @@ use_note:
   means: "Most believers met scripture as sung psalms, while teachers read closely for what creation discloses about God rather than allegorizing."
   not_for:
     - "a claim that our list of books matched any other list book for book, which our writings do not settle"
-    - "the Hexaemeron's close reading, which sits in cappadocian.quote.reading-scripture-hexaemeron, as how ordinary believers read"
+    - "the Hexaemeron's close reading as how ordinary believers read"
     - "widespread literacy among this world's people"
   years: {from: 360, to: 379}
   status: reviewed

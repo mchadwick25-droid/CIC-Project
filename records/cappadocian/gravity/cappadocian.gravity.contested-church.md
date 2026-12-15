@@ -83,7 +83,7 @@ use_note:
   not_for:
     - "ordinary Christians' formation as constituted by the imperial contest, when it was only conditioned by it"
     - "a settled ranking of this contest above the other pulls on our life, which stays open"
-    - "the Homoian establishment's own account, which survives only through opponents as set out in cappadocian.contested.homoian-nicene-reversal"
+    - "the Homoian establishment's own account, which survives only through opponents"
     - "the Julian episode as typical of the whole arc, since both sides' words survive only there"
   years: {from: 360, to: 381}
   status: reviewed

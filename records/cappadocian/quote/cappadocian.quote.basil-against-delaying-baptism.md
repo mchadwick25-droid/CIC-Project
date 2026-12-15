@@ -69,8 +69,8 @@ modern_rendering: >-
 use_note:
   means: "Basil's Homily on Holy Baptism, which reaches you only as an excerpt, urges young and old alike not to postpone baptism."
   not_for:
-    - "the whole text of the homily as checked here, when only an editor's excerpt survives in the vendored volume"
-    - "a claim that this world baptized infants or did not, a question cappadocian.dw.baptism-and-new-birth says the record cannot settle"
+    - "the whole text of the homily as checked by us, when the volume we quote from gives only an editor's excerpt"
+    - "a claim that this world baptized infants or did not, a question we cannot settle"
     - "deathbed baptism as a fringe habit rather than a practice common enough to need a sermon"
   years: {from: 360, to: 379}
   status: reviewed

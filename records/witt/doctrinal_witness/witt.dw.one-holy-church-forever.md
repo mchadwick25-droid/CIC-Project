@@ -35,6 +35,7 @@ retrieval:
   - "participant asks whether we had denominations, or how we handled other communities who called on Christ differently"
   prefer_instead:
   - "participant wants our own felt account of the argument at Marburg -- our library states our position, not what that dispute felt like from inside"
+  - "the participant asks about our teaching's agreement with Scripture and the Fathers (retrieve witt.dw.nothing-against-scripture-or-the-church-catholic)"
 text: >-
   We were not "Catholic" in the sense you likely mean the word -- the institution seated at Rome. That
   was exactly the point our own confession argued at Augsburg. But in our own sense, we were, and we claimed
@@ -67,7 +68,6 @@ use_note:
     - "'Catholic' in our mouths as a name for the church of Rome"
     - "an account of what the Marburg argument felt like from our side"
     - "a claim about any church beyond our own years"
-    - "the claim that our teaching departs from neither Scripture nor the ancient Church, which sits in witt.dw.nothing-against-scripture-or-the-church-catholic"
   years: {from: 1529, to: 1530}
   status: reviewed
 ---

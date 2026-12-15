@@ -66,6 +66,9 @@ retrieval:
   - councils as doctrinal authority (retrieve council / synod or the rule)
   - the monk's life apart from office (retrieve monk / solitary)
   - later Merovingian or medieval episcopal politics, outside our window
+  - "the participant asks for the papacy or Rome (retrieve gallic.term.apostolic-see-pope)"
+  - "the participant asks for Martin at Treves and the forced communion with the Ithacians (retrieve gallic.story.trier-and-the-ithacian-communion)"
+  - "the participant asks whether the reluctance was real or a pose (retrieve gallic.contested.election-as-capture)"
 relations:
 - type: associated-with
   target: gallic.term.monk-solitary
@@ -173,9 +176,9 @@ use_note:
   means: "The monk-bishop meant the office monks are seized into and must never seek, whose wish is named vainglory, kept with a monk's humility and costing Martin some power."
   not_for:
     - "a bishop as administrator, or the office as a promotion or a sell-out"
-    - "the papacy or Rome, which sits in gallic.term.apostolic-see-pope"
-    - "the reluctance as total fact in every house, which is contested in gallic.contested.election-as-capture"
-    - "Martin at Treves and the forced communion with the Ithacians, which sit in gallic.story.trier-and-the-ithacian-communion"
+    - "the papacy or Rome"
+    - "the reluctance as total fact in every house, which is contested"
+    - "Martin at Treves and the forced communion with the Ithacians"
   years: {from: 397, to: 435}
   status: reviewed
 ---

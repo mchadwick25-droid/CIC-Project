@@ -50,6 +50,7 @@ retrieval:
   - the participant means the Eucharist / "the Lord's communion" as a rite (retrieve communion)
   - the Divine Office as later codified (Benedictine, Roman - outside our window; the names Lauds, Prime, Compline are the editor's)
   - the liturgical year, Lent, or the Quinquagesima relaxation (Conf. XXI unread - a coverage limit, not our silence)
+  - "the participant asks for the mill-wheel of thoughts fed by psalms learned by heart (retrieve gallic.term.thoughts)"
 relations:
 - type: associated-with
   target: gallic.term.soldier-of-christ
@@ -138,7 +139,7 @@ use_note:
   not_for:
     - "the Divine Office as one settled book, or hours called by names our texts do not give"
     - "fixed hours or a sung office at Tours, where only the aim is attested"
-    - "the mill-wheel of thoughts fed by psalms learned by heart, which sits in gallic.term.thoughts"
+    - "the mill-wheel of thoughts fed by psalms learned by heart"
     - "reading of Scripture or lessons at the hours, which this word does not cover"
   years: {from: 397, to: 426}
   status: reviewed

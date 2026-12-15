@@ -22,6 +22,9 @@ retrieval:
   retrieve_when:
   - "participant asks about death, dying well, or grief and hope held together in this world"
   - "participant asks about Macrina, or about this world's one prominent woman teacher"
+  prefer_instead:
+  - "participant asks about her refusal of remarriage - retrieve cappadocian.story.macrina-refusal instead"
+  - "participant asks about the ascetic community as a whole - retrieve cappadocian.term.adelphotes instead"
 relations:
 - type: associated-with
   target: cappadocian.figure.macrina
@@ -68,8 +71,8 @@ use_note:
   not_for:
     - "the dialogue's argument as entirely Macrina's own words"
     - "an independent witness to her death or funeral"
-    - "her refusal of remarriage, which sits in cappadocian.story.macrina-refusal"
-    - "the ascetic community as a whole, which sits in cappadocian.term.adelphotes"
+    - "her refusal of remarriage"
+    - "the ascetic community as a whole"
   years: {from: 379, to: 379}
   status: reviewed
 ---

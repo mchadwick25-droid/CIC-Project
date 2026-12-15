@@ -178,3 +178,8 @@ Applied after review R1 (pahc_R1_review.md). scan.py pahc 0; gates_world.py: hor
 | 17 | first-clement story: "Our churches knew it as the letter written through Clement." added. |
 
 Not applied: none apart from finding 2.
+
+## Guard text cleanup (C+)
+
+- 1 voiced rider rewritten: pahc.story.one-eucharist-under-bishop `absent_detail`, "No source records ..." became "Nothing we hold records ...". No guard lines changed, no pointers moved.
+- `scan.py pahc` prints 0; no gate above baseline.

@@ -135,7 +135,7 @@ use_note:
   not_for:
     - "the Word as the Bible-as-book read alone"
     - "a fixed slogan for Scripture's authority, no such formula occurring in our texts"
-    - "the term-level definitions, which sit in witt.term.the-word and witt.term.scripture-against-tradition"
+    - "the term-level definitions"
   years: {from: 1520, to: 1530}
   status: reviewed
 ---

@@ -24,6 +24,8 @@ sources:
 retrieval:
   tier: 1
   retrieve_when: []
+  prefer_instead:
+  - "participant asks for the dedicated answer on doubt - retrieve alx.dw.doubt"
 text: >-
   We believed in one God, the maker of all things. He is good, and
   beyond every image and every clever description. And he is never
@@ -51,7 +53,7 @@ use_note:
   not_for:
     - "a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea"
     - "a claim that teachers' speculations on the soul's origin or the end were fixed doctrine"
-    - "the dedicated answer on doubt, which sits in alx.dw.doubt"
+    - "the dedicated answer on doubt"
   years: {from: 180, to: 254}
   status: reviewed
 ---

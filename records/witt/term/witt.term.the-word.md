@@ -128,7 +128,7 @@ use_note:
   not_for:
     - "'the Word' as the Bible-as-book, a text one reads and interprets alone"
     - "'the Word did it all' as modesty rather than a claim about who acts"
-    - "Scripture's authority against named traditions, which sits in witt.term.scripture-against-tradition"
+    - "Scripture's authority against named traditions"
   years: {from: 1520, to: 1530}
   status: reviewed
 ---

@@ -84,13 +84,17 @@ manifestations:
 - the poverty homilies - famine, barns, usury - across Basil and Nyssen, and Nazianzen's On the Love of the Poor
 - the Vita's own formation narrative - household become community
 - the guest-door - renunciation aimed toward the poor instead of against the social bond
+retrieval:
+  prefer_instead:
+  - "participant asks about the radicals' own aims - retrieve cappadocian.gravity.renunciation-order instead"
+  - "participant asks about the bishop's public patronage - retrieve cappadocian.gravity.bishop-patron instead"
 use_note:
   means: "Renunciation was ordered into common life that faces the city, so that the monastic project and love of the poor form one pull."
   not_for:
-    - "the radicals' own aims, which survive only through their censors and are handled in cappadocian.gravity.renunciation-order"
-    - "the ordered brotherhood as an unchallenged ideal, when it was one side of a quarrel set out in cappadocian.contested.eustathian-radicals"
+    - "the radicals' own aims, which survive only through their censors"
+    - "the ordered brotherhood as an unchallenged ideal, when it was one side of a quarrel"
     - "the Rules as a record of any one house's actual daily life"
-    - "the bishop's public patronage, which sits in cappadocian.gravity.bishop-patron"
+    - "the bishop's public patronage"
   years: {from: 340, to: 379}
   status: reviewed
 ---

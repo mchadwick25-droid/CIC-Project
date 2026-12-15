@@ -24,6 +24,9 @@ retrieval:
   retrieve_when:
   - "participant asks what an ordinary day actually looked like in one of this world's own brotherhoods"
   - "participant asks how prayer, work, obedience, and hospitality fit together in the daily rhythm"
+  prefer_instead:
+  - "participant asks about the censured radicals' practice - retrieve cappadocian.contested.eustathian-radicals instead"
+  - "participant asks about women's houses - retrieve cappadocian.term.adelphotes instead"
 relations:
 - type: illustrates
   target: cappadocian.gravity.ascetic-reordering
@@ -67,8 +70,8 @@ use_note:
   not_for:
     - "one person's recorded day or any named house, since none survives"
     - "the Rules' legislation as proof of how every house actually lived"
-    - "the censured radicals' practice, which sits in cappadocian.contested.eustathian-radicals"
-    - "women's houses as described here, which sit in cappadocian.term.adelphotes"
+    - "the censured radicals' practice"
+    - "women's houses as described here"
   years: {from: 360, to: 379}
   status: reviewed
 ---

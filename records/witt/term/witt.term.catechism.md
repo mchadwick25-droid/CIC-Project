@@ -50,6 +50,7 @@ retrieval:
   prefer_instead:
   - the participant means the household as an institution rather than the book (retrieve household)
   - the participant means one specific part's own content (retrieve that part, e.g. to have a god)
+  - "the participant asks about the weekly examination as attested practice (retrieve witt.story.household-catechism-lesson-typical-practice)"
 relations:
 - type: associated-with
   target: witt.term.household
@@ -122,10 +123,8 @@ use_note:
     to say daily, as lifelong instruction that no one outgrows.
   not_for:
   - the catechism as a children's textbook learned once and set aside
-  - the household as an institution, which sits in witt.term.household
-  - >-
-    the weekly examination as attested practice, since witt.story.household-catechism-lesson-typical-practice
-    holds the prescription only
+  - "the household as an institution"
+  - "the weekly examination as attested practice, since we hold the prescription only"
   years:
     from: 1520
     to: 1546

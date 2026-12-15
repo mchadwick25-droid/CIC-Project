@@ -27,6 +27,8 @@ sources:
 retrieval:
   tier: 1
   retrieve_when: []
+  prefer_instead:
+  - "participant asks for Dionysius's handling of the Apocalypse in his own words - retrieve alx.quote.dionysius-too-high-for-me-to-grasp"
 text: >-
   Our account stands on our own books. They survive, they are public,
   and they were public from the start. Origen answered Celsus by name,
@@ -56,7 +58,7 @@ use_note:
   not_for:
     - "a claim that our testimony meets the standard of strict proof"
     - "the voices of ordinary believers, which survive almost not at all"
-    - "Dionysius's handling of the Apocalypse in his own words, which sits in alx.quote.dionysius-too-high-for-me-to-grasp"
+    - "Dionysius's handling of the Apocalypse in his own words"
   years: {from: 180, to: 264}
   status: reviewed
 ---

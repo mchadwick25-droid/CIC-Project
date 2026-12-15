@@ -20,6 +20,8 @@ retrieval:
   tier: 3
   retrieve_when:
   - ambition or status-seeking inside the church specifically
+  prefer_instead:
+  - "participant asks about the Sasima episode - retrieve cappadocian.story.sasima-wound instead"
 relations:
 - type: associated-with
   target: cappadocian.term.hesychia
@@ -54,7 +56,7 @@ use_note:
   not_for:
     - "healthy ambition as an unqualified good"
     - "one author's disgust as the view of the whole circle"
-    - "the Sasima episode, which sits in cappadocian.story.sasima-wound"
+    - "the Sasima episode"
   years: {from: 329, to: 390}
   status: reviewed
 ---

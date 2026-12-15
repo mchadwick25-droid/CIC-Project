@@ -55,7 +55,7 @@ description: 'Some of this force is documented. The first item is An Earnest Exh
   our enemies" quelled by prayer (LC 3190-3196); the text is documented, but it does not name the event.
 
   The 1525 writings are held. They are the Admonition to Peace (1525), Against the Robbing and Murdering
-  Hordes of Peasants (1525), and the Open Letter Concerning the Hard Book Against the Peasants (1525). Six checked passages sit in their own quote records, and we give no wording beyond them. The war itself, its course and its timing, is known to us only from a source several steps removed, not from these texts.
+  Hordes of Peasants (1525), and the Open Letter Concerning the Hard Book Against the Peasants (1525). We give six passages from them, and no wording beyond those. The war itself, its course and its timing, is known to us only from a source several steps removed, not from these texts.
 
   Inside this world, 1522 is remembered as bloodshed the Word made unnecessary: "I could have brought great
   bloodshed upon Germany... I did nothing; I left it to the Word" (v2 14932-14935). The wrong had a real cause,
@@ -65,7 +65,7 @@ description: 'Some of this force is documented. The first item is An Earnest Exh
   itself lived it.
 
   This force strengthened the teaching of the two governments in 1521-22, and the high point of that strengthening
-  came in 1525. What the founder wrote then is held and sits in the 1525 quote records; we do not retell it here. The force also gave the
+  came in 1525. What the founder wrote then is held, and we give six passages from it; we do not retell it here. The force also gave the
   teaching on "must" and "free" a second object, turning the restraint built for the reform''s own haste on the
   peasants'' haste too.'
 manifestations:

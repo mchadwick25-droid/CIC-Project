@@ -300,3 +300,25 @@ Drafter: Sonnet. Date: 2026-12-14. Applied findings 1, 2 and 4 of `reviews/galli
 - Unvoiced: force.contest-over-antiquity divergence_note no longer says "Widely Accepted (editorial)" for the letter's direction; it now says the direction is documented in the letter itself (Migne text, lines 21219-21277).
 
 Result: `scan.py gallic` 0; reciprocity 14, readability 43, status-ready 3, cells-required 123, no gate above baseline; no change in findings against round 2; frontmatter parses.
+
+## Guard text cleanup (C+)
+
+Drafter: Sonnet. Date: 2026-12-15. `scan.py gallic` went from 341 findings (216 records) to 0. All findings were `use_note.not_for` lines carrying record ids or "the story records".
+
+- Lines rewritten: 341 (289 by the plain pattern "..., which sits in <id>", 52 by hand).
+- Pointers moved to `retrieval.prefer_instead`: 341, one entry per rewritten line, each as "the participant asks ... (retrieve <id>)". Records without a retrieval block got one holding only `prefer_instead`.
+- Where dropping the pointer changed the wording of the limit (the limit's reach is unchanged):
+  - Twin-quote lines ("a separate witness from <id>, which carries the same sentence") now say "from the other passage"; the twin's id is in `prefer_instead`.
+  - limit.only-on-paper, story.honoratus-and-the-island, quote.paphnutius-lay-the-same-foundation, term.bloodless-martyrdom-confessor, term.catholic, term.trial: the dropped "sits in <id>" clause was replaced by a short plain clause ("is a different matter", "treated elsewhere", "is given in the neighboring Paphnutius passages").
+  - term.theotocos: "which sit in unread <source id>" became "which we do not speak from here".
+  - term.example-imitation: "which the story records handle" dropped; its pointer reads "retrieve the story itself" (no single id).
+  - term.heretic-heresy: the prefer_instead entry was reworded so it carries no guard phrase.
+- Gates: nothing above baseline; no new retrieval-negatives-structured or use-note-shape finding.
+
+### Round 1 revisions
+
+- quote.ruricius-and-the-vote-for-tours: "when that is weighed" became "when that is contested".
+- term.beginning-of-a-good-will: ", a contest" became ", when his position is contested".
+- gravity.soldier-of-christ, gravity.virtus: "the word's lexicon entry" became "the meaning of the word itself".
+- term.catholic: "treated elsewhere" became "the Roman see itself is a different matter".
+- term.theotocos: removed the redirect to the unread source record from `prefer_instead`.

@@ -28,6 +28,7 @@ retrieval:
   - "participant asks what we believed about original sin, or whether people are born already guilty"
   prefer_instead:
   - "participant means a single wrongful act, not the doctrinal condition -- retrieve the sin term instead"
+  - "the participant asks about the infant-baptism teaching and the Anabaptist condemnation (retrieve witt.quote.article-ix-of-baptism)"
 text: >-
   Also they teach that since the fall of Adam all men begotten in the
   natural way are born with sin, that is, without the fear of God, without
@@ -67,7 +68,7 @@ use_note:
   means: "Augsburg Confession Article II (1530) teaches that since Adam's fall all are born with sin, lacking fear and trust of God, and condemns the Pelagians."
   not_for:
     - "a claim that an infant is personally guilty of a chosen act, when the article names an inherited condition"
-    - "the infant-baptism teaching and the Anabaptist condemnation, which sit in witt.quote.article-ix-of-baptism"
+    - "the infant-baptism teaching and the Anabaptist condemnation"
     - "a claim that this article states how the condition is remedied beyond its one clause on baptism and the Holy Ghost"
   years: {from: 1530, to: 1530}
   status: reviewed

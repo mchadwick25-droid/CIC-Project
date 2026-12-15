@@ -49,6 +49,7 @@ retrieval:
   - the grace doctrine as such (retrieve grace (of God))
   - Pelagius's own writings - not in this world's Registry
   - any attempt to source this term from Salvian
+  - "the participant asks for the Marseilles party itself (retrieve gallic.term.massilians)"
 relations:
 - type: associated-with
   target: gallic.term.beginning-of-a-good-will
@@ -114,7 +115,7 @@ use_note:
   not_for:
     - "a claim that the Marseilles monks were Pelagians, or semi-Pelagians as a settled verdict"
     - "Pelagianism as a general word for works or optimism about human nature"
-    - "the Marseilles party itself, which sits in gallic.term.massilians"
+    - "the Marseilles party itself"
     - "Pelagius's own writings, which are not ours to quote"
   years: {from: 426, to: 434}
   status: reviewed

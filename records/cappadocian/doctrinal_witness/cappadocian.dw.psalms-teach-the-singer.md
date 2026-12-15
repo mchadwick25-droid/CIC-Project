@@ -25,6 +25,8 @@ retrieval:
   retrieve_when:
   - "participant says they read scripture and come away confused or bored"
   - "participant asks whether the violence in some scripture texts troubled this world"
+  prefer_instead:
+  - "participant asks about the Neocaesarean night vigil - retrieve cappadocian.quote.basil-on-antiphonal-psalmody instead"
 text: >-
   For someone confused or bored by scripture, we would not counsel trying
   harder at reading. What worked for most of us was reception before
@@ -47,9 +49,8 @@ relations:
 use_note:
   means: "Repeated psalm-singing at fixed hours, reception before analysis, was most believers' real scriptural formation."
   not_for:
-  - any account of how this world felt about violence in scripture, which these records do not give
-  - the Neocaesarean night vigil, which sits in cappadocian.quote.basil-on-antiphonal-psalmody, as every
-    community's practice
+  - any account of how this world felt about violence in scripture, which we do not give here
+  - the Neocaesarean night vigil as every community's practice
   - psalmody as a lesser substitute for study
   years:
     from: 360

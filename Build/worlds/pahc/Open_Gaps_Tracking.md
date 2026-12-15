@@ -1001,3 +1001,12 @@ Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the h
 - Still open: Force and gravity descriptions keep the build's analytic register (labels, evidence-weight talk); only the clauses that breached were cut.
 
 Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.
+
+
+### OG-57. The guard-text cleanup of this world's records, 2026-12-15.
+
+Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice reads), this world's guard lines were cleaned so none names a record id or the library's own terms. Pointers to other records moved to `retrieval.prefer_instead`. Sonnet drafted and Opus reviewed. A mechanical check confirmed that each rewritten guard names the same limit and that none got weaker.
+
+No guard line needed changing. One voiced rider changed: `pahc.story.one-eucharist-under-bishop` `absent_detail` now reads "Nothing we hold records ...". Review: `Build/Ministry/Features/Horizon-Guard/reviews/pahc_guard_R1_review.md` (PASS).
+
+Status: CLOSED. Owner: this world's build thread.

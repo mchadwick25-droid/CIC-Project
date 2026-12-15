@@ -36,11 +36,13 @@ retrieval:
   retrieve_when:
   - "participant asks which books they treated as scripture and who decided"
   - "participant asks whether their Bible was the same as a modern one"
+  prefer_instead:
+  - "participant asks about the books read to newcomers outside the canon - retrieve alx.quote.appointed-by-the-fathers-to-be-read"
 use_note:
   means: "Athanasius's Festal Letter 39 of 367 calls the canonical books fountains of salvation, alone proclaiming godliness, to which nothing may be added or removed."
   not_for:
     - "evidence that the canon was fixed before 367 or in Clement's and Origen's day"
-    - "the books read to newcomers outside the canon, which sit in alx.quote.appointed-by-the-fathers-to-be-read"
+    - "the books read to newcomers outside the canon"
     - "a claim that this sentence itself lists which books were received"
   years: {from: 367, to: 367}
   status: reviewed

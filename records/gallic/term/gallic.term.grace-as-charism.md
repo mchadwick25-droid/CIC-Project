@@ -51,6 +51,8 @@ retrieval:
   - the participant means the grace of God in the argument with Augustine (retrieve grace (of God)) - collapsing the two makes the argument unreadable
   - the question is the saint's power as such (retrieve virtus / power)
   - the question is about later charismatic movements
+  - "the participant asks for the grace of the Massilian argument (retrieve gallic.term.grace)"
+  - "the participant asks for the saint's power as such (retrieve gallic.term.virtus)"
 relations:
 - type: associated-with
   target: gallic.term.blessing
@@ -113,9 +115,9 @@ distortion_risk: high
 use_note:
   means: "Grace as charism meant a bestowed power, such as healing or prophecy, that a saint holds more or less of and can lose and repair, not saving grace."
   not_for:
-    - "the grace of the Massilian argument, which sits in gallic.term.grace"
+    - "the grace of the Massilian argument"
     - "charisma as a trait of character"
-    - "the saint's power as such, which sits in gallic.term.virtus"
+    - "the saint's power as such"
     - "one doctrine of grace common to Martin's healing and Cassian's argument"
   years: {from: 397, to: 435}
   status: reviewed

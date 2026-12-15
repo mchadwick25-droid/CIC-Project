@@ -26,6 +26,8 @@ retrieval:
   tier: 2
   retrieve_when:
   - spiritual growth, perfection, or whether a finished, arrived-at holiness is even possible
+  prefer_instead:
+  - "participant asks about the permanent gap behind it - retrieve cappadocian.term.diastema instead"
 relations:
 - type: associated-with
   target: cappadocian.term.akatalepsia
@@ -60,7 +62,7 @@ use_note:
   not_for:
     - "the whole world's shared teaching"
     - "generic spiritual-journey language"
-    - "the permanent gap behind it, which sits in cappadocian.term.diastema"
+    - "the permanent gap behind it"
     - "the Life of Moses as a text we speak from here"
   years: {from: 372, to: 394}
   status: reviewed

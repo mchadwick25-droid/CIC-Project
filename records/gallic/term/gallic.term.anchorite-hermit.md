@@ -43,6 +43,7 @@ retrieval:
   - the cell as a dwelling (retrieve cell)
   - Egypt's own hermits as such (Dialogue I is Registry-Excluded, and desert-monasticism's own territory)
   - later medieval anchorholds
+  - "the participant asks for the monk in general (retrieve gallic.term.monk-solitary)"
 relations:
 - type: associated-with
   target: gallic.term.monk-solitary
@@ -114,7 +115,7 @@ use_note:
     - "a recluse as the purest original monk, with community life as a dilution"
     - "a medieval anchorhold walled into a church"
     - "a claim that Gallic monks called themselves anchorites, when no Gallic voice in our books does"
-    - "the monk in general, which sits in gallic.term.monk-solitary"
+    - "the monk in general"
   years: {from: 397, to: 435}
   status: reviewed
 ---

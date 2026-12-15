@@ -38,6 +38,8 @@ retrieval:
   - the general doctrine of thoughts' three origins (retrieve thoughts)
   - the regulating virtue itself (retrieve discretion)
   - later sacramental confession of sins to a priest - our practice is of thoughts, to an elder, before sin
+  - "the participant asks for public penance for a committed fault (retrieve gallic.term.penance-satisfaction)"
+  - "the participant asks for the virtue that regulates all others on the royal road (retrieve gallic.term.discretion)"
 relations:
 - type: associated-with
   target: gallic.term.the-fathers-elders
@@ -109,8 +111,8 @@ use_note:
   means: "Disclosure of thoughts meant laying every rising thought bare to the senior before any deed, guarded by the maxim that a thought one is ashamed to tell is the devil's."
   not_for:
     - "sacramental confession of sins to a priest with absolution, or therapy"
-    - "public penance for a committed fault, which sits in gallic.term.penance-satisfaction"
-    - "the virtue that regulates all others on the royal road, which sits in gallic.term.discretion"
+    - "public penance for a committed fault"
+    - "the virtue that regulates all others on the royal road"
     - "a documented Gallic practice, when whether any Gallic house kept it is unrecorded"
   years: {from: 415, to: 426}
   status: reviewed

@@ -58,7 +58,7 @@ modern_contrast: >-
 use_note:
   means: "Naucratius left a rhetorician's career for solitary life, fed the poor by hunting and fishing, and died young, which evidences renunciation before any rule existed."
   not_for:
-    - "life in an organized brotherhood, which sits in cappadocian.story.brotherhood-day"
+    - "life in an organized brotherhood"
     - "Naucratius's own voice or Chrysapius's, which do not survive"
     - "a factual account of his death beyond the family's memory as Gregory records it"
     - "ordered monastic rule as already available to him"

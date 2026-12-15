@@ -26,6 +26,8 @@ retrieval:
   - "participant wants the Conference's own words on God's will for all, not a summary"
   prefer_instead:
   - "participant wants the companion refusal of the opposite extreme (free will alone) - retrieve gallic.quote.profane-notion-attribute-everything-to-free-will"
+  - "the participant asks for the three stages of grace (retrieve gallic.quote.chaeremon-three-stages-of-grace)"
+  - "the participant asks for the passage that carries the same sentence (retrieve gallic.quote.without-grievous-blasphemy-all-men-to-be-saved)"
 text: >-
   For if He willeth not that one of His little ones should perish, how
   can we imagine without grievous blasphemy that He does not generally
@@ -48,8 +50,8 @@ use_note:
   not_for:
     - "a named reply to Augustine, when the text names no opponent"
     - "a teaching that all are in fact saved, when it concerns God's will"
-    - "the three stages of grace, which sit in gallic.quote.chaeremon-three-stages-of-grace"
-    - "a separate witness from gallic.quote.without-grievous-blasphemy-all-men-to-be-saved, which carries the same sentence"
+    - "the three stages of grace"
+    - "a separate witness from the other passage, which carries the same sentence"
   years: {from: 426, to: 426}
   status: reviewed
 ---

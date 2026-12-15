@@ -46,6 +46,8 @@ retrieval:
   - "participant asks what they ate and how much, and whether fasting was required"
   - "participant asks whether everyone was held to the same standard or treated differently"
   - "participant asks how food and work were matched to a person"
+  prefer_instead:
+  - "participant asks for Palladius's Greek form of the same clause - retrieve desert.quote.pachomius-angel-tablet"
 relations:
 - type: illustrates
   target: desert.gravity.koinonia
@@ -56,7 +58,7 @@ relations:
 use_note:
   means: "The rule handed down under Pachomius's name says the angel orders that each monk be allowed to eat and drink, with work assigned by the measure of his eating."
   not_for:
-    - "Palladius's Greek form of the same clause, carried by desert.quote.pachomius-angel-tablet, as if the two were one text"
+    - "Palladius's Greek form of the same clause, as if the two were one text"
     - "a diet or efficiency rule rather than a refusal of a single standard for all"
     - "the angel's ordinance as a verified event rather than the founding narrative"
   years: {from: 318, to: 346}

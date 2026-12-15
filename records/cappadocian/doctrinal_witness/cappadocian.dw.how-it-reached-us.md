@@ -66,8 +66,7 @@ use_note:
   means: "The faith reached us already given, through the scriptures, the creed, the baptismal formula, the psalms and unwritten custom, not through an eyewitness chain, though teachers' lists still differed over a few books at the edge."
   not_for:
   - any living chain back to an eyewitness of Jesus
-  - the deposit model as true of every believer, when Basil's own search for fathers in cappadocian.quote.macrina-the-elder-taught-me
-    cuts against it
+  - the deposit model as true of every believer, when Basil's own search for fathers cuts against it
   - unwritten custom ranked above scripture
   years:
     from: 325

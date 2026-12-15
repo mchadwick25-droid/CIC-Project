@@ -82,7 +82,7 @@ use_note:
   means: "'Spiritual' as Geysterey meant a status claimed by monks and clergy and mocked in scare-quotes, since every calling is equally holy in God's eyes."
   not_for:
     - "'spiritual' as inward, devout or non-material"
-    - "the structural pairing of estates, which sits in witt.term.spiritual-and-temporal-estate"
+    - "the structural pairing of estates"
   years: {from: 1520, to: 1531}
   status: reviewed
 ---

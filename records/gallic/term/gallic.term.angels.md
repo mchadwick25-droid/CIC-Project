@@ -40,6 +40,8 @@ retrieval:
   - the question is about the devil's counterfeit angel (retrieve illusion, the devil / demons)
   - the angel who sang the twelve psalms (retrieve unceasing prayer / the canonical system)
   - angelology as doctrine - not our subject
+  - "the participant asks for the devil's counterfeit angel (retrieve gallic.term.illusion)"
+  - "the participant asks for the angel who fixed the twelve psalms (retrieve gallic.story.the-angel-and-the-twelve-psalms)"
 relations:
 - type: associated-with
   target: gallic.term.the-devil-demons
@@ -91,8 +93,8 @@ use_note:
   means: "Angels meant, at Tours, Martin's frequent visitors and messengers, and at Marseilles chiefly the devil's counterfeit angel of light."
   not_for:
     - "one angel piety shared symmetrically by both houses"
-    - "the devil's counterfeit angel, which sits in gallic.term.illusion"
-    - "the angel who fixed the twelve psalms, which sits in gallic.story.the-angel-and-the-twelve-psalms"
+    - "the devil's counterfeit angel"
+    - "the angel who fixed the twelve psalms"
     - "angelology as doctrine, which our books do not hold"
   years: {from: 397, to: 426}
   status: reviewed

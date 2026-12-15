@@ -61,13 +61,17 @@ divergence_partners:
 relations:
 - type: associated-with
   target: cappadocian.gravity.triune-confession
+retrieval:
+  prefer_instead:
+  - "participant asks about the meaning of the word agennetos - retrieve cappadocian.term.agennetos instead"
+  - "participant asks about the defeated Homoian court church's silence - retrieve cappadocian.contested.homoian-nicene-reversal instead"
 use_note:
   means: "Whether our summary of Eunomius' agennetos argument is fair is open, because most of his position reaches you only through his refuters."
   not_for:
     - "Eunomius' own words as given by this world's summary of him, which is hostile paraphrase"
     - "Basil's Against Eunomius as a checked primary text, when only a scholarly summary and one short letter are held"
-    - "the meaning and use of the word itself, which sit in cappadocian.term.agennetos"
-    - "the defeated Homoian court church's silence, which sits in cappadocian.contested.homoian-nicene-reversal"
+    - "the meaning and use of the word itself"
+    - "the defeated Homoian court church's silence"
   years: {from: 335, to: 394}
   status: reviewed
 ---

@@ -73,13 +73,16 @@ manifestations:
 - Basil's own account of his formation inheritance - the grandmother's Thaumaturgan teaching
 - the sheer prosopography of the world's leadership - one family yielding three bishops, one didaskalos, one monk
 - against-the-grain controls, modest but real - the elder Gregory's own household (Nonna forming her Hypsistarian husband), enrolled widows and virgins implying household-based female estates
+retrieval:
+  prefer_instead:
+  - "participant asks about the household's conversion into a community - retrieve cappadocian.story.macrina-refusal instead"
 use_note:
   means: "The Christian gentry household served as the seminary of our leaders, though that picture rests largely on one writing family's memory of itself."
   not_for:
     - "the households of villagers, which are invisible where no one wrote"
     - "a claim that every Christian family formed its leaders as Macrina's did"
-    - "the household's conversion into a community, which sits in cappadocian.story.macrina-refusal"
-    - "Macrina's own teaching, which reaches us only through her brother as in cappadocian.story.macrina-deathbed"
+    - "the household's conversion into a community"
+    - "Macrina's own teaching, which reaches us only through her brother"
   years: {from: 327, to: 379}
   status: reviewed
 ---

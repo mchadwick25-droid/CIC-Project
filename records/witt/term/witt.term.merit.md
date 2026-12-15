@@ -79,7 +79,7 @@ use_note:
   means: "Merit meant the scholastic claim to deserve grace, which the world denied to every human work and reserved to Christ alone."
   not_for:
     - "'merit' as deserving in a general sense"
-    - "satisfaction, which sits in witt.term.satisfaction"
+    - "satisfaction"
   years: {from: 1517, to: 1545}
   status: reviewed
 ---

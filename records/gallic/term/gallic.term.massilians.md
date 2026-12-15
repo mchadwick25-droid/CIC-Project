@@ -38,6 +38,8 @@ retrieval:
   - the participant wants the doctrine (retrieve grace (of God), free will, beginning of a good will)
   - the question is about Marseilles as a city or Cassian's houses (retrieve monastery / coenobium, Gaul)
   - any attempt to make the Representative call itself a Massilian - it does not
+  - "the participant asks for the doctrine itself (retrieve gallic.term.grace)"
+  - "the participant asks for the contest over the label (retrieve gallic.contested.massilian-label)"
 relations:
 - type: associated-with
   target: gallic.term.beginning-of-a-good-will
@@ -92,8 +94,8 @@ use_note:
   not_for:
     - "a self-designation or a sect"
     - "a settled label for a heresy the brethren taught"
-    - "the doctrine itself, which sits in gallic.term.grace"
-    - "the contest over the label, which sits in gallic.contested.massilian-label"
+    - "the doctrine itself"
+    - "the contest over the label"
   years: {from: 428, to: 429}
   status: reviewed
 ---

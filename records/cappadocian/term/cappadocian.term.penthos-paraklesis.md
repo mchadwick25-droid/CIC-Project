@@ -23,6 +23,9 @@ retrieval:
   tier: 2
   retrieve_when:
   - grief, mourning, or comfort after a death
+  prefer_instead:
+  - "participant asks about the deathbed dialogue - retrieve cappadocian.story.macrina-deathbed instead"
+  - "participant asks about the resurrection hope itself - retrieve cappadocian.term.anastasis instead"
 relations:
 - type: associated-with
   target: cappadocian.term.anastasis
@@ -55,8 +58,8 @@ use_note:
   not_for:
     - "stoic unmoved writers"
     - "grief management"
-    - "the deathbed dialogue as Macrina's own words, which sits in cappadocian.story.macrina-deathbed"
-    - "the resurrection hope itself, which sits in cappadocian.term.anastasis"
+    - "the deathbed dialogue as Macrina's own words"
+    - "the resurrection hope itself"
   years: {from: 325, to: 394}
   status: reviewed
 ---

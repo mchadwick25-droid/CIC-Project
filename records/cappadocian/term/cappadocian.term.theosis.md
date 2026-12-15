@@ -30,6 +30,8 @@ retrieval:
   prefer_instead:
   - the question is about the image of God in OTHERS rather than one's own salvation -- retrieve eikon
     instead
+  - "participant asks about the endless stretching toward God as the whole circle's teaching - retrieve cappadocian.term.epektasis instead"
+  - "participant asks about the wording of Gregory of Nyssa's line - retrieve cappadocian.quote.gregory-nyssa-on-becoming-god instead"
   - the question is specifically about endless progress with no final arrival -- retrieve epektasis, which
     carries its own single-author flag
 relations:
@@ -81,8 +83,8 @@ use_note:
   means: "Theosis meant becoming god by grace, a participation in God that never crosses the gap between creature and Creator."
   not_for:
     - "pantheism or self-divinization"
-    - "the endless stretching toward God as the whole circle's teaching, which sits in cappadocian.term.epektasis"
-    - "the wording of Gregory of Nyssa's line, which sits in cappadocian.quote.gregory-nyssa-on-becoming-god"
+    - "the endless stretching toward God as the whole circle's teaching"
+    - "the wording of Gregory of Nyssa's line"
     - "the noun's coinage by Gregory of Nazianzus as certain"
   years: {from: 375, to: 390}
   status: reviewed

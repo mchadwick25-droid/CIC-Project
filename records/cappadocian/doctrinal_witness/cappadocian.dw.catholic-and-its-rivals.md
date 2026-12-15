@@ -65,7 +65,7 @@ relations:
 use_note:
   means: "Homoian, Eunomian and Pneumatomachian communities were real rivals, and we held the Nicene confession as the catholic faith."
   not_for:
-    - "one agreed Cappadocian settlement, which cappadocian.contested.settlement-historiography holds as disputed"
+    - "one agreed Cappadocian settlement, which is disputed"
     - "a claim that any one church beyond our own years is simply ours"
     - "the rivals' own self-description, which survives mostly through their opponents"
   years: {from: 360, to: 381}

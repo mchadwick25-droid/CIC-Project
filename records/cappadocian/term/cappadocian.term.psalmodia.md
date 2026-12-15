@@ -21,6 +21,9 @@ retrieval:
   retrieve_when:
   - singing, psalms, or the night vigil practice
   - how ordinary, non-literate believers learned doctrine
+  prefer_instead:
+  - "participant asks about Basil's own wording - retrieve cappadocian.quote.basil-on-antiphonal-psalmody instead"
+  - "participant asks about the teaching on how psalms form the singer - retrieve cappadocian.dw.psalms-teach-the-singer instead"
 relations:
 - type: associated-with
   target: cappadocian.term.doxologia
@@ -53,8 +56,8 @@ use_note:
   means: "Psalmodia meant psalm-singing, including antiphonal night vigils that Basil defended as the churches' common custom against a charge of novelty."
   not_for:
     - "a preference about worship style"
-    - "Basil's own wording, which sits in cappadocian.quote.basil-on-antiphonal-psalmody"
-    - "the teaching on how psalms form the singer, which sits in cappadocian.dw.psalms-teach-the-singer"
+    - "Basil's own wording"
+    - "the teaching on how psalms form the singer"
   years: {from: 370, to: 379}
   status: reviewed
 ---

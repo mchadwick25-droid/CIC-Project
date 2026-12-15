@@ -35,6 +35,8 @@ retrieval:
   retrieve_when:
   - "participant asks what an ordinary day looked like among this world's people"
   - "participant asks what happened when someone was sick or dying, or what people did for work"
+  prefer_instead:
+  - "participant asks about Basil's own words on the rule of prayer and work - retrieve cappadocian.quote.basil-on-work-and-prayer instead"
 text: >-
   An ordinary day in one of our own brotherhoods began before first light, when the house rose for
   fixed psalms. No single brother left us a diary of one ordinary day, so this is pieced together,
@@ -65,7 +67,7 @@ use_note:
   means: "A brotherhood day of fixed prayer, work, obedience and equal hospitality, pieced together from our rule and letters, alongside ascetic care for the sick and lepers."
   not_for:
     - "the reconstructed day as one person's eyewitness account"
-    - "the day's prayer-and-work rule as Basil's verbatim words, which sit in cappadocian.quote.basil-on-work-and-prayer"
+    - "the day's prayer-and-work rule as Basil's verbatim words"
     - "a claim that this world had no enslaved members"
     - "brotherhood life as the routine of ordinary lay households"
   years: {from: 357, to: 379}

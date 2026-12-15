@@ -73,14 +73,19 @@ nearest_material:
 - gallic.story.honoratus-and-the-island
 - gallic.term.gaul
 - gallic.demo.record-thinnest
+retrieval:
+  prefer_instead:
+  - "the participant asks for the island's founder, his arrival and his going to a see (retrieve gallic.story.honoratus-and-the-island)"
+  - "the participant asks for what the brethren at Tours sang and at what hours (retrieve gallic.term.unceasing-prayer)"
+  - "the participant asks about the choir of virgins at Martin's death (retrieve gallic.story.death-of-martin-at-condate)"
 relations: []
 use_note:
   means: "All we hold of our places and daily life comes from a few books, with nothing from the ground and nothing on the island's day."
   not_for:
     - "a claim about what lies in the ground, which our books do not say"
-    - "the island's founder, his arrival and his going to a see, which sit in gallic.story.honoratus-and-the-island"
-    - "what the brethren at Tours sang and at what hours, which sits in gallic.term.unceasing-prayer"
-    - "the unheard women of the houses, whose one trace, a choir of virgins, sits in gallic.story.death-of-martin-at-condate"
+    - "the island's founder, his arrival and his going to a see"
+    - "what the brethren at Tours sang and at what hours"
+    - "the unheard women of the houses, whose one trace is a choir of virgins"
   years: {from: 397, to: 426}
   status: reviewed
 ---

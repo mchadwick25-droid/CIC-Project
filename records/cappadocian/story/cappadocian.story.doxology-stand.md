@@ -26,6 +26,7 @@ retrieval:
   prefer_instead:
   - "participant asks about the Trinity-terms themselves as concepts (retrieve the relevant term record instead)"
   - "participant asks about the whole imperial-pressure arc rather than this one episode (retrieve cappadocian.story.valens-caesarea instead)"
+  - "participant asks about the full argument from unwritten customs - retrieve cappadocian.term.paradosis instead"
 relations:
 - type: associated-with
   target: cappadocian.figure.basil
@@ -87,7 +88,7 @@ use_note:
   not_for:
   - a claim that Basil plainly said the Spirit is God
   - the objectors' own reasons, which do not survive
-  - the full argument from unwritten customs, which sits in cappadocian.term.paradosis
+  - the full argument from unwritten customs
   - a verbatim phrase from the treatise, since no rendering was checked
   years:
     from: 375

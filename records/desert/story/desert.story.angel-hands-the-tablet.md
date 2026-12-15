@@ -33,6 +33,7 @@ retrieval:
   - "participant asks whether the vision stories are later additions to a plain rule"
   - "participant asks how this world's communities justified binding other people"
   prefer_instead:
+  - "participant asks for Palladius's brass-tablet account - retrieve desert.story.pachomius-founding"
   - "participant is asking for the founding narrative as history - desert.story.pachomius-founding carries that"
 relations:
 - type: illustrates
@@ -81,7 +82,7 @@ use_note:
   not_for:
     - "Presenting the vision or the tablet as an incident that happened to Pachomius"
     - "Dating the framing relative to the provisions, or claiming the rule ever circulated without it"
-    - "Merging it with Palladius's brass-tablet account in desert.story.pachomius-founding"
+    - "Merging it with Palladius's brass-tablet account"
     - "Treating Jerome's Latin Praecepta as the text described"
   years: {from: 318, to: 346}
   status: reviewed

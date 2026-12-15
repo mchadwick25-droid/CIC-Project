@@ -68,7 +68,7 @@ modern_contrast: >-
 use_note:
   means: "Basil, then a priest, preached against grain-hoarding and usury in the drought of 368/9, and granaries opened, which shows how we expected wealth to serve the poor."
   not_for:
-    - "the poorhouse complex, which was a later institution told in cappadocian.story.poorhouse-famine-month"
+    - "the poorhouse complex, which was a later institution"
     - "a standing relief charity, when it was one priest's preaching in one regional drought"
     - "Basil as already bishop at the time"
     - "the exact wording of the homilies, which is not checked"

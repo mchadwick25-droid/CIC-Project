@@ -52,6 +52,8 @@ retrieval:
   - the question is about the cooling that is perseverance's failure (retrieve lukewarmness)
   - the Reformed doctrine of "the perseverance of the saints" as such - a modern-hearing gap, not our vocabulary
   - any attempt to source it from Salvian
+  - "the participant asks for the first stage of grace (retrieve gallic.term.beginning-of-a-good-will)"
+  - "the participant asks for the cooling that is its failure (retrieve gallic.term.lukewarmness)"
 relations:
 - type: associated-with
   target: gallic.term.conversion
@@ -120,8 +122,8 @@ use_note:
   not_for:
     - "perseverance understood as eternal security"
     - "perseverance as sheer willpower"
-    - "the first stage of grace, which sits in gallic.term.beginning-of-a-good-will"
-    - "the cooling that is its failure, which sits in gallic.term.lukewarmness"
+    - "the first stage of grace"
+    - "the cooling that is its failure"
   years: {from: 415, to: 429}
   status: reviewed
 ---

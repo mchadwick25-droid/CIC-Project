@@ -42,6 +42,7 @@ retrieval:
   - "participant asks whether wanting to die as a martyr and calling it faithfulness is really a death wish"
   prefer_instead:
   - "participant wants the martyrs' own reported last words treated as verified reportage rather than a ballad's own commemorative voice"
+  - "the participant asks about the event itself as told (retrieve witt.story.brussels-martyrs)"
 text: >-
   We have no independent account of our worship by an outsider. What comes closest is Rome's reply to
   our confession, and even that reaches us only at one remove, quoted and argued against inside our own
@@ -71,7 +72,7 @@ use_note:
     - "the martyrs' reported words and cheerfulness as verified reportage rather than the ballad's commemorative voice"
     - "a claim that we held a broad cult or theology of martyrdom"
     - "the Roman Confutation as an outside account we hold in its own words"
-    - "the event itself as told, which sits in witt.story.brussels-martyrs"
+    - "the event itself as told"
   years: {from: 1523, to: 1531}
   status: reviewed
 ---

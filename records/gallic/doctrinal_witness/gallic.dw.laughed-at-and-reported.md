@@ -66,6 +66,8 @@ retrieval:
   - "participant asks what an outsider would have found strangest, or what this world's neighbors said about it or accused it of"
   prefer_instead:
   - "participant asks about the grace controversy's own content - retrieve gallic.term.grace and gallic.story.germanus-scruple-at-morning-service"
+  - "the participant asks for the luring of Martin from his monastery and the psalm at his election (retrieve gallic.story.election-at-tours)"
+  - "the participant asks how far the election was a capture (retrieve gallic.contested.election-as-capture)"
 text: >-
   No, we did not hide in the catacombs. Our age had no persecutor. Sulpitius says of Martin that in
   the times of Nero and Decius he would have gone gladly to the rack; without them, he gained the
@@ -104,8 +106,8 @@ use_note:
   not_for:
     - "the Carthage crowd's derision as a Gallic town's reaction, when it is Salvian's report of Africa"
     - "persecution or hiding in their own time, which the witness denies"
-    - "the luring of Martin from his monastery and the psalm at his election, which sit in gallic.story.election-at-tours"
-    - "the election as plainly a capture, which is weighed in gallic.contested.election-as-capture"
+    - "the luring of Martin from his monastery and the psalm at his election"
+    - "the election as plainly a capture"
   years: {from: 397, to: 450}
   status: reviewed
 ---

@@ -25,6 +25,8 @@ retrieval:
   - "participant asks for the shortest, plainest statement that judgment is already happening, not just coming"
   prefer_instead:
   - "participant wants the fuller geographic sweep of the same claim - retrieve gallic.quote.salvian-ever-present-judgment-gallic-provinces"
+  - "the participant asks for the regional sweep of invasion (retrieve gallic.quote.salvian-ever-present-judgment-gallic-provinces)"
+  - "the participant asks for Vincent's expectation of coming judgment (retrieve gallic.quote.vincent-awful-expectation-of-judgment)"
 text: >-
   In him, indeed, in addition to his actual misfortune, the present
   judgment of God was clearly shown.
@@ -45,9 +47,9 @@ relations:
 use_note:
   means: "Salvian, in On the Government of God, reads a defeated Roman general's capture as clear evidence of God's present judgment."
   not_for:
-    - "the regional sweep of invasion, which sits in gallic.quote.salvian-ever-present-judgment-gallic-provinces"
+    - "the regional sweep of invasion"
     - "a judgment still to come, when Salvian calls it present"
-    - "Vincent's expectation of coming judgment, which sits in gallic.quote.vincent-awful-expectation-of-judgment"
+    - "Vincent's expectation of coming judgment"
   years: {from: 439, to: 450}
   status: reviewed
 ---

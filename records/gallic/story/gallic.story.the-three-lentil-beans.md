@@ -39,6 +39,8 @@ retrieval:
   - participant is asking about Marmoutier's common property (a different, northern, descriptive text - retrieve gallic.term.monastery-coenobium)
   - participant wants the sanction of suspension from prayer as doctrine (retrieve gallic.term.communion, gallic.term.penance-satisfaction)
   - participant is asking about Egypt's own practice for its own sake - this is Eastern coenobitic custom carried here because Gaul was told to keep it, and the origin must be disclosed
+  - "the participant asks for the common property of Martin's monastery (retrieve gallic.term.monastery-coenobium)"
+  - "the participant asks for the sanction of suspension from prayer as doctrine (retrieve gallic.term.penance-satisfaction)"
 relations:
 - type: associated-with
   target: gallic.figure.cassian
@@ -105,8 +107,8 @@ modern_contrast: >-
 use_note:
   means: "Cassian relays that a cook who left three lentils on the floor was judged a pilferer of sacred property and barred from prayer, because the house's goods are the Lord's."
   not_for:
-    - "the common property of Martin's monastery, which sits in gallic.term.monastery-coenobium"
-    - "the sanction of suspension from prayer as doctrine, which sits in gallic.term.penance-satisfaction"
+    - "the common property of Martin's monastery"
+    - "the sanction of suspension from prayer as doctrine"
     - "a Gallic house's practice, when it describes the coenobia of the East"
   years: {from: 415, to: 426}
   status: reviewed

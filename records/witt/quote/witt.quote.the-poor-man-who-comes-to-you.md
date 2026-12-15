@@ -26,6 +26,7 @@ retrieval:
   - "participant asks how we looked at money and poverty, or whether we would call anyone among us rich"
   prefer_instead:
   - "participant wants our own account of a specific rich or poor person -- our library names no individual by wealth"
+  - "the participant asks about the marriage-as-estate material (retrieve witt.dw.the-poor-man-at-the-door and witt.term.marriage)"
 text: >-
   But beware of this: When the poor man comes to you (of whom there are
   so many now) who must buy with the penny of his daily wages and live
@@ -66,7 +67,7 @@ use_note:
     - "a claim that the catechism names anyone among us as rich or condemns wealth as such"
     - "a claim that this one locus represents a full survey of our teaching on money and poverty"
     - "a claim that this is the sharpest warning in the whole household book, which we have not checked"
-    - "the marriage-as-estate material, which sits in witt.dw.the-poor-man-at-the-door and witt.term.marriage"
+    - "the marriage-as-estate material"
   years: {from: 1529, to: 1529}
   status: reviewed
 ---

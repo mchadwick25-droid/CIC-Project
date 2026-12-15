@@ -107,6 +107,9 @@ divergence_partners:
   inside a contest the build does record - between the two nodes' own measures - not converted into a
   contest over whose gravity Egypt's content is. That question stays with desert-monasticism's
   maintainer per Doc_04 section 7's cross-build sheet.
+retrieval:
+  prefer_instead:
+  - "the participant asks for the gravity itself (retrieve gallic.gravity.egypt-as-measure)"
 relations:
 - type: associated-with
   target: gallic.gravity.egypt-as-measure
@@ -115,7 +118,7 @@ use_note:
   not_for:
     - "Egypt's own judgment of Martin, when Postumianus is a character in Sulpitius's Dialogue"
     - "one shared standard as settled"
-    - "the gravity itself, which sits in gallic.gravity.egypt-as-measure"
+    - "the gravity itself"
     - "a documented exchange between north and south, when the two literatures never cite each other"
   years: {from: 404, to: 435}
   status: reviewed

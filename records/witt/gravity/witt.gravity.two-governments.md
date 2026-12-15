@@ -141,10 +141,10 @@ manifestations:
 use_note:
   means: "The two governments names the temporal sword as God-ordained and to be obeyed save when commanded to sin, with the prince as the addressee of the teaching."
   not_for:
-    - "the word 'kingdom' as one settled system across the founder's career, which witt.contested.two-governments-historical-scope holds as contested"
+    - "the word 'kingdom' as one settled system across the founder's career, which is contested"
     - "the obedience limit as a general right of resistance"
-    - "the 1525 Peasants' War itself as told from a text of the war (the founder's 1525 writings sit in the 1525 quote records; the war is known to us only from a source several steps removed)"
-    - "the term-level definition, which sits in witt.term.the-two-governments"
+    - "the 1525 Peasants' War itself as told from a text of the war (we hold the founder's 1525 writings; the war is known to us only from a source several steps removed)"
+    - "the term-level definition"
   years: {from: 1520, to: 1531}
   status: reviewed
 ---

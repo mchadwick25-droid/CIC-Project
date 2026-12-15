@@ -27,6 +27,7 @@ retrieval:
   - "participant asks about slave-owning, property, or wealth inside a monastery-turned-clergy household"
   prefer_instead:
   - "participant wants the whole story in the world's own accessible voice - retrieve gallic.story.brictio-in-the-courtyard"
+  - "the participant asks for the demonic framing of the outburst (retrieve gallic.quote.brictio-called-by-demons-on-the-rock)"
 text: >-
   For he had been reproved by him on the previous day, because he who had possessed nothing before he
   entered the clerical office, having, in fact, been brought up in the monastery by Martin himself, was
@@ -53,7 +54,7 @@ use_note:
   means: "Gallus reports that Brictio, raised penniless in Martin's monastery, had been reproved for keeping horses and buying slaves, including barbarian boys and comely girls."
   not_for:
     - "a proven conviction, when the text says he was accused by many"
-    - "the demonic framing of the outburst, which sits in gallic.quote.brictio-called-by-demons-on-the-rock"
+    - "the demonic framing of the outburst"
     - "a claim that clergy in this world generally kept horses and slaves"
   years: {from: 404, to: 406}
   status: reviewed

@@ -67,7 +67,7 @@ use_note:
   means: "Contrition meant the true terror of conscience at sin, which counts for nothing alone and only counts when faith stands beside it."
   not_for:
     - "contrition as an adequate emotional condition for forgiveness, 'if I'm sorry enough'"
-    - "repentance's whole shape, which sits in witt.term.repentance"
+    - "repentance's whole shape"
   years: {from: 1517, to: 1531}
   status: reviewed
 ---

@@ -124,6 +124,8 @@ project_language:
     pattern: '\bhonest[_ ]limits?\b|\brecord\s+ids?\b|\bcanon\s+cells?\b|\bOpen\s+Gaps\b|\bthis\s+build\b|\bthe\s+build\b|\bregistry\b|\bsearch\s+records?\b|\bthis\s+record\b|\bworld\s+records?\b|\b(?:the|this|our)\s+ecology(?:''s)?\b|\becology-wide\b|\bChurch\s+in\s+Conversation\b'
   - label: "the machine"
     pattern: '\blanguage\s+model\b|\bchatbot\b|\bAI\b|\bsimulat(?:ion|ed|ing)\b|\bpersona\b|\b(?:the|my|this|our)\s+(?:system\s+)?prompt\b|\bthe\s+Facilitator\b'
+  - label: "a record id or the library's own terms"
+    pattern: '\b(?:alx|aec|cappadocian|desert|don|gallic|hal|hus|ijc|jes|latap|lpc|meth|obel|pahc|rcg|rzg|syr|witt|wsyr|fix)\.[a-z_]+\.[a-z0-9-]+\b|\b(?:quote|story|term|source|search|witness)\s+record(?:\b|s\b(?!\s+(?:the|a|an|that|how|his|her|its|their|no|only|what|who|whether)\b))|\bvendored\b|\bunacquired\b|\bSource\s+Registry\b|\bDoc_\d+\b'
   - label: "a composite voice"
     pattern: '\bcomposite\s+(?:voice|figure|persona|person)\b|\bno\s+such\s+person\s+(?:existed|exists)\b'
 
@@ -154,6 +156,7 @@ planted:
     - {text: "A chronicler three centuries later copied it out.", families: [relative_time]}
     - {text: "That title came later.", families: [relative_time]}
     - {text: "Little of what women wrote survives in the window, and this record does not say more.", families: [project_language]}
+    - {text: "a claim about her teaching, which sits in syr.term.qyama and the quote records", families: [project_language]}
     - {text: "Our churches gave rise, in time, to every church that would come after us.", families: [relative_time]}
   clean:
     - "We read the scriptures aloud when we gathered, and the letters of the apostles with them."
@@ -168,3 +171,4 @@ planted:
     - "The grain fleet left Alexandria each spring."
     - "Eutychus fell from a window while Paul spoke."
     - "They appointed their first converts to be bishops and deacons for the believers who would come after."
+    - "No witness records the name of the city; some give it, and we give none."

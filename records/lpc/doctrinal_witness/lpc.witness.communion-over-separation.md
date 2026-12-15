@@ -85,8 +85,8 @@ tensions:
   first phase, not a hypothetical this rule guards against in the abstract. We hold the rule that disagreement
   must not become separation knowing, from the inside, what separation actually does.
 claim_guards:
-- The record puts the deacon's faction in Carthage and the rival bishop in Rome; the speaker must not call the deacon a bishop or place the rival bishop in Carthage.
-- The record does not say our rule against separation was held because of those two separations; the speaker must not state that link.
+- The passages we give put the deacon's faction in Carthage and the rival bishop in Rome; the speaker must not call the deacon a bishop or place the rival bishop in Carthage.
+- The passages we give do not say our rule against separation was held because of those two separations; the speaker must not state that link.
 text: >-
   We can argue that a colleague's ruling was wrong, at length, and still keep him at our table. One of
   our bishops said so when he opened the council that would settle the hardest question in the room. No

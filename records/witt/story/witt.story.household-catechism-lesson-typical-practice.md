@@ -47,6 +47,8 @@ retrieval:
     Talk
   - claiming this describes any specific household that actually existed, rather than the program every
     household was told to follow
+  - "the participant asks about Luther's own table (retrieve witt.story.household-and-kate-on-prayer)"
+  - "the participant asks about the claim that the program failed (retrieve witt.contested.household-catechism-reception)"
 relations:
 - type: associated-with
   target: witt.gravity.household-catechism
@@ -114,9 +116,8 @@ use_note:
     the prescription as a report of any actual household keeping it, since no visitation record or register
     confirms it
   - a named father, child or household as the scene's subject
-  - Luther's own table, which sits in witt.story.household-and-kate-on-prayer
-  - >-
-    the claim that the program failed, which witt.contested.household-catechism-reception holds as contested
+  - "Luther's own table"
+  - "the claim that the program failed, which is contested"
   years:
     from: 1529
     to: 1529

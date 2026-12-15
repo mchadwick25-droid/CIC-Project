@@ -54,6 +54,8 @@ retrieval:
   - the regulating virtue discretion draws from it (retrieve discretion)
   - pride as the eighth fault specifically (retrieve the eight principal faults)
   - humility as a modern psychological trait
+  - "the participant asks for the regulating virtue that grows from it (retrieve gallic.term.discretion)"
+  - "the participant asks for pride as the eighth fault specifically (retrieve gallic.term.eight-principal-faults)"
 relations:
 - type: associated-with
   target: gallic.term.example-imitation
@@ -157,8 +159,8 @@ use_note:
   not_for:
     - "modesty, low self-esteem or a temperament"
     - "a virtue opposed to confidence and leadership"
-    - "the regulating virtue that grows from it, which sits in gallic.term.discretion"
-    - "pride as the eighth fault specifically, which sits in gallic.term.eight-principal-faults"
+    - "the regulating virtue that grows from it"
+    - "pride as the eighth fault specifically"
   years: {from: 397, to: 435}
   status: reviewed
 ---

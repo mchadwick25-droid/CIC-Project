@@ -50,6 +50,7 @@ retrieval:
   - the question is about a monk's own interior discipline or fervor - retrieve gallic.term.lukewarmness
   - the question is about persecution or outside hostility to Christians - retrieve gallic.dw.laughed-at-and-reported
   - the participant wants the specific Trier episode - retrieve gallic.story.circuses-amid-the-ruins
+  - "the participant asks for the Trier episode in particular (retrieve gallic.story.circuses-amid-the-ruins)"
 relations:
 - type: associated-with
   target: gallic.term.government-of-god
@@ -109,7 +110,7 @@ use_note:
     - "a complaint about monks, when it concerns lay people in the cities"
     - "an exaggeration with nothing behind it, when Salvian names an observed repeated pattern"
     - "a survey of how often worship lost to the games, when it is one presbyter's indictment"
-    - "the Trier episode in particular, which sits in gallic.story.circuses-amid-the-ruins"
+    - "the Trier episode in particular"
   years: {from: 439, to: 450}
   status: reviewed
 ---

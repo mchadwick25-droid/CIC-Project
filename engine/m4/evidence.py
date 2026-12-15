@@ -255,12 +255,22 @@ _PREFER_INSTEAD_DEMOTION_FACTOR = 0.5
 # with what was actually asked - scoped to this one function, not added
 # to the global stopword list, since nothing else in this file scores
 # against text written in this authoring convention.
-_PREFER_INSTEAD_CONDITION_STOPWORDS = {"participant", "question", "asking", "asks", "wants", "needs"}
+_PREFER_INSTEAD_CONDITION_STOPWORDS = {"participant", "question", "asking", "asks", "wants", "needs", "whether"}
+
+
+# A note's condition is the participant's ask. A "retrieve ..." pointer and
+# any record id are never part of it, however the note is written.
+_PREFER_INSTEAD_POINTER = re.compile(r"[\s(;,-]*\bretrieve\b.*$", re.S)
+_RECORD_ID = re.compile(r"\b[a-z]+\.[a-z_]+\.[a-z0-9-]+\b")
+
+
+def prefer_instead_condition(note: str) -> str:
+    return _RECORD_ID.sub(" ", _PREFER_INSTEAD_POINTER.sub("", note)).strip()
 
 
 def _prefer_instead_demotes(query_words: set[str], record: dict) -> bool:
     for note in (record.get("retrieval") or {}).get("prefer_instead") or []:
-        condition = note.split(" - retrieve", 1)[0]
+        condition = prefer_instead_condition(note)
         condition_words = content_words(condition) - _PREFER_INSTEAD_CONDITION_STOPWORDS
         if query_words & condition_words:
             return True

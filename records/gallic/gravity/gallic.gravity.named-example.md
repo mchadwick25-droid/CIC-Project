@@ -45,6 +45,9 @@ sources:
   license: public-domain
 - source_id: gallic.source.cassian-conferences-xii-xxii-absence
   locus: "Conf. XII and XXII 'not translated'/'omitted' - two eyewitness conferences removed from this world's English text; the fracture at the edge"
+retrieval:
+  prefer_instead:
+  - "the participant asks for imitation as a mechanism in itself (retrieve gallic.term.example-imitation)"
 relations:
 - type: associated-with
   target: gallic.gravity.monk-bishop
@@ -121,7 +124,7 @@ use_note:
   means: "Authority to teach rests on having seen and heard a named master, so formation is imitation of a named exemplar, shifting at Lerins from men seen to writings read."
   not_for:
     - "an impersonal institution or rule as the carrier of formation"
-    - "imitation as a mechanism in itself, which sits in gallic.term.example-imitation"
+    - "imitation as a mechanism in itself"
     - "the silence of guests and of the countryside people, which our books do not hold"
     - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 434}

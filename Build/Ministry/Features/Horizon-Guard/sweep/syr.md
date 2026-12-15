@@ -269,3 +269,8 @@ Applied after review round 1 (REVISE). `scan.py syr` is 0; readability 112, cell
 | 10 | "Christian ecology" became "Christian communities"; "the Persian context's gravity" became "This belongs to the Persian side". |
 
 Not applied: nothing. The six quote renderings and Sozomen/Theodoret/Socrates/Palladius attributions stay in the now-analytic records, as the review ruled.
+
+## Guard text cleanup (C+)
+
+- 1 `claim_guards` line rewritten: syr.term.qyama, "this record must not be used to confirm it" became "we must not confirm it" (the guard phrase "no source" and "must not" kept). No pointers moved; guard meaning unchanged.
+- `scan.py syr` prints 0; no gate above baseline.

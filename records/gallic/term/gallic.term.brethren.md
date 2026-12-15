@@ -41,6 +41,7 @@ retrieval:
   prefer_instead:
   - the question is about the monk as such (retrieve monk / solitary)
   - the participant means Vincent's "holy brethren" of Comm. ch. 11 - the faithful at large
+  - "the participant asks for the monk as such (retrieve gallic.term.monk-solitary)"
 relations:
 - type: associated-with
   target: gallic.term.communion
@@ -95,7 +96,7 @@ use_note:
   means: "Brethren meant the monks of a house or circle as one body, and the address between named friends, at both Tours and Marseilles."
   not_for:
     - "Vincent's holy brethren, which means the faithful at large"
-    - "the monk as such, which sits in gallic.term.monk-solitary"
+    - "the monk as such"
     - "the Latin word behind brethren, which we do not give"
     - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 434}

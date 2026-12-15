@@ -42,6 +42,12 @@ sources:
 - source_id: gallic.source.npnf-editorial-apparatus
   locus: "Heurtley's Appendices II-III (iii.xxxvi-xxxvii, editorial): Prosper's 'obstinationem suam vetustate defendunt'; Celestine's 'let novelty cease to assail antiquity' as the editors read it - the in-window contest"
   license: public-domain
+retrieval:
+  prefer_instead:
+  - "the participant asks for growth of doctrine without alteration (retrieve gallic.term.progress-vs-alteration)"
+  - "the participant asks for the novice's year under the guest-elder and the admission that none kept Egypt's perseverance unbroken even a year (retrieve gallic.term.junior-novice)"
+  - "the participant asks for Scripture's sufficient canon and its need of the Church's reading (retrieve gallic.limit.no-one-who-saw-him)"
+  - "the participant asks who truly held to antiquity (retrieve gallic.contested.who-holds-antiquity)"
 relations:
 - type: associated-with
   target: gallic.gravity.monk-bishop
@@ -142,10 +148,10 @@ manifestations:
 use_note:
   means: "Antiquity, the fathers and consent are the test of legitimacy against novelty, stated by Cassian for custom, Vincent for doctrine and Martin for cult, though none cites another."
   not_for:
-    - "growth of doctrine without alteration, which sits in gallic.term.progress-vs-alteration"
-    - "the test as consistently applied, when that is contested in gallic.contested.who-holds-antiquity"
-    - "the novice's year under the guest-elder and the admission that none kept Egypt's perseverance unbroken even a year, which sit in gallic.term.junior-novice"
-    - "Scripture's sufficient canon and its need of the Church's reading, which sit in gallic.limit.no-one-who-saw-him"
+    - "growth of doctrine without alteration"
+    - "the test as consistently applied, when that is contested"
+    - "the novice's year under the guest-elder and the admission that none kept Egypt's perseverance unbroken even a year"
+    - "Scripture's sufficient canon and its need of the Church's reading"
   years: {from: 397, to: 434}
   status: reviewed
 ---

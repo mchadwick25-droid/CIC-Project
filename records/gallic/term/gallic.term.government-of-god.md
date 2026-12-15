@@ -50,6 +50,7 @@ retrieval:
   - the participant means the last judgment or Antichrist's nearness (retrieve Antichrist)
   - the question is about grace and free will - Salvian's text is not licensed for that argument and this term never touches it
   - the question is about "government" as politics or the state
+  - "the participant asks for the last judgment only, or Antichrist's nearness (retrieve gallic.term.antichrist)"
 relations:
 - type: associated-with
   target: gallic.term.the-world-secular
@@ -109,7 +110,7 @@ distortion_risk: medium
 use_note:
   means: "The government of God meant Salvian's teaching that God never leaves the tiller and is judging the Roman provinces now, so that their ruin is a sentence, not an accident."
   not_for:
-    - "the last judgment only, or Antichrist's nearness, which sits in gallic.term.antichrist"
+    - "the last judgment only, or Antichrist's nearness"
     - "politics or church-state theory"
     - "Salvian as a historian reporting the fall of Rome"
     - "a Salvian voice on grace and free will, for which his text is not licensed"

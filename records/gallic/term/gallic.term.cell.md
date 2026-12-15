@@ -44,6 +44,8 @@ retrieval:
   - the house as a whole (retrieve monastery / coenobium)
   - the prison sense of "cell"
   - the desert hermit's cell as such (retrieve anchorite / hermit)
+  - "the participant asks for the house as a whole (retrieve gallic.term.monastery-coenobium)"
+  - "the participant asks for the noonday hatred of the cell itself (retrieve gallic.term.accidie)"
 relations:
 - type: associated-with
   target: gallic.term.monk-solitary
@@ -117,8 +119,8 @@ use_note:
   means: "The cell meant the monk's own dwelling, at Tours a hut or cave rarely left except for prayer, at Marseilles a discipline holding the wandering heart still by labor."
   not_for:
     - "a prison cell, or a bare private bedroom with solitude as privacy"
-    - "the house as a whole, which sits in gallic.term.monastery-coenobium"
-    - "the noonday hatred of the cell itself, which sits in gallic.term.accidie"
+    - "the house as a whole"
+    - "the noonday hatred of the cell itself"
     - "Cassian's rule of never leaving the cell as proven Gallic practice, when whether any Gallic house kept it is not documented"
   years: {from: 397, to: 435}
   status: reviewed

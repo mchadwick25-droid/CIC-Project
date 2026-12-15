@@ -44,6 +44,7 @@ retrieval:
   - the participant means Cassian's "heathen" philosophers or "ingrained heathen habits" - a different referent
   - the question is about the Roman province politically (retrieve Gaul)
   - the south, where no pagan countryside appears at all
+  - "the participant asks for the Roman province politically (retrieve gallic.term.gaul)"
 relations:
 - type: associated-with
   target: gallic.term.the-devil-demons
@@ -109,7 +110,7 @@ use_note:
     - "pagan as a neutral identity, or temple burning as intolerance to be judged"
     - "Gaul as already Christian by the fourth century"
     - "Cassian's heathen philosophers, a different referent"
-    - "the Roman province politically, which sits in gallic.term.gaul"
+    - "the Roman province politically"
   years: {from: 397, to: 406}
   status: reviewed
 ---

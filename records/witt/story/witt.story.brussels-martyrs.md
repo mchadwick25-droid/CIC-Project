@@ -37,6 +37,7 @@ retrieval:
   - a participant asks about the Peasants' War or any other 1525 event - no story in this inventory covers
     1525; what Luther wrote then sits in the 1525 quote records, for example witt.quote.the-sword-is-at-your-throats
     and witt.quote.as-when-one-must-kill-a-mad-dog
+  - "the participant asks about the sense of the word 'martyr' (retrieve witt.term.martyr)"
 relations:
 - type: associated-with
   target: witt.figure.luther
@@ -100,8 +101,8 @@ use_note:
   not_for:
     - "the stake-side dialogue or last words as verified reportage rather than the ballad's commemorative voice"
     - "the two men as named Augustinians, which the ballad's own text never says"
-    - "the Peasants' War or any 1525 event, which no story covers (Luther's 1525 writings sit in the 1525 quote records)"
-    - "the sense of the word 'martyr' in this world, which sits in witt.term.martyr"
+    - "the Peasants' War or any 1525 event, which no story covers (Luther's 1525 writings are given only in his own words)"
+    - "the sense of the word 'martyr' in this world"
   years: {from: 1523, to: 1523}
   status: reviewed
 ---

@@ -21,6 +21,8 @@ retrieval:
   - "participant is judging themselves or someone else harshly and asks if this way of life has anything to say to that"
   - "participant asks what discernment (diakrisis) actually looked like in practice"
   - "participant asks for a short, memorable saying about self-judgment"
+  prefer_instead:
+  - "participant asks whether a community ever set a wrong right - retrieve desert.limit.communal-wrong-unrepaired"
 relations:
 - type: illustrates
   target: desert.gravity.diakrisis
@@ -42,7 +44,7 @@ use_note:
   not_for:
     - "Presenting the council scene as verified single-event history"
     - "Presenting the jug of water as the image in our telling, which has a basket of sand"
-    - "Presenting it as a community making a wrong right, which desert.limit.communal-wrong-unrepaired says no account supplies"
+    - "Presenting it as a community making a wrong right, which no account we hold supplies"
   years: {from: 320, to: 430}
   status: reviewed
 ---

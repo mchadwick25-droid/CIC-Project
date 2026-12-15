@@ -29,6 +29,7 @@ retrieval:
   prefer_instead:
   - "participant wants the whole story in the world's own accessible voice - retrieve gallic.story.paphnutius-and-the-hidden-book"
   - "participant is asking about exorcism as a practice generally - retrieve gallic.term.possessed-exorcism"
+  - "the participant asks for Paphnutius's penance (retrieve gallic.quote.paphnutius-asks-for-a-plan-of-repentance)"
 text: >-
   He, Who is the witness of all secret things and knows them, suffered him to be no longer tried by
   Himself or defamed by others. For what the author of the crime, the wicked thief of his own property,
@@ -73,7 +74,7 @@ use_note:
   not_for:
     - "a verified possession and cure rather than the tradition's own supernatural claim"
     - "Isidore's healing gift as unreliable, when the passage says it had never failed before"
-    - "Paphnutius's penance, which sits in gallic.quote.paphnutius-asks-for-a-plan-of-repentance"
+    - "Paphnutius's penance"
   years: {from: 426, to: 435}
   status: reviewed
 ---

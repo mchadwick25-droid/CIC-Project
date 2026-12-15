@@ -29,6 +29,8 @@ retrieval:
   retrieve_when:
   - "participant asks what the rule actually required of a member day to day"
   - "participant asks how food, work and prayer were apportioned"
+  prefer_instead:
+  - "participant asks for the wording of the rule as handed down - retrieve desert.quote.ethiopic-rule-eat-and-drink"
 relations:
 - type: associated-with
   target: desert.story.pachomius-founding
@@ -41,7 +43,7 @@ use_note:
   not_for:
     - "the Pachomian Rule's own text, when this is Palladius's summary"
     - "an account Pachomius himself gave Palladius, when Palladius names no informant"
-    - "the wording of the rule as handed down, which is carried by desert.quote.ethiopic-rule-eat-and-drink"
+    - "the wording of the rule as handed down"
   years: {from: 318, to: 346}
   status: reviewed
 ---

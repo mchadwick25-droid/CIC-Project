@@ -43,6 +43,7 @@ retrieval:
   prefer_instead:
   - the participant means faith itself as trust (retrieve faith)
   - the participant asks for a modern denomination's own reading of justification -- we characterize none
+  - "the participant asks about which wording controls, 'accounted' or 'made' righteous (retrieve witt.contested.justification-accounted-and-made)"
 relations:
 - type: associated-with
   target: witt.term.faith
@@ -104,8 +105,8 @@ use_note:
   means: "Justification meant God accounting a sinner righteous and also making him righteous, both through faith for Christ's sake alone, the center of the teaching."
   not_for:
     - "justification as a legal fiction, declared righteous but not changed"
-    - "which wording controls, 'accounted' or 'made' righteous, which witt.contested.justification-accounted-and-made holds as contested"
-    - "faith itself as trust, which sits in witt.term.faith"
+    - "which wording controls, 'accounted' or 'made' righteous, which is contested"
+    - "faith itself as trust"
     - "any reading of justification beyond what our texts say"
   years: {from: 1520, to: 1531}
   status: reviewed

@@ -41,6 +41,8 @@ retrieval:
   - participant wants the southern node's version of the same shape (gallic.story.bishop-archebius; gallic.story.honoratus-and-the-island - retrieve alongside, not instead, when the cross-node pattern is the question)
   - participant is asking about later canonical procedure for episcopal election - outside the window; Roberts's note is editorial
   - participant is asking what Martin did as bishop rather than how he became one
+  - "the participant asks for the southern counterpart (retrieve gallic.story.bishop-archebius)"
+  - "the participant asks whether Martin's reluctance was real (retrieve gallic.contested.election-as-capture)"
 relations:
 - type: associated-with
   target: gallic.figure.martin
@@ -124,9 +126,9 @@ use_note:
   means: "Sulpitius reports that Martin was lured from his monastery by a pretext, escorted under guard, and made bishop of Tours though some bishops objected to his mean clothes."
   not_for:
     - "a neutral account of the objecting bishops, when Sulpitius is hostile to them"
-    - "the southern counterpart, which sits in gallic.story.bishop-archebius"
+    - "the southern counterpart"
     - "a fixed procedure for episcopal election"
-    - "Martin's reluctance as proven fact, a claim contested in gallic.contested.election-as-capture"
+    - "Martin's reluctance as proven fact, a claim contested"
   years: {from: 397, to: 397}
   status: reviewed
 ---

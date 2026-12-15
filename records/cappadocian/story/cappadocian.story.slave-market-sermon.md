@@ -21,6 +21,7 @@ retrieval:
   - "participant asks whether this world ever opposed slavery, or asks about this single sermon specifically"
   prefer_instead:
   - "participant is being invited to treat this as the world's general practice or self-image, without also being told the world kept slaves and its own Rules counseled a runaway's return - both facts travel together or not at all, per Doc_09's own usage guidance"
+  - "participant asks about the image-of-God teaching in full - retrieve cappadocian.term.eikon instead"
 relations:
 - type: associated-with
   target: cappadocian.figure.gregory-of-nyssa
@@ -68,7 +69,7 @@ use_note:
     - "this world's general practice or self-image on slavery"
     - "any reception or reform that followed the sermon, since none is attested"
     - "a verbatim line, since the familiar quotation is a paraphrase"
-    - "the image-of-God teaching in full, which sits in cappadocian.term.eikon"
+    - "the image-of-God teaching in full"
   years: {from: 372, to: 394}
   status: reviewed
 ---

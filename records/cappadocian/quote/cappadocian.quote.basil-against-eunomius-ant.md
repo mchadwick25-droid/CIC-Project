@@ -56,6 +56,8 @@ retrieval:
   retrieve_when:
   - "participant asks why this world thought claiming to fully understand God was itself the deeper problem, worse than doubt"
   - "participant asks what Basil actually said against the rival teacher who claimed to grasp God's own essence"
+  prefer_instead:
+  - "participant asks about the teaching of endless growth toward God - retrieve cappadocian.dw.doubt-and-unfinished-growth instead"
 relations:
 - type: associated-with
   target: cappadocian.dw.want-to-believe
@@ -75,8 +77,8 @@ modern_rendering: >-
 use_note:
   means: "Basil's short Letter XVI mocks Eunomius's claim to know God's essence by asking him first to explain the nature of an ant."
   not_for:
-    - "the three-book treatise Against Eunomius, which is not vendored and is not this letter"
-    - "the teaching of endless growth toward God, which belongs to Gregory of Nyssa and sits in cappadocian.dw.doubt-and-unfinished-growth"
+    - "the three-book treatise Against Eunomius, which we have not checked and which is not this letter"
+    - "the teaching of endless growth toward God, which belongs to Gregory of Nyssa"
     - "a claim that Basil held God to be unknowable altogether rather than never fully comprehended"
     - "a fair summary of Eunomius's own position, which this hostile letter does not give"
   years: {from: 361, to: 363}

@@ -27,6 +27,7 @@ retrieval:
   - "participant wants the outside report's own wording, distinct from Cassian's own Conference XIII"
   prefer_instead:
   - "participant wants the world's own position on grace and effort - retrieve gallic.quote.grievous-blasphemy-not-all-men-to-be-saved or gallic.quote.not-i-but-the-grace-of-god-with-me"
+  - "the participant asks for Chaeremon's teaching on grace (retrieve gallic.quote.chaeremon-three-stages-of-grace)"
 text: >-
   For as yet they are in darkness on the question concerning the
   predestination of the saints, but they have that whence, "if in
@@ -51,7 +52,7 @@ use_note:
   means: "Augustine writes in On the Predestination of the Saints that the Massilian brethren are still in darkness on predestination but may yet be shown the truth."
   not_for:
     - "the Gallic monks' own voice or self-description, when it is an outside African report"
-    - "Chaeremon's teaching on grace, which sits in gallic.quote.chaeremon-three-stages-of-grace"
+    - "Chaeremon's teaching on grace"
     - "a condemnation of the brethren as heretics"
   years: {from: 428, to: 429}
   status: reviewed

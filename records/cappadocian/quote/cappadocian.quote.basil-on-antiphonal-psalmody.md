@@ -63,7 +63,7 @@ modern_rendering: >-
 use_note:
   means: "Basil, defending his church to the clergy of Neocaesarea, describes all-night vigils of confession and antiphonal psalm-singing that he says steady the heart."
   not_for:
-    - "any view of violence in scripture, which this letter never touches and which cappadocian.dw.psalms-teach-the-singer says the record lacks"
+    - "any view of violence in scripture, which this letter never touches"
     - "a neutral report, when Basil is answering critics and defending his own church"
     - "a claim that every church in the region kept the same night vigil in the same form"
   years: {from: 375, to: 375}

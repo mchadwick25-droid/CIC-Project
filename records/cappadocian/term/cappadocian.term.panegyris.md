@@ -28,6 +28,8 @@ retrieval:
   tier: 2
   retrieve_when:
   - shrine festivals, pilgrimage, or the countryside's religious calendar
+  prefer_instead:
+  - "participant asks about the reconstruction of a feast - retrieve cappadocian.story.panegyris-shrine instead"
 relations:
 - type: associated-with
   target: cappadocian.term.martys-martyrion
@@ -65,7 +67,7 @@ use_note:
   not_for:
   - a minor church fair
   - one dated festival at a named shrine
-  - the reconstruction of a feast, which sits in cappadocian.story.panegyris-shrine
+  - the reconstruction of a feast
   years:
     from: 325
     to: 394

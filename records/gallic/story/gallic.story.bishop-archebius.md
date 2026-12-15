@@ -42,6 +42,8 @@ retrieval:
   - participant is asking about Gallic bishops as such (retrieve gallic.term.monk-bishop, gallic.story.election-at-tours, or gallic.story.honoratus-and-the-island)
   - participant wants Cassian's doctrine that the desire for office is vainglory (retrieve gallic.term.monk-bishop, Marseilles half)
   - participant is asking about Egypt for its own sake - this is an Egyptian bishop's story, told by the man who founded Marseilles's houses, and the origin must be disclosed
+  - "the participant asks for Gallic bishops as such (retrieve gallic.story.election-at-tours)"
+  - "the participant asks for Cassian's teaching that the wish for office is vainglory (retrieve gallic.term.monk-bishop)"
 relations:
 - type: associated-with
   target: gallic.figure.cassian
@@ -125,8 +127,8 @@ use_note:
   means: "Cassian reports meeting Archebius, an Egyptian bishop taken from the anchorites, who called his consecration an expulsion from monastic life and sent the travelers to the old men."
   not_for:
     - "an independent witness to Archebius, when none survives outside Cassian"
-    - "Gallic bishops as such, which sit in gallic.story.election-at-tours"
-    - "Cassian's teaching that the wish for office is vainglory, which sits in gallic.term.monk-bishop"
+    - "Gallic bishops as such"
+    - "Cassian's teaching that the wish for office is vainglory"
     - "the identification of the holy brothers with Lerins and its abbot as the text's own, when Cassian does not make it"
   years: {from: 426, to: 426}
   status: reviewed

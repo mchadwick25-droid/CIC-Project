@@ -46,6 +46,7 @@ retrieval:
   - the question is about the saint's power generally (retrieve virtus / power)
   - later rites of exorcism
   - whether a given exorcism "really happened" (virtus / power carries the Reported-Experience Status)
+  - "the participant asks for the devil as such (retrieve gallic.term.the-devil-demons)"
 relations:
 - type: associated-with
   target: gallic.term.virtus
@@ -112,7 +113,7 @@ use_note:
   not_for:
     - "exorcism as a rite by a licensed priest under a set ritual"
     - "possession as mental illness misdescribed"
-    - "the devil as such, which sits in gallic.term.the-devil-demons"
+    - "the devil as such"
     - "a ruling of our own on whether any given exorcism happened, beyond what Sulpitius reports"
   years: {from: 397, to: 435}
   status: reviewed

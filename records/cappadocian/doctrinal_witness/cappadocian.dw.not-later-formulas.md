@@ -61,7 +61,7 @@ use_note:
   not_for:
     - "a Cappadocian position on inherited guilt, which the record does not develop"
     - "mystery as a settled technical account of the bread and cup"
-    - "theosis as becoming God by nature, a misreading cappadocian.quote.gregory-nyssa-on-becoming-god guards against"
+    - "theosis as becoming God by nature, a misreading that Gregory of Nyssa's own words guard against"
   years: {from: 360, to: 394}
   status: reviewed
 ---

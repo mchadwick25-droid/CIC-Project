@@ -102,7 +102,7 @@ use_note:
   means: "Promise and testament meant God's word given first, which at the altar is a testament left by one about to die, received and never offered back as a sacrifice."
   not_for:
     - "'promise' as a hope for the future, or 'testament' as a book of the Bible"
-    - "the Supper's whole doctrine, which sits in witt.term.sacrament-of-the-altar"
+    - "the Supper's whole doctrine"
   years: {from: 1520, to: 1531}
   status: reviewed
 ---

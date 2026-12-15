@@ -2802,3 +2802,14 @@ Mark accepted Stage 4 as the shadow proof on lpc (Decision-Log 49). These two it
 Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/lpc.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/lpc_R*.md`. The M1 horizon gate finds nothing in this world. Three quotes in Possidius's and Prosper's words are now `voice: analytic`. The psalms-on-the-wall story stays voiced, told in our own words, under the coordinator ruling that an event we lived may be told though first written down just after our close.
 
 Status: CLOSED for the sweep itself. Owner: horizon guard build session.
+
+
+## OG-167. The guard-text cleanup of this world's records, 2026-12-15.
+
+Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice reads), this world's guard lines were cleaned so none names a record id or the library's own terms. Pointers to other records moved to `retrieval.prefer_instead`. Sonnet drafted and Opus reviewed. A mechanical check confirmed that each rewritten guard names the same limit and that none got weaker.
+
+12 guard lines across 11 records were rewritten in the first pass. In round 1, 31 claim guards that opened with "The record ..." were rewritten ("The passage", "The passages we give"). Reviews: `Build/Ministry/Features/Horizon-Guard/reviews/lpc_guard_R1_review.md` (REVISE), `lpc_guard_R2_review.md` (PASS).
+
+- Still open: "The passages we give name no year for the letter on certificates; they say only that summer had begun." states a gap without saying what the speaker must not do. Adding a limit would be new content, for a later pass.
+
+Status: CLOSED for the cleanup itself. The item above stays OPEN. Owner: this world's build thread.

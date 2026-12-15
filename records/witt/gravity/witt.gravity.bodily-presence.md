@@ -82,8 +82,8 @@ use_note:
   not_for:
     - "the argument with those who read the Supper differently as a told event, since we hold no text of it"
     - "the weight of the doctrine as our boundary, which our texts do not show"
-    - "the doctrine's own wording as a term, which sits in witt.term.sacrament-of-the-altar"
-    - "the teaching on sacraments in general, which sits in witt.gravity.promise-and-sign"
+    - "the doctrine's own wording as a term"
+    - "the teaching on sacraments in general"
   years: {from: 1520, to: 1530}
   status: reviewed
 ---

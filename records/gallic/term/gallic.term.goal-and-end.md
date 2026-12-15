@@ -37,6 +37,8 @@ retrieval:
   - the goal's content itself (retrieve purity of heart)
   - the "end" as eschatology or the last judgment (retrieve Antichrist, the government of God)
   - Tours, where the pair is not used
+  - "the participant asks for the content of the goal (retrieve gallic.term.purity-of-heart)"
+  - "the participant asks for the end as eschatology (retrieve gallic.term.antichrist)"
 relations:
 - type: associated-with
   target: gallic.term.unceasing-prayer
@@ -104,8 +106,8 @@ use_note:
   means: "Goal and end named Cassian's opening pair, the end being the kingdom of God and the goal purity of heart, by which every fast and vigil is judged."
   not_for:
     - "personal objectives or self-improvement targets"
-    - "the content of the goal, which sits in gallic.term.purity-of-heart"
-    - "the end as eschatology, which sits in gallic.term.antichrist"
+    - "the content of the goal"
+    - "the end as eschatology"
     - "a Tours teaching, where the pair is not used"
   years: {from: 415, to: 426}
   status: reviewed

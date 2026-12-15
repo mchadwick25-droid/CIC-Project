@@ -40,6 +40,8 @@ retrieval:
   - participant is asking whether the miracle "really happened" - this story carries Tier 3 register and does not assess that (gallic.term.virtus carries Reported-Experience Status for the same reason)
   - participant is asking about Marseilles, where Cassian refused to tell such stories on principle (retrieve gallic.term.virtus, southern half, or gallic.term.possessed-exorcism)
   - participant wants the later, better-documented life of the community rather than its first wonder
+  - "the participant asks for Marseilles teaching, where Cassian declines such stories on principle (retrieve gallic.gravity.virtus)"
+  - "the participant asks whether anyone saw the Lord rise (retrieve gallic.limit.no-one-who-saw-him)"
 relations:
 - type: associated-with
   target: gallic.figure.martin
@@ -114,8 +116,8 @@ use_note:
   means: "Sulpitius reports that Martin found a catechumen dead unbaptized, stretched himself on the body, perceived power present, and saw the man revive to tell of the tribunal and the angels."
   not_for:
     - "evidence that the miracle really happened, which our books do not assess"
-    - "a proof that the Lord rose, which gallic.limit.no-one-who-saw-him says is not held"
-    - "Marseilles teaching, where Cassian declines such stories on principle, which sits in gallic.gravity.virtus"
+    - "a proof that the Lord rose"
+    - "Marseilles teaching, where Cassian declines such stories on principle"
   years: {from: 397, to: 397}
   status: reviewed
 ---

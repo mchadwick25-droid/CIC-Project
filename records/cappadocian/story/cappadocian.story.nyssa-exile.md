@@ -22,6 +22,8 @@ retrieval:
   retrieve_when:
   - "participant asks about persecution, deposition, or exile suffered by this world's own leaders"
   - "participant asks how the imperial contest reached this world's clergy directly"
+  prefer_instead:
+  - "participant asks about Valens's confrontation with Basil - retrieve cappadocian.story.valens-caesarea instead"
 relations:
 - type: associated-with
   target: cappadocian.figure.gregory-of-nyssa
@@ -64,7 +66,7 @@ use_note:
     - "the charges as proven or as plainly trumped up"
     - "the accusers' account, which does not survive"
     - "a record of any audit or hearing"
-    - "Valens's confrontation with Basil, which sits in cappadocian.story.valens-caesarea"
+    - "Valens's confrontation with Basil"
   years: {from: 376, to: 378}
   status: reviewed
 ---

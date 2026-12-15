@@ -72,7 +72,7 @@ use_note:
   not_for:
   - '''the Turk'' as a political or ethnic enemy in any sense beyond our texts'' own, or as a label for Muslims or Jews'
   - a claim that Muslims or Jews are the devil's instruments, which no text cited here says
-  - the devil generally, which sits in witt.term.the-devil
+  - "the devil generally"
   - a developed account of the Turk, since the world gives none
   years:
     from: 1520

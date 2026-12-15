@@ -48,6 +48,8 @@ retrieval:
   retrieve_when:
   - "participant asks why Basil broke off communion with his old friend and mentor Eustathius"
   - "participant asks what the actual doctrinal disagreement over the Holy Spirit was about"
+  prefer_instead:
+  - "participant asks about the treatise argument that the Spirit is ranked with the Father - retrieve cappadocian.quote.spirit-numbered-with-father-and-son instead"
 relations:
 - type: associated-with
   target: cappadocian.dw.catholic-and-its-rivals
@@ -61,7 +63,7 @@ modern_rendering: >-
 use_note:
   means: "Basil, writing to ascetics loyal to him after the break with Eustathius, denies teaching novelties and confesses the Spirit ranked with Father and Son."
   not_for:
-    - "the treatise argument that the Spirit is ranked with the Father, which sits in cappadocian.quote.spirit-numbered-with-father-and-son"
+    - "the treatise argument that the Spirit is ranked with the Father"
     - "the rupture with Eustathius as a merely personal falling-out"
     - "Eustathius's own account of the break, which this one-sided letter does not supply"
   years: {from: 375, to: 375}

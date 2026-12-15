@@ -257,7 +257,7 @@ def _worked_line(records: dict) -> str | None:
 def _with_note(body: str | None, record: dict) -> str | None:
     """A record's section body with its use note's meaning beside it, as
     data. The claims a record is not a ground for are guards, and go to the
-    guard section (_guard_section), never beside speakable text."""
+    limits section under its id (_record_limits), never beside speakable text."""
     note = record.get("use_note") or {}
     if not body or not note.get("means"):
         return body
@@ -272,24 +272,29 @@ _GUARD_PREFACE = (
 
 
 def _guard_section(records: dict) -> str | None:
-    """Guard text, kept apart from what the voice may say: the world's
-    cautions and every record's not-for lines. A guard read beside speakable
-    text was spoken as content ("don't say X" became "X came after us")."""
+    """The world's cautions, kept apart from what the voice may say. A guard
+    read beside speakable text was spoken as content ("don't say X" became
+    "X came after us"). A record's own not-for lines are not here: they hold
+    only for that record, so they go to the limits section, under its id."""
     core = _one(records, "world_core") or {}
     cautions = (core.get("cautions") or "").strip()
-    not_for = list(dict.fromkeys(
-        n.strip() for r in sorted(records.values(), key=lambda r: r["id"])
-        if r.get("voice") != "analytic"
-        for n in ((r.get("use_note") or {}).get("not_for") or []) if isinstance(n, str) and n.strip()
-    ))
-    if not cautions and not not_for:
-        return None
-    parts = [_GUARD_PREFACE]
-    if cautions:
-        parts.append(cautions)
-    if not_for:
-        parts.append("Our record is never a ground for:\n" + "\n".join(f"- {n}" for n in not_for))
-    return "\n\n".join(parts)
+    return "\n\n".join([_GUARD_PREFACE, cautions]) if cautions else None
+
+
+RECORD_LIMITS_HEAD = "## Limits on these records: we keep to them and never say them aloud. Nothing here is a fact to tell."
+
+
+def _record_limits(records: dict, ids: list[str]) -> str | None:
+    """Each emitted record's not-for lines, after the ground, named by the
+    record's id - the shape engine.m4.evidence.limit_lines gives the evidence
+    block - so a limit binds the one record it was written for."""
+    rows = []
+    for rid in dict.fromkeys(ids):
+        not_for = [n.strip() for n in ((records[rid].get("use_note") or {}).get("not_for") or [])
+                   if isinstance(n, str) and n.strip()]
+        if not_for:
+            rows.append(f"- [[{rid}]] is never a ground for: " + "; ".join(not_for))
+    return "\n".join([RECORD_LIMITS_HEAD, *rows]) + "\n" if rows else None
 
 
 def build_prompt(records: dict, registry_entry: dict) -> bytes:
@@ -395,10 +400,14 @@ def build_prompt(records: dict, registry_entry: dict) -> bytes:
     # This treatment is now scoped to what it was always FOR: sections that
     # are records of the world. It no longer reaches the voice's own craft
     # material, which goes through instruct() above.
+    emitted: list[str] = []
+
     def emit(header: str, body: str | None, record_id: str | None = None) -> None:
         if body and body.strip():
             head = f"{header} (cite as [[{record_id}]])" if record_id else header
             ground.append(f"## {head}\n\n{body.strip()}\n")
+            if record_id:
+                emitted.append(record_id)
 
     # The four voice_craft fields, together, above the line - not split around
     # world_core's four the way they used to be. Grouping them is half the
@@ -495,6 +504,9 @@ def build_prompt(records: dict, registry_entry: dict) -> bytes:
 
     # The shape segment always stands above this prompt, so the line is
     # written whenever there are records below it.
+    limits = _record_limits(records, emitted)
+    if limits:
+        ground.append(limits)
     segments = standing + ([_GROUND_LINE] + ground if ground else [])
     return ("\n".join(segments) + "\n").encode("utf-8")
 

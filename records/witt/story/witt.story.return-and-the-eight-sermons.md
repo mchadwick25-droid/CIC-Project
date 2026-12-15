@@ -33,6 +33,7 @@ retrieval:
   - extending Karlstadt's own portrait or trajectory beyond what this library's other sources state
   - a participant wants the Peasants' War (1525) - a different and later episode, which no story here tells; what Luther wrote then sits in the 1525 quote records, for example witt.quote.the-sword-is-at-your-throats
     and witt.quote.as-when-one-must-kill-a-mad-dog
+  - "the participant asks about the teaching on 'must' and 'free' in full (retrieve witt.term.must-and-free)"
 relations:
 - type: associated-with
   target: witt.figure.luther
@@ -91,8 +92,8 @@ use_note:
   not_for:
     - "Karlstadt's own account or fuller trajectory, which we do not hold in his own words"
     - "the printed sermon text as complete, since it begins mid-address"
-    - "the Peasants' War of 1525, a different episode which no story covers (Luther's 1525 writings sit in the 1525 quote records)"
-    - "the teaching on 'must' and 'free' in full, which sits in witt.term.must-and-free"
+    - "the Peasants' War of 1525, a different episode which no story covers (Luther's 1525 writings are given only in his own words)"
+    - "the teaching on 'must' and 'free' in full"
   years: {from: 1522, to: 1522}
   status: reviewed
 ---

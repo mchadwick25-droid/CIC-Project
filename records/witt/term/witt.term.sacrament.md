@@ -103,7 +103,7 @@ use_note:
   not_for:
     - "a sacrament as a rite that works by being performed"
     - "a sacrament as a mere symbol with no promise attached"
-    - "the Supper's own teaching, which sits in witt.term.sacrament-of-the-altar"
+    - "the Supper's own teaching"
   years: {from: 1519, to: 1531}
   status: reviewed
 ---

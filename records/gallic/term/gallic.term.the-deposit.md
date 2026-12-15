@@ -37,6 +37,8 @@ retrieval:
   - the question is about the three-part test (retrieve the rule)
   - the question is about legitimate growth (retrieve progress vs. alteration)
   - the later dogmatic phrase "deposit of faith" as a technical term of a living tradition - outside our window
+  - "the participant asks for the three-part test (retrieve gallic.term.the-rule)"
+  - "the participant asks for legitimate growth (retrieve gallic.term.progress-vs-alteration)"
 relations:
 - type: associated-with
   target: gallic.term.novelty-antiquity
@@ -95,8 +97,8 @@ use_note:
   not_for:
     - "a deposit of faith administered by a teaching office"
     - "a bank balance"
-    - "the three-part test, which sits in gallic.term.the-rule"
-    - "legitimate growth, which sits in gallic.term.progress-vs-alteration"
+    - "the three-part test"
+    - "legitimate growth"
   years: {from: 434, to: 434}
   status: reviewed
 ---

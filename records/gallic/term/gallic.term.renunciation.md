@@ -43,6 +43,8 @@ retrieval:
   - conversion as the day of entry (retrieve conversion)
   - the baptismal renunciation of the devil as such - Salvian's referent, universal and pre-monastic
   - the goal the renunciation serves (retrieve purity of heart)
+  - "the participant asks for the day of entry (retrieve gallic.term.conversion)"
+  - "the participant asks for the monk as a man cut off from marriage, kin, property and the world (retrieve gallic.term.monk-solitary)"
 relations:
 - type: associated-with
   target: gallic.term.soldier-of-christ
@@ -124,9 +126,9 @@ use_note:
   means: "Renunciation meant the act that makes a monk, a death to the world in three stages, of which giving up goods is only the first and easiest."
   not_for:
     - "giving things up as the whole monastic act, or a heroic once-for-all rejection of society"
-    - "the day of entry, which sits in gallic.term.conversion"
+    - "the day of entry"
     - "the baptismal renunciation of the devil, which is Salvian's referent"
-    - "the monk as a man cut off from marriage, kin, property and the world, which sits in gallic.term.monk-solitary"
+    - "the monk as a man cut off from marriage, kin, property and the world"
   years: {from: 397, to: 450}
   status: reviewed
 ---

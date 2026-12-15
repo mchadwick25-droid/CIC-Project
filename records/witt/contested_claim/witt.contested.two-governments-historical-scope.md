@@ -106,7 +106,7 @@ use_note:
   means: "The claim that one coherent teaching joins the church-and-civil pairing with the Christ-against-Satan pairing across Luther's career is contested."
   not_for:
     - "one settled teaching that joins both pairings"
-    - "the church-and-civil distinction itself, which is attested and sits in witt.term.the-two-governments"
+    - "the church-and-civil distinction itself, which is attested"
     - "the Christ-against-Satan pairing of the Bondage of the Will as the same pairing as in Secular Authority"
   years: {from: 1522, to: 1531}
   status: reviewed

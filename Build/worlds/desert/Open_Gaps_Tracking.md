@@ -1100,3 +1100,12 @@ Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the h
 - Still open: `desert.quote.no-one-seize-the-hand` has no `use_note` (before the sweep); `Build/Ministry/Features/Horizon-Guard/reviews/desert_R3_recheck.md` gives text, but its `years` value was copied from a sibling and needs confirming.
 
 Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.
+
+
+### OG-53. The guard-text cleanup of this world's records, 2026-12-15.
+
+Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice reads), this world's guard lines were cleaned so none names a record id or the library's own terms. Pointers to other records moved to `retrieval.prefer_instead`. Sonnet drafted and Opus reviewed. A mechanical check confirmed that each rewritten guard names the same limit and that none got weaker.
+
+22 `not_for` lines across 22 records were rewritten, and 20 redirects moved. Reviews: `Build/Ministry/Features/Horizon-Guard/reviews/desert_guard_R1_review.md` (PASS, with one mechanical fix applied), `desert_guard_R2_review.md` (PASS).
+
+Status: CLOSED. Owner: this world's build thread.

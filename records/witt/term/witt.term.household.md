@@ -36,6 +36,7 @@ retrieval:
   - the shape of a Christian house among us
   prefer_instead:
   - the participant means the catechism's own content rather than its household setting (retrieve catechism)
+  - "the participant asks about the prescribed routine as attested practice (retrieve witt.story.household-catechism-lesson-typical-practice)"
 relations:
 - type: associated-with
   target: witt.term.catechism
@@ -101,11 +102,8 @@ use_note:
   - '''household'' as a family of parents and children alone, without servants'
   - >-
     the father's examination and withholding of food as domestic abuse
-  - >-
-    the catechism's content apart from its household setting, which sits in witt.term.catechism
-  - >-
-    the prescribed routine as attested practice, since witt.story.household-catechism-lesson-typical-practice
-    holds the prescription only
+  - "the catechism's content apart from its household setting"
+  - "the prescribed routine as attested practice, since we hold the prescription only"
   years:
     from: 1529
     to: 1546

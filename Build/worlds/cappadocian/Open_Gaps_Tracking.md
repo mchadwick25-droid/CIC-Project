@@ -1080,3 +1080,16 @@ Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the h
 - Still open: force and gravity records narrate in the third person ("the world", "this force"); not a horizon breach in itself.
 
 Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.
+
+### OG-67. The guard-text cleanup of this world's records, 2026-12-15.
+
+Under the same ruling (C+: no build words in what the voice reads), 164 `use_note.not_for` lines across 120 records were rewritten so that no guard names a record id or the library's own terms. 128 pointers moved to `retrieval.prefer_instead`. Sonnet drafted the change and Opus reviewed it (`Build/Ministry/Features/Horizon-Guard/reviews/cappadocian_guard_R1_review.md`, REVISE with 7 findings; `cappadocian_guard_R2_review.md`, PASS; `cappadocian_guard_R3_review.md`, REVISE: 11 bare-topic lines deny what their own record states, as listed there). A mechanical check confirmed that each rewritten guard still names the same limit and that none got weaker.
+
+- Still open: the unvoiced `divergence_note` fields of several cappadocian source records still say "unacquired" for works that `cic/texts/` holds (PG 29, PG 31). The Library thread updates the source records.
+- Still open: `cappadocian.dw.macrina-and-its-cost` carries a process sentence ("This record cross-references ..."). Its owning thread removes it.
+- Still open: five guard lines now say "we have not checked their wording" (`quote.basil-against-eunomius-ant`, `term.anastasis`, `term.martys-martyrion`, `term.phthonos`, `term.pleonexia`). That is true, and safer than the absence claims they replaced, but it is the same build word "checked" that OG-66 flags. Reword it together with the OG-66 item.
+- Not changed, by the reviewer's advice: about 18 `not_for` lines say "the record says it cannot document" or "the record does not develop". Read from inside the world, that means our record. A blanket switch to "what we hold" would make false absence claims, because the PG volumes are held but not yet read.
+
+- Open, with Mark: R3 reached the review cap, so the 11 deletions wait on his cap ruling (horizon decision page, question 4).
+
+Status: OPEN until the cap ruling. The items above stay OPEN. Owner: the horizon-guard thread, then this world's build thread.

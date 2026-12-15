@@ -108,7 +108,7 @@ use_note:
   means: "Vows, chastity and marriage names the refusal of the monastic estate and the affirmation of the married household and married pastor, marriage being 'the most common and noblest estate.'"
   not_for:
     - "a claim that Wittenberg condemned all vows or all monks"
-    - "the term-level argument on vows, which sits in witt.term.vows"
+    - "the term-level argument on vows"
     - "women's own views on marriage, which we do not hold"
   years: {from: 1520, to: 1546}
   status: reviewed

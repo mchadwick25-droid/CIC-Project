@@ -93,7 +93,7 @@ use_note:
   means: "Pastor meant a called and usually married office-holder whom the catechism both addresses and rebukes, owed honor and a decent living by the congregation."
   not_for:
     - "the pastor as a settled professional clergyman"
-    - "calling as a general concept, which sits in witt.term.calling"
+    - "calling as a general concept"
   years: {from: 1522, to: 1546}
   status: reviewed
 ---

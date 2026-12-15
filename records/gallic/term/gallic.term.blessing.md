@@ -46,6 +46,7 @@ retrieval:
   - the question is about the gesture (retrieve sign of the cross)
   - later relic-cults or the medieval cult of Martin - outside our window
   - the ordinary sense ("the reward of this blessing") or the liturgical "collect the prayer"
+  - "the participant asks for the saint's power in general (retrieve gallic.term.virtus)"
 relations:
 - type: associated-with
   target: gallic.term.merit
@@ -106,7 +107,7 @@ use_note:
   not_for:
     - "a wish, a prayer or a kindly word"
     - "the Tours sense of power read into Cassian, whose uses are ordinary"
-    - "the saint's power in general, which sits in gallic.term.virtus"
+    - "the saint's power in general"
     - "a cult of Martin's relics"
   years: {from: 397, to: 426}
   status: reviewed

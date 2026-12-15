@@ -26,6 +26,7 @@ retrieval:
   - "participant asks why a monk's clothing mattered at all"
   prefer_instead:
   - "participant wants the north's own opposite practice - retrieve gallic.quote.martin-exorcism-without-touch-or-reproach, where Martin wears sackcloth"
+  - "the participant asks for the general rule on antiquity and consent (retrieve gallic.quote.allegiance-to-antiquity-not-a-few)"
 text: >-
   And, therefore, whatever models we see were not taught either by the
   saints of old who laid the foundations of the monastic life, or by
@@ -60,7 +61,7 @@ use_note:
   means: "Cassian reports that the Egyptian fathers rejected sackcloth robes as conspicuous, conducive to vanity and unsuited to a monk's necessary work."
   not_for:
     - "a rejection of penance, when the objection is to visible display"
-    - "the general rule on antiquity and consent, which sits in gallic.quote.allegiance-to-antiquity-not-a-few"
+    - "the general rule on antiquity and consent"
     - "an explicit criticism of Martin by name"
   years: {from: 415, to: 426}
   status: reviewed

@@ -44,6 +44,7 @@ retrieval:
   - the participant means judgment executed now in the barbarian ruin (retrieve the government of God)
   - the question is about the devil's false appearances (retrieve illusion)
   - later apocalyptic systems
+  - "the participant asks for Salvian's teaching that judgment is already being executed (retrieve gallic.term.government-of-god)"
 relations:
 - type: associated-with
   target: gallic.term.the-world-secular
@@ -91,7 +92,7 @@ use_note:
   means: "Antichrist meant a near end: Sulpitius reports Martin teaching that he was already born and a boy, and Vincent wrote under awful expectation of judgment."
   not_for:
     - "apocalyptic expectation as fringe, metaphor or a vague background mood"
-    - "Salvian's teaching that judgment is already being executed, which sits in gallic.term.government-of-god"
+    - "Salvian's teaching that judgment is already being executed"
     - "an Antichrist teaching by Cassian, who has judgment and hell as motives but no Antichrist in what was read"
     - "a system of the last things"
   years: {from: 397, to: 434}

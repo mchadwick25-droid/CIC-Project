@@ -59,6 +59,8 @@ retrieval:
   - participant wants the general pattern of ordinary lay worship-vs-games attendance - retrieve gallic.term.church-or-circus first, then this story as the specific case
   - participant wants the monastic houses' own theology of judgment - retrieve gallic.term.government-of-god
   - participant is asking about Martin's or Cassian's own community, not the wider Gallic cities - this story is Salvian's own, node-unbound
+  - "the participant asks for the general pattern of lay worship against the games (retrieve gallic.term.church-or-circus)"
+  - "the participant asks for the monastic houses' own theology of judgment (retrieve gallic.term.government-of-god)"
 relations:
 - type: associated-with
   target: gallic.source.salvian-on-the-government-of-god
@@ -132,8 +134,8 @@ modern_contrast: >-
 use_note:
   means: "Salvian reports seeing the unburied dead of a repeatedly sacked city and then its surviving notables petitioning the emperors for circus games, evidencing his charge that judgment is present."
   not_for:
-    - "the general pattern of lay worship against the games, which sits in gallic.term.church-or-circus"
-    - "the monastic houses' own theology of judgment, which sits in gallic.term.government-of-god"
+    - "the general pattern of lay worship against the games"
+    - "the monastic houses' own theology of judgment"
     - "the wealthiest city of Salvian's first passage as named there, when he names Treves only later in the book"
     - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 439, to: 450}

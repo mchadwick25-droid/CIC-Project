@@ -102,3 +102,15 @@ Applied the round 2 recheck (desert_R2_recheck.md): 2 blocking and 3 minor findi
 | desert.force.economic-embeddedness-ongoing | description | read | whole field replaced; "what has come down to you" for "what survived" |
 | desert.quote.no-one-seize-the-hand | speaker_or_author | tradition | "a later part of the rule handed down under Pachomius's name" |
 | desert.core.desert | thin_topics[2].note | read | the Melitian absence now stated as what has come down to you |
+
+## Guard text cleanup (C+)
+
+- 22 `not_for` lines rewritten across 22 records; 20 pointers moved to `retrieval.prefer_instead`.
+- Section marks (SS8-9, SS49, SS68, SS69, SS84, "ch. XI") dropped from guard lines; "this record" dropped in desert.quote.antony-arians-serpents.
+- Wording shifts: "which desert.limit.outsiders-condemned treats as open" became "which stays open" (desert.dw.only-true-religion); "which desert.limit.communal-wrong-unrepaired says no account supplies" became "which no account we hold supplies" (desert.story.moses-leaking-jug).
+- `scan.py desert` prints 0; no gate above baseline.
+
+### Round 1 revisions
+
+- Removed the trailing space inside the quotes on three guard lines (desert.dw.god, desert.story.angel-hands-the-tablet, desert.story.pachomius-founding).
+- Line count corrected above: 22 lines in 22 records, before these revisions.

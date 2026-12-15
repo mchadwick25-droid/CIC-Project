@@ -41,6 +41,7 @@ retrieval:
   - "participant asks the hardest true thing about our people"
   prefer_instead:
   - "participant wants what Luther wrote in 1525 -- those lines sit in the 1525 quote records, for example witt.quote.as-when-one-must-kill-a-mad-dog"
+  - "the participant asks about evidence that households did or did not keep the catechism program (retrieve witt.contested.household-catechism-reception)"
 text: >-
   More than one thing about our own community troubled us, and we will not pretend our own record settles
   them.
@@ -94,8 +95,8 @@ use_note:
   not_for:
     - "any of the four contested questions as settled in either direction"
     - "a claim that the theses were or were not nailed to the door as fact"
-    - "a narration of the 1525 writings beyond what the six 1525 quote records carry, or of the 1543 treatise, which is not held"
-    - "evidence that households did or did not keep the catechism program, which sits contested in witt.contested.household-catechism-reception"
+    - "a narration of the 1525 writings beyond the six passages of them we give, or of the 1543 treatise, which is not among what we hold"
+    - "evidence that households did or did not keep the catechism program, which is contested"
   years: {from: 1517, to: 1543}
   status: reviewed
 ---

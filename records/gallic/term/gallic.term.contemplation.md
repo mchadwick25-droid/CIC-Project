@@ -43,6 +43,7 @@ retrieval:
   - the goal itself (retrieve purity of heart)
   - the words practical and theoretical in their modern sense
   - the Martha / Mary figure at Tours, where it teaches a different lesson
+  - "the participant asks for unceasing prayer as a practice (retrieve gallic.term.unceasing-prayer)"
 relations:
 - type: associated-with
   target: gallic.term.unceasing-prayer
@@ -119,7 +120,7 @@ use_note:
   not_for:
     - "reflection, mindfulness or a mystical technique open to anyone"
     - "practical and theoretical as doing against thinking"
-    - "unceasing prayer as a practice, which sits in gallic.term.unceasing-prayer"
+    - "unceasing prayer as a practice"
     - "the Martha and Mary figure as used at Tours, where it teaches hospitality"
   years: {from: 404, to: 426}
   status: reviewed

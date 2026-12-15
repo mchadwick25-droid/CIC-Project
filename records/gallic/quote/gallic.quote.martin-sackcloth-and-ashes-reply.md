@@ -32,6 +32,7 @@ retrieval:
   prefer_instead:
   - participant wants the south's Egyptian teaching on visible asceticism generally, not this one
     deathbed scene - retrieve gallic.term.sackcloth-and-ashes
+  - "the participant asks for the rebuke of the devil and the witnesses' report (retrieve gallic.quote.martin-rebukes-the-devil-and-dies)"
 text: >-
   It is not fitting that a Christian should die except among ashes; and I have sinned if I leave you a
   different example.
@@ -57,7 +58,7 @@ use_note:
   not_for:
     - "an eyewitness report, when Sulpitius was not present at the death"
     - "ordinary deathbed practice among Gallic Christians rather than one saint's example"
-    - "the rebuke of the devil and the witnesses' report, which sit in gallic.quote.martin-rebukes-the-devil-and-dies"
+    - "the rebuke of the devil and the witnesses' report"
   years: {from: 397, to: 397}
   status: reviewed
 ---

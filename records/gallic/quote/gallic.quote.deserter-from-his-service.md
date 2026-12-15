@@ -26,6 +26,7 @@ retrieval:
   - "participant asks what the Institutes says happens to a monk who keeps leaving his cell"
   prefer_instead:
   - "participant wants the Institutes' own opening statement of the soldier idiom instead - retrieve gallic.quote.institutes-opening-soldier-of-christ"
+  - "the participant asks for the Institutes' opening soldier image (retrieve gallic.quote.institutes-opening-soldier-of-christ)"
 text: >-
   and so the soldier of Christ becomes a runaway from His service, and
   a deserter, and "entangles himself in secular business," without at
@@ -46,7 +47,7 @@ relations:
 use_note:
   means: "Cassian writes in Institutes X.3 that accidie makes the soldier of Christ a runaway and deserter entangled in secular business."
   not_for:
-    - "the Institutes' opening soldier image, which sits in gallic.quote.institutes-opening-soldier-of-christ"
+    - "the Institutes' opening soldier image"
     - "Cassian's own coinage of the entanglement phrase, which he takes from Paul"
     - "a description of literal military desertion"
   years: {from: 415, to: 426}

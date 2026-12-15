@@ -1258,3 +1258,14 @@ Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the h
 - Still open: Several `not_for` lines still route by record id ("which sits in gallic.term.monk-solitary"), before the sweep.
 
 Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.
+
+
+### OG-54. The guard-text cleanup of this world's records, 2026-12-15.
+
+Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice reads), this world's guard lines were cleaned so none names a record id or the library's own terms. Pointers to other records moved to `retrieval.prefer_instead`. Sonnet drafted and Opus reviewed. A mechanical check confirmed that each rewritten guard names the same limit and that none got weaker.
+
+341 `not_for` lines across 216 records were rewritten, and 341 redirects moved to `prefer_instead`. Reviews: `Build/Ministry/Features/Horizon-Guard/reviews/gallic_guard_R1_review.md` (REVISE, 5 findings), `gallic_guard_R2_review.md` (PASS), `gallic_guard_R3_review.md` (REVISE). R3 found seven bare-topic lines that deny what their own record states. They are listed in that review.
+
+- Open, with Mark: R3 reached the review cap, so the seven deletions wait on his cap ruling (horizon decision page, question 4).
+
+Status: OPEN. Owner: the horizon-guard thread, after the cap ruling.

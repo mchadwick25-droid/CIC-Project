@@ -53,7 +53,7 @@ use_note:
   means: "Antony withdrew repeatedly, from an older ascetic near his village to an abandoned fort to the inner mountain, evidencing withdrawal as a lifelong deepening."
   not_for:
     - "Presenting the calendar years or the mountain's location as coming from the Vita, which gives neither"
-    - "Supplying reasons for the first two moves, which the Vita does not give; SS49 gives one only for the last"
+    - "Supplying reasons for the first two moves, which the Vita does not give; it gives one only for the last"
     - "Presenting incident-level detail as settled"
   years: {from: 270, to: 313}
   status: reviewed

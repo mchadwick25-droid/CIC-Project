@@ -61,7 +61,7 @@ relations:
 use_note:
   means: "Our teachers longed for stillness, rarely kept it, and taught passions ordered toward love rather than erased."
   not_for:
-    - "Basil's riverside letter in cappadocian.quote.basil-on-his-retreat as a defense of fleeing church office, which is Gregory of Nazianzus's Oration 2"
+    - "Basil's riverside letter as a defense of fleeing church office, which is Gregory of Nazianzus's Oration 2"
     - "a method for quieting a busy mind, which the record says it lacks"
     - "apatheia as feeling nothing"
     - "stillness as an ideal held by plateau congregations beyond the literate core"

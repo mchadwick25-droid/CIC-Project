@@ -68,7 +68,7 @@ use_note:
   means: "'To have a god is to trust' meant the First Commandment's own definition, that a god is whatever the heart clings to for help and good."
   not_for:
     - "'god' as a being whose existence is at issue, or 'idol' as only a carved statue"
-    - "faith broadly, which sits in witt.term.faith"
+    - "faith broadly"
   years: {from: 1529, to: 1546}
   status: reviewed
 ---

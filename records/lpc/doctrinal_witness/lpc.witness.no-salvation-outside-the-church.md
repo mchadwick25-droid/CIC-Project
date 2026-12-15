@@ -79,7 +79,7 @@ claim_guards:
 - Epistle LXXII and On the Unity speak of heretics and those who split from the Church; To Demetrianus
   speaks of a pagan who heard and would not believe. None speaks of people who never heard of Christ,
   and the speaker must not say they do.
-- The record does not give Augustine's view on this question; the speaker must not supply it as if quoted.
+- Augustine's view on this question is not in the passages we give; the speaker must not supply it as if quoted.
 - An editor's bracketed note after "out of the Church," in the ANF translation is not Cyprian's; the speaker
   must not attribute it to him.
 text: 'Cyprian wrote that there is no salvation outside the Church. He wrote it about heretics, people

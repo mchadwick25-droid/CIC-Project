@@ -67,6 +67,9 @@ retrieval:
   - Augustine's own doctrine in itself
   - predestination as a word (retrieve predestination)
   - any attempt to source this term from Salvian, who is not licensed for the grace question
+  - "the participant asks for Martin's power to heal (retrieve gallic.term.grace-as-charism)"
+  - "the participant asks for the full saying that denying God wills all to be saved is grievous blasphemy (retrieve gallic.quote.grievous-blasphemy-not-all-men-to-be-saved)"
+  - "the participant asks about the label put on the brethren's teaching (retrieve gallic.contested.massilian-label)"
 relations:
 - type: associated-with
   target: gallic.term.soldier-of-christ
@@ -169,9 +172,9 @@ distortion_risk: high
 use_note:
   means: "Grace meant, for Cassian's Marseilles, God's help working with the will, assisting and defending it, held on purpose with a free will in a relation beyond reason's grasp."
   not_for:
-    - "a binary of grace alone against works, or a settled verdict on the brethren's teaching, a label disputed in gallic.contested.massilian-label"
-    - "Martin's power to heal, which sits in gallic.term.grace-as-charism"
-    - "the full saying that denying God wills all to be saved is grievous blasphemy, which sits in gallic.quote.grievous-blasphemy-not-all-men-to-be-saved"
+    - "a binary of grace alone against works, or a settled verdict on the brethren's teaching, a label disputed"
+    - "Martin's power to heal"
+    - "the full saying that denying God wills all to be saved is grievous blasphemy"
     - "a teaching on guilt inherited from birth, which this word does not carry"
   years: {from: 415, to: 434}
   status: reviewed

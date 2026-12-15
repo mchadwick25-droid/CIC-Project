@@ -41,6 +41,9 @@ sources:
   license: public-domain
 - source_id: gallic.source.cassian-conferences-xii-xxii-absence
   locus: "Conf. XII 'On Chastity' and XXII 'On Nocturnal Illusions' absent from the vendored English - the program fractured at its body edge"
+retrieval:
+  prefer_instead:
+  - "the participant asks for the faults, discretion or purity of heart taken singly (retrieve gallic.term.eight-principal-faults and gallic.term.discretion and gallic.term.purity-of-heart)"
 relations:
 - type: tension-with
   target: gallic.gravity.monk-bishop
@@ -113,7 +116,7 @@ use_note:
   means: "Purity of heart as goal, discretion as regulator and the eight faults as combats together form the southern formation program, which pulls against office and against the saint's wonders."
   not_for:
     - "the program as documented Gallic practice or as Tours vocabulary, when it is Egypt's teaching received through Cassian"
-    - "the faults, discretion or purity of heart taken singly, which sit in gallic.term.eight-principal-faults, gallic.term.discretion and gallic.term.purity-of-heart"
+    - "the faults, discretion or purity of heart taken singly"
     - "the south's teaching on chastity, since we do not speak from Conferences XII and XXII"
     - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 435}

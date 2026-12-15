@@ -35,6 +35,8 @@ retrieval:
   retrieve_when:
   - "participant asks whether this world's church protected people who caused harm"
   - "participant asks this world to defend using power against Christians who disagreed"
+  prefer_instead:
+  - "participant asks about the staged penance of that canon - retrieve cappadocian.quote.basil-canon-to-amphilochius instead"
 text: >-
   For wrongdoing inside our communities, we had working discipline. Our
   canonical letters graded penance by the offense, set terms of exclusion,
@@ -66,7 +68,7 @@ use_note:
   not_for:
     - "claims about what leaders did with power after 381, which the record says it cannot document"
     - "a claim that this world never shielded a wrongdoer, when the record is simply silent"
-    - "the staged penance of one canon, which sits in cappadocian.quote.basil-canon-to-amphilochius, as the whole system"
+    - "the staged penance of one canon as the whole system"
   years: {from: 340, to: 381}
   status: reviewed
 ---

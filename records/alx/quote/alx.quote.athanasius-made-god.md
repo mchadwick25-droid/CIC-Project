@@ -23,6 +23,8 @@ retrieval:
   retrieve_when:
   - "participant asks what they thought salvation actually was and what it did to a person"
   - "participant asks why it mattered to them whether Jesus was God"
+  prefer_instead:
+  - "participant asks for a conciliar or creedal definition of Christ's divinity - retrieve alx.dw.was-jesus-god"
 relations:
 - type: associated-with
   target: alx.term.theosis
@@ -40,8 +42,8 @@ use_note:
   means: "Athanasius, in On the Incarnation 54, states that the Word was made man so that humans might be made God."
   not_for:
     - "a claim that humans become separate gods or divine in substance, rather than sharing in God's life"
-    - "the full sentence, whose clauses on the unseen Father and inheriting immortality the record's ellipsis drops"
-    - "a conciliar or creedal definition of Christ's divinity, which sits in alx.dw.was-jesus-god"
+    - "the full sentence, whose clauses on the unseen Father and inheriting immortality our excerpt leaves out"
+    - "a conciliar or creedal definition of Christ's divinity"
   years: {from: 296, to: 373}
   status: reviewed
 reading_card:

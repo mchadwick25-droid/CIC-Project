@@ -36,6 +36,9 @@ retrieval:
   - the poorhouse, almsgiving, or care for the poor
   - whether faith and social justice are separate concerns
   - the famine preaching
+  prefer_instead:
+  - "participant asks about the poorhouse complex - retrieve cappadocian.term.basileias instead"
+  - "participant asks about the accusation of grasping - retrieve cappadocian.term.pleonexia instead"
 relations:
 - type: associated-with
   target: cappadocian.term.basileias
@@ -78,8 +81,8 @@ use_note:
   not_for:
     - "optional kindness reserved for the wealthy"
     - "the famine homilies' sharpest lines as checked quotations"
-    - "the poorhouse complex, which sits in cappadocian.term.basileias"
-    - "the accusation of grasping, which sits in cappadocian.term.pleonexia"
+    - "the poorhouse complex"
+    - "the accusation of grasping"
   years: {from: 368, to: 394}
   status: reviewed
 ---

@@ -33,6 +33,8 @@ retrieval:
   - the question is about who is a heretic (retrieve heretic / heresy)
   - the withholding of fellowship as such (retrieve communion)
   - later canonical procedure
+  - "the participant asks for the question of who counts as a heretic (retrieve gallic.term.heretic-heresy)"
+  - "the participant asks for the withholding of fellowship as such (retrieve gallic.term.communion)"
 relations:
 - type: associated-with
   target: gallic.term.the-rule
@@ -79,8 +81,8 @@ use_note:
   not_for:
     - "a loose word for strong disapproval"
     - "Vincent's standing duty generalized to every voice, when Sulpitius uses the word once and ironically"
-    - "the question of who counts as a heretic, which sits in gallic.term.heretic-heresy"
-    - "the withholding of fellowship as such, which sits in gallic.term.communion"
+    - "the question of who counts as a heretic"
+    - "the withholding of fellowship as such"
   years: {from: 404, to: 434}
   status: reviewed
 ---

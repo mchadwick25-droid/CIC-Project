@@ -30,6 +30,7 @@ retrieval:
   - "conversation reaches forgiveness, patience with a wrongdoer, or refusing to use authority to settle a personal injury"
   prefer_instead:
   - "participant wants the whole story first - retrieve gallic.story.brictio-in-the-courtyard"
+  - "the participant asks for the courtyard tirade and Martin's restraint (retrieve gallic.quote.brictio-tirade-and-martins-restraint)"
 text: >-
   And then the holy man explained both to him and to us all, how he had seen him driven on by demons, and
   declared that he was not moved by the reproaches which had been heaped upon him; for they had, in fact,
@@ -60,7 +61,7 @@ use_note:
   not_for:
     - "a verdict that the charges against Brictio were false, which the passage never gives"
     - "a claim about Brictio's later career or status, which nothing at this locus supports"
-    - "the courtyard tirade and Martin's restraint, which sit in gallic.quote.brictio-tirade-and-martins-restraint"
+    - "the courtyard tirade and Martin's restraint"
     - "Martin's saying as a verbatim transcript rather than words a narrator reports him repeating"
   years: {from: 404, to: 406}
   status: reviewed

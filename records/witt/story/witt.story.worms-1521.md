@@ -122,7 +122,7 @@ use_note:
   not_for:
   - >-
     'Here I stand, I cannot do otherwise' as Luther's own recorded words, since we do not hold it from his own hand
-  - the earlier confrontation at Augsburg, which sits in witt.story.augsburg-before-cajetan
+  - "the earlier confrontation at Augsburg"
   - a contemporary transcript of the Diet, this being Luther's later retelling
   - the Table Talk chapter heading's 'Anno 1520' as the date of Worms
   years:

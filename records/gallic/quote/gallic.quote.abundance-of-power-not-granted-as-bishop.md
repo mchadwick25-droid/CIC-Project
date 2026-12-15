@@ -26,6 +26,7 @@ retrieval:
   - "participant asks how this world's own literature registers office as a cost, not only a gain"
   prefer_instead:
   - "participant wants the coerced-communion diminution instead - retrieve a Dial. III.13 record where one exists"
+  - "the participant asks for the diminution after the coerced communion at Treves (retrieve gallic.quote.gallus-on-the-forced-communion-and-the-angel)"
 text: >-
   I have often noticed this, Sulpitius, that Martin was accustomed to
   say to you, that such an abundance of power was by no means granted
@@ -49,7 +50,7 @@ use_note:
   means: "Gallus reports in Sulpitius's Dialogues that Martin often said he had less power as bishop than he remembered having before taking office."
   not_for:
     - "Martin's own direct words, when the line is Gallus's report of a habitual remark"
-    - "the diminution after the coerced communion at Treves, which sits in gallic.quote.gallus-on-the-forced-communion-and-the-angel"
+    - "the diminution after the coerced communion at Treves"
     - "a claim that office always diminished holy men's power in this world"
   years: {from: 404, to: 406}
   status: reviewed

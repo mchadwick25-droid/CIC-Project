@@ -25,6 +25,8 @@ retrieval:
   - "participant asks why councils mattered to Vincent's method"
   prefer_instead:
   - "participant asks about a specific council's decrees - this record carries only Vincent's general rule"
+  - "the participant asks for the threefold everywhere-always-by-all test (retrieve gallic.quote.believed-everywhere-always-by-all)"
+  - "the participant asks about the Tours withdrawal from synods (retrieve gallic.quote.aloof-from-assemblies-of-bishops)"
 text: >-
   Then it will be his care by all means, to prefer the decrees, if such
   there be, of an ancient General Council to the rashness and ignorance
@@ -47,8 +49,8 @@ relations:
 use_note:
   means: "Vincent rules in the Commonitory that, where error appears, the decrees of an ancient general council are to be preferred to the rashness and ignorance of a few."
   not_for:
-    - "the threefold everywhere-always-by-all test, which sits in gallic.quote.believed-everywhere-always-by-all"
-    - "a view shared by the Tours tradition, whose withdrawal from synods sits in gallic.quote.aloof-from-assemblies-of-bishops"
+    - "the threefold everywhere-always-by-all test"
+    - "a view shared by the Tours tradition, whose withdrawal from synods is given in another passage"
   years: {from: 434, to: 434}
   status: reviewed
 ---

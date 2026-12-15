@@ -27,6 +27,8 @@ retrieval:
   - "participant asks why Martin opposed a state-run trial of the Priscillianists"
   prefer_instead:
   - "participant asks about the Priscillianist affair itself - that is another world's territory; this record carries only Martin's stated objection to the court's jurisdiction"
+  - "the participant asks for Martin's later petition at the palace (retrieve gallic.quote.gallus-on-the-tribunes-for-the-spains)"
+  - "the participant asks for the passage that carries the same sentence (retrieve gallic.quote.sulpitius-on-the-secular-judge-in-an-ecclesiastical-cause)"
 text: >-
   He maintained that it was quite sufficient punishment that, having
   been declared heretics by a sentence of the bishops, they should have
@@ -54,8 +56,8 @@ use_note:
   not_for:
     - "Martin's own direct words, when Sulpitius gives them in indirect speech"
     - "a defense of the accused as innocent of heresy"
-    - "a separate witness from gallic.quote.sulpitius-on-the-secular-judge-in-an-ecclesiastical-cause, which carries the same sentence"
-    - "Martin's later petition at the palace, which sits in gallic.quote.gallus-on-the-tribunes-for-the-spains"
+    - "a separate witness from the other passage, which carries the same sentence"
+    - "Martin's later petition at the palace"
   years: {from: 397, to: 406}
   status: reviewed
 ---

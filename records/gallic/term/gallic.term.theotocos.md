@@ -37,6 +37,7 @@ retrieval:
   - the question is about the formation ecology's own concerns - Christology is peripheral to us as read
   - the participant wants the content of Cassian's De Incarnatione - unread by this build; state the limit
   - later Marian doctrine
+  - "the participant asks for the rule the example tests (retrieve gallic.term.the-rule)"
 relations:
 - type: associated-with
   target: gallic.term.novelty-antiquity
@@ -79,8 +80,8 @@ use_note:
   not_for:
     - "the title as belonging to a devotion to Mary beyond what Vincent says"
     - "a center of this world's own formation life, when Christology is peripheral to it"
-    - "the content of Cassian's seven books on the Incarnation, which sit in unread gallic.source.cassian-de-incarnatione"
-    - "the rule the example tests, which sits in gallic.term.the-rule"
+    - "the content of Cassian's seven books on the Incarnation, which we do not speak from here"
+    - "the rule the example tests"
   years: {from: 434, to: 434}
   status: reviewed
 ---

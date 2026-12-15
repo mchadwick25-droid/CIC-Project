@@ -45,6 +45,8 @@ retrieval:
   - the question is about penance for a fault (retrieve penance / satisfaction)
   - later penitential practice
   - never let one node's usage speak for the other - this term is [PV]
+  - "the participant asks for the monk's dress as a system (retrieve gallic.term.the-monks-dress)"
+  - "the participant asks for penance for a fault (retrieve gallic.term.penance-satisfaction)"
 relations:
 - type: associated-with
   target: gallic.term.blessing
@@ -112,8 +114,8 @@ use_note:
   not_for:
     - "a hair shirt as medieval self-torment, or a figure of speech for regret"
     - "one monastic view of penitential dress, when the two houses directly oppose"
-    - "the monk's dress as a system, which sits in gallic.term.the-monks-dress"
-    - "penance for a fault, which sits in gallic.term.penance-satisfaction"
+    - "the monk's dress as a system"
+    - "penance for a fault"
   years: {from: 397, to: 426}
   status: reviewed
 ---

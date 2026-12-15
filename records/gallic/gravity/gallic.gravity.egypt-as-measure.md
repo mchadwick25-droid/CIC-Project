@@ -45,6 +45,10 @@ sources:
 - source_id: gallic.source.salvian-on-the-government-of-god
   locus: "VIII.4 (Sanford p. 230): 'the monasteries of Egypt' as a byword for holiness in a Carthaginian mockery - reference point only"
   license: public-domain
+retrieval:
+  prefer_instead:
+  - "the participant asks whether both houses meant the same Egypt (retrieve gallic.contested.egypt-two-measures)"
+  - "the participant asks about wonders and power (retrieve gallic.gravity.virtus)"
 relations:
 - type: associated-with
   target: gallic.gravity.monk-bishop
@@ -147,9 +151,9 @@ manifestations:
 use_note:
   means: "Egypt stands as the measure of real monastic life, received in the south as a rule from the fathers and matched at Tours by a saint said to outdo it."
   not_for:
-    - "one Egypt shared by both houses, when that is contested in gallic.contested.egypt-two-measures"
+    - "one Egypt shared by both houses, when that is contested"
     - "the received customs as how Gaul actually lived, when Cassian could not recall anyone in our monasteries keeping Egypt's perseverance unbroken even for a year"
-    - "the rival wonders at Tours as Cassian's view, when he refuses wonders, as in gallic.gravity.virtus"
+    - "the rival wonders at Tours as Cassian's view, when he refuses wonders"
     - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 404, to: 450}
   status: reviewed

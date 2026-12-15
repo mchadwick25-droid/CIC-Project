@@ -26,6 +26,8 @@ sources:
 retrieval:
   tier: 1
   retrieve_when: []
+  prefer_instead:
+  - "participant asks the Nicene question of whether Jesus was God - retrieve alx.dw.was-jesus-god"
 text: >-
   To us Jesus is the Logos - God's own Word, through whom all things
   were made - come in flesh. Clement opens with him as the New Song
@@ -51,7 +53,7 @@ use_note:
   not_for:
     - "a claim that pre-Nicene writers spoke with Nicene precision, when some sound subordinationist"
     - "the whole community's faith, when the surviving sources are intellectual"
-    - "the Nicene question of whether Jesus was God, which sits in alx.dw.was-jesus-god"
+    - "the Nicene question of whether Jesus was God"
   years: {from: 180, to: 373}
   status: reviewed
 ---

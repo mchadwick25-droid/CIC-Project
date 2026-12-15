@@ -29,6 +29,8 @@ retrieval:
   retrieve_when:
   - "participant asks how the healings in these stories were understood"
   - "participant asks whether the name of Jesus was used, and how"
+  prefer_instead:
+  - "participant asks for Antony's own words on his healings - retrieve desert.quote.christ-worketh-them-not-we"
 relations:
 - type: associated-with
   target: desert.dw.jesus
@@ -37,7 +39,7 @@ relations:
 use_note:
   means: "Athanasius, as narrator, states that Antony healed by prayer and the name of Christ, so that the Lord, not Antony, was seen to work."
   not_for:
-    - "Antony's own words, which are carried by desert.quote.christ-worketh-them-not-we"
+    - "Antony's own words"
     - "the healings as verified historical events"
   years: {from: 356, to: 362}
   status: reviewed

@@ -28,6 +28,7 @@ retrieval:
   - "conversation reaches formation by named example, or the finding that mere sight of the old is itself a lesson"
   prefer_instead:
   - "participant wants Cassian's own description of Archebius rather than his speech - retrieve gallic.quote.archebius-carried-off-to-panephysis instead, or alongside"
+  - "the participant asks for the account of Archebius's election (retrieve gallic.quote.archebius-carried-off-to-panephysis)"
 text: >-
   "Come," said he, "see in the meanwhile the old men who live not far from our monastery, the length of whose service is
   shown by their bent bodies, as their holiness shines forth in their appearance, so that even the mere
@@ -58,7 +59,7 @@ use_note:
   means: "Cassian reports Bishop Archebius urging him and Germanus to visit nearby old monks, whose lives teach the holiness Archebius says he has lost."
   not_for:
     - "a verbatim transcript, when it is Cassian's later literary rendering"
-    - "the account of Archebius's election, which sits in gallic.quote.archebius-carried-off-to-panephysis"
+    - "the account of Archebius's election"
   years: {from: 426, to: 426}
   status: reviewed
 ---

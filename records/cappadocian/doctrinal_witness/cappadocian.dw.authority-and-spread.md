@@ -73,7 +73,7 @@ use_note:
   means: "Authority ran through sees with village bishops beneath them, office was won and lost unevenly, and our founding story is legend."
   not_for:
     - "the seventeen-believers story as checkable history rather than a legend told a century later"
-    - "the simony letter as evidence of how the faith spread, when it only disciplines the chorepiscopi in cappadocian.quote.basil-to-the-chorepiscopi"
+    - "the simony letter as evidence of how the faith spread, when it only disciplines the chorepiscopi"
     - "one clean, regular process for making bishops"
   years: {from: 370, to: 381}
   status: reviewed

@@ -28,6 +28,7 @@ retrieval:
   - "participant asks who resented or worked against Martin during his lifetime"
   prefer_instead:
   - "participant asks for the names of these bishops - Sulpitius does not give them, and this record does not supply what the source withholds"
+  - "the participant asks for the bishops' objections at the election (retrieve gallic.quote.ruricius-and-the-vote-for-tours)"
 text: >-
   And—O wickedness worthy of deepest grief and groans!—some of his
   calumniators, although very few, some of his maligners, I say, were
@@ -52,7 +53,7 @@ use_note:
   not_for:
     - "an identification of which bishops opposed Martin, which Sulpitius withholds"
     - "the Gallic episcopate as a whole hostile to Martin, when Sulpitius says very few"
-    - "the bishops' objections at the election, which sit in gallic.quote.ruricius-and-the-vote-for-tours"
+    - "the bishops' objections at the election"
   years: {from: 397, to: 397}
   status: reviewed
 ---

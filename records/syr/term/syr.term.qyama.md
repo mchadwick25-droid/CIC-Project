@@ -35,7 +35,7 @@ retrieval:
   - participant uses 'monk', 'nun', or 'monastery' in a way that imports desert assumptions
   - Aphrahat's Demonstration 6 or authority-alongside-office questions come up
 claim_guards:
-- participant asks specifically whether Ephrem personally led the women's choirs - no source attests it and this record must not be used to confirm it
+- participant asks specifically whether Ephrem personally led the women's choirs - no source attests it, and we must not confirm it
 relations:
 - type: associated-with
   target: syr.gravity.covenant-life

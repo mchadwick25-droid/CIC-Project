@@ -123,8 +123,8 @@ use_note:
   not_for:
     - "Christian liberty as autonomy"
     - "the 'must' and 'free' wording as widespread, since it appears in only one kind of writing"
-    - "the term's definition, which sits in witt.term.must-and-free"
-    - "the return to Wittenberg as narrative, which sits in witt.story.return-and-the-eight-sermons"
+    - "the term's definition"
+    - "the return to Wittenberg as narrative"
   years: {from: 1520, to: 1530}
   status: reviewed
 ---

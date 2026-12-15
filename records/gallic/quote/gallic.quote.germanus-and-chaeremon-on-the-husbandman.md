@@ -33,6 +33,7 @@ retrieval:
   prefer_instead:
   - "participant wants the doctrine argued at full theological depth - retrieve gallic.term.grace, gallic.term.free-will, gallic.term.beginning-of-a-good-will (all [CT])"
   - "participant wants the two later summary statements from further on in the same Conference - retrieve gallic.quote.chaeremon-grace-requires-our-effort and gallic.quote.chaeremon-three-stages-of-grace"
+  - "the participant asks for the night's scruple that prompted the question (retrieve gallic.quote.germanus-troubled-after-the-nights-teaching)"
 text: >-
   Then Germanus: ... it seems to us absurd for the reward of our efforts, i.e., perfect chastity, which
   is gained by the earnestness of one's own toil, not to be ascribed chiefly to the exertions of the man
@@ -82,7 +83,7 @@ use_note:
   means: "Cassian records Germanus arguing that effort earns its fruit and Chaeremon answering that a husbandman's labor still needs rain and calm weather from God."
   not_for:
     - "a settled semi-Pelagian position, when its meaning is contested"
-    - "the night's scruple that prompted the question, which sits in gallic.quote.germanus-troubled-after-the-nights-teaching"
+    - "the night's scruple that prompted the question"
     - "Germanus's objection as Chaeremon's own view"
   years: {from: 426, to: 426}
   status: reviewed

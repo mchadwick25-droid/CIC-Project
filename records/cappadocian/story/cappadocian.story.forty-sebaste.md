@@ -27,6 +27,9 @@ retrieval:
   retrieve_when:
   - "participant asks for a martyr story, or about how this world remembered the recent persecutions"
   - "participant asks about relics, feasts, or the family's own connection to a cult"
+  prefer_instead:
+  - "participant asks about the feast's crowd and market - retrieve cappadocian.story.panegyris-shrine instead"
+  - "participant asks about the meaning of martyr and shrine - retrieve cappadocian.term.martys-martyrion instead"
 relations:
 - type: associated-with
   target: cappadocian.figure.forty-of-sebaste
@@ -69,8 +72,8 @@ use_note:
   not_for:
     - "the passion details as eyewitness report, since they are traditional"
     - "the soldier who broke and the guard who took his place as attested fact"
-    - "the feast's crowd and market, which sit in cappadocian.story.panegyris-shrine"
-    - "the meaning of martyr and shrine, which sits in cappadocian.term.martys-martyrion"
+    - "the feast's crowd and market"
+    - "the meaning of martyr and shrine"
   years: {from: 320, to: 394}
   status: reviewed
 ---

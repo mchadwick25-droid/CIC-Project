@@ -120,6 +120,9 @@ divergence_partners:
   traditions"). Each present-day reading keeps the instrument and disputes who holds the consent - the
   in-window contest above, continued. None is this world's own, and none enters the Representative's
   voice.
+retrieval:
+  prefer_instead:
+  - "the participant asks for the rule itself (retrieve gallic.term.the-rule)"
 relations:
 - type: associated-with
   target: gallic.gravity.received-not-invented
@@ -129,7 +132,7 @@ use_note:
     - "the rule as a neutral instrument applied consistently"
     - "Celestine's sentence as settling the grace dispute for Vincent's side"
     - "the rule's use in any quarrel beyond our own"
-    - "the rule itself, which sits in gallic.term.the-rule"
+    - "the rule itself"
   years: {from: 397, to: 434}
   status: reviewed
 ---

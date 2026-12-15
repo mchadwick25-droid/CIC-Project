@@ -21,6 +21,8 @@ retrieval:
   retrieve_when:
   - "participant asks whether this world would have described conversion or entry as being 'born again'"
   - "participant asks if that specific modern phrase was ever actually used"
+  prefer_instead:
+  - "participant asks the tithing question - retrieve desert.limit.tithe"
 text: >-
   At least one of us spoke of being born again: Philoromus - from Galatia rather than Egypt, but
   living the same discipline - put it in exactly those words once, late in his life. He said that from the time he was initiated and born again, he had never eaten another's bread for nothing. He seems to have meant the day he took up the discipline, not a single decisive
@@ -42,7 +44,7 @@ use_note:
   not_for:
     - "born again as a common desert term, on the strength of one Galatian's single use"
     - "a sudden inward conversion, when it marks entry into the discipline"
-    - "an answer to the tithing question, which belongs to desert.limit.tithe"
+    - "an answer to the tithing question"
   years: {from: 419, to: 420}
   status: reviewed
 ---

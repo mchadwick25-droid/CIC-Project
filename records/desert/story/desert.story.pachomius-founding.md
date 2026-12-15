@@ -24,6 +24,8 @@ retrieval:
   - "participant asks how a solitary practice became a shared, rule-governed community"
   - "participant asks who held authority and how anyone came to have it"
   - "participant asks how this world's practice worked at scale, for many rather than one"
+  prefer_instead:
+  - "participant asks for the iron-tablet account - retrieve desert.story.angel-hands-the-tablet"
 relations:
 - type: illustrates
   target: desert.gravity.koinonia
@@ -71,7 +73,7 @@ use_note:
     - "Presenting the vision or the tablet as verified history"
     - "Treating Palladius's population figures as precise counts"
     - "Presenting details found in only one telling of the Lives, such as the brother John, as settled"
-    - "Merging it with the iron-tablet account in desert.story.angel-hands-the-tablet"
+    - "Merging it with the iron-tablet account"
   years: {from: 318, to: 346}
   status: reviewed
 ---

@@ -40,6 +40,7 @@ retrieval:
   - the public discipline for a fault (retrieve penance / satisfaction)
   - the emotional ascent as a whole (retrieve fear -> hope -> love)
   - modern guilt or shame as pathology
+  - "the participant asks for the public discipline for a fault (retrieve gallic.term.penance-satisfaction)"
 relations:
 - type: associated-with
   target: gallic.term.purity-of-heart
@@ -116,7 +117,7 @@ use_note:
   not_for:
     - "guilt, scrupulosity or shame as burdens to be relieved"
     - "tears as breakdown"
-    - "the public discipline for a fault, which sits in gallic.term.penance-satisfaction"
+    - "the public discipline for a fault"
     - "a widely attested northern term, when the one Tours use rests on a single word"
   years: {from: 404, to: 426}
   status: reviewed

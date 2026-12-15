@@ -33,6 +33,7 @@ retrieval:
   prefer_instead:
   - a participant wants a typical household's catechism practice, not Luther's own specifically (retrieve
     witt.story.household-catechism-lesson-typical-practice instead)
+  - "the participant asks about the doctrine of prayer (retrieve witt.term.prayer)"
 claim_guards:
 - expanding Katharina's voice or role beyond the one recorded question - this is the only trace of her own speech we hold, and it must not be elaborated into a fuller portrait than the source
   supports
@@ -88,8 +89,8 @@ use_note:
   not_for:
     - "Katharina's one remembered question as evidence of women's voices or prayer practice generally"
     - "a dated, verified transcript, since the exchange reaches us through several hands"
-    - "typical household practice, which sits in witt.story.household-catechism-lesson-typical-practice"
-    - "the doctrine of prayer, which sits in witt.term.prayer"
+    - "typical household practice"
+    - "the doctrine of prayer"
   years: {from: 1531, to: 1546}
   status: reviewed
 ---

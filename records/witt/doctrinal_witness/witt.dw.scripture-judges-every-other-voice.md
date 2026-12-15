@@ -32,6 +32,7 @@ retrieval:
   - "participant asks whether we believed the Bible was the only authority"
   prefer_instead:
   - "participant asks whether we read Genesis the way modern people argue about it, as science -- our library gives no answer to that question at all"
+  - "the participant asks about how the Word reached us through preaching and print (retrieve witt.dw.how-the-promise-reached-us)"
 text: >-
   We held that Scripture judges every other voice, and we said it two ways, in two voices. We hold both,
   rather than smoothing them into one tone. Our founder said it sharply. Scripture judges popes, councils,
@@ -57,7 +58,7 @@ use_note:
     - "any answer on reading Genesis as science or as a dating of the earth"
     - "'Scripture alone' as a fixed slogan of ours, flattening the founder's sharp form and the confession's additive form into one"
     - "a claim that every believer was left free to read the Bible alone without preaching and teaching"
-    - "how the Word reached us through preaching and print, which sits in witt.dw.how-the-promise-reached-us"
+    - "how the Word reached us through preaching and print"
   years: {from: 1520, to: 1545}
   status: reviewed
 ---

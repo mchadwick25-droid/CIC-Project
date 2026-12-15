@@ -51,6 +51,9 @@ retrieval:
   - a monastic rule - Cassian's received customs (retrieve the customs of the monasteries) or the Rule of Benedict (outside our window)
   - the rule's later career in Anglican, Roman Catholic, or Orthodox argument as such (the encounter should stay inside our own use)
   - novelty as a value in itself (retrieve novelty vs. antiquity)
+  - "the participant asks for novelty as a value in itself (retrieve gallic.term.novelty-antiquity)"
+  - "the participant asks about Cassian's received customs (retrieve gallic.term.customs-of-the-monasteries)"
+  - "the participant asks who truly held to antiquity (retrieve gallic.contested.who-holds-antiquity)"
 relations:
 - type: associated-with
   target: gallic.term.the-fathers-elders
@@ -139,9 +142,9 @@ use_note:
   means: "The rule meant Vincent's test of doctrine, what has been believed everywhere, always, by all, preferring the whole, the old and consent, never a monastic Rule of life."
   not_for:
     - "the Vincentian canon as a slogan in a quarrel over which body holds the faith"
-    - "Cassian's received customs and whether Gallic houses kept them, which sit in gallic.term.customs-of-the-monasteries, or any written Rule"
-    - "a formula consistently applied, when its use in the live grace dispute is contested in gallic.contested.who-holds-antiquity"
-    - "novelty as a value in itself, which sits in gallic.term.novelty-antiquity"
+    - "Cassian's received customs and whether Gallic houses kept them, or any written Rule"
+    - "a formula consistently applied, when its use in the live grace dispute is contested"
+    - "novelty as a value in itself"
   years: {from: 434, to: 434}
   status: reviewed
 ---

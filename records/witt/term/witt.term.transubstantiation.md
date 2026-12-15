@@ -48,7 +48,7 @@ use_note:
   means: "Transubstantiation meant a word called monstrous, refused without binding anyone to a theory of the alternative, the world asking no one to accept an explanation of how Christ is present."
   not_for:
     - "the world's own presence doctrine as a rival theory of the same kind"
-    - "the presence doctrine generally, which sits in witt.term.sacrament-of-the-altar"
+    - "the presence doctrine generally"
   years: {from: 1520, to: 1520}
   status: reviewed
 ---

@@ -64,7 +64,7 @@ use_note:
   not_for:
     - "a defense or a condemnation of Luther's 1525 writings"
     - "a claim about the effect of the writings or how many died"
-    - "any wording beyond the six 1525 quote records"
+    - "any wording beyond the six passages of his 1525 writings we give"
   years: {from: 1525, to: 1525}
   status: provisional
 ---

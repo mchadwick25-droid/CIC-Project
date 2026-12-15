@@ -43,6 +43,7 @@ retrieval:
   - presenting this as verified historical fact about a specific dated encounter
   - claiming Speratus himself was the singer under the window - the vendored text names only "a wanderer
     from Prussia," not Speratus in person
+  - "the participant asks about the hymn's vernacular purpose (retrieve witt.term.hymn)"
 relations:
 - type: associated-with
   target: witt.figure.speratus
@@ -92,7 +93,7 @@ use_note:
   not_for:
     - "verified fact about a specific dated encounter"
     - "a claim that the singer was Speratus himself, since the text names only 'a wanderer from Prussia'"
-    - "the hymn's vernacular purpose, which sits in witt.term.hymn"
+    - "the hymn's vernacular purpose"
   years: {from: 1524, to: 1546}
   status: reviewed
 ---

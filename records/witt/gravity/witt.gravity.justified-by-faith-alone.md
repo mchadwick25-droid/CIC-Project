@@ -146,8 +146,8 @@ use_note:
   not_for:
     - "the 1517 Theses as already teaching the full doctrine, since they hold only its first, limited form"
     - "justification as a legal fiction"
-    - "the contest over 'accounted' and 'made', which sits in witt.contested.justification-accounted-and-made"
-    - "the certainty of conscience, which sits in witt.gravity.terrified-and-comforted-conscience"
+    - "the contest over 'accounted' and 'made'"
+    - "the certainty of conscience"
   years: {from: 1517, to: 1531}
   status: reviewed
 ---

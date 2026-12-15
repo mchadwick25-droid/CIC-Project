@@ -23,6 +23,8 @@ sources:
 retrieval:
   tier: 1
   retrieve_when: []
+  prefer_instead:
+  - "participant asks for Origen's succession sentence in the words we hold - retrieve alx.quote.ecclesiastical-and-apostolical-tradition"
 text: >-
   We received our practices, and we kept the receiving visible.
   Baptism, the bread and cup - the eucharistia, the thanksgiving - the
@@ -52,7 +54,7 @@ use_note:
   not_for:
     - "documentary proof of unbroken practice for each rite back to the apostles"
     - "Athanasius's list of 367 as the view of the whole span before it"
-    - "Origen's succession sentence as his exact Greek wording, when we hold his words in a Latin version quoted in alx.quote.ecclesiastical-and-apostolical-tradition"
+    - "Origen's succession sentence as his exact Greek wording, when we hold his words in a Latin version"
   years: {from: 203, to: 367}
   status: reviewed
 ---

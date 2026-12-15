@@ -48,6 +48,10 @@ sources:
 - source_id: gallic.source.gennadius-de-viris-illustribus
   locus: "ch. XIX: Martin 'famous for signs and wonders and virtues' (ancient text; Richardson's 'Virtues or miracles' editorial)"
   license: public-domain
+retrieval:
+  prefer_instead:
+  - "the participant asks for the grace of the grace argument or the word's lexicon entry (retrieve gallic.gravity.grace-and-effort and gallic.term.virtus)"
+  - "the participant asks about Cassian and miracles (retrieve gallic.quote.cassian-refuses-to-weave-a-tale-of-miracles)"
 relations:
 - type: associated-with
   target: gallic.gravity.monk-bishop
@@ -161,8 +165,8 @@ use_note:
   means: "Miracle, exorcism and blessed objects hold the northern literature together while Cassian refuses wonder-tales on principle, so the saint's power and the monk's humility pull against each other."
   not_for:
     - "historical proof that the miracles occurred"
-    - "Cassian as a witness to wonders, when he declines them, as in gallic.quote.cassian-refuses-to-weave-a-tale-of-miracles"
-    - "the grace of the grace argument or the word's lexicon entry, which sit in gallic.gravity.grace-and-effort and gallic.term.virtus"
+    - "Cassian as a witness to wonders, when he declines them"
+    - "the grace of the grace argument or the meaning of the word itself"
     - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 435}
   status: reviewed

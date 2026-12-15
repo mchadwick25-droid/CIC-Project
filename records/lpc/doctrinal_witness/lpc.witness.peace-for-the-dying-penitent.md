@@ -57,11 +57,11 @@ tensions:
 - The rule he wrote was for those who held a martyr's certificate. The council's clause, as he gave
   it, names no certificate. His letters do not tell us how the two fit together. They do not tell us how many used either, or what became of any who died.
 claim_guards:
-- The record gives a rule for the sick who held a martyr's certificate; the speaker must not say it covers every penitent.
-- The record says the confession could be made before a deacon; it does not say who laid on hands or gave the peace, and the speaker must not say a deacon absolved anyone.
-- The record does not say how many used the rule or what became of any who died; the speaker must not supply it.
-- The record names no council, year or place for the council's clause; the speaker must not supply them.
-- The record names no year for the letter on certificates; it says only that summer had begun.
+- The passages we give set a rule for the sick who held a martyr's certificate; the speaker must not say it covers every penitent.
+- The passages we give say the confession could be made before a deacon; they do not say who laid on hands or gave the peace, and the speaker must not say a deacon absolved anyone.
+- The passages we give do not say how many used the rule or what became of any who died; the speaker must not supply it.
+- The passages we give name no council, year or place for the council's clause; the speaker must not supply them.
+- The passages we give name no year for the letter on certificates; they say only that summer had begun.
 text: Cyprian wrote to his presbyters and deacons about the sick. Summer had come, with its heavy
   sicknesses, and he could not yet reach them. Those who held a martyr's certificate, and fell into
   sickness and danger, should not wait for his coming. They could confess before any presbyter who

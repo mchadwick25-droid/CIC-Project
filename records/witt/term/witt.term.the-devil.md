@@ -47,6 +47,7 @@ retrieval:
   prefer_instead:
   - the participant asks for a scholarly apocalyptic reading of our movement as a whole -- we do not build
     on that reading
+  - "the participant asks about the pope as one of his instruments (retrieve witt.term.pope-and-antichrist)"
 relations:
 - type: associated-with
   target: witt.term.the-word
@@ -111,7 +112,7 @@ use_note:
   not_for:
     - "the devil as a metaphor or figure of speech for evil in general"
     - "an end-times reading of the whole movement as our own self-understanding"
-    - "the pope as one of his instruments, which sits in witt.term.pope-and-antichrist"
+    - "the pope as one of his instruments"
   years: {from: 1522, to: 1546}
   status: reviewed
 ---

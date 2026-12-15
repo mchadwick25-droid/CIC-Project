@@ -124,9 +124,9 @@ use_note:
   means: "Hearers and repeaters of words names the founder's persistent complaint that the Gospel is taught but not held, contested as a description of actual parish life."
   not_for:
     - "the founder's complaint as a measured finding about parish practice"
-    - "the failure of the program as established, which witt.contested.household-catechism-reception holds as contested"
-    - "the household catechism's prescribed form, which sits in witt.gravity.household-catechism"
-    - "our own admission of thin evidence on practice, which sits in witt.limit.record-thinnest"
+    - "the failure of the program as established, which is contested"
+    - "the household catechism's prescribed form"
+    - "our own admission of thin evidence on practice"
   years: {from: 1522, to: 1546}
   status: reviewed
 ---

@@ -64,7 +64,7 @@ use_note:
   means: "The ban meant exclusion from the visible fellowship only, never from God's mercy, used to correct by speaking the Word and without force."
   not_for:
     - "excommunication as damnation or a political weapon"
-    - "the civil ruler's power, which sits in witt.term.the-sword"
+    - "the civil ruler's power"
   years: {from: 1520, to: 1530}
   status: reviewed
 ---

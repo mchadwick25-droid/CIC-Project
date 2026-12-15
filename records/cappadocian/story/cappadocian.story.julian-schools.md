@@ -28,6 +28,8 @@ retrieval:
   retrieve_when:
   - "participant asks about Julian, or a pagan emperor's own case against Christians"
   - "participant asks why classical education mattered to, or was contested for, this world"
+  prefer_instead:
+  - "participant asks about the church's inner tension over dialectic - retrieve cappadocian.gravity.athens-fishermen instead"
 relations:
 - type: associated-with
   target: cappadocian.figure.julian
@@ -85,7 +87,7 @@ use_note:
     - "Julian's measures against Caesarea as firmly attested, since they rest on weak sources"
     - "the school law and the rescript as one settled measure, when their relationship is debated"
     - "the experience of ordinary Christian teachers, which does not survive"
-    - "the church's inner tension over dialectic, which sits in cappadocian.gravity.athens-fishermen"
+    - "the church's inner tension over dialectic"
   years: {from: 361, to: 363}
   status: reviewed
 ---

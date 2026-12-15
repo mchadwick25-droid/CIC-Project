@@ -119,8 +119,8 @@ manifestations:
 use_note:
   means: "Estate, office and calling names the teaching that no Christian estate outranks another, the only difference being office, as in the father teaching his household."
   not_for:
-    - "'we are all priests' as lay preaching without a call, which sits in witt.term.we-are-all-priests"
-    - "the household catechism as a teaching mechanism, which sits in witt.gravity.household-catechism"
+    - "'we are all priests' as lay preaching without a call"
+    - "the household catechism as a teaching mechanism"
     - "the ideal of equal estates as ordinary social practice"
   years: {from: 1520, to: 1531}
   status: reviewed

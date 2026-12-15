@@ -66,13 +66,16 @@ divergence_partners:
 relations:
 - type: associated-with
   target: cappadocian.gravity.ascetic-reordering
+retrieval:
+  prefer_instead:
+  - "participant asks about the ordering of the brotherhoods itself - retrieve cappadocian.gravity.ascetic-reordering and cappadocian.term.adelphotes instead"
 use_note:
   means: "Whether the Gangra radicals were the disorderly opposite of Basil's brotherhoods is open, because only their censors and their critic describe them."
   not_for:
     - "the Gangra canons as a fair account of what the radicals themselves taught"
     - "a settled date for the council of Gangra, which is placed anywhere from the 340s to the 370s"
     - "Eustathius as a voice whose own works survive, when none do"
-    - "the ordering of the brotherhoods itself, which sits in cappadocian.gravity.ascetic-reordering and cappadocian.term.adelphotes"
+    - "the ordering of the brotherhoods itself"
   years: {from: 340, to: 377}
   status: reviewed
 ---

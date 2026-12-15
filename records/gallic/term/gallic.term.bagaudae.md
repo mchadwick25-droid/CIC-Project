@@ -59,6 +59,7 @@ retrieval:
   - the question is about monastic poverty or renunciation - retrieve gallic.term.renunciation
   - the question is about the barbarians as a military or theological threat to the church itself - retrieve gallic.force.barbarian-fiscal-ruin
   - the question is about the grace controversy - this term is not licensed for it
+  - "the participant asks for monastic poverty or renunciation (retrieve gallic.term.renunciation)"
 relations:
 - type: associated-with
   target: gallic.term.government-of-god
@@ -127,7 +128,7 @@ use_note:
   not_for:
     - "a barbarian people or invaders"
     - "one presbyter's indictment taken as a survey of the Gallic poor"
-    - "monastic poverty or renunciation, which sits in gallic.term.renunciation"
+    - "monastic poverty or renunciation"
     - "a Salvian view of the grace controversy, for which his text is not licensed"
   years: {from: 439, to: 450}
   status: reviewed

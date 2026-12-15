@@ -25,6 +25,7 @@ retrieval:
   - "participant asks where 'heavenly warfare' language first appears in this world's own literature"
   prefer_instead:
   - "participant wants the military idiom applied to Martin's own life directly - retrieve gallic.quote.martin-refuses-the-donative"
+  - "the participant asks for Cassian's soldier-of-Christ opening (retrieve gallic.quote.institutes-opening-soldier-of-christ)"
 text: >-
   For this reason, I think I will accomplish something well worth the
   necessary pains, if I write the life of a most holy man, which shall
@@ -49,7 +50,7 @@ use_note:
   means: "Sulpitius states in the first chapter of the Life of Martin that he writes so readers will be roused to true knowledge, heavenly warfare and divine virtue."
   not_for:
     - "a call to physical combat, when the warfare sits in a list about right living"
-    - "Cassian's soldier-of-Christ opening, which sits in gallic.quote.institutes-opening-soldier-of-christ"
+    - "Cassian's soldier-of-Christ opening"
     - "a neutral history rather than an exemplary life written to form its readers"
   years: {from: 397, to: 397}
   status: reviewed

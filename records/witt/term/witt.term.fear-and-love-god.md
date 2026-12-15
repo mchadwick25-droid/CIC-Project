@@ -62,8 +62,7 @@ use_note:
     restates the First Commandment's trust nine times over.
   not_for:
   - the phrase as a merely pious expression
-  - >-
-    the First Commandment's own definition of a god, which sits in witt.term.to-have-a-god-is-to-trust
+  - "the First Commandment's own definition of a god"
   years:
     from: 1529
     to: 1530

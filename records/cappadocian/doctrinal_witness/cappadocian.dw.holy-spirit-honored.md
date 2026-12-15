@@ -71,7 +71,7 @@ use_note:
   not_for:
     - "a claim that Basil plainly called the Spirit God"
     - "a settled judgment on whether Basil's reserve was wisdom or timidity"
-    - "the doxology challenge as the whole dispute, when cappadocian.quote.basil-on-the-doxology-challenge records only its occasion"
+    - "the doxology challenge as the whole dispute, when the opening of On the Holy Spirit records only its occasion"
   years: {from: 375, to: 381}
   status: reviewed
 ---

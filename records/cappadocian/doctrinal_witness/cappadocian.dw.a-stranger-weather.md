@@ -40,6 +40,8 @@ retrieval:
   - "participant asks whether Christians in this world hid in catacombs"
   - "participant asks whether Constantine's empire corrupted the church"
   - "participant asks what an outsider found strangest, or what this world's own neighbors accused them of"
+  prefer_instead:
+  - "participant asks about Julian's rescript wording - retrieve cappadocian.quote.julian-galilaeans instead"
 text: >-
   We did not live in hiding. The storm of persecution had only just ended when our own story opens.
   Our grandparents' generation still remembered it directly. Even so, one of our own, Eupsychius of
@@ -71,7 +73,7 @@ use_note:
   means: "We lived just after the persecutions, under a court backing a rival creed, and Julian accused our teachers of dishonest teaching."
   not_for:
     - "what leaders did with power after 381, which the record says it cannot document"
-    - "Julian's rescript wording as this witness's own, when it sits in cappadocian.quote.julian-galilaeans"
+    - "Julian's rescript wording as this witness's own"
     - "the marketplace complaint as a census, when it is rhetorical exaggeration"
     - "Christians of this period hiding from persecution as their daily life"
   years: {from: 325, to: 381}

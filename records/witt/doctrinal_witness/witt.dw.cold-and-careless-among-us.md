@@ -38,6 +38,8 @@ retrieval:
   prefer_instead:
   - "participant asks what our people would have made of someone like the participant specifically -- retrieve witt.demo.someone-like-me instead, the identity-collision content this record does not repeat"
   - "participant means whether a woman could carry real authority among us -- our record does not answer that honestly beyond a single question, per witt.voice.craft's own declined-cells reasoning"
+  - "the participant asks about Katharina's table question as a general account of household piety (retrieve witt.story.household-and-kate-on-prayer)"
+  - "the participant asks about the open question of whether the catechism program was received (retrieve witt.contested.household-catechism-reception)"
 text: >-
   Our own founder said, more than once, that the faith was failing among us, among those who taught it
   and those who heard it, and we will not hide that he said so. He did not speak of strangers. He spoke
@@ -75,8 +77,8 @@ use_note:
   not_for:
     - "evidence that any actual Saxon congregation was in fact cold, ignorant, or negligent"
     - "the founder's complaint as an ordinary parish report rather than his own testimony"
-    - "Katharina's table question as a general account of household piety, when the full exchange sits in witt.story.household-and-kate-on-prayer"
-    - "the open question of whether the catechism program was received, which sits in witt.contested.household-catechism-reception"
+    - "Katharina's table question as a general account of household piety"
+    - "the open question of whether the catechism program was received"
   years: {from: 1522, to: 1546}
   status: reviewed
 ---

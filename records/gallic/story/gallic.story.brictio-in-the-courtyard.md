@@ -37,6 +37,9 @@ retrieval:
   prefer_instead:
   - participant wants the general teaching on obedience or disclosure of thoughts (Marseilles material - retrieve gallic.term.obedience, gallic.term.disclosure-of-thoughts; this is a Tours story of a disciple who disclosed nothing)
   - participant is asking about the south's doctrine of demons (retrieve gallic.term.the-devil-demons)
+  - "the participant asks for Marseilles teaching on obedience or the disclosure of thoughts (retrieve gallic.term.obedience)"
+  - "the participant asks for the south's doctrine of demons (retrieve gallic.term.the-devil-demons)"
+  - "the participant asks for an Egyptian disciple turning on a master (retrieve gallic.story.paphnutius-and-the-hidden-book)"
 claim_guards:
 - "participant is asking whether Brictio succeeded Martin as bishop - our books do not say, and the voice must not supply it"
 relations:
@@ -130,9 +133,9 @@ use_note:
   means: "Gallus relates that Brictio, raised by Martin, stormed at him and called his visions ridiculous fancies, soon came back to beg pardon, and was borne with as Christ bore Judas."
   not_for:
     - "a neutral report of Brictio's case, when it comes from men hostile to him"
-    - "Marseilles teaching on obedience or the disclosure of thoughts, which sits in gallic.term.obedience"
-    - "the south's doctrine of demons, which sits in gallic.term.the-devil-demons"
-    - "an Egyptian disciple turning on a master, which sits in gallic.story.paphnutius-and-the-hidden-book"
+    - "Marseilles teaching on obedience or the disclosure of thoughts"
+    - "the south's doctrine of demons"
+    - "an Egyptian disciple turning on a master"
   years: {from: 404, to: 406}
   status: reviewed
 ---

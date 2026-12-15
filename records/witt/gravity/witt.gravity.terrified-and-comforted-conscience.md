@@ -108,7 +108,7 @@ use_note:
   not_for:
     - "conscience as a moral compass"
     - "assurance as self-confidence or presumption"
-    - "the term definitions, which sit in witt.term.conscience and witt.term.assurance"
+    - "the term definitions"
   years: {from: 1517, to: 1531}
   status: reviewed
 ---

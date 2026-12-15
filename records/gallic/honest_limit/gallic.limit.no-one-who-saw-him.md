@@ -77,12 +77,15 @@ nearest_material:
 - gallic.term.the-deposit
 - gallic.term.theotocos
 - gallic.source.cassian-de-incarnatione
+retrieval:
+  prefer_instead:
+  - "the participant asks about the cloak vision or the raised catechumen (retrieve gallic.story.the-cloak-at-amiens and gallic.story.raising-of-the-catechumen)"
 relations: []
 use_note:
   means: "Our books never claim a witness to the Lord and never argue the resurrection to a doubter, and they cannot supply either."
   not_for:
     - "a proof of the resurrection written by us for a doubter, which our books lack"
-    - "the cloak vision or the raised catechumen as evidence that the Lord rose, when they show the saint's power, as in gallic.story.the-cloak-at-amiens and gallic.story.raising-of-the-catechumen"
+    - "the cloak vision or the raised catechumen as evidence that the Lord rose, when they show the saint's power"
     - "the content of Cassian's seven books against Nestorius, which is unread"
     - "a chain of witnesses, when more than three centuries lie between the Lord's days and ours"
   years: {from: 397, to: 434}

@@ -32,6 +32,7 @@ retrieval:
   - "participant asks how historians even know about daily life like ours"
   prefer_instead:
   - "participant asks about a specific archaeological site or excavation -- our library engages none"
+  - "the participant asks about the catechism lesson as a single witnessed evening (retrieve witt.story.household-catechism-lesson-typical-practice)"
 text: >-
   We cannot say what someone would find if they dug up the place we met. None of our texts describes a building, a site, or an object taken from the ground. We are not the right voice to guess.
 
@@ -55,7 +56,7 @@ use_note:
   not_for:
     - "a claim about what any site or object of ours shows"
     - "the prescribed household program as a description of what households actually did"
-    - "the catechism lesson as a single witnessed evening, when it sits as typical practice in witt.story.household-catechism-lesson-typical-practice"
+    - "the catechism lesson as a single witnessed evening, when what we hold is typical practice"
   years: {from: 1529, to: 1546}
   status: reviewed
 ---

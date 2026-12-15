@@ -31,6 +31,7 @@ retrieval:
   prefer_instead:
   - participant wants the deathbed scene itself, not the journey that preceded it - retrieve gallic.quote.martin-disciples-plea-and-his-reply
   - participant is asking about Condate's own later history, not this one visit - outside our window and evidence
+  - "the participant asks for the deathbed scene (retrieve gallic.quote.martin-disciples-plea-and-his-reply)"
 text: >-
   I have to state, then, that Martin was aware of the period of his own death long before it occurred,
   and told the brethren that his departure from the body was at hand. In the meantime, a reason sprang
@@ -62,7 +63,7 @@ use_note:
   means: "Sulpitius writes that Martin foreknew his death yet traveled to Condate to reconcile its quarreling clergy, counting restored peace a crown for his virtues."
   not_for:
     - "corroborated fact about the foreknowledge, which rests on Sulpitius alone"
-    - "the deathbed scene, which sits in gallic.quote.martin-disciples-plea-and-his-reply"
+    - "the deathbed scene"
   years: {from: 397, to: 397}
   status: reviewed
 ---

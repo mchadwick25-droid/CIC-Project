@@ -33,6 +33,9 @@ retrieval:
   - the practice of telling thoughts to the senior (retrieve disclosure of thoughts)
   - the judging faculty (retrieve discretion)
   - the eight faults as a list (retrieve the eight principal faults)
+  - "the participant asks for the telling of thoughts to the senior (retrieve gallic.term.disclosure-of-thoughts)"
+  - "the participant asks for the judging faculty (retrieve gallic.term.discretion)"
+  - "the participant asks for the psalm system and fixed hours of prayer (retrieve gallic.term.unceasing-prayer)"
 relations:
 - type: associated-with
   target: gallic.term.purity-of-heart
@@ -115,9 +118,9 @@ use_note:
   means: "Thoughts meant the raw material of the interior struggle, a mill-wheel that cannot stop turning, fed from God, the devil or ourselves, the monk answering for which he admits."
   not_for:
     - "intrusive thoughts as symptoms to be managed, or the mind as a private space where nothing is a fault"
-    - "the telling of thoughts to the senior, which sits in gallic.term.disclosure-of-thoughts"
-    - "the judging faculty, which sits in gallic.term.discretion"
-    - "the psalm system and fixed hours of prayer, which sit in gallic.term.unceasing-prayer"
+    - "the telling of thoughts to the senior"
+    - "the judging faculty"
+    - "the psalm system and fixed hours of prayer"
   years: {from: 415, to: 426}
   status: reviewed
 ---

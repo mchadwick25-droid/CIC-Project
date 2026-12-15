@@ -28,6 +28,8 @@ retrieval:
   - "participant asks for the soldier idiom used as an antonym, not as praise"
   prefer_instead:
   - "participant wants Vincent's own stated reason for writing the Commonitory instead - retrieve gallic.quote.vincent-awful-expectation-of-judgment"
+  - "the participant asks for Vincent's reasons for writing (retrieve gallic.quote.vincent-awful-expectation-of-judgment)"
+  - "the participant asks about the soldier-of-Christ idiom for ascetic life (retrieve gallic.quote.institutes-opening-soldier-of-christ)"
 text: >-
   Moreover, it suits well with my purpose in adopting this life; for,
   whereas I was at one time involved in the manifold and deplorable
@@ -60,8 +62,8 @@ use_note:
   means: "Vincent describes leaving the tempests of secular warfare for the harbor of religion in a remote monastery, to escape present shipwreck and future flames."
   not_for:
     - "a confirmed residence at Lerins, which this passage does not name"
-    - "the soldier-of-Christ idiom for ascetic life, which Vincent here reverses and which sits in gallic.quote.institutes-opening-soldier-of-christ"
-    - "Vincent's reasons for writing, which sit in gallic.quote.vincent-awful-expectation-of-judgment"
+    - "the soldier-of-Christ idiom for ascetic life, which Vincent here reverses"
+    - "Vincent's reasons for writing"
   years: {from: 434, to: 434}
   status: reviewed
 ---

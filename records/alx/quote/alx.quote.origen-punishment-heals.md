@@ -23,6 +23,8 @@ retrieval:
   retrieve_when:
   - "participant asks whether they believed in hell and everlasting punishment"
   - "participant asks whether God's severity was thought to be for the person's good"
+  prefer_instead:
+  - "participant asks for the community's practical answer to suffering in the plague - retrieve alx.quote.dionysius-plague"
 relations:
 - type: associated-with
   target: alx.term.apokatastasis
@@ -42,7 +44,7 @@ use_note:
   not_for:
     - "settled universalism or a defined apokatastasis, which stays contested"
     - "a teaching held by all Alexandrian Christians rather than by Origen"
-    - "the community's practical answer to suffering in the plague, which sits in alx.quote.dionysius-plague"
+    - "the community's practical answer to suffering in the plague"
   years: {from: 203, to: 254}
   status: reviewed
 reading_card:

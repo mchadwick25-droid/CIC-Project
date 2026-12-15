@@ -42,6 +42,7 @@ retrieval:
   - a Church council (retrieve council / synod)
   - a modern conference or meeting
   - Vincent's "Collatio" etymology of Symbolum, a trap for anyone searching the Latin
+  - "the participant asks for a Church council (retrieve gallic.term.council-synod)"
 relations:
 - type: associated-with
   target: gallic.term.example-imitation
@@ -111,7 +112,7 @@ use_note:
   means: "A conference was an elder's discourse drawn out by disciples' questions, which Cassian wrote down so that Gallic monks might receive the fathers into their cells."
   not_for:
     - "a treatise, a lecture or a meeting for business"
-    - "a Church council, which sits in gallic.term.council-synod"
+    - "a Church council"
     - "the Conferences as Cassian's own systematic theology"
     - "Vincent's collatio etymology of Symbolum, a different matter"
   years: {from: 415, to: 435}

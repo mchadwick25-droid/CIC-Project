@@ -93,7 +93,7 @@ use_note:
   means: "Imagines a hard season meeting the poorhouse complex Basil built, with ascetic nurses and stewards, though no such famine is attested."
   not_for:
     - "a documented event"
-    - "the famine of 368/9, which is told in cappadocian.story.famine-open-barns"
+    - "the famine of 368/9"
     - "Basil's famine homilies as preached at the complex, since they came before it existed"
     - "the complex as the first hospital anywhere"
   years: {from: 370, to: 379}

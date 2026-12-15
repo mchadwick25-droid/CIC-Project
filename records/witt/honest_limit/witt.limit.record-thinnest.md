@@ -42,6 +42,9 @@ retrieval:
   - "participant asks where our own record is thinnest"
   prefer_instead:
   - "participant wants a claim about what the visitation protocols, or the Marburg argument, actually show -- our library does not hold either and states only the absence"
+  - "the participant asks about Luther's testimony that people held the Gospel lightly as a report from any actual parish (retrieve witt.gravity.hearers-and-repeaters-of-words)"
+  - "the participant asks about the failure of the household program as established (retrieve witt.contested.household-catechism-reception)"
+  - "the participant asks about Katharina's one remembered question as a woman's voice generally (retrieve witt.story.household-and-kate-on-prayer)"
 statement: >-
   Where is our own record thinnest? On what any actual household or parish did with what it was given.
   We can tell you exactly what a household was to do -- morning, table, and night. We can tell you exactly
@@ -90,9 +93,9 @@ use_note:
   means: "We hold the household catechism program in full but no visitation reports, no Marburg argument and no woman's own writing, so actual practice and reception are not told."
   not_for:
     - "a claim about what the Saxon visitation protocols or the Marburg argument show, since we hold neither"
-    - "Luther's testimony that people held the Gospel lightly as a report from any actual parish, that testimony sitting in witt.gravity.hearers-and-repeaters-of-words"
-    - "the failure of the household program as established, which witt.contested.household-catechism-reception holds as contested"
-    - "Katharina's one remembered question as a woman's voice generally, per witt.story.household-and-kate-on-prayer"
+    - "Luther's testimony that people held the Gospel lightly as a report from any actual parish"
+    - "the failure of the household program as established, which is contested"
+    - "Katharina's one remembered question as a woman's voice generally"
   years: {from: 1527, to: 1546}
   status: reviewed
 ---

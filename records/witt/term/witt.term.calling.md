@@ -96,7 +96,7 @@ use_note:
   not_for:
     - "calling as a career one chooses or feels personally drawn to"
     - "'vocation' as a religious profession specifically"
-    - "office as a structural term, which sits in witt.term.office"
+    - "office as a structural term"
   years: {from: 1522, to: 1546}
   status: reviewed
 ---

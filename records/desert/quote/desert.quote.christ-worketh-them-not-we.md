@@ -30,6 +30,8 @@ retrieval:
   - "participant asks who Jesus was to this world in practice, not in doctrine"
   - "participant asks whether these people thought their own holiness did the work"
   - "participant asks what these people thought Jesus was still doing among them"
+  prefer_instead:
+  - "participant asks for the narrator's gloss on Antony's healings - retrieve desert.quote.he-healed-by-the-name"
 relations:
 - type: associated-with
   target: desert.quote.when-the-cross-of-christ-arose
@@ -43,7 +45,7 @@ use_note:
   means: "Athanasius has Antony tell the philosophers, after demoniacs were healed, that Christ works such things through believers and Antony himself does not."
   not_for:
     - "mere modesty rather than a claim that Christ is the agent of the healing"
-    - "the narrator's own SS84 gloss on Antony's healings, carried by desert.quote.he-healed-by-the-name"
+    - "the narrator's own gloss on Antony's healings"
     - "the healing as a verified historical incident"
   years: {from: 356, to: 362}
   status: reviewed

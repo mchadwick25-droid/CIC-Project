@@ -117,6 +117,10 @@ divergence_partners:
   interested party is the house itself, telling its own founder's rise as something done to him; the
   discipline is the same, and this record names the resemblance rather than inventing a new category
   for it.
+retrieval:
+  prefer_instead:
+  - "the participant asks for the story of Tours itself (retrieve gallic.story.election-at-tours)"
+  - "the participant asks for the pattern of monks becoming bishops (retrieve gallic.gravity.monk-bishop)"
 relations:
 - type: associated-with
   target: gallic.gravity.monk-bishop
@@ -124,9 +128,9 @@ use_note:
   means: "The claim that monk-bishops came to office as captives, never candidates, is disputed, since the houses tell their own founders' stories and Martin's election is told at second hand."
   not_for:
     - "the reluctance as total fact for every house"
-    - "the story of Tours itself, which sits in gallic.story.election-at-tours"
+    - "the story of Tours itself"
     - "a neutral account of the objecting bishops"
-    - "the pattern of monks becoming bishops, which sits in gallic.gravity.monk-bishop"
+    - "the pattern of monks becoming bishops"
   years: {from: 397, to: 430}
   status: reviewed
 ---

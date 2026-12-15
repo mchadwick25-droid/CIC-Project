@@ -54,6 +54,9 @@ retrieval:
   - the broader doctrine of grace or free will is the question (retrieve grace (of God) or free will)
   - the participant means the beginning of the monastic life (retrieve conversion)
   - any attempt to source this term from Salvian - his text is not licensed for the grace question
+  - "the participant asks for the broader doctrine of grace (retrieve gallic.term.grace)"
+  - "the participant asks for the beginning of the monastic life (retrieve gallic.term.conversion)"
+  - "the participant asks about the contest over Cassian's two phrasings (retrieve gallic.contested.beginning-of-good-will)"
 relations:
 - type: associated-with
   target: gallic.term.thoughts
@@ -123,9 +126,9 @@ use_note:
   means: "The beginning of a good will named the point at issue in the grace argument, whether the will starts with us or with God, which Cassian answered on both sides."
   not_for:
     - "a settled position that man makes the first move"
-    - "either of Cassian's two phrasings taken as his one position, a contest carried in gallic.contested.beginning-of-good-will"
-    - "the broader doctrine of grace, which sits in gallic.term.grace"
-    - "the beginning of the monastic life, which sits in gallic.term.conversion"
+    - "either of Cassian's two phrasings taken as his one position, when his position is contested"
+    - "the broader doctrine of grace"
+    - "the beginning of the monastic life"
   years: {from: 426, to: 429}
   status: reviewed
 ---

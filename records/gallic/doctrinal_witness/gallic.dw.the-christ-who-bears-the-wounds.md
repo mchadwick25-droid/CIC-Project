@@ -56,6 +56,8 @@ retrieval:
   prefer_instead:
   - "participant asks how this world knew the resurrection happened, or whether anyone had seen him - retrieve gallic.limit.no-one-who-saw-him"
   - "participant wants the two-natures argument itself - retrieve gallic.dw.one-person-two-substances"
+  - "the participant asks for the question of Christ's divinity (retrieve gallic.dw.one-person-two-substances)"
+  - "the participant asks about the books read at the hours (retrieve gallic.limit.no-one-who-saw-him)"
 text: >-
   Jesus is our Lord, the one who was crucified. At Tours this comes to
   us as a story. The devil came to Martin in his cell dressed in purple,
@@ -117,8 +119,8 @@ use_note:
   not_for:
     - "a Gallic treatise on the atonement, which no one in this world wrote"
     - "the Christ with wounds as independently witnessed, when one author reports Martin's word"
-    - "the books read at the hours, which sit in gallic.limit.no-one-who-saw-him, or a reading of Scripture by Martin, which the witness lacks"
-    - "the question of Christ's divinity, which sits in gallic.dw.one-person-two-substances"
+    - "the books read at the hours, or a reading of Scripture by Martin, which the witness lacks"
+    - "the question of Christ's divinity"
   years: {from: 397, to: 426}
   status: reviewed
 ---

@@ -47,6 +47,8 @@ retrieval:
   - the question is about what is kept (retrieve the deposit)
   - the question is about the test (retrieve the rule)
   - Newman's theory of development as such - that is this term's afterlife, not its world meaning
+  - "the participant asks for what is kept (retrieve gallic.term.the-deposit)"
+  - "the participant asks for the test of the faith (retrieve gallic.term.the-rule)"
 relations:
 - type: associated-with
   target: gallic.term.the-rule
@@ -108,8 +110,8 @@ use_note:
   means: "Progress meant, for Vincent, enlargement of the same faith like a growing body or a clearer name, never alteration into something else."
   not_for:
     - "Newman's development of doctrine, or Vincent as either a charter for change or a proof-text against all change"
-    - "what is kept, which sits in gallic.term.the-deposit"
-    - "the test of the faith, which sits in gallic.term.the-rule"
+    - "what is kept"
+    - "the test of the faith"
     - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 434, to: 434}
   status: reviewed

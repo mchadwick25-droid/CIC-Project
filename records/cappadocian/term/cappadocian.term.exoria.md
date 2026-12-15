@@ -20,6 +20,8 @@ retrieval:
   tier: 3
   retrieve_when:
   - exile or banishment of bishops under hostile rulers
+  prefer_instead:
+  - "participant asks about Gregory of Nyssa's exile as narrated - retrieve cappadocian.story.nyssa-exile instead"
 relations: []
 plain_meaning: Among us, holding the wrong position at the wrong moment could mean banishment. Bishops
   were sent away from their own cities under hostile rulers. Some sees were held only by whoever could
@@ -42,7 +44,7 @@ use_note:
   not_for:
     - "a claim that every bishop suffered exile"
     - "historians who did not live in these years as our own voice"
-    - "Gregory of Nyssa's exile as narrated, which sits in cappadocian.story.nyssa-exile"
+    - "Gregory of Nyssa's exile as narrated"
   years: {from: 325, to: 394}
   status: reviewed
 ---

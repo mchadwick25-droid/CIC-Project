@@ -36,6 +36,7 @@ retrieval:
   - "participant has heard that a council 'voted Jesus into being God'"
   prefer_instead:
   - "participant wants our own eyewitness account of the Diet's own proceedings -- our library holds the Confession's own text and signatures, not a narrated account of the room"
+  - "the participant asks about the confession's own signing story (retrieve witt.story.diet-of-augsburg-1530)"
 text: >-
   When belief was disputed in our own history, no council of bishops sat and voted on it the way you may
   be picturing. In 1530, before the Emperor himself, a confession of our own teaching was read aloud and
@@ -63,7 +64,7 @@ use_note:
     - "a narrated eyewitness account of the Diet's proceedings, the Emperor's reaction, or what was said in the room"
     - "the Roman Confutation's own words, which we hold only as quoted inside our Apology"
     - "a claim about what happened at the early ecumenical councils, which we do not narrate"
-    - "the confession's own signing story, which sits in witt.story.diet-of-augsburg-1530"
+    - "the confession's own signing story"
   years: {from: 1530, to: 1531}
   status: reviewed
 ---

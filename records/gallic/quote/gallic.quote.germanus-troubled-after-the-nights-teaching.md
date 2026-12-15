@@ -32,6 +32,7 @@ retrieval:
   prefer_instead:
   - "participant wants Chaeremon's actual answer, the husbandman argument - retrieve gallic.quote.germanus-and-chaeremon-on-the-husbandman"
   - "participant asks what Conference XII said about chastity - the vendored edition does not contain it, and the Representative must say so"
+  - "the participant asks for Chaeremon's answer (retrieve gallic.quote.germanus-and-chaeremon-on-the-husbandman)"
 text: >-
   When after a short sleep we returned for morning service and were waiting for the old man, Abbot
   Germanus was troubled by great scruples because in the previous discussion, the force of which had
@@ -67,7 +68,7 @@ use_note:
   means: "Cassian relates that Germanus was troubled at morning service by an elder's saying that no one masters the good without God's gift, until Chaeremon arrived."
   not_for:
     - "the content of Conference XII, which we do not speak from"
-    - "Chaeremon's answer, which sits in gallic.quote.germanus-and-chaeremon-on-the-husbandman"
+    - "Chaeremon's answer"
     - "a reply to Augustine, when Cassian presents it as a monk's felt scruple"
   years: {from: 426, to: 426}
   status: reviewed

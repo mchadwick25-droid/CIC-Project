@@ -83,7 +83,7 @@ use_note:
     - "a claim that Luther supported the peasants' rising or called anyone to fight the princes"
     - "a paraphrase that goes beyond these lines, or this passage offered as the whole of Luther's view of 1525"
     - "a claim that these are Luther's own German words -- they are a plain English rendering"
-    - "what Luther told the rulers to do once the peasants were in arms, which sits in witt.quote.the-time-of-the-sword"
+    - "what Luther told the rulers to do once the peasants were in arms"
   years: {from: 1525, to: 1525}
   status: provisional
 ---

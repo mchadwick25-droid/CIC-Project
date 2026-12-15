@@ -36,6 +36,8 @@ retrieval:
   - accidie in particular (retrieve accidie)
   - the combat idiom as such (retrieve combat / athlete)
   - the later Western "seven deadly sins" - a different, later list, and not ours
+  - "the participant asks for accidie in particular (retrieve gallic.term.accidie)"
+  - "the participant asks for the combat idiom as such (retrieve gallic.term.combat-athlete)"
 relations:
 - type: associated-with
   target: gallic.term.soldier-of-christ
@@ -116,8 +118,8 @@ use_note:
   not_for:
     - "a list of seven"
     - "vices as bad habits, or the faults as psychology rather than spirits to be fought"
-    - "accidie in particular, which sits in gallic.term.accidie"
-    - "the combat idiom as such, which sits in gallic.term.combat-athlete"
+    - "accidie in particular"
+    - "the combat idiom as such"
   years: {from: 415, to: 426}
   status: reviewed
 ---

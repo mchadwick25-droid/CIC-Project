@@ -57,7 +57,7 @@ use_note:
   not_for:
     - "a claim that this account would pass unchallenged by every reader"
     - "the losing side's views as fairly reported, when only Eunomius left checkable words of his own"
-    - "Letter XXXVIII as proof of shared agreement, when cappadocian.quote.ousia-and-hypostasis is disputed"
+    - "Letter XXXVIII as proof of shared agreement, when its authorship is disputed"
   years: {from: 325, to: 394}
   status: reviewed
 ---

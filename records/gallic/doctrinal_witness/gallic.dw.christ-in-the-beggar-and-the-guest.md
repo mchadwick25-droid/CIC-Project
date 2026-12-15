@@ -54,6 +54,9 @@ retrieval:
   - "participant asks who Jesus is to the voice itself, not to its church"
   prefer_instead:
   - "participant asks what this world would have made of them at its own door - retrieve gallic.demo.someone-like-me"
+  - "the participant asks for Vincent on Scripture's canon, its sufficiency and its need of the Church's reading (retrieve gallic.limit.no-one-who-saw-him)"
+  - "the participant asks for Chaeremon's two-sided answer on grace and Vincent's reading of the Apostolic See's letter (retrieve gallic.contested.beginning-of-good-will and gallic.contested.who-holds-antiquity)"
+  - "the participant asks for the sixth-hour death, the bystanders' laughter and Martin at Trier (retrieve gallic.dw.the-christ-who-bears-the-wounds and gallic.story.the-cloak-at-amiens and gallic.story.trier-and-the-ithacian-communion)"
 text: >-
   Yes, he would have. At a city gate one winter a beggar with no clothes
   asked everyone who passed, and everyone passed. A soldier with nothing
@@ -96,9 +99,9 @@ relations:
 use_note:
   means: "This witness answers that Jesus sought the unpitied from Martin's cloak, an Egyptian elder breaking his fast for guests as Christ, and grace calling the unwilling, with thin personal testimony."
   not_for:
-    - "Vincent on Scripture's canon, its sufficiency and its need of the Church's reading, which sit in gallic.limit.no-one-who-saw-him"
-    - "Chaeremon's two-sided answer on grace and Vincent's reading of the Apostolic See's letter, which sit in gallic.contested.beginning-of-good-will and gallic.contested.who-holds-antiquity"
-    - "the sixth-hour death, the bystanders' laughter and Martin at Trier, which sit in gallic.dw.the-christ-who-bears-the-wounds, gallic.story.the-cloak-at-amiens and gallic.story.trier-and-the-ithacian-communion"
+    - "Vincent on Scripture's canon, its sufficiency and its need of the Church's reading"
+    - "Chaeremon's two-sided answer on grace and Vincent's reading of the Apostolic See's letter"
+    - "the sixth-hour death, the bystanders' laughter and Martin at Trier"
     - "a personal conversion testimony from anyone but Martin, or any claim about what guests said afterwards, which our books lack"
   years: {from: 397, to: 434}
   status: reviewed

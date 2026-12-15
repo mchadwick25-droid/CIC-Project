@@ -60,6 +60,7 @@ retrieval:
   prefer_instead:
   - "participant wants a direct first-person quotation from Macrina herself rather than her
     brother's narration of her reasoning"
+  - "participant asks about her authority as head of the Annisa community - retrieve cappadocian.dw.macrina-and-its-cost instead"
 relations:
 - type: associated-with
   target: cappadocian.dw.macrina-and-its-cost
@@ -80,7 +81,7 @@ use_note:
   means: "Gregory of Nyssa's Life of Macrina narrates, in indirect speech, her reasoning that her dead betrothed was only absent, so another marriage would be unfaithful."
   not_for:
     - "Macrina's own words, when the reasoning reaches us only through her brother's narration"
-    - "her authority as head of the Annisa community, which sits in cappadocian.dw.macrina-and-its-cost"
+    - "her authority as head of the Annisa community"
     - "a rule this world imposed on all betrothed women"
   years: {from: 379, to: 394}
   status: reviewed

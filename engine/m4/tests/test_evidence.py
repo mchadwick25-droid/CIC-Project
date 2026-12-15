@@ -1784,3 +1784,27 @@ def test_assemble_evidence_applies_the_cap_and_the_switch_off_reproduces_the_unc
     assert uncapped["candidates"][0]["id"] in {c["id"] for c in capped["candidates"]}
     monkeypatch.setattr(evidence, "OFFER_CAP", 1000)
     assert assemble_evidence(**kw) == uncapped
+
+
+def test_prefer_instead_condition_drops_the_pointer_in_either_form():
+    from engine.m4.evidence import prefer_instead_condition
+    dash = "participant asks about the kept memory - retrieve fix.term.the-real-match"
+    paren = "the participant asks about the kept memory (retrieve fix.term.the-real-match)"
+    assert prefer_instead_condition(dash) == "participant asks about the kept memory"
+    assert prefer_instead_condition(paren) == "the participant asks about the kept memory"
+    assert prefer_instead_condition("participant wants the doctrine") == "participant wants the doctrine"
+
+
+def test_prefer_instead_pointer_words_never_demote():
+    """The pointer's own id ("fix", "term") is not part of the ask."""
+    record = {"retrieval": {"prefer_instead": ["the participant asks about the kept memory (retrieve fix.term.the-real-match)"]}}
+    from engine.m4.evidence import _prefer_instead_demotes
+    assert not _prefer_instead_demotes({"fix", "term", "real", "match"}, record)
+    assert _prefer_instead_demotes({"memory"}, record)
+
+
+def test_prefer_instead_condition_never_keeps_a_record_id():
+    from engine.m4.evidence import prefer_instead_condition
+    note = "participant wants the whole story -- lpc.story.the-psalms-on-the-wall gives that"
+    assert "lpc" not in prefer_instead_condition(note)
+    assert "psalms" not in prefer_instead_condition(note)

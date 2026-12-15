@@ -49,6 +49,8 @@ retrieval:
   - "participant asks how a brother who had done wrong was corrected, judged, or put out"
   - "participant asks whether this world had any procedure for discipline, or only the elders' judgment"
   - "participant asks what the tradition before this world said about correcting a fellow Christian"
+  prefer_instead:
+  - "participant asks for Abba Moses's refusal to judge - retrieve desert.story.moses-leaking-jug"
 relations:
 - type: associated-with
   target: desert.story.moses-leaking-jug
@@ -59,7 +61,7 @@ use_note:
   not_for:
     - "a source the desert monks read or drew on"
     - "a desert voice, when it is an antecedent Caesarean text"
-    - "Abba Moses's refusal to judge, carried by desert.story.moses-leaking-jug"
+    - "Abba Moses's refusal to judge"
   years: {from: 240, to: 250}
   status: reviewed
 ---

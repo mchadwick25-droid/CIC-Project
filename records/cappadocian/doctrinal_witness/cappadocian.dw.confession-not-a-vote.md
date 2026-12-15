@@ -32,6 +32,8 @@ retrieval:
   retrieve_when:
   - "participant asks whether a council basically voted Jesus into being God"
   - "participant asks who had the authority to decide a disputed belief, and how that actually worked"
+  prefer_instead:
+  - "participant asks about Basil's account of the accusation itself - retrieve cappadocian.quote.basil-on-the-doxology-challenge instead"
 text: >-
   The council did not invent what we already confessed, and "voted" is the
   wrong word for what it did. We were signed into the Name, Father, Son, and
@@ -63,7 +65,7 @@ use_note:
   means: "A council did not vote Jesus into being God; councils wrote down what baptism and doxology already confessed."
   not_for:
     - "proof of every bishop's motive or vote, which the record says it cannot show"
-    - "Basil's account of the accusation itself, which sits in cappadocian.quote.basil-on-the-doxology-challenge"
+    - "Basil's account of the accusation itself"
     - "a claim that no one in the church held a different creed before 381"
   years: {from: 325, to: 381}
   status: reviewed

@@ -49,6 +49,7 @@ retrieval:
   - whether marriage or celibacy is holier
   prefer_instead:
   - the participant wants a woman's own voice on marriage among us -- our library holds none
+  - "the participant asks about vows (retrieve witt.term.vows)"
 relations:
 - type: associated-with
   target: witt.term.vows
@@ -104,7 +105,7 @@ use_note:
   not_for:
     - "marriage as a private romantic bond"
     - "a woman's own voice on marriage, which we do not hold"
-    - "vows, which sit in witt.term.vows"
+    - "vows"
   years: {from: 1519, to: 1546}
   status: reviewed
 ---

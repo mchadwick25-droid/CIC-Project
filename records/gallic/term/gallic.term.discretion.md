@@ -44,6 +44,7 @@ retrieval:
   - the practice of telling thoughts to the senior as such (retrieve disclosure of thoughts)
   - the goal discretion regulates (retrieve purity of heart)
   - Tours, where the thing is done without the word
+  - "the participant asks for the practice of laying each thought bare to the senior, and the maxim that a hidden thought is the devil's (retrieve gallic.term.disclosure-of-thoughts)"
 relations:
 - type: associated-with
   target: gallic.term.the-fathers-elders
@@ -130,7 +131,7 @@ use_note:
   means: "Discretion meant, for Cassian, the virtue Antony's council made mother and regulator of all others, the royal road between excess and slackness, where extremes meet."
   not_for:
     - "tact, prudence or confidentiality, or a private intuition"
-    - "the practice of laying each thought bare to the senior, and the maxim that a hidden thought is the devil's, which sit in gallic.term.disclosure-of-thoughts"
+    - "the practice of laying each thought bare to the senior, and the maxim that a hidden thought is the devil's"
     - "a Tours teaching, where the practice appears without the word"
     - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 426}

@@ -74,7 +74,7 @@ use_note:
   not_for:
     - "a court transcript of the dialogue"
     - "Valens as persuaded to abandon his policy, since the pressure continued"
-    - "the doctrinal content of the confession, which sits in cappadocian.story.doxology-stand"
+    - "the doctrinal content of the confession"
     - "Valens's or Modestus's own side, which does not survive"
   years: {from: 371, to: 372}
   status: reviewed

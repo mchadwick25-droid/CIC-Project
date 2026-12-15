@@ -20,6 +20,9 @@ retrieval:
   tier: 3
   retrieve_when:
   - the Nicene Creed itself, or 'the faith of the 318'
+  prefer_instead:
+  - "participant asks about the word homoousios - retrieve cappadocian.term.homoousios instead"
+  - "participant asks about the teaching that confession is not a vote - retrieve cappadocian.dw.confession-not-a-vote instead"
 relations:
 - type: associated-with
   target: cappadocian.term.baptisma-photisma
@@ -48,8 +51,8 @@ use_note:
   not_for:
     - "an optional summary a believer can take or leave"
     - "the creed of 381 as the text signed at Nicaea"
-    - "the word homoousios, which sits in cappadocian.term.homoousios"
-    - "the teaching that confession is not a vote, which sits in cappadocian.dw.confession-not-a-vote"
+    - "the word homoousios"
+    - "the teaching that confession is not a vote"
   years: {from: 325, to: 381}
   status: reviewed
 ---

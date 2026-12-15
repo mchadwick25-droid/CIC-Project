@@ -66,13 +66,17 @@ manifestations:
 - the Libanius correspondence
 - the whole corpus's rhetorical fabric - the era's best rhetors trained on this same ladder
 - the anti-Eunomian method itself - logic disciplined by reverence against logic worshipped
+retrieval:
+  prefer_instead:
+  - "participant asks about the inner impatience with dialectic - retrieve cappadocian.gravity.athens-fishermen instead"
+  - "participant asks about Julian's edict itself - retrieve cappadocian.story.julian-schools instead"
 use_note:
   means: "The Greek school ladder was repossessed for Christ, with the classics taken as bee-flowers and rhetoric put in the pulpit, though its reach was lettered and elite."
   not_for:
     - "the schooling of plateau congregations, which never saw Athens"
     - "the Basil and Libanius letters as genuine contact, since on the majority view they are a forgery"
-    - "the inner impatience with dialectic, which sits in cappadocian.gravity.athens-fishermen"
-    - "Julian's edict itself, which sits in cappadocian.story.julian-schools"
+    - "the inner impatience with dialectic"
+    - "Julian's edict itself"
   years: {from: 361, to: 379}
   status: reviewed
 ---

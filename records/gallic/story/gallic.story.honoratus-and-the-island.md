@@ -40,6 +40,8 @@ retrieval:
   prefer_instead:
   - participant is asking about daily life at Lerins - this story does not describe it, and nothing in our evidence does
   - participant wants Honoratus's later episcopate at Arles as history - the sermon is a disciple's funeral eulogy, and this story stops at the island
+  - "the participant asks for Martin's election (retrieve gallic.story.election-at-tours)"
+  - "the participant asks about daily life at Lerins (retrieve gallic.limit.only-on-paper)"
 claim_guards:
 - "participant wants exact wording - the voice must not quote this English as Hilary's, only as a rendering"
 relations:
@@ -126,10 +128,10 @@ modern_contrast: >-
 use_note:
   means: "Hilary of Arles preached that Honoratus went unafraid onto a serpent-shunned island with a psalm, that the serpents gave way, and that, as far as the sermon can be read, he was made a presbyter there."
   not_for:
-    - "daily life at Lerins, whose absence sits in gallic.limit.only-on-paper"
+    - "daily life at Lerins, whose absence is a limit of what we hold"
     - "Honoratus's episcopate at Arles as told here, when the sermon is a disciple's eulogy that stops at the island"
     - "an exact reading of Hilary's sermon, when its wording can be read only in part"
-    - "Martin's election, which sits in gallic.story.election-at-tours"
+    - "Martin's election"
   years: {from: 429, to: 430}
   status: reviewed
 ---

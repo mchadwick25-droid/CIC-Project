@@ -26,6 +26,7 @@ retrieval:
   - "participant wants Vincent's own most direct statement that office does not settle a doctrinal question"
   prefer_instead:
   - "participant wants Vincent's own summary formula instead - retrieve a Comm. ch. 2 [6] record where one exists"
+  - "the participant asks for the passage that carries this same sentence in full (retrieve gallic.quote.private-fancy-of-his-own)"
 text: >-
   But whatsoever a teacher holds, other than all, or contrary to all,
   be he holy and learned, be he a bishop, be he a Confessor, be he a
@@ -49,7 +50,7 @@ relations:
 use_note:
   means: "Vincent, in chapter 28 of the Commonitory, says any teacher's view held against all, even a bishop's, confessor's or martyr's, is to be treated as a private fancy."
   not_for:
-    - "a separate witness from gallic.quote.private-fancy-of-his-own, which carries this same sentence in full"
+    - "a separate witness from the other passage, which carries this same sentence in full"
     - "a rejection of bishops' authority in general, when the rule targets a lone opinion against consent"
     - "a rule aimed at a named opponent, which the passage does not name"
   years: {from: 434, to: 434}

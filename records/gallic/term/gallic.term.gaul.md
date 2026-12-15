@@ -49,6 +49,8 @@ retrieval:
   - the question is about the received customs as such (retrieve the customs of the monasteries / Institutes)
   - the question is about the pagan countryside (retrieve heathen / rustics)
   - '"France" or a later national identity - our Gallic identity is self-deprecating and derivative of Egypt, not proud'
+  - "the participant asks for the received customs as such (retrieve gallic.term.customs-of-the-monasteries)"
+  - "the participant asks for the pagan countryside (retrieve gallic.term.heathen-rustics)"
 relations:
 - type: associated-with
   target: gallic.term.heathen-rustics
@@ -120,8 +122,8 @@ use_note:
   not_for:
     - "France or a national identity"
     - "Gallic pride, when Cassian's voice is self-deprecating"
-    - "the received customs as such, which sit in gallic.term.customs-of-the-monasteries"
-    - "the pagan countryside, which sits in gallic.term.heathen-rustics"
+    - "the received customs as such"
+    - "the pagan countryside"
   years: {from: 404, to: 450}
   status: reviewed
 ---

@@ -6,15 +6,23 @@ from engine.m2 import builders
 from engine.m4.evidence import render_evidence_block
 
 
-def test_the_prompt_section_carries_the_meaning_and_the_guard_section_the_not_for():
+def test_the_prompt_section_carries_the_meaning_and_the_limits_section_the_not_for():
     records = load_world_records("fix")
     prompt = builders.build_prompt(records, {"display_name": "Testland"}).decode()
     note = records["fix.term.the-three"]["use_note"]
     assert f"Means: {note['means']}" in prompt
     assert "Not for:" not in prompt
-    guards = prompt.index(f"## {builders.GUARD_HEADER}")
-    assert guards < prompt.index("## Below this line")
-    assert all(f"- {n}" in prompt[guards:prompt.index("## Below this line")] for n in note["not_for"])
+    limits = prompt.index(builders.RECORD_LIMITS_HEAD)
+    assert limits > prompt.rindex("(cite as [[")
+    row = next(l for l in prompt[limits:].splitlines() if l.startswith("- [[fix.term.the-three]] "))
+    assert all(n in row for n in note["not_for"])
+
+
+def test_a_not_for_line_binds_only_its_own_record():
+    records = load_world_records("fix")
+    prompt = builders.build_prompt(records, {"display_name": "Testland"}).decode()
+    standing = prompt[:prompt.index("## Below this line")]
+    assert not any(n in standing for r in records.values() for n in ((r.get("use_note") or {}).get("not_for") or []))
 
 
 def test_a_record_without_a_note_renders_as_before():

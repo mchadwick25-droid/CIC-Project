@@ -23,6 +23,8 @@ sources:
 retrieval:
   tier: 1
   retrieve_when: []
+  prefer_instead:
+  - "participant asks for Origen's own wording on the resurrection - retrieve alx.quote.a-doctrine-they-would-not-have-taught"
 text: >-
   For the resurrection, we pointed first to what we could see: lives.
   Origen answered the pagan critic Celsus point by point, and he
@@ -52,7 +54,7 @@ use_note:
   not_for:
     - "proof of the kind a court demands, which this world did not claim"
     - "a claim that the argument settled the matter, when its first target, Celsus, contested it"
-    - "Origen's own wording, which sits in alx.quote.a-doctrine-they-would-not-have-taught"
+    - "Origen's own wording"
   years: {from: 248, to: 373}
   status: reviewed
 ---

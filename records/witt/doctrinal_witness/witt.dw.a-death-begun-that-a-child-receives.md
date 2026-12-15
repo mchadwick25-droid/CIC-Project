@@ -40,6 +40,7 @@ retrieval:
   - "participant asks whether, or how, we tithed"
   prefer_instead:
   - "participant wants our own account of any household's actual giving -- our library does not hold one"
+  - "the participant asks about the full judgment article with its endless-torment clause (retrieve witt.quote.christs-return-to-judgment)"
 text: >-
   We baptized children, and we defended that plainly against those who said we should not. Baptism, for
   us, was God offering grace, not a choice a person makes for himself. A child offered to God through
@@ -80,7 +81,7 @@ use_note:
     - "a claim about how or whether any household tithed, which our texts do not show"
     - "any teaching about the end beyond the judgment and the resurrection that our texts name"
     - "being born again as a single felt conversion moment"
-    - "the full judgment article with its endless-torment clause, which sits in witt.quote.christs-return-to-judgment"
+    - "the full judgment article with its endless-torment clause"
   years: {from: 1519, to: 1530}
   status: reviewed
 ---

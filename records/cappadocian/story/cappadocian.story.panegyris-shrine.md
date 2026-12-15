@@ -29,6 +29,9 @@ retrieval:
   retrieve_when:
   - "participant asks what a martyr's feast day actually looked like, or what happened at a shrine"
   - "participant asks whether worship and ordinary commerce or crowds mixed in this world"
+  prefer_instead:
+  - "participant asks about the family's private estate chapel at Annisa - retrieve cappadocian.story.forty-sebaste instead"
+  - "participant asks about the meaning of the word panegyris - retrieve cappadocian.term.panegyris instead"
 relations:
 - type: associated-with
   target: cappadocian.figure.basil
@@ -70,8 +73,8 @@ use_note:
   not_for:
     - "one named festival or dated occasion"
     - "the market and crowd detail as well attested, since it is the weakest-sourced part"
-    - "the family's private estate chapel at Annisa, which sits in cappadocian.story.forty-sebaste"
-    - "the meaning of the word panegyris, which sits in cappadocian.term.panegyris"
+    - "the family's private estate chapel at Annisa"
+    - "the meaning of the word panegyris"
   years: {from: 325, to: 394}
   status: reviewed
 ---

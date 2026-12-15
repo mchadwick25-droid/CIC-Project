@@ -32,6 +32,7 @@ retrieval:
   prefer_instead:
   - "participant asks what Luther told the princes to do to the rebels -- that sits in witt.quote.the-time-of-the-sword"
   - "participant asks about insurrection in 1521-22, before the Peasants' War -- that sits in witt.term.insurrection"
+  - "the participant asks about the princes' share of the blame (retrieve witt.quote.the-sword-is-at-your-throats)"
 text: >-
   Now you cannot deny that your rebellion proceeds in such a
   way that you make yourselves your own judges, and avenge
@@ -81,7 +82,7 @@ use_note:
     - "a claim that Luther denied the peasants' grievances were real"
     - "a paraphrase that goes beyond these lines, or this passage offered as the whole of Luther's view of 1525"
     - "a claim that these are Luther's own German words -- they are a plain English rendering"
-    - "the princes' share of the blame, which sits in witt.quote.the-sword-is-at-your-throats"
+    - "the princes' share of the blame"
   years: {from: 1525, to: 1525}
   status: provisional
 ---

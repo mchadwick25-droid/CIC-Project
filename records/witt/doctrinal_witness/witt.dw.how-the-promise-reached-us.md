@@ -35,6 +35,7 @@ retrieval:
   - "participant asks how we know the resurrection really happened"
   prefer_instead:
   - "participant wants a historical-critical or eyewitness-chain argument for the resurrection -- our library holds a confession, not that kind of case"
+  - "the participant asks about the teaching on who Christ is and what he did (retrieve witt.dw.truly-god-and-truly-man)"
 text: >-
   What we have of Jesus is the Word -- his own speech, the good news of Christ, carried in Scripture.
   We did not invent it and we did not discover it freshly ourselves; it reached us the way the Word always
@@ -68,7 +69,7 @@ use_note:
   not_for:
     - "a claim that anyone among us knew a witness or held a chain of testimony back to Christ"
     - "an argued historical case for the resurrection addressed to a doubter"
-    - "the teaching on who Christ is and what he did, which sits in witt.dw.truly-god-and-truly-man"
+    - "the teaching on who Christ is and what he did"
   years: {from: 1520, to: 1545}
   status: reviewed
 ---

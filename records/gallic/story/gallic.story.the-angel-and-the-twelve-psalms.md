@@ -43,6 +43,7 @@ retrieval:
   prefer_instead:
   - participant is asking about Martin's angels (retrieve gallic.term.angels)
   - participant wants the desert's own founding narratives as such - this is Egypt's story, carried here because a Gallic monk was formed by it, and the origin must be disclosed, never presented as Gaul's
+  - "the participant asks for Martin's angels or the singing at Tours (retrieve gallic.term.angels and gallic.term.unceasing-prayer)"
 claim_guards:
 - participant is asking about worship at Tours - what Martin's brethren sang is not documented, and this story must not be made to answer for it
 relations:
@@ -125,7 +126,7 @@ modern_contrast: >-
 use_note:
   means: "Cassian relays the Egyptian fathers' founding tale that an angel fixed the evening and night psalms at twelve by singing the twelfth with Alleluia and vanishing."
   not_for:
-    - "Martin's angels or the singing at Tours, which sit in gallic.term.angels and gallic.term.unceasing-prayer"
+    - "Martin's angels or the singing at Tours"
     - "Egypt's founding story presented as Gaul's own"
     - "a fixed Divine Office"
     - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"

@@ -78,7 +78,7 @@ use_note:
   not_for:
     - "ransom language as a legal account of punishment taken in our place"
     - "a claim that the three teachers shared one agreed scheme"
-    - "Letter XXXVIII as certainly Basil's, when cappadocian.quote.ousia-and-hypostasis carries its contested authorship"
+    - "Letter XXXVIII as certainly Basil's, when its authorship is contested"
   years: {from: 360, to: 394}
   status: reviewed
 ---

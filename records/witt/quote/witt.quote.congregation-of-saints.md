@@ -28,6 +28,8 @@ retrieval:
   - "participant asks what actually makes a church one church, in our own definition"
   prefer_instead:
   - "participant asks about the Reformed break specifically, or about Marburg -- retrieve the Reformed-rival material instead; this record states our own definition, not our boundary with Zurich or Geneva"
+  - "the participant asks about our teaching's agreement with Scripture and the Fathers (retrieve witt.quote.nothing-that-varies)"
+  - "the participant asks about the boundary with the cities who read the Supper differently, and Marburg (retrieve witt.limit.record-thinnest)"
 text: >-
   Also they teach that one holy Church is to continue forever. The Church
   is the congregation of saints, in which the Gospel is rightly taught and
@@ -66,8 +68,8 @@ use_note:
   not_for:
     - "'Catholic' or 'one holy Church' as a name for the church of Rome"
     - "a claim that agreement on Gospel and sacraments meant indifference to doctrine"
-    - "the claim that our own teaching departs from neither Scripture nor the Church Catholic, which sits in witt.quote.nothing-that-varies"
-    - "the boundary with the cities who read the Supper differently, and Marburg, which sits in witt.limit.record-thinnest"
+    - "the claim that our own teaching departs from neither Scripture nor the Church Catholic"
+    - "the boundary with the cities who read the Supper differently, and Marburg"
   years: {from: 1530, to: 1530}
   status: reviewed
 ---

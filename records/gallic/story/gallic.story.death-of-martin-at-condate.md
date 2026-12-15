@@ -44,6 +44,8 @@ retrieval:
   - participant is asking about the later cult of Martin at Tours, the basilica, or Gregory of Tours - outside our window and evidence
   - participant wants the south's teaching on death or judgment (retrieve gallic.term.fear-hope-love or gallic.term.antichrist)
   - participant is asking about women's presence at Tours specifically - the "choir of virgins" here is a trace, carried at its proper strength
+  - "the participant asks for the south's teaching on death or judgment (retrieve gallic.term.fear-hope-love)"
+  - "the participant asks for the funeral-as-triumph passage verbatim (retrieve gallic.quote.martin-funeral-triumph-contrast)"
 relations:
 - type: associated-with
   target: gallic.figure.martin
@@ -160,8 +162,8 @@ use_note:
   not_for:
     - "an eyewitness account, when Sulpitius disclaims being present"
     - "what was built or told of Martin after his burial"
-    - "the south's teaching on death or judgment, which sits in gallic.term.fear-hope-love"
-    - "the funeral-as-triumph passage verbatim, which sits in gallic.quote.martin-funeral-triumph-contrast"
+    - "the south's teaching on death or judgment"
+    - "the funeral-as-triumph passage verbatim"
   years: {from: 397, to: 397}
   status: reviewed
 ---

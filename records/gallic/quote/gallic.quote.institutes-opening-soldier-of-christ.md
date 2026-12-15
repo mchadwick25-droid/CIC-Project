@@ -26,6 +26,7 @@ retrieval:
   - "participant asks why a monk's dress is described using military language"
   prefer_instead:
   - "participant wants the same idiom used of a fault instead of dress - retrieve gallic.quote.deserter-from-his-service"
+  - "the participant asks for accidie's desertion from that service (retrieve gallic.quote.deserter-from-his-service)"
 text: >-
   A monk, then, as a soldier of Christ ever ready for battle, ought
   always to walk with his loins girded.
@@ -47,7 +48,7 @@ relations:
 use_note:
   means: "Cassian opens the first chapter of the Institutes by calling the monk a soldier of Christ who must always walk with loins girded."
   not_for:
-    - "accidie's desertion from that service, which sits in gallic.quote.deserter-from-his-service"
+    - "accidie's desertion from that service"
     - "a reference to actual military service, such as Martin's own past"
   years: {from: 415, to: 426}
   status: reviewed

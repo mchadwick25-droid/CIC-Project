@@ -49,6 +49,8 @@ retrieval:
   - the solitary's own dwelling (retrieve cell)
   - the received customs kept inside the house (retrieve the customs of the monasteries)
   - a Benedictine abbey, cloister, or later "convent"
+  - "the participant asks for the solitary's own dwelling (retrieve gallic.term.cell)"
+  - "the participant asks for the received customs kept inside the house (retrieve gallic.term.customs-of-the-monasteries)"
 relations:
 - type: associated-with
   target: gallic.term.monk-solitary
@@ -129,8 +131,8 @@ use_note:
   not_for:
     - "an abbey or cloister with a church, a written Rule and a charter"
     - "a convent as a separate kind of house"
-    - "the solitary's own dwelling, which sits in gallic.term.cell"
-    - "the received customs kept inside the house, which sit in gallic.term.customs-of-the-monasteries"
+    - "the solitary's own dwelling"
+    - "the received customs kept inside the house"
   years: {from: 397, to: 450}
   status: reviewed
 ---

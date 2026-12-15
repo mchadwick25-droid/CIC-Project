@@ -66,13 +66,16 @@ manifestations:
 - the panēgyris calendar - fixed feast days kept year after year, market and liturgy sharing the same day
 - family relics - Emmelia acquiring and enshrining relics of the Forty at the family's own estate chapel at Annisa
 - festal homilies preached across multiple authors, generations after the events, on a real cult and calendar
+retrieval:
+  prefer_instead:
+  - "participant asks about the feast-day crowd and market - retrieve cappadocian.story.panegyris-shrine instead"
 use_note:
   means: "The martyrs of the last persecutions were remembered as patrons, with a fresh cult, a feast calendar and relics kept in the family's own estate chapel."
   not_for:
     - "martyr memory as distant legend, when it lay within the grandparents' generation"
     - "a claim that the martyr cult shaped all of formation, when it shaped the calendar and countryside festival life"
-    - "the feast-day crowd and market, which sit in cappadocian.story.panegyris-shrine"
-    - "the Forty's passion as eyewitness report, which cappadocian.story.forty-sebaste carries as tradition"
+    - "the feast-day crowd and market"
+    - "the Forty's passion as eyewitness report, which is carried as tradition"
   years: {from: 320, to: 394}
   status: reviewed
 ---

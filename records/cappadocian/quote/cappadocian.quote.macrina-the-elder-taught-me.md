@@ -77,10 +77,10 @@ modern_rendering: >-
 use_note:
   means: "Basil's Letter CCIV to the Neocaesareans defends his orthodoxy by naming his grandmother Macrina, who taught him Gregory Thaumaturgus's words, then describes seeking out fathers himself."
   not_for:
-    - "Macrina the Younger, Basil's sister, who is a different woman covered by cappadocian.figure.macrina"
+    - "Macrina the Younger, Basil's sister, who is a different woman"
     - "a disinterested family memoir rather than a defense under accusation"
     - "a chain of witnesses reaching back to Jesus, when it reaches only to Gregory Thaumaturgus"
-    - "evidence that every believer received the faith as a finished deposit, a position cappadocian.dw.how-it-reached-us holds in tension with this letter"
+    - "evidence that every believer received the faith as a finished deposit, a position held in tension with this letter"
   years: {from: 375, to: 375}
   status: reviewed
 ---

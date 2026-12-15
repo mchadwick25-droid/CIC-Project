@@ -284,3 +284,12 @@ Traced at the project manager's request after Mark's ruling that "we are not tes
 Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/syr.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/syr_R*.md`. The M1 horizon gate finds nothing in this world. This closes "The voice speaks of what came after its world" and its root-cause entry (2026-12-14). Six quotes in the words of writers after 410 (Sozomen, Theodoret, Socrates, Palladius) and the roll-and-vine story are now `voice: analytic`, pending Mark's confirmation of that ruling.
 
 Status: CLOSED for the sweep itself. Owner: horizon guard build session.
+
+
+## 53. The guard-text cleanup of this world's records, 2026-12-15.
+
+Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice reads), this world's guard lines were cleaned so none names a record id or the library's own terms. Pointers to other records moved to `retrieval.prefer_instead`. Sonnet drafted and Opus reviewed. A mechanical check confirmed that each rewritten guard names the same limit and that none got weaker.
+
+One claim guard in `syr.term.qyama` changed: "this record must not be used to confirm it" became "we must not confirm it". The guard phrase is kept. Review: `Build/Ministry/Features/Horizon-Guard/reviews/syr_guard_R1_review.md` (PASS).
+
+Status: CLOSED. Owner: this world's build thread.

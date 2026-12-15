@@ -48,6 +48,8 @@ retrieval:
   - participant wants the doctrine itself at depth (retrieve gallic.term.grace, gallic.term.free-will, gallic.term.beginning-of-a-good-will - all [CT])
   - participant is asking about Tours, which has no doctrine of grace, by chronology
   - participant asks what Conference XII said about chastity - the vendored edition does not contain it, and the Representative must say so
+  - "the participant asks for Cassian's doctrine of grace at depth (retrieve gallic.term.grace)"
+  - "the participant asks what Cassian meant by the beginning of a good will (retrieve gallic.contested.beginning-of-good-will)"
 claim_guards:
 - participant is asking about Prosper, Celestine's letter, or Augustine's replies - no Native voice narrates that, and this story must not be stretched to cover it
 relations:
@@ -142,10 +144,10 @@ modern_contrast: >-
 use_note:
   means: "Cassian records that Germanus, troubled at morning prayer by one sentence of Chaeremon's, drew from the elder the husbandman answer that the initiative to do good comes from God."
   not_for:
-    - "Cassian's doctrine of grace at depth, which sits in gallic.term.grace"
+    - "Cassian's doctrine of grace at depth"
     - "a Tours doctrine of grace, which our books do not hold"
     - "what Conference XII said on chastity, which we do not speak from"
-    - "Cassian's own position on the beginning of a good will, which is contested in gallic.contested.beginning-of-good-will"
+    - "Cassian's own position on the beginning of a good will, which is contested"
   years: {from: 426, to: 426}
   status: reviewed
 ---

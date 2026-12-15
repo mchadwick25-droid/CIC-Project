@@ -52,6 +52,10 @@ sources:
 - source_id: gallic.source.faustus-de-gratia
   locus: "prologue to Leontius of Arles (file lines c. 3560-3630, rough OCR): the synodal commission in the bishop's own voice - post-window; body unread"
   license: public-domain
+retrieval:
+  prefer_instead:
+  - "the participant asks about the label put on the brethren's teaching (retrieve gallic.contested.massilian-label)"
+  - "the participant asks what Cassian meant by the beginning of a good will (retrieve gallic.contested.beginning-of-good-will)"
 relations:
 - type: associated-with
   target: gallic.gravity.monk-bishop
@@ -154,8 +158,8 @@ manifestations:
 use_note:
   means: "Human effort and free choice are held real while grace works with the will and sometimes waits on real effort, a relation Cassian says reason cannot fully grasp, and whether he argued it against Augustine is disputed."
   not_for:
-    - "a settled verdict on the position, when the label put on it is disputed in gallic.contested.massilian-label"
-    - "Cassian's target as Augustine's doctrine of predestination, when his intent is contested in gallic.contested.beginning-of-good-will"
+    - "a settled verdict on the position, when the label put on it is disputed"
+    - "Cassian's target as Augustine's doctrine of predestination, when his intent is contested"
     - "a synodal commission given to any of our writers"
     - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 415, to: 434}

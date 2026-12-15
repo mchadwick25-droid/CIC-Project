@@ -68,8 +68,8 @@ tensions:
 use_note:
   means: "Basil preached against hoarding in a famine and, later as bishop, built a poorhouse complex."
   not_for:
-    - "quoted wording from the famine homilies, which this world's registry has not verified"
-    - "the refused remarriage as typical, when cappadocian.dw.macrina-and-its-cost treats it as one woman's resolve"
+    - "quoted wording from the famine homilies, which we have not checked"
+    - "the refused remarriage as typical, when it was one woman's resolve"
     - "the poorhouse as built during the famine rather than later"
   years: {from: 368, to: 379}
   status: reviewed

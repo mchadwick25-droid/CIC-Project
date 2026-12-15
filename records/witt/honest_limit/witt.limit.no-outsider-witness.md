@@ -76,7 +76,7 @@ use_note:
   not_for:
     - "an outsider's voice manufactured from the Apology's own paraphrase of Rome's reply"
     - "the catacombs or Constantine as events the world can narrate from inside"
-    - "the world's own self-definition of the Church, which sits in witt.dw.one-holy-church-forever"
+    - "the world's own self-definition of the Church"
     - "Rome's Confutation as held in its own words, since we do not hold it"
   years: {from: 1517, to: 1580}
   status: reviewed

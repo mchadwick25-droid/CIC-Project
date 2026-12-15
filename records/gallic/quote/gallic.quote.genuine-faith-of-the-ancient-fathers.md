@@ -26,6 +26,7 @@ retrieval:
   - "participant asks what Cassian claims for the pedigree of this teaching"
   prefer_instead:
   - "participant wants the fuller statement of the teaching itself - retrieve gallic.quote.perfection-not-gained-without-grace"
+  - "the participant asks for the Institutes' final sentence on grace (retrieve gallic.quote.institutes-closing-sentence-on-grace)"
 text: >-
   This then is that humility towards God, this is that genuine faith of
   the ancient fathers which still remains intact among their
@@ -45,7 +46,7 @@ relations:
 use_note:
   means: "Cassian calls humility towards God the genuine faith of the ancient fathers, still intact among their successors."
   not_for:
-    - "the Institutes' final sentence on grace, which sits in gallic.quote.institutes-closing-sentence-on-grace"
+    - "the Institutes' final sentence on grace"
     - "a proof of unbroken continuity, when the claim of continuity is Cassian's own"
   years: {from: 415, to: 426}
   status: reviewed

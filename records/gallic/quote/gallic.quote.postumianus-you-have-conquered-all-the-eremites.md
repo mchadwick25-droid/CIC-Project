@@ -25,6 +25,7 @@ retrieval:
   - "participant asks whether the north's comparison with Egypt was one-sided"
   prefer_instead:
   - "participant wants the fuller comparative claim, extended all the way to Egypt itself - retrieve gallic.quote.europe-will-not-yield-having-only-martin"
+  - "the participant asks for the claim that Europe needs only Martin (retrieve gallic.quote.europe-will-not-yield-having-only-martin)"
 text: >-
   You have conquered, although certainly not me, who am, on the
   contrary, an upholder of Martin, and who have always known and
@@ -48,7 +49,7 @@ use_note:
   not_for:
     - "an independent traveler's judgment, when the speech belongs to Sulpitius's literary dialogue"
     - "a measured comparison of Gaul and Egypt rather than partisan praise of Martin"
-    - "the claim that Europe needs only Martin, which sits in gallic.quote.europe-will-not-yield-having-only-martin"
+    - "the claim that Europe needs only Martin"
   years: {from: 404, to: 406}
   status: reviewed
 ---

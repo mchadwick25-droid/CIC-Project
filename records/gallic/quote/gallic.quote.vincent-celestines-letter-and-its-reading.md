@@ -27,6 +27,7 @@ retrieval:
   - "participant asks how Vincent read Celestine's letter for his own side of an argument"
   prefer_instead:
   - "participant wants the letter's own original addressees and direction, from the volume's own editorial note - retrieve gallic.quote.heurtley-celestines-letter-addressed-to-gaul"
+  - "the participant asks for Pope Stephen's rule (retrieve gallic.quote.pope-stephen-no-innovation)"
 text: >-
   Holy Pope Celestine also expresses himself in like manner and to the
   same effect. For in the Epistle which he wrote to the priests of
@@ -74,7 +75,7 @@ use_note:
   not_for:
     - "a settled finding that Vincent held the Massilian position, which is contested"
     - "Celestine's own interpretation rather than Vincent's reading of the letter"
-    - "Pope Stephen's rule, which sits in gallic.quote.pope-stephen-no-innovation"
+    - "Pope Stephen's rule"
   years: {from: 434, to: 434}
   status: reviewed
 ---

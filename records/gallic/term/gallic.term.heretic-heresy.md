@@ -45,6 +45,8 @@ retrieval:
   - the question is about the specific foil (retrieve Pelagians as foil)
   - Priscillianism's own content - another world's territory
   - the excommunication formula (retrieve anathema)
+  - "the participant asks for the rule that detects heresy (retrieve gallic.term.the-rule)"
+  - "the participant asks about the curse on such a man and the one sick sheep who endangers the flock (retrieve gallic.term.anathema)"
 relations:
 - type: associated-with
   target: gallic.term.bloodless-martyrdom-confessor
@@ -115,8 +117,8 @@ use_note:
   not_for:
     - "a slur for any dissenter, or the Inquisition's category"
     - "Martin's defense of the Priscillianists as religious toleration"
-    - "the rule that detects heresy, which sits in gallic.term.the-rule"
-    - "the curse on such a man and the one sick sheep that must not infect the flock, which sit in gallic.term.anathema"
+    - "the rule that detects heresy"
+    - "the curse on such a man and the one sick sheep that must not infect the flock"
   years: {from: 397, to: 434}
   status: reviewed
 ---

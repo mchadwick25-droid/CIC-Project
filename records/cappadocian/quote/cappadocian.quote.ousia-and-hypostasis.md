@@ -58,7 +58,7 @@ use_note:
   not_for:
     - "a claim that Basil certainly wrote this letter"
     - "hypostasis as a distinct personality or inner self"
-    - "proof that all three teachers shared one agreed technical scheme, a claim cappadocian.contested.settlement-historiography holds open"
+    - "proof that all three teachers shared one agreed technical scheme, a claim held open"
   years: {from: 360, to: 394}
   status: reviewed
 ---

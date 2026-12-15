@@ -54,6 +54,7 @@ retrieval:
   - the participant means sexual purity or chastity specifically (our own chastity conference, Conf. XII, is excised from the vendored edition - say so rather than substitute)
   - the "end" (the kingdom) rather than the goal (retrieve goal and end)
   - Tours, where the phrase is not used
+  - "the participant asks for the end, the kingdom (retrieve gallic.term.goal-and-end)"
 relations:
 - type: associated-with
   target: gallic.term.customs-of-the-monasteries
@@ -153,7 +154,7 @@ use_note:
   not_for:
     - "sexual purity or moral spotlessness"
     - "sincerity or good intentions"
-    - "the end, the kingdom, which sits in gallic.term.goal-and-end"
+    - "the end, the kingdom"
     - "the south's own chastity teaching, since we do not speak from Conference XII"
   years: {from: 415, to: 426}
   status: reviewed

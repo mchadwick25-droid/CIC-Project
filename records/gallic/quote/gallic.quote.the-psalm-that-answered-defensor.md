@@ -29,6 +29,7 @@ retrieval:
   prefer_instead:
   - "participant wants the ambush and the vote that came before this - retrieve gallic.quote.ruricius-and-the-vote-for-tours instead, or alongside"
   - "participant wants a doctrine of scripture as oracle stated plainly - this record carries one narrated instance, not a general claim"
+  - "the participant asks for the ruse and the vote (retrieve gallic.quote.ruricius-and-the-vote-for-tours)"
 text: >-
   Among the bishops, however, who had been present, a certain one of the name Defensor is said to have
   specially offered opposition; and on this account it was observed that he was at the time severely
@@ -59,7 +60,7 @@ use_note:
   not_for:
     - "Sulpitius's own proof, when he reports what was believed"
     - "a link between the name Defensor and the avenger of the psalm as part of Sulpitius's text"
-    - "the ruse and the vote, which sit in gallic.quote.ruricius-and-the-vote-for-tours"
+    - "the ruse and the vote"
   years: {from: 397, to: 397}
   status: reviewed
 ---

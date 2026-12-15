@@ -61,7 +61,7 @@ use_note:
   not_for:
     - "the era's classic defense of fleeing church office, which is Gregory of Nazianzus's Oration 2, not this letter"
     - "proof that Basil found and kept a settled hermit's life"
-    - "a method for quieting an anxious mind, which neither this letter nor cappadocian.dw.stillness-and-the-summons supplies"
+    - "a method for quieting an anxious mind, which neither this letter nor our teaching on stillness supplies"
   years: {from: 358, to: 359}
   status: reviewed
 ---

@@ -253,3 +253,25 @@ Applied the 6 blocking and 5 minor findings of `reviews/witt_R2_recheck.md` with
 | dw.a-confession-answered-not-a-vote | use_note.not_for | 11 | "which we hold only as quoted inside our Apology" |
 | dw.one-holy-church-forever | tensions (unvoiced) | item 1 | "has not come down to you" |
 | limit.record-thinnest, demo.record-thinnest, core.witt (thinness), voice.craft (guard) | statement, exchange, thinness, guard | item 2 | "No woman among us left her own word" became "No woman's own word is among what we hold". No source in `records/witt/source` or the vendored Luther and hymn texts I searched gives Elisabeth Cruciger's hymn, so the "we hold" form is accurate; nothing about her hymn was added. |
+
+## Guard text cleanup (C+)
+
+Scan before: 155 findings (154 `use_note.not_for` lines, 1 voiced force description). After: 0.
+
+- Lines rewritten: 159 `not_for` lines across 100+ records, each with its record id or "which sits in ..." pointer dropped; 1 voiced sentence pair in force.popular-insurrectionary-force (description: "quote records" became "we give six passages from them" / "we give six passages from it").
+- Pointers moved to `retrieval.prefer_instead`: 52 new entries ("the participant asks about ... (retrieve <id>)"), on term, doctrinal_witness, quote, story and honest_limit records. 64 redirects already stood in the record's own `prefer_instead`, and were not repeated. Gravity and contested_claim records carry no `retrieval` block, so their pointers were dropped with no redirect added.
+- "which X holds as contested" / "which sits contested in X" became "which is contested"; "which is attested and sits in X" became "which is attested"; "per X" dropped.
+- Wording changes beyond dropping the pointer: term.catechism and term.household ("since we hold the prescription only"), dw.the-household-we-can-describe ("when what we hold is typical practice"); quote.nothing-that-varies ("which is a separate passage"); quote.second-article-of-the-creed (dropped the clause "names as absent"; the limit "which we do not hold" is unchanged).
+- Gates after: horizon 0, readability 91 (baseline 98), cells-required 46 (baseline 50); no new finding key.
+
+### Round 1 revisions
+
+- Finding 2 applied: the 64 new `prefer_instead` entries that repeated a redirect already in the record were deleted.
+- Finding 3 applied: 7 replacement conditions (one-holy-church-forever, congregation-of-saints, nothing-that-varies twice, brussels-martyrs, conscience, neighbor) and 1 deletion (quote.christs-return-to-judgment), so no condition demotes its record on its own `retrieve_when`, except the intended theses-door case on story.letter-to-albrecht-and-theses-circulation.
+- Finding 4 applied: this log's counts and wording corrected (159 `not_for` lines, 64 pre-existing redirects, 52 new entries, and the reach claim removed from the gates line).
+- Finding 1 (delete the 135 bare-topic `not_for` lines) was not applied to the records. It was resolved by a compiler change: `engine/m2/builders.py` no longer pools `not_for` lines into one world-wide list. Each record's `not_for` lines now go into a limits section after the ground, under that record's id ("- [[witt.x]] is never a ground for: ..."). A bare topic line therefore limits only its own record. That keeps the limit the line had before the pointer was cut, and bars nothing world-wide.
+
+### Round 2 revisions
+
+- Deleted five `not_for` lines that contradicted their own record once the pointer was cut: `term.baptism` ("the claim that every Christian is a priest"), `term.saints` ("Christ's unique role"), `term.conscience` ("the comfort given to a conscience"), `term.patience` ("bearing with the weak inside liberty"), and `dw.one-holy-church-forever` ("the claim that our teaching departs from neither Scripture nor the ancient Church"). Each line's redirect already stands in the record's `prefer_instead`.
+- Engine: "whether" no longer counts toward a `prefer_instead` condition (`engine/m4/evidence.py`), so an "asks whether ..." trigger is not demoted by every "whether" note.

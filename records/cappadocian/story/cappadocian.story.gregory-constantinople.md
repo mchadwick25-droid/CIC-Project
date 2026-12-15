@@ -23,6 +23,8 @@ retrieval:
   retrieve_when:
   - "participant asks about this world's mission into a hostile capital, or its costliest public episode"
   - "participant asks about the Theological Orations or the Trinity preached to opponents"
+  prefer_instead:
+  - "participant asks about his earlier trouble over Sasima - retrieve cappadocian.story.sasima-wound instead"
 relations:
 - type: associated-with
   target: cappadocian.figure.gregory-of-nazianzus
@@ -74,7 +76,7 @@ use_note:
     - "his account of his opponents' motives as independently checked"
     - "his reasons for resigning as settled"
     - "a Homoian account of the episode, which does not survive"
-    - "his earlier trouble over Sasima, which sits in cappadocian.story.sasima-wound"
+    - "his earlier trouble over Sasima"
   years: {from: 379, to: 381}
   status: reviewed
 ---

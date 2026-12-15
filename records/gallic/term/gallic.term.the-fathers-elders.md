@@ -48,6 +48,8 @@ retrieval:
   - a specific elder's disciplinary role over a junior (retrieve elder / senior / abbot or disclosure of thoughts)
   - the three-part test of faith as such (retrieve the rule)
   - the value-axis of old versus new as such (retrieve novelty vs. antiquity)
+  - "the participant asks for the elder's disciplinary role over a junior (retrieve gallic.term.elder-senior-abbot)"
+  - "the participant asks for the three-part test of faith (retrieve gallic.term.the-rule)"
 relations:
 - type: associated-with
   target: gallic.term.example-imitation
@@ -137,8 +139,8 @@ use_note:
   means: "The fathers meant the prior generations, as persons, from whom all legitimate teaching is received: living old men for Cassian, collated doctors for Vincent, remembering clergy for Martin."
   not_for:
     - "a settled canon of authors, or elders as a church office"
-    - "the elder's disciplinary role over a junior, which sits in gallic.term.elder-senior-abbot"
-    - "the three-part test of faith, which sits in gallic.term.the-rule"
+    - "the elder's disciplinary role over a junior"
+    - "the three-part test of faith"
     - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 434}
   status: reviewed

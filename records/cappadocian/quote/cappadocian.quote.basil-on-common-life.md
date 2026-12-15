@@ -65,6 +65,8 @@ retrieval:
     their own"
   - "participant asks why the brotherhood held goods and necessities in common rather than each member
     keeping their own"
+  prefer_instead:
+  - "participant asks about the ordered day of prayer and work - retrieve cappadocian.quote.basil-on-work-and-prayer instead"
 relations:
 - type: associated-with
   target: cappadocian.dw.becoming-one-of-us
@@ -82,8 +84,8 @@ use_note:
   means: "Basil's Longer Rules argues that no one is self-sufficient, so living in community lets gifts and needs meet as God intended."
   not_for:
     - "a blanket condemnation of every hermit rather than an answer to one question about where an ascetic should live"
-    - "an exact character match to the vendored scan, when the text corrects an OCR misreading"
-    - "the ordered day of prayer and work, which sits in cappadocian.quote.basil-on-work-and-prayer"
+    - "an exact character match to the scan we hold, when the text corrects a misreading in the scan"
+    - "the ordered day of prayer and work"
   years: {from: 360, to: 379}
   status: reviewed
 ---

@@ -1713,6 +1713,15 @@ def _voiced_texts(record: dict, field: str) -> list[str]:
     return field_texts(record, field)
 
 
+def _guard_texts(record: dict) -> list[tuple[str, list[str]]]:
+    note = record.get("use_note") or {}
+    out = [("use_note.not_for", [t for t in note.get("not_for") or [] if isinstance(t, str)]),
+           ("claim_guards", [t for t in record.get("claim_guards") or [] if isinstance(t, str)])]
+    if record.get("record_type") == "world_core" and isinstance(record.get("cautions"), str):
+        out.append(("cautions", [record["cautions"]]))
+    return out
+
+
 def gate_horizon(records, fleet, registry) -> list[str]:
     """A voiced record speaks only from inside the world's own time: no
     dated event, modern term, year or century after the window's end, no
@@ -1737,6 +1746,15 @@ def gate_horizon(records, fleet, registry) -> list[str]:
                 named = ", ".join(dict.fromkeys(f"{b['family']}: '{b['match']}'" for b in breaches))
                 findings.append(f"{rid}.{field}: speaks from outside its own time ({named}); "
                                 "rewrite it from inside the world, move the later knowledge to an analytic record, or mark the record voice: analytic")
+        # Guard text compiles into the voice's prompt as its own section
+        # (engine.m2.builders._guard_section and _record_limits, engine.m4.evidence.limit_lines):
+        # it may name the thing it keeps out, but never in the build's words.
+        for field, texts in _guard_texts(r):
+            breaches = [b for text in texts for b in horizon_breaches(text, None) if b["family"] == "project_language"]
+            if breaches:
+                named = ", ".join(dict.fromkeys(f"{b['family']}: '{b['match']}'" for b in breaches))
+                findings.append(f"{rid}.{field}: guard text uses the build's own words ({named}); "
+                                "write the limit in plain words, and move a pointer to another record into retrieval.prefer_instead")
     return findings
 
 

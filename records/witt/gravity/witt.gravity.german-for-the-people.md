@@ -117,8 +117,8 @@ use_note:
   means: "German for the people names vernacular teaching and singing added for the unlearned while Latin is kept for the learned."
   not_for:
     - "German hymns as a total replacement for Latin, which the Confession and Apology both deny"
-    - "Walter's letter as unmediated eyewitness testimony, per witt.story.first-german-mass-sung"
-    - "the hymn's own definition in the world, which sits in witt.term.hymn"
+    - "Walter's letter as unmediated eyewitness testimony"
+    - "the hymn's own definition in the world"
   years: {from: 1521, to: 1545}
   status: reviewed
 ---

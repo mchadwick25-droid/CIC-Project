@@ -33,6 +33,7 @@ retrieval:
   prefer_instead:
   - "participant wants the whole scene told as a story, with its outcome - retrieve gallic.story.discharge-before-caesar, which this record is drawn from"
   - "participant wants Martin's first speech, refusing the donative - retrieve gallic.quote.martin-refuses-the-donative"
+  - "the participant asks for the refusal of the donative and the soldier-of-Christ words (retrieve gallic.quote.martin-refuses-the-donative)"
 text: >-
   Then truly the tyrant stormed on hearing such words, declaring that, from fear of the battle, which
   was to take place on the morrow, and not from any religious feeling, Martin withdrew from the
@@ -86,7 +87,7 @@ relations:
 use_note:
   means: "Sulpitius narrates Martin offering to face the enemy unarmed after Julian charged him with cowardice, and reads the enemy's surrender next day as granted to Martin."
   not_for:
-    - "the refusal of the donative and the soldier-of-Christ words, which sit in gallic.quote.martin-refuses-the-donative"
+    - "the refusal of the donative and the soldier-of-Christ words"
     - "Sulpitius's providential reading of the surrender as an established fact"
     - "a rule of nonviolence binding all Christians in this world"
   years: {from: 397, to: 397}

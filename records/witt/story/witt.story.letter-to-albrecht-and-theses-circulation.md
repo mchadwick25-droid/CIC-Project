@@ -40,6 +40,7 @@ retrieval:
     time it is used
   - a participant wants the Theses' own theological content in detail (that belongs to the term records
     on indulgence, penance, and repentance, not to this story)
+  - "the participant asks about the hammer-and-door posting as settled fact (retrieve witt.contested.theses-door-posting)"
 relations:
 - type: associated-with
   target: witt.figure.luther
@@ -108,8 +109,8 @@ modern_contrast: 'A modern reader most often knows this story as "Luther nailed 
 use_note:
   means: "On 31 October 1517 Luther wrote respectfully to Archbishop Albrecht of Mainz, warning of the indulgence preaching and enclosing ninety-five statements for debate."
   not_for:
-    - "the hammer-and-door posting as settled fact, which witt.contested.theses-door-posting holds as contested"
-    - "the Theses' theological content, which sits in witt.term.indulgence and witt.term.repentance"
+    - "the hammer-and-door posting as settled fact, which is contested"
+    - "the Theses' theological content"
     - "the letter as mentioning a door or any public posting, which it does not"
   years: {from: 1517, to: 1517}
   status: reviewed

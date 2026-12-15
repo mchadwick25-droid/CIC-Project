@@ -77,7 +77,7 @@ use_note:
   not_for:
     - "a claim that the article names which people or traditions count as the ungodly"
     - "a claim that the article rejects any view of the end beyond the two it names: an end to the torments of the condemned, and an earthly rule of the godly before the resurrection"
-    - "the one-way and outsiders answer in the world's voice, which sits in witt.dw.a-narrow-word-plainly-spoken"
+    - "the one-way and outsiders answer in the world's voice"
   years: {from: 1530, to: 1530}
   status: reviewed
 ---

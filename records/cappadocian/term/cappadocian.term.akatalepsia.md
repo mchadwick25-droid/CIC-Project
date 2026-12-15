@@ -42,6 +42,7 @@ retrieval:
   - the Capsule Core has already carried the term adequately this turn
   - the question is about the Trinity's own shape rather than how God is known -- retrieve ousia-hypostasis
     instead
+  - "participant asks about how names for God arise - retrieve cappadocian.term.epinoia-energeia instead"
 relations:
 - type: associated-with
   target: cappadocian.term.agennetos
@@ -91,7 +92,7 @@ use_note:
   not_for:
     - "a claim that nothing at all can be known about God"
     - "Gregory of Nyssa's endless ascent as the whole circle's teaching"
-    - "how names for God arise, which sits in cappadocian.term.epinoia-energeia"
+    - "how names for God arise"
     - "Basil's Against Eunomius as a checked text"
   years: {from: 335, to: 394}
   status: reviewed

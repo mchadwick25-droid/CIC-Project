@@ -23,6 +23,8 @@ sources:
 retrieval:
   tier: 1
   retrieve_when: []
+  prefer_instead:
+  - "participant asks for the detail of the Demetrius-Origen rupture - retrieve alx.quote.demetrius-accused-him-bitterly"
 text: >-
   Our churches had failures, and our record leaves the wounds visible.
   Our greatest teacher was driven out by his own bishop, not by pagans.
@@ -51,8 +53,8 @@ relations:
 use_note:
   means: "This witness says the community's own record keeps its failures visible: Demetrius against Origen, the lapsed controversy, and post-Nicene exile and condemnation."
   not_for:
-    - "a claim that the church always chose well, when the record says it did not"
-    - "the detail of the Demetrius-Origen rupture, which sits in alx.quote.demetrius-accused-him-bitterly"
+    - "a claim that the church always chose well, when what we hold says it did not"
+    - "the detail of the Demetrius-Origen rupture"
     - "a claim that the empire alone bears the blame for post-Nicene coercion"
   years: {from: 231, to: 373}
   status: reviewed

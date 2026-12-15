@@ -41,6 +41,8 @@ retrieval:
   - the act of giving things up as such (retrieve renunciation)
   - the mission to the pagan countryside in itself (retrieve heathen / rustics)
   - conversion in a modern evangelical sense as if it were our monastic one - that is the confusion this record exists to separate
+  - "the participant asks for the act of giving things up (retrieve gallic.term.renunciation)"
+  - "the participant asks for the mission to the countryside (retrieve gallic.term.heathen-rustics)"
 relations:
 - type: associated-with
   target: gallic.term.monk-solitary
@@ -109,8 +111,8 @@ use_note:
   not_for:
     - "an inner born-again event of coming to faith"
     - "a monk's conversion as his becoming a Christian"
-    - "the act of giving things up, which sits in gallic.term.renunciation"
-    - "the mission to the countryside, which sits in gallic.term.heathen-rustics"
+    - "the act of giving things up"
+    - "the mission to the countryside"
   years: {from: 397, to: 450}
   status: reviewed
 ---

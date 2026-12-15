@@ -207,3 +207,17 @@ One further change, needed to keep the narratability gate at baseline: `story.th
 ## Living traditions, moved to the Facilitator (2026-12-15)
 
 `world_core.living_traditions` is now spoken by the Facilitator, not the voice (Decision Log, "Change order: change to Article 29 placement", 2026-12-14). Its new text, "This tradition is older than the divisions of the Western church. Many churches today share in it, and no one church is its only heir.", says more than the old voiced line did. Its source is the Article 29 statement adopted by Mark on 2026-09-16 (the Distinguishing Statement, section 2: older than the Western church's divisions; every Western communion has a claim on it; none has an exclusive one). Drafted by Sonnet; reviewed by Opus in `reviews/living-traditions_R1_review.md`, whose final text is applied word for word.
+
+## Guard text cleanup (C+)
+
+- 12 `claim_guards`/`not_for` lines rewritten across 11 records. Six suicide-join guards now name "the teaching on taking one's own life" in place of the witness id (same limit). 1 pointer moved to `prefer_instead` (lpc.quote.before-even-a-deacon); the second, on lpc.quote.not-to-be-refused-to-any-one-born-of-man, repeated an existing entry and was removed in round 1.
+- lpc.quote.no-place-for-a-healing-penitence: the "compassion in <quote id>" guard keeps the limit (do not give the passage without Augustine's question about forgiving the virgins); the pointer to that quote is already in its `prefer_instead`. "This record" became "This" there and in lpc.quote.who-that-has-any-human-feeling-would-refuse-to-forgive-them.
+- "which is not vendored" became "which we do not hold" (lpc.quote.many-have-learned-to-offer-the-other-cheek). "section 5" became "later in the same letter" (lpc.quote.not-to-be-refused-to-any-one-born-of-man).
+- The unflagged "The record ..." openings in lpc claim_guards (31 lines) were rewritten in round 1: "The passage" for quotes, "The passages we give" for witnesses.
+- `scan.py lpc` prints 0; no gate above baseline.
+
+### Round 1 revisions
+
+- 31 claim-guard lines that opened with "The record" or "This record" now say "The passage" (quotes) or "The passages we give" (witnesses); each keeps its limit.
+- Removed the duplicate `prefer_instead` entry in lpc.quote.not-to-be-refused-to-any-one-born-of-man; the older entry stays.
+- Line count corrected above: 12 lines in 11 records, before these revisions.

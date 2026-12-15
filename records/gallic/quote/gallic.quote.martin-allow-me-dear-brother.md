@@ -30,6 +30,7 @@ retrieval:
   prefer_instead:
   - participant wants the fuller deathbed climax, including the devil - retrieve
     gallic.quote.martin-rebukes-the-devil-and-dies, which follows this saying directly
+  - "the participant asks for the prayer about remaining necessary to his people (retrieve gallic.quote.martin-disciples-plea-and-his-reply)"
 text: >-
   Allow me, dear brother, to fix my looks rather on heaven than on earth, so that my spirit which is
   just about to depart on its own journey may be directed towards the Lord.
@@ -54,7 +55,7 @@ use_note:
   means: "Sulpitius reports that the dying Martin refused to be turned on his side, asking to keep his eyes on heaven as his spirit departed."
   not_for:
     - "an eyewitness account, when Sulpitius relies on those present"
-    - "the prayer about remaining necessary to his people, which sits in gallic.quote.martin-disciples-plea-and-his-reply"
+    - "the prayer about remaining necessary to his people"
   years: {from: 397, to: 397}
   status: reviewed
 ---

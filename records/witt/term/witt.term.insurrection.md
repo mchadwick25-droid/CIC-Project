@@ -35,6 +35,7 @@ retrieval:
   prefer_instead:
   - the participant asks about the 1525 Peasants' War writings -- those lines sit in the 1525 quote
     records, for example witt.quote.as-when-one-must-kill-a-mad-dog
+  - "the participant asks about the civil ruler's power (retrieve witt.term.the-sword)"
 relations:
 - type: associated-with
   target: witt.term.the-two-governments
@@ -87,7 +88,7 @@ use_note:
   not_for:
     - "the 1525 Peasants' War writings projected back onto 1522, which is a different text"
     - "this 1522 word as a name for resistance in any other year"
-    - "the civil ruler's power, which sits in witt.term.the-sword"
+    - "the civil ruler's power"
   years: {from: 1520, to: 1522}
   status: reviewed
 ---

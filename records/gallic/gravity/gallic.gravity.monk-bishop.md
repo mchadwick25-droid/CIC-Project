@@ -46,6 +46,10 @@ sources:
 - source_id: gallic.source.npnf-editorial-apparatus
   locus: "Heurtley's Introduction (iii.i) on Honoratus, Hilary, Faustus as later bishops - editorial, corroboration only"
   license: public-domain
+retrieval:
+  prefer_instead:
+  - "the participant asks for the quarrel with bishops and synods at Tours (retrieve gallic.gravity.authority-ambivalence)"
+  - "the participant asks whether the reluctance was real or a pose (retrieve gallic.contested.election-as-capture)"
 relations:
 - type: associated-with
   target: gallic.gravity.egypt-as-measure
@@ -140,8 +144,8 @@ use_note:
   means: "Renunciation kept producing bishops, as Martin, many of the disciples at Martin's monastery and Honoratus passed from monk to bishop while keeping a monk's virtues inside the see."
   not_for:
     - "a bishop's career as promotion or sell-out"
-    - "reluctance as proven for every house, when it is contested in gallic.contested.election-as-capture"
-    - "the quarrel with bishops and synods at Tours, which sits in gallic.gravity.authority-ambivalence"
+    - "reluctance as proven for every house, when it is contested"
+    - "the quarrel with bishops and synods at Tours"
     - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 435}
   status: reviewed

@@ -116,8 +116,8 @@ use_note:
   means: "Promise and sign names the teaching that a sacrament is God's promise joined to an element and received by faith, with the seven sacraments cut to three and then two."
   not_for:
     - "a sacrament as a work performed, or as a bare symbol"
-    - "the presence doctrine at the Supper, which sits in witt.gravity.bodily-presence"
-    - "confession's mechanics, which sit in witt.term.confession-and-absolution"
+    - "the presence doctrine at the Supper"
+    - "confession's mechanics"
   years: {from: 1519, to: 1530}
   status: reviewed
 ---

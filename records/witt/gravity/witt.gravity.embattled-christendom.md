@@ -108,8 +108,8 @@ manifestations:
 use_note:
   means: "Embattled Christendom names the frame in which devil, pope and Turk are one adversary and the Word the weapon."
   not_for:
-    - "the devil's personal reality as a term, which sits in witt.term.the-devil"
-    - "the pope or the Turk as named enemies in their own right, which sit in witt.term.pope-and-antichrist and witt.term.the-turk"
+    - "the devil's personal reality as a term"
+    - "the pope or the Turk as named enemies in their own right"
     - "the rhetoric of battle as ordinary parish practice"
   years: {from: 1522, to: 1530}
   status: reviewed

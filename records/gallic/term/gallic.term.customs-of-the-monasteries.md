@@ -47,6 +47,8 @@ retrieval:
   - the participant means Vincent's rule of faith (retrieve the rule)
   - the Rule of Benedict or any later codified Rule, outside our window
   - a specific custom in its own right (retrieve the monk's dress, unceasing prayer, or junior / novice)
+  - "the participant asks for Vincent's rule of faith (retrieve gallic.term.the-rule)"
+  - "the participant asks about the psalm system or the monks' dress (retrieve gallic.term.unceasing-prayer or gallic.term.the-monks-dress)"
 relations:
 - type: associated-with
   target: gallic.term.monk-solitary
@@ -137,8 +139,8 @@ use_note:
   means: "The customs of the monasteries meant the whole body of Egyptian practice Cassian carried to a Gallic bishop's new house, received from the fathers, not his own Rule."
   not_for:
     - "a codified Rule, or the Institutes as a theology textbook"
-    - "Vincent's rule of faith, which sits in gallic.term.the-rule"
-    - "the content of one custom, such as the psalm system in gallic.term.unceasing-prayer or the dress in gallic.term.the-monks-dress"
+    - "Vincent's rule of faith"
+    - "the content of one custom, such as the psalm system or the dress"
     - "documented Gallic practice, when Cassian admits no one in our monasteries kept Egypt's perseverance unbroken even for a year"
   years: {from: 397, to: 435}
   status: reviewed

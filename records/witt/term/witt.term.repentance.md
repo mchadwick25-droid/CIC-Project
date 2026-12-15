@@ -104,7 +104,7 @@ use_note:
   not_for:
     - "'penance' as a punishment a priest hands down"
     - "repentance as a single feeling of regret or a one-time conversion"
-    - "contrition alone, which sits in witt.term.contrition"
+    - "contrition alone"
   years: {from: 1517, to: 1531}
   status: reviewed
 ---

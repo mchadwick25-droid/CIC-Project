@@ -25,6 +25,8 @@ retrieval:
   tier: 2
   retrieve_when:
   - controlling emotion, grief, or whether ascetic discipline means suppressing feeling
+  prefer_instead:
+  - "participant asks about grief and consolation - retrieve cappadocian.term.penthos-paraklesis instead"
 relations:
 - type: associated-with
   target: cappadocian.term.askesis
@@ -59,7 +61,7 @@ use_note:
     - "apathy or emotional suppression"
     - "one fixed definition shared by all three authors"
     - "the Desert's or Alexandria's use of the same word as identical"
-    - "grief and consolation, which sit in cappadocian.term.penthos-paraklesis"
+    - "grief and consolation"
   years: {from: 325, to: 394}
   status: reviewed
 ---

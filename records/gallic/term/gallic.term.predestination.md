@@ -49,6 +49,7 @@ retrieval:
   - the question is about Augustine's own doctrine in itself (his treatises are context only here)
   - any attempt to source this term from Salvian
   - '"predestination" as a modern philosophical problem of determinism'
+  - "the participant asks for the grace teaching itself (retrieve gallic.term.grace)"
 relations:
 - type: associated-with
   target: gallic.term.beginning-of-a-good-will
@@ -103,7 +104,7 @@ use_note:
   not_for:
     - "a doctrine the Gallic monks opposed, as Calvinism against Arminianism"
     - "a metaphysical puzzle about foreknowledge"
-    - "the grace teaching itself, which sits in gallic.term.grace"
+    - "the grace teaching itself"
     - "Augustine's own doctrine, for which his treatises are context only"
   years: {from: 426, to: 429}
   status: reviewed

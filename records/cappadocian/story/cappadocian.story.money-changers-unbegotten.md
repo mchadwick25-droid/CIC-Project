@@ -26,6 +26,7 @@ retrieval:
   - "participant wants color on how ordinary the Trinitarian controversy felt to those living through it"
   prefer_instead:
   - "participant wants a literal social-historical claim about Constantinople's tradespeople - this is a preacher's rhetorical complaint, not a census"
+  - "participant asks about the agennetos argument itself - retrieve cappadocian.term.agennetos instead"
 relations:
 - type: associated-with
   target: cappadocian.figure.gregory-of-nyssa
@@ -66,7 +67,7 @@ use_note:
     - "a literal census of what tradespeople said"
     - "ordinary laypeople as unusually theologically engaged"
     - "Eunomius as the named target, since the record does not name him"
-    - "the agennetos argument itself, which sits in cappadocian.term.agennetos"
+    - "the agennetos argument itself"
   years: {from: 372, to: 394}
   status: reviewed
 ---

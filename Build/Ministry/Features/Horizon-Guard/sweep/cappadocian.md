@@ -223,3 +223,21 @@ Applied all 7 blocking and 10 minor findings of `reviews/cappadocian_R1_review.m
 | 17 | term.epektasis not_for[3] | "a text we speak from here" |
 
 Not applied: none.
+
+## Guard text cleanup (C+)
+
+- Lines rewritten: 164 `use_note.not_for` lines across 120 records (each carried a record id, or "vendored", "unacquired" or "registry"). No `claim_guards` or `cautions` findings.
+- Pointers moved to `retrieval.prefer_instead`: 128 new redirect lines (a `retrieval` block was created on records that had none). Each keeps the limit in `not_for` and the pointer in `prefer_instead`; none uses a guard phrase.
+- Plain-word swaps: "not vendored" became "we do not hold"; "unacquired" became "we do not hold them"; "this world's registry has not verified" became "we have not checked"; "the OCR misreading" became "a misreading in the scan"; "contested in <record>" became "which is contested".
+- Where dropping the pointer changed coverage: none. Eight lines that named a record only as a reason ("when <record> carries its contested authorship") now give the reason in plain words ("when its authorship is contested").
+- Also tidied, outside the scan: dw.psalms-teach-the-singer "which these records do not give" became "which nothing we hold gives".
+
+### Round 1 revisions
+
+- dw.psalms-teach-the-singer: "which nothing we hold gives" became "which we do not give here".
+- quote.basil-on-antiphonal-psalmody: dropped "and on which we hold nothing".
+- quote.basil-on-his-retreat: "anything we hold on stillness" became "our teaching on stillness".
+- quote.basil-against-delaying-baptism: "when we hold only an editor's excerpt" became "when the volume we quote from gives only an editor's excerpt"; "a question that nothing we hold settles" became "a question we cannot settle".
+- dw.holy-spirit-honored: "Basil's letter" became "the opening of On the Holy Spirit".
+- quote.basil-against-eunomius-ant, term.anastasis, term.martys-martyrion, term.phthonos, term.pleonexia: "we do not hold" became "we have not checked" wording.
+- Pointer count corrected from 127 to 128.

@@ -34,6 +34,8 @@ retrieval:
   - the question is about the mission in general (retrieve heathen / rustics)
   - the monastic sense of "conversion" (retrieve conversion)
   - later catechumenate rites
+  - "the participant asks for the mission to the pagan countryside in general (retrieve gallic.term.heathen-rustics)"
+  - "the participant asks for the monastic sense of turning (retrieve gallic.term.conversion)"
 relations:
 - type: associated-with
   target: gallic.term.possessed-exorcism
@@ -79,8 +81,8 @@ use_note:
   means: "A catechumen was one enrolled but not yet baptized, as Martin stayed for years, as the first man he raised was, and as a whole crowd became by his hand."
   not_for:
     - "a brief administrative wait before an expected infant baptism"
-    - "the mission to the pagan countryside in general, which sits in gallic.term.heathen-rustics"
-    - "the monastic sense of turning, which sits in gallic.term.conversion"
+    - "the mission to the pagan countryside in general"
+    - "the monastic sense of turning"
     - "a fixed order of catechumenate rites"
   years: {from: 397, to: 406}
   status: reviewed

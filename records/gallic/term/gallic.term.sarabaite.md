@@ -30,6 +30,8 @@ retrieval:
   - the question is about monks in general (retrieve monk / solitary)
   - the question is about the house as such (retrieve monastery / coenobium)
   - Tours, where the word is not used
+  - "the participant asks for monks in general (retrieve gallic.term.monk-solitary)"
+  - "the participant asks for the house as such (retrieve gallic.term.monastery-coenobium)"
 relations:
 - type: associated-with
   target: gallic.term.anchorite-hermit
@@ -79,8 +81,8 @@ distortion_risk: low
 use_note:
   means: "Sarabaite was Egypt's name, kept by Cassian, for the false third kind of monk who renounces for show, lives two or three together and answers to no elder."
   not_for:
-    - "monks in general, which sit in gallic.term.monk-solitary"
-    - "the house as such, which sits in gallic.term.monastery-coenobium"
+    - "monks in general"
+    - "the house as such"
     - "a Tours word, which no one at Tours uses"
     - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 426, to: 435}

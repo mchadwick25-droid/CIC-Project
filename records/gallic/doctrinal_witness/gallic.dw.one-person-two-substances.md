@@ -49,6 +49,7 @@ retrieval:
   - "participant asks whether this world called Jesus its personal Lord and Savior"
   prefer_instead:
   - "participant wants the content of Cassian's books against Nestorius - unread; state the limit"
+  - "the participant asks for the saying that denying God wills all to be saved is grievous blasphemy (retrieve gallic.quote.grievous-blasphemy-not-all-men-to-be-saved)"
 text: >-
   Yes, Jesus is God. We said it as a thing already believed, not a thing to debate. Vincent, on the
   island, wrote it down as what the Church believes: in God one substance but three Persons; in
@@ -88,7 +89,7 @@ use_note:
   not_for:
     - "a teaching that he bore our punishment in our place, when the sixth-hour sentence is near it but not the same"
     - "anything from Cassian's books against Nestorius, which are unread"
-    - "the saying that denying God wills all to be saved is grievous blasphemy, which sits in gallic.quote.grievous-blasphemy-not-all-men-to-be-saved"
+    - "the saying that denying God wills all to be saved is grievous blasphemy"
     - "a private confession of Jesus as personal Lord, which our books lack"
   years: {from: 397, to: 434}
   status: reviewed

@@ -23,6 +23,8 @@ retrieval:
   retrieve_when:
   - "participant asks what this world actually believed about who God or Christ is"
   - "participant asks how God was known or experienced - through argument, or through contemplative stillness"
+  prefer_instead:
+  - "participant asks about the Macarian current beside this answer - retrieve desert.dw.the-heart-and-the-spirit"
 text: >-
   Most of us did not argue about God for a living. We were formed to see him. But when it
   mattered, one of us was called on to say plainly what we held: the Son of God is not some
@@ -55,7 +57,7 @@ use_note:
   not_for:
     - "contemplative theoria as ordinary desert experience rather than that of a few"
     - "a claim either source makes, when the joining of the two is not theirs"
-    - "the desert's only answer, beside the Macarian current in desert.dw.the-heart-and-the-spirit"
+    - "the desert's only answer, beside the Macarian current"
   years: {from: 313, to: 399}
   status: reviewed
 ---

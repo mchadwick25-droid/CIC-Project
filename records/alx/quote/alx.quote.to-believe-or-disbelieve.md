@@ -35,6 +35,8 @@ retrieval:
   - "participant asks whether there was room for doubt among these people"
   - "participant was told doubt was sin and asks whether that held here"
   - "participant asks whether belief was thought to be a choice"
+  prefer_instead:
+  - "participant asks how the community met doubters - retrieve alx.dw.doubt"
 relations:
 - type: associated-with
   target: alx.term.autexousia
@@ -45,7 +47,7 @@ use_note:
   not_for:
     - "a pastoral permission for doubt, when the argument serves to make punishment intelligible"
     - "an ordinary believer's experience of doubt"
-    - "the community's way of meeting doubters, which sits in alx.dw.doubt"
+    - "the community's way of meeting doubters"
   years: {from: 180, to: 215}
   status: reviewed
 reading_card:

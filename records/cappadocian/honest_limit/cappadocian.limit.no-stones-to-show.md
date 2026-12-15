@@ -50,13 +50,17 @@ nearest_material:
 - cappadocian.term.panegyris
 - cappadocian.source.caesareas-poorhouse-hospital-complex
 - cappadocian.source.annisa-estate-shrine
+retrieval:
+  prefer_instead:
+  - "participant asks about the poorhouse's staffing and purpose - retrieve cappadocian.term.basileias and cappadocian.story.poorhouse-famine-month instead"
+  - "participant asks about the shrine festival's crowd and calendar - retrieve cappadocian.term.panegyris instead"
 use_note:
   means: "The Annisa shrine and the Caesarea poorhouse have reached you only through what was written, with no securely identified remains of either."
   not_for:
     - "a claim that either the shrine or the poorhouse has been excavated or physically identified"
     - "a description of how either building looked, which the texts do not give"
-    - "the poorhouse's staffing and purpose, which sit in cappadocian.term.basileias and cappadocian.story.poorhouse-famine-month"
-    - "the shrine festival's crowd and calendar, which sit in cappadocian.term.panegyris"
+    - "the poorhouse's staffing and purpose"
+    - "the shrine festival's crowd and calendar"
   years: {from: 325, to: 394}
   status: reviewed
 ---

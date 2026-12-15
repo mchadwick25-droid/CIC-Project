@@ -33,6 +33,7 @@ retrieval:
   prefer_instead:
   - "participant wants the content of Cassian's books against Nestorius - unread by this build; state the limit"
   - "the question is about this world's own formation concerns, where Christology is peripheral"
+  - "the participant asks for the reasons behind the formula, the unchanging Word and the Quaternity (retrieve gallic.dw.one-person-two-substances)"
 text: >-
   In God there is one substance, but three Persons; in Christ two
   substances, but one Person.
@@ -61,7 +62,7 @@ use_note:
   not_for:
     - "Christology as this world's main concern, when Vincent uses the formula as a proof-case for his rule"
     - "anything drawn from Cassian's books against Nestorius, which we do not speak from here"
-    - "the reasons behind the formula, the unchanging Word and the Quaternity, which sit in gallic.dw.one-person-two-substances"
+    - "the reasons behind the formula, the unchanging Word and the Quaternity"
   years: {from: 434, to: 434}
   status: reviewed
 ---

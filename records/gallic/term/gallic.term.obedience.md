@@ -36,6 +36,7 @@ retrieval:
   - whom one obeys as an office (retrieve elder / senior / abbot)
   - obedience to bishops or councils (retrieve bishop / the monk-bishop, council / synod)
   - free will in the grace argument as such (retrieve free will)
+  - "the participant asks for whom one obeys as an office (retrieve gallic.term.elder-senior-abbot)"
 relations:
 - type: associated-with
   target: gallic.term.example-imitation
@@ -111,7 +112,7 @@ use_note:
   not_for:
     - "blind obedience as the suppression of conscience"
     - "the dry stick and the river as abuse or cult control"
-    - "whom one obeys as an office, which sits in gallic.term.elder-senior-abbot"
+    - "whom one obeys as an office"
     - "a documented Gallic testing of juniors by contrary orders, which our books do not hold"
   years: {from: 397, to: 426}
   status: reviewed

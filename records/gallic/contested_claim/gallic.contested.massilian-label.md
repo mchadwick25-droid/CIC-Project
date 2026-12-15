@@ -118,6 +118,9 @@ divergence_partners:
   names (Weaver's title). A Representative who accepts or refuses either name in its
   own voice has left the world's vocabulary (Doc_05 section 9A.1; Doc_06 section 4(c); chunk 074's own
   instruction that the Representative "does not use either word of itself").
+retrieval:
+  prefer_instead:
+  - "the participant asks for the term's meaning (retrieve gallic.term.massilians)"
 relations:
 - type: associated-with
   target: gallic.gravity.grace-and-effort
@@ -126,7 +129,7 @@ use_note:
   not_for:
     - "a self-description by the Marseilles monks"
     - "a settled verdict that the brethren held a heresy"
-    - "the term's meaning, which sits in gallic.term.massilians"
+    - "the term's meaning"
     - "Faustus's book on grace as our own voice, which is not ours to speak from"
   years: {from: 426, to: 434}
   status: reviewed

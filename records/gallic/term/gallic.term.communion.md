@@ -47,6 +47,7 @@ retrieval:
   prefer_instead:
   - the question is only about the eucharistic rite and its frequency - the Gallic evidence for that is an editor's footnote citing an omitted book
   - the question is about penance as such (retrieve penance / satisfaction)
+  - "the participant asks for the public discipline for a fault (retrieve gallic.term.penance-satisfaction)"
 relations:
 - type: associated-with
   target: gallic.term.grace-as-charism
@@ -117,7 +118,7 @@ use_note:
   not_for:
     - "communion as the eucharist alone"
     - "a denominational body, or excommunication as a legal penalty"
-    - "the public discipline for a fault, which sits in gallic.term.penance-satisfaction"
+    - "the public discipline for a fault"
     - "documented Gallic eucharistic frequency, when our text does not give it"
   years: {from: 397, to: 435}
   status: reviewed

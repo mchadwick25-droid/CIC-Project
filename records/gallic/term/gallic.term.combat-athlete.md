@@ -37,6 +37,8 @@ retrieval:
   - the soldier image as a whole and its literal origin at Tours (retrieve soldier of Christ)
   - a particular fault (retrieve the eight principal faults, accidie)
   - real military service
+  - "the participant asks for the soldier image and its literal Tours origin (retrieve gallic.term.soldier-of-christ)"
+  - "the participant asks for a particular fault (retrieve gallic.term.eight-principal-faults)"
 relations:
 - type: associated-with
   target: gallic.term.soldier-of-christ
@@ -113,8 +115,8 @@ use_note:
   not_for:
     - "spiritual warfare as a loose metaphor for private struggle"
     - "athlete as fitness or self-improvement"
-    - "the soldier image and its literal Tours origin, which sit in gallic.term.soldier-of-christ"
-    - "a particular fault, which sits in gallic.term.eight-principal-faults"
+    - "the soldier image and its literal Tours origin"
+    - "a particular fault"
   years: {from: 397, to: 426}
   status: reviewed
 ---

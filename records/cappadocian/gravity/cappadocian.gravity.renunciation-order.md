@@ -56,13 +56,16 @@ manifestations:
 - the Basil-Eustathius arc from collaboration to rupture
 - the canonical letters' discipline of ascetic irregulars
 - the homiletic record - renunciation preached and its excesses walked back
+retrieval:
+  prefer_instead:
+  - "participant asks about the ordering answer itself - retrieve cappadocian.gravity.ascetic-reordering instead"
 use_note:
   means: "The radical ascetic ferment stands against the disciplined common life, as dissolved households, slaves urged to leave masters and separatist assemblies met the ordered brotherhood."
   not_for:
     - "the Gangra canons as the radicals' own account of themselves"
     - "a settled date for Gangra, which is contested between the 340s and the 370s"
     - "the radicals as merely disorderly, since the canons show a movement making structural claims"
-    - "the ordering answer itself, which sits in cappadocian.gravity.ascetic-reordering"
+    - "the ordering answer itself"
   years: {from: 340, to: 377}
   status: reviewed
 ---

@@ -38,6 +38,10 @@ sources:
 - source_id: gallic.source.vincent-commonitory
   locus: "ch. 1 [2]: 'the manifold and deplorable tempests of secular warfare' - the antonym"
   license: public-domain
+retrieval:
+  prefer_instead:
+  - "the participant asks for the discharge scene itself (retrieve gallic.story.discharge-before-caesar)"
+  - "the participant asks for the word's lexicon entry (retrieve gallic.term.soldier-of-christ)"
 relations:
 - type: associated-with
   target: gallic.gravity.monk-bishop
@@ -129,8 +133,8 @@ use_note:
   means: "The monk's life is military service and combat against the devil and the faults, literal in the north and figurative in the south."
   not_for:
     - "crusading militancy"
-    - "the discharge scene itself, which sits in gallic.story.discharge-before-caesar"
-    - "the word's lexicon entry, which sits in gallic.term.soldier-of-christ"
+    - "the discharge scene itself"
+    - "the meaning of the word itself"
     - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 434}
   status: reviewed

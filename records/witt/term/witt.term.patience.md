@@ -71,7 +71,6 @@ use_note:
     Luther was said at table to call nothing but patience.
   not_for:
   - patience as mere temperament
-  - bearing with the weak inside liberty, which sits in witt.term.must-and-free
   - >-
     Luther's remark as a first-hand account, since it reaches us through the Table Talk's collection
   years:

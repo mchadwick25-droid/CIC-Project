@@ -76,13 +76,16 @@ divergence_partners:
 relations:
 - type: associated-with
   target: cappadocian.gravity.triune-confession
+retrieval:
+  prefer_instead:
+  - "participant asks about the meaning of ousia and hypostasis - retrieve cappadocian.term.ousia-hypostasis instead"
 use_note:
   means: "Whether our three teachers shared one agreed scheme of ousia and hypostasis is open to dispute."
   not_for:
     - "a claim that Basil, Gregory of Nazianzus and Gregory of Nyssa shared one agreed technical scheme"
     - "Epistle 38 as certain proof of Basil's own view, since its authorship is disputed"
     - "Ad Ablabium as a neutral exhibit for the settlement, when it is itself argued over"
-    - "the meaning of the two words, which sits in cappadocian.term.ousia-hypostasis"
+    - "the meaning of the two words"
   years: {from: 360, to: 381}
   status: reviewed
 ---

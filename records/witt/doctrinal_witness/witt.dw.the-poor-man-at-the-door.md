@@ -31,6 +31,7 @@ retrieval:
   - "participant asks how we looked at money and poverty, or whether we would call anyone among us rich"
   prefer_instead:
   - "participant wants a description of an actual wedding day among us -- our library holds no such account"
+  - "the participant asks about the full verbatim warning (retrieve witt.quote.the-poor-man-who-comes-to-you)"
 text: >-
   Marriage meant a great deal to us. We called it the most common estate,
   and, we said, the noblest one too -- before which even the clergy and
@@ -63,7 +64,7 @@ use_note:
     - "a description of an actual wedding rite or celebration among us"
     - "a claim that this is the sharpest warning in the household book"
     - "a claim that our texts name anyone among us as rich or condemn wealth as such"
-    - "the full verbatim warning, which sits in witt.quote.the-poor-man-who-comes-to-you"
+    - "the full verbatim warning"
   years: {from: 1529, to: 1529}
   status: reviewed
 ---

@@ -69,12 +69,15 @@ manifestations:
 - Or. 43's posthumous defense of the oikonomia
 - 381's pneumatological article cast in doxological form - "worshipped and glorified together with" rather than homoousios
 - the Theological Orations' own opening discipline of theological speech - not to everyone, not at all times
+retrieval:
+  prefer_instead:
+  - "participant asks about the fight over the doxology with outside objectors - retrieve cappadocian.story.doxology-stand instead"
 use_note:
   means: "Basil argued equal glorification for the Spirit but withheld the plain word God, against allies who demanded it, in a quarrel inside the winning side."
   not_for:
     - "a claim that Basil plainly called the Spirit God or applied homoousios to him"
     - "a settled verdict on why he held back, since his motives are contested"
-    - "the fight over the doxology with outside objectors, which sits in cappadocian.story.doxology-stand"
+    - "the fight over the doxology with outside objectors"
     - "the impatient critics' own account, which survives only in the circle's telling"
   years: {from: 375, to: 381}
   status: reviewed

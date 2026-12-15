@@ -69,13 +69,17 @@ nearest_material:
 - cappadocian.figure.eustathius
 - cappadocian.contested.settlement-historiography
 - cappadocian.contested.agennetos-transmission
+retrieval:
+  prefer_instead:
+  - "participant asks about the dispute over how fairly Eunomius is represented - retrieve cappadocian.contested.agennetos-transmission instead"
+  - "participant asks about the dispute over whether the three teachers agreed - retrieve cappadocian.contested.settlement-historiography instead"
 use_note:
   means: "Nearly everything of ours that has reached you was written by one family and its school friends, so women, villagers and defeated opponents reach you only through them."
   not_for:
     - "a claim that Macrina's own words survive, when they reach us only inside her brother's writing"
     - "a claim that any woman of this world left a line in her own hand"
-    - "the dispute over how fairly Eunomius is represented, which sits in cappadocian.contested.agennetos-transmission"
-    - "the dispute over whether the three teachers agreed, which sits in cappadocian.contested.settlement-historiography"
+    - "the dispute over how fairly Eunomius is represented"
+    - "the dispute over whether the three teachers agreed"
   years: {from: 325, to: 394}
   status: reviewed
 ---

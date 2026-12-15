@@ -70,7 +70,7 @@ use_note:
   means: "Satisfaction meant two different things, our own satisfaction for sin, which is refused, and Christ's satisfaction, which alone suffices."
   not_for:
     - "the two referents as one doctrine, or satisfaction as mere contentment"
-    - "merit generally, which sits in witt.term.merit"
+    - "merit generally"
   years: {from: 1517, to: 1531}
   status: reviewed
 ---

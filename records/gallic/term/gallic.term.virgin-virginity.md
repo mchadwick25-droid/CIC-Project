@@ -58,6 +58,7 @@ retrieval:
   - the participant wants the south's own teaching on chastity - Conf. XII is excised and Inst. VI omitted; say so, do not substitute
   - the question is about women's houses as institutions (retrieve monastery / coenobium)
   - the question is about purity of heart as the scopos (retrieve purity of heart)
+  - "the participant asks for purity of heart as the monk's goal (retrieve gallic.term.purity-of-heart)"
 relations:
 - type: associated-with
   target: gallic.term.blessing
@@ -119,7 +120,7 @@ use_note:
     - "virginity as sexual abstinence merely, or as repression"
     - "nuns under a written rule"
     - "the south's own teaching on chastity, which we do not speak from here"
-    - "purity of heart as the monk's goal, which sits in gallic.term.purity-of-heart"
+    - "purity of heart as the monk's goal"
   years: {from: 397, to: 426}
   status: reviewed
 ---

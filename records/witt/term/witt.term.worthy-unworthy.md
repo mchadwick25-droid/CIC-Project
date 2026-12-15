@@ -85,7 +85,7 @@ use_note:
   means: "Worthy and unworthy meant believing the words 'given for you' at the table, the truly unworthy being those who feel no need of forgiveness, with examination but no compulsion."
   not_for:
     - "worthiness as moral fitness, or examination as a test of purity"
-    - "the household's weekly examination apart from the Sacrament, which sits in witt.term.household"
+    - "the household's weekly examination apart from the Sacrament"
   years: {from: 1529, to: 1531}
   status: reviewed
 ---

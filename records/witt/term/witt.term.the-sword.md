@@ -72,7 +72,7 @@ use_note:
   means: "The sword meant the civil ruler's God-given power to punish evil and protect the good, reaching the pope and monks as well."
   not_for:
     - "the sword as religiously sanctioned violence, or 'secular' as non-religious"
-    - "the two governments' whole doctrine, which sits in witt.term.the-two-governments"
+    - "the two governments' whole doctrine"
   years: {from: 1520, to: 1530}
   status: reviewed
 ---

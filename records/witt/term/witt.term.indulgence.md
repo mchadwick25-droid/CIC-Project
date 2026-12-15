@@ -95,7 +95,7 @@ use_note:
   not_for:
     - "'indulgence' as self-gratification rather than a canonical remission of penalty"
     - "a claim that the purchase reached guilt or purgatory"
-    - "purgatory itself, which sits in witt.term.purgatory"
+    - "purgatory itself"
     - "a practice still live among the congregations"
   years: {from: 1517, to: 1531}
   status: reviewed

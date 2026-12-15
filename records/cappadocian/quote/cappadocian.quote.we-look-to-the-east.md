@@ -36,6 +36,8 @@ retrieval:
   retrieve_when:
   - "participant asks how this world knew its practices went back to the apostles"
   - "participant asks why they faced a particular direction or stood rather than knelt to pray"
+  prefer_instead:
+  - "participant asks about the dare to show written warrant for the baptismal confession - retrieve cappadocian.quote.what-is-the-written-source instead"
 relations:
 - type: associated-with
   target: cappadocian.dw.customs-from-the-apostles
@@ -46,7 +48,7 @@ modern_rendering: >-
 use_note:
   means: "Basil, in On the Holy Spirit, notes that all face east and stand to pray on Sunday though few know the reasons, citing these as unwritten customs."
   not_for:
-    - "the dare to show written warrant for the baptismal confession, which sits in cappadocian.quote.what-is-the-written-source"
+    - "the dare to show written warrant for the baptismal confession"
     - "a documentary chain proving these customs came from the apostles"
     - "a claim that worshippers generally understood why they faced east"
   years: {from: 375, to: 375}

@@ -41,6 +41,8 @@ retrieval:
   - participant wants the earlier cloak story (retrieve gallic.story.the-cloak-at-amiens, Tier 3 - together when the whole arc is wanted)
   - participant is asking about the south's dress-mysticism sense of the soldier (retrieve gallic.term.soldier-of-christ, Marseilles half)
   - participant is asking about the barbarian invasions as history - this scene names them only as its occasion
+  - "the participant asks for the cloak scene and Martin's years as an unbaptized catechumen (retrieve gallic.story.the-cloak-at-amiens and gallic.term.catechumen)"
+  - "the participant asks for Cassian's dress-mysticism soldier (retrieve gallic.term.soldier-of-christ)"
 relations:
 - type: associated-with
   target: gallic.figure.martin
@@ -115,8 +117,8 @@ modern_contrast: >-
 use_note:
   means: "Sulpitius records Martin, at a donative before battle, telling Julian Caesar he is now Christ's soldier and offering to stand unarmed, whereupon the enemy surrenders without bloodshed."
   not_for:
-    - "the cloak scene and Martin's years as an unbaptized catechumen, which sit in gallic.story.the-cloak-at-amiens and gallic.term.catechumen"
-    - "Cassian's dress-mysticism soldier, which sits in gallic.term.soldier-of-christ"
+    - "the cloak scene and Martin's years as an unbaptized catechumen"
+    - "Cassian's dress-mysticism soldier"
     - "an identification of the emperor and the city beyond what Sulpitius names"
     - "a general Christian refusal of military service, when it is one saint's act"
   years: {from: 397, to: 397}

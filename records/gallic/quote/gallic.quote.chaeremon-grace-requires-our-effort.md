@@ -37,6 +37,7 @@ retrieval:
   - "participant wants the argument's origin and the husbandman analogy - retrieve gallic.quote.germanus-and-chaeremon-on-the-husbandman"
   - "participant wants the three-stage account of how grace and free will divide the work between them - retrieve gallic.quote.chaeremon-three-stages-of-grace"
   - "participant wants the doctrine argued at full theological depth - retrieve gallic.term.grace, gallic.term.free-will"
+  - "the participant asks for the three stages of grace (retrieve gallic.quote.chaeremon-three-stages-of-grace)"
 text: >-
   And so the grace of God always co-operates with our will for its advantage, and in all things assists,
   protects, and defends it, in such a way as sometimes even to require and look for some efforts of good
@@ -69,7 +70,7 @@ use_note:
   means: "Cassian reports Abbot Chaeremon teaching that God's grace always cooperates with the will and sometimes looks for some effort of good will before giving."
   not_for:
     - "a settled verdict that the teaching is semi-Pelagian, when that label is contested"
-    - "the three stages of grace, which sit in gallic.quote.chaeremon-three-stages-of-grace"
+    - "the three stages of grace"
     - "a claim that effort earns grace outright"
   years: {from: 426, to: 426}
   status: reviewed

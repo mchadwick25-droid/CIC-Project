@@ -88,7 +88,7 @@ use_note:
   not_for:
     - "a claim that Wittenberg abolished confession"
     - "'absolution' as a word belonging only to the papacy"
-    - "the keys' wider authority, which sits in witt.term.the-keys"
+    - "the keys' wider authority"
   years: {from: 1520, to: 1531}
   status: reviewed
 ---

@@ -50,6 +50,8 @@ retrieval:
   - the mechanism of imitation as such (retrieve example / imitation)
   - the senior's judgment of thoughts (retrieve elder / senior / abbot, disclosure of thoughts)
   - Christ's own disciples in Scripture
+  - "the participant asks for the mechanism of imitation, seen or read (retrieve gallic.term.example-imitation)"
+  - "the participant asks for the senior's judgment of thoughts (retrieve gallic.term.elder-senior-abbot)"
 relations:
 - type: associated-with
   target: gallic.term.example-imitation
@@ -125,8 +127,8 @@ use_note:
   means: "Disciple and master named the bond between a named man and those formed by watching him, as Martin's eighty, which Vincent turned on doctrine: the Catholic is a disciple."
   not_for:
     - "a student and teacher of doctrine only, or discipleship as a program"
-    - "the mechanism of imitation, seen or read, which sits in gallic.term.example-imitation"
-    - "the senior's judgment of thoughts, which sits in gallic.term.elder-senior-abbot"
+    - "the mechanism of imitation, seen or read"
+    - "the senior's judgment of thoughts"
     - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 434}
   status: reviewed

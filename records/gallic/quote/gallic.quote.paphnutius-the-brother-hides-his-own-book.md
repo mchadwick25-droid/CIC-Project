@@ -25,6 +25,7 @@ retrieval:
   - "participant asks exactly how the accuser framed Paphnutius, or wants the mechanics of the scheme"
   prefer_instead:
   - "participant wants the whole story in the world's own accessible voice - retrieve gallic.story.paphnutius-and-the-hidden-book"
+  - "the participant asks for the search and the finding of the book (retrieve gallic.quote.paphnutius-accused-and-the-book-found)"
 text: >-
   And this man wanting to mar his beauty by some blemish or spot, hit on this kind of devilry, so as to
   seize an opportunity when Paphnutius had left his cell to go to Church on Sunday: and secretly entering
@@ -48,7 +49,7 @@ modern_rendering: >-
 use_note:
   means: "Piamun, in Cassian's Conferences, narrates how an envious brother hid his own book among Paphnutius's palm boughs to frame him."
   not_for:
-    - "the search and the finding of the book, which sit in gallic.quote.paphnutius-accused-and-the-book-found"
+    - "the search and the finding of the book"
     - "an independently attested event rather than the tradition's own telling"
     - "a Gallic incident, when the story is set in the Egyptian desert"
   years: {from: 426, to: 435}

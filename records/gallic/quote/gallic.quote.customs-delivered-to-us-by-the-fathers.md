@@ -26,6 +26,7 @@ retrieval:
   - "participant wants the reception logic applied to Egypt's own practice, not just to Gaul's request for it"
   prefer_instead:
   - "participant wants Castor's own request that opens this same sentence - retrieve gallic.quote.castor-anxious-for-egyptian-institutions"
+  - "the participant asks about Castor's request (retrieve gallic.quote.castor-anxious-for-egyptian-institutions)"
 text: >-
   the customs of the monasteries which we have seen observed throughout
   Egypt and Palestine, as they were there delivered to us by the
@@ -46,7 +47,7 @@ relations:
 use_note:
   means: "Cassian describes the monastic customs he saw observed in Egypt and Palestine as delivered to him there by the Fathers."
   not_for:
-    - "Castor's request, which sits in the same sentence but in gallic.quote.castor-anxious-for-egyptian-institutions"
+    - "Castor's request, which sits in the same sentence but in another passage"
     - "a claim that Cassian invented these customs or that Egypt originated them"
   years: {from: 415, to: 426}
   status: reviewed

@@ -31,6 +31,7 @@ retrieval:
   - "participant asks whether friendship in this world survived ambition and church politics"
   prefer_instead:
   - "participant wants Basil's own perspective on this appointment - it is not recorded anywhere in this world's evidence"
+  - "participant asks about the Athens portrait of the friendship - retrieve cappadocian.story.athens-friendship instead"
 relations:
 - type: associated-with
   target: cappadocian.figure.basil
@@ -86,7 +87,7 @@ use_note:
     - "Basil's own motives or view, which are not recorded"
     - "a balanced verdict on which man was right"
     - "a final end to the friendship"
-    - "the Athens portrait of the friendship, which sits in cappadocian.story.athens-friendship"
+    - "the Athens portrait of the friendship"
   years: {from: 372, to: 379}
   status: reviewed
 ---

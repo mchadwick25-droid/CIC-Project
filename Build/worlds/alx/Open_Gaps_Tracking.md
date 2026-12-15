@@ -956,3 +956,12 @@ Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the h
 - Still open: The id `alx.limit.faith-alone-later-frame` still says "later-frame"; its voiced text no longer does. Renaming an id is outside a field sweep.
 
 Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.
+
+
+### OG-51. The guard-text cleanup of this world's records, 2026-12-15.
+
+Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice reads), this world's guard lines were cleaned so none names a record id or the library's own terms. Pointers to other records moved to `retrieval.prefer_instead`. Sonnet drafted and Opus reviewed. A mechanical check confirmed that each rewritten guard names the same limit and that none got weaker.
+
+About 21 `not_for` lines across 18 records were rewritten, and 18 redirects moved. The voiced rider `alx.story.john-young-robber` `absent_detail` was rewritten from inside the world. Review: `Build/Ministry/Features/Horizon-Guard/reviews/alx_guard_R1_review.md` (PASS).
+
+Status: CLOSED. Owner: this world's build thread.

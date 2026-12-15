@@ -40,6 +40,7 @@ retrieval:
   - the question is about sackcloth specifically (retrieve sackcloth and ashes)
   - the Benedictine or later "habit" as a uniform - a Named Comparandum, outside our window
   - the novice's reclothing as a rite (retrieve junior / novice)
+  - "the participant asks for sackcloth specifically (retrieve gallic.term.sackcloth-and-ashes)"
 relations:
 - type: associated-with
   target: gallic.term.sackcloth-and-ashes
@@ -108,7 +109,7 @@ use_note:
   not_for:
     - "the habit as a uniform fixed by rule and worn for identification"
     - "dress as incidental to formation"
-    - "sackcloth specifically, which sits in gallic.term.sackcloth-and-ashes"
+    - "sackcloth specifically"
     - "a fixed habit prescribed by a Rule"
   years: {from: 397, to: 426}
   status: reviewed

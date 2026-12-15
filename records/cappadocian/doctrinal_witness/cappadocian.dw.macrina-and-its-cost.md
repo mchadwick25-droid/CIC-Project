@@ -34,6 +34,8 @@ retrieval:
   retrieve_when:
   - "participant asks whether a woman could carry real authority among this world's people, and what it
     cost her"
+  prefer_instead:
+  - "participant asks about her reasoning about the dead betrothed - retrieve cappadocian.quote.macrina-refuses-remarriage instead"
 text: >-
   One woman among us carried enough authority that her brother calls her
   simply the Teacher. Her betrothed died before their wedding; she declared
@@ -70,7 +72,7 @@ use_note:
   not_for:
     - "any quoted words as Macrina's own, when Gregory of Nyssa shaped them"
     - "a claim that women held sees or pulpits in this world"
-    - "her reasoning about the dead betrothed, which sits in cappadocian.quote.macrina-refuses-remarriage"
+    - "her reasoning about the dead betrothed"
   years: {from: 327, to: 394}
   status: reviewed
 ---

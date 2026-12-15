@@ -58,6 +58,8 @@ retrieval:
   retrieve_when:
   - "participant asks who Jesus was to this world, or what mattered most about him"
   - "participant asks what the good news actually was here, or what his death and resurrection meant"
+  prefer_instead:
+  - "participant asks about the ransom and debt account of Christ's death - retrieve cappadocian.dw.was-jesus-god instead"
 relations:
 - type: associated-with
   target: cappadocian.dw.who-was-jesus
@@ -80,7 +82,7 @@ use_note:
   means: "Gregory of Nyssa's Catechetical Oration argues that God, present in all things, was born among humans so that human nature might become divine."
   not_for:
     - "pantheism, or a claim that the creature becomes God by nature"
-    - "the ransom and debt account of Christ's death, which sits in other chapters cited by cappadocian.dw.was-jesus-god"
+    - "the ransom and debt account of Christ's death, which sits in other chapters"
     - "Gregory's wording as the shared formula of all three Cappadocian teachers"
   years: {from: 385, to: 385}
   status: reviewed

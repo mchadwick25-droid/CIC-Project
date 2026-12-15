@@ -42,6 +42,7 @@ retrieval:
   - the goal that precedes it (retrieve purity of heart, goal and end)
   - grace's role in reaching it specifically (retrieve grace)
   - sinlessness - Conf. XXIII is unread
+  - "the participant asks for the goal that precedes it (retrieve gallic.term.purity-of-heart)"
 relations:
 - type: associated-with
   target: gallic.term.example-imitation
@@ -120,7 +121,7 @@ use_note:
   not_for:
     - "perfectionism, or sinlessness as an impossible standard"
     - "the perfect as an elite class"
-    - "the goal that precedes it, which sits in gallic.term.purity-of-heart"
+    - "the goal that precedes it"
     - "a claim to be without sin, since Conference XXIII on sinlessness is unread"
   years: {from: 415, to: 426}
   status: reviewed

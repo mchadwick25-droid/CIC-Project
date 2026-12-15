@@ -75,3 +75,11 @@ Applied the round 1 review (reviewer's replacement text where given). Scan: 0. G
 | 14 | alx.story.leonides-martyrdom | `absent_detail` per the reviewer's text |
 
 Could not apply: nothing. Not touched: `thin_topics` entries other than the two above (they were clean on the gate).
+
+## Guard text cleanup (C+)
+
+- 21 `not_for` lines rewritten across 18 records; 18 pointers moved to `retrieval.prefer_instead` (each line's limit kept, the "which sits in <id>" pointer moved).
+- "the record says/puts" became "what we hold says/puts" in two dw guards; "the record's ellipsis drops" became "our excerpt leaves out" (alx.quote.athanasius-made-god).
+- alx.story.john-young-robber `absent_detail` (voiced rider) rewritten from inside: the vendored text and the ANF editor's "Said to be Smyrna" note are gone; what stays is that Clement names no city, says only that some give a name, and gives none himself.
+- Scope change: none for the guards. In alx.dw.suffering the universalism line now reads "which stays contested" in place of naming the quote that carries it as contested.
+- `scan.py alx` prints 0; no gate above baseline.

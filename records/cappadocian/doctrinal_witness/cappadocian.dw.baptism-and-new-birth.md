@@ -26,6 +26,8 @@ retrieval:
   retrieve_when:
   - "participant asks whether this world would call what happened to them being born again"
   - "participant asks whether this world baptized babies or only adults who chose it for themselves"
+  prefer_instead:
+  - "participant asks about Basil's own homily wording against delay - retrieve cappadocian.quote.basil-against-delaying-baptism instead"
 text: >-
   We treated baptism as new birth in the plainest sense we had. We were signed into the Name and
   given the whole faith at once, as a charter, before we could understand all of it. What happened
@@ -54,7 +56,7 @@ use_note:
   - a settled claim about how common infant baptism was, which the record says it cannot supply
   - the preachers' warnings as proof that most people delayed
   - "being born again as a single moment of personal decision"
-  - Basil's own homily wording against delay, which sits in cappadocian.quote.basil-against-delaying-baptism
+  - Basil's own homily wording against delay
   years:
     from: 360
     to: 379

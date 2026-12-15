@@ -41,6 +41,9 @@ sources:
 - source_id: gallic.source.salvian-on-the-government-of-god
   locus: "I.1 (Sanford pp. 39-40) the helmsman's hand never leaves the tiller; VII.10 (p. 201) 'the present judgment of God was clearly shown'; VII.12 (p. 204) 'We are judged by the ever-present judgment of God ... the whole body of the Gallic provinces'"
   license: public-domain
+retrieval:
+  prefer_instead:
+  - "the participant asks about Salvian's own teaching on God's government (retrieve gallic.term.government-of-god)"
 relations:
 - type: associated-with
   target: gallic.gravity.egypt-as-measure
@@ -117,7 +120,7 @@ use_note:
   means: "Three voices hold time running out in different ways: Antichrist at hand for Sulpitius, awful expectation of judgment for Vincent, and judgment already under way in Gaul's ruin for Salvian."
   not_for:
     - "one shared apocalyptic doctrine, when the three modes differ"
-    - "Salvian's present judgment as the monastic houses' teaching, when it is his own voice, as in gallic.term.government-of-god"
+    - "Salvian's present judgment as the monastic houses' teaching, when it is his own voice"
     - "an Antichrist teaching by Cassian, who has only the fear of hell in what was read"
     - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 450}

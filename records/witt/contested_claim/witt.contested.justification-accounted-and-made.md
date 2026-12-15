@@ -92,7 +92,7 @@ use_note:
   not_for:
     - "either reading of 'accounted' and 'made' as the settled confessional position"
     - "the two wordings as an unrelated pair of claims, when the text states them together in one paragraph"
-    - "the word's general meaning, which sits in witt.term.justification"
+    - "the word's general meaning"
   years: {from: 1530, to: 1531}
   status: reviewed
 ---

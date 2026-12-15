@@ -27,6 +27,8 @@ retrieval:
   tier: 1
   retrieve_when:
   - "participant asks whether this world believed the Bible was the only authority"
+  prefer_instead:
+  - "participant asks about the catalog of facing east and standing at prayer - retrieve cappadocian.quote.we-look-to-the-east instead"
 text: >-
   Scripture was not our only authority. One of our own bishops built an
   entire book around explaining why, when he was accused of praying wrongly.
@@ -59,7 +61,7 @@ use_note:
   not_for:
     - "scripture and tradition set against each other as rival powers"
     - "a settled answer on whether the argument was inherited conviction or Basil's own forensic invention"
-    - "the catalog of facing east and standing at prayer, which sits in cappadocian.quote.we-look-to-the-east"
+    - "the catalog of facing east and standing at prayer"
   years: {from: 375, to: 375}
   status: reviewed
 ---
