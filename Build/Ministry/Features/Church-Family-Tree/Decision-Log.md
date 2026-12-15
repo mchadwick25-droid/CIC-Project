@@ -9030,3 +9030,9 @@ In the outside mend Saturninus's "our religion is simple" (R3) is set close besi
 **Mark:** on the main stop from the outside review of the grandsons of Jude, the missing stakes: "Add the order" (2026-12-15).
 
 One plain sentence goes in before the questioning: Domitian had ordered the descendants of David put to death. It carries no credit verb; the source line already covers it. This changes his 2026-12-11 ruling (told short, side accounts on the card) for this one piece only. The other requests from the review that ask for a credit verb or a carded piece (the decree and "no Roman account confirms", Jude's relationship, the names, "Hegesippus says", no formal title) stay as stops for him.
+
+## 2026-12-15 — Pergamum: the summary of the deaths leaves the opening (Mark)
+
+**Mark:** on point 3.2 of the outside review of the witnesses of Pergamum, in reply to "Should the summary of the deaths come out of Pergamum's opening?": "Take it out" (2026-12-15).
+
+The three sentences after the opening exchange ("Told to sacrifice…" through "…crying to the Lord for help") come out in the outside mend. Nothing they carried is lost: the deaths are told at the stake. This is the same question he answered the other way round for the Scillitan martyrs on the same day ("i would change it, that was a bad ruling on my part").

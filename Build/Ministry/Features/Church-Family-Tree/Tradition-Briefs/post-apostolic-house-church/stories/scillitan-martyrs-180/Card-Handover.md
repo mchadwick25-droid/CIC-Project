@@ -50,8 +50,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 - Cittinus fears "our Lord God, who is in heaven" in the printed text and the Greek, and "our Lord Jesus Christ, who is in heaven" in the oldest Latin copy.
 - Two later Latin copies have the governor call for sacrifice to the gods. The oldest Latin and the Greek ask only for an oath and a return to a sound mind.
 - The Latin record ends in two ways: that they were "crowned with martyrdom", or that "at once they were beheaded for the name of Christ". The Greek says they died on 17 July.
-- Where Scilli lay is not known, and Ischle is named nowhere else.
-- Augustine says the passion was read on their feast when he preached. He does not say how often the feast was kept.
+- Where Scilli lay is not known (the brief says so), and Ischle is named nowhere else in the sources held (the brief credits Ischle to the Greek and leaves this to the card).- Augustine says the passion was read on their feast when he preached. He does not say how often the feast was kept.
 
 ## Dates the brief told roughly, with how each is reached
 
@@ -59,7 +58,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 |---|---|---|---|
 | 17 July 180 | Latin: "When Praesens (for the second time) and Claudianus were consuls, on the sixteenth day before the Kalends of August"; Greek: "that is, July 17" | The day is fixed by both versions. The year comes from the two consuls, whom an old list of consuls sets at the year its editor numbers 180 | R1, R23, R36, R49, R51 |
 | that same day | Greek: "they were made perfect by the sword, on 17 July"; two Latin copies: "at once they were beheaded" | The Greek gives the day of death as the day of the hearing; the oldest Latin copy gives no time | R19, R36 |
-| Two centuries later | no year in the sermons | Augustine preached in the years around 400, more than two hundred years after the hearing | R43, R45, R57, R58 |
+| About two hundred years later | no year in the sermons | Augustine preached in the years around 400, more than two hundred years after the hearing | R43, R45, R57, R58 |
 
 ## Census leads the sources do not hold
 

@@ -23,21 +23,20 @@ Kind: story (testimony) · Parts: 1 of a top of 1 · Shape: the trial
 
 Lopsided: one hearing, nothing before or after; said once, in the center paragraph.
 
-**Whose record, and where:** an unnamed Christian's record of the hearing, in the form of a court record, its Latin titled the Passion of the Scillitan Saints ("passion" glossed); who wrote it, and when, unknown, said plainly; a Greek version also kept (R18, R22). The center paragraph; never "court transcript".
+**Whose record, and where:** an unnamed Christian's record of the hearing, in the form of a court record, its Latin titled the Passion of the Scillitan Saints ("passion" glossed); who wrote it, and when, unknown, said plainly; a Greek version also kept (R18, R22). After the death, with the places and Augustine (Mark, 2026-12-15, at the outside review: the hearing runs unbroken from the offer to the sword); never "court transcript".
 
 ## Part 1: The council chamber at Carthage
 
 **Told short** (152 words; also `Short-Telling.txt`): On 17 July 180, six Christians were brought before Saturninus, the Roman governor, in his council chamber at Carthage. He offered them the emperor's pardon if they came back to a sound mind. Two centuries later, the church at Carthage read their answers aloud on their feast. Speratus said they had never done wrong, and gave thanks when treated badly. Told to swear by the emperor's guardian spirit, he said he did not know the empire of this world; he served a God no one can see, and paid the tax on what he bought. Donata said, "Honor to Caesar as Caesar, but fear to God." In their case were books and letters of Paul. Offered thirty days to think, Speratus said again, "I am a Christian," and all agreed. Saturninus sentenced them to the sword. The herald called twelve names, and all said, "Thanks be to God." They died that day.
 
-**Rows** (in telling order): R1, R23, R49, R36, R18, R37, R45, R58, R43, R46, R47, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R19.
+**Rows** (in telling order): R1, R23, R49, R36, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R19, R18, R37, R45, R58, R43, R46, R47.
 
 **Scenes** (all in full; words):
 
 | Scene | Rows | Words |
 |---|---|---|
-| Opening: six brought in; the offer of pardon | R1, R23 | 55 |
-| Center; 17 July 180; whose record; Scillitans or Ischle; read aloud on their feast, a church named for them | R49, R36, R18, R37, R45, R58, R43, R46, R47 | 90 |
-| Speratus's first answer; "we too are religious"; the oath by the genius | R2, R3 | 70 |
+| Opening: 17 July 180; six brought in; the offer of pardon | R1, R23, R49, R36 | 60 |
+| Speratus's first answer; "we too are religious"; the oath by the genius; "our religion is simple" set last, beside Speratus's answer | R2, R3 | 80 |
 | The mystery of simplicity refused; the empire of this world, the tax | R4, R5 | 80 |
 | The persuasion turned back; "madness"; Cittinus | R6, R7 | 50 |
 | Donata, Vestia, Secunda | R8, R9 | 45 |
@@ -47,12 +46,15 @@ Lopsided: one hearing, nothing before or after; said once, in the center paragra
 | The decree from the tablet | R14 | 50 |
 | Speratus's thanks; Nartzalus | R15 | 30 |
 | The herald's twelve; "Thanks be to God"; the sword that day | R16, R19, R36 | 50 |
+| Whose record; Scillitans or Ischle; read aloud on their feast, a church named for them | R18, R37, R45, R58, R43, R46, R47 | 100 |
+
+Order changed at the outside review (Mark, 2026-12-15, reversing his "A" of 2026-12-11 for this brief): the date comes in the opening sentence, no outcome is told before the hearing reaches it, and the record and later memory close the story.
 
 The six who speak are in full, a line each; the six only in the herald's list, one sentence.
 
 ## Across the brief
 
-**Opening** (R1): the six brought into the council chamber, Speratus named, and the proconsul's offer of "our lord the emperor's" pardon.
+**Opening** (R1, R49, R36): on 17 July 180, the six brought into the council chamber, Speratus named, and the proconsul's offer of "our lord the emperor's" pardon.
 
 **Quotes,** each credited to its speaker in the scene:
 - R4: "the mystery of simplicity", against Saturninus's "our religion is simple" (R3).
@@ -66,7 +68,7 @@ The six who speak are in full, a line each; the six only in the herald's list, o
 - R16: "Thanks be to God", all of them.
 - In narration only: R2, R3, R7, R13's offer, R14 ("the Roman way" as a phrase), and R11, whose printed words no manuscript reads: tell the sense, that Speratus wanted no time.
 
-**Ending** (R16, R19, R36): the twelve names, all saying "Thanks be to God", and the sword that same day. R17's "crowned with martyrdom" is not the narrator's.
+**Ending** (R16, R19, R36, then R18, R37, R45-R47): the twelve names, all saying "Thanks be to God", and the sword that same day; then the record, the places, and Augustine's people hearing their passion read, in a city with a church named for them (Mark, 2026-12-15). R17's "crowned with martyrdom" is not the narrator's.
 
 **Names.** Fourteen with Augustine, past the six-name warning. Saturninus and six speakers act; Veturius, Felix, Aquilinus, Laetantius, Januaria and Generosa appear only in the herald's list. Recommended: all twelve named there, in one sentence, since each died and the story is about them; "six others" gives named people by count (bar 18). Each speaker is named as they speak; no count of men and women.
 
