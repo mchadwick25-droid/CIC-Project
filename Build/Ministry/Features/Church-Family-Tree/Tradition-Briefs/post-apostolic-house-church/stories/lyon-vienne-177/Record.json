@@ -1,49 +1,12 @@
 {
   "kind": "story",
-  "parts": 1,
+  "parts": null,
   "rounds": [
     {
-      "stage": "brief",
-      "result": "MEND"
-    },
-    {
-      "stage": "recheck",
+      "stage": "plan",
       "result": "PASS"
-    },
-    {
-      "stage": "outside",
-      "result": "MARK"
     }
   ],
-  "outcome": "exception",
-  "usage": {
-    "author": 495000,
-    "seat-brief-scholar": 84764,
-    "seat-brief-pastor": 83707,
-    "seat-brief-teacher": 84211,
-    "seat-brief-reassessing": 84281,
-    "seat-brief-seeker": 84037,
-    "seat-brief-skeptic": 83654,
-    "claims-check": 116695,
-    "source-check": 115000,
-    "recheck": 104000,
-    "listen": 100000,
-    "ai-skeptic": 83188,
-    "last-check": 29000
-  },
-  "reported": {
-    "author": 95000,
-    "seat-brief-scholar": 84764,
-    "seat-brief-pastor": 83707,
-    "seat-brief-teacher": 84211,
-    "seat-brief-reassessing": 84281,
-    "seat-brief-seeker": 84037,
-    "seat-brief-skeptic": 83654,
-    "claims-check": 116695,
-    "source-check": 115000,
-    "recheck": 104000,
-    "listen": 100000,
-    "ai-skeptic": 83188,
-    "last-check": 29000
-  }
+  "outcome": "",
+  "usage": {}
 }
