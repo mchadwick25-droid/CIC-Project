@@ -96,6 +96,63 @@ test("a story published in the base census may not disappear", () => {
   assert.ok(errs.some(l => l.includes(`story ${stories[0].id} was published and is gone`)));
 });
 
+const home = census.movements.find(m => (m.documentedStories ?? []).length);
+function retire(id, patch = {}) {
+  return { id, date: "2026-12-15", reason: "A plain reason.", replacedBy: { tradition: home.id, story: home.documentedStories[0].title }, ...patch };
+}
+function runRetired(list, retired, baseCensus = census) {
+  const dir = tempDir("census-stories-retired-");
+  const base = join(dir, "base.json");
+  writeFileSync(base, JSON.stringify(baseCensus));
+  const file = join(dir, "world-census.json");
+  writeFileSync(file, JSON.stringify({ ...census, stories: list, retiredStories: retired }, null, 1));
+  const out = spawnSync("node", ["tools/validate-census.mjs", "--skip-quotes", "--base", base, file], { encoding: "utf8" });
+  return out.stdout.split("\n").filter(l => l.startsWith("ERROR") && /stor/i.test(l));
+}
+
+test("a retired story id may leave the stories list", () => {
+  assert.deepEqual(runRetired(stories.slice(1), [retire(stories[0].id)]), []);
+});
+
+test("a missing story that is not retired still fails", () => {
+  const errs = runRetired(stories.slice(2), [retire(stories[0].id)]);
+  assert.ok(errs.some(l => l.includes(`story ${stories[1].id} was published and is gone`)));
+});
+
+test("a retired story id that is still live fails", () => {
+  const errs = runRetired(stories, [retire(stories[0].id)]);
+  assert.ok(errs.some(l => l.includes(`${stories[0].id} is retired but still in use`)));
+});
+
+test("a retired story id listed twice fails", () => {
+  const errs = runRetired(stories.slice(1), [retire(stories[0].id), retire(stories[0].id)]);
+  assert.ok(errs.some(l => l.includes(`duplicate ${stories[0].id}`)));
+});
+
+test("a retired story id may not be reused for a new story", () => {
+  const base = { ...census, stories: stories.slice(1), retiredStories: [retire(stories[0].id)] };
+  const errs = runRetired(stories, [retire(stories[0].id)], base);
+  assert.ok(errs.some(l => l.includes(`retired story ${stories[0].id} is reused for a new story`)));
+});
+
+test("a retired story dropped from the list fails", () => {
+  const base = { ...census, stories: stories.slice(1), retiredStories: [retire(stories[0].id)] };
+  const errs = runRetired(stories.slice(1), [], base);
+  assert.ok(errs.some(l => l.includes(`retired story ${stories[0].id} dropped from retiredStories`)));
+});
+
+test("a retired story needs id, date, reason and replacedBy, and its replacement must exist", () => {
+  for (const field of ["date", "reason", "replacedBy"]) {
+    const errs = runRetired(stories.slice(1), [retire(stories[0].id, { [field]: undefined })]);
+    assert.ok(errs.some(l => l.includes("needs id, date, reason and replacedBy")), field);
+  }
+  assert.ok(runRetired(stories.slice(1), [retire(undefined)]).some(l => l.includes("needs id, date, reason and replacedBy")));
+  assert.ok(runRetired(stories.slice(1), [retire(stories[0].id, { replacedBy: { tradition: "no-such-entry", story: "X" } })])
+    .some(l => l.includes("is not a current entry")));
+  assert.ok(runRetired(stories.slice(1), [retire(stories[0].id, { replacedBy: { tradition: home.id, story: "No Such Story" } })])
+    .some(l => l.includes("is not a story in")));
+});
+
 test("the map page's copy must equal the census's", () => {
   const page = readFileSync("cft-website/index.html", "utf8");
   const dir = tempDir("census-stories-page-");

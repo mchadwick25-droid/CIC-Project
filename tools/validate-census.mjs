@@ -939,6 +939,7 @@ function checkStoryText(stories) {
     ...(d.retiredMovements ?? []).map(m => m.id),
     ...(d.edges ?? []).map(e => e.id),
     ...stories.map(s => s.id),
+    ...(d.retiredStories ?? []).map(r => r?.id),
   ].filter(Boolean));
   for (const s of stories) {
     for (const f of STORY_TEXT_FIELDS) {
@@ -987,11 +988,32 @@ function checkStories() {
   checkStoryText(d.stories);
 }
 checkStories();
+
+// --- retired stories: a replaced story's id is never reused, and its replacement resolves ---
+// replacedBy names the tradition (an entry's id) and the new story (the title of an item in its documentedStories).
+const retiredStoryIds = new Set();
+const heldStoryIds = new Set((d.stories ?? []).map(s => s?.id));
+(d.retiredStories ?? []).forEach((r, i) => {
+  if (!r?.id || !r.date || !r.reason || !r.replacedBy) errs.push(`retiredStories[${i}]: needs id, date, reason and replacedBy`);
+  if (!r?.id) return;
+  if (heldStoryIds.has(r.id)) errs.push(`retiredStories[${i}]: ${r.id} is retired but still in use`);
+  if (retiredStoryIds.has(r.id)) errs.push(`retiredStories[${i}]: duplicate ${r.id}`);
+  retiredStoryIds.add(r.id);
+  const by = r.replacedBy;
+  if (!by) return;
+  const home = byId.get(by.tradition);
+  if (!home) errs.push(`retiredStories[${i}]: replacedBy.tradition ${by.tradition} is not a current entry`);
+  else if (!(home.documentedStories ?? []).some(s => s?.title === by.story))
+    errs.push(`retiredStories[${i}]: replacedBy.story "${by.story}" is not a story in ${by.tradition}`);
+});
 if (basePath) {
   let base = null;
   try { base = JSON.parse(readFileSync(basePath, "utf8")); } catch (e) { base = null; }
-  const held = new Set((d.stories ?? []).map(s => s.id));
-  for (const s of base?.stories ?? []) if (!held.has(s.id)) errs.push(`story ${s.id} was published and is gone`);
+  for (const s of base?.stories ?? []) if (!heldStoryIds.has(s.id) && !retiredStoryIds.has(s.id)) errs.push(`story ${s.id} was published and is gone without a retiredStories entry`);
+  for (const r of base?.retiredStories ?? []) {
+    if (!retiredStoryIds.has(r.id)) errs.push(`retired story ${r.id} dropped from retiredStories`);
+    if (heldStoryIds.has(r.id)) errs.push(`retired story ${r.id} is reused for a new story`);
+  }
 }
 if (atlasPath) {
   const html = readFileSync(atlasPath, "utf8");
