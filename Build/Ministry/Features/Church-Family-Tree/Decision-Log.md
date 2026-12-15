@@ -9013,7 +9013,7 @@ So he can judge each story, each story's `Open-Questions.md` carries a short lis
 The other two rulings are the production coordinator's engine work (change orders 530 and 531, and the "Who runs what" line for M32).
 ## 2026-12-14 — Brief engine change orders M33 and M34: the plan binds the checks; a chain blocks (Mark)
 
-**What came to Mark.** Open-Gaps 530 and 531, through the project manager's thread, then the wording on one page (https://claude.ai/artifact/Gtv2DgADDQvLGjXwagAhvC).
+**What came to Mark.** Open-Gaps 538 (numbered 530 until 2026-12-15, when main took 530 for another entry) and 531, through the project manager's thread, then the wording on one page (https://claude.ai/artifact/Gtv2DgADDQvLGjXwagAhvC).
 
 **Decided (Mark).** "All six recommended" (items 5 and 6, relayed by the project manager's thread); on the wording and the two limits: "Approve both".
 
