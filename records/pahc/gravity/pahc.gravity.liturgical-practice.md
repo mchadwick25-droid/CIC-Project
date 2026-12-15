@@ -63,8 +63,7 @@ description: "Giving thanks over bread and cup. It forms this world more than an
 
   The risk of leaning on one writer is moderate. Three independent voices lower it. But Justin gives
   the fullest description, and that brings its own danger. A fuller, better-explained account must not
-  be read as more typical just because it explains more. This is the question of how typical such
-  accounts were, on which Bradshaw and Ferguson take different sides.
+  be read as more typical just because it explains more.
 
   What gives this practice its weight is the documented core. Three writers, far apart from each other
   and spread across the whole period, independently describe a shared thanksgiving meal in related but

@@ -50,6 +50,7 @@ retrieval:
   prefer_instead:
   - the participant means one specific 'free' thing on its own (retrieve fasting, images, marriage, or
     vows as fits)
+  - "the participant asks about the neighbor whom the second table of the Commandments protects (retrieve witt.term.neighbor)"
 relations:
 - type: associated-with
   target: witt.term.the-word
@@ -119,8 +120,8 @@ use_note:
   means: "'Must' and 'free' meant faith as the one unbending must and everything else free, with Christian liberty measured by love for the weaker neighbor."
   not_for:
     - "Christian liberty as autonomy, the right to do whatever Scripture permits"
-    - "one specific 'free' matter on its own, such as fasting, which sits in witt.term.fasting"
-    - "the neighbor whom the second table of the Commandments protects, which sits in witt.term.neighbor"
+    - "one specific 'free' matter on its own, such as fasting"
+    - "the neighbor whom the second table of the Commandments protects"
   years: {from: 1520, to: 1531}
   status: reviewed
 ---

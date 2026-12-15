@@ -31,9 +31,9 @@ retrieval:
   - "participant asks whether their buildings survived and what happened to them"
   - "participant asks about disaster, flood, or destruction in their city"
 use_note:
-  means: "The Chronicle of Edessa's entry for the year 513 of the Greeks records that the flood destroyed the temple of the church of the Christians in Edessa."
+  means: "The city chronicle's entry for the year 513 of the Greeks records that the flood destroyed the temple of the church of the Christians in Edessa."
   not_for:
-    - "an eyewitness record rather than a sixth-century compilation from the city archives"
+    - "an eyewitness record rather than a copy drawn from the city archives"
     - "a claim that 'temple' here means a pagan shrine"
     - "a claim that the entry's authenticity is uncontested, since an interpolation dispute exists"
     - "evidence of what Christians did inside the building"

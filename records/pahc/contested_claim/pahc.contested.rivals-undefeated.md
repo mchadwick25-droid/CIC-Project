@@ -23,7 +23,7 @@ sources:
 - source_id: pahc.source.anti-montanist-fragments
   locus: "whole work"
   license: public-domain
-claim: "Marcion, Valentinian/Gnostic Christianity, and Montanism (the New Prophecy) were live, contemporary, geographically overlapping presences alongside this world's own communities within this world's own 70-200 CE window - not movements that arose safely after this world's record closes."
+claim: "Marcion, the followers of Valentinus, and the New Prophecy were living neighbors of our communities in these years. They were active in the same regions, and no one could yet call them beaten."
 held_against:
 - "Every witness to these movements in this world's own registry is hostile, later, or both: Tertullian writes against Marcion c. 207-208 CE, after this world's own close; Irenaeus writes from Gaul c. 180, at this world's own closing edge, in a systematic mode this world's own core-region voices do not yet speak; the anti-Montanist fragments survive only doubly-mediated, quoted by the later historian Eusebius."
 - "Reading these movements as 'undefeated' risks importing a retrospective judgment (that Marcion, the Valentinians, and the Montanists eventually lost) into a period when no such outcome was yet visible or assured - the later verdict of 'heresy' is itself a category these later, hostile sources helped construct, per Lieu's reading of Marcion's own role in that construction, and must not be read back into this world's own window as if it were already settled."
@@ -39,10 +39,10 @@ relations:
 - type: associated-with
   target: pahc.witness.god-and-argument
 use_note:
-  means: "Marcion, Valentinian Christianity and Montanism were live, overlapping presences within 70 to 200, not movements arising safely after the record closes."
+  means: "Marcion, the followers of Valentinus and the New Prophecy were living neighbors of our communities, not distant or defeated."
   not_for:
     - "any outcome of the rivals as already visible"
-    - "evidence for these movements from anything but hostile or later witnesses"
+    - "evidence for these movements beyond what hostile accounts report"
   years: {from: 70, to: 200}
   status: reviewed
 ---

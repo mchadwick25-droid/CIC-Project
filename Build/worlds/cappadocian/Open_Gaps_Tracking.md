@@ -1070,3 +1070,41 @@ The review of the tree's narrator rewrites (`Build/Ministry/Features/Church-Fami
 - `cappadocian.story.doxology-stand` telling: "More urgent voices wanted the plain word spoken, while his friends defended his restraint." The records put the quarrel among Basil's own allies (`cappadocian.gravity.precision-reserve`). Tree text: "Some of his own allies wanted the plain word spoken, while other friends defended his restraint."
 
 Status: OPEN. Owner: this world's record owner (the fix goes in `records/cappadocian/` and the world rebuild).
+
+### OG-66. Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23).
+
+- **What.** These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count below still matched exactly:
+- `m9:emic-vendored-only/cappadocian`: 43 (emic records that cite a source the Library does not hold)
+- `m1:voice-perspective/cappadocian`: 1 (lines not written from the Representative's own perspective)
+- `m1:readability/cappadocian`: 181 (spoken lines above the reading-level ceiling)
+- **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+- **Owner.** This world's own build thread. Open.
+
+### OG-67. The horizon sweep of this world's voiced records, 2026-12-14.
+
+Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/cappadocian.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/cappadocian_R*.md`. The M1 horizon gate finds nothing in this world. `world_core.living_traditions` is now the Facilitator's text (Decision Log, "Change order: change to Article 29 placement", 2026-12-14; reviewed in `Build/Ministry/Features/Horizon-Guard/reviews/living-traditions_R1_review.md`).
+
+- Still open: `cappadocian.source.basil-against-eunomius` says `kind: unvendored` and that no text of the treatise is held, but `cic/texts/basil_opera-omnia-pg29-grc-lat_migne1857.txt` holds its Greek (Migne PG 29). The Library thread updates the source record.
+- Still open: four guard lines still use the build word "checked": the `not_for` lines of `cappadocian.term.akatalepsia`, `cappadocian.term.epinoia-energeia` and `cappadocian.contested.agennetos-transmission`, and one in `cappadocian.quote.basil-against-delaying-baptism`. The wording used for `term.epektasis` fits ("as a text we speak from here").
+- Still open: force and gravity records narrate in the third person ("the world", "this force"); not a horizon breach in itself.
+
+Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.
+
+### OG-68. The guard-text cleanup of this world's records, 2026-12-15.
+
+Under the same ruling (C+: no build words in what the voice reads), 164 `use_note.not_for` lines across 120 records were rewritten so that no guard names a record id or the library's own terms. 128 pointers moved to `retrieval.prefer_instead`. Sonnet drafted the change and Opus reviewed it (`Build/Ministry/Features/Horizon-Guard/reviews/cappadocian_guard_R1_review.md`, REVISE with 7 findings; `cappadocian_guard_R2_review.md`, PASS; `cappadocian_guard_R3_review.md`, REVISE: 11 bare-topic lines deny what their own record states, as listed there). A mechanical check confirmed that each rewritten guard still names the same limit and that none got weaker.
+
+- Still open: the unvoiced `divergence_note` fields of several cappadocian source records still say "unacquired" for works that `cic/texts/` holds (PG 29, PG 31). The Library thread updates the source records.
+- Still open: `cappadocian.dw.macrina-and-its-cost` carries a process sentence ("This record cross-references ..."). Its owning thread removes it.
+- Still open: five guard lines now say "we have not checked their wording" (`quote.basil-against-eunomius-ant`, `term.anastasis`, `term.martys-martyrion`, `term.phthonos`, `term.pleonexia`). That is true, and safer than the absence claims they replaced, but it is the same build word "checked" that the horizon-sweep entry (2026-12-14) flags. Reword them together with that item.
+- Not changed, by the reviewer's advice: about 18 `not_for` lines say "the record says it cannot document" or "the record does not develop". Read from inside the world, that means our record. A blanket switch to "what we hold" would make false absence claims, because the PG volumes are held but not yet read.
+
+- Cap ruling, 2026-12-15: Mark ruled "Delete, no 4th review" (System Hub Decision Log, "Cap ruling: guard-text cleanup of gallic and cappadocian"). The 11 lines are deleted.
+
+Status: CLOSED for the cleanup itself. The items above stay OPEN. Owner: this world's build thread.
+
+### OG-69. The moral-verdict sweep of this world's failure answers, 2026-12-15.
+
+Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `cappadocian.dw.power-and-its-discipline` (text). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/cappadocian.md`.
+
+Status: CLOSED. Owner: this world's build thread.

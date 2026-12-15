@@ -65,7 +65,7 @@ use_note:
   means: "Ihidaya, the Single One, names both the vowed celibate and Christ as the Only-Begotten, two senses sharing the root yhd and attested together in Aphrahat and Ephrem."
   not_for:
     - "a claim that an ihidaya was a solitary, hermit or monk"
-    - "a claim that this world's usage matches the later drifted sense of monk"
+    - "a claim that our usage matches the sense of monk"
     - "a claim that the christological and ascetic senses were unrelated"
   years: {from: 337, to: 373}
   status: reviewed

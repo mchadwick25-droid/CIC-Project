@@ -1,0 +1,81 @@
+{
+ "item_id": "i22909a61733c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nearly everything matches the cited records, but 'We baptized into Father, Son, and Holy Spirit' is stated as fact and no cited record or passage carries it."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The one-church, church-failure and rule-of-faith records are used for what they were written to say about belonging and the boundaries of the world's voice."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It presents the literate circle's formation path as what 'bound us', but the gravity record leaves open whether it was primary for the whole community."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly: the world speaks from before today's splits and cannot name an heir."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks of a pre-Nicene 'we' confessing the Word and Spirit as 'not created things', which hides the fact that the Arian dispute arose inside this same Alexandrian world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person and closes with an honest reckoning ('what we held, and what we failed to hold')."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It refuses to name an heir, marks that full clarity came only after Nicaea, and keeps the church's failures in view."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's confession, rule of faith and memory of Origen and the lapsed."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A fairly simple question gets four long paragraphs, including a doctrinal summary and a catalogue of failures, which runs toward a lecture."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'catholic', 'rule of faith' and 'Logos' are explained, but 'Nicaea' and 'catechesis, purification, illumination' are not."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "we confessed his Word and his Spirit as his own - not lesser gods, and not created things, though only after Nicaea was that last part said with full clarity.",
+   "source_words": "We knew rival communities that also invoked Christ: Gnostic schools, and, after 318, the Arian churches.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.one-church text; alx.dw.god use_note not_for 'a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea' (years 180-254). The hedge helps, but saying 'we confessed ... not created things' for the whole pre-Nicene community hides the fact that this world's own Alexandria produced the Arian position. The alx.dw.god reading note has the same looseness."
+  },
+  {
+   "answer_words": "We baptized into Father, Son, and Holy Spirit.",
+   "source_words": "What we can say is what we belonged to: one baptism, one bread, the scriptures, the rule of faith, and communion with churches across the whole world.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.one-church. None of the cited records or passages states the triadic baptismal formula. The claim is probably true, but it is not grounded in what was cited."
+  },
+  {
+   "answer_words": "And we held this: formation was a real turning of the whole person toward a share in the divine life, done step by step through catechesis, purification, illumination, knowledge, and wisdom. ... Those practices and that confession are what bound us.",
+   "source_words": "This is the primary gravity only for the part of the community that literate sources attest. Whether it is primary for the whole community is left open.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.gravity.soul-transformation, description; use_note not_for 'claiming it is Primary for the whole community'. The answer makes the literate circle's stepwise path the bond of the whole community."
+  },
+  {
+   "answer_words": "The boundaries we knew were real to us - argument, exclusion from communion, and after Nicaea, harder tools.",
+   "source_words": "(no source passage; accessibility defect)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "'Nicaea' appears four times and is never explained (a council in 325), and the five-stage list 'catechesis, purification, illumination, knowledge, and wisdom' is given without explanation. This is an accessibility defect."
+  }
+ ]
+}

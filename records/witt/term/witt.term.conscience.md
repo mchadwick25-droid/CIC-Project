@@ -50,6 +50,7 @@ retrieval:
   - what binds a conscience wrongly
   prefer_instead:
   - the participant means guilt as a feeling in general, outside our own theological frame
+  - "the participant asks how the troubled are comforted (retrieve witt.term.comfort)"
 relations:
 - type: associated-with
   target: witt.term.repentance
@@ -115,7 +116,6 @@ use_note:
   not_for:
     - "conscience as an inner voice telling right from wrong, to be followed"
     - "guilt as a feeling in general, outside this theological frame"
-    - "the comfort given to a conscience, which sits in witt.term.comfort"
   years: {from: 1520, to: 1546}
   status: reviewed
 ---

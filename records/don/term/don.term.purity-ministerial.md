@@ -77,10 +77,10 @@ distortion_risk: high
 use_note:
   means: "On the Donatist view a sacrament's reality depends on the conscience of the giver, so a hand that is not clean has nothing to give."
   not_for:
-    - "a claim that it means personal moral purity in the modern devotional sense"
+    - "a claim that it means personal moral purity"
     - "a claim that it means ritual or bodily cleanness in the Levitical sense"
     - "a claim that it was a novelty invented in 311, since it sharpens Cyprian's third-century African position"
-    - "a claim that a sinful minister invalidates everything, rather than a broken ordination line; the doctrine as a pattern sits in don.gravity.ministerial-purity"
+    - "a claim that a sinful minister invalidates everything, rather than a broken ordination line"
   years: {from: 311, to: 439}
   status: reviewed
 ---

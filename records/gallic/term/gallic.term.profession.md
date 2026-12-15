@@ -46,6 +46,8 @@ retrieval:
   - a "profession of faith" as a creed (retrieve the rule or Catholic)
   - a trade or occupation
   - the later formal rite of monastic vows
+  - "the participant asks for a profession of faith as a creed (retrieve gallic.term.the-rule)"
+  - "the participant asks for the goal of the undertaking (retrieve gallic.term.goal-and-end)"
 relations:
 - type: associated-with
   target: gallic.term.monk-solitary
@@ -115,9 +117,9 @@ use_note:
   means: "Profession meant the monastic undertaking as a binding public commitment with its own goal and end, sworn like a soldier's oath and betrayed like a deserter."
   not_for:
     - "a career or trade"
-    - "the later formal rite of solemn vows"
-    - "a profession of faith as a creed, which sits in gallic.term.the-rule"
-    - "the goal of the undertaking, which sits in gallic.term.goal-and-end"
+    - "a formal rite of solemn vows"
+    - "a profession of faith as a creed"
+    - "the goal of the undertaking"
   years: {from: 397, to: 435}
   status: reviewed
 ---

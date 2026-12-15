@@ -25,6 +25,8 @@ retrieval:
   - "participant asks what 'the deposit' meant to Vincent, and what it means to keep it rather than invent it"
   prefer_instead:
   - "participant asks about 1 Tim. vi. 20 as Scripture in general - this record carries Vincent's own exposition of the verse, not a general commentary on the epistle"
+  - "the participant asks for Pope Stephen's rule against innovation (retrieve gallic.quote.pope-stephen-no-innovation)"
+  - "the participant asks for the threefold test of universality, antiquity and consent (retrieve gallic.quote.believed-everywhere-always-by-all)"
 text: >-
   That which has been intrusted to thee, not that which thou hast
   thyself devised: a matter not of wit, but of learning; not of private
@@ -50,8 +52,8 @@ relations:
 use_note:
   means: "Vincent, expounding 'Keep the deposit' in the Commonitory, says the guardian of doctrine holds what was entrusted to him, as a keeper and not an author."
   not_for:
-    - "Pope Stephen's rule against innovation, which sits in gallic.quote.pope-stephen-no-innovation"
-    - "the threefold test of universality, antiquity and consent, which sits in gallic.quote.believed-everywhere-always-by-all"
+    - "Pope Stephen's rule against innovation"
+    - "the threefold test of universality, antiquity and consent"
     - "a description of how every Gallic teacher actually taught rather than Vincent's ideal"
   years: {from: 434, to: 434}
   status: reviewed

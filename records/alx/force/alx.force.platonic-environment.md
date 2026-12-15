@@ -26,7 +26,7 @@ relations:
 name: The Middle Platonist Philosophical Environment [1A - initiating/external]
 kind: initiating
 description: |-
-  When the world began, the serious philosophy around it was Middle Platonism. Its voices were Numenius, Albinus, and Ammonius Saccas, the shared Alexandrian teacher. It gave an account of the soul's graduated ascent. The school formed itself alongside that account and against it.
+  When our teaching began, the serious philosophy around it was Middle Platonism. Its voices were Numenius, Albinus, and Ammonius Saccas, the shared Alexandrian teacher. It gave an account of the soul's graduated ascent. The school formed itself alongside that account and against it.
 
   The same current grew into Plotinian Neoplatonism. That became the school's ongoing rival.
 

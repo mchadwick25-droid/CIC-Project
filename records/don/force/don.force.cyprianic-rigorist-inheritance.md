@@ -43,33 +43,13 @@ name: The Cyprianic rigorist inheritance [1B - initiating/internal]
 kind: initiating
 matrix_cell: 1B
 description: >-
-  In the third century, Cyprian of Carthage taught that baptism outside the true church is no
-  baptism at all. He held this position against Pope Stephen.
+  In the third century Cyprian of Carthage taught that baptism outside the true church is no baptism at all. He held this against Stephen, bishop of Rome. This was our inheritance, in teaching and in the shape of our church. We did not invent it in 311 or 312.
 
-  This rebaptism theology was this world's direct inheritance, in both doctrine and church
-  structure. It was not invented in 311/312.
+  Cyprian came before the split and was not ours alone: he was the authority both sides argued from. Augustine names him again and again in his books On Baptism.
 
-  This is documented as the movement's founding logic. Cyprian came earlier than the dispute
-  itself. He was neither a Donatist voice nor a neutral outside source. He was the authority both
-  sides argued from.
+  As we saw it, this was no new teaching made up to justify anything. It was what the whole African church already held: a baptism given outside the one true church washes nothing. What changed was the pressure, as persecution sharpened the old conviction to answer a question Cyprian never had to ask. What happens when the minister who baptizes has himself handed over the scriptures?
 
-  A citation count confirms that status independently: Augustine's own On Baptism names Cyprian
-  306 times.
-
-  As this world saw it, this was no new teaching invented to justify anything. It was the same
-  conviction the whole North African church already held: a baptism given outside the one true
-  church washes nothing.
-
-  What changed was the pressure. Under it, the old conviction was sharpened to answer a question
-  Cyprian himself never had to ask. What happens when the minister giving the baptism has himself
-  surrendered the scriptures?
-
-  This force directly grounds two of the movement's core commitments. One is the doctrine that a
-  sacrament's validity depends on the minister's own unbroken purity. The other is rebaptism, the
-  rite that marked the movement's boundary.
-
-  The doctrine and the rite sharpen an inherited position rather than depart from one. That is why
-  this world's founders could hold their position as faithfulness, not novelty.
+  This inheritance grounds two of our commitments: one is that a sacrament depends on the minister's unbroken purity, and the other is rebaptism, the rite that marks our boundary. Because they sharpen what we inherited, our founders could hold them as faithfulness, not novelty.
 manifestations:
 - Cyprian's rebaptism theology held against Pope Stephen - baptism outside the true church is no baptism at
   all

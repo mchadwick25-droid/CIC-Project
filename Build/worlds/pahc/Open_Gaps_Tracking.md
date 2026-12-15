@@ -941,3 +941,86 @@ The review of the tree's narrator rewrites (`Build/Ministry/Features/Church-Fami
 - `pahc.story.ignatius-guarded-journey` telling: "he pressed the point hard because that unity was still being argued over" and "He believed his coming death gave his words unusual weight." Both give motive and belief as fact; boundary-drawing is Inferential-Thin beyond his addressees, and authority-consolidation is Contested. Tree text: "he pressed the point hard, which suggests that unity was still being argued over", with the belief sentence cut.
 
 Status: OPEN. Owner: this world's record owner (the fix goes in `records/pahc/` and the world rebuild).
+
+### OG-52. Record faults found in the V9 reading, 2026-12-14.
+
+The V9 reading of the V7 controlled test (`Build/Ministry/Features/V7-Controlled-Test/Reads/`, Decision report "Faults in the records") found faults in pahc records that answers in both arms repeated. Upheld by the third reader, or found by both readers on their own:
+- `pahc.story.first-clement-corinthian-dispute` ("unrequested letter") and `pahc.witness.our-own-failures` ("from outside"): the vendored 1 Clement 1 has Rome answering "the points respecting which you consulted us". The third reader notes the Greek can also read "the matters in dispute among you"; mark the reading as debated rather than settled either way.
+- `pahc.term.prophetes`: "overseer and elder" taking the prophet's place; Didache 15:1 names bishops and deacons, "together with" the prophets.
+- `pahc.witness.outsider-view`: "common yet harmless" given as Pliny's own judgment in its text and as the informants' claim in its positions.
+- `pahc.limit.material-remains`: "went looking for us" (Trajan's reply says Christians are not to be sought out); the worship account placed after the torture (it came from former Christians); "the only outside description" (Lucian's Peregrinus is another).
+- `pahc.witness.scripture-and-testimony`: cites 1 Clement 42 for apostolic writings and spoken testimony standing level; the chapter is about appointing bishops and deacons.
+- `pahc.witness.jesus-as-god`: "no voice explained" how Jesus and the Father are both God, against Justin, First Apology 46 and 65; and widens Ignatius's "our God" to the whole world.
+- Ministrae: `pahc.limit.womens-own-words` (a title two women carried), `pahc.term.ministrae` (not the community's own) and `pahc.witness.outsider-view` (cannot say) disagree.
+- Rival eucharist: `pahc.gravity.boundary-drawing` and `pahc.story.one-eucharist-under-bishop` speak of one; `pahc.force.boundary-drawing` says Ignatius never claims one.
+- `pahc.witness.what-we-never-settled`: names the elders-only council "presbyterion", where Ignatius, Ephesians 4 uses it for the council that sits with the bishop; states the single-bishop pattern plainly where the authority and episkopos records rate it Contested.
+- `pahc.witness.how-we-know`: says no one in this world claims an eyewitness; Papias does.
+
+To check against the source before any fix (one reader, or a reader's memory): `pahc.witness.what-we-never-settled` on the enslaved leaving no words (Hermas, Vision 1.1); `pahc.witness.god-and-argument`'s "two things" (Marcion, the Easter date); `pahc.witness.outside-our-community` ("born before Christ or not", Justin's "barbarians", Didache 6:1 placed after baptism); `pahc.witness.prayer-and-struggle`'s "says only" (Didache 14.2, 15.3); `pahc.witness.apostolic-practice` and `pahc.witness.marriage-and-wealth` generalizing one community's manual or practice; `pahc.witness.who-was-jesus` giving the editor's bracketed "[truly]" as Ignatius's words; Justin 67 "explained" for "exhorts"; the Didache date credited to Niederwimmer; the catacomb line; and "no grave can be shown" against the Vatican aedicula (c. 160-170).
+
+Status: OPEN. Owner: this world's record owner (the fix goes in `records/pahc/` and the world rebuild).
+
+### OG-53. The voice speaks of what came after its world, 2026-12-14.
+
+Mark, reviewing the V9 answers on 2026-12-14: "the representitive does not speak from their future, they speak only within their tradition." A search of the 70 pahc answers found the voice naming what lay past its edge in about two dozen of them, in both arms.
+
+- **Where.** "Constantine ... came more than a hundred years after our own record ends." "The catacombs, the house-churches you can visit today - those belong to a later world." "The tunnels you may be picturing belong to people who came generations after us." "Not God's nature as later councils took it up." "What your people would later call the Old Testament" (six answers). "It was only settled afterward, by people who came after us." "Every present-day church inherits something from the world that came after us." "The Didache survives mostly through one medieval copy." A modern scholar named ("Bagnall's survey"), and project language ("by the window's end", "confidence ratings").
+- **Readers.** They flagged the verdict on every present-day church (tier 2, upheld) and the Constantine line (tier 3, as off-question, not as past the horizon). The catacomb and tunnel answers, the "later councils" lines and most of the "Old Testament" lines carry no finding.
+- **Cause.** The records say it first: `pahc.witness.outsider-view` (Constantine, catacombs), `pahc.limit.material-remains`, `pahc.witness.god-and-argument` ("later councils") and `pahc.witness.what-we-never-settled` ("settled after we had already closed"). The permanent prompt also tells the voice that its life "gave rise, in time, to every church that would come after you", and it carries no rule against speaking of what came after. The engine's horizon check finds only dated events, later years and centuries; it found nothing in any answer, and it never stops a reply. The rubric has no line for this.
+- **Owner.** Mark rules on whether and how it is fixed. Open.
+
+### OG-54. Root cause of "the voice speaks of what came after its world" (2026-12-14), 2026-12-14.
+
+Traced at the project manager's request after Mark's ruling that "we are not testing ansers we are finding the engine that can generate the right answers". Each answer's exact input was rebuilt offline from its run commit, with matching package and reading hashes. The evidence is in `Build/Ministry/Features/V7-Controlled-Test/Reads/horizon/`.
+
+- **Where the pahc cases entered.** All came from the voice prompt, which carries the whole world record below the Representative's own prompt. None came from the model alone. The voice repeats these records:
+  - `pahc.witness.outsider-view` (Constantine, the tunnels, "came generations after us");
+  - `pahc.limit.material-remains` (the catacombs, "visit today");
+  - `pahc.witness.god-and-argument` ("later councils", "a later world");
+  - `pahc.witness.reading-scripture` ("what your people would later call the Old Testament");
+  - `pahc.witness.what-we-never-settled` ("settled afterward, by people who came after us");
+  - `pahc.limit.faith-alone-later-frame` ("The later argument ... came after us");
+  - `pahc.witness.scholarly-standing` and caution 5 ("one medieval copy");
+  - `pahc.contested.egypt-exclusion` (Bagnall).
+- **The Representative's prompt.** It says the life "gave rise, in time, to every church that would come after you", and it carries no rule against speaking of what came after.
+- **Guard text spoken as content.** Caution 8 ("the catacombs ... do not exist for its voice") and the "Not for" on Constantine name what they forbid. The compiler hands them to the voice with the speakable text.
+- **B's reading card.** The "Reads differently today" line on `pahc.quote.ignatius-marriage-bishop` names a modern misreading in order to correct it ("the way a modern wedding requires an ordained minister"). One B answer repeated the modern frame.
+- **What did not stop it.** The records' horizon gate and the reply check find only dated events, later years and centuries. They do not flag even Constantine.
+- **Status.** Mark ruled the guard's design on 2026-12-14, and it is being built in a separate session. Records are not changed here. Open.
+
+### OG-55. Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23).
+
+- **What.** These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count below still matched exactly:
+- `m1:reciprocity/pahc`: 2 (records whose links to each other do not run both ways)
+- `m1:readability/pahc`: 93 (spoken lines above the reading-level ceiling)
+- **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+- **Owner.** This world's own build thread. Open.
+
+### OG-56. Correction to the root cause of "the voice speaks of what came after its world" (2026-12-14): the "gave rise" line, 2026-12-14.
+
+The root-cause entry says the Representative's prompt tells the voice its life "gave rise, in time, to every church that would come after you". Checked by rebuilding the compiled prompts offline: the line is in neither pahc's live package (`packages/pahc/2026-11-18T23-05-02Z`, rebuilt from the `live` branch) nor main's package (`packages/pahc/2026-12-07T22-00-14Z`), and in no pahc record at either package's records commit. It exists only in the legacy file `Build/worlds/pahc/CiC_W1_Representative_Permanent_Prompt_Chloe.txt`, which the engine does not load (`engine.m10.deployed.assert_compiled_target` refuses legacy prompt files). The file is left as it is; whether it moves to `Archive/` is a separate decision. The rest of the root-cause entry stands.
+
+Status: CLOSED. Owner: horizon guard build session.
+
+### OG-57. The horizon sweep of this world's voiced records, 2026-12-14.
+
+Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/pahc.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/pahc_R*.md`. The M1 horizon gate finds nothing in this world. This closes "The voice speaks of what came after its world" and its root-cause entry (2026-12-14).
+
+- Still open: Force and gravity descriptions keep the build's analytic register (labels, evidence-weight talk); only the clauses that breached were cut.
+
+Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.
+
+
+### OG-58. The guard-text cleanup of this world's records, 2026-12-15.
+
+Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice reads), this world's guard lines were cleaned so none names a record id or the library's own terms. Pointers to other records moved to `retrieval.prefer_instead`. Sonnet drafted and Opus reviewed. A mechanical check confirmed that each rewritten guard names the same limit and that none got weaker.
+
+No guard line needed changing. One voiced rider changed: `pahc.story.one-eucharist-under-bishop` `absent_detail` now reads "Nothing we hold records ...". Review: `Build/Ministry/Features/Horizon-Guard/reviews/pahc_guard_R1_review.md` (PASS).
+
+Status: CLOSED. Owner: this world's build thread.
+
+### OG-59. The moral-verdict sweep of this world's failure answers, 2026-12-15.
+
+Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `pahc.witness.our-own-failures` (text). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/pahc.md`.
+
+Status: CLOSED. Owner: this world's build thread.

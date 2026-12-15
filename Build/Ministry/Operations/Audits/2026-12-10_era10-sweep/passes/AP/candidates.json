@@ -1,0 +1,1339 @@
+{
+ "pass": "AP",
+ "type": "complementary",
+ "date": "2026-12-10",
+ "region": "Asia and the Pacific",
+ "era": 10,
+ "states": {
+  "V": "opened and read (Library files only in this pass)",
+  "V-s": "a study's details only",
+  "S": "search summary, snippet, unopened or background; carries no sentence",
+  "earlier-verified": "recorded as verified by the 2026-11-09 sweep; not reopened"
+ },
+ "network_limit": "outside hosts refused by the session proxy; no online primary text opened raw",
+ "candidates": [
+  {
+   "id": "AP-01",
+   "rank": 1,
+   "title": "Vietnamese Christianity after 1906",
+   "kind": "tradition",
+   "span": "1906-c.2010",
+   "region": "Greater Asia",
+   "countries": [
+    "Vietnam"
+   ],
+   "river": "Latin West & Catholicism (Protestant line)",
+   "rows_overlapping": [
+    "vietnamese-catholicism-to-1815",
+    "vietnamese-catholicism-1815-1906"
+   ],
+   "evidence": [
+    {
+     "item": "Keith 2012; Hansen 2009; Ngo 2016; John Paul II address 20 June 1988 (earlier sweep: verified; not reopened)",
+     "state": "earlier-verified"
+    },
+    {
+     "item": "cic/texts/international-review-of-missions_v12_1923.txt lines 16103-16110: three Alliance stations opened in French Indo-China",
+     "state": "V"
+    },
+    {
+     "item": "Charter of 1928 and constitution of 2001 of the Evangelical Church of Vietnam, named in vjol.info.vn articles",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "IRM 1923 line",
+    "Shortland 1875 (era 9)"
+   ],
+   "library_lacks": [
+    "any Vietnamese text after 1906",
+    "the Evangelical Church charter",
+    "a witness of the 1954 migration"
+   ],
+   "reach": "cite-and-link; Alliance reports before 1931 would be inside reach",
+   "earlier_ruling": "GS-A8: enter once the Evangelical Church's Section A is settled, one row with two wings (G-143). Condition not met.",
+   "recommendation": "Enter the Catholic row now as successor of the two Vietnamese rows; Evangelical Church and Hmong as lines marked not yet assessed",
+   "question": {
+    "text": "How should Vietnam enter era 10?",
+    "options": [
+     "(a) Catholic row now, Evangelical Church and Hmong as lines marked not yet assessed",
+     "(b) keep the 2026-11-09 ruling: one row, two wings, after the charter is opened",
+     "(c) hold both"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-02",
+   "rank": 2,
+   "title": "The Syro-Malabar and Syro-Malankara Catholic Churches",
+   "kind": "tradition",
+   "span": "1923-c.2010",
+   "region": "Greater Asia",
+   "countries": [
+    "India"
+   ],
+   "river": "Syriac East / Latin West bridge",
+   "rows_overlapping": [
+    "the-malankara-churches-orthodox-and-jacobite",
+    "northeast-india-and-mar-thoma-twentieth-century",
+    "st-thomas-christians-two-obediences"
+   ],
+   "evidence": [
+    {
+     "item": "cic/texts/panjikaran_syrian-church-in-malabar_1912.txt lines 2333-2342: a Syro-Malabar writer of 1912; history stops at 1599",
+     "state": "V"
+    },
+    {
+     "item": "Pius XI, Romani Pontifices, 21 Dec 1923 (AAS 1924; volume not confirmed)",
+     "state": "S"
+    },
+    {
+     "item": "Constitution of Syro-Malabar Hierarchy: A Documental Study (HIRS, 2014); author not confirmed",
+     "state": "S"
+    },
+    {
+     "item": "CNEWA profile; Syro-Malankara church history; Frykenberg 2008 (earlier sweep: verified)",
+     "state": "earlier-verified"
+    }
+   ],
+   "library_holds": [
+    "Panjikaran 1912"
+   ],
+   "library_lacks": [
+    "the 1923 constitution",
+    "the reunion of 1930",
+    "any study"
+   ],
+   "reach": "AAS 1924 inside reach; studies cite-and-link",
+   "earlier_ruling": "GS-A10: hold for one scholarly study, then enter (G-145). Not met.",
+   "recommendation": "Enter once the 1923 constitution is vendored and one study is read",
+   "question": {
+    "text": "What should the row wait for?",
+    "options": [
+     "(a) the 1923 constitution vendored and one study read",
+     "(b) enter now on Panjikaran and the survey",
+     "(c) a line in the Malankara row"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-03",
+   "rank": 3,
+   "title": "Pacific Island churches in the twentieth century",
+   "kind": "tradition",
+   "span": "1925-c.2010",
+   "region": "Pacific",
+   "countries": [
+    "Fiji",
+    "Samoa",
+    "Tonga",
+    "Solomon Islands",
+    "Vanuatu",
+    "Papua New Guinea",
+    "New Caledonia"
+   ],
+   "river": "Protestant & Evangelical (Catholic lines)",
+   "rows_overlapping": [
+    "ratana-church-and-pacific-adjustment-movements",
+    "the-missionary-movement-s-native-churches-seramp"
+   ],
+   "evidence": [
+    {
+     "item": "cic/texts/international-review-of-missions_v11_1922.txt lines 40545-40551, 40594-40612 (J. W. Burton): Tonga and Samoa financially independent of the home Church",
+     "state": "V"
+    },
+    {
+     "item": "Steward, The Brothers (1928), Project Canterbury; host refused",
+     "state": "S"
+    },
+    {
+     "item": "Garrett 1997; Macdonald-Milne 2003 (earlier sweep: verified)",
+     "state": "earlier-verified"
+    }
+   ],
+   "library_holds": [
+    "Burton 1922 in the IRM",
+    "era 9 island files"
+   ],
+   "library_lacks": [
+    "Steward 1928",
+    "any island church constitution",
+    "Pacific Conference of Churches founding record"
+   ],
+   "reach": "Steward 1928 inside reach; the rest cite-and-link",
+   "earlier_ruling": "GS-A11: enter once Section A is settled on member churches' dated statements (G-146). Not met.",
+   "recommendation": "Stays enter-once; vendor Steward 1928 first",
+   "question": {
+    "text": "May the row enter on the Brotherhood's founding text and Burton, member churches marked not yet assessed?",
+    "options": [
+     "(a) yes, once Steward 1928 is held",
+     "(b) no, wait for member churches' statements",
+     "(c) the Brotherhood alone as a gap story"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-04",
+   "rank": 4,
+   "title": "Kagawa Toyohiko",
+   "kind": "who",
+   "span": "born 1888; active 1910-1930 in held sources",
+   "region": "Greater Asia",
+   "countries": [
+    "Japan"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "japanese-christianity-after-1906"
+   ],
+   "evidence": [
+    {
+     "item": "cic/texts/kagawa_before-the-dawn_fukumoto-satchell1925.txt lines 492-510 (preface: life to 1925)",
+     "state": "V"
+    },
+    {
+     "item": "cic/texts/international-review-of-missions_v18_1929.txt lines 39630-39716 (Kozaki on his evangelism and labour work)",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "his novel (1925)",
+    "Kozaki 1929",
+    "mentions in nine IRM volumes"
+   ],
+   "library_lacks": [
+    "his death",
+    "his devotional books",
+    "a Japanese text"
+   ],
+   "reach": "inside reach to 1930",
+   "earlier_ruling": "none; not in the era 10 Who scan",
+   "recommendation": "Score WHO, told within Japanese Christians",
+   "question": {
+    "text": "Score Kagawa a Who on these two files?",
+    "options": [
+     "(a) yes",
+     "(b) wait for a source for his later life"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-05",
+   "rank": 5,
+   "title": "Sadhu Sundar Singh",
+   "kind": "who",
+   "span": "active to 1929",
+   "region": "Greater Asia",
+   "countries": [
+    "India"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "northeast-india-and-mar-thoma-twentieth-century"
+   ],
+   "evidence": [
+    {
+     "item": "cic/texts/sundar-singh_reality-and-religion_1924.txt lines 137-160 (his preface)",
+     "state": "V"
+    },
+    {
+     "item": "cic/texts/sundar-singh_search-after-reality_1925.txt (held; not read through)",
+     "state": "V"
+    },
+    {
+     "item": "cic/texts/international-review-of-missions_v11_1922.txt from line 21081 (Söderblom, Christian Mysticism in an Indian Soul)",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "two own books",
+    "Söderblom 1922",
+    "mentions in ten IRM volumes"
+   ],
+   "library_lacks": [
+    "a life",
+    "his death"
+   ],
+   "reach": "inside reach to 1930",
+   "earlier_ruling": "none; not in the era 10 Who scan; Open-Gaps 2026-11-15 lists him as a census gap met",
+   "recommendation": "Score WHO",
+   "question": {
+    "text": "Where is he told?",
+    "options": [
+     "(a) within the NE India and Mar Thoma row, with his own card",
+     "(b) told within no tradition until GS-A2 enters"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-06",
+   "rank": 6,
+   "title": "Azariah, Ramabai, Cheng Jingyi, Kil Sŏn-ju: scored WANTED, source now held",
+   "kind": "who",
+   "span": "1906-1930",
+   "region": "Greater Asia",
+   "countries": [
+    "India",
+    "China",
+    "Korea"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "the-ecumenical-movement-and-the-wcc",
+    "the-1904-07-revival-family-wales-mukti-india-pyo",
+    "the-chinese-church-indigenous-and-suffering",
+    "korean-protestantism-twentieth-century"
+   ],
+   "evidence": [
+    {
+     "item": "cic/texts/world-missionary-conference_edinburgh-1910-v9-history-and-records_1910.txt lines 15400-15829 (Azariah)",
+     "state": "V"
+    },
+    {
+     "item": "cic/texts/international-review-of-missions_v12_1923.txt lines 29060-29063 (Azariah consecrated 1912)",
+     "state": "V"
+    },
+    {
+     "item": "cic/texts/azariah_christ-in-the-indian-villages_1930.txt (joint with Whitehead)",
+     "state": "V"
+    },
+    {
+     "item": "cic/texts/ramabai_high-caste-hindu-woman_1888.txt; dyer_revival-in-india_1907.txt; macnicol_pandita-ramabai-builders-of-modern-india_1926.txt",
+     "state": "V"
+    },
+    {
+     "item": "cic/texts/national-christian-conference_chinese-church-as-revealed-shanghai-1922_1922.txt lines 5281-5760 (Cheng)",
+     "state": "V"
+    },
+    {
+     "item": "cic/texts/korea-mission-field_v6-no4-april-1910.txt lines 721-744 (Kil, one postcard)",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "all the files named"
+   ],
+   "library_lacks": [
+    "Kil: anything beyond one postcard"
+   ],
+   "reach": "inside reach and held",
+   "earlier_ruling": "Who scan 2026-11-12: each WANTED",
+   "recommendation": "Rescore Azariah, Ramabai and Cheng as WHO; Kil stays WANTED",
+   "question": {
+    "text": "Rescore now?",
+    "options": [
+     "(a) three to WHO, Kil stays WANTED",
+     "(b) all four to WHO",
+     "(c) leave to the next Who pass"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-07",
+   "rank": 7,
+   "title": "The Korean churches and the Independence Movement of 1919",
+   "kind": "story inside a tradition",
+   "span": "1919-1922",
+   "region": "Greater Asia",
+   "countries": [
+    "South Korea",
+    "North Korea"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "korean-protestantism-twentieth-century"
+   ],
+   "evidence": [
+    {
+     "item": "cic/texts/international-review-of-missions_v11_1922.txt from line 29640; quoted lines 29776-29790 (Bishop Herbert Welch)",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "Welch 1922"
+   ],
+   "library_lacks": [
+    "a Korean voice of 1919",
+    "the Declaration"
+   ],
+   "reach": "inside reach",
+   "earlier_ruling": "none",
+   "recommendation": "Add as the row's first documented story, after the whole article is read, with the witness's limit stated",
+   "question": {
+    "text": "Tell 1919 on the Korean row from this witness?",
+    "options": [
+     "(a) yes, limit stated",
+     "(b) wait for a Korean source"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-08",
+   "rank": 8,
+   "title": "Tranquebar, 1919: the call to unite the churches of South India",
+   "kind": "story inside a tradition",
+   "span": "1919",
+   "region": "Greater Asia",
+   "countries": [
+    "India"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "the-ecumenical-movement-and-the-wcc"
+   ],
+   "evidence": [
+    {
+     "item": "cic/texts/international-review-of-missions_v9_1920.txt lines 2020-2039 and 8286-8312 (statements printed; Mar Thoma reply)",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "the statements as printed in 1920"
+   ],
+   "library_lacks": [
+    "CSI Basis of Union and constitution"
+   ],
+   "reach": "inside reach and held",
+   "earlier_ruling": "GS-A2 ruled enter-once (not tested again)",
+   "recommendation": "Add as a documented story; moves to the CSI row when GS-A2 enters",
+   "question": {
+    "text": "Where does it sit until the CSI row exists?",
+    "options": [
+     "(a) in Ecumenical Movement now",
+     "(b) held for the CSI row"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-09",
+   "rank": 9,
+   "title": "Myanmar's Baptist peoples: Karen, Kachin, Chin",
+   "kind": "tradition",
+   "span": "1906-c.2010",
+   "region": "Greater Asia",
+   "countries": [
+    "Myanmar"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "northeast-india-and-mar-thoma-twentieth-century",
+    "gap story: Ko Tha Byu, the Karen Apostle"
+   ],
+   "evidence": [
+    {
+     "item": "cic/texts/international-review-of-missions_v11_1922.txt lines 46386-46398 (178,000 Karen Christians)",
+     "state": "V"
+    },
+    {
+     "item": "cic/texts/international-review-of-missions_v12_1923.txt lines 14515-14516 (a Karen presides at the Burma Baptist Convention)",
+     "state": "V"
+    },
+    {
+     "item": "cic/texts/international-review-of-missions_v12_1923.txt lines 29721-29854 (review of Marshall, The Karen People of Burma, 1922)",
+     "state": "V"
+    },
+    {
+     "item": "Karen Baptist Convention founded 1913",
+     "state": "S"
+    },
+    {
+     "item": "Tegenfeldt 1974 (earlier sweep V); Sakhong 2003 (earlier sweep V-s)",
+     "state": "earlier-verified"
+    }
+   ],
+   "library_holds": [
+    "three IRM passages"
+   ],
+   "library_lacks": [
+    "Marshall 1922",
+    "a statement of faith",
+    "anything after 1930"
+   ],
+   "reach": "Marshall 1922 inside reach; later studies cite-and-link",
+   "earlier_ruling": "GS-A19 hold for sources (G-149); SUP-8 narrowed the hold to one Karen study and one dated statement of faith",
+   "recommendation": "Hold; the Karen study can be met inside reach by Marshall 1922; statement of faith still wanted",
+   "question": {
+    "text": "Does Marshall 1922 count as the Karen study?",
+    "options": [
+     "(a) yes, limit stated",
+     "(b) no, a Karen or university-press study is needed"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-10",
+   "rank": 10,
+   "title": "The Christians of Pakistan",
+   "kind": "tradition",
+   "span": "1947-c.2010",
+   "region": "Greater Asia",
+   "countries": [
+    "Pakistan"
+   ],
+   "river": "Latin West / Protestant bridge",
+   "rows_overlapping": [
+    "gap story: Ditt and the Chuhra Movement"
+   ],
+   "evidence": [
+    {
+     "item": "cic/texts/international-review-of-missions_v3_1914.txt lines 43209-43272 (Chuhras of Sialkot in the census article; located, part read)",
+     "state": "V"
+    },
+    {
+     "item": "Plan of Church Union in North India and Pakistan, 4th ed., 1965",
+     "state": "S"
+    },
+    {
+     "item": "Walbridge 2003; O'Brien (earlier sweep: V)",
+     "state": "earlier-verified"
+    }
+   ],
+   "library_holds": [
+    "IRM 1914 for the roots"
+   ],
+   "library_lacks": [
+    "the Plan of Union",
+    "the Punjabi Zabur",
+    "anything after 1947"
+   ],
+   "reach": "Zabur 1908 inside reach if found; the rest cite-and-link",
+   "earlier_ruling": "SUP-4: enter once the Basis of Union is opened. Not met.",
+   "recommendation": "Stays enter-once",
+   "question": {
+    "text": "Where do Pakistan's Christians go?",
+    "options": [
+     "(a) own row once the Plan of Union is opened",
+     "(b) lines in GS-A2",
+     "(c) hold for Urdu and Punjabi sources"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-11",
+   "rank": 11,
+   "title": "The seven of Songkhon, 1940",
+   "kind": "gap story",
+   "span": "1940",
+   "region": "Greater Asia",
+   "countries": [
+    "Thailand"
+   ],
+   "river": "Latin West & Catholicism",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "John Paul II, homily of 22 October 1989 (earlier sweep: read raw; host refused here)",
+     "state": "earlier-verified"
+    },
+    {
+     "item": "Strate, An Uncivil State of Affairs, JSEAS 42.1 (2011) 59-87",
+     "state": "S"
+    },
+    {
+     "item": "cic/texts/international-review-of-missions_v19_1930.txt line 10564 (National Christian Council of Siam)",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "IRM 1930 line (Protestant side)"
+   ],
+   "library_lacks": [
+    "every Songkhon source"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "SUP-10: hold; Songkhon kept ready for a future Thai row",
+   "recommendation": "Gap story once Strate is read; the Thai church as a tradition stays on hold",
+   "question": {
+    "text": "Tell Songkhon now?",
+    "options": [
+     "(a) gap story after one study",
+     "(b) wait for a Thai row"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-12",
+   "rank": 12,
+   "title": "The seven Melanesian Brothers, 2003",
+   "kind": "named, no source held",
+   "span": "2003",
+   "region": "Pacific",
+   "countries": [
+    "Solomon Islands"
+   ],
+   "river": "Protestant & Evangelical (Anglican)",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "RNZ and ACNS reports of 2003; Carter, In Search of the Lost (2006)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "Carter 2006",
+    "the Brotherhood's notices"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "none",
+   "recommendation": "Name it; a gap story once sourced",
+   "question": {
+    "text": "Name it now?",
+    "options": [
+     "(a) yes",
+     "(b) leave until AP-03 enters"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-13",
+   "rank": 13,
+   "title": "The Presbyterian Church in Taiwan speaks, 1971 to 1977",
+   "kind": "named, no source held",
+   "span": "1971-1977",
+   "region": "Greater Asia",
+   "countries": [
+    "Taiwan"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "The statements of 1971, 1975, 1977 (church site; Sino-Platonic Papers 92); host refused",
+     "state": "S"
+    },
+    {
+     "item": "cic/texts/international-review-of-missions_v18_1929.txt lines 374-380 (the Formosan Church self-governing over thirty years)",
+     "state": "V"
+    },
+    {
+     "item": "A confession of faith of 1985: not found",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "IRM 1929 line"
+   ],
+   "library_lacks": [
+    "the three statements"
+   ],
+   "reach": "cite-and-link unless declared free",
+   "earlier_ruling": "GS-A18: hold for sources (G-148)",
+   "recommendation": "Name now; gap story when the texts are read raw",
+   "question": {
+    "text": "Named now, a gap story when read?",
+    "options": [
+     "(a) yes",
+     "(b) stay on hold"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-14",
+   "rank": 14,
+   "title": "Catholics of Malaysia and Singapore",
+   "kind": "named, no source held",
+   "span": "1906-c.2010",
+   "region": "Greater Asia",
+   "countries": [
+    "Malaysia",
+    "Singapore"
+   ],
+   "river": "Latin West & Catholicism",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "Chew 2000; Rooney 1981 thesis; Barr on 1987; the Herald judgment of 31 Dec 2009",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all of it"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "none (Not swept)",
+   "recommendation": "Name it; one regional row with AP-15 when sourced",
+   "question": {
+    "text": "One row or two for Malaysia and Singapore?",
+    "options": [
+     "(a) one regional row",
+     "(b) two rows",
+     "(c) stories only"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-15",
+   "rank": 15,
+   "title": "Protestants of Malaysia and Singapore",
+   "kind": "tradition",
+   "span": "1906-c.2010",
+   "region": "Greater Asia",
+   "countries": [
+    "Malaysia",
+    "Singapore"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "cic/texts/international-review-of-missions_v16_1927.txt from line 6202 (Moore Anderson, The Chinese Church of Malaya)",
+     "state": "V"
+    },
+    {
+     "item": "SIB statement of faith; constitution in Tan's thesis",
+     "state": "S"
+    },
+    {
+     "item": "Tan 2011 (earlier sweep: V)",
+     "state": "earlier-verified"
+    }
+   ],
+   "library_holds": [
+    "IRM 1927 article"
+   ],
+   "library_lacks": [
+    "SIB constitution",
+    "a Malay-language source"
+   ],
+   "reach": "cite-and-link after 1930",
+   "earlier_ruling": "SUP-9: hold for a dated SIB statement and a Malay-language source",
+   "recommendation": "Hold",
+   "question": {
+    "text": "With AP-14",
+    "options": [
+     "(a) one regional row",
+     "(b) two rows",
+     "(c) stories only"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-16",
+   "rank": 16,
+   "title": "The Singapore charismatic renewal",
+   "kind": "named, no source held",
+   "span": "1972-c.2010",
+   "region": "Greater Asia",
+   "countries": [
+    "Singapore"
+   ],
+   "river": "Pentecostal & charismatic",
+   "rows_overlapping": [
+    "charismatic-renewal-and-the-jesus-movement",
+    "the-megachurch-and-seeker-movement"
+   ],
+   "evidence": [
+    {
+     "item": "Poon and Tan (eds.), The Clock Tower Story; press accounts of July 1972",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all of it"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "none (Not swept)",
+   "recommendation": "Not a tradition (fails uniqueness); a story inside Charismatic Renewal once sourced",
+   "question": {
+    "text": "A story inside Charismatic Renewal when sourced?",
+    "options": [
+     "(a) yes",
+     "(b) leave out"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-17",
+   "rank": 17,
+   "title": "Koryo-saram Protestants",
+   "kind": "story inside a tradition (card line) / named, no source held after 1990",
+   "span": "c.1910-c.2010",
+   "region": "Greater Asia",
+   "countries": [
+    "Russia",
+    "Kazakhstan",
+    "Uzbekistan"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "korean-protestantism-twentieth-century"
+   ],
+   "evidence": [
+    {
+     "item": "cic/texts/international-review-of-missions_v11_1922.txt lines 30612-30618 (Welch: Korean churches' work for Koreans in Manchuria and Siberia)",
+     "state": "V"
+    },
+    {
+     "item": "After 1990: search summaries; 2017 Ankara University article",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "Welch 1922"
+   ],
+   "library_lacks": [
+    "1937 deportation",
+    "churches after 1990"
+   ],
+   "reach": "before 1931 inside reach; after 1990 cite-and-link",
+   "earlier_ruling": "SUP-13 named lines; Koryo-saram listed Not swept",
+   "recommendation": "One line on the Korean row now; the rest named; no row",
+   "question": {
+    "text": "Add the line now?",
+    "options": [
+     "(a) yes, the rest named",
+     "(b) nothing until a study is read"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-18",
+   "rank": 18,
+   "title": "Churches of Australia and Aotearoa New Zealand",
+   "kind": "tradition",
+   "span": "1906-c.2010",
+   "region": "Pacific",
+   "countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "the-megachurch-and-seeker-movement",
+    "ratana-church-and-pacific-adjustment-movements",
+    "gap story: The Fire at Galiwin'ku"
+   ],
+   "evidence": [
+    {
+     "item": "Uniting Church Basis of Union (host refused); state acts of 1977",
+     "state": "S"
+    },
+    {
+     "item": "Geering 1967; first Māori bishop 1928 (background only)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "Te Karere 1930 (a Latter-day Saint paper)"
+   ],
+   "library_lacks": [
+    "everything else"
+   ],
+   "reach": "before 1931 inside reach; rest cite-and-link",
+   "earlier_ruling": "GS-A15: hold for sources (G-147)",
+   "recommendation": "Hold; two search names now",
+   "question": {
+    "text": "What happens to Australasia now?",
+    "options": [
+     "(a) keep the hold, add two search names",
+     "(b) draft on the survey alone",
+     "(c) leave out"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-19",
+   "rank": 19,
+   "title": "Sri Lankan Christianity",
+   "kind": "tradition",
+   "span": "1948-c.2010",
+   "region": "Greater Asia",
+   "countries": [
+    "Sri Lanka"
+   ],
+   "river": "Latin West & Catholicism",
+   "rows_overlapping": [
+    "catholics-of-dutch-ceylon"
+   ],
+   "evidence": [
+    {
+     "item": "Schools takeover 1960-61; Jayaweera 1982 named",
+     "state": "S"
+    },
+    {
+     "item": "Stirrat 1992 (earlier sweep: V)",
+     "state": "earlier-verified"
+    }
+   ],
+   "library_holds": [
+    "IRM names Ceylon 409 times (not read)"
+   ],
+   "library_lacks": [
+    "everything after 1930"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "SUP-11: hold",
+   "recommendation": "Hold",
+   "question": {
+    "text": "What happens to Sri Lanka now?",
+    "options": [
+     "(a) keep the hold, name the schools story",
+     "(b) enter on one study",
+     "(c) leave out"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-20",
+   "rank": 20,
+   "title": "The Nepali church",
+   "kind": "tradition",
+   "span": "1951-c.2010",
+   "region": "Greater Asia",
+   "countries": [
+    "Nepal"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "cic/texts/international-review-of-missions_v19_1930.txt lines 1588-1592 (Nepal hitherto a sealed country)",
+     "state": "V"
+    },
+    {
+     "item": "Gibson (Oxford thesis); Perry (Edinburgh 1994); EUP 2019 chapter",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "IRM 1930 line"
+   ],
+   "library_lacks": [
+    "a statement of faith",
+    "any study read"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "SUP-5: hold for one independent study and one dated statement",
+   "recommendation": "Hold",
+   "question": {
+    "text": "What happens to Nepal now?",
+    "options": [
+     "(a) keep the hold, send Gibson and Perry to source research",
+     "(b) Tier 3 row now"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-21",
+   "rank": 21,
+   "title": "Graham Staines and his sons, 1999",
+   "kind": "named, no source held",
+   "span": "1999",
+   "region": "Greater Asia",
+   "countries": [
+    "India"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "Wadhwa Commission; Supreme Court 2011; press",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all of it"
+   ],
+   "reach": "cite-and-link (public texts)",
+   "earlier_ruling": "none",
+   "recommendation": "Name it",
+   "question": {
+    "text": "Name it now?",
+    "options": [
+     "(a) yes",
+     "(b) wait for an Indian row"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-22",
+   "rank": 22,
+   "title": "Peter To Rot and the catechists of the war years",
+   "kind": "named, no source held",
+   "span": "1940s",
+   "region": "Pacific",
+   "countries": [
+    "Papua New Guinea"
+   ],
+   "river": "Latin West & Catholicism",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "Vatican News, Fides, RNZ summaries: beatified 17 Jan 1995, canonized 19 Oct 2025; death year differs",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all of it"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "none",
+   "recommendation": "Name it",
+   "question": {
+    "text": "Name it now?",
+    "options": [
+     "(a) yes",
+     "(b) wait for AP-03's row"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-31",
+   "rank": 23,
+   "title": "East Timor's church under occupation, 1975 to 1999",
+   "kind": "named, no source held",
+   "span": "1975-1999",
+   "region": "Greater Asia",
+   "countries": [
+    "Timor-Leste"
+   ],
+   "river": "Latin West & Catholicism",
+   "rows_overlapping": [
+    "indonesian-christianity-the-independent-century"
+   ],
+   "evidence": [
+    {
+     "item": "background only; nothing opened",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all of it"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "GS-A14: named lines in IX.37; the line as applied does not name East Timor",
+   "recommendation": "Name it; check GS-A14's line",
+   "question": {
+    "text": "Name it and source a story?",
+    "options": [
+     "(a) yes",
+     "(b) leave to the thread applying GS-A14"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-23",
+   "rank": 24,
+   "title": "Cambodia and Laos",
+   "kind": "tradition",
+   "span": "1950-c.2010",
+   "region": "Greater Asia",
+   "countries": [
+    "Cambodia",
+    "Laos"
+   ],
+   "river": "Catholic / Protestant",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "cic/texts/international-review-of-missions_v12_1923.txt lines 16103-16110 (Alliance stations reaching Cambodians)",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "that line"
+   ],
+   "library_lacks": [
+    "everything else"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "SUP-14: hold",
+   "recommendation": "Hold",
+   "question": {
+    "text": "As SUP-14",
+    "options": [
+     "(a) hold both",
+     "(b) Cambodia as a line elsewhere",
+     "(c) leave out"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-24",
+   "rank": 25,
+   "title": "Mongolia",
+   "kind": "tradition",
+   "span": "1990-c.2010",
+   "region": "Greater Asia",
+   "countries": [
+    "Mongolia"
+   ],
+   "river": "Catholic / Protestant",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "cic/texts/international-review-of-missions_v12_1923.txt line 13553 (Swedish Mission in the north of Mongolia)",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "that line"
+   ],
+   "library_lacks": [
+    "everything else"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "SUP-15: hold",
+   "recommendation": "Hold",
+   "question": {
+    "text": "As SUP-15",
+    "options": [
+     "(a) hold",
+     "(b) a line elsewhere",
+     "(c) leave out"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-25",
+   "rank": 26,
+   "title": "Afghanistan",
+   "kind": "named, no source held",
+   "span": "1906-c.2010",
+   "region": "Greater Asia",
+   "countries": [
+    "Afghanistan"
+   ],
+   "river": "Catholic / Protestant",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "Italian embassy chapel (1921 or after 1932; sources disagree); foreigners' congregation and aid missions (background)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "IRM mentions as a closed state (count only)"
+   ],
+   "library_lacks": [
+    "all of it"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "none (Not swept)",
+   "recommendation": "Name it; no tradition; no convert named",
+   "question": {
+    "text": "How is Afghanistan shown?",
+    "options": [
+     "(a) named, no story",
+     "(b) left off"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-26",
+   "rank": 27,
+   "title": "Brunei",
+   "kind": "named, no source held",
+   "span": "1906-c.2010",
+   "region": "Greater Asia",
+   "countries": [
+    "Brunei"
+   ],
+   "river": "Catholic / Anglican",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "Prefecture 21 Nov 1997; vicariate 2004 or 2005; three registered Anglican churches; Rooney 1981",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all of it"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "none (Not swept)",
+   "recommendation": "A line in a future Borneo row",
+   "question": {
+    "text": "How is Brunei shown?",
+    "options": [
+     "(a) named now",
+     "(b) left off"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-27",
+   "rank": 28,
+   "title": "Bhutan",
+   "kind": "named, no source held",
+   "span": "1963-c.2010",
+   "region": "Greater Asia",
+   "countries": [
+    "Bhutan"
+   ],
+   "river": "Catholic / Protestant",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "William Mackey SJ, 1963-1995; Solverson 1995",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all of it"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "none (Not swept)",
+   "recommendation": "Name it; no tradition",
+   "question": {
+    "text": "How is Bhutan shown?",
+    "options": [
+     "(a) named, no story",
+     "(b) left off"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-28",
+   "rank": 29,
+   "title": "The Maldives",
+   "kind": "named, no source held",
+   "span": "1998",
+   "region": "Greater Asia",
+   "countries": [
+    "Maldives"
+   ],
+   "river": "none",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "June 1998 expulsions and detentions (State Department; Amnesty); counts differ",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all of it"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "none (Not swept)",
+   "recommendation": "Name it; no tradition",
+   "question": {
+    "text": "How are the Maldives shown?",
+    "options": [
+     "(a) named, no story",
+     "(b) left off"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-29",
+   "rank": 30,
+   "title": "People named with no source held: Mother Teresa, Kim Sou-hwan, Jaime Sin, Nguyễn Văn Thuận, Ini Kopuria, Mar Ivanios, D. T. Niles, Shoki Coe",
+   "kind": "named, no source held",
+   "span": "1906-c.2010",
+   "region": "Greater Asia; Pacific",
+   "countries": [
+    "India",
+    "South Korea",
+    "Philippines",
+    "Vietnam",
+    "Solomon Islands",
+    "Sri Lanka",
+    "Taiwan"
+   ],
+   "river": "several",
+   "rows_overlapping": [
+    "philippine-catholicism-twentieth-century",
+    "the-malankara-churches-orthodox-and-jacobite"
+   ],
+   "evidence": [
+    {
+     "item": "background only; none from a held line",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "a source for each"
+   ],
+   "reach": "cite-and-link; Steward 1928 (Kopuria) inside reach",
+   "earlier_ruling": "none; none is in the Who scan",
+   "recommendation": "Add all eight to the wanted list",
+   "question": {
+    "text": "Add these eight to the wanted list?",
+    "options": [
+     "(a) all eight",
+     "(b) only those with a row to be told in"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "AP-30",
+   "rank": 31,
+   "title": "Labels and search names (12)",
+   "kind": "label or search name",
+   "span": "era 10",
+   "region": "Greater Asia; Pacific",
+   "countries": [],
+   "river": "several",
+   "rows_overlapping": [
+    "the-megachurch-and-seeker-movement",
+    "the-chinese-church-indigenous-and-suffering",
+    "global-south-pentecostal-christianity",
+    "philippine-independent-church-twentieth-century",
+    "japanese-christianity-after-1906",
+    "indonesian-christianity-the-independent-century",
+    "iglesia-ni-cristo-the-way-international-unificat",
+    "northeast-india-and-mar-thoma-twentieth-century"
+   ],
+   "evidence": [
+    {
+     "item": "each name checked against the row text in world-census.json",
+     "state": "V"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [],
+   "reach": "not applicable",
+   "earlier_ruling": "none",
+   "recommendation": "Add 12 search names",
+   "question": {
+    "text": "Add these twelve?",
+    "options": [
+     "(a) yes",
+     "(b) only exact names"
+    ],
+    "recommended": "a"
+   }
+  }
+ ]
+}

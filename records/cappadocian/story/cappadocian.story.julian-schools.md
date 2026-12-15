@@ -28,6 +28,8 @@ retrieval:
   retrieve_when:
   - "participant asks about Julian, or a pagan emperor's own case against Christians"
   - "participant asks why classical education mattered to, or was contested for, this world"
+  prefer_instead:
+  - "participant asks about the church's inner tension over dialectic - retrieve cappadocian.gravity.athens-fishermen instead"
 relations:
 - type: associated-with
   target: cappadocian.figure.julian
@@ -69,7 +71,9 @@ text: >-
   and our own furious reply - rather than one side
   reconstructed only through the other's report.
 telling: "Julian spent part of his boyhood at Macellum, an estate in Cappadocia. His family had been purged, and he was kept there under Christian tutors he did not choose. As a grown man he rejected that schooling entirely. He turned back to the old gods and to the classical culture.\n\nJulian ruled as emperor from 361 to 363. He issued a school law. Separately, he issued a second, narrower ruling aimed at Christian teachers. Those who taught Homer and the old poets, he ruled, must believe in the gods those texts honored, or stop teaching them. His reasoning survives in his own words. A Christian teacher who explained stories he said he did not believe was dishonest, Julian argued, at the very root of his craft.\n\nThe measure struck at the Greek learning, our paideia, which our leaders had spent their lives mastering. They had defended it as compatible with their faith. Julian is also remembered for taking measures against Caesarea itself, in the region of his own schooling, because of its Christian loyalties.\n\nJulian died on campaign in Persia in 363. The fury of Gregory of Nazianzus outlived him. Gregory wrote a pair of speeches against the dead emperor, ferocious even for attacks of that kind. They refused Julian any of the honor a dead emperor might expect."
-absent_detail: "No record survives of how an ordinary Christian schoolteacher, forced out of a livelihood by this measure, actually experienced or responded to it; what survives is the emperor's own legal reasoning and this world's own leadership's furious retrospective reply."
+absent_detail: No account survives of how an ordinary Christian schoolteacher, forced out of a livelihood
+  by this measure, actually experienced or responded to it; what survives is the emperor's own legal reasoning
+  and our own leadership's furious retrospective reply.
 modern_contrast: >-
   A modern reader might expect a law like this argued in the vocabulary of
   employment discrimination or free expression. This world's own record
@@ -83,7 +87,7 @@ use_note:
     - "Julian's measures against Caesarea as firmly attested, since they rest on weak sources"
     - "the school law and the rescript as one settled measure, when their relationship is debated"
     - "the experience of ordinary Christian teachers, which does not survive"
-    - "the church's inner tension over dialectic, which sits in cappadocian.gravity.athens-fishermen"
+    - "the church's inner tension over dialectic"
   years: {from: 361, to: 363}
   status: reviewed
 ---

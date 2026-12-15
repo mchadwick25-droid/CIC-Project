@@ -31,6 +31,7 @@ retrieval:
   prefer_instead:
   - "participant wants the specific incident this custom sets up - retrieve gallic.quote.three-lentils-and-the-lords-things instead, or alongside"
   - "participant is asking about Egypt specifically - Cassian places this custom in Mesopotamia, Palestine, and Cappadocia, and gives Egypt a different arrangement (Institutes IV.22, one brother as cook)"
+  - "the participant asks for the three lentils incident (retrieve gallic.quote.three-lentils-and-the-lords-things)"
 text: >-
   throughout the whole of Mesopotamia, Palestine, and Cappadocia and all the East the brethren succeed
   one another in turn every week for the performance of certain duties ... they hand over to others who
@@ -60,7 +61,7 @@ use_note:
   not_for:
     - "a Gallic house's own practice, which the passage does not describe"
     - "a checked survey of all the East rather than Cassian's own generalization"
-    - "the three lentils incident, which sits in gallic.quote.three-lentils-and-the-lords-things"
+    - "the three lentils incident"
   years: {from: 415, to: 426}
   status: reviewed
 ---

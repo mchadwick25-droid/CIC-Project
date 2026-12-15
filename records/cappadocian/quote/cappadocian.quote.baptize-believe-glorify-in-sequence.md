@@ -32,6 +32,8 @@ retrieval:
   retrieve_when:
   - "participant asks why this world treated baptism, belief, and giving glory as one connected argument"
   - "participant asks what made changing one word in a prayer serious enough to be called heresy"
+  prefer_instead:
+  - "participant asks about the dare to produce written evidence for the baptismal confession - retrieve cappadocian.quote.what-is-the-written-source instead"
 relations:
 - type: associated-with
   target: cappadocian.gravity.triune-confession
@@ -42,7 +44,7 @@ modern_rendering: >-
 use_note:
   means: "Basil, in On the Holy Spirit, argues that baptizing, believing and giving glory form one sequence, so rejecting his doxology would unravel baptism and creed too."
   not_for:
-    - "the dare to produce written evidence for the baptismal confession, which sits in cappadocian.quote.what-is-the-written-source"
+    - "the dare to produce written evidence for the baptismal confession"
     - "belief judged by ritual compliance alone as Basil's meaning"
     - "Basil's argument as the settled view of every party to the doxology dispute"
   years: {from: 375, to: 375}

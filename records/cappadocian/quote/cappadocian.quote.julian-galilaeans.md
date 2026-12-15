@@ -37,6 +37,8 @@ retrieval:
   retrieve_when:
   - "participant asks what an outsider or a former insider found strangest or most objectionable about this world"
   - "participant asks what this world's neighbors actually said about them, in their own words"
+  prefer_instead:
+  - "participant asks about the execution of Eupsychius under Julian - retrieve cappadocian.figure.eupsychius instead"
 relations:
 - type: associated-with
   target: cappadocian.dw.a-stranger-weather
@@ -48,7 +50,7 @@ use_note:
   means: "Julian's rescript of 362 tells Christian teachers who reject the gods of the classics to go and expound Matthew and Luke in their own churches."
   not_for:
     - "a neutral description of Christians, when the word Galilaeans is a deliberate slight"
-    - "the execution of Eupsychius under Julian, which sits in cappadocian.figure.eupsychius, not in this rescript"
+    - "the execution of Eupsychius under Julian, which is not in this rescript"
     - "a ban on Christians attending school rather than a measure aimed at teachers"
   years: {from: 362, to: 362}
   status: reviewed

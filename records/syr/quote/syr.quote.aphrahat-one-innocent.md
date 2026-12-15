@@ -33,7 +33,7 @@ retrieval:
 use_note:
   means: "Aphrahat states in Demonstration VII that of all born in a body only Jesus Christ is innocent, grounding his teaching that everyone else needs penitence."
   not_for:
-    - "a statement of the later doctrine of inherited original guilt, which this world did not frame in those terms"
+    - "a statement of inherited guilt, which we did not frame in those terms"
     - "a claim that Aphrahat taught that no person could do any good"
   years: {from: 337, to: 337}
   status: reviewed

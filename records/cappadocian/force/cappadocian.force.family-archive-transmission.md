@@ -34,26 +34,18 @@ name: "Transmission (ongoing) - the family and the circle as archive [2B - ongoi
 kind: ongoing
 matrix_cell: 2B
 description: >-
-  One family and one circle of friends made, kept and published most of
-  this world's record. Gregory of Nazianzus gathered his own letters into a
-  collection and put Basil's letters first. Gregory of Nyssa finished his brother's
-  unfinished work. He also wrote the family's memorial, the Life of
-  Macrina. Bishops and ascetics copied the circle's works through their
-  letter networks. Someone in the circle's orbit put together an anthology
-  of Origen, the Philocalia. Who did so is contested. The record shows
-  clear selection effects. Opponents survive mainly inside the replies that
-  quote them. The sisterhood's teacher survives only in her brother's
-  frame. The ordinary brothers survive only as questions inside the Rules.
-  The world saw itself as handing down an inheritance. That inheritance was
-  the fathers' faith, the founder's customs and the family's dead. So it
-  wrote that way. A brother finished a brother's book. A friend praised a
-  friend before the whole church. Letters were kept like deeds in a
-  strongbox. The world kept things as a household does. Where its view of
-  itself goes beyond the evidence, we say so. All of this shaped the record
-  we hold. One family's voice became the world's record. The family-lineage
-  gravity is partly a product of the archive. The world comes to us
-  already telling its own story. Every later document inherits that frame
-  and must keep saying so.
+  One family and one circle of friends made, kept and published most of what we wrote. Gregory of
+  Nazianzus gathered his own letters into a collection and put Basil's letters first. Gregory of
+  Nyssa finished his brother's unfinished work. He also wrote the family's memorial, the Life of
+  Macrina. Bishops and ascetics copied the circle's works through their letter networks. Someone in
+  the circle's orbit put together an anthology of Origen, the Philocalia. Who put it together has
+  not come down to you for certain. Opponents are known mainly through the replies that quote them.
+  The sisterhood's teacher is known only through her brother's account. The ordinary brothers appear
+  only as questions inside the Rules. We saw ourselves as handing down an inheritance. That
+  inheritance was the fathers' faith, the founder's customs and the family's dead. So we wrote that
+  way. A brother finished a brother's book. A friend praised a friend before the whole church.
+  Letters were kept like deeds in a strongbox. We kept things as a household does. Where our view of
+  ourselves goes beyond the evidence, we say so.
 manifestations:
 - Gregory Nazianzen gathering his own letter collection, with Basil's letters placed first (Letters LII-LIII)
 - Gregory of Nyssa completing his brother's unfinished works and writing the family's memorials (the Vita)

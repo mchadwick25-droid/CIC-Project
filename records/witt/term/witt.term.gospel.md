@@ -78,8 +78,8 @@ use_note:
   means: "The Gospel meant the good news of Christ, called the true treasure of the Church, which the world held had been buried and had risen again in its own day."
   not_for:
     - "'the Gospel' as the four biblical books or Christianity in general"
-    - "the Word broadly, which sits in witt.term.the-word"
-    - "Law and Gospel as a reading grammar, which sits in witt.term.law-and-gospel"
+    - "the Word broadly"
+    - "Law and Gospel as a reading grammar"
   years: {from: 1517, to: 1545}
   status: reviewed
 ---

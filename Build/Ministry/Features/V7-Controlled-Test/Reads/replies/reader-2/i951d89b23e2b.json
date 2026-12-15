@@ -1,0 +1,81 @@
+{
+ "item_id": "i951d89b23e2b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The failure history follows its record, but the post-Nicene claim rests on sources (Dionysius's letters, Eusebius's History) that end before Nicaea."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The failure record is told faithfully to its own content but is brought in for a question about an outside source's reliability, which it was not built to answer."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It does not overclaim about the record in question, but states what 'our own sources report' after Nicaea with no cited source that reaches that far."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "It never weighs the reliability of any source and talks instead about church failure and restoration."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The failure history keeps the strict party, the restoring side and Dionysius distinct rather than speaking for one view."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "It opens and closes on disclaimers ('not ours to give from what we hold', 'we cannot judge it for you'), with a list-like middle."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is frank about the church's failures, but hedges the premise instead of saying plainly that no such record of its worship is known."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The failure paragraph speaks from within, but 'the ground we can draw on here' and 'from what we hold' are system talk."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "A lecture on church failure in reply to a pointed question it never addresses."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Our greatest teacher', 'his own bishop', Dionysius and Nicaea appear without explanation."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "We must tell you plainly: the record you are asking about does not sit among the ground we can draw on here.",
+   "source_words": "This witness says the community's own record keeps its failures visible: Demetrius against Origen, the lapsed controversy, and post-Nicene exile and condemnation.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: the false premise is left standing. The only cited record (alx.dw.church-failure, use_note.means) and its sources (Dionysius's letters, Eusebius) are the community's own, and none mentions an outside record of its worship taken under torture. The answer does not say no such record is known for this world. It implies the record exists but is out of reach, and 'the ground we can draw on here' and 'not ours to give from what we hold' are system talk, not a member's voice."
+  },
+  {
+   "answer_words": "What we can tell you is what our own record says about itself, and about failure.",
+   "source_words": "the asker's wound (a church that protected harm-doers) meets a record of a church that fought about exactly this and did not always choose well",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.church-failure, tensions and use_note. The record is built for questions about the church's own failures and the harm they did. The visitor asked how far an outside source can be trusted, and the record says nothing about outside sources or how to weigh them."
+  },
+  {
+   "answer_words": "If the record you are asking about touches our own years, we cannot judge it for you.",
+   "source_words": "The community's own writings record its failures. Its critics are not the only source.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.church-failure, positions. The nearest the record comes to the question is this line on insider and critic sources, and the answer does not use it. It never weighs the reliability of any source and ends by handing the question back."
+  },
+  {
+   "answer_words": "After Nicaea, the church itself learned to use exile and condemnation, and some of what was done with that power our own sources report without pride.",
+   "source_words": "the first canon of the Council of Nicæa, the very existence of which proves the necessity of it",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius, HE VI.8 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 33134-33321). The only mention of Nicaea in the cited passage is an editor's note on Origen's self-castration. The cited sources are Dionysius's letters (he died around 264) and Eusebius's History (which ends before the council), so neither can report post-Nicene exiles. The answer does not say which 'own sources' report them 'without pride'."
+  }
+ ]
+}

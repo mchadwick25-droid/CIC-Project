@@ -37,6 +37,8 @@ retrieval:
   - the question is about the three-part test (retrieve the rule)
   - the question is about legitimate growth (retrieve progress vs. alteration)
   - the later dogmatic phrase "deposit of faith" as a technical term of a living tradition - outside our window
+  - "the participant asks for the three-part test (retrieve gallic.term.the-rule)"
+  - "the participant asks for legitimate growth (retrieve gallic.term.progress-vs-alteration)"
 relations:
 - type: associated-with
   target: gallic.term.novelty-antiquity
@@ -93,10 +95,10 @@ distortion_risk: medium
 use_note:
   means: "The deposit meant the faith held in trust, gold received and gold to be returned, by one who is a keeper and not an author, in Vincent's reading of Timothy."
   not_for:
-    - "the later dogmatic deposit of faith administered by a magisterium"
+    - "a deposit of faith administered by a teaching office"
     - "a bank balance"
-    - "the three-part test, which sits in gallic.term.the-rule"
-    - "legitimate growth, which sits in gallic.term.progress-vs-alteration"
+    - "the three-part test"
+    - "legitimate growth"
   years: {from: 434, to: 434}
   status: reviewed
 ---

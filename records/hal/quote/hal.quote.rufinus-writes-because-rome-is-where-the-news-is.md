@@ -45,7 +45,7 @@ use_note:
   means: "Rufinus, writing to Bishop Anastasius of Rome around 400, says he has heard his name is being attacked there and sets out his position in writing."
   not_for:
     - "a claim that Rufinus was summoned or tried by a Roman court"
-    - "a claim that the bishop of Rome then held the authority later bishops held"
+    - "a claim that the bishop of Rome held a settled authority over the whole church"
     - "a claim that the dispute ended in a formal verdict"
   years: {from: 400, to: 401}
   status: reviewed

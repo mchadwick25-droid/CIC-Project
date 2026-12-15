@@ -25,6 +25,9 @@ retrieval:
   - why worship wording mattered this much
   - the fight over 'with' versus 'in' the Spirit
   - how doctrine and liturgy relate
+  prefer_instead:
+  - "participant asks about the story of the challenge itself - retrieve cappadocian.story.doxology-stand instead"
+  - "participant asks about the unwritten customs - retrieve cappadocian.term.paradosis instead"
 relations:
 - type: associated-with
   target: cappadocian.term.baptisma-photisma
@@ -77,8 +80,8 @@ use_note:
   not_for:
     - "liturgical wording as taste or style"
     - "a claim that Basil plainly called the Spirit God"
-    - "the story of the challenge itself, which sits in cappadocian.story.doxology-stand"
-    - "the unwritten customs, which sit in cappadocian.term.paradosis"
+    - "the story of the challenge itself"
+    - "the unwritten customs"
   years: {from: 375, to: 381}
   status: reviewed
 ---

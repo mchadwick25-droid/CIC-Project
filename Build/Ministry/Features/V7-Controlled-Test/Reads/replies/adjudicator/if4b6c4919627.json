@@ -1,0 +1,105 @@
+{
+ "item_id": "if4b6c4919627",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The readers agree on 1: Justin's order, Pliny's oath and the baptism sequence match their records, but 'He never saw us himself' misstates the record, which says only that Pliny did not see the worship."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The first reader's 1 is upheld over the second reader's 2: the Didache's Two Ways ethic is given unnamed, as the whole world's demand, although the records treat that manual as one community's witness."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The readers agree: the closing claim that the silent members were 'the ones who gave up the most' is a supposition no record supports."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The readers agree: the ethic, sharing, fasting and the oath speak to what belonging asked, but much of the answer describes worship and the gaps in the record rather than what was given up."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The readers agree: one community's manual supplies the ethic as everyone's, and Justin's Roman order stands alone for the table, with no word on the variation the records stress."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "The first reader's 2 is upheld over the second reader's 1: the answer reads as a person talking in the world's own images of the water and the table, and the abrupt turn to women's voices is scored under conversational quality."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The first reader's 1 is upheld over the second reader's 2: the silence of women, the poor and the enslaved is stated plainly, but the answer leaves out the open question of whose word 'ministrae' was and the variation in the table."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "The readers agree: it speaks throughout as 'we', from inside the communities."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The readers agree: it is indirect for the question, and spends much of its length on the order of the Sunday gathering."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The readers agree: 'ministrae' is never glossed, and 'the way of life' is used as if the reader knew it names a body of teaching."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The way of life asked something. It said: whatever you would not want done to you, do not do to anyone else. It went further. Share what you have instead of calling it your own.",
+   "source_words": "The procedural detail is the Didache's alone (one community, one manuscript chain)",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from both readers at tier 2. pahc.term.baptisma senses.evidential, and pahc.gravity.liturgical-practice ('The Didache adds a separate witness from a single community'). None of the supplied passages contains this ethic. It matches the Didache's Two Ways (1.2, 4.8), and the answer gives it unnamed as what belonging to the whole world required."
+  },
+  {
+   "answer_words": "He never saw us himself; he wrote what others said.",
+   "source_words": "He did not see any of this himself; he wrote down what people told him. He also had two enslaved women tortured to find out more.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: the answer misstates the record. Upheld from the second reader. pahc.witness.outsider-view text, and its tensions ('part of what he learned came from two enslaved women he tortured'), say that Pliny did not witness the worship. They do not say he never saw Christians, and he questioned and tortured them himself. The answer then calls him 'a magistrate', so the visitor cannot see that the next paragraph corrects this. The Pliny passage was not located in the vendored text."
+  },
+  {
+   "answer_words": "Justin, in Rome, described it to the emperor: on the day of the sun we gathered, read from the apostles' memoirs or the prophets' writings, heard a sermon, prayed together, gave thanks over bread and wine mixed with water, and took up a collection for those in need.",
+   "source_words": "The fullest account (Justin's) must not be read as the most representative simply for being the most explained",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Both readers gave tier 2 (unsure). The adjudicator rules tier 3. The answer names both Justin and Rome, and it states the setting of an address to the emperor, so the visitor is told whose account this is. The remaining defect is craft: it is the only shape given for the table, in the world's 'we', and the variation stressed by pahc.term.eucharistia (evidential) and pahc.gravity.liturgical-practice not_for goes unmentioned."
+  },
+  {
+   "answer_words": "Two enslaved women among us were called ministrae",
+   "source_words": "He called them ministrae, his own Latin word for them. Whether we used that word ourselves, we cannot say.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The readers split on the tier (first 2, second 3), and tier 3 is upheld. 'Were called' echoes Pliny's own phrase and does not claim the community used the word, but with 'among us' it leans that way, and the term is never explained. See pahc.witness.outsider-view text and the lexicon flag 'Pliny's word, not the community's own'. The project record pahc.limit.womens-own-words ('carried the name ministrae - a title of service, of office') conflicts with those two records, and the answer rightly does not repeat its 'office' claim."
+  },
+  {
+   "answer_words": "when a magistrate wanted to know what we did, he had them tortured for it",
+   "source_words": "A Roman governor wrote down what he was told ... He also had two enslaved women tortured to find out more.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: inconsistent naming. Upheld from the first reader. In pahc.witness.outsider-view the governor (Pliny) is the torturer. The answer has already called him 'A Roman governor', so 'a magistrate' reads as a second person."
+  },
+  {
+   "answer_words": "know that you are hearing the voice of the ones who wrote, not the ones who gave up the most to answer.",
+   "source_words": "almost none of the people who actually filled our rooms left any words of their own",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from both readers. pahc.witness.what-we-never-settled shows only that these members left no words of their own. That they 'gave up the most' is a rhetorical supposition stated as fact."
+  },
+  {
+   "answer_words": "The table itself was what bound us. The eucharistia - the thanksgiving meal of bread and cup - we returned to it again and again, to be formed once more into one body.",
+   "source_words": "Justin describes to the emperor what happens when his community gathers on the day of the sun: reading, sermon, prayer, thanksgiving over bread and wine, and a collection.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from the first reader. The visitor asked what people gave up. This paragraph retells the order of worship from pahc.story.justin-sunday-gathering and says nothing of cost, apart from the Pliny lines."
+  }
+ ]
+}

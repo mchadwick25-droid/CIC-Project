@@ -56,10 +56,8 @@ description: "Letters carried between churches. They hold this world together ac
   Three independent voices or events show it, in both regions. 1 Clement was sent from Rome to step
   into a dispute at Corinth. Ignatius left a whole set of seven letters. Polycarp forwarded letters on
   to others (chapter 13). Much depends on this network. Claims to authority are exercised through it.
-  Shared teaching and shared memory depend on letters actually moving. Most of this world's surviving
-  first-hand sources can be explained by what entered this network and survived. It gave members a felt
-  sense of belonging to something larger than their local gathering. It explains a great deal, arguably
-  even the shape of the surviving evidence itself. It appears in all three named regions.
+  Shared teaching and shared memory depend on letters actually moving. It gave members a felt
+  sense of belonging to something larger than their local gathering. It explains a great deal. It appears in all three named regions.
 
   It connects with leadership. This is the one link in this whole world that rests on truly independent
   voices on both sides, not one shared passage doing double duty. Pressure from the state changed how

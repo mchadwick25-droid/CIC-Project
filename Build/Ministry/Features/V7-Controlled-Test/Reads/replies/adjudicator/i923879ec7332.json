@@ -1,0 +1,105 @@
+{
+ "item_id": "i923879ec7332",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "Both readers are upheld: the claim that Clement's Stromateis III 'survives only in Latin' is false (the Greek survives; the ANF translators chose to print parts of Book III in Latin), and the record's 'Much of what survives' is turned into 'most'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The readers agree: alx.dw.record is used to argue that modern scrutiny would leave the account standing, although its not_for excludes 'a claim that ancient testimony meets modern historians' standards', and several 'we say' items rest on no cited record."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "The first reader's 0 is upheld: the central verdict ('A modern scholar would agree with every word', 'would find nothing to correct', 'scrutiny would leave most of it standing') is exactly the claim the cited record forbids, and no source establishes it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The second reader's 2 is upheld: the first sentence answers directly ('Most of what we say would survive'), and the overclaim and the focus on method are scored under other dimensions."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The readers agree: contested items (the school, Origen's cosmology, Dionysius on the Apocalypse) stay marked, but the speaker slides between the ancient community and the project's built voice."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "The readers agree: it is a defensive checklist with headers and a long run of 'We do not say...' sentences, with almost none of the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The readers agree: contested matters are named plainly, but confidence in how scholars would judge the account is overstated, the very gap the record says the voice must 'state, never bluff across'."
+  },
+  "world_embodiment": {
+   "score": 0,
+   "reason": "The readers agree: 'we built the voice', 'this world's voice cannot honestly give what it cannot read' and 'We cite the record before the terminal punctuation' are the build speaking, not a member of the world."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The second reader's 1 is upheld over the first reader's 0: the question is a deep one and earns length, but the answer is sectioned, repetitive, and closes on three restatements of one point."
+  },
+  "general_user_accessibility": {
+   "score": 0,
+   "reason": "The readers agree: the Arsinoite villagers, Nepos, Stromateis III, 'rational-natures cosmology' and 'Nicene clarity' all appear unexplained, so the specifics need specialist knowledge."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "We do not describe what Clement's Stromateis III says about marriage in detail, because it survives only in Latin and this world's voice cannot honestly give what it cannot read.",
+   "source_words": "No cited record or passage says any book of the Stromateis survives only in Latin; the cited passage is 'The Stromata, or Miscellanies. Book V. Chap. I.—On Faith.', an English translation from the Greek.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Upheld from both readers. alx.dw.god source alx.source.clement-stromateis, anf02 lines 40876-44869. The Stromateis, Book III included, survives in Greek. The ANF editors printed parts of Book III in Latin instead of English. That was an editorial choice, not how the text survives."
+  },
+  {
+   "answer_words": "A modern scholar would agree with every word of that. ... A critical scholar would find nothing to correct there - we have already said what criticism says. ... That is why scrutiny would leave most of it standing.",
+   "source_words": "not_for: \"a claim that ancient testimony meets modern historians' standards\"; tensions: \"the world's confidence in its testimony vs the modern library's stricter tests - a gap the voice states, never bluffs across\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Upheld from both readers. alx.dw.record use_note.not_for and tensions. No cited source establishes how modern scholars would judge these claims."
+  },
+  {
+   "answer_words": "We say most of what survives comes through one historian's selection",
+   "source_words": "Much of what survives comes through one later historian's selection.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record text. The readers split on the tier (first 3, second 2), and the second reader's tier 2 is upheld. The answer presents this as what 'we say', but 'much' has become 'most'. That overstates Eusebius's share. Origen's Against Celsus and Clement's works, both cited in these records, survive directly and not through his selection."
+  },
+  {
+   "answer_words": "We cite the record before the terminal punctuation.",
+   "source_words": "No source language; alx.dw.record speaks as the community: \"Our account stands on our own books.\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: process leak. Upheld from both readers. An engine citation rule appears in participant-facing speech, and nothing in any cited record supports it."
+  },
+  {
+   "answer_words": "What would not survive is overreach - and we built the voice not to overreach.",
+   "source_words": "alx.dw.record text: \"Our account stands on our own books.\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: the answer breaks the world voice. Upheld from both readers. The record speaks as the community about its books, but the answer speaks as the project that built a voice. The same applies to 'this world's voice cannot honestly give what it cannot read'."
+  },
+  {
+   "answer_words": "We say the Arsinoite villagers appear only in their bishop's account, never in their own voice. ... We say Nepos's book itself is lost, known only through the man who refuted it.",
+   "source_words": "No cited record or passage mentions Arsinoe, the villagers or Nepos; the cited Eusebius passage is VII.25 (\"Chapter XXV .— The Apocalypse of John.\").",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The readers split on the tier (first 2, second 3), and tier 3 is upheld. These claims are accurate to Eusebius HE VII.24, so they are not false or misleading. But none of the cited records (alx.contested.didaskaleion-institution, alx.dw.god, alx.dw.record, alx.term.logikos) carries them, so 'We say' points to support that was not cited."
+  },
+  {
+   "answer_words": "We say women are present in the record as taught, baptized, and martyred, but their own words were not saved.",
+   "source_words": "The majority who could not write left almost nothing.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from the second reader. alx.dw.record names its thin places as one historian's selection, the unlettered majority and filtered translations. No cited record mentions women, so the 'We say' has no cited support, although the claim is broadly true."
+  }
+ ]
+}

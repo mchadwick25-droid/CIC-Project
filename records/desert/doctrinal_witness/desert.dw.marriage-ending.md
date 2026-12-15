@@ -21,6 +21,8 @@ retrieval:
   retrieve_when:
   - "participant asks whether someone whose marriage ended - through betrayal or otherwise - would have had a place in this world"
   - "participant asks whether this world held age or a plain background against someone seeking to join"
+  prefer_instead:
+  - "participant asks whether outsiders were condemned - retrieve desert.limit.outsiders-condemned"
 text: 'There was a simple, guileless man among us named Paul, married to a woman who betrayed him. He came in from work one day and found her with another man. He laughed, and said: good, good, I don''t mind - I will not have her any longer; take her and the children, for I am going to become a monk. And he walked to where the greatest of us lived and asked to be made one. He was refused at first: at sixty, he was thought too old for the desert. But he would not leave. In the end he was received, tested, and found to have a perfect soul. He went on to be trusted even with a case the greatest of us sent on to him.'
 positions:
 - "a marriage ending through a spouse's own unfaithfulness was not held against the one who was betrayed"
@@ -39,7 +41,7 @@ use_note:
   means: "This witness retells Palladius on Paul the Simple, who left his unfaithful wife and was received by Antony despite being sixty years old."
   not_for:
     - "a desert rule on divorce or remarriage, drawn from one betrayed husband"
-    - "an answer to whether outsiders were condemned, which desert.limit.outsiders-condemned covers"
+    - "an answer to whether outsiders were condemned"
     - "Paul's own testimony, when Palladius relays a tale told him by others"
   years: {from: 419, to: 420}
   status: reviewed

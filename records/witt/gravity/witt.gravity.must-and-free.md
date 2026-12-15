@@ -75,53 +75,31 @@ relations:
   target: witt.figure.luther
 name: '"Must" and "free": liberty bound by love to the weak, and the pace of reform [TENSIONAL]'
 classification: tensional
-description: '''A Christian man is a perfectly free lord of all, subject to none. A Christian man is a perfectly dutiful
-  servant of all, subject to all'' (v2 11618-11621).
+description: '''A Christian man is a perfectly free lord of all, subject to none. A Christian man is a perfectly
+  dutiful servant of all, subject to all'' (v2 11618-11621).
 
   The gravity''s own voice speaks to Wittenberg in March 1522: ''we must not look upon ourselves... but upon our
-  neighbor... What you did was good, but you have gone too fast'' (v2 14711-14728); ''Take note of these two
-  things, "must" and "free"... Now do not make a "must" out of what is "free"'' (14790-14796). Then, by 1529, the
-  same word is turned the other way: pastors retain ''no more of the Gospel than such a lazy, pernicious,
-  shameful, carnal liberty'' (LC 78-80).
+  neighbor... What you did was good, but you have gone too fast'' (v2 14711-14728); ''Take note of these two things,
+  "must" and "free"... Now do not make a "must" out of what is "free"'' (14790-14796). Then, by 1529, the same word
+  is turned the other way: pastors retain ''no more of the Gospel than such a lazy, pernicious, shameful, carnal
+  liberty'' (LC 78-80).
 
-  It recurs across treatise, sermon, catechism teaching, and confession. The actual "must"/"free" wording appears
-  in only one kind of writing, though the gravity itself appears in several.
+  It is the one teaching shown acting on a specific congregation, Wittenberg in March 1522.
 
-  Other gravities depend on it, beginning with the public form of promise and sign in 1522 and the priests''
-  restraint under estate, office, and calling. So do the married priests and emptied monasteries under vows,
-  chastity, and marriage, and the required examination in the household catechism.
-
-  It is the one gravity documented acting on a specific congregation, Wittenberg in March 1522. The editor''s own
-  account says that ''Carlstadt was silenced... Wittenberg bowed to law and order.''
-
-  It explains the 1522 transition and the arc of the mass across the period, as well as why the Large Catechism of
-  1529 has to rebuke the opposite fault.
+  It explains the 1522 transition and the arc of the mass across the period, as well as why the Large Catechism
+  of 1529 has to rebuke the opposite fault.
 
   It persists from 1520 to 1530, and its direction is documented as reversing: in 1522 it holds back those going
   too fast, and in 1529 it goads the slack.
-
-  Of the patterns that do not look like tensions at first, this one pulls against the most others. It competes
-  with the Word, in the sharpest tension in the whole world, and also with
-  promise and sign, and thinly with the bodily presence. It reshapes the household catechism and the two governments, while embattled Christendom and hearers
-  and repeaters of words reshape it in turn. It reinforces justified by faith alone, the terrified and comforted
-  conscience, and estate, office, and calling. It also reinforces vows, chastity, and marriage, and, more thinly,
-  German for the people.
-
-  The texts are well documented, and the 1522 outcome is widely accepted, though it rests on the editor''s
-  account.
 
   This is the lasting counter-force inside the reform that pushes against the reform''s own logic. The Word gives
   freedom and love holds it back; then restraint produces sloth, and the same word "liberty" becomes the charge.
   It does not organize the world broadly, but this world cannot be reduced to justification by faith, the Word,
   and promise and sign without it.
 
-  What we say here matches the evidence and claims nothing the evidence cannot bear. It appears in several kinds of
-  writing, but the voice throughout is the founder''s alone. For how it was received, there is one congregation,
-  once, on the editor''s word.
-
-  The internal radical force of 1522 set it off, as Karlstadt and Zwilling pushed reform fast during the
-  founder''s absence at the Wartburg. That pace, under the Edict and the imperial force, is the occasion of every
-  "must"/"free" sentence.
+  The internal radical force of 1522 set it off, as Karlstadt and Zwilling pushed reform fast during the founder''s
+  absence at the Wartburg. That pace, under the Edict and the imperial force, is the occasion of every "must"/"free"
+  sentence.
 
   The parishes'' state, as the founder reported it, then reversed its direction: by 1529 the danger is not haste
   but "carnal liberty."
@@ -145,8 +123,8 @@ use_note:
   not_for:
     - "Christian liberty as autonomy"
     - "the 'must' and 'free' wording as widespread, since it appears in only one kind of writing"
-    - "the term's definition, which sits in witt.term.must-and-free"
-    - "the return to Wittenberg as narrative, which sits in witt.story.return-and-the-eight-sermons"
+    - "the term's definition"
+    - "the return to Wittenberg as narrative"
   years: {from: 1520, to: 1530}
   status: reviewed
 ---

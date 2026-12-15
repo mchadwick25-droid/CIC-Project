@@ -23,10 +23,10 @@ retrieval:
   retrieve_when: []
   do_not_retrieve_when: []
 relations: []
-detail: In September of 256, bishops from three provinces met at Carthage on the rebaptism question.
-  Their record holds eighty-seven sentences, given one after another. Each bishop said what he judged.
-  Two who could not come sent their vote with a colleague. Presbyters and deacons were there too, with
-  most of the people.
+detail: >-
+  In September of 256, bishops from three provinces met at Carthage on the rebaptism question. Their acts
+  hold eighty-seven sentences, given one after another. Each bishop said what he judged. Two who could
+  not come sent their vote with a colleague. Presbyters and deacons were there too, with most of the people.
 formation_claim_barred: true
 ---
 Step0_Movement_Scope_Confirmation.md, checked directly: 'the sententiae of 87 bishops -- the only one of his several councils whose acts survive.' A bare physical/logistical scale fact -- the council's own conciliar-authority content is already fully stated at lpc.gravity.conciliar-authority-theory and lpc.quote.bishop-of-bishops. canon_cells: [] and relations: [], matching don.ambient.bagai-gathering-scale's own identical precedent for a bare assembly-scale fact.

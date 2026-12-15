@@ -90,7 +90,7 @@ prior_sense: 'In ordinary Latin, tradere is simply to hand over or hand on, and 
 use_note:
   means: "A traditor was a cleric who handed over the scriptures under persecution; on the Donatist view his hand could no longer ordain, baptize or bless."
   not_for:
-    - "a claim that traditor means a traitor in the modern political sense"
+    - "a claim that traditor means a traitor in the political sense"
     - "a claim that it was an old grudge over past cowardice that reasonable people would have let go"
     - "a claim that it was a procedural technicality about who signed what, rather than a claim about the sacrament"
     - "a claim that it means handing on the faith in the ordinary positive sense of tradere"

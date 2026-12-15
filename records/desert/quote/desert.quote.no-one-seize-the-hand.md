@@ -31,7 +31,7 @@ modern_rendering: >-
   anything on his bed except the mat alone. No one may anoint or wash his whole body,
   except when he is sick. No one may talk with his neighbor in the dark. No one may take
   hold of another man's hand, or touch any part of his body.
-speaker_or_author: the Ethiopic recension of the Rule, Part II
+speaker_or_author: a later part of the rule handed down under Pachomius's name
 license: verbatim
 modern_lens_note: >-
   A modern reader meets these as a list of prohibitions and hears repression. Read what they are

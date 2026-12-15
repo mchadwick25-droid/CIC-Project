@@ -33,6 +33,9 @@ retrieval:
   - the question is about perfection as a whole (retrieve perfection)
   - the question is about compunction specifically (retrieve compunction)
   - the last judgment as expectation (retrieve Antichrist)
+  - "the participant asks for perfection as a whole (retrieve gallic.term.perfection)"
+  - "the participant asks for compunction specifically (retrieve gallic.term.compunction)"
+  - "the participant asks for the last judgment as expectation (retrieve gallic.term.antichrist)"
 relations:
 - type: associated-with
   target: gallic.term.antichrist
@@ -79,9 +82,9 @@ distortion_risk: low
 use_note:
   means: "Fear, hope and love named Chaeremon's ladder of three restraints on faults, from hell to the kingdom to goodness itself, as slave, hireling and son."
   not_for:
-    - "perfection as a whole, which sits in gallic.term.perfection"
-    - "compunction specifically, which sits in gallic.term.compunction"
-    - "the last judgment as expectation, which sits in gallic.term.antichrist"
+    - "perfection as a whole"
+    - "compunction specifically"
+    - "the last judgment as expectation"
     - "a Gallic teaching, when it is Egypt's ladder received through Cassian"
   years: {from: 415, to: 426}
   status: reviewed

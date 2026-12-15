@@ -20,11 +20,11 @@ name: "The capital's gravity [3A - ending/external]"
 kind: ending
 matrix_cell: 3A
 description: |-
-  Constantinople rose as the imperial see close at hand, and it drew the region's talent and standing toward itself. The signs are the mission to the capital in 379-381 and the next generation's careers running toward it. The region itself settled into the life of a provincial hinterland. The trajectory is documented. As a synthesis it is widely accepted. But the judgment that ties it together is the dominant modern reconstruction.
+  Constantinople rose as the imperial see close at hand, and it drew the region's talent and standing toward itself. The sign is the mission to the capital in 379-381.
 
   In the world's own experience, the roads that had carried the young men to Athens now carried everything toward the new city on the Bosporus. The world felt its own triumph as a kind of emptying. Its words went to the capital and became the church's words. Its sons went and became the church's officers. The plateau kept the feasts and the winters.
 
-  For formation, this force turned the region's own intensity into the common inheritance of the imperial church. It moved the monk-bishop model and the body of festal theology to the empire's center, as the world's export and after-life. It left the region itself to a quieter later life, outside the span documented for this world.
+  For formation, this force turned the region's own intensity into the common inheritance of the imperial church. It moved the monk-bishop model and the body of festal theology to the empire's center.
 manifestations:
 - the 379-381 Constantinople mission itself, drawing the region's own leading figure to the capital
 - the next generation's careers running capital-ward rather than staying regional

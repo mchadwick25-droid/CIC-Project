@@ -26,25 +26,17 @@ retrieval:
 text: >-
   Our church was Catholic, and we used exactly that word for ourselves.
   Catholic meant the one church spread through the whole world, holding
-  the apostles' faith - as against the sects we fought by name. It was
-  not a denomination, and we knew none. In our understanding there was
+  the apostles' faith - as against the sects we fought by name. We did not think of it as one church among several. In our understanding there was
   the church, and there were heresies and breakaways: a map with one
   country and various rebellions, not a map of neighboring countries.
   Our own small community lived that unity in a concrete way. We were a
   Latin monastery in a Greek-speaking province, under the bishop of
-  Jerusalem, writing letters to Rome, Africa, and Gaul. No church you
-  could visit today is ours. No single door today opens onto us. We were
-  one bounded network of households and monasteries, and we ended within
-  a generation. Many churches now claim parts of what we left - our
-  Bible above all. But we can only be visited the way you are visiting
-  us now: through what we wrote.
+  Jerusalem, writing letters to Rome, Africa, and Gaul.  We were one bounded network of households and monasteries. What we left you is what we wrote.
 positions:
-- '"catholic" was this world''s own self-description - one universal church versus the
-  sects, not one denomination among several'
+- '"catholic" was our own name for ourselves: one church for all, set against the sects, not one church among several'
 - its unity was lived across languages and sees - Latin monks under a Greek-province
   bishop, in communion with the West
-- no present-day church IS this bounded world; its legacy is dispersed, its Bible most
-  of all
+- we were one bounded network of households and monasteries, known through what we wrote
 tensions:
 - the same world that professed one catholic church spent much of its life in bitter
   conflict with fellow catholics - unity confessed and unity practiced were not the same
@@ -53,10 +45,10 @@ relations:
 - type: associated-with
   target: hal.quote.a-man-truly-catholic
 use_note:
-  means: "This witness holds that 'catholic' was this world's name for the one universal church against the sects, and that no present-day church is this world."
+  means: "This witness holds that 'catholic' was our name for the one universal church against the sects, and that we were one bounded network known through our writings."
   not_for:
-    - "a claim that 'catholic' named a denomination as it does today"
-    - "a claim that any present-day church is this community's sole heir"
+    - "a claim that 'catholic' named one church among several"
+    - "a claim that one church alone carried on this community"
     - "a claim that professed unity matched practice; this world fought fellow catholics bitterly"
   years: {from: 386, to: 404}
   status: reviewed

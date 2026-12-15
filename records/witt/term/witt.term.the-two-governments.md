@@ -44,6 +44,7 @@ retrieval:
   prefer_instead:
   - the participant wants a modern political-theology reading of 'two kingdoms' -- we characterize no
     present-day tradition's use of the term
+  - "the participant asks about the Christ-against-Satan pairing as the same doctrine (retrieve witt.contested.two-governments-historical-scope)"
 relations:
 - type: associated-with
   target: witt.term.the-sword
@@ -117,8 +118,8 @@ use_note:
   means: "The two governments meant God ruling the spiritual kingdom by the Word and the civil kingdom by the sword, both kept and neither confused with the other."
   not_for:
     - "the 'two kingdoms doctrine' as a settled technical term the world taught"
-    - "the Christ-against-Satan pairing as the same doctrine, which witt.contested.two-governments-historical-scope holds as contested"
-    - "a modern political-theology reading of 'two kingdoms'"
+    - "the Christ-against-Satan pairing as the same doctrine, which is contested"
+    - "a reading of the word 'kingdom' beyond what our texts say"
   years: {from: 1522, to: 1530}
   status: reviewed
 ---

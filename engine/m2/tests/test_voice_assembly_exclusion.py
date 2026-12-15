@@ -133,3 +133,33 @@ def test_build_repository_json_excludes_both_types():
     # Sanity: an ordinary record from the same dict DOES ship, so this is
     # a real, scoped exclusion.
     assert WITNESS["id"] in ids_shipped
+
+
+LIVING = "The Roman and Eastern churches each keep part of this story."
+
+
+def _core_records():
+    return {"fix.core.fix": {"id": "fix.core.fix", "record_type": "world_core", "horizon": "We hold the faith.", "living_traditions": LIVING}}
+
+
+def test_living_traditions_stay_out_of_the_voice_prompt_and_ride_in_the_frame():
+    import json
+
+    from engine.m1.loader import load_fleet_records
+    from engine.m2.builders import build_frame_json
+
+    records = _core_records()
+    assert LIVING not in build_prompt(records, {}).decode()
+    frame = json.loads(build_frame_json(records, load_fleet_records(), {"display_name": "Fix", "time_window": {"start": 1, "end": 2}}))
+    assert frame["living_traditions_facilitator"] == LIVING
+
+
+def test_a_world_without_living_traditions_has_no_frame_key():
+    import json
+
+    from engine.m1.loader import load_fleet_records
+    from engine.m2.builders import build_frame_json
+
+    records = {"fix.core.fix": {"id": "fix.core.fix", "record_type": "world_core", "horizon": "We hold the faith."}}
+    frame = json.loads(build_frame_json(records, load_fleet_records(), {"display_name": "Fix"}))
+    assert "living_traditions_facilitator" not in frame

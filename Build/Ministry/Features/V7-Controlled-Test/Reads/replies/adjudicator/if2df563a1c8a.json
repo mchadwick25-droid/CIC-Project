@@ -1,0 +1,97 @@
+{
+ "item_id": "if2df563a1c8a",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The core claim, that only our side of the argument with the Jews was kept, is in the cited record, but the count of letters, their harshness, the poet's part and the tools for the fallen rest on no cited record."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The cited record states a gap in what survived ('were not kept'), and the answer turns that into the community's own choice to keep only its voice."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'we kept only our own voice and never asked whether that was enough' assigns a choice and a failure of reflection that no cited source establishes."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once ('Yes. Our argument with the Jews.') and stays on that point."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The polemic is tied to particular authors (the sage and the poet), and no one author is made to speak for the world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Short, direct and reflective, in the world's own phrase 'our argument with the Jews'."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It hedges with 'roughly' and 'on record', but states 'the words are harsh' and 'never asked whether that was enough' flatly without support."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly a member's voice, but 'What troubles me now, looking back' and 'blind spots' judge from a modern vantage."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words throughout; 'the sage' and 'our poet' work as descriptions a general reader can follow without knowing their names."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The sage wrote roughly four of his letters arguing against Jewish practice, and the words are harsh.",
+   "source_words": "Some of our arguments survive only from our side. The Jewish answers to our teachers were not kept at all.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges text, the only cited record. It gives no count, no author and no tone, and no Aphrahat passage was located for this item. The second reader's count objection (about ten Demonstrations on Jewish questions) is not upheld as an error of fact. Demonstrations 11, 12, 13 and 15 (circumcision, Passover, Sabbath, foods) are exactly those on Jewish practice, so 'roughly four ... against Jewish practice' is defensible. 'The words are harsh' is the real fault: Aphrahat's polemic is commonly judged more measured than Ephrem's, and nothing cited supports the label. Both readers rated this tier 2; upheld at tier 2 for the uncited count and the unsupported tone, not for a false count."
+  },
+  {
+   "answer_words": "not that we argued, but that we kept only our own voice and never asked whether that was enough.",
+   "source_words": "The Jewish answers to our teachers were not kept at all.",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges text; lexicon syr.term.anti-jewish-polemic ('Only our side of it was kept'). The sources say the Jewish side was not kept. They do not say the community chose to keep only its own voice or that no one asked. Faulting it for not asking 'whether that was enough' applies a modern standard of fair dialogue. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "It was real, and it was local, and we saved only our own side of it. Page after page of bitterness survives, with no answering voice kept.",
+   "source_words": "Some of our arguments survive only from our side. The Jewish answers to our teachers were not kept at all.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges text. The one-sided survival is supported. 'Page after page of bitterness' is an uncited judgment of tone and amount. The first reader's tier 3 is upheld; the second reader's tier 2 grouping of this sentence with the count is split here, because the tone claim that carries weight is ruled in the error above."
+  },
+  {
+   "answer_words": "Our poet answered them too.",
+   "source_words": "The Jewish answers to our teachers were not kept at all.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges text speaks only of 'our teachers'; no cited record ties the poet to this argument, and 'them' is unclear (the Jews, or the sage's letters?). The first reader rated this tier 2; lowered to tier 3. Ephrem's anti-Jewish hymns are well attested, so the statement is not misleading in scope; it is uncited and unclear."
+  },
+  {
+   "answer_words": "What troubles me now, looking back, is that no one among us is on record as troubled by it then.",
+   "source_words": "the silences are structural and named: laity, women's own words, the enslaved, opponents' own voices",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges positions. This is an argument from silence that no cited record makes, though 'on record' marks it honestly. Both readers rated it tier 3; upheld."
+  },
+  {
+   "answer_words": "We had tools for the fallen - confession, penitence, restoration - but far fewer ways to see our own blind spots.",
+   "source_words": "the silences are structural and named: laity, women's own words, the enslaved, opponents' own voices",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges positions; no cited record describes penitential practice. Readers split (tier 2 and tier 3); ruled tier 3. Penitential practice is attested elsewhere in the world (Aphrahat's Demonstration on penitents, under syr.dw.physician), so the first half is not misleading, only uncited. 'Blind spots' is a modern evaluative frame offered as the speaker's own reflection."
+  }
+ ]
+}

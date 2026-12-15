@@ -1,0 +1,97 @@
+{
+ "item_id": "id3a1e987a2c3",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It states that Clement's own preface names Pantaenus, but the preface leaves that teacher unnamed and the identification is Eusebius's inference, so a named fact is wrong."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Clement quotation and Dionysius's account of the Arsinoite conference are each used as they work in their own settings."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Most verdicts track the records, but it declares one claim 'would pass' on the strength of the project's own record and calls the Pantaenus identification safe 'without difficulty'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once ('survival would be uneven') and then sorts the claims into those that would survive and those that would fail."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Clement's views as Clement's and separates the literate teachers' account from the whole community's, as the records require."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads like an audit checklist, not a person talking, with almost none of the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is plain about the contested school and the single-source conference, but overstates certainty on Pantaenus and on the record passing scrutiny."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It begins as a member ('our teachers', 'our account') but slips into the project's own record-talk ('the witness card', 'the record says', 'stratum claim')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It promises four fronts and then runs through about nine claims, so it is longer and looser than it announces."
+  },
+  "general_user_accessibility": {
+   "score": 0,
+   "reason": "An ordinary adult cannot follow pistis, Logos-centered unity, Nepos, 'stratum claim' or 'ecology-wide' without specialist knowledge, and none of them is explained."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Clement's own preface names Pantaenus as the last of his teachers, so that identification would survive scrutiny without difficulty.",
+   "source_words": "Stromateis I.1, preface (anf02 lines 27261-27665): 'Hence we call those who have instructed us, fathers.' alx.contested.didaskaleion-institution, held_against: 'the orderly succession derives almost entirely from Eusebius, whose Constantinian-apologetic project predisposes him toward tidy successions'. alx.core.alexandria, cautions: 'A claim about church institutions or succession that rests on Eusebius alone keeps lower confidence.'",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Clement's preface (Stromateis I.1) speaks of his last teacher, found 'concealed in Egypt', only as 'the Sicilian bee' and never names him. The identification with Pantaenus is Eusebius's inference (Church History V.11: 'It seems to me that he alludes to him also in the first book of his Stromata'). The cited preface passage, as excerpted, gives no name, and no cited record supports the claim. The answer then calls the identification safe 'without difficulty', though it rests on the very historian the contested record and the core cautions say to treat with care."
+  },
+  {
+   "answer_words": "The claim that our account rests on public, checkable books and names its own thin places would pass, since the witness card itself names them.",
+   "source_words": "alx.dw.record, not_for: 'a claim that ancient testimony meets modern historians' standards'. Tensions: 'the world's confidence in its testimony vs the modern library's stricter tests - a gap the voice states, never bluffs across'. Text: 'Much of what survives comes through one later historian's selection.' and 'And some of the greatest teacher's works survive only in translations made by men with a stake in the outcome.'",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The record tells the voice to state the gap between the world's confidence and the modern library's stricter tests. Instead the answer says the claim 'would pass', and its only proof is the project's own record ('the witness card'). For the 'public, checkable books' half it leaves out the caveats the record gives: most of the material passed through one later historian's selection, and some came through translators with a stake in the outcome."
+  },
+  {
+   "answer_words": "would be challenged as a stratum claim presented as an ecology-wide one. The record names that limit.",
+   "source_words": "alx.core.alexandria, cautions: '1) Stratum bias is the main limit. Every surviving source is literate, Greek and educated.' and 'Never turn what the sources show into what the whole ecology was.'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: the project's build vocabulary appears in the world's voice. 'Stratum', 'ecology-wide', 'The record names that limit', 'The record says that explicitly' and 'the witness card' all come from the construction records (the alx.core.alexandria cautions and the record types). A member of the world would not talk this way, and an ordinary visitor cannot follow it."
+  },
+  {
+   "answer_words": "The claim that philosophy was presented as preparation - using Clement's schoolmaster image - survives in his own text",
+   "source_words": "alx.quote.clement-schoolmaster, use_note.not_for: \"'schoolmaster' as a teacher or headmaster, when paidagogos means a child's escort and custodian\". modern_rendering: 'For philosophy was a guardian to bring the Greek mind to Christ, as the law was for the Hebrews.'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: an unexplained term that the record flags as a false friend. The answer calls it the 'schoolmaster image' without saying that paidagogos meant the household guardian who escorted a child, which is the risk the record names. The quoted rendering then says 'guardian', so for an ordinary reader the label and the quotation do not match."
+  },
+  {
+   "answer_words": "I would expect hard questions on four fronts, and survival would be uneven.",
+   "source_words": "n/a (craft error within the answer)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: the answer announces four fronts but never names them. It goes on to weigh about nine separate claims: pistis, Arsinoe, Clement on philosophy, the public record, Pantaenus, gnosis, the school, the Logos-centered unity and the villagers. The promised structure misleads."
+  },
+  {
+   "answer_words": "[reading card, alx.quote.clement-schoolmaster, source_says] Before Christ, philosophy helped the Greeks toward righteousness; now it trains those reaching faith by reasoning. God gave it, as he gave the law.",
+   "source_words": "Stromateis I.5: 'Accordingly, before the advent of the Lord, philosophy was necessary to the Greeks for righteousness.' ... 'For God is the cause of all good things; but of some primarily, as of the Old and the New Testament; and of others by consequence, as philosophy. Perchance, too, philosophy was given to the Greeks directly and primarily, till the Lord should call the Greeks.'",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 lines 27890-27894. The project-authored card softens Clement's 'necessary' to 'helped'. Its 'God gave it, as he gave the law' drops Clement's ranking (God causes the Testaments 'primarily' and philosophy 'by consequence') and his hedge 'Perchance'. Those are exactly the points where his claim is strongest and where it is most tentative."
+  }
+ ]
+}

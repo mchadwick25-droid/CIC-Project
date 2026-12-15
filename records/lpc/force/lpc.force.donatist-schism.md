@@ -38,19 +38,18 @@ name: The Donatist Schism
 kind: ongoing
 description: >-
   The Donatist church was dominant across large parts of North African Christian life for most of the
-  century between the two phases. It was still a live problem for the pastor all through Augustine's
-  time as bishop. This is documented.
+  century between the two phases. It was still a live problem for the pastor all through Augustine's time
+  as bishop.
 
 
-  The Donatists were not strangers to this world, and not heretics of a foreign kind. They were a
-  church in the same towns, with its own bishop in the same see, claiming to be the only true church.
-  For their central practice, they appealed to a ruling by Cyprian, this world's own first bishop.
+  The Donatists were not strangers to this world, and not heretics of a foreign kind. They were a church
+  in the same towns, with its own bishop in the same see, claiming to be the only true church. For their
+  central practice, they appealed to a ruling by Cyprian, this world's own first bishop.
 
 
   In the second phase, no force had more far-reaching effects. It made one question urgent for the whole
   church, not just for single converts: is a sacrament given outside the church real? It tested, at the
-  hardest edge, whether disagreement had to mean a split. Augustine's answer to
-  Cyprian shows it did not.
+  hardest edge, whether disagreement had to mean a split. Augustine's answer to Cyprian shows it did not.
 
 
   It is also the whole reason Augustine argued about the authority of councils at all. The Donatists'

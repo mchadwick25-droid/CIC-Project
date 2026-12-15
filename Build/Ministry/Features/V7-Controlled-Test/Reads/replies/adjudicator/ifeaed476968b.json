@@ -1,0 +1,113 @@
+{
+ "item_id": "ifeaed476968b",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The readers agree on 1: the bee quotation is the record's faithful modern rendering, but the Basilides vision is compressed from 'set a crown on his head' to 'made him a Christian'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The readers agree: the Potamiaena story, which shows witness moving a soldier, is recast as a source of authority, and the bee passage, which roots the teachers in apostolic tradition, is used only for 'visible wisdom'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The readers agree: 'the rule came first' reverses the record's 'Scripture was supreme', and the 'witness of blood' as a fourth anchor of authority goes beyond what the martyr records establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The readers agree: the first sentence answers directly that Scripture was never alone, and the other authorities follow."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The readers agree: a rule of faith known here through Origen's preface in Rufinus's Latin is said to have 'always' framed Scripture, and the tension between teacher and bishop is not shown."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "The readers agree: it reads as a person talking and uses the world's own images of the Sicilian bee and the soldier's night vision, though it closes on a tidy list."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The readers agree: the Potamiaena vision is marked as tradition, but the order of rule and Scripture and the martyrs' authority are stated as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "The readers agree: it speaks from within, through the world's own rule, teacher, bishop and martyr."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The readers agree: it is direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The readers agree: the rule of faith and the bishop's role are explained before use, and the quotation is in plain modern English."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "So the rule came first, as the boundary, and Scripture was the depth explored inside it.",
+   "source_words": "Scripture was supreme and read within the rule the apostles handed down; the two were never rivals here.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from both readers. alx.term.kanon-pisteos senses.translational, and its use_note.not_for: 'setting it against the Bible as a rival authority'. The Origen De Principiis passage is unresolved, so the ordering cannot be checked against the text."
+  },
+  {
+   "answer_words": "And the martyr's witness carried weight that no argument could ... So the picture has four anchors: Scripture read at depth, the rule of faith as the frame, the living authority of bishops and teachers, and the witness of blood.",
+   "source_words": "evidencing witness that moved its executioner (alx.story.potamiaena use_note); the community's most public evidence of what it believed (alx.term.martys senses.informational)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from both readers. The cited records treat martyrdom as testimony and evidence of belief, not as a source of authority beside Scripture and the rule. Confessors did gain standing in Alexandria (Dionysius in Eusebius VI.42), but no cited record or passage supports that, and the visitor asked about sources of authority."
+  },
+  {
+   "answer_words": "Scripture was never alone - it was always read inside the rule of faith, the short summary the apostles handed down.",
+   "source_words": "locus: praef. (Rufinus-mediated); years: from 203 to 254",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The readers split on the tier (first 2 unsure, second 3), and tier 3 is upheld. alx.term.kanon-pisteos rests on one unresolved Origen passage in Rufinus's Latin. The record itself presents the rule as carried by the churches (Widely Accepted), so 'always' is a mild generalization rather than one author made to speak for the world."
+  },
+  {
+   "answer_words": "the tradition remembered that the soldier who led her out later said she had come to him in the night and made him a Christian.",
+   "source_words": "He said Potamiaena had come to him in the night and set a crown on his head.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Both readers gave tier 2. The adjudicator rules tier 3. alx.story.potamiaena text and telling: the vision's content (the crown) is replaced by its result. The record's own reading is that 'her witness converted the soldier who led her out' (reading_card.reads_differently_today), and the answer keeps the tradition markers that the not_for requires. The meaning is preserved, and a detail has slipped."
+  },
+  {
+   "answer_words": "The bishop governed formation and guarded what the community received.",
+   "source_words": "not_for: projecting Athanasius's fourth-century episcopal role back onto Clement's time; Clement: \"not as being ordained by men, nor regarded righteous because a presbyter, but enrolled in the presbyterate because righteous\"",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The first reader gave tier 2 (unsure). The adjudicator rules tier 3. The sentence is alx.term.episkopos's own plain_meaning, but the Athanasius passages behind 'governs formation' are unresolved, and the one located passage (Stromateis VI.13, anf02 lines 47836-47903) speaks of presbyters, not of a bishop governing formation. Set beside Clement's teacher with no period given, it risks the back-projection the record warns against."
+  },
+  {
+   "answer_words": "The teacher's authority rested on visible wisdom - Clement praised his own final teacher as a bee gathering the prophetic and apostolic meadow into his hearers' souls",
+   "source_words": "Well, they preserving the tradition of the blessed doctrine derived directly from the holy apostles, Peter, James, John, and Paul, the sons receiving it from the father (but few were like the fathers), came by God's will to us also to deposit those ancestral and apostolic seeds.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from the second reader. Stromateis I.1, anf02 lines 27492-27495. The passage roots these teachers' standing in apostolic tradition handed down, which bears directly on the question but goes unused."
+  },
+  {
+   "answer_words": "(reading note, alx.quote.clement-bee, source_says) He names teachers from Greece to the East.",
+   "source_words": "Of these the one, in Greece, an Ionic; the other in Magna Græcia: the first of these from Cœle-Syria, the second from Egypt, and others in the East.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: the project reading note misstates the source. Upheld from the first reader. Clement gives places, not names (Stromateis I.1, anf02 lines 27492-27495), and the card's own historians_conclude says 'Clement names no one'."
+  },
+  {
+   "answer_words": "(reading note, alx.story.potamiaena, source_says) In his own voice Eusebius says she died by fire with her mother Marcella. 'They say' the rest: the judge's threats, the pitch, and Basilides.",
+   "source_words": "Basilides ... may be counted the seventh of these. He led to martyrdom the celebrated Potamiæna",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: the project reading note misplaces Basilides under the 'They say' section. Upheld from the second reader. In Eusebius HE VI.5.1 (npnf201 line 32928), Eusebius says in his own voice that Basilides led her to martyrdom, before 'They say' begins at section 2. Separately, the first reader's tier-3 'misquoted' finding on the bee quotation is rejected. The quoted words are the record's own modern_rendering, and they render the source faithfully clause by clause."
+  }
+ ]
+}

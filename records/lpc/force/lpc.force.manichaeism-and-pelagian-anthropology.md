@@ -34,25 +34,21 @@ name: Manichaeism and Pelagian Anthropology as Live Rival Systems
 kind: ongoing
 description: >-
   Two rival systems pressed on this world. The first was Manichaeism, an organized system that Augustine
-  belonged to for roughly nine years before his conversion. It remained a recurring target for him
-  afterward. The second was Pelagian teaching about human nature. The controversy over it ran through
-  the 410s and 420s, and it fills a corpus of thirteen works. Both are documented.
+  belonged to for roughly nine years before his conversion. It remained a recurring target for him afterward.
+  The second was Pelagian teaching about human nature. The controversy over it ran through the 410s and
+  420s, and it fills a corpus of thirteen works.
 
 
-  These were two ways of accounting for a person that this world had to reckon with. A bishop had to answer them from the
-  pulpit, because the people in front of him had heard them.
+  These were two ways of accounting for a person that this world had to reckon with. A bishop had to answer
+  them from the pulpit, because the people in front of him had heard them.
 
 
-  This force directly and entirely produces the world's teaching on grace and human incapacity. The
-  anti-Pelagian writings are this world's single densest body of text, with 1,798 raw occurrences of
-  "grace" within their bounds. They are also the largest single part of the inheritance that outlived
-  the world.
+  This force directly and entirely produces the world's teaching on grace and human incapacity. The anti-Pelagian
+  writings are our single densest body of text.
 
 
-  The Manichaean half is named here but not developed. We never tested it on its own as one of this
-  world's own central concerns, because our own vocabulary study had not turned up a term specific
-  enough to test. That is a stated limit of the analysis, not a judgment that the Manichaean pressure
-  was slight.
+  The Manichaean half is named here but not developed. That is a limit on what we say, not a judgment
+  that the Manichaean pressure was slight.
 manifestations:
 - Manichaeism, an organized rival system Augustine belonged to for roughly nine years before his conversion
 - the thirteen-work anti-Pelagian corpus, with 1,798 raw occurrences of "grace" within its bounds

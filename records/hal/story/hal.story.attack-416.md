@@ -30,8 +30,7 @@ narrative_tier_justification: 'Tier 1 (documented historical narrative): occurre
   documented across a pope''s own letters and Jerome''s notices; details deliberately
   held at the sources'' own vagueness (attackers unnamed by the community itself,
   casualties summarized, no scene-level narration attested).'
-tellable_as: the attack on the Bethlehem monasteries in our last years, as far as
-  the record actually tells it
+tellable_as: the attack on the Bethlehem monasteries in our last years, as far as our letters actually tell it
 text: Near the end, the argument came to the doors. Men attacked the monasteries at Bethlehem.
   The record speaks of ravages, murders, fires, and outrages of all kinds, and of buildings
   burned. The old scholar wrote afterward, briefly, that his own monastery had been destroyed.
@@ -42,12 +41,11 @@ text: Near the end, the argument came to the doors. Men attacked the monasteries
   bishop of Jerusalem for letting it happen. The community itself chose not to say who struck
   the blow, how many died, or what was lost. The women's own report is gone, and the pope's
   account is all that survives.
-telling: "In 416, men attacked the monasteries at Bethlehem. The violence came from fellow Christians, out of the Pelagian controversy. The surviving letters speak of ravages, murders, fires and outrages of every kind, and of buildings burned.\n\nJerome wrote afterward, briefly, that his monastery had been destroyed. He had chosen to leave his pleasant home, he said, rather than give up the faith.\n\nEustochium and her young niece Paula wrote to Innocent, the bishop of Rome, and told him what had been done. Their letter is lost, and we know it only through his. Our community never said who struck the blow, how many died, or what was lost.\n\nInnocent wrote his sympathy to Jerome directly. He also wrote to the bishop of Jerusalem. In that letter, he marveled that the women had declined to name the man behind the attack. And he rebuked the bishop of Jerusalem for letting it happen."
+telling: "In 416, men attacked the monasteries at Bethlehem. The violence came from fellow Christians, out of the Pelagian controversy. The surviving letters speak of ravages, murders, fires and outrages of every kind, and of buildings burned.\n\nJerome wrote afterward, briefly, that his monastery had been destroyed. He had chosen to leave his pleasant home, he said, rather than give up the faith.\n\nEustochium and her young niece Paula wrote to Innocent, the bishop of Rome, and told him what had been done. Their letter has not reached you; its report reaches you only through his. Our community never said who struck the blow, how many died, or what was lost.\n\nInnocent wrote his sympathy to Jerome directly. He also wrote to the bishop of Jerusalem. In that letter, he marveled that the women had declined to name the man behind the attack. And he rebuked the bishop of Jerusalem for letting it happen."
 absent_detail: 'Nearly everything: the attackers'' identity and number (the community
   declined to name them - the pope''s letter praises the restraint), the casualties
   beyond ''murders'' in his summary, the buildings'' extent, the date beyond the year.
-  The women''s own letter - the fullest account that ever existed - is lost; we have only
-  Innocent''s report of it, in his own letter to the bishop of Jerusalem. This telling
+  The women''s own letter - the fullest account that ever existed - has not reached you; only Innocent''s report of it has, in his own letter to the bishop of Jerusalem. This telling
   adds nothing to what the surviving letters hold.'
 modern_contrast: 'A modern reader often hears an attack on a monastery by "heretics" as persecution by an outside religion. This world''s own record frames it differently: this was Christian-on-Christian violence arising from the Pelagian controversy, not an outside faith''s assault - and the community itself never named the attackers at all, a restraint the record preserves as part of the story rather than filling the gap with a faction label.'
 use_note:

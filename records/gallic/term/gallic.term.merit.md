@@ -46,6 +46,8 @@ retrieval:
   - the participant means the saint's power as such (retrieve virtus / power)
   - any attempt to source this term from Salvian
   - '"merit" as a later scholastic category (condign / congruous)'
+  - "the participant asks for the broader doctrine (retrieve gallic.term.grace)"
+  - "the participant asks for the saint's power as such (retrieve gallic.term.virtus)"
 relations:
 - type: associated-with
   target: gallic.term.beginning-of-a-good-will
@@ -106,9 +108,9 @@ use_note:
   means: "Merit meant two things in two rooms: at Marseilles what effort cannot claim against grace, at Tours the saint's standing before God by which a miracle is asked."
   not_for:
     - "works-righteousness, or earning salvation"
-    - "merit in the later scholastic sense, or a treasury of saints' merits"
-    - "the broader doctrine, which sits in gallic.term.grace"
-    - "the saint's power as such, which sits in gallic.term.virtus"
+    - "merit as a store of credit, or a treasury of saints' merits"
+    - "the broader doctrine"
+    - "the saint's power as such"
   years: {from: 404, to: 426}
   status: reviewed
 ---

@@ -50,7 +50,7 @@ text: >-
   attend any gathering that broke bread apart from this single,
   bishop-anchored table. The eucharist itself was inseparable from the
   question of who legitimately gathers the community at all.
-absent_detail: "No source records a specific member actually doing this - refusing a rival's table, insisting on the bishop's own. The instruction survives; whether or how consistently it was followed does not."
+absent_detail: "Nothing we hold records a specific member actually doing this - refusing a rival's table, insisting on the bishop's own. The instruction survives; whether or how consistently it was followed does not."
 modern_contrast: >
   A modern reader often hears "only the bishop's own eucharist is valid"
   as a settled doctrine of sacramental validity, the kind later

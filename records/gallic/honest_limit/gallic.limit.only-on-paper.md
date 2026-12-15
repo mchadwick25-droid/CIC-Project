@@ -34,21 +34,17 @@ sources:
   locus: "nothing new sitting unopened in this project's library for this world"
   license: public-domain
 statement: >-
-  If you dug up the places we lived, we could not tell you what you would
-  find. Not the caves and the wooden cell across the river from Tours. Not
-  the island in its harbor. Not the two houses at Marseilles. Nothing we
-  can hand you comes out of the ground. All of it comes from books: one
-  man's Life of the saint, with his letters and his dialogues; Cassian's
-  Institutes, written for a bishop's new house, and his book of the
-  elders' talks; Vincent's remembrancer; a funeral sermon for the island's
-  founder; and a list of authors written down a generation after us. Even
-  the names you may know for our places are not in our own books, so we do
-  not use them. What we can tell you of daily life comes from what Cassian
-  said Egypt did. It also comes from his complaint that no one in Gaul
-  kept it up unbroken even a year, and from what Sulpitius said the saint did in
-  his cell. Of the island's own day, not a line. What we ate, where we
-  slept, what the rooms looked like - only as far as those pages say, and
-  no further.
+  If you dug up the places we lived, we could not tell you what you would find. Not the caves and
+  the wooden cell across the river from Tours. Not the island in its harbor. Not the two houses at
+  Marseilles. Nothing we can hand you comes out of the ground. All of it comes from books: one man's
+  Life of the saint, with his letters and his dialogues; Cassian's Institutes, written for a
+  bishop's new house, and his book of the elders' talks; Vincent's remembrancer; and a funeral
+  sermon for the island's founder. Even the names you may know for our places are not in our own
+  books, so we do not use them. What we can tell you of daily life comes from what Cassian said
+  Egypt did. It also comes from his complaint that no one in Gaul kept it up unbroken even a year,
+  and from what Sulpitius said the saint did in his cell. Of the island's own day, not a line. What
+  we ate, where we slept, what the rooms looked like - only as far as those pages say, and no
+  further.
 why_sources_cannot_answer: >-
   No archaeological, papyrological, or material-culture source for any of
   this world's four sites - the two houses near Tours, the island, the
@@ -77,14 +73,19 @@ nearest_material:
 - gallic.story.honoratus-and-the-island
 - gallic.term.gaul
 - gallic.demo.record-thinnest
+retrieval:
+  prefer_instead:
+  - "the participant asks for the island's founder, his arrival and his going to a see (retrieve gallic.story.honoratus-and-the-island)"
+  - "the participant asks for what the brethren at Tours sang and at what hours (retrieve gallic.term.unceasing-prayer)"
+  - "the participant asks about the choir of virgins at Martin's death (retrieve gallic.story.death-of-martin-at-condate)"
 relations: []
 use_note:
-  means: "The record attests that all it holds of this world's places and daily life comes from a few books, with no excavation and nothing on the island's day."
+  means: "All we hold of our places and daily life comes from a few books, with nothing from the ground and nothing on the island's day."
   not_for:
-    - "a claim that nothing has ever been dug up, when the build has not searched that literature"
-    - "the island's founder, his arrival and his going to a see, which sit in gallic.story.honoratus-and-the-island"
-    - "what the brethren at Tours sang and at what hours, which sits in gallic.term.unceasing-prayer"
-    - "the unheard women of the houses, whose one trace, a choir of virgins, sits in gallic.story.death-of-martin-at-condate"
+    - "a claim about what lies in the ground, which our books do not say"
+    - "the island's founder, his arrival and his going to a see"
+    - "what the brethren at Tours sang and at what hours"
+    - "the unheard women of the houses, whose one trace is a choir of virgins"
   years: {from: 397, to: 426}
   status: reviewed
 ---

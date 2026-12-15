@@ -43,6 +43,9 @@ retrieval:
   retrieve_when:
   - "participant asks why it mattered whether the Holy Spirit was equal to the Father and the Son, or just a lesser, ministering presence"
   - "participant asks what Basil argued against people who wanted to rank the Spirit below the Father and the Son"
+  prefer_instead:
+  - "participant asks about why Basil withheld a plain statement that the Spirit is God - retrieve cappadocian.dw.holy-spirit-honored instead"
+  - "participant asks about the rupture with Eustathius - retrieve cappadocian.quote.basil-on-eustathius-rupture instead"
 relations:
 - type: associated-with
   target: cappadocian.dw.holy-spirit-honored
@@ -57,8 +60,8 @@ modern_rendering: >-
 use_note:
   means: "Basil, in On the Holy Spirit, calls ranking the Spirit with the Father saving doctrine and accuses opponents of demoting him to a ministering spirit."
   not_for:
-    - "a plain statement that the Spirit is God, a phrase Basil withheld, as cappadocian.dw.holy-spirit-honored explains"
-    - "the rupture with Eustathius, which sits in cappadocian.quote.basil-on-eustathius-rupture"
+    - "a plain statement that the Spirit is God, a phrase Basil withheld"
+    - "the rupture with Eustathius"
     - "ranking as a matter of protocol or precedence"
   years: {from: 375, to: 375}
   status: reviewed

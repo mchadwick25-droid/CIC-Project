@@ -31,6 +31,7 @@ retrieval:
     our window and evidence
   - participant wants the crowd's size, not its internal ranks - retrieve
     gallic.quote.martin-funeral-crowd-and-monks
+  - "the participant asks for the crowd size and monk count (retrieve gallic.quote.martin-funeral-crowd-and-monks)"
 text: >-
   Undoubtedly the shepherd was then driving his own flocks before him—the pale crowds of that saintly
   multitude—bands arrayed in cloaks, either old men whose life-labor was finished, or young soldiers who
@@ -59,7 +60,7 @@ use_note:
   means: "Sulpitius pictures Martin's funeral procession as a shepherd driving his flocks, with old men, newly sworn soldiers of Christ and a choir of virgins."
   not_for:
     - "literal soldiers, when the oath of allegiance is to Christ"
-    - "the crowd size and monk count, which sits in gallic.quote.martin-funeral-crowd-and-monks"
+    - "the crowd size and monk count"
   years: {from: 397, to: 397}
   status: reviewed
 ---

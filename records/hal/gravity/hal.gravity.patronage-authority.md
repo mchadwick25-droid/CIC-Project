@@ -41,12 +41,7 @@ relations:
 - type: associated-with
   target: hal.term.patrocinium
 name: Patronage as the operative authority structure [PRIMARY]
-description: 'Authority running through personal reputation, recognized scholarly
-  competence, and voluntary financial dependency - never through office. The ecology''s
-  hub: nearly every other dimension (the scholarship, the foundations, the community''s
-  very existence at Bethlehem) depends on it. Its cost is structural fragility: a
-  community bound by voluntary patronage can be unbound the same way, and this world
-  lived that twice.'
+description: "Authority ran through personal standing, learning that others honored, and money freely given by patrons. It never ran through office. Nearly everything else rests on it. That includes the translation work, the foundations, and our very life at Bethlehem. Its cost was weakness. A community held together by free gifts can be undone in the same way. We lived that twice."
 manifestations:
 - Paula's fortune funding Jerome's travel, Hebrew teachers, and the entire Bethlehem
   foundation
@@ -58,7 +53,7 @@ manifestations:
   institutions
 classification: primary
 use_note:
-  means: "Authority ran through reputation, scholarly competence, and voluntary financial dependency rather than office, at the cost of structural fragility."
+  means: "Authority ran through reputation, recognized learning, and voluntary financial dependency rather than office, at the cost of fragility."
   not_for:
     - "attributing authority here to ordained office or territory"
     - "treating patronage as a minor funding detail"

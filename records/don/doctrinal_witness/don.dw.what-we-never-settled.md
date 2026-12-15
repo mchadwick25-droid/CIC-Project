@@ -85,8 +85,7 @@ text: >-
   And underneath all three: a man among us argued from Scripture that
   the church is spread across the whole earth. Our bishop told him never
   to preach it again. He did not recant and he did not leave. It is
-  reported that we cut him off, and we never took him back. His book
-  outlived us in the hands of the church that beat us.
+  reported that we cut him off, and we never took him back. 
 positions:
 - our own absolute rule was suspended once, inward, at Bagai, and no reasoning for the suspension survives
   from our side
@@ -113,7 +112,7 @@ use_note:
     - "a claim about the Donatists' own reasoning in any of these cases"
     - "a claim that the Donatists described their own stance as a conviction held alongside an exception"
     - "a claim that these failures are typical rather than preserved because opponents found them useful"
-    - "a claim about what the Maximianist schism and the Tyconius affair were as internal quarrels, which sits in don.dw.what-we-argued-among-ourselves"
+    - "a claim about what the Maximianist schism and the Tyconius affair were as internal quarrels"
   years: {from: 311, to: 411}
   status: reviewed
 ---

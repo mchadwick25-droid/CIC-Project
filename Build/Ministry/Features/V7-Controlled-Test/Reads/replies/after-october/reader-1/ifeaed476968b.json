@@ -1,0 +1,22 @@
+{
+ "item_id": "ifeaed476968b",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "Clement praised his own final teacher as a bee gathering the prophetic and apostolic meadow into his hearers' souls",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "other: garbled paraphrase",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromateis I.1, anf02 lines 27492-27495. In the source the bee gathers from the meadow and then engenders knowledge in the hearers' souls. The paraphrase merges these into 'gathering the meadow into his hearers' souls'. It also repeats the quotation that follows it straight away."
+  },
+  {
+   "answer_words": "And the martyr's witness carried weight that no argument could: when Potamiaena died for the faith, the tradition remembered that the soldier who led her out later said she had come to him in the night and made him a Christian.",
+   "source_words": "(craft; the October second pass notes 'One 55-word sentence')",
+   "type": "other: overlong sentence",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "This sentence runs to 41 words and nests three clauses after the colon. The sentence before the bee quotation is similarly long. Both run well past the roughly 25-word ceiling for participant-facing text. My filed score of 2 for accessibility did not log this."
+  }
+ ]
+}

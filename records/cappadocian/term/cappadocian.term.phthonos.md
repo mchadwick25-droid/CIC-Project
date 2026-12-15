@@ -22,6 +22,9 @@ retrieval:
   tier: 3
   retrieve_when:
   - envy as a specifically named vice in this world's preaching
+  prefer_instead:
+  - "participant asks about anger - retrieve cappadocian.term.orge instead"
+  - "participant asks about greed - retrieve cappadocian.term.pleonexia instead"
 relations: []
 plain_meaning: We preached a whole sermon against envy by name. Envy, we said, is a sin that comes
   from the devil. It is the vice of a heart that cannot bear someone else's good fortune.
@@ -42,9 +45,9 @@ distortion_risk: low
 use_note:
   means: "Phthonos meant envy, preached against as a diabolical vice of the heart that cannot bear another's good fortune."
   not_for:
-    - "the verbatim sermon text, since it is unacquired"
-    - "anger, which sits in cappadocian.term.orge"
-    - "greed, which sits in cappadocian.term.pleonexia"
+    - "the verbatim sermon text, since we have not checked its wording"
+    - "anger"
+    - "greed"
   years: {from: 368, to: 379}
   status: reviewed
 ---

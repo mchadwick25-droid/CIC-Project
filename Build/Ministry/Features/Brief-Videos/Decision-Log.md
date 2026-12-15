@@ -1,0 +1,71 @@
+# Brief Videos — Decision Log
+
+## 2026-12-08: what the videos are (converged with Mark)
+
+- **Purpose:** a channel of its own, to make the briefs more accessible.
+- **Format:** a hybrid of slideshow and animated maps. Each episode is one brief, 7 to 15 minutes long, with the brief's parts as YouTube chapters.
+- **Pictures:** real objects only, each captioned with what it is and when it was made.
+  - Later art of people and events stays in, labeled "Later imagining".
+  - A text card stands in where no fitting picture exists.
+  - Every picture is credited, and free licences are preferred.
+  - The Didache gets a plain title card.
+  - Faces are used for Justin, Pothinus and Polycarp's death, each labeled.
+- **Pace:** two or three camera moves per picture.
+- **Production:** rendered by code from a reviewed picture script, using the newest chaptered briefs on the site, with the recorded narration.
+- **Pilot:** Scattered Households (`post-apostolic-house-church`).
+
+## 2026-12-09: the 90-second test
+
+- Some picture changes came slightly early. Every change is now aligned to a spoken word, using local word timings.
+- Mark asked for an emperor bust at the opening and a letter picture where letters are mentioned. Both were added, and Mark said "Works great, can we continue".
+
+## 2026-12-10: the six-seat review and Mark's rulings
+
+All six seats (scholar, pastor, teacher, reassessing, seeker, AI skeptic) were reviewing the full first cut, and all gave the same verdict: "helped: partly · would share: maybe". Reports: `Reviews/2026-12-10_six-seat/`.
+
+- **Captions, Mark chose A.** This is a change order on the earlier "very subtle" choice.
+  - The caption is a readable line on a soft dark band.
+  - Older art carries a separate "Later imagining" tag.
+- **Letters, Mark chose A.** Both Paul papyri are dropped.
+  - At 0:33, the First Clement page, captioned as a second-century church letter in a 5th-century copy.
+  - At 0:50, a map of the letters the episode names: Rome to Corinth, Smyrna to Philippi, Smyrna to Philomelium, and Lyon to Asia.
+- **The review's fixes were made inside the agreed plan:**
+  - The Polycarp mosaic is labeled a later imagining.
+  - The undated, late slave collar and the Bertrand painting are dropped. A card, "Justin's companions at his trial", leads into the names Euelpistus and Charito.
+  - The copying diagram is two separate strands. The second is "What the note at its end says", and Socrates is described only as "a copyist".
+  - The Alexamenos graffito comes in at "mocked the wool workers", with its contrast raised. A Celsus card comes before it, and the fuller's wall is dropped.
+  - The Priscilla meal scene is captioned "often called 'Breaking the bread'" and is used twice only. A Didache 14 card replaces the third use.
+  - Captions are corrected for Tavias, Pliny, Trajan, the catacomb copies and the Dionysiou fresco.
+  - Justin's portrait appears twice instead of five times. The Ignatius miniature and the reused slaves relief are replaced with cards.
+  - The night amphitheater is brightened.
+  - The description has hand-written credits, a content note on torture and execution, and the list of ancient sources.
+- **Approved to proceed (Mark, "1"):** version 2 of the pilot, its renderer and its description go into the repository.
+
+## 2026-12-10: whose name is on the channel (Mark chose B)
+
+- The YouTube channel is **Faithways Studio**. The briefs are one playlist on it, named for the Church Family Tree.
+- The options were: A, a channel named "Church Family Tree" with the studio in the credits; B, a studio channel with the tree as a playlist; C, a series name of its own. I leaned toward A, for one public name across YouTube and the site. Mark chose B, which leaves room for whatever else the studio makes.
+- Still open: how people find the videos, and how they watch them on churchfamilytree.com.
+
+## 2026-12-14: how the video plays on churchfamilytree.com (Mark chose A)
+
+- Mark's words, given in the project manager thread: "YouTube player option A, the one that loads when clicked".
+- The options were: A, a YouTube player that loads only when clicked; B, the site plays the video itself from Cloudflare storage; C, a "Watch on YouTube" link only. I leaned toward A. Cloudflare build charges had just gone over budget (2026-12-10), which ruled out adding a hosting cost for B.
+- Built:
+  - The tree page shows a still from the video, with a play button, above the audio brief. It loads nothing from YouTube until the button is pressed; then YouTube's privacy-enhanced player (`youtube-nocookie.com`) plays the video on the page and pauses the audio.
+  - The privacy page's "Other services" section says so.
+  - `cft-website/video/manifest.json` holds each video's YouTube id, its still, its length, and the text hash and file size of the recording it was made from. The video shows only once it has a YouTube id, and only while the page plays that same recording: if the brief is recorded again, the video drops off until it is remade.
+- Still open: how people find the videos from elsewhere (the home page, and each video's description and end card pointing back to its tree page), and the video's licence line.
+
+## 2026-12-15: the "teachen" slip, fixed in the video's sound (Mark chose B, then take 1)
+
+- The recording of 2026-12-07 says "a Christian teachen named Justin" at 0:05. Mark first heard this on 2026-12-06; the pronunciation library that followed fixes names, not slips in an ordinary phrase.
+- The options were: A, record the whole brief again; B, record only the opening sentence and splice it into the video's sound; C, leave it. I leaned toward A. Mark: "b lets try b and if it doesnt work we will move to a".
+- Two takes of the opening sentence were recorded:
+  - Voice `onwK4e9ZLuTAKqWW03F9` (Daniel), model `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, `mp3_44100_64`, with the next sentence sent as `next_text`.
+  - Take 1, the same words: 114 characters, 50 credits, request `7TEGT7E8DxB84adNuoaP`.
+  - Take 2, with commas around "named Justin": 116 characters, 51 credits, request `sBXpfnpCAi5Pax5SDnkb`.
+  - A request for `pcm_44100` was refused first ("only available on the Pro tier"), at no charge.
+- Mark heard both in place and said: "Take 1 works".
+- Take 1 is `episodes/post-apostolic-house-church/audio/opening-sentence.mp3`. `AUDIO_PATCHES` in `shots.py` puts it in place of the recording's first 8.29 seconds, padded with silence to the same length, so nothing after it moves. It measures −23.5 LUFS, the same as the recording.
+- After the splice, the soundtrack matches the recording sample for sample from 8.29 seconds on.

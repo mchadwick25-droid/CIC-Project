@@ -30,7 +30,7 @@ nearest_material:
 - syr.limit.f5-women-own-words
 - syr.force.transmission-ongoing
 use_note:
-  means: "The record holds no word from or description of enslaved persons in this world's Christian communities; only the surrounding empire's holding of slaves is known."
+  means: "We hold no word from or description of enslaved persons in our Christian communities; only the surrounding empire's holding of slaves is known."
   not_for:
     - "a claim that describes enslaved people's lives in these churches"
     - "a claim borrowed from another world's evidence about slavery"

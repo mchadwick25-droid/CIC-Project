@@ -1,0 +1,105 @@
+{
+ "item_id": "i75e66b4494c8",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The raza/shrara definition matches the term record, but the Pearl hymn details and the typology pairs rest on no located passage, so they cannot be checked."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Pearl hymn is used with no setting at all (its author, its collection, or what it was arguing), although the use roughly fits the method it performs."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Specific typological readings and a claim about Genesis are presented as teaching without any support in the cited record."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once: the modern reader reads for information and misses the raza, the habit of looking longer."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem's own theory of the raza becomes simply 'we read for the raza', and the record's distinction between Ephrem and Aphrahat is lost."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The pearl image is vivid, but 'He held one pearl' has no named subject and 'A whole chapter's worth of meaning' is awkward."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It does not note that the 'hidden power' account is largely a modern scholarly synthesis, as the record says."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside a way of seeing ('every answer was already there, waiting to be seen')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized to a reflective question and ends directly on the visitor's experience of dullness."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Raza' and 'shrara' are glossed, but 'Type answers type', 'the font' and 'Golgotha' are left unexplained."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "He held one pearl and looked at it from one side, and it showed faces on every side.",
+   "source_words": "The Pearl I-VII (the method performed)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: the pronoun has no antecedent, because Ephrem is never named in the answer. The Pearl passage itself is unresolved ('passage not located: the locus and the record's words did not resolve in the vendored text'), so the image cannot be checked against a source."
+  },
+  {
+   "answer_words": "Later in that same hymn he says the pearl fills him in the place of books, and the reading of them, and the explanations of them.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.term.raza-shrara cites syr.source.ephrem-hymns-on-faith-pearl, which is unresolved. A close paraphrase given as what the author says needs a verbatim check, and none is possible here."
+  },
+  {
+   "answer_words": "We read Eden toward the cross, Adam toward Christ, the ark toward the church.",
+   "source_words": "A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara is the only cited record, and it names no particular typological pairings. These are presented as the community's teaching without support."
+  },
+  {
+   "answer_words": "Type answers type. The Jordan answers the font. Eden answers Golgotha.",
+   "source_words": "reading rightly is perceiving real connections, not inventing clever ones",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara senses.informational. These specific pairings appear in no cited record or passage, and 'font' and 'Golgotha' are not explained."
+  },
+  {
+   "answer_words": "So we did not read Genesis the way moderns argue about it, as science or as mere story.",
+   "source_words": "The pair at the center of this world's way of reading: the raza (symbol, mystery) in Scripture or creation is bound to the shrara (truth) it discloses",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara senses.informational. The cited record makes no claim about Genesis or about modern science-versus-story debates. The contrast is supplied by the answer."
+  },
+  {
+   "answer_words": "You are reading for information, and we read for something else. We read for the raza",
+   "source_words": "Ephrem's securely genuine hymns perform this method constantly (the Pearl hymns are a sustained example); Aphrahat uses the same typological move more plainly. The 'hidden power' articulation is substantially a modern scholarly synthesis of Ephrem specifically, and is cited as such.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara senses.evidential and not_for ('a claim that Aphrahat's plainer typology equals Ephrem's theory'). The answer presents Ephrem's articulated theory as everyone's practice and never names him."
+  },
+  {
+   "answer_words": "It takes singing the text, not skimming it.",
+   "source_words": "Ephrem's securely genuine hymns perform this method constantly",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.term.raza-shrara senses.evidential. The hymns perform the method, but no cited record says that the community read Scripture by singing it."
+  }
+ ]
+}

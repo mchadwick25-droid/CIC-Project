@@ -48,7 +48,7 @@ manifestations:
 - the triad's co-mention as a rhetorical unit - polemic, not individuated analysis
 classification: supporting
 use_note:
-  means: "This world defined its belief by answering Bardaisan, Marcion and Mani by name, a boundary built largely by Ephrem that flattens three distinct systems into one deception."
+  means: "We defined our belief by answering Bardaisan, Marcion and Mani by name, a boundary built largely by Ephrem that flattens three distinct systems into one deception."
   not_for:
     - "a claim that Aphrahat engaged the triad by name"
     - "a claim that the rivals' systems were identical"

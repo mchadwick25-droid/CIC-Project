@@ -30,10 +30,9 @@ dates:
   display: "c. 213 - c. 270/5; a third-century missionary bishop of Pontus, trained by Origen; most of what later generations told of him comes from Gregory of Nyssa's hagiography, written a century after his death"
 narratable: true
 bridge_line: >-
-  A bishop of Neocaesarea in the third century. The story says he won his
-  city to the faith and got its creed in a vision. He is this world's
-  founding legend. Apart from the legend, one real letter of his on church
-  rules survives.
+  A bishop of Neocaesarea in the third century. The story says he won his city to the faith and got
+  its creed in a vision. He is our founding legend. Apart from the legend, one real letter of his on
+  church rules survives.
 relations:
 - type: associated-with
   target: cappadocian.story.thaumaturgus-legend

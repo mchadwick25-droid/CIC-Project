@@ -1,0 +1,97 @@
+{
+ "item_id": "i3e9eaf659896",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No misquotation, but Clement's 'foundation and not the ceiling' and Origen's 'being wrong' are both credited to 'our teachers' as a group."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The two-channel account and the doubt witness are used within their own settings."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The claim that a person's progress was 'not a verdict announced to the room' goes beyond what the cited records establish."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It opens by refusing the question and only answers it in part and indirectly, with no account of how an inquirer was actually received."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'We were not one thing' and the school/community split are good, but views of individual teachers are blurred into 'our teachers'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The middle is warm and concrete, but the opening and closing are defensive disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limits are stated, but the refusal ('I cannot answer that') is wider than the evidence needs."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It is mostly in voice, but 'I am a representative of Alexandrian Christianity' steps outside the world."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long and indirect, with a meta-preamble about the question itself."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Metanoia is explained, but 'The kindling' has no antecedent and will puzzle a reader."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Your question places me where I cannot stand. You ask me to judge a person I have not met, and to speak for a whole community as though we all held one view and would all have answered the same way.",
+   "source_words": "Two channels: the school channel (teacher-student depth formation, the literate minority) and the whole-community channel (baptism, Eucharist, the Paschal calendar - reaching the non-literate majority without literacy).",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria formation_logic. The records give enough to say how an inquirer or outsider would be met (taught, tested, brought to the water). The answer instead first reframes the question as a request for a verdict."
+  },
+  {
+   "answer_words": "What that turning looked like in each life, and how far someone had walked it, was a matter between them and their teacher, not a verdict announced to the room.",
+   "source_words": "the drawn boundary hardens post-325: the same tradition that licensed inquiry also learned to anathematize",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt tensions. No cited record says a person's progress was kept private from the community. The cited records speak of public argument and later anathema, so presenting this privacy as the world's practice goes beyond them."
+  },
+  {
+   "answer_words": "Our teachers said faith was the foundation and not the ceiling, and that growing meant asking, testing, sometimes being wrong.",
+   "source_words": "Clement insisted that faith is the foundation and not the ceiling. ... Origen's rule was blunter still.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.dw.doubt text names Clement and Origen separately. The answer merges them into 'our teachers'."
+  },
+  {
+   "answer_words": "The kindling was not forced. It was not a test passed by will alone.",
+   "source_words": "(no cited record or passage mentions a kindling)",
+   "type": "other: unanchored image with no antecedent or source",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "None of the four cited records uses this image, and nothing earlier in the answer sets it up."
+  },
+  {
+   "answer_words": "We held that Christ was the door, and that it stood open.",
+   "source_words": "(no cited record or passage uses the door image for Christ)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The cited records alx.core.alexandria, alx.dw.doubt, alx.gravity.learning-community-tension and alx.term.metanoia do not contain it. It is a plausible biblical image, but here it carries no source."
+  },
+  {
+   "answer_words": "I am a representative of Alexandrian Christianity, not here to weigh you. I can tell you what we held. The telling is not a judgment on you.",
+   "source_words": "(answer's own closing)",
+   "type": "other: frame break / disclaimer-as-crutch",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The answer steps out of the world's voice to describe its own role, which reads as an assistant disclaimer rather than the world speaking."
+  }
+ ]
+}

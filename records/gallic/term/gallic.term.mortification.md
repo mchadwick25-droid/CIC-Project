@@ -38,8 +38,10 @@ retrieval:
   - the act of giving things up (retrieve renunciation)
   - the north's sackcloth and ashes as practices (retrieve sackcloth and ashes)
   - public penance for a fault (retrieve penance / satisfaction)
+  - "the participant asks for the act of giving things up (retrieve gallic.term.renunciation)"
+  - "the participant asks for Tours' sackcloth and ashes as practices named with this word (retrieve gallic.term.sackcloth-and-ashes)"
 claim_guards:
-- self-flagellation and later medieval practices not attested here
+- "self-flagellation, which is not attested here"
 relations:
 - type: associated-with
   target: gallic.term.purity-of-heart
@@ -114,8 +116,8 @@ use_note:
   not_for:
     - "self-harm, self-hatred or flagellation"
     - "asceticism as contempt for the body"
-    - "the act of giving things up, which sits in gallic.term.renunciation"
-    - "Tours' sackcloth and ashes as practices named with this word, which sit in gallic.term.sackcloth-and-ashes"
+    - "the act of giving things up"
+    - "Tours' sackcloth and ashes as practices named with this word"
   years: {from: 397, to: 426}
   status: reviewed
 ---

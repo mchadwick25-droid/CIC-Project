@@ -100,7 +100,7 @@ use_note:
   not_for:
     - "a claim that Wittenberg abolished the mass outright"
     - "the 1520 and 1530 statements as contradicting each other"
-    - "the doctrine of Christ's presence, which sits in witt.term.sacrament-of-the-altar"
+    - "the doctrine of Christ's presence"
   years: {from: 1520, to: 1545}
   status: reviewed
 ---

@@ -32,6 +32,8 @@ retrieval:
   tier: 2
   retrieve_when:
   - the poorhouse complex specifically, or institutionalized care for the poor and sick
+  prefer_instead:
+  - "participant asks about the founding famine as the complex's setting - retrieve cappadocian.story.famine-open-barns instead"
 relations:
 - type: associated-with
   target: cappadocian.term.koinonia
@@ -68,9 +70,9 @@ use_note:
   means: "The new city meant the poorhouse, guest-house, infirmary and leper-house complex outside Caesarea, staffed by ascetics and negotiated with governors."
   not_for:
     - "the first hospital anywhere"
-    - "Basileias as a name used in this period, since it is a later name"
+    - "Basileias as a name in use in these years"
     - "a located or excavated site, when no remains are securely identified"
-    - "the founding famine as the complex's setting, which is told in cappadocian.story.famine-open-barns"
+    - "the founding famine as the complex's setting"
   years: {from: 370, to: 379}
   status: reviewed
 ---

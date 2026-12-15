@@ -422,3 +422,17 @@ def test_the_wiring_check_fails_when_a_governed_route_calls_the_voice(monkeypatc
     monkeypatch.setattr("engine.m4.turn.run_turn", lambda **kwargs: stub)
     checks = {f.check for f in check_wiring(_world(), "fixture").findings}
     assert {"o:route", "o:facilitator-turn", "o:voice-called", "o:voice-usage"} <= checks
+
+
+def test_an_emitted_turn_that_speaks_past_the_window_is_a_tier_1_finding(tmp_path):
+    from engine.m10.validation import turn_horizon_findings
+
+    transcript = tmp_path / "t.md"
+    transcript.write_text(
+        "Turn 1 response: We gathered in houses and read the letters aloud.\n\n"
+        "Turn 2 response: The catacombs you can visit today belong to a later world.\n",
+        encoding="utf-8",
+    )
+    findings = turn_horizon_findings(transcript, tmp_path, "pahc")
+    assert [f.check for f in findings] == ["h:turn-horizon"]
+    assert "turn 2" in findings[0].reason and "tier 1" in findings[0].reason

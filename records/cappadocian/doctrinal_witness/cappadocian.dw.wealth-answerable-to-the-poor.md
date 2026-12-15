@@ -55,21 +55,21 @@ text: >-
   the resurrection is real, the one she had been promised to was not
   lost, only away.
 positions:
-- real wealth (great estates) existed alongside real famine, and this world's own preaching named
-  hoarding and usury directly, to the hoarders' own faces
+- real wealth in great estates stood beside real famine. Our preachers named hoarding and usury plainly,
+  to the hoarders' faces
 - care for the poor moved from crisis preaching into a permanent, staffed institution outside one city's
   walls
-- marriage was family-arranged and, in at least one recorded case, treated as binding even past a
-  betrothed's death, on explicitly theological grounds
+- marriage was family-arranged and, in at least one recorded case, treated as binding even past a betrothed's
+  death, on explicitly theological grounds
 tensions:
 - the sharpest, most quotable lines of this world's own famine preaching come from homilies this build
   cannot independently verify against a checked text; we rest this claim on the event and its broad
   shape, not on any specific wording
 use_note:
-  means: "This witness says Basil preached against hoarding in a famine, later built a poorhouse complex."
+  means: "Basil preached against hoarding in a famine and, later as bishop, built a poorhouse complex."
   not_for:
-    - "quoted wording from the famine homilies, which this world's registry has not verified"
-    - "the refused remarriage as typical, when cappadocian.dw.macrina-and-its-cost treats it as one woman's resolve"
+    - "quoted wording from the famine homilies, which we have not checked"
+    - "the refused remarriage as typical, when it was one woman's resolve"
     - "the poorhouse as built during the famine rather than later"
   years: {from: 368, to: 379}
   status: reviewed

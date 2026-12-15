@@ -27,6 +27,8 @@ retrieval:
   - "participant asks how Martin responded in the moment, before the demon was named as the cause"
   prefer_instead:
   - "participant wants the whole story in the world's own accessible voice - retrieve gallic.story.brictio-in-the-courtyard"
+  - "the participant asks for the reproof that provoked the outburst (retrieve gallic.quote.brictio-horses-and-slaves)"
+  - "the participant asks for the courtyard scene and Brictio's repentance (retrieve gallic.story.brictio-in-the-courtyard)"
 text: >-
   The miserable man, moved with bitter rage on account of these things, and, as I believe, chiefly
   instigated by the impulse received from those demons, made such an onset upon Martin as scarcely to
@@ -63,9 +65,9 @@ use_note:
   means: "Gallus describes Brictio nearly assaulting Martin and claiming to be holier for growing up in the monastery, while Martin answered with gentle words."
   not_for:
     - "a neutral report of Brictio's case, when it comes from men hostile to him"
-    - "the reproof that provoked the outburst, which sits in gallic.quote.brictio-horses-and-slaves"
+    - "the reproof that provoked the outburst"
     - "a claim that Martin argued back, when the text gives him only gentle restraint"
-    - "the courtyard scene and Brictio's repentance, which sit in gallic.story.brictio-in-the-courtyard"
+    - "the courtyard scene and Brictio's repentance"
   years: {from: 404, to: 406}
   status: reviewed
 ---

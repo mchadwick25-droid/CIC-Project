@@ -1,0 +1,105 @@
+{
+ "item_id": "ic2b5af4eae40",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted, but the list of 'four things' loses its first and fourth items, and some details are stated more broadly than the record supports ('teachers and bishops in a visible succession', 'bishops from everywhere')."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The councils and church-failure records, which concern how disputes were decided and how failure was remembered, are put to work answering a question about the path from Jesus to the community."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The path stayed the same - apostolic succession - but who held the gate shifted' is an unmarked synthesis that no cited record makes."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The opening paragraph answers, but the list of sources is garbled, and about half the answer goes to dispute-settling and church failures, which the visitor did not ask about."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Origen's succession statement, preserved only in Rufinus's Latin, becomes the unattributed 'path we confessed', while the Dionysius episode is properly kept as one 'best picture'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "List-like and stiff in places ('the tradition's general, unobjected practice'), with broken numbering."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The documentary gap between the apostles and the first witnesses is stated plainly twice."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Speaks from within the community's own sense of receiving and handing on."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Too long for what was asked, and three paragraphs answer other questions."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The restoring side', 'unobjected practice', 'the Arsinoite' and 'presbyters' appear without explanation."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The sources themselves were four things. Second, the rule of faith: the short summary of what the apostles handed down, which set the bounds for reading Scripture. Third, baptism and the eucharistia - the water and the bread and cup - the tradition's general, unobjected practice.",
+   "source_words": "Baptism, the bread and cup - the eucharistia, the thanksgiving - the scriptures read aloud were the tradition's general, unobjected practice.",
+   "type": "other: garbled enumeration; 'four things' gives only 'Second' and 'Third', and Scripture, the most direct link to Jesus, drops out of the list",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "record alx.dw.apostolic text; the answer's own closing list ('Scripture, the rule of faith, the water and the table, and the teaching line') shows what was lost"
+  },
+  {
+   "answer_words": "what the apostles themselves taught was handed down through teachers and bishops in a visible succession",
+   "source_words": "Origen says plainly that the church's teaching is 'transmitted in orderly succession from the apostles, and remaining in the Churches to the present day'",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "record alx.dw.apostolic text; the quoted source names no 'teachers and bishops' and says nothing of 'visible', and the use_note notes that the line survives only in Rufinus's Latin (De Principiis is unresolved)"
+  },
+  {
+   "answer_words": "The path stayed the same - apostolic succession - but who held the gate shifted.",
+   "source_words": "Who decided disputed belief changed across our own history: first the teachers, then the bishop, and at the end the council.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "record alx.dw.councils text and positions: the record traces a change in who decided, and says nothing about apostolic succession staying constant through Nicaea"
+  },
+  {
+   "answer_words": "at Nicaea, bishops from everywhere ruled on the disputed confession for all",
+   "source_words": "At Nicaea, bishops from everywhere ruled on the disputed confession for all.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "record alx.dw.councils text; the attendance was overwhelmingly eastern, and the De Decretis source is unresolved, so 'from everywhere' overstates without support"
+  },
+  {
+   "answer_words": "Our greatest teacher was driven out by his own bishop, not by pagans",
+   "source_words": "At this time while Origen was conducting catechetical instruction at Alexandria, a deed was done by him which evidenced an immature and youthful mind",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE VI.8, npnf201 lines 33134-33321 (trimmed): the excerpt shown covers the self-castration, not an expulsion; the councils use_note limits Demetrius's action to condemning Origen's ordination, so 'driven out' cannot be checked here"
+  },
+  {
+   "answer_words": "Where the restoring side won, we refused the two easy exits: we did not pretend the failure away, and we did not make the failed unforgivable.",
+   "source_words": "Under persecution, many gave way. Some sacrificed to the gods. When peace came, the community fought bitterly over them. The strict party demanded they stay out.",
+   "type": "other: refers to the lapsed controversy, which the answer never introduces, so 'the restoring side' and 'the failed' are left unexplained",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "record alx.dw.church-failure text: the answer copies the conclusion but leaves out the setup"
+  },
+  {
+   "answer_words": "How authority worked among us changed across our years.",
+   "source_words": "This witness traces how disputed belief was decided: teachers' argument, then bishops' judgment like Demetrius's and Dionysius's, then Nicaea's imperially backed council.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "record alx.dw.councils use_note: this paragraph and the Dionysius and failure paragraphs answer how disputes were decided, not what tied the community to Jesus or by what path"
+  }
+ ]
+}

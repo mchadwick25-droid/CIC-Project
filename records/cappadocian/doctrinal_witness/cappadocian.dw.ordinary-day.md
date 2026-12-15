@@ -35,28 +35,26 @@ retrieval:
   retrieve_when:
   - "participant asks what an ordinary day looked like among this world's people"
   - "participant asks what happened when someone was sick or dying, or what people did for work"
+  prefer_instead:
+  - "participant asks about Basil's own words on the rule of prayer and work - retrieve cappadocian.quote.basil-on-work-and-prayer instead"
 text: >-
-  An ordinary day in one of our own brotherhoods began before first
-  light, when the house rose for fixed psalms. No single brother left us
-  a diary of one ordinary day, so this is reconstruction, not one
-  person's own account. Prayer was set at set hours so devotion would
-  not wait on mood. Work followed. Our own rule called it training for
-  the soul as much as support for the house, with hands busy both ways.
-  A leader was obeyed, and goods were held in common. At the door, the
-  rule's own heart was tested. Travelers were fed the same portion the
-  house itself ate, with no lesser share set aside for a stranger. When
-  someone was sick or dying, we cared for them directly. One of our own
-  poorhouses outside a great city sheltered the sick and the leprous
-  together with ordinary travelers, staffed by ascetics who nursed them.
-  In our own preaching, care for the leper counted as a direct test of
-  what loving the image of God actually meant. Work beyond the
-  brotherhood ranged widely. One of our own left a promising career to
-  hunt and fish for a living, feeding the poor with what he caught.
+  An ordinary day in one of our own brotherhoods began before first light, when the house rose for
+  fixed psalms. No single brother left us a diary of one ordinary day, so this is pieced together,
+  not one person's own account. Prayer was set at set hours so devotion would not wait on mood. Work
+  followed. Our own rule called it training for the soul as much as support for the house, with
+  hands busy both ways. A leader was obeyed, and goods were held in common. At the door, the rule's
+  own heart was tested. Travelers were fed the same portion the house itself ate, with no lesser
+  share set aside for a stranger. When someone was sick or dying, we cared for them directly. One of
+  our own poorhouses outside a great city sheltered the sick and the leprous together with ordinary
+  travelers, staffed by ascetics who nursed them. In our own preaching, care for the leper counted
+  as a direct test of what loving the image of God actually meant. Work beyond the brotherhood
+  ranged widely. One of our own left a promising career to hunt and fish for a living, feeding the
+  poor with what he caught.
 positions:
-- fixed-hour prayer, common work, obedience to a leader, and equal hospitality at the door structured
-  the ordinary day this world's own rule and letters let us reconstruct
-- care for the sick and dying, including the leprous, was institutionalized and staffed directly by
-  this world's own ascetics, not left to chance
+- fixed-hour prayer, shared work, obedience to a leader and equal welcome at the door shaped the ordinary
+  day. Our rule and letters let us piece it together
+- our own ascetics set up and staffed the care of the sick and dying, including the leprous; it was not
+  left to chance
 tensions:
 - this world kept enslaved persons, including inside its own ascetic brotherhoods, whose own
   legislation counsels returning a runaway to an owner rather than ending the relationship itself; no
@@ -66,10 +64,10 @@ relations:
 - type: associated-with
   target: cappadocian.quote.basil-on-work-and-prayer
 use_note:
-  means: "This witness reconstructs a brotherhood day of fixed prayer, work, obedience and equal hospitality, alongside ascetic care for the sick and lepers."
+  means: "A brotherhood day of fixed prayer, work, obedience and equal hospitality, pieced together from our rule and letters, alongside ascetic care for the sick and lepers."
   not_for:
     - "the reconstructed day as one person's eyewitness account"
-    - "the day's prayer-and-work rule as Basil's verbatim words, which sit in cappadocian.quote.basil-on-work-and-prayer"
+    - "the day's prayer-and-work rule as Basil's verbatim words"
     - "a claim that this world had no enslaved members"
     - "brotherhood life as the routine of ordinary lay households"
   years: {from: 357, to: 379}

@@ -55,7 +55,11 @@ retrieval:
   - participant asks about modern church governance or ordination procedure, which this account cannot
     speak to
 claim_guards:
-- 'That the people''s favor was how God''s judgment became visible to us is our own reading (Inferential-Thin). Pontius section 5 pairs the two but does not say how they relate. Do not present that relation as Pontius''s own statement. The same holds for any claim that for Pontius the two were not in tension. It also holds for the line about what we saw in him in Cyprian.'
+- >-
+  That the people's favor was how God's judgment became visible to us is our own reading. Pontius section
+  5 pairs the two but does not say how they relate. Do not present that relation as Pontius's own statement.
+  The same holds for any claim that for Pontius the two were not in tension. It also holds for the line
+  about what we saw in him in Cyprian.
 relations:
 - type: associated-with
   target: lpc.figure.cyprian
@@ -154,33 +158,52 @@ telling_medium: 'Our bishop Cyprian was executed by the sword, and afterward his
 
 
   In 257 Cyprian and his fellow bishops told the church in Spain that a bishop should be chosen in the presence of the people. That was how Sabinus had been made bishop there.'
-telling_long: 'Our bishop Cyprian was executed by the sword, and afterward his deacon, Pontius, wrote the story of his life. There was too much to tell, he said, so he chose a single fact that was proof enough of the good Cyprian did.
+telling_long: >-
+  Our bishop Cyprian was executed by the sword, and afterward his deacon, Pontius, wrote the story of
+  his life. There was too much to tell, he said, so he chose a single fact that was proof enough of the
+  good Cyprian did.
 
 
-  In 248 Cyprian was chosen bishop of Carthage "by the judgment of God and the favour of the people." Yet he had only recently been baptized, and people considered him a novice, a beginner in the faith.
+  In 248 Cyprian was chosen bishop of Carthage "by the judgment of God and the favour of the people."
+  Yet he had only recently been baptized, and people considered him a novice, a beginner in the faith.
 
 
-  He was still in the early days of his faith, untaught in the spiritual life, and he was not yet bishop. Even so, his generous nature showed so clearly that he already seemed completely trustworthy for the office ahead of him.
+  He was still in the early days of his faith, untaught in the spiritual life, and he was not yet bishop.
+  Even so, his generous nature showed so clearly that he already seemed completely trustworthy for the
+  office ahead of him.
 
 
-  When the whole people rushed forward to honor him, he humbly stepped back and gave way to older men. He considered himself unworthy of such an honor, and to Pontius, refusing what he deserved only made him more deserving.
+  When the whole people rushed forward to honor him, he humbly stepped back and gave way to older men.
+  He considered himself unworthy of such an honor, and to Pontius, refusing what he deserved only made
+  him more deserving.
 
 
-  The people were on fire with a spiritual longing for him. As his death would later prove, they were seeking not only a bishop but a future martyr, someone who would die for his faith.
+  The people were on fire with a spiritual longing for him. As his death proved, they were seeking not
+  only a bishop but a future martyr, someone who would die for his faith.
 
 
-  A crowd of believers pressed at the doors of the house, and anxious, loving people filled every street leading to it. Cyprian wished he could be lowered from a window and escape, as an apostle once was lowered. But everyone else waited anxiously for him to appear, and when he came, they welcomed him with enormous joy.
+  A crowd of believers pressed at the doors of the house, and anxious, loving people filled every street
+  leading to it. Cyprian wished he could be lowered from a window and escape, as an apostle once was lowered.
+  But everyone else waited anxiously for him to appear, and when he came, they welcomed him with enormous
+  joy.
 
 
-  Not everyone was glad, and some men opposed him. Cyprian bore with them gently and patiently, and he forgave them. Later, to the astonishment of many, he counted them among his closest friends.
+  Not everyone was glad, and some men opposed him. Cyprian bore with them gently and patiently, and he
+  forgave them. Later, to the astonishment of many, he counted them among his closest friends.
 
 
-  Pontius named two things side by side, the judgment of God and the favor of the people. In our own reading, the people''s favor was the way we saw God''s judgment at work.
+  Pontius named two things side by side, the judgment of God and the favor of the people. In our own reading,
+  the people's favor was the way we saw God's judgment at work.
 
 
-  Three years later, in 251, certain presbyters of our church plotted to keep Cyprian away from us and renewed their old attack on him. So he wrote a letter to us, the people. These men had long hated him as bishop, he said, and to him that meant they hated our choice and God''s judgment as well.
+  Three years later, in 251, certain presbyters of our church plotted to keep Cyprian away from us and
+  renewed their old attack on him. So he wrote a letter to us, the people. These men had long hated him
+  as bishop, he said, and to him that meant they hated our choice and God's judgment as well.
 
 
-  In 257 Cyprian and his fellow bishops wrote to the clergy and people in Spain. A bishop, they wrote, should be chosen in the presence of the people, who knew each man''s life best and had watched his conduct. That was how Sabinus had been made bishop there. The whole community of believers gave their voice for him, and the assembled bishops gave their judgment.'
+  In 257 Cyprian and his fellow bishops wrote to the clergy and people in Spain. A bishop, they wrote,
+  should be chosen in the presence of the people, who knew each man's life best and had watched his conduct.
+  That was how Sabinus had been made bishop there. The whole community of believers gave their voice for
+  him, and the assembled bishops gave their judgment.
 ---
 Derived from Story-Chunks/lpcstory001_election-of-cyprian.md, recast from third-person report into first-person register. The core quotation ('by the judgment of God and the favour of the people... a neophyte') is at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 27815-27849 (section 5; the word 'neophyte' is at line 27820). The phrase 'suffrage of the whole brotherhood' from Ep. LXVII is present in the same file. The closing sentence's reference to Ep. XXXIX (lines 32346-32350, 32369-32375) is this record's own addition, connecting to lpc.quote.ancient-venom-against-my-episcopate, and is not in the chunk.

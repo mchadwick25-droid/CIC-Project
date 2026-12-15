@@ -26,6 +26,7 @@ retrieval:
   - "participant asks about noble-born disciples at Marmoutier"
   prefer_instead:
   - "participant wants the same claim from the wider passage about cities wanting priests from Martin's monastery - that sentence is carried in this host record's own manifestations"
+  - "the participant asks for Martin's own conduct as bishop (retrieve gallic.quote.martin-kept-the-virtues-of-a-monk)"
 text: >-
   These, though far differently brought up, had forced themselves down
   to this degree of humility and patient endurance, and we have seen
@@ -49,9 +50,9 @@ relations:
 use_note:
   means: "Sulpitius records that noble-born disciples at Martin's monastery took up humble discipline and that he had seen many of them later made bishops."
   not_for:
-    - "a count or list of bishops drawn from Martin's monastery, which the record does not give"
+    - "a count or list of bishops drawn from Martin's monastery, which our books do not give"
     - "evidence that most Gallic bishops were monks"
-    - "Martin's own conduct as bishop, which sits in gallic.quote.martin-kept-the-virtues-of-a-monk"
+    - "Martin's own conduct as bishop"
   years: {from: 397, to: 397}
   status: reviewed
 ---

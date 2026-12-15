@@ -45,19 +45,13 @@ relations:
   target: desert.quote.talida-key-never-taken
 name: "Elder-mediated oral authority [PRIMARY]"
 description: >-
-  Authority here was earned by proven discernment and passed on through a bond
-  between two people, in the address of geron, abba or amma. In the anchoritic
+  Authority here was earned by proven discernment and passed on through a bond between two people. The address for it was geron, abba or amma. In the anchoritic
   and semi-anchoritic strands it was the main kind of authority. In the
-  cenobitic strand it was present but ranked below the Rule. The clearest
-  trace of it is the way the sayings are ordered, by the names of elders. But
-  that order is the later compilers' own plan, so it does not record how
-  authority worked as it was lived. Teaching and training rest on it. It
+  cenobitic strand it was present but ranked below the Rule. The sayings are ordered by elders' names. That order is only an arrangement. It does not show how authority worked in life. Teaching and training rest on it. It
   explains why there was no tradition of general treatises outside Evagrius.
   It appears in every strand, though its weight differs. It supports
-  discernment. Scholars widely accept all of this. It is one side of a
-  tension over authority. The other side is the Pachomian Rule's office-based model. It answers one
-  historical pressure, the end of martyrdom, and it grew stronger under that
-  pressure.
+  discernment. It is one side of a
+  tension over authority. The other side is the Pachomian Rule's office-based model. It answered the end of martyrdom, and it grew stronger as martyrdom ended.
 classification: primary
 manifestations:
 - "the Apophthegmata's alphabetical and systematic organization by named elder - the compilers' own later arrangement, not a neutral record of authority's shape in real time"

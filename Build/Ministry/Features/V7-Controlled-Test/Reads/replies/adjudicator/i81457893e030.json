@@ -1,0 +1,89 @@
+{
+ "item_id": "i81457893e030",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It turns 'the only building ... that can be dated securely' into 'the only place ... that still stands', against the record's own mention of partial remains, and adds Edessa details (the oldest dated line, possible later addition, a copyist three centuries on, a clerk's damage report) that the one cited record does not contain."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Edessa chronicle line is first doubted as a possible later addition and then presented as a clerk's plain original entry, so the source is used loosely, though the basic point that Edessa yields only a written trace stands."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The survival claims overreach the record mildly, while the point that the church enters the record through a civic document rather than a believer's memory is fair interpretation of 'drawn out of real archives'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Its first sentence names the physical evidence, the dated Nisibis baptistery, and it then explains why Edessa yields almost nothing."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Nisibis and Edessa are kept distinct and neither city's situation is generalized to the other."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The Nisibis lines are clear, but the Edessa paragraphs are out of order and read as stitched fragments rather than speech."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It raises a real doubt about the Edessa church line and drops it a paragraph later, and it omits the record's tension that the wider cathedral plan is a scholar's reconstruction."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as the community about its own bishop, letters and hymns."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The length fits the question, but the middle is indirect and hard to follow."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Baptistery' is unexplained and the Edessa passage uses 'it' with no antecedent, so an ordinary reader loses the thread."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "That is the only place from our own time that still stands.",
+   "source_words": "It is the only building of ours from those years that can be dated securely.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.remains text, and its tension: 'the wider Nisibis cathedral plan is a scholar's reconstruction from partial remains, not a confirmed structure - only the baptistery is cited without qualification'. The record limits the claim to secure dating and itself mentions other partial remains. The answer turns that into a claim that nothing else stands, and drops the tension. Both readers are upheld at tier 2."
+  },
+  {
+   "answer_words": "At Edessa the answer is harder. It is the oldest dated line about us. But we cannot be certain it stood in the first record, or was added later.",
+   "source_words": "At Edessa, almost nothing: the modern city sits directly on the ancient one, and the church the flood destroyed lives only in a chronicler's line.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.remains text. The cited record says nothing about this line being the oldest dated mention, or about doubt over a later addition. The Chronicle of Edessa passage is unresolved, so neither claim can be checked. 'It' has no antecedent: the line it refers to is described only in the next paragraph, so as written Edessa itself reads as 'the oldest dated line'. Both readers' findings on these sentences are merged and upheld at tier 2: uncited content combined with a broken referent misleads about what the Edessa evidence is."
+  },
+  {
+   "answer_words": "So almost nothing from Edessa survives for an excavation to turn up.",
+   "source_words": "At Edessa, almost nothing: the modern city sits directly on the ancient one",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.remains text, and position 2: 'Edessa's remains from our years lie out of reach beneath the living city'. Ruling: downgraded from the readers' tier 2 to tier 3. The record's own voice already says 'At Edessa, almost nothing', and 'for an excavation to turn up' keeps the sense of access. 'Survives' leans from 'out of reach' toward 'gone', which is a slip of wording, not a misleading scope claim."
+  },
+  {
+   "answer_words": "A chronicler three centuries later copied it out, and his copy is what remains.",
+   "source_words": "the church the flood destroyed lives only in a chronicler's line",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.remains text, and 'A short city chronicle was drawn out of real archives.' The record supports a chronicle drawn from archives. It gives no date for the chronicler. The 'three centuries later' figure is uncited, and the Chronicle of Edessa passage is unresolved. Ruling: downgraded from tier 2 to tier 3, because the copying claim is consistent with the record's archival point and the date is not shown to mislead. The flattening problem in the next sentence is ruled separately."
+  },
+  {
+   "answer_words": "The church building enters our record as a line in a city clerk's damage report - not as a believer's memory, but as a structure listed plainly among what the flood destroyed.",
+   "source_words": "the church the flood destroyed lives only in a chronicler's line",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.remains text. The record says only 'a chronicler's line'. Two paragraphs earlier the answer said the church line might have been 'added later'. Here it presents that same line as an original clerk's entry, 'listed plainly', which drops the doubt it had just raised. Both readers are upheld at tier 2."
+  }
+ ]
+}

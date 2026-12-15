@@ -25,6 +25,7 @@ retrieval:
   - "participant asks whether the north conceded Egypt's superiority or contested it directly"
   prefer_instead:
   - "participant wants Postumianus's own side of the same comparison - retrieve gallic.quote.postumianus-you-have-conquered-all-the-eremites"
+  - "the participant asks for Cassian's view of Egypt as the measure (retrieve gallic.quote.castor-anxious-for-egyptian-institutions)"
 text: >-
   But when you have come as far as Egypt, although it is justly proud
   of the numbers and virtues of its own saints, yet let it not disdain
@@ -48,7 +49,7 @@ use_note:
   means: "Sulpitius, in the Dialogues' closing, bids Postumianus tell Egypt that Europe, having only Martin, will not yield to it or to all Asia."
   not_for:
     - "a denial of Egypt's holiness, when the text grants that Egypt is justly proud"
-    - "Cassian's view of Egypt as the measure, which sits in gallic.quote.castor-anxious-for-egyptian-institutions"
+    - "Cassian's view of Egypt as the measure"
   years: {from: 404, to: 406}
   status: reviewed
 ---

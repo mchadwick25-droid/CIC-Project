@@ -1,0 +1,73 @@
+{
+ "item_id": "i151a223d3f77",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most of the answer repeats the honest_limit statement faithfully, but the added sentences about houses and building go past the record, and the Pliny passage was not located, so it cannot be checked here."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Pliny is used correctly, as an outside account gained by interrogation, not as a description of a place."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "After saying 'We cannot say', the answer asserts that the community gathered in houses and built nothing different, which the record says rests on secondary reconstruction, not on this world's own sources."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once and directly: nothing physical survives, and here is what remains instead."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'We gathered in someone's house' is stated as the practice of the whole world across all its regions, without any primary-voice support."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is plain and vivid, and the closing line about not describing a house it cannot show is in the world's own voice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The absence is stated plainly, but the added house-meeting sentences treat as settled the very thing the limit says is missing."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community about its own invisibility."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two short paragraphs suit the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ekklesia is glossed, and everything else is plain."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "We gathered in someone's house, and afterward that house went back to being a house.",
+   "source_words": "the household/oikos gravity candidate (G06) was directly tested against this world's own Native primary-voice set and found to rest almost entirely on secondary scholarly reconstruction (Meeks, Gehring, Balch, MacDonald), not primary-voice attestation",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.material-remains, why_sources_cannot_answer. The record's statement also says 'what our houses really looked like - none of that has come down to us'. The sentence contradicts the answer's own opening, 'We cannot say.'"
+  },
+  {
+   "answer_words": "We did not build differently than anyone else around us.",
+   "source_words": "This world's own evidentiary base is exclusively literary and epistolary ... with no archaeological or material-culture source registered at all",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.material-remains, why_sources_cannot_answer. No cited source supports any claim about how the community did or did not build."
+  },
+  {
+   "answer_words": "Once, a Roman governor went looking for us.",
+   "source_words": "reported under interrogation rather than eyewitnessed",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Locus note on pahc.source.pliny-letters 10.96-97. The passage was not located in the vendored text. Pliny's letter describes Christians being accused and brought before him, not a search he started, so 'went looking' may misstate the occasion."
+  }
+ ]
+}

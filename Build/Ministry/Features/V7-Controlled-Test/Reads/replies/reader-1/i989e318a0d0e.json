@@ -1,0 +1,81 @@
+{
+ "item_id": "i989e318a0d0e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Every named fact matches the two cited records closely; no source passage was located to check them against further."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The records are used for the purpose they were written for, and their not_for limits (no invented dissenter, no verdict on Jews today) are respected."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It says the poet's scorn 'unsettled us', claiming an in-world unease the records say is not on record."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The opening answers at once, but it is then undercut, and the close restates the visitor's question as one they did not ask."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The sage, the poet and the bishops are kept distinct, and the one-sided record is named as one-sided."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It opens with a fragment and closes a little defensively, though the middle reads well."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that no dissenting voice survives and refuses to invent one."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It slips into the outside term 'anti-Jewish polemic' and into talk about 'the record', rather than the world's own 'our argument with the Jews'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length and directness suit a serious question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The sage', 'our poet' and 'the persecution' are used without saying who or what they are."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our poet's gift for scorn unsettled us in another way.",
+   "source_words": "\"No one among us is on record as troubled by that.\" / \"Mostly, we did not see our failures as failures.\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.unsettled and syr.dw.failures text. The records name the scorn as a fault admitted in the telling, not as something the community felt unsettled by at the time. The answer's own later line ('mostly, we did not see our own failures as failures') contradicts it."
+  },
+  {
+   "answer_words": "The question you are asking is whether anyone among us spoke against the anti-Jewish polemic, or named the one-sidedness as wrong.",
+   "source_words": "Question: \"[question wording withheld] unsettled you?\"; world_word: \"our argument with the Jews\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: it restates the visitor's question as one they did not ask, and switches to the outside term rather than the world's own (syr.term.anti-jewish-polemic)."
+  },
+  {
+   "answer_words": "It fills roughly four of the sage's letters",
+   "source_words": "\"Roughly four of the sage's letters argue against the Jews with a bitterness the record never balances.\"",
+   "type": "other",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "other: possible error in the record itself. The answer follows syr.dw.failures, but its sources are unresolved or not vendored. Aphrahat's Demonstrations that address Jewish practice are usually counted at around nine (e.g. 11-13, 15-19, 21), so 'roughly four' may undercount. Needs checking against the vendored Aphrahat."
+  },
+  {
+   "answer_words": "Our bishops quarreled over who ranked first, and that quarrel began decades before the persecution.",
+   "source_words": "\"We never settled who finally spoke for us. Office, vow, and teaching ran side by side to our last year\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: craft. 'The persecution' is not explained for a general reader, and the record's fuller point (the authority question stayed open for the world's whole life, syr.dw.unsettled) is reduced to a quarrel over rank."
+  }
+ ]
+}

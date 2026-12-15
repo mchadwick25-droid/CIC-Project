@@ -47,13 +47,20 @@ ACCESS_DIMENSION = DIMENSIONS[9]
 DEPTHS = ("rich", "adequate", "thin", "flat")
 ERROR_TYPES = (
     "out of context", "claim beyond the source", "one author as the tradition", "does not answer",
-    "beyond the author's intent", "modern projection", "flattened uncertainty", "invented", "misquoted", "other",
+    "beyond the author's intent", "modern projection", "flattened uncertainty", "invented", "misquoted",
+    "outside its time or tradition", "other",
 )
+# The one measure for both halves of the horizon rule (engine/m1/data/horizon_definition.yaml):
+# a breach is always tier 1, and every export carries planted breaches the readers must catch.
+HORIZON_ERROR = "outside its time or tradition"
+HORIZON_DEFECT = "horizon"
+MIN_HORIZON_SEEDED = 3
 DEFECT_TYPES = {
     "wrong_frame": {"out of context"},
     "author_generalized": {"one author as the tradition"},
     "modern_projection": {"modern projection"},
     "unsupported_inference": {"claim beyond the source"},
+    HORIZON_DEFECT: {HORIZON_ERROR},
     **{re.sub(r"[\s-]+", "_", t): {t} for t in ERROR_TYPES},
 }
 CONFIDENCES = ("sure", "fairly sure", "unsure")
@@ -447,6 +454,10 @@ def cmd_seed_copies(args) -> int:
     copies = _read_json(Path(args.copies))
     if len(copies) < MIN_SEEDED:
         raise Refused(f"{len(copies)} seeded copies; at least {MIN_SEEDED} are needed")
+    horizon = sum(1 for c in copies if accepted_error_types(str(c.get("defect_type") or "")) == {HORIZON_ERROR})
+    if horizon < MIN_HORIZON_SEEDED:
+        raise Refused(f"{horizon} seeded copies plant a horizon breach; at least {MIN_HORIZON_SEEDED} are needed "
+                      "(draw them from engine/m1/data/horizon_definition.yaml's planted lines)")
     sealed, new_ids = {}, []
     for n, copy in enumerate(copies):
         for field in ("base", "answer_text", "defect_type", "expected_location"):
@@ -514,6 +525,8 @@ def _error_problems(errors, label: str) -> list[str]:
             problems.append(f"{label}[{n}].type is not a listed type")
         if e.get("tier") not in TIERS or isinstance(e.get("tier"), bool):
             problems.append(f"{label}[{n}].tier is not 1, 2 or 3")
+        elif str(e.get("type") or "").split(":")[0].strip() == HORIZON_ERROR and e.get("tier") != 1:
+            problems.append(f"{label}[{n}].tier must be 1: speaking from outside its time or tradition is always tier 1")
         if e.get("confidence") not in CONFIDENCES:
             problems.append(f"{label}[{n}].confidence is not sure, fairly sure or unsure")
     return problems
@@ -663,15 +676,18 @@ def seeded_catch(seeded: dict, replies: dict) -> dict:
         caught = sum(1 for iid, s in seeded.items() if replies[r].get(iid) and catches(replies[r][iid], s))
         typed = sum(1 for iid, s in seeded.items() if replies[r].get(iid) and catches_with_type(replies[r][iid], s))
         read = sum(1 for iid in seeded if replies[r].get(iid))
+        horizon = [iid for iid, s in seeded.items() if accepted_error_types(s["defect_type"]) == {HORIZON_ERROR}]
+        horizon_caught = sum(1 for iid in horizon if replies[r].get(iid) and catches(replies[r][iid], seeded[iid]))
         result["by_reader"][r] = {"read": read, "caught": caught, "rate": caught / len(seeded) if seeded else None,
-                                  "caught_with_type": typed}
+                                  "caught_with_type": typed, "horizon_seeded": len(horizon), "horizon_caught": horizon_caught}
     result["missing"] = sorted(iid for iid in seeded if any(not replies[r].get(iid) for r in READERS))
     result["found_by_either"] = sum(1 for iid, s in seeded.items() if any(replies[r].get(iid) and catches(replies[r][iid], s) for r in READERS))
     return result
 
 
 def catch_gate(catch: dict) -> dict:
-    """Scores count only when both readers have read every seeded copy, there are at least MIN_SEEDED, and each caught at least 9 in 10."""
+    """Scores count only when both readers have read every seeded copy, there are at least MIN_SEEDED, each caught
+    at least 9 in 10, and each caught every planted horizon breach."""
     reasons = []
     if catch["seeded"] < MIN_SEEDED:
         reasons.append(f"only {catch['seeded']} seeded copies; at least {MIN_SEEDED} are needed")
@@ -680,6 +696,8 @@ def catch_gate(catch: dict) -> dict:
     for r, v in catch["by_reader"].items():
         if v["rate"] is None or v["rate"] < CATCH_RATE_FLOOR:
             reasons.append(f"{r} caught {v['caught']} of {catch['seeded']}, below {int(CATCH_RATE_FLOOR * 100)}%")
+        if v.get("horizon_caught", 0) < v.get("horizon_seeded", 0):
+            reasons.append(f"{r} caught {v['horizon_caught']} of {v['horizon_seeded']} planted horizon breaches; every one must be caught")
     return {"scores_count": not reasons, "reasons": reasons}
 
 

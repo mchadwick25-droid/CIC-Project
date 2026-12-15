@@ -58,10 +58,13 @@ are.
                  instrument at defect severity - reports
                  only, same as every family here, never removes a
                  sentence.
-  horizon        a mention of anything after the world's window closes:
-                 a gazetteer event, a modern term, a later year or century
-                 (engine.m1.horizon, the scanner the M1 horizon gate runs on
-                 the records). Its count is a defect signal in the QC store.
+  horizon        a sentence that speaks from outside the world's own time:
+                 a later event, term, year or century; narration of what came
+                 later; present-day framing; a modern church or scholar; or
+                 the project's own words (engine.m1.horizon.horizon_breaches,
+                 the one definition the M1 gate and the readers also use).
+                 The one family that withholds: engine.m4.turn removes such a
+                 sentence before the participant reads it.
 
 WHAT IT DELIBERATELY DOES NOT DO: stop the model writing any of this. That
 is the prompt's job, and the prompt will sometimes fail. The value here is
@@ -70,7 +73,7 @@ that a failure becomes visible instead of silent.
 import functools
 import re
 
-from engine.m1.horizon import dated_terms, post_window_mentions
+from engine.m1.horizon import dated_terms, horizon_breaches
 from engine.m1.loader import load_fleet_records
 from engine.prose import GUARD_MARKERS, QUOTE_CLOSE, QUOTE_OPEN, SELF_NAMING_MARKER, content_words, is_guard_marker_line, sentences
 
@@ -408,15 +411,14 @@ def _guard_proximity_findings(text: str, citations: list[dict] | None, repositor
 
 
 def _horizon_findings(text: str, window_end: int | None) -> list[dict]:
-    """Each sentence naming something after the world's window closes
-    (engine.m1.horizon, the scanner the M1 horizon gate runs on records)."""
-    if window_end is None:
-        return []
-    terms = dated_terms(load_fleet_records())
+    """Each sentence that speaks from outside the world's own time
+    (engine.m1.horizon.horizon_breaches). Project language and present-day
+    framing count in every world; dated names count after window_end."""
+    terms = _fleet_dated_terms()
     out = []
     for sentence in sentences(text):
-        for mention in post_window_mentions(sentence, window_end, terms):
-            out.append(_finding("horizon", f"names {mention}, after the window closes in {window_end}", sentence))
+        for breach in horizon_breaches(sentence, window_end, terms):
+            out.append(_finding("horizon", f"{breach['family']}: {breach['label']} ({breach['match']!r})", sentence))
     return out
 
 
@@ -425,24 +427,14 @@ def _fleet_dated_terms():
     return dated_terms(load_fleet_records())
 
 
-@functools.lru_cache(maxsize=512)
-def _post_window_mentions_cached(text: str, window_end: int) -> tuple[str, ...]:
-    return tuple(post_window_mentions(text, window_end, _fleet_dated_terms()))
+REASON_HORIZON = "speaks from outside the world's own time"
 
 
-REASON_HORIZON = "names something after the world's window closes that its own cited records do not"
-
-
-def ungrounded_horizon_mentions(sentence: str, window_end: int | None, grounds: list[str]) -> list[str]:
-    """Each mention in `sentence` of something after the window that none of
-    `grounds`, the texts of the records the sentence cites, names too: the
-    world's own record stating a later fact is its own view, a mention no
-    record holds came from outside it."""
-    if window_end is None:
-        return []
-    terms = _fleet_dated_terms()
-    named = {m for text in grounds for m in _post_window_mentions_cached(text, window_end)}
-    return [m for m in post_window_mentions(sentence, window_end, terms) if m not in named]
+def horizon_breach_labels(sentence: str, window_end: int | None) -> list[str]:
+    """What in `sentence` speaks from outside the world's own time; empty
+    when it stays inside. No record excuses a breach: the voiced records are
+    held to the same definition by the M1 horizon gate."""
+    return [f"{b['family']}: {b['match']}" for b in horizon_breaches(sentence, window_end, _fleet_dated_terms())]
 
 
 def check_horizon(text: str, window_end: int | None) -> list[dict]:

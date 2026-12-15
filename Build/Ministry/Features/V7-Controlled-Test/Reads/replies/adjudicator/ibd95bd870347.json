@@ -1,0 +1,121 @@
+{
+ "item_id": "ibd95bd870347",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Clement quotation matches the record's modern rendering word for word and follows Stromateis I.5 (anf02 lines 27890-27894), and the school and Eusebius points match their records, but the conference is placed 'at Arsinoe' rather than in the villages of the Arsinoite district."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Sources are mostly used in their own setting, but the single Arsinoite meeting is recast as a 'documented practice', a slight looseness that does not overturn the point (the second reader's 2 is not upheld)."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The public-books claim is said to 'pass' only because 'the witness card itself names' its limits, which is circular; the second reader's objection to the pistis verdict is not upheld, since 'our teachers' fairly joins Clement's foundation and Origen's open questions as the pistis record gives them."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that survival would be uneven, then sorts the claims into those that hold and those that fail."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Clement's gnosis apart from the wider community, names Eusebius as the near-sole support for the school, and separates the teachers' account from the whole community's; 'their bishop' for Dionysius is defensible, since the story record's own telling says 'Our bishop Dionysius'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads like an audit of 'the claim that...' items built on project labels, with little of the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid about the school, gnosis and the villagers, but it says the public-record claim 'would pass' where the record's own tension says modern tests are stricter, so the first reader's 2 is not upheld."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we' but keeps stepping outside the world to cite 'the record' and 'the witness card'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is direct and sized to a demanding question; its list-like build is scored under natural and engaging, so the second reader's 1 is not upheld."
+  },
+  "general_user_accessibility": {
+   "score": 0,
+   "reason": "Pistis, 'Logos-centered unity', 'stratum claim', 'ecology-wide' and 'witness card' are never explained, so the key verdicts need specialist knowledge to follow."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "I would expect hard questions on four fronts, and survival would be uneven.",
+   "source_words": "(none: craft defect within the answer)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: the opening does not match the body. The answer promises four fronts, then weighs about eight claims. It also opens as 'I' and later speaks as 'we'. First reader's tier 3 upheld."
+  },
+  {
+   "answer_words": "The claim that our teachers held pistis as a foundation compatible with unresolved questions would survive.",
+   "source_words": "Not agreeing with a list of claims, but the soul's first real turn toward God.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained term. alx.term.pistis plain_meaning. 'Pistis' (faith) is never explained, so an ordinary reader cannot tell which claim is being judged. The second reader's tier 2 'flattened uncertainty' finding on this sentence is not upheld. 'Named-not-rechecked' is a provenance state, not evidence against the claim. The record's evidential sense supports the joined claim: Clement for faith as foundation, Origen for faith that lives with unresolved questions. Contra Celsum I.9 (anf04 lines 36325-36595) adds Origen's claim of 'at least as much of investigation into articles of belief'."
+  },
+  {
+   "answer_words": "The documented practice of three days' open argument",
+   "source_words": "Dionysius answered Nepos's book in the Arsinoite villages with three days of open argument until Coracion was persuaded, evidencing authority working by patient reasoning.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.arsinoite-conference use_note.means. The record documents one occasion that shows how authority worked. 'Documented practice' suggests a regular custom that no cited source shows. First reader's tier 3 upheld."
+  },
+  {
+   "answer_words": "over Nepos's teaching at Arsinoe",
+   "source_words": "In the villages of the Arsinoite district, the churches followed the teaching of Nepos, a bishop they loved.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: slip of place. The alx.story.arsinoite-conference text, its tellable_as ('the village churches near Arsinoe') and its reading card ('the Arsinoite villages') all place the meeting in the district's villages, not in the city. Both readers' tier 3 upheld."
+  },
+  {
+   "answer_words": "The claim that philosophy was presented as preparation - using Clement's schoolmaster image - survives in his own text",
+   "source_words": "'schoolmaster' as a teacher or headmaster, when paidagogos means a child's escort and custodian",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: unglossed word that the record flags as misleading. alx.quote.clement-schoolmaster use_note.not_for and modern_lens_note. The answer says 'schoolmaster image' but quotes a rendering that says 'guardian', and never explains paidagogos, so a reader pictures a headmaster. It also calls a modern rendering of an English translation 'his own text'. The quotation itself matches modern_rendering word for word and follows anf02 lines 27890-27894. Both readers' tier 3 upheld."
+  },
+  {
+   "answer_words": "The claim that our account rests on public, checkable books and names its own thin places would pass, since the witness card itself names them.",
+   "source_words": "the world's confidence in its testimony vs the modern library's stricter tests - a gap the voice states, never bluffs across",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record tensions, and use_note.not_for ('a claim that ancient testimony meets modern historians' standards'). The verdict rests on circular grounds: the claim passes because the project's own card lists its limits. The same record admits that much survives through 'one later historian's selection' and through translations by 'men with a stake in the outcome', and a scholar would press on both. Both readers' tier 2 upheld."
+  },
+  {
+   "answer_words": "The record says that explicitly. ... would be challenged as a stratum claim presented as an ecology-wide one. The record names that limit.",
+   "source_words": "Stratum bias is the main limit. Every surviving source is literate, Greek and educated.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: the project's own vocabulary breaks the voice and blocks readers. alx.core.alexandria cautions. The point is correct, but the speaker cites 'the record' and 'the witness card' as outside authorities. 'Stratum claim', 'ecology-wide' and 'Logos-centered unity' are build vocabulary that an ordinary reader cannot decode. Merges the two readers' tier 3 findings."
+  },
+  {
+   "answer_words": "Before Christ, philosophy helped the Greeks toward righteousness; now it trains those reaching faith by reasoning.",
+   "source_words": "Accordingly, before the advent of the Lord, philosophy was necessary to the Greeks for righteousness.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: the reading note softens its source. These words come from the project-authored reading note (alx.quote.clement-schoolmaster, card.source_says), not from the answer. In Stromateis I.5, anf02 lines 27890-27894, Clement says philosophy was 'necessary ... for righteousness'. 'Helped ... toward' weakens the very claim that the note's own 'open' field calls long debated. Both readers' tier 2 upheld."
+  },
+  {
+   "answer_words": "God gave it, as he gave the law.",
+   "source_words": "For God is the cause of all good things; but of some primarily, as of the Old and the New Testament; and of others by consequence, as philosophy. Perchance, too, philosophy was given to the Greeks directly and primarily, till the Lord should call the Greeks.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "These words come from the reading note (alx.quote.clement-schoolmaster, card.source_says), not from the answer. In Stromateis I.5, anf02 lines 27890-27894, Clement separates the Testaments, which God gives 'primarily', from philosophy, which he gives 'by consequence'. He offers the direct gift only with 'Perchance'. The note states the parallel flatly and drops the hedge. The answer's own quotation rightly keeps 'Perhaps'. Both readers' tier 2 upheld."
+  }
+ ]
+}

@@ -27,6 +27,8 @@ retrieval:
   - "participant asks whether we broke with the ancient Church or only with certain abuses"
   prefer_instead:
   - "participant wants a specific practice defended point by point -- this is the Confession's own summary claim, not an item-by-item case"
+  - "the participant asks what makes a true congregation of saints (retrieve witt.quote.congregation-of-saints)"
+  - "the participant asks about the Article XXI summary on Scripture and Rome's writers (retrieve witt.term.scripture-against-tradition)"
 text: >-
   Nor has anything been here said
   or adduced to the reproach of any one. Only those things have been
@@ -61,10 +63,8 @@ use_note:
   not_for:
   - a claim of an unbroken chain of ordination back to the apostles
   - a claim that no practice changed, when the same document names abuses it corrected
-  - the definition of what a church is, which sits in witt.quote.congregation-of-saints
-  - >-
-    the Article XXI summary that our doctrine varies from neither Scripture, the Church Catholic, nor
-    Rome's writers, a separate passage carried in witt.term.scripture-against-tradition
+  - "the definition of what a church is"
+  - "the Article XXI summary that our doctrine varies from neither Scripture, the Church Catholic, nor Rome's writers, which is a separate passage"
   years:
     from: 1530
     to: 1530

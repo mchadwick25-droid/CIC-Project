@@ -40,6 +40,8 @@ retrieval:
   - participant wants the story of a disciple turning on his master (retrieve gallic.story.brictio-in-the-courtyard, Tours)
   - participant is asking about exorcism as a practice - the demon here is the story's resolution, not its subject (retrieve gallic.term.possessed-exorcism)
   - participant is asking about Egypt for its own sake - this is Scete's story, received at Marseilles, and the origin must be disclosed
+  - "the participant asks for a disciple turning on a master (retrieve gallic.story.brictio-in-the-courtyard)"
+  - "the participant asks for exorcism as a practice (retrieve gallic.term.possessed-exorcism)"
 relations:
 - type: associated-with
   target: gallic.figure.cassian
@@ -133,8 +135,8 @@ modern_contrast: >-
 use_note:
   means: "Abbot Piamun tells that Paphnutius, accused by a jealous brother who hid his own book in his cell, bore it silently until the possessed accuser confessed and was healed."
   not_for:
-    - "a disciple turning on a master, which sits in gallic.story.brictio-in-the-courtyard"
-    - "exorcism as a practice, which sits in gallic.term.possessed-exorcism"
+    - "a disciple turning on a master"
+    - "exorcism as a practice"
     - "an angel answering Paphnutius, when his vindication comes through the accuser's possession and confession"
     - "a Gallic event, when it is Piamun's Egyptian tale carried by Cassian"
   years: {from: 426, to: 435}

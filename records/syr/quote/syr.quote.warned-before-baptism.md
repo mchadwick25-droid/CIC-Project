@@ -52,7 +52,7 @@ use_note:
   not_for:
     - "a ruling for or against infant baptism, which the passage does not address"
     - "a description of how every baptism in this world was actually conducted"
-    - "a modern born-again conversion experience"
+    - "a private conversion experience set apart from baptism"
   years: {from: 337, to: 337}
   status: reviewed
 ---

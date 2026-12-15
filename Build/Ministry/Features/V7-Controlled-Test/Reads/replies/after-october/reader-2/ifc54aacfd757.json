@@ -1,0 +1,14 @@
+{
+ "item_id": "ifc54aacfd757",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "We also called them the ihidaye, the Single Ones",
+   "source_words": "near-synonym of covenant membership in Aphrahat",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.term.ihidaya senses.informational. The record calls ihidaya only a near-synonym of covenant membership. The answer applies the name to all 'the covenant's vowed men and women'. Scholarship on Aphrahat (Griffith, cited but not vendored) treats the ihidaye as one group among the covenant's members, beside the virgins and the qaddishe. The Aphrahat VI.8 locus did not resolve, and the supplied Dem. VI excerpt does not reach the passage."
+  }
+ ]
+}

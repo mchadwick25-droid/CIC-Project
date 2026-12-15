@@ -1,0 +1,81 @@
+{
+ "item_id": "i71a7d2305224",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Addai legend, the 201 flood line and its doubtful originality all match the records, but the answer dates the first teachers' writing to 'the 330s', while the record cites Bardaisan's Book of Laws (record window from 200) for the first-day assembly and fasts."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Chronicle is used as a later archival compilation, and the Addai story is kept as legend, as the records require."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Practice older than proof' stays within the record, but the closing 'on the Persian side died for it' adds a claim that no cited record carries."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that no unbroken chain survives, and then sets out what the evidence does show."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks of the community's lived claim as distinct from what its sources can show, and it keeps the legend separate from history."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking plainly ('That is the honest first answer') and uses the world's own images: the flood, Addai, the woven Gospel."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the doubt over whether the church line was added later and calls the apostolic chain unprovable, though it gives 201 flatly where the record notes 202."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "The answer speaks from inside throughout: 'our cherished legend', 'We lived our inheritance as apostolic'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its three short paragraphs suit a question about evidence."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The covenant' (a high-risk term) and 'the one woven Gospel' are used without explanation."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "By the time our own teachers begin to write - the 330s - the practices are already there: the assembly on the first day of the week, the fast,",
+   "source_words": "\"source_id\": \"syr.source.bardaisan-book-of-laws\", \"locus\": \"first-day assembly, reading-day fasts\"; use_note years \"from\": 200",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Dating error (other: wrong date). The record syr.dw.apostolic grounds first-day assembly and fasting in the Bardaisanite Book of the Laws of Countries, an early third-century text. Our own teachers were writing a century before the 330s. The record text says only 'When the sources begin', with no decade. Fixing the start in the 330s widens the gap and gives the wrong source for the practices."
+  },
+  {
+   "answer_words": "records that a flood in the year 201 destroyed a church building in Edessa",
+   "source_words": "not_for: \"a claim that the date is certainly 201, as the edition's footnote computes 202\"; telling: \"around the year 201\"",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.edessa-flood-201, use_note.not_for and telling. The answer gives the year flatly. The record's own telling says 'around' and notes the footnote's 202."
+  },
+  {
+   "answer_words": "and on the Persian side died for it",
+   "source_words": "syr.dw.apostolic text ends: \"We lived our inheritance as apostolic. Our written record shows it only from the point where the sources begin.\" (no martyrdom claim in any cited record)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "None of the three cited records or the Aphrahat VI passage mentions martyrdom. The claim may well be historically sound, but it has no support in the cited material."
+  },
+  {
+   "answer_words": "the covenant already established enough to need correcting",
+   "source_words": "syr.term.qyama, distortion_risk \"high\", false_friend \"covenant (a legal contract between parties)\"; plain_meaning \"The covenant: our own vowed order.\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Unexplained term (other: accessibility). The lexicon flags 'covenant' as high-risk, and the answer never says it means the vowed celibate order. A general reader will hear a legal or biblical covenant."
+  }
+ ]
+}

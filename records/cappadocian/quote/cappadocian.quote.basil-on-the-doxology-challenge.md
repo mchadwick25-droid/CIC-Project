@@ -46,6 +46,8 @@ retrieval:
   retrieve_when:
   - "participant asks what actually triggered Basil's treatise on the Holy Spirit"
   - "participant asks whether changing a word in a prayer was really enough to get a bishop accused of heresy"
+  prefer_instead:
+  - "participant asks about Basil's answer from unwritten custom - retrieve cappadocian.quote.what-is-the-written-source and cappadocian.quote.we-look-to-the-east instead"
 relations:
 - type: associated-with
   target: cappadocian.dw.confession-not-a-vote
@@ -64,7 +66,7 @@ modern_rendering: >-
 use_note:
   means: "Basil opens On the Holy Spirit by recounting how he was attacked for using two forms of the doxology, prompting Amphilochius to ask for a written answer."
   not_for:
-    - "Basil's answer from unwritten custom, which sits in cappadocian.quote.what-is-the-written-source and cappadocian.quote.we-look-to-the-east"
+    - "Basil's answer from unwritten custom"
     - "a claim that one changed word alone, without the wider dispute over the Spirit, provoked the attack"
     - "the objectors' own words, which survive only in Basil's report"
   years: {from: 375, to: 375}

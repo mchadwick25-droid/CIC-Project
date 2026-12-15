@@ -36,11 +36,11 @@ relations:
 - type: associated-with
   target: syr.quote.the-wedding-feast-continues-for-but-seven-days
 use_note:
-  means: "Surviving voices are vowed celibates who praise the single life, so the record gives marriage mainly as what the covenanter forgoes and describes no in-window Christian wedding or household practice."
+  means: "Surviving voices are vowed celibates who praise the single life, so our writings give marriage mainly as what the covenanter forgoes and describes no Christian wedding or household practice of ours."
   not_for:
     - "a claim describing this world's Christian wedding customs"
     - "a claim that most people did not marry, or that marriage was disparaged"
-    - "a claim treating the regional comparandum's marriage catalog as Christian practice"
+    - "a claim treating the marriage laws of the region's other teachers as Christian practice"
   years: {from: 200, to: 410}
   status: reviewed
 ---

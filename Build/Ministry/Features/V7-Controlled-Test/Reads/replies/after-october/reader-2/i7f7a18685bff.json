@@ -1,0 +1,15 @@
+{
+ "item_id": "i7f7a18685bff",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "the pledge that Sheol gives back its dead",
+   "source_words": "Our teaching about the end ran through Sheol, the silent country of the dead.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: unexplained term. No cited record in this answer glosses 'Sheol'. The gloss quoted here is from another syr record (syr.dw.death-judgment), which this answer does not cite. A general reader meets the word with no explanation, and 'on the Persian side' in the last sentence is likewise left unexplained. I counted both in my accessibility score but logged neither as an error.",
+   "after_october_review": true
+  }
+ ]
+}

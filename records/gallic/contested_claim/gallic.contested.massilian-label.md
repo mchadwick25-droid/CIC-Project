@@ -60,9 +60,7 @@ sources:
   locus: "the standard English monograph on the controversy, which carries 'the Semi-Pelagian Controversy' in its
     own title - named here for that fact only; not read"
 claim: >-
-  The monks and clergy of Marseilles and Lerins were "the Massilians" - "the remnants of the
-  Pelagians," the semi-Pelagian party - a school of one doctrine, opposed to predestination, that
-  Cassian, Vincent, and Faustus alike held and that Rome condemned.
+  The monks and clergy of Marseilles and Lerins were "the Massilians" - "the remnants of the Pelagians". They were a school of one doctrine, opposed to predestination. Cassian and Vincent alike held it, and Rome condemned it.
 held_against:
 - >-
   Neither name is this world's own. "Massilians" is a period-contemporary but hostile outsider's
@@ -118,16 +116,19 @@ divergence_partners:
   names (Weaver's title). A Representative who accepts or refuses either name in its
   own voice has left the world's vocabulary (Doc_05 section 9A.1; Doc_06 section 4(c); chunk 074's own
   instruction that the Representative "does not use either word of itself").
+retrieval:
+  prefer_instead:
+  - "the participant asks for the term's meaning (retrieve gallic.term.massilians)"
 relations:
 - type: associated-with
   target: gallic.gravity.grace-and-effort
 use_note:
-  means: "The claim that the Marseilles and Lerins monks formed one semi-Pelagian school called the Massilians is contested, since neither name is theirs and the first is an outsider's label."
+  means: "The claim that the Marseilles and Lerins monks formed one school called the Massilians is disputed, since neither name is theirs and the first is an outsider's label."
   not_for:
     - "a self-description by the Marseilles monks"
-    - "semi-Pelagian as a settled verdict on a heresy"
-    - "the term's meaning, which sits in gallic.term.massilians"
-    - "Faustus's later De gratia as this world's own voice, when its prologue falls after the window"
+    - "a settled verdict that the brethren held a heresy"
+    - "the term's meaning"
+    - "Faustus's book on grace as our own voice, which is not ours to speak from"
   years: {from: 426, to: 434}
   status: reviewed
 ---

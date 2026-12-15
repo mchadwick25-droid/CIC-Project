@@ -30,11 +30,7 @@ relations:
   target: hal.story.rufinus-rupture
 name: The Origenist controversy [2B - ongoing/internal]
 kind: ongoing
-description: 'A doctrinal inheritance this world had absorbed without quite noticing, suddenly requiring
-  urgent public renunciation: the dispute over Origen''s teachings (c. 393-403) ruptured Jerome''s
-  oldest friendship (Rufinus) and set the community against its own bishop (John of Jerusalem). Internal
-  in origin: the fracture ran through the community''s own inheritance and relationships, not an
-  outside attack.'
+description: "Origen's teaching had come to us along with his learning. Then we had to renounce parts of it, urgently and in public. The dispute over Origen (about 393 to 403) broke Jerome's oldest friendship, with Rufinus. It also set the community against its own bishop, John of Jerusalem. The break came from within. It ran through our own inheritance and our own friendships, not through an outside attack."
 manifestations:
 - Rufinus's Peri Archon preface (397), describing without naming Jerome as Origen's
   earlier translator - the spark

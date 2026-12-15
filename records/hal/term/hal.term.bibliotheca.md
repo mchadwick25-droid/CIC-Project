@@ -47,16 +47,16 @@ quick_meaning: The books Jerome gathered and worked from, which his standing as 
   on.
 distortion_risk: medium
 use_note:
-  means: "The books Jerome gathered and worked from, which his scholarly reputation visibly rested on, though his own use of this word for his collection is unconfirmed."
+  means: "The books Jerome gathered and worked from, which his reputation as a learned man visibly rested on, though his own use of this word for his collection is unconfirmed."
   not_for:
     - "presenting bibliotheca as Jerome's own attested word for his Bethlehem collection"
-    - "picturing a large modern library or public institution"
+    - "picturing a large library or public institution"
     - "stating the collection's size or holdings"
   years: {from: 386, to: 420}
   status: reviewed
 ---
 Imported from the old system's fuller lexicon development document (hal_Doc_06, Tier-2 entry 6,
-"Bibliotheca") at Mark's direction, as a draft, not a final version. The old record's citation of a
+"Bibliotheca"). The old record's citation of a
 modern secondary source (Megan Hale Williams, "The Monk and the Book") is omitted here since the new
 source registry carries only primary texts; the old record's own verification caveat - that Jerome's
 direct self-reference to this specific term for his Bethlehem collection was not independently pinned

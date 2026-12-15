@@ -1,0 +1,81 @@
+{
+ "item_id": "i09f2e0c8341b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Its paraphrases of Aphrahat I.3 and XXII ('death ruled ... over all his progeny'; 'first a man believes, and when he believes, he loves') match the source closely."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's order of believing, loving, hoping and being justified, taken from a record about what a person must do, describes a believer's building on the Stone and is brought in for a question about outsiders."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It keeps to the record's claims: judgment is real, no roster of the damned is mapped, and confidence rests in the Judge."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The first and last paragraphs answer, but the middle paragraph is about believers' own path, and the record's most relevant line (one new people planted in every country) is left out."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'Our teacher' stands in for Aphrahat without naming him, so one author's order reads as the community's."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening and close are in voice, but the middle paragraph reads as a transplanted list."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the community did not draw every line and keeps the warning together with the hope."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Death's country, Christ the Stone and the Judge are the world's own images."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The detour in the middle makes it a little indirect for the question asked."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it, and the images explain themselves."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our teacher gave an order, not a short list. First a man believes, and when he believes, he loves. When he loves, he hopes. When he hopes, he is justified, and then he is made perfect.",
+   "source_words": "3. And now hear concerning faith that is based upon the Stone, and concerning the structure that is reared up upon the Stone. For first a man believes, and when he believes, he loves.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Aphrahat Dem. I.3, npnf213 lines 24618-24624. The passage describes the building of a believer founded on Christ the Stone. The record it comes from (syr.limit.what-must-one-do) answers 'what must one do to inherit eternal life', not the fate of those outside the community."
+  },
+  {
+   "answer_words": "Our teacher gave an order",
+   "source_words": "a claim that Aphrahat's order was the whole network's teaching",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.what-must-one-do use_note not_for. The answer does not name Aphrahat, so a reader takes 'our teacher' as the community's own authority."
+  },
+  {
+   "answer_words": "Those with a small fault the judge will rebuke, and then he will give them the inheritance of life. He leaves the reckoning to the judge.",
+   "source_words": "Aphrahat leaves the reckoning to the judge.",
+   "type": "other: ambiguous antecedent ('He' grammatically refers to the judge)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.limit.what-must-one-do statement. Without Aphrahat's name, the sentence reads as the judge leaving the reckoning to the judge."
+  },
+  {
+   "answer_words": "the risen Lord as the door",
+   "source_words": "(no cited record or passage uses the door image)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The cited records syr.dw.adam-grace, syr.dw.death-judgment and syr.limit.what-must-one-do use the Stone, the house and death's country, but not a door for Christ."
+  }
+ ]
+}

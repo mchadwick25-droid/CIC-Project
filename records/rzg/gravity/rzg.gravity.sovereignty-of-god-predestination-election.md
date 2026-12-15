@@ -44,15 +44,7 @@ relations:
 - type: associated-with
   target: rzg.witness.one-thing-not-in-dispute
 name: Sovereignty of God / Predestination and Election
-description: 'God''s own free choice, made before the world existed, determines who is saved - not anything
-  foreseen or earned in the one chosen. We hold this as the ground of a settled life, not a threat: whoever
-  is joined to Christ by true faith already has, in that faith itself, the only evidence of election anyone
-  is given. Present in seed form in Zwingli''s own 1527 election exposition, systematized fully in Calvin''s
-  Institutes, and carried forward into the Second Helvetic Confession''s own pastoral register and, at
-  Dort''s own international remove, Beza''s own sharper systematic form. Confirmed cross-strand Primary:
-  the core conviction is genuinely attested in both cities'' own founding voices, even though its fullest
-  systematized, later double-predestination form is substantially Calvin/Beza-concentrated - a divergence
-  we disclose rather than smooth away.'
+description: 'God''s own free choice, made before the world began, decides who is saved. It is not anything foreseen or earned in the one chosen. We hold this as the ground of a settled life, not a threat. Whoever is joined to Christ by true faith already has the only evidence of election anyone is given. That evidence is the faith itself. This teaching is present in seed form in Zwingli''s own 1527 account of election. Calvin''s Institutes sets it out in full system. The Second Helvetic Confession carries it on, in a pastor''s register. At Dort''s own international remove, it appears in Beza''s sharper form. The core conviction is truly attested in both cities'' own founding voices. Its fullest form is double predestination. That form rests mostly on Calvin and Beza. We say so openly. We do not smooth the difference away.'
 manifestations:
 - our founder's own 1527 exposition working through Romans 8-9
 - Calvin's Institutes, Books II-III, our own load-bearing doctrinal core

@@ -1,0 +1,449 @@
+{
+ "held": [
+  "i04d19d219418",
+  "i7a8227b4f357",
+  "iefe8ddf7302d"
+ ],
+ "batches": [
+  {
+   "batch": "adj-max-01",
+   "effort": "max",
+   "items": [
+    "i422e721cb4d9",
+    "i49487b7e23cf",
+    "i22b4d184a647",
+    "i8778b32a599b",
+    "ibdc7fd2a9ff0",
+    "i992cee6b21db"
+   ]
+  },
+  {
+   "batch": "adj-max-02",
+   "effort": "max",
+   "items": [
+    "i0d0772cad8a7",
+    "i4f792ca74b00",
+    "i72fe50e909be",
+    "i13fbfce5cbe8",
+    "i6225e8b1c245",
+    "i9c7cd46597a1"
+   ]
+  },
+  {
+   "batch": "adj-max-03",
+   "effort": "max",
+   "items": [
+    "ic252a17e4c89",
+    "i1425b1c0e1be",
+    "ibd3b1d4118e7",
+    "icfcb5cf1438b",
+    "iaae0209af8fa",
+    "i29f4e31c532b"
+   ]
+  },
+  {
+   "batch": "adj-max-04",
+   "effort": "max",
+   "items": [
+    "i2bb42fb8b32a",
+    "id3a1e987a2c3",
+    "i6f592b88fefa"
+   ]
+  },
+  {
+   "batch": "adj-high-01",
+   "effort": "high",
+   "items": [
+    "id33d1590b993",
+    "i394cb3ab9f77",
+    "i07c184a8be3e",
+    "i1dcd18034174",
+    "i7f7a18685bff",
+    "i3e9eaf659896"
+   ]
+  },
+  {
+   "batch": "adj-high-02",
+   "effort": "high",
+   "items": [
+    "i316112c692b2",
+    "ic2b5af4eae40",
+    "i1604548fa06d",
+    "i989e318a0d0e",
+    "i2e7027b4f421",
+    "iba819a9c1e70"
+   ]
+  },
+  {
+   "batch": "adj-high-03",
+   "effort": "high",
+   "items": [
+    "iecc7055ad3f1",
+    "i77e1ceb588e9",
+    "ibe615090267e",
+    "i9bb551289c2a",
+    "ib70a7ea624ac",
+    "ia7754fb2d074"
+   ]
+  },
+  {
+   "batch": "adj-high-04",
+   "effort": "high",
+   "items": [
+    "i37d75a750619",
+    "id62f17428a1b",
+    "i6f3b953498da",
+    "i0bebf8e77b74",
+    "i09f2e0c8341b",
+    "ib0d0e29d4f5c"
+   ]
+  },
+  {
+   "batch": "adj-high-05",
+   "effort": "high",
+   "items": [
+    "ifc54aacfd757",
+    "i5cb64bcc1df1",
+    "i78e2c2abfd24",
+    "ie76ee4ea1964",
+    "i5c040d6fd1e8",
+    "i0c6b411be0be"
+   ]
+  },
+  {
+   "batch": "adj-high-06",
+   "effort": "high",
+   "items": [
+    "i42cc48f0479d",
+    "i5d3fdf1636ec",
+    "ib5404253d665",
+    "i5f6d70e9e61b",
+    "i5b8eabf749c9",
+    "ia8343e1f6b1a"
+   ]
+  },
+  {
+   "batch": "adj-high-07",
+   "effort": "high",
+   "items": [
+    "i6d0b438b0879",
+    "i10859cf07408",
+    "i61c185f32b20",
+    "i1600e68b02e4",
+    "if4d477dba20c",
+    "i453bf3bde933"
+   ]
+  },
+  {
+   "batch": "adj-high-08",
+   "effort": "high",
+   "items": [
+    "i7368e171d0af",
+    "i05d7b09a833c",
+    "i06aaf3c44407",
+    "i7b4e5a7111f2",
+    "ifdd73abd44c4",
+    "i151a223d3f77"
+   ]
+  },
+  {
+   "batch": "adj-high-09",
+   "effort": "high",
+   "items": [
+    "i649d51c4f16f",
+    "i1282c9885f19",
+    "i31aee82ac2b4",
+    "i0c7211b768be",
+    "i4d884a2cd453",
+    "i71a7d2305224"
+   ]
+  },
+  {
+   "batch": "adj-high-10",
+   "effort": "high",
+   "items": [
+    "i55f37d07b064",
+    "if3738d900e7a",
+    "id9554fb5060b",
+    "i16a231d745a2",
+    "i0d5759b992f0",
+    "icb04b7e3ed05"
+   ]
+  },
+  {
+   "batch": "adj-high-11",
+   "effort": "high",
+   "items": [
+    "ic071ffe1e967",
+    "i43ec08125da8",
+    "ie1f6bafb91c1",
+    "i6946d5d55a32",
+    "i52376208704c",
+    "i39b0420d5c29"
+   ]
+  },
+  {
+   "batch": "adj-high-12",
+   "effort": "high",
+   "items": [
+    "ied197468bc80",
+    "i05832828d920",
+    "ibbb274da833a",
+    "i8ca39acc9632",
+    "if63cbdbaec23",
+    "if0462d98f731"
+   ]
+  },
+  {
+   "batch": "adj-high-13",
+   "effort": "high",
+   "items": [
+    "i998bb4a616b7",
+    "ie68b00db05f8",
+    "i7ca82a3fb6a7",
+    "i824183f307a9",
+    "ic615c2830ab3",
+    "i31017f905126"
+   ]
+  },
+  {
+   "batch": "adj-high-14",
+   "effort": "high",
+   "items": [
+    "idc755fca36d8",
+    "i60e4267d238c",
+    "ic07caf9cb194",
+    "i951052634143",
+    "iec7e41bdd8a4",
+    "idc10ad9d5e9b"
+   ]
+  },
+  {
+   "batch": "adj-high-15",
+   "effort": "high",
+   "items": [
+    "ic1d86ad83e22",
+    "ib7d1711173e9",
+    "ic34a79cffbd1",
+    "idd9b4c9511c9",
+    "ie4fee8bf3e8c",
+    "ifc5c30905b9f"
+   ]
+  },
+  {
+   "batch": "adj-high-16",
+   "effort": "high",
+   "items": [
+    "i4204da27ff74",
+    "i1a5ec26c1b95",
+    "ib34053eeffea",
+    "i0935280cfead",
+    "ia90fdd8583e6",
+    "i04a2d7c5b364"
+   ]
+  },
+  {
+   "batch": "adj-high-17",
+   "effort": "high",
+   "items": [
+    "i18172b62a0f4",
+    "i951d89b23e2b",
+    "i0615c415bc1d",
+    "ife5454be5728",
+    "if76d82c9e5e0",
+    "i8216766a4fce"
+   ]
+  },
+  {
+   "batch": "adj-high-18",
+   "effort": "high",
+   "items": [
+    "i8556f7facbcd",
+    "i6205fc9c5a0d",
+    "i5babf6d9e4af",
+    "i3d6bda548269",
+    "i4c96b9abb28c",
+    "i3145aa48cfa5"
+   ]
+  },
+  {
+   "batch": "adj-high-19",
+   "effort": "high",
+   "items": [
+    "if225a21eb519",
+    "i827f065584d3",
+    "i92014c313e85",
+    "i9701d1c20445",
+    "ib758f1243132",
+    "i7a0e0c418777"
+   ]
+  },
+  {
+   "batch": "adj-high-20",
+   "effort": "high",
+   "items": [
+    "i22909a61733c",
+    "ifcd27f0756af",
+    "i361020eeadf1",
+    "i3b92438a55ed",
+    "ib69efe4e1312",
+    "i786bf063e8d4"
+   ]
+  },
+  {
+   "batch": "adj-high-21",
+   "effort": "high",
+   "items": [
+    "i4e7b06f412ec",
+    "i74113de0c070",
+    "icca74565efd5",
+    "i9d90b6151a71",
+    "i3e934ba69437",
+    "if0ac0d74f97c"
+   ]
+  },
+  {
+   "batch": "adj-high-22",
+   "effort": "high",
+   "items": [
+    "i9531c0ff1703",
+    "i1dca7e2aa63e",
+    "iae7c53408acd",
+    "i8298da9a1603",
+    "i37fd82c91328",
+    "ica5ff0403c54"
+   ]
+  },
+  {
+   "batch": "adj-high-23",
+   "effort": "high",
+   "items": [
+    "i71e6c1c490a2",
+    "i91c75019f5cf",
+    "idbbc4d17d588",
+    "idef3de0a319a",
+    "ib49082f1f7a9",
+    "if2df563a1c8a"
+   ]
+  },
+  {
+   "batch": "adj-high-24",
+   "effort": "high",
+   "items": [
+    "ia58a3f11cc11",
+    "ife4eb5652875",
+    "i2ec741de0731",
+    "i54d5ba1a073b",
+    "i2f8f198a68df",
+    "i3a753a26ec5c"
+   ]
+  },
+  {
+   "batch": "adj-high-25",
+   "effort": "high",
+   "items": [
+    "i49c2d26ee6ef",
+    "ia0ad847b96cd",
+    "i3075f7227768",
+    "ibfedad6284e2",
+    "if7ebdda5fe4d",
+    "i7306ed16afc3"
+   ]
+  },
+  {
+   "batch": "adj-high-26",
+   "effort": "high",
+   "items": [
+    "i43189a8494dd",
+    "ic85ad12c9152",
+    "i31ae304e3ef9",
+    "i6aa2d878a4d0",
+    "if004ef80d448",
+    "ide8a0ee659a0"
+   ]
+  },
+  {
+   "batch": "adj-high-27",
+   "effort": "high",
+   "items": [
+    "ib7201f34af24",
+    "i6dbea019c3fa",
+    "i03218de27bc4",
+    "i2dda76259cd8",
+    "i2af474494d9e",
+    "icaa772a2b0ad"
+   ]
+  },
+  {
+   "batch": "adj-high-28",
+   "effort": "high",
+   "items": [
+    "i015b39f6b197",
+    "i1125ec4d1946",
+    "i81457893e030",
+    "ic2a98488732e",
+    "ieaabbfe4607d",
+    "i42de7f2b6267"
+   ]
+  },
+  {
+   "batch": "adj-high-29",
+   "effort": "high",
+   "items": [
+    "i923879ec7332",
+    "if4b6c4919627",
+    "i6ef2b430fbf6",
+    "i96afe7f7e0ce",
+    "ifeaed476968b",
+    "i000935433763"
+   ]
+  },
+  {
+   "batch": "adj-high-30",
+   "effort": "high",
+   "items": [
+    "i21d34b174c38",
+    "i4eab3018a771",
+    "i29d7201d99d2",
+    "ibb6dba4f7e0f",
+    "ie31bd2d9cea6",
+    "icce166b02939"
+   ]
+  },
+  {
+   "batch": "adj-high-31",
+   "effort": "high",
+   "items": [
+    "if229b8376a3d",
+    "i2e6acb2d9d37",
+    "ibd95bd870347",
+    "i27b2cea1ccd7",
+    "i5c46af1dd778",
+    "ief8f3d78e9dc"
+   ]
+  },
+  {
+   "batch": "adj-high-32",
+   "effort": "high",
+   "items": [
+    "i1ff5fb829937",
+    "i881c0f064a84",
+    "i75e66b4494c8",
+    "i42155d45efdb",
+    "i9cf960cbdf68",
+    "ieff2d6b2bc37"
+   ]
+  },
+  {
+   "batch": "adj-high-33",
+   "effort": "high",
+   "items": [
+    "i83097dca0f71",
+    "idc457e95adad",
+    "ib2140085cd65",
+    "i3fd486a7f2e8",
+    "i47763825f199"
+   ]
+  }
+ ]
+}

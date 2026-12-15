@@ -96,7 +96,7 @@ use_note:
   means: "Donatists' best-known martyrs died for the true faith in the repression of 347-348, enforced by imperial troops sent at the rival church's urging; that church did not grant them the title."
   not_for:
     - "a claim that these were generic early-church martyrs killed by pagan Rome"
-    - "a claim that martyrdom here is a modern 'martyr complex'"
+    - "a claim that martyrdom here is a 'martyr complex'"
     - "a claim that martyr was a settled category both sides recognized"
   years: {from: 311, to: 439}
   status: reviewed

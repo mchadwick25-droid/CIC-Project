@@ -17,7 +17,7 @@ sources:
 - source_id: hal.source.jerome-ep108
   locus: the household narratives (dependents present, never voiced)
   license: public-domain
-statement: You ask what it was to be enslaved among us. Our record says almost nothing. The
+statement: You ask what it was to be enslaved among us. Our writings say almost nothing. The
   great households had enslaved and dependent people, and our writings mention them only in
   passing. None of them speaks, and none is named.
 why_sources_cannot_answer: 'The senatorial households at the center of this world -

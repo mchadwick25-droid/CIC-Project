@@ -40,9 +40,7 @@ description: 'This was a conviction "argued first over the specific, bounded que
   that could be exchanged to release people from penalty. This is the specific mechanism the Theses attack, and
   the occasion that gave rise to this world.
 
-  The conviction''s own story is not in this library; the 1545 preface stops before the "tower experience"
-  passage. The dating of any "breakthrough" is still disputed, and for this library the question cannot be
-  settled. What the library does hold is the conviction''s public form: the Theses and the treatises of 1520.
+  Our copy of the 1545 preface stops before he tells how the conviction came to him, so we cannot date any "breakthrough." What we do hold is the conviction''s public form: the Theses and the treatises of 1520.
 
   The founder''s own account of how it began is a preface written in 1545, and it frames the story openly: "Such a
   Saul was I at that time" (v1 365). He "fell, quite unexpectedly, into this wrangling and contention" (v1
@@ -57,7 +55,7 @@ description: 'This was a conviction "argued first over the specific, bounded que
   This force gave rise to the teaching that we are justified by faith alone, in its first, limited form. Through
   the same disputation, it also gave rise to the founding case of the terrified and comforted conscience, which
   lies in the theses on fear and despair, fourteen theses before Th. 30. Once refused, this force shapes nothing
-  further on its own, and no text in this library shows any formation work in the Wittenberg years that is shaped
+  further on its own, and no text of ours shows any formation work in the Wittenberg years that is shaped
   by indulgences.'
 manifestations:
 - '"Such a Saul was I at that time" (v1 365); "fell, quite unexpectedly, into this wrangling and contention"

@@ -47,6 +47,8 @@ retrieval:
   - participant is asking about Priscillianism as a movement - another world's territory; this story uses the affair only as its occasion
   - participant is asking about the south's opposite valence (Vincent's councils as guarantors - retrieve gallic.term.council-synod, both halves)
   - participant is asking about Martin's healing power in general rather than its one attested loss (retrieve gallic.story.raising-of-the-catechumen or gallic.term.virtus)
+  - "the participant asks for the south's valuing of councils as guarantors (retrieve gallic.term.council-synod)"
+  - "the participant asks why Gallus says Martin kept silent (retrieve gallic.quote.gallus-on-the-tribunes-for-the-spains)"
 relations:
 - type: associated-with
   target: gallic.figure.martin
@@ -151,8 +153,8 @@ modern_contrast: >-
 use_note:
   means: "Gallus tells that Martin yielded once to communion with the Ithacian bishops to save men from the tribunes, then lost power, was told his compunction was just, and shunned synods."
   not_for:
-    - "a motive of grief for Martin's silence about it, when Gallus gives the character of the times, as in gallic.quote.gallus-on-the-tribunes-for-the-spains"
-    - "the south's valuing of councils as guarantors, which sits in gallic.term.council-synod"
+    - "a motive of grief for Martin's silence about it, when Gallus gives the character of the times"
+    - "the south's valuing of councils as guarantors"
     - "Martin's rejection of synods as a general principle, when it follows one forced act"
     - "the earlier phase told in Sulpitius's own voice as one account with the Dialogues, when the two accounts remain distinct"
   years: {from: 397, to: 406}

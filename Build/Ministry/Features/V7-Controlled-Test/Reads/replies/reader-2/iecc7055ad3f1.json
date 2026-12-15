@@ -1,0 +1,65 @@
+{
+ "item_id": "iecc7055ad3f1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Nativity Hymn I wording and the record claims are carried faithfully, but 'He used Scripture's own names' lost its subject, so the sage's method now reads as Jesus's own."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Hymn I is used as a fulfilment hymn, as it works, and Aphrahat's disputational Demonstration XVII is not pulled into a free-standing confession."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The claims stay within the doctrinal-witness records and keep the welcome conditional on repentance, as the physician record requires."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens directly with who Jesus was for the community and builds on that."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "'The poet' and 'our own sage' are kept as distinct voices, and the sung, non-formulaic register of the world is kept."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a believer speaking in the world's own images: physician, medicine, Sheol, the open door."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Nothing disputed is presented as settled, and the answer avoids the Nicaea and essence-language claims the records warn against."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world, in its hymns and its own titles."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The size suits a broad question, though the last two paragraphs are slightly abrupt."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ihidaya and Sheol are explained when they appear, and the sentences are plain."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "He used Scripture's own names, not a philosopher's definition.",
+   "source_words": "The sage calls it a sure thing: Jesus our Lord is God, the Son of God, the King, the King's Son, Light of light. He used a chain of Scripture's own names, not a philosopher's definition.",
+   "type": "other: wrong referent (the sage's method attributed to Jesus)",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.was-jesus-god text. In the answer, the previous paragraph's subject is Jesus ('His own resurrection'), so 'He' now names Jesus. Aphrahat XVII.2 shows the sage, not Jesus, using the chain of names: 'it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King...'"
+  },
+  {
+   "answer_words": "The poet sang him this way: he left his place with God and made his home in the Virgin, and by being born as we are born, he became the brother of many.",
+   "source_words": "He left his place with God and made his home in the Virgin, and by being born as we are born, he became the brother of many.",
+   "type": "other: attribution not checkable against a located passage",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.jesus text gives this line without naming the poet; its source (Ephrem, On Our Lord, opening sections) is in source_passages_unresolved, and that work is a homily, so 'sang' is not verified."
+  }
+ ]
+}

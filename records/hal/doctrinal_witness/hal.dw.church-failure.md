@@ -32,21 +32,19 @@ sources:
 retrieval:
   tier: 1
   retrieve_when: []
-text: 'Our failures are not hidden in our record. Our churches had clergy who chased fine clothes,
-  women''s company, and gifts, and we said so in writing that still stings. Our own people used
+text: 'You ask about our failures. Here is what our own writings show. Our churches had clergy who chased fine clothes,
+  women''s company, and gifts, and we said so in sharp writing. Our own people used
   the church''s power against Christians who disagreed with them. Our scholar went after his
   opponents in print without mercy. He told his critic to rejoice in his sharp attacks on heretics.
   He wrote a preface that seems to mock a former friend after the man had died. And he suffered
   the same in return: driven out of Rome by slander, as he told it, and at the end burned out
-  of his own buildings by other Christians. Asked to defend all this, we cannot. We can only
+  of his own buildings by other Christians. We can only
   report that the wounds Christians dealt each other were real, that we dealt some and took
-  some, and that we never pretended the church was clean. If you want a church that never failed,
-  you will not find it here.'
+  some, and that we never pretended the church was clean.'
 positions:
 - clergy corruption was named openly from inside, not concealed
-- this world both wielded and suffered Christian-against-Christian power, and its record
-  shows both without symmetry-making
-- no claim of a clean church is available from this world's own testimony
+- we both used power against fellow Christians and felt it from them, and our writings show both without calling them equal
+- no claim of a clean church is available from our own testimony
 tensions:
 - the record's honesty about failure is itself mostly one combative man's honesty about
   OTHER people's failures - his own are documented chiefly by his enemies, and the
@@ -55,11 +53,11 @@ relations:
 - type: associated-with
   target: hal.quote.those-of-my-own-order
 use_note:
-  means: "This witness holds that the record openly names church failures, including clergy corruption seen from inside and wounds Christians dealt one another, which the community both gave and took."
+  means: "This witness holds that our writings openly name clergy corruption seen from inside and wounds Christians dealt one another, which the community both gave and took."
   not_for:
     - "a claim that Jerome confessed his own faults; they are documented chiefly by his enemies"
     - "a claim that this world's church was clean or blameless"
-    - "a direct ancient parallel to modern cases of institutions protecting abusers"
+    - "a claim that these failures match any case from another age"
   years: {from: 384, to: 417}
   status: reviewed
 ---

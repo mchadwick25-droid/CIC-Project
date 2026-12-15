@@ -62,7 +62,7 @@ description: >-
   as the movement's own teaching about the state. The turning of the Teutonic Order into a secular state
   is also widely accepted. The Wittenberg Council's own call to the founder to preach is well documented.
   One piece is missing: this force's inspecting arm, which was the Saxon visitation of 1527-28 and Melanchthon's
-  Instructions for the Visitors. This library knows it only through references to it. It is documented
+  Instructions for the Visitors. We know it only through references to it. It is documented
   at the level of the Empire and the Saxon court, but not at the level of the parish.
 
   This world met the force in several roles. First, the rulers guaranteed that a change came "from God,"
@@ -81,8 +81,7 @@ description: >-
   and banned the teaching of the two governments, changing that teaching's direction three times. The
   Order's secularization strengthened the teaching on vows, chastity, and marriage. The ban on the German
   Testament strengthened the push for German for the people. The force also stands behind this world's
-  hearers and repeaters of words, as the unattested "inspecting arm" that no source in this library shows
-  directly.
+  hearers and repeaters of words, as the unattested "inspecting arm" that no source of ours shows directly.
 manifestations:
 - abolishing the mass rightly would have required "the aid of the authorities" (v2 14764-14765)
 - '"lawful civil ordinances are good works of God... Christians are necessarily bound to obey their own

@@ -20,6 +20,8 @@ retrieval:
   tier: 3
   retrieve_when:
   - what 'mystery' meant in worship or in speaking about God
+  prefer_instead:
+  - "participant asks about the unwritten customs of worship - retrieve cappadocian.term.paradosis instead"
 relations: []
 plain_meaning: >-
   This word named something hidden that becomes truly present, yet stays
@@ -46,7 +48,7 @@ use_note:
   not_for:
     - "a puzzle to be solved"
     - "a technical doctrine with a defining treatise, when none exists"
-    - "the unwritten customs of worship, which sit in cappadocian.term.paradosis"
+    - "the unwritten customs of worship"
   years: {from: 325, to: 394}
   status: reviewed
 ---

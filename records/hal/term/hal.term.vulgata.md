@@ -24,8 +24,7 @@ retrieval:
   retrieve_when:
   - the translation project, its stages, its reception
   - questions assuming "the Vulgate" as a finished standard text
-plain_meaning: Jerome's decades-long labor of translating and correcting the Latin Bible. In our own
-  time it had no settled name yet - not "the Vulgate."
+plain_meaning: Jerome's long labor of translating and correcting the Latin Bible. We had no settled name for it.
 world_word: the translation labor (later called the Vulgata)
 false_friend:
 - '"the Vulgate" as an already-standard, church-wide text (within this world''s own span the project
@@ -40,13 +39,13 @@ senses:
   personal: "Some finished work went first to Paula and Eustochium. It came with a dedication and a defense of the choices made."
   translational: '"Is your Bible the same as ours?" - this world was making the Latin Bible later
     generations received, and fighting over every disputed word while it did.'
-quick_meaning: The lifelong Latin Bible project. In our own time it had no settled name yet.
+quick_meaning: The lifelong Latin Bible project. We had no settled name for it.
 distortion_risk: high
 use_note:
-  means: "Jerome's ongoing, partial, and contested Latin Bible project, which had no settled name or standard status within this world's span."
+  means: "Jerome's ongoing, partial, and contested Latin Bible project, which had no settled name or standard status in these years."
   not_for:
-    - "presenting the Vulgate as an already-standard church-wide text"
-    - "using the later name Vulgata as this world's own word"
+    - "presenting the translation as a standard church-wide text"
+    - "treating Vulgata as this world's own name for the work"
   years: {from: 382, to: 420}
   status: reviewed
 ---

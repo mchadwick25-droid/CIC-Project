@@ -38,12 +38,7 @@ relations:
 name: 'Sustained Doctrinal Rivalry: Bardaisan''s Circle, Marcion''s Currents, Mani''s Mission [2A-2 -
   ongoing/external]'
 kind: ongoing
-description: 'The rivals are not distant heresiarchs but remembered neighbors: Bardaisan''s following
-  persists in Edessa for two centuries after his death; Marcionite congregations share the milieu throughout;
-  Mani''s new religion rises out of nearby Mesopotamia in the third century and sends its missionaries
-  through the same zone. Holding the faith rightly here is an ongoing act of telling truth apart from
-  a plausible-sounding neighbor - and the sustained answering, across Ephrem''s whole career, is what
-  the surviving record actually attests.'
+description: 'The rivals are not far-off heresy leaders. They are neighbors we remember. Bardaisan''s following lasts in Edessa into Ephrem''s day. Marcionite congregations live near us throughout. Mani''s new religion rises out of nearby Mesopotamia in the third century. Its missionaries travel the same lands. To hold the faith rightly here is to tell truth from a neighbor who sounds right, and to do it again and again. We can show the steady answering across Ephrem''s whole career.'
 manifestations:
 - the Prose Refutations, composed across a career, not at one moment
 - Bardaisanite hymnody still sung - answered in kind, in the same meters of popular song

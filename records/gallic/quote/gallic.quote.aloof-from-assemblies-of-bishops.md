@@ -27,6 +27,7 @@ retrieval:
   - "participant asks why this world's monks might distrust synods and assemblies of bishops"
   prefer_instead:
   - "participant asks for the Ithacian communion episode itself in detail - this record carries only its lasting effect on Martin's own practice"
+  - "the participant asks for the coerced communion and the angel's rebuke themselves (retrieve gallic.quote.gallus-on-the-forced-communion-and-the-angel)"
 text: >-
   He lived sixteen years after this, but never again did he attend a
   synod, and kept carefully aloof from all assemblies of bishops.
@@ -47,7 +48,7 @@ relations:
 use_note:
   means: "Gallus says in the Dialogues that Martin lived sixteen years after the coerced communion and never again attended a synod or assembly of bishops."
   not_for:
-    - "the coerced communion and the angel's rebuke themselves, which sit in gallic.quote.gallus-on-the-forced-communion-and-the-angel"
+    - "the coerced communion and the angel's rebuke themselves"
     - "a claim that Martin rejected bishops or the episcopate as such"
     - "a date for the Treves affair computed from Gallus's sixteen years"
   years: {from: 404, to: 406}

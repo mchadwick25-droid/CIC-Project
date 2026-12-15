@@ -54,10 +54,9 @@ text: >-
   again, they wrote the Spirit's glory the way our churches had already been
   singing it: worshipped and glorified together with the Father and the Son.
 positions:
-- the Spirit's own worthiness of worship, not merely his activity in the world, was this world's own
-  central late argument
-- the doxology itself - words of praise, not a treatise - was treated as evidence for the church's
-  actual belief
+- the Spirit's worthiness of worship, not merely his work in the world, was our own central late argument
+- the doxology itself - words of praise, not a treatise - was treated as evidence for the church's actual
+  belief
 - deliberate reserve about naming the Spirit outright as God was real, argued over inside the winning
   side itself, and never simply resolved
 tensions:
@@ -67,11 +66,11 @@ relations:
 - type: associated-with
   target: cappadocian.quote.spirit-numbered-with-father-and-son
 use_note:
-  means: "This witness says the Spirit's worthiness of worship was this world's central argument, and that Basil's reserve about calling the Spirit God was disputed among allies."
+  means: "The Spirit's worthiness of worship was our central argument, and Basil's reserve about calling the Spirit God was disputed among allies."
   not_for:
     - "a claim that Basil plainly called the Spirit God"
     - "a settled judgment on whether Basil's reserve was wisdom or timidity"
-    - "the doxology challenge as the whole dispute, when cappadocian.quote.basil-on-the-doxology-challenge records only its occasion"
+    - "the doxology challenge as the whole dispute, when the opening of On the Holy Spirit records only its occasion"
   years: {from: 375, to: 381}
   status: reviewed
 ---

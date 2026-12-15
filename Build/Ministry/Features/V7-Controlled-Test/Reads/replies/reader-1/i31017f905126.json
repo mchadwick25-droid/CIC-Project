@@ -1,0 +1,97 @@
+{
+ "item_id": "i31017f905126",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most details match Palladius (the rich who trusted no one, the porticoes, death about a month after the famine), but 'he did not survive it' contradicts that account and 'took that accusation on himself' misstates what Ephrem did."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The famine story fits the question, but the answer drops Ephrem's rebuke of the rich and recasts his offer of himself as taking on an accusation, which loosens how Palladius tells it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The story is properly marked as what 'the early accounts say', but 'he did not survive it' implies the relief work cost him his life, a link neither account makes."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first paragraph separates one person's failing from the community's own, and the answer then meets the harder question with one example and a plain statement of what the record cannot show."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Ephrem's relief is kept as one deacon's emergency act, not an institution, and the answer is careful about whose voices the record keeps and whose it does not."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The world's own imagery is there ('the medicine of penitence', 'That silence is part of what we were'), but clipped fragments, a run of 'we cannot' statements and a leaked [[THIN:laity]] tag break the flow."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limits are stated plainly, but the choirs' singing, which the record says rests only on later men's accounts, is given as fact, and lay believers' silence is asserted absolutely with no cited record behind it."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly spoken from within ('our poet', 'the covenant'), but the second half surveys the corpus from outside and reaches for a modern frame ('a grievance process')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct, and sized to a serious question without turning into a lecture."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The covenant', 'the line' and 'our poet' (used before Ephrem is named) go unexplained, and the bracketed tag would puzzle any reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "the city's rich had money but trusted no one to distribute it honestly. Ephrem took that accusation on himself.",
+   "source_words": "approached those who were rich in material things and said to them: \"Why do you not take pity on human nature being destroyed, instead of letting your wealth be corrupted for the condemnation of your souls?\" ... He said to them: \"What do you think of me?\" ... \"Then trust me,\" he said. \"See, on your behalf I appoint myself hospitaller.\"",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: misleading paraphrase. Palladius, Lausiac History ch. XL [2]-[3], cic/texts/palladius_lausiac-history_clarke1918.txt line 471. Ephrem first rebukes the rich for letting people die, then meets their claim that no one can be trusted by staking his own name. He takes on no accusation. The answer also drops the rebuke, the part of the story closest to the question."
+  },
+  {
+   "answer_words": "It was an emergency, and he did not survive it.",
+   "source_words": "So when the year was completed and prosperity returned and all went home, no longer having anything to do he entered his own cell and died after a month",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Palladius ch. XL [4], cic/texts/palladius_lausiac-history_clarke1918.txt line 471; record syr.story.ephrem-famine-death telling: 'He died soon after, a month later in Palladius's account and a few days later in Sozomen's.' He outlived the famine, and neither account says the work killed him. The answer's own earlier sentence ('died soon after the famine ended') has it right."
+  },
+  {
+   "answer_words": "and hymns sung by choirs we cannot hear speaking for themselves",
+   "source_words": "This rating does not cover their singing in the churches. That rests only on later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.limit.f5-women-own-words, divergence_note. The record's own statement keeps the hedge ('Later accounts say the daughters of the covenant sang our teaching in the churches'), and the answer drops it."
+  },
+  {
+   "answer_words": "appear in our texts only as the people being taught, never speaking back [[THIN:laity]]",
+   "source_words": "No source passage applies: the tag is engine markup.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: leaked internal markup. An engine tag reached the visitor's text. The absolute claim it marks ('only... never') also has no cited record behind it: the cited limits cover the enslaved (syr.limit.f5-enslaved) and women (syr.limit.f5-women-own-words), not lay believers."
+  },
+  {
+   "answer_words": "the ones outside the covenant",
+   "source_words": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained high-risk term. Lexicon syr.term.qyama (distortion_risk high; false friend 'covenant (a legal contract between parties)'). Nothing in the answer says that 'the covenant' is the vowed order, so a reader may take 'outside the covenant' to mean non-believers."
+  },
+  {
+   "answer_words": "Restoration to the line.",
+   "source_words": "Our teachers talked like field surgeons. Everyone in this war gets wounded. ... The fallen fighter, healed, goes back into the line.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: image cut from its frame. Record syr.dw.penitence-prayer, text. Once the field-surgeon and soldier picture is gone, a general reader has nothing for 'the line' to refer to."
+  }
+ ]
+}

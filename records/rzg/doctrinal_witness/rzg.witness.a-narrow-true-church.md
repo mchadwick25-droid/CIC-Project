@@ -47,12 +47,15 @@ text: 'We held the alternatives we refused to be wrong, not merely different. Th
   makes a true church: refused as well. Each time, the same test: does this reading hold against Scripture?
   We do not pretend the refusing cost nothing, or that it was always argument alone. It was not.'
 use_note:
-  means: "We held the Roman, Wittenberg, and Anabaptist positions we refused to be wrong by Scripture's test, not merely different."
+  means: We held the Roman, Wittenberg, and Anabaptist positions we refused to be wrong by Scripture's
+    test, not merely different.
   not_for:
-    - "a claim about whether those outside this church were damned"
-    - "a claim that these refusals were enforced by argument alone"
-    - "a claim about this world's teaching on divorce or remarriage"
-  years: {from: 1523, to: 1529}
+  - a claim about whether those outside this church were damned
+  - a claim that these refusals were enforced by argument alone
+  - a claim about our teaching on divorce or remarriage
+  years:
+    from: 1523
+    to: 1529
   status: reviewed
 ---
 Grounded in rzg.witness.triple-refusal and rzg.contested.anabaptist-schism-legitimacy's claim field. Divorce and remarriage are not claimed, since no record touches them.

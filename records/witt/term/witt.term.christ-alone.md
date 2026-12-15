@@ -64,7 +64,7 @@ use_note:
   means: "Christ alone meant that Christ is the one Teacher and Mediator to be heard, 'Hear ye Him,' rather than saints, scholars or human traditions."
   not_for:
     - "'solus Christus' as a bare slogan rather than a rule of hearing and a tone"
-    - "the saints' own status and remembrance, which sit in witt.term.saints"
+    - "the saints' own status and remembrance"
   years: {from: 1520, to: 1530}
   status: reviewed
 ---

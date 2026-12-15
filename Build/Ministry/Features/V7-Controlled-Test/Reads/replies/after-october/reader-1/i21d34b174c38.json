@@ -1,0 +1,15 @@
+{
+ "item_id": "i21d34b174c38",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "Baptism was a public event, sung as a second birth, and the one who came up from the water received the sealing and the Holy Spirit.",
+   "source_words": "They sang of the shining garments of the newly baptized, and of the sealing, the sign set on each one who came up from the water. Our teachers called baptism a second birth, in which the believer receives the Holy Spirit.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.born-again-endtimes (text). The record says who was sealed. It does not say when in the rite the sealing came, and it ties the Spirit to baptism as a whole, not to a post-immersion seal. The answer fixes an order: water first, then the seal and the Spirit. The Ephrem Epiphany hymns passage is unresolved, and Aphrahat Demonstration VI (npnf213 lines 25634-26374) says nothing about the order of the rite. The outside referee notes that in the early Syriac rite the rushma (anointing and seal), and with it the gift of the Spirit, came before immersion (Didascalia 16; Acts of Thomas; Winkler; Brock). So the order the answer states is unsupported and probably wrong for this period.",
+   "after_october_review": true
+  }
+ ]
+}

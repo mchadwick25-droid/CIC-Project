@@ -69,7 +69,7 @@ use_note:
   means: "'Given for you' meant the two words carrying the Supper's whole benefit, forgiveness addressed to each person and calling for a heart that believes them."
   not_for:
     - "'for you' as a bare liturgical formula"
-    - "the Supper's whole doctrine of presence, which sits in witt.term.sacrament-of-the-altar"
+    - "the Supper's whole doctrine of presence"
   years: {from: 1520, to: 1531}
   status: reviewed
 ---

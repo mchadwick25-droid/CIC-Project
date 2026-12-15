@@ -29,6 +29,8 @@ retrieval:
   retrieve_when:
   - "participant asks what the rule actually required of a member day to day"
   - "participant asks how food, work and prayer were apportioned"
+  prefer_instead:
+  - "participant asks for the wording of the rule as handed down - retrieve desert.quote.ethiopic-rule-eat-and-drink"
 relations:
 - type: associated-with
   target: desert.story.pachomius-founding
@@ -39,9 +41,9 @@ relations:
 use_note:
   means: "Palladius, writing around 420, reports the angel's tablet telling Pachomius to let each monk eat, drink and work according to his strength."
   not_for:
-    - "the Pachomian Rule's own text, when this is Palladius's hagiographic summary"
+    - "the Pachomian Rule's own text, when this is Palladius's summary"
     - "an account Pachomius himself gave Palladius, when Palladius names no informant"
-    - "the Ethiopic recension's wording, which is carried by desert.quote.ethiopic-rule-eat-and-drink"
+    - "the wording of the rule as handed down"
   years: {from: 318, to: 346}
   status: reviewed
 ---

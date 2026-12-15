@@ -20,7 +20,7 @@ retrieval:
   do_not_retrieve_when: []
 relations:
   - {type: associated-with, target: fix.term.the-way}
-plain_meaning: "How we named Father, Son, and Spirit together. We said this before any later word for it existed."
+plain_meaning: "How we named Father, Son, and Spirit together. We had no other word for it."
 world_word: "The Three"
 false_friend: ["a hiking trail (unrelated meaning of an unrelated word - see fix.term.the-way for the real false-friend case)"]
 senses:
@@ -28,7 +28,7 @@ senses:
   evidential: "How we know the earliest way of naming this, and where the record is thin."
   personal: "What it meant to pray to Father, Son, and Spirit as one people, one hope."
   translational: "Not the word 'Trinity' - that word is later. The subject underneath it is ours; the label is not."
-quick_meaning: "Father, Son, and Spirit, named together, before the later word for it."
+quick_meaning: "Father, Son, and Spirit, named together."
 distortion_risk: medium
 use_note:
   means: "The Three is how Testland named Father, Son and Spirit together."

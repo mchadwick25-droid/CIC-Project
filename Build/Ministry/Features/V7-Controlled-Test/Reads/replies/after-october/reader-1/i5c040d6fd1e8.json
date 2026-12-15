@@ -1,0 +1,14 @@
+{
+ "item_id": "i5c040d6fd1e8",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "and of the sealing, the sign set on each one who came up from the water",
+   "source_words": "baptism is new birth - sung as womb, light, and robe in the churches' own baptismal hymns",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "other: wrong order of the rite. The record's position names womb, light and robe, not when the sealing came. The record text carries the phrase 'the sign set on each one who came up from the water', but the Epiphany hymns it cites are unresolved, so nothing vendored supports the timing. In the early Syriac rite the anointing (rushma) came before the water, not after (outside referee: Didascalia 16, Acts of Thomas, Winkler 1978). A sealing after the water is a later development, so the answer puts it in the wrong place."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "item_id": "i8556f7facbcd",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Corinth account matches the record, and the Didache reconciliation and no-speech rule are paraphrased faithfully."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "'Our manual says only' cuts the Didache's instruction short: the same passage also tells members to reprove one another in peace, which bears on the question."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims no more than the sources show and states clearly what is missing."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It offers the nearest material and says honestly that a response to the community's own failure is missing, so it answers only part of what was asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The Didache practice is kept to 'one of our own communities', and Rome's letter is marked as one side's account."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Correct but flat and a little defensive, built mostly from record text with stock phrases ('We should say plainly, too')."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The limits are stated plainly: one side's letter, one community's manual, and no record of a response to the failure itself."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member who knows its own manual and its own quarrel."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized right and direct about what it can and cannot give."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Presbyters' is used without a plain explanation (elders)."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our manual says only that no one should speak to a person who wronged another, until that person repents.",
+   "source_words": "And reprove one another, not in anger, but in peace, as ye have it in the Gospel; ... but to every one that acts amiss against another, let no one speak, nor let him hear aught from you until he repent.",
+   "type": "other: 'says only' omits the reproof instruction in the same verse",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 15.3, within the cited locus 14-15 of pahc.witness.prayer-and-struggle (the supplied passage, anf07 lines 13081-13127, is trimmed before 15.3). The manual's response to wrongdoing also includes reproof in peace, which bears on the question."
+  },
+  {
+   "answer_words": "you confessed your wrongs before the assembly",
+   "source_words": "do ye gather yourselves together, and break bread, and give thanksgiving after having confessed your transgressions",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Didache 14.1 (anf07 lines 13081-13127) says confession comes before the thanksgiving but does not say 'before the assembly' in this verse. The editor points to chap. iv. 14, which is not supplied."
+  },
+  {
+   "answer_words": "A church in Corinth removed some of its own presbyters from office.",
+   "source_words": "The elders who share the governing of a community.",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Lexicon pahc.term.presbyteros plain_meaning. 'Presbyters' is used three times and never glossed as elders."
+  }
+ ]
+}

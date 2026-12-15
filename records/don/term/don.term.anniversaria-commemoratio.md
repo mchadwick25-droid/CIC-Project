@@ -67,9 +67,9 @@ distortion_risk: low
 use_note:
   means: "Yearly, on a martyr's death day, the community gathered at the grave to hear the account read or preached, and was formed again by it."
   not_for:
-    - "a claim that it was a later saint's feast day in an established liturgical calendar"
-    - "a claim that it was a modern memorial service meant to comfort the bereaved"
-    - "a claim that it was an ancient and settled custom, since Monceaux judges it a novelty at the time of the earliest text"
+    - "a claim that it was a saint's feast day in an established liturgical calendar"
+    - "a claim that it was a memorial service meant to comfort the bereaved"
+    - "a claim that it was an ancient and settled custom"
   years: {from: 311, to: 439}
   status: reviewed
 ---

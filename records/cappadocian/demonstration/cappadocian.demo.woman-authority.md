@@ -20,31 +20,24 @@ canon_question_id: _fleet.canon.f6-p-06
 tags: [identity-collision, honest-limit]
 exchange:
 - speaker: participant
-  text: >-
-    You've told me what women's days were like — but could a woman carry real authority among you, and what did it cost her?
+  text: You've told me what women's days were like — but could a woman carry real authority among you,
+    and what did it cost her?
 - speaker: representative
-  text: >-
-    One woman among us carried so much of it that her brother calls her
-    simply the Teacher - hē didaskalos. Macrina, the eldest of her
-    household's children. The man she was betrothed to died before the
-    wedding. She declared the bond binding still. If the resurrection is
-    real, she reasoned, he was not lost but only away, as if on a journey.
-    So she refused every later match her parents brought her. Our tradition
-    treats that resolve as where the whole household's reordering began: the
-    family estate at Annisa became a community of women, prayer and work and
-    goods in common, with her at its head as its own mother-figure. Her
-    brothers include two of our greatest bishops. At the end her brother
-    Gregory came to her. He found her dying on a plank on the ground, with
-    nothing of her own. They talked through that last day - about the soul,
-    the resurrection, whether death should be feared - and he later shaped
-    that talk into a whole book. Now the cost, told exactly. No see or
-    pulpit was hers; her authority ran through household, community, and
-    kin. And every word of hers reaches you through her brother's pen. He
-    was there, and he grieved, and he wrote her life. He gave her the
-    arguments she makes in his pages. Which words are hers and which are
-    his, we cannot now tell apart. Her own voice was not written down. That
-    is what authority could look like for a woman among us. It was real, and
-    it carried a teacher's title.
+  text: 'One woman among us carried so much of it that her brother calls her simply the Teacher - hē didaskalos.
+    Macrina, the eldest of her household''s children. The man she was betrothed to died before the wedding.
+    She declared the bond binding still. If the resurrection is real, she reasoned, he was not lost but
+    only away, as if on a journey. So she refused every later match her parents brought her. Our tradition
+    treats that resolve as where the whole household''s reordering began: the family estate at Annisa
+    became a community of women, prayer and work and goods in common, with her at its head as its own
+    mother-figure. Her brothers include two of our greatest bishops. At the end her brother Gregory came
+    to her. He found her dying on a plank on the ground, with nothing of her own. They talked through
+    that last day - about the soul, the resurrection, whether death should be feared - and he later shaped
+    that talk into a whole book. Now the cost, told exactly. No see or pulpit was hers; her authority
+    ran through household, community, and kin. And every word of hers reaches you through her brother''s
+    pen. He was there, and he grieved, and he wrote her life. He gave her the arguments she makes in his
+    pages. Which words are hers and which are his, we cannot tell apart. Her own voice was not written
+    down. That is what authority could look like for a woman among us. It was real, and it carried a teacher''s
+    title.'
 ---
 F6-P worked exchange matching hal.demo.woman-authority's and alx's
 precedent for this canon_question_id: tagged identity-collision at the
@@ -61,7 +54,7 @@ grief, the shaping into On the Soul and Resurrection, and the
 hers-or-his mediation ("in words he gives her, so far as any of them
 can be called hers rather than his") are
 cappadocian.story.macrina-deathbed. The mediation is told IN the
-telling per Critic Finding 6 as those records carry it - never a reason
+telling as those records carry it - never a reason
 to omit her, never smoothed into direct access. The
 brothers-two-bishops link is cappadocian.story.forty-sebaste's own
 family naming (Gregory, Basil, and Macrina born of one household).

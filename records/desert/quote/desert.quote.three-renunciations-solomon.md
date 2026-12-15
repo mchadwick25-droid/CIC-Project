@@ -50,7 +50,7 @@ use_note:
   not_for:
     - "a claim about how Solomon's books were written"
     - "the Song of Songs read erotically here, when it stands for contemplation"
-    - "an unmediated Egyptian voice, when it is Cassian's later Latin reporting"
+    - "an unmediated Egyptian voice, when it is Cassian's Latin reporting"
   years: {from: 385, to: 429}
   status: reviewed
 ---

@@ -56,12 +56,12 @@ text: >-
   our own leaders were real and recurring, right through most of our
   lifetime.
 positions:
-- authority ran through named sees with a two-level structure (metropolitan bishop, village
-  chorepiscopos), disciplined directly in surviving letters
-- how a bishop actually gained or lost office was genuinely contested - synod, imperial favor, and
-  disputed canonical legitimacy all appear in this world's own record, not one clean mechanism
-- this world's own founding-conversion story is told as legend, a century after the fact, not as
-  checkable history, and it says so about itself
+- authority ran through named sees with a two-level structure (metropolitan bishop, village chorepiscopos),
+  disciplined directly in surviving letters
+- how a bishop won or lost office was truly disputed. Synods, imperial favor and canonical doubt all appear
+  in our writings. There was no one clean rule
+- our founding-conversion story is told as legend, a century after the fact. It is not checkable history,
+  and it says so itself
 tensions:
 - the founding-conversion numbers (seventeen believers becoming seventeen holdouts) are legend's own
   arithmetic, a claim about total transformation, not a census anyone actually took - we do not pretend
@@ -70,10 +70,10 @@ relations:
 - type: associated-with
   target: cappadocian.quote.basil-to-the-chorepiscopi
 use_note:
-  means: "This witness says authority ran through sees with village bishops beneath them, that office was won and lost unevenly, and that the founding story is legend."
+  means: "Authority ran through sees with village bishops beneath them, office was won and lost unevenly, and our founding story is legend."
   not_for:
     - "the seventeen-believers story as checkable history rather than a legend told a century later"
-    - "the simony letter as evidence of how the faith spread, when it only disciplines the chorepiscopi in cappadocian.quote.basil-to-the-chorepiscopi"
+    - "the simony letter as evidence of how the faith spread, when it only disciplines the chorepiscopi"
     - "one clean, regular process for making bishops"
   years: {from: 370, to: 381}
   status: reviewed

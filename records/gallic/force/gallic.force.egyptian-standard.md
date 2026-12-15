@@ -63,16 +63,16 @@ description: >-
   institutions of the East and especially of Egypt should be established in your province, which is
   at present without monasteries.' Cassian set them out 'as they were there delivered to us by the
   Fathers.' He adapted them only where they were 'impossible in these countries.' They came as a
-  standing correction of what Gaul already did. Cassian could not recall anyone in Gaul's houses keeping
-  the fathers' perseverance 'unbroken even for a year' (Inst. IV.2). The Gallic Gloria was one 'we have never heard anywhere throughout the East' (II.8). Monks
-  went 'back again to bed after their Mattin prayers' (III.5). Gallic monks were to receive the
-  Conferences 'into their cells.' Otherwise they would be left to find a way 'difficult and almost
-  unknown in this country' (Conf. Pref. III).
+  standing correction of what Gaul already did. Cassian could not recall anyone in Gaul's houses
+  keeping the fathers' perseverance 'unbroken even for a year' (Inst. IV.2). The Gallic Gloria was
+  one 'we have never heard anywhere throughout the East' (II.8). Monks went 'back again to bed after
+  their Mattin prayers' (III.5). Gallic monks were to receive the Conferences 'into their cells.'
+  Otherwise they would be left to find a way 'difficult and almost unknown in this country' (Conf.
+  Pref. III).
 
   In the north it arrived a generation earlier, without Cassian, as a rival to be matched. The
-  Dialogues' subject is 'the manner of life of the oriental monks and of St. Martin' (Gennadius).
-  The traveler just back from Egypt concedes, 'you have conquered ... all the eremites and
-  anchorites' (Dial. II.5).
+  Dialogues set the manner of life of the Eastern monks beside that of Martin. The traveler just
+  back from Egypt concedes, 'you have conquered ... all the eremites and anchorites' (Dial. II.5).
 
   In the south the customs came as the fathers' own, handed down. The house received them as a
   debtor receives what it cannot repay. Its people were the colder, weaker, later people, in a

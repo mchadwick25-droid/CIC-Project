@@ -51,7 +51,7 @@ use_note:
   means: "Cassian records Abbot Abraham comparing a monk's attention fixed on the remembrance of God to a builder striking a round arch from its center."
   not_for:
     - "watchfulness as anxious self-policing or constant strain"
-    - "Abraham's exact words rather than Cassian's literary Latin, written decades later in Gaul"
+    - "Abraham's exact words rather than Cassian's literary Latin, written in Gaul"
   years: {from: 385, to: 429}
   status: reviewed
 ---

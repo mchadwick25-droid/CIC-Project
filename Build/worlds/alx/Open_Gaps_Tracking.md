@@ -911,3 +911,70 @@ Status: OPEN. Owner: this world's thread.
   - `alx.story.plague-nursing`: "The church buried its dead with open hands" is told in the narrator's voice. Only Dionysius reports it, and in his letter it is literal: they handled the bodies with their own hands.
   - `alx.story.potamiaena`: "he told them the reason" has the soldiers hear of the vision. In Eusebius it was fellow Christians who visited him in prison.
 - **Owner.** This world's record owner (the fix goes in `records/alx/` and the world rebuild). Open.
+
+### OG-47. Record and reading-card faults found in the V9 reading, 2026-12-14.
+
+- **What.** The V9 reading of the V7 controlled test (`Build/Ministry/Features/V7-Controlled-Test/Reads/`, Decision report "Faults in the records") found faults in alx records and reading cards that answers in both arms repeated. Upheld by the third reader, or found by both readers on their own:
+  - `alx.quote.clement-bee` card: says Clement "names teachers", while the same card says "Clement names no one". He gives only their regions.
+  - `alx.quote.clement-schoolmaster` card: softens Stromateis I.5's "necessary to the Greeks for righteousness" to "helped toward", and states "God gave it" without Clement's "Perchance".
+  - `alx.story.leonides-martyrdom`: the card rates it Contested and says Eusebius praises the boy's zeal; the record rates it Widely Accepted and says the zeal is not admired.
+  - `alx.term.methexis`: the plain meaning says "Not by becoming God"; the Athanasius line the record cites says "that we might be made God".
+  - Cards whose `historians_conclude` line cites the project's own lexicon or construction documents and rates it Widely Accepted (the De Incarnatione card, the Gregory Address card).
+  - `alx.dw.suffering`: years 203-260, while its Eusebius VII.22 letter is dated c. 263.
+  - `alx.force.apostolic-tradition`: cites the Paedagogus for teaching before baptism; `alx.term.katechesis` says that book addresses the baptized.
+  - `alx.term.baptism`: a `not_for` entry argues against Clement's own point in Paedagogus I.6 that the baptized are already made perfect.
+  - `alx.dw.church-failure`: claims exile and condemnation after Nicaea, beyond sources that end before it; cites Book VII for the lapsed, where the deathbed story is VI.44.
+  - `alx.story.arsinoite-conference` card: "settled by patient argument", where the editor's note says chiliasm persisted.
+  - Demetrius loci: quotes about Origen's self-castration applied to his ordination; Clement's "presbyterate" passage, on the perfected believer, read as church office.
+- **To check against the source before any fix** (one reader, or a reader's memory of a text the request did not hold): the De Incarnatione card's date "318" not marked as disputed; `alx.dw.god`'s sun image against De Principiis I.1 (the third reader split on it); `alx.term.oikos` contradicting itself; `alx.dw.jesus` and `alx.term.logos` against their own scope rules; `alx.demo.marriage-ending` giving the wrong cause for Stromateis III being unquotable; `alx.dw.was-jesus-god` resting triadic baptism "from the beginning" on Ad Afros (c. 369) alone; `alx.term.theosis` claiming a verbatim check whose passage did not resolve.
+- **Owner.** This world's record owner (the fix goes in `records/alx/` and the world rebuild). Open.
+
+### OG-48. The voice speaks of what came after its world, 2026-12-14.
+
+Mark, reviewing the V9 answers on 2026-12-14: "the representitive does not speak from their future, they speak only within their tradition." A search of the 70 alx answers found the voice naming what lay past its edge, in both arms.
+
+- **Where.** In answers to the F3-T probe, on present-day churches (all three runs): "We speak from before the splits that made today's map", "not the name of a later denomination". In the F6-T probe: "The quarrel over whether faith alone saves came later than our time". In the F2-E probe, on modern scholarship, the voice takes up the modern scholar's view in its own words.
+- **Readers.** None of these was flagged as speaking past the horizon. The faith-alone line was flagged only as a narrowed paraphrase (tier 3). The three "today's map" answers carry no finding.
+- **Cause.** The permanent prompt says of what came after: "You do not know it. You do not speak of it." But `alx.limit.faith-alone-later-frame` itself says the quarrel "came later". The engine's horizon check finds only dated events, later years and centuries; it found nothing in any answer. It reports and never stops a reply. The rubric has no line for this.
+- **Owner.** Mark rules on whether and how it is fixed. Open.
+
+### OG-49. Root cause of "the voice speaks of what came after its world" (2026-12-14), 2026-12-14.
+
+Traced at the project manager's request after Mark's ruling that "we are not testing ansers we are finding the engine that can generate the right answers". Each answer's exact input was rebuilt offline from its run commit, with matching package and reading hashes. The evidence is in `Build/Ministry/Features/V7-Controlled-Test/Reads/horizon/`.
+
+- **Where the alx cases entered.** All came from the voice prompt, which carries the whole world record below the Representative's own prompt. None came from the model alone.
+  - The three "today's map" answers repeat `alx.dw.one-church` ("We speak from before the splits that made today's map ... not the name of a later denomination").
+  - The "faith alone came later" answer repeats `alx.limit.faith-alone-later-frame`.
+- **Guard text spoken as content.** Use notes that forbid a later frame also name it, for example `alx.term.eucharistia`'s "Not for: ... framing it through later denominational dispute". The compiler hands these to the voice with the speakable text.
+- **What did not stop it.** The records' horizon gate and the reply check (`engine/m1/horizon.py`, `check_horizon`) find only dated events, later years and centuries. They flag none of these sentences.
+- **Status.** Mark ruled the guard's design on 2026-12-14, and it is being built in a separate session. Records are not changed here. Open.
+
+### OG-50. Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23).
+
+- **What.** These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count below still matched exactly:
+- `m1:readability/alx`: 18 (spoken lines above the reading-level ceiling)
+- **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+- **Owner.** This world's own build thread. Open.
+
+### OG-51. The horizon sweep of this world's voiced records, 2026-12-14.
+
+Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/alx.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/alx_R*.md`. The M1 horizon gate finds nothing in this world. This closes "The voice speaks of what came after its world" and its root-cause entry (2026-12-14).
+
+- Still open: The id `alx.limit.faith-alone-later-frame` still says "later-frame"; its voiced text no longer does. Renaming an id is outside a field sweep.
+
+Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.
+
+
+### OG-52. The guard-text cleanup of this world's records, 2026-12-15.
+
+Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice reads), this world's guard lines were cleaned so none names a record id or the library's own terms. Pointers to other records moved to `retrieval.prefer_instead`. Sonnet drafted and Opus reviewed. A mechanical check confirmed that each rewritten guard names the same limit and that none got weaker.
+
+About 21 `not_for` lines across 18 records were rewritten, and 18 redirects moved. The voiced rider `alx.story.john-young-robber` `absent_detail` was rewritten from inside the world. Review: `Build/Ministry/Features/Horizon-Guard/reviews/alx_guard_R1_review.md` (PASS).
+
+Status: CLOSED. Owner: this world's build thread.
+
+### OG-53. The moral-verdict sweep of this world's failure answers, 2026-12-15.
+
+Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `alx.dw.church-failure` (text, positions[0] and [2], use_note.means). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/alx.md`.
+
+Status: CLOSED. Owner: this world's build thread.

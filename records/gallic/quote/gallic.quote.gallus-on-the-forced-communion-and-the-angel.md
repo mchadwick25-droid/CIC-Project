@@ -32,6 +32,8 @@ retrieval:
   prefer_instead:
   - "participant is asking what Martin originally petitioned for at Treves, before the communion - retrieve gallic.quote.gallus-on-the-tribunes-for-the-spains"
   - "participant is asking about Martin's healing power in general rather than its one attested loss - retrieve gallic.story.raising-of-the-catechumen or gallic.term.virtus"
+  - "the participant asks for the earlier petition at the palace over the tribunes (retrieve gallic.quote.gallus-on-the-tribunes-for-the-spains)"
+  - "the participant asks for the passage whose sentence closes this one (retrieve gallic.quote.aloof-from-assemblies-of-bishops)"
 text: >-
   In the meantime, those bishops with whom Martin would not hold communion went in terror to the king,
   complaining that they had been condemned beforehand; that it was all over with them as respected the
@@ -130,8 +132,8 @@ use_note:
   means: "Gallus narrates how Martin, to stop the tribunes, took communion with the Ithacian bishops, was answered by an angel, and afterwards felt his healing power diminished."
   not_for:
     - "the angel's speech and the lessened power as established fact, when they rest on Martin's tearful report through Gallus"
-    - "the earlier petition at the palace over the tribunes, which sits in gallic.quote.gallus-on-the-tribunes-for-the-spains"
-    - "a separate witness from gallic.quote.aloof-from-assemblies-of-bishops, whose sentence closes this passage"
+    - "the earlier petition at the palace over the tribunes"
+    - "a separate witness from the other passage, whose sentence closes this passage"
     - "heretics condemned in their absence, when the passage gives Maximus's claim of regular public trials"
   years: {from: 404, to: 406}
   status: reviewed

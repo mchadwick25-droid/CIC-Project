@@ -85,7 +85,7 @@ use_note:
   not_for:
     - "a verbatim transcript of 1518, since this is Luther's own later memory collected in Table Talk"
     - "Cajetan's side of the exchange, which is given only as Luther remembered it"
-    - "the later confrontation at Worms, which sits in witt.story.worms-1521"
+    - "the later confrontation at Worms"
     - "a precise date for the meeting beyond the account's own 'the 9th of July'"
   years: {from: 1518, to: 1546}
   status: reviewed

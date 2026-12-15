@@ -79,7 +79,7 @@ use_note:
   means: "Death meant the last battle each person fights alone, which faith teaches the believer to call a sweet sleep, so the dead were buried with comfort."
   not_for:
     - "death as an end faced by private inner resolve, or burial as private grief"
-    - "purgatory, which sits in witt.term.purgatory"
+    - "purgatory"
   years: {from: 1519, to: 1545}
   status: reviewed
 ---

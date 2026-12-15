@@ -23,6 +23,9 @@ retrieval:
   tier: 2
   retrieve_when:
   - resurrection, the afterlife, or hope in the face of death
+  prefer_instead:
+  - "participant asks about the deathbed dialogue - retrieve cappadocian.story.macrina-deathbed instead"
+  - "participant asks about the culture of grief and consolation - retrieve cappadocian.term.penthos-paraklesis instead"
 relations:
 - type: associated-with
   target: cappadocian.term.eikon
@@ -55,10 +58,10 @@ distortion_risk: medium
 use_note:
   means: "Anastasis meant the resurrection of bodies, argued at deathbeds, preached at martyrs' feasts and anticipated in ascetic life."
   not_for:
-    - "vague modern talk of an afterlife"
-    - "the deathbed dialogue as Macrina's own speech, which sits in cappadocian.story.macrina-deathbed"
-    - "the culture of grief and consolation, which sits in cappadocian.term.penthos-paraklesis"
-    - "the martyr homilies as checkable texts, since they are unacquired"
+    - "vague talk of an afterlife"
+    - "the deathbed dialogue as Macrina's own speech"
+    - "the culture of grief and consolation"
+    - "the martyr homilies as checkable texts, since we have not checked their wording"
   years: {from: 325, to: 394}
   status: reviewed
 ---

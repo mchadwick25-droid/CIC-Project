@@ -1,0 +1,97 @@
+{
+ "item_id": "i8298da9a1603",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "'God the Word' checks against Clement (Paed. I, anf02 line 19255) and Origen (Comm. John I, anf09 line 20565), the triadic confession against Ad Afros 11, and the homoousios gloss against the lexicon; the De Decretis paraphrase could not be checked but is not shown to be wrong."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The baptismal formula 'from the beginning' rests in the record on a late Athanasian synodal letter (Ad Afros, c. 369), which uses that source a little loosely; the light-and-sun image, by contrast, does have an anchor in Origen's De Principiis I."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Without embarrassment' smooths over the pre-Nicene language the record says some of which 'sounds subordinationist', though the answer does concede that full clarity came only after Nicaea."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Ruling for the first reader: the Son's status, his relation to the Father and, more briefly, the Spirit are taken up in the opening paragraphs, and the Spirit's thin treatment reflects how thin this world's evidence is."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The world's own tension between pre-Nicene language and the Nicene settlement is not shown, and Arius, an Alexandrian presbyter, appears only as 'the other side'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Ruling for the first reader: the seams between the two records show, with the light image dropped into the paragraph about the Word and 'the conviction we fought for' repeated in the next paragraph."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It says plainly that full clarity came after Nicaea and that the textbook Trinity is later, but it leaves out the subordinationist-sounding strand the record names."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside: 'we worshiped', 'the wound of our last years', 'the conviction we fought for'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The closing paragraph on the soul's origin and open questions is carried over from the general record on God and does not bear on the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Logos, homoousios and Arius's position are each explained where they first appear."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Clement and Origen say 'God the Word' without embarrassment.",
+   "source_words": "alx.dw.was-jesus-god use_note.not_for: \"a claim that all pre-Nicene language was already Nicene, when some sounds subordinationist\"; tensions: \"pre-Nicene subordinationist-sounding language vs the Nicene settlement - the world's own development, told as development\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers' finding is confirmed. The phrase itself is accurate (anf09 line 20565; anf02 line 19255). But Origen's Commentary on John II, the record's own locus, qualifies the Word's title of 'God' against 'the God'. 'Without embarrassment' presents both teachers as unreservedly high in their language, and no other strand is mentioned. 'Only after Nicaea was that last part said with full clarity' partly softens this, but it does not name the tension the record says must be held."
+  },
+  {
+   "answer_words": "From the beginning we worshiped Jesus as the Logos, God's own Word, and we baptized into Father, Son, and Holy Spirit.",
+   "source_words": "one God, known in the holy and perfect Trinity, baptized into which, and in it united to the Deity, we believe that we have also inherited the kingdom of the heavens",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ruling on the split (first reader tier 2, second tier 3): tier 3. The only cited support for the baptismal formula is Ad Afros 11 (npnf204 line 60954, c. 369), which shows it in Athanasius's own time and not 'from the beginning' of the window. Triadic baptism is broadly attested earlier, though, and the answer does not attribute the claim to Ad Afros. The defect is a gap in the cited support, not a misleading claim."
+  },
+  {
+   "answer_words": "When Arius taught that the Son was the first and highest creature, the council at Nicaea answered with homoousios. Athanasius explains why the fathers reached for a word not found in scripture: every scriptural phrase had been swallowed by the other side with a private meaning of its own.",
+   "source_words": "alx.dw.was-jesus-god tensions: \"pre-Nicene subordinationist-sounding language vs the Nicene settlement - the world's own development, told as development\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ruling on the second reader's tier 2: lowered to tier 3. Other: an internal tension is left out. Arius was a presbyter of Alexandria, inside this world, and the answer never says so. But it does not call him an outsider, and 'the work, and the wound, of our last years' signals a fight within the community. 'The other side' comes from the record. What is missing is a fuller account, not a misstatement."
+  },
+  {
+   "answer_words": "The way God is known is the way light is known: you do not stare at the sun; you see everything else by it.",
+   "source_words": "Truly He is that light which illuminates the whole understanding of those who are capable of receiving truth, as is said in the thirty-sixth Psalm , \"In Thy light we shall see light.\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Ruling on the first reader's tier 2 ('beyond the author's intent'): rejected as a source error. In De Principiis I.1.1 (anf04 lines 22643-22984) Origen denies that God's light is corporeal like the sun's, but he grounds 'seeing by' God's light in Ps 36:9. Later in the same cited book (I.1.5, outside the trimmed excerpt) he uses the sun analogy himself: the eye cannot look on the sun's substance but knows it by its rays. The image therefore has an anchor in the cited work. What remains is craft: the image is about God, but it is placed in the paragraph about the Word, where it reads as being about Jesus."
+  },
+  {
+   "answer_words": "We argued about much - where the soul comes from, the shape of the end, how far philosophy could walk with faith.",
+   "source_words": "alx.dw.god use_note.not_for: \"the dedicated answer on doubt, which sits in alx.dw.doubt\"",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The closing paragraph is carried over from alx.dw.god's general text and does not bear on how the Son and the Spirit relate to the Father."
+  },
+  {
+   "answer_words": "The conviction we fought for was this: only God can join us to God.",
+   "source_words": "What we hold is the worship, the baptismal formula, and the fought-for conviction that only God can join us to God.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: repetition. The answer states the conviction and then names it again in the next paragraph as 'the fought-for conviction', which shows where the two records were stitched together."
+  }
+ ]
+}

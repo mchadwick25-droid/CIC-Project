@@ -80,15 +80,15 @@ description: >-
   resisted and were confounded by a psalm. The formed man did not seek office. To want holy orders
   was vainglory's suggestion, and the man who wanted to rule had 'grown cold through pride.' Yet
   once the office came, it was kept as a monk keeps it. Hilary's sermon, as far as its rough Latin
-  can be read, says Honoratus kept a monk's humility whole in the priesthood. The brethren expected to lose their best men upward, and told the loss as a capture.
+  can be read, says Honoratus kept a monk's humility whole in the priesthood. The brethren expected
+  to lose their best men upward, and told the loss as a capture.
 
   The monk-bishop pattern is this force's product; the drain and the pattern cannot be told apart.
   The community answered it by making the desire for office a fault and the office itself a destiny.
   So the ambivalence toward authority pulled both ways inside one house. The force shaped how office
   felt: seized, never sought, in a formation that always says 'not I.' It shaped the form of the
   stories: every founder's rise told as a capture. It shaped the social ladder: the noble forced
-  down, then forced up by the Church. It made the monk-bishop the way out of this world, and so is
-  the ongoing force that runs most directly into its ending.
+  down, then forced up by the Church.
 manifestations:
 - "Martin lured from Marmoutier on a pretext and 'under a kind of guard escorted to the city' to be made bishop (Vita IX)"
 - "'What city or church would there be that would not desire to have its priests from among those in the monastery of Martin?' (Vita X)"

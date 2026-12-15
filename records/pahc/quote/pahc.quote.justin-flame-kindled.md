@@ -40,7 +40,7 @@ retrieval:
 use_note:
   means: "Justin recalls that after an old man's words a flame was kindled in his soul, and he found this philosophy alone safe and profitable."
   not_for:
-    - "a claim that Justin describes a modern revivalist or altar-call conversion"
+    - "a claim that Justin describes a sudden conversion at a public call"
     - "a claim that Justin's path to belief was typical of members without his education and leisure"
   years: {from: 150, to: 165}
   status: reviewed

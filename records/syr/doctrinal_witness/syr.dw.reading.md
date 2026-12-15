@@ -27,7 +27,7 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  We did not read Genesis the way moderns argue about it - as science. That
+  We did not read Genesis as a report on nature. That
   was not because we doubted the text, but because we read for something else.
   Scripture's words were each a raza: a symbol bound to the truth - the shrara
   - it carries. So Eden was read toward the cross, Adam toward Christ, the ark
@@ -47,7 +47,7 @@ relations:
 - type: associated-with
   target: syr.quote.on-a-certain-day-a-pearl
 use_note:
-  means: "This world's voice says Scripture was read as symbols bound to the truth they carry, supreme in authority yet always received through worship, the harmony and teachers."
+  means: "We say Scripture was read as symbols bound to the truth they carry, supreme in authority yet always received through worship, the harmony and teachers."
   not_for:
     - "a claim that this world read Genesis as natural science or doubted its truth"
     - "a claim that this world held Scripture alone apart from the church"

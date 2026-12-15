@@ -20,7 +20,7 @@ sources:
   license: public-domain
 name: "The intellectual intensification of ascetic psychology within the semi-anchoritic strand, culminating in Evagrius's own systematized scheme"
 kind: ongoing
-description: "A Greek-philosophically-trained participant, uniquely educated relative to this world's own norm, produced a systematic scheme and taxonomy while resident at Kellia, among what this world's evidence suggests was a more educated, philosophically literate sub-population than the norm. Within that setting specifically, the systematization appears to have functioned as a genuine intensification of an already-present diagnostic practice, organizing rather than replacing vocabulary and practice already present in less systematized form across the broader tradition - not an alien import into an otherwise unprepared ecology."
+description: "One participant lived at Kellia. He had been trained in Greek philosophy, and he was far better educated than this world's norm. He produced a systematic scheme with a list of kinds. This world's evidence suggests that Kellia held a more educated group, better read in philosophy than the norm. In that setting only, the scheme appears to have intensified a diagnostic practice already there. It gave order to words and habits already used, in looser form, across the wider tradition. It replaced none of them. It was not brought in from outside to a community not ready for it."
 matrix_cell: 2B
 manifestations:
 - "the eight-logismoi taxonomy and the praktike-apatheia-theoria scheme, this world's only systematic account of contemplative ascent"

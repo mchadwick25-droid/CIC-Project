@@ -47,6 +47,7 @@ retrieval:
   - actual Roman military service or late-Roman army history as such
   - the conversation is really about a specific fault (retrieve that entry)
   - the sign of the cross as an act of power (retrieve sign of the cross or virtus / power)
+  - "the participant asks for the numbered combat with the faults (retrieve gallic.term.combat-athlete)"
 relations:
 - type: associated-with
   target: gallic.term.monk-solitary
@@ -129,7 +130,7 @@ use_note:
     - "spiritual warfare as a private inner metaphor"
     - "the rhetoric of a militant crusading Christianity"
     - "actual Roman military service as such"
-    - "the numbered combat with the faults, which sits in gallic.term.combat-athlete"
+    - "the numbered combat with the faults"
   years: {from: 397, to: 426}
   status: reviewed
 ---

@@ -61,8 +61,8 @@ senses:
     question about our own record, not one we can wave away. What we can say is that neither side treated
     the words as empty.
 quick_meaning: The exact words our cities agreed to in 1549. We told the bread apart from the reality
-  it points to, but never split the two. Whether this was real agreement or careful diplomacy is a live
-  question in our record.
+  it points to, but never split the two. Whether this was real agreement or careful diplomacy is a question
+  we leave open.
 distortion_risk: high
 use_note:
   means: "In 1549 Zurich and Geneva agreed words for the Lord's Supper that distinguish the bread from the reality it points to without ever disjoining the two."

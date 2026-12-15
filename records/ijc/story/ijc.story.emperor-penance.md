@@ -61,12 +61,7 @@ text: >-
   emperor laying aside his purple robes and weeping his sin publicly in the church at Milan. Neither
   one copies only the other.
 telling: "In the year 390, a riot in Thessalonica killed one of the emperor's generals. Theodoret writes that in his rage Theodosius ordered a reprisal. His soldiers massacred the crowd in the circus with no trial, cutting down innocent and guilty together. It is said, Theodoret adds, that seven thousand died.\n\nAmbrose wrote to the emperor in his own hand, for his eyes alone, and says he chose private words over public ones. \"I, I say, have no reason to charge you with defiance, but I have reason to fear,\" he wrote. \"I dare not offer the sacrifice if you intend to be present.\"\n\nHe asked whether what is not allowed after one innocent person's blood is shed could be allowed after the blood of many. He wanted the emperor's repentance shown before he stood at the altar again.\n\nTwo church historians, Sozomen and Theodoret, say that Theodosius did it. Decades later they tell the famous scene. In it the emperor lays aside his purple robes and weeps for his sin in the church at Milan."
-absent_detail: What passed between the two men beyond the letter is not recorded by either; the penance's
-  own liturgical form and duration come from later tellings, not contemporary ones; and Theodosius's
-  own inward state is exactly what no source can give. The casualty figure is Theodoret's, carried with
-  his own hedge ("it is said that seven thousand perished"); the often-told detail that Theodosius
-  countermanded the order too late is NOT in this build's vendored accounts and is not told. Theodoret's
-  dramatized scene is quarantined by name inside the telling - the tiers never mix.
+absent_detail: "What passed between the two men beyond the letter is not recorded by either; the penance's own liturgical form and duration come from Sozomen and Theodoret, who wrote decades afterward, not from Ambrose's letter; and Theodosius's own inward state is exactly what no source can give. The casualty figure is Theodoret's, carried with his own hedge (\"it is said that seven thousand perished\"); the detail that Theodosius countermanded the order too late is not in the accounts we hold, and we do not tell it."
 modern_contrast: >-
   A modern reader likely knows the vivid public scene - the emperor stripped of purple, weeping
   before the congregation - from later art and retelling, and may assume that is simply what

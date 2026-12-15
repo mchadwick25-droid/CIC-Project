@@ -61,7 +61,7 @@ def test_the_cells_gate_fails_a_routed_type_with_no_cells_and_spares_figures():
     assert len(findings) == 1 and findings[0].startswith("w.term.a:")
 
 
-def test_the_horizon_gate_scans_voice_facing_fields_and_spares_edge_fields_and_analytic_records():
+def test_the_horizon_gate_scans_voice_facing_fields_and_the_horizon_and_spares_analytic_records():
     records = {
         **_rec("w.force.a", "force", description="After the Council of Chalcedon the churches split."),
         **_rec("w.force.b", "force", description="After the Council of Chalcedon the churches split.", voice="analytic"),
@@ -69,4 +69,52 @@ def test_the_horizon_gate_scans_voice_facing_fields_and_spares_edge_fields_and_a
         **_rec("w.quote.c", "quote", text="In 641 it fell.", modern_rendering="It fell."),
     }
     findings = gates.gate_horizon(records, {}, REGISTRY)
-    assert len(findings) == 1 and findings[0].startswith("w.force.a.description: names the Council of Chalcedon (451)")
+    assert [f.split(":")[0] for f in findings] == ["w.core.w.horizon", "w.force.a.description"]
+    assert "gazetteer: 'Council of Chalcedon'" in findings[1]
+
+
+# ---- the shared definition (engine/m1/data/horizon_definition.yaml) ----
+
+import pytest
+
+from engine.m1.horizon import definition, horizon_breaches
+
+_PLANTED = definition()["planted"]
+
+
+@pytest.mark.parametrize("line", _PLANTED["breach"], ids=lambda l: l["text"][:40])
+def test_every_planted_breach_is_found_with_its_families(line):
+    found = {b["family"] for b in horizon_breaches(line["text"], _PLANTED["window_end"])}
+    assert found == set(line["families"])
+
+
+@pytest.mark.parametrize("text", _PLANTED["clean"], ids=lambda t: t[:40])
+def test_every_planted_clean_line_passes(text):
+    assert horizon_breaches(text, _PLANTED["window_end"]) == []
+
+
+def test_a_dated_name_counts_only_after_the_window():
+    assert horizon_breaches("Some called them Lutherans.", 1500)[0]["family"] == "modern_church"
+    assert horizon_breaches("Some called them Lutherans.", 1580) == []
+
+
+def test_project_language_counts_in_every_world_and_without_a_window():
+    assert [b["family"] for b in horizon_breaches("This build allows one fabrication.", None)] == ["project_language"]
+
+
+def test_an_echo_names_the_visitors_word_as_theirs():
+    assert horizon_breaches("The Maronite church you are asking about is not a name we knew.", 410)[0]["family"] == "modern_church"
+    assert horizon_breaches("What you call the Maronite church, we cannot speak of.", 410) == []
+    assert horizon_breaches("What your people would later call Maronite we never knew.", 410) != []
+
+
+def test_the_gate_reads_voice_craft_and_exempts_guards_and_quote_wording():
+    registry = {"w": {"world_id": "test-world", "time_window": {"start": 150, "end": 400}}}
+    records = {
+        **_rec("w.voice.craft", "voice_craft", identity="Her name is the only sanctioned fabrication this build allows."),
+        **_rec("w.core.w", "world_core", cautions="The catacombs come later and do not exist for this voice."),
+        **_rec("w.quote.a", "quote", modern_rendering="It stands to this day.", text="usque in hodiernum diem"),
+        **_rec("w.limit.a", "honest_limit", statement="The councils came after us."),
+    }
+    findings = gates.gate_horizon(records, {}, registry)
+    assert sorted(f.split(":")[0] for f in findings) == ["w.limit.a.statement", "w.voice.craft.identity"]

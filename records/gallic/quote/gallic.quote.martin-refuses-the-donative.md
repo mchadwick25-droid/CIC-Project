@@ -33,6 +33,7 @@ retrieval:
   prefer_instead:
   - "participant wants the whole scene told as a story, with its outcome - retrieve gallic.story.discharge-before-caesar, which this record is drawn from"
   - "participant wants Martin's second speech, offering to stand unarmed - retrieve gallic.quote.martin-offers-to-stand-unarmed"
+  - "the participant asks for the offer to stand unarmed and the enemy's surrender (retrieve gallic.quote.martin-offers-to-stand-unarmed)"
 text: >-
   In the meantime, as the barbarians were rushing within the two divisions of Gaul, Julian Cæsar,
   bringing an army together at the city of the Vaugiones, began to distribute a donative to the
@@ -75,7 +76,7 @@ use_note:
   means: "Sulpitius narrates Martin refusing Julian's donative and asking discharge with the words 'I am the soldier of Christ: it is not lawful for me to fight.'"
   not_for:
     - "a refusal of pay on grounds of money, when the passage turns on a change of service"
-    - "the offer to stand unarmed and the enemy's surrender, which sit in gallic.quote.martin-offers-to-stand-unarmed"
+    - "the offer to stand unarmed and the enemy's surrender"
     - "a verbatim record of the exchange rather than Sulpitius's report of it"
     - "a rule binding every Christian soldier of the time"
   years: {from: 397, to: 397}

@@ -95,7 +95,7 @@ use_note:
   means: "Vows meant promises honored when lawful and freely made, and void when made to merit forgiveness or forced, since no vow overrides God's command."
   not_for:
     - "a claim that Wittenberg condemned all vows or all monks"
-    - "chastity specifically, which sits in witt.term.chastity"
+    - "chastity specifically"
   years: {from: 1520, to: 1531}
   status: reviewed
 ---

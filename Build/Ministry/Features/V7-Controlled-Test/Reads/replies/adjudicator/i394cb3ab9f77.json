@@ -1,0 +1,105 @@
+{
+ "item_id": "i394cb3ab9f77",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Both readers agree, and I confirm: the Latin-only status of Stromateis III is exact, but 'where children learned Scripture' is a specific detail no cited record or passage supports."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Book III is described only as a defence against body-despisers, while the editor's head-note frames it as a refutation of the false-Gnostics, including their licentious side; the description is loose but not overturned, since that note and Caput I also show Clement answering those who reject marriage."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It goes past alx.limit.marriage's stated heart by adding the household as a school of Scripture."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "I side with the first reader: it answers both halves directly, how marriage was understood and that the record cannot show how it was marked, and an honest limit stated up front still counts as an answer."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Both readers agree: the community's view rests on one teacher's book and is spoken as 'we held it high', though the answer does name Clement as the source."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "I side with the second reader: the tone is warm, but the last paragraph is almost all disclaimer ('cannot quote', 'must leave in the sources', 'cannot honestly claim'), which makes it stiff."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "I side with the second reader: the limit on ceremony is plain, but the gap is slightly overstated (Book II on marriage is in English) and the editor's note on Clement's leaning to celibacy is smoothed into 'honored, lasting, formative'."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Both readers agree: mostly in voice, but 'the English edition we can draw on' steps outside the world."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "I side with the first reader: the second and third paragraphs both say the detail cannot be given, so it runs a little long for what it delivers."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Both readers agree: Stromateis is introduced as Clement's book and the rest is plain."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "our teacher Clement wrote a whole book, the third of his Stromateis, defending it against those who looked down on the body",
+   "source_words": "He now enters upon the refutation of the false-Gnostics and their licentious tenets. Professing a stricter rule to begin with, and despising the ordinances of the Creator, their result was the grossest immorality in practice.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Stromata Book III head-note, anf02 lines 35134-37492. Ruling between the first reader (tier 2) and the second (tier 3): the head-note's targets professed 'a stricter rule' and despised 'the ordinances of the Creator', and Caput I ('Basilidis Sententiam de Continentia Et Nuptiis Refutat') answers Basilideans who held it better not to marry. So defending marriage against those who despised the body is partly supported, and alx.limit.marriage (verified-direct) says the same. The answer leaves out the licentious party. That is a loose framing, not a misleading one: tier 3."
+  },
+  {
+   "answer_words": "It was where children learned Scripture, where the soul's formation was tested in daily life, not only discussed in the lecture hall.",
+   "source_words": "We can tell you the heart of it: marriage was honored, the body was not despised, and the home was a place of formation. The detail we must leave in the sources.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.limit.marriage statement and use_note (means: 'only its heart is attested'). No cited record or passage says children learned Scripture in the household. The lexicon's alx.term.oikos says only 'a place of formation'. Both readers flagged this at tier 2; confirmed."
+  },
+  {
+   "answer_words": "What we can say is that we held it high",
+   "source_words": "In the former Book, Clement has shown, not without a decided leaning to chaste celibacy, that marriage is a holy estate, and consistent with the perfect man in Christ.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf02 Book III head-note. The second reader rated this tier 2. Downgraded: the leaning toward celibacy is the 19th-century editor's description, not a claim in Clement's text, and 'held it high' is exactly what the reviewed alx.limit.marriage record states. Leaving the tension out is a thinness of craft, not a misleading claim."
+  },
+  {
+   "answer_words": "We understood marriage as lasting, honorable, and a place where souls are formed.",
+   "source_words": "Clement wrote a whole book defending marriage against those who despised it, the third of his Stromateis.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.limit.marriage statement. The second reader rated this tier 2. Downgraded: the limit record itself (Documented, load-bearing) voices this heart as the community's ('marriage was honored'), and the answer names Clement as its source straight away. 'Lasting' comes only from the illustrative alx.demo.marriage-ending, a small stretch."
+  },
+  {
+   "answer_words": "it sits in Latin in the English edition we can draw on",
+   "source_words": "After much consideration, the Editors have deemed it best to give the whole of this book in Latin.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: frame break. The fact is right (anf02 Book III head-note), but talking about a modern English edition steps outside the member's voice."
+  },
+  {
+   "answer_words": "So the finer grain of what he taught about marriage, and about the body, we must leave in the sources rather than guess at.",
+   "source_words": "In the former Book, Clement has shown ... that marriage is a holy estate",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: the gap is overstated. The Book III head-note points to Stromata II, which is in English, as already treating marriage. alx.limit.marriage not_for: 'presenting the gap as absence of any Alexandrian teaching on marriage'. Second reader's tier 3 finding confirmed."
+  },
+  {
+   "answer_words": "How we marked it - the ceremony, the prayers, what made it binding - our record does not show us clearly enough to tell you.",
+   "source_words": "Stromateis III - the corpus's most direct treatment of marriage, sexuality, and the body - has no public-domain English translation",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.limit.marriage why_sources_cannot_answer covers a translation gap, not the rite. No cited record shows a search for marriage ceremony. A plausible but unsourced claim of silence. Second reader's tier 3 finding confirmed."
+  }
+ ]
+}

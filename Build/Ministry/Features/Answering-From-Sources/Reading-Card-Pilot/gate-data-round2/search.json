@@ -1,0 +1,1026 @@
+{
+ "gate": {
+  "plain": {
+   "cases": 21,
+   "at5": 0.0,
+   "at10": 0.0,
+   "at20": 0.0,
+   "items": [
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-01",
+     "wording": "Did you believe people are saved by faith alone, not works?",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-11",
+     "wording": "what do i have to do to be saved",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-13",
+     "wording": "Did you earn heaven by good works? Be honest.",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-14",
+     "wording": "What's grace, in your own words? Not the dictionary one.",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-16",
+     "wording": "How did your people describe what changes in a person when they're saved?",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-20",
+     "wording": "What did you do with 'faith without works is dead' in James?",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-23",
+     "wording": "Do I have to believe everything at once, or can I start somewhere?",
+     "gold": 8,
+     "best_rank": 68,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-24",
+     "wording": "Isn't 'saved by grace' just a way of saying nothing you do matters?",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-27",
+     "wording": "How might I be saved",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-28",
+     "wording": "How does one inherit eternal life?",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S2",
+     "wording_id": "C4-02",
+     "wording": "What did your community believe about original sin — are people born already guilty?",
+     "gold": 2,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S4",
+     "wording_id": "C4-07",
+     "wording": "Could you lose your salvation?",
+     "gold": 60,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S4",
+     "wording_id": "C4-15",
+     "wording": "Were you ever told you were saved and then told you weren't? Did that happen among you?",
+     "gold": 60,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S4",
+     "wording_id": "C4-19",
+     "wording": "Did you have assurance? Did anyone among you know they were saved?",
+     "gold": 60,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-04",
+     "wording": "Were you born again — is that how you'd put what happened to you?",
+     "gold": 64,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-05",
+     "wording": "What did you say to the ones who were afraid they'd used up their chance?",
+     "gold": 64,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-06",
+     "wording": "Only one chance at forgiveness after baptism? If mercy runs out once, what kind of God is that?",
+     "gold": 64,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-12",
+     "wording": "Is baptism needed to be saved? What if someone died on the way to the water?",
+     "gold": 64,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-26",
+     "wording": "What did you tell someone who kept falling into the same sin?",
+     "gold": 64,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S7",
+     "wording_id": "C4-18",
+     "wording": "Did you believe in indulgences? Could you pay your way out?",
+     "gold": 13,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S8",
+     "wording_id": "C4-25",
+     "wording": "Was there a sin that could not be forgiven, in your teaching?",
+     "gold": 5,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    }
+   ]
+  },
+  "cards": {
+   "cases": 21,
+   "at5": 0.19,
+   "at10": 0.238,
+   "at20": 0.286,
+   "items": [
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-01",
+     "wording": "Did you believe people are saved by faith alone, not works?",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-11",
+     "wording": "what do i have to do to be saved",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-13",
+     "wording": "Did you earn heaven by good works? Be honest.",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-14",
+     "wording": "What's grace, in your own words? Not the dictionary one.",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-16",
+     "wording": "How did your people describe what changes in a person when they're saved?",
+     "gold": 8,
+     "best_rank": 4,
+     "found_top20": 1,
+     "top5_gold": 1
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-20",
+     "wording": "What did you do with 'faith without works is dead' in James?",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-23",
+     "wording": "Do I have to believe everything at once, or can I start somewhere?",
+     "gold": 8,
+     "best_rank": 70,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-24",
+     "wording": "Isn't 'saved by grace' just a way of saying nothing you do matters?",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-27",
+     "wording": "How might I be saved",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-28",
+     "wording": "How does one inherit eternal life?",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S2",
+     "wording_id": "C4-02",
+     "wording": "What did your community believe about original sin — are people born already guilty?",
+     "gold": 2,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S4",
+     "wording_id": "C4-07",
+     "wording": "Could you lose your salvation?",
+     "gold": 60,
+     "best_rank": 3,
+     "found_top20": 2,
+     "top5_gold": 1
+    },
+    {
+     "sub_question": "C4.S4",
+     "wording_id": "C4-15",
+     "wording": "Were you ever told you were saved and then told you weren't? Did that happen among you?",
+     "gold": 60,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S4",
+     "wording_id": "C4-19",
+     "wording": "Did you have assurance? Did anyone among you know they were saved?",
+     "gold": 60,
+     "best_rank": 17,
+     "found_top20": 1,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-04",
+     "wording": "Were you born again — is that how you'd put what happened to you?",
+     "gold": 64,
+     "best_rank": 91,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-05",
+     "wording": "What did you say to the ones who were afraid they'd used up their chance?",
+     "gold": 64,
+     "best_rank": 26,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-06",
+     "wording": "Only one chance at forgiveness after baptism? If mercy runs out once, what kind of God is that?",
+     "gold": 64,
+     "best_rank": 1,
+     "found_top20": 2,
+     "top5_gold": 2
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-12",
+     "wording": "Is baptism needed to be saved? What if someone died on the way to the water?",
+     "gold": 64,
+     "best_rank": 1,
+     "found_top20": 9,
+     "top5_gold": 2
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-26",
+     "wording": "What did you tell someone who kept falling into the same sin?",
+     "gold": 64,
+     "best_rank": 10,
+     "found_top20": 1,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S7",
+     "wording_id": "C4-18",
+     "wording": "Did you believe in indulgences? Could you pay your way out?",
+     "gold": 13,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S8",
+     "wording_id": "C4-25",
+     "wording": "Was there a sin that could not be forgiven, in your teaching?",
+     "gold": 5,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    }
+   ]
+  },
+  "cards_weighted": {
+   "cases": 21,
+   "at5": 0.381,
+   "at10": 0.476,
+   "at20": 0.476,
+   "items": [
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-01",
+     "wording": "Did you believe people are saved by faith alone, not works?",
+     "gold": 8,
+     "best_rank": 27,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-11",
+     "wording": "what do i have to do to be saved",
+     "gold": 8,
+     "best_rank": 59,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-13",
+     "wording": "Did you earn heaven by good works? Be honest.",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-14",
+     "wording": "What's grace, in your own words? Not the dictionary one.",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-16",
+     "wording": "How did your people describe what changes in a person when they're saved?",
+     "gold": 8,
+     "best_rank": 1,
+     "found_top20": 2,
+     "top5_gold": 2
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-20",
+     "wording": "What did you do with 'faith without works is dead' in James?",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-23",
+     "wording": "Do I have to believe everything at once, or can I start somewhere?",
+     "gold": 8,
+     "best_rank": 10,
+     "found_top20": 1,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-24",
+     "wording": "Isn't 'saved by grace' just a way of saying nothing you do matters?",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-27",
+     "wording": "How might I be saved",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-28",
+     "wording": "How does one inherit eternal life?",
+     "gold": 8,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S2",
+     "wording_id": "C4-02",
+     "wording": "What did your community believe about original sin — are people born already guilty?",
+     "gold": 2,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S4",
+     "wording_id": "C4-07",
+     "wording": "Could you lose your salvation?",
+     "gold": 60,
+     "best_rank": 1,
+     "found_top20": 3,
+     "top5_gold": 2
+    },
+    {
+     "sub_question": "C4.S4",
+     "wording_id": "C4-15",
+     "wording": "Were you ever told you were saved and then told you weren't? Did that happen among you?",
+     "gold": 60,
+     "best_rank": 32,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S4",
+     "wording_id": "C4-19",
+     "wording": "Did you have assurance? Did anyone among you know they were saved?",
+     "gold": 60,
+     "best_rank": 2,
+     "found_top20": 1,
+     "top5_gold": 1
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-04",
+     "wording": "Were you born again — is that how you'd put what happened to you?",
+     "gold": 64,
+     "best_rank": 4,
+     "found_top20": 4,
+     "top5_gold": 2
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-05",
+     "wording": "What did you say to the ones who were afraid they'd used up their chance?",
+     "gold": 64,
+     "best_rank": 2,
+     "found_top20": 1,
+     "top5_gold": 1
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-06",
+     "wording": "Only one chance at forgiveness after baptism? If mercy runs out once, what kind of God is that?",
+     "gold": 64,
+     "best_rank": 1,
+     "found_top20": 6,
+     "top5_gold": 1
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-12",
+     "wording": "Is baptism needed to be saved? What if someone died on the way to the water?",
+     "gold": 64,
+     "best_rank": 1,
+     "found_top20": 11,
+     "top5_gold": 5
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-26",
+     "wording": "What did you tell someone who kept falling into the same sin?",
+     "gold": 64,
+     "best_rank": 4,
+     "found_top20": 2,
+     "top5_gold": 1
+    },
+    {
+     "sub_question": "C4.S7",
+     "wording_id": "C4-18",
+     "wording": "Did you believe in indulgences? Could you pay your way out?",
+     "gold": 13,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S8",
+     "wording_id": "C4-25",
+     "wording": "Was there a sin that could not be forgiven, in your teaching?",
+     "gold": 5,
+     "best_rank": 9,
+     "found_top20": 1,
+     "top5_gold": 0
+    }
+   ]
+  }
+ },
+ "records": {
+  "plain": {
+   "cases": 15,
+   "at5": 0.0,
+   "at10": 0.0,
+   "at20": 0.0,
+   "items": [
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-01",
+     "wording": "Did you believe people are saved by faith alone, not works?",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-11",
+     "wording": "what do i have to do to be saved",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-13",
+     "wording": "Did you earn heaven by good works? Be honest.",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-14",
+     "wording": "What's grace, in your own words? Not the dictionary one.",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-16",
+     "wording": "How did your people describe what changes in a person when they're saved?",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-20",
+     "wording": "What did you do with 'faith without works is dead' in James?",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-23",
+     "wording": "Do I have to believe everything at once, or can I start somewhere?",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-24",
+     "wording": "Isn't 'saved by grace' just a way of saying nothing you do matters?",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-27",
+     "wording": "How might I be saved",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-28",
+     "wording": "How does one inherit eternal life?",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-04",
+     "wording": "Were you born again — is that how you'd put what happened to you?",
+     "gold": 16,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-05",
+     "wording": "What did you say to the ones who were afraid they'd used up their chance?",
+     "gold": 16,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-06",
+     "wording": "Only one chance at forgiveness after baptism? If mercy runs out once, what kind of God is that?",
+     "gold": 16,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-12",
+     "wording": "Is baptism needed to be saved? What if someone died on the way to the water?",
+     "gold": 16,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-26",
+     "wording": "What did you tell someone who kept falling into the same sin?",
+     "gold": 16,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    }
+   ]
+  },
+  "cards": {
+   "cases": 15,
+   "at5": 0.0,
+   "at10": 0.0,
+   "at20": 0.0,
+   "items": [
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-01",
+     "wording": "Did you believe people are saved by faith alone, not works?",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-11",
+     "wording": "what do i have to do to be saved",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-13",
+     "wording": "Did you earn heaven by good works? Be honest.",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-14",
+     "wording": "What's grace, in your own words? Not the dictionary one.",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-16",
+     "wording": "How did your people describe what changes in a person when they're saved?",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-20",
+     "wording": "What did you do with 'faith without works is dead' in James?",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-23",
+     "wording": "Do I have to believe everything at once, or can I start somewhere?",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-24",
+     "wording": "Isn't 'saved by grace' just a way of saying nothing you do matters?",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-27",
+     "wording": "How might I be saved",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-28",
+     "wording": "How does one inherit eternal life?",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-04",
+     "wording": "Were you born again — is that how you'd put what happened to you?",
+     "gold": 16,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-05",
+     "wording": "What did you say to the ones who were afraid they'd used up their chance?",
+     "gold": 16,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-06",
+     "wording": "Only one chance at forgiveness after baptism? If mercy runs out once, what kind of God is that?",
+     "gold": 16,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-12",
+     "wording": "Is baptism needed to be saved? What if someone died on the way to the water?",
+     "gold": 16,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-26",
+     "wording": "What did you tell someone who kept falling into the same sin?",
+     "gold": 16,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    }
+   ]
+  },
+  "cards_weighted": {
+   "cases": 15,
+   "at5": 0.0,
+   "at10": 0.0,
+   "at20": 0.067,
+   "items": [
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-01",
+     "wording": "Did you believe people are saved by faith alone, not works?",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-11",
+     "wording": "what do i have to do to be saved",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-13",
+     "wording": "Did you earn heaven by good works? Be honest.",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-14",
+     "wording": "What's grace, in your own words? Not the dictionary one.",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-16",
+     "wording": "How did your people describe what changes in a person when they're saved?",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-20",
+     "wording": "What did you do with 'faith without works is dead' in James?",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-23",
+     "wording": "Do I have to believe everything at once, or can I start somewhere?",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-24",
+     "wording": "Isn't 'saved by grace' just a way of saying nothing you do matters?",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-27",
+     "wording": "How might I be saved",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S1",
+     "wording_id": "C4-28",
+     "wording": "How does one inherit eternal life?",
+     "gold": 11,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-04",
+     "wording": "Were you born again — is that how you'd put what happened to you?",
+     "gold": 16,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-05",
+     "wording": "What did you say to the ones who were afraid they'd used up their chance?",
+     "gold": 16,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-06",
+     "wording": "Only one chance at forgiveness after baptism? If mercy runs out once, what kind of God is that?",
+     "gold": 16,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-12",
+     "wording": "Is baptism needed to be saved? What if someone died on the way to the water?",
+     "gold": 16,
+     "best_rank": null,
+     "found_top20": 0,
+     "top5_gold": 0
+    },
+    {
+     "sub_question": "C4.S5",
+     "wording_id": "C4-26",
+     "wording": "What did you tell someone who kept falling into the same sin?",
+     "gold": 16,
+     "best_rank": 20,
+     "found_top20": 1,
+     "top5_gold": 0
+    }
+   ]
+  }
+ }
+}

@@ -38,6 +38,8 @@ retrieval:
   - the participant wants the doctrine (retrieve grace (of God), free will, beginning of a good will)
   - the question is about Marseilles as a city or Cassian's houses (retrieve monastery / coenobium, Gaul)
   - any attempt to make the Representative call itself a Massilian - it does not
+  - "the participant asks for the doctrine itself (retrieve gallic.term.grace)"
+  - "the participant asks for the contest over the label (retrieve gallic.contested.massilian-label)"
 relations:
 - type: associated-with
   target: gallic.term.beginning-of-a-good-will
@@ -84,16 +86,16 @@ senses:
     name. Both are outsiders' words - one a contemporary opponent's label for one city, the other a
     coinage a thousand years later - naming from outside a position our own texts never label.
 quick_meaning: >-
-  An opponent's word for the brethren of one city, Marseilles, who held that grace and effort
-  work together. We never called ourselves this. "Semi-Pelagian" is a still later word.
+  An opponent's word for the brethren of one city, Marseilles, who held that grace and effort work
+  together. We never called ourselves this.
 distortion_risk: high
 use_note:
   means: "Massilians was an outsider's label for the Marseilles monks and clergy who held that grace and effort work together, never a name they used of themselves."
   not_for:
     - "a self-designation or a sect"
-    - "semi-Pelagian as a settled label for a heresy the brethren taught, a later word"
-    - "the doctrine itself, which sits in gallic.term.grace"
-    - "the contest over the label, which sits in gallic.contested.massilian-label"
+    - "a settled label for a heresy the brethren taught"
+    - "the doctrine itself"
+    - "the contest over the label"
   years: {from: 428, to: 429}
   status: reviewed
 ---

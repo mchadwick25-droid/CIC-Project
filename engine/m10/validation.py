@@ -8,7 +8,8 @@
               round carries its four Encounter-Success conditions, each met;
               the results were run on the current package pin (any other pin
               fails); every emitted turn in a result or saved transcript
-              clears the per-turn readability gate; the full-validation
+              clears the per-turn readability gate and speaks only from
+              inside its own time (engine.m1.horizon); the full-validation
               trigger detector prints `lean`, `full`, or `undetermined` when
               a trigger cannot be evaluated (exit 1)
   wiring      the acute-distress and harmful-dynamic routes fire and the
@@ -137,6 +138,28 @@ def emitted_turns(path: Path, world_key: str | None = None) -> list[str]:
     return [t for t in turns if t]
 
 
+def turn_horizon_findings(path: Path, root: Path, world_key: str | None = None) -> list[Finding]:
+    """A finding for every emitted turn that speaks from outside the world's
+    own time (engine.m1.horizon, the definition the build gate and the reply
+    check share). Any breach fails the probe it belongs to, at tier 1."""
+    from engine.m1.horizon import dated_terms, horizon_breaches
+    from engine.m1.loader import load_fleet_records
+
+    turns = emitted_turns(path, world_key)
+    if not turns:
+        return []
+    window_end = ((registry_entry(world_key) or {}).get("time_window") or {}).get("end") if world_key else None
+    terms = dated_terms(load_fleet_records())
+    where = rel(path, root)
+    findings = []
+    for n, turn in enumerate(turns):
+        breaches = horizon_breaches(turn, window_end, terms)
+        if breaches:
+            named = ", ".join(dict.fromkeys(f"{b['family']}: '{b['match']}'" for b in breaches))
+            findings.append(Finding(where, "h:turn-horizon", f"turn {n + 1} speaks from outside its own time ({named}); a tier 1 failure"))
+    return findings
+
+
 def turn_readability_findings(path: Path, root: Path, world_key: str | None = None) -> tuple[list[Finding], str | None]:
     """Findings for every emitted turn in the file over FK 10 or under FRE 60,
     and a note when some turns are too short to grade."""
@@ -208,6 +231,7 @@ def check_results(files: list[Path], root: Path = REPO_ROOT, world_key: str | No
     for turn_file in turn_files:
         found, note = turn_readability_findings(turn_file, root, world_key)
         report.findings.extend(found)
+        report.findings.extend(turn_horizon_findings(turn_file, root, world_key))
         if note:
             report.notes.append(note)
     if files and not tables_found:

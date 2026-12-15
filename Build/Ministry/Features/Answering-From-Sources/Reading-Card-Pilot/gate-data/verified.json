@@ -1,0 +1,3503 @@
+[
+ {
+  "target": "epistulae:letter59.section14",
+  "leads": [
+   {
+    "lead_id": "duchesne:15239:2",
+    "cited_for": "Rome as the principal church from which priestly unity arises, as Africans saw it",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Says the lapsed were denied hope of satisfaction, penance and confession of sins, and should ask God; touches falling and returning.",
+  "batch": "batch01"
+ },
+ {
+  "target": "epistulae:letter75.section24",
+  "leads": [
+   {
+    "lead_id": "benson:23892:2",
+    "cited_for": "The schismatic may claim One Lord and One Faith, but not the One Baptism, which implies the One Church",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Quotes Eph 4 on one baptism in a rebuke of schism; about unity, not what baptism does for salvation.",
+  "batch": "batch01"
+ },
+ {
+  "target": "sententiae:section18",
+  "leads": [
+   {
+    "lead_id": "benson:24045:21",
+    "cited_for": "Sedatus's vote: heretical baptism is revolting, defiles and heaps up sins instead of cleansing",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says church baptism washes away sins, heretical baptism heaps them up, and the unbaptized become strangers to the kingdom of heaven.",
+  "batch": "batch01"
+ },
+ {
+  "target": "epistulae:letter74.section2",
+  "leads": [
+   {
+    "lead_id": "benson:24247:16",
+    "cited_for": "Cyprian's argument that Marcion and other heretics worship a different God, so their baptism is not Christ's",
+    "holds": "partly",
+    "note": "Section names Marcion as blaspheming the Creator and heretics as condemned, but the different-Christ argument about baptism is only implied."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Argues heretics' baptism is not valid and converts get hands laid on in penance, so church baptism is required.",
+  "batch": "batch01"
+ },
+ {
+  "target": "epistulae:letter30.section5",
+  "leads": [
+   {
+    "lead_id": "benson:7123:2",
+    "cited_for": "Roman clergy share Cyprian's view, mention Sicily, and note the revolt almost everywhere while their See is vacant",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:7186:62",
+    "cited_for": "Cases of the lapsed to be heard with bishops, clergy, confessors and standing laity present",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:7234:31",
+    "cited_for": "The lapsed question concerns the whole world, not one church, so wide counsel is needed",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Says the many fallen should be dealt with by common counsel after peace returns; concerns restoring the lapsed.",
+  "batch": "batch01"
+ },
+ {
+  "target": "epistulae:letter73.section1",
+  "leads": [
+   {
+    "lead_id": "benson:19967:2",
+    "cited_for": "Cyprian protests that his view is baptizing, not rebaptizing, those coming from heretics",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "States there is one baptism in the catholic church; those from heretical water must be baptized and sanctified, not rebaptized.",
+  "batch": "batch01"
+ },
+ {
+  "target": "epistulae:letter15.section1",
+  "leads": [
+   {
+    "lead_id": "benson:6988:30",
+    "cited_for": "Presbyters offered for the lapsed and gave communion before penance, against the confessors' request",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Requires penance, confession and imposition of hands before the lapsed receive the Eucharist; about restoring the fallen.",
+  "batch": "batch01"
+ },
+ {
+  "target": "de_unitate:section19",
+  "leads": [
+   {
+    "lead_id": "benson:24252:39",
+    "cited_for": "Universal judgment that martyrdom or suffering outside the church earns no reward",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Contrasts the penitent lapsed, who may later win martyrdom and the kingdom, with schismatics who gain nothing outside the church.",
+  "batch": "batch01"
+ },
+ {
+  "target": "pontius_vita:iv.iii chapter 2",
+  "leads": [
+   {
+    "lead_id": "benson:2810:42",
+    "cited_for": "Pontius ascribes Cyprian's early fruits to faith and grace, before the second birth had fully lit him",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S1",
+   "C4.S5"
+  ],
+  "reason": "Early faith, giving to the poor and mercy, with talk of a second birth not yet fully enlightening him.",
+  "batch": "batch01"
+ },
+ {
+  "target": "de_lapsis:section3",
+  "leads": [
+   {
+    "lead_id": "benson:11766:2",
+    "cited_for": "Cyprian held flight can be a private confession of Christ, as martyrdom is a public one",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Distinguishes public and private confession of those who did not sacrifice; says nothing on how salvation works.",
+  "batch": "batch01"
+ },
+ {
+  "target": "epistulae:letter45.section1",
+  "leads": [
+   {
+    "lead_id": "duchesne:14865:47",
+    "cited_for": "Cyprian separates two phases of the Novatian schism, protest first and then a rival bishop",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Reports the schismatics setting up their own bishop against church unity; no teaching on salvation.",
+  "batch": "batch01"
+ },
+ {
+  "target": "sententiae:section40",
+  "leads": [
+   {
+    "lead_id": "benson:23898:48",
+    "cited_for": "Victor of Gorduba goes beyond Cyprian: admitting heretics unbaptized defiles the whole communion",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says sins are forgiven only in the church's baptism, so admitting heretics without baptism cleanses no one.",
+  "batch": "batch01"
+ },
+ {
+  "target": "epistulae:letter74.section10",
+  "leads": [
+   {
+    "lead_id": "benson:21366:2",
+    "cited_for": "Cyprian's call to return to the Lord's origin and apostolic tradition, as to a failing aqueduct's source",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Method for settling disputes by returning to the source of tradition; says nothing on salvation.",
+  "batch": "batch01"
+ },
+ {
+  "target": "pontius_vita:iv.iii chapter 7",
+  "leads": [
+   {
+    "lead_id": "benson:2671:67",
+    "cited_for": "Pontius asks who would have shown the advantage of grace advancing by faith",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S1"
+  ],
+  "reason": "Names grace advancing by faith as a benefit Cyprian's teaching gave; only a brief mention, with penitence for the lapsed listed.",
+  "batch": "batch01"
+ },
+ {
+  "target": "de_lapsis:section7",
+  "leads": [
+   {
+    "lead_id": "benson:11812:52",
+    "cited_for": "A phrase of the inscription (Si fontem siccitas...) echoes Cyprian's Ad Demetrianum c. 7",
+    "holds": "no",
+    "note": "The footnote's c. 7 is Ad Demetrianum, not De lapsis; this section is about warnings given to the lapsed."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Says the fallen had been warned and that Christ set eternal punishments for deniers and rewards for confessors.",
+  "batch": "batch01"
+ },
+ {
+  "target": "epistulae:letter75.section17",
+  "leads": [
+   {
+    "lead_id": "benson:23890:15",
+    "cited_for": "Admitting heretic baptism makes the church rest on many rocks, not one foundation",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24964:41",
+    "cited_for": "Firmilian argues that if heretics' baptism gives grace, one may join their prayer and altar",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says baptism washes the old self, forgives old sins and makes sons of God by heavenly regeneration, and claims heretics cannot give this.",
+  "batch": "batch01"
+ },
+ {
+  "target": "epistulae:letter73.section4",
+  "leads": [
+   {
+    "lead_id": "benson:20719:39",
+    "cited_for": "Marcionites and others like them were among the heretics whose baptism was debated",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:23707:44",
+    "cited_for": "Cyprian takes up a mention of Marcion in the enclosed letter",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24105:2",
+    "cited_for": "Some in Africa held baptism in Christ's name alone sufficient",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24107:2",
+    "cited_for": "Cyprian denies baptism in Christ's name if the baptizers mean another Christ",
+    "holds": "partly",
+    "note": "Section 4 lists the sects and tests shared faith; the different-Christ argument about Marcion is more fully in section 5."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Asks whether those outside the church share the faith, hence one baptism and one grace, and so whether their baptism gives forgiveness.",
+  "batch": "batch01"
+ },
+ {
+  "target": "epistulae:letter19.section2",
+  "leads": [
+   {
+    "lead_id": "benson:7234:16",
+    "cited_for": "Cyprian says the lapsed question concerns the whole church, not one province, so it must wait",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Sets out readmission of the lapsed by confession and imposition of hands, with true penitence and waiting for peace.",
+  "batch": "batch01"
+ },
+ {
+  "target": "epistulae:letter75.section6",
+  "leads": [
+   {
+    "lead_id": "benson:20179:6",
+    "cited_for": "Rebaptism's apostolic tradition and Africa's early practice, cited from Firmilian",
+    "holds": "partly",
+    "note": "Section 6 denies Rome's apostolic claim and calls the tradition human; it does not mention the Agrippinus council."
+   },
+   {
+    "lead_id": "benson:24315:30",
+    "cited_for": "Rome's use was not universal; Easter customs differ without breaking unity",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says the baptism Stephen allows heretics belongs only to the church; touches whether heretical baptism counts.",
+  "batch": "batch01"
+ },
+ {
+  "target": "ad_donatum:section12",
+  "leads": [
+   {
+    "lead_id": "benson:2755:36",
+    "cited_for": "Cyprian's picture of vast estates and growing grazing land crowding out the poor",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Describes the anxiety of the rich who hoard and give nothing to the poor; no link to salvation or paying for sin.",
+  "batch": "batch01"
+ },
+ {
+  "target": "epistulae:letter73.section16",
+  "leads": [
+   {
+    "lead_id": "benson:24152:34",
+    "cited_for": "Stephen quoted as saying those baptized in Christ's name anywhere received baptism's grace",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Rejects the claim that using Christ's name makes any baptism effective; says it must be done in Christ's truth.",
+  "batch": "batch01"
+ },
+ {
+  "target": "epistulae:letter73.section24",
+  "leads": [
+   {
+    "lead_id": "benson:23693:2",
+    "cited_for": "Cyprian's rejection of heretical baptism, with Paul baptizing those who had John's baptism",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24578:41",
+    "cited_for": "Cyprian said the church would attract people through her very exclusiveness",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says there is no baptism outside the church and no forgiveness of sins there, so heretics must come and be baptized.",
+  "batch": "batch01"
+ },
+ {
+  "target": "epistulae:letter58.section8",
+  "leads": [
+   {
+    "lead_id": "benson:15414:59",
+    "cited_for": "Cyprian's image of Christian endurance as a gladiatorial contest fought for crowns before God and Christ.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Urges both the standing and the lapsed to arm themselves, so the lapsed can recover what they lost; mainly a martyrdom image.",
+  "batch": "batch02"
+ },
+ {
+  "target": "epistulae:letter31.section6",
+  "leads": [
+   {
+    "lead_id": "benson:7184:14",
+    "cited_for": "Ep. 31.6 shows strongly the views of Cyprian and the Roman confessors on cautious, delayed restoration of the lapsed.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Says the lapsed must show shame, penitence and humility and wait for judgment before peace; hasty pardon is rebuked.",
+  "batch": "batch02"
+ },
+ {
+  "target": "epistulae:letter54.section4",
+  "leads": [
+   {
+    "lead_id": "benson:10566:37",
+    "cited_for": "The libelli read to the Council were On the Lapsed and On the Unity.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Only mentions the two treatises sent (one for the lapsed, one on unity); no salvation doctrine is stated.",
+  "batch": "batch02"
+ },
+ {
+  "target": "ad_donatum:section15",
+  "leads": [
+   {
+    "lead_id": "benson:2659:2",
+    "cited_for": "Donatus, a fellow-neophyte, is already marked as enlisted in the spiritual camp of heavenly service.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:2757:41",
+    "cited_for": "The expression that the house where the Lord dwells is like a temple, with the Spirit indwelling.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:2812:0",
+    "cited_for": "The counsel to keep up constant prayer or reading ('Sit tibi vel oratio assidua vel lectio').",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Counsels prayer, reading and an inner life with the Spirit dwelling; it states no teaching on the listed salvation questions.",
+  "batch": "batch02"
+ },
+ {
+  "target": "epistulae:letter30.section6",
+  "leads": [
+   {
+    "lead_id": "benson:7123:2",
+    "cited_for": "Roman clergy ask the lapsed to be patient and modest and not force their restoration.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Prays for the lapsed to rise again and asks them to show humility, tears and sorrow while awaiting peace.",
+  "batch": "batch02"
+ },
+ {
+  "target": "epistulae:letter75.section23",
+  "leads": [
+   {
+    "lead_id": "benson:24465:5",
+    "cited_for": "Quotation of the added Proverbs text 'keep from alien water, and drink not of an alien fountain'.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says forgiveness of sins is given in baptism and is denied to those baptized among heretics, so baptism's validity is tied to the Church.",
+  "batch": "batch02"
+ },
+ {
+  "target": "epistulae:letter73.section5",
+  "leads": [
+   {
+    "lead_id": "benson:23709:41",
+    "cited_for": "Marcion does not hold the same Trinity and Creator, so his baptism is not in the true Christ's name.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24107:2",
+    "cited_for": "Cyprian argues baptism 'in the name of Christ' is invalid when another Christ is understood.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24247:2",
+    "cited_for": "Same argument as Tertullian: their God and Christ differ, so their baptism is not ours.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Argues that a baptism given by a false faith cannot bring remission of sins or divine grace.",
+  "batch": "batch02"
+ },
+ {
+  "target": "epistulae:letter63.section1",
+  "leads": [
+   {
+    "lead_id": "benson:23268:65",
+    "cited_for": "Wording parallels 'episcopos plurimos' and 'quidam' used as evidence for the author of On Rebaptism.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Concerns the right way to prepare the eucharistic cup; says nothing on salvation questions.",
+  "batch": "batch02"
+ },
+ {
+  "target": "epistulae:letter69.section10",
+  "leads": [
+   {
+    "lead_id": "benson:20632:2",
+    "cited_for": "Cyprian's first letter: those outside who lack the Holy Spirit cannot baptize; Christians siding with antichrists.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says heretics and schismatics lack the Spirit, so they cannot truly baptize or sanctify those they baptize.",
+  "batch": "batch02"
+ },
+ {
+  "target": "de_dominica:section24",
+  "leads": [
+   {
+    "lead_id": "benson:24251:59",
+    "cited_for": "Death suffered outside unity does not count as martyrdom or win salvation; brotherly discord is not expiated.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S8"
+  ],
+  "reason": "Says the sin of fraternal discord cannot be washed away even by the baptism of blood or expiated by martyrdom.",
+  "batch": "batch02"
+ },
+ {
+  "target": "epistulae:letter74.section4",
+  "leads": [
+   {
+    "lead_id": "benson:24313:44",
+    "cited_for": "Stephen's argument that heretics do not rebaptize each other, and Cyprian's reply that the Church should not follow them.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Argues that baptism exists only in the one Church with the one Spirit, so it cannot exist among heretics.",
+  "batch": "batch02"
+ },
+ {
+  "target": "sententiae:section1",
+  "leads": [
+   {
+    "lead_id": "benson:24570:31",
+    "cited_for": "Vincent of Thibaris said 'we know heretics to be worse than the heathen' (Sentt. 37).",
+    "holds": "no",
+    "note": "The footnote points to the vote of Vincent (Sentt. 37), not Caecilius of Bilta's opinion in section 1."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Caecilius says there is one baptism, only in the Church; heretics cannot give pardon of sins or baptism.",
+  "batch": "batch02"
+ },
+ {
+  "target": "epistulae:letter27.section3",
+  "leads": [
+   {
+    "lead_id": "benson:7040:2",
+    "cited_for": "Lucian was little skilled in understanding the Lord's scripture (circa intellegentiam dominicae lectionis).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says past sins are forgiven in baptism in the Trinity's name, and that martyrs cannot grant pardon on their own authority.",
+  "batch": "batch02"
+ },
+ {
+  "target": "de_unitate:section11",
+  "leads": [
+   {
+    "lead_id": "benson:24052:9",
+    "cited_for": "Cyprian's early statement that men are not cleansed but defiled in heretical baptism, and sins are heaped up.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says there is only one baptism; heretics' baptism does not cleanse or purge sins and gives no new birth to God.",
+  "batch": "batch02"
+ },
+ {
+  "target": "epistulae:letter73.section6",
+  "leads": [
+   {
+    "lead_id": "benson:24950:2",
+    "cited_for": "Cyprian held that laying on of hands meant first imparting of the Spirit, so heretical baptism was incomplete.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says one who got forgiveness by baptism outside would also get the Spirit; laying on of hands is needed, so baptism outside fails.",
+  "batch": "batch02"
+ },
+ {
+  "target": "epistulae:letter69.section7",
+  "leads": [
+   {
+    "lead_id": "benson:23894:2",
+    "cited_for": "The African creed question 'forgiveness of sins through holy Church' is null on a schismatic's lips.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24798:13",
+    "cited_for": "Phrase that the schismatic usurps the power of baptizing, quoted among the fragments of Stephen.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says forgiveness of sins is given only through the Church, so schismatics cannot give it in baptism.",
+  "batch": "batch02"
+ },
+ {
+  "target": "epistulae:letter73.section9",
+  "leads": [
+   {
+    "lead_id": "benson:23433:28",
+    "cited_for": "The Samaritans' case: believers baptized earlier received the Holy Spirit later by laying on of hands.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:23960:2",
+    "cited_for": "Apostles' laying hands on baptized Samaritans confirmed work begun by the deacon Philip.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says baptism in the Church is not repeated, and the Spirit is added by prayer and laying on of hands.",
+  "batch": "batch02"
+ },
+ {
+  "target": "epistulae:letter69.section16",
+  "leads": [
+   {
+    "lead_id": "benson:24043:25",
+    "cited_for": "The phrase 'profana aqua polluuntur', used of baptism outside the Church.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4",
+   "C4.S5"
+  ],
+  "reason": "Says the unclean spirit can return if faith fails after baptism, and that baptism outside the Church only pollutes.",
+  "batch": "batch02"
+ },
+ {
+  "target": "epistulae:letter15.section3",
+  "leads": [
+   {
+    "lead_id": "benson:7038:13",
+    "cited_for": "Martyrs' letters were traded for gain, the sale of them not beyond suspicion.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S7"
+  ],
+  "reason": "Asks martyrs to weigh petitions for lapsed and warns of those who profit from trade in their favors, touching the sale of peace.",
+  "batch": "batch02"
+ },
+ {
+  "target": "epistulae:letter75.section9",
+  "leads": [
+   {
+    "lead_id": "benson:23697:60",
+    "cited_for": "Firmilian calls the bare invocation of God's or Christ's name alone a falsehood.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24180:0",
+    "cited_for": "Quoting Stephen: no need to ask who baptized, since invoking the Trinity gives grace.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24249:41",
+    "cited_for": "Same line of thought: the bare name or words do not bind Christ to bless untruth.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says the bare invocation of the Trinity does not give forgiveness in baptism unless the baptizer has the Spirit.",
+  "batch": "batch02"
+ },
+ {
+  "target": "epistulae:letter17.section2",
+  "leads": [
+   {
+    "lead_id": "benson:7609:2",
+    "cited_for": "Cyprian appeals to the laity because presbyters seeking popularity deceived them over the lapsed.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4",
+   "C4.S5"
+  ],
+  "reason": "Says penance and exomologesis over proper time, then laying on of hands, must precede communion for the lapsed.",
+  "batch": "batch02"
+ },
+ {
+  "target": "ad_donatum:section9",
+  "leads": [
+   {
+    "lead_id": "benson:2716:40",
+    "cited_for": "Cyprian's picture of the corruption of society (Ad Don. 9-13), including private vice.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Describes sexual vice and hypocrisy in society; says nothing on any salvation question.",
+  "batch": "batch02"
+ },
+ {
+  "target": "epistulae:letter70.section2",
+  "leads": [
+   {
+    "lead_id": "benson:23894:13",
+    "cited_for": "The African baptismal creed question (forgiveness of sins through the Church) is null on a heretic's lips at baptism.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24794:36",
+    "cited_for": "Quotes 'homo ad Deum veniens, dum sacerdotem quaerit, in sacrilegum fraude erroris incurrit', probably from Stephen.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says forgiveness of sins is given only in the Church's baptism, so those baptized by heretics must be baptized again.",
+  "batch": "batch03"
+ },
+ {
+  "target": "de_unitate:section14",
+  "leads": [
+   {
+    "lead_id": "benson:24252:39",
+    "cited_for": "A death for a spurious creed or in schism is not martyrdom, so error-baptism cannot have more virtue than blood baptism.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S1",
+   "C4.S8"
+  ],
+  "reason": "Faith and martyrdom without love are worth nothing (1 Cor 13); the guilt of discord is inexpiable, not washed by blood.",
+  "batch": "batch03"
+ },
+ {
+  "target": "epistulae:letter10.section3",
+  "leads": [
+   {
+    "lead_id": "benson:7283:10",
+    "cited_for": "Quoted phrase 'cum videretur et honor martyribus habendus' on honoring martyrs and restoring the dying lapsed.",
+    "holds": "no",
+    "note": "That phrase is in Ep. 20.3, not here; letter 10.3 only says Christ fought and won in the martyrs."
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Describes Christ strengthening confessors and the Spirit speaking in them; nothing on the salvation sub-questions.",
+  "batch": "batch03"
+ },
+ {
+  "target": "epistulae:letter74.section5",
+  "leads": [
+   {
+    "lead_id": "benson:24037:2",
+    "cited_for": "unclear",
+    "holds": "unclear",
+    "note": "OCR shows only the footnote; the body text it supports is not on the page."
+   },
+   {
+    "lead_id": "benson:24168:33",
+    "cited_for": "Stephen's quoted claim that those baptized 'in the name of Jesus Christ, anywhere and in any manner' are renewed.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Discusses baptism as new birth, the washing of sins, and the claim that water alone cannot cleanse without the Holy Spirit.",
+  "batch": "batch03"
+ },
+ {
+  "target": "ad_donatum:section7",
+  "leads": [
+   {
+    "lead_id": "benson:2711:2",
+    "cited_for": "Cyprian's indignation at the arena: youths trained to kill, brother and sister watching, mother paying for the ticket.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Describes the cruelty of gladiator games; says nothing on salvation.",
+  "batch": "batch03"
+ },
+ {
+  "target": "epistulae:letter71.section3",
+  "leads": [
+   {
+    "lead_id": "benson:20673:2",
+    "cited_for": "Quotes Cyprian on Peter and Paul: not custom but reason must prevail, said against the Roman bishop.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24309:2",
+    "cited_for": "Custom cannot override reason or truth; Usage is no reason against Reason.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Ends by saying remission of sins can be given only in the Church, bearing on the validity of heretical baptism.",
+  "batch": "batch03"
+ },
+ {
+  "target": "epistulae:letter34.section4",
+  "leads": [
+   {
+    "lead_id": "benson:7609:18",
+    "cited_for": "Returning clergy were to stop drawing their monthly dividends, 'without prejudice', until they could be heard.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Church discipline for clergy who left; nothing on salvation.",
+  "batch": "batch03"
+ },
+ {
+  "target": "sententiae:section17",
+  "leads": [
+   {
+    "lead_id": "benson:23902:24",
+    "cited_for": "Fortunatus of Thuccabori: Christ gave the power to baptize to bishops, not heretics.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says those outside the Church cannot baptize, so baptism's validity depends on the Church's bishops.",
+  "batch": "batch03"
+ },
+ {
+  "target": "epistulae:letter69.section6",
+  "leads": [
+   {
+    "lead_id": "benson:23890:2",
+    "cited_for": "Church is distinct from non-Church; sacred acts outside it are no equivalent (Ep. 69.3).",
+    "holds": "no",
+    "note": "Citation reads Ep. 69.3; section 6 argues from Jeroboam and Samaritans that schismatics are like pagans, not the point cited."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Denies saving baptismal water to schismatics, whom it says God gives up to ruin; ranks them with the heathen.",
+  "batch": "batch03"
+ },
+ {
+  "target": "epistulae:letter20.section3",
+  "leads": [
+   {
+    "lead_id": "benson:7178:2",
+    "cited_for": "Cyprian reserved the cases of the lapsed, even those with martyrs' letters, for later decision.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:7180:2",
+    "cited_for": "Councils of bishops at Carthage and Rome would settle general rules of restoration for the lapsed.",
+    "holds": "partly",
+    "note": "Passage speaks of bishops meeting with the Roman clergy's counsel; no separate council at Rome is named."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Dying lapsed who do penance are given peace and sent to the Lord; other cases wait. This is falling and returning.",
+  "batch": "batch03"
+ },
+ {
+  "target": "epistulae:letter73.section22",
+  "leads": [
+   {
+    "lead_id": "benson:24362:2",
+    "cited_for": "Catechumens martyred before baptism are not lost; the blood baptism covers them.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5",
+   "C4.S4"
+  ],
+  "reason": "Says unbaptized martyrs are baptized in blood and saved; penitents seeking forgiveness should be corrected and led to the kingdom.",
+  "batch": "batch03"
+ },
+ {
+  "target": "epistulae:letter55.section13",
+  "leads": [
+   {
+    "lead_id": "benson:10687:31",
+    "cited_for": "Cyprian draws a wide line between libellatici and those who sacrificed: 'Nec tu existimes... libellaticos cum sacrificatis aequari'.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Concerns restoring the lapsed: peace for the dying, and differing guilt among those who failed in persecution.",
+  "batch": "batch03"
+ },
+ {
+  "target": "sententiae:section31",
+  "leads": [
+   {
+    "lead_id": "benson:24948:2",
+    "cited_for": "Some extreme partisans treated schismatics as demoniacs, calling for exorcism (Sentt. 7, 8, 31, 37).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says heretics must be exorcised and baptized, so heretical baptism does not count.",
+  "batch": "batch03"
+ },
+ {
+  "target": "epistulae:letter37.section4",
+  "leads": [
+   {
+    "lead_id": "benson:6858:2",
+    "cited_for": "Confessors steadied the wavering faith of many by their witness, saving the Church's existence.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Praises confessors and asks for their prayers; makes no point on the salvation sub-questions.",
+  "batch": "batch03"
+ },
+ {
+  "target": "epistulae:letter74.section6",
+  "leads": [
+   {
+    "lead_id": "benson:24035:2",
+    "cited_for": "unclear",
+    "holds": "unclear",
+    "note": "OCR shows only the footnote; the body text it supports is not on the page."
+   },
+   {
+    "lead_id": "benson:24907:2",
+    "cited_for": "Cyprian's claim that heretics cannot be 'sons of God', since they lack the second birth.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Baptism is the washing of regeneration; only the Church, Christ's bride, bears sons to God; heresy cannot.",
+  "batch": "batch03"
+ },
+ {
+  "target": "epistulae:letter75.section15",
+  "leads": [
+   {
+    "lead_id": "benson:23892:2",
+    "cited_for": "The One Baptism implies the One Church; outside it the saving laver is not given (Noah's ark).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5",
+   "C4.S4"
+  ],
+  "reason": "Salvation by baptism lies inside the Church, like the ark; those outside perish unless they return through penance.",
+  "batch": "batch03"
+ },
+ {
+  "target": "epistulae:letter75.section19",
+  "leads": [
+   {
+    "lead_id": "benson:20179:6",
+    "cited_for": "Asia held the practice of rejecting outside baptism as tradition from the apostles; Iconium council confirmed it.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:20548:41",
+    "cited_for": "Firmilian allows that Asia kept doctrine and practice while Africa's practice diverged from the theory.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says baptism outside the Church must be rejected, so rebaptism is needed; custom must give way to truth.",
+  "batch": "batch03"
+ },
+ {
+  "target": "epistulae:letter18.section2",
+  "leads": [
+   {
+    "lead_id": "benson:7281:41",
+    "cited_for": "Cyprian's assurance that meek, truly penitent lapsed will not be left without the Lord's help and healing.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Urges the lapsed not to despair; those penitent and persevering will not be left without remedy, and dying catechumens may implore grace.",
+  "batch": "batch03"
+ },
+ {
+  "target": "epistulae:letter75.section13",
+  "leads": [
+   {
+    "lead_id": "benson:24039:3",
+    "cited_for": "unclear",
+    "holds": "unclear",
+    "note": "OCR shows only the footnote with a Tertullian cross-reference; the body text it supports is not on the page."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says heretics' baptism is only a carnal washing, not a spiritual sacrament, because the Holy Spirit is not with them.",
+  "batch": "batch03"
+ },
+ {
+  "target": "sententiae:section7",
+  "leads": [
+   {
+    "lead_id": "benson:24948:2",
+    "cited_for": "Some partisans treated those baptized by schismatics as needing exorcism or purging first (Sentt. 7, 8, 31, 37).",
+    "holds": "partly",
+    "note": "Lucius says they must be purged then baptized; exorcism itself is not named."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says those baptized by heretics are defiled and must be purified and then baptized.",
+  "batch": "batch03"
+ },
+ {
+  "target": "de_habitu:section23",
+  "leads": [
+   {
+    "lead_id": "benson:18075:37",
+    "cited_for": "Baptism puts off the old man and cleanses in a second birth from ancient contagion; quoted from De Habitu 23.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5",
+   "C4.S2"
+  ],
+  "reason": "Baptism's grace lays aside the old man and purges the 'old contagion' in a second birth; hints at inherited stain.",
+  "batch": "batch03"
+ },
+ {
+  "target": "epistulae:letter63.section13",
+  "leads": [
+   {
+    "lead_id": "benson:24990:46",
+    "cited_for": "Quoted as a parallel for 'nisi' introducing a positive rule: the cup is not water alone nor wine alone unless mixed.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "About the mixed cup and the unity of Christ and his people; nothing on the salvation sub-questions.",
+  "batch": "batch03"
+ },
+ {
+  "target": "epistulae:letter75.section7",
+  "leads": [
+   {
+    "lead_id": "benson:20747:8",
+    "cited_for": "Firmilian, writing in 256, says the Iconium synod on heretics' baptism was held long ago (iam pridem).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "The passage concerns whether heretics can validly baptize and the Iconium council; it says nothing on new birth, grace or the other salvation questions.",
+  "batch": "batch04"
+ },
+ {
+  "target": "ad_donatum:section4",
+  "leads": [
+   {
+    "lead_id": "benson:2802:44",
+    "cited_for": "Cyprian's own account of his conversion: old life washed away, second birth, new man, all credited to God.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S1",
+   "C4.S2",
+   "C4.S4",
+   "C4.S5"
+  ],
+  "reason": "Baptism is a second birth cleansing the old life; the flesh-born life is sin-liable; all ability is God's gift; fear must guard against the enemy returning.",
+  "batch": "batch04"
+ },
+ {
+  "target": "epistulae:letter73.section13",
+  "leads": [
+   {
+    "lead_id": "benson:23658:40",
+    "cited_for": "Cyprian says the apostles taught one church and one baptism; Stephen's appeal to what was received from the apostles.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24309:13",
+    "cited_for": "Cyprian requires usage to be tested by reason and scripture before it counts as tradition.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "It argues custom against truth and one church with one baptism; it does not address how a person is saved, only the validity of heretical baptism.",
+  "batch": "batch04"
+ },
+ {
+  "target": "de_lapsis:section17",
+  "leads": [
+   {
+    "lead_id": "benson:11718:2",
+    "cited_for": "Martyrs' merit may help sinners at the day of judgment, but cannot overturn church order on earth.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S7"
+  ],
+  "reason": "Only the Lord can forgive sins against him; he is to be appeased by satisfaction; martyrs' merits count with the judge only at judgment day.",
+  "batch": "batch04"
+ },
+ {
+  "target": "epistulae:letter34.section1",
+  "leads": [
+   {
+    "lead_id": "benson:6988:15",
+    "cited_for": "Presbyters offering the names of the lapsed and giving them communion before proper restoration.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "The lapsed are urged to true repentance with groaning and sorrow, citing 'remember whence you have fallen' and 'when you turn you will be saved'.",
+  "batch": "batch04"
+ },
+ {
+  "target": "epistulae:letter75.section14",
+  "leads": [
+   {
+    "lead_id": "benson:23892:2",
+    "cited_for": "Only the one church has the reality of sacred acts; sacraments outside it are no equivalent.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24519:2",
+    "cited_for": "Cyprian's bold use of New Birth and sonship: heresy cannot be a mother of God's children.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24524:38",
+    "cited_for": "Stephen's reply: heresy exposes its children and the Church takes them in and rears them.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "It says the second birth in baptism begets sons of God, and only the one church, the one bride, can bear them.",
+  "batch": "batch04"
+ },
+ {
+  "target": "epistulae:letter22.section2",
+  "leads": [
+   {
+    "lead_id": "benson:7020:37",
+    "cited_for": "Lucian says the martyr Paul charged him to give peace in Paul's name to any who asked.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4",
+   "C4.S7"
+  ],
+  "reason": "Martyrs' instruction to grant peace to the lapsed, after confession (exomologesis) before the bishop; restoration of the fallen by martyrs' authority.",
+  "batch": "batch04"
+ },
+ {
+  "target": "epistulae:letter55.section6",
+  "leads": [
+   {
+    "lead_id": "benson:10562:2",
+    "cited_for": "The council debated at length, with scripture cited from both sides, over restoring the lapsed.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:10562:68",
+    "cited_for": "The Roman council mentioned in Ep. 55.6, used to date the letter to Antonian.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:10566:48",
+    "cited_for": "The libelli read to the council were De Lapsis and De Unitate.",
+    "holds": "partly",
+    "note": "Passage mentions a libellus recording the council's decisions, not De Lapsis or De Unitate by name."
+   },
+   {
+    "lead_id": "benson:10663:2",
+    "cited_for": "Council rule that repentance be drawn out long and fatherly mercy be sought with sorrow.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:10673:0",
+    "cited_for": "Fechtrup cites Ep. 55.6 to argue some who sacrificed might be restored earlier than death.",
+    "holds": "partly",
+    "note": "Passage speaks of the lapsed in general; it does not separate those who sacrificed or allow earlier restoration."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "The council balanced hope of restoration for the lapsed against long penance, so they would not despair, yet not be readmitted rashly.",
+  "batch": "batch04"
+ },
+ {
+  "target": "de_lapsis:section10",
+  "leads": [
+   {
+    "lead_id": "benson:11766:12",
+    "cited_for": "Flight from persecution is allowed and is a private confession of Christ; see also c.3.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "It deals with fleeing persecution and not denying Christ; it makes no claim on grace, free will, or other salvation questions.",
+  "batch": "batch04"
+ },
+ {
+  "target": "epistulae:letter75.section4",
+  "leads": [
+   {
+    "lead_id": "benson:20245:17",
+    "cited_for": "Firmilian speaking of Valentinus and Basilides as having lived after the apostles and a long age.",
+    "holds": "no",
+    "note": "Section 4 does not mention Valentinus or Basilides; it covers annual councils and penance for the lapsed."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4",
+   "C4.S7"
+  ],
+  "reason": "Lapsed brethren wounded after baptism seek healing by penance; bishops do not grant forgiveness but lead them to see their faults and satisfy God.",
+  "batch": "batch04"
+ },
+ {
+  "target": "epistulae:letter73.section23",
+  "leads": [
+   {
+    "lead_id": "benson:24364:3",
+    "cited_for": "Cyprian's answer on those admitted from heresy without baptism who have died: God's mercy may not separate them.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "It asks about those received without baptism who died, and leaves their fate to the Lord's mercy; this touches whether baptism is strictly needed.",
+  "batch": "batch04"
+ },
+ {
+  "target": "epistulae:letter74.section1",
+  "leads": [
+   {
+    "lead_id": "benson:24903:19",
+    "cited_for": "Stephen's phrase that hands be laid on converts 'in paenitentiam' (unto penitence).",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24938:45",
+    "cited_for": "Debate on whether Stephen's 'nihil innovetur' means renewal or forbids innovation.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Quotes Stephen: converts from heresy get hands laid on in penitence, not baptism; touches whether baptism is repeated.",
+  "batch": "batch04"
+ },
+ {
+  "target": "epistulae:letter55.section8",
+  "leads": [
+   {
+    "lead_id": "duchesne:14890:1",
+    "cited_for": "Cyprian notes Cornelius became bishop when Fabian's seat was vacant, which Novatian could not claim.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "It defends the legitimacy of Cornelius's election and the unity of the episcopate; it has no content on salvation.",
+  "batch": "batch04"
+ },
+ {
+  "target": "testimonia:book3.section1",
+  "leads": [
+   {
+    "lead_id": "benson:7264:0",
+    "cited_for": "Testim. iii. cited for exomologesis, confession of sin to God.",
+    "holds": "no",
+    "note": "This section is on almsgiving and works of mercy; it has no confession of sin to God."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S1",
+   "C4.S7"
+  ],
+  "reason": "A chain of proof texts on almsgiving: alms and faith purge sins, alms quench sin, keep the commandments and give to the poor.",
+  "batch": "batch04"
+ },
+ {
+  "target": "de_lapsis:section18",
+  "leads": [
+   {
+    "lead_id": "benson:11764:2",
+    "cited_for": "Martyrs in Revelation still pray for vengeance, so cannot defend others; no easy pardon by martyrs' say-so.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S7"
+  ],
+  "reason": "Rejects quick remission of sins on the strength of martyrs' requests; the martyrs' orders must be lawful and God must first grant what they ask.",
+  "batch": "batch04"
+ },
+ {
+  "target": "epistulae:letter59.section6",
+  "leads": [
+   {
+    "lead_id": "benson:15323:20",
+    "cited_for": "Cyprian was demanded for the lions by the circus and proscribed by name and office.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "It is about Cyprian's election, persecution and his opponents; it says nothing on salvation.",
+  "batch": "batch04"
+ },
+ {
+  "target": "epistulae:letter72.section1",
+  "leads": [
+   {
+    "lead_id": "benson:23912:2",
+    "cited_for": "Episcopal authority and church unity and dignity hang on whether heretical baptism is recognised.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24408:50",
+    "cited_for": "The apostle baptized the household on whom the Spirit had fallen (Cornelius's house).",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24899:56",
+    "cited_for": "'Filii Dei' in Ep. 72.1 is a quotation; the two sacraments are baptism and laying on of hands.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says heretics must be baptized, since only those born of both sacraments, water and spirit, are fully sanctified and sons of God.",
+  "batch": "batch04"
+ },
+ {
+  "target": "epistulae:letter71.section4",
+  "leads": [
+   {
+    "lead_id": "benson:20087:2",
+    "cited_for": "Agrippinus held a council of African and Numidian bishops that decided for rebaptism.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:20251:0",
+    "cited_for": "Cyprian speaks of the long-standing custom since Agrippinus' council; many years have passed.",
+    "holds": "partly",
+    "note": "Passage names Agrippinus's council but does not say many years have passed."
+   },
+   {
+    "lead_id": "benson:24311:2",
+    "cited_for": "Rome's usage was not universal; other churches, including Africa under Agrippinus, held a different rule.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "It records Agrippinus's council and church practice on heretical baptism; no claim on salvation.",
+  "batch": "batch04"
+ },
+ {
+  "target": "epistulae:letter12.section2",
+  "leads": [
+   {
+    "lead_id": "benson:6876:2",
+    "cited_for": "Deaths of imprisoned martyrs are reported so Cyprian can celebrate commemoration offerings for them.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "It is about recording martyrs' death days and care for the poor; no direct statement on salvation.",
+  "batch": "batch04"
+ },
+ {
+  "target": "epistulae:letter11.section1",
+  "leads": [
+   {
+    "lead_id": "benson:24041:24",
+    "cited_for": "Phrase 'profanae aquae labes' (profane water) for heretical baptism, cited to Ep. 11.1.",
+    "holds": "no",
+    "note": "Ep. 11.1 has no such phrase; it appears in Ep. 72.1."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S1"
+  ],
+  "reason": "Says persecution comes from sins: not doing God's will and renouncing the world in word only; it links failing to obey with divine chastisement.",
+  "batch": "batch04"
+ },
+ {
+  "target": "sententiae:section38",
+  "leads": [
+   {
+    "lead_id": "benson:23274:0",
+    "cited_for": "Marcus of Mathara's phrase 'quidam nostri praevaricatores', used to compare the Author's wording.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "A short council vote that heretics must be baptized; no statement on salvation.",
+  "batch": "batch04"
+ },
+ {
+  "target": "sententiae:section37",
+  "leads": [
+   {
+    "lead_id": "benson:24948:2",
+    "cited_for": "Bishops treat hands laid on converts as exorcism, a use of the rite apart from penitence.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Converts from heresy get hands in exorcism, then baptism's regeneration, and only then reach Christ's promise; baptism is required.",
+  "batch": "batch04"
+ },
+ {
+  "target": "epistulae:letter69.section14",
+  "leads": [
+   {
+    "lead_id": "benson:24688:13",
+    "cited_for": "Cyprian here speaks of Christ in his Church giving equal grace to every member in baptism.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5",
+   "C4.S4"
+  ],
+  "reason": "Baptismal grace is given equally to believers in the church; afterwards it is diminished or increased by conduct.",
+  "batch": "batch05"
+ },
+ {
+  "target": "sententiae:section8",
+  "leads": [
+   {
+    "lead_id": "benson:24905:2",
+    "cited_for": "Crescens of Cirta describes the laying on of hands as reconciliation in penitence.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24948:2",
+    "cited_for": "unclear",
+    "holds": "unclear",
+    "note": "Footnote lists Sentt. 7, 8, 31, 37 but its point is cut off in the OCR; section 8 does mention hands in penitence."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Heretics must be exorcized and baptized before entering; those baptized in the church are reconciled by laying on of hands in penitence.",
+  "batch": "batch05"
+ },
+ {
+  "target": "epistulae:letter73.section2",
+  "leads": [
+   {
+    "lead_id": "benson:24315:43",
+    "cited_for": "Objection that Cyprian's rule is Novatian's own, since Novatian rebaptized; Cyprian says what enemies do does not matter.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24360:20",
+    "cited_for": "Cyprian's phrase 'simiarum more' (like apes) for Novatian imitating the church.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says there is one baptism, held in the church, and that Novatian's rebaptism claim does not change it.",
+  "batch": "batch05"
+ },
+ {
+  "target": "epistulae:letter55.section15",
+  "leads": [
+   {
+    "lead_id": "benson:10663:2",
+    "cited_for": "Without hope of mercy, penitent lapsed would drift to heresy or schism, so penance must offer real relief.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Refusing the penitent lapsed drives them and their families into schism; Cyprian argues for welcoming the returning sinner like the lost sheep.",
+  "batch": "batch05"
+ },
+ {
+  "target": "epistulae:letter70.section1",
+  "leads": [
+   {
+    "lead_id": "benson:23957:51",
+    "cited_for": "A separatist lacking the Spirit cannot sanctify the water for baptism.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24461:2",
+    "cited_for": "Cyprian's use of 'abstain from alien water' and the broken cisterns against heretical baptism.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24512:22",
+    "cited_for": "Psalm 141:5, the sinner's oil, read as a denunciation of heretical unction.",
+    "holds": "no",
+    "note": "The oil of the sinner is not in section 1; it appears in the next section."
+   },
+   {
+    "lead_id": "benson:24682:6",
+    "cited_for": "Cyprian's reply that baptism's oneness belongs to the one church, so non-church baptism would mean two baptisms.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Holds that only the one baptism in the church washes away sins; a baptizer outside it cannot purify the water.",
+  "batch": "batch05"
+ },
+ {
+  "target": "sententiae:section5",
+  "leads": [
+   {
+    "lead_id": "benson:24465:17",
+    "cited_for": "Nemesian of Thubunae quotes the spurious 'abstain from alien water' addition to Proverbs.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Cites John 3:5: new birth needs water and Spirit in the catholic church; without that baptism heretics cannot be saved.",
+  "batch": "batch05"
+ },
+ {
+  "target": "epistulae:letter55.section23",
+  "leads": [
+   {
+    "lead_id": "benson:10671:39",
+    "cited_for": "Council ruling that those who refused penance until facing death are not to be received then.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "God welcomes repentant children, but those who show no real penance and plead only when dying are denied peace.",
+  "batch": "batch05"
+ },
+ {
+  "target": "epistulae:letter17.section1",
+  "leads": [
+   {
+    "lead_id": "benson:7182:62",
+    "cited_for": "Cyprian says each lapsed case will be examined in the presence and judgment of the people.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Fallen brethren are not to be restored in haste; divine mercy can heal them, and each case is examined later.",
+  "batch": "batch05"
+ },
+ {
+  "target": "epistulae:letter73.section17",
+  "leads": [
+   {
+    "lead_id": "benson:23701:25",
+    "cited_for": "The Jews had Moses's ancient baptism, compared with the Author's 'baptism of the law'.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says the name of Christ in baptism gives remission of sins only with knowledge of the Father; Peter's call to baptism for remission.",
+  "batch": "batch05"
+ },
+ {
+  "target": "de_opere:section11",
+  "leads": [
+   {
+    "lead_id": "benson:15366:2",
+    "cited_for": "Christ pledged to provide for the generous, so almsgivers need not fear want.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S7"
+  ],
+  "reason": "Urges almsgiving without fear that means will fail, citing God feeding the birds; it says nothing of paying for sin.",
+  "batch": "batch05"
+ },
+ {
+  "target": "epistulae:letter71.section1",
+  "leads": [
+   {
+    "lead_id": "benson:23266:3",
+    "cited_for": "Cyprian's wording 'plurimi coepiscopi' and 'quidam de collegis', compared with the Author's phrasing.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24061:3",
+    "cited_for": "unclear",
+    "holds": "unclear",
+    "note": "Only a footnote from the previous page shows; the body text it supports is not in the OCR."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Argues there is one baptism, only in the catholic church, so converts from heresy are baptized, not rebaptized.",
+  "batch": "batch05"
+ },
+ {
+  "target": "epistulae:letter73.section12",
+  "leads": [
+   {
+    "lead_id": "benson:24057:15",
+    "cited_for": "Baptism's effect is to make a man a temple of God.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Baptism brings remission of sins, sanctification and becoming God's temple; this cannot be given by a heretic.",
+  "batch": "batch05"
+ },
+ {
+  "target": "epistulae:letter41.section1",
+  "leads": [
+   {
+    "lead_id": "benson:7656:52",
+    "cited_for": "The relief resources were still Cyprian's own, spent through his representatives.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:7659:2",
+    "cited_for": "Cyprian sent them as his deputies ('vos pro me vicarios').",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:7668:42",
+    "cited_for": "The commission's work of relief and choosing worthy persons for church office.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "About Felicissimus obstructing relief and selection of clergy; no teaching on salvation.",
+  "batch": "batch05"
+ },
+ {
+  "target": "epistulae:letter55.section21",
+  "leads": [
+   {
+    "lead_id": "benson:24806:61",
+    "cited_for": "Cyprian saw the bearing of the house-with-vessels and cornfield images on the lapsed.",
+    "holds": "no",
+    "note": "Section 21 has no house or cornfield image; it speaks of bishops who refused peace to adulterers yet kept unity."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Some bishops refused any penance to adulterers yet stayed in unity; touches on whether the fallen may return, only briefly.",
+  "batch": "batch05"
+ },
+ {
+  "target": "epistulae:letter21.section4",
+  "leads": [
+   {
+    "lead_id": "benson:6984:2",
+    "cited_for": "Celerinus's sisters served the confessors, supporting them.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "A personal request for help for confessors, with greetings; nothing on salvation.",
+  "batch": "batch05"
+ },
+ {
+  "target": "epistulae:letter73.section21",
+  "leads": [
+   {
+    "lead_id": "benson:23595:58",
+    "cited_for": "The Author's reply answers Cyprian on the profitlessness of martyrdom to heretics.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24251:47",
+    "cited_for": "If a heretic's death for Christ is not martyrdom, wrong baptism cannot have more virtue than baptism of blood.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Even bloody confession does not save a heretic; salvation is not outside the church, and new birth needs water and Spirit (John 3:5).",
+  "batch": "batch05"
+ },
+ {
+  "target": "epistulae:letter17.section3",
+  "leads": [
+   {
+    "lead_id": "benson:7609:2",
+    "cited_for": "Cyprian asks the people to guide and restrain the lapsed one by one.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Lapsed are to wait for careful examination before restoration, with images of unripe fruit and a damaged ship needing repair.",
+  "batch": "batch05"
+ },
+ {
+  "target": "epistulae:letter55.section5",
+  "leads": [
+   {
+    "lead_id": "benson:7607:15",
+    "cited_for": "The Roman confessors, Novatian included, agreed with Cyprian's course on the lapsed.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:10566:48",
+    "cited_for": "The books read to the council were De Lapsis and De Unitate.",
+    "holds": "partly",
+    "note": "Section 5 says Cyprian wrote fully to Rome but does not name the books read at the council."
+   },
+   {
+    "lead_id": "duchesne:14943:2",
+    "cited_for": "Roman clergy and confessors' letters were sent through the whole world and made known to all churches.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Roman letters held that dying lapsed who are sick should receive peace; shows how the church handled return after falling.",
+  "batch": "batch05"
+ },
+ {
+  "target": "epistulae:letter73.section3",
+  "leads": [
+   {
+    "lead_id": "benson:20541:2",
+    "cited_for": "Thousands of heretics became churchmen through the laver of life.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Converts from heresy are baptized to receive the grace of life-giving baptism, by the long African practice.",
+  "batch": "batch05"
+ },
+ {
+  "target": "sententiae:section24",
+  "leads": [
+   {
+    "lead_id": "benson:24954:0",
+    "cited_for": "Secundinus is bishop of Carpos, a place name Wilmanns would wrongly correct.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "States heretics have no baptism and the Spirit cannot come by laying on of hands; they must be made Christians.",
+  "batch": "batch05"
+ },
+ {
+  "target": "epistulae:letter75.section5",
+  "leads": [
+   {
+    "lead_id": "benson:20179:6",
+    "cited_for": "Claim that rebaptism of heretics goes back to the apostles; Firmilian denies apostles forbade it.",
+    "holds": "partly",
+    "note": "Footnote point is cut in the OCR; section 5 denies Stephen's apostolic claim because heresies arose after the apostles."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Rejects the validity of heretical baptism: whoever confirms it shares the heretics' condemnation.",
+  "batch": "batch05"
+ },
+ {
+  "target": "epistulae:letter55.section7",
+  "leads": [
+   {
+    "lead_id": "benson:10620:39",
+    "cited_for": "Cyprian yielded to the necessity of the times and provided for the salvation of many.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:10663:2",
+    "cited_for": "Reasoning that penance without hope of relief had no practical value, and the council's rulings on the lapsed.",
+    "holds": "partly",
+    "note": "Section 7 supports yielding to necessity and the council's decisions, not the specific reasoning about hopeless penance."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Cyprian first withheld communion from the lapsed, then restored them by council decision for the healing of many.",
+  "batch": "batch05"
+ },
+ {
+  "target": "epistulae:letter67.section3",
+  "leads": [
+   {
+    "lead_id": "duchesne:15307:40",
+    "cited_for": "The African council treated the Spanish bishops Basilides and Martial harshly (Ep. 67, 3).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "The passage is about the people separating from a sinful bishop and choosing worthy priests; it says nothing on how a person is saved.",
+  "batch": "batch06"
+ },
+ {
+  "target": "sententiae:section9",
+  "leads": [
+   {
+    "lead_id": "benson:24909:69",
+    "cited_for": "Footnote on Apostolic Constitutions viii, c. 9, title, about laying on of hands for penitents; not Nicomedes of Segermi.",
+    "holds": "no",
+    "note": "The printed line belongs to a footnote on the Apostolic Constitutions, not to this short opinion of Nicomedes."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Nicomedes says heretics coming to the church are baptized because they get no remission of sins outside it.",
+  "batch": "batch06"
+ },
+ {
+  "target": "epistulae:letter55.section14",
+  "leads": [
+   {
+    "lead_id": "benson:10663:2",
+    "cited_for": "The council ruled that libellatici differ from those who sacrificed and were restored after penance (Ep. 55, 6, 7, 14, 15).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "It separates libellatici from sacrificers and shows a repentant libellaticus who weeps and is instructed, so restoration after a fall.",
+  "batch": "batch06"
+ },
+ {
+  "target": "epistulae:letter30.section4",
+  "leads": [
+   {
+    "lead_id": "benson:7090:42",
+    "cited_for": "The Roman confessors' letters supported evangelical discipline, which Novatian commended (Ep. 30, 4).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "It says those who betray the gospel in persecution lose the martyr's honour they held; a thin statement about losing what one possesses.",
+  "batch": "batch06"
+ },
+ {
+  "target": "epistulae:letter21.section3",
+  "leads": [
+   {
+    "lead_id": "benson:6984:2",
+    "cited_for": "The sisters of Celerinus, lapsed, dedicated themselves to the confessors' service (Ep. 21, 3, 4).",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:7130:40",
+    "cited_for": "Celerinus was the exception among Romans, pressing the confessors to forgive his lapsed sisters (Ep. 21, 3).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4",
+   "C4.S7"
+  ],
+  "reason": "Celerinus asks the confessors to remit the lapsed sisters' sin, so return after a fall and confessors' intercession for pardon.",
+  "batch": "batch06"
+ },
+ {
+  "target": "epistulae:letter73.section19",
+  "leads": [
+   {
+    "lead_id": "benson:23892:28",
+    "cited_for": "Receiving heretics without baptism means sharing in their sins (Ep. 73, 19 'se alienis immo aeternis peccatis communicare').",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5",
+   "C4.S8"
+  ],
+  "reason": "Blasphemers can lay down their sins only in baptism; it also cites the sin against the Spirit as eternal guilt.",
+  "batch": "batch06"
+ },
+ {
+  "target": "sententiae:section33",
+  "leads": [
+   {
+    "lead_id": "benson:24512:41",
+    "cited_for": "Felix of Bamaccora (Sentt. 33) says Christ gave us a private fountain, so ours alone is the baptism.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Felix says heretics and schismatics receive nothing heavenly in baptism outside the church, so they must be baptized.",
+  "batch": "batch06"
+ },
+ {
+  "target": "de_lapsis:section2",
+  "leads": [
+   {
+    "lead_id": "benson:11660:51",
+    "cited_for": "In De Lapsis c. 2 Cyprian speaks of the confessors as present and then addresses them.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "The passage praises confessors and the faithful who stood firm; it makes no point about faith, grace, falling or forgiveness.",
+  "batch": "batch06"
+ },
+ {
+  "target": "epistulae:letter56.section2",
+  "leads": [
+   {
+    "lead_id": "benson:6986:2",
+    "cited_for": "Some lapsed entered on penance of long, indefinite duration (Ep. 56, 2).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Fallen confessors who did three years of penance are not shut out of pardon and peace, so return after falling.",
+  "batch": "batch06"
+ },
+ {
+  "target": "epistulae:letter75.section25",
+  "leads": [
+   {
+    "lead_id": "benson:23892:2",
+    "cited_for": "The schismatic cannot claim the One Baptism since he renounced the One Church (Ep. 75, 14, 15, 24, 25).",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24792:2",
+    "cited_for": "Stephen's invective calling Cyprian pseudochristus, pseudoapostolus and dolosus operarius (Ep. 75, 25).",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "duchesne:15500:2",
+    "cited_for": "Firmilian reports Cyprian was called false christ, false prophet, bad workman; the legates were refused (Ep. 75, 25).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "It argues that heretics share no one baptism with the church (one Lord, one faith, one baptism), so their baptism is not valid.",
+  "batch": "batch06"
+ },
+ {
+  "target": "epistulae:letter73.section7",
+  "leads": [
+   {
+    "lead_id": "benson:23896:3",
+    "cited_for": "Only the church's leaders may baptize and give remission of sins; outside nothing can be bound or loosed (Ep. 73, 7).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Remission of sins in baptism is given only in the church by those ordained there; outside it nothing is bound or loosed.",
+  "batch": "batch06"
+ },
+ {
+  "target": "epistulae:letter5.section2",
+  "leads": [
+   {
+    "lead_id": "benson:6862:2",
+    "cited_for": "Cyprian urges only one presbyter with one deacon to visit the confessors in rotation (Ep. 5, 2).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "It is practical advice on visiting confessors without stirring hostility; it says nothing about salvation.",
+  "batch": "batch06"
+ },
+ {
+  "target": "epistulae:letter54.section3",
+  "leads": [
+   {
+    "lead_id": "benson:10564:21",
+    "cited_for": "The council discussed the lapsed at length ('diu multumque tractatu inter nos habito', Ep. 54, 3).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Tares in the church are no reason to leave it and only the Lord may judge; this is about church unity, not the listed salvation questions.",
+  "batch": "batch06"
+ },
+ {
+  "target": "epistulae:letter73.section18",
+  "leads": [
+   {
+    "lead_id": "benson:24154:38",
+    "cited_for": "Stephen is quoted as allowing baptism 'extra ecclesiam immo et contra ecclesiam' in the name of Jesus Christ (Ep. 73, 18).",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24190:29",
+    "cited_for": "Cyprian was strong that Christ commands baptizing in the full and united Trinity (Ep. 73, 18).",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24245:2",
+    "cited_for": "Cyprian holds baptism in the full and united Trinity to be essential (Ep. 73, 18).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "It denies that heretics who blaspheme the Father can receive remission of sins in baptism; the Father must give it.",
+  "batch": "batch06"
+ },
+ {
+  "target": "epistulae:letter20.section2",
+  "leads": [
+   {
+    "lead_id": "benson:7038:2",
+    "cited_for": "Libelli issued so freely that thousands were believed to circulate in Africa (Ep. 20, 2; 15, 3).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4",
+   "C4.S7"
+  ],
+  "reason": "Lapsed seek thousands of martyrs' letters for restoration without examination; Cyprian opposes this and keeps discipline.",
+  "batch": "batch06"
+ },
+ {
+  "target": "epistulae:letter75.section10",
+  "leads": [
+   {
+    "lead_id": "benson:24362:16",
+    "cited_for": "A Cappadocian case given by Firmilian: a demoniac woman baptizing with Christian solemnity (Ep. 75, 10).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "It tells of a false prophetess who baptized with the usual words; the passage gives no teaching on baptism's need or validity.",
+  "batch": "batch06"
+ },
+ {
+  "target": "epistulae:letter27.section1",
+  "leads": [
+   {
+    "lead_id": "benson:6988:2",
+    "cited_for": "Mappalicus asked peace only for his mother and sister (Ep. 27, 1).",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:7024:2",
+    "cited_for": "Lucian justified using Aurelius's name because Aurelius could not write (Ep. 27, 1).",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:7036:27",
+    "cited_for": "Libelli were issued in bulk and freely in Paul's name ('gregatim... passim', Ep. 27, 1).",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:7607:2",
+    "cited_for": "Some clergy deferred wholly to the confessors' injunctions (Ep. 27, 1).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4",
+   "C4.S7"
+  ],
+  "reason": "Confessors' libelli grant peace to the lapsed in martyrs' names; Mappalicus asks it for his lapsed mother and sister.",
+  "batch": "batch06"
+ },
+ {
+  "target": "epistulae:letter18.section1",
+  "leads": [
+   {
+    "lead_id": "benson:6931:35",
+    "cited_for": "Those with martyrs' libelli can be helped before God by the martyrs' prerogative (Ep. 18, 1).",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:7228:2",
+    "cited_for": "Lapsed with a libel in danger may be readmitted by any presbyter or a deacon (Epp. 18, 1 and 19, 2).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4",
+   "C4.S7"
+  ],
+  "reason": "Lapsed holding martyrs' libelli may confess and receive peace by laying on of hands when sick, aided by the martyrs' merits.",
+  "batch": "batch06"
+ },
+ {
+  "target": "epistulae:letter69.section3",
+  "leads": [
+   {
+    "lead_id": "benson:23890:2",
+    "cited_for": "The church is distinct from non-church; Novatian is outside it and cannot baptize (Ep. 69, 3).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Only the church has the water of life and power to baptize; baptism under Novatian, who is outside it, is not valid.",
+  "batch": "batch06"
+ },
+ {
+  "target": "epistulae:letter69.section2",
+  "leads": [
+   {
+    "lead_id": "benson:20632:2",
+    "cited_for": "A quoted passage that the church alone has the water of life and Novatian is not in the church.",
+    "holds": "no",
+    "note": "The footnote gives Ep. 69, 10 and a garbled 69, 3; the quoted words come from section 3, not this section."
+   },
+   {
+    "lead_id": "benson:24059:2",
+    "cited_for": "unclear",
+    "holds": "unclear",
+    "note": "Only the bare reference 'Ep. 69. 2' shows; the body text it supports is not visible in the OCR."
+   },
+   {
+    "lead_id": "benson:24516:20",
+    "cited_for": "Cyprian's use of the Garden enclosed and Fountain sealed from the Canticles (Cant. iv. 12, 13; Ep. 69, 2).",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "It argues that only those within the one church can be baptized and sanctified, citing Noah's ark and Eph 5:26 on washing.",
+  "batch": "batch06"
+ },
+ {
+  "target": "epistulae:letter37",
+  "leads": [
+   {
+    "lead_id": "benson:24948:9",
+    "cited_for": "Footnote on the place-name Carpos, citing Sententiae Episcoporum numbers 7, 8, 31, 37 (not Cyprian's letters).",
+    "holds": "no",
+    "note": "Footnote refers to the Sententiae of the 87 bishops, not Letter 37; Letter 37 says nothing about Carpos."
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Letter 37 praises imprisoned confessors and asks for their prayers; it says nothing on any salvation sub-question.",
+  "batch": "batch07"
+ },
+ {
+  "target": "epistulae:letter15",
+  "leads": [
+   {
+    "lead_id": "benson:7084:49",
+    "cited_for": "Ill-will (invidia) the bishop would face if confessors' peace-petitions pressed lapsed readmission carelessly.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:7172:2",
+    "cited_for": "Letters 15, 16, 17 sent to confessors, clergy and laity at Carthage; the part the people were to have.",
+    "holds": "partly",
+    "note": "Letter 15 mentions writing to clergy and people but does not itself set out the people's part."
+   },
+   {
+    "lead_id": "duchesne:14659:0",
+    "cited_for": "Cyprian's collection of letters to clergy, confessors and others sent to Rome, including Letter 15 to the confessors.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter15.section1",
+   "letter15.section4"
+  ],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "The lapsed must do penance and confess before being restored to communion; peace is not given early. This concerns falling and returning.",
+  "batch": "batch07"
+ },
+ {
+  "target": "epistulae:letter40",
+  "leads": [
+   {
+    "lead_id": "benson:23898:55",
+    "cited_for": "Victor of Gorduba's opinion that heretical sins defile the whole communion (Sententiae Episcoporum no. 40).",
+    "holds": "no",
+    "note": "Footnote means Sententiae Episcoporum 40, not Letter 40, which only announces Numidicus joining the Carthage clergy."
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Letter 40 announces the appointment of the confessor Numidicus as presbyter; nothing about salvation doctrine.",
+  "batch": "batch07"
+ },
+ {
+  "target": "epistulae:letter30",
+  "leads": [
+   {
+    "lead_id": "benson:7611:2",
+    "cited_for": "Roman clergy, Novatian included, fully agreed with Cyprian's policy on the lapsed.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter30.section3",
+   "letter30.section7"
+  ],
+  "bears_on": [
+   "C4.S4",
+   "C4.S5"
+  ],
+  "reason": "Rejects hasty restoration of the lapsed without penance, but allows the dying who have repented to be helped; speaks of penance as the needed remedy.",
+  "batch": "batch07"
+ },
+ {
+  "target": "epistulae:letter68",
+  "leads": [
+   {
+    "lead_id": "duchesne:15348:2",
+    "cited_for": "Cyprian's urgent letter to Stephen asking him to act against Marcian of Arles, who followed Novatian.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter68.section1",
+   "letter68.section3"
+  ],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Condemns refusing peace to penitent lapsed; they must be received and healed, not left to the wolves. Concerns falling and returning.",
+  "batch": "batch07"
+ },
+ {
+  "target": "epistulae:letter70",
+  "leads": [
+   {
+    "lead_id": "benson:20544:43",
+    "cited_for": "Numidian bishops consulted Carthage afresh on heretical baptism (Epp. 70, 71).",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "duchesne:15461:2",
+    "cited_for": "Carthage council's reply to the Numidian bishops' inquiry on baptism by heretics.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter70.section1"
+  ],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says baptism exists only in the Church and that water and the Spirit cleanse sins; heretics cannot give remission of sins.",
+  "batch": "batch08"
+ },
+ {
+  "target": "epistulae:letter26",
+  "leads": [
+   {
+    "lead_id": "benson:7174:2",
+    "cited_for": "Cyprian wrote to bishops in all directions about the lapsed; Letter 26 sent copies to colleagues.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter26.section1"
+  ],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Those who fell gravely must seek the Lord by true penance and humility; their cases wait for common examination.",
+  "batch": "batch08"
+ },
+ {
+  "target": "epistulae:letter25",
+  "leads": [
+   {
+    "lead_id": "benson:7615:2",
+    "cited_for": "Lapsed cases reserved for the united episcopate; Letter 25 among letters cited for this.",
+    "holds": "partly",
+    "note": "Letter 25 grants peace to repentant confessors and notes colleagues agree; the general reservation is stated more clearly elsewhere."
+   },
+   {
+    "lead_id": "benson:7657:31",
+    "cited_for": "Cyprian used Caldonius and others as his channel to other bishops ('ad collegas nostros').",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter25.section1"
+  ],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Confessors who repented and confessed again have washed away their sin and may be restored; other penitents must wait.",
+  "batch": "batch08"
+ },
+ {
+  "target": "epistulae:letter6",
+  "leads": [
+   {
+    "lead_id": "duchesne:14659:0",
+    "cited_for": "Letter 6 is one of the thirteen letters Cyprian sent to Rome, here to confessors.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter6.section1"
+  ],
+  "bears_on": [],
+  "reason": "Section 1 is greeting and praise of the imprisoned confessors; it makes no statement on a salvation sub-question.",
+  "batch": "batch08"
+ },
+ {
+  "target": "epistulae:letter69",
+  "leads": [
+   {
+    "lead_id": "benson:23944:2",
+    "cited_for": "'Qui non habet quomodo dat?' (one without the Spirit cannot give it), later a Donatist catchword.",
+    "holds": "partly",
+    "note": "Section 11 teaches that only those holding the Holy Spirit can baptize and remit sins, but the quoted phrase is not in it."
+   },
+   {
+    "lead_id": "duchesne:14446:11",
+    "cited_for": "Council under Agrippinus declared baptism by heretics invalid, or the condemnation of Privatus.",
+    "holds": "no",
+    "note": "Letter 69 does not mention Agrippinus or Privatus; it argues against Novatian's baptism."
+   }
+  ],
+  "sections": [
+   "letter69.section11"
+  ],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Says remission of sins in baptism comes only through those who hold the Holy Spirit, so baptism must be given in the Church.",
+  "batch": "batch08"
+ },
+ {
+  "target": "epistulae:letter32",
+  "leads": [
+   {
+    "lead_id": "benson:7131:42",
+    "cited_for": "Roman confessors' letters agree with Cyprian's view and urge humility on Carthaginian martyrs.",
+    "holds": "partly",
+    "note": "Letter only forwards copies of the Roman replies for circulation; it does not itself state their views or urge humility."
+   },
+   {
+    "lead_id": "benson:7605:15",
+    "cited_for": "Cyprian requires his clergy to circulate the whole correspondence, forwarding copies.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter32.section1"
+  ],
+  "bears_on": [],
+  "reason": "Covering note about circulating copies of letters; says nothing on salvation.",
+  "batch": "batch09"
+ },
+ {
+  "target": "epistulae:letter74",
+  "leads": [
+   {
+    "lead_id": "benson:23274:42",
+    "cited_for": "The anonymous rebaptism pamphlet followed Cyprian's letter to Pompeius in the manuscript.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "duchesne:15535:2",
+    "cited_for": "Cyprian wrote to Pompeius, complaining bitterly of Stephen's reply on baptizing heretics.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter74.section1"
+  ],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Section 1 is addressed to Pompeius, quotes Stephen's reply, and concerns baptizing converts from heresy versus hands laid in penance.",
+  "batch": "batch09"
+ },
+ {
+  "target": "epistulae:letter35",
+  "leads": [
+   {
+    "lead_id": "benson:7082:40",
+    "cited_for": "The lapsed and their presbyter allies despised the condition that they satisfy the bishops.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter35.section1"
+  ],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Lapsed refuse penance and satisfaction to God and claim peace as already given; Cyprian threatens gospel discipline.",
+  "batch": "batch09"
+ },
+ {
+  "target": "epistulae:letter38",
+  "leads": [
+   {
+    "lead_id": "benson:23274:7",
+    "cited_for": "Phrase 'quidam nostri praevaricatores' offered as Cyprianic diction parallel for the pamphlet author.",
+    "holds": "no",
+    "note": "Letter 38 on Aurelius' ordination as reader contains no such phrase; the quotation likely comes from the Sententiae."
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Letter is about ordaining a confessor as reader; nothing on salvation.",
+  "batch": "batch09"
+ },
+ {
+  "target": "epistulae:letter71",
+  "leads": [
+   {
+    "lead_id": "benson:20544:43",
+    "cited_for": "Numidian bishops consult Carthage afresh on rebaptism; Cyprian answers consultations in Epp. 70, 71.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "duchesne:15463:2",
+    "cited_for": "Cyprian wrote to the Mauritanian bishop Quintus to answer similar questions on baptism.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter71.section1",
+   "letter71.section4"
+  ],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Argues that baptism outside the church is no baptism, so converts from heresy must be baptized; section 4 cites Agrippinus's ruling.",
+  "batch": "batch09"
+ },
+ {
+  "target": "epistulae:letter60",
+  "leads": [
+   {
+    "lead_id": "duchesne:15235:2",
+    "cited_for": "Cyprian's letter of congratulation to the exiled Cornelius.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter60.section1",
+   "letter60.section2"
+  ],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Section 2 says lapsed were restored by confession and, made braver by penitential sorrow, sought martyrdom's crown rather than pardon.",
+  "batch": "batch10"
+ },
+ {
+  "target": "epistulae:letter58",
+  "leads": [
+   {
+    "lead_id": "benson:15414:3",
+    "cited_for": "Cyprian pictures Christian endurance as a gladiatorial contest for crowns before emperor and Caesar.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter58.section8"
+  ],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Section 8 calls the lapsed to arms so the fallen may recover what they lost; otherwise it is about martyrdom.",
+  "batch": "batch10"
+ },
+ {
+  "target": "epistulae:letter1",
+  "leads": [
+   {
+    "lead_id": "benson:6974:42",
+    "cited_for": "Footnote on lapsed and confessors' libels (Ep. 16.3), apparently misread as letter 1.",
+    "holds": "no",
+    "note": "Letter 1 concerns a presbyter named as guardian in a will; the cited letter is 16."
+   },
+   {
+    "lead_id": "benson:7605:2",
+    "cited_for": "Clergy omit to answer Cyprian's letters (Ep. 18.1), apparently misread as letter 1.",
+    "holds": "no",
+    "note": "Letter 1 is about clerics as testamentary guardians, not clergy failing to answer letters."
+   },
+   {
+    "lead_id": "duchesne:14659:0",
+    "cited_for": "Cyprian's thirteen letters sent to Rome to show he had not abandoned his pastoral duties.",
+    "holds": "no",
+    "note": "Letter 1 (Geminius Victor's will) is not among the Rome collection; the reference list likely reads 5, 6, 7, 10-19."
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Letter forbids naming a cleric as guardian and offering for such a man; nothing on salvation.",
+  "batch": "batch10"
+ },
+ {
+  "target": "epistulae:letter19",
+  "leads": [
+   {
+    "lead_id": "duchesne:14659:0",
+    "cited_for": "Letter 19 is among the thirteen letters Cyprian sent to Rome to justify his withdrawal.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter19.section1",
+   "letter19.section2"
+  ],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Lapsed told to repent, with restoration by confession and laying on of hands; the dying with martyrs' certificates may be reconciled.",
+  "batch": "batch10"
+ },
+ {
+  "target": "epistulae:letter36",
+  "leads": [
+   {
+    "lead_id": "benson:6825:2",
+    "cited_for": "Roman presbyters' letter on lapsed demanding peace on martyrs' authority and being sent back to the bishop.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter36.section1",
+   "letter36.section2"
+  ],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Lapsed claim peace and are told to do penance first; the martyrs sent them to the bishop, and the gospel's terms for restoration stand.",
+  "batch": "batch10"
+ },
+ {
+  "target": "epistulae:letter33",
+  "leads": [
+   {
+    "lead_id": "benson:24512:48",
+    "cited_for": "Felix of Bamaccora's vote in the Sententiae Episcoporum, no. 33, saying Christ gave us a secure, private fountain.",
+    "holds": "no",
+    "note": "Benson cites Sentt. Epp. 33 (the bishops' votes), not Cyprian's letter 33, which is about the lapsed writing in the church's name."
+   }
+  ],
+  "sections": [],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Letter 33 shows lapsed Christians doing true penance and waiting for peace, so it touches falling and returning; it does not hold the cited point.",
+  "_": "",
+  "batch": "batch11"
+ },
+ {
+  "target": "epistulae:letter18",
+  "leads": [
+   {
+    "lead_id": "benson:23958:38",
+    "cited_for": "Sedatus's vote (Sentt. Epp. 18) that heretical speech heaps up sins as the priest's prayer washes them away.",
+    "holds": "no",
+    "note": "Passage is Cyprian's letter 18 on reconciling the lapsed; the quoted words come from the Sententiae Episcoporum, no. 18."
+   },
+   {
+    "lead_id": "benson:24045:28",
+    "cited_for": "The vote of Sedatus (Sentt. Epp. 18) on heretical baptismal water being foul.",
+    "holds": "no",
+    "note": "Letter 18 says nothing of baptismal water or heretics; the reference is to the bishops' Sententiae."
+   },
+   {
+    "lead_id": "duchesne:14659:0",
+    "cited_for": "Letters in Cyprian's collection of thirteen sent to Rome showing he had not abandoned his pastoral duties.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter18.section1",
+   "letter18.section2"
+  ],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Lapsed who do true penance are to be reconciled, even dying ones, and must not lose hope in the Lord's mercy: falling and returning.",
+  "_": "",
+  "batch": "batch11"
+ },
+ {
+  "target": "epistulae:letter66",
+  "leads": [
+   {
+    "lead_id": "benson:23543:2",
+    "cited_for": "Puppian's accusations against Cyprian, as hostile charges the nameless author of the treatise echoes.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter66.section1",
+   "letter66.section2"
+  ],
+  "bears_on": [],
+  "reason": "The letter defends Cyprian's episcopal standing against Puppian; it says nothing on salvation beyond passing mentions of baptism and repentance.",
+  "_": "",
+  "batch": "batch11"
+ },
+ {
+  "target": "epistulae:letter14",
+  "leads": [
+   {
+    "lead_id": "duchesne:14659:0",
+    "cited_for": "Letters in Cyprian's collection of thirteen sent to Rome showing he had not abandoned his pastoral duties.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter14.section1",
+   "letter14.section2"
+  ],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Confessors must stay humble because salvation is for the one who endures to the end; do not praise anyone before death.",
+  "_": "",
+  "batch": "batch11"
+ },
+ {
+  "target": "epistulae:letter12",
+  "leads": [
+   {
+    "lead_id": "duchesne:14659:0",
+    "cited_for": "Letters in Cyprian's collection of thirteen sent to Rome showing he had not abandoned his pastoral duties.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter12.section1",
+   "letter12.section2"
+  ],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Quotes that whoever endures to the end will be saved and be faithful to death; perseverance counted as a condition of the crown.",
+  "_": "",
+  "batch": "batch11"
+ },
+ {
+  "target": "epistulae:letter17",
+  "leads": [
+   {
+    "lead_id": "benson:23902:31",
+    "cited_for": "Bishop's vote (Sentt. Epp. 17): Jesus Christ gave bishops the power to baptize.",
+    "holds": "no",
+    "note": "The words come from the Sententiae Episcoporum, no. 17; Cyprian's letter 17 is about the lapsed and presbyters giving communion too early."
+   },
+   {
+    "lead_id": "duchesne:14659:0",
+    "cited_for": "Letters in Cyprian's collection of thirteen sent to Rome showing he had not abandoned his pastoral duties.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter17.section1",
+   "letter17.section2"
+  ],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "The lapsed must do penance and be examined before restoration; peace is not to be seized hastily. This speaks to falling and returning.",
+  "_": "",
+  "batch": "batch12"
+ },
+ {
+  "target": "epistulae:letter72",
+  "leads": [
+   {
+    "lead_id": "duchesne:15311:2",
+    "cited_for": "Stephen reportedly kept rank for schismatic priests or deacons who returned, against Cyprian's rule.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "duchesne:15465:2",
+    "cited_for": "Cyprian wrote to Stephen in the name of the council, sending the earlier letters on baptism.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter72.section1",
+   "letter72.section2"
+  ],
+  "bears_on": [
+   "C4.S5"
+  ],
+  "reason": "Section 1 says those baptized among heretics must be baptized in the church, citing 'born of water and spirit' for entry to the kingdom.",
+  "_": "",
+  "batch": "batch12"
+ },
+ {
+  "target": "epistulae:letter13",
+  "leads": [
+   {
+    "lead_id": "duchesne:14659:0",
+    "cited_for": "Letters in Cyprian's collection of thirteen sent to Rome showing he had not abandoned his pastoral duties.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter13.section1",
+   "letter13.section2"
+  ],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Grace received must be kept; Solomon and Saul lost it by leaving the Lord's ways. Saved birth gives life only if guarded.",
+  "_": "",
+  "batch": "batch12"
+ },
+ {
+  "target": "epistulae:letter45",
+  "leads": [
+   {
+    "lead_id": "duchesne:15200:2",
+    "cited_for": "Cornelius was hurt by Cyprian's delay in recognising his ordination and the checks he made.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter45.section2",
+   "letter45.section3"
+  ],
+  "bears_on": [],
+  "reason": "The letter is about verifying Cornelius's ordination and unity against the schism; it says nothing on salvation.",
+  "_": "",
+  "batch": "batch12"
+ },
+ {
+  "target": "epistulae:letter27",
+  "leads": [
+   {
+    "lead_id": "benson:7038:58",
+    "cited_for": "Lucian wrote in the name of all confessors, a letter that nearly dissolved the bond of faith.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:7131:42",
+    "cited_for": "Roman clergy and confessors took Cyprian's view and urged humility on the Carthaginian martyrs.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24457:0",
+    "cited_for": "Sentt. Epp. 27: a Greek Ecclesiasticus citation (baptized from the dead) inserted in a bishop's vote.",
+    "holds": "no",
+    "note": "Reference is to the Sententiae Episcoporum, no. 27, not Cyprian's letter 27, which does not quote that text."
+   }
+  ],
+  "sections": [
+   "letter27.section2",
+   "letter27.section4"
+  ],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Peace for the lapsed is to be given only after each case is examined, not by blanket confessors' letters.",
+  "_": "",
+  "batch": "batch12"
+ },
+ {
+  "target": "epistulae:letter4",
+  "leads": [
+   {
+    "lead_id": "benson:7084:49",
+    "cited_for": "Footnote on the 'invidia' (resentment) around the confessors, citing Epp. 15.4 and 27.2; the OCR '15- 4' is not Ep. 4.",
+    "holds": "no",
+    "note": "Letter 4 concerns virgins sleeping with men. It says nothing of invidia against confessors; the cited letters are 15 and 27."
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Cited for something other than this letter. Its own subject is clerical discipline over cohabiting virgins, so no named section supports the scholar's point.",
+  "batch": "batch13"
+ },
+ {
+  "target": "epistulae:letter16",
+  "leads": [
+   {
+    "lead_id": "benson:7172:2",
+    "cited_for": "Cyprian wrote Epp. 15, 16, 17 about the part the people (plebs) were to have in judging the lapsed.",
+    "holds": "partly",
+    "note": "Letter 16 only says offenders must plead their case before the confessors and the whole people; the fuller role of the plebs is in Ep. 17."
+   },
+   {
+    "lead_id": "duchesne:14659:0",
+    "cited_for": "Cyprian sent Rome a collection of letters (Ep. 5, 6, 1, 10-19) showing he still did his duties as pastor.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter16.section2",
+   "letter16.section4"
+  ],
+  "bears_on": [
+   "C4.S4",
+   "C4.S7",
+   "C4.S8"
+  ],
+  "reason": "Section 2 treats the lapsed: penance, confession and hands laid on before communion, satisfaction by prayers and works, and the unforgiven blasphemy against the Spirit.",
+  "batch": "batch13"
+ },
+ {
+  "target": "epistulae:letter31",
+  "leads": [
+   {
+    "lead_id": "benson:7131:42",
+    "cited_for": "Roman confessors sided with Cyprian, urged humility on Carthage martyrs, and went beyond him in strictness (Epp. 27, 31, 32).",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:7613:2",
+    "cited_for": "Roman confessors concurred with Cyprian on dealing with the lapsed; the 'without prejudice' footnote text sits beside it.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24948:9",
+    "cited_for": "Bishops' votes at the baptism council (Sententiae Episcoporum 7, 8, 31, 37) prove nothing on the point discussed.",
+    "holds": "no",
+    "note": "'Sentt. Epp.' means the Sententiae episcoporum votes, not the Letters. Letter 31 is a different work and does not match."
+   }
+  ],
+  "sections": [
+   "letter31.section6"
+  ],
+  "bears_on": [
+   "C4.S4"
+  ],
+  "reason": "Section 6 backs slow, careful restoration of the lapsed: they must show penitence and humility and wait for judgment; haste would only cause further ruin.",
+  "batch": "batch13"
+ },
+ {
+  "target": "epistulae:letter10",
+  "leads": [
+   {
+    "lead_id": "benson:6927:13",
+    "cited_for": "Freppel admires the lyrical language of Ep. 10 to the confessors; Benson finds it exaggerated rhetoric.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "duchesne:14659:0",
+    "cited_for": "Cyprian sent Rome a collection of letters (Ep. 5, 6, 1, 10-19) showing he still did his duties as pastor.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter10.section2",
+   "letter10.section1"
+  ],
+  "bears_on": [],
+  "reason": "Praise of martyrs' endurance and their crown; it names no doctrine of grace, faith and works, or forgiveness beyond the martyr's reward.",
+  "batch": "batch13"
+ },
+ {
+  "target": "epistulae:letter61",
+  "leads": [
+   {
+    "lead_id": "duchesne:15237:2",
+    "cited_for": "Cyprian wrote Lucius a letter of congratulation on his return from exile.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter61.section1",
+   "letter61.section4"
+  ],
+  "bears_on": [],
+  "reason": "Congratulation to Lucius on return from exile; it contains no teaching on salvation.",
+  "batch": "batch13"
+ },
+ {
+  "target": "epistulae:letter67",
+  "leads": [
+   {
+    "lead_id": "benson:24639:19",
+    "cited_for": "Cyprian seems in Ep. 67 to feel that a wicked priest's sacrifice is worthless and defiles the people.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "duchesne:15309:2",
+    "cited_for": "The African council's letter to Emerita and Astorga, which gave the sentence against Basilides and Martial.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter67.section3",
+   "letter67.section9"
+  ],
+  "bears_on": [],
+  "reason": "The sections concern holding communion with a sinful priest and the people's guilt in it; they teach nothing on the listed salvation questions.",
+  "batch": "batch14"
+ },
+ {
+  "target": "epistulae:letter7",
+  "leads": [
+   {
+    "lead_id": "benson:7034:28",
+    "cited_for": "Aurelius was ordained Lector by Cyprian soon after, against Lucian's claim that he could not write.",
+    "holds": "no",
+    "note": "Letter 7 only gives instructions for caring for the poor and strangers; it never mentions Aurelius or any ordination."
+   },
+   {
+    "lead_id": "benson:24948:9",
+    "cited_for": "Bishops' votes at the baptism council (Sententiae Episcoporum 7, 8, 31, 37) prove nothing on the point discussed.",
+    "holds": "no",
+    "note": "'Sentt. Epp.' means the Sententiae episcoporum votes, not the Letters. Letter 7 is a different work."
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Neither lead matches this letter, and its own content is practical care of widows and the poor, not salvation doctrine.",
+  "batch": "batch14"
+ },
+ {
+  "target": "epistulae:letter23",
+  "leads": [
+   {
+    "lead_id": "benson:7030:39",
+    "cited_for": "Lucian announced in the name of all confessors peace for all the lapsed.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:7086:9",
+    "cited_for": "Some scholars read 'optamus te cum sanctis martyribus pacem habere' in Ep. 23 as a threat; Benson thinks not.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter23.section1"
+  ],
+  "bears_on": [
+   "C4.S4",
+   "C4.S7"
+  ],
+  "reason": "The confessors grant peace to all lapsed who have accounted for their conduct, an early form of an indulgence that restores them to communion.",
+  "batch": "batch14"
+ },
+ {
+  "target": "epistulae:letter24",
+  "leads": [
+   {
+    "lead_id": "benson:6982:2",
+    "cited_for": "Footnote on 'nomen offerre', citing L'Aubespine's Observationes (1623); the 'Ep. 24' is a mis-OCR of the book reference.",
+    "holds": "no",
+    "note": "The line cites a book section (L'Aubespine, section vii), not Cyprian's Letter 24. Letter 24 does not discuss offering names."
+   },
+   {
+    "lead_id": "benson:7663:48",
+    "cited_for": "Caldonius's letter shows poor Latin and clumsy expression, such as 'abluisse delictum' and 'extorres'.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "benson:24954:7",
+    "cited_for": "Sententiae Episcoporum 24 (a place-name note on Carpos), which Wilmanns would wrongly correct.",
+    "holds": "no",
+    "note": "'Sentt. Epp.' means the bishops' votes at the council, not the Letters. Letter 24 is a different work."
+   }
+  ],
+  "sections": [
+   "letter24.section1"
+  ],
+  "bears_on": [
+   "C4.S4",
+   "C4.S7"
+  ],
+  "reason": "Caldonius says those who gave up their homes and goods as exiles seem to have washed away the sacrifice; he asks the clergy about restoring them.",
+  "batch": "batch14"
+ },
+ {
+  "target": "epistulae:letter8",
+  "leads": [
+   {
+    "lead_id": "benson:24905:9",
+    "cited_for": "Sententiae Episcoporum 8, in a footnote on baptism and the laying on of hands.",
+    "holds": "no",
+    "note": "'Sentt. Epp.' means the bishops' votes at the baptism council, not the Letters. Letter 8 is a different work."
+   },
+   {
+    "lead_id": "benson:24948:9",
+    "cited_for": "Bishops' votes at the baptism council (Sententiae Episcoporum 7, 8, 31, 37) prove nothing on the point discussed.",
+    "holds": "no",
+    "note": "'Sentt. Epp.' means the Sententiae episcoporum votes, not the Letters. Letter 8 is a different work."
+   }
+  ],
+  "sections": [],
+  "bears_on": [],
+  "reason": "Neither lead matches this letter. No section is named, so nothing supports the scholar's point.",
+  "batch": "batch14"
+ },
+ {
+  "target": "epistulae:letter5",
+  "leads": [
+   {
+    "lead_id": "benson:23539:50",
+    "cited_for": "Nemesian's vote in the Sententiae Episcoporum (5), quoted for 'heretici stupore praeditus'.",
+    "holds": "no",
+    "note": "'Sentt. Epp.' means the bishops' votes at the council, not the Letters. Letter 5 does not contain this phrase."
+   },
+   {
+    "lead_id": "benson:24465:24",
+    "cited_for": "Sententiae Episcoporum 5 quoting a spurious Proverbs addition about alien water.",
+    "holds": "no",
+    "note": "'Sentt. Epp.' means the bishops' votes, not the Letters. Letter 5 does not quote Proverbs or discuss baptism."
+   },
+   {
+    "lead_id": "benson:24952:0",
+    "cited_for": "Secundinus, Bishop of Carpos, speaking in Sententiae Episcoporum 5, a place-name note.",
+    "holds": "no",
+    "note": "'Sentt. Epp.' means the bishops' votes, not the Letters. Letter 5 names no such bishop."
+   },
+   {
+    "lead_id": "duchesne:14659:0",
+    "cited_for": "Cyprian sent Rome a collection of letters (Ep. 5, 6, 1, 10-19) showing he still did his duties as pastor.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter5.section1",
+   "letter5.section2"
+  ],
+  "bears_on": [],
+  "reason": "Practical orders for money to confessors and the poor and for calm visits; it says nothing on salvation, and the alms are relief, not payment for sin.",
+  "batch": "batch15"
+ },
+ {
+  "target": "epistulae:letter48",
+  "leads": [
+   {
+    "lead_id": "duchesne:15200:2",
+    "cited_for": "Cornelius was hurt by Cyprian's delay in recognising his ordination and by the checks Cyprian made.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter48.section3",
+   "letter48.section4"
+  ],
+  "bears_on": [],
+  "reason": "Cyprian explains how he confirmed the ordination through bishops' letters; only a bare mention of gentleness to the lapsed, no salvation teaching.",
+  "batch": "batch15"
+ },
+ {
+  "target": "epistulae:letter11",
+  "leads": [
+   {
+    "lead_id": "benson:7176:2",
+    "cited_for": "Cyprian wrote despatches to his clergy and others (Epp. 11 and 28) as soon as the Libels appeared.",
+    "holds": "yes",
+    "note": ""
+   },
+   {
+    "lead_id": "duchesne:14659:0",
+    "cited_for": "Cyprian sent Rome a collection of letters (Ep. 5, 6, 1, 10-19) showing he still did his duties as pastor.",
+    "holds": "yes",
+    "note": ""
+   }
+  ],
+  "sections": [
+   "letter11.section1",
+   "letter11.section7"
+  ],
+  "bears_on": [
+   "C4.S1",
+   "C4.S4"
+  ],
+  "reason": "Section 1 blames the persecution on those who renounce the world in words, not deeds. Section 7 urges believers not to fall away, citing Lot's wife.",
+  "batch": "batch15"
+ }
+]

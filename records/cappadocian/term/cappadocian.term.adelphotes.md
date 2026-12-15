@@ -30,6 +30,8 @@ retrieval:
   retrieve_when:
   - how monastic communities actually formed and were organized
   - women's ascetic communities specifically
+  prefer_instead:
+  - "participant asks about the teaching that people are made for shared life - retrieve cappadocian.term.koinonia instead"
 relations:
 - type: associated-with
   target: cappadocian.term.askesis
@@ -62,9 +64,9 @@ distortion_risk: medium
 use_note:
   means: "Adelphotes meant the brotherhood or sisterhood, the ascetic community still being worked out and ordered into common life in this era."
   not_for:
-    - "settled medieval monasticism read back onto this era"
+    - "a settled monastic institution read back onto these years"
     - "the Annisa sisterhood as independently seen, since Gregory of Nyssa's presentation shapes it"
-    - "the teaching that people are made for shared life, which sits in cappadocian.term.koinonia"
+    - "the teaching that people are made for shared life"
     - "the radicals' own communities, which survive only through Gangra's censure"
   years: {from: 340, to: 379}
   status: reviewed

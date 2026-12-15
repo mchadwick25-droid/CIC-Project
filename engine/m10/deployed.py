@@ -38,7 +38,7 @@ SELF_REFERENCE_STEMS = (
     ("no narrating our own refusal or act of declining", re.compile(r"no narrating our own (?:act of declining|refusal)", re.I)),
     ("no 'I' smuggled in through a list of named roles", re.compile(r"smuggled in through a list of named roles", re.I)),
 )
-CONFIRMED_WORLD_CORE_FIELDS = ("living_traditions", "telos")
+CONFIRMED_WORLD_CORE_FIELDS = ("telos",)
 FIXTURE_KIND = "fixture"
 SOURCE_ANCHOR_BOUNDS = (5, 10)
 
@@ -192,6 +192,17 @@ def _prompt_text(code: str, package_dir: Path, pin_path: str, root: Path = REPO_
     return recompile_pinned(code, package_dir)["compiled/prompt.txt"].decode("utf-8"), "recompiled in memory from the pin's manifest", []
 
 
+def _frame_json(code: str, package_dir: Path) -> dict | None:
+    """The pinned package's compiled/frame.json, read from disk or
+    recompiled in memory from the pin's manifest, as the prompt is."""
+    frame_path = package_dir / "compiled" / "frame.json"
+    if frame_path.is_file():
+        return json.loads(frame_path.read_bytes())
+    if not (package_dir / "manifest.json").is_file():
+        return None
+    return json.loads(recompile_pinned(code, package_dir)["compiled/frame.json"])
+
+
 def staleness_findings(code: str, entry: dict, root: Path, pin_path: str) -> tuple[list[Finding], list[str]]:
     from engine.m2.checks import STALENESS_CHECKABLE_STATES, staleness_sweep
 
@@ -280,7 +291,7 @@ def check_source_anchor(code: str, prompt: str, records: dict[str, dict], where:
     return findings, notes
 
 
-def check_prompt_content(code: str, prompt: str, records: dict[str, dict], entry: dict, where: str) -> tuple[list[Finding], list[str]]:
+def check_prompt_content(code: str, prompt: str, records: dict[str, dict], entry: dict, where: str, frame: dict | None = None) -> tuple[list[Finding], list[str]]:
     findings: list[Finding] = []
     notes: list[str] = []
     normalized = _norm(prompt)
@@ -291,14 +302,22 @@ def check_prompt_content(code: str, prompt: str, records: dict[str, dict], entry
         if isinstance(value, str) and value.strip():
             if _norm(value) not in normalized:
                 findings.append(Finding(where, f"k:{name.replace('_', '-')}", f"world_core.{name} is in the records but not verbatim in the compiled prompt"))
-        elif name == "telos":
+        else:
             notes.append("telos: world_core has no telos field and the schema defines none, so nothing can be checked")
-        elif entry.get("living_tradition_flag"):
-            reason = "the registry flags a living tradition but world_core has no living_traditions text, so the confirmed determination is missing from the prompt"
-            if code in _grandfathered():
-                notes.append(f"living_traditions: {reason}")
-            else:
-                findings.append(Finding(where, "k:living-traditions", reason))
+
+    living = (core or {}).get("living_traditions")
+    if isinstance(living, str) and living.strip():
+        if _norm(living) in normalized:
+            findings.append(Finding(where, "k:living-traditions", "world_core.living_traditions is in the compiled voice prompt; it is what the world became after its years and the Facilitator speaks it, so it belongs only in compiled/frame.json"))
+        spoken = (frame or {}).get("living_traditions_facilitator")
+        if not (isinstance(spoken, str) and _norm(spoken) == _norm(living)):
+            findings.append(Finding(where, "k:living-traditions", "world_core.living_traditions is in the records but not verbatim in compiled/frame.json's living_traditions_facilitator; the pinned package predates the field or does not carry it"))
+    elif entry.get("living_tradition_flag"):
+        reason = "the registry flags a living tradition but world_core has no living_traditions text, so the Facilitator has nothing to speak about it"
+        if code in _grandfathered():
+            notes.append(f"living_traditions: {reason}")
+        else:
+            findings.append(Finding(where, "k:living-traditions", reason))
 
     fixture = _is_fixture(entry)
     if fixture:
@@ -353,7 +372,9 @@ def check_deployed(code: str, root: Path = REPO_ROOT, *, check_stale: bool = Tru
     report.findings.extend(problems)
     if prompt is not None:
         report.notes.append(f"pin {pin}: prompt {source}")
-        found, notes = check_prompt_content(code, prompt, voiced_records(records), entry, pin_path)
+        voiced = voiced_records(records)
+        has_living = any(isinstance(r.get("living_traditions"), str) and r["living_traditions"].strip() for r in _by_type(voiced, "world_core"))
+        found, notes = check_prompt_content(code, prompt, voiced, entry, pin_path, _frame_json(code, package_dir) if has_living else None)
         report.findings.extend(found)
         report.notes.extend(notes)
     if check_stale and (package_dir / "manifest.json").is_file():

@@ -71,9 +71,7 @@ text: >-
   Before he left, he sent on what he had. On Easter Sunday, three days before he left Wittenberg for Worms,
   Luther sent his young prince three quires of the exposition. A quire is a gathering of printed pages.
   The letter of dedication went with them.
-absent_detail: This library does not hold a colophon or any other direct date on the Magnificat exposition
-  itself - the composition history given here is the editor's own reconstruction from Luther's dated correspondence,
-  not a date stated by the work. It does not say when, or whether, Luther finished the exposition after
+absent_detail: We hold no colophon or other direct date on the Magnificat exposition itself - the composition history given here is worked out from Luther's dated letters, not a date stated by the work. We cannot say when, or whether, Luther finished the exposition after
   Worms; only that three quires had been sent before he left.
 modern_contrast: A modern reader might expect a work written "under danger" to be about danger, or written
   in a register of crisis. What Luther actually produced, in these same weeks, was patient devotional
@@ -83,9 +81,9 @@ modern_contrast: A modern reader might expect a work written "under danger" to b
 use_note:
   means: "Before Worms, Luther kept a promise to a seventeen-year-old prince by working on his Magnificat exposition, sending three quires three days before leaving Wittenberg."
   not_for:
-    - "the composition date as certain from a colophon, since it is the editor's reconstruction from dated letters"
+    - "the composition date as certain from a colophon, since it is worked out from dated letters"
     - "the Magnificat's content as a woman's own voice, since it is Luther's exposition of Mary's song"
-    - "a claim that Luther finished the exposition after Worms, which the record does not say"
+    - "a claim that Luther finished the exposition after Worms, which our texts do not say"
   years: {from: 1520, to: 1521}
   status: reviewed
 ---

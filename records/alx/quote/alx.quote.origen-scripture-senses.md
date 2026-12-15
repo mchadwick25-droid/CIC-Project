@@ -41,7 +41,7 @@ retrieval:
 use_note:
   means: "Origen, in Philocalia I.11, says Scripture, like a human being, consists of body, soul and spirit, given by God for salvation."
   not_for:
-    - "the modern mind-body-spirit framing"
+    - "a mind-body-spirit framing of a person"
     - "a dismissal of the plain sense, when the doctrine meets simple readers at their own level"
     - "Origen's scheme generalized as every Alexandrian reader's method"
   years: {from: 203, to: 254}

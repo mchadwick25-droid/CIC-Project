@@ -23,6 +23,8 @@ retrieval:
   tier: 2
   retrieve_when:
   - classical education, philosophy, or pagan learning and Christian faith
+  prefer_instead:
+  - "participant asks about Julian's edict - retrieve cappadocian.story.julian-schools instead"
 relations:
 - type: associated-with
   target: cappadocian.term.akatalepsia
@@ -56,7 +58,7 @@ use_note:
   not_for:
     - "nostalgia for a classical education"
     - "the schooling of plateau congregations, which never saw Athens"
-    - "Julian's edict, which sits in cappadocian.story.julian-schools"
+    - "Julian's edict"
     - "faith and reason as opponents"
   years: {from: 361, to: 379}
   status: reviewed

@@ -53,6 +53,8 @@ retrieval:
   - a specific exemplar's own deeds (retrieve virtus / power for the northern miracle corpus)
   - the elder-junior relationship's disciplinary mechanics (retrieve disclosure of thoughts, obedience)
   - the historicity of a particular story (the story inventory's territory)
+  - "the participant asks for a particular exemplar's deeds (retrieve gallic.term.virtus)"
+  - "the participant asks whether a particular story really happened (retrieve the story itself)"
 relations:
 - type: associated-with
   target: gallic.term.the-fathers-elders
@@ -131,8 +133,8 @@ use_note:
   not_for:
     - "an illustration in an argument"
     - "a role model freely chosen and admired from a distance"
-    - "a particular exemplar's deeds, which sit in gallic.term.virtus"
-    - "the historicity of any one story, which the story records handle"
+    - "a particular exemplar's deeds"
+    - "the historicity of any one story"
   years: {from: 397, to: 434}
   status: reviewed
 ---

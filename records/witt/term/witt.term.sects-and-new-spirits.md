@@ -95,7 +95,7 @@ use_note:
   not_for:
     - "'enthusiast' or 'fanatic' as temperament words"
     - "'Anabaptist' as a neutral label"
-    - "the radicals' own account of themselves, which the library does not carry"
+    - "the radicals' own account of themselves, which our texts do not carry"
   years: {from: 1520, to: 1545}
   status: reviewed
 ---

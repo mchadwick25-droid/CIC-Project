@@ -49,6 +49,8 @@ retrieval:
   retrieve_when:
   - "participant asks what an ordinary workday actually looked like, hour by hour, among this world's ascetics"
   - "participant asks whether manual labor and prayer competed with each other or how the two actually fit together"
+  prefer_instead:
+  - "participant asks about the rhythm of the ascetic day - retrieve cappadocian.dw.ordinary-day instead"
 relations:
 - type: associated-with
   target: cappadocian.dw.ordinary-day
@@ -66,7 +68,7 @@ modern_rendering: >-
 use_note:
   means: "Basil's Longer Rules rejects using prayer as an excuse to avoid work, teaching that psalms can be sung aloud or in the heart while the hands work."
   not_for:
-    - "an hour-by-hour timetable of the ascetic day, which this passage does not give and cappadocian.dw.ordinary-day only reconstructs"
+    - "an hour-by-hour timetable of the ascetic day, which this passage does not give and which can only be reconstructed"
     - "rhetoric about every time suiting prayer read as proof that every worker prayed unceasingly"
     - "a rule for lay households as well as ascetic communities"
   years: {from: 360, to: 379}

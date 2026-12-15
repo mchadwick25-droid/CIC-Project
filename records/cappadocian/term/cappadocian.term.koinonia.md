@@ -34,6 +34,7 @@ retrieval:
   - the hermit ideal versus community
   prefer_instead:
   - the question is specifically about the poorhouse and charity -- retrieve philoptochia/Basileias instead
+  - "participant asks about the brotherhood as an institution - retrieve cappadocian.term.adelphotes instead"
 relations:
 - type: associated-with
   target: cappadocian.term.adelphotes
@@ -84,7 +85,7 @@ use_note:
     - "community as an optional add-on to private faith"
     - "the Gangra radicals as condemned for seeking holiness, when the charge was seceding from the common body"
     - "the lived interior of any one house, which the legislation does not describe"
-    - "the brotherhood as an institution, which sits in cappadocian.term.adelphotes"
+    - "the brotherhood as an institution"
   years: {from: 340, to: 379}
   status: reviewed
 ---

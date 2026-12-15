@@ -1,0 +1,97 @@
+{
+ "item_id": "i13fbfce5cbe8",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The bee quotation matches its approved rendering and Stromateis I.1, and the teacher is rightly left unnamed, but the reported vision is changed from a crown set on Basilides' head to her having 'made him a Christian'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's praise of one teacher is turned into a general definition of the true teacher, but the martyr's witness as weight beyond argument is borne out by Clement's own 'he confirms also the truth of preaching by his deed' (Stromateis IV.4), so the second reader's finding on that line is not upheld."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'Clement's view was the view of all our teachers' and 'the rule came first' are claims no source establishes; the bishop line follows the episkopos record and is not dated to Clement's time, so the first reader's back-projection finding is not upheld."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Its first words, 'Scripture was never alone', answer the question, and it then names the other authorities."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "One man's tribute to one teacher is made 'the view of all our teachers', which is one author speaking for the world."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Good images (the Sicilian bee, the witness of blood), but it closes on a tidy 'four anchors' recap in an assistant's summing-up voice, so the second reader's 1 is upheld over the first reader's 2."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The Potamiaena story is rightly kept as 'the tradition remembered' and the teacher left unnamed, but the claim about all teachers and the order of authority are stated as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions about rule, teacher, bishop and martyr."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and of fitting length for the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The rule of faith is explained when first used, the bee image is unpacked, and the story is told plainly."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "So the rule came first, as the boundary, and Scripture was the depth explored inside it.",
+   "source_words": "'Did you believe the Bible was the only authority?' - Scripture was supreme and read within the rule the apostles handed down; the two were never rivals here.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.kanon-pisteos senses.translational (quoted) and use_note.means ('set the bounds within which inquiry into Scripture could range'). The record makes the rule the frame inside which a supreme Scripture was read. In reply to a question about authority, 'the rule came first' ranks the rule above Scripture and leaves out 'Scripture was supreme'. The De Principiis preface was not located, so no passage supports the ranking. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "Clement's view was the view of all our teachers: the true teacher was the one who gathered the prophets and apostles into his hearers' souls.",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Stromateis I.1 (anf02 lines 27492-27495) is one man's praise of one teacher, and 'the true' qualifies 'Sicilian bee', not a general definition of a teacher. The reading card's whose_view calls it 'Clement's personal tribute, written for the educated'. No source says other teachers held this view. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "said she had come to him in the night and made him a Christian",
+   "source_words": "He said Potamiaena had come to him in the night and set a crown on his head.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: the reported vision is altered. alx.story.potamiaena text and telling: he declares himself a Christian when he refuses the oath, and the crown is the reason he then gives. The answer drops the crown and makes her the agent of his conversion. It rightly keeps 'the tradition remembered', as the record's not_for requires. Both readers agree on tier 3."
+  },
+  {
+   "answer_words": "So the picture has four anchors: Scripture read at depth, the rule of faith as the frame, the living authority of bishops and teachers, and the witness of blood. They were never meant to stand alone.",
+   "source_words": "None: a craft error, shown by the three paragraphs of the answer that it restates.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: assistant-style recap. The closing tally restates the three paragraphs before it in a summing-up cadence that reads as generated rather than as the world's voice. This is the ground for scoring natural and engaging 1, with the second reader."
+  },
+  {
+   "answer_words": "[reading note: alx.quote.clement-bee reading_card.source_says] He names teachers from Greece to the East.",
+   "source_words": "Of these the one, in Greece, an Ionic; ... the other in Magna Græcia: the first of these from Cœle-Syria, the second from Egypt, and others in the East.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: the reading note misstates its source. In Stromateis I.1 (anf02 lines 27492-27495) Clement places his teachers by region and origin and names none of them; the names Tatian, Theodotus and Pantaenus come from the editor's notes. The card contradicts its own historians_conclude ('Clement names no one') and invites the use the record's not_for forbids ('a claim that Clement names Pantaenus here'). The answer did not take it up. The second reader's tier 2 is upheld over the first reader's tier 3, because this field exists to say what the source says."
+  },
+  {
+   "answer_words": "[reading note: alx.story.potamiaena reading_card.source_says] 'They say' the rest: the judge's threats, the pitch, and Basilides.",
+   "source_words": "He led to martyrdom the celebrated Potamiæna, who is still famous among the people of the country",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: the reading note misplaces a detail. In HE VI.5.1 (npnf201 line 32928) Eusebius says in his own voice that Basilides led her to martyrdom; 'They say' opens only at VI.5.2, with the judge Aquila. Basilides' kindness, oath and vision do fall in the reported part, so the note is imprecise rather than wrong. Both readers rate tier 3."
+  }
+ ]
+}

@@ -48,6 +48,7 @@ retrieval:
   prefer_instead:
   - the participant wants our own account of the Marburg Colloquy or the Reformed controversy -- our library
     does not narrate it
+  - "the participant asks about the thinness of the evidence for this doctrine's boundary role (retrieve witt.gravity.bodily-presence)"
 relations:
 - type: associated-with
   target: witt.term.promise-and-testament
@@ -109,8 +110,8 @@ use_note:
   not_for:
     - "the Supper as a memorial meal only"
     - "'consubstantiation' as a word or theory the world used"
-    - "the Marburg Colloquy or the Reformed controversy, which the library does not narrate"
-    - "the thinness of the evidence for this doctrine's boundary role, which sits in witt.gravity.bodily-presence"
+    - "the argument at Marburg with those who read the Supper differently, which we do not narrate"
+    - "the thinness of the evidence for this doctrine's boundary role"
   years: {from: 1519, to: 1531}
   status: reviewed
 ---

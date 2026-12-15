@@ -89,7 +89,7 @@ use_note:
   means: "The keys meant Christ's words to bind and loose sin, a ministry held by the whole community and used to comfort, not a power."
   not_for:
     - "the keys as a papal or clerical power over people"
-    - "confession's two parts, which sit in witt.term.confession-and-absolution"
+    - "confession's two parts"
   years: {from: 1517, to: 1531}
   status: reviewed
 ---

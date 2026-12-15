@@ -45,6 +45,8 @@ retrieval:
   - the formulated test (retrieve the rule)
   - the value-axis itself (retrieve novelty vs. antiquity)
   - Tradition as a later confessional counter-term to Scripture
+  - "the participant asks for the persons who hand down (retrieve gallic.term.the-fathers-elders)"
+  - "the participant asks for the formulated test (retrieve gallic.term.the-rule)"
 relations:
 - type: associated-with
   target: gallic.term.example-imitation
@@ -120,8 +122,8 @@ use_note:
   not_for:
     - "a rival authority to Scripture in a confessional debate"
     - "custom and folkways, or conservatism"
-    - "the persons who hand down, which sit in gallic.term.the-fathers-elders"
-    - "the formulated test, which sits in gallic.term.the-rule"
+    - "the persons who hand down"
+    - "the formulated test"
   years: {from: 397, to: 435}
   status: reviewed
 ---

@@ -37,11 +37,7 @@ relations:
 - type: illustrated-by
   target: syr.quote.aphrahat-persecuted-litany
 name: Endurance Under State Persecution as a Formation Ideal [SUPPORTING - C6]
-description: 'On the Persian side, faithfulness takes the shape of endurance: Aphrahat writes his later
-  Demonstrations inside Shapur II''s persecution, the martyred bishops and clergy become the community''s
-  exemplars, and holding fast under a hostile crown becomes itself a way the faith forms people. This
-  is the Persian context''s gravity: Roman-side Edessa''s window knows doctrinal rivalry, not sustained
-  state persecution - the asymmetry is never generalized away.'
+description: 'On the Persian side, faith takes the shape of endurance. Aphrahat writes his later Demonstrations while Shapur II persecutes the church. The martyred bishops and clergy become the community''s models. To hold fast under a hostile king is itself a way the faith forms people. This holds for the Persian side only. Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state. We never blur the two sides.'
 manifestations:
 - 'Demonstration 5 ''Of Wars'': the frontier community reading its danger through Daniel'
 - 'Demonstration 21 ''Of Persecution'': pastoral teaching composed under the persecution itself'

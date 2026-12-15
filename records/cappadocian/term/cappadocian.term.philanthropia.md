@@ -23,6 +23,9 @@ retrieval:
   tier: 2
   retrieve_when:
   - why the incarnation and almsgiving would be linked by the same word
+  prefer_instead:
+  - "participant asks about the teaching that the poor bear God's image - retrieve cappadocian.term.eikon instead"
+  - "participant asks about the poorhouse itself - retrieve cappadocian.term.basileias instead"
 relations:
 - type: associated-with
   target: cappadocian.term.eikon
@@ -55,8 +58,8 @@ use_note:
     it at the poorhouse door, a word the rulers of the time also claimed as a civic virtue.
   not_for:
   - elite giving by the wealthy
-  - the teaching that the poor bear God's image, which sits in cappadocian.term.eikon
-  - the poorhouse itself, which sits in cappadocian.term.basileias
+  - the teaching that the poor bear God's image
+  - the poorhouse itself
   years:
     from: 325
     to: 394

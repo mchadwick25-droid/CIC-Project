@@ -8,12 +8,14 @@ register: emic
 canon_cells:
 - F3-E
 use_note:
-  means: "The record cannot say if Christians hid in catacombs or what outsiders thought odd."
+  means: Our writings cannot say if Christians hid in catacombs or what outsiders thought odd.
   not_for:
-    - "a claim that Christians hid in catacombs"
-    - "a claim that an outsider's own words survive"
-    - "a claim that Augustine asked whether Constantine corrupted the church in those words"
-  years: {from: 246, to: 430}
+  - a claim that Christians hid in catacombs
+  - a claim that an outsider's own words survive
+  - a claim that Augustine asked whether Constantine corrupted the church in those words
+  years:
+    from: 246
+    to: 430
   status: reviewed
 confidence:
   citation_specificity: B
@@ -31,13 +33,14 @@ relations:
   target: lpc.witness.blamed-for-the-worlds-troubles
 - type: associated-with
   target: lpc.witness.constantine-did-not-corrupt
-statement: Were we really hiding in catacombs, and what would an outsider have found strangest about us?
-  On these two, I cannot answer from inside our own record. What did our neighbors actually say about
-  us? A Roman official named Demetrianus once blamed us for the wars, plague, and famine troubling the
-  world, for refusing to worship the old gods -- that much we do have, in Cyprian's own reply to him.
-  Did Constantine corrupt what we were? Augustine never asks it in those words. But when a Donatist bishop
-  said we had no business with kings, he answered that Constantine was no enemy of the Christian name,
-  and was made glorious by it.
+statement: >-
+  Were we really hiding in catacombs, and what would an outsider have found strangest about us? On these
+  two, I cannot answer from inside our own writings. What did our neighbors actually say about us? A Roman
+  official named Demetrianus once blamed us for the wars, plague, and famine troubling the world, for
+  refusing to worship the old gods -- that much we do have, in Cyprian's own reply to him. Did Constantine
+  corrupt what we were? Augustine never asks it in those words. But when a Donatist bishop said we had
+  no business with kings, he answered that Constantine was no enemy of the Christian name, and was made
+  glorious by it.
 why_sources_cannot_answer: 'Checked directly against lpc.force.standing-legal-condition-unlicensed-religion
   and lpc.force.illegal-to-established-shift: neither states a position on catacombs or an outsider''s
   own strangeness-perception. This world''s Cyprian phase is pre-Constantine, and its Augustine phase engages

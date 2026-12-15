@@ -42,22 +42,24 @@ retrieval:
   - "participant asks where our own record is thinnest"
   prefer_instead:
   - "participant wants a claim about what the visitation protocols, or the Marburg argument, actually show -- our library does not hold either and states only the absence"
+  - "the participant asks about Luther's testimony that people held the Gospel lightly as a report from any actual parish (retrieve witt.gravity.hearers-and-repeaters-of-words)"
+  - "the participant asks about the failure of the household program as established (retrieve witt.contested.household-catechism-reception)"
+  - "the participant asks about Katharina's one remembered question as a woman's voice generally (retrieve witt.story.household-and-kate-on-prayer)"
 statement: >-
   Where is our own record thinnest? On what any actual household or parish did with what it was given.
   We can tell you exactly what a household was to do -- morning, table, and night. We can tell you exactly
   what a father was to ask his children and servants each week. That program is the most fully specified
   thing we hold, down to the hour. Whether it was kept is a different matter. The church in Saxony inspected
-  its own parishes, starting in 1527, and wrote down what it found. Those reports exist. We do not hold
-  them. What we hold instead is our founder's own testimony, given more than once, that common people
+  its own parishes, starting in 1527, and wrote down what it found. Those reports were made. We do not hold them. What we hold instead is our founder's own testimony, given more than once, that common people
   held the Gospel too lightly, and that some pastors were negligent. That testimony is real. It is his
   own, said plainly and said more than once. But it is not, on its own, a report from any actual parish.
   We do not let it stand as one.
 
   Two other places are just as thin. Our fellowship broke plainly with the cities who read the Supper
   differently. We can state our own position: Christ is truly present, in and under the bread and wine.
-  But the argument itself, and what it felt like from our own side, has not come down to us. No text we
+  But the argument itself, and what it felt like from our own side, has not come down to you. No text we
   hold names Zwingli or the meeting at Marburg. Our founder uses one word for that side, "Sacramentarians",
-  once, in a list of weeds in the Lord's field. And no woman among us left her own word. There is one
+  once, in a list of weeds in the Lord's field. And no woman's own word is among what we hold. There is one
   question, about coldness in prayer, asked at our founder's own table -- but even that was remembered
   by someone else, not written by her.
 
@@ -88,12 +90,12 @@ nearest_material:
 - witt.contested.household-catechism-reception
 relations: []
 use_note:
-  means: "The library holds the household catechism program in full but no visitation reports, no Marburg argument and no woman's own writing, so actual practice and reception are not told."
+  means: "We hold the household catechism program in full but no visitation reports, no Marburg argument and no woman's own writing, so actual practice and reception are not told."
   not_for:
-    - "a claim about what the Saxon visitation protocols or the Marburg argument show, since the library holds neither"
-    - "Luther's testimony that people held the Gospel lightly as a report from any actual parish, that testimony sitting in witt.gravity.hearers-and-repeaters-of-words"
-    - "the failure of the household program as established, which witt.contested.household-catechism-reception holds as contested"
-    - "Katharina's one remembered question as a woman's voice generally, per witt.story.household-and-kate-on-prayer"
+    - "a claim about what the Saxon visitation protocols or the Marburg argument show, since we hold neither"
+    - "Luther's testimony that people held the Gospel lightly as a report from any actual parish"
+    - "the failure of the household program as established, which is contested"
+    - "Katharina's one remembered question as a woman's voice generally"
   years: {from: 1527, to: 1546}
   status: reviewed
 ---

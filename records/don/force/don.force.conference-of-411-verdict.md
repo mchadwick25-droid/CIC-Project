@@ -45,32 +45,13 @@ name: The 411 Conference of Carthage's verdict and the penal legislation that fo
 kind: ending
 matrix_cell: 3A
 description: >-
-  In 411 the emperor convened a conference at Carthage, with Marcellinus presiding. It seated 279
-  Donatist bishops against 286 Catholic bishops. It ruled against the Donatist party.
+  In 411 the emperor called a conference at Carthage, with Marcellinus presiding. It seated 279 Donatist bishops against 286 Catholic bishops. It ruled against the Donatist party. Sustained penal laws followed the verdict.
 
-  Sustained penal legislation followed the verdict, and the record documents both.
+  The acts of the conference record Emeritus of Caesarea and our other bishops speaking at length for our side. Their words on the verdict itself can be read. We cannot say how our people at home received it.
 
-  The Gesta Collationis Carthaginiensis records Emeritus of Caesarea and the other Donatist
-  bishops present speaking at length for their own side. Their own words on the verdict itself
-  survive and can be read directly.
+  Other writings do show a conviction. A council's verdict does not settle who the true church is, even a council this large and this formal. We held that conviction throughout. Here it met its sharpest test.
 
-  Whether that same record also preserves an account of how this world's own people received the
-  verdict is not yet known. Only one full act of that transcript has been read so far, and the
-  rest remains to be checked.
-
-  What the wider record does state is a conviction. A council's verdict does not settle who the
-  true church is, even a council this large and this formally convened.
-
-  This world held that conviction throughout its period. Here it met its sharpest test yet.
-
-  This force puts the movement's refusal to grant the state legitimate authority in religion to
-  its sharpest test.
-
-  It also directly reshapes the movement's rival church structure of bishops, basilicas and
-  councils. That structure now bears the verdict's legal and institutional consequences.
-
-  It is also where the consequences of the Maximianist split are pressed again, one last time,
-  before this world's period closes.
+  The verdict struck at our refusal to grant the state authority in religion. It also reshaped our bishops, basilicas and councils, which now bore its legal weight. And it pressed the Maximianist affair against us one last time.
 manifestations:
 - 279 Donatist against 286 Catholic bishops seated, Marcellinus presiding, at an imperially-convened conference
 - the verdict against the Donatist party and the sustained penal legislation that followed it

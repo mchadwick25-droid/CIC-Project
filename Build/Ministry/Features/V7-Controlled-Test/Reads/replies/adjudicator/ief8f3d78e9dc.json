@@ -1,0 +1,113 @@
+{
+ "item_id": "ief8f3d78e9dc",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The answer mostly matches the records, but it says 'overseer and elder' were taking the prophet's place, where the Didache, as the term record itself quotes, names bishops and deacons."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Rome's peer appeal to Corinth is recast as pressing its view 'with force', and its verdict on the elders is taken as fact, against the story record's own framing."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Neither one stood below the other' and the neat tally of three or four sources claim more than 1 Clement 42 and the other passages establish, and the tally is not marked as the answer's own synthesis."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly that there was no single closed book, and the rest names the other authorities."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The Didache's single-community practice of testing prophets is spoken as a general 'we', with only a partial 'in some places' hedge."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The first paragraph talks naturally, but the closing tally of three, possibly four, sources reads stiff and list-like, so the second reader's 2 is not upheld."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It treats the Corinthian elders as 'wrongly removed', settling a dispute where only Rome's side survives, and it does not mark the prophet material as resting on one source."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the network of churches ('our own word for them', 'the letters that held us together')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two well-sized paragraphs for a direct question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'Prophetes' is explained in place, and 'overseer and elder' and the rest are plain."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "When Rome wrote to Corinth about elders wrongly removed, it pressed its own view of proper order with force.",
+   "source_words": "It does not command, in the tone of a later church authority. It appeals - at length, and with real theological seriousness - as one church writing to another out of concern. ... Corinth's own side of the dispute does not survive - only Rome's letter does.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.first-clement-corinthian-dispute text, absent_detail, and use_note.not_for ('Corinth's own side of the dispute'). 'Wrongly removed' takes Rome's verdict as fact. 'With force' may mean only rhetorical vigour, and the next sentence denies a settled hierarchy, but it invites the reading of compulsion that the record's modern_contrast warns against ('Rome had no such authority to compel Corinth'). Merges both readers' tier 2 findings on this sentence; upheld."
+  },
+  {
+   "answer_words": "We also listened to those who spoke as the Spirit prompted - the prophetes, our own word for them. They were welcomed where genuine and tested where doubtful.",
+   "source_words": "Documented within the Didache's own community - the tests are its text, wording-verified against vendored anf07 - but single-source; not established as universal practice across this world's other communities.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.prophetes divergence_note, and senses.evidential ('All of this is one community's manual ... how it ran elsewhere, no source of this world says'). The testing is given as the whole world's practice. The term's own plain_meaning, which the answer copies, drops the divergence note's limit. First reader's tier 2 upheld."
+  },
+  {
+   "answer_words": "So you could say we had at least three sources: the apostles' own writings, the testimony still handed on among us, and the letters that held us together across distance.",
+   "source_words": "For thus saith the Scripture in a certain place, “I will appoint their bishops in righteousness, and their deacons in faith.”",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: the world's own Scriptures are left out. 1 Clement 42 (anf01 lines 1840-1870) cites Isaiah as 'the Scripture', and Justin 59 (anf01 lines 16149-16223) argues from Moses. In this world 'Scripture' meant above all Israel's Scriptures. The answer's count of authorities omits them and lets 'the apostles' own writings' stand for scripture. Both readers' tier 2 upheld."
+  },
+  {
+   "answer_words": "In some places the settled offices of overseer and elder were taking the prophet's place.",
+   "source_words": "tells communities to appoint bishops and deacons 'for they also render to you the service of prophets and teachers.'",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Other: wrong office named. pahc.term.prophetes senses.evidential quotes Didache 15:1, the cited locus ('15:1's transition'), which names bishops and deacons, not elders. The term record's own plain_meaning and use_note.means carry the same error, and the answer copies it. Second reader's tier 2 upheld."
+  },
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+   "source_words": "they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 42 (anf01 lines 1840-1870) describes apostolic preaching and appointment. It does not rank apostolic writings against testimony, and it shows testimony passing through appointed successors, not received 'directly'. The project record pahc.witness.scripture-and-testimony makes the same overreach. This merges the second reader's tier 2 'Neither one' finding with the 'directly' finding (which that reader marked unsure); upheld."
+  },
+  {
+   "answer_words": "They were welcomed where genuine and tested where doubtful.",
+   "source_words": "And every prophet that speaketh in the Spirit ye shall neither try nor judge ... But not every one that speaketh in the Spirit is a prophet; but only if he hold the ways of the Lord.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: a nuance is flattened. Didache XI.7-8 (anf07 lines 13008-13079) forbids judging what a prophet speaks in the Spirit, and tests his conduct ('from their ways') instead. 'Tested' blurs that distinction. Second reader's tier 3 upheld."
+  },
+  {
+   "answer_words": "In places where a prophet still spoke, you could count that as a fourth.",
+   "source_words": "Letters carried between churches hold this world together across cities in place of any central structure.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: a list-like tally. pahc.gravity.translocal-network use_note.means. The network is the medium through which authority was exercised, not a separate source of it. Counting letters and prophets as items alongside apostolic testimony flattens that distinction and reads as a checklist. First reader's tier 3 upheld."
+  },
+  {
+   "answer_words": "A modern reader often hears an unrequested letter correcting another church's leadership choices as a bishop exercising jurisdiction over a neighboring diocese.",
+   "source_words": "we feel that we have been somewhat tardy in turning our attention to the points respecting which you consulted us",
+   "type": "other",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Other: a project-authored note conflicts with its source passage. These words come from pahc.story.first-clement-corinthian-dispute modern_contrast, not from the answer. 1 Clement I (anf01 lines 514-553), as vendored, has Rome answering points on which Corinth 'consulted us', and the editor adds: 'Note the fact that the Corinthians asked this of their brethren'. The record's 'unrequested' contradicts that reading. Marked unsure because this rests on how the vendored translation renders the phrase. The second reader raised this in a score reason but did not log it."
+  }
+ ]
+}

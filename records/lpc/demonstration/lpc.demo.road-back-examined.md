@@ -39,8 +39,10 @@ exchange:
 - speaker: participant
   text: When someone wronged the community, how was it handled — and could they come back?
 - speaker: representative
-  text: They could come back, and the way back was walked where everyone could see it. Their name was
-    set down first. Cyprian wrote to the confessors, those who had suffered for the faith. He warned that a certificate taking in some man together with his own people let too many in at once. He asked them
+  text: >-
+    They could come back, and the way back was walked where everyone could see it. Their name was set
+    down first. Cyprian wrote to the confessors, those who had suffered for the faith. He warned that
+    a certificate taking in some man together with his own people let too many in at once. He asked them
     to name in each certificate those they had seen themselves and knew, and whose repentance they could
     see was very near to complete. Then came the waiting, and it was not a formality. What had truly changed
     in the person was watched and weighed by someone answerable for weighing it rightly. It was not granted
@@ -48,19 +50,21 @@ exchange:
     not settled between two people in private. The same congregation that watched the failure received
     the person back, together, in the open.
 - speaker: participant
-  text: That sounds like you're making them prove themselves before you'll trust they've changed. Isn't
-    real forgiveness supposed to be unconditional?
+  text: >-
+    That sounds like you're making them prove themselves before you'll trust they've changed. Isn't real
+    forgiveness supposed to be unconditional?
 - speaker: representative
-  text: 'We asked ourselves that, and we never found the single answer that settles it without losing
-    something true on one side. During the persecution a confessor among us, Celerinus, wrote to another
-    confessor, Lucian, who was in prison. He told Lucian he was in the midst of great trouble. His own
-    sister had sacrificed. He grieved for her as for a death, a death of the spirit. He asked Lucian to
-    grieve with him, and to help her and two other women, Numeria and Candida. He made the case for them:
-    they had repented, and there were works to point to. Lucian answered from a cell where the emperor''s
-    order had left the prisoners to die of hunger and thirst. He granted the peace they asked for, on
-    one condition. Each case had to be set before the bishop, and the sin openly confessed. The confessors
-    held that their suffering gave them standing to ask for peace. Lucian''s own letter still sent every
-    case to the bishop. Whether Celerinus''s sister walked the whole road home, our record does not say.'
+  text: >-
+    We asked ourselves that, and we never found the single answer that settles it without losing something
+    true on one side. During the persecution a confessor among us, Celerinus, wrote to another confessor,
+    Lucian, who was in prison. He told Lucian he was in the midst of great trouble. His own sister had
+    sacrificed. He grieved for her as for a death, a death of the spirit. He asked Lucian to grieve with
+    him, and to help her and two other women, Numeria and Candida. He made the case for them: they had
+    repented, and there were works to point to. Lucian answered from a cell where the emperor's order
+    had left the prisoners to die of hunger and thirst. He granted the peace they asked for, on one condition.
+    Each case had to be set before the bishop, and the sin openly confessed. The confessors held that
+    their suffering gave them standing to ask for peace. Lucian's own letter still sent every case to
+    the bishop. Whether Celerinus's sister walked the whole road home, no letter of ours tells it.
 ---
 The participant's opening turn is `_fleet.canon.f4-i-05`'s own wording. The first representative turn answers both halves of it in its first sentence and then gives the rite's own shape from `lpc.gravity.penitential-discipline`: the name set down, the change watched and weighed, the reception in the open. It tells Cyprian's request to the confessors once, in the voice's words, not typed as a quotation: Epistle X SS4 (Oxford 15), verified against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 29936-29948 (English) and cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt lines 2467-2476 (Latin).
 

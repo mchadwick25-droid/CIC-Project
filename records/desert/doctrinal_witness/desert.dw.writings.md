@@ -51,7 +51,7 @@ use_note:
   not_for:
     - "a claim that desert monks wrote nothing of their own, given the rules, letters and Evagrius's works"
     - "Evagrius's antirrhetic verse collections as the practice of most monks"
-    - "the monks as anti-learning, when the record frames applied reading as a choice"
+    - "the monks as anti-learning, when applied reading is presented as a choice"
   years: {from: 270, to: 430}
   status: reviewed
 ---

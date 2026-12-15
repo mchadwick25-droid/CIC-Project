@@ -35,9 +35,9 @@ relations:
 - type: associated-with
   target: syr.dw.remains
 use_note:
-  means: "The Chronicle of Edessa's year-513 flood entry records that the waters destroyed the Christians' church building and drowned more than two thousand men, many as they slept."
+  means: "The city chronicle's year-513 flood entry records that the waters destroyed the Christians' church building and drowned more than two thousand men, many as they slept."
   not_for:
-    - "an eyewitness account rather than a sixth-century compilation from archival records"
+    - "an eyewitness account rather than an account drawn from archival records"
     - "evidence of what worship took place inside the building"
     - "a death toll confirmed by any independent source"
   years: {from: 201, to: 201}

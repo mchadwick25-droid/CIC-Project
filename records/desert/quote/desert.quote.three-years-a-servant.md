@@ -30,7 +30,7 @@ modern_rendering: >-
   If a man comes to live with them, they must not accept him into the community until he
   has completed three years. During that time, they shall employ him only as a servant.
   After he completes three years, let him enter.
-speaker_or_author: the angel of the Lord, in the Ethiopic recension of the Rule
+speaker_or_author: the angel of the Lord, as the rule handed down gives it
 license: verbatim
 modern_lens_note: >-
   "Association" translates the Ethiopic word for the house or community, not a voluntary society -
@@ -49,11 +49,11 @@ relations:
 - type: associated-with
   target: desert.term.apotage
 use_note:
-  means: "The Ethiopic Pachomian rule bars a newcomer from the community for three years, during which he is employed only as a servant."
+  means: "The rule handed down under Pachomius's name bars a newcomer from the community for three years, during which he is employed only as a servant."
   not_for:
     - "a job probation testing skill"
     - "agreement across branches on the probationer's work, when the Greek line has harder labor instead of service"
-    - "Pachomius's own original wording, when it is the Ethiopic recension"
+    - "Pachomius's own original wording, when it is the rule as handed down"
   years: {from: 320, to: 346}
   status: reviewed
 ---

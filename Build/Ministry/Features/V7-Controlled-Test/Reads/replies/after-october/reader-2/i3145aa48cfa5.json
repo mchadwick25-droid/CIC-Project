@@ -1,0 +1,15 @@
+{
+ "item_id": "i3145aa48cfa5",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "Clement, one of our earliest whose words survive, speaks of his own final teacher - a Sicilian bee, he calls him, who gathered the flower of prophetic and apostolic meadows into his hearers' souls:",
+   "source_words": "He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: overlong sentence and repetition. The lead-in runs past 30 words, with an aside and a dash, before the quotation starts. It then paraphrases the image that the quotation (alx.quote.clement-bee modern_rendering) gives straight after, so the reader gets the bee twice. The October second pass rated it readable FAIR for this 40-word sentence. Introducing the quotation once, in a short sentence, would do the job.",
+   "after_october_review": true
+  }
+ ]
+}

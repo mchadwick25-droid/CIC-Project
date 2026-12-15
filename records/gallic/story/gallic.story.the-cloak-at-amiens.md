@@ -41,6 +41,9 @@ retrieval:
   - participant wants the discharge scene itself (retrieve gallic.story.discharge-before-caesar, Tier 1, together with this story when the whole "soldier to soldier of Christ" arc is wanted)
   - participant is asking whether the vision "really happened" - this story carries Tier 3 register and does not assess that
   - participant is asking about Marseilles or Lerins, where no comparable story is told
+  - "the participant asks for the discharge scene (retrieve gallic.story.discharge-before-caesar)"
+  - "the participant asks for the rustics the saint's power was shown for (retrieve gallic.term.heathen-rustics)"
+  - "the participant asks whether anyone saw the Lord in the flesh (retrieve gallic.limit.no-one-who-saw-him)"
 relations:
 - type: associated-with
   target: gallic.figure.martin
@@ -119,10 +122,10 @@ modern_contrast: >-
 use_note:
   means: "Sulpitius tells that Martin, a catechumen soldier, cut his cloak in two for a beggar at a city gate and that night saw Christ wearing the half he gave."
   not_for:
-    - "evidence that the vision really happened, which the record does not assess"
-    - "the discharge scene, which sits in gallic.story.discharge-before-caesar"
-    - "a proof that anyone saw the Lord in the flesh, which gallic.limit.no-one-who-saw-him says is not held"
-    - "the rustics the saint's power was shown for, which sit in gallic.term.heathen-rustics"
+    - "evidence that the vision really happened, which our books do not assess"
+    - "the discharge scene"
+    - "a proof that anyone saw the Lord in the flesh"
+    - "the rustics the saint's power was shown for"
   years: {from: 397, to: 397}
   status: reviewed
 ---

@@ -30,11 +30,7 @@ relations:
   target: hal.force.clerical-precarity
 name: Jerome's arrival in Rome with scholarly credentials [1A - initiating/external]
 kind: initiating
-description: 'A trained scholar arriving with exactly the philological competence the
-  Aventine circle had lacked: Jerome reaches Rome as secretary and scriptural adviser to
-  Pope Damasus, and converges with Marcella''s already-established household. Without this
-  convergence there is no Hebrew-based translation project and no patronage-authority
-  structure - the external half of the world''s double origin.'
+description: "A trained scholar came with the skill in languages and texts that the Aventine circle lacked. Jerome came to Rome as secretary to Pope Damasus and his adviser on scripture. He met Marcella's household, which was already a circle. Without this meeting, there would be no translation from the Hebrew and no authority built on patronage. It was the outside half of how the circle began."
 manifestations:
 - the Damasus commission to revise the Latin Gospels
 - the scriptural question-and-answer relationship with the Aventine circle, begun almost

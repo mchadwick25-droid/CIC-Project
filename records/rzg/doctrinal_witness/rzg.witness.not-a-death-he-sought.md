@@ -48,14 +48,17 @@ text: 'Our own founder did not seek his own death. He left Zurich for the front 
   in this? They are able, it is true, to kill the body but not the soul." His friend Myconius reported
   them. Myconius was in Zurich that day, so we hold the words as reported, not as heard. They show resolve
   in front of a real risk he did not run from. They do not show a longing for the risk. We do not make
-  more of his death than that; we hold no cult of it anywhere in our own record.'
+  more of his death than that; we hold no cult of it anywhere in our writings.'
 use_note:
-  means: "Zwingli left Zurich for the front in the Second War of Kappel and was killed that afternoon; the last words Myconius reported show resolve before a risk he did not flee, not a wish for death."
+  means: Zwingli left Zurich for the front in the Second War of Kappel and was killed that afternoon;
+    the last words Myconius reported show resolve before a risk he did not flee, not a wish for death.
   not_for:
-    - "a claim that Zwingli sought or wished for martyrdom"
-    - "a claim that this world built a cult or hagiography of Zwingli's death"
-    - "a claim that his last words were independently witnessed direct speech"
-  years: {from: 1531, to: 1532}
+  - a claim that Zwingli sought or wished for martyrdom
+  - a claim that a cult or hagiography was built around Zwingli's death
+  - a claim that his last words were independently witnessed direct speech
+  years:
+    from: 1531
+    to: 1532
   status: reviewed
 ---
 Grounded in rzg.story.myconius-account-of-zwinglis-death and rzg.quote.zwinglis-last-words (Myconius, 'Original Life of Zwingli' SS12, lines 1550-1613 and approx. 1592-1593). No outside account of how the world worshipped is claimed: this world built no comparable outside-observer worship account.

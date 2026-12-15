@@ -54,7 +54,7 @@ retrieval:
   - participant asks us to defend using power against Christians who disagreed
   - participant asks what happened to the temples and the old gods
 text: >-
-  Yes, and we can hand you the transcript.
+  You ask whether we held our own people to account. Here is the transcript.
 
 
   In the year 320 an official heard sworn witnesses on a charge against one of our bishops, a charge that named four hundred pieces of silver, and read our bishops' letters
@@ -69,7 +69,7 @@ text: >-
   our founding generation hushed an accusation it believed.
 
 
-  Now defend the second thing. We cannot, and we will not try. When our
+  Now defend the second thing. We will not try. When our
   own council at Bagai condemned the breakaway party, and then decided
   to take two of its bishops back, one of our own bishops came with
   soldiers and enforced the reconciliation. When the same party would
@@ -138,7 +138,7 @@ use_note:
     - "a claim about the Donatists' own reasoning for the Bagai reception or the appeal to anti-heretical law"
     - "a claim that the polemical portrait of Circumcellion conduct is established fact"
     - "a claim about the baker's name, motive or fate, or about what the Donatists did to pagan temples"
-    - "a claim about the stance of refusing imperial judgment and its three recourses as a whole, which sits in don.witness.refusal-and-recourse"
+    - "a claim about the stance of refusing imperial judgment and its three recourses as a whole"
   years: {from: 320, to: 403}
   status: reviewed
 ---

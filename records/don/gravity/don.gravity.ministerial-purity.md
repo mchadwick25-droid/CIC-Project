@@ -65,70 +65,13 @@ relations:
 name: Ministerial purity and traditor-free sacramental validity [PRIMARY]
 classification: primary
 description: >-
-  This is a central, defining pattern of this world. It is the doctrine that a sacrament stands or
-  falls on the giver's own unbroken purity. A hand that surrendered the scriptures under
-  persecution cannot afterwards give what the church gives. With it comes the traditio accusation
-  against Felix of Aptungi, the charge of handing over the scriptures. That accusation made purity
-  the founding question of the schism.
+  A sacrament stands or falls on the purity of the hand that gives it, and that conviction stood at the center of our life. A hand that gave up the scriptures under persecution cannot afterwards give what the church gives. The charge that Felix of Aptungi had handed over the scriptures made this the founding question of the split in 311 or 312.
 
-  Its risk of reflecting its sources' own concerns splits in two. The core doctrine's existence
-  does not depend on Optatus or Augustine: Petilian's own quoted words attest it. But its detailed
-  line of argument reaches us largely through Augustine's own refutation of it.
+  Petilian, one of our bishops, states the doctrine in his own words. His words survive inside Augustine's answer to him, and most of the detailed argument for it survives the same way, inside Augustine's refutation. Augustine gave seven books, On Baptism, to arguing against it.
 
-  It recurs strongly, beginning with this world's own statement of its core identity. It runs
-  through the story of the traditio crisis, the pressure that gave birth to the movement. It sits
-  in the founding accusation against Felix of Aptungi. Augustine gave seven books of his On
-  Baptism to it. It appears in Petilian's own quoted arguments for rebaptism. And it stands among
-  this world's most important terms: traditor, traditio and purity.
+  Much rests on it. Rebaptism is this doctrine put into practice. Our own line of bishops exists because a tainted line had to be replaced with a clean one. It is why we would not reunite, even under the emperor's pressure, since to accept the rival's sacraments as valid would give the whole doctrine away.
 
-  Other patterns depend on it strongly. Rebaptism is this doctrine put into practice. The rival
-  church structure exists because an impure line of ordination had to be replaced with a clean
-  one. And the whole significance of the Maximianist affair is that it tests whether this doctrine
-  holds together.
-
-  As the stated ground of the community's legitimacy itself, it forms people strongly. Clerical
-  purity is the ground of a valid sacrament. It is not a side belief. It is the movement's own
-  account of why it exists at all.
-
-  This doctrine explains how the schism began in the traditio accusation of
-  311/312. It explains the steady refusal to reunite, even under sustained imperial pressure. To
-  accept Caecilianist sacraments as valid would concede the whole doctrine. And it explains the
-  specific shape of the Maximianist paradox.
-
-  It persisted strongly, live from 311/312 through the 411 Conference. The underlying contest
-  between the two parties ran on past the period this world covers. Gregory the Great's letters
-  from the 590s bear on that continuation. The specific
-  claim about that later life, and its evidence, belong with the rebaptism pattern's own record of
-  persistence.
-
-  It interacts strongly, reinforcing both rebaptism, which is its mechanism, and the rival church
-  structure, which is needed to put it into practice at scale. And the Maximianist precedent
-  reshapes it: clergy were received back without being ordained again. That precedent tests its
-  own inner logic.
-
-  Why central rather than supporting? A central pattern
-  produces its own distinct cluster of practice that people directly carry out. Without the
-  pattern, that cluster would not exist, or would be fundamentally different. This purity logic,
-  together with the rebaptism rite, produces the practice of crossing the boundary. That practice
-  shapes membership itself. A supporting pattern works differently. It gives the institutional,
-  unifying structure within which the central patterns operate. Or it organizes a real part of
-  this world that is limited by region or by evidence.
-
-  Its confidence rating and its central status agree, with one gap flagged. Its existence and
-  centrality are documented. Its detailed argument comes to us through Augustine. That gap is
-  recorded in full, not resolved.
-
-  This doctrine also rests on the movement's own voice, with the same qualification as its
-  confidence rating. This doctrine's existence appears in Petilian's own quoted words, not only in
-  how the hostile record argues against the Donatists. Its detailed argument still comes largely
-  through hostile sources. Both findings agree, and that agreement is itself a kind of
-  corroboration.
-
-  Two early forces made it possible. One was the strict inheritance of Cyprian of Carthage's
-  third-century theology. The other was the accusation against Felix and the rival consecration of
-  Majorinus. Throughout the period, the ongoing practice of purity and rebaptism kept it alive as
-  the movement's founding logic. The Maximianist split tested it but did not break it. The
-  mainstream party's own practice made the doctrine less consistent without abandoning it.
+  It held from our beginning through the conference of 411. Its roots lay in what Cyprian of Carthage taught about baptism outside the church. The Maximianist split tested it, when our own party took Maximianist clergy back without ordaining them again. That made the doctrine less consistent, but we did not give it up.
 manifestations:
 - the traditio accusation against Felix of Aptungi, consecrator of Caecilian, and the Acta Purgationis Felicis
   (314) it produced
@@ -140,10 +83,10 @@ manifestations:
 - the Maximianist reception-without-reordination precedent, which tests the doctrine's own internal consistency
 - 'the Tier-1 lexicon this doctrine generates: traditor/traditio, ministerial purity'
 use_note:
-  means: "The doctrine that a sacrament stands or falls on the giver's unbroken purity, which the traditio charge against Felix of Aptungi made the schism's founding question, is a central pattern attested in Petilian's words but argued mostly via Augustine."
+  means: "The doctrine that a sacrament stands or falls on the giver's unbroken purity, which the traditio charge against Felix of Aptungi made the schism's founding question, was central to our church's life; Petilian's words attest it, but the argument for it comes mostly via Augustine."
   not_for:
-    - "a claim about the enacted rite of washing those who came over, which is this doctrine put into practice and sits in don.gravity.rebaptism-boundary"
-    - "a claim about the Maximianist clergy received back without reordination, the test of this doctrine that sits in don.gravity.rigor-against-reception"
+    - "a claim about the enacted rite of washing those who came over"
+    - "a claim about the Maximianist clergy received back without reordination"
     - "a claim that the doctrine's existence depends only on Optatus or Augustine"
     - "a claim that its detailed argument is known independently of Augustine's refutation"
   years: {from: 311, to: 439}

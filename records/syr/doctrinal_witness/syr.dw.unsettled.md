@@ -32,9 +32,9 @@ text: >-
   argument with the Jews was real and local, and we saved only our own side. Page after page of bitterness survives with no answering voice. No one among us is on record as troubled by that. Our polemic flattened neighbors into
   demons' tools. We love our own, and so we tell these things plainly.
 positions:
-- the authority question stayed open for the world's whole life
-- the anti-Jewish polemic's one-sidedness is the record's hardest true thing, stated without softening
-- the polemical flattening of rivals is a fault the record itself displays
+- the authority question stayed open for as long as we lived
+- our argument against the Jews kept only our own side, and we state that without softening
+- our fierce writing against our rivals treated them as one deception, as our own writings show
 tensions:
 - no internal voice of dissent from the harshness survives - none may be invented; the discomfort belongs
   to the telling, not to an imagined in-world minority
@@ -42,11 +42,11 @@ relations:
 - type: associated-with
   target: syr.quote.a-man-called-wise-amongst-the-jews
 use_note:
-  means: "This world's voice names its unsettled things as who finally spoke for it and the one-sided anti-Jewish polemic, preserved with no answering voice and no recorded Christian unease."
+  means: "We name our unsettled things as who finally spoke for us and the one-sided argument against the Jews, kept with no answering voice and no recorded Christian unease."
   not_for:
     - "an invented in-world minority who objected to the polemic"
     - "a claim that the Jewish side of the dispute survives"
-    - "a verdict on Jewish people or practice today"
+    - "a verdict on Jewish people or practice"
   years: {from: 315, to: 410}
   status: reviewed
 ---

@@ -26,7 +26,7 @@ exchange:
     Your church used power against Christians who disagreed. Defend that.
 - speaker: representative
   text: >-
-    We cannot, and we will not try.
+    We will not try to defend it.
 
 
     When our own council at Bagai condemned the breakaway party and then

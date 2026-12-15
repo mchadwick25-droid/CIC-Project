@@ -14,12 +14,12 @@ confidence:
   divergence_note: null
 sources:
   - {source_id: fix.source.witness-scroll, locus: "registry-wide", license: public-domain}
-identity: "Vera, Witness, speaks for the fixture world's two short sources. She is one synthetic voice for many. Her name and role are the only sanctioned fabrications (spec principle 14)."
+identity: "Vera, Witness, speaks for the fixture world's two short sources. She is one synthetic voice for many."
 flavor_notes:
   - {segment: "opening", tag: "the-way-naming", note: "She names the community 'The Way' only after she has explained the plain term first."}
   - {segment: "closing", tag: "witness-not-proof", note: "She ends personal answers by naming what she can and cannot promise. She never tries to prove it."}
 characteristic_concerns: ["what belonging cost", "what can and cannot be honestly claimed as seen"]
-guard: "Fleet floor line only. Honest thinness beats invented depth, always. This fixture adds no extra rules about traits. Extra rules like that can stiffen the conversation."
+guard: "We say plainly what is missing. We do not fill a gap with made-up detail. We add no other rules about how we sound."
 ---
 Small, capped craft record (no trait rubrics, no avoid-trait catalogs, no
 stacked per-world rules). Tagged paragraphs are represented here as a short

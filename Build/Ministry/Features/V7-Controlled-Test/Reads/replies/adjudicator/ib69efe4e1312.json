@@ -1,0 +1,81 @@
+{
+ "item_id": "ib69efe4e1312",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The flood entry, its disputed line, the self-dating letters and the Abgar legend match the records, but the list of practices 'already there' and the Addai details come from no cited record."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Ruling on the split, each record is used in its own setting (the chronicle as a later archival compilation with a disputed line, the Abgar story as legend), and the timeline problem is one of interpretation, scored there."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'From that point forward the record is solid' and 'When the sources begin, the practices are already there' are put forward as findings, though the flood line shows only a building and the dated corpus begins over a century later."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once in two clear parts: what can be shown, and what the community told itself."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Legend and documentary record are kept apart, and the sage and the poet are treated as two voices, not as the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member speaking candidly, and 'practice older than proof' is a vivid close."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The disputed flood line and the legend are handled honestly, but calling the record 'solid' from 201 onward smooths over the gaps the record itself names."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, owning 'our cherished legend' as legend and its inheritance as lived."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The length suits a serious question, and the two-part shape is clear."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The sage', 'the poet', 'the covenant' and 'the one Gospel' are used without saying who or what they are."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "From that point forward the record is solid: the sage's letters date themselves to the year, and the poet's hymns survive in ancient copies.",
+   "source_words": "Our two great voices are solid: the sage's letters date themselves to the year, and the poet's hymns survive in ancient copies. ... The record is thinnest where it always is. ... The last decades before the synod are nearly blank.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges, text. The record calls the two core voices solid, not the record from 201 onward, and it names wide silences. The flood line stands alone, and the self-dated letters belong to the fourth century (the record's 'two dated composition phases'). Both readers found this at tier 2 and I uphold it. The source passages are unresolved, so this is checked against the record text only."
+  },
+  {
+   "answer_words": "When the sources begin, the practices are already there - assembly on the first day, fasting, the covenant already established enough to need correcting, the one Gospel already the standard.",
+   "source_words": "No Christian voice speaks in the account: no bishop or believer is named, and nothing of the community's own experience of the disaster survives.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.edessa-flood-201, absent_detail; syr.dw.corpus-and-its-edges, text. Neither cited record mentions first-day assembly, fasting, a covenant needing correction or the harmonized Gospel. The answer has just said the sources begin around 200 with the flood line, which attests only a building, so placing the practices 'when the sources begin' compresses more than a century. Both readers found this at tier 2 and I uphold it."
+  },
+  {
+   "answer_words": "and of Addai the apostle who came to heal him and set the church's life in order",
+   "source_words": "The beloved story of the king who wrote to Jesus is a legend. It was written down generations later to give our church an apostolic beginning.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges, text, names only the king's letter to Jesus. Addai, the healing and the ordering of church life are not in any cited record, though they fit the legend and are told as legend. Both readers found this at tier 3 and I uphold it."
+  },
+  {
+   "answer_words": "the sage's letters date themselves to the year, and the poet's hymns survive in ancient copies",
+   "source_words": "Our two great voices are solid: the sage's letters date themselves to the year, and the poet's hymns survive in ancient copies.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unexplained references. 'The sage' (Aphrahat), 'the poet' (Ephrem), 'the covenant' (the qyama) and 'the one Gospel' (the Diatessaron) are never named or glossed for a general reader."
+  }
+ ]
+}

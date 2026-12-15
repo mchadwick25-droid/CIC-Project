@@ -30,6 +30,9 @@ retrieval:
   retrieve_when:
   - what this world's whole formation aimed at
   - why a wrong doctrine and a hoarded granary would be treated as the same kind of failure
+  prefer_instead:
+  - "participant asks about the teaching on love of the poor - retrieve cappadocian.term.philoptochia instead"
+  - "participant asks about the vice of grasping - retrieve cappadocian.term.pleonexia instead"
 relations:
 - type: associated-with
   target: cappadocian.term.akatalepsia
@@ -77,9 +80,9 @@ use_note:
   means: "Eusebeia meant reverence, one virtue covering both exact confession of God and just use of money and power."
   not_for:
     - "private devotional feeling"
-    - "the single seamless posture as a sentence any author wrote, when it is this record's synthesis"
-    - "the teaching on love of the poor, which sits in cappadocian.term.philoptochia"
-    - "the vice of grasping, which sits in cappadocian.term.pleonexia"
+    - "the single seamless posture as a sentence any author wrote, when it is a synthesis made from several"
+    - "the teaching on love of the poor"
+    - "the vice of grasping"
   years: {from: 325, to: 394}
   status: reviewed
 ---

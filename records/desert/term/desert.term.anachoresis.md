@@ -67,9 +67,9 @@ distortion_risk: high
 use_note:
   means: "Anachoresis meant leaving village life for the desert as the whole work of formation, a staged and lasting deepening, not a change of address."
   not_for:
-    - "Hearing it as retreat, escape, or a temporary getaway in the modern sense"
+    - "Hearing it as retreat, escape, or a temporary getaway"
     - "Presenting desert settlements as cut off from villages, when they sat on marginal land with real trade ties"
-    - "Citing the Goehring embeddedness thesis alone, or treating the Nepheros community as representative of this world's mainstream"
+    - "Treating the life of a rival community as representative of this world's mainstream"
   years: {from: 270, to: 430}
   status: reviewed
 ---

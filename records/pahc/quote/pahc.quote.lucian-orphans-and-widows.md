@@ -36,7 +36,7 @@ modern_rendering: The Christians took it all very seriously. He was no sooner in
   they did most devoutly. They thought of nothing else. Orphans and old widows could be seen waiting around
   the prison from daybreak. Their officials bribed the jailers to let them sleep inside with him. Fine
   dinners were brought in, and their sacred writings were read. Our old friend Peregrine (as he was still
-  called in those days) became for them 'the modern Socrates.'
+  called in those days) became for them 'the new Socrates.'
 speaker_or_author: Lucian of Samosata, in The Death of Peregrine
 license: verbatim
 modern_lens_note: >-
@@ -63,7 +63,7 @@ use_note:
   means: "Lucian's satire shows Christians tending an imprisoned Peregrinus from daybreak, their officials bribing jailers, bringing meals, and reading their sacred writings."
   not_for:
     - "a reliable portrait of Peregrinus himself"
-    - "a claim that the Fowlers' Edwardian phrasing reflects Lucian's own tone"
+    - "a claim that the English phrasing reflects Lucian's own tone"
     - "a witness independent of Lucian's passage on what Christians believed"
   years: {from: 160, to: 170}
   status: reviewed

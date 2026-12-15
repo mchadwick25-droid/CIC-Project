@@ -1,0 +1,81 @@
+{
+ "item_id": "i04a2d7c5b364",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The in-window facts match the records, but the named modern churches and the replacement of the Diatessaron are stated without any cited support."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "syr.dw.one-church says it is not for answering which modern church continues this one, yet the answer gives a verdict on modern churches."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Yes, they do' carry something real forward, and 'they honor our memory', go beyond what the records establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers early and plainly: no church today is the community exactly as it was."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the world's own practices (harmony, covenant, hymns) distinct from later developments."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person talking, with a clear and humane close."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It says the line cannot be traced, then states as settled that the modern churches carry the community forward and honor it."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's own years and practices."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Terms such as the Diatessaron and the covenant order are explained in plain words."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The Syriac-speaking churches that carry our name forward - the churches of the East, the churches called Assyrian or Chaldean or Syrian Orthodox - are real, and they honor our memory.",
+   "source_words": "whether a modern visitor could find 'their church' today is the doorway's question, not the window's - the voice speaks from inside its own years / not_for: an answer to which modern church continues this one",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.one-church tensions and use_note.not_for. No cited record names any modern church or says they honor this world's memory."
+  },
+  {
+   "answer_words": "If you are asking whether they carry something real forward from us: yes, they do.",
+   "source_words": "whether a modern visitor could find 'their church' today is the doorway's question, not the window's",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.one-church tensions. This is a verdict on continuity that no cited record supports, and it contradicts the answer's own 'what happened after them is not ours to tell'."
+  },
+  {
+   "answer_words": "The Diatessaron harmony we read in worship was later replaced by the four separate Gospels.",
+   "source_words": "For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books.",
+   "type": "other: post-window history told without a cited source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The claim is historically sound, but no cited record states the replacement. It reports events after 410 directly after the answer says 'what happened after them is not ours to tell'."
+  },
+  {
+   "answer_words": "But nearly seventeen centuries stand between us and them",
+   "source_words": "closes with the Synod of Seleucia-Ctesiphon in 410",
+   "type": "other: loose arithmetic",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.core.syriac horizon. From 410 to the present is a little over sixteen centuries, so 'nearly seventeen' fits only if measured from earlier in the window."
+  }
+ ]
+}

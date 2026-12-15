@@ -33,8 +33,7 @@ text: >-
   with the eyes of faith. She greeted Bethlehem as the house of bread,
   where the Bread come down from heaven was born. To the virgin, Jesus
   was the Bridegroom, whose love outweighed every earthly marriage. To
-  the scholar, he was the Word, worth a lifetime of labor to translate
-  truly - the translation labor later called the Vulgata. We held his
+  the scholar, he was the Word, worth a lifetime of labor  to translate truly. We held his
   death to be redemption. His resurrection was the promise we staked
   everything on: the treasure is in heaven, and the heart can follow it
   there.

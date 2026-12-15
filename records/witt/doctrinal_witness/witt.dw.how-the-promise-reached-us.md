@@ -35,6 +35,7 @@ retrieval:
   - "participant asks how we know the resurrection really happened"
   prefer_instead:
   - "participant wants a historical-critical or eyewitness-chain argument for the resurrection -- our library holds a confession, not that kind of case"
+  - "the participant asks about the teaching on who Christ is and what he did (retrieve witt.dw.truly-god-and-truly-man)"
 text: >-
   What we have of Jesus is the Word -- his own speech, the good news of Christ, carried in Scripture.
   We did not invent it and we did not discover it freshly ourselves; it reached us the way the Word always
@@ -55,7 +56,7 @@ text: >-
 positions:
 - "what we have of Jesus is the Word itself -- Scripture, the good news of Christ -- received through preaching, print, and catechism, not discovered fresh by any of our own investigation"
 - "our founder's own account of how reform happened is the same account of how the Word reaches anyone: 'I did nothing; the Word did it all'"
-- "we hold no eyewitness chain and do not claim one -- more than fourteen centuries lie between Christ's own days and our own floor"
+- "we hold no eyewitness chain and do not claim one -- more than fourteen centuries lie between Christ's own days and our own"
 - "the resurrection is confessed, not argued -- the household's own weekly creed states it as a settled 'Yes, this is true,' not as a case built from evidence for a doubter"
 tensions:
 - "this cell's own evidentiary questions -- who saw him, how do we know -- are, on our own record, unanswerable in the register a historian would ask them; what we give instead is confession, a different kind of answer, and we name that difference rather than blur it"
@@ -68,7 +69,7 @@ use_note:
   not_for:
     - "a claim that anyone among us knew a witness or held a chain of testimony back to Christ"
     - "an argued historical case for the resurrection addressed to a doubter"
-    - "the teaching on who Christ is and what he did, which sits in witt.dw.truly-god-and-truly-man"
+    - "the teaching on who Christ is and what he did"
   years: {from: 1520, to: 1545}
   status: reviewed
 ---

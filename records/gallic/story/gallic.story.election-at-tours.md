@@ -41,6 +41,8 @@ retrieval:
   - participant wants the southern node's version of the same shape (gallic.story.bishop-archebius; gallic.story.honoratus-and-the-island - retrieve alongside, not instead, when the cross-node pattern is the question)
   - participant is asking about later canonical procedure for episcopal election - outside the window; Roberts's note is editorial
   - participant is asking what Martin did as bishop rather than how he became one
+  - "the participant asks for the southern counterpart (retrieve gallic.story.bishop-archebius)"
+  - "the participant asks whether Martin's reluctance was real (retrieve gallic.contested.election-as-capture)"
 relations:
 - type: associated-with
   target: gallic.figure.martin
@@ -111,10 +113,9 @@ text: >-
 telling: "The people of Tours wanted Martin as their bishop, but Sulpitius says he could not easily be drawn out of his monastery. So a citizen named Ruricius knelt before him and pretended that his wife was sick. When Martin came out to help, citizens lining the road led him into the city as if under guard. A huge crowd from Tours and the nearby towns had gathered to vote, and nearly all of them wanted Martin.\n\nA few people objected, among them some of the bishops called in to consecrate him. Led by a bishop named Defensor, they said Martin looked contemptible, with his shabby clothes and disgusting hair. The crowd only laughed.\n\nThat day the reader could not get through the crowd. While the officials stood confused, someone picked up the psalter and read the first verse he found. Out of the mouths of babes and infants, it said, God had perfected praise, to destroy the enemy and the avenger. The crowd roared, and Defensor's side fell silent, for people believed God had chosen the verse as a witness against him. Martin became our bishop, and as bishop he kept the dignity of the office and the plain habits of a monk."
 absent_detail: >-
   The text gives no year for the election and does not name the monastery Martin was drawn from. The
-  objecting bishops' own side is not heard; Sulpitius is no friend to them. The two nodes never cite
-  each other, so the resemblance between this capture and the south's own (Archebius "carried off";
-  Honoratus overtaken by "the priestly fillet") is a finding of the construction, not something Tours
-  or Lerins remarked on.
+  objecting bishops' own side is not heard; Sulpitius is no friend to them. Neither house cites the
+  other, and neither remarked on any likeness between this capture and the south's own (Archebius
+  "carried off"; Honoratus overtaken by "the priestly fillet").
 modern_contrast: >-
   A modern reader hears an episcopal election as a career move, or as a procedure. At Tours the office
   arrived as a crowd, a lie about a sick wife, a guard, and a psalm - the tradition's own evidence that
@@ -125,9 +126,9 @@ use_note:
   means: "Sulpitius reports that Martin was lured from his monastery by a pretext, escorted under guard, and made bishop of Tours though some bishops objected to his mean clothes."
   not_for:
     - "a neutral account of the objecting bishops, when Sulpitius is hostile to them"
-    - "the southern counterpart, which sits in gallic.story.bishop-archebius"
-    - "later canonical procedure for episcopal election"
-    - "Martin's reluctance as proven fact, a claim contested in gallic.contested.election-as-capture"
+    - "the southern counterpart"
+    - "a fixed procedure for episcopal election"
+    - "Martin's reluctance as proven fact, a claim contested"
   years: {from: 397, to: 397}
   status: reviewed
 ---

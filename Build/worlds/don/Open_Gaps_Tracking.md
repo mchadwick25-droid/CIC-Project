@@ -2195,3 +2195,28 @@ Status: CLOSED. Owner: Library record-defects thread.
 The review of the tree's narrator rewrites (`Build/Ministry/Features/Church-Family-Tree/World-Narration/donatism/Review_Round1.md`, "Coercion on both sides") found that this world's Story (`orientation.story`) tells coercion and violence only as done to the Donatists. The records also hold the Donatists' own coercion (`don.dw.what-we-did-with-the-power-we-had`). The documented stories keep both sides' force where their originals hold it (the Maximianists and imperial law, Optatus Gildonianus's soldiers at Bagai). The tree's rewrite, under Mark's ruling of 2026-11-20 ("change the voice, and link the prose"), keeps the Story's content, so the tree's Story has the same gap. Church in Conversation narrates it as it stands.
 
 Status: OPEN. Owner: this world's record owner (the fix goes in the world's orientation story and the rebuild; the tree's text would then be redone to match).
+
+### OG-62. Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23).
+
+- **What.** These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count below still matched exactly:
+- `m9:emic-vendored-only/don`: 16 (emic records that cite a source the Library does not hold)
+- `m1:reciprocity/don`: 52 (records whose links to each other do not run both ways)
+- `m1:readability/don`: 221 (spoken lines above the reading-level ceiling)
+- **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+- **Owner.** This world's own build thread. Open.
+
+### OG-63. The horizon sweep of this world's voiced records, 2026-12-14.
+
+Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/don.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/don_R*.md`. The M1 horizon gate finds nothing in this world. Analytic marks stand on the four transmission forces only; the twin pairs registered as OG-33 (2026-10-13) were left as they are.
+
+- Still open: The id `don.dw.the-word-catholic-and-no-door-today` carries a present-day cue; the voice reads ids as tags. Renaming is outside a field sweep.
+- Still open: The catholicus pun is voiced as our own while the record's `tensions` credits it to the modern editor's note (before the sweep).
+- Still open: Self-naming: many voiced fields say "Donatist", the opponents' label, though our bishops signed as "the party of Donatus"; the voice_craft title "Church of the Martyrs" is an identity matter for Mark.
+
+Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.
+
+### OG-64. The moral-verdict sweep of this world's failure answers, 2026-12-15.
+
+Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `don.dw.what-we-did-with-the-power-we-had` (text) and `don.demo.power-against-dissenters` (first line). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/don.md`.
+
+Status: CLOSED. Owner: this world's build thread.

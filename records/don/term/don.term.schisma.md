@@ -33,8 +33,7 @@ retrieval:
 relations:
 - type: associated-with
   target: don.term.ecclesia
-plain_meaning: A schism is a tear in the church's unity. Each side used the word of the other. Neither
-  ever accepted it of its own act. We did not leave the church. We stayed in it, and watched a tainted
+plain_meaning: A schism is a tear in the church's unity. Each side used the word of the other. We never accepted it of our own act. We did not leave the church. We stayed in it, and watched a tainted
   line walk out.
 world_word: schisma
 false_friend:
@@ -52,12 +51,12 @@ senses:
     belonging here, and part of why the counter-naming mattered so much.
   translational: '''The Donatist schism'' is the name the later church settled on, which already awards the argument
     to one party. From inside, the departure ran the other way.'
-quick_meaning: A tear in the church -- a charge each side makes, and neither accepts.
+quick_meaning: A tear in the church -- a charge each side made against the other. We never accepted it.
 distortion_risk: high
 use_note:
-  means: "Each side called the other's departure schism and neither accepted the word for its own act; Donatists held they stayed while a tainted line walked out."
+  means: "Each side called the other's departure schism and Donatists never accepted the word for their own act; they held they stayed while a tainted line walked out."
   not_for:
-    - "a claim that it is a settled historical verdict about which side broke away"
+    - "a claim that it is a settled verdict about which side broke away"
     - "a claim that it means heresy, when both sides share the creed"
     - "a claim that both parties would describe the parting the same way"
   years: {from: 311, to: 439}

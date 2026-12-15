@@ -47,10 +47,11 @@ relations:
 - type: associated-with
   target: alx.term.allegoria
 name: Scripture as Deep Formative Reality [PRIMARY - literate-attested ecology]
-description: 'The Logos speaking now through a text of inexhaustible depth: Scripture read at depth is
-  the primary instrument by which this world forms people - the reader is transformed by the reading,
-  not merely informed. CLASSIFICATION SCOPE: confirmed Primary for the literate-attested ecology only;
-  ecology-wide primacy held open (alx.contested.ecology-wide-primacy).'
+description: >-
+  The Logos speaks now through a text of inexhaustible depth. Scripture read at depth is the
+  main instrument by which we form people. The reader is transformed by the reading, not merely
+  informed. We can show this for those who could read. For all of Egypt, we leave the question
+  open.
 manifestations:
 - the school/reading/lectionary practice-cluster (its distinct practice-cluster - the Primary criterion)
 - 'the multilevel senses of Scripture: De Principiis IV / Philocalia I (''As man consists of body, soul,
@@ -59,10 +60,10 @@ manifestations:
 - Festal Letter 39's canon list - which books the church receives (npnf204 ~line 68714)
 classification: primary
 use_note:
-  means: "Scripture read at depth is the primary instrument of formation, confirmed as Primary for the literate-attested ecology only, with wider primacy held open."
+  means: "Scripture read at depth is the main instrument of formation, shown for those who could read, with the wider claim held open."
   not_for:
     - "asserting that it shaped the non-literate rural majority"
-    - "presenting Origen's systematized allegorical method as ecology-wide"
+    - "presenting Origen's systematized allegorical method as the method of all Egypt"
     - "treating allegorical reading as uncontested"
   years: {from: 180, to: 373}
   status: reviewed

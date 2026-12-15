@@ -43,17 +43,11 @@ name: Martyr-cult and confessor memory sustaining identity [2B - ongoing/interna
 kind: ongoing
 matrix_cell: 2B
 description: >-
-  Every year, this world commemorated its martyrs at the grave. The record documents that yearly
-  practice and the growing body of martyr texts it produced. Both shaped this world again and
-  again throughout its active life.
+  Every year, we commemorated our martyrs at the grave. The martyr texts we kept adding to were read there. Both shaped us again and again throughout our life.
 
-  To gather at a martyr's grave on the appointed day and hear the account read again is not to
-  remember something finished. It is to be shown, once more, what this world already believes
-  itself to be. It is the church that suffers, goes on suffering, and is proved true by it.
+  To gather at a martyr's grave on the appointed day and hear the account read again is not to remember something finished. It is to be shown, once more, what we believe ourselves to be. We are the church that suffers, goes on suffering, and is proved true by it.
 
-  This practice keeps this world's identity as the church of the martyrs, as modern scholars call it, alive without a break. It
-  is also how the Macarian repression, a sharp episode of persecution, became lasting formation.
-  Through this ongoing practice, a single act of repression became a permanent fact of worship.
+  This practice keeps our identity as a church of martyrs alive without a break. It is also how the Macarian repression, a sharp episode of persecution, became lasting formation. Through this ongoing practice, a single act of repression became a permanent fact of worship.
 manifestations:
 - the annual commemoration at the grave on the appointed day, the account read aloud
 - the anniversary day the Passio Donati sermon describes, kept "with devout observance" (anniversalis dies religiosa devotione celebratur)

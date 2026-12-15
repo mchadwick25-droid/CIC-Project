@@ -50,6 +50,8 @@ retrieval:
   - the participant means Rome specifically (retrieve Apostolic See / Pope)
   - the saint's power as such (retrieve virtus / power)
   - '"apostolic succession" as a later doctrine of orders - not our vocabulary'
+  - "the participant asks for Rome as such (retrieve gallic.term.apostolic-see-pope)"
+  - "the participant asks for the saint's power as such (retrieve gallic.term.virtus)"
 relations:
 - type: associated-with
   target: gallic.term.apostolic-see-pope
@@ -108,9 +110,9 @@ use_note:
   means: "Apostolic authority meant, at Tours, Martin's apostle-like power shown in raising the dead and facing an emperor, and at Marseilles the perfection of love and the first Church's common life."
   not_for:
     - "apostolic succession of validly ordained bishops, or Martin's apostolic authority as jurisdiction"
-    - "Rome as such, which sits in gallic.term.apostolic-see-pope"
-    - "the saint's power as such, which sits in gallic.term.virtus"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "Rome as such"
+    - "the saint's power as such"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 435}
   status: reviewed
 ---

@@ -45,7 +45,7 @@ relations:
 use_note:
   means: "Aphrahat closes Demonstration X, the last of his first ten, written in 337 in Persian territory, by urging inquiry without wrangling and calling himself a stonecutter whose stones wiser builders must shape and lay."
   not_for:
-    - "a claim that this world welcomed doubt in the modern inner sense"
+    - "a claim that we welcomed doubt as a private inner state"
     - "a claim that all teaching was open to revision, since he also commands overthrowing strange doctrines"
     - "evidence of a formal procedure for testing doctrine"
   years: {from: 337, to: 337}

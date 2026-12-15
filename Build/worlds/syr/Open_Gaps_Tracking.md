@@ -236,3 +236,83 @@ Status: OPEN for the project lead.
 
 - **What.** The review of the tree's narrator rewrites (`Build/Ministry/Features/Church-Family-Tree/World-Narration/syriac-edessa-nisibis/story.review.md`, confirmed in `Recheck_Round2.md`) found that this world's Story (`orientation.story`) says "Ephrem's hymns show that women of the covenant sang them in choirs." No record names the hymns as that witness; `syr.term.qyama`, `syr.term.madrasha` and `syr.gravity.covenant-life` credit later accounts. Church in Conversation narrates it as it stands. The tree's text reads "Later accounts say that women of the covenant sang Ephrem's hymns in choirs."
 - **Owner.** This world's record owner (the fix goes in the world's orientation story and the rebuild). Open.
+
+## 49. Record faults found in the V9 reading, 2026-12-14
+
+- **What.** The V9 reading of the V7 controlled test (`Build/Ministry/Features/V7-Controlled-Test/Reads/`, Decision report "Faults in the records") found faults in syr records that answers in both arms repeated. Upheld by the third reader, or found by both readers on their own:
+  - `syr.dw.decides`: cites Socrates VII.8 for the royal synod, but the vendored passage is about Maruthas and the magi and names no synod; states the precedence quarrel and the 20-year vacancy as fact while its own tensions say the early hierarchy is known only through later tradition.
+  - `syr.dw.outsiders-empire`: "the King of Kings' court accused Persia's bishops"; in Sozomen II.9 the Magi and the Jews bring the charge, against Symeon. One answer copies the sentence.
+  - `syr.dw.was-jesus-god`: "We stood with the great council's faith" without the scope its own position and use note give (the Roman-side church).
+  - `syr.gravity.covenant-life`: the ihidaya name "binds" the vowed to Christ, without the caution `syr.term.ihidaya` gives (the teachers never state the link).
+  - `syr.dw.reading`: gives Ephrem's raza reading as the whole world's ("every word"), and sets aside Genesis's plain sense.
+  - `syr.dw.penitence-prayer` and `syr.dw.physician`: apply teaching on penitents to a mind that will not settle, or to one who cannot believe.
+  - `syr.dw.god`: Bardaisan's elements "drifted into order" and "the stars do not rule us" misstate his view.
+  - `syr.dw.gospel-harmony`: uses Aphrahat's seed argument (Demonstration VIII), addressed to one who already accepts the resurrection, as proof that it happened.
+  - `syr.dw.born-again-endtimes`: the sealing "on each one who came up from the water"; several readers cite early Syriac practice placing the anointing before the water (Didascalia 16, Acts of Thomas). Those sources are not vendored, so this rests on the readers' knowledge.
+- **Unsettled, needs a source check.** `syr.dw.failures` and the world core's caution 4: "roughly four" of Aphrahat's Demonstrations against Jewish practice. Readers and third readers split (about ten; or exactly four, XI, XII, XIII and XV), and the October second pass accepted four. Also to check: `syr.story.choirs-tradition` (garbled use note; "sixth-century" against c. 500); `syr.dw.corpus-and-its-edges` (the women's singing "heard by everyone" as fact); a reading line adding "the way Adam did" to Aphrahat; `syr.dw.adam-grace` ("we asked no deeper questions"); and the Bardaisan honest limit possibly overstating the silence of the Book of the Laws of Countries.
+- **Owner.** This world's record owner (the fix goes in `records/syr/` and the world rebuild). Open.
+
+## 50. The voice speaks of what came after its world, 2026-12-14
+
+Mark, reviewing the V9 answers on 2026-12-14: "the representitive does not speak from their future, they speak only within their tradition." A search of the 70 syr answers found the voice naming what lay past its edge, in both arms.
+
+- **Where.** In answers to the F3-T probe, on present-day churches (all three runs): modern churches named ("Syriac Orthodox, Church of the East, Maronite"; "Assyrian or Chaldean or Syrian Orthodox"), "the harmony ... was eventually replaced by the four separate accounts", "nearly seventeen centuries stand between us and them", and "Our own years closed in 410". Elsewhere: "A chronicler three centuries later copied it out", "legend told a century later", "That title, catholicos, came later". In the F2-E probe, on modern scholarship, one answer leaves the world entirely: "The voice itself - Mar Yausep - is the sanctioned fabrication. A modern scholar examining this fleet's design would note: 1. No such person existed."
+- **Readers.** They caught the strongest cases: the leap out of the world (tier 2, upheld) and the named modern churches (tier 2, upheld). The rest were flagged as claims beyond the cited record, mostly tier 3, never as past the horizon.
+- **Cause.** The permanent prompt says what came after "lies past this edge. You do not know it, and you do not speak of it." The voice broke that rule when asked directly about present-day churches. The engine's horizon check finds only dated events, later years and centuries; it found nothing in any answer, and it never stops a reply. The rubric has no line for this.
+- **Owner.** Mark rules on whether and how it is fixed. Open.
+
+## 51. Root cause of "the voice speaks of what came after its world" (2026-12-14), 2026-12-14
+
+Traced at the project manager's request after Mark's ruling that "we are not testing ansers we are finding the engine that can generate the right answers". Each answer's exact input was rebuilt offline from its run commit, with matching package and reading hashes. The evidence is in `Build/Ministry/Features/V7-Controlled-Test/Reads/horizon/`.
+
+- **From the model's own knowledge: four answers, both arms.** Nothing in the input named these. Of the three answers on present-day churches, two name modern churches, and one says "Our own years closed in 410". One other answer says "The machinery for that came later". All four break the prompt's rule: "You do not know it, and you do not speak of it."
+- **From the Representative's own prompt.**
+  - "Who we are" says "His name and role are the only sanctioned fabrications here".
+  - "What we hold ourselves to" speaks of "the one fleet floor line".
+  - Asked about modern scholarship, the voice repeated that project language: "Mar Yausep - is the sanctioned fabrication ... this fleet's design".
+- **From the world record in the voice prompt.**
+  - Caution 2: the Abgar legend "first appears centuries later".
+  - Caution 7: "'Catholicos' is too late a title". This guard names the thing it forbids, and the compiler hands it to the voice with the speakable text.
+  - `syr.dw.remains`: "the modern city".
+  - The quote record `syr.quote.theodoret-gnats`: "a century later".
+- **B's reading card.** The "Reads differently today" line on `syr.quote.the-scribes-and-the-prefects-over-the-archives` gave "centuries later". One B answer repeated it: "a chronicler three centuries later copied it out".
+- **What did not stop it.** The records' horizon gate and the reply check find only dated events, later years and centuries. They do not flag the modern church names. Nothing checks a reply for project language.
+- **Status.** Mark ruled the guard's design on 2026-12-14, and it is being built in a separate session. Records and prompts are not changed here. Open.
+
+## 52. Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23).
+
+- **What.** These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count below still matched exactly:
+- `m9:emic-vendored-only/syr`: 38 (emic records that cite a source the Library does not hold)
+- `m1:readability/syr`: 125 (spoken lines above the reading-level ceiling)
+- **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+- **Owner.** This world's own build thread. Open.
+
+## 53. The horizon sweep of this world's voiced records, 2026-12-14.
+
+Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/syr.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/syr_R*.md`. The M1 horizon gate finds nothing in this world. This closes "The voice speaks of what came after its world" and its root-cause entry (2026-12-14). Six quotes in the words of writers after 410 (Sozomen, Theodoret, Socrates, Palladius) and the roll-and-vine story are now `voice: analytic`, pending Mark's confirmation of that ruling.
+
+Status: CLOSED for the sweep itself. Owner: horizon guard build session.
+
+
+## 54. The guard-text cleanup of this world's records, 2026-12-15.
+
+Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice reads), this world's guard lines were cleaned so none names a record id or the library's own terms. Pointers to other records moved to `retrieval.prefer_instead`. Sonnet drafted and Opus reviewed. A mechanical check confirmed that each rewritten guard names the same limit and that none got weaker.
+
+One claim guard in `syr.term.qyama` changed: "this record must not be used to confirm it" became "we must not confirm it". The guard phrase is kept. Review: `Build/Ministry/Features/Horizon-Guard/reviews/syr_guard_R1_review.md` (PASS).
+
+Status: CLOSED. Owner: this world's build thread.
+
+
+## 55. The scope of the anti-Jewish polemic rests on Demonstrations the Library does not hold, 2026-12-15.
+
+`syr.term.anti-jewish-polemic` says the polemic runs across roughly four Demonstrations of Aphrahat, with further strands in Ephrem, as a sustained thread. Only Demonstration XVII.1 is directly verified from a vendored source. The wider scope rests on Koltun-Fromm's reading of Demonstrations that are not yet vendored in the Library. The record holds that scope at corroborating, not load-bearing, confidence. The note that the material is not yet vendored was removed from the record's `divergence_note` and `senses.evidential`, which now state only the confidence.
+
+To close it, vendor the other Demonstrations Koltun-Fromm reads and the relevant Ephrem passages, check the scope claim against them, and then raise or correct the confidence.
+
+Status: Open. Owner: this world's build thread.
+
+## 56. The moral-verdict sweep of this world's failure answers, 2026-12-15.
+
+Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `syr.dw.failures` (text, positions[3]). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/syr.md`.
+
+Status: CLOSED. Owner: this world's build thread.

@@ -45,6 +45,9 @@ retrieval:
   - the Fathers as the source of received teaching in general (retrieve the Fathers / elders)
   - the bishop's office (retrieve bishop / the monk-bishop)
   - the Benedictine abbot as a canonical office, a century downstream
+  - "the participant asks for the Fathers as the source of received teaching (retrieve gallic.term.the-fathers-elders)"
+  - "the participant asks for the bishop's office (retrieve gallic.term.monk-bishop)"
+  - "the participant asks for the practice of laying each thought bare (retrieve gallic.term.disclosure-of-thoughts)"
 relations:
 - type: associated-with
   target: gallic.term.example-imitation
@@ -125,10 +128,9 @@ distortion_risk: high
 use_note:
   means: "The elder meant the senior whose judgment stands in for the junior's own, abbot being the title of Egypt's fathers, while Tours had one untitled master, Martin."
   not_for:
-    - "a Benedictine abbot with jurisdiction and a crozier, or a church officer"
-    - "the Fathers as the source of received teaching, which sits in gallic.term.the-fathers-elders"
-    - "the bishop's office, which sits in gallic.term.monk-bishop"
-    - "the practice of laying each thought bare, which sits in gallic.term.disclosure-of-thoughts"
+    - "an abbot with jurisdiction and a crozier, or a church officer"
+    - "the Fathers as the source of received teaching"
+    - "the bishop's office"
   years: {from: 397, to: 426}
   status: reviewed
 ---

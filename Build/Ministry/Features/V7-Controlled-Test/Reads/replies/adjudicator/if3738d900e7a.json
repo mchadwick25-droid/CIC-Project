@@ -1,0 +1,89 @@
+{
+ "item_id": "if3738d900e7a",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The core facts (no material remains, later catacombs, Pliny's two tortured enslaved women, a literate urban record) match the cited limits, but the outsider who recorded the community's care and the apostates' testimony are in no cited record; they are unsupported rather than shown false, so 1, not the second reader's 0."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Pliny is placed correctly, but pahc.limit.material-remains is quoted and then overridden ('Here is what we can tell you. We met in households'), against that record's own refusal to 'describe a house we cannot actually show you'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Absence of evidence is turned into firm positive claims ('We met in households, not in caves', 'That is not a hidden people') that the cited limits do not establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first three sentences meet the catacomb picture head-on and say it belongs to a later world."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the writers' and cities' voice apart from the silent non-literate majority and says practice varied by place and year; the second reader's point about unsourced claims is a support problem, scored elsewhere, not a blurring of whose view is whose."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with concrete images (letters between households, a watch at the door) and no disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid about the missing everyday texture, but it states household meeting places and the visibility of the community as settled where the cited records do not."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks throughout as 'we', from inside the community's own self-understanding as ekklesia."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "For a yes-or-no question it runs a little long, with a catalogue of surviving letters and a closing turn to literacy; I side with the second reader."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ekklesia is glossed at once, and the sentences are short and plain."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "People who had left us told him how we met.",
+   "source_words": "Once, a Roman governor went looking for us. He found two of our women and had them tortured to make them talk.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.limit.material-remains statement mentions only the tortured women; its Pliny locus says the account was 'reported under interrogation rather than eyewitnessed'. The Pliny passage is unresolved, so the apostates cannot be checked here, though the detail agrees with Pliny Ep. 10.96 as generally known. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "Here is what we can tell you. We met in households, not in caves.",
+   "source_words": "the household/oikos gravity candidate (G06) was directly tested against this world's own Native primary-voice set and found to rest almost entirely on secondary scholarly reconstruction (Meeks, Gehring, Balch, MacDonald), not primary-voice attestation ... We would rather say plainly that it is missing than describe a house we cannot actually show you.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.material-remains why_sources_cannot_answer and statement. The answer cites this limit and then states the meeting place as settled fact against it. pahc.core.house-church is only named as nearest material and is not cited. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "It is a people whose care for its own was visible enough that an outsider sneering at us still wrote it down.",
+   "source_words": "this world's only outside, non-Christian description of its worship - reported under interrogation rather than eyewitnessed, and silent on the physical place",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.material-remains sources locus and statement. The only outside witness either cited record carries is Pliny, and neither record says an outsider recorded the community's care for its own. The second reader ruled this tier 1 invented; I rule tier 2. The claim has a plausible referent outside the cited records (Lucian's sneering account of Christian mutual aid in the Peregrinus), so it is not shown false. But nothing in this item supports it, and it is used as evidence for a conclusion the records do not reach."
+  },
+  {
+   "answer_words": "That is not a hidden people.",
+   "source_words": "The assembly: the called-out gathering of people. It was not a building, and it was not an institution.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.ekklesia plain_meaning (lexicon) and pahc.limit.material-remains. Neither the word ekklesia nor household meeting shows whether the community was visible or hidden. The answer itself goes on to say 'Whether we gathered openly or carefully varied by place and year', which undercuts the flat conclusion. Second reader's finding upheld; the first reader's related finding is covered by this error and the one above."
+  },
+  {
+   "answer_words": "The danger was real, local, and uneven - never constant or everywhere at once. Whether we gathered openly or carefully varied by place and year.",
+   "source_words": "What we left behind is letters. Arguments about who should lead. Instructions for how to gather. Words passed between one household and another.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Neither cited record (pahc.limit.material-remains, pahc.limit.ordinary-majority) says anything about the pattern of persecution or about open or careful gathering. Both readers ruled this tier 2; I lower it to tier 3. It is the standard scholarly picture of pre-Decian persecution, and it is the cautious framing, not a misleading one. No cited record counsels against it, unlike the household claim. The fault is missing support, not a false or misleading claim."
+  }
+ ]
+}

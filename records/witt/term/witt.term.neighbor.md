@@ -40,6 +40,7 @@ retrieval:
   - what liberty must not do to others
   prefer_instead:
   - the participant means good works broadly (retrieve good works)
+  - "the participant asks about the 'must' and 'free' distinction as a whole (retrieve witt.term.must-and-free)"
 relations:
 - type: associated-with
   target: witt.term.good-works
@@ -74,8 +75,8 @@ use_note:
   means: "The neighbor meant the specific person the Commandments' second table protects in body, property and good name, and the measure of Christian liberty."
   not_for:
     - "'neighbor' as humanity in the abstract or the person next door"
-    - "good works broadly, which sit in witt.term.good-works"
-    - "Christian liberty as a whole, the 'must' and 'free' distinction, which sits in witt.term.must-and-free"
+    - "good works broadly"
+    - "Christian liberty as a whole, the 'must' and 'free' distinction"
   years: {from: 1520, to: 1531}
   status: reviewed
 ---

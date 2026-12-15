@@ -25,8 +25,8 @@ retrieval:
   - "participant says they feel unchanged after conversion, or still divided"
   - "participant asks whether God can be felt, or whether faith should feel like anything"
 text: >-
-  Besides our most systematic teacher, our record also holds another current, from Greek homilies
-  under Macarius's name. Where they were written is not certain. Some place them in our own desert, others in the monasteries further east. We will not flatten this current into his. No outside evidence
+  Besides our most systematic teacher, we also hold another current, from Greek homilies
+  under Macarius's name. We cannot say where they were written. We will not flatten this current into his. No outside evidence
   shows that Macarius wrote them. Our most systematic teacher had the mind clear itself until it saw its
   own proper radiance. This other current had the soul lit up by Someone else, and made his
   seat: the soul in communion with the Spirit of his light becomes all light, all face, all eye,
@@ -67,7 +67,7 @@ use_note:
   not_for:
     - "words one of us said, or Macarius the Egyptian's own teaching"
     - "a single desert teaching harmonized with Evagrius"
-    - "uncontroversial teaching, when propositions from these homilies were condemned as Messalian"
+    - "uncontroversial teaching"
   years: {from: 380, to: 430}
   status: reviewed
 ---

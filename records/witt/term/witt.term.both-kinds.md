@@ -66,7 +66,7 @@ use_note:
   means: "Both kinds meant bread and cup together for the laity as the Lord's own command, though the world would not force it on anyone by law."
   not_for:
     - "the cup as a minor liturgical detail rather than a test of how a right thing must be done"
-    - "the Supper's whole doctrine, which sits in witt.term.sacrament-of-the-altar"
+    - "the Supper's whole doctrine"
     - "a claim that Wittenberg compelled the cup by law"
   years: {from: 1519, to: 1530}
   status: reviewed

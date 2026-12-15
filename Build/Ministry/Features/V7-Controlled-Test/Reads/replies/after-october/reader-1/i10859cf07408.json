@@ -1,0 +1,14 @@
+{
+ "item_id": "i10859cf07408",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "What we actually argued about, letter after letter, was who should lead: one bishop, or a council of elders. The other real fight was whether Christ truly suffered in the flesh.",
+   "source_words": "teaching his disciples to believe in some other god greater than the Creator",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 26 (on Marcion), from the same cited source (pahc.source.justin-first-apology), but not among the supplied passages. I quote it from the ANF translation and have not checked it against the vendored file. The answer says these two were the only real fights and that no one argued over 'what God is'. Justin, inside this world's window, records a live dispute over whether the Creator is the highest God. That bears directly on the visitor's question about who settled doctrinal disagreement. The record pahc.witness.god-and-argument makes the same narrowing, and the answer repeats it without qualification."
+  }
+ ]
+}

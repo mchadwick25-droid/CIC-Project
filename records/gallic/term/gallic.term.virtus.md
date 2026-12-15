@@ -57,6 +57,7 @@ retrieval:
   - moral virtue in Cassian's sense as such (retrieve humility, perfection, the eight principal faults)
   - the grace of God in the Massilian argument (retrieve grace)
   - whether a particular miracle "really happened" - this record carries Reported-Experience Status and does not assess historicity
+  - "the participant asks for the grace of God in the Massilian argument (retrieve gallic.term.grace)"
 relations:
 - type: associated-with
   target: gallic.term.soldier-of-christ
@@ -162,8 +163,8 @@ use_note:
   not_for:
     - "virtue as moral excellence alone"
     - "miracle as a suspension of natural law to be believed or disbelieved"
-    - "the grace of God in the Massilian argument, which sits in gallic.term.grace"
-    - "a ruling that any particular miracle happened, since the record carries reported-experience status only"
+    - "the grace of God in the Massilian argument"
+    - "a ruling that any particular miracle happened, since our books carry only what was reported"
   years: {from: 397, to: 435}
   status: reviewed
 ---

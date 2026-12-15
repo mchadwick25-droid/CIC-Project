@@ -20,8 +20,10 @@ def test_a_world_core_record_shows_the_framing_the_voice_speaks_from():
     record = {"id": "w.core", "record_type": "world_core", "horizon": "HORIZON-TEXT", "thinness": "THINNESS-TEXT",
               "cautions": "CAUTIONS-TEXT", "living_traditions": "LIVING-TEXT", "thin_topics": [{"topic": "THIN-TOPIC"}]}
     block = record_block(record)
-    for token in ("HORIZON-TEXT", "THINNESS-TEXT", "CAUTIONS-TEXT", "LIVING-TEXT", "THIN-TOPIC"):
+    for token in ("HORIZON-TEXT", "THINNESS-TEXT", "CAUTIONS-TEXT", "THIN-TOPIC"):
         assert token in block
+    # What a world became after its years is the Facilitator's to say, never the voice's.
+    assert "LIVING-TEXT" not in block
 
 
 def test_a_story_record_shows_its_tellings_and_the_answers_the_voice_receives():

@@ -115,7 +115,7 @@ use_note:
     - "a claim that Donatus's retort survives other than in Optatus's hostile framing"
     - "a claim that the charges of Circumcellion violence are settled fact"
     - "a claim that the Donatists never used imperial machinery"
-    - "a claim about how Donatist councils governed and judged their own cases, which sits in don.dw.who-decides-a-disputed-case"
+    - "a claim about how Donatist councils governed and judged their own cases"
   years: {from: 313, to: 412}
   status: reviewed
 ---

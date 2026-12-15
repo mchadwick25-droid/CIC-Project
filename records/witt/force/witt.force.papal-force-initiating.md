@@ -44,12 +44,9 @@ name: 'The papal force, initiating: the indulgence trade, the Leipzig polemic, a
 kind: initiating
 matrix_cell: 1A
 description: 'It began with the sale of indulgences. The protest came in a letter to Albrecht of Mainz, with the Theses
-  enclosed, signed "From Wittenberg on the Vigil of All Saints, MDXVII". The letter itself is well attested, but
-  whether the Theses were actually posted is disputed: Iserloh challenged the editors'' own "mid-day" story in
-  1961, and the dispute has run ever since. Then came the response. Alveld and Emser wrote tracts, which were
+  enclosed, signed "From Wittenberg on the Vigil of All Saints, MDXVII". The letter itself is well attested, but no document of that year that we hold tells of the Theses being posted on a door. Then came the response. Alveld and Emser wrote tracts, which were
   answered in 1520-21, and the bull Exsurge Domine (15 June 1520) condemned forty-one articles, which were
-  answered article by article. All of this reaches the library only as quoted by the side that answered it, so the
-  record is one-sided by its very structure, and it says so openly. Print carried the exchange: The Papacy at Rome
+  answered article by article. All of this reaches us only as quoted by the side that answered it, so what we hold is one-sided by its very structure, and we say so openly. Print carried the exchange: The Papacy at Rome
   ran to twelve editions.
 
   As the world lived it, the force looked different at each stage. At the start, it was a doctrine that had
@@ -58,7 +55,7 @@ description: 'It began with the sale of indulgences. The protest came in a lette
   Peter alone, but to the whole community" (v2 2384-2390). Looking back in 1545, the world gave the whole force
   one name and one image: "The kingdom of his Vicar, the Antichrist in Rome... is sore beset" (v1 408-409), while
   the devil rages "like one who well knows and feels that his time is short." The name "Antichrist" is reported as
-  this world''s own reading, not as a claim about the end times that this record adopts.
+  this world''s own reading, not as a claim about the end times that we adopt.
 
   This force gave rise to the Word as a gravity, turning the refusal into something positive. From its refusal of
   the first wall came estate, office and calling. It made justification by faith alone more intense. The bull''s

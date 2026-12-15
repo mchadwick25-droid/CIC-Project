@@ -5,6 +5,7 @@ record_type: quote
 schema_version: 2
 status: ready
 register: etic
+voice: analytic
 canon_cells:
 - F1-E
 confidence:

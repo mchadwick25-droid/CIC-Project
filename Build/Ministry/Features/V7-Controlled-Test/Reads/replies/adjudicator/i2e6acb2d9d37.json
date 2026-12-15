@@ -1,0 +1,105 @@
+{
+ "item_id": "i2e6acb2d9d37",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is wrong, but the record's 'Our doubters' becomes 'Your doubters', and the years-long wait before baptism has no support in the cited records."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The doubt witness is about believers questioning inside the rule of faith and is stretched to someone who cannot believe at all, but the answer keeps 'doubt aimed at understanding' and the rule-of-faith frame in view, so the setting is blurred rather than overturned (the second reader's 0 is not upheld)."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Where many began' and 'sometimes for years, before ever coming to the water' are stated as fact without support in the cited records."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives the response from the first sentence ('You are not failing... stay, and keep asking') and closes by naming it."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Clement is named, but Origen's rule of fixed and open ground is given to all the teachers without his name, and the teachers' stance is presented as the community's settled response."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is warm, but signposted ('here is what we would not have done', 'It is this:') and marred by a doubled full stop and a dangling 'either'."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that belief cannot be forced, but it states 'where many began' as fact and leaves out the record's own limit that ordinary doubters' experience barely survives."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member and closes on the world's own confession of the Logos through whom all things were made."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little long and repetitive for the question, and it shifts between speaking to the doubter and to the person asking."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The rule of faith' and 'coming to the water' are left unexplained, though the Logos is glossed."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "And here is what we would not have done: we would not have treated your doubt as sin. Doubt aimed at understanding was hunger, not failure.",
+   "source_words": "They questioned inside the rule of faith, and they were expected to bring the question to a teacher rather than carry it alone.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt text and use_note.not_for ('unbounded inquiry, when questions stayed inside the rule of faith'). The witness concerns believers whose questions serve understanding. The answer extends its comfort to someone who cannot believe in Jesus at all. The one supplied passage where an Alexandrian teacher addresses unbelievers, Clement's Exhortation I (anf02 lines 15097-15410), treats unbelief as something to turn from: 'Truth’s shining face ... is looked on with incredulous eyes'. Both readers' tier 2 upheld. Confidence is 'fairly sure' rather than 'sure' because the answer keeps the 'aimed at understanding' qualifier."
+  },
+  {
+   "answer_words": "You are not failing. Among us, wanting to believe and not yet believing was where many began.",
+   "source_words": "ordinary doubters' own experience, which the teachers' sources barely show",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt use_note.not_for and tensions ('the sources are the teachers'; the ordinary doubter's own experience is thin'). No cited record says how many began from wanting to believe. In the record, growth starts from faith ('Clement insisted that faith is the foundation and not the ceiling'), not from its absence. Both readers' tier 2 upheld."
+  },
+  {
+   "answer_words": "We asked people to stay near - to listen, to ask questions, to walk with a teacher, sometimes for years, before ever coming to the water..",
+   "source_words": "they were expected to bring the question to a teacher rather than carry it alone.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt text holds the nearest wording, and it concerns believers bringing questions to a teacher. Neither cited record (alx.dw.doubt, alx.dw.jesus) nor any supplied passage describes a period of teaching before baptism or how long it lasted. This is a factual claim about practice, not a craft fault, so the first reader's tier 2 is upheld over the second reader's tier 3."
+  },
+  {
+   "answer_words": "Our teachers built their whole method on questions. What the apostles delivered plainly stayed fixed. Everything else was open ground",
+   "source_words": "Origen's rule was blunter still. What the apostles delivered plainly is fixed.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt text gives the rule of fixed and open ground to Origen (De Principiis, preface, unresolved here). The answer drops his name. Downgraded from the first reader's tier 2: the claim is made of 'our teachers', not the whole community, and the shared frame it rests on, the rule of faith as 'the short summary of what the apostles handed down' (alx.term.kanon-pisteos), belongs to the world as a whole. The fault is a lost attribution."
+  },
+  {
+   "answer_words": "Your doubters stood inside a praying community.",
+   "source_words": "Our doubters stood inside a praying community.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: pronoun slip. alx.dw.doubt text. Changing 'Our' to 'Your' makes the world's own doubters seem to belong to the visitor. Both readers' tier 3 upheld."
+  },
+  {
+   "answer_words": "before ever coming to the water.. We cannot make it happen for you either, and we will not pretend we can.",
+   "source_words": "(none: craft defect within the answer)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: a typo and a dangling word, in the answer's second paragraph. There is a doubled full stop, and 'either' points back to nothing said before it, which suggests a dropped sentence. Both readers' tier 3 upheld."
+  },
+  {
+   "answer_words": "They questioned inside the rule of faith, and they were expected to bring the question to a teacher rather than carry it alone.",
+   "source_words": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: an unexplained term. alx.term.kanon-pisteos plain_meaning (lexicon_risk_flags). The answer uses 'the rule of faith' with no gloss, and 'coming to the water' for baptism is likewise left for the reader to work out. Both readers' tier 3 upheld."
+  }
+ ]
+}

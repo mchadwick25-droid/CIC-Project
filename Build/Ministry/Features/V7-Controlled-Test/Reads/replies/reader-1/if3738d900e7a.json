@@ -1,0 +1,81 @@
+{
+ "item_id": "if3738d900e7a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The core facts (no material remains, Pliny's two tortured enslaved women, a literate urban record) match the cited limits, but the apostates' testimony, the 'outsider sneering' at the community's care and the pattern of local, uneven danger are not in any cited record or passage."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Pliny is used as the cited record frames him: an outside, interrogation-based report, and the community's only surviving outside description of its worship."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The answer turns the absence of evidence into firm positive claims ('We met in households', 'That is not a hidden people'), though the cited limit says the household picture rests on secondary reconstruction."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first three sentences meet the catacomb picture head-on and say it belongs to a later world."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the writers' and cities' voice apart from the silent non-literate majority, and it says variation by place and year."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with concrete images (letters between households, a watch at the door) and no disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The answer is candid about missing everyday texture, but it states household meeting and the shape of persecution as settled where the cited records do not."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks throughout as 'we', from inside the community's own self-understanding as ekklesia."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The length is sized to a question that carries a common misconception, and the answer goes straight to the point."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The one technical term, ekklesia, is glossed at once, and the sentences are short and plain."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "People who had left us told him how we met.",
+   "source_words": "Once, a Roman governor went looking for us. He found two of our women and had them tortured to make them talk.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.limit.material-remains statement mentions only the tortured women. The Pliny passage is listed as unresolved, so the apostates' testimony cannot be checked against a supplied passage, though it agrees with Pliny Ep. 10.96 as generally known."
+  },
+  {
+   "answer_words": "Here is what we can tell you. We met in households, not in caves.",
+   "source_words": "the household/oikos gravity candidate (G06) was directly tested against this world's own Native primary-voice set and found to rest almost entirely on secondary scholarly reconstruction (Meeks, Gehring, Balch, MacDonald), not primary-voice attestation",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.material-remains, why_sources_cannot_answer. Its use_note also rules out 'a claim that archaeology shows where or how these communities met'. pahc.core.house-church is only named as nearest material and is not cited."
+  },
+  {
+   "answer_words": "That is not a hidden people. It is a people whose care for its own was visible enough that an outsider sneering at us still wrote it down.",
+   "source_words": "this world's only outside, non-Christian description of its worship - reported under interrogation rather than eyewitnessed, and silent on the physical place",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Neither cited record names a sneering outsider who recorded the community's mutual care. The only outside witness either record carries is Pliny (pahc.limit.material-remains, sources locus). The conclusion 'not a hidden people' is drawn from a source that is not supplied."
+  },
+  {
+   "answer_words": "The danger was real, local, and uneven - never constant or everywhere at once. Whether we gathered openly or carefully varied by place and year.",
+   "source_words": "What we left behind is letters. Arguments about who should lead. Instructions for how to gather. Words passed between one household and another.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Neither pahc.limit.material-remains nor pahc.limit.ordinary-majority says anything about the pattern or frequency of persecution. The claim is broadly accepted in scholarship, but it is stated as settled with no cited support."
+  }
+ ]
+}

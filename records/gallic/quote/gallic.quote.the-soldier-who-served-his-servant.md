@@ -32,6 +32,8 @@ retrieval:
   prefer_instead:
   - "participant wants the cloak and the vision themselves - retrieve gallic.quote.the-cloak-divided-and-the-vision-of-christ"
   - "participant wants the whole episode told as a story - retrieve gallic.story.the-cloak-at-amiens, which this record is drawn from"
+  - "the participant asks for the cloak at Amiens (retrieve gallic.quote.the-cloak-divided-and-the-vision-of-christ)"
+  - "the participant asks for the discharge from the army (retrieve gallic.quote.martin-refuses-the-donative)"
 text: >-
   And even to him, changing places as it were, he often acted as though, while really master, he had
   been inferior; to such a degree that, for the most part, he drew off his [servant's] boots and
@@ -65,8 +67,8 @@ use_note:
   means: "Sulpitius describes Martin as a soldier before baptism who served his own servant, kept free of soldiers' vices, and was regarded more as a monk."
   not_for:
     - "an eyewitness record, when Sulpitius had it from Martin and his companions years later"
-    - "the cloak at Amiens, which sits in gallic.quote.the-cloak-divided-and-the-vision-of-christ"
-    - "the discharge from the army, which sits in gallic.quote.martin-refuses-the-donative"
+    - "the cloak at Amiens"
+    - "the discharge from the army"
   years: {from: 397, to: 397}
   status: reviewed
 ---

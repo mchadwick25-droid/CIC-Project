@@ -26,6 +26,8 @@ retrieval:
   - "participant asks how Martin tested a claim against tradition before acting on it"
   prefer_instead:
   - "participant asks what happened after Martin went to the tomb - this record carries only his reasoning beforehand, not the test itself"
+  - "the participant asks for Cassian's rule on antiquity and consent (retrieve gallic.quote.allegiance-to-antiquity-not-a-few)"
+  - "the participant asks for the passage whose sentence opens this one (retrieve gallic.quote.no-steady-tradition-from-antiquity)"
 text: >-
   He did so, he said, because he had great scruples on these points,
   inasmuch as no steady tradition respecting them had come down from
@@ -61,8 +63,8 @@ use_note:
   not_for:
     - "Martin's direct words throughout, when only the reason is reported as his"
     - "the outcome of the test, which the quoted passage does not include"
-    - "Cassian's rule on antiquity and consent, which sits in gallic.quote.allegiance-to-antiquity-not-a-few"
-    - "a separate witness from gallic.quote.no-steady-tradition-from-antiquity, whose sentence opens this passage"
+    - "Cassian's rule on antiquity and consent"
+    - "a separate witness from the other passage, whose sentence opens this passage"
   years: {from: 397, to: 397}
   status: reviewed
 ---

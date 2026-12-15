@@ -44,10 +44,7 @@ relations:
 - type: associated-with
   target: witt.term.the-two-governments
 claim: >-
-  "The two kingdoms doctrine" names one coherent, later-systematized teaching that spans the founder's
-  whole career and both of the pairings this library's texts call by similar English words: the spiritual
-  and secular governments of Secular Authority and the Eight Wittenberg Sermons, and the Christ-against-Satan
-  "two kingdoms" of Bondage of the Will - one doctrine, applied broadly, under one name.
+  One name, "two kingdoms," covers one coherent teaching that spans the founder's whole career. It covers both pairings our texts call by similar words. One is the spiritual and secular governments of Secular Authority and the Eight Wittenberg Sermons. The other is the Christ-against-Satan "two kingdoms" of Bondage of the Will. It is one doctrine, applied broadly, under one name.
 held_against:
 - >-
   The founder's own two pairings are not one term in his own usage. "Two classes," "two governments," and
@@ -104,10 +101,10 @@ divergence_partners:
   English wording in a way the Massilians' self-description never approached "semi-Pelagian." Named as a
   parallel of kind, not of content.
 use_note:
-  means: "The claim that one coherent 'two kingdoms doctrine' joins the church-and-civil pairing with the Christ-against-Satan pairing across Luther's career is contested."
+  means: "The claim that one coherent teaching joins the church-and-civil pairing with the Christ-against-Satan pairing across Luther's career is contested."
   not_for:
-    - "the later-systematized 'two kingdoms doctrine' as a settled single teaching"
-    - "the church-and-civil distinction itself, which is attested and sits in witt.term.the-two-governments"
+    - "one settled teaching that joins both pairings"
+    - "the church-and-civil distinction itself, which is attested"
     - "the Christ-against-Satan pairing of the Bondage of the Will as the same pairing as in Secular Authority"
   years: {from: 1522, to: 1531}
   status: reviewed

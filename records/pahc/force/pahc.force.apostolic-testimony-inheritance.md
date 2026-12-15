@@ -33,7 +33,7 @@ kind: initiating
 description: 'HISTORICAL EVENT: this world inherited the belief that legitimate teaching and practice
   must trace back to what the apostles testified. It did not invent it. Scripture was read next to the
   living testimony of the apostles, not against a closed canon. The apostles'' generation handed this
-  on directly. That came before this world''s own 70 CE floor. 1 Clement uses an explicit chain to rebuke
+  on directly. That came before this world''s own 70 CE start. 1 Clement uses an explicit chain to rebuke
   the Corinthians who put out their presbyters. Christ came from God. The apostles came from Christ. Then
   came the successors they appointed (42, 44). Ignatius tells the churches to be subject to the presbytery
   "as to the apostle of Jesus Christ" (Trallians 2). He tells them to be subject to the bishop as the

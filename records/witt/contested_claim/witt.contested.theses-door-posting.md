@@ -78,11 +78,11 @@ concedes: >-
   an existing, search-verified title.
 divergence_partners: []
 use_note:
-  means: "The claim that Luther or an agent nailed the Theses to the Castle Church door on 31 October 1517 is contested, resting on a later editor's telling."
+  means: "The claim that Luther or an agent nailed the Theses to the Castle Church door on 31 October 1517 is contested, resting on a telling, not on a period document."
   not_for:
     - "the door-posting as settled fact"
-    - "the dated letter to Albrecht, which is directly attested and sits in witt.story.letter-to-albrecht-and-theses-circulation"
-    - "Iserloh's argument as read or weighed here, since the library holds only its title"
+    - "the dated letter to Albrecht, which is directly attested"
+    - "an argument against the posting that we know only by its title"
   years: {from: 1517, to: 1517}
   status: reviewed
 ---

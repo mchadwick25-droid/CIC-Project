@@ -24,7 +24,7 @@ sources:
   locus: "the named counter-position holding Rubenson's Origenist/Alexandrian-influence reading overreaches the texts - the specific review or article venue is not pinned by this corpus, per that source record's own standing caution; pin it before quoting Gould's critique directly"
 - source_id: desert.source.brakke-athanasius
   locus: "the Vita read as a theologically and politically motivated literary construction, not neutral biography"
-claim: "Antony was substantially the unlettered rustic Athanasius portrays in the Vita - a man who, by his own hagiographer's account, 'could not endure to learn letters' and needed no philosophical training to out-argue educated Greek visitors, his wisdom owed to grace and ascetic discipline rather than to schooling."
+claim: "Antony was mostly the plain country man Athanasius shows in the Vita, a man who never learned his letters. Athanasius says he 'could not endure to learn letters'. He needed no philosophy to out-argue educated Greek visitors. His wisdom came from grace and ascetic discipline. It did not come from school."
 held_against:
 - "The seven Letters attributed to Antony, if authentic, are the only surviving material in Antony's own voice rather than Athanasius's - Rubenson reads them as showing a man familiar with Middle- and Neo-Platonic philosophical vocabulary and substantively Origenist in outlook, a considerably different figure than the Vita's agrammatos portrait"
 - "The authenticity case for the Letters is not fringe: convergent early manuscript attribution, Jerome's independent mention of seven Antonian letters, citations by Shenoute and Besa, and echoes in the fifth-century Apophthegmata collections all support it"
@@ -47,10 +47,10 @@ relations:
 - type: associated-with
   target: desert.contested.alexandria-continuity
 use_note:
-  means: "The claim that Antony was the unlettered rustic Athanasius portrays is contested, since the Letters, if authentic, and the Vita's own motives cut against it."
+  means: "The claim that Antony was the unlettered rustic Athanasius portrays is contested, since Antony's letters, if they are his, and the Life's own purposes cut against it."
   not_for:
     - "Presenting Antony as either unlettered or philosophically trained as settled"
-    - "Quoting Gould's critique directly, since its venue is not pinned"
+    - "Presenting any critique of the Life's portrait as a settled quotation"
     - "Presenting withdrawal or elder authority as depending on resolving it"
   years: {from: 251, to: 356}
   status: reviewed

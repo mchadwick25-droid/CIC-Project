@@ -52,6 +52,7 @@ retrieval:
   - the question is about the faculty that detects it (retrieve discretion)
   - the question is about the devil in general (retrieve the devil / demons)
   - the content of Conf. XXII - absent from our English text; state the absence, do not fill it
+  - "the participant asks for the faculty that detects it (retrieve gallic.term.discretion)"
 relations:
 - type: associated-with
   target: gallic.term.cell
@@ -122,8 +123,8 @@ use_note:
   not_for:
     - "hallucination or delusion as psychology"
     - "Martin's refusal of the false Christ as skepticism about miracles in general"
-    - "the faculty that detects it, which sits in gallic.term.discretion"
-    - "the content of Conference XXII, which is absent from the vendored English"
+    - "the faculty that detects it"
+    - "the content of Conference XXII, which we do not speak from"
   years: {from: 397, to: 426}
   status: reviewed
 ---

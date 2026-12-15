@@ -39,9 +39,9 @@ relations:
 - type: associated-with
   target: syr.dw.remains
 use_note:
-  means: "The Chronicle of Edessa closes its year-513 flood entry by naming the two scribes who recorded the event and King Abgar's command and the two archivists who filed the record."
+  means: "The city chronicle closes its year-513 flood entry by naming the two scribes who recorded the event and King Abgar's command and the two archivists who filed the record."
   not_for:
-    - "a claim that the surviving text is the original archival document rather than a sixth-century copy"
+    - "a claim that the text we hold is the original archival document rather than a copy"
     - "a claim that the named scribes and archivists were Christians"
     - "evidence that the church kept its own records in this way"
   years: {from: 201, to: 201}

@@ -8,12 +8,14 @@ register: emic
 canon_cells:
 - F2-P
 use_note:
-  means: "Augustine told a Manichaean that Moses obeyed God and was not cruel, and that God punished justly."
+  means: Augustine told a Manichaean that Moses obeyed God and was not cruel, and that God punished justly.
   not_for:
-    - "a claim that this settles the question for a modern reader"
-    - "a claim that the answer lacked moral seriousness"
-    - "a claim that a command carried out is the same act as the same deed chosen on one's own account"
-  years: {from: 391, to: 430}
+  - a claim that this settles the question of force for every case
+  - a claim that the answer lacked moral seriousness
+  - a claim that a command carried out is the same act as the same deed chosen on one's own account
+  years:
+    from: 391
+    to: 430
   status: reviewed
 confidence:
   citation_specificity: A

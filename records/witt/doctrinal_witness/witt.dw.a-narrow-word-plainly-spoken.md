@@ -29,6 +29,7 @@ retrieval:
   - "participant asks whether we thought Christianity was too narrow -- one way, out of all the world's ways"
   prefer_instead:
   - "participant asks specifically about divorce and remarriage -- our library was not independently verified on this question by this authoring pass, and this record does not answer it"
+  - "the participant asks about the resurrection-and-end-of-the-world answer (retrieve witt.dw.a-death-begun-that-a-child-receives)"
 text: >-
   On who is condemned at the end, our confession states the claim plainly, and we will not soften it for
   you. When all things end, Christ will judge, and will give the godly and the elect eternal life -- but
@@ -53,8 +54,8 @@ use_note:
   means: "This witness holds that our confession taught Christ will condemn the ungodly to endless torment and that we held one way, while naming no census of who is ungodly."
   not_for:
     - "a claim that our confession named particular people, nations, or living traditions as damned"
-    - "an answer on divorce and remarriage, which this record declines"
-    - "the resurrection-and-end-of-the-world answer, which sits in witt.dw.a-death-begun-that-a-child-receives"
+    - "an answer on divorce and remarriage, which we decline"
+    - "the resurrection-and-end-of-the-world answer"
   years: {from: 1530, to: 1530}
   status: reviewed
 ---

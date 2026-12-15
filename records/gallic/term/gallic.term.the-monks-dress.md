@@ -40,6 +40,7 @@ retrieval:
   - the question is about sackcloth specifically (retrieve sackcloth and ashes)
   - the Benedictine or later "habit" as a uniform - a Named Comparandum, outside our window
   - the novice's reclothing as a rite (retrieve junior / novice)
+  - "the participant asks for sackcloth specifically (retrieve gallic.term.sackcloth-and-ashes)"
 relations:
 - type: associated-with
   target: gallic.term.sackcloth-and-ashes
@@ -65,7 +66,7 @@ relations:
   target: gallic.term.monk-solitary
 plain_meaning: >-
   In Cassian's book, each garment is a "mystery" of the inner life - the girdle, the hood, the
-  tunic, the staff - refitted for Gaul's winter. At Marmoutier, camel's hair, and softness a
+  tunic, the staff - refitted for Gaul's winter. At Martin's monastery, camel's hair, and softness a
   crime.
 world_word: the monk's dress ("the humble character of our profession")
 false_friend:
@@ -100,16 +101,16 @@ senses:
     against novelty.
 quick_meaning: >-
   Cassian's first lesson: each garment a "mystery" of the inner life, the girdle for mortified
-  loins, the staff against invisible beasts - refitted for Gaul's cold. At Marmoutier, camel's
-  hair, and softness a crime.
+  loins, the staff against invisible beasts - refitted for Gaul's cold. At Tours, camel's hair, and
+  softness a crime.
 distortion_risk: medium
 use_note:
-  means: "The monk's dress meant, in Cassian, garments each read as a mystery of the inner life and refitted for Gaul's cold, and at Marmoutier camel's hair with softness a crime."
+  means: "The monk's dress meant, in Cassian, garments each read as a mystery of the inner life and refitted for Gaul's cold, and at Martin's monastery camel's hair with softness a crime."
   not_for:
     - "the habit as a uniform fixed by rule and worn for identification"
     - "dress as incidental to formation"
-    - "sackcloth specifically, which sits in gallic.term.sackcloth-and-ashes"
-    - "the Benedictine habit, which lies outside the window"
+    - "sackcloth specifically"
+    - "a fixed habit prescribed by a Rule"
   years: {from: 397, to: 426}
   status: reviewed
 ---

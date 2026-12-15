@@ -8929,6 +8929,41 @@ The research and the plan (about 1,000 words, the same scenes in full and the sa
 
 Its brief, `Plan.md` and `Evidence.md` are copied to `Engine/models/story/lyon-vienne-177/` (`Engine/steps/batch.md`). Still open for Mark: source check F2 (whether to restore "pressed to swear by the idols" in Blandina's last torture, which touches Ponticus's card scene) and the outside review. These words reached this thread through the parent coordinator.
 
+## 2026-12-10 — The era 10 completeness sweep starts, at the eras 7 to 9 detail (Mark)
+
+**Decided (Mark, 2026-12-10).** "Can we now do the library scan for era 10 with the same detail as other eras". Shown three scopes (https://claude.ai/artifact/FtvwYnYmqxdhqktrgJpv9k): "A".
+
+**Why a new sweep.** The era 10 global sweep of 2026-11-09 covered Africa; Latin America and the Caribbean; Asia and the Pacific; and Eastern Europe, the former Soviet world and the Middle East. It did not cover North America or Western, Southern and Northern Europe, where 29 and 21 of the 71 era 10 rows sit. It tested traditions only, with the classes enter, enter once, named line and hold. It came before the six kinds and the four directions of 2026-12-04.
+
+**Scope, option (a).** Six read-only passes. North America, and Western, Southern and Northern Europe, are swept in full: every river, the six kinds, the names table. The four regions swept on 2026-11-09 each get one pass for what that sweep did not look for: stories inside a tradition, gap stories, people, visitor names and items named with no source held. In those four, the 2026-11-09 sweep's held and "enter once" candidates are tested again, and its "Not swept" places (Open-Gaps 138 among them) are swept in full. Traditions that sweep ruled in are not tested again.
+
+**Method.** That of the eras 7 to 9 sweep and its brief, with Mark's directions of 2026-12-04: the sources decide the story; earlier rulings are context, not a bar; what has no opened source is still named; an open source in any language is a primary source. One merged record, an independent review capped at three rounds, then Mark's gate. Passes drafted on Fable, as the earlier sweeps were (Mark, 2026-12-10: "Scan on fable I thought. Do what the other scans did"); the review on Opus; no metered model calls.
+
+**Not changed.** The census and the map. Era 10 is frozen (2026-08-14), so every addition Mark admits is a change order. Library batches follow the gate. The brief and the passes are in `Build/Ministry/Operations/Audits/2026-12-10_era10-sweep/`.
+
+## 2026-12-11 — Era 10 sweep: a translated or reprinted text of the era counts as its own text; a later text does not (Mark)
+
+**Mark's words.** Shown the online follow-up's recommendations: "Follow your recomondations". Then, asked whether recommendation 1 stands as his gate ruling: "1 yes".
+
+**The ruling.** A text from the era counts toward an "own text" or "dated statement" condition when it is read in translation or in a later reprint. A text written after the era does not meet the condition by itself. It may confirm dates, and it may name the era texts that are wanted. The first half applies the direction of 2026-12-04, "an open source in any language is a primary source".
+
+**What it settles in the era 10 sweep.**
+- AF-03 (Madagascar) is met: the preachers' letter of 1901 in its German printing of 1904, and the Tananarive pastors' address of 1913 in English (IRM 1920).
+- EM-16 (Maronites) is met: the synod texts of 2003 to 2006 fall inside the era.
+- LA-02 (Cristero War) is met, cite-and-link, on the 2004 reprint of the 1925 and 1926 articles.
+- LA-01 (Brazilian Pentecostals) is not met on the 2016 *Declaração*. Its wanted items are Vingren's "O que nós cremos" (*Boa Semente*, 16 April 1919), the 1930 reissue in *O Som Alegre*, and the "Cremos" of 1969.
+
+**Not ruled here.** Recommendations 2 (WE-20 told from the 1941 pastoral letter) and 3 (borrow the four loan-only studies that decide a condition) go to the gate with the merged record. The record of the follow-up is `Build/Ministry/Operations/Audits/2026-12-10_era10-sweep/Online_Followup_Summary.md`.
+
+## 2026-12-11 — The era 10 sweep at Mark's gate
+
+**Done.** Six regional passes on Fable (NA and WE full; AF, LA, AP and EM complementary), run in a session whose network refused archive.org and other hosts; an Opus quality check of the passes; an online follow-up on Opus from the CiC-Project environment (Mark: "Can we run them on opus"); one merged record. The independent review read it in two rounds (round 1 full, round 2 targeted). Round 2 approved it to proceed with no blocking findings. Files: `Build/Ministry/Operations/Audits/2026-12-10_era10-sweep/`.
+
+**Found.** 157 candidates: traditions 35, stories inside a tradition 35 (four of them lines), gap stories 8, Who 10, labels and search names 3, named with no source held yet 66. Twelve cross-cutting questions; Q5 is already ruled ("1 yes", 2026-12-11).
+
+**At the gate.** https://claude.ai/artifact/5LV4zHnQ8d4Pf5zNNTMDjj — the twelve questions, then each candidate (E-01 to E-157) with options and a recommendation.
+
+**Not changed.** The census, the map and the search names. Era 10 is frozen, so every item Mark admits is a change order, drafted and reviewed after his ruling.
 ## 2026-12-11 — Brief engine change order M32: Fable writes the story briefs
 
 **Mark's words.** After Lyon and Vienne, rewritten by a Fable author, was approved as the first story model ("This reads much better"): "Can opus reach this level with the example, or will fable be that much better". The coordinator said the earlier versions differed in author, brief and example at once, and proposed a blind test at the write step on the Scillitan martyrs: "Yes". Two fresh authors, one Opus and one Fable, wrote from the same plan, research, storyteller's brief and the Lyon model, shown to Mark as A and B by a coin flip: "A reads smoother". The key (`Tradition-Briefs/post-apostolic-house-church/stories/scillitan-martyrs-180/blind-test/KEY.md`): A was Fable. Then, asked whether Fable writes the rest of the stories with Opus doing the fixes: "Yes".
@@ -9130,3 +9165,22 @@ Every question on the five pages takes the recommended option. This matches the 
 - **Lyon question 3:** A. Alexander is told as ruled; his signs stay on the card.
 - **Lyon question 4:** A. Biblias's question stays on the card.
 - **Story notes pages:** A. Batch 1's stories are released without them. They are built later by a named change order that gives the file path and the link. The gap is logged in `Open-Gaps.md` (537).
+## 2026-12-14 — The era 10 sweep ruled (Mark)
+
+**Decided (Mark, 2026-12-14).** At the gate (https://claude.ai/artifact/5LV4zHnQ8d4Pf5zNNTMDjj), in the CFT/CiC project manager session: "Era 10 gate questions all recommended". The gate page said "All recommended" takes every recommendation, so every recommendation is taken: the twelve cross-cutting questions and each candidate question, E-01 to E-157. Q5 was ruled earlier ("1 yes", 2026-12-11). Each item's ruled option is in `Build/Ministry/Operations/Audits/2026-12-10_era10-sweep/Outcomes.json`.
+
+**The cross-cutting rulings.**
+- Q1 (a): one era 10 Who-scan supplement now: re-score the 27 people scored WANTED whose source is now held, and score the 19 new people with held own words.
+- Q2 (a): the five era 9 rows ruled on 2026-12-04 (S-02, S-11, S-13, S-14, S-20) each get an era 10 successor once its own condition is met.
+- Q3 (a): national or regional Catholic rows beside the Rome rows, entry by entry, on the uniqueness test.
+- Q4 (b): era 10 register rows for the Latter-day Saints and the Witnesses, beyond the floor; Christian Science stays a line. This sets aside the D-P4 register cap for these two bodies.
+- Q5 (c), ruled 2026-12-11: a translation or reprint of a text of the era counts; a later text does not by itself.
+- Q6 (b): vendor first, then enter.
+- Q7 (a): Norway told on the bishops' 1941 pastoral letter; Kirkens Grunn (1942) named as wanted. The NYPL renewal check comes before intake.
+- Q8 (a): borrow only the four studies that decide a condition (Carpenter; Ojo; Kalu; the Plan of Church Union).
+- Q9 (a): one batch of era 10 search names, each resting on its row's own words.
+- Q10 (b): the 66 items named with no source held appear in the per-era list on the method or data page.
+- Q11 (a): each era 9 row with no era 10 successor gets a named successor; a pass for the WE H-5 list.
+- Q12 (a): contested_claim records are built when each item enters.
+
+**What follows.** The rulings are carried out as chunks E10S-1 to E10S-7 in `Build-Plan.md`. Era 10 is frozen, so each addition is a change order, drafted and reviewed under the three-round cap. Nothing is on the tree yet. The handover for the session that carries them out is `Build/Ministry/Operations/Audits/2026-12-10_era10-sweep/Handover.md`.

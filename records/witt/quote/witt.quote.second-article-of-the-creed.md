@@ -32,6 +32,7 @@ retrieval:
   prefer_instead:
   - "participant wants the whole Apostles' Creed recited in order -- this record holds only the Second Article"
   - "participant wants an eyewitness or historical-critical argument for the resurrection -- this is a confession, not an apologetic argument"
+  - "the participant asks about an argued defense of the Trinity as a formula (retrieve witt.dw.truly-god-and-truly-man)"
 text: >-
   And in Jesus Christ, His only Son, our Lord, Who was conceived by the
   Holy Spirit, born of the Virgin Mary, suffered under Pontius Pilate,
@@ -84,9 +85,9 @@ use_note:
   means: "The Small Catechism's Second Article (1529) has the household confess Christ truly God and truly man, who redeemed each believer with his blood and his death, and who rose from death."
   not_for:
     - "a remembered personal saying of any individual, when this is recited household text"
-    - "'He is my Lord' as the modern phrase 'personal Lord and Savior'"
+    - "'He is my Lord' as the phrase 'personal Lord and Savior'"
     - "an argued or eyewitness case for the resurrection, when this is confession only"
-    - "an argued defense of the Trinity as a formula, which no record holds and witt.dw.truly-god-and-truly-man names as absent"
+    - "an argued defense of the Trinity as a formula, which we do not hold"
   years: {from: 1529, to: 1529}
   status: reviewed
 ---

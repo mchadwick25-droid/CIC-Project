@@ -42,7 +42,7 @@ relations:
 use_note:
   means: "Cassian calls the Institutes, in his preface to the first Conferences, a work not his own but the fathers'."
   not_for:
-    - "a modern disclaimer of authorship, when it disowns the teaching's origin rather than the writing"
+    - "a disclaimer of authorship over the writing, when it disowns the teaching's origin rather than the writing"
     - "the Institutes' own text, which this phrase only names"
   years: {from: 426, to: 426}
   status: reviewed

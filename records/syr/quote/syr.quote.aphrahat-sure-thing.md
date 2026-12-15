@@ -39,7 +39,7 @@ use_note:
   means: "In Demonstration XVII Aphrahat affirms as sure among his people that Jesus is God and Son of God, adding a list of scriptural titles."
   not_for:
     - "a confession detached from its setting in a polemical reply to Jewish objections"
-    - "a claim that 'Light of light' quotes the Nicene Creed or that Aphrahat used Nicene essence-language"
+    - "a claim that Aphrahat used a philosopher's language of essence"
   years: {from: 344, to: 344}
   status: reviewed
 ---

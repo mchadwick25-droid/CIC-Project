@@ -69,21 +69,20 @@ description: >-
   themselves had already proven (Inst. II.3).
 
   Vincent states the same standard as a formula: held everywhere, held always, held by consent. He
-  applies it without exception. Even a teacher's high office does not settle a question against
-  it. He may be learned, a bishop, a confessor, or a martyr. Even so, an opinion that goes against
-  the fathers' shared agreement is still just a private view, not real authority (Comm. ch. 28).
+  applies it without exception. Even a teacher's high office does not settle a question against it.
+  He may be learned, a bishop, a confessor, or a martyr. Even so, an opinion that goes against the
+  fathers' shared agreement is still just a private view, not real authority (Comm. ch. 28).
 
   Sulpitius shows the same standard applied to one local case, not stated as doctrine. Martin once
-  hesitated over a tomb some had venerated as a martyr's. He kept asking his elders for the
-  martyr's name and the date he had died. He did so, he said, because he had real doubts: no
-  steady tradition about it had come down from antiquity (Vita XI).
+  hesitated over a tomb some had venerated as a martyr's. He kept asking his elders for the martyr's
+  name and the date he had died. He did so, he said, because he had real doubts: no steady tradition
+  about it had come down from antiquity (Vita XI).
 
-  Nothing here comes from any one teacher. It is the reason the south takes Egypt as its
-  standard: a custom counts because it was received, not invented. It also made this world's
-  communities wary of any single teacher's opinion. They leaned instead on gathering and memory.
-  And it is the same tool that later pressure would turn back on the world itself. The very appeal
-  to antiquity and consent that once protected the south's program became the language used
-  against it.
+  Nothing here comes from any one teacher. It is the reason the south takes Egypt as its standard: a
+  custom counts because it was received, not invented. It also made our communities wary of any
+  single teacher's opinion. They leaned instead on gathering and memory. It is also the same tool
+  that was turned back on our own houses. The very appeal to antiquity and consent that once
+  protected the south's program became the language used against it.
 manifestations:
 - "Inst. I.2: allegiance owed to what 'a long standing antiquity and numbers of the holy fathers have passed on by an unanimous decision'"
 - "The office 'no appointment of man's invention'; the fault of appointing 'ourselves Abbots before we have ... professed ourselves disciples' (Inst. II.3-4)"

@@ -27,6 +27,7 @@ retrieval:
   - "participant asks how readily Martin forgave, or what forgiveness looked like in practice"
   prefer_instead:
   - "participant wants the whole story in the world's own accessible voice - retrieve gallic.story.brictio-in-the-courtyard"
+  - "the participant asks for the tirade itself (retrieve gallic.quote.brictio-tirade-and-martins-restraint)"
 text: >-
   But with rapid steps he rushed back by the way he had gone out, the demons having, I believe, been, in
   the meantime, driven from his heart by the prayers of Martin, and he was now brought back to
@@ -53,7 +54,7 @@ use_note:
   means: "Gallus relates that Brictio rushed back, confessed at Martin's feet that a demon had driven him, and Martin readily forgave him."
   not_for:
     - "the demon's role as established fact, when Gallus offers it as his belief"
-    - "the tirade itself, which sits in gallic.quote.brictio-tirade-and-martins-restraint"
+    - "the tirade itself"
   years: {from: 404, to: 406}
   status: reviewed
 ---

@@ -1,0 +1,81 @@
+{
+ "item_id": "if229b8376a3d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Demonstration X has Christ, the Good Shepherd, giving himself, and the pastor as his disciple, but the answer has 'the good shepherd' as the pastor; the rest follows the records."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's pastoral warnings are used rightly as warnings, but one teacher's penitence teaching is presented as the voice of 'our teachers'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It asserts a documentary absence ('We have no letter addressing that') that no limit record establishes, and says who 'would have borne' failure hardest."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It separates personal sin from communal failure and says directly what the record can and cannot answer."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Aphrahat's single teaching on penitence is generalized to 'our teachers', blurring one author with the world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Plain and humane, and it keeps the world's field-surgeon and shepherd imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The silence is named well ('or perhaps never wrote'), but the absence of any letter is overstated, and the claim about who suffered most is put with more certainty than the record allows."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Speaks from inside ('our Persian sage', 'what we hand you')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The length fits a hard question, and it is direct about the turn from personal sin to communal failure."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "No unexplained jargon, and an ordinary adult can follow it."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our teachers talked like field surgeons.",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer use_note.means (years 337-344, sourced to Aphrahat Dem. VII alone, and that passage was not located)"
+  },
+  {
+   "answer_words": "We have no letter addressing that.",
+   "source_words": "And a teacher whose word held could write to bishops in a synod's name. The sage himself did",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.authority-lived text; Aphrahat Dem. X, npnf213 lines 26853-27094: 'whosoever brings not back his flock carefully, is likened to the hireling who has no care for the sheep'. The world's own record holds a letter to bishops and a rebuke of failed pastors, and no honest_limit record establishes the claimed absence. (Unsure detail: Aphrahat's synodal letter, Dem. XIV, is commonly read as rebuking clergy conduct.)"
+  },
+  {
+   "answer_words": "Our Persian sage wrote that the good shepherd gives himself for the flock",
+   "source_words": "is the disciple of our Good Shepherd, who gave Himself in behalf of His sheep",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: paraphrase shifts the subject. Aphrahat Dem. X.1, npnf213 lines 26853-27094: the self-giving Good Shepherd is Christ, and the watchful pastor is his disciple."
+  },
+  {
+   "answer_words": "are exactly the ones who would have borne that kind of failure hardest.",
+   "source_words": "Of their days inside our own churches we can tell you nothing true.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.f5-enslaved statement, and use_note.not_for 'a claim that describes enslaved people's lives in these churches'; syr.limit.f5-women-own-words not_for 'a claim that the record shows how women felt about their lives'"
+  }
+ ]
+}

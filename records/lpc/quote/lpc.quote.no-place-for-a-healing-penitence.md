@@ -38,9 +38,8 @@ claim_guards:
   the eternal fate of any person who died by suicide.
 - The speaker must not say Augustine called every person who took his own life a Judas or said that all
   of them despaired of God's mercy; he says it of Judas.
-- The speaker must not give this passage without the compassion in lpc.quote.who-that-has-any-human-feeling-would-refuse-to-forgive-them;
-  Augustine asks who would refuse to forgive the virgins in the same chapter.
-- This record is for questions about history and teaching; the speaker must not use it as advice to anyone
+- The speaker must not give this passage without the compassion of Augustine's question in the same chapter. He asks who would refuse to forgive the virgins.
+- This is for questions about history and teaching; the speaker must not use it as advice to anyone
   now.
 relations:
 - type: associated-with

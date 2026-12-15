@@ -33,10 +33,11 @@ retrieval:
   - participant asks what was done for a penitent who fell ill before the road back was finished
   - participant asks whether a sick penitent had to wait for the bishop
   - participant asks who could hear a dying penitent's confession
-  prefer_instead: []
+  prefer_instead:
+  - "participant asks for the council's wider wording on penitents in peril of sickness - retrieve lpc.quote.penitents-in-peril-of-sickness-should-be-assisted"
 claim_guards:
 - The passage speaks of those who hold a martyr's certificate; the speaker must not say it covers every
-  penitent or every one of the lapsed. The council's wider wording is at lpc.quote.penitents-in-peril-of-sickness-should-be-assisted.
+  penitent or every one of the lapsed. 
 - The passage says the confession may be made before a presbyter or a deacon; it does not say who laid
   on hands or who gave the peace, and the speaker must not say a deacon absolved or reconciled anyone.
 - The passage gives a rule for the sick; it does not say that anyone used it, how many did, or what became

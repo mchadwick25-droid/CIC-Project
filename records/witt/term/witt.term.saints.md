@@ -80,7 +80,6 @@ use_note:
   means: "Saints meant those remembered and imitated but never invoked, Christ alone being the Mediator."
   not_for:
     - "a claim that Wittenberg rejected the saints outright"
-    - "Christ's unique role, which sits in witt.term.christ-alone"
   years: {from: 1517, to: 1546}
   status: reviewed
 ---

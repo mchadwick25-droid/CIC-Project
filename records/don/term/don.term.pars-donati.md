@@ -45,7 +45,7 @@ relations:
   target: don.term.caecilianist
 plain_meaning: Our clergy signed a formal petition as bishops 'of the party of Donatus'. Our rival seized
   on that and said we had named a man instead of Christ's church. Whether we named ourselves that way
-  among ourselves, the record cannot say.
+  among ourselves, we cannot say.
 world_word: pars Donati
 false_friend:
 - '''Donatist'' as a neutral scholarly label with no side taken'
@@ -73,8 +73,8 @@ distortion_risk: medium
 use_note:
   means: "Donatist bishops signed a petition 'of the party of Donatus'; Optatus read it as naming a man instead of Christ's church, which Donatists did not accept."
   not_for:
-    - "a claim that Donatist is a neutral scholarly label with no side taken"
-    - "a claim that it was a founder-centered personality cult in the modern sectarian sense"
+    - "a claim that Donatist is a neutral label with no side taken"
+    - "a claim that it was a founder-centered personality cult"
     - "a claim that it was the settled self-description, when the preferred self-naming appears to have run the other way"
   years: {from: 311, to: 439}
   status: reviewed

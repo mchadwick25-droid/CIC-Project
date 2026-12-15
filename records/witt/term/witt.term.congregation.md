@@ -99,7 +99,7 @@ use_note:
   means: "Congregation meant an assembly of believers gathered around the Word and the sacraments, known by those marks rather than by a building or an office."
   not_for:
     - "'church' as a building, a denomination or an institution with officers"
-    - "Christendom's wider, inclusive extent, which sits in witt.term.christendom"
+    - "Christendom's wider, inclusive extent"
   years: {from: 1519, to: 1530}
   status: reviewed
 ---

@@ -31,6 +31,8 @@ sources:
 retrieval:
   tier: 1
   retrieve_when: []
+  prefer_instead:
+  - "participant asks for the Nepos exchange in Dionysius's own words - retrieve alx.quote.dionysius-nepos"
 text: >-
   Who decided disputed belief changed across our own history: first the
   teachers, then the bishop, and at the end the council. Early on,
@@ -47,7 +49,7 @@ text: >-
   truth more. Our harder picture is the same power with an empire behind
   it.
 positions:
-- 'decision migrated across the window: teacher''s argument, bishop''s judgment, council''s ruling'
+- 'decision migrated across our years: teacher''s argument, bishop''s judgment, council''s ruling'
 - 'The tradition praised an open search, persuasion, and love that put truth first.'
 - The churches took Nicaea's authority as their own shared mind. It was not a new invention.
 tensions:
@@ -60,7 +62,7 @@ use_note:
   not_for:
     - "a claim that the Nicene council voted Jesus into being God"
     - "a claim that Dionysius's patient persuasion was the world's only or usual way of deciding"
-    - "the Nepos exchange in Dionysius's own words, which sits in alx.quote.dionysius-nepos"
+    - "the Nepos exchange in Dionysius's own words"
     - "a claim that Demetrius ruled on a doctrine, when what he condemned was Origen's ordination"
   years: {from: 180, to: 352}
   status: reviewed

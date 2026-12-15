@@ -104,7 +104,7 @@ use_note:
   not_for:
   - '''Antichrist'' as a fixed doctrine about the papal office as such'
   - the confessional courtesy as a retreat from the sharper polemic
-  - the devil generally, which sits in witt.term.the-devil
+  - "the devil generally"
   years:
     from: 1520
     to: 1546

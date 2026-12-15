@@ -31,12 +31,12 @@ narrative_tier_justification: "Tier 2 (Collected and Traditional Material), same
 tellable_as: in the palace a voice told Arsenius to flee from men, and later, as a monk, to keep silence
 text: 'The tradition tells that Arsenius, while still in the palace, prayed: Lord, direct me how to live. A voice told him to flee from men, and he would live. Later, as a monk, he prayed the same prayer again. This time the voice said: flee, keep silence, and live in silent contemplation, for these are the basic causes that keep a man from sin.'
 telling: "Our sayings tell of Abba Arsenius when he was in the palace. He prayed to God, \"Lord, show me how to live.\" A voice came to him and said, \"Arsenius, flee from men, and you will live.\"\n\nA second saying tells of the time when he was living the ascetic life in the monastery. He prayed the same prayer, and again he heard a voice. It said, \"Arsenius, flee. Keep silence. Live a life of silent contemplation. These are the basic causes that keep a person from sinning.\""
-absent_detail: "Arsenius's own imperial-court career is independently attested in the wider tradition beyond this saying, but this document does not extend its own verification to that fuller biography - only to the saying itself and its place in the collected tradition."
+absent_detail: "Arsenius's own career at the imperial court is told elsewhere in the tradition beyond this saying, but we vouch here only for the saying itself and its place in the tradition."
 modern_contrast: "\"Flee the company of men\" risks a modern misreading as social anxiety or avoidance - running from people rather than toward anything. In this world's own idiom, matching desert.term.anachoresis's own translational note for \"withdrawal,\" fleeing was a chosen strategy aimed at something (a life without sin), not an escape from something feared."
 use_note:
   means: The sayings report a voice telling Arsenius to flee men at court, and later to keep silence as a monk, which shows withdrawal as a choice.
   not_for:
-    - "Quoting the Latin triad flee, be silent, be still as Arsenius's own words or the vendored text's wording"
+    - "Quoting the Latin triad flee, be silent, be still as Arsenius's own words or this telling's wording"
     - "Merging the two separate sayings, flee from men and flee and keep silence, into one"
     - "Presenting his wider court biography, such as the tutor role, as verified here"
     - "Claiming more than the sayings themselves state"

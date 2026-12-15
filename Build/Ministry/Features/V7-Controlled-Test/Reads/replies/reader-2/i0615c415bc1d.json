@@ -1,0 +1,81 @@
+{
+ "item_id": "i0615c415bc1d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Arsinoe conference, Nicaea and the post-Nicene tools match the records, but the stated ground for Demetrius's condemnation (ordination elsewhere without consent) is not what the cited Eusebius locus gives."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The councils witness traces who decided disputed belief, and the answer presents that teacher-bishop-council arc as the whole story of community leadership, which loosens its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Early on, authority belonged to teachers' and 'People followed the teacher whose grasp of Scripture persuaded them' go further than the record, which speaks only of deciding disputed belief."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It describes how disputes were decided across three periods, but says little about how leaders were actually made or recognized, which is what the visitor asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps persuasion and enforcement both in view as the world's unresolved tension, and does not make Dionysius's way the only one."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful telling, with the vivid Arsinoe scene and the record's own phrase about loving the man and honoring the truth more."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It names the persuasion-versus-force tension as held rather than resolved, and invents no doubt."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within ('our best picture', 'our honest telling') and owns the harder picture too."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits a broad question, and the three-stage shape is easy to follow."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The enforcer of conciliar orthodoxy' and the unexplained 'Nicaea' and 'episcopal office' make one passage hard going for a general reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Early on, authority belonged to teachers. It rested on proven wisdom, not appointment. They used books, lectures, and letters. People followed the teacher whose grasp of Scripture persuaded them.",
+   "source_words": "Who decided disputed belief changed across our own history: first the teachers, then the bishop, and at the end the council. Early on, teachers argued.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils text and use_note ('traces how disputed belief was decided'). The record is about deciding doctrine, not about who led the community. Recast as 'leadership and authority', it suggests early Alexandria had no episcopal leadership, which the record does not claim. 'People followed the teacher whose grasp of Scripture persuaded them' is not in the record."
+  },
+  {
+   "answer_words": "Demetrius condemned Origen's ordination - not for a doctrine, but because Origen had been ordained elsewhere without his consent.",
+   "source_words": "Demetrius... wrote of his deed as most foolish to the bishops throughout the world",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils locus for Eusebius HE VI.8 (npnf201 lines 33134-33321, chapter titled 'Origen's Daring Deed'). The cited locus ties Demetrius's attack to Origen's 'deed', not to ordination in another diocese without consent. The record says only 'Demetrius condemned Origen's ordination', with not_for 'a claim that Demetrius ruled on a doctrine'. The 'elsewhere without his consent' ground is not in the cited material."
+  },
+  {
+   "answer_words": "he did not send out a condemnation.",
+   "source_words": "Dionysius opposes this in his books on the Promises. In the first he gives his own opinion of the dogma; and in the second he treats of the Revelation of John",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "other: slightly misleading contrast. Eusebius HE VII.24.3 (npnf201 lines 41290-41382). Dionysius did answer Nepos in writing, with a two-book refutation, and the editor's note (lines 41227ff.) says he wrote it fearing the book 'would still continue to do damage'. 'Did not send out a condemnation' is defensible but understates his written opposition."
+  },
+  {
+   "answer_words": "The bishop of Alexandria became, after that, the enforcer of conciliar orthodoxy across Egypt",
+   "source_words": "The Nicene period made the bishop of Alexandria the enforcer of conciliar orthodoxy across Egypt.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unexplained technical phrase. alx.force.post-nicene-authority-shift description is copied into participant-facing speech without glossing 'conciliar orthodoxy'."
+  }
+ ]
+}

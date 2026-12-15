@@ -47,6 +47,8 @@ retrieval:
     Talk
   - claiming this describes any specific household that actually existed, rather than the program every
     household was told to follow
+  - "the participant asks about Luther's own table (retrieve witt.story.household-and-kate-on-prayer)"
+  - "the participant asks about the claim that the program failed (retrieve witt.contested.household-catechism-reception)"
 relations:
 - type: associated-with
   target: witt.gravity.household-catechism
@@ -95,7 +97,7 @@ text: >-
   demanding language. Whether any household, anywhere in Saxony, carried it out this way, week after week,
   we do not know.
 telling: "The two catechisms set out a program for every household, in detail. No source names a single household that kept it.\n\nMornings were to begin with the sign of the cross and a short prayer. It asked that \"the evil enemy will not gain power over me.\" Afterward one might \"go about your work and perhaps sing a song inspired by the Ten Commandments or your own thoughts.\" A father was to teach the Commandments in what the Small Catechism calls \"the simple way,\" one at a time.\n\nThe Small Catechism gave a servant words for confession. The servant was to say he had \"served my master unfaithfully.\" The master or lady of the house was given words too, confessing they had \"not faithfully led my children, servants or wife to God's glory.\"\n\nThe Large Catechism's preface made the weekly duty plain. A father was \"to question and examine his children and servants at least once a week.\" The youngest were to learn the parts \"word for word\" and recite them each day. The preface says that \"until they repeat them, they should be given neither food nor drink.\"\n\nA head of the house was to hold his servants to the same standard. He was \"not to keep them in his house if they do not know these things and are unwilling to learn them.\""
-absent_detail: No vendored source names a single household, a single father, or a single child who actually
+absent_detail: No source of ours names a single household, a single father, or a single child who actually
   lived through this routine - no visitation record, no parish register, no lay witness confirms that
   the program was carried out anywhere as written. Every detail above is the prescription itself, not
   a report of its being followed.
@@ -114,9 +116,8 @@ use_note:
     the prescription as a report of any actual household keeping it, since no visitation record or register
     confirms it
   - a named father, child or household as the scene's subject
-  - Luther's own table, which sits in witt.story.household-and-kate-on-prayer
-  - >-
-    the claim that the program failed, which witt.contested.household-catechism-reception holds as contested
+  - "Luther's own table"
+  - "the claim that the program failed, which is contested"
   years:
     from: 1529
     to: 1529

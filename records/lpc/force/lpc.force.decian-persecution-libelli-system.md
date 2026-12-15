@@ -44,34 +44,34 @@ relations:
 name: The Decian Persecution and the *libelli* System (250)
 kind: initiating
 description: >-
-  The Decian persecution was the first empire-wide persecution to be enforced in a planned way. It
-  worked through certificates recording that the holder had sacrificed. It did not mainly demand
-  that Christians give up their faith. It demanded a recorded act of compliance. A person could get
-  one by performing the sacrifice, or by paying to have it recorded. This is documented in Cyprian's
-  crisis correspondence, which carries the higher citation grade (A), and in his De Lapsis, which
-  carries the lower grade (B).
+  The Decian persecution was the first empire-wide persecution to be enforced in a planned way. It worked
+  through certificates recording that the holder had sacrificed. It did not mainly demand that Christians
+  give up their faith. It demanded a recorded act of compliance. A person could get one by performing
+  the sacrifice, or by paying to have it recorded. We know this from Cyprian's crisis correspondence and
+  from his De Lapsis.
 
 
-  It was felt less as an attack from outside than as a table emptied one certificate at a time. The
-  demand reached each person alone. It sorted the congregation into those who had stood and those
-  who had not. Both groups still belonged, still in the room. Cyprian wrote that when the flock is wounded, it is the shepherd who is wounded most.
+  It was felt less as an attack from outside than as a table emptied one certificate at a time. The demand
+  reached each person alone. It sorted the congregation into those who had stood and those who had not.
+  Both groups still belonged, still in the room. Cyprian wrote that when the flock is wounded, it is the
+  shepherd who is wounded most.
 
 
-  This force made common the group that the whole penitential system exists to deal with. In one
-  year, many lapsed and many confessors stood in one congregation. The certificate was a new way to
-  fall. The pattern was not new, though. Tertullian, in On Modesty, already tells of sinners who ask
-  imprisoned martyrs for peace. So the force produced two things at once. One was the ongoing
-  contest over members who had failed, and the discipline for restoring them. The other was the
-  confessors' rival claim to grant peace, which pushes against it.
+  This force made common the group that the whole penitential system exists to deal with. In one year,
+  many lapsed and many confessors stood in one congregation. The certificate was a new way to fall. The
+  pattern was not new, though. Tertullian, in On Modesty, already tells of sinners who ask imprisoned
+  martyrs for peace. So the force produced two things at once. One was the ongoing contest over members
+  who had failed, and the discipline for restoring them. The other was the confessors' rival claim to
+  grant peace, which pushes against it.
 
 
-  It also sharpened the bishop's answerability, which is sharpest when his people fail. And it gave
-  this world its densest crisis vocabulary: the lapsed, reconciliation, confessor, and the
-  certificates of both kinds.
+  It also sharpened the bishop's answerability, which is sharpest when his people fail. And it gave this
+  world its densest crisis vocabulary: the lapsed, reconciliation, confessor, and the certificates of
+  both kinds.
 
 
-  The later Valerianic persecution repeated this test. By then the community had built a discipline
-  to meet it.
+  The later Valerianic persecution repeated this test. By then the community had built a discipline to
+  meet it.
 manifestations:
 - 'the libelli: certificates recording that the holder had sacrificed, obtainable by performing the sacrifice
   or by paying to have it recorded'

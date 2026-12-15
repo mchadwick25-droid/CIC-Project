@@ -64,8 +64,7 @@ description: >-
 
   In the north, the distinct form of Tours closes with its founder's death. The cult began in
   Martin's own generation, in the medium that formed him: 'Martin is praised with the divine psalms'
-  (Ep. III). The hagiographer's writings close about 406. Gennadius charges that Sulpitius 'In his
-  old age, he was led astray by the Pelagians.' That charge is contested and left unresolved.
+  (Ep. III). The hagiographer's writings close about 406.
 
   In the south the brethren saw their teachers taken one after another for Arles and Riez and Lyons.
   They told it as they had always told it, as the fillet placed on the fugitive. So the ending
@@ -73,14 +72,6 @@ description: >-
   the master with psalms and a choir of virgins. In the procession walked 'young soldiers who had
   just taken the oath of allegiance to Christ.' They began at once to remember him, and a Life kept
   his example from being lost. At neither house did anyone name an ending.
-
-  The ambivalence toward authority, resolved in one direction, marks the world's boundary. The
-  monk-bishop became the world's way out. The life of a formation community gave way to a network of
-  bishops and a cult. That life had been a founder-bishop's household, or a program received into
-  cells. Successor communities received the sees, the men, the cult of Martin and the books. What
-  they abandoned was the tension itself. A Church that took its bishops from Lérins no longer needed
-  to distrust the office it was filling. A world whose rule was that only the old is legitimate
-  remembered its saint in the present tense. In that form Tours reached everything after it.
 manifestations:
 - "Honoratus, Hilary, and Faustus taken from L\u00e9rins for Arles and Riez; Eucherius's sons taught by four L\u00e9rins teachers and made bishops - the tutelage chain as the record of a bishop-forming house"
 - "No Native voice narrating the southern succession as a fracture - the fillet on the fugitive, repeated"

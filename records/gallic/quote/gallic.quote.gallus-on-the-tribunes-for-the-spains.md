@@ -32,6 +32,7 @@ retrieval:
   prefer_instead:
   - "participant is asking about the communion Martin eventually took, the angel's rebuke, or his diminished power afterward - retrieve gallic.quote.gallus-on-the-forced-communion-and-the-angel"
   - "participant is asking for Sulpitius's own verdict on a secular ruler judging an ecclesiastical cause - retrieve gallic.quote.sulpitius-on-the-secular-judge-in-an-ecclesiastical-cause"
+  - "the participant asks for the communion Martin yielded to and the angel (retrieve gallic.quote.gallus-on-the-forced-communion-and-the-angel)"
 text: >-
   I will now come to an event which he always concealed, owing to the character of the times, but
   which he could not conceal from us. In the matter referred to, there is this of a miraculous nature,
@@ -83,7 +84,7 @@ use_note:
   means: "Gallus opens the event Martin concealed owing to the times: Maximus shielding Ithacius after Priscillian's death, and Martin going to court to stop tribunes being sent into the Spains."
   not_for:
     - "a doctrinal ruling on heresy, when Martin's petition concerned lives"
-    - "the communion Martin yielded to and the angel, which sit in gallic.quote.gallus-on-the-forced-communion-and-the-angel"
+    - "the communion Martin yielded to and the angel"
     - "an event corroborated outside Sulpitius's own writings"
   years: {from: 404, to: 406}
   status: reviewed

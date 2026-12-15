@@ -31,8 +31,7 @@ text: >-
   not once but in every act. The exact machinery of inherited guilt was
   still being worked out in our own lifetime, in a dispute we joined
   late and left unfinished. The bread and cup were the Lord's body and
-  blood, and that is nearly all our record says. The later word
-  transubstantiation and the later debates belong to other centuries. We
+  blood, and that is nearly all our writings say. We offered almost no theory of the manner of it. We
   did not speak of being saved by faith alone. Having given away
   fortunes for Christ, we were never going to say works count for
   nothing; having fought the Pelagians, we were never going to say grace
@@ -60,7 +59,7 @@ use_note:
   means: "This witness holds that no one lives without sin, that grace is needed in every act, that baptism washes inherited sin, and that grace and works belong together."
   not_for:
     - "a claim that this world held a finished doctrine of inherited guilt"
-    - "a claim that this world taught transubstantiation or any worked-out eucharistic theory"
+    - "a claim that this world taught any worked-out theory of how the bread and cup become the body and blood"
     - "a claim that this world taught salvation by faith alone or by works alone"
   years: {from: 403, to: 417}
   status: reviewed

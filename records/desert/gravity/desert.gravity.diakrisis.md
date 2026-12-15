@@ -49,15 +49,13 @@ description: >-
   This world had no fixed syllabus, so discernment did the work that a course
   of study does elsewhere. It recurs across named elders and across
   settlements in the sayings, but why it recurs is not settled. It may reflect the
-  settlements, or how the later compilers arranged the sayings, or some of
-  both. Cassian wrote decades later, in Latin, for a Gallic audience. He
+  settlements, or how the sayings were arranged, or some of both. Cassian wrote in Latin, for a Gallic audience. He
   gives a whole Conference to it, and he says it was teaching he got in Egypt.
   Other practices need discernment to stay in balance, and it shaped monks
   directly. It explains why most surviving teaching fits a single case and not
   a system. It runs through all the strands. It also curbed the zeal of
   spiritual combat and of its Evagrian systematization, keeping both from
-  excess. Scholars widely accept all of this. It answers one historical
-  pressure, the end of martyrdom, and it grew stronger under that pressure.
+  excess. It answered the end of martyrdom, and it grew stronger as martyrdom ended.
 classification: primary
 manifestations:
 - "the recurring narrative pattern: an eager newcomer asks an elder for an extreme practice and is redirected toward something more moderate"

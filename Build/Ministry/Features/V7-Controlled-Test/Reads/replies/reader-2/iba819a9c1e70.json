@@ -1,0 +1,97 @@
+{
+ "item_id": "iba819a9c1e70",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no direct quotations, and most claims follow syr.dw.reading and the raza/shrara term closely, but the closing line changes what a raza is bound to (the core record says each type is bound to shrara, the truth, not to the other type), and the Pearl, Nativity and Diatessaron passages behind the reading claims were not located, so those claims rest on the records alone."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The line about not taking the text apart 'as a problem to solve' moves a warning that syr.dw.doubt aims at prying scrutiny of the Godhead onto the reading of Scripture."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The method is presented as the community's without marking that the raza theory is Ephrem's articulation and Aphrahat's typology is plainer, and the purpose claim borrows a warning from another subject."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers both approach and purpose, and the rest develops them, though the purpose is stated mostly in negative terms."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It names 'our own poet' but still makes his symbolic method the whole community's way of reading, and the raza term itself warns against treating Aphrahat's plainer typology as the same thing as Ephrem's theory."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It uses the world's own imagery (Eden and the cross, the pearl, the Jordan and the font), but it promises to show the poet at work and never does, and the next paragraph opens with an unearned 'So'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Nothing contested is presented as settled, and it avoids the 'hidden power' synthesis that the term record marks as modern scholarship."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, with Scripture sung and received through worship, teachers and the covenant."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is a sensible length for an open question and reasonably direct."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Raza and shrara are explained, but 'the harmony that gave the Gospel its own shape', 'the covenant's practice', the 'single pearl' and 'the font' are left unexplained for an ordinary reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our purpose was not to take the text apart as a problem to solve.",
+   "source_words": "What we distrusted was not the struggling believer. It was the prying scrutinizer, the one who would take the Godhead apart like a problem to be solved.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.doubt text and use_note ('only prying scrutiny of the Godhead was warned against'). The warning is aimed at dissecting God, not at analysing the text of Scripture, and syr.dw.reading makes no such claim about how texts were read."
+  },
+  {
+   "answer_words": "the way type answers type: the Jordan and the font, each bound to the other.",
+   "source_words": "Type answers type: Eden and the cross, the Jordan and the font. Each is bound to shrara, the truth the symbol carries.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Misstates the relation. In syr.core.syriac formation_logic and syr.term.raza-shrara ('the raza is bound to the truth it shows'), the binding runs from symbol to truth (shrara). The answer turns it into a binding of one type to another, which blurs the high-risk term it has just defined."
+  },
+  {
+   "answer_words": "A raza is a symbol in Scripture or in the world that is bound to the truth - the shrara - it shows. It is not a stand-in a reader picks at will. The method itself is best shown by watching our own poet work.",
+   "source_words": "Ephrem's securely genuine hymns perform this method constantly (the Pearl hymns are a sustained example); Aphrahat uses the same typological move more plainly.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.term.raza-shrara senses.evidential and not_for ('a claim that Aphrahat's plainer typology equals Ephrem's theory'); syr.core.syriac caution 9 ('Ephrem's writings drown out every other voice... They are not a fair cross-section'). The answer presents Ephrem's raza theory as 'our' way of reading ('We read for what the words carried') without marking the difference."
+  },
+  {
+   "answer_words": "The method itself is best shown by watching our own poet work.",
+   "source_words": "Ephrem's securely genuine hymns perform this method constantly (the Pearl hymns are a sustained example)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: the answer promises to show the poet at work, then never quotes or describes any hymn, and the next paragraph begins 'So...' as though it had. The poet is also left unnamed. syr.term.raza-shrara senses.evidential."
+  },
+  {
+   "answer_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "source_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Accessibility: copied from syr.dw.reading without saying that this refers to Ephrem's hymns on the pearl. An ordinary reader cannot tell what it means. The Pearl passage was also not located (source_passages_unresolved)."
+  },
+  {
+   "answer_words": "the harmony that gave the Gospel its own shape, our teachers, and the covenant's practice",
+   "source_words": "The Gospel is met as one continuous story, the Diatessaron harmony, not as four separate books. At the core of the community stands the qyama, the covenant.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Accessibility: 'the harmony' (Diatessaron) and 'the covenant' (qyama) are both used without explanation. syr.core.syriac formation_logic explains both, but the answer does not."
+  }
+ ]
+}

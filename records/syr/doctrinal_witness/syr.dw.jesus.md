@@ -45,9 +45,9 @@ tensions:
 - Aphrahat's parallel confession stands inside an anti-Jewish disputational frame that the record carries
   one-sidedly
 use_note:
-  means: "This world's voice confesses Jesus as the Only-Begotten who dwelt in the Virgin, fulfilled prophecy at Bethlehem, emptied Sheol by rising, and came as Physician to a wounded people."
+  means: "We confess Jesus as the Only-Begotten who dwelt in the Virgin, fulfilled prophecy at Bethlehem, emptied Sheol by rising, and came as Physician to a wounded people."
   not_for:
-    - "a Greek conciliar formula recast from a sung and symbolic confession"
+    - "a philosopher's formula recast from a sung and symbolic confession"
     - "a claim that Aphrahat's parallel confession stands free of its anti-Jewish disputational frame"
   years: {from: 337, to: 373}
   status: reviewed

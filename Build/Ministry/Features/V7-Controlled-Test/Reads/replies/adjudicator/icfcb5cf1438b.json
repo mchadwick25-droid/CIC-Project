@@ -1,0 +1,89 @@
+{
+ "item_id": "icfcb5cf1438b",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Every claim follows the syr.dw.reading record, and the one detail not in it, the pearl turned in the hand, fits Ephrem's first Pearl hymn, the cited source whose passage did not resolve."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The record is used for the question it was built for, but its Genesis point comes in without the record's own qualifier, 'not because we doubted the text', which loosens how the record frames it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We read for something else entirely' pushes past the record's 'something else' and opens the reading its not_for rules out."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first paragraph answers directly: Scripture was supreme but never alone, and it came through worship, the harmony, teachers and the covenant's practice."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks for the world as the record does, without making one author stand for all, and 'Every word was a raza' only repeats the record's own 'Scripture's words were each a raza'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The turn to Genesis and science comes from nowhere, and 'One of our hymns shows the method plainly' is never followed by the hymn."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Nothing disputed is presented as settled, and the answer says plainly that the question's frame is not the world's own."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Raza and shrara, typological reading and the singing community all come from inside the world's own way of seeing."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is short and direct, but a paragraph on Genesis and science answers a question that was not asked."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Raza and shrara are explained, but 'the harmony', 'the covenant's practice' and the pearl hymn are left unexplained for an ordinary reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "We read for something else entirely.",
+   "source_words": "That was not because we doubted the text, but because we read for something else.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading, text and use_note.not_for ('a claim that this world read Genesis as natural science or doubted its truth'). The answer drops the record's qualifier and adds 'entirely', which opens the reading the record rules out: that the plain truth of Genesis did not matter. In the record the symbolic reading sits beside trust in the text; it does not replace it. Confirms the second reader's tier 2; the first reader logged only this paragraph's relevance, ruled on in the next error."
+  },
+  {
+   "answer_words": "We did not read Genesis the way moderns argue about it - as science.",
+   "source_words": "'only authority' and 'science' are later frames; the record answers from beside them, and the difference is part of the answer",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.reading, tensions and text. The visitor asked about authority, not Genesis or science; the frame is carried over from the record's combined text, which answers both questions. Confirms both readers at tier 3."
+  },
+  {
+   "answer_words": "One of our hymns shows the method plainly. The turning of the pearl in the hand was not decoration - it was the argument itself.",
+   "source_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: an allusion promised as plain but left unexplained. syr.dw.reading, text; the Hymns on Faith (Pearl) passage is in source_passages_unresolved. The pearl turned in the hand is not in the record, though it fits Ephrem's first Pearl hymn, where the poet sets the pearl on his palm and looks at it from every side, so the detail is unverified rather than wrong. The visitor is never told what the hymn says or what argument the pearl makes, so nothing is shown 'plainly'. Confirms both readers at tier 3."
+  },
+  {
+   "answer_words": "the harmony that gave the Gospel its shape",
+   "source_words": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained term. Lexicon syr.term.ewangeliyon-da-mhallete. A general reader is not told that 'the harmony' is the four Gospels woven into one story. Confirms both readers."
+  },
+  {
+   "answer_words": "the covenant's practice",
+   "source_words": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: unexplained term with a flagged false friend. Lexicon syr.term.qyama lists 'covenant (a legal contract between parties)' as a false friend. Without a word of explanation an ordinary reader will take 'the covenant' as the biblical covenant or a contract, not the vowed order whose members served the congregation. Not raised by either reader."
+  }
+ ]
+}

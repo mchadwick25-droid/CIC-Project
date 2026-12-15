@@ -1,0 +1,105 @@
+{
+ "item_id": "i55f37d07b064",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is wrong, but 'we brought what we had' overstates Justin's 'those who have means, and are willing, give what they choose', and the teaching on sharing comes from no cited source."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's Roman collection becomes what 'we' did, and the Didache's two ways is set into Justin's sequence, though neither source's point is overturned."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The silence of ordinary voices is fairly drawn from the record, but 'our record does not say' what it cost, and the list of possible losses, go beyond what the cited records establish."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It names teaching, fasting, sharing and giving, but leaves out what the cited Justin passages say converts took on: to 'live accordingly', repenting past sins, and 'so living as Christ has enjoined'."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It harmonizes the Didache's and Justin's accounts into one rite for 'a person', which the baptisma record says is 'never' to be done."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Plain, warm and direct, using the world's own words for the water and the table."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The silence of ordinary voices is stated plainly but overstated ('could not read or write', 'our record does not say')."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world's own practice."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Four short paragraphs suit the size of the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain throughout, with baptisma glossed as the water and the Two Ways explained."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Before the water - the baptisma - a person was taught the Two Ways, a way of life and a way of death.",
+   "source_words": "The procedural detail is the Didache's alone (one community, one manuscript chain); Justin's Rome independently corroborates the basic sequence without matching the wording ... Two independent accounts and one institutional witness - never harmonized into one composite rite.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.baptisma senses.evidential. Justin, First Apology 61 (cited passage, lines 16225-16271) has teaching ('persuaded and believe that what we teach and say is true') and fasting, but no Two Ways. The answer sets the Didache's content into one sequence for every convert and names neither source."
+  },
+  {
+   "answer_words": "It went all the way down to sharing what you had instead of calling it your own.",
+   "source_words": "Before the water, teaching (the Two Ways) and fasting - the one baptizing, the one baptized, and any who can. (pahc.term.baptisma senses.informational; the one Didache passage cited is ch. VII, on baptism)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or passage contains a teaching on sharing goods. The line echoes the Didache's way of life (ch. 4, not cited here), but in an answer about what members gave up, it reaches the visitor as general world teaching with no source named."
+  },
+  {
+   "answer_words": "On the day we gathered - Justin tells it to the emperor himself - we brought what we had for those in need.",
+   "source_words": "Those present who have means, and are willing, give what they choose.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.story.justin-sunday-gathering text and telling, on First Apology 65-67 (the supplied passage, lines 16401-16535, is trimmed before ch. 67). The gift is voluntary and comes from those with means, but 'we brought what we had' suggests everyone gave everything, which matters in an answer about what was given up. The account is also Rome's alone (use_note not_for: 'the same order in Antioch or Asia Minor'), yet 'the day we gathered' makes it the world's."
+  },
+  {
+   "answer_words": "The presider took up a collection for orphans, widows, the sick, prisoners, and strangers among us.",
+   "source_words": "What is collected is deposited with the one presiding, who cares for orphans and widows, the sick, those in prison, and strangers passing through",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "(other: slip of detail) pahc.story.justin-sunday-gathering text: the gifts are left with the presider, who uses them for those in need, but he does not take up the collection himself."
+  },
+  {
+   "answer_words": "What it cost in practice to live that way, our record does not say.",
+   "source_words": "As many as are persuaded and believe that what we teach and say is true, and undertake to be able to live accordingly, are instructed to pray and to entreat God with fasting, for the remission of their sins that are past (First Apology 61); and who is so living as Christ has enjoined (First Apology 66)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The cited Justin passages (lines 16225-16271 and 16401-16535) do say what was taken on: a changed life, and leaving behind past sins and the 'bad habits and wicked training' of a first upbringing. No cited record says the cost went unrecorded, since pahc.witness.what-we-never-settled is about whose words survive, not about what was asked. The answer leaves all of this out and tells the visitor the record is silent."
+  },
+  {
+   "answer_words": "The people who walked that road could not read or write, and they left no account in their own words.",
+   "source_words": "almost none of the people who actually filled our rooms left any words of their own. Everything you can hear from us was written by someone who could read and write",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.what-we-never-settled text says 'almost none', and the people who did the writing walked the same road. The answer makes everyone who walked it unable to read."
+  },
+  {
+   "answer_words": "What an ordinary believer gave up to belong - a marriage, a trade, a place in the household they were born into - our own words cannot show you.",
+   "source_words": "The poor among us, the enslaved among us, the ones who were simply there - we cannot let you hear them.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.what-we-never-settled text. None of the three examples appears in any cited record. Even inside a statement of absence, they suggest particular losses that the cited sources do not name."
+  }
+ ]
+}

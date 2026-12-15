@@ -55,9 +55,8 @@ use_note:
   not_for:
     - "describing it as speech aimed at a divine listener and nothing more"
     - "describing it as emptying the mind into a blank openness"
-    - "attributing this account to Origen, whom the record does not cite for it"
+    - "attributing this account to Origen, whom our sources do not cite for it"
   years: {from: 180, to: 215}
   status: reviewed
 ---
-Imported from the old system's richer lexicon (alexlex028, "Prayer") at Mark's direction, as a draft,
-not a final version.
+Imported from the old system's richer lexicon (alexlex028, "Prayer").

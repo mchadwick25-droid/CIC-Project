@@ -42,7 +42,7 @@ distortion_risk: low
 use_note:
   means: "Puritas cordis was Cassian's Latin name for the immediate goal of ascetic life, chosen in place of the Greek apatheia for his Gallic readers."
   not_for:
-    - "Presenting it as the desert's own Greek-Coptic speech, when it belongs to Cassian's later transmission to Gaul"
+    - "Presenting it as the desert's own Greek-Coptic speech, when it belongs to Cassian's own Latin for Gaul"
     - "Hearing it as a vague devotional phrase"
     - "Equating it with the final end, the kingdom of God, when it names the immediate aim"
   years: {from: 420, to: 430}

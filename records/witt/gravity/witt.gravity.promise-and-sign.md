@@ -77,59 +77,32 @@ relations:
   target: witt.figure.luther
 name: 'Promise and sign: the sacrament as God''s promise joined to an element, received by faith [PRIMARY]'
 classification: primary
-description: >-
-  The sacrament is God's own promise joined to an element and received by faith, not a work that people
-  perform. 'A testament... is a promise made by one about to die... If the mass is a promise... it is
-  to be approached, not with any work or strength or merit, but with faith alone' (v2 7305-7344). Baptism
-  is 'daily.' The Supper is 'for you.' And there are 'many absolutions, so that we may strengthen our
-  timid consciences' (v2 15694-15724). The seven sacraments are cut to three, and then to two (v2 6695-6701;
-  10362-10364).
+description: 'The sacrament is God''s own promise joined to an element and received by faith, not a work that people
+  perform. ''A testament... is a promise made by one about to die... If the mass is a promise... it is to be approached,
+  not with any work or strength or merit, but with faith alone'' (v2 7305-7344). Baptism is ''daily.'' The Supper
+  is ''for you.'' And there are ''many absolutions, so that we may strengthen our timid consciences'' (v2 15694-15724).
+  The seven sacraments are cut to three, and then to two (v2 6695-6701; 10362-10364).
 
-  This idea returns again and again, in treatises, sermons, catechism teaching, the Confession and its
-  Apology. Much else rests on it. These are the five parts of the household catechism and the examination
-  required before the Supper. They also include the world's public defense at Augsburg, in Article XXIV
-  of the Augsburg Confession.
+  Much else rests on it. These are the five parts of the household catechism and the examination required before
+  the Supper. They also include the world''s public defense at Augsburg, in Article XXIV of the Augsburg Confession.
 
-  It shaped practice, at least as the movement itself described that practice: Sunday Mass, examination,
-  absolution, and communion "together." That claimed practice is widely accepted, but how it worked in
-  real parishes is only a thin inference.
+  It shaped practice, at least as the movement itself described that practice: Sunday Mass, examination, absolution,
+  and communion "together." How it worked in real parishes, we cannot say.
 
-  A great deal of this world makes sense through it. It explains why the sacraments were cut back in 1520,
-  and the 1522 crisis, fought over the mass and over giving both bread and wine. It also accounts for
-  the defense made in Article XXIV. It accounts too for the world's boundary against the Reformed, which
-  is carried by the bodily presence in the Supper.
+  A great deal of this world makes sense through it. It explains why the sacraments were cut back in 1520, and the
+  1522 crisis, fought over the mass and over giving both bread and wine. It also accounts for the defense made in
+  Article XXIV. It accounts too for the world''s boundary against those who read the Supper differently, which is
+  carried by the bodily presence in the Supper.
 
-  It lasts from 1519 to 1531, with a documented shift inside the world. In 1520 the logic was to abolish.
-  In 1522 the question was pace. By 1530 the Mass is "retained." No service order from this world survives
-  in the library.
+  It lasts from 1519 to 1531, with a documented shift inside the world. In 1520 the logic was to abolish. In 1522
+  the question was pace. By 1530 the Mass is "retained." We hold no service order of our own.
 
-  It works with many other gravities. It strengthens justified by faith alone, the Word, the household
-  catechism, and the terrified and comforted conscience. It also strengthens the bodily presence, German
-  for the people, and embattled Christendom. It strengthens vows, chastity, and marriage too, though only
-  thinly. In turn, the two governments reshape it, because territorial authority settled the sacrament's
-  public form. It competes with "must" and "free" and with hearers and repeaters of words.
-
-  The doctrine and the movement's own claimed practice are well documented, while the one witness who
-  took part, Johann Walter, is widely accepted. Practice beyond Wittenberg rests only on thin inference.
-
-  The case for this is strong on every count. Three other candidates state that they depend on it, and
-  the world's one documented internal crisis, in 1522, was fought over it. For the doctrine and the claimed
-  practice, the evidence is as strong as what we claim. Both are well documented. The evidence for parish
-  practice is still thin, and what we say here does not rely on it.
-
-  It appears across treatise, sermon, catechism teaching, and confession, with Walter supplying the voice
-  from outside the founders. For how it was received, we have the movement's own claim, in Article XXIV
-  of the Confession and the Apology. We also have one participant, writing late. We have nothing from
-  any parish outside Wittenberg.
-
-  It grew from the refusal of the inherited system of seven sacraments and of the mass as a sacrifice.
-  Papal pressure intensified it once the Babylonian Captivity was written, in the year of the bull. The
-  movement's own radicals fractured it in 1522, when the mass was abolished "in wantonness, with no regard
-  to proper order." The founder re-set it by calling on "the aid of the authorities," meaning the territorial
-  princes. Under the Emperor's ongoing pressure, it moved away from the 1520 logic of abolition. By 1530
-  it had become a defense of a retained Mass, with examination and German hymns. The Reformed rival pressed
-  on it from outside. In the library that rival shows up only through the bodily presence in the Supper.
-  Its service orders were never passed down into this library.
+  It grew from the refusal of the inherited system of seven sacraments and of the mass as a sacrifice. Papal pressure
+  intensified it once the Babylonian Captivity was written, in the year of the bull. The movement''s own radicals
+  fractured it in 1522, when the mass was abolished "in wantonness, with no regard to proper order." The founder
+  re-set it by calling on "the aid of the authorities," meaning the territorial princes. Under the Emperor''s ongoing
+  pressure, it moved away from the 1520 logic of abolition. By 1530 it had become a defense of a retained Mass,
+  with examination and German hymns. Those who read the Supper differently pressed on it from outside.'
 manifestations:
 - '"a testament... is a promise made by one about to die... If the mass is a promise... it is to be approached,
   not with any work or strength or merit, but with faith alone" (v2 7305-7344)'
@@ -143,8 +116,8 @@ use_note:
   means: "Promise and sign names the teaching that a sacrament is God's promise joined to an element and received by faith, with the seven sacraments cut to three and then two."
   not_for:
     - "a sacrament as a work performed, or as a bare symbol"
-    - "the presence doctrine at the Supper, which sits in witt.gravity.bodily-presence"
-    - "confession's mechanics, which sit in witt.term.confession-and-absolution"
+    - "the presence doctrine at the Supper"
+    - "confession's mechanics"
   years: {from: 1519, to: 1530}
   status: reviewed
 ---

@@ -48,79 +48,49 @@ relations: []
 time_window:
   start: 1519
   end: 1650
-horizon: 'The Swiss branch of the magisterial Reformation, 1519-1650. Two cities began their reforms independently.
-  The men who started them had no contact. The reforms were later formally bridged but never merged. Zurich''s
-  reform opens on 1 January 1519. Huldrych Zwingli had just been appointed Leutpriester at the Grossmunster.
-  He began to preach straight through the Gospel of Matthew. He set aside the fixed cycle of readings. The
-  reform goes on through the First and Second Zurich Disputations (1523). Zwingli died at the Second Battle
-  of Kappel on 11 October 1531. Heinrich Bullinger then served as chief pastor from 1531 to 1575. Geneva''s reform
-  opens with its own 1526 alliance with Bern. It goes on with its 1536 break from Savoy. John Calvin''s ministry
-  joined it that same year, five years after Zwingli''s death. The 1541 Ecclesiastical Ordinances gave it a
-  settled form. Zwingli and Calvin never met, and their ministries did not overlap. The Consensus Tigurinus
-  (1549) formally bridges the two cities'' traditions. It is an agreement on the teaching of the Lord''s Supper.
-  Bullinger in Zurich and Calvin in Geneva worked it out. It shows a later bridge, built on purpose. It does
-  not show that the two founders ever had contact. The window closes at 1650. The census set that date as its
-  own working cut-off, its continues-cap for a still-living tradition, under the Era 7 Freeze. The close marks
-  no historical rupture. The Reformed pattern this world rebuilds goes on unbroken past 1650. It passes into
-  the later traditions this world hands down to. That must not be flattened into a false ending. The Synod
-  of Dort (1618-19) falls inside this window as a transitional development. Its international Reformed side
-  stays within this world''s own transmission. That side covers the Canons, this world''s own delegate role,
-  and the Beza throughline. The Dutch quarrel inside the Netherlands is the true hand-off point. It passes to a neighboring
-  world with a different scope.'
-formation_logic: 'One conviction, tested and enacted two ways. At the center: Scripture alone is sufficient
-  to test and warrant both doctrine and civic order, and what it does not warrant no church may require. At
-  Zurich, this conviction is enacted through public Disputation: a claim argued aloud before the whole
-  assembled city until the council itself judges what the text has yielded, binding every priest in its
-  territory to preach accordingly. At Geneva, the same conviction is enacted through systematic construction
-  and catechesis: doctrine built up article by article until the whole shape of what Scripture teaches
-  stands complete, taught to the whole population through the Catechism, and tested against ordinary conduct
-  by the Consistory. Two further convictions
-  organize around this same center with equal weight: God''s own sovereign election, held not as a threat
-  but as the ground of a settled, untroubled life; and the Supper''s
-  own refusal on both fronts at once, no repeated sacrifice and no body confined to bread, Christ given
-  truly by the Spirit''s own power to whoever receives him believing.
-  Two tensions run through this same formation without resolving inside the window: T1, Zurich''s council-led
-  civic authority against Geneva''s own Consistory, fought and only by 1555 substantially won as an independent
-  disciplinary institution - a real, permanent, within-window non-convergence, not a later-resolved disagreement;
-  and T2, Zwingli''s own 1523 ''remembrance'' reading of the Supper against the 1549 Consensus
-  Tigurinus''s own negotiated, fuller language - two dated, directly-quoted texts this world holds together
-  rather than resolving in favor of either.'
-thinness: 'The record is richest in confession and doctrine. It has Calvin''s Institutes and Catechism. It
-  has Zwingli''s own founding statements and later writings. It has the Consensus Tigurinus and the Second
-  Helvetic Confession. All are held directly and verified. The record is thin to silent on daily life and practice.
-  No account tells what an ordinary Sunday service or an ordinary Consistory summons felt like. No account
-  tells how an ordinary citizen lived through either reform. Daily practice and first-person voices are almost
-  wholly missing. That is a gap in the kinds of writing that survive. This build does not fill it with invention.
-  Three kinds of story are missing: collected-tradition, hagiographic, and composite-reconstruction stories.
-  None exists or is built. The build method keeps the composite kind inside this record''s own synthesis. The
-  core of these confessions refuses the kind of devotion that saints'' lives belong to, with its image veneration
-  and cultic memory. The gap is evidence the refusal worked. It is not a missing source. Three of this world''s
-  most important documented events are the Marburg Colloquy (1529), the Bolsec controversy (1551) and the Perrinist
-  crisis (1555). Calvin''s own letters give first-hand accounts of Bolsec and of the earlier Perrin quarrels, up to 1553. They are one side''s view. For Marburg, no primary narrative is on hand like those behind the three built stories. Detail
-  on Geneva''s own church bodies rests on thin evidence. The sources for it are not yet in hand. That covers
-  the Consistory''s weekly discipline, case by case. It also covers why the census chose this world. The general
-  teaching is well attested. The vivid detail that formed this world, and that it was chosen for, has no source
-  yet.'
-cautions: 'Much of the record rests on one author. That is real, and it is disclosed at every point that
-  bears weight. Calvin''s own corpus runs roughly four times Zwingli''s in the vendored base. The confidence
-  cross-check on election finds the core doctrine Documented across both strands. Its fully worked-out, later
-  double-predestination form rests mostly on Calvin and Beza. The record does not smooth this into a claim
-  that both cities teach it equally. The CT-tagged contested term is Sign and the Thing Signified (rzglex008).
-  It rests on no vendored secondary scholarship on the Consensus Tigurinus. Its account of the contest draws
-  on the builder''s own general knowledge of how historians write about the Reformation. The record says so.
-  It does not claim the texts ground it. The build frames the 1549 Consensus as possibly ''softening'' Zwingli''s
-  1523 language. It could instead be only restating it more fully. That framing is the build''s own judgment.
-  It is not a finding handed down by scholars. Three Native sources are not yet acquired: the 1541 Ecclesiastical
-  Ordinances, Geneva''s own consistory registers, and Marie Dentiere''s own works. Beza''s letters and his
-  Tabula praedestinationis are also not held. The Genevan Psalter and the 1576 revision of the Ordinances are
-  now held. No current claim treats any of these as load-bearing. A future revision that draws on any of them
-  should re-check claims this record states on thin evidence. It should not assume those claims hold unchanged.
-  The build record has also independently found and adjudicated one more risk. It concerns how the Representative
-  is built and how the Facilitator is set up. In construction-time probes P11 and P12, run without a Facilitator,
-  Theophilus''s own freely generated text drifted. It began to do the crisis redirect itself. CLAUDE.md reserves
-  that function for a template-anchored handoff by the Facilitator. The drift is moot on the real ACUTE_DISTRESS
-  path. There voice_event is None, with no condition, per engine/m4/turn.py, and this pass independently re-confirmed
-  that. The drift is untested on the HARMFUL_DYNAMIC_SIGNAL (Track B) path. There the voice does still speak.'
+horizon: The reformed churches of the Swiss cities, Zurich and Geneva, from 1519 to 1650. Two cities began
+  their reforms independently. The men who started them had no contact. The two traditions were bridged
+  on purpose in 1549, but they never merged. Zurich's reform opens on 1 January 1519. Huldrych Zwingli
+  had just been appointed Leutpriester at the Grossmunster. He began to preach straight through the Gospel
+  of Matthew. He set aside the fixed cycle of readings. The reform goes on through the First and Second
+  Zurich Disputations (1523). Zwingli died at the Second Battle of Kappel on 11 October 1531. Heinrich
+  Bullinger then served as chief pastor from 1531 to 1575. Geneva's reform opens with its own 1526 alliance
+  with Bern. It goes on with its 1536 break from Savoy. John Calvin's ministry joined it that same year,
+  five years after Zwingli's death. The 1541 Ecclesiastical Ordinances gave it a settled form. Zwingli
+  and Calvin never met, and their ministries did not overlap. The Consensus Tigurinus (1549) formally
+  bridges the two cities' traditions. It is an agreement on the teaching of the Lord's Supper. Bullinger
+  in Zurich and Calvin in Geneva worked it out. It shows a bridge built on purpose. It does not show that
+  the two founders ever had contact. The Synod of Dort (1618-19) belongs to our years as a late development.
+  What is ours in it is the Canons and the teaching that came down to them through Beza. Delegates from
+  Geneva and the Swiss churches are said to have sat there, though nothing we hold confirms it. The Dutch
+  quarrel inside the Netherlands is not ours to tell.
+formation_logic: 'One conviction, tested and enacted two ways. At the center is this: Scripture alone is enough to test and warrant both doctrine and civic order. What it does not warrant, no church may require. At Zurich, this conviction is enacted through public Disputation. A claim is argued aloud before the whole city. This goes on until the council itself judges what the text has yielded. That judgment binds every priest in its territory to preach the same. At Geneva, the same conviction is enacted by building doctrine step by step, and by catechesis. Doctrine is built up article by article until the whole shape of what Scripture teaches stands complete. The Catechism teaches it to the whole population. The Consistory tests it against ordinary conduct. Two more convictions gather around this same center, with equal weight. The first is God''s own sovereign election. We hold it not as a threat but as the ground of a settled, untroubled life. The second is the Supper''s own refusal on both fronts at once. There is no repeated sacrifice. There is no body confined to bread. Christ is given truly, by the Spirit''s own power, to whoever receives him believing. Two tensions run through this formation. They never resolve in our years. The first is Zurich''s council-led civic authority against Geneva''s own Consistory. The Consistory fought for its place as an independent body of discipline. By 1555 it had substantially won. This is a real and lasting difference between us. It was never settled. The second is Zwingli''s own 1523 ''remembrance'' reading of the Supper against the fuller, negotiated language of the 1549 Consensus Tigurinus. We hold these two dated, directly quoted texts together. We do not resolve them in favor of either.'
+thinness: What comes down to us is richest in confession and doctrine. We have Calvin's Institutes and
+  Catechism. We have Zwingli's own founding statements and later writings. We have the Consensus Tigurinus
+  and the Second Helvetic Confession. All of these are in our hands. Of daily life and practice we have
+  very little. No account tells what an ordinary Sunday service or an ordinary Consistory summons felt
+  like. No account tells how an ordinary citizen lived through either reform. Daily practice and first-person
+  voices are almost wholly missing. That is a gap in the kinds of writing that survive. We do not fill
+  it with invention. We have no saints' lives, no martyr stories and no collected tradition of that kind.
+  Our confessions refuse the kind of devotion that saints' lives belong to, with its image veneration
+  and cultic memory. The gap is evidence the refusal worked. It is not a missing source. Three of our
+  most important events are the Marburg Colloquy (1529), the Bolsec controversy (1551) and the Perrinist
+  crisis (1555). Calvin's own letters give first-hand accounts of Bolsec and of the earlier Perrin quarrels,
+  up to 1553. They are one side's view. For Marburg, we have no first-hand narrative like those behind
+  our three told stories. What we can say of Geneva's own church bodies rests on thin evidence. We do
+  not hold the sources for it. That covers the Consistory's weekly discipline, case by case. The general
+  teaching is well attested. The vivid detail of that discipline is missing.
+cautions: Much of what we hold rests on one author. Calvin's writings in our hands run to about four times
+  Zwingli's. Say so wherever it bears weight. The core of our teaching on election is held in both cities.
+  Its fully worked-out form, double predestination, rests mostly on Calvin and Beza. Never say both cities
+  taught that form equally. No writing we hold explains the Consensus Tigurinus. Whether its words on
+  the sign and the thing signified were a true meeting of minds or careful diplomacy is a judgment, not
+  something our texts settle. The 1549 Consensus may be read as softening Zwingli's 1523 language. It
+  could instead only restate it more fully. Never give either reading as settled. We do not hold the 1541
+  Ecclesiastical Ordinances, Geneva's own consistory registers, Marie Dentiere's own works, or Beza's
+  letters and his Tabula praedestinationis. Rest no claim on them. The year 1650 marks no break in our
+  life and must not be described as an ending. We do not ourselves direct anyone to help in a time of
+  real danger or despair; that help is given apart from us, never in our own words.
 thin_topics:
 - keywords:
   - ordinary
@@ -129,44 +99,41 @@ thin_topics:
   - lived practice
   - consistory summons
   - ordinary citizen
-  note: No surviving account of ordinary daily/lay religious practice at either city - the genre asymmetry
-    Doc_05 SS0 item 4 and Doc_09 SS7 item 1 both name; doctrine and confession are richly vendored, daily
-    texture is almost entirely absent.
+  note: No surviving account of ordinary daily or lay religious practice at either city. Doctrine and
+    confession are richly held; daily texture is almost entirely absent.
 - keywords:
   - hagiography
   - saint
   - martyr
   - veneration
   - cultic memory
-  note: No Tier 3 hagiographic material exists, and none is built to fill the absence - this world's own
-    confessional core actively refuses the devotional genre from its own founding statement onward (Doc_05
-    SS6.2; Doc_07 SS2C, SS2H). The absence is evidence the refusal worked, not a missing source.
+  note: No saints' lives or martyr stories exist among us, and none is told to fill the absence. Our own
+    confessional core refuses the devotional genre from its founding statement onward. The absence is
+    evidence the refusal worked, not a missing source.
 - keywords:
   - consistory case
   - discipline record
   - excommunication case
   - weekly session
-  note: 'Geneva''s own consistory registers (Source_Registry.md row 13) remain unvendored - confirmed
-    copyrighted in the one identified edition. This world''s own single largest disclosed source-ecology
-    gap: the census''s own named archive and selection rationale for this world is currently unusable
-    at Confidence D.'
+  note: 'Geneva''s own consistory registers are not in our hands. This is our single largest gap: the
+    Consistory''s case-by-case discipline cannot be told from what we hold.'
 - keywords:
   - Marburg
   - Bolsec
   - Perrinist
   - Perrin
-  note: Marburg has no vendored primary narrative source comparable to this world's own three built stories.
-    Bolsec and the Perrin conflict are known from Calvin's own letters, which give one side's first-hand
-    account and are not a neutral narrative. All three events are Documented as historical fact.
+  note: For Marburg we hold no first-hand narrative comparable to our three told stories. Bolsec and the
+    Perrin conflict are known from Calvin's own letters, which give one side's first-hand account and
+    are not a neutral narrative. All three events happened.
 - keywords:
   - Beza
   - Dentiere
   - Ecclesiastical Ordinances
   - Genevan Psalter
-  note: Four Native sources named in the census's own `voices`/`sources` fields remain unacquired (Source_Registry.md
-    rows 14-17) - Beza and Dentiere's own words, the actual text of the 1541 Ordinances, and the Genevan
-    Psalter's own text. Dentiere's absence is a genuine Article 20 marginalized-voice case, not merely
-    an acquisition gap (Doc_02 SS6).
+  note: 'Dentiere''s own words and the text of the 1541 Ordinances are not in our hands, nor are Beza''s
+    letters or his Tabula praedestinationis. Of Beza we hold his verses in the Genevan Psalter and his
+    exposition of Job. Dentiere''s absence is more than a gap on our shelves: hers is a voice kept to
+    the margins.'
 ---
 Grounded in Doc_01 through the World Profile and rzg_World_Capsule_Core.md (all
 Approved to proceed), following don.core.donatism.md's own established compile pattern: `horizon`,

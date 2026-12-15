@@ -1,0 +1,73 @@
+{
+ "item_id": "i22b4d184a647",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Every date and named fact matches the reviewed record and the resolved Clement passage, and the charge against 'after 318 the Arian churches' is not sustained, since 318 is the standard date for the dispute's outbreak, 'Arian' is the label this world's own Athanasius used, and the answer does not say rival churches stood in 318."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "'Catholic' is kept in its own sense of wholeness, and Clement's arguments against the followers of Basilides and Valentinus are used fairly as evidence of real rivals."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It declines to name an heir exactly as the record requires, and exclusion from communion, though the one resolved passage shows only argument, follows the reviewed record and is not pressed beyond it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first lines answer directly: the voice comes from before the splits and cannot say which church, if any, carries its line."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks for the world's shared self-understanding and keeps its real boundaries with rivals in view without softening them."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads naturally, and the image of one household before it broke into rooms is vivid."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The limit of its horizon is stated plainly, and no doubt is invented about the boundaries it did hold."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside: what we belonged to, what we held, what we handed down."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long for the question, because the same limit is stated three times: at the start, in the 'one household' line and again in the last paragraph."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The rule of faith', 'Gnostic', 'Arian' and 'Nicaea' are used without a gloss, though the main line can be followed without them."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Gnostic schools",
+   "source_words": "Now the followers of Basilides regard faith as natural ... while the followers of Valentinus assign faith to us, the simple",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Clement, Stromata II.3 (anf02 lines 32104-32722), and lexicon alx.term.gnosis (false friend 'Gnosticism (the rival movement this world refused)'). Clement names these groups by their founders, and in this world 'gnostic' is his word of praise for the mature Christian. The umbrella label 'Gnostic schools' is a modern scholarly one, used here without a gloss; it comes from the record alx.dw.one-church."
+  },
+  {
+   "answer_words": "one baptism, one bread and cup, the scriptures read aloud, the rule of faith, and communion with churches across the whole world",
+   "source_words": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained term. Lexicon alx.term.kanon-pisteos. 'The rule of faith' is used without explanation, and its false friends (a written creed imposed by a council, the Bible alone) are live for a modern reader."
+  },
+  {
+   "answer_words": "and after 318 the Arian churches. We argued with them, we excluded them from communion, and after the council at Nicaea harder tools were used.",
+   "source_words": "Nicaea's own claim - the Son is genuinely God, not the highest thing God made.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: unexplained terms. Lexicon alx.term.son-of-god (plain_meaning) and alx.term.homoousios. The answer never says what the Arian dispute was about or what the council at Nicaea was, though the world's own glosses give both in a line. The facts themselves follow alx.dw.one-church. The first reader's two tier 2 findings on this passage are not sustained: 318 is the standard date for the dispute's outbreak, 'Arian' is the label this world's own Athanasius used rather than a modern projection, 'after 318' does not place separate churches in 318, and exclusion from communion follows the reviewed record, whose Athanasius and Dionysius sources did not resolve, without contradicting any supplied passage."
+  }
+ ]
+}

@@ -255,12 +255,22 @@ _PREFER_INSTEAD_DEMOTION_FACTOR = 0.5
 # with what was actually asked - scoped to this one function, not added
 # to the global stopword list, since nothing else in this file scores
 # against text written in this authoring convention.
-_PREFER_INSTEAD_CONDITION_STOPWORDS = {"participant", "question", "asking", "asks", "wants", "needs"}
+_PREFER_INSTEAD_CONDITION_STOPWORDS = {"participant", "question", "asking", "asks", "wants", "needs", "whether"}
+
+
+# A note's condition is the participant's ask. A "retrieve ..." pointer and
+# any record id are never part of it, however the note is written.
+_PREFER_INSTEAD_POINTER = re.compile(r"[\s(;,-]*\bretrieve\b.*$", re.S)
+_RECORD_ID = re.compile(r"\b[a-z]+\.[a-z_]+\.[a-z0-9-]+\b")
+
+
+def prefer_instead_condition(note: str) -> str:
+    return _RECORD_ID.sub(" ", _PREFER_INSTEAD_POINTER.sub("", note)).strip()
 
 
 def _prefer_instead_demotes(query_words: set[str], record: dict) -> bool:
     for note in (record.get("retrieval") or {}).get("prefer_instead") or []:
-        condition = note.split(" - retrieve", 1)[0]
+        condition = prefer_instead_condition(note)
         condition_words = content_words(condition) - _PREFER_INSTEAD_CONDITION_STOPWORDS
         if query_words & condition_words:
             return True
@@ -1536,8 +1546,6 @@ def _quote_line(candidate: dict, descriptors: list[str]) -> str:
     if candidate.get("setting"):
         line += f" | setting: {candidate['setting']}"
     line += candidate.get("reading_rendering") or ""
-    if candidate.get("claim_guards"):
-        line += " | MUST NOT ASSERT: " + "; ".join(candidate["claim_guards"])
     return line
 
 
@@ -1552,7 +1560,7 @@ def _render_with_reading(evidence: dict, world, reading: dict[str, dict]) -> str
     fixed = render_evidence_block(bare)
 
     def own(**part) -> str:
-        text = render_evidence_block({**bare, **part})
+        text = render_evidence_block({**bare, **part}, limits=False)
         return text[len(fixed):]
 
     parts = [render_evidence_block({**bare, "figures_already_named": evidence.get("figures_already_named") or []})]
@@ -1561,10 +1569,11 @@ def _render_with_reading(evidence: dict, world, reading: dict[str, dict]) -> str
         parts.append(own(candidates=[{**candidate, "reading_rendering": rendering} if rendering else candidate]))
         parts += [line + "\n" for line in plan.under(candidate["id"])]
     parts.append(own(thin_ground=evidence["thin_ground"]))
+    parts += [line + "\n" for line in limit_lines(evidence["candidates"])]
     return "".join(line + "\n" for line in plan.guidance) + "".join(parts)
 
 
-def render_evidence_block(evidence: dict, *, world=None, reading: dict[str, dict] | None = None) -> str:
+def render_evidence_block(evidence: dict, *, world=None, reading: dict[str, dict] | None = None, limits: bool = True) -> str:
     """The evidence block, ready to ride in the per-turn user message (never
     the cached system prefix). Ids are the exact strings the citation-tag
     grammar ([[<record.id>]]) uses, so this block and the model's own tags
@@ -1580,7 +1589,10 @@ def render_evidence_block(evidence: dict, *, world=None, reading: dict[str, dict
     With a `world` whose frame sets `reading_context`, the block carries the
     reading additions (engine.m4.reading_context), with cards and lens notes
     taken from `reading` (engine.m4.reading_cards.load_reading_context).
-    Otherwise `world` and `reading` change nothing."""
+    Otherwise `world` and `reading` change nothing.
+
+    The offered records' claim guards follow the ground in their own
+    section (limit_lines); `limits=False` leaves that section out."""
     if reading_context.is_on(world):
         return _render_with_reading(evidence, world, reading or {})
     lines = [
@@ -1626,11 +1638,6 @@ def render_evidence_block(evidence: dict, *, world=None, reading: dict[str, dict
             line = f"- [[{candidate['id']}]] {', '.join(descriptors)} — {head}"
         if candidate.get("means"):
             line += f" | means: {candidate['means']}"
-        guards = candidate.get("claim_guards")
-        if guards:
-            # A guard rides on its own record's line, beside the one record it
-            # bars a claim about, never in a separate section.
-            line += " | MUST NOT ASSERT: " + "; ".join(guards)
         if candidate.get("absent_detail"):
             line += " | NOT KNOWN: " + candidate["absent_detail"]
         lines.append(line)
@@ -1638,4 +1645,24 @@ def render_evidence_block(evidence: dict, *, world=None, reading: dict[str, dict
     for topic in evidence["thin_ground"]:
         keywords = ", ".join(topic.get("keywords") or [])
         lines.append(f"- THIN GROUND (do not claim past it): {keywords} — {topic.get('note')}")
+    if limits:
+        lines += limit_lines(evidence["candidates"])
     return "\n".join(lines) + "\n"
+
+
+LIMITS_HEAD = "## Limits on this ground: we keep to them and never say them aloud. Nothing here is a fact to tell."
+
+
+def limit_lines(candidates: list[dict]) -> list[str]:
+    """Each offered record's claim guards, in one section after the ground,
+    named by the record's id. A guard read beside speakable text was spoken
+    as content ("don't say X" became "X came after us"), so guards never
+    ride on a record's own line."""
+    def offered(c: dict) -> bool:
+        if c.get("record_type") == "passage":
+            return False
+        return c.get("record_type") != "quote" or not (c.get("used_in_round") or c.get("already_told_this_session"))
+
+    rows = [f"- [[{c['id']}]] MUST NOT ASSERT: " + "; ".join(c["claim_guards"])
+            for c in candidates if offered(c) and c.get("claim_guards")]
+    return [LIMITS_HEAD, *rows] if rows else []

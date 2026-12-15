@@ -27,6 +27,7 @@ retrieval:
   - "participant asks whether judgment, for this world, was only a future expectation"
   prefer_instead:
   - "participant wants the shorter, single-sentence version of the same claim - retrieve gallic.quote.salvian-present-judgment-clearly-shown"
+  - "the participant asks for the captured general read as judgment (retrieve gallic.quote.salvian-present-judgment-clearly-shown)"
 text: >-
   We are judged by the ever-present judgment of God, and thus a most
   slothful race has been aroused to accomplish our destruction and
@@ -60,7 +61,7 @@ use_note:
   means: "Salvian, in On the Government of God, reads the barbarian sweep from Germany through the Belgae and Aquitaine into all Gaul as God's present judgment."
   not_for:
     - "an exact chronicle of the invasions rather than a preacher's indictment"
-    - "the captured general read as judgment, which sits in gallic.quote.salvian-present-judgment-clearly-shown"
+    - "the captured general read as judgment"
     - "a date for each invasion, which the passage does not give"
   years: {from: 439, to: 450}
   status: reviewed

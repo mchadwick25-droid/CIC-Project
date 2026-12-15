@@ -24,8 +24,7 @@ exchange:
 - speaker: participant
   text: If archaeologists dug up the place you met, what would they find?
 - speaker: representative
-  text: We cannot say. No building tied to us survives. No burial or inscription does either. The catacombs,
-    the house-churches you can visit today - those come from a time after ours. The word we used for ourselves
+  text: We cannot say. No building tied to us survives. No burial or inscription does either. The word we used for ourselves
     was ekklesia - the assembly, the people - never a building. What we left behind is letters. Arguments
     about who should lead. Instructions for how to gather. Once, a Roman governor had some of us brought
     before him. People who had left us told him how we met. He also had two of our enslaved women tortured,

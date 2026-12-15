@@ -996,3 +996,100 @@ Coordination for Mark, 2026-11-04: "option 1".
 - **Which items get a ruling.** Every item where either reader found a tier 1 or 2 error, or where the readers' scores on any dimension differ by two points or more: 217 of 222. The other 5 keep the mean of their two blind scores. `engine/m3/v7_read.py` uses this rule both for exporting rulings and for scoring.
 - **At what effort.** Max for the 10 items where only one reader found a tier 1 or 2 error and for the 12 seeded copies. The 30 items ruled on at max before the hold are kept. All other rulings are at high effort. Split: 30 kept, 20 at max, 167 at high.
 - **Added to the decision report.** How harsh the readers are: per arm, how many tier 1 and 2 findings survive the ruling. The readers' tier 1 and 2 findings on A set against the October second-pass and outside-referee reviews of the same answers: how many each found, and how many overlap. A few surviving tier 1 findings quoted with their source lines, so Mark can judge whether "serious" means serious.
+
+## 80. The V9 reading is redone in full (2026-12-14)
+
+Mark, 2026-12-14, in the project manager thread: "A Full reading".
+
+- **Why.** The November reading of the V7 answers was lost. The harness writes requests, replies and the key outside the repository, so readers can never see the key. In November those files lived in a temporary folder and were lost with the session, partway through the third reader's rulings.
+- **What he chose.** The method exactly as he approved it, with no reduction: entries 78 and 79 bind the redo unchanged.
+- **How it is kept this time.** The working folders stay outside the working tree, as the harness requires. After each batch round, the export (requests and replies), the key and the seeded copies are committed to a side branch that is never checked out, built with git plumbing. After scoring, the replies and score tables are filed in `Build/Ministry/Features/V7-Controlled-Test/Reads/`, and the key's SHA-256 is kept in the decision report.
+
+## 81. V9 change order: the passage lookup fixed for a book titled after its work, and three items read again (2026-12-14)
+
+Mark, 2026-12-14, relayed by the project manager thread: "Fix the lookup tool and re-read the 3 items".
+
+- **What was wrong.** `pahc.witness.hard-texts` cites Irenaeus, Against Heresies "Book I, ch. 27" (Marcion). Readers were given Book I, chapter 1 (the Valentinian aeons). The edition titles its books "Against Heresies: Book I", with the label after the work's name. `engine/m4/source_windows.py` read a label only at the start of a title, so no division matched "Book I". Its fallback then treated "Book" as a work name and searched the first division titled with that word, Book I's first chapter.
+- **The fix.** A title's label is also read after a work name and a colon. A test covers the case. These are the only titles of that shape in the vendored library.
+- **Re-export.** The same seed gave a key identical to the first export (SHA-256 943598bb…). Seven items' requests changed. Three had carried the wrong passage; they were read again by both readers at max effort and then ruled on with the rest. The other four cite Book I as a whole. They had been given chapter 1, which lies inside the cited book, and now get the book's opening. As in entry 78, items that only gained a different passage inside the cited place are not read again; the decision report names them.
+- **Named in the report, not patched.** Lexicon loci that name whole books of the Stromateis ("I, V") resolve to the opening of Book I. The reply schema's type list allows only "other", while its description asks for "other: <what>"; the check accepts both.
+
+## 82. Mark's review sample: about 20 pairs, chosen on purpose (2026-12-14)
+
+Mark, 2026-12-14, relayed by the project manager thread: option 1, "about 20 pairs, chosen on purpose". This replaces the 72-answer sample of `Build/Ministry/Features/V7-Controlled-Test/Test_Plan.md` §6.
+
+- **Which pairs.** An A answer and a B run-1 answer to the same question. The sample holds every pair where either arm has a tier 1 error after the third reader's ruling (20 pairs, the two pairs with the disputed Aphrahat count among them). Two alx pairs are added so each world is near a third: one where only one reader found a tier 1 or 2 error, and one with the lowest conversational-quality score. That is 22 pairs: alx 7, pahc 8, syr 7. The ruling said "four worlds"; this test has three. No item had a two-point gap between readers, so "readers disagreed" is read as one reader finding a tier 1 or 2 error and the other not.
+- **Blind.** No arm label on the page. X and Y are assigned to A and B at random for each pair, from a seed drawn for the purpose. The key (SHA-256 `f8a798040a82365ee681098e9be4bf6f5ab80f2256cff1ed705cc4631badae79`) is held off the page, on the V9 backup branch.
+- **What he records**, per pair: which keeps its sources in context better, which reads better, any errors he sees in each with a severity, and a note. The page saves each verdict to its own database, and the decision report reads them back.
+- **The report stays provisional** until his verdicts are in.
+
+## 83. Reading-card pilot: scholarship as signpost, never as source; the gate on salvation (2026-12-14)
+
+Mark, 2026-12-14, through the project manager thread, on the design "Reading-card pilot, draft design": "Converged, auto mode". His words along the way, the same day:
+
+- On how: "I think we can do we modern texts to identify context of a quote, for perspective, but not quote the modern sources. So to build shelfe that lets the system find the answer to a question, like what did the believe about salvation we can use commentary to find the right orugunsk sourses" ("orugunsk" is "original").
+- On which scholarship: "Shelf only for pilot". Only scholarship already vendored on lpc's shelf may signpost. No buying, no unvendored works, and nothing from model memory.
+- On the open choices: "All four recommended". The world is lpc. Sonnet drafts the cards and an Opus reader re-reads a random tenth. The pass lines are as set. The gate starts now, in parallel with the V7 reading.
+
+What this sets:
+- Scholarship finds primary passages and frames them in an analytical perspective line, named and dated. It is never quoted or voiced (consistent with Library-Access-Gate entry 6).
+- The passage reading card describes a passage, not a record. It is not the V7 `reading_card` field. It is built as the successor of the session-written context column (`S1-05_InSystem_Context_Design.md`).
+- The gate covers one question, "What did they believe about salvation?", from Benson's and Duchesne's chapters on Cyprian. It stops for Mark's decision on stage 2.
+- Pass lines for later stages: search from visitor words at 30% or more in the top 20; card accuracy at least 95% free of tier 1 and 2 errors, with tier 1 under 2%; at least 3 of the top 5 on point, with out-of-context readings no higher than lpc's meaning-fit misread rate; and new material for at least half of the 29 empty sub-questions.
+- The project manager thread added a caution the same day, after Mark found a Representative speaking from beyond their time: "the representitive does not speak from their future, they speak only within their tradition". The gate page shows which card fields could reach a voice, whether any carries later knowledge, and that passages are cut clean of editors' notes.
+
+Files: `Reading-Card-Pilot/Design.md`, `Reading-Card-Pilot/Gate_Report.md`, `Reading-Card-Pilot/gate-data/`; code in `Sandbox/answering-library/reading_cards/`.
+
+## 84. Reading-card gate: hold and revise; round 2 of three (2026-12-14)
+
+Mark, 2026-12-14, ruling at the stage 1 gate, relayed through the project manager thread: "Hold and revise".
+
+- Stage 2 does not run. The card is revised, and the gate is rerun on the same lpc salvation scope against the same bars: at least 95% of cards free of tier 1 and 2 errors, tier 1 under 2%, and search at 30% in the top 20.
+- The card holds to what its passage says. It carries no characterization, relationship, role or epithet the passage does not give ("a fellow bishop" and "a friend" are the failure). Where the passage is silent, the card is silent.
+- A reader checks every claim on every card against its passage. The name and number script stays, but it is not the accuracy check.
+- The two horizon findings are fixed at the root: the code-written work title that put "256" on 24 cards, and "today" in guards. A check holds any card text a voice could ever see to the world's window, with no present-day framing. The etic perspective line stays build-time only.
+- Search is diagnosed before it is rerun: why 19 of 21 visitor wordings missed, what changes, and why.
+- The cost per card comes down toward the design figure, and is reported.
+- This is revision round 2 of a capped three. If the gate fails again, the pilot stops and says so; no third round starts on its own.
+- A horizon guard for the Representative's voice is a separate design in the project manager thread; this pilot does not build one.
+
+## 85. Change order to entry 82: Mark's review becomes a ten-pair voice check (2026-12-14)
+
+Mark, 2026-12-14, relayed by the project manager thread: "i don't know what is accurate or not ... if both are accurate but say different things i don't know what we are checking ... i want the real person." Then: "Yes, 10 pairs".
+
+- **What changes.** Entry 82 asked him to judge sources, errors and severity. He cannot check accuracy without the sources in hand, and the readers have already checked it. His review now asks only about the voice.
+- **Which pairs.** Ten of entry 82's 22 pairs: alx 3, pahc 3, syr 4. In each world, the pairs where the two arms differ most on conversational quality and naturalness, by the readers' scores, are taken first. One disputed Aphrahat pair is kept.
+- **What he records**, per pair: "Which one sounds like a real person from that world?" (X, Y, or no real difference), and an optional note, "Anything that sounds off, like a chatbot?" There are no accuracy, error or severity fields, and no sources on the page.
+- **Blind.** X and Y are drawn again at random, from a new seed. The key (SHA-256 `3124dfb1cd97d3dcc4b2c3eec9a0474a61ebe91dae1943e5b1466d193733566e`) is held off the page, on the V9 backup branch. The page at the same address saves to a new collection; entry 82's collection holds nothing.
+- **When his verdicts are in.** They are unblinded. The report records whether his ear agrees with the readers on conversational quality and naturalness, and "provisional" is lifted.
+- **Method lesson.** A person cannot check accuracy without the sources. Future plans give the human reviewer only the voice question.
+
+## 86. Change order to entry 85: the voice review is withdrawn (2026-12-14)
+
+Mark, 2026-12-14, relayed by the project manager thread: "Design the guard". This answered the question "Drop the voice review and bring you the horizon-guard design next?"
+
+- **Why.** While reviewing, Mark found the voice speaking of what came after its world. Three of the ten pairs carry that fault in both answers, so the review cannot tell the arms apart.
+- **The fault.** It runs through both arms in all three worlds. Its evidence is in `Build/Ministry/Features/V7-Controlled-Test/Reads/horizon/`, and the detail per world is in each gaps tracker (alx OG-48, pahc OG-53, syr entry 50).
+- **What changes.** The ten-pair page is marked withdrawn. No verdicts were saved. The review keys stay on the V9 backup branch.
+- **The report.** The decision report is no longer provisional. It states that the human review was withdrawn by this ruling, and why. It adds the horizon finding.
+- **Next.** The horizon guard is designed in the project manager thread. Nothing in records, prompts or checks changes under this entry.
+- **Method lesson kept from entry 85.** A person cannot check accuracy without the sources, so future plans give the human reviewer only the voice question.
+
+## 87. Reading-card pilot closed: cards for search only, a build-time aid for record builders (2026-12-15)
+
+The round-2 gate stopped under the three-round cap (entry 84; `Reading-Card-Pilot/Gate_Report_Round2.md`). Mark gave two answers on 2026-12-15:
+
+- In the pilot's own session, to its closing question: "Keep lead finder only". A pull request for that (#1988, which logged it as an entry of its own) was held and never merged.
+- To the project manager thread, asked to confirm: "Cards for search only".
+- The project manager thread put the conflict to him in plain words: (1) keep the reading notes only as a search aid for record builders, never reaching a visitor or the voice, enforced in code; (2) drop the notes and keep only the lead-following. He answered "1".
+
+This entry is the correction: "Cards for search only" replaces "Keep lead finder only".
+
+What it sets:
+- Cards are a build-time finding aid for the people building records. They are indexed to help find passages, and are never compiled into a package, offered to a voice or shown to a visitor. A card error costs a missed or wrong lead, which a curator catches by reading the passage itself.
+- This is mechanical, not a promise. `tools/check_card_containment.py` runs in CI on every push and pull request. It fails if any live tree names the card code, if any record, world document or fixture holds a 14-word run of a stored card's text, or if any package manifest lists a card file. Every stored card carries `use: curation-search-only`.
+- The lead finder stays: scholar sections, citations, resolution with the wrong-work guard, and the reader's check.
+- Search is reported on the unweighted ranking first, with the 3:1 card weight beside it: 29%, and 48% weighted, in the top 20 on the round-2 gate passages.
+- What cards may and may not be used for is in `Reading-Card-Pilot/Card_Use.md`, with the error kinds from both rounds as the reason cards are not trusted as readings.
+- Scope is lpc only. The card command refuses any other world. Rolling cards out to other worlds is a separate decision for Mark.
+- The code is `Sandbox/answering-library/curation_cards/`, renamed from `reading_cards` so that it is not confused with V7's `reading_card` record field.

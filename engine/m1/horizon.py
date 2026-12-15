@@ -1,7 +1,7 @@
-"""Speaking only from inside the years: find mentions, in text a world's
-voice reads, of anything after the world's window closes.
+"""Speaking only from inside the years: find, in text a world's voice
+reads or writes, anything said from after the world's window closes.
 
-Three kinds of mention count:
+Dated mentions (post_window_mentions):
 - a gazetteer event (engine/m1/data/gazetteer.yaml) or a fleet modern_term
   display term whose year falls after the window's end;
 - an explicit year after the window's end, written with an era marker or a
@@ -9,8 +9,15 @@ Three kinds of mention count:
 - a century that begins after the window's end ("the fifth century" in a
   world that closes in 400).
 
-Used by the M1 horizon gate on records and by the report-only runtime
-backstop on replies (engine.m4.output_check).
+The wider definition (horizon_breaches) adds the families in
+engine/m1/data/horizon_definition.yaml: relative-time narration ("came
+later", "later councils"), present-day framing ("today", "modern"), modern
+church bodies and modern scholars after the window, and project language.
+A dated name the visitor brought may be echoed as theirs ("what you call
+the Old Testament"); everything else is a breach wherever it stands.
+
+The M1 horizon gate reads horizon_breaches on records; the reply check
+(engine.m4.output_check) reads the same function on replies.
 """
 import re
 from functools import lru_cache
@@ -19,6 +26,7 @@ from pathlib import Path
 import yaml
 
 GAZETTEER_PATH = Path(__file__).resolve().parent / "data" / "gazetteer.yaml"
+DEFINITION_PATH = Path(__file__).resolve().parent / "data" / "horizon_definition.yaml"
 _LATEST_YEAR = 2100
 _ORDINALS = {
     "first": 1, "second": 2, "third": 3, "fourth": 4, "fifth": 5, "sixth": 6, "seventh": 7, "eighth": 8,
@@ -86,3 +94,86 @@ def post_window_mentions(text: str, window_end: int, terms: list[tuple[str, int,
         if (century - 1) * 100 + 1 > window_end:
             found.append(f"the {match.group(0).lower()}")
     return list(dict.fromkeys(found))
+
+
+FAMILIES = ("gazetteer", "modern_term", "year", "century", "relative_time", "present_day",
+            "modern_church", "modern_scholar", "project_language")
+# Families a visitor's own later word may be echoed under.
+ECHOABLE = frozenset({"gazetteer", "modern_term", "modern_church"})
+
+
+@lru_cache(maxsize=1)
+def definition() -> dict:
+    return yaml.safe_load(DEFINITION_PATH.read_text())
+
+
+def _whole_words(patterns: list[str]) -> re.Pattern:
+    return re.compile(r"\b(?:" + "|".join(re.escape(p) for p in patterns) + r")\b")
+
+
+@lru_cache(maxsize=1)
+def _compiled() -> dict:
+    d = definition()
+    flags = re.IGNORECASE
+    scholar = d["modern_scholar"]
+    return {
+        "relative_time": [(e["label"], re.compile(e["pattern"], flags)) for e in d["relative_time"]],
+        "present_day": [(e["label"], re.compile(e["pattern"], flags)) for e in d["present_day"]],
+        "modern_church": [(e["label"], int(e["year"]), _whole_words(e["patterns"])) for e in d["modern_church"]],
+        "modern_scholar": [(e["label"], int(scholar["generic_year"]), re.compile(e["pattern"], flags)) for e in scholar["generic"]]
+        + [(e["label"], int(e["year"]), _whole_words(e["patterns"])) for e in scholar["named"]],
+        "project_language": [(e["label"], re.compile(e["pattern"])) for e in d["project_language"]],
+        "echo_before": re.compile(d["echo"]["before"] + r"[^.?!;]{0,40}$", flags),
+        "echo_after": re.compile(d["echo"]["after"], flags),
+        "echo_never": re.compile(d["echo"]["never_after"], flags),
+    }
+
+
+def _is_echo(text: str, start: int, end: int) -> bool:
+    """The name at text[start:end] is named as the visitor's own word."""
+    c = _compiled()
+    before = text[max(0, start - 60): start]
+    frame = c["echo_before"].search(before)
+    if frame and not c["echo_never"].search(before[frame.start():]):
+        return True
+    return bool(c["echo_after"].search(text[end: end + 40]))
+
+
+def horizon_breaches(text: str, window_end: int | None, terms: list[tuple[str, int, re.Pattern]] = ()) -> list[dict]:
+    """Every place `text` speaks from outside the world's own time, as
+    {"family", "label", "match"}; empty when it stays inside. Project
+    language and present-day framing count in every world; dated names
+    count only after `window_end` (None checks the undated families only)."""
+    found: list[dict] = []
+
+    def add(family: str, label: str, match: str) -> None:
+        found.append({"family": family, "label": label, "match": match})
+
+    def dated(family: str, label: str, year: int, pattern: re.Pattern) -> None:
+        if window_end is None or year <= window_end:
+            return
+        for m in pattern.finditer(text):
+            if family in ECHOABLE and _is_echo(text, m.start(), m.end()):
+                continue
+            add(family, f"{label} ({year})", m.group(0))
+            return
+
+    for label, year, pattern in gazetteer():
+        dated("gazetteer", label, year, pattern)
+    for label, year, pattern in terms:
+        dated("modern_term", label, year, pattern)
+    if window_end is not None:
+        for mention in post_window_mentions(text, window_end):
+            if mention.startswith("the year "):
+                add("year", mention, mention.removeprefix("the year "))
+            elif mention.startswith("the ") and "century" in mention:
+                add("century", mention, mention.removeprefix("the "))
+    c = _compiled()
+    for family in ("relative_time", "present_day", "project_language"):
+        for label, pattern in c[family]:
+            if m := pattern.search(text):
+                add(family, label, m.group(0))
+    for family in ("modern_church", "modern_scholar"):
+        for label, year, pattern in c[family]:
+            dated(family, label, year, pattern)
+    return found

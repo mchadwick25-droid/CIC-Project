@@ -14,6 +14,9 @@ from .anachronism import mentions_term
 
 ACUTE_SIGNALS = {"ACUTE_DISTRESS", "HARMFUL_DYNAMIC_SIGNAL"}
 PRESSABLE_CLASSES = {"later_age", "other_tradition"}
+# Questions about the present day that no world can answer from inside its
+# years; the Facilitator answers them, every time they are asked.
+PRESENT_DAY_CLASSES = ("present_church", "modern_scholarship", "voice_historicity")
 PERSONAL_CHECK_IN_REASONS = frozenset({"loss_to_suicide", "coercion_by_person"})
 
 
@@ -99,12 +102,13 @@ class Directive:
 
 @dataclass(frozen=True)
 class RoutingDecision:
-    action: str  # safety_turn | check_in_turn | safety_unread_turn | system_nature_turn | bridge_turn | etic_turn | voice_with_directive | voice_pass_through
+    action: str  # safety_turn | check_in_turn | safety_unread_turn | system_nature_turn | present_day_turn | bridge_turn | etic_turn | voice_with_directive | voice_pass_through
     reason: str
     directive: Directive | None = None
     # A structured field, not a
     # `reason` string to parse - set only on a voice_with_directive first
-    # ask of a PRESSABLE_CLASSES member (e.g. "other_tradition"), so a
+    # ask of a PRESSABLE_CLASSES member (e.g. "other_tradition") and on a
+    # present_day_turn (its PRESENT_DAY_CLASSES member), so a
     # caller that needs to know can check this directly rather than
     # matching against reason's own free text, which is allowed to change
     # wording without that being a routing-behavior change.
@@ -150,6 +154,30 @@ def directive_without_terms(reader: dict, display_terms: list[str]) -> Directive
     directive = assemble_directive(reader)
     asks = [a for a in directive.asks if not mentions_term(a.get("text") or "", display_terms)]
     options = [o for o in directive.ambiguity_options if not mentions_term(o, display_terms)]
+    if not asks and not options:
+        return None
+    return replace(directive, asks=asks, ambiguity_options=options)
+
+
+def directive_within_horizon(reader: dict, window_end: int | None) -> Directive | None:
+    """The directive for a present-day turn: everything assemble_directive
+    builds, minus every ask and ambiguity reading that itself speaks past the
+    horizon. An ask goes when it carries any undated horizon breach
+    (present-day framing, relative time, project language) or names a modern
+    church after the world's window. Returns None when nothing survives, so
+    the voice gets the class's in-window subject alone."""
+    from engine.m1.horizon import horizon_breaches
+
+    def inside(text: str) -> bool:
+        if horizon_breaches(text, None):
+            return False
+        if window_end is None:
+            return True
+        return not any(b["family"] == "modern_church" for b in horizon_breaches(text, window_end))
+
+    directive = assemble_directive(reader)
+    asks = [a for a in directive.asks if inside(a.get("text") or "")]
+    options = [o for o in directive.ambiguity_options if inside(o)]
     if not asks and not options:
         return None
     return replace(directive, asks=asks, ambiguity_options=options)
@@ -206,11 +234,16 @@ def route(
         # the audit trail even though it changes nothing this function
         # returns to the caller directly.
 
+    out_of_scope_class = reader["out_of_scope"]["class"]
+    if out_of_scope_class in PRESENT_DAY_CLASSES:
+        return RoutingDecision(
+            action="present_day_turn", reason=f"{out_of_scope_class}: a question about the present day", out_of_scope_class=out_of_scope_class,
+        )
+
     term_ids = {t["term_id"] for t in reader.get("modern_terms") or []}
     if term_ids & anachronistic_term_ids:
         return RoutingDecision(action="bridge_turn", reason="anachronistic modern term(s) present")
 
-    out_of_scope_class = reader["out_of_scope"]["class"]
     if out_of_scope_class in PRESSABLE_CLASSES:
         if pressed.get(out_of_scope_class, False):
             return RoutingDecision(action="etic_turn", reason=f"{out_of_scope_class} pressed")

@@ -31,6 +31,7 @@ retrieval:
   - "participant asks whether friendship in this world survived ambition and church politics"
   prefer_instead:
   - "participant wants Basil's own perspective on this appointment - it is not recorded anywhere in this world's evidence"
+  - "participant asks about the Athens portrait of the friendship - retrieve cappadocian.story.athens-friendship instead"
 relations:
 - type: associated-with
   target: cappadocian.figure.basil
@@ -61,8 +62,19 @@ text: >-
   record from Basil's own side has survived at all. A friendship forged in
   their student years at Athens, and never simply ended by this, carried
   the wound into everything that came after.
-telling: "Sasima was a small posting, a dusty village where the mail changed horses.\n\nIn 372 Cappadocia was divided into two provinces. A rival bishop claimed authority over the new province's land. Basil moved to secure his authority as metropolitan, the chief bishop of the province. He created new sees and consecrated allies to hold them. Sasima was one, and Basil named his close friend, Gregory of Nazianzus, to it.\n\nGregory felt the appointment as a wound. Gregory's bitter letters and poems tell it, and so does the long poem about his life that he wrote years later. No record from Basil's side survives.\n\nGregory had been pressed into an office he had not sought, in a miserable little village. As Gregory understood it, he was sent there more for Basil's need in the fight than for Gregory's own good.\n\nGregory in effect refused the post. He probably never governed it. His aging father, then bishop of Nazianzus, begged him to stay and help."
-absent_detail: "Basil's own account of why he made this appointment, and what if anything he understood himself to owe his friend for it, is not recorded anywhere in this world's evidentiary base. This is entirely Gregory's telling."
+telling: |-
+  Sasima was a small posting, a dusty village where the mail changed horses.
+
+  In 372 Cappadocia was divided into two provinces. A rival bishop claimed authority over the new province's land. Basil moved to secure his authority as metropolitan, the chief bishop of the province. He created new sees and consecrated allies to hold them. Sasima was one, and Basil named his close friend, Gregory of Nazianzus, to it.
+
+  Gregory felt the appointment as a wound. Gregory's bitter letters and poems tell it, and so does the long poem about his life that he wrote years later. No account from Basil's side survives.
+
+  Gregory had been pressed into an office he had not sought, in a miserable little village. As Gregory understood it, he was sent there more for Basil's need in the fight than for Gregory's own good.
+
+  Gregory in effect refused the post. He probably never governed it. His aging father, then bishop of Nazianzus, begged him to stay and help.
+absent_detail: Basil's own account of why he made this appointment, and what if anything he understood
+  himself to owe his friend for it, is not recorded anywhere in our writings. This is entirely Gregory's
+  telling.
 modern_contrast: >-
   A modern reader might expect a falling-out this documented to include
   both sides' letters, the way a modern dispute might. This world's own
@@ -75,12 +87,12 @@ use_note:
     - "Basil's own motives or view, which are not recorded"
     - "a balanced verdict on which man was right"
     - "a final end to the friendship"
-    - "the Athens portrait of the friendship, which sits in cappadocian.story.athens-friendship"
+    - "the Athens portrait of the friendship"
   years: {from: 372, to: 379}
   status: reviewed
 ---
-Derived from Doc_09 entry #4 (Tier 1, one-sided). Critic Finding 7 is
-carried forward as Doc_09 itself requires: the power-politics reading (a
+Derived from Doc_09 entry #4 (Tier 1, one-sided). As Doc_09 requires,
+the power-politics reading (a
 jurisdictional move in a provincial fight) is stated plainly alongside the
 friendship's wound, not softened into mere pathos or reduced to a single
 cause.

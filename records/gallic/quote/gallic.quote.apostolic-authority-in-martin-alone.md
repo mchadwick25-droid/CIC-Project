@@ -26,6 +26,7 @@ retrieval:
   - "participant asks what 'apostolic authority' meant to this world, in contrast to court favor"
   prefer_instead:
   - "participant is asking about Maximus's usurpation itself as a political event - this record carries Sulpitius's judgment of Martin's bearing, not a history of the reign"
+  - "the participant asks for the later Treves crisis over the tribunes (retrieve gallic.quote.gallus-on-the-tribunes-for-the-spains)"
 text: >-
   while the priestly dignity had, with degenerate submissiveness, taken a
   second place to the royal retinue, in Martin alone, apostolic
@@ -51,7 +52,7 @@ use_note:
   not_for:
     - "Martin's own claim about himself, when it is Sulpitius's verdict"
     - "a fair report of every bishop at Maximus's court"
-    - "the later Treves crisis over the tribunes, which sits in gallic.quote.gallus-on-the-tribunes-for-the-spains"
+    - "the later Treves crisis over the tribunes"
   years: {from: 397, to: 397}
   status: reviewed
 ---

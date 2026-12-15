@@ -47,42 +47,13 @@ name: The Felix of Aptungi traditio accusation and the rival consecration of Maj
 kind: initiating
 matrix_cell: 1B
 description: >-
-  Felix of Aptungi consecrated Caecilian as bishop of Carthage. Felix was accused of being a
-  traditor, one who had handed over the scriptures.
+  Felix of Aptungi consecrated Caecilian as bishop of Carthage. Felix was accused of being a traditor, one who had handed over the scriptures. In 311 or 312 those who held to the strict rule consecrated a rival bishop, Majorinus. From about 313 Donatus succeeded him, and our party takes its name from Donatus. This is the event that broke the church in two.
 
-  The rigorist party responded by consecrating a rival bishop, Majorinus, in 311/312. From about
-  313, Donatus succeeded him. The movement takes its name from Donatus.
+  Our first act as a church came at the same moment, not decades later. We appealed to Constantine, through the governor Anulinus, who forwarded our petition. Optatus keeps its text.
 
-  This is documented as the specific event that broke the church apart and began the schism.
+  As we saw it, a man consecrated by a hand that had surrendered the scriptures cannot be a true bishop. A communion that accepts him can no longer be trusted on the one question that matters most. So the rival consecration was not a grab for power but the only answer that took the charge seriously.
 
-  The petition text preserved by Optatus shows something more. This world's earliest institutional
-  act arose at this same moment, not decades later.
-
-  That act was an appeal to Constantine. It went through the governor Anulinus, forwarding the
-  movement's own petition.
-
-  As this world saw it, a man consecrated by a hand that had surrendered the scriptures cannot be
-  a true bishop.
-
-  A communion that accepts him has, by accepting him, stopped being trustworthy on the one
-  question that matters most.
-
-  So the rival consecration was not a grab for power. It was the only response that took the
-  accusation of traditio seriously.
-
-  This force is the specific trigger for the movement's rival church, its complete structure of
-  bishops, basilicas and councils. A line of bishops tainted by a traditor had to be replaced with
-  a clean one. This consecration is where that replacement begins.
-
-  It is also the specific event that gave the purity doctrine its founding occasion. That doctrine
-  holds that a sacrament's validity depends on the minister's own unbroken purity.
-
-  And it marks the earliest instance of a lasting tension in this movement. The movement refused,
-  on principle, to grant the state authority over it. Yet it also turned to that state for help.
-
-  Here, at the very founding of that refusal, the movement was already turning to the imperial
-  machinery. It would spend the rest of its history refusing to recognize that machinery as having
-  any standing over it.
+  Here our own line of bishops, basilicas and councils begins: a tainted line replaced with a clean one. Here the purity doctrine found its occasion. And here, at the very start, we already turned to the emperor, whose standing over the church we would go on refusing.
 manifestations:
 - the accusation that Felix of Aptungi, consecrator of Caecilian, was a traditor
 - the rival consecration of Majorinus (311/312), succeeded from c. 313 by Donatus

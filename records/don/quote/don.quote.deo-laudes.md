@@ -59,7 +59,7 @@ relations:
 modern_rendering: >-
   Praise to God.
 use_note:
-  means: "Deo laudes, 'praise to God', was cut on two pillars near Bagai, and the editors call it the Donatist counterpart of the Catholic Deo gratias."
+  means: "Deo laudes, 'praise to God', was cut on two pillars near Bagai, our cry set against the rival's Deo gratias."
   not_for:
     - "a claim that Deo laudes and the Catholic Deo gratias differed in doctrine"
     - "a claim about when in a service, by whom, or how often the acclamation was said"

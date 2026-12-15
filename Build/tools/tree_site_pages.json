@@ -422,8 +422,10 @@
    },
    {
     "heading": "Other services",
+    "id": "other-services",
     "paragraphs": [
      "Typefaces load from Google Fonts, so your browser asks Google for them when a page opens.",
+     "Some pages hold a video of the brief. The page loads nothing from YouTube until you press the video's play button. The video then plays in YouTube's privacy-enhanced player, and YouTube's own privacy policy covers what YouTube collects.",
      "Contributions are paid on Stripe's own pages. Stripe holds your name, email and payment details. We never see your card details.",
      "A link to Church in Conversation tells that site only that you came from the Church Family Tree."
     ]

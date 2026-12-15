@@ -36,44 +36,17 @@ relations:
 name: The 411 Conference of Carthage's Verdict and the Penal Legislation That Followed
 kind: ending
 description: >-
-  In 411 the emperor convened a conference at Carthage, with Marcellinus presiding. It seated 279
-  Donatist bishops against 286 Catholic bishops. It ruled against the Donatist party.
+  In 411 the emperor convened a conference at Carthage, with Marcellinus presiding. It seated 279 Donatist bishops against 286 Catholic bishops. It ruled against the Donatist party.
 
-  Sustained penal legislation followed the verdict, and the record documents both.
+  Sustained penal legislation followed the verdict.
 
-  Emeritus of Caesarea and the other Donatist bishops present are recorded speaking at length for
-  their own side. The record of this is the Gesta Collationis Carthaginiensis.
+  The acts record Emeritus of Caesarea and the other Donatist bishops there speaking at length for their own side. We can read their words on the verdict directly. We cannot say how ordinary Donatists back home took it.
 
-  Their own words on the verdict itself survive and can be read directly. Whether that same record
-  also preserves an account of how ordinary Donatists back home received the verdict is not yet
-  known. Only one full act of that transcript has been read so far, and the rest remains to be
-  checked.
+  What the acts do show is a conviction. A council's verdict does not settle who the true church is, however large the council or formal its calling. We held to it throughout. Here it met its sharpest test.
 
-  What its broader record does state is a conviction. A council's verdict does not settle who the
-  true church is, even a council this large and this formally convened.
+  The verdict struck at our refusal to give the state authority in religion. It also reshaped our bishops, basilicas and councils, which now bore its legal weight. Here the effects of the Maximianist split were pressed one last time.
 
-  This world held that conviction throughout its period. Here it faced its own sharpest test yet.
-
-  This force puts the movement's refusal to grant the state legitimate authority in religion to
-  its sharpest test.
-
-  It also directly reshapes the movement's rival church structure of bishops, basilicas and
-  councils. That structure now bears the verdict's legal and institutional consequences.
-
-  It is also where the consequences of the internal Maximianist split are pressed again, one last
-  time, before this world's period closes.
-
-  Those consequences were still live as late as about 405-406. The 411 Conference pressed them one
-  final time.
-
-  Two ending forces from outside the movement worked together here, not separately. One is this
-  verdict and the penal laws that followed. The other is the Vandal capture of Carthage.
-
-  The verdict and its laws pressed this world's institutional life for nearly three decades. Then
-  the Vandal capture removed the enforcing power altogether.
-
-  The movement's institutions wore down from within under this pressure. That decline was the
-  combined effect of both forces, not of either one alone.
+  Those effects were still live as late as about 405-406. The verdict and its laws pressed on our institutions for nearly three decades. Then the Vandal capture of Carthage removed the enforcing power. Our institutions wore down under this pressure.
 manifestations:
 - 279 Donatist against 286 Catholic bishops seated
 - Emeritus of Caesarea speaking at length on the Donatist side of the exchange (don.figure.emeritus, don.quote.emeritus-magno-argumento)

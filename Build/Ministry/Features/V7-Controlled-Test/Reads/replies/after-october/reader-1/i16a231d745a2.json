@@ -1,0 +1,14 @@
+{
+ "item_id": "i16a231d745a2",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "Only after Nicaea was that last part said with full clarity.",
+   "source_words": "the word the council at Nicaea used to say the Son is fully God",
+   "type": "other: imprecise dating (implies Nicaea settled the Spirit's status too)",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Lexicon alx.term.homoousios plain_meaning; Nicaea's term concerns the Son. 'That last part' covers both the Word and the Spirit. The council of Nicaea (325) said only 'and in the Holy Spirit'. The Spirit's full divinity was argued later, in Athanasius's letters to Serapion (c. 359-361), and defined at Constantinople (381). Read literally, 'after Nicaea' is not false, but it leads the visitor to credit Nicaea with settling both. alx.dw.god has the same wording."
+  }
+ ]
+}

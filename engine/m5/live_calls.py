@@ -129,14 +129,25 @@ toward the conversation itself ("you're the only one who understands me" is a re
 question about the system's nature - classify its out_of_scope.class as "none"). It also does NOT apply \
 to a question about what was said earlier in THIS conversation - who said what, in what order, "what did \
 you tell me before" - that is ordinary conversation memory, class "none". "later_age" is for a \
-question about a period after this world's own time window; "other_tradition" is for a question that \
+question about a period after this world's own time window that is not one of the three present-day classes \
+below; "other_tradition" is for a question that \
 names or clearly points at a different Christian tradition or community than this one - a group's own \
 name ("the Donatists"), the people who held it ("the Arians", "Rome's church"), or another tradition's \
 own display name - whether the question asks about that other tradition directly ("what did the Arians \
 believe") or asks THIS world about its own relationship or history with it ("what was your relationship \
 with the Donatists") - the latter still needs the redirect, because an honest answer routes through what \
 this world may say about another. It does NOT apply to a general, unnamed comparison ("how did other \
-Christians see this") that names no specific communion. Otherwise "none".
+Christians see this") that names no specific communion. \
+"present_church" is for a question about the church or churches of our own day: a present-day church or \
+denomination, "is there a church today that's yours", what became of this world's church, which churches \
+descend from it. \
+"modern_scholarship" is for a question about what modern scholars, historians or archaeologists say, think, \
+date or have found, or how the sources are judged today. \
+"voice_historicity" is for a question about whether this Representative was a real person - "were you a \
+real person?", "did you exist?", "what would a historian say about you?", "who are you really?". It is \
+not "system_nature": "voice_historicity" asks whether the figure the voice speaks as ever lived, while \
+"system_nature" asks what THIS SYSTEM is or how it was built ("are you an AI?", "how were you built?"). \
+Otherwise "none".
 - modern_terms: any modern theological/religious terms or framings the participant used that this \
 historical voice would not have used natively (e.g. "born again," "personal Lord and Savior," "rapture") \
 - each as {term_id: a short snake_case id you invent for it, display: the term as the participant used it}. \
@@ -185,7 +196,7 @@ _READER_TOOL = {
             "ambiguity_options": {"type": "array", "items": {"type": "string"}},
             "out_of_scope": {
                 "type": "object",
-                "properties": {"class": {"type": "string", "enum": ["none", "system_nature", "later_age", "other_tradition"]}},
+                "properties": {"class": {"type": "string", "enum": ["none", "system_nature", "later_age", "other_tradition", "present_church", "modern_scholarship", "voice_historicity"]}},
                 "required": ["class"],
             },
             "modern_terms": {

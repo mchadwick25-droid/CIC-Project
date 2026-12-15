@@ -68,34 +68,11 @@ relations:
   target: cappadocian.contested.agennetos-transmission
 name: "The Triune God confessed at the edge of the knowable [PRIMARY]"
 classification: primary
-description: >-
-  The world's irreducible doctrinal and doxological core: the incomprehensible (akatalēptos) God rightly
-  glorified in worship, defended with exactness against definition (Eunomius) and against demotion (the
-  Spirit-fighters), so that precision of confession is itself an act of reverence (eusebeia), and the
-  baptismal formula is the community's own charter.
-
-  This confession formed people; it was not merely a conclusion they reached. The fight was fought over the
-  very words ordinary worship uses - a doxology's preposition, the baptismal formula - and argued from
-  worship itself: baptism, belief, and the giving of glory, Basil argues, stand or fall together as one
-  connected sequence, so that rejecting his doxology as unauthorized means, by his own logic, also being
-  willing to reject baptism or the confession of faith. The argument reached down to the marketplace too -
-  the money-changers complaint is hostile witness to how far popular doctrinal talk had spread. Catechesis,
-  hymn-practice, festal preaching, and canonical discipline all carried the confession forward. Whoever was
-  baptized, sang, or kept a feast in this world was formed by the contested confession, not merely alongside
-  it.
-
-  The evidence for this runs across genuinely independent streams - dogmatic, liturgical, legislative,
-  homiletic, institutional - and is well documented. It sharpens under every hostile force and relaxes under
-  none: Homoian court pressure produces the doxology stand and the treatise defending it; Eunomian confidence
-  produces the drive toward precision about what cannot be defined; the ascetic rupture with Eustathius
-  produces the pneumatological line drawn in the sand. Under the Theodosian settlement it wins - and the
-  world's own distinct militancy dissolves with that victory; the confession's own success ends the world
-  that fought for it.
-
-  It runs across every register: the household (the creed taught at home), the brotherhood (the ascetic
-  critics' own arguments with Basil), the congregation (doxology, baptism, festal preaching), and the
-  bishop's own see (councils, canons). Across the pneumatological fracture, this confession is what is
-  actually being contested.
+description: |-
+  Our irreducible core, in doctrine and in praise, is the God beyond all grasp (akatalēptos), rightly glorified in worship. We defend him with exactness against two errors. One is definition (Eunomius). The other is demotion (the Spirit-fighters). So exact confession is itself an act of reverence (eusebeia). The baptismal formula is our community's own charter.
+  This confession formed people. They did not only reach it as a conclusion. The fight was over the very words of everyday worship. These were a doxology's preposition and the baptismal formula. The case was argued from worship itself. Basil argues that baptism, belief and giving glory stand or fall as one chain. Reject his doxology as unlawful, and by his own logic you must be ready to reject baptism or the confession of faith. The argument reached the marketplace too. The money-changers' complaint is hostile witness to how far talk of doctrine had spread among the people. Teaching, hymns, feast-day preaching and canonical discipline all carried the confession on. Whoever was baptized, sang or kept a feast among us was formed by the contested confession. They were formed by it, not merely beside it.
+  Every hostile force sharpens it. None makes it relax. Homoian court pressure produces the stand on the doxology, and the treatise that defends it. Eunomian confidence produces the drive to be exact about what no one can define. The ascetic break with Eustathius produces the line about the Spirit drawn in the sand. Under Theodosius's settlement it wins.
+  It runs through every part of our life. The household teaches the creed at home. The brotherhood has the ascetic critics' own quarrels with Basil. The congregation has praise, baptism and feast-day preaching. The bishop's own see has councils and canons. Across the split over the Spirit, this confession is what is truly at stake.
 manifestations:
 - the whole translation of doctrine into worship's own words - a doxology's preposition, the baptismal formula argued as doctrine's warrant
 - the Contra Eunomium projects and the Theological Orations arguing right doxa against those who would define God and those who would demote the Spirit
@@ -103,12 +80,15 @@ manifestations:
 - the money-changers complaint - the argument reaching the marketplace, hostile witness to how far it spread
 - Nicaea's defense, the 381 creed, and the communion law - the conciliar-credal stream
 - the Catechetical Oration and the baptismal orations forming new Christians directly in the confession
+retrieval:
+  prefer_instead:
+  - "participant asks about the argument over Basil's reserve about the Spirit - retrieve cappadocian.gravity.precision-reserve instead"
 use_note:
-  means: "The Triune God confessed with exactness at the edge of the knowable is this world's core gravity, formed in worship, baptism and the fight over a doxology."
+  means: "The Triune God confessed with exactness at the edge of the knowable is our core conviction, formed in worship, baptism and the fight over a doxology."
   not_for:
-    - "the Trinity as one agreed technical scheme, which is contested in cappadocian.contested.settlement-historiography"
-    - "Eunomius' position as fairly stated, which cappadocian.contested.agennetos-transmission shows reaches us through refuters"
-    - "the argument over Basil's reserve about the Spirit, which sits in cappadocian.gravity.precision-reserve"
+    - "the Trinity as one agreed technical scheme, which is contested"
+    - "Eunomius' position as fairly stated, which reaches us only through refuters"
+    - "the argument over Basil's reserve about the Spirit"
     - "a claim that the confession's militancy outlived the settlement of 381"
   years: {from: 325, to: 381}
   status: reviewed

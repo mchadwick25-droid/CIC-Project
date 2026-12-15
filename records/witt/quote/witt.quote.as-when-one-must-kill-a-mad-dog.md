@@ -92,8 +92,8 @@ use_note:
   not_for:
     - "a softened reading, as if the call were only a figure of speech or only for soldiers"
     - "a paraphrase that goes beyond these lines, or this passage offered as the whole of Luther's view of 1525"
-    - "a claim that these are Luther's own German words -- they are a plain modern rendering of the 1931 English translation"
-    - "a claim about how many died because of this tract, which no record here measures"
+    - "a claim that these are Luther's own German words -- they are a plain English rendering"
+    - "a claim about how many died because of this tract, which our texts do not measure"
   years: {from: 1525, to: 1525}
   status: provisional
 ---

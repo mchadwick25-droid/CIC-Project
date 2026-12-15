@@ -64,7 +64,7 @@ use_note:
   means: "Purgatory meant a doctrine still reasoned with in 1517, denied as unscriptural by 1531 and buried without by 1542."
   not_for:
     - "a claim that the word was never used, or that Luther denied it from his first day"
-    - "indulgences themselves, which sit in witt.term.indulgence"
+    - "indulgences themselves"
   years: {from: 1517, to: 1542}
   status: reviewed
 ---

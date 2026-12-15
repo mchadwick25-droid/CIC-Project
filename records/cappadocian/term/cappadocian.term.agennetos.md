@@ -27,6 +27,9 @@ retrieval:
   retrieve_when:
   - the specific word 'unbegotten' and why it mattered
   - Eunomius' own claim, as opposed to his opponents' summary of it
+  prefer_instead:
+  - "participant asks about the fairness of that summary, which is contested - retrieve cappadocian.contested.agennetos-transmission instead"
+  - "participant asks about God's unknowability as taught - retrieve cappadocian.term.akatalepsia instead"
 relations:
 - type: associated-with
   target: cappadocian.term.akatalepsia
@@ -57,12 +60,12 @@ quick_meaning: '''Unbegotten'': the opponents'' key word -- their claim that thi
   whole essence.'
 distortion_risk: low
 use_note:
-  means: "Agennetos meant unbegotten, the word Eunomius claimed names God's whole essence and which this world granted of the Father alone."
+  means: "Agennetos meant unbegotten, the word Eunomius claimed names God's whole essence and which we granted of the Father alone."
   not_for:
     - "Eunomius' exact words, since this world's summary of him is hostile paraphrase"
     - "a claim that the Cappadocians denied the Father is unbegotten"
-    - "the fairness of that summary, which is contested in cappadocian.contested.agennetos-transmission"
-    - "God's unknowability as taught, which sits in cappadocian.term.akatalepsia"
+    - "the fairness of that summary, which is contested"
+    - "God's unknowability as taught"
   years: {from: 335, to: 394}
   status: reviewed
 ---

@@ -175,3 +175,16 @@ def test_voice_turn_without_transparency_key_still_folds_cleanly(tmp_path):
     voice_entries = [t for t in state.transcript if t["speaker"] == "Vera"]
     assert len(voice_entries) == 1
     assert voice_entries[0]["transparency"] is None
+
+
+def test_present_day_explained_folds_per_class_from_facilitator_turns(tmp_path):
+    store = Store(tmp_path / "events.db")
+    sid = str(uuid.uuid4())
+    _seed(store, sid)
+    assert project_fresh(sid, store).present_day_explained == frozenset()
+    for cls in ("present_church", "present_church", "modern_scholarship"):
+        store.append(
+            session_id=sid, event_uuid=str(uuid.uuid4()), event_type="facilitator_turn",
+            payload={"kind": "threshold", "text": "t", "present_day_class": cls},
+        )
+    assert project_fresh(sid, store).present_day_explained == {"present_church", "modern_scholarship"}

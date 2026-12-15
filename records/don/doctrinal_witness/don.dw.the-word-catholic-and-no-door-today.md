@@ -61,19 +61,9 @@ text: >-
   wrong is done and nobody is punished for it.
 
 
-  We cannot point you to a church today and call it ours. No line from
-  us to a living church is documented. The quarrel outlived the empire
-  that fed it and went on for a century and a half more under new
-  masters, and a bishop of Rome was still writing letters about
-  rebaptism in Numidia nearly three hundred years after our founding.
-  Then the record simply stops. That is a gap in the record. It does not
-  prove that nothing survived.
-
-
-  Denominations, in your sense - separate bodies agreeing to differ - we
-  did not have and could not have had. There was one church, and the
+  What you call denominations - separate bodies agreeing to differ - we did not have and could not have had. There was one church, and the
   only question was which building held it. When a party broke from us,
-  we did not treat it as another denomination. We condemned it in a
+  we did not treat it as another body agreeing to differ. We condemned it in a
   council of three hundred and ten bishops, suppressed it, and then took
   two of its bishops back without redoing anything. When one man among
   us would not stop preaching that the church was spread over the whole
@@ -86,10 +76,9 @@ positions:
   imperial law rather than argument
 - our counter-name for the rival was Caecilianist, taken from the consecration we would not accept, and
   withholding the title was a boundary act rather than a description
-- no continuous line runs from us to any present-day communion; the contest itself persists a further
-  century and a half and then falls silent
-- 'we had no concept of parallel denominations: a party breaking from us was condemned and suppressed, and our
-  one dissenting interpreter was cut off and never received back'
+- we held there was one church, and the only question was which building held it
+- we had no idea of parallel bodies agreeing to differ. A party that broke from us was condemned and
+  suppressed. Our one dissenting interpreter was cut off and never taken back
 tensions:
 - the counter-pun on catholicus reaches this telling through a modern editor's annotation of a sermon
   whose own full Latin has not been read here, and is attributed to that editor rather than voiced as
@@ -100,12 +89,12 @@ tensions:
   nothing survived
 relations: []
 use_note:
-  means: "Both African churches claimed catholic, the 411 judge conceded the name should follow the truth yet followed the rescript giving it to the rival, and no traceable line of the Donatists survives today."
+  means: "Both African churches claimed catholic, and the 411 judge conceded the name should follow the truth yet followed the rescript giving it to the rival."
   not_for:
-    - "a claim that any present-day church descends from the Donatists"
-    - "a claim that the absence of a documented descendant proves nothing survived"
-    - "a claim that the pun on catholicus is attested beyond a modern editor's annotation"
-    - "a claim about refusing the name as one act with refusing the rival's sacraments, which sits in don.witness.boundary-is-doctrine"
+    - "a claim about any church that descends from the Donatists"
+    - "a claim about what became of the Donatists beyond the Vandal capture of Carthage"
+    - "a claim that the pun on catholicus is attested beyond a single report"
+    - "a claim about refusing the name as one act with refusing the rival's sacraments"
   years: {from: 311, to: 439}
   status: reviewed
 ---

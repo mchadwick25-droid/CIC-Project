@@ -30,11 +30,8 @@ relations:
 name: "Contemporary Rival Movements - Marcion, Valentinian/Gnostic Christianity, Montanism [2A - ongoing/external]"
 matrix_cell: 2A
 kind: ongoing
-description: 'HISTORICAL EVENT: Marcion''s traditional break with the Roman church is usually dated c.
-  144 CE. Moll''s reading suggests that date may mark his arrival, not his expulsion. Valentinus moved
-  to Rome c. 136 CE. He stayed active into the 150s and 160s. His movement split into a Western/Italian
-  branch and an Eastern (Asia Minor) branch. That split is on record. Archaeology backs up Montanism''s
-  origin in Phrygia. Its start date is disputed, between c. 157 and c. 172. By 177 CE it was already a
+description: 'HISTORICAL EVENT: Marcion broke with the church at Rome around 144, as near as we can tell. Valentinus moved
+  to Rome c. 136 CE. He stayed active into the 150s and 160s. The New Prophecy began in Phrygia. Its start date is uncertain, between c. 157 and c. 172. By 177 CE it was already a
   mature concern. All three overlapped with this world''s three core regions. They did so in the same
   decades that this world''s texts circulated. WORLD''S OWN EXPERIENCE: these were not distant errors
   safely elsewhere, or already defeated. They were near neighbors, living at the same time, and still
@@ -42,11 +39,7 @@ description: 'HISTORICAL EVENT: Marcion''s traditional break with the Roman chur
   belonged to. A member did not feel this as a boundary already secured. The boundary against them had
   to be argued. It had to be held, letter after letter, city after city. FORMATION IMPACT: this is the
   outside pressure that boundary-drawing answers from within. Ignatius argued at length against docetism
-  because these rivals existed and pressed close. This pressure is read together with the state''s legal
-  risk. The two are read as pointing to one formative lesson. The lesson is for members in Antioch and
-  Asia Minor above all. In that reading, holding any boundary, doctrinal or legal, was rehearsed as one
-  unbroken kind of refusal. This reading is disclosed as an interpretive extension. The gravity-level
-  Interaction Matrix records no shown link between state pressure and boundary-drawing directly.'
+  because these rivals existed and pressed close. This pressure sat beside the state''s legal risk. For members in Antioch and Asia Minor above all, holding any boundary, doctrinal or legal, may have felt like one kind of refusal. That is an interpretation. No source links the two directly.'
 manifestations:
 - Marcion's own churches, an established rival institution by c. 180-208 per Tertullian's and Irenaeus's
   shared treatment

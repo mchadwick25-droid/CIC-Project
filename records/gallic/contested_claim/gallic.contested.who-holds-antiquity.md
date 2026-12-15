@@ -58,10 +58,7 @@ sources:
     leaning'; known in this build only as a clause quoted inside the editorial apparatus, licensed for general
     reference only (Registry row 39)"
 claim: >-
-  Vincent's rule - "universality, antiquity, consent" against "profane novelties" - was a neutral
-  instrument this world applied consistently: it settled the case for the ancient faith against every
-  innovator from Novatian to Nestorius, and Celestine's own sentence, "let novelty cease to assail
-  antiquity," confirmed which side was antiquity's.
+  Vincent had a rule. It was "universality, antiquity, consent", set against "profane novelties". It was a neutral tool. Our houses used it, and used it the same way each time. It settled the case for the ancient faith. It did so against every innovator, from Novatian to Nestorius. Celestine wrote, "let novelty cease to assail antiquity." Those words of his made plain which side was antiquity's.
 held_against:
 - >-
   Inside the window the same instrument was being turned the other way, in the same words. Prosper
@@ -120,16 +117,19 @@ divergence_partners:
   traditions"). Each present-day reading keeps the instrument and disputes who holds the consent - the
   in-window contest above, continued. None is this world's own, and none enters the Representative's
   voice.
+retrieval:
+  prefer_instead:
+  - "the participant asks for the rule itself (retrieve gallic.term.the-rule)"
 relations:
 - type: associated-with
   target: gallic.gravity.received-not-invented
 use_note:
-  means: "The claim that Vincent's rule settled antiquity's side consistently is contested, since the Massilians also pleaded antiquity and who held the fathers' consent in the live dispute cannot be settled."
+  means: "The claim that Vincent's rule settled antiquity's side consistently is disputed, since the Massilians also pleaded antiquity and who held the fathers' consent in the live dispute cannot be settled."
   not_for:
     - "the rule as a neutral instrument applied consistently"
     - "Celestine's sentence as settling the grace dispute for Vincent's side"
-    - "the rule's later career in Anglican, Roman Catholic and Orthodox argument"
-    - "the rule itself, which sits in gallic.term.the-rule"
+    - "the rule's use in any quarrel beyond our own"
+    - "the rule itself"
   years: {from: 397, to: 434}
   status: reviewed
 ---

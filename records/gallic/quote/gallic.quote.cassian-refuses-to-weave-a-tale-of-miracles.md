@@ -26,6 +26,8 @@ retrieval:
   - "participant asks what Cassian thought writing about monks was actually for"
   prefer_instead:
   - "participant wants Cassian's fuller case against miracle-fame as vainglory - retrieve gallic.quote.humility-mistress-of-virtues-not-exorcism"
+  - "the participant asks for Nesteros's teaching that humility outranks wonder-working (retrieve gallic.quote.humility-mistress-of-virtues-not-exorcism)"
+  - "the participant asks for Cassian's admission that no one in Gaul kept Egypt's perseverance even a year (retrieve gallic.gravity.egypt-as-measure)"
 text: >-
   Nor certainly shall I try to weave a tale of God's miracles and
   signs, although we have not only heard of many such among our elders,
@@ -66,9 +68,9 @@ use_note:
   means: "Cassian declares in the Institutes preface that he will not narrate the miracles he has heard and seen, but only the fathers' rules and remedies for faults."
   not_for:
     - "a denial that miracles happened, when Cassian says he saw some"
-    - "Nesteros's teaching that humility outranks wonder-working, which sits in gallic.quote.humility-mistress-of-virtues-not-exorcism"
+    - "Nesteros's teaching that humility outranks wonder-working"
     - "an attack by name on Sulpitius or Martin"
-    - "Cassian's admission that no one in Gaul kept Egypt's perseverance even a year, which sits in gallic.gravity.egypt-as-measure"
+    - "Cassian's admission that no one in Gaul kept Egypt's perseverance even a year"
   years: {from: 415, to: 426}
   status: reviewed
 ---

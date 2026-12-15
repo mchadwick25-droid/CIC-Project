@@ -1,0 +1,15 @@
+{
+ "item_id": "i9bb551289c2a",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony.",
+   "source_words": "Having therefore received their orders, and being fully assured by the resurrection of our Lord Jesus Christ ... they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "1 Clement XLII (anf01 lines 1840-1870), written about 96, is about the apostles preaching and appointing successors. It says nothing about apostolic writings set beside testimony. The answer places this in the same 'we' as Justin's Rome of the 150s (the record spans years 80-157). By then the apostles were long dead, and nothing could 'still be received directly' from them. Justin LXVII (anf01 lines 16490-16535) mentions only the 'memoirs of the apostles' read aloud. The record's span blurs two generations into one present tense.",
+   "after_october_review": true
+  }
+ ]
+}

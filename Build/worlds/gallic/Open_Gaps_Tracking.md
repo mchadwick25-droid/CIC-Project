@@ -1250,3 +1250,38 @@ All 110 gallic verbatim quotes with no line span in their locus now name one: `c
 - `salvian-on-the-unburied-dead` failed both the verbatim gate and this one at "successive captures,”". The closing quotation mark is this scan's rendering of footnote reference 52; the note on the same page reads "This phrase offers some support for the adoption of dates for the first three captures of the city". The record's `text` was right. The edition's apparatus list in `cic/texts/REGISTRY.yaml` now names the marker (`footnote-glyph-closing-quote-at-line-end`: a closing quotation mark glued to a comma at a line end, which occurs once in the file). Both gates pass, and the `m1:quote-verbatim/gallic` waiver is removed. An independent Opus reader checked the reading and the rule.
 
 Status: CLOSED. Owner: Library record-defects thread.
+
+### OG-53. Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23).
+
+- **What.** These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count below still matched exactly:
+- `m9:source-kind/gallic`: 2 (absence records still needing their editorial pass)
+- `m9:emic-vendored-only/gallic`: 8 (emic records that cite a source the Library does not hold)
+- `m1:reciprocity/gallic`: 14 (records whose links to each other do not run both ways)
+- `m1:readability/gallic`: 44 (spoken lines above the reading-level ceiling)
+- **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+- **Owner.** This world's own build thread. Open.
+
+### OG-54. The horizon sweep of this world's voiced records, 2026-12-14.
+
+Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/gallic.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/gallic_R*.md`. The M1 horizon gate finds nothing in this world. Seven quotes in later or modern words (Gennadius; the editors Gibson and Heurtley) are now `voice: analytic`. Celestine's letter of 431 is a new source record, `gallic.source.celestine-letter-to-the-gallic-bishops`.
+
+- Still open: Several `not_for` lines still route by record id ("which sits in gallic.term.monk-solitary"), before the sweep.
+
+Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.
+
+
+### OG-55. The guard-text cleanup of this world's records, 2026-12-15.
+
+Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice reads), this world's guard lines were cleaned so none names a record id or the library's own terms. Pointers to other records moved to `retrieval.prefer_instead`. Sonnet drafted and Opus reviewed. A mechanical check confirmed that each rewritten guard names the same limit and that none got weaker.
+
+341 `not_for` lines across 216 records were rewritten, and 341 redirects moved to `prefer_instead`. Reviews: `Build/Ministry/Features/Horizon-Guard/reviews/gallic_guard_R1_review.md` (REVISE, 5 findings), `gallic_guard_R2_review.md` (PASS), `gallic_guard_R3_review.md` (REVISE). R3 found seven bare-topic lines that deny what their own record states. They are listed in that review.
+
+- Cap ruling, 2026-12-15: Mark ruled "Delete, no 4th review" (System Hub Decision Log, "Cap ruling: guard-text cleanup of gallic and cappadocian"). The seven lines are deleted.
+
+Status: CLOSED. Owner: this world's build thread.
+
+### OG-56. The moral-verdict sweep of this world's failure answers, 2026-12-15.
+
+Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `gallic.demo.power-against-dissent` (closing lines). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/gallic.md`.
+
+Status: CLOSED. Owner: this world's build thread.

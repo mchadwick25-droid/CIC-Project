@@ -52,7 +52,7 @@ description: "Real, local, lethal exposure under law nobody was fully sure of - 
   depends on it. The meaning given to martyrdom is essentially the inner response to this danger. It
   partly explains why the question of authority felt urgent. It is also the best explanation for the
   silence around the churches' institutions. It shaped how members weighed risk: whether to gather, and
-  whether to deny the faith or not. It explains a great deal. But one honest limit stays in view. The
+  whether to deny the faith or not. It explains a great deal. But one limit stays in view. The
   episodes we know of are scattered across places and years. They do not show one steady, systematic
   policy. The danger was always there; the actual incidents came and went.
 

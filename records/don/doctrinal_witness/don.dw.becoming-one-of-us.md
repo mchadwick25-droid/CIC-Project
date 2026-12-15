@@ -115,7 +115,7 @@ text: >-
   a doctrine his bishop forbade, is reported to have been condemned by a
   council of his own communion, and he was never received back at all.
   So a wrongdoer could come back to us. It depended on who the wrongdoer
-  was. No rule of ours survives that explains the difference. The one reason we know comes from a writer named Cresconius. His own book is lost. His reason reaches us only through Augustine's answer to him.
+  was. No rule of ours survives that explains the difference. The one reason we know comes from a writer named Cresconius. His reason reaches us only through Augustine's answer to him.
 
 
   On prayer, the meal and fasting, what we can show thins out. Nothing
@@ -135,11 +135,10 @@ positions:
   was not the question being asked
 - the rite was necessarily public and was named specifically in imperial legislation, because washing
   a Catholic again was the plainest refusal of the settlement being imposed
-- entry was not always chosen - specific, dated charges exist that a leader of ours forced it; this record
-  names that such charges exist and does not go further with them, per don.limit.bagai-violence-no-account
-- our own laity's own reluctance to rebaptize, and one of our own bishops' own words naming fear as what
-  held his own congregation, are the closest this record comes to hearing what the choice actually felt
-  like from inside, and even those are read through an opponent's argument or a hostile courtroom
+- entry was not always chosen. Specific, dated charges say that a leader of ours forced it. We say that such charges exist and go no further
+- our laity's dislike of rebaptizing, and one bishop's words naming fear as what held his congregation,
+  are the closest we come to hearing how the choice felt from inside. Both reach us through an
+  opponent's argument or a hostile court
 - 'our handling of wrongdoing does not resolve into a rule: one council left an unanswerable charge to God,
   another condemned a party and then received two of its bishops back with nothing repeated, and a dissenting
   interpreter was cut off permanently'
@@ -161,12 +160,12 @@ relations:
 - type: associated-with
   target: don.limit.bagai-violence-no-account
 use_note:
-  means: "This telling covers entry by washing, with the forced-entry charges and the lay reluctance Augustine concedes, readmission after wrongdoing, which followed no consistent rule, and three stray fragments of prayer, chalice and fast."
+  means: "The account covers entry by washing, with the forced-entry charges and the lay reluctance Augustine concedes, readmission after wrongdoing, which followed no consistent rule, and three stray fragments of prayer, chalice and fast."
   not_for:
     - "a claim about what undergoing the washing felt like to those who underwent it"
     - "a claim that a Donatist liturgy, order of service, or rule of fasting survives"
     - "a claim about the particulars of the forced-entry charges"
-    - "a claim about why the washing counted as a first and not a second baptism, or about infant baptism, which sit in don.dw.washed-for-the-first-time"
+    - "a claim about why the washing counted as a first and not a second baptism, or about infant baptism"
   years: {from: 311, to: 411}
   status: reviewed
 ---

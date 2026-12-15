@@ -94,10 +94,11 @@ telling: 'Celerinus was one of our confessors, a man who had confessed Christ, a
 
 
   He greeted friends by name but left the rest out because he was already too weary, and he asked them to forgive him.'
-absent_detail: 'Celerinus''s own sister has no story, and she is the person this one is about. She is
-  unnamed -- her own brother does not name her. Numeria and Candida are not simply named lapsed women either:
-  Celerinus says the opposite of Candida, that she gave gifts for herself "that she might not sacrifice"
-  -- her case is contested, not conceded. None of the three speaks for herself anywhere in our record.'
+absent_detail: >-
+  Celerinus's own sister has no story, and she is the person this one is about. She is unnamed -- her
+  own brother does not name her. Numeria and Candida are not simply named lapsed women either: Celerinus
+  says the opposite of Candida, that she gave gifts for herself "that she might not sacrifice" -- her
+  case is contested, not conceded. None of the three speaks for herself anywhere in our writings.
 modern_contrast: A modern listener may expect a bishop's authority to be the only channel by which someone
   who failed under pressure could be restored. Here one confessor asks another, in prison, for peace,
   and the other gives it in the martyrs' name. Yet his own reply says each case is to be set before the

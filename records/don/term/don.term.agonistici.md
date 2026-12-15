@@ -61,7 +61,7 @@ relations:
   target: don.term.persecutio
 plain_meaning: Augustine says some of us in the country called ourselves agonistici. It means contestants.
   Our opponents called us Circumcellions and said we were violent wanderers. That we existed is beyond
-  doubt. What we were like, the record cannot say.
+  doubt. What we were like, no account we have can say.
 world_word: agonistici
 false_friend:
 - '''Circumcellion'' as an accepted self-description rather than the opponents'' own label'
@@ -98,8 +98,8 @@ use_note:
   not_for:
     - "a claim that 'Circumcellion' was an accepted self-description rather than the opponents' own label"
     - "a claim that the vivid hostile portrait is reliable because it is detailed"
-    - "a claim that this group shows what ordinary members were like outside rural Numidia; its Numidian scope is set in don.gravity.circumcellion-agonistici"
-    - "a claim that the group was a modern revolutionary or class-war movement"
+    - "a claim that this group shows what ordinary members were like outside rural Numidia"
+    - "a claim that the group was a revolutionary or class-war movement"
   years: {from: 311, to: 439}
   status: reviewed
 ---

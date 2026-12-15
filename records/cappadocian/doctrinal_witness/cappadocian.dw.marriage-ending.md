@@ -36,6 +36,8 @@ retrieval:
   tier: 2
   retrieve_when:
   - "participant asks whether someone divorced could belong among this world's people, or marry again"
+  prefer_instead:
+  - "participant asks about the exact penance scale for third marriages - retrieve cappadocian.quote.basil-canon-on-digamy instead"
 text: >-
   If a husband or wife had died, the one left could marry again among us. We
   allowed it as a concession, not as an equal good. A year of penance came
@@ -61,13 +63,11 @@ relations:
 - type: associated-with
   target: cappadocian.quote.basil-canon-on-digamy
 use_note:
-  means: This witness says remarriage after a spouse's death was allowed with a year or two of penance,
-    that leaving a spouse and remarrying was judged as adultery, and that Basil named custom's unequal
-    blame of husbands and wives.
+  means: "Remarriage after a spouse's death was allowed with a year or two of penance, leaving a spouse and remarrying was judged as adultery, and Basil named custom's unequal blame of husbands and wives."
   not_for:
   - a second marriage as an equal good to the first
   - the Moral Rules' single standard for both as the canonical practice
-  - the exact penance scale for third marriages, which sits in cappadocian.quote.basil-canon-on-digamy
+  - the exact penance scale for third marriages
   - an answer about whether outsiders to the faith were damned
   years:
     from: 360

@@ -37,8 +37,7 @@ retrieval:
   - participant asks why infants were baptized at all -- lpc.quote.not-his-own-sins-but-the-sins-of-another
     gives the council's reason
 claim_guards:
-- The passage does not say why infants are baptized; that comes in section 5, quoted at lpc.quote.not-his-own-sins-but-the-sins-of-another,
-  and the speaker must not give the reason as if it were stated here.
+- The passage does not say why infants are baptized; that comes later in the same letter, and the speaker must not give the reason as if it were stated here.
 - The passage does not give a date or a place for the council; the speaker must not supply either. Section
   1, outside the passage, gives the number as sixty-six.
 - The passage does not say what happens to a child who dies unbaptized, and the speaker must not supply

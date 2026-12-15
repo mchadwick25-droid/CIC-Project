@@ -110,3 +110,72 @@ def test_check_in_turn_selects_text_by_reason():
         assert turn["resources_appended"] is False
         assert turn["check_in_reason"] == reason
     assert facilitator_turns.check_in_turn("not_applicable")["check_in_reason"] == "general"
+
+
+def _present_day(cls, **kw):
+    args = dict(representative_name="Vera", tradition="Church and Empire", living_traditions=None, explained=False)
+    args.update(kw)
+    return facilitator_turns.present_day_turn(cls, **args)
+
+
+def test_present_day_full_text_is_exact_for_each_class():
+    event, subject = _present_day("present_church", living_traditions="The Roman and Eastern churches each keep part of it.")
+    assert event["kind"] == "threshold"
+    assert event["present_day_class"] == "present_church"
+    assert event["text"] == (
+        "That question is about churches in our own day, so I'll answer it, from outside every tradition here. "
+        "Vera speaks only from inside the years of Church and Empire, and those years ended long before any church now living. "
+        "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way. "
+        "The Roman and Eastern churches each keep part of it. "
+        "I'll put to Vera the part of your question its own years can answer."
+    )
+    assert subject == "What did we call ourselves, and what did it mean to us to belong to the one church?"
+
+    event, subject = _present_day("modern_scholarship")
+    assert event["text"] == (
+        "That question is about modern scholarship, so I'll answer it, from outside every tradition here. "
+        "Scholars came long after the years of Church and Empire, so Vera cannot report their views or weigh in on them. "
+        "Scholars study these same sources closely and still disagree on many points. "
+        "The source cards beside each answer show where the material comes from. "
+        "I'll ask Vera what its own writings and witnesses say, and where they fall silent."
+    )
+    assert subject == "How do we know what we hold? What do our own writings and witnesses tell us, and where do they fall silent?"
+
+    event, subject = _present_day("voice_historicity")
+    assert event["text"] == (
+        "I'll answer that one myself, from outside every tradition here. Vera is not a person who lived. "
+        "The name and role belong to a voice that speaks for the surviving sources of Church and Empire, so that you can talk with them. "
+        "Everything it says is meant to rest on those sources, and it says so when they run out. "
+        "I'll let it tell you what it speaks from."
+    )
+    assert subject == "Whose words do we speak from, and what do we hold?"
+
+
+def test_present_day_short_text_is_exact_for_each_class():
+    assert _present_day("present_church", explained=True)[0]["text"] == (
+        "As before, churches today are outside what Vera can speak of. I'll put to it the part its own years can answer."
+    )
+    assert _present_day("modern_scholarship", explained=True)[0]["text"] == (
+        "As before, modern scholarship is outside what Vera can speak of. I'll ask it what its own sources say."
+    )
+    assert _present_day("voice_historicity", explained=True)[0]["text"] == (
+        "As before, Vera is a voice for the surviving sources of Church and Empire, not a person who lived. "
+        "I'll let it answer from those sources."
+    )
+
+
+def test_living_traditions_slot_is_empty_without_text_and_never_in_the_short_text_or_other_classes():
+    text = _present_day("present_church")[0]["text"]
+    assert "its own way. I'll put to Vera" in text
+    assert "{" not in text
+    spoken = "The Roman and Eastern churches each keep part of it."
+    assert spoken not in _present_day("present_church", living_traditions="   ")[0]["text"]
+    assert spoken not in _present_day("present_church", living_traditions=spoken, explained=True)[0]["text"]
+    assert spoken not in _present_day("modern_scholarship", living_traditions=spoken)[0]["text"]
+
+
+def test_present_day_turn_refuses_a_class_it_has_no_text_for():
+    import pytest
+
+    with pytest.raises(KeyError):
+        _present_day("later_age")

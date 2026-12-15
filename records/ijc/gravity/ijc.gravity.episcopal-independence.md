@@ -42,18 +42,7 @@ relations:
 - {type: illustrated-by, target: ijc.quote.secular-ruler-ecclesiastical-cause}
 name: Episcopal Independence from Imperial Command [SUPPORTING - strand-bound]
 classification: supporting
-description: >-
-  A bishop can refuse an emperor. His power rests on sacramental and moral leverage. It does not rest
-  on the rank or pedigree of his see. In 386 Ambrose held the basilica against a Homoian court. In 390
-  he excluded the emperor after Thessalonica. He demanded public penance, and the emperor did it. On
-  the evidence, this ground belongs to one bishop's career. No later actor in the window claims
-  authority this way. So it shapes less of the ecology than the alliance and primacy gravities do. In
-  its own years, it shapes the Ambrosian sacramental-independence strand powerfully. It also works
-  inside the frame those two gravities set. It does not organize the whole ecology. The
-  short time span of the evidence sets its rank ceiling. The evidence itself is not weak. It is among the
-  strongest in the world's record. This gravity does not always restrain power. Callinicum (388) shows
-  the same leverage used another way. It shielded arsonists from paying restitution. It did not check
-  imperial violence. An honest account holds both.
+description: "A bishop can refuse an emperor. His power rests on sacramental and moral leverage. It does not rest on the rank or pedigree of his see. In 386 Ambrose held the basilica against a Homoian court. In 390 he excluded the emperor after Thessalonica. He demanded public penance, and the emperor did it. On the evidence, this ground belongs to one bishop's career. No bishop after Ambrose in our years claims authority this way. So it shapes less of the church than the alliance and the claims of primacy do. In Ambrose's own years, it shapes the Ambrosian sacramental-independence strand powerfully. It also works inside the frame those two set. It does not organize the whole church. The short span of the evidence limits how far it reaches. The evidence itself is not weak. It is among the strongest in the world's record. This leverage does not always restrain power. Callinicum (388) shows the same leverage used another way. It shielded arsonists from paying restitution. It did not check imperial violence. An honest account holds both."
 manifestations:
 - the 386 basilica standoff - refusal sustained by a singing congregation under siege
 - Callinicum (388) - the same leverage used to shield the burning of a synagogue and a Valentinian meeting-house
@@ -62,10 +51,10 @@ manifestations:
 - Thessalonica (390) - an emperor excluded from the offering until public penance, after a massacre
 - the demonstrated limit that Strand A's later confidence absorbs without adopting its ground
 use_note:
-  means: "A bishop's authority to refuse an emperor rests on sacramental and moral leverage, not his see's rank; this record bounds it to Ambrose's career."
+  means: "A bishop's authority to refuse an emperor rests on sacramental and moral leverage, not his see's rank; our sources bound it to Ambrose's career."
   not_for:
     - "a claim that this leverage was uniformly a force for restraint"
-    - "a claim that a later actor in the window asserted authority on this same ground"
+    - "a claim that a bishop after Ambrose asserted authority on this same ground"
   years: {from: 386, to: 390}
   status: reviewed
 ---

@@ -22,15 +22,7 @@ retrieval:
   retrieve_when: []
 relations:
 - {type: illustrated-by, target: ijc.quote.ambrose-blessing-changes-nature}
-text: >-
-  We would not have used your age's word, transubstantiation. But we taught the thing that word points
-  to, plainly, to the newly baptized. Ambrose said we must prove that this is what the blessing
-  consecrated, and that nature did not make it. The power of blessing is greater than that of nature,
-  because by blessing nature itself is changed. The Lord Jesus himself proclaims, 'This is My Body.'
-  Before the blessing of the heavenly words, another nature is spoken of. After the consecration, the
-  Body is meant. He himself speaks of his Blood. Before the consecration it has another name; after,
-  it is called Blood. And you say, Amen - that is, it is true. Ambrose gave this as plain teaching to
-  those who had just been baptized.
+text: "We would not have used your word for it. But we taught the thing that word points to, plainly, to the newly baptized. Ambrose said we must prove that this is what the blessing consecrated, and that nature did not make it. The power of blessing is greater than that of nature, because by blessing nature itself is changed. The Lord Jesus himself proclaims, 'This is My Body.' Before the blessing of the heavenly words, another nature is spoken of. After the consecration, the Body is meant. He himself speaks of his Blood. Before the consecration it has another name; after, it is called Blood. And you say, Amen - that is, it is true. Ambrose gave this as plain teaching to those who had just been baptized."
 positions:
 - consecration effects a real change in the elements' own nature, not merely in their meaning or use -
   argued at length by analogy to other scriptural changes of nature (the rod to a serpent, the Nile to
@@ -48,7 +40,7 @@ tensions:
 use_note:
   means: "We taught the newly baptized that consecration, by Christ's own word, changes the very nature of bread and cup into his Body and Blood."
   not_for:
-    - "a claim that this world used the term transubstantiation or scholastic substance-and-accidents language"
+    - "a claim that this world had a technical term for the change, or explained it in terms of substance and accidents"
     - "a claim that the change was taught as a metaphor"
     - "a claim that this teaching was a contested position in its own century"
     - "a claim that De Mysteriis's authorship has never been questioned"

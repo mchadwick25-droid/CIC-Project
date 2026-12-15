@@ -23,6 +23,8 @@ retrieval:
   retrieve_when:
   - "participant asks whether they believed in hell and everlasting punishment"
   - "participant asks whether God's severity was thought to be for the person's good"
+  prefer_instead:
+  - "participant asks for the community's practical answer to suffering in the plague - retrieve alx.quote.dionysius-plague"
 relations:
 - type: associated-with
   target: alx.term.apokatastasis
@@ -40,9 +42,9 @@ modern_lens_note: >
 use_note:
   means: "Origen, in Philocalia XXVII, says every threat, pain and punishment from God is inflicted to do the sufferers good, never to injure them."
   not_for:
-    - "settled universalism or a defined apokatastasis, which the term record carries as contested"
+    - "settled universalism or a defined apokatastasis, which stays contested"
     - "a teaching held by all Alexandrian Christians rather than by Origen"
-    - "the community's practical answer to suffering in the plague, which sits in alx.quote.dionysius-plague"
+    - "the community's practical answer to suffering in the plague"
   years: {from: 203, to: 254}
   status: reviewed
 reading_card:

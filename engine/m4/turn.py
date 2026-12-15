@@ -49,7 +49,7 @@ from engine.m4 import citation_attach
 from engine.m4.citation_attach import attach_citations
 from engine.m4.citation_cards import resolve_citation_sources
 from engine.m4.absence_rule import check_absence
-from engine.m4.output_check import REASON_HORIZON, check_horizon, ungrounded_horizon_mentions
+from engine.m4.output_check import REASON_HORIZON, check_horizon, horizon_breach_labels
 from engine.m4.leadin_support import shelf_files
 from engine.m4.quote_placement import PlacementContext, place_quotes
 from engine.m4.story_placement import place_stories
@@ -75,7 +75,7 @@ from engine.m5 import live_calls
 from engine.m5.anachronism import terms_in_message
 from engine.m5.failure import CallOutcome, resolve_gate
 from engine.m5.safety_accumulation import safety_state_events
-from engine.m5.routing import Directive, check_in_reason_for, directive_without_terms
+from engine.m5.routing import Directive, check_in_reason_for, directive_without_terms, directive_within_horizon
 from engine.m8.usage import UsageRecord, record_usage
 
 
@@ -349,10 +349,11 @@ def apply_net(
     quote marker included. Only ok-verdict sentences' tags become
     citations.
 
-    window_end is the world's window close: a sentence that names something
-    after it, which none of the records the sentence cites names too, is
-    removed and the rest checked again, like a quotation reason above. None
-    removes nothing.
+    window_end is the world's window close: a sentence that speaks from
+    outside the world's own time (engine.m1.horizon.horizon_breaches) is
+    removed and the rest checked again, like a quotation reason above. With
+    None, only the undated families (present-day framing, relative time,
+    project language) remove a sentence.
 
     answer_record names a doctrinal witness whose text `raw_text` is, each
     sentence tagged with it (_record_reply): its sentences are placed by
@@ -402,8 +403,7 @@ def apply_net(
         for entry in net_result["sentences"]:
             if any(entry is g for g in going) or grounding_net.placed_key(entry["sentence"]) in shaped["placed_sentences"]:
                 continue
-            grounds = [grounding_net._groundable_text(repository_records[t]) for t in entry["tags"] if t in repository_records]
-            if ungrounded_horizon_mentions(entry["sentence"], window_end, grounds):
+            if horizon_breach_labels(entry["sentence"], window_end):
                 entry.update(verdict="withhold", why=REASON_HORIZON)
                 going.append(entry)
                 continue
@@ -1202,6 +1202,8 @@ def run_turn(
     track_b_accumulator: dict | None = None,
     track_a_last: dict | None = None,
     check_ins_shown: frozenset[str] | set[str] = frozenset(),
+    present_day_explained: frozenset[str] | set[str] = frozenset(),
+    tradition_name: str | None = None,
     already_told_ids: set[str] | None = None,
     already_bridged_figure_ids: set[str] | None = None,
     already_bridged_gloss_ids: set[str] | None = None,
@@ -1249,6 +1251,12 @@ def run_turn(
     session's transcript already shows glossed. Same first-occurrence
     grammar, same caller-supplied/optional contract, same consequence of
     omitting it.
+
+    present_day_explained is SessionState.present_day_explained: the
+    present-day classes whose full Facilitator text the participant has
+    already read, so a later ask gets the short text. tradition_name is what
+    the Facilitator calls the world (the registry's card_name); it falls back
+    to the frame's display_name.
 
     check_ins_shown is SessionState.safety.check_ins_shown: the personal
     check-in reasons already shown, each shown once per conversation.
@@ -1351,6 +1359,41 @@ def run_turn(
             gate=gate, safety_state_events=safety_states,
             facilitator_events=[facilitator_turns.etic_turn(reader_outcome.value["out_of_scope"]["class"])],
             degraded=gate_result.degraded, usage_records=usage_records,
+        )
+
+    if action == "present_day_turn":
+        # The Facilitator answers from outside every world; the voice is
+        # handed only the in-window subject of the class, never the
+        # participant's present-day wording, plus the asks that do not
+        # themselves speak past its horizon.
+        out_of_scope_class = reader_outcome.value["out_of_scope"]["class"]
+        facilitator_event, subject = facilitator_turns.present_day_turn(
+            out_of_scope_class,
+            representative_name=world.frame["representative"]["name"],
+            tradition=tradition_name or world.frame["display_name"],
+            living_traditions=world.frame.get("living_traditions_facilitator"),
+            explained=out_of_scope_class in present_day_explained,
+        )
+        present_day_directive = directive_within_horizon(reader_outcome.value, (world.frame.get("time_window") or {}).get("end"))
+        gate["directive"] = _directive_payload(present_day_directive)
+        voice_event, voice_usage_records = _run_ordinary_voice_turn(
+            voice_client=voice_client, voice_model_id=voice_model_id, world=world,
+            participant_message=subject, directive=present_day_directive,
+            session_id=session_id, already_told_ids=already_told_ids,
+            already_bridged_figure_ids=already_bridged_figure_ids,
+            already_bridged_gloss_ids=already_bridged_gloss_ids, history=history,
+            previous_kind=previous_kind,
+            rhythm=rhythm,
+            r27_enforce=r27_enforce, known_tradition_names=known_tradition_names,
+            self_revision_enabled=self_revision_enabled,
+            citation_attach_model_id=safety_model_id if citation_attach_enabled else None,
+            usage_world_key=world.world_key,
+        )
+        return TurnResult(
+            routing_action=action, routing_reason=gate_result.routing.reason,
+            gate=gate, safety_state_events=safety_states,
+            facilitator_events=[facilitator_event], voice_event=voice_event,
+            degraded=gate_result.degraded, usage_records=usage_records + voice_usage_records,
         )
 
     if action == "bridge_turn":

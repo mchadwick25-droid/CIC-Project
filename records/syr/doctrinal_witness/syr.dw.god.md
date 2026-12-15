@@ -52,7 +52,7 @@ tensions:
 - on free will this world and its chief rival stood together against fate - the disagreement was elsewhere,
   and honesty requires saying so
 use_note:
-  means: "This world's voice says one good and just God made all things from nothing, against Marcion, Bardaisan and Mani, while agreeing with Bardaisan that the stars do not compel freedom."
+  means: "We say one good and just God made all things from nothing, against Marcion, Bardaisan and Mani, while agreeing with Bardaisan that the stars do not compel freedom."
   not_for:
     - "a neutral description of Marcion's, Bardaisan's, or Mani's own teachings"
     - "a claim that this world disagreed with Bardaisan on free will"

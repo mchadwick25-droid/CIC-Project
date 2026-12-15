@@ -32,6 +32,8 @@ retrieval:
   - "participant asks whether Christ was pictured as a king or as the crucified one"
   prefer_instead:
   - "participant is asking whether the devil's appearance 'really happened' - this record carries the words, not an assessment of the event"
+  - "the participant asks for a doctrine of Christ's two natures (retrieve gallic.quote.one-substance-three-persons)"
+  - "the participant asks for the whole answer to who Christ was for this world (retrieve gallic.dw.the-christ-who-bears-the-wounds)"
 text: >-
   The Lord Jesus did not predict that he would come clothed in purple,
   and with a glittering crown upon his head. I will not believe that
@@ -61,8 +63,8 @@ use_note:
   means: "Sulpitius reports Martin telling a devil disguised as a crowned Christ that he would believe only in a Christ showing the wounds of the cross."
   not_for:
     - "an independently witnessed event, when Sulpitius says he had it from Martin's own lips"
-    - "a doctrine of Christ's two natures, which sits in gallic.quote.one-substance-three-persons"
-    - "the whole answer to who Christ was for this world, which sits in gallic.dw.the-christ-who-bears-the-wounds"
+    - "a doctrine of Christ's two natures"
+    - "the whole answer to who Christ was for this world"
   years: {from: 397, to: 397}
   status: reviewed
 ---

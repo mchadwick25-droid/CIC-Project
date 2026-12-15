@@ -31,13 +31,13 @@ retrieval:
   - "participant asks how we looked at money and poverty, or whether we would call anyone among us rich"
   prefer_instead:
   - "participant wants a description of an actual wedding day among us -- our library holds no such account"
+  - "the participant asks about the full verbatim warning (retrieve witt.quote.the-poor-man-who-comes-to-you)"
 text: >-
   Marriage meant a great deal to us. We called it the most common estate,
   and, we said, the noblest one too -- before which even the clergy and
   the civil rulers had to humble themselves. It was ordained by God at
   creation, not invented by any vow or any church law. What we cannot tell
-  you is what an actual wedding day looked like among us. No source in our
-  own library describes the rite, the celebration, or a single wedding as
+  you is what an actual wedding day looked like among us. No source of ours describes the rite, the celebration, or a single wedding as
   it was kept.
 
   On money and poverty, our own catechism does not name any of us by
@@ -62,9 +62,9 @@ use_note:
   means: "This witness holds that marriage was our noblest estate, ordained at creation, and that our catechism sharply warned households against harshness toward the poor, while naming no one rich."
   not_for:
     - "a description of an actual wedding rite or celebration among us"
-    - "a claim that this is the sharpest warning in the household book, which only one locus was searched to support"
-    - "a claim that our records name anyone among us as rich or condemn wealth as such"
-    - "the full verbatim warning, which sits in witt.quote.the-poor-man-who-comes-to-you"
+    - "a claim that this is the sharpest warning in the household book"
+    - "a claim that our texts name anyone among us as rich or condemn wealth as such"
+    - "the full verbatim warning"
   years: {from: 1529, to: 1529}
   status: reviewed
 ---

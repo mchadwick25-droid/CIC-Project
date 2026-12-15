@@ -48,7 +48,7 @@ modern_rendering: >-
   But neither side saw the faces of the other. [The women] reached the number of one hundred and
   eighty, and these [the men] three hundred and forty. He commanded them to take great care not
   to see their [the women's] faces or hear their voices.
-speaker_or_author: the Ethiopic recension of the Rule, Part II
+speaker_or_author: the rule handed down under Pachomius's name
 license: verbatim
 modern_lens_note: >-
   The square brackets are Schodde's, supplying who is meant where the Ethiopic has only pronouns.
@@ -69,11 +69,11 @@ relations:
 - type: associated-with
   target: desert.figure.pachomius
 use_note:
-  means: "Part II of the Ethiopic Pachomian rules says Pachomius set his sister's house across the river, where, by Schodde's brackets, 180 women lived unseen by 340 men."
+  means: "The rule handed down under Pachomius's name says Pachomius set his sister's house across the river, where 180 women lived unseen by 340 men."
   not_for:
     - "women's own words, when no woman speaks in it"
     - "a name for the sister, whom this text leaves unnamed"
-    - "Pachomius's own legislation, when Part II is later tradition of uncertain date"
+    - "Pachomius's own legislation, when this part is tradition of uncertain date"
     - "the separation as only exclusion, leaving out the men's burial of the women"
   years: {from: 320, to: 346}
   status: reviewed

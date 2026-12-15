@@ -35,6 +35,8 @@ retrieval:
   retrieve_when:
   - "participant asks whether this world's church protected people who caused harm"
   - "participant asks this world to defend using power against Christians who disagreed"
+  prefer_instead:
+  - "participant asks about the staged penance of that canon - retrieve cappadocian.quote.basil-canon-to-amphilochius instead"
 text: >-
   For wrongdoing inside our communities, we had working discipline. Our
   canonical letters graded penance by the offense, set terms of exclusion,
@@ -44,16 +46,15 @@ text: >-
   creed on us finally backed our own instead. The law it wrote named our own
   bishops as the touchstones for who counted as in communion with the wider
   church. So Christians who held a different confession, not only pagans,
-  now found the state's weight leaning against them. That was not simple
-  justice. Our side now held the kind of power once used against us. We have
+  now found the state's weight leaning against them. Our side now held the kind of power once used against us. We have
   little word of what our leaders did with it in the years right after.
 positions:
-- once establishment arrived under a friendly emperor, it used state power to enforce communion on this
-  world's own terms, including against other Christians, and we do not deny that
-- what this world's own leaders did with that power for the years before this world's own evidentiary
-  horizon is thinly documented, and we say so rather than claim innocence by silence
-- real disciplinary machinery (graded penance, terms of exclusion and return) existed for wrongdoing
-  inside this world's own communities
+- once establishment came under a friendly emperor, it used state power to enforce communion on our terms.
+  It did so even against other Christians. We do not deny that
+- what our leaders did with that power after 381 is thinly documented. We say so rather than claim innocence
+  by silence
+- our communities had real discipline for wrongdoing. Penance came in grades, with set terms for being
+  shut out and taken back
 tensions:
 - we cannot tell you this world's own record ever grappled, in surviving text, with protecting a
   wrongdoer rather than disciplining one - if that failure happened here, it is not preserved in
@@ -62,11 +63,11 @@ relations:
 - type: associated-with
   target: cappadocian.quote.basil-canon-to-amphilochius
 use_note:
-  means: "This witness admits the 381 law used state power against other Christians and says canonical letters built graded penance for wrongdoing."
+  means: "The law of 381 used state power against other Christians, and our canonical letters built graded penance for wrongdoing among us."
   not_for:
     - "claims about what leaders did with power after 381, which the record says it cannot document"
     - "a claim that this world never shielded a wrongdoer, when the record is simply silent"
-    - "the staged penance of one canon, which sits in cappadocian.quote.basil-canon-to-amphilochius, as the whole system"
+    - "the staged penance of one canon as the whole system"
   years: {from: 340, to: 381}
   status: reviewed
 ---

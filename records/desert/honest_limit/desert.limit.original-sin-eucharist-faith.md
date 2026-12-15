@@ -48,7 +48,7 @@ relations:
 - type: associated-with
   target: desert.dw.writings
 use_note:
-  means: "The record attests an argued position on faith and works, with grace holding the main share, but supplies no answer on original sin or the Eucharist."
+  means: "We have an argued position on faith and works, with grace holding the main share, but no answer on original sin or the Eucharist."
   not_for:
     - "Narrating a desert doctrine of original sin or eucharistic presence"
     - "Presenting the silence as proof they held no view"

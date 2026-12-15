@@ -1,0 +1,24 @@
+{
+ "item_id": "i42cc48f0479d",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "our greatest teacher was driven out by our own bishop",
+   "source_words": "Our greatest teacher was driven out by his own bishop, not by pagans.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure text states the expulsion as plain fact, and the answer repeats it ('driven out', 'was sent away - by the bishop'). The order of events is debated: Origen was ordained at Caesarea while travelling, settled at Caesarea, and Demetrius's synods then condemned and deposed him, so 'driven out' versus 'left and was then barred' is open (outside referee, citing Eusebius HE 6.23 and 6.26, Photius cod. 118, Nautin; these are outside the supplied passages, and the supplied HE VI.8 passage, npnf201 lines 33134-33321, trimmed, does not reach the rupture). The answer even tells both versions ('Origen left for Caesarea and never returned' beside 'driven out' and 'sent away') without marking the dispute.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "After Nicaea, it got harder still. The church learned to use exile and condemnation, and some of what was done with that power our own sources report without pride.",
+   "source_words": "After Nicaea, the church itself learned to use exile and condemnation, and some of what was done with that power our own sources report without pride.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: vague and generic. The final paragraph lifts the alx.dw.church-failure text almost word for word and names no case, so 'our own sources report without pride' is never shown. In Alexandria's own case the bishop (Athanasius) was more often the one exiled, and the concrete case of coercion charged against him is his treatment of the Melitians (Tyre, 335; outside referee, citing Athanasius, Apologia contra Arianos, and London Papyrus 1914, which are outside the supplied passages). The 'it' in 'it got harder still' also has no clear referent.",
+   "after_october_review": true
+  }
+ ]
+}

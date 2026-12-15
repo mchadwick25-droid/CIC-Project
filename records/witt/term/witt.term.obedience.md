@@ -73,7 +73,7 @@ use_note:
   not_for:
     - "obedience as servility"
     - "the limit clause as a general right of resistance"
-    - "the civil ruler's institutional power, which sits in witt.term.the-sword"
+    - "the civil ruler's institutional power"
   years: {from: 1520, to: 1546}
   status: reviewed
 ---

@@ -115,7 +115,7 @@ use_note:
     - "a claim about an ordinary Donatist service, as no liturgical text survives"
     - "a claim that a Donatist procedural rule for making bishops survives"
     - "a claim that the Donatists spread across Africa by mission"
-    - "a claim about councils rejecting state-convened rulings or keeping procedure at 411, which sits in don.dw.who-decides-a-disputed-case"
+    - "a claim about councils rejecting state-convened rulings or keeping procedure at 411"
   years: {from: 320, to: 412}
   status: reviewed
 ---

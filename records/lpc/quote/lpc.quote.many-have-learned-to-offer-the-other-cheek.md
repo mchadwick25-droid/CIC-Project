@@ -12,7 +12,7 @@ use_note:
   not_for:
     - "a ruling on self-defense or lawsuits, which the passage does not take up"
     - "a claim that it says the Lord answered in anger"
-    - "a claim that it was checked against the Latin, which is not vendored"
+    - "a claim that it was checked against the Latin, which we do not hold"
   years: {from: 391, to: 430}
   status: reviewed
 confidence:

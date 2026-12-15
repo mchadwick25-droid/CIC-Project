@@ -1,0 +1,14 @@
+{
+ "item_id": "ib758f1243132",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "No grave or building from our own time can be shown to be ours.",
+   "source_words": "with the earliest candidate material evidence (Dura-Europos, the Roman catacombs, the Abercius stone) falling at or after this world's own c. 200 close",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.material-remains, why_sources_cannot_answer. The outside referee notes the aedicula in the Vatican necropolis (c. 160-170). It falls inside this world's window (70-200), and many scholars, though not all, take it as a Christian memorial, probably the 'trophy' Gaius mentions (Eusebius, HE 2.25.7; Toynbee and Ward-Perkins 1956). The flat 'no grave ... can be shown' needs a hedge for one contested candidate. The record's own list of candidates leaves it out."
+  }
+ ]
+}

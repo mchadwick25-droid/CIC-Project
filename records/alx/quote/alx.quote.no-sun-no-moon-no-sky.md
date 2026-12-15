@@ -47,8 +47,8 @@ use_note:
   means: "Origen, in On First Principles IV.1.16, argues that days without sun or sky and a God planting a garden cannot be read literally."
   not_for:
     - "a claim that Origen thought Genesis false or mere fiction"
-    - "an objection from modern science, when his reasons are internal to the text"
-    - "Origen's exact Greek wording, when the text survives in Rufinus's Latin"
+    - "an objection from the natural sciences, when his reasons are internal to the text"
+    - "Origen's exact Greek wording, when we hold his words in a Latin version"
     - "Origen's reading generalized to all Alexandrian Christians, when he argues against literalists in his own church"
   years: {from: 203, to: 254}
   status: reviewed

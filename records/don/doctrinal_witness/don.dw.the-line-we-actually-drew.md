@@ -93,7 +93,7 @@ use_note:
     - "a claim that the Donatists taught those baptized by the other party were damned"
     - "a claim about Donatist views on whether Christianity is one way among many"
     - "a claim about Donatist teaching on divorce and remarriage"
-    - "a claim about the washing as the rite of entry, which sits in don.dw.washed-for-the-first-time"
+    - "a claim about the washing as the rite of entry"
   years: {from: 311, to: 411}
   status: reviewed
 ---

@@ -1,0 +1,97 @@
+{
+ "item_id": "i13fbfce5cbe8",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The bee quotation and its attribution to Clement's unnamed final teacher are exact, but Basilides' reported vision is changed from Potamiaena setting a crown on his head to her having 'made him a Christian'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Potamiaena tradition, which is told as witness that moved the soldier who led her out, is pressed into service as one of the community's anchors of authority, a slightly loose use of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It declares 'Clement's view was the view of all our teachers', which no source establishes, and puts the rule 'first' where the record says Scripture was supreme and read within the rule."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first words, 'Scripture was never alone', answer the question directly, and the others are then named."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "One man's tribute to one teacher is made the view of all the world's teachers, and bishops and teachers appear as one harmonious authority with no hint of tension between office and teacher."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "There are good images (the bee, the witness of blood), but it ends on a tidy 'four anchors' recap that sounds like an assistant summing up."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The Potamiaena story is rightly kept as 'the tradition remembered', but the claim about all teachers and the order of authority are stated as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, of 'our teachers' and of what the tradition remembered."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and of fitting length for the question, with only a slightly redundant closing recap."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The rule of faith is explained when first used, the bee image is unpacked, and the story is told plainly."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "So the rule came first, as the boundary, and Scripture was the depth explored inside it.",
+   "source_words": "'Did you believe the Bible was the only authority?' - Scripture was supreme and read within the rule the apostles handed down; the two were never rivals here.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.kanon-pisteos, senses.translational, which answers this very question. The record makes the rule the frame inside which a supreme Scripture was read. The answer leaves out 'Scripture was supreme' and, in reply to a question about authority, says the rule 'came first'."
+  },
+  {
+   "answer_words": "Clement's view was the view of all our teachers: the true teacher was the one who gathered the prophets and apostles into his hearers' souls.",
+   "source_words": "Clement's personal tribute, written for the educated; most believers do not appear.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.quote.clement-bee: reading_card.whose_view; use_note.means 'praises his final teacher'. In Stromateis I.1 (anf02 lines 27492-27495), Clement praises one teacher. He gives no general definition of a true teacher and makes no claim about other teachers' views."
+  },
+  {
+   "answer_words": "the soldier who led her out later said she had come to him in the night and made him a Christian",
+   "source_words": "He said Potamiaena had come to him in the night and set a crown on his head.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: the reported vision is altered. alx.story.potamiaena, text and telling: the tradition has him report a crown set on his head, and his confession as a Christian is told separately, when he refused the oath. The answer swaps the crown for a conversion the vision is said to have caused. The hedge 'the tradition remembered' is rightly kept."
+  },
+  {
+   "answer_words": "And the martyr's witness carried weight that no argument could",
+   "source_words": "The one whose testimony under trial - to prison, to death - was the community's most public evidence of what it believed; remembered by name, honored yearly.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.term.martys, senses.informational: the records present martyrdom as evidence of belief and as witness. The Potamiaena reading card's 'contributes' is 'witness that moved the soldier who led her to death'. Neither makes martyrdom a source of authority on a level with Scripture and the rule, as the closing 'four anchors' does."
+  },
+  {
+   "answer_words": "He names teachers from Greece to the East.",
+   "source_words": "the other in Magna Græcia: the first of these from Cœle-Syria, the second from Egypt, and others in the East.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "This error is in the project-authored reading note (alx.quote.clement-bee, reading_card.source_says), not in the answer. In Stromateis I.1 (anf02 lines 27492-27495), Clement describes his teachers only by region and origin and names none of them. The names Tatian, Theodotus and Pantaenus come from the editor's notes. The note contradicts its own historians_conclude field ('Clement names no one') and brushes against the record's not_for: 'a claim that Clement names Pantaenus here'."
+  },
+  {
+   "answer_words": "'They say' the rest: the judge's threats, the pitch, and Basilides.",
+   "source_words": "He led to martyrdom the celebrated Potamiæna, who is still famous among the people of the country for the many things which she endured for the preservation of her chastity and virginity.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "This error is in the project-authored reading note (alx.story.potamiaena, reading_card.source_says), not in the answer. In HE VI.5.1 (npnf201 line 32928), Eusebius says in his own voice that Basilides led her to martyrdom, and the hearsay begins only at section 2 ('They say that the judge, Aquila by name...'). Basilides' kindness, oath and vision do fall in the reported part, so the note is imprecise rather than wrong."
+  }
+ ]
+}

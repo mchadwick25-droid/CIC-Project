@@ -41,9 +41,9 @@ distortion_risk: medium
 use_note:
   means: "Eucharistia was the thanksgiving, the meal of bread and cup at the heart of worship, open to members whether or not they could read."
   not_for:
-    - "using transubstantiation, a term from a much later century"
+    - "using a technical term for how the bread becomes his body"
     - "describing it as a mere symbol or memorial"
-    - "framing it through later denominational dispute"
+    - "framing it as a dispute over how the bread and cup work"
   years: {from: 180, to: 215}
   status: reviewed
 ---

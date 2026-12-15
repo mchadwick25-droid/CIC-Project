@@ -53,6 +53,8 @@ retrieval:
   - the question is about exorcism as a practice (retrieve the possessed / exorcism)
   - the question is about the devil's false appearances as such (retrieve illusion)
   - the devil as a metaphor for psychology - that is the hearing this entry exists to correct
+  - "the participant asks for exorcism as a practice (retrieve gallic.term.possessed-exorcism)"
+  - "the participant asks for the devil's false appearances (retrieve gallic.term.illusion)"
 relations:
 - type: associated-with
   target: gallic.term.anchorite-hermit
@@ -133,8 +135,8 @@ use_note:
   not_for:
     - "a metaphor for psychological conflict or social evil"
     - "demons as a primitive explanation of illness"
-    - "exorcism as a practice, which sits in gallic.term.possessed-exorcism"
-    - "the devil's false appearances, which sit in gallic.term.illusion"
+    - "exorcism as a practice"
+    - "the devil's false appearances"
   years: {from: 397, to: 435}
   status: reviewed
 ---

@@ -34,11 +34,8 @@ name: "The passing of the Roman political frame - Layer 1 only [3A - ending/exte
 kind: ending
 matrix_cell: 3A
 description: >-
-  After this world's span, Roman Gaul gave way to a Frankish Gaul ruled by kings and bishops. Inside
-  this world's span, only Salvian witnesses the passing of the Roman frame. He reads it as God's
-  judgment. Faustus's exile and the Gothic occupation of Arles and
-  Marseilles came later, after this world's span. No voice inside it treats the political change as
-  the end of anything.
+  Only Salvian among us witnesses the passing of the Roman frame. He reads it as God's judgment. No
+  voice among us treats the political change as the end of anything.
 manifestations:
 - "The census's next entry opening onto a post-Roman, Frankish, royal-episcopal Gaul c. 480 - 'seedbed' and 'receives Martin of Tours's line' continuity claims, unreconciled"
 - "Salvian as the only in-window Native witness to the frame's passing, and he reads it as judgment"

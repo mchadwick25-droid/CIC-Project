@@ -24,6 +24,9 @@ retrieval:
   retrieve_when:
   - "participant asks what an ordinary day actually looked like in one of this world's own brotherhoods"
   - "participant asks how prayer, work, obedience, and hospitality fit together in the daily rhythm"
+  prefer_instead:
+  - "participant asks about the censured radicals' practice - retrieve cappadocian.contested.eustathian-radicals instead"
+  - "participant asks about women's houses - retrieve cappadocian.term.adelphotes instead"
 relations:
 - type: illustrates
   target: cappadocian.gravity.ascetic-reordering
@@ -63,12 +66,12 @@ modern_contrast: >-
   obedience, an open door - as formation toward a stated goal, not
   efficiency or personal discipline pursued for itself.
 use_note:
-  means: "This reconstruction shows how prayer, work, obedience, common goods and hospitality fitted together in a brotherhood of the Iris valley, built from the Rules and letters."
+  means: "A brotherhood of the Iris valley at prayer, work, obedience, common goods and hospitality, pieced together from the Rules and letters."
   not_for:
     - "one person's recorded day or any named house, since none survives"
     - "the Rules' legislation as proof of how every house actually lived"
-    - "the censured radicals' practice, which sits in cappadocian.contested.eustathian-radicals"
-    - "women's houses as described here, which sit in cappadocian.term.adelphotes"
+    - "the censured radicals' practice"
+    - "women's houses as described here"
   years: {from: 360, to: 379}
   status: reviewed
 ---

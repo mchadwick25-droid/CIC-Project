@@ -20,9 +20,7 @@ sources:
 - source_id: hal.source.jerome-apology-rufinus
   locus: whole work
   license: public-domain
-claim: The Origenist controversy that ruptured this world was, in substance, a serious
-  doctrinal dispute about Origen's contested teachings (the pre-existence of souls, the
-  nature of the resurrection body, universal restoration).
+claim: The Origenist controversy that broke our community was, at bottom, a serious dispute about doctrine. It was about Origen's disputed teachings. One was that souls lived before birth. Another was what the risen body is like. A third was that all things would be restored.
 held_against:
 - 'a substantial modern scholarly line (Elizabeth Clark''s The Origenist Controversy
   foremost) reads the dispute as largely a vehicle for personal, reputational, and
@@ -41,7 +39,7 @@ relations:
 - type: associated-with
   target: hal.source.origen-philocalia
 use_note:
-  means: "The claim that the Origenist controversy was in substance a serious doctrinal dispute is contested by readings that see personal and political conflict."
+  means: "The claim that the Origenist controversy was in substance a serious doctrinal dispute is contested, since the quarrel can also be read as personal and political."
   not_for:
     - "resolving the quarrel as doctrinal or as merely political"
     - "treating either man's account as neutral"

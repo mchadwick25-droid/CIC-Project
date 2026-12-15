@@ -1,0 +1,22 @@
+{
+ "item_id": "i3b92438a55ed",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "Gregory, one student, remembered years spent that way",
+   "source_words": "Alexandria and Egypt, c. 150-400 CE",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.core.alexandria horizon. Gregory Thaumaturgus studied with Origen at Caesarea in Palestine (c. 233-238), after Origen had left Alexandria. The Address to Origen (anf06; Eusebius, HE VI.30) describes that Caesarean school. The answer presents Gregory's years as 'among us', an Alexandrian day, without saying where they took place. The October second pass cites the not_for of alx.story.gregory-formation, which bars treating Gregory's Caesarea as the Alexandrian experience. The outside referee makes the same point. alx.gravity.learning-formation lists the Address as a source without that caution, which is a reading-note gap."
+  },
+  {
+   "answer_words": "For the teacher and the student, the day turned on learning.",
+   "source_words": "Learning-Formation Integration [SUPPORTING - temporally qualified: the school period, c. 150-254]",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.gravity.learning-formation name, description ('SIGNIFICANTLY ATTENUATED late') and use_note not_for ('describing it as undiminished in the late horizon'). Its formation_confidence is Dominant Modern Reconstruction. The answer presents the school channel as how 'the teacher and the student' lived, with no time limit across a world that runs to c. 400. It does not mark the picture as a modern reconstruction."
+  }
+ ]
+}

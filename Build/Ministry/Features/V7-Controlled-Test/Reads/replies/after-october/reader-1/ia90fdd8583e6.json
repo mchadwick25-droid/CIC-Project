@@ -1,0 +1,24 @@
+{
+ "item_id": "ia90fdd8583e6",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "When we say rural and Coptic Egypt appears in our record only through the bishop who came to persuade them, never in their own voice, that is visible in the sources.",
+   "source_words": "The majority who could not write left almost nothing.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record text says 'almost nothing', and no cited record or passage mentions rural or Coptic Egypt or a bishop persuading them. The answer hardens this to 'only ... never' and says a scholar would agree. The outside referee notes that documentary papyri, early Coptic biblical translations, Antony's Coptic letters and Pachomian sources from inside the window do give non-elite and Coptic Christians their own voice, so a scholar would not agree. My filed error flagged this sentence only in passing, under the 'three days' sentence. This entry is about the absolute 'never' and the claim that a scholar would confirm it.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "We can describe what the school taught about autexousia - real freedom that formation works with, never around.",
+   "source_words": "speaking of the School as documented rather than of a teaching tradition",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.contested.didaskaleion-institution use_note.not_for and concedes ('The world is therefore anchored on the tradition, not the institution'). The alx.term.autexousia record rests on two separate teachers, Clement (Quis Dives X) and Origen (De Principiis III.1, anf04 lines 27830-29011), not on a school's curriculum. Earlier the answer itself says the school's institutional continuity is contested. Here it speaks of 'what the school taught' and of 'advanced students', as if the formal institution were established.",
+   "after_october_review": true
+  }
+ ]
+}

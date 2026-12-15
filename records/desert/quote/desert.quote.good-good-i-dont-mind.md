@@ -45,7 +45,7 @@ relations:
 use_note:
   means: "Palladius, relaying Cronius and Hierax, tells how Paul the Simple found his wife with a lover, laughed, gave her up, and left to become a monk."
   not_for:
-    - "Antony turning Paul away at the door, which this record stops before"
+    - "Antony turning Paul away at the door, which this passage stops before"
     - "the laugh as settled proof of holiness"
     - "a general rule on how this world treated divorce or betrayal"
     - "Palladius's own eyewitness account, when he reports a tale told him"

@@ -1,0 +1,137 @@
+{
+ "item_id": "ic34a79cffbd1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The answer calls Nepos 'a teacher' where the cited Eusebius note calls him a bishop, says Dionysius persuaded 'the teacher who had followed the book', which the cited passage does not show, and adds an unsupported claim about scholars disputing the authorship of Gregory's Address, plus a sentence ('He did not call it false') that refers to no one."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Clement's story of John and the young robber, a received tradition about repentance from c. 180-215, is set beside the Decian lapsi controversy and offered as evidence that doctrinal decision-making 'worked', which changes what the story is about."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The three-stage outline follows the council record, but 'Among us, learning was itself formation' and 'we did not make the failed unforgivable' stretch the records past their stated limits."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "Who decided, and on what evidence, does get answered, but only after an opening paragraph about Scripture-reading and formation that does not bear on the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The persuasion-versus-enforcement tension is partly kept, but the school circle's 'learning as formation' is voiced as 'among us', and the rigorists who did make the fallen unforgivable disappear into 'we'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Some passages are vivid (Arsinoe, John on horseback), but the answer has dangling references ('That rule', 'He did not call it false', 'That love') and project jargon ('learning-as-formation gravity')."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limit to literate, elite evidence is stated well, but the answer invents a scholarly dispute the records do not carry and flattens the unresolved rigorist split."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly in voice, but 'The learning-as-formation gravity that had been strong early was significantly attenuated after the Origen rupture' is the build's classification language, not a member speaking."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Too long and too digressive for the question: it opens on interpretation and closes on the lapsi and Clement's story."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Logos, 'the apostolic rule', 'gravity' and 'the Origen rupture' are used without explanation, and several sentences point back to things that were never introduced."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "That rule bounded how Scripture was read. He did not call it false. And his arguing was not unusual.",
+   "source_words": "alx.dw.councils text: 'Early on, teachers argued. They used books, lectures, and letters. Authority went to proven wisdom.' (no rule, no 'he', no claim about calling anything false)",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or passage introduces 'that rule' or a 'he' who 'did not call it false'. These are claims with no antecedent and no source."
+  },
+  {
+   "answer_words": "when churches in the villages near Arsinoe split over a teacher's book about the end",
+   "source_words": "Chapter XXIV.— Nepos and his Schism. Of this Egyptian bishop Nepos, we know only what is told us in this chapter.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius, HE VII.24 note, npnf201 lines 41227-41382: Nepos is a bishop, not a teacher. Recasting him as a teacher changes the story into a bishop judging a teacher, when it was a bishop answering another bishop's book."
+  },
+  {
+   "answer_words": "argued it through for three days, from morning to evening, until the teacher who had followed the book was persuaded",
+   "source_words": "The best spirit was exhibited by both parties in the discussion, and the result was a decided victory for Dionysius.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius, HE VII.24 note, npnf201 lines 41227-41382. The cited passage does not name a persuaded follower. The council record's use_note says the Nepos exchange in Dionysius's own words 'sits in alx.quote.dionysius-nepos', which is not cited here."
+  },
+  {
+   "answer_words": "In the middle years, the bishop's judgment grew. Demetrius condemned Origen's ordination.",
+   "source_words": "not_for: 'a claim that Demetrius ruled on a doctrine, when what he condemned was Origen's ordination'",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.dw.councils use_note. The answer offers this as an example of how doctrinal disputes were settled. It does not say the matter was discipline, not doctrine, and the cited VI.8 passage (lines 33134-33321) is about Origen's 'daring deed', not a doctrinal ruling."
+  },
+  {
+   "answer_words": "Among us, learning was itself formation - study, inquiry, and the teacher-student bond as the very path of the soul's transformation.",
+   "source_words": "not_for: 'presenting it as operative across the whole ecology beyond the literate stratum'",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-formation use_note and description: 'In the school tradition, learning IS formation'. The answer opens with 'Among us' and only later narrows to 'the school tradition'."
+  },
+  {
+   "answer_words": "Origen's answer to Celsus survives.",
+   "source_words": "(no cited record or source passage concerns Contra Celsum)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Contra Celsum is not among the cited records' sources, and it is a defence against a pagan critic, not evidence of how disputes inside the church were settled."
+  },
+  {
+   "answer_words": "Gregory's farewell to Origen survives, though scholars dispute its authorship and date.",
+   "source_words": "alx.gravity.learning-formation manifestations: 'the remembered teacher-student succession (Pantaenus, Clement, Origen) as formation's chief channel; the line rests on Eusebius and is contested'",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record says the Address's authorship or date is disputed. The 'contested' tag in the record belongs to the Eusebian succession. 'Scholars dispute' is also etic hedge phrasing in a Representative's mouth."
+  },
+  {
+   "answer_words": "The restoring side brought them back, even at the deathbed, at real cost to those who restored them. Clement told as true tradition the story of the apostle John riding out to restore a young man who had turned robber chief",
+   "source_words": "alx.story.john-young-robber use_note years 180-215; alx.term.lapsi use_note years 248-264, sourced to 'Dionysius's letters ... the Decian-era letters'",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Clement's story predates the Decian persecution, and the young man fell into banditry, not under persecution. 'At real cost to those who restored' is lifted from the story's reading card ('at real cost to those who restored him') and moved onto the lapsi."
+  },
+  {
+   "answer_words": "That is also part of the answer to whether deciding worked: when it failed, we did not pretend the failure away, and we did not make the failed unforgivable.",
+   "source_words": "alx.term.lapsi senses.personal: 'The deeper question was whether failure was final. The church said no, though its rigorists disagreed.'",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The answer itself says 'The strict party demanded they stay out', then says 'we did not make the failed unforgivable', which erases the rigorists. It also turns a story about one person's repentance into evidence about how doctrine was decided."
+  },
+  {
+   "answer_words": "The learning-as-formation gravity that had been strong early was significantly attenuated after the Origen rupture and under this post-Nicene shift.",
+   "source_words": "alx.gravity.learning-formation description: 'SIGNIFICANTLY ATTENUATED late ... after the Origen rupture and under the post-Nicene authority shift'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: build classification jargon copied into the participant's answer ('gravity', 'Origen rupture' never explained), which breaks both voice and accessibility."
+  },
+  {
+   "answer_words": "That love, kindled through a teacher, is how the transformation of the whole person toward a share in divine life actually happened in the school tradition.",
+   "source_words": "alx.gravity.soul-transformation use_note: 'Primary for the literate-attested ecology and distinct from theosis, its horizon'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: 'That love' refers to nothing earlier in the answer, and the paragraph has no connection to the question about settling doctrine."
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "item_id": "i47763825f199",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "Adam's fall shadowing every soul, inherited death, the wound 'ratified' and infant baptism appear in none of the cited records or passages, and the cited faith-alone record has nothing to do with the question."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Athanasius's anastasis is joined to Clement's baptism, which the baptism record says no vendored text connects, and Clement's 'children' (all believers) is read as a child."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "Suppositions (an inherited wound ratified by each soul, baptism opening a child to the anastasis) are presented as the teachers' teaching."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says plainly by the end of the first paragraph that the community did not speak of guilt at birth."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'Our teachers' and 'we held' merge Clement's and Athanasius's separate accounts into one view."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The doctor-not-courtroom image works, but the closing loses coherence ('That love was what formation grew' has no antecedent)."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "On the disagreement I side with the first reader: the answer's direct reply, 'we did not speak of guilt at birth', settles a matter that no cited record covers, and the later hedge ('did not say in those terms') contradicts it rather than marking a limit."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, in the world's own language of wound, healing, restoration and crossing."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Four short paragraphs suit a real theological question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Anastasis' is glossed, but 'the Logos' is used without explanation."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Adam's fall cast its shadow over every soul. Death and disorder came down to all of us, and no one reached God unwounded.",
+   "source_words": "The ruin that follows when the soul turns from God and loses the knowledge of him. Bodily death is real, but it is where that loss leads.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.thanatos plain_meaning and senses. Death follows each soul's own turning, and Adam and inheritance are not mentioned. Athanasius De Incarnatione 3-8 is the likely ground but is unresolved here. Both readers agree, and it is upheld."
+  },
+  {
+   "answer_words": "What our teachers named was inherited death and weakness",
+   "source_words": "A soul that turns away from God begins to lose what that turning cuts off, the way a cut flower loses its life. That losing is death",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.thanatos senses.informational. 'Inherited' is the answer's own word, set onto a record that describes the soul's own turning. Both readers agree, and it is upheld."
+  },
+  {
+   "answer_words": "But we did not speak of guilt at birth.",
+   "source_words": "washing, by which we cleanse away our sins; grace, by which the penalties accruing to transgressions are remitted",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6 (anf02 lines 19262-20137); alx.term.fall-descent ('Origen is credited with a further account of a fall before the world began'). No cited record addresses guilt at birth, so the flat denial has no support. Origen's Romans commentary, which the faith-alone record says is vendored for books I-V, is where the question would need checking, but it was not cited or supplied. Both readers agree, and it is upheld."
+  },
+  {
+   "answer_words": "Origen wondered about the soul's own descent before the world began, but as open inquiry, not doctrine.",
+   "source_words": "Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon alx.term.fall-descent. On the disagreement I side with the second reader's tier 3, not the first reader's tier 2. The lexicon itself says 'it was held open', so 'open inquiry' tracks it. The slip is narrower: the answer drops the dispute over whether the view was Origen's own, and it does not draw out that a fall before birth bears directly on the question."
+  },
+  {
+   "answer_words": "And the wound was also ratified - each soul signed onto it in its own living.",
+   "source_words": "A soul that turns away from God begins to lose what that turning cuts off",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.thanatos senses.informational. Tier 2 is upheld, but the type is changed from 'invented' to 'claim beyond the source'. Each soul's own turning is in the record, so that half is grounded. The synthesis, an inherited wound that each soul ratifies, appears in no cited record and is presented as teaching."
+  },
+  {
+   "answer_words": "The imagery our teachers preferred was the doctor's, not the courtroom's.",
+   "source_words": "grace, by which the penalties accruing to transgressions are remitted",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6 (anf02 lines 19262-20137), which uses penal language beside the healing language of Paed. I.1 ('promising the cure of the passions'). The second reader's tier 2 is lowered to tier 3. The lexicon supports a preference for healing imagery ('more a wound than only a debt'; thanatos not_for 'a penalty imposed from outside by a judge'), and 'preferred' marks this as emphasis. The fault is that 'not only' becomes 'not'."
+  },
+  {
+   "answer_words": "So when a child came to baptism, we received them into a real crossing in the body into the new life.",
+   "source_words": "For we are not termed children and infants with reference to the childish and contemptible character of our education",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6 (anf02 lines 19262-20137). In the cited passage 'children' means all believers, and no cited record speaks of infant baptism in this world. Both readers agree, and it is upheld."
+  },
+  {
+   "answer_words": "What we held was that the anastasis - the reversal of death in both soul and body - had begun when the Logos entered human nature, and that baptism opened the child to share in it.",
+   "source_words": "no Athanasius locus connecting baptism to Christ's victory over death was found in the vendored corpus, so this claim rests on Clement alone",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.term.baptism senses.evidential and not_for 'attributing this account to Athanasius'; alx.term.anastasis is sourced to Athanasius alone (years 318-373). The answer joins the two into one teaching that the records say no vendored text supports. Both readers agree, and it is upheld."
+  },
+  {
+   "answer_words": "But whether the child carried guilt before the crossing, our teachers did not say in those terms.",
+   "source_words": "But we did not speak of guilt at birth.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: internal contradiction. The source_words are the answer's own first paragraph. The flat denial there is withdrawn here into 'did not say in those terms'."
+  },
+  {
+   "answer_words": "That love was what formation grew.",
+   "source_words": "Not a feeling, but the fruit of real formation - what a changed soul freely gives.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: dangling reference. No love is mentioned earlier in the answer. The agape lexicon entry is the apparent stray origin."
+  },
+  {
+   "answer_words": "had begun when the Logos entered human nature",
+   "source_words": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained term. Lexicon alx.term.logos. 'Logos' is used without the plain meaning the lexicon gives."
+  }
+ ]
+}

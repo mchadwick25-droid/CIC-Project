@@ -1,0 +1,14 @@
+{
+ "item_id": "i04d19d219418",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "But even his opponents' account shows that the problem was real in our own time. Someone built a whole rejection out of it - at least as his enemies tell it.",
+   "source_words": "Cerdo was one who took his system from the followers of Simon, and came to live at Rome in the time of Hyginus ... He taught that the God proclaimed by the law and the prophets was not the Father of our Lord Jesus Christ. ... Marcion of Pontus succeeded him, and developed his doctrine.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Irenaeus, Against Heresies I.27.1-2 (anf01 lines 33559-33640). In the hostile witness the answer relies on, Marcion does not build his rejection from troubling texts. He inherits and develops Cerdo's system, which Irenaeus traces back to Simon's followers. Irenaeus frames it as a heretical lineage, not as a reader's response to hard passages. The answer makes Irenaeus evidence that 'the problem was real' for readers of the older scriptures, which changes what the source is doing. The record's own divergence_note makes the same move ('the question was live'), so the answer inherits it."
+  }
+ ]
+}

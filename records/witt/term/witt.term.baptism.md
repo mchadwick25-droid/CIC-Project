@@ -44,6 +44,7 @@ retrieval:
   - what baptism means for daily life, not only at the font
   prefer_instead:
   - the participant means the sacrament's general definition (retrieve sacrament)
+  - "the participant asks about the claim that every Christian is a priest (retrieve witt.term.we-are-all-priests)"
 relations:
 - type: associated-with
   target: witt.term.sacrament
@@ -88,8 +89,7 @@ use_note:
   means: "Baptism meant water joined to God's command and word, a death begun that lasts a whole life, the old self drowned daily and a new one rising."
   not_for:
     - "baptism as a one-time naming rite or a personal decision made once"
-    - "the general definition of a sacrament, which sits in witt.term.sacrament"
-    - "the claim that every Christian is a priest, which sits in witt.term.we-are-all-priests"
+    - "the general definition of a sacrament"
   years: {from: 1519, to: 1530}
   status: reviewed
 ---

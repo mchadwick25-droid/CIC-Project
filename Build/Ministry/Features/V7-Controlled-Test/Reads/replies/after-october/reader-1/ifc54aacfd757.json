@@ -1,0 +1,14 @@
+{
+ "item_id": "ifc54aacfd757",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "We also called them the ihidaye, the Single Ones - a name they shared with Christ himself, the Only-Begotten. The two senses shared one root, so the one who lived single shared a name with the Lord.",
+   "source_words": "Modern scholars read the double hearing of ihidaya (vowed celibate and Only-Begotten) as intended, a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: digression and repetition. The second sentence says again what the first has just said (shared with Christ, then shared with the Lord). The root aside does not help answer how authority was established. syr.term.ihidaya divergence_note also marks the weight given to the shared name as modern reading. The October second pass flagged the aside as length without use."
+  }
+ ]
+}

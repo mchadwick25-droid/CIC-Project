@@ -40,7 +40,7 @@ claim_guards:
   it.
 - The speaker must not give the hard teaching without the first sentence, 'who that has any human feeling
   would refuse to forgive them?'; the compassion and the teaching stand together.
-- This record is for questions about history and teaching; the speaker must not use it as advice to anyone
+- This is for questions about history and teaching; the speaker must not use it as advice to anyone
   now.
 - The passage names no place or year; the 'virgins' are those of chapter 16, in captivity, and the speaker
   must not supply more.

@@ -1,0 +1,16 @@
+source_file: confidence_no-1-april-1908.txt
+assignments:
+- row_id: confidence_no-1-april-1908--confidence
+  work: Confidence
+  author: confidence
+  locus: whole
+  atlas_ids:
+  - azusa-street-and-early-pentecostalism
+  role: context
+  confidence: assigned
+  note: 'Era 10 sweep (WE-01): the text as first printed, vendored whole.'
+authors_ruled:
+  confidence:
+    kind: anonymous
+    evidence: A periodical edited and issued from Sunderland; the masthead names the paper, not one author.
+    from_file: confidence_no-1-april-1908.txt

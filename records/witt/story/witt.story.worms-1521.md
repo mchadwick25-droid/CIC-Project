@@ -105,12 +105,10 @@ text: >-
   do otherwise - God be my help, Amen." It reaches us only secondhand, through a nineteenth-century writer's
   translation, quoted by a hymn-book editor later still.
 telling: "At Erfurt, on the road to Worms, a herald asked Luther whether he still meant to go on. Word had spread that he was condemned.\n\nSo Luther told it, years later, to the students at his table. He had been summoned to the Diet under an imperial safe-conduct, and within a day of his leaving it was broken. His books were burned at Worms before he arrived. He answered the herald that he would go, \"although in Worms there were as many devils as there are tiles on the houses.\"\n\nBefore the Emperor and Electors, Dr. Eck asked whether the books on the table were his. He said they were his. Some were books of doctrine, and those he could not recant. He asked for time to consider, and was given one day and one night.\n\nThe next day the Bishops pressed him. God's Word, he told them, was not his word, so he did not know how to give it away. In whatever did not touch the Holy Scriptures, he would obey.\n\nWord reached the Emperor, wrongly, that he had recanted. A Bishop came to ask if he had left his cause to the Emperor. He had not, Luther said, and never meant to."
-absent_detail: This library's own text of Luther's retelling does not include the words "Here I stand,
+absent_detail: Our text of Luther's retelling does not include the words "Here I stand,
   I cannot do otherwise" in any form, at the moment of his final refusal or anywhere else - it does go on
   to quote his actual answer the next day at length ("God's Word is not my word..." and the exchange that
-  followed), just not that particular sentence, in that particular wording. The famous sentence reaches
-  this library only through a much later writer's translation, quoted inside a hymn-book editor's
-  introduction, and its own authenticity is disputed by scholars this library has not independently read.
+  followed), just not that particular sentence, in that particular wording. We do not hold that sentence as his.
 modern_contrast: A modern reader almost certainly knows Worms through one sentence - "Here I stand, I
   cannot do otherwise, so help me God" - treated as something close to a verified motto. What Luther's
   own later retelling, as this library holds it, actually gives at the comparable moment of decision is
@@ -123,9 +121,8 @@ use_note:
     everything except what touches the Holy Scriptures.
   not_for:
   - >-
-    'Here I stand, I cannot do otherwise' as Luther's own recorded words, since it reaches the library
-    only through Carlyle
-  - the earlier confrontation at Augsburg, which sits in witt.story.augsburg-before-cajetan
+    'Here I stand, I cannot do otherwise' as Luther's own recorded words, since we do not hold it from his own hand
+  - "the earlier confrontation at Augsburg"
   - a contemporary transcript of the Diet, this being Luther's later retelling
   - the Table Talk chapter heading's 'Anno 1520' as the date of Worms
   years:

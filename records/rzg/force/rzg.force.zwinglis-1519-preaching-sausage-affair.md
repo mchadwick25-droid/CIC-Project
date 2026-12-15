@@ -25,12 +25,7 @@ relations:
   target: rzg.gravity.zwinglis-remembrance-reading-vs-negotiated-consensus
 name: Zwingli's 1519 preaching decision and the 1522 Sausage Affair (Zurich's own origin)
 kind: initiating
-description: Zwingli began continuous, book-by-book scriptural exposition at Zurich's Grossmunster from
-  1519, rather than following the fixed lectionary; the 1522 Sausage Affair (a public Lenten-fast violation
-  Zwingli defended on scriptural grounds) catalyzed open civic reform, leading to the First Zurich Disputation
-  (1523). Documented. This is the deep root of G3's own Zurich-strand enactment, and through it, of G1
-  and G2 as Zwingli's own 1523 and 1527 writings first state them. Also the founding root of T1's own
-  Zurich pole, and indirectly of the 1525 Anabaptist schism, which breaks from this same circle.
+description: "From 1519, Zwingli preached continuously at Zurich's Grossmunster. He expounded Scripture book by book, rather than following the fixed lectionary. The 1522 Sausage Affair was a public breach of the Lenten fast, which Zwingli defended on scriptural grounds. It set off open civic reform and led to the First Zurich Disputation (1523). This is the deep root of the way Zurich enacted our scriptural method. Through it, it is the root of our teaching on election and the Supper, as Zwingli's own 1523 and 1527 writings first state them. It is also the founding root of Zurich's side of the discipline question. Indirectly, it is a root of the 1525 Anabaptist schism, which breaks from this same circle."
 manifestations:
 - Scripture read continuously, book by book, not cut into a fixed year's own lectionary
 - whatever the text does not say, the church may not require

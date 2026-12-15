@@ -39,7 +39,7 @@ description: |-
 
   Martyrdom is the one confirmed way of formation that did not stop at the literate. It reached everyone. But its inner life survives only in saints' lives and martyr records. So what we know of it is inferred and thin.
 
-  Once toleration came in 311 and 313, the martyr pole faded into memory. It anchors Coptic identity, through the Era of the Martyrs.
+  Once toleration came in 311 and 313, the martyr pole faded into memory.
 manifestations:
 - Leonides's martyrdom and the young Origen restrained from joining him (HE VI.1-2 - story lead)
 - Origen's imprisonment and torture under Decius (HE VI.39)

@@ -75,7 +75,7 @@ use_note:
   means: "Office meant a task rather than a rank, the only difference among Christians, so that a pastor deposed is a peasant like the rest."
   not_for:
     - "'office' as a position of rank or a physical room"
-    - "the priesthood claim itself, which sits in witt.term.we-are-all-priests"
+    - "the priesthood claim itself"
   years: {from: 1520, to: 1530}
   status: reviewed
 ---

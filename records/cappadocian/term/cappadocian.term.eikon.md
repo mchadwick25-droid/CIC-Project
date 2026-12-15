@@ -29,6 +29,8 @@ retrieval:
   - human dignity, the image of God, or why every person matters
   - the era's stance toward slavery
   - the theological ground under care for the poor
+  prefer_instead:
+  - "participant asks about the sermon itself - retrieve cappadocian.story.slave-market-sermon instead"
 relations:
 - type: associated-with
   target: cappadocian.term.anastasis
@@ -80,7 +82,7 @@ use_note:
   not_for:
   - a claim that this world abolished or opposed slavery
   - the famous slave-market line as a verbatim quotation
-  - the sermon itself, which sits in cappadocian.story.slave-market-sermon
+  - the sermon itself
   - a general dignity slogan detached from God
   years:
     from: 372

@@ -54,11 +54,10 @@ absent_detail: 'The schedule itself: which hours, which psalms, how the men''s a
   women''s worship divided - not attested; the women''s regimen is one letter''s
   memorial summary, the men''s is a visitor''s sketch of one man. The unnamed members of
   both houses - their number aside from one uncorroborated headcount, their names, their
-  own days - are absent from every source, and this reconstruction does not invent
-  them.'
+  own days - have not reached you in any source, and we will not invent them.'
 modern_contrast: 'A modern reader often hears this as a documented daily schedule, like a monastery''s recovered timetable. This world''s own record frames it differently: it is explicitly a composite built from scattered notices, offered only as a putting-together - no hours, psalms, or liturgical schedule are attested, and this telling invents none.'
 use_note:
-  means: "A composite day at Bethlehem built from scattered notices, offered as reconstruction rather than as any documented schedule."
+  means: "A day at Bethlehem pieced together from scattered notices, offered as a picture and not as any documented schedule."
   not_for:
     - "giving hours, psalms, or a liturgical timetable"
     - "narrating it as a documented specific day"

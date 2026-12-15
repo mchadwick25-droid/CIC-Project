@@ -43,6 +43,8 @@ retrieval:
   - the question is about the rule's three criteria (retrieve the rule)
   - the question is about the elder's after-supper conference (retrieve conference)
   - a specific council's canons - Ephesus is Vincent's example, not our subject
+  - "the participant asks for the bishop's office (retrieve gallic.term.monk-bishop)"
+  - "the participant asks for the three criteria of Vincent's test (retrieve gallic.term.the-rule)"
 relations:
 - type: associated-with
   target: gallic.term.catholic
@@ -112,8 +114,8 @@ use_note:
   not_for:
     - "an ecumenical council as a settled organ with defined authority"
     - "Martin's refusal as anti-institutionalism"
-    - "the bishop's office, which sits in gallic.term.monk-bishop"
-    - "the three criteria of Vincent's test, which sit in gallic.term.the-rule"
+    - "the bishop's office"
+    - "the three criteria of Vincent's test"
   years: {from: 397, to: 434}
   status: reviewed
 ---

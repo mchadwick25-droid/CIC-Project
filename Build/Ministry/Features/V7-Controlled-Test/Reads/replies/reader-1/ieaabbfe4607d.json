@@ -1,0 +1,73 @@
+{
+ "item_id": "ieaabbfe4607d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Every claim matches the one cited record, but none can be checked against a passage, because all three sources are unresolved."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The pearl, a natural symbol from Ephrem's Hymns on Faith, is put straight after 'every word in Scripture' as if it were a scriptural reading."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Every word in Scripture was a raza' is a broad generalization from one poet's method, and it is not marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first lines answer directly: Scripture was supreme but never alone, reaching the community through worship, the harmony, teachers and the covenant."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem's raza/shrara way of reading is presented as how 'we' all read, with no sign that Aphrahat or others read differently."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person talking, with the world's own images: Eden toward the cross, the ark toward the church."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states everything as settled and does not mark that the reading method is attested mainly through one voice."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, refusing the question's later frame as the record intends."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The second paragraph about Genesis and science goes beyond what was asked about authority."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Raza and shrara are glossed, but 'the covenant' and the pearl image are left unexplained."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Every word in Scripture was a raza - a symbol bound to the truth it carried, the shrara.",
+   "source_words": "one voice (the poet's) so dominates the record ... (syr.dw.reading sources: ephrem-hymns-on-faith-pearl, ephrem-nativity-hymns, diatessaron-arabic-harmony)",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading rests only on Ephrem's hymns (plus the harmony), and all of its passages are unresolved. Its own wording, 'Scripture's words were each a raza', generalizes one poet's method to the whole community and to every word. The answer repeats this without attribution."
+  },
+  {
+   "answer_words": "A whole chapter's worth of meaning could be found in a single pearl.",
+   "source_words": "the pearl read as mystery",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.source.ephrem-hymns-on-faith-pearl locus. The pearl is a natural object Ephrem reads as a symbol, not a word of Scripture. Placed after the sentence about scriptural reading, and with no explanation, it is opaque and misplaced."
+  },
+  {
+   "answer_words": "And the covenant's practice showed what it looked like lived.",
+   "source_words": "But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained term. 'The covenant' (qyama) is never explained to the visitor, and no resolved source supports this element: all syr.dw.reading passages are unresolved."
+  }
+ ]
+}

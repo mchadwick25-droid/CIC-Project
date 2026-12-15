@@ -1,0 +1,97 @@
+{
+ "item_id": "i6ef2b430fbf6",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The first reader's 1 is upheld over the second reader's 2: the facts of the close and the single-bishop trend match pahc.core.house-church, but 'We did not' answer the authority question runs against that record's 'argued to two different answers at once' and against 1 Clement 42."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The readers agree: the record's construction frame (the close at c. 200, the 'generative problem') is turned into first-person history and stretched to present-day churches."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The readers agree: 'not a continuation' and the verdict on every present-day church go beyond records that speak only of this world closing into the next."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The readers agree: it opens with a direct 'No' and then gives reasons."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The second reader's 1 is upheld over the first reader's 2: the split between one bishop and a council of elders stays unresolved, but the world's own two answers (Rome's apostolic appointment, Ignatius's single bishop) are flattened into 'We did not'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The readers agree: phrases lifted from the record ('ecology', 'generative problem', 'the shape of belonging') make it stiff and analytic."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The readers agree: the record's 'directional, not universal' close becomes a flat 'ended around the year 200', and a break with later churches is stated as settled."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The readers agree: 'our world's own way' and 'our own ecology' describe the world from the analyst's side rather than as a member."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The first reader's 1 is upheld over the second reader's 2: three paragraphs answer a yes-or-no question, and they repeat the 'settled afterward' point twice."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The second reader's 1 is upheld over the first reader's 0: 'succession-arguing mode of teaching', 'ecology' and 'generative problem' go unexplained and one sentence is ungrammatical, but the core 'No' and its reason can be followed without specialist knowledge."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "That generative problem - how to keep unity, teaching, and legitimate authority once the people who walked with Jesus are gone - was our own question. Later generations answered it. We did not.",
+   "source_words": "And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from both readers. 1 Clement XLII, anf01 lines 1840-1870. pahc.core.house-church formation_logic says authority was 'argued to two different answers at once'. The world gave answers. What it did not reach was agreement between them."
+  },
+  {
+   "answer_words": "Every present-day church inherits something from the world that came after us and closed what we left open. None continues our own ecology as we actually lived it",
+   "source_words": "the closed canon, church councils, the systematic treatise mode (Irenaeus, Tertullian), and every later office and denomination are unknown to this world's own voices.",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from both readers. pahc.core.house-church caution 10. No cited source makes any claim about present-day churches, and here the world's voice gives a verdict on all of them, beyond its own horizon."
+  },
+  {
+   "answer_words": "What came after us was not a continuation. It was the settling of what we had left unsettled.",
+   "source_words": "never monepiscopacy-as-settled, which belongs to the world this one closes into",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from the second reader. pahc.core.house-church caution 2 and horizon. The records describe this world closing into a successor. pahc.witness.what-we-never-settled supports 'settled afterward', but nothing supports 'not a continuation'. How far later churches continue this world is an open question, and the answer states a break as fact."
+  },
+  {
+   "answer_words": "Our own way of holding our questions ended around the year 200.",
+   "source_words": "The c. 200 close is directional, not universal",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from both readers. pahc.core.house-church horizon."
+  },
+  {
+   "answer_words": "That marks the close of our world's own way of arguing, holding, and re-enacting the unresolved questions that was itself the shape of belonging.",
+   "source_words": "arguing, holding, and re-enacting the unresolved questions was itself the shape of belonging.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: record phrasing lifted into an ungrammatical, opaque sentence. Upheld from both readers. pahc.core.house-church formation_logic."
+  },
+  {
+   "answer_words": "None continues our own ecology as we actually lived it",
+   "source_words": "The whole ecology turns on one generative problem",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained project jargon. Upheld from the first reader. pahc.core.house-church formation_logic. 'Ecology' and 'generative problem' are construction terms, neither the world's own words nor plain English. The first reader also flagged a possible clash between 'dominant emerging pattern ... even in Rome' and 'Both patterns went on, unresolved' (tier 3, unsure). That finding is rejected: the horizon places the single-bishop trend at the close, so the two statements are compatible."
+  }
+ ]
+}

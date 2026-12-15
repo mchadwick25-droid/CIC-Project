@@ -43,13 +43,7 @@ relations:
 - {type: associated-with, target: ijc.force.imperial-policy-oscillation}
 name: Church-State Alliance and Its Limits [PRIMARY]
 classification: primary
-description: 'The standing fact every other force in this world moves within: from Constantine''s victory
-  and the Milan agreement onward, church office is a form of state-adjacent power - patronized, consulted,
-  legislated for, and never again simply private. All three strands presuppose it: Rome and Constantinople
-  both claim rank WITHIN an alliance durable enough to be worth claiming rank in; the Ambrosian strand
-  exists precisely as the alliance''s asserted LIMIT. The alliance does not hold in a stable form - which
-  theological content it favors shifts with the reigning emperor - and that instability is why
-  orthodoxy-enforcement is its own distinguishable gravity rather than a restatement of this one.'
+description: "This is the standing fact every other force in this world moves within. From Constantine's victory and the Milan agreement onward, church office is a form of power close to the state. It is patronized, consulted, and legislated for. It is never again simply private. All three strands take it for granted. Rome and Constantinople both claim rank WITHIN an alliance strong enough to be worth claiming rank in. The Ambrosian strand exists precisely as the alliance's asserted LIMIT. The alliance does not hold in a stable form. The beliefs it favors shift with the reigning emperor. That instability is why the policing of orthodoxy is a matter of its own. It is not a restatement of this one."
 manifestations:
 - the Milan agreement's own text - toleration, restitution, and imperial favor in legal form
 - Constantine convening Nicaea and calling himself a bishop of those outside

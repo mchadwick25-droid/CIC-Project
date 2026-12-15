@@ -1,0 +1,97 @@
+{
+ "item_id": "ib70a7ea624ac",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The only quotation is introduced as Justin on regeneration at the water, but it is his ch. XLIV argument that Moses is older than the Greek writers, which says nothing about new birth."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Justin's apologetic chronology argument is lifted out of its setting and made to stand as evidence for baptismal regeneration, which changes what the passage is doing."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "The John 3 saying, its public reading, and the claim that the language came from 'the one who walked with Jesus' are all stated as fact with no support in the cited records."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says yes early on, but then contradicts itself by saying baptism was 'not usually spoken of with that phrase', so the visitor gets a muddled answer."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The paragraph on the literate urban few keeps the writers' view apart from the majority's, but apostolic origin is then asserted as the world's settled possession."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Fragments such as 'Then came the water. Then came the table.' and a quotation that is a non sequitur break the flow of what is otherwise a plain voice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limit on ordinary believers' voices is stated plainly, but the contested apostolic link is presented as settled in the closing line."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member ('Justin, one of us', 'when we gathered') rather than from outside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A simple yes-or-no question gets a long, self-contradicting reply wrapped around an irrelevant block quotation."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The words are plain and 'baptisma' is glossed, but an ordinary reader cannot see what the Moses quotation has to do with being born again."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Justin, one of us, wrote that those who were persuaded and believed what we taught were brought to where there was water, and regenerated in the same way we ourselves were regenerated: “Moses is older than all the Greek writers. Philosophers and poets have spoken of the undying soul, of punishment after death, of the study of heavenly things, and of teachings like these. Whatever they said, they received such hints from the prophets. Those hints let them understand and explain these things.”",
+   "source_words": "For Moses is more ancient than all the Greek writers. And whatever both philosophers and poets have said concerning the immortality of the soul, or punishments after death, or contemplation of things heavenly, or doctrines of the like kind, they have received such suggestions from the prophets",
+   "type": "out of context",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology ch. XLIV (anf01, lines 15608-15613), and the record pahc.quote.moses-is-more-ancient, whose use_note reads 'Justin argues Moses predates all Greek writers': the quotation is about chronology and borrowing from the prophets, not regeneration, so it cannot support the sentence that introduces it."
+  },
+  {
+   "answer_words": "Justin, one of us, wrote that those who were persuaded and believed what we taught were brought to where there was water, and regenerated in the same way we ourselves were regenerated",
+   "source_words": "(no cited record or source passage contains this; the only cited Justin passage is ch. XLIV on Moses)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The paraphrase matches First Apology ch. 61, which is not cited in this item; nothing in pahc.quote.moses-is-more-ancient, pahc.limit.ordinary-majority or pahc.witness.apostolic-practice supports it."
+  },
+  {
+   "answer_words": "The one who walked with Jesus said it first: a person must be born of water and Spirit. We heard that read aloud when we gathered.",
+   "source_words": "(no cited record or source passage contains the John 3 saying or any account of public reading)",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "None of the three cited records, nor the Justin ch. XLIV or 1 Clement ch. XLII passages, mentions being born of water and Spirit or reading it aloud in the gathering."
+  },
+  {
+   "answer_words": "yes, the language of new birth was ours, and it was old enough to have come from the one who walked with Jesus.",
+   "source_words": "The claim is ours, made with full confidence. Whether it holds up - when a text like our manual was actually written, and by whom - is a real, open question we cannot close for you",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.apostolic-practice (formation_confidence Contested; not_for 'proof that this world's practices trace unbroken to the apostles') says the apostolic link is the world's own claim, not proof, yet the answer states it as settled fact."
+  },
+  {
+   "answer_words": "What we called the water - the baptisma - was not usually spoken of with that phrase.",
+   "source_words": "(no cited record or source passage supports this; the answer itself goes on to cite Justin saying the baptized were 'regenerated' at the water)",
+   "type": "other: unsupported claim that contradicts the answer itself",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record makes this claim, and it conflicts with the answer's opening 'We did use that language - plainly' and with its own Justin paraphrase."
+  },
+  {
+   "answer_words": "Then came the water. Then came the table.",
+   "source_words": "(lexicon pahc.term.baptisma: 'It is given after teaching and fasting. Only after it may a person come to the table.')",
+   "type": "other: craft - disconnected fragments",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "These fragments follow a sentence about the phrase not being used and connect to nothing before them; the sequence they hint at is never explained."
+  }
+ ]
+}

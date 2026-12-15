@@ -20,6 +20,8 @@ retrieval:
   tier: 3
   retrieve_when:
   - stewardship of church property or resources
+  prefer_instead:
+  - "participant asks about oikonomia as pastoral reserve - retrieve cappadocian.term.theologia-oikonomia instead"
 relations:
 - type: associated-with
   target: cappadocian.story.poorhouse-famine-month
@@ -43,8 +45,8 @@ distortion_risk: low
 use_note:
   means: "Oikonomos meant a steward who held goods or rites in trust, whether church funds, the poorhouse's resources or the mysteries."
   not_for:
-    - "a modern financial manager"
-    - "oikonomia as pastoral reserve, which sits in cappadocian.term.theologia-oikonomia"
+    - "a manager of money for its own sake"
+    - "oikonomia as pastoral reserve"
     - "a claim that a treatise on stewardship survives"
   years: {from: 370, to: 379}
   status: reviewed

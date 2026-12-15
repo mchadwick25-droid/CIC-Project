@@ -51,7 +51,7 @@ text: >-
   in the public porches. There he nursed the starving and the sick, strangers
   and townsfolk alike, and buried those who died, until the year turned and
   the famine broke. Then he went back to his cell, and within a month he died.
-telling: "In the last year of Ephrem's life, famine struck Edessa. Palladius of Galatia and Sozomen, a Greek historian, both tell of that year, writing a generation and more after his death. Their count of beds and the words they report come from remembered tradition.\n\nFor many years Ephrem had lived quietly in his cell, but now he left it and went to the rich of the city. He asked them why they had no pity on people dying around them, while their wealth spoiled into the condemnation of their own souls.\n\nThe rich answered that they had no one they could trust with the giving, because everyone was dishonest in such business. Ephrem asked what they thought of him, and they said they knew him to be a man of God. \"Then trust me,\" he said. \"See, on your behalf I appoint myself to take in and care for the needy.\"\n\nHe took their money and set up some three hundred beds in the public porches. There he nursed the starving and the sick, strangers and local people alike, and he buried those who died. When the year was over and good times returned, he went back to his cell. He died soon after, a month later in Palladius's account and a few days later in Sozomen's."
+telling: "In the last year of Ephrem's life, famine struck Edessa. The tradition tells of that year. Its count of beds and the words it reports come from memory.\n\nFor many years Ephrem had lived quietly in his cell, but now he left it and went to the rich of the city. He asked them why they had no pity on people dying around them, while their wealth spoiled into the condemnation of their own souls.\n\nThe rich answered that they had no one they could trust with the giving, because everyone was dishonest in such business. Ephrem asked what they thought of him, and they said they knew him to be a man of God. \"Then trust me,\" he said. \"See, on your behalf I appoint myself to take in and care for the needy.\"\n\nHe took their money and set up some three hundred beds in the public porches. There he nursed the starving and the sick, strangers and local people alike, and he buried those who died. When the year was over and good times returned, he went back to his cell. He died soon after, a month later by one account and a few days later by another."
 absent_detail: The operational particulars beyond the early notices (what exactly was distributed, how
   the work was organized day to day) are not attested and are not supplied. The count of three hundred
   beds and the dialogue with the rich are the early accounts' own telling - remembered tradition, not
@@ -63,9 +63,9 @@ modern_contrast: 'A modern reader might picture this as the founding of a hospit
   institution - not an ongoing medical charity, and not repeated after the crisis
   passed.'
 use_note:
-  means: "Palladius and Sozomen report that in the famine of Ephrem's last year he nursed the starving in Edessa's public porches, dying soon after it ended."
+  means: "The tradition reports that in the famine of Ephrem's last year he nursed the starving in Edessa's public porches, dying soon after it ended."
   not_for:
-    - "a claim that the account is eyewitness or Tier 1 evidence"
+    - "a claim that the account is eyewitness"
     - "a claim that the three hundred beds and the dialogue with the rich are verified reporting"
     - "a claim that Ephrem founded a lasting hospital or charitable institution"
   years: {from: 372, to: 373}

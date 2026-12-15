@@ -23,6 +23,8 @@ sources:
 retrieval:
   tier: 1
   retrieve_when: []
+  prefer_instead:
+  - "participant asks about Origen's remedial-punishment line - retrieve alx.quote.origen-punishment-heals"
 relations:
 - type: associated-with
   target: alx.term.paideia
@@ -53,8 +55,8 @@ use_note:
   means: "This witness answers suffering three ways: God's pain as a physician's remedy, the community's plague nursing as presence, and honest silence over particular griefs."
   not_for:
     - "a claim that particular griefs are explained or deserved"
-    - "a claim that the remedial frame is the first word owed a mourner, when the record puts witness before answer"
-    - "settled universalism drawn from Origen's remedial-punishment line, which alx.quote.origen-punishment-heals carries as contested"
+    - "a claim that the remedial frame is the first word owed a mourner, when what we hold puts witness before answer"
+    - "settled universalism drawn from Origen's remedial-punishment line, which stays contested"
   years: {from: 203, to: 260}
   status: reviewed
 ---

@@ -33,6 +33,8 @@ retrieval:
   - "participant wants the surviving elite's moral ruin - retrieve gallic.quote.salvian-on-treves-ruined-elite"
   - "participant wants the corpses and the aftermath - retrieve gallic.quote.salvian-on-the-unburied-dead"
   - "participant wants the whole episode told as a story - retrieve gallic.story.circuses-amid-the-ruins, which this record is drawn from"
+  - "the participant asks for the broader church-or-circus contrast (retrieve gallic.term.church-or-circus)"
+  - "the participant asks for the unburied dead of the sacked city (retrieve gallic.quote.salvian-on-the-unburied-dead)"
 text: >-
   The few men of rank who had survived destruction demanded of the emperors circuses as the sovereign
   remedy for a ruined city. ... Do you, O citizens of Tréves, long for circuses when you have been
@@ -68,8 +70,8 @@ use_note:
   means: "Salvian, in On the Government of God, rebukes Trier's surviving men of rank for asking the emperors for circuses after repeated sacks of their city."
   not_for:
     - "the whole population of Trier demanding circuses, when Salvian names the few men of rank"
-    - "the broader church-or-circus contrast, which sits in gallic.term.church-or-circus"
-    - "the unburied dead of the sacked city, which sit in gallic.quote.salvian-on-the-unburied-dead"
+    - "the broader church-or-circus contrast"
+    - "the unburied dead of the sacked city"
   years: {from: 439, to: 450}
   status: reviewed
 ---

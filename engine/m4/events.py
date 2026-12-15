@@ -156,6 +156,11 @@ def _validate_uncited_claims_shape(payload: dict) -> None:
     _validate_offense_list_shape("paragraph_offenses", payload["paragraph_offenses"], _PARAGRAPH_OFFENSE_CLASSES)
 
 
+# A facilitator_turn that answered a present-day question names its class, so
+# the projection can tell the full text from the short one on a later ask.
+PRESENT_DAY_CLASSES = ("present_church", "modern_scholarship", "voice_historicity")
+
+
 def validate(event_type: str, payload: dict) -> None:
     if event_type.startswith("guidance_"):
         # reserved; no live guidance exists under principle 2 (spec SS3 catalog note) -
@@ -170,6 +175,8 @@ def validate(event_type: str, payload: dict) -> None:
         _validate_session_started_shape(payload)
     if event_type == "uncited_claims":
         _validate_uncited_claims_shape(payload)
+    if event_type == "facilitator_turn" and payload.get("present_day_class") is not None and payload["present_day_class"] not in PRESENT_DAY_CLASSES:
+        raise EventValidationError(f"facilitator_turn.present_day_class = {payload['present_day_class']!r} not in {sorted(PRESENT_DAY_CLASSES)}")
     for field, allowed in ENUMS.items():
         etype, key = field
         if etype == event_type and payload.get(key) not in allowed:

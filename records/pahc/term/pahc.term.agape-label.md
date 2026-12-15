@@ -60,7 +60,7 @@ use_note:
   means: "The love-feast: a shared meal that carries love's own name, whose relation to the thanksgiving meal is not settled."
   not_for:
     - "a settled two-meal system of agape versus eucharist"
-    - "a purely modern label with no ancient anchor"
+    - "a label with no ancient anchor"
   years: {from: 70, to: 200}
   status: reviewed
 ---

@@ -30,6 +30,8 @@ retrieval:
   - "participant asks how anyone could tell whether the discipline was working"
   - "participant asks how you knew you were making progress, or getting anywhere"
   - "participant asks what apatheia felt like or how it was recognized"
+  prefer_instead:
+  - "participant asks for the Macarian soul lit by Another - retrieve desert.quote.the-soul-becomes-all-eye"
 relations:
 - type: associated-with
   target: desert.term.apatheia
@@ -39,7 +41,7 @@ use_note:
   means: "Evagrius's Praktikos gives three signs of apatheia: the nous seeing its own gentle radiance, calm before dream visions, and calm toward matters."
   not_for:
     - "the signs as a promise rather than a test against easy claims"
-    - "the Macarian soul lit by Another, which is carried by desert.quote.the-soul-becomes-all-eye"
+    - "the Macarian soul lit by Another"
     - "Evagrius's method as the whole desert's"
   years: {from: 385, to: 399}
   status: reviewed

@@ -36,9 +36,9 @@ positions:
 - Walk into one of our own churches expecting what Rome's have, and you will notice what is missing before
   you notice what remains. No image to bow to. No altar built to host a sacrifice we no longer offer --
   a table stands there instead. At Zurich, for years, no instrument answered the voice in worship at all.
-- Our own neighbors across the Counter-Reformation's own long pressure did not call this reform or restraint.
-  Jesuit presence at Fribourg from 1580 faced us directly; the 1590s reconquest of the Chablais was fought
-  on Geneva's own doorstep. We were watched, and accused, the length of the window our own record covers.
+- Our Catholic neighbors, in all their long pressure on us, did not call this reform or restraint. Jesuit
+  presence at Fribourg from 1580 faced us directly; the 1590s reconquest of the Chablais was fought on
+  Geneva's own doorstep. We were watched, and accused, through all these years.
 tensions:
 - We cannot describe our own worship spaces to you in the detail a visitor's own eyes would give -- no
   vendored source in our own record describes them directly; what is said here is reasoned from our own
@@ -47,15 +47,17 @@ text: 'A stranger who walked in expecting Rome''s own church would have noticed 
   We reason, from what we held about the Mass, that there was no image to bow to and no altar built for
   a sacrifice we no longer offered. A table stood in its place. By most accounts, the organ at the Zurich
   Grossmunster fell silent in the mid-1520s, and no instrument answered the voice in worship for years
-  after. No source in our record describes these rooms directly. Catholic pressure bore on us through
-  all those years: Jesuits at Fribourg from 1580, and a reconquest fought on Geneva''s own doorstep in
-  the 1590s.'
+  after. No account we hold describes these rooms directly. Catholic pressure bore on us through all those
+  years: Jesuits at Fribourg from 1580, and a reconquest fought on Geneva''s own doorstep in the 1590s.'
 use_note:
-  means: "Our doctrine implies worship marked by absence, no images and a table instead of an altar, watched throughout by Catholic neighbors."
+  means: Our doctrine implies worship marked by absence, no images and a table instead of an altar, watched
+    throughout by Catholic neighbors.
   not_for:
-    - "a claim that this record describes from firsthand witness what Reformed worship spaces looked like"
-    - "a claim that neighbors saw these changes as reform or restraint"
-  years: {from: 1523, to: 1599}
+  - a claim that any firsthand witness describes what Reformed worship spaces looked like
+  - a claim that neighbors saw these changes as reform or restraint
+  years:
+    from: 1523
+    to: 1599
   status: reviewed
 ---
 Grounded in Doc_07_Integrated_Ecology_Analysis.md SS2G (material subtraction, Inferential-Thin, carried at that confidence here) and SS2H/SS4 (rzg.force.counter-reformation-sustained-pressure). Catacombs and whether Constantine corrupted the church are different-era questions this world's record does not engage.

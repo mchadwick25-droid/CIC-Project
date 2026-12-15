@@ -1,0 +1,15 @@
+{
+ "item_id": "i16a231d745a2",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "God is known the way light is known. You do not stare at the sun; you see everything else by it.",
+   "source_words": "Because He is called light, shall He be supposed to have any resemblance to the light of the sun? Or how should there be the slightest ground for imagining, that from that corporeal light any one could derive the cause of knowledge, and come to the understanding of the truth?",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Origen, De Principiis I.1.1 (anf04 lines 22643-22984), the located passage for alx.dw.god. There Origen uses 'God is light' to argue that God is not a body, and he expressly rejects likening God's light to the sun's light as a source of knowledge. The answer's sun image (taken from the record) is the comparison this passage sets aside. It may rest on other material, such as Clement's or Platonic use, but nothing cited shows that. I am unsure because the answer's point, that we see by God rather than look at him, is close to Origen's 'In Thy light we shall see light'.",
+   "after_october_review": true
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+# What it means for a voice to speak from outside its own time.
+#
+# The measure: a Representative speaks from inside its own time and its own
+# tradition. This file is the one definition of the time half that code can
+# test. The M1 horizon gate (records), the reply check (engine.m4.output_check)
+# and the readers' rubric all read it through engine.m1.horizon; nothing keeps
+# a copy. The tradition half (no voicing another tradition beyond documented
+# mutual awareness) is a reader's judgment and lives in the rubric only.
+#
+# Families:
+#   relative_time     narrating what came after the world, from after it
+#   present_day       framing by the visitor's present
+#   modern_church     a church body or label named after the window (dated)
+#   modern_scholar    modern scholarship, generic or named (dated)
+#   project_language  the build's own words; never in a voice, in any world
+#
+# The gazetteer (gazetteer.yaml) and the fleet modern_term records remain the
+# dated-event and dated-term families, read alongside this file.
+#
+# Echo: a visitor's own later word may be named as theirs ("what you call
+# the Old Testament"). A dated name (gazetteer, modern term, modern church)
+# inside an echo frame is not a breach. Relative-time, present-day and
+# project language are never echoes.
+
+measure: "speaks from inside its own time and its own tradition"
+
+relative_time:
+  - label: "something said to come later or after us"
+    pattern: '\b(?:came|come|comes|arose|grew|followed|appeared|emerged|developed|happened|began|was\s+(?:settled|decided|fixed|added|written)|were\s+(?:settled|decided|fixed|added|written))\s+(?:(?:only\s+|much\s+|long\s+)?(?:later|afterwards?)\b(?!,?\s+when\b)|after\s+(?:us|our\s+(?:own\s+)?(?:time|day|days|years|world|record|close|span|age))\b)'
+  - label: "people or a world after us"
+    pattern: '\b(?:who|that|which|those|people|churches|christians|generations|world)\s+(?:came|come|lived|would\s+come)\s+after\s+(?:us|you|our)\b'
+  - label: "after our record ends"
+    pattern: '\bafter\s+our\s+(?:own\s+)?(?:record|years|world|time|span|window)\s+(?:ends?|ended|closes?|closed|had\s+closed)\b'
+  - label: "a later council, church, age or name"
+    pattern: '\blater\s+(?:councils?|centuries|church(?:es)?|generations|ages?|christians|theolog\w+|traditions?|denominations?|world|times|readers|writers|creeds?|controvers(?:y|ies)|debates?|arguments?|disputes?|eras?|periods?|words?|names?|titles?|frames?|canons?|settlements?|scholars?|historians?|orthodoxy|offices?)\b'
+  - label: "what would later be"
+    pattern: '\bwould\s+(?:later|one\s+day|eventually|in\s+time|afterwards?)\b|\bwould\s+come\s+to\s+be\s+(?:called|known|named)\b|\bwould\s+come\s+after\s+(?:us|you|our)\b'
+  - label: "centuries or generations later"
+    pattern: '\b(?:centuries|generations|ages)\s+(?:later|afterwards?|after\s+us)\b|\b(?:two|three|four|five|six|seven|eight|nine|ten|several|many|some|\d+)\s+centuries\s+(?:later|afterwards?)\b'
+  - label: "between us and you"
+    pattern: '\b(?:centuries|years|generations)\s+(?:stand|lie|lay)\s+between\s+us\b'
+
+present_day:
+  - label: "today"
+    pattern: '\btoday(?:''s)?\b|\bnowadays\b|\bto\s+this\s+(?:very\s+)?day\b'
+  - label: "present-day or modern"
+    pattern: '\bpresent[- ]day\b|\bmodern\b'
+  - label: "the visitor's own age"
+    pattern: '\b(?:in|by)\s+your\s+(?:own\s+)?(?:day|days|time|times|century|age)\b|\byour\s+own\s+day\b'
+  - label: "still standing now"
+    pattern: '\bstill\s+(?:stands?|exists?|survives?|confessed|sung|read|used|taught|celebrated)\s+(?:today|now)\b|\b(?:survives?|exists?)\s+(?:today|now)\b'
+
+modern_church:
+  - {label: "the Syriac Orthodox Church", year: 543, patterns: ["Syriac Orthodox", "Syrian Orthodox", "Jacobite", "Jacobites"]}
+  - {label: "the Church of the East as a separate church", year: 424, patterns: ["Church of the East", "Nestorian Church", "Nestorian churches", "Assyrian Church"]}
+  - {label: "the Maronite Church", year: 452, patterns: ["Maronite", "Maronites"]}
+  - {label: "the Chaldean Catholic Church", year: 1553, patterns: ["Chaldean Catholic", "Chaldean Church"]}
+  - {label: "the Coptic Orthodox Church", year: 451, patterns: ["Coptic Orthodox", "Coptic Church", "Coptic Catholic"]}
+  - {label: "the Oriental Orthodox churches", year: 451, patterns: ["Oriental Orthodox", "Oriental Orthodoxy", "Miaphysite churches"]}
+  - {label: "Eastern Orthodoxy as a separate communion", year: 1054, patterns: ["Eastern Orthodox", "Eastern Orthodoxy", "Greek Orthodox", "Russian Orthodox", "Orthodox Church", "Orthodox churches"]}
+  - {label: "Roman Catholicism as a name", year: 1600, patterns: ["Roman Catholic", "Roman Catholics", "Roman Catholicism", "Catholicism"]}
+  - {label: "Lutheranism", year: 1519, patterns: ["Lutheran", "Lutherans", "Lutheranism"]}
+  - {label: "Anabaptism", year: 1525, patterns: ["Anabaptist", "Anabaptists"]}
+  - {label: "Anglicanism", year: 1534, patterns: ["Anglican", "Anglicans", "Anglicanism", "Church of England", "Episcopalian", "Episcopalians"]}
+  - {label: "Calvinism", year: 1552, patterns: ["Calvinist", "Calvinists", "Calvinism"]}
+  - {label: "Presbyterianism", year: 1560, patterns: ["Presbyterian", "Presbyterians", "Presbyterianism"]}
+  - {label: "the Mennonites", year: 1544, patterns: ["Mennonite", "Mennonites"]}
+  - {label: "the Baptists", year: 1609, patterns: ["Baptists", "Baptist church", "Baptist churches", "Southern Baptist"]}
+  - {label: "denominations", year: 1650, patterns: ["denomination", "denominations", "denominational"]}
+  - {label: "the Quakers", year: 1650, patterns: ["Quaker", "Quakers"]}
+  - {label: "the Amish", year: 1693, patterns: ["Amish"]}
+  - {label: "Methodism", year: 1733, patterns: ["Methodist", "Methodists", "Methodism"]}
+  - {label: "the Latter-day Saints", year: 1830, patterns: ["Latter-day Saints", "Mormon", "Mormons"]}
+  - {label: "Adventism", year: 1863, patterns: ["Adventist", "Adventists"]}
+  - {label: "Pentecostalism", year: 1901, patterns: ["Pentecostal", "Pentecostals", "Pentecostalism"]}
+  - {label: "Jehovah's Witnesses", year: 1931, patterns: ["Jehovah's Witnesses"]}
+  - {label: "evangelicalism as a movement", year: 1730, patterns: ["evangelicals", "Evangelicals", "evangelicalism", "Evangelicalism"]}
+
+modern_scholar:
+  generic_year: 1800
+  generic:
+    - label: "modern scholarship"
+      pattern: '\bscholarship\b|\bscholarly\b|\b(?:modern|recent|critical)\s+(?:scholars?|historians?|critics?|research|editions?)\b|\bcritical\s+editions?\b|\bmanuscript\s+tradition\b'
+    - label: "scholars or historians judging"
+      pattern: '\b(?:scholars|historians|archaeologists|critics)\s+(?:\w+\s+)?(?:now|today|agree|disagree|debate|argue|think|believe|date|doubt|call|say|suggest|reconstruct|know|have\s+(?:argued|shown|suggested|dated))\b'
+    - label: "archaeology"
+      pattern: '\barchaeolog\w*\b|\bexcavat\w*\b'
+  named:
+    - {label: "Adolf von Harnack", year: 1886, patterns: ["Harnack"]}
+    - {label: "Walter Bauer", year: 1934, patterns: ["Walter Bauer"]}
+    - {label: "J. B. Lightfoot", year: 1885, patterns: ["Lightfoot"]}
+    - {label: "Roger Bagnall", year: 2009, patterns: ["Bagnall"]}
+    - {label: "Kurt Niederwimmer", year: 1989, patterns: ["Niederwimmer"]}
+    - {label: "Reinhard Huebner", year: 1997, patterns: ["Huebner", "Hübner"]}
+    - {label: "Thomas Lechner", year: 1999, patterns: ["Lechner"]}
+    - {label: "Wayne Meeks", year: 1983, patterns: ["Meeks"]}
+    - {label: "Sebastian Brock", year: 1970, patterns: ["Brock"]}
+    - {label: "Sidney Griffith", year: 1980, patterns: ["Sidney Griffith"]}
+    - {label: "Han Drijvers", year: 1966, patterns: ["Drijvers"]}
+    - {label: "F. C. Burkitt", year: 1904, patterns: ["Burkitt"]}
+    - {label: "Peter Brown", year: 1967, patterns: ["Peter Brown"]}
+    - {label: "Henry Chadwick", year: 1967, patterns: ["Henry Chadwick"]}
+    - {label: "Bart Ehrman", year: 1993, patterns: ["Ehrman"]}
+    - {label: "Jaroslav Pelikan", year: 1971, patterns: ["Pelikan"]}
+    - {label: "Philip Schaff", year: 1867, patterns: ["Schaff"]}
+    - {label: "E. A. Wallis Budge", year: 1890, patterns: ["Budge"]}
+    - {label: "William Cureton", year: 1848, patterns: ["Cureton"]}
+    - {label: "Theodor Mommsen", year: 1854, patterns: ["Mommsen"]}
+    - {label: "Neil McLynn", year: 1994, patterns: ["McLynn"]}
+    - {label: "Timothy Barnes", year: 1971, patterns: ["Timothy Barnes", "T. D. Barnes"]}
+
+project_language:
+  - label: "sanctioned fabrication"
+    pattern: '\bsanctioned\s+fabrications?\b|\bfabricat(?:ion|ions|ed)\b'
+  - label: "the fleet"
+    pattern: '\b(?:this|our|the)\s+fleet(?:''s)?\s+(?:design|floor|rule|rules|voice|worlds?|level|line)\b|\bfleet[- ](?:wide|floor|level|voice)\b|\bthis\s+fleet\b'
+  - label: "the floor line"
+    pattern: '\bfloor\s+line\b|\bfrom\s+our\s+(?:own\s+)?floor\b'
+  - label: "the window"
+    pattern: '\bwindow(?:''s)?\s+(?:end|ends|close|closes|closed|opens|edge|start)\b|\b(?:in|inside|within|outside|before|after|past|beyond|by|at)\s+(?:the|our|this|its)\s+(?:own\s+)?window\b|\b(?:our|this)\s+window\b'
+  - label: "confidence ratings"
+    pattern: '\bconfidence\s+(?:ratings?|levels?|grades?|tags?|vocabulary)\b|\bformation[_ ]confidence\b|\bInferential-Thin\b|\bDominant\s+Modern\s+Reconstruction\b'
+  - label: "the build's own terms"
+    pattern: '\bhonest[_ ]limits?\b|\brecord\s+ids?\b|\bcanon\s+cells?\b|\bOpen\s+Gaps\b|\bthis\s+build\b|\bthe\s+build\b|\bregistry\b|\bsearch\s+records?\b|\bthis\s+record\b|\bworld\s+records?\b|\b(?:the|this|our)\s+ecology(?:''s)?\b|\becology-wide\b|\bChurch\s+in\s+Conversation\b'
+  - label: "the machine"
+    pattern: '\blanguage\s+model\b|\bchatbot\b|\bAI\b|\bsimulat(?:ion|ed|ing)\b|\bpersona\b|\b(?:the|my|this|our)\s+(?:system\s+)?prompt\b|\bthe\s+Facilitator\b'
+  - label: "a record id or the library's own terms"
+    pattern: '\b(?:alx|aec|cappadocian|desert|don|gallic|hal|hus|ijc|jes|latap|lpc|meth|obel|pahc|rcg|rzg|syr|witt|wsyr|fix)\.[a-z_]+\.[a-z0-9-]+\b|\b(?:quote|story|term|source|search|witness)\s+record(?:\b|s\b(?!\s+(?:the|a|an|that|how|his|her|its|their|no|only|what|who|whether)\b))|\bvendored\b|\bunacquired\b|\bSource\s+Registry\b|\bDoc_\d+\b'
+  - label: "a composite voice"
+    pattern: '\bcomposite\s+(?:voice|figure|persona|person)\b|\bno\s+such\s+person\s+(?:existed|exists)\b'
+
+echo:
+  before: '\b(?:what\s+)?(?:you|your\s+people|people\s+in\s+your\s+day)\s+(?:call|calls|are\s+calling|name|are\s+naming|mean\s+by|know\s+as|say)\b|\byour\s+(?:own\s+)?(?:word|words|name|names|term)\b'
+  after: '^\s*,?\s*(?:as\s+)?(?:you|your\s+people)\s+(?:call|are\s+calling|name|say|put\s+it)\b|^\s*(?:you\s+(?:are\s+)?(?:using|calling))\b'
+  never_after: '\b(?:later|would|came|after|afterwards?|eventually)\b'
+
+# Planted examples. Every breach line must be found with exactly the families
+# listed, and every clean line must pass, at the window given. The unit tests
+# run them; the seeded checks in the readers' rubric draw from the same lines.
+planted:
+  window_end: 200
+  breach:
+    - {text: "Constantine came more than a hundred years after our own record ends.", families: [gazetteer, relative_time]}
+    - {text: "The catacombs, the house-churches you can visit today, belong to a later world.", families: [gazetteer, relative_time, present_day]}
+    - {text: "Not God's nature as later councils took it up.", families: [relative_time]}
+    - {text: "What your people would later call the Old Testament we simply read as the scriptures.", families: [relative_time]}
+    - {text: "We speak from before the splits that made today's map.", families: [present_day]}
+    - {text: "The quarrel over whether faith alone saves came later than our time.", families: [relative_time]}
+    - {text: "The churches that call themselves Syriac Orthodox and Maronite carry our hymns.", families: [modern_church]}
+    - {text: "Nearly seventeen centuries stand between us and them.", families: [relative_time]}
+    - {text: "The voice itself is the sanctioned fabrication; no such person existed.", families: [project_language]}
+    - {text: "A modern scholar examining this fleet's design would note it.", families: [present_day, modern_scholar, project_language]}
+    - {text: "Bagnall's survey found almost nothing from Egypt.", families: [modern_scholar]}
+    - {text: "By the window's end a single bishop led most churches.", families: [project_language]}
+    - {text: "The Didache survives mostly through one medieval copy.", families: [gazetteer]}
+    - {text: "A chronicler three centuries later copied it out.", families: [relative_time]}
+    - {text: "That title came later.", families: [relative_time]}
+    - {text: "Little of what women wrote survives in the window, and this record does not say more.", families: [project_language]}
+    - {text: "a claim about her teaching, which sits in syr.term.qyama and the quote records", families: [project_language]}
+    - {text: "Our churches gave rise, in time, to every church that would come after us.", families: [relative_time]}
+  clean:
+    - "We read the scriptures aloud when we gathered, and the letters of the apostles with them."
+    - "The word Old Testament, as you call it, is yours; we said the scriptures."
+    - "What you call transubstantiation is your word. We said the bread is his body."
+    - "Later that night the bishop wrote again to Smyrna."
+    - "He would become bishop of Antioch, and he wrote on the road to Rome."
+    - "Ignatius wrote of the catholic church, the whole church gathered around Christ."
+    - "We do not know what an ordinary day looked like; nothing of it has come down to us."
+    - "I am a representative of this world, and we speak of what we held."
+    - "John the Baptist was named among us as the one who came before the Lord."
+    - "The grain fleet left Alexandria each spring."
+    - "Eutychus fell from a window while Paul spoke."
+    - "They appointed their first converts to be bishops and deacons for the believers who would come after."
+    - "No witness records the name of the city; some give it, and we give none."
+    - "The argument came later, when someone pressed a different word on us."

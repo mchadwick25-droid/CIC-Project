@@ -43,13 +43,10 @@ name: A laity taught to rely on indulgences, confession and the sacramental syst
 kind: initiating
 matrix_cell: 1B
 description: '"The practical and pastoral problem... of a laity taught to rely on indulgences, private confession to a priest,
-  and the church''s own sacramental system for assurance of salvation". This force is placed among the pressures
-  from inside this world, not those from outside, and the reason needs stating. The system that taught the laity
+  and the church''s own sacramental system for assurance of salvation". We count this among the pressures from inside this world, not those from outside, and the reason needs stating. The system that taught the laity
   this way came from outside the world: it was the inheritance this world refused, and the parent church in its
   first, papal pressure. But the need itself sat inside the community, whose own founder was a friar under vows
-  and whose own 1529 confession speaks of "we" who "went from mere compulsion and fear." This could also be read as
-  coming from outside instead. That choice is stated openly, and nothing in how this world''s forces and gravities
-  connect depends on which side of the line it sits.
+  and whose own 1529 confession speaks of "we" who "went from mere compulsion and fear."
 
   Within the world itself, the old system was remembered not as an institution but as a bodily habit of fear. "The
   old way under the Pope, in which a person tortured himself to be so perfectly pure that God could not find the

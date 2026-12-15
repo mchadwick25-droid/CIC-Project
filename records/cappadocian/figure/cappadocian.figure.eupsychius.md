@@ -24,9 +24,8 @@ dates:
   display: "died 362, martyred under Julian; feast kept 7 September, attested via Basil's own invitation letters to bishops for the feast"
 narratable: true
 bridge_line: >-
-  A martyr of Caesarea under Julian. Basil's letters invite bishops to his
-  feast each year. No one in this circle wrote down how he died. A later
-  church historian tells it.
+  A martyr of Caesarea under Julian. Basil's letters invite bishops to his feast each year. No one
+  in this circle wrote down how he died.
 relations: []
 ---
 NO-STORY BOUNDARY FIGURE, and an UPSTREAM GAP FLAGGED HERE rather than
@@ -45,5 +44,5 @@ Doc_09 actually delivered, and this record does not paper over it: no
 story is invented for him here (Doc_09 itself supplies no tellable
 episode, and the only narrative source available would be Sozomen, an
 out-of-window external historian, not this world's own voice), but the
-gap itself is named, both here and in this step's own final report,
+gap itself is named here,
 rather than treated as though Doc_09's silence settled the question.

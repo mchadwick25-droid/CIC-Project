@@ -37,6 +37,8 @@ retrieval:
   - "participant asks which writings this world treated as scripture"
   - "participant asks how the canon was decided or who decided it"
   - "participant asks about books that did not make it into the Bible"
+  prefer_instead:
+  - "participant asks for the canon's closing fountains of salvation summation - retrieve alx.quote.athanasius-fountains"
 relations:
 - type: associated-with
   target: alx.dw.apostolic
@@ -45,7 +47,7 @@ use_note:
   not_for:
     - "a claim that Alexandria had always held this three-tier list, rather than a bishop drawing the line in 367"
     - "the view of Clement's or Origen's community on its own scriptures"
-    - "the canon's closing 'fountains of salvation' summation, which sits in alx.quote.athanasius-fountains"
+    - "the canon's closing 'fountains of salvation' summation"
   years: {from: 367, to: 367}
   status: reviewed
 reading_card:

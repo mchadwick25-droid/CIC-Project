@@ -85,7 +85,7 @@ use_note:
   means: "Two rival bodies claimed the word church town by town, so the word was itself the argument; Donatists held the rival's state favor settled nothing."
   not_for:
     - "a claim that the Donatists were a breakaway sect measured against a real mainstream church"
-    - "a claim that the two churches were denominations that could agree to differ and coexist"
+    - "a claim that the two churches were parallel bodies that could agree to differ and coexist"
     - "a claim that the church was one settled institution whose identity nobody disputed"
   years: {from: 311, to: 439}
   status: reviewed

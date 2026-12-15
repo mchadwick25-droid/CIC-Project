@@ -21,6 +21,8 @@ retrieval:
   retrieve_when:
   - "participant asks what this world taught about judgment or the resurrection of the body"
   - "participant asks how the certainty of judgment shaped how they lived day to day"
+  prefer_instead:
+  - "participant asks the born-again question - retrieve desert.dw.born-again"
 text: 'We taught the certainty of judgment and resurrection. We did not leave behind a developed system for how the world ends. This life is short against the ages to come. Every day should be lived as though it might be the last one given to you, because a judgment is coming. Each of us will be asked whether we kept the faith and did what was commanded. Even a letter one of us wrote to the emperors said the same thing: do not think too much of the present, remember the judgment that is coming. And the greatest of us, dying, said he expected to receive his own body back, whole and undecaying, at the resurrection of the dead. We did not leave behind a developed sequence or shape for how the end unfolds.'
 positions:
 - "judgment - each person answering for whether they kept the faith and the commandments - was taught as the reason to treat every day as possibly the last"
@@ -39,7 +41,7 @@ use_note:
   means: "Drawing on the Life of Antony, this witness affirms certain judgment and bodily resurrection as reasons to live daily as if dying, with no end-times scheme."
   not_for:
     - "a desert timetable or sequence for the end"
-    - "an answer to the born-again question, which desert.dw.born-again covers"
+    - "an answer to the born-again question"
     - "Antony's deathbed words as verified history rather than Athanasius's narrative"
   years: {from: 356, to: 362}
   status: reviewed

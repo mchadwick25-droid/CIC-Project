@@ -1,0 +1,987 @@
+{
+ "pass": "era10-LA",
+ "pass_type": "complementary",
+ "date": "2026-12-10",
+ "limit": "No online item was opened: the session proxy refused archive.org and vatican.va. Every V is a held Library file or a repo search.",
+ "candidates": [
+  {
+   "id": "LA-01",
+   "rank": 1,
+   "title": "Brazilian Pentecostalism (retest of the earlier LA-2)",
+   "kind": "tradition (condition not met)",
+   "span": "1910-c.2010",
+   "region": "Latin America",
+   "countries": [
+    "Brazil"
+   ],
+   "river": "Pentecostal and charismatic",
+   "rows_overlapping": [
+    "global-south-pentecostal-christianity"
+   ],
+   "evidence": [
+    {
+     "item": "Earlier record items 1-7 (1911 founding, Francescon letter 1910, IURD 1977, Freston 1994, Mariano 1999, Freston 1993), not reopened",
+     "state": "earlier record: verified as written there"
+    },
+    {
+     "item": "Assembleias papers Boa Semente (1919), Som Alegre (1929), Mensageiro da Paz (1930)",
+     "state": "S"
+    },
+    {
+     "item": "Held mission volumes 1916-1925 do not count these churches (PAN1, PAN3, MON1 searched)",
+     "state": "V"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "a dated statement of faith",
+    "the early papers",
+    "Vingren's diary",
+    "Freston 1994"
+   ],
+   "reach": "papers of 1919-1930 inside the date rule if scans exist [S]; the rest cite-and-link",
+   "earlier_ruling": "G-LA2 (a), 2026-11-09: own row once Section A is settled on a dated statement; Pará story moves from IX.11 then",
+   "recommendation": "stays 'enter once'; give the search names now",
+   "question": {
+    "text": "Keep waiting for a dated statement of faith, enter now with Section A not yet assessable, or widen IX.11 instead?",
+    "options": [
+     "a: keep the condition; send the 1919-1930 papers to the Library thread",
+     "b: enter now, Section A not yet assessable",
+     "c: no row; widen IX.11's Brazil lines"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "LA-02",
+   "rank": 2,
+   "title": "The Cristero War, 1926-1929 (retest of the earlier LA-4)",
+   "kind": "tradition (movement, four marks)",
+   "span": "1926-1929",
+   "region": "Latin America",
+   "countries": [
+    "Mexico"
+   ],
+   "river": "Catholic",
+   "rows_overlapping": [
+    "latin-american-catholicism-twentieth-century"
+   ],
+   "evidence": [
+    {
+     "item": "Pius XI, Iniquis afflictisque, 18 Nov 1926, AAS 18, lines 26261-26811; names the League and the Knights of Columbus",
+     "state": "V"
+    },
+    {
+     "item": "cic/texts/padilla_esbozo-de-una-biografia-del-martir-luis-padilla-spa_1929.txt lines 2419-2420, 2670-2672, 3397-3398 (ACJM, Union Popular = the League in Jalisco, 'Viva Cristo Rey')",
+     "state": "V"
+    },
+    {
+     "item": "Orate Fratres v2 (1928) line 23430",
+     "state": "V"
+    },
+    {
+     "item": "Jean Meyer, La Cristiada (1973-74)",
+     "state": "earlier record: verified; not held"
+    },
+    {
+     "item": "Suspension of worship 31 July 1926",
+     "state": "earlier record: verified (secondary)"
+    }
+   ],
+   "library_holds": [
+    "cic/texts/padilla_esbozo-de-una-biografia-del-martir-luis-padilla-spa_1929.txt",
+    "cic/texts/acta-apostolicae-sedis_v18-lat_1926.txt"
+   ],
+   "library_lacks": [
+    "the League's 1925 program",
+    "the bishops' 1926 pastoral",
+    "a fighter's own account",
+    "Meyer"
+   ],
+   "reach": "1925-1926 Mexican prints inside; Meyer cite-and-link",
+   "earlier_ruling": "G-LA4 (a), 2026-11-09: own row once one dated own text of the movement is staged; until then a named line in LA-1 (entered with IX.62)",
+   "recommendation": "condition met in the letter; recommend the war stay inside IX.62 with LA-09 as its story until a second own text is held",
+   "question": {
+    "text": "The 2026-11-09 condition is met by a held 1929 pamphlet. Own row now?",
+    "options": [
+     "a: own row now, child of IX.62",
+     "b: stay inside IX.62, add the Guadalajara story, hold the row for a second own text",
+     "c: no further step"
+    ],
+    "recommended": "b"
+   }
+  },
+  {
+   "id": "LA-03",
+   "rank": 3,
+   "title": "The churches under the military governments (Vicaria de la Solidaridad; Brasil: Nunca Mais; Angelelli)",
+   "kind": "named, no source held (would be stories inside IX.62)",
+   "span": "1964-1990",
+   "region": "Latin America",
+   "countries": [
+    "Chile",
+    "Brazil",
+    "Argentina"
+   ],
+   "river": "Catholic",
+   "rows_overlapping": [
+    "latin-american-catholicism-twentieth-century",
+    "latin-american-base-communities"
+   ],
+   "evidence": [
+    {
+     "item": "All details from background knowledge; nothing opened",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "each body's own dated report",
+    "one study per country"
+   ],
+   "reach": "cite-and-link only",
+   "earlier_ruling": "none (the earlier sweep's river table named the national-security states as a gap in LA-1)",
+   "recommendation": "name now; source first",
+   "question": {
+    "text": "Name the three now under IX.62 as no source held yet?",
+    "options": [
+     "a: name now",
+     "b: wait unnamed"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "LA-04",
+   "rank": 4,
+   "title": "Maya Christianity, with Maya-language own texts (retest of SUP-1; texts swept in full)",
+   "kind": "tradition (conditions not met); Gerardi story named, no source held",
+   "span": "c.1948-c.2010",
+   "region": "Latin America",
+   "countries": [
+    "Guatemala",
+    "Mexico"
+   ],
+   "river": "Catholic with a Protestant wing",
+   "rows_overlapping": [
+    "latin-american-catholicism-twentieth-century",
+    "protestantism-in-latin-america"
+   ],
+   "evidence": [
+    {
+     "item": "Earlier record: Falla, Kovic, REMHI report, 1974 Congress, Rivera Farfan, Garrard-Burnett; not reopened",
+     "state": "earlier record: V / V-s / S as written there"
+    },
+    {
+     "item": "PAN1 lines 4089, 4199 (1916 outside count of Maya peoples)",
+     "state": "V"
+    },
+    {
+     "item": "Kaqchikel New Testament (American Bible Society, 1931); Tzeltal catechism (1974); Congress acuerdos (1974)",
+     "state": "S"
+    },
+    {
+     "item": "No contested_claim record on 'genocide' under records/",
+     "state": "V (repo search)"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "any Maya-language Christian text of era 10",
+    "REMHI report",
+    "Falla",
+    "Kovic"
+   ],
+   "reach": "the 1931 New Testament possibly inside under R7 [S]; the rest cite-and-link",
+   "earlier_ruling": "SUP-1 (a), 2026-11-09: regional row once a dated own text is staged and the contested_claim record is built",
+   "recommendation": "stays 'enter once'",
+   "question": {
+    "text": "Name Gerardi and the 1998 report under IX.62 as no source held yet, or wait for the Maya row?",
+    "options": [
+     "a: name now under IX.62",
+     "b: wait for the Maya row"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "LA-05",
+   "rank": 5,
+   "title": "The churches in revolutionary Cuba (retest of SUP-3)",
+   "kind": "tradition (conditions not met)",
+   "span": "1959-c.2010",
+   "region": "Latin America",
+   "countries": [
+    "Cuba"
+   ],
+   "river": "Catholic and Protestant",
+   "rows_overlapping": [
+    "latin-american-catholicism-twentieth-century",
+    "protestantism-in-latin-america"
+   ],
+   "evidence": [
+    {
+     "item": "Earlier record: Gomez Treto, Kirk, Corse (V there); ENEC final document (V-s, not opened); 1977 confession (not found)",
+     "state": "earlier record states"
+    },
+    {
+     "item": "PAN3 line 1171 (Cuba 1916), pre-window",
+     "state": "V"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "ENEC final document (1986)",
+    "the 1977 confession",
+    "the three studies"
+   ],
+   "reach": "cite-and-link only",
+   "earlier_ruling": "SUP-3 (a): own row once the ENEC document is opened and the Protestant wing's Section A is settled",
+   "recommendation": "stays 'enter once'",
+   "question": {
+    "text": "Name Cuba under IX.62 as no source held yet, or wait?",
+    "options": [
+     "a: name now",
+     "b: wait"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "LA-06",
+   "rank": 6,
+   "title": "Montevideo, April 1925: the congress changes language",
+   "kind": "story inside a tradition",
+   "span": "1925",
+   "region": "Latin America",
+   "countries": [
+    "Uruguay",
+    "Brazil"
+   ],
+   "river": "Protestant and Evangelical",
+   "rows_overlapping": [
+    "protestantism-in-latin-america"
+   ],
+   "evidence": [
+    {
+     "item": "cic/texts/congress-christian-work-south-america_montevideo-1925-v1_1925.txt lines 1634-1642, 1922-1926",
+     "state": "V"
+    },
+    {
+     "item": "cic/texts/braga_pan-americanismo-aspecto-religioso-por_1916.txt title page",
+     "state": "V"
+    },
+    {
+     "item": "Panama v3 lines 13211-13217 (Braga's address, 11 Feb 1916)",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "Montevideo 1925 v1-v2",
+    "Panama 1916 v1-v3",
+    "Braga 1916 (por, spa)"
+   ],
+   "library_lacks": [
+    "a study (Bastian)"
+   ],
+   "reach": "inside",
+   "earlier_ruling": "none",
+   "recommendation": "add as IX.63's first documented story; say the report is the organizers' own",
+   "question": {
+    "text": "Add as a story of IX.63, or keep as sentences in the row?",
+    "options": [
+     "a: add the story",
+     "b: two sentences in the row text"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "LA-07",
+   "rank": 7,
+   "title": "Puerto Rico's Protestants: comity, the Federation of 1908, the Evangelical Union of 1916",
+   "kind": "story inside a tradition (tradition test failed on uniqueness)",
+   "span": "1899-1916",
+   "region": "Latin America (Caribbean)",
+   "countries": [
+    "Puerto Rico"
+   ],
+   "river": "Protestant and Evangelical",
+   "rows_overlapping": [
+    "protestantism-in-latin-america"
+   ],
+   "evidence": [
+    {
+     "item": "Panama v3 lines 1351-1366, 6653-6695, 6724-6752, 16081-16245; Appendix C listed at line 517",
+     "state": "V"
+    },
+    {
+     "item": "Juan L. Lugo and the island's Pentecostal church (1916); the united church of 1931; Silva Gotay 1997; Moore 1969",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "Panama 1916 v1-v3"
+   ],
+   "library_lacks": [
+    "Puerto Rico Evangelico",
+    "Lugo's own account",
+    "a Puerto Rican study"
+   ],
+   "reach": "the paper 1912-1930 inside; studies cite-and-link",
+   "earlier_ruling": "none; listed as not swept (Open-Gaps 138)",
+   "recommendation": "add the story to IX.63 from Drury's report with its limit stated; name the Pentecostal wing as no source held",
+   "question": {
+    "text": "Is one story inside IX.63 enough for Puerto Rico?",
+    "options": [
+     "a: one story inside IX.63",
+     "b: hold the island open for its own row"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "LA-08",
+   "rank": 8,
+   "title": "The Dominican Republic's Protestants: Samana and the union board",
+   "kind": "story inside a tradition (thin; a named line for now)",
+   "span": "1830-1925",
+   "region": "Latin America (Caribbean)",
+   "countries": [
+    "Dominican Republic"
+   ],
+   "river": "Protestant and Evangelical",
+   "rows_overlapping": [
+    "protestantism-in-latin-america",
+    "the-black-church-in-america"
+   ],
+   "evidence": [
+    {
+     "item": "Wright 1916 lines 1298-1301 (Samana, 1830)",
+     "state": "V"
+    },
+    {
+     "item": "Panama v1 lines 10250-10258 (1916)",
+     "state": "V"
+    },
+    {
+     "item": "Montevideo v2 lines 19861-19865, 20492-20494, 22508-22511 (union board of five boards)",
+     "state": "V"
+    },
+    {
+     "item": "Board's founding year; Iglesia Evangelica Dominicana; Pentecostal churches",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "Wright 1916",
+    "Panama v1",
+    "Montevideo v2"
+   ],
+   "library_lacks": [
+    "the board's reports",
+    "a Dominican source in Spanish",
+    "a study"
+   ],
+   "reach": "reports to 1930 inside",
+   "earlier_ruling": "none (not swept; Open-Gaps 138)",
+   "recommendation": "one named line in IX.63 on the union board; no story until a Dominican voice is held",
+   "question": {
+    "text": "Enter the one line now, or hold for a Spanish source?",
+    "options": [
+     "a: line now",
+     "b: hold"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "LA-09",
+   "rank": 9,
+   "title": "Guadalajara, 1 April 1927: Anacleto Gonzalez Flores, Luis Padilla and the brothers",
+   "kind": "story inside a tradition",
+   "span": "1927",
+   "region": "Latin America",
+   "countries": [
+    "Mexico"
+   ],
+   "river": "Catholic",
+   "rows_overlapping": [
+    "latin-american-catholicism-twentieth-century"
+   ],
+   "evidence": [
+    {
+     "item": "cic/texts/padilla_esbozo-de-una-biografia-del-martir-luis-padilla-spa_1929.txt lines 2419-2424, 2670-2672, 3230, 3250-3251, 3288-3296, 3387-3397",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "cic/texts/padilla_esbozo-de-una-biografia-del-martir-luis-padilla-spa_1929.txt"
+   ],
+   "library_lacks": [
+    "a second account",
+    "the beatification record"
+   ],
+   "reach": "inside for prints to 1930",
+   "earlier_ruling": "none for the story; G-LA4 for the war",
+   "recommendation": "add as the Cristero years' first documented story, saying whose side wrote it",
+   "question": {
+    "text": "Tell it now from one pamphlet, or wait for a second witness?",
+    "options": [
+     "a: tell now with the source's side stated",
+     "b: wait"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "LA-10",
+   "rank": 10,
+   "title": "Amazonian Catholic missions (swept in full)",
+   "kind": "story inside a tradition (tradition test failed on uniqueness); later episodes named, no source held",
+   "span": "1909-2005",
+   "region": "Latin America",
+   "countries": [
+    "Peru",
+    "Colombia",
+    "Ecuador",
+    "Brazil"
+   ],
+   "river": "Catholic",
+   "rows_overlapping": [
+    "latin-american-catholicism-twentieth-century"
+   ],
+   "evidence": [
+    {
+     "item": "Panama v1 lines 4350-4355",
+     "state": "V"
+    },
+    {
+     "item": "IRM v4 (1915) lines 3146-3150; v5 (1916) 4151-4153; v3 (1914) 3908",
+     "state": "V"
+    },
+    {
+     "item": "Montevideo v1 lines 4976-4981, 8671-8676, 10003-10009",
+     "state": "V"
+    },
+    {
+     "item": "Pius X, Lacrimabili statu (1912); CIMI (1972); Labaka and Arango (1987); Dorothy Stang (2005)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "Panama v1",
+    "Montevideo v1",
+    "IRM v3-v5"
+   ],
+   "library_lacks": [
+    "Acta Apostolicae Sedis 1912",
+    "a Catholic missionary's own account",
+    "an Indigenous voice",
+    "a study"
+   ],
+   "reach": "1912 encyclical and reports to 1930 inside; later cite-and-link",
+   "earlier_ruling": "none (not swept)",
+   "recommendation": "no row; one line in IX.62 now on outside witnesses; the story when the 1912 encyclical is held",
+   "question": {
+    "text": "A line now and the story later, or nothing until a Catholic or Indigenous voice is held?",
+    "options": [
+     "a: line now, story when the encyclical is held",
+     "b: nothing yet"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "LA-11",
+   "rank": 11,
+   "title": "The Caribbean churches after 1906 (retest of the earlier LA-7)",
+   "kind": "tradition (held)",
+   "span": "1906-c.2010",
+   "region": "Latin America (Caribbean)",
+   "countries": [
+    "Jamaica",
+    "Trinidad and Tobago",
+    "Barbados",
+    "Antigua and Barbuda",
+    "Guyana"
+   ],
+   "river": "Protestant and Evangelical",
+   "rows_overlapping": [
+    "caribbean-churches-of-slavery-and-emancipation",
+    "moravian-church-after-1815",
+    "the-anglican-communion-twentieth-century"
+   ],
+   "evidence": [
+    {
+     "item": "Earlier record: MCCA 1967, CCC 1973, Dayfoot 1999 (verified there); Davis 1990 (S)",
+     "state": "earlier record states"
+    },
+    {
+     "item": "IRM v19 (1930) lines 12240-12245",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "IRM v19"
+   ],
+   "library_lacks": [
+    "any West Indian church's own text after 1906",
+    "a study after 1962"
+   ],
+   "reach": "minutes to 1930 inside; 1962-1973 cite-and-link",
+   "earlier_ruling": "G-LA7 (b): hold until a post-1962 study is verified",
+   "recommendation": "hold stays; name as VIII.54's successor with no source held",
+   "question": {
+    "text": "Name it now so the break after 1906 shows?",
+    "options": [
+     "a: name now",
+     "b: leave to VIII.54's closing line"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "LA-12",
+   "rank": 12,
+   "title": "Spiritual Baptists and Jamaican Revival (retest of the earlier LA-8)",
+   "kind": "tradition (held); two gap stories named, no source held",
+   "span": "1917-1951; to 1921",
+   "region": "Latin America (Caribbean)",
+   "countries": [
+    "Trinidad and Tobago",
+    "Saint Vincent and the Grenadines",
+    "Jamaica"
+   ],
+   "river": "independent and initiated",
+   "rows_overlapping": [],
+   "evidence": [
+    {
+     "item": "Earlier record: ordinance 1917, repeal 1951; Glazier recordings; Bedward 1921",
+     "state": "earlier record: verified / verified (secondary)"
+    },
+    {
+     "item": "Brooks, History of Bedwardism (1917); Beckwith, Black Roadways (1929); Zane 1999",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "the ordinance's text",
+    "Brooks",
+    "Beckwith",
+    "Zane",
+    "a statement of faith"
+   ],
+   "reach": "ordinance, Brooks and Beckwith inside the date rule; studies cite-and-link",
+   "earlier_ruling": "G-LA8 (a): hold, Section A first",
+   "recommendation": "hold stays for a row; the two episodes may be gap stories once one text each is opened",
+   "question": {
+    "text": "May the two episodes be told as gap stories before the row's Section A is settled?",
+    "options": [
+     "a: yes, once one text each is opened",
+     "b: wait for the row"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "LA-13",
+   "rank": 13,
+   "title": "Haiti, 1906-2010 (retest of the earlier LA-11)",
+   "kind": "tradition (held)",
+   "span": "1906-2010",
+   "region": "Latin America (Caribbean)",
+   "countries": [
+    "Haiti"
+   ],
+   "river": "Catholic with Protestants",
+   "rows_overlapping": [
+    "haitian-church-rupture-to-concordat"
+   ],
+   "evidence": [
+    {
+     "item": "cic/texts/leger_haiti-her-history-and-her-detractors_1907.txt lines 11888-11933",
+     "state": "V"
+    },
+    {
+     "item": "Campaign of 1941-42; Duvalier; Ti Legliz; Greene 1993; Hurbon",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "Leger 1907",
+    "Mercati 1919 (the 1860 concordat)"
+   ],
+   "library_lacks": [
+    "everything after 1907"
+   ],
+   "reach": "prints to 1930 inside; the rest cite-and-link",
+   "earlier_ruling": "G-LA11 (a): hold",
+   "recommendation": "hold stays",
+   "question": {
+    "text": "Name Haiti's twentieth-century church now as no source held yet?",
+    "options": [
+     "a: name now",
+     "b: leave unnamed"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "LA-14",
+   "rank": 14,
+   "title": "Who candidates: Erasmo Braga; Anacleto Gonzalez Flores and Luis Padilla; people absent from the Who scan",
+   "kind": "who",
+   "span": "1916-1930 (Braga)",
+   "region": "Latin America",
+   "countries": [
+    "Brazil",
+    "Mexico"
+   ],
+   "river": "Protestant and Evangelical; Catholic",
+   "rows_overlapping": [
+    "protestantism-in-latin-america",
+    "latin-american-catholicism-twentieth-century",
+    "seventh-day-adventist-church-twentieth-century"
+   ],
+   "evidence": [
+    {
+     "item": "Braga: own book 1916 (por, spa); Panama v3 13211; Montevideo v1 1639-1641; IRM v18 (1929) line 17483; IRM v19 (1930) 6143-6146",
+     "state": "V"
+    },
+    {
+     "item": "cic/texts/padilla_esbozo-de-una-biografia-del-martir-luis-padilla-spa_1929.txt (Gonzalez Flores, Padilla)",
+     "state": "V"
+    },
+    {
+     "item": "Pereira: Panama v3 14378-14384",
+     "state": "V"
+    },
+    {
+     "item": "Montevideo v1 9352-9370: a held line for the Stahls",
+     "state": "V"
+    },
+    {
+     "item": "Deaths of Gutierrez, Cardenal, Dussel, Rene Padilla since 2020",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "Braga 1916 (por, spa)",
+    "Panama v3",
+    "Montevideo v1",
+    "IRM v18, v19",
+    "cic/texts/padilla_esbozo-de-una-biografia-del-martir-luis-padilla-spa_1929.txt"
+   ],
+   "library_lacks": [
+    "a life of Braga",
+    "sources for the 17 people listed as wanted"
+   ],
+   "reach": "Braga inside; most others cite-and-link",
+   "earlier_ruling": "Who scan 2026-11-12: none of the first-table people is in it",
+   "recommendation": "Braga a Who inside IX.63; the two Guadalajara men story persons; the rest wanted",
+   "question": {
+    "text": "Enter Erasmo Braga as a Who on his held works?",
+    "options": [
+     "a: Who now",
+     "b: listed only until a study of his life is held"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "LA-15",
+   "rank": 15,
+   "title": "Teologia india (swept in full)",
+   "kind": "named, no source held (would be a line in IX.62)",
+   "span": "c.1990-c.2010",
+   "region": "Latin America",
+   "countries": [
+    "Mexico",
+    "Guatemala",
+    "Ecuador",
+    "Bolivia",
+    "Peru"
+   ],
+   "river": "Catholic",
+   "rows_overlapping": [
+    "latin-american-catholicism-twentieth-century"
+   ],
+   "evidence": [
+    {
+     "item": "Nothing opened; earlier record had one [S] item",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "proceedings of the meetings",
+    "a study"
+   ],
+   "reach": "cite-and-link only",
+   "earlier_ruling": "none (not swept); school-of-thought rule of V2.0 section 1B applies",
+   "recommendation": "name it; no line until proceedings are opened",
+   "question": {
+    "text": "Name it now?",
+    "options": [
+     "a: name now",
+     "b: wait"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "LA-16",
+   "rank": 16,
+   "title": "Andean and Amazonian indigenous Christianity (retest of SUP-7)",
+   "kind": "lines already entered; SIL line still held; Curaray story named, no source held",
+   "span": "1911-c.2010",
+   "region": "Latin America",
+   "countries": [
+    "Ecuador",
+    "Peru",
+    "Bolivia"
+   ],
+   "river": "Protestant and Evangelical; Catholic",
+   "rows_overlapping": [
+    "protestantism-in-latin-america",
+    "latin-american-catholicism-twentieth-century",
+    "seventh-day-adventist-church-twentieth-century"
+   ],
+   "evidence": [
+    {
+     "item": "Montevideo v1 9340-9382; Panama v1 8153-8161",
+     "state": "V"
+    },
+    {
+     "item": "The Curaray killings, January 1956",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "Montevideo v1",
+    "Panama v1"
+   ],
+   "library_lacks": [
+    "the SIL's own account",
+    "Stoll",
+    "a study of the Andes as one subject"
+   ],
+   "reach": "cite-and-link, unless a 1957 US book is unrenewed (R7) [S]",
+   "earlier_ruling": "SUP-7 (a): four named lines, no row; SIL line held (Open-Gaps 139)",
+   "recommendation": "no change; name the Curaray story",
+   "question": {
+    "text": "Name the Curaray story now, or wait for the SIL line?",
+    "options": [
+     "a: name now",
+     "b: wait"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "LA-17",
+   "rank": 17,
+   "title": "Eastern churches in Latin America (retest of the earlier LA-13)",
+   "kind": "named, no source held",
+   "span": "1906-c.2010",
+   "region": "Latin America",
+   "countries": [
+    "Argentina",
+    "Brazil",
+    "Mexico",
+    "Chile"
+   ],
+   "river": "Orthodox; Syriac; Eastern Catholic",
+   "rows_overlapping": [
+    "the-sayfo-and-the-syriac-diaspora",
+    "the-armenian-church-after-the-genocide-medz-yegh"
+   ],
+   "evidence": [
+    {
+     "item": "Montevideo v1 lines 5865-5869 (Maronite missionaries in Argentina, 1925; a Protestant survey's estimates)",
+     "state": "V"
+    },
+    {
+     "item": "All else",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "Montevideo v1"
+   ],
+   "library_lacks": [
+    "any of these churches' own texts",
+    "a study"
+   ],
+   "reach": "prints to 1930 inside; the rest cite-and-link",
+   "earlier_ruling": "LA-13: hold for sources",
+   "recommendation": "hold stays",
+   "question": {
+    "text": "None new.",
+    "options": [],
+    "recommended": ""
+   }
+  },
+  {
+   "id": "LA-18",
+   "rank": 18,
+   "title": "The Mennonite colonies of Paraguay and Mexico",
+   "kind": "named, no source held (would be a gap story)",
+   "span": "1920s-c.2010",
+   "region": "Latin America",
+   "countries": [
+    "Paraguay",
+    "Mexico"
+   ],
+   "river": "Protestant and Evangelical (Anabaptist)",
+   "rows_overlapping": [
+    "mennonites-and-amish-after-1650"
+   ],
+   "evidence": [
+    {
+     "item": "Nothing opened",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "any colony's own account"
+   ],
+   "reach": "prints to 1930 inside",
+   "earlier_ruling": "2026-11-09: out of scope for a tradition row; flag for the Anabaptist river",
+   "recommendation": "name it; pass to the North America and Europe passes",
+   "question": {
+    "text": "None; a coordination note.",
+    "options": [],
+    "recommended": ""
+   }
+  },
+  {
+   "id": "LA-19",
+   "rank": 19,
+   "title": "Earlier out-of-scope items tested for the other five kinds: liberation theology, base communities, La Luz del Mundo, the Legionaries, Sodalitium, Schoenstatt",
+   "kind": "label or search name; named, no source held",
+   "span": "1914-c.2010",
+   "region": "Latin America",
+   "countries": [
+    "Peru",
+    "Brazil",
+    "El Salvador",
+    "Mexico",
+    "Chile"
+   ],
+   "river": "Catholic; Non-Nicene",
+   "rows_overlapping": [
+    "latin-american-base-communities",
+    "iglesia-ni-cristo-the-way-international-unificat",
+    "catholic-lay-renewal-worlds-catholic-worker-foco"
+   ],
+   "evidence": [
+    {
+     "item": "Census search: no era 9 or 10 text contains Legionar, Sodalit, Schoenstatt or Maciel",
+     "state": "V (repo search)"
+    },
+    {
+     "item": "All details of the three movements",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "any text of the three movements"
+   ],
+   "reach": "cite-and-link",
+   "earlier_ruling": "2026-11-09 section 4.3: liberation theology a line in IX.8; IX.8 and IX.16 carry the next two; the three movements 'lines in IX.7 / IX.47', never written in",
+   "recommendation": "four search names; three items named with no source held",
+   "question": {
+    "text": "Name the Legionaries, Sodalitium and Schoenstatt as no source held yet?",
+    "options": [
+     "a: name the three",
+     "b: leave out"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "LA-20",
+   "rank": 20,
+   "title": "Labels and search names",
+   "kind": "label or search name",
+   "span": "era 10",
+   "region": "Latin America",
+   "countries": [],
+   "river": "all",
+   "rows_overlapping": [
+    "latin-american-base-communities",
+    "latin-american-catholicism-twentieth-century",
+    "global-south-pentecostal-christianity",
+    "protestantism-in-latin-america",
+    "iglesia-ni-cristo-the-way-international-unificat",
+    "oneness-pentecostalism",
+    "modern-ethiopian-and-eritrean-christianity"
+   ],
+   "evidence": [
+    {
+     "item": "Each name checked against the row text and search-names.json",
+     "state": "V (repo search)"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [],
+   "reach": "not applicable",
+   "earlier_ruling": "none",
+   "recommendation": "add the names in the LA-20 table",
+   "question": {
+    "text": "Add the ten name groups as search names?",
+    "options": [
+     "a: add",
+     "b: add only the first four"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "LA-21",
+   "rank": 21,
+   "title": "Named, no source held: Mita; the Israelites of the New Universal Covenant; the Brazilian Catholic Apostolic Church; Padre Cicero's Juazeiro",
+   "kind": "named, no source held",
+   "span": "1934-c.2010",
+   "region": "Latin America",
+   "countries": [
+    "Puerto Rico",
+    "Peru",
+    "Brazil"
+   ],
+   "river": "Non-Nicene; independent; Catholic",
+   "rows_overlapping": [
+    "iglesia-ni-cristo-the-way-international-unificat",
+    "latin-american-catholicism-twentieth-century",
+    "canudos-belo-monte"
+   ],
+   "evidence": [
+    {
+     "item": "Nothing opened",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "each body's own texts",
+    "a study each"
+   ],
+   "reach": "mostly cite-and-link",
+   "earlier_ruling": "none",
+   "recommendation": "name all four",
+   "question": {
+    "text": "Name all four, or only those with a source in sight?",
+    "options": [
+     "a: all four",
+     "b: only with a source in sight"
+    ],
+    "recommended": "a"
+   }
+  }
+ ]
+}

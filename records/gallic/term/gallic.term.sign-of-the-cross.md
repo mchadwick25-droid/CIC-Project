@@ -40,6 +40,8 @@ retrieval:
   - blessed oil, threads, and straw (retrieve blessing)
   - the cross as a doctrine of atonement
   - later liturgical rubrics for the gesture
+  - "the participant asks for the saint's power in general (retrieve gallic.term.virtus)"
+  - "the participant asks for blessed oil, threads and straw (retrieve gallic.term.blessing)"
 relations:
 - type: associated-with
   target: gallic.term.soldier-of-christ
@@ -103,8 +105,8 @@ use_note:
   not_for:
     - "a devotional or liturgical gesture, or a mark of denominational identity"
     - "a superstition"
-    - "the saint's power in general, which sits in gallic.term.virtus"
-    - "blessed oil, threads and straw, which sit in gallic.term.blessing"
+    - "the saint's power in general"
+    - "blessed oil, threads and straw"
   years: {from: 397, to: 426}
   status: reviewed
 ---

@@ -1,0 +1,14 @@
+{
+ "item_id": "idef3de0a319a",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "and death's kingdom held everyone alike until One Man broke into it",
+   "source_words": "Thus, upon all men it passed from Moses until the world shall end. Yet Moses preached that its kingdom is made void.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Aphrahat, Demonstration XXII.2, npnf213 lines 27994-28630. In the located passage, death passes upon all men until the world ends, and the first blow to its kingdom is Moses' proclamation of the resurrection, not 'One Man'. The answer's closing line, that grace is 'ending death's rule', also outruns this passage. Christ's victory over death may come later in Dem. XXII, but nothing in the cited material shows it, and the Hallock VII source is unresolved."
+  }
+ ]
+}

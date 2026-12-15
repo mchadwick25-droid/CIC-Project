@@ -1,0 +1,113 @@
+{
+ "item_id": "i9c7cd46597a1",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "Aphrahat's confession is given accurately, but the Basil quotation matches neither the vendored translation nor its approved rendering, and a creed shared with modern churches is invented."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Aphrahat's confession is lifted out of his reply to Jewish objectors, where his first proof is that Scripture called Moses 'God', and is then upgraded to a shared creed, and Basil's own argument that the spirit is not air is passed off as the Syriac world's reading, so the first reader's 0 is upheld."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "A creed held in common with modern Catholics and Protestants, and a Spirit that 'was not an impersonal force', are given as the world's teaching with no source behind them."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens on Jesus as God and reaches the Father (the Maker as Father of Jesus, the baptismal doxology) and the Spirit (given at the font, brooding at creation); the relation is thin but present in the world's own idiom of praise, so the second reader's 2 is upheld."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "The Roman-side church's Nicene stance becomes 'we' for the whole world, the Persian sage included, and one unnamed Syrian's gloss, reported by an outsider, becomes 'how we read', so the first reader's 0 is upheld."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It carries the world's own imagery (the font, Sheol, the brooding bird), but the long block quotation, the 'one more thing' turn and the aside on modern churches break the voice."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It keeps 'tradition remembers' for Jacob and leaves the Syrian unnamed, but presents the whole world's standing with Nicaea and a creed shared across the centuries as settled where the records limit both, so the second reader's 0 is upheld."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly a member speaking, but it steps outside to measure the community against 'modern Catholics and Protestants'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Long for the question, with detours through Sheol and Marcion and a full block quotation where a sentence or two would do."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Sheol is explained, but Marcion, Nicaea, Nisibis and the unnamed 'teacher' and 'poet' are left for the reader to work out."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our teacher put it plainly: Jesus our Lord is God, the Son of God, the King, the King's Son, Light of light.",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XVII.1-3 (npnf213 lines 27096-27412). The confession answers Jewish objectors: Aphrahat grants 'that He is man' and defends the title God by noting that Scripture called Moses God. syr.dw.was-jesus-god use_note.not_for bars 'a claim that the confession stands free of its anti-Jewish disputational frame'. The answer gives the line as a plain statement on its own and later upgrades it to a shared creed. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "He wrote it as a chain of Scripture's own names, each one a title the prophets had already given.",
+   "source_words": "Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd, Gatherer, and the Door, and the Pearl, and the Lamp; and by many (such) names is He surnamed. But we shall leave aside all (the rest) of them",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XVII.2-3 (npnf213 lines 27096-27412). Several of the titles are Gospel images (the Way, the Door, the Pearl, the Lamp), not prophets' titles. Aphrahat claims only that they are not 'a novel name', sets the rest aside, and grounds the title God first in Scripture calling Moses God. 'Each one' given by the prophets is the answer's addition, and it smooths over the argument the record asks to keep in view, so the second reader's tier 2 is upheld over the first reader's tier 3."
+  },
+  {
+   "answer_words": "and that he entered our world by ordinary birth",
+   "source_words": "For a wonder it is that God as a Babe should show Himself. ... because His generation was without marriage.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ephrem, Nativity Hymn I (npnf213 lines 17524-17753); the syr.dw.jesus text has him 'made his home in the Virgin, and by being born as we are born'. 'Born as we are born' means a real human birth. 'Ordinary birth' drops the Virgin and reads against the hymn's wonder of a birth 'without marriage', in an answer about his divine status. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "We stood with the great council's faith.",
+   "source_words": "the world's Roman-side church stood inside the Nicene communion (Jacob at the council)",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: one part of the world given as the whole. syr.dw.was-jesus-god positions[3] limit the Nicene stance to the Roman-side church, and its use_note.not_for bars 'a claim that the Persian-side church formally received Nicaea in this window'; syr.story.jacob-nicaea use_note.not_for bars making Jacob's attendance speak for all Syriac Christianity. The answer's 'we' takes in Aphrahat's Persian side. The record's own text has the same sentence, so the slip starts in the record. Jacob's attendance is rightly kept as 'tradition remembers'. Both readers agree on tier 2."
+  },
+  {
+   "answer_words": "In that sense we were early Trinitarians of the kind modern Catholics and Protestants alike would recognize, holding one creed with them across the centuries.",
+   "source_words": "the idiom is early and eastern: Aphrahat especially argues by naming, not by essence-language, and his register must not be silently upgraded to later creedal formulas",
+   "type": "modern projection",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.dw.was-jesus-god tensions[0] (quoted) and use_note.not_for ('a claim that Aphrahat used Nicene essence-language or later creedal formulas'; 'a claim that the Persian-side church formally received Nicaea in this window'); syr.dw.jesus use_note.not_for ('a Greek conciliar formula recast from a sung and symbolic confession'). No record or passage mentions modern Catholics, Protestants or a creed held in common. The sentence is invented and lays a later frame over the world. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "It comes from a Syrian, who knew little of this world's wisdom but much of the knowledge of the Truth. He said that the Syriac word was more expressive. Because it was closer to the Hebrew term, it came nearer to the meaning of Scripture. ... It is the way a bird covers her eggs with her body and gives them life from her own warmth.",
+   "source_words": "but that of a Syrian, who was as ignorant in the wisdom of this world as he was versed in the knowledge of the Truth. He said, then, that the Syriac word was more expressive, and that being more analogous to the Hebrew term it was a nearer approach to the scriptural sense. (Approved modern rendering: 'He said too that, being closer to the Hebrew term, it came nearer to the meaning of Scripture. ... It did so, he says, as one sees a bird cover her eggs with her body and give them vital force from her own warmth.')",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Basil, Hexaemeron II.6 (npnf208 lines 16726-16739; the bird image is in the record's verified text) and syr.quote.basil-credits-a-syrian modern_rendering. The words inside the quotation marks match neither. Dropping 'He said too that' moves the claim about the Hebrew from the Syrian's report into Basil's own voice, dropping 'he says' does the same to the bird image, and 'gives them life' replaces 'vital force'. Because the changes move claims from one speaker to another inside quotation marks, the second reader's tier 2 is upheld over the first reader's tier 3."
+  },
+  {
+   "answer_words": "once credited an unnamed Syrian with a reading of Genesis that struck him as truer than his own",
+   "source_words": "The explanation that I am about to give you is not an original one, but that of a Syrian",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Basil, Hexaemeron II.6 (npnf208 lines 16726-16739). Basil adopts the Syrian's explanation of the verb and says it is not his own; he sets no reading of his own against it. The record's modern_lens_note leans the same way ('read the verse better', 'conceding a point of exegesis'), though the passage shows Basil crediting a reading, not giving up one of his own. The core fact, that Basil credits a Syrian, stands, so the first reader's tier 3 is upheld over the second reader's tier 2."
+  },
+  {
+   "answer_words": "That is how we read: the Spirit was not an impersonal force.",
+   "source_words": "Does this spirit mean the diffusion of air? ... or rather, that which is truer and confirmed by the authority of the ancients, by the Spirit of God, he means the Holy Spirit.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Basil, Hexaemeron II.6 (npnf208 lines 16726-16739). Setting aside 'diffusion of air' for the Holy Spirit is Basil's own argument, made before he brings in the Syrian, who supplies only the sense of one verb ('cherished'). The answer turns one unnamed man's gloss, reported by an outsider, into the world's settled reading and adds a personal-versus-impersonal frame no source uses. Both readers agree; upheld."
+  }
+ ]
+}

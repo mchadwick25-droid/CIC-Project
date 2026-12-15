@@ -1,0 +1,89 @@
+{
+ "item_id": "if76d82c9e5e0",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Trallians 9 chain, Justin's Word in every race and the Didache cup prayer are paraphrased faithfully, with only small loosenings."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Didache cup prayer, one handbook's form, is given as what 'we' said at the thanksgiving, although the cited eucharistia record stresses that the form varied from church to church."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The flat claim that none of the surviving writers ever worked out how the Son relates to the Father overreaches against Justin's Logos theology ('Christ is the first-born of God... the Word')."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It addresses Jesus and the Father but never mentions the Spirit, which the question asks about, and it spends a long paragraph on the leadership and docetic quarrels."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It correctly opens with 'Ignatius called...', then closes with 'We called him God in worship', so one author's usage becomes the world's practice."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images (the holy vine of David, the one overseer)."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is frank about the lack of worked-out doctrine, but it states that absence more absolutely than the sources allow."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, in the first person, through the world's worship and quarrels."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It digresses at length into who should lead and Ignatius's polemic, which the question did not ask about."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Episkopos and eucharistia are glossed, and the sentences are plain."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "[question wording withheld] and the Spirit. [answer contains no mention of the Spirit]",
+   "source_words": "he taking them, gives praise and glory to the Father of the universe, through the name of the Son and of the Holy Ghost",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology 65 (anf01 lines 16401-16535), cited under pahc.term.eucharistia: a Father-Son-Spirit form of thanksgiving is attested in the cited material, yet the answer is silent on the Spirit."
+  },
+  {
+   "answer_words": "How calling Jesus God fits with calling the Father God, when God is one - none of us whose writing survives ever wrote that out.",
+   "source_words": "We have been taught that Christ is the first-born of God, and we have declared above that He is the Word of whom every race of men were partakers",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706). Justin develops a Logos account of the Son's relation to the Father (first-born, Word), so the absolute 'none of us... ever wrote that out' overstates the record pahc.witness.jesus-as-god, which the answer echoes. That record is Contested and Ignatius-only."
+  },
+  {
+   "answer_words": "We called him God in worship. We did not explain how.",
+   "source_words": "Ignatius repeatedly calls Jesus Christ 'our God' in worship and greeting",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.jesus-as-god use_note and divergence_note (Documented for Ignatius; Contested beyond). The record's own text ('We can tell you plainly that we called him God') makes the same move, and the answer carries it into its close."
+  },
+  {
+   "answer_words": "When we gave thanks over the cup - the eucharistia, our thanksgiving - we thanked the Father for the holy vine of David his servant, made known to us through Jesus.",
+   "source_words": "The form varies: one handbook gives thanks cup-first for vine and knowledge with no supper story told at all; Rome's account runs reading, discourse, prayer, thanksgiving",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.eucharistia informational sense and not_for 'a uniform ritual with fixed prayers'; Didache 9 (anf07 lines 12954-12977). The answer also drops the Didache's 'Jesus Thy Servant', a title that bears directly on the question asked."
+  },
+  {
+   "answer_words": "Justin went further than most",
+   "source_words": "One of us, Justin, went further and said God's own Word was present in some measure in every people",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.god-and-argument text: 'than most' is an added comparison that no cited source supports."
+  }
+ ]
+}

@@ -30,22 +30,13 @@ relations:
 name: Martyr-Cult and Confessor Memory Sustaining Identity
 kind: ongoing
 description: >-
-  Each year, martyrs were remembered at their graves. The record documents this practice and the
-  martyr texts it kept adding to. Both worked on this world again and again throughout its active
-  life.
+  Each year, martyrs were remembered at their graves. The martyr texts we kept adding to were read there. Both worked on us again and again throughout our life.
 
-  To gather at a martyr's grave on the day appointed and hear the account read again is not to
-  remember something finished. It is to be shown, again, what this world already believes itself
-  to be. It is the church that suffers, goes on suffering, and is proved true by it.
+  To gather at a martyr's grave on the day appointed and hear the account read again is not to remember something finished. It is to be shown, again, what we believe ourselves to be. We are the church that suffers, goes on suffering, and is proved true by it.
 
-  This practice keeps this world's identity as the church of the martyrs, as modern scholars call it, alive at all times. It is
-  the means by which the Macarian repression, a sharp episode of persecution, turned into lasting
-  formation. Through this ongoing practice, a single act of repression became a permanent fact of
-  worship.
+  This practice keeps our identity as a church of martyrs alive at all times. It is the means by which the Macarian repression, a sharp episode of persecution, turned into lasting formation. Through this ongoing practice, a single act of repression became a permanent fact of worship.
 
-  The link runs directly from that repression. The repression triggered the writing of new texts
-  of remembrance. In this way, a sharp episode of persecution became an ongoing practice of
-  worship.
+  The link runs directly from that repression. The repression triggered the writing of new texts of remembrance. In this way, a sharp episode of persecution became an ongoing practice of worship.
 manifestations:
 - the annual reading of the Passio Donati sermon, every twelfth of March, at the martyrs' own grave ("in
   solemni et anniversaria commemoratione")

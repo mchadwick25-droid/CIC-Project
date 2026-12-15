@@ -1,0 +1,22 @@
+{
+ "item_id": "i6dbea019c3fa",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "The frontier cities we knew changed hands, were rebuilt, or vanished under later occupation.",
+   "source_words": "Edessa's material remains are thin, because the modern city sits on the ancient one.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.core.syriac thinness and horizon. The frontier cities the record names are Edessa and Nisibis. The record itself says the modern city sits on ancient Edessa, so it did not vanish, and the horizon puts Nisibis changing hands in 363, inside the window ('Roman fortress-city from 298 until ceded to Persia in 363'), not after it. The outside referee adds that both cities are still inhabited. My filed error on this sentence covered only the narration of events after 410, not the misleading 'vanished'."
+  },
+  {
+   "answer_words": "We are the voice of a formation that closed before those later branches took their own distinct shapes.",
+   "source_words": "the institutional change that ends this world's own formation logic",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: build vocabulary in the voice. 'A formation that closed' echoes the build's own terms (syr.core.syriac horizon, 'formation logic') rather than how a member of the world would speak. The October second pass flagged this in its craft note."
+  }
+ ]
+}

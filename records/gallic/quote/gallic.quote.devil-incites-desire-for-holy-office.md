@@ -26,6 +26,7 @@ retrieval:
   - "participant asks how Egyptian monastic teaching treated the desire for ordination"
   prefer_instead:
   - "participant asks about a specific historical case of a monk drawn into office - this record carries the general teaching, not a named case"
+  - "the participant asks for Archebius's lament over his own election (retrieve gallic.quote.archebius-carried-off-to-panephysis)"
 text: >-
   Or else when he incites a man to desire the holy office of the clergy
   under the pretext of edifying many people, and the love of spiritual
@@ -51,7 +52,7 @@ use_note:
   not_for:
     - "a claim that ordination itself is evil"
     - "Cassian's own voice, when the teaching is Moses's as Cassian records it"
-    - "Archebius's lament over his own election, which sits in gallic.quote.archebius-carried-off-to-panephysis"
+    - "Archebius's lament over his own election"
   years: {from: 426, to: 426}
   status: reviewed
 ---

@@ -45,6 +45,9 @@ sources:
   license: public-domain
 - source_id: gallic.source.cassian-conferences-xii-xxii-absence
   locus: "Conf. XII and XXII 'not translated'/'omitted' - two eyewitness conferences removed from this world's English text; the fracture at the edge"
+retrieval:
+  prefer_instead:
+  - "the participant asks for imitation as a mechanism in itself (retrieve gallic.term.example-imitation)"
 relations:
 - type: associated-with
   target: gallic.gravity.monk-bishop
@@ -97,25 +100,19 @@ classification: supporting
 description: >-
   Authority to teach or narrate rests on having seen and heard a named master, and formation happens
   by imitation of a named exemplar. Sulpitius writes 'the life of a most holy man, which shall serve
-  in future as an example to others' (Vita I), and Marmoutier's disciples are 'disciplined after the
-  example of the saintly master' (Vita X), and Martin's last saying is 'I have sinned if I leave you
-  a different example' (Ep. III), and Gallus can say 'I myself am a witness' (Dial. II.4). Cassian
-  writes that 'these things cannot be taught save by one who has had experience of them' (Inst.
-  Pref.). The Conferences are reported speech of named elders whom God 'has deemed us worthy both to
-  see ... and to dwell with'. The novice takes his examples 'from a very few or indeed from one or
-  two only' (Inst. IV.40). At Lérins the value is present as writings collated (Comm. ch. 3, ch.
-  28). It is also present as a disciple's Life of his master (Hilary's Life of Honoratus, Gennadius
-  ch. LXX).
+  in future as an example to others' (Vita I), and the disciples of Martin's monastery are
+  'disciplined after the example of the saintly master' (Vita X), and Martin's last saying is 'I
+  have sinned if I leave you a different example' (Ep. III), and Gallus can say 'I myself am a
+  witness' (Dial. II.4). Cassian writes that 'these things cannot be taught save by one who has had
+  experience of them' (Inst. Pref.). The Conferences are reported speech of named elders whom God
+  'has deemed us worthy both to see ... and to dwell with'. The novice takes his examples 'from a
+  very few or indeed from one or two only' (Inst. IV.40). At Lérins the value is present as writings
+  collated (Comm. ch. 3, ch. 28). It is also present as a disciple's Life of his master (Hilary's
+  Life of Honoratus).
 
-  The texts raise no doubt that the value is attested. But it was a convention shared across late
-  antiquity: two unconnected Latin monastic communities could each have inherited it. So its
-  presence at both houses proves less about their unity. It shapes the form of both literatures. The
-  Dialogues are built as eyewitness testimony and the Conferences as heard talks. Vincent carried it
-  from the heard to the read. It works inside the frame that the monk-bishop and Egypt-as-measure
-  gravities set, so it is a supporting gravity, not a primary one. In the grace quarrel it became a
-  weapon: Cassian's authority was that he had heard Chaeremon. Transmission also damaged this value.
-  The English edition cut Conferences XII and XXII, which removed two eyewitness conferences from
-  this world's text.
+  It shapes the form of both literatures. The Dialogues are built as eyewitness testimony and the
+  Conferences as heard talks. Vincent carried it from the heard to the read. In the grace quarrel it
+  became a weapon: Cassian's authority was that he had heard Chaeremon.
 manifestations:
 - "Vita ch. I: a Life written so that a man 'worthy of imitation' should not remain unknown, its readers 'roused to the pursuit of true knowledge, and heavenly warfare, and divine virtue'"
 - "Martin's dying 'I have sinned if I leave you a different example' (Ep. III); Gallus's 'I myself am a witness' (Dial. II.4); Ep. I defending the Vita's authority against a skeptic"
@@ -127,9 +124,9 @@ use_note:
   means: "Authority to teach rests on having seen and heard a named master, so formation is imitation of a named exemplar, shifting at Lerins from men seen to writings read."
   not_for:
     - "an impersonal institution or rule as the carrier of formation"
-    - "imitation as a mechanism in itself, which sits in gallic.term.example-imitation"
-    - "the silence of guests and of the countryside people, which this record does not hold"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "imitation as a mechanism in itself"
+    - "the silence of guests and of the countryside people, which our books do not hold"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 434}
   status: reviewed
 ---

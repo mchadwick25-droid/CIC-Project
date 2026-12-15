@@ -1,0 +1,73 @@
+{
+ "item_id": "if63cbdbaec23",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "It mostly restates the honest-limit record, but adds 'lasting' to the attested heart and moves the place of formation from the home to marriage itself."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The one cited record is used for what it is, an honest statement of what the available sources can and cannot give."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'What marriage was for' builds a purpose the record does not attest and presents it as what 'we can say'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers both halves directly: what marriage meant, as far as attested, and that how it was marked cannot be said."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "What Clement's book defended becomes what 'we held', with no sign that his need to defend marriage points to disagreement around him."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is clear and calm but flat, and nearly half of it is about what cannot be said."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the gap and the unknown way of marking marriage plainly, without inventing ceremonies to fill it."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we' but offers little of the world's own way of seeing marriage and talks mostly about 'our record' and 'the sources'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and sized to what the evidence can support."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain throughout, and context makes clear that the Stromateis is a book of Clement's."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "We held marriage as lasting, honorable, and a place where souls are formed.",
+   "source_words": "alx.limit.marriage, statement: 'We can tell you the heart of it: marriage was honored, the body was not despised, and the home was a place of formation.' use_note: 'so only its heart is attested: marriage honored, the body not despised.'",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "'Lasting', a claim about permanence, is not part of the attested heart, and the use_note says only that heart is attested. The record also names the home, not marriage, as the place of formation."
+  },
+  {
+   "answer_words": "What we can say is what marriage was for: a bond where two people lived out their formation together, in the body and not against it.",
+   "source_words": "alx.limit.marriage, not_for: 'stating Clement's views on sexuality beyond the stated heart'. use_note: 'so only its heart is attested: marriage honored, the body not despised.'",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The record attests no purpose for marriage. The answer builds one, two people sharing their formation, which reads like modern companionate marriage, and calls it what 'we can say'. Clement's own definition elsewhere (Stromateis II.23, not cited here) begins 'Marriage is the first conjunction of man and woman for the procreation of legitimate children'. The answer leaves that purpose out."
+  },
+  {
+   "answer_words": "That book has come down in a form we cannot quote to you in your tongue, so the full answer on what marriage meant among us we cannot honestly give you from that book.",
+   "source_words": "alx.limit.marriage, why_sources_cannot_answer: 'Stromateis III - the corpus's most direct treatment of marriage, sexuality, and the body - has no public-domain English translation (ANF left it in Latin; the modern translations are in copyright).' not_for: 'presenting the gap as absence of any Alexandrian teaching on marriage'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: the answer blurs what kind of gap this is. The limit is a modern one: the English edition the project may quote left Book III in Latin, and the modern English versions are in copyright. 'Has come down in a form' suggests the book reached us damaged or cannot be translated. Because it points to no other teaching, the answer also leans toward the not_for warning against presenting the gap as an absence."
+  }
+ ]
+}

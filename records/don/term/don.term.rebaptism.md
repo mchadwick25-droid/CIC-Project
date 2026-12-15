@@ -87,10 +87,10 @@ prior_sense: 'The word already had a history in Africa before the schism: Cypria
 use_note:
   means: "For Donatists it was no second baptism: a hand from a tainted line washes nothing, so those from the other church received their first real one."
   not_for:
-    - "a claim that it was a modern adult rebaptism chosen for personal renewal"
+    - "a claim that it was an adult rebaptism chosen for personal renewal"
     - "a claim that it was a ritual scruple about repeating a sacrament"
     - "a claim that it denied the first rite happened at all, rather than that it conferred anything"
-    - "a claim that it was a private opinion of a rigorist minority; its standing as the communion's enacted norm sits in don.gravity.rebaptism-boundary"
+    - "a claim that it was a private opinion of a rigorist minority"
   years: {from: 311, to: 439}
   status: reviewed
 ---

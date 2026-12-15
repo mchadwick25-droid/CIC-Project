@@ -1668,37 +1668,93 @@ def gate_cells_required(records, fleet, registry) -> list[str]:
     ]
 
 
-# world_core fields whose job is to name the world's edge; they may name the
-# later thing as the edge.
-_EDGE_FIELDS = {("world_core", "horizon"), ("world_core", "cautions")}
+# Guard text: what the voice must keep out of its answer, compiled apart from
+# what it may say (engine.m2.builders). A guard may name the thing it keeps
+# out; the guard-wording review keeps that to where no neutral phrasing serves.
+_GUARD_FIELDS = {("world_core", "cautions")}
 # Fields the voice-facing roles declare that the voice never reads: the
 # source wording of a quote or story (decision 24).
 _UNVOICED_FIELDS = {("quote", "text"), ("story", "text")}
+# A quote's rendering carries an ancient author's own words: "to this day" or
+# "those who would believe afterward" is the author's time, not ours. Only a
+# dated name or project language the rendering itself adds is a breach.
+_SOURCE_VOICE_FIELDS = {("quote", "modern_rendering")}
+_SOURCE_VOICE_FAMILIES = frozenset({"gazetteer", "modern_term", "year", "century", "modern_church", "modern_scholar", "project_language"})
+
+
+def horizon_fields(record_type: str) -> list[str]:
+    """The fields of a record type the horizon gate reads: everything the
+    voice reads as ground or as its own standing instruction, less guard
+    text and source wording."""
+    fields = fields_with_role(record_type, "voice-diet", "evidence-head") + shared_fields_with_role("voice-diet", "evidence-head")
+    if record_type == "voice_craft":
+        fields = fields_with_role(record_type, "instruction")
+    return [f for f in fields if (record_type, f) not in _GUARD_FIELDS | _UNVOICED_FIELDS]
+
+
+# Fields the evidence block reads to the voice beside a record's head
+# (engine.m4.evidence): a world's thin-topic notes, a story's unknown detail,
+# a quote's setting.
+_EVIDENCE_RIDERS = {
+    "world_core": ("thin_topics.note",),
+    "story": ("absent_detail",),
+    "quote": ("setting",),
+}
+
+
+def _voiced_texts(record: dict, field: str) -> list[str]:
+    if record.get("record_type") == "demonstration" and field == "exchange":
+        return [t.get("text") or "" for t in record.get("exchange") or [] if isinstance(t, dict) and t.get("speaker") == "representative"]
+    if field == "thin_topics.note":
+        return [t.get("note") or "" for t in record.get("thin_topics") or [] if isinstance(t, dict)]
+    if field == "setting":
+        setting = record.get("setting")
+        return [str(v) for v in setting.values() if isinstance(v, str)] if isinstance(setting, dict) else []
+    return field_texts(record, field)
+
+
+def _guard_texts(record: dict) -> list[tuple[str, list[str]]]:
+    note = record.get("use_note") or {}
+    out = [("use_note.not_for", [t for t in note.get("not_for") or [] if isinstance(t, str)]),
+           ("claim_guards", [t for t in record.get("claim_guards") or [] if isinstance(t, str)])]
+    if record.get("record_type") == "world_core" and isinstance(record.get("cautions"), str):
+        out.append(("cautions", [record["cautions"]]))
+    return out
 
 
 def gate_horizon(records, fleet, registry) -> list[str]:
-    """A voiced record's voice-facing text stays inside the world's window:
-    no gazetteer event, modern term, explicit year or century after the
-    window's end (engine.m1.horizon). Its use note's meaning is read too,
-    since the evidence block gives it to the voice."""
-    from .horizon import dated_terms, post_window_mentions
+    """A voiced record speaks only from inside the world's own time: no
+    dated event, modern term, year or century after the window's end, no
+    narration of what came later, no present-day framing, no modern church
+    or modern scholar, and no project language (engine.m1.horizon,
+    engine/m1/data/horizon_definition.yaml). Its use note's meaning is read
+    too, since the evidence block gives it to the voice."""
+    from .horizon import dated_terms, horizon_breaches
 
     end = _window_end(records, registry)
-    if end is None:
-        return []
     terms = dated_terms(fleet)
     findings = []
     for rid, r in sorted(voiced_records(records).items()):
         rtype = r.get("record_type")
-        roles = ("voice-diet", "evidence-head")
-        for field in fields_with_role(rtype, *roles) + shared_fields_with_role(*roles):
-            if (rtype, field) in _EDGE_FIELDS or (rtype, field) in _UNVOICED_FIELDS:
-                continue
-            texts = field_texts(r, field)
-            mentions = [m for text in texts for m in post_window_mentions(text, end, terms)]
-            if mentions:
-                findings.append(f"{rid}.{field}: names {', '.join(dict.fromkeys(mentions))}, after the window closes in {end}; "
-                                "rewrite it from inside the window, or mark the record voice: analytic")
+        if rtype == "fleet_voice":
+            continue
+        for field in horizon_fields(rtype) + list(_EVIDENCE_RIDERS.get(rtype, ())):
+            texts = _voiced_texts(r, field)
+            breaches = [b for text in texts for b in horizon_breaches(text, end, terms)
+                        if (rtype, field) not in _SOURCE_VOICE_FIELDS or b["family"] in _SOURCE_VOICE_FAMILIES]
+            if breaches:
+                named = ", ".join(dict.fromkeys(f"{b['family']}: '{b['match']}'" for b in breaches))
+                findings.append(f"{rid}.{field}: speaks from outside its own time ({named}); "
+                                "rewrite it from inside the world, move the later knowledge to an analytic record, or mark the record voice: analytic")
+        # Guard text compiles into the voice's prompt as its own section
+        # (engine.m2.builders._guard_section and _record_limits, engine.m4.evidence.limit_lines):
+        # it may name the thing it keeps out, but never in the build's words.
+        for field, texts in _guard_texts(r):
+            breaches = [b for text in texts for b in horizon_breaches(text, None) if b["family"] == "project_language"]
+            if breaches:
+                named = ", ".join(dict.fromkeys(f"{b['family']}: '{b['match']}'" for b in breaches))
+                findings.append(f"{rid}.{field}: guard text uses the build's own words ({named}); "
+                                "write the limit in plain words, and move a pointer to another record into retrieval.prefer_instead")
     return findings
 
 

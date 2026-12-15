@@ -299,6 +299,8 @@ def test_the_horizon_family_reports_a_later_mention_and_needs_the_window():
     from engine.m4.output_check import check_output
     text = "We kept the feast. After the Council of Chalcedon we parted."
     found = [d for d in check_output(text, window_end=400) if d["family"] == "horizon"]
-    assert found == [{"family": "horizon", "finding": "names the Council of Chalcedon (451), after the window closes in 400",
+    assert found == [{"family": "horizon", "finding": "gazetteer: the Council of Chalcedon (451) ('Council of Chalcedon')",
                       "sentence": "After the Council of Chalcedon we parted."}]
     assert not [d for d in check_output(text) if d["family"] == "horizon"]
+    today = [d for d in check_output("We kept the feast. Churches today still keep it.") if d["family"] == "horizon"]
+    assert [d["sentence"] for d in today] == ["Churches today still keep it."]

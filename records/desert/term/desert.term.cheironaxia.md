@@ -51,7 +51,7 @@ use_note:
   not_for:
     - "Hearing it as a menial day-job kept separate from the spiritual life"
     - "Presenting it as proof the monks were really worldly, or as proof they were cut off from village markets"
-    - "Treating the Nepheros letters as describing practice at Nitria, Kellia, or Scetis"
+    - "Treating a rival community's business as describing practice at Nitria, Kellia, or Scetis"
   years: {from: 270, to: 430}
   status: reviewed
 ---

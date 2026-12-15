@@ -127,8 +127,8 @@ use_note:
   not_for:
     - "faith as belief-that, assent to propositions or a private feeling"
     - "'faith alone' as license, a claim that works do not matter"
-    - "justification's technical shape, which sits in witt.term.justification"
-    - "the free-will question, which sits in witt.term.free-will"
+    - "justification's technical shape"
+    - "the free-will question"
   years: {from: 1520, to: 1531}
   status: reviewed
 ---

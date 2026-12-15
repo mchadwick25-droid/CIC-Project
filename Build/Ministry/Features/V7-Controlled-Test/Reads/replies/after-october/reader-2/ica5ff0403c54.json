@@ -1,0 +1,14 @@
+{
+ "item_id": "ica5ff0403c54",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "What the Logos did was enter that whole person, in order to restore it from within toward the likeness of the one whose image it bears.",
+   "source_words": "use_note.means: 'Psyche meant the whole human person made for God, alive and acting through the body, not a ghost caged in flesh.' / not_for: 'a claim that pre-Nicene writers spoke with later Nicene precision'",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.term.psyche is a record about human nature. It makes no claim about the Incarnation. alx.dw.jesus says only that the Logos 'come in flesh' and entered 'what he made'. The answer joins the two records into a new claim about Christ: that the Logos took on a whole human person, soul included. Neither record states this. Whether the Alexandrian writers gave Christ a human soul is itself a sensitive question. The record's Athanasius De Incarnatione source (3-8, 8-10) did not resolve, and the psyche record is marked named-not-rechecked."
+  }
+ ]
+}
