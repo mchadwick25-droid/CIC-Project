@@ -82,7 +82,7 @@ What remains falls into four groups:
 | B1 | Money taken ahead of the project's own gates | Blocking | Fixed on the site; ruled | All three `PAYMENT_LINKS` slots are empty (`cic-website/go-deeper.html:166-170`), and the page says codes are not on sale. Go-Deeper ruling 80 (2026-10-24, "Buying is suspended until accounts are built"). | Same |
 | B1, remainder | Stripe stored-value answer, expiry and refund line, legal and tax questions | Blocking | Open, held by ruling | No Stripe answer is recorded (Go-Deeper Decision-Log, lines 600-602). The expiry and refund line waits for a lawyer (ruling 79). No lawyer for now (Operations Decision Log, 2026-11-12, decision 4). | — |
 | B1, dashboard | Are the three Payment Links still active in Stripe? | Blocking | Needs dashboard | Ruling 80 left the links active in Stripe; only Mark can switch them off. | — |
-| B2 | IP assignment dated before incorporation | Blocking | Outside repo | No record that it was re-signed or ratified. The Pilot Feedback Log (2026-10-24) says "Not asked of Mark yet". | — |
+| B2 | IP assignment dated before incorporation | Blocking | Outside repo: ownership answered by Mark; date point open | Mark, 2026-12-15: Faithways Studio owns the IP; "we did a transfer when we formed faithways Studio". His answer does not say whether the signing fell on or after 2026-07-27, the incorporation date. A lawyer should confirm that point before a sale or due diligence. | — |
 | B3 | No Terms of Use | Blocking | Partly fixed | `cic-website/terms.html` exists (dated 2026-11-12, Colorado law at line 93). It does not yet cover AI-generated content, age, the token licence and expiry, or refunds on tokens. The lawyer's review is on hold. | Same |
 | H1 | Little evidence from real users | High | Open | The Pilot Feedback Log has no entry after 2026-10-26. Tally submissions were not checked. | — |
 | H2 | One person holds everything | High | Partly fixed; outside repo | A private register names two backups (Operations Decision Log, 2026-11-13, decision 15). The plan for a trusted second person is still open (open item 12). | — |
@@ -124,7 +124,7 @@ Each October report ended with five questions. Answered or overtaken: the fixed 
 2. Should the public site keep publishing from `main` now that it carries payment pages? The general ruling predates the payment pages.
 
 **Market**
-3. Was the IP assignment re-signed, and where are the signed copy and bylaws?
+3. Where are the signed copy of the IP assignment and the bylaws? (Ownership answered by Mark, 2026-12-15; see B2.)
 4. Did Stripe answer the stored-value question, and was the restricted-category flag cleared?
 5. How many people have been interviewed since August, and will their words be written down?
 
