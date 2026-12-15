@@ -20,9 +20,10 @@ One line for each sentence of the brief, in order.
 | 1 | 5 | 2 | Frightened by the tortures they saw, and urged on | R12 | R12: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27011-27031 | Lyon | no; "falsely" is the letter's, and no old source in the brief says otherwise |
 | 1 | 5 | 3 | The whole city then raged against them, even people | R13 | R13: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27033-27036 | Lyon | no; the rage is told as an act, and the letter's "like wild beasts" is left off |
 | 1 | 5 | 4 | The prisoners, tortured beyond telling, believed | R70 | R70: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27041-27043 | Lyon | no; Satan's aim is told as the prisoners' belief |
-| 1 | 6 | 1 | They all trembled for Blandina, a slave, and her | R14, R15 | R14: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27054-27073; R15: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27075-27084 | Lyon | no; "a slave" from "her earthly mistress" |
-| 1 | 6 | 2 | But the men who tortured her from morning until | R15 | R15: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27075-27084 | Lyon | no; their own admission is told as an act (Do not say, R15) |
-| 1 | 6 | 3 | Her relief from the pain was to say | R16 | R16: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27086-27090 | Lyon | no; her own words |
+| 1 | 6 | 1 | They all trembled for Blandina, a slave. | R14, R15 | R14: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27054-27073; R15: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27075-27084 | Lyon | no; "a slave" from "her earthly mistress" |
+| 1 | 6 | 2 | Her mistress, a prisoner herself, feared Blandina | R15 | R15: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27075-27084 | Lyon | no; "a prisoner herself" from "herself also one of the witnesses"; the fear was for Blandina |
+| 1 | 6 | 3 | But the men who tortured her from morning until | R15 | R15: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27075-27084 | Lyon | no; their own admission is told as an act (Do not say, R15) |
+| 1 | 6 | 4 | Her relief from the pain was to say | R16 | R16: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27086-27090 | Lyon | no; her own words |
 | 1 | 7 | 1 | Sanctus, a deacon from Vienne, would not tell his | R14, R17 | R14: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27054-27073; R17: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27092-27103 | Lyon | no; his own words |
 | 1 | 7 | 2 | They pressed red-hot copper plates to his body | R18 | R18: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27105-27118 | Lyon | no |
 | 1 | 7 | 3 | His brothers saw Christ suffering in him | R19 | R19: S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27118-27122 | Lyon, of Sanctus | no; the letter's reading is told as what his brothers saw |
@@ -104,6 +105,12 @@ Sanctus's "I am a Christian." is in row R17 and is not in the research file's Qu
 - **"Her mistress" unnamed** (scholar). One seat; the letter does not name her.
 - **"Latin"** (reassessing), **"ornaments", "rekindled with life", "confessors"** (seeker), **"a public festival there"** (teacher), **"Those who had denied he questioned on their own"** (scholar), **the emperor's answer** (pastor), **the healing's cadence** (skeptic), **Ponticus and Attalus late** (skeptic). One seat each. "Confessors" is now preceded by "witness" explained.
 - **The bull sentence** (skeptic, losing track of names). One seat, and Mark's wording.
+
+## Changed after the listen
+
+| Part | Paragraph | Sentence | Before | After | Finding it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 6 | 1 and 2 | They all trembled for Blandina, a slave, and her mistress, a prisoner herself, feared she was too weak in body to confess boldly. | They all trembled for Blandina, a slave. Her mistress, a prisoner herself, feared Blandina was too weak in body to confess boldly. | Last check, paragraph 6 sentence 1: the long sentence split; "she" named as Blandina, since the fear was for her (R15), not the mistress's own | R14, R15 |
 
 ## Disputed
 
