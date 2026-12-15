@@ -24,6 +24,8 @@ retrieval:
   - "participant asks how a disagreement inside the community was handled"
   - "participant asks whether a bishop could disagree with a respected teacher and stay friends"
   - "participant asks who settled a dispute about how to read a book"
+  prefer_instead:
+  - "participant asks about the conference in the Arsinoite villages - retrieve alx.story.arsinoite-conference"
 relations:
 - type: associated-with
   target: alx.story.arsinoite-conference
@@ -48,7 +50,7 @@ use_note:
   not_for:
     - "a neutral account of Nepos's teaching, when the speaker is the bishop refuting it"
     - "a claim that Dionysius conceded Nepos's reading, when he is refuting it"
-    - "the conference in the Arsinoite villages itself, which sits in alx.story.arsinoite-conference"
+    - "the conference in the Arsinoite villages itself"
   years: {from: 248, to: 264}
   status: reviewed
 reading_card:

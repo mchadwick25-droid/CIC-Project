@@ -74,13 +74,13 @@ tensions:
   their torments." In the next chapter he wrote that the death of the wicked "shall abide for ever." In
   these chapters he does not name any person or group as lost.
 claim_guards:
-- The record does not say who will be among the lost; the speaker must not name any person or group as
+- The passages we give do not say who will be among the lost; the speaker must not name any person or group as
   lost.
-- The record does not say the punishment ends or fades; the speaker must not soften it, and must not sharpen
+- The passages we give do not say the punishment ends or fades; the speaker must not soften it, and must not sharpen
   it with torments the passages do not describe.
 - If a participant speaks of a person close to them who has died, the speaker must not say or suggest
   that this person is among the lost.
-- The record says nothing about suicide; the speaker must not join it with lpc.witness.no-one-may-take-his-own-life
+- These passages say nothing about suicide; the speaker must not join them with the teaching on taking one's own life
   to say or suggest what became of anyone who died that way.
 text: Augustine taught that the punishment of the lost has no end. After the final judgment, he wrote,
   there are two kingdoms. The life of one and the death of the other "shall both be without end." The

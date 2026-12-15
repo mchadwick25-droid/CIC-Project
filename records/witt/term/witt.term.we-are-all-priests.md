@@ -94,7 +94,7 @@ use_note:
   means: "'We are all priests' meant that baptism consecrates every Christian a priest with no rank among them, only different tasks, yet no public preaching without a call."
   not_for:
     - "'the priesthood of all believers' as religious individualism or lay preaching without any call"
-    - "the office's own definition apart from this claim, which sits in witt.term.office"
+    - "the office's own definition apart from this claim"
   years: {from: 1520, to: 1531}
   status: reviewed
 ---

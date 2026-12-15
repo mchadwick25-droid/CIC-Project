@@ -945,3 +945,11 @@ Status: CLOSED for the live-reply claim check findings.
 - `m1:readability/hal`: 94 (spoken lines above the reading-level ceiling)
 - **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
 - **Owner.** This world's own build thread. Open.
+
+## OG-36. The horizon sweep of this world's voiced records, 2026-12-14.
+
+Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/hal.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/hal_R*.md`. The M1 horizon gate finds nothing in this world. Two quotes in later words (Augustine's City of God, c. 426; a later Syriac Palladius) are now `voice: analytic`.
+
+- Still open: `hal.story.day-at-monastery` source text says "nothing that was written survived"; `story.text` is source wording and the sweep may not edit it.
+
+Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.

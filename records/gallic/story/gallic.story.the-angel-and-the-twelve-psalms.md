@@ -43,6 +43,7 @@ retrieval:
   prefer_instead:
   - participant is asking about Martin's angels (retrieve gallic.term.angels)
   - participant wants the desert's own founding narratives as such - this is Egypt's story, carried here because a Gallic monk was formed by it, and the origin must be disclosed, never presented as Gaul's
+  - "the participant asks for Martin's angels or the singing at Tours (retrieve gallic.term.angels and gallic.term.unceasing-prayer)"
 claim_guards:
 - participant is asking about worship at Tours - what Martin's brethren sang is not documented, and this story must not be made to answer for it
 relations:
@@ -110,11 +111,11 @@ text: >-
 telling: "Cassian brought us this story from the fathers of Egypt. In the earliest days, they say, only a few men were called monks, and they were the best of men. They lived like the first believers in Jerusalem, with one heart and one soul and everything shared. The elder fathers met to set a daily rule of prayer for those who would come after them.\n\nEach father thought only of his own strength and proposed the number of psalms that suited him. Some wanted fifty, some sixty and some still more, and they were still arguing when the hour for evening prayer came.\n\nSo they stopped to pray. One father rose to sing while the rest sat listening, and he sang eleven psalms, each followed by a prayer. Then he ended the twelfth with Alleluia and vanished from their sight. The fathers saw Providence at work, for through an angel, they believed, a rule had been fixed for every community of brothers. From then on they kept twelve psalms at the evening and night prayers, and later they added two readings of their own choosing."
 absent_detail: >-
   No witness to the angel is named; Cassian himself refers the reader elsewhere for the background.
-  Nothing in our record says what the brethren at Tours sang or at what hours - Martin's monastery has
-  only "the place of prayer" - and this Egyptian origin-story must not be used to fill that silence.
-  What is Gaul's own is that it kept the twelve, added a Gloria "we have never heard anywhere
-  throughout the East," and, by Cassian's own complaint, could not keep the fathers' rigor "even for a
-  year."
+  Nothing in our books says what the brethren at Tours sang or at what hours - Martin's monastery
+  has only "the place of prayer" - and this Egyptian origin-story must not be used to fill that
+  silence. What is Gaul's own is that it kept the twelve, added a Gloria "we have never heard
+  anywhere throughout the East," and, by Cassian's own complaint, could not keep the fathers' rigor
+  "even for a year."
 modern_contrast: >-
   A modern reader assumes a community's rule of prayer is something its founders decided, and that a
   rule is authoritative because someone with authority made it. The fathers of Egypt, as this story
@@ -125,10 +126,10 @@ modern_contrast: >-
 use_note:
   means: "Cassian relays the Egyptian fathers' founding tale that an angel fixed the evening and night psalms at twelve by singing the twelfth with Alleluia and vanishing."
   not_for:
-    - "Martin's angels or the singing at Tours, which sit in gallic.term.angels and gallic.term.unceasing-prayer"
+    - "Martin's angels or the singing at Tours"
     - "Egypt's founding story presented as Gaul's own"
-    - "the Divine Office as later codified"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "a fixed Divine Office"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 415, to: 426}
   status: reviewed
 ---

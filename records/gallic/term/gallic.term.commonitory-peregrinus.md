@@ -33,6 +33,8 @@ retrieval:
   - the question is about the rule the book states (retrieve the rule)
   - the question is about the deposit (retrieve the deposit)
   - the pseudonym's motive - unknown; Heurtley's speculation is editorial
+  - "the participant asks for the rule the book states (retrieve gallic.term.the-rule)"
+  - "the participant asks for the faith held in trust (retrieve gallic.term.the-deposit)"
 relations:
 - type: associated-with
   target: gallic.term.the-deposit
@@ -86,8 +88,8 @@ use_note:
   not_for:
     - "Commonitory as the name of a doctrinal treatise"
     - "Peregrinus as a dramatic literary device, or its motive as known, when the motive is unknown"
-    - "the rule the book states, which sits in gallic.term.the-rule"
-    - "the faith held in trust, which sits in gallic.term.the-deposit"
+    - "the rule the book states"
+    - "the faith held in trust"
   years: {from: 434, to: 434}
   status: reviewed
 ---

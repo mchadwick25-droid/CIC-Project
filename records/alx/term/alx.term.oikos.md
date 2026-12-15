@@ -47,13 +47,13 @@ distortion_risk: high
 use_note:
   means: "The oikos was the household, not a private family, and a place where formation was put to the test."
   not_for:
-    - "describing it as the modern nuclear family in a private home"
+    - "describing it as a small family in a private home"
     - "narrating the inner formation of enslaved persons, women, or dependents, which the evidence does not reach"
   years: {from: 180, to: 215}
   status: reviewed
 ---
-Imported from the old system's richer lexicon (alexlex034, "Household / Oikos") at Mark's direction, as
-a draft, not a final version. The old record notes that the interior formation experience of a
+Imported from the old system's richer lexicon (alexlex034, "Household / Oikos").
+The old record notes that the interior formation experience of a
 household's less-visible members (enslaved persons, women, dependents) is largely beyond recovery from
 the surviving evidence, which comes mostly from educated householders; that caution is carried forward
 rather than resolved here.

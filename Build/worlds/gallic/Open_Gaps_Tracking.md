@@ -1260,3 +1260,22 @@ Status: CLOSED. Owner: Library record-defects thread.
 - `m1:readability/gallic`: 44 (spoken lines above the reading-level ceiling)
 - **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
 - **Owner.** This world's own build thread. Open.
+
+### OG-54. The horizon sweep of this world's voiced records, 2026-12-14.
+
+Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/gallic.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/gallic_R*.md`. The M1 horizon gate finds nothing in this world. Seven quotes in later or modern words (Gennadius; the editors Gibson and Heurtley) are now `voice: analytic`. Celestine's letter of 431 is a new source record, `gallic.source.celestine-letter-to-the-gallic-bishops`.
+
+- Still open: Several `not_for` lines still route by record id ("which sits in gallic.term.monk-solitary"), before the sweep.
+
+Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.
+
+
+### OG-55. The guard-text cleanup of this world's records, 2026-12-15.
+
+Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice reads), this world's guard lines were cleaned so none names a record id or the library's own terms. Pointers to other records moved to `retrieval.prefer_instead`. Sonnet drafted and Opus reviewed. A mechanical check confirmed that each rewritten guard names the same limit and that none got weaker.
+
+341 `not_for` lines across 216 records were rewritten, and 341 redirects moved to `prefer_instead`. Reviews: `Build/Ministry/Features/Horizon-Guard/reviews/gallic_guard_R1_review.md` (REVISE, 5 findings), `gallic_guard_R2_review.md` (PASS), `gallic_guard_R3_review.md` (REVISE). R3 found seven bare-topic lines that deny what their own record states. They are listed in that review.
+
+- Cap ruling, 2026-12-15: Mark ruled "Delete, no 4th review" (System Hub Decision Log, "Cap ruling: guard-text cleanup of gallic and cappadocian"). The seven lines are deleted.
+
+Status: CLOSED. Owner: this world's build thread.

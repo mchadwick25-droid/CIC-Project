@@ -58,10 +58,7 @@ description: >-
   literature to settled confession." The documents' own dates and contents are well attested, but how
   sharp the change really felt is harder to pin down.
 
-  The change was gradual, running from 1522 to 1529 to 1530, not a sudden overwhelming. What this world
-  became afterward was a later form of itself, not a different community. This record does not claim that
-  the change ended anything, nor that it was complete by 1545. It claims nothing about 1555, which has
-  its own entry under the absent inputs of 1525 and 1555.
+  The change was gradual, running from 1522 to 1529 to 1530, not a sudden overwhelming. What this world became afterward was a new form of itself, not a different community. We do not claim that the change ended anything, nor that it was complete by 1545. We claim nothing here about 1555.
 
   This world never told the story of its own change of form. So what we can say about its own experience
   is limited to the change of voice the texts themselves show. In 1520, a professor speaks to named readers
@@ -75,8 +72,7 @@ description: >-
 
   The gravities are stated here, not changed, but the world's structure of authority and its boundary
   are transformed. The "fencing" of 1522-31 becomes the test of what is legitimate. When it matters most,
-  the world's public voice belongs to princes. Past the period this world's sources cover, this form carried
-  forward the pair of confessional documents and the two catechisms. These entered the Book of Concord
+  the world's public voice belongs to princes. After 1545, this form carried forward the pair of confessional documents and the two catechisms. These entered the Book of Concord
   in 1580 by reference.
 manifestations:
 - >-

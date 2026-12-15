@@ -29,6 +29,8 @@ retrieval:
   retrieve_when:
   - "participant asks whether people outside the councils had settled views about who Jesus was"
   - "participant asks whether the creed reached ordinary members or stayed with bishops"
+  prefer_instead:
+  - "participant asks for the scene of Antony refusing and expelling the Arians - retrieve desert.quote.antony-arians-serpents"
 relations:
 - type: associated-with
   target: desert.quote.antony-arians-serpents
@@ -43,7 +45,7 @@ use_note:
   not_for:
     - "the formula as Antony's own verbatim words rather than teaching reported indirectly by an anti-Arian bishop"
     - "a sign that desert monks generally held articulated Trinitarian theology"
-    - "the SS68 refusal and expulsion scene, which belongs to desert.quote.antony-arians-serpents"
+    - "the refusal and expulsion scene"
   years: {from: 356, to: 362}
   status: reviewed
 ---

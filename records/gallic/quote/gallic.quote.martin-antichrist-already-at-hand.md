@@ -25,6 +25,7 @@ retrieval:
   - "participant asks what evidence convinced Sulpitius that Antichrist was coming"
   prefer_instead:
   - "participant wants Martin's own reported teaching on the same subject - retrieve gallic.quote.martin-antichrist-already-born"
+  - "the participant asks for Martin's report that Antichrist was already born (retrieve gallic.quote.martin-antichrist-already-born)"
 text: >-
   We may infer from this, since false prophets of such a kind have
   appeared, that the coming of Antichrist is at hand; for he is already
@@ -45,7 +46,7 @@ use_note:
   means: "Sulpitius infers in the Life of Martin that, since false prophets have appeared, the coming of Antichrist is at hand."
   not_for:
     - "Martin's own teaching, when the id names Martin but the inference is Sulpitius's"
-    - "Martin's report that Antichrist was already born, which sits in gallic.quote.martin-antichrist-already-born"
+    - "Martin's report that Antichrist was already born"
   years: {from: 397, to: 397}
   status: reviewed
 ---

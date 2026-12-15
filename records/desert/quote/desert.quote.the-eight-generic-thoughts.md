@@ -34,6 +34,8 @@ retrieval:
   - "participant describes unwanted thoughts they cannot stop, or thoughts they hate having"
   - "participant asks where the seven deadly sins came from"
   - "participant asks whether a bad thought is already a sin"
+  prefer_instead:
+  - "participant asks for Cassian's Latin list of eight faults - retrieve desert.quote.eight-principal-faults"
 relations:
 - type: associated-with
   target: desert.term.logismoi
@@ -42,9 +44,9 @@ relations:
 use_note:
   means: "Evagrius's Praktikos names eight generic thoughts, from gluttony to pride, and says their arrival is not up to us but their lingering is."
   not_for:
-    - "the later seven deadly sins, or the thoughts as sins in themselves"
+    - "the thoughts as sins in themselves"
     - "what ordinary desert monks taught, when Evagrius is this world's least typical author"
-    - "Cassian's Latin list of eight faults, which is carried by desert.quote.eight-principal-faults"
+    - "Cassian's Latin list of eight faults"
   years: {from: 385, to: 399}
   status: reviewed
 ---

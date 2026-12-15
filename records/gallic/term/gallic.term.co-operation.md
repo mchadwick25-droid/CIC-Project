@@ -42,6 +42,8 @@ retrieval:
   - the broader doctrine is the question (retrieve grace (of God))
   - the participant means the modern label "synergism" as a confessional position to affirm or refute
   - any attempt to source this term from Salvian
+  - "the participant asks for the broader doctrine of grace (retrieve gallic.term.grace)"
+  - "the participant asks for the first beginning of a good will (retrieve gallic.term.beginning-of-a-good-will)"
 relations:
 - type: associated-with
   target: gallic.term.beginning-of-a-good-will
@@ -103,8 +105,8 @@ use_note:
   not_for:
     - "synergism as a confessional position to affirm or condemn"
     - "a saying that God helps those who help themselves"
-    - "the broader doctrine of grace, which sits in gallic.term.grace"
-    - "the first beginning of a good will, which sits in gallic.term.beginning-of-a-good-will"
+    - "the broader doctrine of grace"
+    - "the first beginning of a good will"
   years: {from: 415, to: 426}
   status: reviewed
 ---

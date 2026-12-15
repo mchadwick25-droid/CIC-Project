@@ -38,7 +38,7 @@ relations:
 use_note:
   means: "Jerome, once Damasus's secretary, records that the Roman bishop was known for publishing many short works in verse and died under Theodosius near eighty."
   not_for:
-    - "a claim that this notice names any inscription, archaeological find, or evidential method"
+    - "a claim that this notice names any inscription, surviving object, or method of proof"
     - "a claim that 'heroic metre' describes heroic subject matter rather than a verse form (hexameter)"
     - "a claim that Jerome writes as a disinterested witness rather than a man who had worked in Damasus's chancery"
   years: {from: 392, to: 393}

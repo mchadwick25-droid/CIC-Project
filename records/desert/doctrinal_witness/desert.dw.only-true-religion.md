@@ -21,6 +21,8 @@ retrieval:
   retrieve_when:
   - "participant asks whether this world held its own faith to be the one true religion or one valid path among others"
   - "participant asks how this world argued its faith's truth to outsiders or skeptics"
+  prefer_instead:
+  - "participant asks whether outsiders were held personally damned - retrieve desert.limit.outsiders-condemned"
 text: 'Ours was not one religion among many equally true ones. Some of the learned came to test us, more than once - men who thought a plain, unlettered life had nothing to answer them with. We told them so plainly. The proof we pointed to was not clever argument but what argument alone cannot produce - people who had put away lust and were not afraid to die, in a strength that did not exist in the world before Christ came. We did not pretend to be without an answer. We said so to their own faces: the faith of Christ alone is the true religion. One of us asked them which was nobler: to confess the Cross, or to tell of their own gods'' adultery and the seduction of boys. We did not go looking for this argument. It came to us, and when it came, we did not soften what we held to spare anyone''s feelings.'
 positions:
 - "this world's own faith was held and stated as the one true religion, not as one way among others held to be equally valid"
@@ -38,7 +40,7 @@ relations:
 use_note:
   means: "This witness, from Antony's disputation with philosophers in the Vita, holds that the faith of Christ alone is the true religion, proved by transformed lives."
   not_for:
-    - "a claim that outsiders were held personally damned, which desert.limit.outsiders-condemned treats as open"
+    - "a claim that outsiders were held personally damned, which stays open"
     - "the disputation as certainly Antony's own words"
     - "desert monks as habitual debaters"
   years: {from: 313, to: 356}

@@ -26,6 +26,7 @@ retrieval:
   - "participant asks about the difference between a few men's preference and the fathers' own tradition"
   prefer_instead:
   - "participant asks about a specific item of dress or custom this rule is applied to - this record carries the general principle, stated on the occasion of the monk's robe"
+  - "the participant asks for the passage that carries the same sentence (retrieve gallic.quote.allegiance-to-antiquity-not-a-few)"
 text: >-
   For we ought to give unhesitating allegiance and unquestioning
   obedience, not to those customs and rules which the will of a few
@@ -51,7 +52,7 @@ relations:
 use_note:
   means: "Cassian lays down in Institutes I.2, on the monk's dress, that allegiance belongs to customs passed on by antiquity and the fathers' unanimous decision, not by a few."
   not_for:
-    - "a separate witness from gallic.quote.allegiance-to-antiquity-not-a-few, which carries the identical sentence"
+    - "a separate witness from the other passage, which carries the same sentence"
     - "a rule Cassian applies only to clothing"
     - "a conciliar or episcopal rule, when it is a monastic writer's criterion for custom"
   years: {from: 415, to: 426}

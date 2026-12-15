@@ -70,8 +70,8 @@ name: "Fiscal and barbarian ruin of the province (Marseilles, Salvian only)"
 kind: ongoing
 matrix_cell: 2A
 description: >-
-  Roman Gaul's collapse enters this world's own literature through one voice, one book. Salvian
-  wrote it at Marseilles, sometime between 439 and 450.
+  Roman Gaul's collapse enters our own writings through one voice, one book. Salvian wrote it at
+  Marseilles, sometime between 439 and 450.
 
   Salvian is blunt about who he blames. The rich are killing the poor, he writes, through the very
   tax relief meant to help them. Nothing is more unlucky than the poor. For them, even a general
@@ -88,19 +88,16 @@ description: >-
   XVIII). Avitianus himself, a former courtier, is remembered for a "barbarous and, beyond measure,
   bloody ferocity" (Dial. III.4). And, most telling of all, Brictio stood accused of buying boys
   from barbarous nations, and girls too. Brictio had been raised inside Martin's own monastery
-  (Dial. III.15). Here the disaster enters this world's literature as a charge against one of its
-  own members. Cassian's own writings mention barbarians only once, and that is set in Egypt, not in
-  Gaul. Vincent's own text says nothing about the Vandals at all. One editor reads that silence as
-  deliberate.
+  (Dial. III.15). Here the disaster enters our writings as a charge against one of its own members.
+  Cassian's own writings mention barbarians only once, and that is set in Egypt, not in Gaul.
+  Vincent's own text says nothing about the Vandals at all.
 
-  Historians treat the barbarian advance and the tax burden as the main fact of the whole age. But
-  this world's own formation literature keeps little of it. Its one strong link is this: under this pressure, judgment itself
-  changed. It shifted from something expected in the future to something already happening now, in
-  Salvian's own words. Four further links exist, but each one is thin. They touch the north's old
-  comparison with Egypt, a later report that two monasteries were still standing after the collapse,
-  Avitianus's own cruelty, and one charge made against a member of Martin's own community. None of
-  these carries real weight. None of them shows the barbarian disaster entering this world's
-  literature as a force in its own right.
+  Our own formation books keep little of the barbarian advance and the tax burden. Its one strong
+  link is this: under this pressure, judgment itself changed. It shifted from something expected in
+  the future to something already happening now, in Salvian's own words. Three further links exist,
+  but each one is thin. They touch the north's old comparison with Egypt, Avitianus's own cruelty,
+  and one charge made against a member of Martin's own community. None of these carries real weight.
+  None of them shows the barbarian disaster entering our writings as a force in its own right.
 manifestations:
 - "Salvian's one book: the rich 'murdering the poor,' 'as many tyrants as curials,' Romans fleeing to the Goths and Bagaudae, the Gallic provinces burning as 'the ever-present judgment of God'"
 - "The barbarians 'rushing within the two divisions of Gaul' as the occasion of Martin's discharge (Vita IV)"

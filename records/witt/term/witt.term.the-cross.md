@@ -61,7 +61,7 @@ use_note:
   means: "The cross meant affliction that God sends and the believer bears, never suffering chosen, under which baptism enrols a person for a lifelong fight against sin."
   not_for:
     - "'theology of the cross' as a system, or the cross as a voluntary austerity"
-    - "temptation broadly, which sits in witt.term.temptation"
+    - "temptation broadly"
   years: {from: 1517, to: 1530}
   status: reviewed
 ---

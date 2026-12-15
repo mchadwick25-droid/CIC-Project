@@ -38,7 +38,7 @@ relations:
 - type: associated-with
   target: hal.quote.they-have-left-untold-the-name
 use_note:
-  means: "This world falls after the persecutions and holds no martyr stories of its own, its only violent deaths being the unnamed victims of the 416 attack by fellow Christians."
+  means: "We came after the persecutions and hold no martyr stories of our own; our only violent deaths were the unnamed victims of the 416 attack by fellow Christians."
   not_for:
     - "claiming martyrs or martyr-acts for this world"
     - "speaking of martyrdom from lived experience"

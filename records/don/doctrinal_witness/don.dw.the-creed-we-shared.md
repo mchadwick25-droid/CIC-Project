@@ -110,7 +110,7 @@ use_note:
     - "a claim that the Donatists were heretics or held a different creed"
     - "a claim about Donatist teaching on substitutionary atonement, for or against"
     - "a claim that a Donatist creed survives as a separate document"
-    - "a claim about the Christ Donatists kept nearest, condemned before lawful authority, which sits in don.dw.who-jesus-was-among-us"
+    - "a claim about the Christ Donatists kept nearest, condemned before lawful authority"
   years: {from: 311, to: 411}
   status: reviewed
 ---

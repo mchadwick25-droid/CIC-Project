@@ -5,6 +5,7 @@ record_type: force
 schema_version: 2
 status: ready
 register: etic
+voice: analytic
 canon_cells: []
 confidence:
   citation_specificity: B
@@ -29,34 +30,17 @@ relations:
 name: The Corpus Outliving the World
 kind: ending
 description: >-
-  Augustine's theological writing grew out of this world's own pastoral pressures. Long after the world
-  closed, it became the foundational inheritance of the later Western theological tradition. This is
-  widely accepted.
+  Augustine's writing grew out of our own pastoral pressures. A bishop writing against a live error writes
+  for the people in front of him and the case at hand. He does not write for a tradition he expects to
+  found.
 
 
-  What follows is the world's own self-understanding. It is reported as such and not assessed for
-  historical accuracy. This outcome was not felt as an ending, but it was not felt as nothing either. A
-  bishop writing against a live error writes for the people in front of him and the case at hand. He
-  does not write for a tradition he expects to found.
-
-
-  Yet this world did take its own writings seriously as something that would stand after it. Cyprian
-  gathered thirteen of his own letters and sent them to Rome, to give account of what he had done. At
-  the end, Augustine went back through his books one by one and corrected them, in the Retractationes.
-  He did not reach his letters and sermons. Our own corpus holds no English translation of that work. A
-  man who revises his own books knows they will be read when he cannot answer for them. What he could not know, and what no one in this world could know, was which of it
-  would matter, or to whom.
-
-
-  The change is real, but it runs outward, not inward. Augustine's teaching on grace and human incapacity
-  outlives its own setting most of all -- within this world that teaching stands on its own, but for the
-  traditions that follow, it becomes load-bearing. This is the one force whose impact lands mostly
-  outside the world's own boundaries, which is why it counts as an ending force, not an ongoing one.
-
-
-  The anti-Pelagian writings are the largest single part of this inheritance. The Vandal invasion closes
-  the world at the same moment, but it does not cause this outcome -- the two coincide, and one does
-  not produce the other.
+  Yet we did take our own writings seriously as something that would stand after us. Cyprian gathered
+  thirteen of his own letters and sent them to Rome, to give account of what he had done. At the end,
+  Augustine went back through his books one by one and corrected them, in the Retractationes. He did not
+  reach his letters and sermons. A man who revises his own books knows they will be read when he cannot
+  answer for them. What he could not know, and what no one among us could know, was which of it would
+  matter, or to whom.
 manifestations:
 - Augustine's theological corpus, which became the foundational inheritance of the later Western theological
   tradition

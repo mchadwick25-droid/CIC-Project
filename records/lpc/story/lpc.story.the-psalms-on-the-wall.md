@@ -9,12 +9,16 @@ canon_cells:
 - F5-I
 - F1-P
 use_note:
-  means: "Possidius says Augustine had psalms of penance copied and wept over them in his last illness."
+  means: >-
+    A friend who was there says Augustine had psalms of penance copied and wept over them in his last
+    illness.
   not_for:
-    - "a claim that the death was serene"
-    - "a claim that any witness besides Possidius describes the sickroom"
-    - "a claim about what leaving Hippo was like"
-  years: {from: 430, to: 430}
+  - a claim that the death was serene
+  - a claim that any witness besides that one friend describes the sickroom
+  - a claim about what leaving Hippo was like
+  years:
+    from: 430
+    to: 430
   status: reviewed
 confidence:
   citation_specificity: A
@@ -70,34 +74,45 @@ text: 'Possidius had been Augustine''s friend for nearly forty years, and he was
 
 
   Possidius, who was there, tells the end. His body was sound, and his sight and hearing were good. While we stood by, watching and praying, he slept with his fathers, as Scripture says, in a good old age. He made no will, because he had nothing to make one from. He ordered that the church''s library and all its books be carefully preserved for those who came after. The city was under siege by the Vandals while this happened. Prosper also set the death down in his chronicle, in the year we count as 430, giving the day as 28 August, and says Augustine was answering the books of Julian amid the attacks of the besieging Vandals, at the very end of his days.'
-telling: 'Possidius, a bishop, was Augustine''s friend for nearly forty years, and he was there at the end.
+telling: >-
+  A fellow bishop who had been Augustine's friend for nearly forty years was there at the end.
 
 
-  While the Vandals were besieging Hippo, Possidius and other bishops took refuge in the city and stayed through the siege. In the third month of the siege, Augustine came down with the fever that would be his last illness.
+  While the Vandals were besieging Hippo, that friend and other bishops took refuge in the city and stayed
+  there. In the third month of the siege, Augustine came down with the fever that would be his last illness.
 
 
-  In private conversation he had often told his friends that even after baptism, good Christians and priests should not die without proper repentance.
+  In private conversation he had often told his friends that even after baptism, good Christians and priests
+  should not die without proper repentance.
 
 
-  Now he did what he had taught, and he had the shortest of the psalms of repentance copied out and hung on the wall. Through the days of his sickness he lay in bed looking at them and reading them, and he wept "freely and constantly."
+  Now he did what he had taught, and he had the shortest of the psalms of repentance copied out and hung
+  on the wall. Through the days of his sickness he lay in bed looking at them and reading them, and he
+  wept openly, again and again.
 
 
-  About ten days before the end, he asked those with him to let no one in, so that no one would distract him. People could come in only when the doctors came to examine him, or when his food was brought. His wish was kept, and he had all that time free for prayer.
+  About ten days before the end, he asked those with him to let no one in, so that no one would distract
+  him. People could come in only when the doctors came to examine him, or when his food was brought. His
+  wish was kept, and he had all that time free for prayer.
 
 
-  Until that illness he had never stopped preaching, and at the end his sight and hearing were still sound. He died while his friends stood by, watching and praying.
+  Until that illness he had never stopped preaching, and at the end his sight and hearing were still sound.
+  He died while his friends stood by, watching and praying.
 
 
-  He left no will, because he was a poor man of God and had nothing to leave. He had ordered that the church library and all its books be carefully kept for those who came after.'
-absent_detail: Possidius is the only witness to the last weeks -- the psalms, the request, the ten days.
-  The death itself is corroborated, by its date and the siege around it, but what no
-  second source gives is the interior of the sickroom. No one who fled Hippo wrote down what leaving the
-  city was like, either.
+  He left no will, because he was a poor man of God and had nothing to leave. He had ordered that the
+  church library and all its books be carefully kept for those who came after.
+absent_detail: >-
+  We know the last weeks only through one friend who was there: the psalms, the request, the ten days.
+  The death itself is known by its date and the siege around it, but no second source gives the interior
+  of the sickroom. No one who fled Hippo told what leaving the city was like, either.
 modern_contrast: 'A modern listener may expect this told as a serene death. Possidius''s own text does
   not support serenity: a man who taught repentance wept freely and constantly for days, looking at psalms
   about sin -- the disproportion, if it looks like one, is the formation content, not an embarrassment
   to smooth over.'
-heart: Augustine taught that even good Christians ought not leave this life without fitting repentance, and in his last illness he did it himself. Possidius, who was there, saw him weep over psalms of penance.
+heart: >-
+  Augustine taught that even good Christians ought not leave this life without fitting repentance, and
+  in his last illness he did it himself. A friend who was there saw him weep over psalms of penance.
 events:
 - line: Possidius, Augustine's friend for nearly forty years, was there at the end.
   rests_on: he was there at the end
@@ -123,59 +138,89 @@ events:
 - line: He made no will, because as a poor man of God he had nothing to make one from.
   rests_on: He made no will, because he had nothing to make one from.
   essential: false
-telling_short: 'In private conversation, Augustine often told his friends that even after baptism, good Christians and priests should not die without proper repentance.
+telling_short: >-
+  In private conversation, Augustine often told his friends that even after baptism, good Christians and
+  priests should not die without proper repentance.
 
 
-  Then the Vandals, an enemy army, laid siege to Hippo, and Augustine fell ill with the fever that would be his last illness. His friend Possidius, a fellow bishop, was with him to the end.
+  Then the Vandals, an enemy army, laid siege to Hippo, and Augustine fell ill with the fever that would
+  be his last illness. His friend, a fellow bishop, was with him to the end.
 
 
-  Now Augustine did what he had taught, and he had the shortest of the psalms of repentance copied out and hung on the wall. Through the days of his sickness he lay in bed reading the sheets, and he wept "freely and constantly."'
-telling_medium: 'When the Vandals besieged Hippo, Possidius, Augustine''s friend for nearly forty years, took refuge in the city with other bishops. In the third month of the siege, Augustine came down with the fever that would be his last illness.
+  Now Augustine did what he had taught, and he had the shortest of the psalms of repentance copied out
+  and hung on the wall. Through the days of his sickness he lay in bed reading the sheets, and he wept
+  openly, again and again.
+telling_medium: >-
+  When the Vandals besieged Hippo, Augustine's friend of nearly forty years, a fellow bishop, took refuge
+  there. In the third month of the siege, Augustine came down with the fever that would be his last illness.
 
 
-  In private conversation he had often told his friends that even after baptism, good Christians and priests should not die without proper repentance. Now he did what he had taught, and he had the shortest of the psalms of repentance copied out and hung on the wall. Lying in bed, he read them and wept "freely and constantly."
+  In private conversation he had often told his friends that even after baptism, good Christians and priests
+  should not die without proper repentance. Now he did what he had taught, and he had the shortest of
+  the psalms of repentance copied out and hung on the wall. Lying in bed, he read them and wept openly,
+  again and again.
 
 
-  About ten days before the end, he asked that no one come in except the doctors and those bringing food. His wish was kept, and he had all that time free for prayer.
+  About ten days before the end, he asked that no one come in except the doctors and those bringing food.
+  His wish was kept, and he had all that time free for prayer.
 
 
-  Until that illness he had never stopped preaching, and at the end his sight and hearing were still sound. Then he died, while his friends, Possidius among them, stood by, watching and praying. He left no will, because he was a poor man of God and had nothing to leave.'
-telling_long: 'Possidius, a bishop, was Augustine''s friend for nearly forty years, and he was there at the end.
+  Until that illness he had never stopped preaching, and at the end his sight and hearing were still sound.
+  Then he died, while his friends, that fellow bishop among them, stood by, watching and praying.
+telling_long: >-
+  A fellow bishop who had been Augustine's friend for nearly forty years was there at the end.
 
 
-  In those last years, the Vandals crossed the sea from Spain, together with the Alans and some Goths, and they invaded Africa. They burned, robbed and killed across the provinces, and they spared no one, young or old, not even priests. They did not spare the churches either. Augustine wept over it every day.
+  In those last years, the Vandals crossed the sea from Spain, together with the Alans and some Goths,
+  and they invaded Africa. They burned, robbed and killed across the provinces, and they spared no one,
+  young or old, not even priests. They did not spare the churches either. Augustine wept over it every
+  day.
 
 
-  Then the same enemy came to besiege Hippo itself, where Count Boniface was defending the city with an army of Goths under his command. The siege went on for almost fourteen months, and the enemy blocked the city from the sea as well.
+  Then the same enemy came to besiege Hippo itself, where Count Boniface was defending the city with an
+  army of Goths under his command. The enemy blocked the city from the sea as well.
 
 
-  Possidius and other bishops from nearby took refuge in the city, and they stayed through the whole siege. Often they talked together about the ruin in front of them, and they saw it as God''s judgment, terrible but just. In their shared grief they wept and prayed to God to hold them up through it.
+  That friend and other bishops from nearby took refuge in the city, and they stayed on inside the walls.
+  Often they talked together about the ruin in front of them, and they saw it as God's judgment, terrible
+  but just. In their shared grief they wept and prayed to God to hold them up through it.
 
 
-  One day, as they sat at table, Augustine told them what he was asking of God. He asked God to free the city, or, if God willed otherwise, to make the people who served Him brave enough to bear it. If not, he asked at least that God would take him from this life. The bishops joined him in praying the same prayer.
+  One day, as they sat at table, Augustine told them what he was asking of God. He asked God to free the
+  city, or, if God willed otherwise, to make the people who served Him brave enough to bear it. If not,
+  he asked at least that God would take him from this life. The bishops joined him in praying the same
+  prayer.
 
 
   In the third month of the siege, Augustine came down with the fever that would be his last illness.
 
 
-  He had lived seventy-six years, and for almost forty of them he had served as a priest or bishop. In private conversation he often told his friends that even after baptism, good Christians and priests should not die without proper repentance.
+  He had lived seventy-six years, and for almost forty of them he had served as a priest or bishop. In
+  private conversation he often told his friends that even after baptism, good Christians and priests
+  should not die without proper repentance.
 
 
-  Now, in his own last illness, he did what he had taught. He had the shortest of the psalms of repentance copied out, and the sheets were hung on the wall. Through the days of his sickness he lay in bed looking at them and reading them, and he wept "freely and constantly."
+  Now, in his own last illness, he did what he had taught. He had the shortest of the psalms of repentance
+  copied out, and the sheets were hung on the wall. Through the days of his sickness he lay in bed looking
+  at them and reading them, and he wept openly, again and again.
 
 
-  About ten days before the end, he asked those with him to let no one in, so that no one would distract him. People could come in only when the doctors came to examine him, or when his food was brought. They did as he asked, and he had all that time free for prayer.
+  About ten days before the end, he asked those with him to let no one in, so that no one would distract
+  him. People could come in only when the doctors came to examine him, or when his food was brought. They
+  did as he asked, and he had all that time free for prayer.
 
 
-  Until that last illness, he never stopped preaching in the church, and he preached with force, with a clear mind and sound judgment.
+  Until that last illness, he never stopped preaching in the church, and he preached with force, with
+  a clear mind and sound judgment.
 
 
-  At the end his body was still sound, and so were his sight and hearing. He died while Possidius and the others stood by, watching and praying. With his friends present, a service was offered to God for him, and then he was buried.
+  At the end his body was still sound, and so were his sight and hearing. He died while his friends stood
+  by, watching and praying. With his friends present, a service was offered to God for him, and then he
+  was buried.
 
 
-  Prosper also recorded the death in his chronicle, in the year we count as 430, on 28 August. He adds that at the very end of his days, while the Vandals pressed their attacks on the city, Augustine was still answering books by a man named Julian.
-
-
-  Augustine left no will, because he was a poor man of God and had nothing to leave. Again and again he had given one order: the church library and all its books must be carefully kept for those who came after.'
+  Augustine left no will, because he was a poor man of God and had nothing to leave. Again and again he
+  had given one order: the church library and all its books must be carefully kept for those who came
+  after.
 ---
 Derived from Story-Chunks/lpcstory007_the-psalms-on-the-wall.md, recast into first-person register. 'Shortest penitential Psalms' is at cic/texts/possidius_vita-augustini_weiskotten1919.txt, line 4925.

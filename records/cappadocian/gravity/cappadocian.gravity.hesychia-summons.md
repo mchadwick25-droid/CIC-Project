@@ -53,31 +53,29 @@ relations:
 name: "Hēsychia against the summons [TENSIONAL]"
 classification: tensional
 description: >-
-  This is the pull between stillness and office: the retreat in Pontus
-  against the great city. Men fled ordination, and the philosopher was
-  drafted into service. The pull runs through the most important careers of
-  this world. The three authors voice it almost entirely about themselves.
-  Their careers also act it out, and that is evidence of another kind. The
-  pull explains odd public facts. The world's greatest speaker spent his
-  best years in flight. Basil wrote with longing of a riverbank retreat in
-  Pontus. He went back to it for a time, and then he was called away again.
-  The pull touches nearly every other pull in this world. It is the inner
-  cost of the ascetic life, the problem of renouncing learning, and the
-  shadow side of the bishop as patron. It grew strongest just when the
-  church most needed recruits. Its reach is bounded. It belonged to
-  ascetics, clergy and the circle of friends, not to the farmer of the
-  plateau.
+  This is the pull between stillness and office: the retreat in Pontus against the great city. Men
+  fled ordination, and the philosopher was drafted into service. The pull runs through the most
+  important careers of our age. The three teachers wrote of it almost entirely about themselves, and
+  their careers acted it out. The pull explains odd public facts. The world's greatest speaker spent
+  his best years in flight. Basil wrote with longing of a riverbank retreat in Pontus. He went back
+  to it for a time, and then he was called away again. The pull touches nearly every other pull
+  among us. It is the inner cost of the ascetic life, the problem of renouncing learning, and the
+  shadow side of the bishop as patron. It grew strongest just when the church most needed recruits.
+  Its reach is bounded. It belonged to ascetics, clergy and the circle of friends, not to the farmer
+  of the plateau.
 manifestations:
 - Basil's early letters describing the retreat ideal, set against the career he actually lived
 - Nazianzen's Oration 2, the flight narratives, the Sasima wound
 - Nyssen the unwilling administrator - Basil's own complaints of his brother's unfitness for office
 - Gregory of Nazianzus's resignation at Constantinople 381 - the tension's last documented act, walking away from the throne he had just been given
+retrieval:
+  prefer_instead:
+  - "participant asks about the teaching on stillness and the summons - retrieve cappadocian.dw.stillness-and-the-summons instead"
 use_note:
   means: "The pull between stillness and office shows in the careers of the three teachers, who longed for retreat yet were summoned to public office."
   not_for:
     - "the plateau farmer's concern, since the tension belongs to the formed core"
-    - "a settled reading of the Sasima appointment, whose telling is Gregory's alone as set out in cappadocian.story.sasima-wound"
-    - "the teaching on stillness and the summons, which sits in cappadocian.dw.stillness-and-the-summons"
+    - "a settled reading of the Sasima appointment, whose telling is Gregory's alone"
   years: {from: 329, to: 390}
   status: reviewed
 ---

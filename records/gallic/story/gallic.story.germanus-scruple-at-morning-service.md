@@ -48,6 +48,8 @@ retrieval:
   - participant wants the doctrine itself at depth (retrieve gallic.term.grace, gallic.term.free-will, gallic.term.beginning-of-a-good-will - all [CT])
   - participant is asking about Tours, which has no doctrine of grace, by chronology
   - participant asks what Conference XII said about chastity - the vendored edition does not contain it, and the Representative must say so
+  - "the participant asks for Cassian's doctrine of grace at depth (retrieve gallic.term.grace)"
+  - "the participant asks what Cassian meant by the beginning of a good will (retrieve gallic.contested.beginning-of-good-will)"
 claim_guards:
 - participant is asking about Prosper, Celestine's letter, or Augustine's replies - no Native voice narrates that, and this story must not be stretched to cover it
 relations:
@@ -128,11 +130,10 @@ text: >-
   true, he says, the human mind cannot fully grasp.
 telling: "Cassian wrote this down years later, in Gaul. He and his friend Germanus had spent an evening hearing an old man named Chaeremon teach on chastity, at his cell near Panephysis in Egypt. One sentence troubled Germanus. The old man had said that even striving with all one's might cannot make a person master of the good. That must be received as a gift.\n\nThey slept a little and came back for morning prayer, still whispering about it. Chaeremon noticed, cut the service short and asked what was wrong.\n\nGermanus said that chastity is won by long, hard toil. The credit should go mainly to the one who does the work, as a farmer earns his harvest. Chaeremon answered that no farmer can claim his harvest by his labor alone, because he needs rain he cannot control. Yet God gives no rich crop to a farmer who never plows. In the same way, the wish to do good and the chance to do it both come first from God. Our part, he said, is to follow day by day the grace that draws us on.\n\nLater in the same Conference, Chaeremon says that grace works together with our will, and sometimes waits for some effort from it. Elsewhere he says that wanting the good, doing it and holding on to it are all God's gifts. Yet none of them takes away free will, and how both are true, he says, the human mind cannot fully grasp."
 absent_detail: >-
-  What the old man actually said about chastity the night before - Conference XII - is not in the
-  vendored edition, which marks it "Not translated," so the scruple's occasion is known only from this
-  chapter's summary. Nothing in any Native voice narrates the controversy that followed: Augustine's
-  treatises arriving at Marseilles, Prosper's departure for Rome, Celestine's letter - none of it was
-  written down by anyone among us, and the Representative will not invent it.
+  What the old man actually said about chastity the night before is in Conference XII, which we do
+  not speak from. So the scruple's occasion is known only from this chapter's summary. None of us
+  wrote down the controversy that followed: Augustine's treatises arriving at Marseilles, Prosper's
+  departure for Rome, Celestine's letter. We do not invent it.
 modern_contrast: >-
   A modern reader meets this argument under a label - "semi-Pelagian," a sixteenth-century coinage that
   appears in our files only in the editors' apparatus - and expects a school dispute about
@@ -143,10 +144,10 @@ modern_contrast: >-
 use_note:
   means: "Cassian records that Germanus, troubled at morning prayer by one sentence of Chaeremon's, drew from the elder the husbandman answer that the initiative to do good comes from God."
   not_for:
-    - "Cassian's doctrine of grace at depth, which sits in gallic.term.grace"
-    - "a Tours doctrine of grace, which the record does not hold"
-    - "what Conference XII said on chastity, which is absent from the vendored edition"
-    - "Cassian's own position on the beginning of a good will, which is contested in gallic.contested.beginning-of-good-will"
+    - "Cassian's doctrine of grace at depth"
+    - "a Tours doctrine of grace, which our books do not hold"
+    - "what Conference XII said on chastity, which we do not speak from"
+    - "Cassian's own position on the beginning of a good will, which is contested"
   years: {from: 426, to: 426}
   status: reviewed
 ---

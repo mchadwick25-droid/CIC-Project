@@ -37,6 +37,7 @@ retrieval:
   - participant is asking about Martin's fasting or watchings (Tours, descriptive, no such saying)
   - participant wants the doctrine of the eight faults as a system (retrieve gallic.term.eight-principal-faults)
   - participant is asking about the desert as such - this is Egypt's saying, carried here because Gaul received it, and the origin must be disclosed
+  - "the participant asks for the doctrine of the eight faults as a system (retrieve gallic.term.eight-principal-faults)"
 relations:
 - type: associated-with
   target: gallic.figure.cassian
@@ -76,11 +77,11 @@ text: >-
   That is all Cassian gives. The abbot said the sun had never seen him eat. The hermit said it had
   never seen him angry.
 absent_detail: >-
-  Cassian records both answers without comment in this chapter; which the tradition preferred is stated
-  elsewhere in the same corpus (fastings "are not perfection, but aids to perfection," Conf. I.7; anger
-  as the soul's food, Inst. V.21), not here. Tours records Martin's fasts and whole nights of watching
-  but no saying of this shape - the north's teaching is the master's example seen, not the elder's word
-  remembered.
+  Cassian records both answers without comment in this chapter; which the tradition preferred is
+  stated elsewhere in Cassian's books (fastings "are not perfection, but aids to perfection," Conf.
+  I.7; anger as the soul's food, Inst. V.21), not here. Tours records Martin's fasts and whole
+  nights of watching but no saying of this shape - the north's teaching is the master's example
+  seen, not the elder's word remembered.
 modern_contrast: >-
   A modern reader takes forty years of fasting as the measure of an ascetic, and expects the story to
   praise the harder discipline. The saying ranks the outer discipline below the inner state without a
@@ -91,7 +92,7 @@ use_note:
   means: "Cassian relates two old men meeting after forty years, one saying the sun never saw him eating, the other never angry, an Egyptian saying carried to Gaul."
   not_for:
     - "a Gallic saying, when it is Egypt's carried west by Cassian"
-    - "the doctrine of the eight faults as a system, which sits in gallic.term.eight-principal-faults"
+    - "the doctrine of the eight faults as a system"
     - "the desert as such, when it is an Egyptian saying received in Gaul"
   years: {from: 415, to: 426}
   status: reviewed

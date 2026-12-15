@@ -58,7 +58,7 @@ quick_meaning: A gathering of bishops, called to settle what the whole church mu
 use_note:
   means: "A council is bishops gathered, usually at the emperor's summons, to argue, vote and issue binding rules; decisions did not always hold."
   not_for:
-    - "a claim that a council worked like a modern legislature whose majority vote all parties then accept"
+    - "a claim that a council worked like a legislature whose majority vote all parties then accept"
     - "a claim that a council was a merely advisory conference with no binding force claimed"
   years: {from: 325, to: 451}
   status: reviewed

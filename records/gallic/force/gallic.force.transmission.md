@@ -65,43 +65,19 @@ name: "Transmission - who carried this world's material, and what they selected 
 kind: ongoing
 matrix_cell: 2B
 description: >-
-  In this world's own time, the world was handed on by its own hands. At Marmoutier 'No art was
-  practiced there, except that of transcribers, and even this was assigned to the brethren of
-  younger years' (Vita X). At Marseilles, Cassian's books are written to work in the teacher's
-  absence, for 'those who perhaps may meet only with this book' (Inst. II.9). At Lérins, Vincent
-  writes an aid to memory 'to provide against my forgetfulness.' A thief took the greater part of
-  its second book (Gennadius ch. LXV). Hilary writes his predecessor's Life. Gennadius himself, at
-  Marseilles after this world's span, is the first outside transmitter.
+  In our own time, we were handed on by our own hands. At Martin's monastery 'No art was practiced
+  there, except that of transcribers, and even this was assigned to the brethren of younger years'
+  (Vita X). At Marseilles, Cassian's books are written to work in the teacher's absence, for 'those
+  who perhaps may meet only with this book' (Inst. II.9). At Lérins, Vincent writes an aid to memory
+  'to provide against my forgetfulness.' Hilary writes his predecessor's Life.
 
-  Later hands can be named. Gazet (1616) left out Inst. I.10-11. Dionysius Carthusianus paraphrased
-  Cassian. In Conf. XIII, 'in his endeavour to make Cassian orthodox,' he 'omits all that savours of
-  Semi-Pelagianism.' Then come Petschenig, Halm and the earlier editors of Sulpitius. Gibson's
-  English in the NPNF series marks Conf. XII 'Not translated,' Conf. XXII 'omitted,' and Inst. VI
-  'omit altogether.' These are three texts on the body and sexuality, cut by one hand, with no
-  reason stated. Then come Heurtley, Richardson and Warfield. The first NPNF volume of Augustine
-  leaves out Letters 221-226, under its own stated policy. Further on comes the commendation in the
-  Rule of Benedict. The Latin of the Lérins writers, and of Faustus, was not taken into the English
-  series that carried Cassian, Sulpitius and Vincent. In this account, the Lérins Latin is known
-  only from a rough OCR scan of Migne's printed text.
-
-  The brethren did not think of themselves as handing the world on. They thought they were keeping
-  what they had received. A Life was written so that a man worthy of imitation should not remain
-  unknown. The Institutes were 'not mine but the fathers''. The Commonitory was written 'with the
-  fidelity of a narrator rather than the presumption of an author,' against forgetting. The young at
-  Marmoutier copied because copying was the one craft the elders allowed them. What they believed
-  they were keeping was the tradition of the elders. It was never their own invention, which the
-  rule of reception forbade them to pass on. They could not have imagined that a later keeper would
-  cut that tradition for orthodoxy's sake, or that a translator would cut out the body.
-
-  Two later hands shaped most of what can be known. One was a later editor working on the grace
-  teaching. The other was a later translator who left out the texts on the body. Neither touched the
-  saint's power, the office or the rule of faith. Transmission favored the Institutes and
-  Conferences as a program that could travel. It favored the Vita and Dialogues as the foundation
-  of a cult, and the Commonitory as a rule that could be quoted. It carried thin, or cut, the grace
-  teaching in its own conference, and chastity and the body. It did the same to the reports on
-  Marseilles in the reporters' own words, the Latin of the Lérins writers, and the women's houses.
-  Cassian and Sulpitius dominate because their books were built to be copied and later monasticism
-  wanted them.
+  The brethren did not think of themselves as makers of what they handed on. They thought they were
+  keeping what they had received. A Life was written so that a man worthy of imitation should not
+  remain unknown. The Institutes were 'not mine but the fathers''. The Commonitory was written 'with
+  the fidelity of a narrator rather than the presumption of an author,' against forgetting. The
+  young at Martin's monastery copied because copying was the one craft the elders allowed them. What
+  they believed they were keeping was the tradition of the elders. It was never their own invention,
+  which the rule of reception forbade them to pass on.
 manifestations:
 - "The young copyists at Marmoutier - transcription 'the one craft' (Vita X); the Vita as its product"
 - "Cassian's books built for the teacher's absence - 'those who perhaps may meet only with this book' (Inst. II.9); received 'into their cells' (Conf. Pref. III)"

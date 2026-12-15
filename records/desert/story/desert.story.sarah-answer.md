@@ -34,15 +34,15 @@ narrative_tier: 2
 narrative_tier_justification: "Tier 2 (Collected and Traditional Material), same basis as desert.story.moses-leaking-jug and desert.story.arsenius-flee: attributed to a named amma, transmitted through the compiled tradition rather than a contemporary datable text."
 tellable_as: Amma Sarah's saying to her brothers, that she was a man and they were women
 text: 'Amma Sarah used to say to her brothers: it is I who am a man, and you who are women.'
-telling: "Amma Sarah is one of a few women our teaching tradition remembers by name. The Syriac collection keeps six sayings under her name. In our speech, steadfast courage was called manly, and weakness womanly. Amma Sarah used to say to her brothers, \"It is I who am a man, and you who are women.\""
-absent_detail: "This is one of a small number of sayings this world's own surviving record attributes to a named amma by name - genuinely thin material, not evidence of a fuller corpus that happens not to have been included here. Budge sec. 525 gives only the saying, spoken to her brethren, with no occasion, visit, or challenge attached; whether it was said on one occasion or survived detached from any, is not something this document can settle."
+telling: "Amma Sarah is one of a few women our teaching tradition remembers by name. A few sayings are kept under her name. In our speech, steadfast courage was called manly, and weakness womanly. Amma Sarah used to say to her brothers, \"It is I who am a man, and you who are women.\""
+absent_detail: "This is one of a small number of sayings we keep under the name of an amma - genuinely thin material, not evidence of a fuller teaching that was left out. The saying is spoken to her brethren, with no occasion, visit, or challenge attached; whether it was said on one occasion or came down detached from any, we cannot say."
 modern_contrast: "A modern reader may hear a woman's decisive saying to her brethren as a straightforward claim of equality, in the modern sense of gender being beside the point. This world's own record makes a narrower and stranger claim: it accepts the era's own coding of courage and steadfastness as \"manly\" and weakness as \"womanly,\" and Sarah's own saying works by claiming the first category for herself, not by rejecting the coding itself - a real distinction desert.demo.identity-collision-womens-authority's own trailing note already holds to."
 use_note:
   means: Amma Sarah used to say to her brothers that she was a man and they were women.
   not_for:
     - "Presenting it as evidence of a large body of women's sayings, when named ammas are thin"
-    - "Adding the Greek clause about being a woman by nature but not in thought, which the vendored recension lacks"
-    - Adding a visit, a challenge or a motive to the saying; Budge sec. 525 has only her saying to her brethren.
+    - "Adding the Greek clause about being a woman by nature but not in thought, which our saying lacks"
+    - Adding a visit, a challenge or a motive to the saying; our saying has only her word to her brethren.
   years: {from: 320, to: 430}
   status: reviewed
 ---

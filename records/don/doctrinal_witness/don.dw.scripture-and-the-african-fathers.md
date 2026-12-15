@@ -94,7 +94,7 @@ use_note:
   not_for:
     - "a claim that a Donatist statement on the authority of scripture survives"
     - "a claim about how the Donatists read Genesis or the making of the world"
-    - "a claim about the pedigree's reach or Cyprian's staying in communion, which sit in don.dw.older-than-the-schism"
+    - "a claim about the pedigree's reach or Cyprian's staying in communion"
   years: {from: 311, to: 411}
   status: reviewed
 ---

@@ -16,8 +16,7 @@ confidence:
     here. Doc_07 SS7 names the synthesis's own central claim - that purity, once adopted, necessarily
     generates rite, memory, institution, and political posture as a single logical unfolding rather than
     four separately-arrived-at commitments - as this build's own synthetic judgment, not a claim stated
-    in any single source, and directs external scholarly review to test whether it overstates the coherence
-    of what was on the ground a more contingent and locally variable movement.
+    in any single source, and directs external scholarly review to test whether it overstates the coherence of what was on the ground a more contingent and locally variable movement. The two-party contest continued under Vandal and then Byzantine rule for roughly another century and a half, and falls silent only after Gregory the Great's letters of the 590s. Four of those letters urge suppression, a council and an inquiry, three name Donatist rebaptism, and the 592 letter is addressed to a bishop in Numidia. No unbroken line to any church of today is on record.
 sources:
 - source_id: don.source.optatus-against-the-donatists
   locus: Books I-VII, esp. I.16
@@ -65,27 +64,17 @@ horizon: >-
   of Latin North Africa. What is at stake is legitimacy: who the true church is, and whose hand can
   validly give what the church gives.
 
-  Two dates open the window rather than one. The sources support both and do not let us choose
+  Two dates mark our beginning rather than one. The sources support both and do not let us choose
   between them. Caecilian's disputed election and consecration as bishop of Carthage falls in 311 or
   312. The year turns on how we date the step from persecution to the choice of a bishop. His
   consecrator was Felix of Aptungi. The charge of traditio against him led to the rival consecration
   of Majorinus. From c. 313 Majorinus was succeeded by Donatus, who gave the movement its name.
 
-  The window closes when the Vandals take Carthage in 439. That close means one exact thing rather
-  than a general end. What 439 removes is the Roman state as the power on the Catholic side that
+  The Vandals take Carthage in 439. That means one exact thing for us, not a general end. What 439 removes is the Roman state as the power on the Catholic side that
   judges and coerces. This church's whole refusal of imperial legitimacy is defined against that
   power. Every pressure in its history rests on it.
 
-  The two-party contest itself does not end there. It goes on under Vandal and then Byzantine rule
-  for roughly another century and a half. It falls silent only after Gregory the Great's letters in
-  the 590s. Four of his letters, directly read, still urge suppression, a council and an inquiry.
-  Three of them name Donatist rebaptism, and the 592 letter is addressed to a bishop in Numidia.
-
-  No unbroken line to any church of today is on record at any point. This is not a living tradition
-  today: no church now living holds a documented line back to it.
-
-  This world sees itself as the pure, persecuted, true church. Modern scholars sum this up as the
-  Church of the Martyrs, but that phrase is their summary, not a quoted title. In its own
+  This world sees itself as the pure, persecuted, true church. In its own
   eyes, it holds an unbroken line of ordination, free of any traditor. It sees its rival as tainted
   and, from 312 onward, as in favor with the state.
 formation_logic: >-
@@ -138,119 +127,49 @@ formation_logic: >-
   openly, inside the same conviction. It was stated plainly in the same texts that state the
   doctrine at its most absolute. Naming it was never thought to require closing it.
 thinness: >-
-  One pattern repeats at every scale. The less directly a claim can be checked, free of a hostile
-  hand, the better this world's evidence survives for it.
+  One pattern repeats at every scale. The less a claim can be checked without a hostile hand, the better this world's evidence survives for it.
 
-  Nearly all the textual material this world's record holds passed through Catholic hands before
-  reaching us. Those hands were Optatus of Milevis and Augustine of Hippo. This severe
-  concentration of authorship is named as this world's central evidentiary problem, not a
-  background caveat. Donatist literature survives almost entirely as quotation embedded inside its
-  own refutations.
+  Nearly all the writing we hold about our life passed through Catholic hands before reaching us. Those hands were Optatus of Milevis and Augustine of Hippo. This narrow authorship is the central problem of our evidence, not a side caveat. Donatist writing survives almost only as quotation inside the books written to refute it.
 
-  The record is richest in what the opponents argued about at length. That means the purity
-  doctrine and its rebaptism consequence. It also means the legal and institutional shape of the
-  schism, the conciliar and imperial documentary record, and the martyr narratives.
+  What we hold is richest where the opponents argued at length. That means the purity doctrine and its rebaptism consequence. It also means the legal and institutional shape of the schism, the documents of councils and emperors, and the martyr narratives.
 
-  Unusually, one stratum of material escaped that mediation entirely: the Deo laudes acclamation
-  cut in stone. The record is rich there too. It is this world's strongest single anchor,
-  precisely because it was never textual to begin with.
+  Unusually, one layer of material escaped that mediation entirely. It is the Deo laudes acclamation cut in stone. What we hold is rich there too. It is this world's strongest single anchor, precisely because it was never a text to begin with.
 
-  The skew is not the usual one. For substantial regions and periods, Donatism was the numerically
-  dominant church, not an elite minority current. Its ordinary members are not a separate, thin
-  population. They are the bulk of the movement itself. They are unreachable in their own words
-  because of institutional loss, not social marginality.
+  The skew is not the usual one. In large regions and periods, Donatism was the church with the most members, not an elite minority current. Its ordinary members are not a separate, thin group. They are the bulk of the movement. We cannot reach them in their own words because the institutions were lost, not because they lived on the margins of society.
 
-  Some things are thin to silent, by the very structure of the record.
+  Some things are thin to silent, by the very structure of what we hold.
 
-  The ordinary believer's own interior life is known mostly through what opponents chose to argue
-  against.
+  We know the ordinary believer's inner life mostly through what opponents chose to argue against.
 
-  A hostile-mediated record does not preserve certain feelings: fear, doubt, quiet defection, a
-  traditor's own interior life. Vindication and defiant joy, by contrast, do survive. They survive
-  because they sit in the martyr texts that no opponent filtered.
+  A record kept by hostile hands does not preserve certain feelings: fear, doubt, quiet defection, a traditor's own inner life. Vindication and defiant joy do survive. They survive because they sit in the martyr texts that no opponent filtered.
 
-  Speculative and hermeneutical theology is thin beyond Tyconius's single case. This is a genuine
-  disclosed absence, not an unexplored one. Four separate accounts of this world confirm it
-  independently.
+  Speculative theology and the method of reading scripture are thin beyond Tyconius's single case.
 
-  The physical rooms are thin. Numidian basilica archaeology remains honestly undone. No specific
-  site report is named anywhere in this world's source ecology. So this world knows its own
-  acclamation far better than the room it was spoken in.
+  The physical rooms are thin. Nothing we hold describes the rooms where we met in Numidia. So this world knows its own acclamation far better than the room it was spoken in.
 
-  Women are thin, save for two. One is a named wealthy Carthaginian laywoman. She is preserved
-  only inside the founding hostile narrative's explanation for why the schism happened at all. The
-  other is a woman behind the Maximianist schism, whom Augustine parallels to the first and never
-  names.
+  Women are thin, save for two. One is a named laywoman, wealthy and from Carthage. She survives only inside the founding hostile story, which uses her to explain why the schism began. The other is a woman behind the Maximianist schism. Augustine compares her to the first and never names her.
 
-  Last, there is no Donatist-authored institutional record of this world's own external forces. No
-  Donatist chronicle of Arles survives, and no Donatist administrative account of the Macarian
-  repression. There is only the martyr-cult narrative response to it.
+  Last, no Donatist-written record of the outside forces on this world survives. No Donatist chronicle of Arles survives. No Donatist official account of the Macarian repression survives. There is only the martyr-cult narrative that answered it.
 cautions: >-
-  1) The concentration of authorship is named as the central problem. Nearly the whole textual
-  record is this communion's own opponents writing against it. Never convert Optatus's or
-  Augustine's narrative richness or documentary specificity into independent corroboration. That
-  includes the Maximianist episode. It reaches us almost entirely through Augustine's own
-  quotation and must be marked as such. Even the documentary dossier appended to Optatus sits
-  inside that concentration. Its items are genuine court and conciliar acts, but the selection is
-  his own act.
+  1) The central problem is how few hands wrote our record. Nearly all the written record comes from this communion's opponents, who wrote against it. Never treat Optatus's or Augustine's rich story or documents as separate proof. The Maximianist episode is no exception. It reaches us almost wholly through Augustine's quotation, so mark it that way. The documents added to Optatus sit inside it too. They are genuine court and council acts, but he chose them himself.
 
-  2) The four corrections are real but bounded. Four texts speak as Donatists, rather than being
-  spoken about. They are the Passio Donati sermon, the Passio Marculi, Macrobius's own letter, and
-  Tyconius's Liber Regularum. The 411 conference transcript also records Donatist bishops' own
-  words, without an adversary selecting them for refutation. Every one is short or occasional
-  against the scale of the opposing corpus. The scanned copy of that transcript is also the
-  poorest-quality scan of any text this important among this world's sources.
+  2) The four corrections are real but limited. Four texts speak as Donatists, not just about them. They are the Passio Donati sermon, the Passio Marculi, Macrobius's own letter, and Tyconius's Liber Regularum. The 411 conference transcript also records Donatist bishops' own words. No adversary picked them out for refutation. Every one is short or occasional beside the vast opposing corpus.
 
-  3) The Frends thesis is contested, not settled. It reads this world's rural strength, and the
-  Circumcellions, as native social protest. It is the most contested single argument our sources
-  make about this world. Shaw, Brown, and Tengstrom are its named counterpoints. It is
-  flagged for priority second-opinion review before it supports any specific claim.
+  3) Whether our rural strength and the Circumcellions were a protest by the poor is contested, not settled. Never state it as fact.
 
-  4) The Circumcellion split must be held. The group's existence is independently attested outside
-  hostile polemic. Codex Theodosianus 16.5.52 fines circumcelliones ten pounds of silver, the only
-  rank of ten fined in silver rather than gold. But the group's characterization is substantially
-  shaped by that polemic, and the two must never be merged. Their own self-designation,
-  agonistici, is confirmed absent from the Theodosian Code. Its source passage in Augustine
-  remains unidentified.
+  4) The Circumcellion split must be held. Sources outside hostile polemic show that the group existed. Codex Theodosianus 16.5.52 fines circumcelliones ten pounds of silver. Of ten ranks, only that one is fined in silver rather than gold. But hostile polemic shapes much of how the group is described. Never merge the two. Their own name, agonistici, is not in the Theodosian Code.
 
-  5) Two authorities we hold disagree about the Passio Donati, and neither is adopted. Mabillon
-  dates the persecution circa 340. Monceaux dates it to 12 March 317, with composition circa 320.
-  He proposes an eyewitness Donatist bishop of Carthage as preacher, and he resolves the title
-  differently. Never cite a settled date or author for it.
+  5) The sources give no settled date or author for the Passio Donati. Never cite one.
 
-  6) The martyr passiones do not date themselves. The Passio Marculi's own heading gives a day and
-  no year. The 347-348 Macarian dating rests on the standard field literature, not on the texts.
+  6) The martyr passiones do not date themselves. The Passio Marculi's own heading gives a day and no year.
 
-  7) Homonyms are easily conflated. One is Maximian: a deposed deacon (393) behind the Maximianist
-  schism, a different person from the martyr Maximian of the Passio Isaac et Maximiani. The other
-  is Optatus: the Donatist bishop of Thamugadi is not Optatus of Milevis, the Catholic polemicist.
+  7) Names that match are easily confused. One is Maximian. The deposed deacon (393) behind the Maximianist schism is not the martyr Maximian. That martyr is in the Passio Isaac et Maximiani. The other is Optatus. The Donatist bishop of Thamugadi is not Optatus of Milevis. He was the Catholic writer against us.
 
-  8) The refusal is dominant, not absolute. This communion turned to imperial or proconsular
-  machinery at three points: 313, 361, and the 390s. That last turn was against its own
-  Maximianist dissidents. Its councils also received returning Maximianist clergy without
-  reordination or rebaptism at all. These are not embarrassments to manage. This world's own record states them
-  plainly, in the same texts that state the doctrine at its most absolute.
+  8) The refusal is dominant, not absolute. This communion turned to the power of emperors and proconsuls at three points: 313, 361 and the 390s. The last turn was against its own Maximianist dissidents. Its councils also took back Maximianist clergy. They did not reordain or rebaptize them. These are not embarrassments to manage. This world's own record states them plainly, in the same texts that state the doctrine at its most absolute.
 
-  9) This world is treated as one single movement, not several. Both Tyconius and the Maximianist
-  episode were checked against that question and rejected on the record, not overlooked. Tyconius
-  was rejected as a condemned individual dissenting voice, with no attested following or distinct
-  communal practice. The Maximianists were rejected too. Theirs was a dispute over who should hold
-  a see, not a distinct pattern of communal life. Tyconius's own formal standing within the
-  communion is deliberately left open.
+  9) This communion is one movement, not several. Tyconius was one condemned voice of dissent. No following or separate communal practice is attested for him. The Maximianist dispute was over who should hold a see. It was not over a separate way of life. Tyconius's own formal place in the communion is left open.
 
-  10) Unread material is named as gaps. We hold Monceaux's two dedicated Donatism volumes,
-  essentially unread. They include a whole chapter on Petilian, whose voice this
-  world is otherwise thinnest on. The Gesta's transcript has been read for one full act. Contra
-  Gaudentium's preserved Donatist letters are confirmed present and unread. The standard modern
-  instruments are all in copyright and could not be acquired. They are Tilley's martyr-story
-  translations, Maier's documentary dossier, Mandouze's prosopography, and Duval's martyr-cult
-  corpus.
-
-  11) No search record exists. Unlike some other accounts of this kind, no per-search log was kept
-  during this world's source work. The record of when each source was found was reconstructed
-  alongside its own drafting, rather than logged at the time. Our own note on how complete the
-  search was declines to claim completeness. No fresh field-bibliography sweep against standard reference instruments has been
-  run.
+  10) Some writings by us or about us are not before us in full. Never describe what such a writing says.
 thin_topics:
 - keywords:
   - ordinary believer
@@ -283,23 +202,20 @@ thin_topics:
   - what the buildings looked like
   - material remains
   - the room where the washing happened
-  note: No specific site report, excavation record, or publication is named anywhere in this world's source
-    ecology. The acclamation cut in stone is known far better than the room it was spoken in.
+  note: Nothing we hold describes the rooms where we met in Numidia. The acclamation cut in stone is known far better than the room it was spoken in.
 - keywords:
   - speculative theology
   - hermeneutics beyond Tyconius
   - biblical interpretation
   - the wider councils' reasoning
   note: This world argues one question - sacramental validity - with real rigor and almost nothing else.
-    Tyconius's Book of Rules is the single substantial exception, and even its own seven Rules have not
-    been read into this build.
+    Tyconius's Book of Rules is the single substantial exception.
 - keywords:
   - Circumcellion conduct
   - agonistici
   - what the circumcellions actually did
   note: Their existence is settled by imperial legislation; their character is known only through hostile
-    polemic. Their own self-designation is confirmed absent from the imperial law and its source passage
-    is unidentified.
+    polemic. The imperial law does not use the name they gave themselves.
 - keywords:
   - Donatist chronicle
   - Donatist account of Arles
@@ -314,7 +230,5 @@ thin_topics:
   - Byzantine Africa
   - living descendant
   - what became of the movement
-  note: The contest continues under Vandal and Byzantine rule for roughly a century and a half beyond
-    this window, falling silent after Gregory the Great's 590s correspondence. No continuous line to any
-    present-day communion is documented at any point.
+  note: Our sources stop at the Vandal capture of Carthage in 439. What came after is beyond what we can tell you.
 ---

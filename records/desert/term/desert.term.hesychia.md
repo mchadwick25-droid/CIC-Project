@@ -24,7 +24,7 @@ retrieval:
   - a participant says they cannot quiet their own head
   - questions about silence, stillness, or peace of mind
 claim_guards:
-- questions about the later Byzantine hesychast method (Jesus Prayer technique) - that belongs to a much later world and must not be retrojected
+- questions about a prayer technique beyond what our sources describe - that must not be supplied
 relations:
 - type: associated-with
   target: desert.term.anachoresis
@@ -47,8 +47,8 @@ distortion_risk: high
 use_note:
   means: "Hesychia meant stillness of body and mind, sought as both the condition and the fruit of ascetic life."
   not_for:
-    - "Hearing it as mindfulness, relaxation, or stress relief"
-    - "Importing the later Byzantine hesychast method or Jesus Prayer, which falls outside this world"
+    - "Hearing it as relaxation or stress relief"
+    - "Supplying a method of prayer that our sources do not give"
     - "Presenting it as a systematized practice in this world's own time"
   years: {from: 270, to: 430}
   status: reviewed

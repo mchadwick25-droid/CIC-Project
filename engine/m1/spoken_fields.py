@@ -99,7 +99,7 @@ SPOKEN_FIELDS: dict[str, dict[str, SpokenField]] = {
         "formation_logic": SpokenField("voice-diet"),
         "thinness": SpokenField("voice-diet"),
         "cautions": SpokenField("voice-diet"),
-        "living_traditions": SpokenField("voice-diet", "present only when Article 29 is CONFIRMED for this world"),
+        "living_traditions": SpokenField("facilitator-spoken", "present only when Article 29 is CONFIRMED for this world; the Facilitator's present-day turn speaks it verbatim (facilitator_turns.present_day_turn), carried in compiled/frame.json, and it is never in the voice prompt"),
     },
     "term": {
         "plain_meaning": SpokenField("voice-diet", "build_prompt + _chunk_text + evidence-head"),

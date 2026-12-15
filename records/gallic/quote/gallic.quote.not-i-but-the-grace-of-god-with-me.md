@@ -27,6 +27,7 @@ retrieval:
   - "participant asks for the plainest, least argumentative statement of this world's own grace teaching"
   prefer_instead:
   - "participant wants the fuller, more contested doctrinal argument - retrieve gallic.quote.chaeremon-grace-requires-our-effort or gallic.quote.chaeremon-three-stages-of-grace"
+  - "the participant asks for Cassian's stated position on effort and grace (retrieve gallic.quote.perfection-not-gained-without-grace)"
 text: >-
   And so we can escape the snare of this most evil spirit, if in the
   case of every virtue in which we feel that we make progress, we say
@@ -52,8 +53,8 @@ relations:
 use_note:
   means: "Cassian, in Institutes XII, gives monks a remedy for pride: crediting every felt progress in virtue to God's grace in Paul's words."
   not_for:
-    - "Cassian's stated position on effort and grace, which sits in gallic.quote.perfection-not-gained-without-grace"
-    - "an argument in the later grace controversy rather than a practical habit of speech"
+    - "Cassian's stated position on effort and grace"
+    - "an argument in the grace dispute rather than a practical habit of speech"
     - "evidence that Cassian taught grace alone without effort"
   years: {from: 415, to: 426}
   status: reviewed

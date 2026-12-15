@@ -21,12 +21,16 @@ relations:
 - type: associated-with
   target: lpc.term.the-one-episcopate
 use_note:
-  means: "Schism is the tear made when someone leaves the church's bishop, clergy and people, and sets up another altar and another bishop."
+  means: >-
+    Schism is the tear made when someone leaves the church's bishop, clergy and people, and sets up another
+    altar and another bishop.
   not_for:
-    - "a claim that it was an ordinary feature of a plural religious landscape"
-    - "a claim that the line between heresy and schism was as stable as later usage implies"
-    - "a claim that this entry characterizes Donatism"
-  years: {from: 246, to: 430}
+  - a claim that it was an ordinary feature of a plural religious landscape
+  - a claim that the line between heresy and schism was fixed in our years
+  - a claim that this entry characterizes Donatism
+  years:
+    from: 246
+    to: 430
   status: reviewed
 confidence:
   citation_specificity: B

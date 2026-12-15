@@ -87,7 +87,7 @@ use_note:
   means: "Doctrines of men meant human traditions bound on the conscience, rejected only where they claimed to earn grace or compelled belief."
   not_for:
     - "a claim that Wittenberg rejected all tradition and ceremony"
-    - "one specific instance such as fasting, vows or images, which sit in witt.term.fasting, witt.term.vows and witt.term.images"
+    - "one specific instance such as fasting, vows or images"
   years: {from: 1517, to: 1531}
   status: reviewed
 ---

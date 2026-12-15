@@ -28,6 +28,8 @@ retrieval:
   - "participant asks what happened to someone who taught something the community rejected"
   - "participant asks whether ordinary members took sides in the doctrinal quarrels of their day"
   - "participant asks how firmly a boundary was policed and by whom"
+  prefer_instead:
+  - "participant asks for Antony's positive statement of Nicene doctrine - retrieve desert.quote.antony-nicene-formula"
 relations:
 - type: associated-with
   target: desert.figure.antony
@@ -39,7 +41,7 @@ use_note:
   means: "Athanasius narrates that Antony drove Arians from his mountain, saying their words were worse than the poison of serpents."
   not_for:
     - "the scene as an independent record of Antony's views apart from Athanasius's anti-Arian purposes"
-    - "Antony's positive statement of Nicene doctrine, which is carried by desert.quote.antony-nicene-formula (SS69), not this record"
+    - "Antony's positive statement of Nicene doctrine"
     - "ordinary desert monks generally as active combatants in the Arian controversy"
   years: {from: 356, to: 362}
   status: reviewed

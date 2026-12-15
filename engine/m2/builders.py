@@ -255,15 +255,46 @@ def _worked_line(records: dict) -> str | None:
 
 
 def _with_note(body: str | None, record: dict) -> str | None:
-    """A record's section body with its use note beside it, as data: what
-    the record means in our frame and the claims it is not a ground for."""
+    """A record's section body with its use note's meaning beside it, as
+    data. The claims a record is not a ground for are guards, and go to the
+    limits section under its id (_record_limits), never beside speakable text."""
     note = record.get("use_note") or {}
     if not body or not note.get("means"):
         return body
-    lines = [body.strip(), f"Means: {note['means'].strip()}"]
-    if note.get("not_for"):
-        lines.append("Not for: " + "; ".join(n.strip() for n in note["not_for"]))
-    return "\n".join(lines)
+    return "\n".join([body.strip(), f"Means: {note['means'].strip()}"])
+
+
+GUARD_HEADER = "What we keep out of our answers"
+_GUARD_PREFACE = (
+    "These are limits on what we say. We keep to them and never say them aloud. "
+    "Nothing here is a fact to tell or to cite."
+)
+
+
+def _guard_section(records: dict) -> str | None:
+    """The world's cautions, kept apart from what the voice may say. A guard
+    read beside speakable text was spoken as content ("don't say X" became
+    "X came after us"). A record's own not-for lines are not here: they hold
+    only for that record, so they go to the limits section, under its id."""
+    core = _one(records, "world_core") or {}
+    cautions = (core.get("cautions") or "").strip()
+    return "\n\n".join([_GUARD_PREFACE, cautions]) if cautions else None
+
+
+RECORD_LIMITS_HEAD = "## Limits on these records: we keep to them and never say them aloud. Nothing here is a fact to tell."
+
+
+def _record_limits(records: dict, ids: list[str]) -> str | None:
+    """Each emitted record's not-for lines, after the ground, named by the
+    record's id - the shape engine.m4.evidence.limit_lines gives the evidence
+    block - so a limit binds the one record it was written for."""
+    rows = []
+    for rid in dict.fromkeys(ids):
+        not_for = [n.strip() for n in ((records[rid].get("use_note") or {}).get("not_for") or [])
+                   if isinstance(n, str) and n.strip()]
+        if not_for:
+            rows.append(f"- [[{rid}]] is never a ground for: " + "; ".join(not_for))
+    return "\n".join([RECORD_LIMITS_HEAD, *rows]) + "\n" if rows else None
 
 
 def build_prompt(records: dict, registry_entry: dict) -> bytes:
@@ -369,10 +400,14 @@ def build_prompt(records: dict, registry_entry: dict) -> bytes:
     # This treatment is now scoped to what it was always FOR: sections that
     # are records of the world. It no longer reaches the voice's own craft
     # material, which goes through instruct() above.
+    emitted: list[str] = []
+
     def emit(header: str, body: str | None, record_id: str | None = None) -> None:
         if body and body.strip():
             head = f"{header} (cite as [[{record_id}]])" if record_id else header
             ground.append(f"## {head}\n\n{body.strip()}\n")
+            if record_id:
+                emitted.append(record_id)
 
     # The four voice_craft fields, together, above the line - not split around
     # world_core's four the way they used to be. Grouping them is half the
@@ -396,22 +431,18 @@ def build_prompt(records: dict, registry_entry: dict) -> bytes:
                 "How we word things",
                 "\n".join(f"- [{n.get('segment')}] {n.get('note')}" for n in notes),
             )
+    instruct(GUARD_HEADER, _guard_section(records))
 
     core = _one(records, "world_core")
     if core:
-        # Five sections, one record - they are all fields of world_core, and
+        # Three sections, one record - they are all fields of world_core, and
         # saying so is what stops "Formation logic" becoming a namespace.
-        # Living traditions is the fifth and newest (engine/m1/schemas.py's
-        # world_core.living_traditions): present only for a world with a CONFIRMED Article 29
-        # determination and something to say, so most worlds emit four
-        # sections here, not five - `emit()` already no-ops on an unset
-        # field, the same way it does for any other optional world_core
-        # content.
+        # Cautions are guards and go to the guard section above the line.
+        # Living traditions is what the world became after its years: the
+        # Facilitator speaks it, never the voice (engine.m4.facilitator_turns).
         emit("Horizon", core.get("horizon"), core["id"])
         emit("Formation logic", core.get("formation_logic"), core["id"])
         emit("Thinness", core.get("thinness"), core["id"])
-        emit("Cautions", core.get("cautions"), core["id"])
-        emit("Living traditions", core.get("living_traditions"), core["id"])
 
     for term in _by_type(records, "term"):
         body = "\n\n".join(filter(None, [term.get("plain_meaning"), term.get("quick_meaning")]))
@@ -473,6 +504,9 @@ def build_prompt(records: dict, registry_entry: dict) -> bytes:
 
     # The shape segment always stands above this prompt, so the line is
     # written whenever there are records below it.
+    limits = _record_limits(records, emitted)
+    if limits:
+        ground.append(limits)
     segments = standing + ([_GROUND_LINE] + ground if ground else [])
     return ("\n".join(segments) + "\n").encode("utf-8")
 
@@ -836,6 +870,7 @@ def build_frame_json(records: dict, fleet: dict, registry_entry: dict) -> bytes:
         if question:
             starters.append({"cell": cell, "text": question["text"]})
 
+    living_traditions = (core or {}).get("living_traditions")
     payload = {
         "representative": registry_entry.get("representative"),
         "display_name": registry_entry.get("display_name"),
@@ -846,6 +881,9 @@ def build_frame_json(records: dict, fleet: dict, registry_entry: dict) -> bytes:
         "living_tradition_flag": registry_entry.get("living_tradition_flag", False),
         "frames": {"general_seeker": {"starters": starters}},
     }
+    # The Facilitator's present-day turn speaks this; the voice never sees it.
+    if isinstance(living_traditions, str) and living_traditions.strip():
+        payload["living_traditions_facilitator"] = living_traditions.strip()
     # Written only for a world that turns story placement on, so every other
     # world's frame.json stays byte-identical (engine.m4.quote_placement).
     if registry_entry.get("story_placement"):

@@ -37,30 +37,16 @@ relations:
 - type: associated-with
   target: desert.quote.melania-to-the-governor
 name: "Economic and social embeddedness in village life [TENSIONAL]"
-description: "This pattern runs against withdrawal's own talk of total separation. The settlements sat on land that was marginal but
-  not remote. They had real economic ties to villages, through labor, the sale of goods, and almsgiving.
+description: "This pattern runs against withdrawal's own talk of total separation. The settlements sat on land that was marginal but not remote. They had real economic ties to villages, through labor, the sale of goods and almsgiving.
 
 
-  Two independent kinds of evidence support it: the excavated remains at Kellia and the documents of the Nepheros
-  archive. Each is rated as equally well documented, but each comes with different caveats. Together they correct the
-  dominant literary story rather than repeat something that story stresses. So the pattern shows up in more than one
-  kind of evidence, but not overwhelmingly. Other parts of this world's life depend on it to a moderate degree.
+  Its effect on formation is indirect. It shapes practice more than the ideal people professed. It accounts for a real gap between what the rhetoric claimed and how people actually lived.
 
 
-  Its effect on formation is indirect: it shapes practice more than the ideal people professed. But it explains a great
-  deal. It accounts for a real, documented gap between what the rhetoric claimed and how people actually lived.
+  The pattern holds across every part of this world. We see it in the Pachomian federation. We see it at Nitria too, where Palladius tells of seven bakeries, wine on sale, and every man working at linen to support himself. For Kellia and Scetis we can say less.
 
 
-  The pattern holds across every part of this world. Its evidence, though, is concentrated in the Pachomian federation
-  and, provisionally, in the settlements of Nitria, Kellia, and Scetis. That second link rests specifically on the
-  Nepheros archive and is less secure. Kellia's archaeological evidence belongs to those settlements more securely.
-
-
-  This is why it counts as a counter-pressure rather than a pattern that organizes this world. It is a lasting,
-  materially real pressure against how this world understood itself, not a force that shapes that self-understanding
-  directly. It holds steady rather than growing or breaking apart under the four main historical forces named for this
-  world. That includes forces beyond the one that set this world in motion. It is a structural precondition underneath
-  the more visible responses: the settlements had to eat."
+  It is a lasting, materially real pressure against how we understood ourselves. It is not a force that shaped that self-understanding directly. It underlies the more visible responses. The settlements had to eat."
 classification: tensional
 manifestations:
 - "Kellia's excavated commercial center, showing trade actually running alongside the ascetic settlement"
@@ -71,7 +57,7 @@ use_note:
   not_for:
     - "Presenting the monks as fully cut off from village economies"
     - "Presenting the ties as proof that withdrawal was insincere"
-    - "Presenting the Nepheros community as representative of Nitria, Kellia, or Scetis"
+    - "Presenting a rival community's life as that of Nitria, Kellia, or Scetis"
   years: {from: 320, to: 430}
   status: reviewed
 ---

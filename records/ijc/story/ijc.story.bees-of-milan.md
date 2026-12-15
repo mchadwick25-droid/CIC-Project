@@ -40,13 +40,7 @@ text: >-
   lived, he would become something great. So the tradition tells it - a story
   remembered, or made, to explain a life that became as full of speech as any
   in our record. The tradition says. The record cannot say more.
-absent_detail: Everything - the event itself is unverifiable legend in a devotional life written to
-  edify, and the same omen is told of other famous men. What the story documents is not Ambrose's
-  infancy but how this world's memory worked within a generation of his death - greatness read backward
-  into a beginning that had to have announced it. No verbatim quotation is licensed here, though the
-  translation is now vendored and its wording checked; the telling stays at arm's length by design -
-  hagiographic legend narrated, not quoted, matching this build's own tier discipline for Tier 3
-  material.
+absent_detail: "Everything - the event itself is unverifiable legend in a devotional life written to edify, and the same omen is told of other famous men. What the story documents is not Ambrose's infancy but how our memory worked within a generation of his death - greatness read backward into a beginning that had to have announced it. The telling stays at arm's length: a devotional legend, told as one."
 modern_contrast: >-
   A modern reader might take this either as a claim of literal fact needing debunking, or dismiss it
   outright as pious fiction with nothing to learn from it. Neither fits how this world's own record

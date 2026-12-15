@@ -38,6 +38,8 @@ retrieval:
   - "participant wants Martin's conduct as a soldier before this scene - retrieve gallic.quote.the-soldier-who-served-his-servant"
   - "participant is asking whether the vision 'really happened' - this record carries Tier 3 register and does not assess that"
   - "participant wants the whole episode told as a story - retrieve gallic.story.the-cloak-at-amiens, which this record is drawn from"
+  - "the participant asks for Martin's wider conduct as a soldier (retrieve gallic.quote.the-soldier-who-served-his-servant)"
+  - "the participant asks for the guest received as Christ (retrieve gallic.quote.receiving-christ-in-you)"
 text: >-
   Accordingly, at a certain period, when he had nothing except his arms and his simple military dress,
   in the middle of winter, a winter which had shown itself more severe than ordinary, so that the
@@ -99,8 +101,8 @@ use_note:
   means: "Sulpitius narrates Martin, a soldier still a catechumen, halving his cloak for a naked beggar at Amiens and then seeing Christ wearing that half."
   not_for:
     - "an independently attested event rather than the tradition's own account"
-    - "Martin's wider conduct as a soldier, which sits in gallic.quote.the-soldier-who-served-his-servant"
-    - "the guest received as Christ, which sits in gallic.quote.receiving-christ-in-you"
+    - "Martin's wider conduct as a soldier"
+    - "the guest received as Christ"
   years: {from: 397, to: 397}
   status: reviewed
 ---

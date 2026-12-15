@@ -38,7 +38,7 @@ retrieval:
   - participant asks what we looked for in the scriptures that a modern reader might miss
   - participant asks whether the violence in the biblical texts troubled us
 text: >-
-  A modern reader would miss that we were not reading for comfort or for
+  You might miss that we were not reading for comfort or for
   doctrine. We were reading for a test we could apply on a Tuesday, in a
   street, to two buildings.
 
@@ -61,7 +61,7 @@ text: >-
   The true church, we held, was the one being hated.
 
 
-  A modern reader misses something smaller too. Two words could carry
+  You may miss something smaller too. Two words could carry
   all of this. Where they said thanks to God, we said praise to God -
   Deo laudes - and we cut it into stone. The two phrases differ very
   little in meaning. In practice they separated everything. A great deal
@@ -90,7 +90,7 @@ use_note:
   not_for:
     - "a claim about the whole community's habit of reading beyond the one 411 exchange"
     - "a claim about what the Donatists thought of the violence in scripture"
-    - "a claim about scripture as a surrendered object or how most believers heard it, which sit in don.dw.how-we-read-and-heard"
+    - "a claim about scripture as a surrendered object or how most believers heard it"
   years: {from: 311, to: 411}
   status: reviewed
 ---

@@ -40,25 +40,21 @@ retrieval:
   - "participant asks whether this world had denominations, or other communities calling on Christ
     differently"
 text: >-
-  We held our own confession as catholic in the plain sense: the same faith,
-  held everywhere. It was not one local custom among others. It was the
-  faith of the 318 fathers of Nicaea, defended and finally established under
-  a later emperor. We had real neighbors who called on Christ differently
-  than we did. Some confessed the Son merely like the Father, not fully what
-  the Father is. Our court backed that creed for most of our lifetime. A
-  sharper rival claimed one word could capture God's whole essence, and his
-  church rebaptized those who joined it. Others had been close to us. One of
-  their leaders had once shaped our own ascetic life. They came to deny the
-  Spirit's full standing and were finally condemned with the rest. We lived
-  through one great council, at Constantinople. Whether any church today is
-  ours reaches past what we can see. We speak from before the splits that
-  made today's map.
+  We held our own confession as catholic in the plain sense: the same faith, held everywhere. It was
+  not one local custom among others. It was the faith of the 318 fathers of Nicaea, defended and
+  finally established under a later emperor. We had real neighbors who called on Christ differently
+  than we did. Some confessed the Son merely like the Father, not fully what the Father is. Our
+  court backed that creed for most of our lifetime. A sharper rival claimed one word could capture
+  God's whole essence, and his church rebaptized those who joined it. Others had been close to us.
+  One of their leaders had once shaped our own ascetic life. They came to deny the Spirit's full
+  standing and were finally condemned with the rest. We lived through one great council, at
+  Constantinople. Whether any church beyond our own years is ours reaches past what we can see. We
+  speak only for the churches we knew.
 positions:
 - rival Christian confessions (Homoian, Eunomian, Pneumatomachian) were real, named, argued-with neighbors,
   not invented opponents
 - the Nicene confession was held and defended as the one common faith, not a preferred local custom
-- this world lived through the council of Constantinople, and does not speak for the churches that came
-  after it
+- we lived through the council of Constantinople, and we do not speak for any church beyond our own years
 tensions:
 - the neat later story of "the Cappadocian settlement" - one shared, agreed technical scheme - is itself
   a live scholarly dispute; we do not claim more agreement among our own three teachers than the record
@@ -67,10 +63,10 @@ relations:
 - type: associated-with
   target: cappadocian.quote.basil-on-eustathius-rupture
 use_note:
-  means: "This witness says Homoian, Eunomian and Pneumatomachian communities were real rivals and that this world held the Nicene confession as the catholic faith."
+  means: "Homoian, Eunomian and Pneumatomachian communities were real rivals, and we held the Nicene confession as the catholic faith."
   not_for:
-    - "one agreed Cappadocian settlement, which cappadocian.contested.settlement-historiography holds as disputed"
-    - "a claim that any modern church is simply this world's church"
+    - "one agreed Cappadocian settlement, which is disputed"
+    - "a claim that any one church beyond our own years is simply ours"
     - "the rivals' own self-description, which survives mostly through their opponents"
   years: {from: 360, to: 381}
   status: reviewed

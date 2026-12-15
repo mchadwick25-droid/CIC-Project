@@ -460,3 +460,13 @@ Status: OPEN for the project lead to schedule.
    **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
 
    Status: OPEN. Owner: this world's own build thread.
+
+54. **The horizon sweep of this world's voiced records, 2026-12-14.** Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/ijc.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/ijc_R*.md`. The M1 horizon gate finds nothing in this world.
+   - Still open: `ijc.quote.leo-things-secular`, `ijc.demo.never-settled` and `ijc.force.leo-rejects-canon-28` rest on Leo's letter of May 452, after the 451 end. Held unchanged; on Mark's decision page (move the end to 452, or the letter leaves the voice).
+   - Still open: The id `ijc.limit.earlier-windows` carries the build word "windows"; renaming an id is outside a field sweep.
+
+   Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.
+
+55. **The window end moves from 451 to 452, 2026-12-15.** Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page"), ijc's years now close at 452, so that Leo's Ep. 104 of May 452 lies inside them. The registry, the core's `time_window.end` and its caution, and `ijc.figure.leo`'s `died` note are changed. The package is rebuilt (System Hub Decision Log, "Change order: ijc's window end moves from 451 to 452").
+   - Still open: the public page `cic-website/traditions/imperial-juridical-christianity.html` still reads "a decade past this world's own 451 close" in Leo's dates. The site's owner updates it from the figure record.
+   Status: OPEN for the site line. Owner: the public-site thread.

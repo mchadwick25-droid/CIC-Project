@@ -27,6 +27,9 @@ retrieval:
   tier: 2
   retrieve_when:
   - greed, hoarding, or usury preached against by name
+  prefer_instead:
+  - "participant asks about the famine story itself - retrieve cappadocian.story.famine-open-barns instead"
+  - "participant asks about the teaching on love of the poor - retrieve cappadocian.term.philoptochia instead"
 relations:
 - type: associated-with
   target: cappadocian.term.basileias
@@ -67,9 +70,9 @@ use_note:
   means: "Pleonexia meant grasping greed, the vice named to hoarders in famine through torn-down barns, withheld grain and interest."
   not_for:
     - "a flat platitude that greed is bad"
-    - "the homilies as checked texts, since they are unacquired"
-    - "the famine story itself, which is told in cappadocian.story.famine-open-barns"
-    - "the teaching on love of the poor, which sits in cappadocian.term.philoptochia"
+    - "the homilies as checked texts, since we have not checked their wording"
+    - "the famine story itself"
+    - "the teaching on love of the poor"
   years: {from: 368, to: 394}
   status: reviewed
 ---

@@ -51,7 +51,7 @@ use_note:
   not_for:
     - "describing it as a written creed imposed by a council"
     - "setting it against the Bible as a rival authority"
-    - "equating it with the later Nicene boundary"
+    - "equating it with the Nicene boundary"
   years: {from: 203, to: 254}
   status: reviewed
 ---

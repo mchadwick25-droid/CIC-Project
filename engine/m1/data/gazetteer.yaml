@@ -4,6 +4,9 @@
 # ends before that year may not speak of it. The fleet modern_term records'
 # origin years are read alongside this list (engine.m1.horizon).
 - {label: "the Diocletianic persecution", year: 303, patterns: ["Great Persecution", "Diocletianic persecution"]}
+- {label: "the Roman catacombs", year: 220, patterns: ["catacomb", "catacombs", "Catacomb", "Catacombs"]}
+- {label: "the Dura-Europos house church", year: 232, patterns: ["Dura-Europos", "Dura Europos"]}
+- {label: "Constantine's reign", year: 306, patterns: ["Constantine", "Constantinian"]}
 - {label: "the Edict of Milan", year: 313, patterns: ["Edict of Milan"]}
 - {label: "the Council of Nicaea", year: 325, patterns: ["Council of Nicaea", "Nicene Council", "Nicene Creed"]}
 - {label: "Athanasius' Thirty-Ninth Festal Letter", year: 367, patterns: ["Festal Letter of 367", "Thirty-Ninth Festal Letter", "39th Festal Letter"]}
@@ -13,6 +16,7 @@
 - {label: "the Council of Ephesus", year: 431, patterns: ["Council of Ephesus"]}
 - {label: "the Council of Chalcedon", year: 451, patterns: ["Council of Chalcedon", "Chalcedonian"]}
 - {label: "the end of the western empire", year: 476, patterns: ["Romulus Augustulus", "fall of the Western Empire", "fall of the western Roman Empire"]}
+- {label: "the medieval period", year: 500, patterns: ["medieval", "Medieval", "Middle Ages"]}
 - {label: "the Second Council of Orange", year: 529, patterns: ["Council of Orange", "Second Council of Orange"]}
 - {label: "the Hijra", year: 622, patterns: ["Hijra", "Hegira"]}
 - {label: "the Arab conquest of Egypt", year: 641, patterns: ["Arab conquest", "Muslim conquest", "Islamic conquest"]}

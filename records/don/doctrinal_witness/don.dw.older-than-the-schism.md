@@ -93,7 +93,7 @@ use_note:
   not_for:
     - "a claim that Donatists asserted an apostolic pedigree for their practice"
     - "a claim that Cyprian broke communion over rebaptism"
-    - "a claim that scripture alone could not settle the dispute, argued from the 411 conference in don.dw.scripture-and-the-african-fathers"
+    - "a claim that scripture alone could not settle the dispute"
   years: {from: 311, to: 411}
   status: reviewed
 ---

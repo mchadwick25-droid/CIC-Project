@@ -21,11 +21,7 @@ relations:
   target: hal.gravity.ascetic-renunciation
 name: Roman aristocratic ascetic movement, pre-existing [1A - initiating/external]
 kind: initiating
-description: 'A senatorial-class ascetic movement among Roman Christian women, already
-  active before this world''s own span opens - a movement this world''s participants
-  understood themselves as joining and extending, not founding from nothing. It
-  established the social and devotional template (renunciation as aristocratic Christian
-  practice) the whole formation ecology presupposes.'
+description: "In Rome, Christian women of the senatorial class were already living an ascetic life before our years began. We saw ourselves as joining this movement and carrying it on. We did not found it from nothing. It set the pattern for our life. The pattern was renunciation, as a Christian practice of the nobility."
 manifestations:
 - Marcella's example followed first by Sophronia, then by others, in Jerome's own account
 - the wider senatorial renunciation pattern independently attested for this period

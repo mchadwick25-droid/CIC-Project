@@ -33,11 +33,7 @@ relations:
   target: hal.story.translating-a-book
 name: Transmission - the praefatio/epistula apparatus [2B - ongoing/internal; named force]
 kind: ongoing
-description: 'How the ecology passed itself on within its own span: every finished piece of translation
-  labor accompanied by its own defense, sent onward to the very households whose funding and whose
-  questions had occasioned it - and outward to a wider Latin readership. The community''s internal
-  transmission mechanism, named as its own force per the transmission-specificity discipline, never
-  folded into the general letter-writing gravity.'
+description: "How the circle passed itself on in its own years. Each finished piece of translation work came with its own defense. It was sent to the very households whose money and questions had brought it about, and then out to a wider Latin readership. This was the circle's own way of handing on its work, apart from its general habit of letter-writing."
 manifestations:
 - the preface attached to nearly every translated book - argument as transmission
 - the dedications binding each work to Paula, Eustochium, Marcella, and their circle

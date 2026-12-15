@@ -76,13 +76,16 @@ divergence_partners:
 relations:
 - type: associated-with
   target: cappadocian.gravity.contested-church
+retrieval:
+  prefer_instead:
+  - "participant asks about how the contest with the court ranks beside the other pulls on our life - retrieve cappadocian.gravity.contested-church instead"
 use_note:
-  means: "This record holds that the Nicene account of long persecution and sudden vindication is contested, because the Homoian establishment's own voice does not survive."
+  means: "Whether the Nicene account of long persecution and sudden vindication tells the whole story is open, because the Homoian establishment's own voice does not survive."
   not_for:
     - "the Homoian court church's own reasons, which survive nowhere in its own words"
     - "Philostorgius as a Homoian voice, when he is a Eunomian historian known only through a hostile epitome"
-    - "the fifth-century church historians as this world's own witnesses"
-    - "the classification of the contested church as a primary gravity, which sits in cappadocian.gravity.contested-church"
+    - "historians who did not live in these years as our own witnesses"
+    - "how the contest with the court ranks beside the other pulls on our life"
   years: {from: 360, to: 381}
   status: reviewed
 ---

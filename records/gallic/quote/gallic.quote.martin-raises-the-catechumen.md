@@ -32,6 +32,8 @@ retrieval:
   - "participant is asking whether the miracle 'really happened' - this record carries Tier 3 register and does not assess that"
   - "participant wants the catechumen's own later testimony about the tribunal - retrieve gallic.quote.the-catechumens-testimony"
   - "participant wants the whole episode told as a story - retrieve gallic.story.raising-of-the-catechumen, which this record is drawn from"
+  - "the participant asks for the catechumen's later witness and Martin's growing fame (retrieve gallic.quote.the-catechumens-testimony)"
+  - "the participant asks for the passage whose sentence sits inside this one (retrieve gallic.quote.martin-power-present-catechumen-raising)"
 text: >-
   As Hilarius had already gone away, so Martin followed in his footsteps; and having been most
   joyously welcomed by him, he established for himself a monastery not far from the town. At this
@@ -91,9 +93,9 @@ use_note:
   means: "Sulpitius narrates how Martin, near Tours, prayed over a catechumen who had died unbaptized and saw him return to life after two hours."
   not_for:
     - "an independently attested resurrection rather than the account of an author who was not present"
-    - "the catechumen's later witness and Martin's growing fame, which sit in gallic.quote.the-catechumens-testimony"
+    - "the catechumen's later witness and Martin's growing fame"
     - "a display of commanding power, when the passage shows Martin waiting in prayer"
-    - "a separate witness from gallic.quote.martin-power-present-catechumen-raising, whose sentence sits inside this passage"
+    - "a separate witness from the other passage, whose sentence sits inside this passage"
   years: {from: 397, to: 397}
   status: reviewed
 ---

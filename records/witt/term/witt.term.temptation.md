@@ -78,7 +78,7 @@ use_note:
   means: "Temptation meant Bekoerunge of three kinds, of the flesh, the world and the devil, against which need itself teaches us to pray."
   not_for:
     - "temptation as the urge toward one specific sin"
-    - "the devil as an agent, which sits in witt.term.the-devil"
+    - "the devil as an agent"
   years: {from: 1520, to: 1546}
   status: reviewed
 ---

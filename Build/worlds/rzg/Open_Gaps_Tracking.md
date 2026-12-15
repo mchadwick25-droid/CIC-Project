@@ -461,3 +461,10 @@ Status: CLOSED for the three documents and the Marburg cross-reference; OPEN for
    **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
 
    Status: OPEN. Owner: this world's own build thread.
+
+90. **The horizon sweep of this world's voiced records, 2026-12-14.** Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/rzg.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/rzg_R*.md`. The M1 horizon gate finds nothing in this world.
+   - Still open: The 1553 execution of Servetus at Geneva, an in-window event, is now carried by no voiced record (a scope note naming it was cut).
+   - Still open: `rzg.force.genevas-refugee-inflow-bernese-dependence` says the 1541 Consistory was built for disorder from a refugee wave it dates 1553-58 (before the sweep).
+   - Still open: Some force and gravity `name` fields carry build words ("no-internal-fracture", "[TENSIONAL]"); the compiler strips the tag for the voice, but card labels may show them.
+
+   Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.

@@ -67,7 +67,7 @@ quick_meaning: The elders who govern a community. In some churches they rule as 
 use_note:
   means: "The elders who share the governing of a community, either as a council holding the whole trust or gathered around one overseer."
   not_for:
-    - "priest in a later sacramental sense"
+    - "'priest' as what the word presbyteros itself meant"
     - "a purely advisory lay elder"
   years: {from: 70, to: 200}
   status: reviewed

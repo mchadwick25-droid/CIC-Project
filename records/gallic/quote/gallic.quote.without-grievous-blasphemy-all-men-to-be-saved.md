@@ -27,6 +27,8 @@ retrieval:
   - "participant asks how Chaeremon argued against a limited view of God's saving will"
   prefer_instead:
   - "participant wants the practical, effort-focused side of the same teaching - retrieve gallic.quote.chaeremon-grace-requires-our-effort"
+  - "the participant asks for the refusal that grace follows desert (retrieve gallic.quote.profane-notion-attribute-everything-to-free-will)"
+  - "the participant asks for the passage that carries the same sentence (retrieve gallic.quote.grievous-blasphemy-not-all-men-to-be-saved)"
 text: >-
   For if He willeth not that one of His little ones should perish, how
   can we imagine without grievous blasphemy that He does not generally
@@ -47,9 +49,9 @@ relations:
 use_note:
   means: "Chaeremon, in Cassian's Conference XIII, argues it would be grievous blasphemy to imagine God wills only some, rather than all, to be saved."
   not_for:
-    - "a separate witness from gallic.quote.grievous-blasphemy-not-all-men-to-be-saved, which carries the same sentence"
+    - "a separate witness from the other passage, which carries the same sentence"
     - "a resolution of the contested grace teaching of Conference XIII"
-    - "the refusal that grace follows desert, which sits in gallic.quote.profane-notion-attribute-everything-to-free-will"
+    - "the refusal that grace follows desert"
     - "Cassian's own words rather than his report of Chaeremon"
   years: {from: 426, to: 426}
   status: reviewed

@@ -59,6 +59,8 @@ retrieval:
   - participant wants the general pattern of ordinary lay worship-vs-games attendance - retrieve gallic.term.church-or-circus first, then this story as the specific case
   - participant wants the monastic houses' own theology of judgment - retrieve gallic.term.government-of-god
   - participant is asking about Martin's or Cassian's own community, not the wider Gallic cities - this story is Salvian's own, node-unbound
+  - "the participant asks for the general pattern of lay worship against the games (retrieve gallic.term.church-or-circus)"
+  - "the participant asks for the monastic houses' own theology of judgment (retrieve gallic.term.government-of-god)"
 relations:
 - type: associated-with
   target: gallic.source.salvian-on-the-government-of-god
@@ -117,13 +119,10 @@ text: >-
   shows now.
 absent_detail: >-
   Salvian does not give a year, and his own two figures for the number of sacks (three, four) cannot
-  both be right; modern historians remain divided on exactly which raids he means and when. He does
-  not name the petitioners, only "the few men of rank who had survived" - their own reasoning for
-  wanting circuses (the translator's own note suggests it may have been meant to attract settlers back
-  to a depopulated city, a practical motive Salvian does not consider or report) is not in his text.
-  Ordinary Trier residents who were neither the dead in the street nor the petitioning notables do not
-  appear in this story at all - what they made of either the ruin or the request for games, this
-  record does not say.
+  both be right; he does not name the petitioners, only "the few men of rank who had survived" -
+  their own reasoning for wanting circuses is not in his text. Ordinary residents of the city who
+  were neither the dead in the street nor the petitioning notables do not appear in this story at
+  all - what they made of either the ruin or the request for games, we do not know.
 modern_contrast: >-
   A modern reader may expect an ancient Christian writer's account of disaster to read as edifying
   martyrology - suffering met with faith. Salvian's own account is closer to an angry op-ed: he is not
@@ -135,10 +134,10 @@ modern_contrast: >-
 use_note:
   means: "Salvian reports seeing the unburied dead of a repeatedly sacked city and then its surviving notables petitioning the emperors for circus games, evidencing his charge that judgment is present."
   not_for:
-    - "the general pattern of lay worship against the games, which sits in gallic.term.church-or-circus"
-    - "the monastic houses' own theology of judgment, which sits in gallic.term.government-of-god"
-    - "Trier as named by Salvian, when the identification is his translator's"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "the general pattern of lay worship against the games"
+    - "the monastic houses' own theology of judgment"
+    - "the wealthiest city of Salvian's first passage as named there, when he names Treves only later in the book"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 439, to: 450}
   status: reviewed
 ---

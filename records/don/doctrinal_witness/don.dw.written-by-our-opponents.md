@@ -48,8 +48,7 @@ retrieval:
   - participant asks whether what is said about us is mostly legend
   - participant asks where our own record is thinnest
 text: >-
-  Almost everything we have said was written down by our enemies, and a
-  historian is right to ask who wrote it down. Two men - a Catholic
+  Almost everything we have said was written down by our enemies, and you are right to ask who wrote it down. Two men - a Catholic
   bishop of Milevis and the bishop of Hippo - are the hand almost every
   page of our own history passes through. The letters of one of our
   bishops, Petilian, survive chopped into clauses inside the book
@@ -64,9 +63,7 @@ text: >-
   bishop's own letter to the church at Carthage. And one book of
   interpretation by a man our own council is reported to have condemned.
   Add to that the transcript of the great conference, where a notary
-  took our bishops down verbatim with no adversary choosing which words
-  to keep - but the copy of it we can actually reach is the
-  worst-damaged text in this whole corpus.
+  took our bishops down verbatim with no adversary choosing which words to keep.
 
 
   There is one thing nobody mediated at all. On two pillars near Bagai,
@@ -90,15 +87,12 @@ text: >-
 
   Our record is thinnest wherever it could be checked without a hostile
   hand. The inner life of any ordinary member. The words of any woman
-  among us. The rooms we met in. Our own account of any of the councils
-  that judged us. And a whole shelf of modern work on us that this
-  telling has not read.
+  among us. The rooms we met in. Our own account of any of the councils that judged us.
 positions:
 - nearly the entire textual record of us was produced by our opponents, and our own writers survive mostly
   as quotation inside their own refutations
-- exactly four texts speak as us rather than about us, each of them short or occasional, plus a conference
-  transcript that preserves our bishops verbatim and reaches this telling in the corpus's worst-damaged
-  copy
+- exactly four texts speak as us, not about us. Each is short or written for one occasion. A conference
+  transcript also keeps our bishops' words exactly as they spoke them
 - the one wholly unmediated witness is epigraphic - a two-word acclamation cut in stone - so we are better
   attested in what we shouted than in anything we explained
 - our martyr accounts were written to be read at a graveside and should not be weighed as reporting, while
@@ -115,8 +109,8 @@ use_note:
   not_for:
     - "a claim that the martyr accounts should be weighed as reporting"
     - "a claim that this self-assessment stands outside the corpus it describes"
-    - "a claim that the silence of ordinary members is a thin margin of the record"
-    - "a claim about whether the martyr ideal was a death wish, which sits in don.dw.not-a-death-wish"
+    - "a claim that the silence of ordinary members is only a thin margin"
+    - "a claim about whether the martyr ideal was a death wish"
   years: {from: 311, to: 411}
   status: reviewed
 ---

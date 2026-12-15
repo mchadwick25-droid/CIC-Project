@@ -44,6 +44,8 @@ retrieval:
   retrieve_when:
   - "participant asks whether this world believed the Bible was the only authority"
   - "participant asks how a bishop could defend a change to a prayer that wasn't written down anywhere"
+  prefer_instead:
+  - "participant asks about the baptize-believe-glorify sequence argument - retrieve cappadocian.quote.baptize-believe-glorify-in-sequence instead"
 relations:
 - type: associated-with
   target: cappadocian.dw.unwritten-carries-too
@@ -60,7 +62,6 @@ modern_rendering: >-
 use_note:
   means: "Basil, in On the Holy Spirit, challenges critics who demand written authority for his doxology to produce written authority for the baptismal confession itself."
   not_for:
-    - "the baptize-believe-glorify sequence argument, which sits in cappadocian.quote.baptize-believe-glorify-in-sequence"
     - "a claim that this world set tradition against scripture as rival authorities"
     - "unwritten tradition as license to defend whatever a bishop preferred"
   years: {from: 375, to: 375}

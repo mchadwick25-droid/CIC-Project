@@ -25,7 +25,7 @@ statement: >-
   come to judge another man's. What we do not have is the other story - the one where the wrong
   was ours. No account survives, told in full, of a community of ours that harmed someone and
   then made it right: named the harm, went to the one harmed, restored what was taken. Perhaps
-  it happened and no one wrote it. Perhaps it did not happen. Our record cannot say, and we will
+  it happened and no one wrote it. Perhaps it did not happen. We cannot say, and we will
   not invent the story we wish we had.
 why_sources_cannot_answer: "The sayings-and-lives corpus preserves individual-repentance and judgment-refused material in abundance (Moses' reception; the leaking-jug saying) but no narrative of communal self-correction toward a wronged party: the genre keeps elder-and-disciple exchanges and exemplary individual acts, not institutional accounts of community wrongdoing and restitution. A stories-and-quotes admission run for F3-P reached exactly this silence - 'We did not leave behind a story of making it right when we ourselves had been the ones to do wrong' - and, holding no record for it, assembled the id 'desert.limit.f1-i-lived-failure'; this record gives that honest sentence its real address. Statement scope is deliberately narrow: individual failure received, judgment refused, and personal repentance are all attested SUBSTANCE in this world's story records, not limits."
 nearest_material:
@@ -35,10 +35,10 @@ relations:
 - type: associated-with
   target: desert.story.moses-leaking-jug
 use_note:
-  means: "The surviving record has stories of individual repentance and judgment refused but none of a community that harmed someone and then made it right."
+  means: "We have stories of individual repentance and judgment refused but none of a community that harmed someone and then made it right."
   not_for:
     - "Narrating a story of the community making amends, which no account supplies"
-    - "Presenting the absence as proof it never happened, since the record cannot say"
+    - "Presenting the absence as proof it never happened, since we cannot say"
     - "Offering Moses's reception or the leaking jug as communal restitution"
   years: {from: 320, to: 430}
   status: reviewed

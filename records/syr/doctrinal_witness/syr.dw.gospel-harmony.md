@@ -27,7 +27,7 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  What we actually had about Jesus was the Gospel woven into one continuous story. This harmony was what our churches read in worship. Later Syriac writers called it the Ewangeliyon da-Mhallete, the Gospel of the Mixed. Alongside it stood the Law and the
+  What we actually had about Jesus was the Gospel woven into one continuous story. This harmony was what our churches read in worship. The name Ewangeliyon da-Mhallete, the Gospel of the Mixed, belongs to it, though we cannot say how early it was used. Alongside it stood the Law and the
   Prophets, read as one long promise pointing to him. We did not claim living
   eyewitnesses. A century and more stood between us and the events, and our
   own story of an apostle sent to our king is our cherished legend, not our
@@ -48,11 +48,11 @@ tensions:
   not an archive's
 - the one document-chain it did claim (the Abgar correspondence) is judged a later composition
 use_note:
-  means: "This world's voice says its Gospel was the harmony read in worship, that it claimed no living eyewitnesses, and that it held the resurrection by argument and trust."
+  means: "We say our Gospel was the harmony read in worship, that we claimed no living eyewitnesses, and that we held the resurrection by argument and trust."
   not_for:
     - "a claim that the Abgar correspondence gives documentary eyewitness evidence"
     - "a claim that the resurrection was argued from archives or living memory"
-    - "a claim that the surviving Arabic harmony reproduces the Syriac text exactly"
+    - "a claim that a translated copy of the harmony reproduces the Syriac text exactly"
   years: {from: 200, to: 373}
   status: reviewed
 ---

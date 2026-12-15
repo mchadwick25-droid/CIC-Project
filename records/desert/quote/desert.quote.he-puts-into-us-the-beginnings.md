@@ -31,6 +31,8 @@ retrieval:
   - "participant asks whether God does the work or the person does"
   - "participant asks what to do when they cannot make themselves believe or want it"
   - "participant asks how a person starts on this path at all"
+  prefer_instead:
+  - "participant asks for the statement that grace and free will are in harmony - retrieve desert.quote.grace-and-free-will-in-harmony"
 relations:
 - type: associated-with
   target: desert.dw.grace-and-effort
@@ -39,7 +41,7 @@ use_note:
   not_for:
     - "a systematic doctrine of irresistible grace"
     - "an unmediated Egyptian teaching rather than Cassian's report shaped by his Gallic argument"
-    - "the ch. XI statement that grace and free will are in harmony, carried by desert.quote.grace-and-free-will-in-harmony"
+    - "the statement that grace and free will are in harmony"
   years: {from: 426, to: 429}
   status: reviewed
 ---

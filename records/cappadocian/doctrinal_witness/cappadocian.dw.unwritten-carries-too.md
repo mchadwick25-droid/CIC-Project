@@ -27,6 +27,8 @@ retrieval:
   tier: 1
   retrieve_when:
   - "participant asks whether this world believed the Bible was the only authority"
+  prefer_instead:
+  - "participant asks about the catalog of facing east and standing at prayer - retrieve cappadocian.quote.we-look-to-the-east instead"
 text: >-
   Scripture was not our only authority. One of our own bishops built an
   entire book around explaining why, when he was accused of praying wrongly.
@@ -55,11 +57,10 @@ relations:
 - type: associated-with
   target: cappadocian.quote.what-is-the-written-source
 use_note:
-  means: "This witness says Basil, accused over his doxology, argued that unwritten custom, down to the baptismal confession, carried real doctrinal authority."
+  means: "Basil, accused over his doxology, argued that unwritten custom, down to the baptismal confession, carried real doctrinal authority."
   not_for:
     - "scripture and tradition set against each other as rival powers"
     - "a settled answer on whether the argument was inherited conviction or Basil's own forensic invention"
-    - "the catalog of facing east and standing at prayer, which sits in cappadocian.quote.we-look-to-the-east"
   years: {from: 375, to: 375}
   status: reviewed
 ---

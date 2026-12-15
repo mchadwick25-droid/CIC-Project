@@ -26,6 +26,7 @@ retrieval:
   - "participant wants the work's own last word on grace, not a mid-book statement of the teaching"
   prefer_instead:
   - "participant wants the mid-book statement of the same teaching - retrieve gallic.quote.perfection-not-gained-without-grace"
+  - "the participant asks for the humility-faith sentence of Institutes XII.19 (retrieve gallic.quote.genuine-faith-of-the-ancient-fathers)"
 text: >-
   Then, next after this we must keep a firm grasp of this same humility
   towards God: which we must so secure as not only to acknowledge that
@@ -51,7 +52,7 @@ relations:
 use_note:
   means: "Cassian closes the Institutes by teaching that no perfect virtue is possible without God's grace and that even knowing this is God's gift."
   not_for:
-    - "the humility-faith sentence of Institutes XII.19, which sits in gallic.quote.genuine-faith-of-the-ancient-fathers"
+    - "the humility-faith sentence of Institutes XII.19"
     - "a settled resolution of this world's contested grace question"
   years: {from: 415, to: 426}
   status: reviewed

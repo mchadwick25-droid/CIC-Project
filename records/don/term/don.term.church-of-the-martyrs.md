@@ -64,7 +64,7 @@ senses:
   translational: '''Every church honours its martyrs'' -- but few define themselves by the claim that the other
     church''s favor with the ruling power is exactly what disqualifies it. That inversion is what this name is
     doing.'
-quick_meaning: The church of the martyrs, as modern scholars call it -- what we are, not merely what we left.
+quick_meaning: The church of the martyrs -- what we are, not merely what we left.
 distortion_risk: medium
 use_note:
   means: "This is the Donatist self-understanding as the one communion that has truly suffered for the truth, rather than a group defined by what it left."
@@ -72,7 +72,7 @@ use_note:
     - "a claim that it is a boast of spiritual superiority rather than a claim about what happened"
     - "a claim that any persecuted church could take the title regardless of who did the persecuting"
     - "a claim that it was a fixed formal Latin title or quoted slogan"
-    - "a claim about the commemorations and texts that carry it as a pattern, which sit in don.gravity.church-of-the-martyrs"
+    - "a claim about the commemorations and texts that carry it as a pattern"
   years: {from: 311, to: 439}
   status: reviewed
 ---

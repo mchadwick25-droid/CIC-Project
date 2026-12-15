@@ -24,6 +24,9 @@ retrieval:
   retrieve_when:
   - the Nicene Creed's own key word
   - why 'same being' versus 'like being' mattered
+  prefer_instead:
+  - "participant asks about a word Basil applied plainly to the Spirit - retrieve cappadocian.gravity.precision-reserve instead"
+  - "participant asks about the pair of words for one being and three persons - retrieve cappadocian.term.ousia-hypostasis instead"
 relations:
 - type: associated-with
   target: cappadocian.term.doxologia
@@ -55,9 +58,9 @@ use_note:
   means: "Homoousios meant of the same being, Nicaea's word that the Son is what the Father is, inherited and defended though not found in Scripture."
   not_for:
     - "a word this world coined"
-    - "a word Basil applied plainly to the Spirit, as examined in cappadocian.gravity.precision-reserve"
+    - "a word Basil applied plainly to the Spirit"
     - "creedal boilerplate"
-    - "the pair of words for one being and three persons, which sit in cappadocian.term.ousia-hypostasis"
+    - "the pair of words for one being and three persons"
   years: {from: 325, to: 381}
   status: reviewed
 ---

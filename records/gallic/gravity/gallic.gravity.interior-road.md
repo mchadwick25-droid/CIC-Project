@@ -41,6 +41,9 @@ sources:
   license: public-domain
 - source_id: gallic.source.cassian-conferences-xii-xxii-absence
   locus: "Conf. XII 'On Chastity' and XXII 'On Nocturnal Illusions' absent from the vendored English - the program fractured at its body edge"
+retrieval:
+  prefer_instead:
+  - "the participant asks for the faults, discretion or purity of heart taken singly (retrieve gallic.term.eight-principal-faults and gallic.term.discretion and gallic.term.purity-of-heart)"
 relations:
 - type: tension-with
   target: gallic.gravity.monk-bishop
@@ -100,8 +103,8 @@ description: >-
   discretion, no list of faults. Cassian frames every element of this program as received from
   Egypt, not his own invention; what Gaul contributed was the adaptation - carried west and adapted
   for a colder climate (Inst. I.10, IV.10-11), its severity sustained by a real fear of spiritual
-  cooling. The English edition this account draws on leaves out two of Cassian's conferences on
-  this program: XII, on chastity, and XXII, on nocturnal illusions. It also leaves out Institutes VI.
+  cooling. Cassian also wrote two conferences on this program, XII on chastity and XXII on nocturnal
+  illusions, and a sixth book of the Institutes. We do not speak from those three here.
 manifestations:
 - "Purity of heart as 'the immediate aim or goal,' fixed on 'as if on a definite mark' (Conf. I.4); the practices 'aids to perfection,' not perfection (I.7)"
 - "Discretion, 'by the judgment of the blessed Antony,' as 'the mother of all virtues' (Conf. II.4); the money-changer testing every thought (I.20); disclosure to the elder"
@@ -113,9 +116,9 @@ use_note:
   means: "Purity of heart as goal, discretion as regulator and the eight faults as combats together form the southern formation program, which pulls against office and against the saint's wonders."
   not_for:
     - "the program as documented Gallic practice or as Tours vocabulary, when it is Egypt's teaching received through Cassian"
-    - "the faults, discretion or purity of heart taken singly, which sit in gallic.term.eight-principal-faults, gallic.term.discretion and gallic.term.purity-of-heart"
-    - "the south's teaching on chastity, since Conferences XII and XXII are absent from the vendored English"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "the faults, discretion or purity of heart taken singly"
+    - "the south's teaching on chastity, since we do not speak from Conferences XII and XXII"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 435}
   status: reviewed
 ---

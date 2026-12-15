@@ -44,11 +44,12 @@ relations:
 - type: illustrated-by
   target: alx.story.gregory-formation
 name: 'Learning-Formation Integration [SUPPORTING - temporally qualified: the school period, c. 150-254]'
-description: 'In the school tradition, learning IS formation - study, inquiry, and the teacher-student
-  relationship as the very path of the soul''s transformation, not preparation for it. Strongly operative
-  early/mid horizon; SIGNIFICANTLY ATTENUATED late (the persistence test''s partial failure is the classification''s
-  own basis): after the Origen rupture and under the post-Nicene authority shift, formation''s center
-  of gravity moves toward the episcopal-doctrinal channel.'
+description: >-
+  In the school tradition, learning was formation. Study, inquiry and the bond between teacher
+  and student were the path of the soul's change, not a preparation for it. This was strongest
+  in the early and middle years. It weakened late. After the break between Origen and Demetrius,
+  and as the bishop's authority grew after Nicaea, the weight of formation moved toward the
+  bishop's teaching.
 manifestations:
 - the curriculum Gregory describes (logic, physics, geometry, astronomy, ethics - Address VII-IX; theology
   - Address XIII)
@@ -56,11 +57,11 @@ manifestations:
 - the remembered teacher-student succession (Pantaenus, Clement, Origen) as formation's chief channel; the line rests on Eusebius and is contested
 classification: supporting
 use_note:
-  means: "In the school tradition learning was itself formation, strongly operative early and attenuating after the Origen rupture and the post-Nicene authority shift."
+  means: "In the school tradition learning was itself formation, strongest early and weaker after the break with Demetrius and the bishop's growing authority after Nicaea."
   not_for:
-    - "presenting it as operative across the whole ecology beyond the literate stratum"
-    - "describing it as undiminished in the late horizon"
-    - "treating it as independent of Clement's and Origen's concentration"
+    - "presenting it as at work across all Egypt beyond those who could read"
+    - "describing it as undiminished in our last years"
+    - "treating it as independent of Clement's and Origen's weight"
   years: {from: 150, to: 373}
   status: reviewed
 ---

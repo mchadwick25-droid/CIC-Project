@@ -22,11 +22,7 @@ relations:
   target: rzg.term.sign-and-the-thing-signified
 - type: associated-with
   target: rzg.gravity.spiritual-presence-rejection-of-corporeal-sacrificial-mediation
-claim: The Consensus Tigurinus's own 1549 formula - 'though we distinguish, as we ought, between the signs
-  and the things signified, yet we do not disjoin the reality from the signs' - represents a genuine theological
-  synthesis of Zwingli's earlier memorial view and Calvin's own developed spiritual-presence doctrine
-  into one coherent position, not merely a form of words both parties could sign without either fully
-  conceding.
+claim: "The Consensus Tigurinus's own 1549 formula says, 'though we distinguish, as we ought, between the signs and the things signified, yet we do not disjoin the reality from the signs.' It is a true synthesis. It joins Zwingli's earlier teaching that the Supper is a remembrance with Calvin's teaching that Christ is truly given by the Spirit. The two become one coherent position. It is not merely a form of words that both parties could sign without either fully giving way."
 held_against:
 - A live contest in Reformation historiography reads the same formula as deliberately elastic language
   - careful enough that Zurich's own more Zwingli-shaped signatories and Calvin could each sign it while
@@ -47,11 +43,14 @@ concedes: 'The suspicion that this was more diplomacy than doctrine cannot be cl
   both readings forward, tagged, rather than resolving to one (Doc_06 SS2).'
 divergence_partners: []
 use_note:
-  means: "The Reformed side claims the 1549 Consensus Tigurinus formula is a genuine synthesis of Zwingli's memorial view and Calvin's spiritual presence, not merely a formula both parties could sign."
+  means: The Reformed side claims the 1549 Consensus Tigurinus formula is a genuine synthesis of Zwingli's
+    memorial view and Calvin's spiritual presence, not merely a formula both parties could sign.
   not_for:
-    - "a claim that the formula was only deliberately elastic diplomatic language"
-    - "a claim that the record settles whether the formula was synthesis or accommodation"
-  years: {from: 1549, to: 1650}
+  - a claim that the formula was only deliberately elastic diplomatic language
+  - a claim that our sources settle whether the formula was synthesis or accommodation
+  years:
+    from: 1549
+    to: 1650
   status: reviewed
 ---
 Built from this world's own already-reviewed construction documents (Doc_03 SS4/Doc_06 SS2 for the CT term; Doc_04 SS3.5 for T2's own open judgment call; Doc_08 Force 2B-1 and Doc_05 SS2 for the Anabaptist schism), per Doc_03/Doc_04's own explicit disclosure that these are this world's own genuinely open questions, not settled findings this record adjudicates. register: etic, matching don's own precedent - a contested_claim states what is contested from outside this world's own voice, distinct from term/story/gravity's own emic register.

@@ -216,10 +216,9 @@ def test_the_horizon_gate_reads_use_note_means():
                         "use_note": {"means": "This story first appears in a writer around 500."}},
     }
     registry = {"fix": {"world_id": "fixture-world", "time_window": {"start": 300, "end": 410}}}
-    assert gates.gate_horizon(records, {}, registry) == [
-        "fix.story.s.use_note.means: names the year 500, after the window closes in 410; "
-        "rewrite it from inside the window, or mark the record voice: analytic"
-    ]
+    findings = gates.gate_horizon(records, {}, registry)
+    assert len(findings) == 1
+    assert findings[0].startswith("fix.story.s.use_note.means: speaks from outside its own time (year: '500')")
 
 
 @pytest.mark.parametrize("text, year", [
@@ -309,8 +308,11 @@ def test_the_replay_over_all_42_retest_drafts():
     # code writes the lead-in for a quote whose lead-in names no speaker,
     # so 2 quotes are placed that were cut. The absence rule then withholds 3
     # more: alx Q5, hal Q3 and pahc Q2, each a stated absence with no record
-    # behind it.
-    assert counts["cuts"] == 19
+    # behind it. The horizon check withholds 3 more (hal Q3's "the modern
+    # word", pahc Q6's "people who came after us" and "a later world"), and
+    # the absence rule a fourth: syr Q2's claim that the harmony survives only
+    # in fragments, which no voiced record states.
+    assert counts["cuts"] == 23
     # still cut: ijc Q2's creed clauses, ijc Q3's homoios phrases and desert
     # Q5's reworded saying, which the records they cite do not hold as theirs
     assert counts["overcuts_still_cut"] == 3

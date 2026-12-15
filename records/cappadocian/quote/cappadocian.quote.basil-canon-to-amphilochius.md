@@ -45,6 +45,8 @@ retrieval:
   retrieve_when:
   - "participant asks how this world actually disciplined someone for a real offense, in concrete terms"
   - "participant asks whether this world's church discipline meant permanent exclusion or had a real path back"
+  prefer_instead:
+  - "participant asks about the penance terms for second and third marriages - retrieve cappadocian.quote.basil-canon-on-digamy instead"
 relations:
 - type: associated-with
   target: cappadocian.dw.power-and-its-discipline
@@ -59,7 +61,7 @@ modern_rendering: >-
 use_note:
   means: "Canon XXII of Basil's Second Canonical Letter fixes four graded years of penance, then readmission, for a man who took a wife by seduction or violence."
   not_for:
-    - "the penance terms for second and third marriages, which sit in cappadocian.quote.basil-canon-on-digamy"
+    - "the penance terms for second and third marriages"
     - "four years as the penance for every sexual offense rather than for this named case"
     - "a claim that this world's discipline meant permanent excommunication"
     - "proof that discipline was always enforced as written, which a canon alone cannot show"

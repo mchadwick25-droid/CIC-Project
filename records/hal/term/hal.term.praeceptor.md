@@ -29,7 +29,7 @@ retrieval:
   - what it meant to name someone as a teacher in this world, or Jerome's own training under Donatus
   - how Jerome directed the Bethlehem community's study
 relations: []
-plain_meaning: "A named, lasting bond between a teacher and a student, in scholarship or in scripture."
+plain_meaning: "A named, lasting bond between a teacher and a student, in learning or in scripture."
 world_word: praeceptor
 false_friend:
 - a vague mentor or influence, loosely claimed
@@ -49,14 +49,9 @@ use_note:
   means: "A named, lasting teacher-student bond, well attested for Jerome and Donatus and only reconstructed for his later direction of study at Bethlehem."
   not_for:
     - "presenting Jerome's use of praeceptor for his Bethlehem teaching as documented"
-    - "reading it as a vague mentor or modern classroom teacher"
+    - "reading it as a vague mentor or a classroom teacher"
   years: {from: 382, to: 420}
   status: reviewed
 ---
 Imported from the old system's fuller lexicon development document (Doc_06, Tier-2 entry 3,
-"Praeceptor / teacher-disciple formation bond") at Mark's direction, as a draft, not a final version.
-This term had no standalone record in the new system though four other Tier-2/Tier-3 entries from the
-same document (Monasterium duplex, Xenodochium, Peregrinatio, Epitaphium) had already been migrated -
-its absence was not documented anywhere as a deliberate exclusion, unlike Exegesis-as-practiced-authority,
-Bibliotheca, Scriptorium, and Propositum, which remain excluded here pending Mark's judgment call on
-whether that earlier decision should stand.
+"Praeceptor / teacher-disciple formation bond").

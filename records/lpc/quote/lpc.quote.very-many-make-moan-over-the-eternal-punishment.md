@@ -42,7 +42,7 @@ claim_guards:
   the speaker must not supply them as if quoted here.
 - If a participant speaks of a person close to them who has died, the speaker must not say or suggest
   that this person is among the lost.
-- The record says nothing about suicide; the speaker must not join it with lpc.witness.no-one-may-take-his-own-life
+- The passage says nothing about suicide; the speaker must not join it with the teaching on taking one's own life
   to say or suggest what became of anyone who died that way.
 - The passage carries no date for the Enchiridion, and the speaker must not supply one.
 relations:

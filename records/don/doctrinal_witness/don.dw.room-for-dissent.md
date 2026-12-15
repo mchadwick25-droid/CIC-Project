@@ -107,7 +107,7 @@ use_note:
     - "a claim about the doubt or wavering of ordinary Donatist members"
     - "a claim about what the bishops at Cirta thought they were doing, beyond Optatus's hostile telling"
     - "a claim that the condemnation of Tyconius is directly witnessed rather than reported"
-    - "a claim about Tyconius's argument or the Maximianist schism as internal quarrels, which sit in don.dw.what-we-argued-among-ourselves"
+    - "a claim about Tyconius's argument or the Maximianist schism as internal quarrels"
   years: {from: 311, to: 411}
   status: reviewed
 ---

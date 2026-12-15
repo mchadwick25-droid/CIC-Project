@@ -25,6 +25,7 @@ retrieval:
   - "participant asks what Sulpitius himself was thinking or feeling in his own letters"
   prefer_instead:
   - "participant wants the vision the letter goes on to describe - retrieve the fuller Letter II narrative, not this opening state of mind alone"
+  - "the participant asks for Vincent's stated expectation of judgment (retrieve gallic.quote.vincent-awful-expectation-of-judgment)"
 text: >-
   After you had departed from me in the morning, I was sitting alone
   in my cell; and there occurred to me, as often happens, that hope of
@@ -52,7 +53,7 @@ use_note:
   means: "Sulpitius, in Letter II, describes sitting alone in his cell gripped by hope, weariness of the world and fear of judgment, all rooted in remembering his sins."
   not_for:
     - "a doctrine of judgment rather than one man's described state of mind"
-    - "Vincent's stated expectation of judgment, which sits in gallic.quote.vincent-awful-expectation-of-judgment"
+    - "Vincent's stated expectation of judgment"
     - "a mood shared by every Gallic ascetic"
   years: {from: 397, to: 397}
   status: reviewed

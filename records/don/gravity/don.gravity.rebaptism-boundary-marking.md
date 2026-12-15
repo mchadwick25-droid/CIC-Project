@@ -55,53 +55,19 @@ relations:
   target: don.contested.maximianist-reception
 name: Rebaptism as Boundary-Marking Practice [PRIMARY]
 description: >-
-  Rebaptism is a central, defining pattern of this world.
+  Rebaptism was the rite by which a person crossed into our church and was marked as a member. It was central to our life.
 
-  Two works, On Baptism and Answer to the Letters of Petilian, are both largely devoted to this
-  practice, so it recurs strongly. Rebaptism is the rite that marks who truly belongs.
+  Two works, On Baptism and Answer to the Letters of Petilian, deal largely with this practice. Rebaptism marks who truly belongs.
 
-  Much depends on it. A person's membership depends strongly on it. So do the canons of the
-  Council of Carthage in 419 on receiving Donatist clergy. So does the Maximianist precedent, when
-  clergy were received back without rebaptism. That precedent matters only because rebaptism was
-  the normal rule it departed from.
+  Much depended on it. A person's membership did. So did the canons of the Council of Carthage in 419 on receiving Donatist clergy. So did the Maximianist precedent, when clergy were taken back without rebaptism. That precedent matters only because the rite was the normal rule it broke.
 
-  As the literal act of worship by which a person enters, or re-enters, it forms people directly
-  and strongly. Of all the marks of belonging this world's record documents, it is the most
-  concretely enacted and the most personally felt.
+  A person entered, or re-entered, through this act of worship, so it formed people directly and strongly. Of all our marks of belonging, it was the most plainly enacted and the most personally felt.
 
-  This practice explains why the movement drew sustained attention from imperial
-  law. Rebaptizing Catholics was itself a targeted offense. It also explains the specific concerns
-  of the 411 Conference.
+  Imperial law paid it sustained attention. Rebaptizing Catholics was itself a targeted offense. It also shaped the concerns of the 411 Conference. It held from our beginning through 411.
 
-  It persisted strongly, attested from the movement's origin through the 411 Conference. Gregory
-  the Great's letters from the 590s also bear on Donatist rebaptism, specifically in Numidia.
+  Petilian argues for the practice in his own words, as Augustine quotes them. His words reach us inside a hostile text. Augustine's own writing attests the practice directly and repeatedly.
 
-  Those letters directly confirm rebaptism as a live Donatist practice in Numidia through 592. But
-  we do not stretch them into claims about how widespread or what kind the practice was then. We
-  go no further than the letters' own words.
-
-  It works closely with the patterns around it. It reinforces the purity doctrine, which is its
-  doctrinal ground. The Maximianist reception reshapes it. And it was the specific target of the
-  imperial laws bound up with the movement's refusal of imperial legitimacy.
-
-  Our confidence matches the weight this pattern carries, with no significant gap. The bare fact
-  of the practice sits at this world's top evidentiary tier. Augustine's own writing attests it
-  directly and repeatedly. Petilian's own quoted argument supports it.
-
-  The Donatist voice itself survives on this point. Petilian argues for the practice in his own
-  quoted words. It is not only described by hostile opponents. But his words reach us quoted
-  inside the hostile text. The purity doctrine carries the same limit.
-
-  It reinforces the parallel hierarchy, which carries out and enforces rebaptism across a whole
-  institution. It also has a reinforcing link with the refusal of imperial legitimacy. Rebaptizing
-  Catholics is the specific practice that successive imperial edicts name and target. And the
-  Maximianist reception directly tests and complicates it, as it does the purity doctrine.
-
-  Its roots lie in Cyprian of Carthage's rebaptism theology, the same doctrinal ground the purity
-  doctrine shares. The accusation against Felix of Aptungi is not its root. That accusation
-  grounds the rival church's institutional form, not the rite itself. The continuing practice of
-  purity and rebaptism is this rite's own lived, ongoing form. And it meets shifting imperial
-  policy head-on, since successive edicts name rebaptism specifically.
+  Its roots lie in the rebaptism theology of Cyprian of Carthage.
 manifestations:
 - Augustine, On Baptism, Against the Donatists -- seven books devoted substantially to this one practice
 - Petilian of Constantina's own quoted rebaptism-theology argument (Registry row 12)
@@ -110,9 +76,9 @@ classification: primary
 use_note:
   means: "Rebaptism is the enacted rite of entry into the communion, marking who truly belongs, a central practice attested from the origin through 411 on which membership and the 419 canons depend."
   not_for:
-    - "a claim about the doctrine that a tainted hand confers nothing, the rite's doctrinal ground, which sits in don.gravity.ministerial-purity"
-    - "a claim that the Maximianist reception shows rebaptism was not the normal rule; that exception sits in don.gravity.purity-rigor-vs-institutional-reception"
-    - "a claim that Gregory the Great's letters of the 590s show how widespread or what kind the practice was then"
+    - "a claim about the doctrine that a tainted hand confers nothing, the rite's doctrinal ground"
+    - "a claim that the Maximianist reception shows rebaptism was not the normal rule"
+    - "a claim about the scale or character of the practice after 411"
   years: {from: 311, to: 439}
   status: reviewed
 ---

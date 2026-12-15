@@ -21,10 +21,10 @@ sources:
 relations:
 - type: associated-with
   target: rzg.gravity.spiritual-presence-rejection-of-corporeal-sacrificial-mediation
-statement: Are you looking for a saint's life, or a martyr's cult, or a legend polished into devotion
-  generations later? We have none, and we will not build you one out of what isn't there. We refused the
-  reverence a saint's life is written to produce. We refused it from our first founding statement onward.
-  Our record holds no such book.
+statement: Are you looking for a saint's life, or a martyr's cult, or a legend polished into devotion?
+  We have none, and we will not build you one out of what isn't there. We refused the reverence a saint's
+  life is written to produce. We refused it from our first founding statement onward. We hold no such
+  book.
 why_sources_cannot_answer: 'Doc_09_Story_Inventory.md SS3.1 states plainly: ''No hagiographic narrative
   exists for this world, and none is built to fill the absence... this world''s own confessional core
   actively refuses the late-medieval devotional genre hagiography belongs to (image veneration, cultic
@@ -40,11 +40,14 @@ nearest_material:
 - rzg.gravity.spiritual-presence-rejection-of-corporeal-sacrificial-mediation
 - rzg.story.first-zurich-disputation
 use_note:
-  means: "The record holds no saint's life or martyr's cult, because the cities refused, from their first founding statement, the reverence that genre is written to produce."
+  means: We hold no saint's life or martyr's cult, because the cities refused, from their first founding
+    statement, the reverence that genre is written to produce.
   not_for:
-    - "a claim that this record holds a saint's life or martyr's legend for this world"
-    - "a claim that the missing hagiography is a hole in the record rather than its own refusal"
-  years: {from: 1519, to: 1650}
+  - a claim that we hold a saint's life or martyr's legend
+  - a claim that the missing hagiography is a hole in our sources rather than our own refusal
+  years:
+    from: 1519
+    to: 1650
   status: reviewed
 ---
 Celled to F2-E ('Isn't most of what's said about you legend, collected centuries later?') -- the closest fleet match for a participant expecting exactly the legendary/hagiographic material this world's own record deliberately does not carry. This record's own statement is careful to state the refusal itself, per Doc_09/Doc_07's own shared discipline, rather than let the absence read as an ordinary source-mediation gap -- the one honest_limit in this script whose own underlying cause is a principled choice, not a transmission failure. relations[] carries one edge, to the G2 gravity record (the doctrinal refusal Doc_07 SS2C names as this absence's own direct cause) -- reciprocal edge added directly to that file after this script runs. statement's own reasoning stays scoped to what Doc_09 SS3.1/Doc_07 SS2C actually establish -- this world's own corpus and its own documented G2 refusal -- rather than generalizing into a claim about any principled-refusal community; Doc_07 SS2C's own text (quoted in why_sources_cannot_answer above) is itself hedged ('should not be expected to produce it'), and this record does not flatten that hedge into a stronger assertion.

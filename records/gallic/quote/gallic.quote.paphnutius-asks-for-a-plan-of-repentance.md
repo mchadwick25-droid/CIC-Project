@@ -26,6 +26,7 @@ retrieval:
   - "participant asks what penance looked like for a monk of Scete, or what 'not cast down in mind' means in this passage"
   prefer_instead:
   - "participant wants the whole story in the world's own accessible voice - retrieve gallic.story.paphnutius-and-the-hidden-book"
+  - "the participant asks for the accuser's possession and Paphnutius's vindication (retrieve gallic.quote.paphnutius-the-thief-possessed-and-healed)"
 text: >-
   Paphnutius, although he was perfectly clear in the sincerity of his conscience, yet like one who
   acknowledged the guilt of thieving, gave himself up entirely to make amends and humbly asked for a plan
@@ -62,7 +63,7 @@ use_note:
   means: "Piamun, in Cassian's Conferences, tells how the innocent Paphnutius accepted penance for the theft rather than defend himself, fearing to be called a liar."
   not_for:
     - "a rule that the falsely accused should always accept guilt, rather than one monk's choice"
-    - "the accuser's possession and Paphnutius's vindication, which sit in gallic.quote.paphnutius-the-thief-possessed-and-healed"
+    - "the accuser's possession and Paphnutius's vindication"
     - "Gallic communion practice, when the Saturday and Sunday detail is Egyptian"
   years: {from: 426, to: 435}
   status: reviewed

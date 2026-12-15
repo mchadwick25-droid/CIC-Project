@@ -20,13 +20,7 @@ relations:
   target: rzg.gravity.consistorial-church-discipline
 name: Geneva's 1526 Bern alliance, 1536 break from Savoy, and Calvin's arrival (Geneva's own origin)
 kind: initiating
-description: Geneva's 1526 alliance with Bern and Fribourg and its 1536 political break from Savoy and
-  the Prince-Bishop created the civic opening; Calvin arrived the same year, was exiled to Strasbourg
-  (1538-1541), and was recalled to consolidate the 1541 Ecclesiastical Ordinances. Documented, five years
-  after Zwingli's death, with no contact between the two triggers. This is the deep root of G3's own Geneva-strand
-  enactment, and through Calvin's own systematic elaboration, of G1's own fullest worked form and G2's
-  own mature doctrine. Also the direct precondition for the 1541 Ordinances and, through them, of G4 and
-  T1's own Geneva pole.
+description: "Geneva made an alliance with Bern and Fribourg in 1526. In 1536 it broke politically from Savoy and the Prince-Bishop. This created the civic opening. Calvin arrived the same year. He was exiled to Strasbourg (1538-1541). He was then recalled. His task was to consolidate the 1541 Ecclesiastical Ordinances. This came five years after Zwingli's death. The two triggers had no contact. It is the deep root of the way Geneva enacted our scriptural method. Through Calvin's own systematic work, it is the root of our fullest teaching on election. It is also the root of our mature teaching on the Supper. It is the direct precondition for the 1541 Ordinances. Through them, it is a precondition for the Consistory. It is also a precondition for the question of who governs church discipline."
 manifestations:
 - a church is not rightly ordered by doctrine alone - someone must watch how the doctrine is lived
 matrix_cell: 1B

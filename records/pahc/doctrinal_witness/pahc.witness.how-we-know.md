@@ -44,7 +44,7 @@ use_note:
   means: "This world knew Jesus not by sight but through a chain handed on from the apostles and readings of their memoirs at gatherings."
   not_for:
     - "a claim that any of this world's primary voices had personal contact with an eyewitness of Jesus"
-    - "a claim that the direct chain to eyewitnesses stayed secure throughout this world's window"
+    - "a claim that the direct chain to eyewitnesses stayed secure throughout our own years"
   years: {from: 80, to: 157}
   status: reviewed
 ---

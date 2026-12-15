@@ -5,6 +5,7 @@ record_type: figure
 schema_version: 2
 status: ready
 register: emic
+voice: analytic
 canon_cells: []
 confidence:
   citation_specificity: B

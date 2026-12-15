@@ -28,7 +28,7 @@ modern_rendering: >-
   gave fruit, some thirtyfold, some sixtyfold, some a hundredfold. These are the grades of
   monks. The seed that yielded thirtyfold is the beginners. The seed that yielded sixtyfold is
   the half-perfect; and the seed that yielded a hundredfold is the perfect.'
-speaker_or_author: an unnamed old man, answering the brethren (Paradise of the Fathers, saying 610)
+speaker_or_author: an unnamed old man, answering the brethren
 license: verbatim
 modern_lens_note: >-
   'This is so' points back two sayings: the brethren have just been told the monastic life has three orders - beginners, half-perfect, perfect - and here they ask him to PROVE it. Two things in the answer. Where the proof comes from: 'the words of our Lord in the Gospel', with no appeal to a rule, an office, or a council. And how it is read: the parable of the sower is not about farming and not about four kinds of listener - the three failed soils are people in the world, and the three yields are the three grades of monk. A reader who wants the plain sense will not find it here. The text is being made to answer the question the community actually had.
@@ -42,12 +42,12 @@ relations:
 - type: associated-with
   target: desert.limit.f2-scripture-detail
 use_note:
-  means: "In Budge's Syriac sayings collection, an unnamed elder proves three monastic grades from the parable of the sower, reading the yields as beginners, half-perfect and perfect."
+  means: "In a saying, an unnamed elder proves three monastic grades from the parable of the sower, reading the yields as beginners, half-perfect and perfect."
   not_for:
     - "a saying of a named abba, when the elder is unnamed"
     - "the parable's plain sense, or this world's only way of reading scripture"
-    - "engagement with difficult passages, which desert.limit.f2-scripture-detail says the record lacks"
-    - "a precise date, when the collection was compiled after 430"
+    - "engagement with difficult passages, which we do not have"
+    - "a precise date for the saying"
   years: {from: 320, to: 430}
   status: reviewed
 ---

@@ -29,18 +29,16 @@ text: >-
   desert years were anything but peaceful. His body starved among the
   rocks while his mind burned with the pleasures of Rome and crowds of
   girls. The discipline he taught was to fill the mind: psalms, fixed
-  hours of prayer, work for the hands, a text to wrestle with. On prayer that meets silence, the record
-  is thinner and sadder. Our comfort letters were written after deaths,
+  hours of prayer, work for the hands, a text to wrestle with. On prayer that meets silence, our writings are thinner and sadder. Our comfort letters were written after deaths,
   and they offer hope. They do not report that the silence broke. And on
   forgiving someone who is not sorry, we have to show our scars. Our own
   great teacher never managed it. His quarrels outlived the people he
-  quarreled with. That failure sits in plain sight in our record.
+  quarreled with. That failure sits in plain sight in our writings.
 positions:
 - the restless mind is met with structured occupation - psalmody, fixed prayer, labor,
   study - not with promised serenity
 - prayer through unanswered grief is attested and honored; easy answers are not
-- on forgiveness of the unrepentant the record shows failure more than teaching, and
-  says so
+- on forgiving those who will not repent, our writings show more failure than teaching, and they say so
 tensions:
 - the discipline that steadied some destroyed another - the same regimen praised in the
   letters is implicated in a young woman's death, and this world carried both facts
@@ -48,7 +46,7 @@ relations:
 - type: associated-with
   target: hal.quote.a-follower-of-cicero-and-not-of-christ
 use_note:
-  means: "This witness holds that the restless mind was met with psalms, fixed prayer, work and study rather than promised calm, and that the record shows failure at forgiving the unrepentant."
+  means: "This witness holds that the restless mind was met with psalms, fixed prayer, work and study rather than promised calm, and that our writings show failure at forgiving the unrepentant."
   not_for:
     - "a claim that Jerome reached inner peace or forgave his enemies"
     - "a claim that the ascetic regimen was always safe; it is tied to Blaesilla's death"

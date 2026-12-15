@@ -46,6 +46,7 @@ retrieval:
   - the participant means the disclosure of thoughts before sin (retrieve disclosure of thoughts)
   - the question is about the fellowship withheld as such (retrieve communion)
   - later sacramental penance and private confession - a century and more downstream
+  - "the participant asks for the disclosure of thoughts before sin (retrieve gallic.term.disclosure-of-thoughts)"
 relations:
 - type: associated-with
   target: gallic.term.communion
@@ -118,7 +119,7 @@ use_note:
   not_for:
     - "sacramental penance as private confession with absolution by formula"
     - "penance as self-punishment, or satisfaction as a scholastic category"
-    - "the disclosure of thoughts before sin, which sits in gallic.term.disclosure-of-thoughts"
+    - "the disclosure of thoughts before sin"
     - "documented Gallic practice, when whether any Gallic house kept the graded scale is not recorded"
   years: {from: 404, to: 435}
   status: reviewed

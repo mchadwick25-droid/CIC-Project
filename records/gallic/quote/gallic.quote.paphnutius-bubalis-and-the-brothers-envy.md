@@ -27,6 +27,7 @@ retrieval:
   - "participant asks about envy among brothers, or wants the Joseph comparison the tradition itself draws"
   prefer_instead:
   - "participant wants the whole story in the world's own accessible voice - retrieve gallic.story.paphnutius-and-the-hidden-book"
+  - "the participant asks for the plot the envious brother carried out (retrieve gallic.quote.paphnutius-the-brother-hides-his-own-book)"
 text: >-
   because he always delighted in dwelling in the desert as if with a sort of innate liking. And so as
   even in boyhood he was so good and full of grace that even the renowned and great men of that time
@@ -55,7 +56,7 @@ use_note:
   means: "Piamun, in Cassian's Conferences, describes the young Paphnutius admired by the elders and envied by one brother, as Joseph was envied by his brothers."
   not_for:
     - "a datable biography of Paphnutius rather than a tradition told decades later"
-    - "the plot the envious brother carried out, which sits in gallic.quote.paphnutius-the-brother-hides-his-own-book"
+    - "the plot the envious brother carried out"
     - "a Gallic story rather than an Egyptian one Cassian carried west"
   years: {from: 426, to: 435}
   status: reviewed

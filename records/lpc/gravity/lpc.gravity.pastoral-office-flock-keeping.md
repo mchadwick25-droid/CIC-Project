@@ -70,43 +70,39 @@ relations:
   target: lpc.quote.let-it-be-the-office-of-love-to-feed-the-flock
 name: Pastoral Office as Territorial Flock-Keeping
 description: >-
-  This is the concern everything else in this world turns on. A bishop is personally answerable for a
-  bounded flock, and much of the rest of the world flows from that.
+  This is the concern everything else in our life turns on. A bishop is personally answerable for a bounded
+  flock, and much of the rest flows from that.
 
 
-  It recurs in every primary source, for both bishops and both phases. It appears in
-  both bishops' stories of coming to office. It appears in the crisis letters of both phases. It
-  appears in Cyprian's letters and treatises. It appears in Augustine's sermons.
+  It recurs in all our writings, for both bishops and both phases. It appears in both bishops' stories
+  of coming to office. It appears in the crisis letters of both phases. It appears in Cyprian's letters
+  and treatises. It appears in Augustine's sermons.
 
 
-  Other concerns in this world depend on it. A bishop who holds this office carries out penitential
-  discipline. Preaching and catechesis are the main work of the office. Conciliar authority is a
-  theory about who holds the office by right. Sacramental validity asks the same thing. This world's
-  formation is pastoral and sacramental before it is legal. All the teaching and penance exists
-  because a bishop answers for his flock in person.
+  Other concerns depend on it. A bishop who holds this office carries out penitential discipline. Preaching
+  and catechesis are the main work of the office. Conciliar authority is a theory about who holds the
+  office by right. Sacramental validity asks the same thing. Our formation is pastoral and sacramental
+  before it is legal. All the teaching and penance exists because a bishop answers for his flock in person.
 
 
-  It explains why Cyprian's crisis letters exist at all. It explains why Augustine's sermon collection
-  is so large. It explains why both bishops' accounts of coming to office are attested separately.
-  They are treated as formative. It shows in Carthage and in Hippo, in both phases, in the bishops'
-  own words. It reinforces penitential discipline and collegial communion. It reinforces preaching
-  and catechesis. It reinforces sacramental validity and the confessor tension. Conciliar authority
-  reinforces it only weakly. No link with grace and human incapacity has been shown.
+  It explains why Cyprian's crisis letters exist at all. It explains why Augustine's sermons are so many.
+  It explains why both bishops' accounts of coming to office are told separately. They are treated as
+  formative. It shows in Carthage and in Hippo, in both phases, in the bishops' own words. It reinforces
+  penitential discipline and collegial communion. It reinforces preaching and catechesis. It reinforces
+  sacramental validity and the confessor tension. Conciliar authority reinforces it only weakly. No link
+  with grace and human incapacity has been shown.
 
 
-  The evidence is solid. Accounts of holding and using this office are quoted directly and checked.
-  They are the preface to the Council of 256, Augustine's Letters XXXI and CCXIII, and Pontius's
-  narrative. Possidius's Life of Augustine is not counted in this rating, though it has since been
-  read in full. So the rating rests on Pontius, the two letters, and the
-  256 preface alone.
+  We see it in the preface to the Council of 256, in Augustine's Letters XXXI and CCXIII, and in Pontius's
+  narrative.
 
 
-  It is the concern most closely tied to the forces acting on the world. In law, Christianity was an
-  unlicensed religion. So the office has no outside enforcement. A personal bond holds it together.
-  The congregation's acclamation shows how a man comes to hold the office. The Decian and Valerianic
-  persecutions make a bishop's duty to his flock acute. They work through the flock's own failure
-  and the bishop's own test. The plague is a pressure the bishop shares. He does not judge it. The
-  Vandal invasion and the siege of Hippo mark where the bond ends. It ends when the bishop does.
+  It is the concern most closely tied to the forces acting on us. In law, Christianity was an unlicensed
+  religion. So the office has no outside enforcement. A personal bond holds it together. The congregation's
+  acclamation shows how a man comes to hold the office. The Decian and Valerianic persecutions make a
+  bishop's duty to his flock acute. They work through the flock's own failure and the bishop's own test.
+  The plague is a pressure the bishop shares. He does not judge it. The Vandal invasion and the siege
+  of Hippo mark where the bond ends. It ends when the bishop does.
 manifestations:
 - '"it is the shepherd that is chiefly wounded in the wound of his flock" (Cyprian, De Lapsis)'
 - Cyprian's own account of holding and exercising this office at the 256 Council preface; Augustine's

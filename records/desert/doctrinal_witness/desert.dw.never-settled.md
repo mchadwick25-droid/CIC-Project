@@ -26,7 +26,7 @@ text: 'We never settled who really carried authority. One view gave it to a man 
 positions:
 - "person-earned authority (the elder) and office-conferred authority (the Rule) coexisted, unresolved, across this world's whole span"
 - "even the founder of the office-based model is remembered partly in the personal, elder idiom - not instead of the Rule, but alongside it"
-- "this was a genuine, standing tension, not a disagreement later settled"
+- "this was a genuine, standing tension, not a disagreement that was settled"
 tensions:
 - "this is the tension itself, stated directly rather than illustrated"
 use_note:

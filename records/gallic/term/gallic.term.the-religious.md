@@ -32,6 +32,7 @@ retrieval:
   - the participant means "religious" as an adjective of piety - the modern hearing this entry corrects
   - the question is about the monk from inside (retrieve monk / solitary)
   - any grace-related question - Salvian's text is not licensed for it
+  - "the participant asks for the monk seen from inside (retrieve gallic.term.monk-solitary)"
 relations:
 - type: associated-with
   target: gallic.term.government-of-god
@@ -86,9 +87,9 @@ use_note:
   means: "The religious was Salvian's plain name, from the city, for those who took the monastic way, a class who chose to be lowly and poor."
   not_for:
     - "religious as an adjective of general piety"
-    - "the monk seen from inside, which sits in gallic.term.monk-solitary"
+    - "the monk seen from inside"
     - "a grace teaching, for which Salvian's text is not licensed"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 439, to: 450}
   status: reviewed
 ---

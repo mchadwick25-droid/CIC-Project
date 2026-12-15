@@ -35,6 +35,8 @@ retrieval:
   - "participant asks how a person actually became one of this world's people, step by step"
   - "participant asks how this world fasted and why, or what happened when someone wronged the
     community"
+  prefer_instead:
+  - "participant asks about the argument against solitary life - retrieve cappadocian.quote.basil-on-common-life instead"
 text: >-
   It began at the font. You were signed into the Name, Father, Son, and Holy
   Spirit, and plunged three times into the water. You were taught to believe
@@ -66,11 +68,11 @@ relations:
 - type: associated-with
   target: cappadocian.quote.basil-on-common-life
 use_note:
-  means: "This witness says belonging began at baptism, deepened in ascetic brotherhoods with common goods and fixed prayer, and allowed a graded penance path back."
+  means: "Belonging began at baptism, deepened in ascetic brotherhoods with common goods and fixed prayer, and allowed a graded path of penance back."
   not_for:
     - "the shape of the shared Eucharistic meal, which the record says it does not supply"
     - "the brotherhood's entry terms as the life of every ordinary believer"
-    - "the argument against solitary life, which sits in cappadocian.quote.basil-on-common-life"
+    - "the argument against solitary life"
   years: {from: 360, to: 379}
   status: reviewed
 ---

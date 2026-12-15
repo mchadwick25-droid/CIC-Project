@@ -45,45 +45,39 @@ relations:
 name: "Precision against reserve [TENSIONAL]"
 classification: tensional
 description: >-
-  The question is how much of the confession may be said aloud, to whom and when. This is the question of
-  oikonomia. Basil kept a careful reserve. In his own authentic voice he never plainly calls the Spirit
-  God, and he never applies homoousios to him. He argues for equal glorification instead. Allies grew
-  impatient and wanted the word. This was a documented argument inside the winning side. It differs from
-  the fight with opponents. The impatient critics survive only in the circle's own telling. Their side was
-  passed down by one party only, like all the losing or opposing parties in this world. The motives of the
-  reserve are Contested. It is strong on repetition within its decade. It is moderate on dependency. It is
-  moderate on formation, where the formed core practices it and the congregation is its object. It is
-  moderate on persistence, bounded by decade and circle. It is strong on explanation and interaction. The
-  risk ran both ways. Testing might have dissolved it into the Triune confession gravity as mere texture.
-  It might also have confirmed it only because the classification had already said so. Neither came to
-  pass. It reshapes the Triune confession gravity from inside, through its question of timing. The
-  constituency of the ascetic reordering feeds it, since the impatient critics are ascetics. It draws its
-  craft from the paideia gravity, where speech fitted to the audience is rhetoric's own discipline turned
-  pastoral. The contested church counsels it, since a hostile court made economy prudent as well as
-  pastoral. That the tension exists rates Documented at the level of the works. The motives rate Contested
-  and are left so. A tension needs no evidence at the Primary level. No gap between strength and
-  confidence exists beyond the question of motive. That question is carried and not resolved. The tension
-  grew as the fight over the Spirit sharpened and made every word count. It grew as the court's hostility
-  made economy prudent. It became personally costly when the friendship came under strain. The settlement
-  changed its form and did not resolve it. The article in the doxological form at 381 stands as either the
-  reserve's vindication or its monument, and the sources do not decide. The tension ends unresolved
-  because the fight that caused it ends. It is practiced in the see and the circle. It is argued in the
-  brotherhoods, since the impatient critics are ascetics. Its protective object is the congregation, the
-  weak who must not be driven off by a word. Across the fracture over the Spirit, it is the winning side's
-  inner argument about how to fight that fracture. It is bounded to its registers in practice, and aimed
-  at the congregation in object.
+  The question is how much of the confession may be said aloud, to whom and when. This is the
+  question of oikonomia. Basil kept a careful reserve. In what we hold to be his own writing he
+  never plainly calls the Spirit God, and he never applies homoousios to him. He argues for equal
+  glorification instead. Allies grew impatient and wanted the word. This was an argument inside the
+  winning side. It differs from the fight with opponents. The impatient critics survive only in the
+  circle's own telling. Their side was passed down by one party only, like all the losing or
+  opposing parties among us. Why Basil held back is disputed, and we leave it so. This tension
+  reshapes the Triune confession from inside, through its question of timing. The ascetic party
+  feeds it, since the impatient critics are ascetics. It draws its craft from our schooling, where
+  speech fitted to the audience is rhetoric's own discipline turned pastoral. The contest with the
+  court counsels it, since a hostile court made economy prudent as well as pastoral. The tension
+  grew as the fight over the Spirit sharpened and made every word count. It became personally costly
+  when the friendship came under strain. The settlement of 381 changed its form and did not resolve
+  it. The article in the doxological form at 381 stands as either the reserve's vindication or its
+  monument, and our sources do not decide. It is practiced in the see and the circle. It is argued
+  in the brotherhoods, since the impatient critics are ascetics. Its protective object is the
+  congregation, the weak who must not be driven off by a word. Across the quarrel over the Spirit,
+  it is the winning side's inner argument about how to fight.
 manifestations:
 - On the Holy Spirit's whole architecture - equal honor argued to the edge of the contested title, the title withheld
 - the documented quarrel over Basil's reserve - the ascetic critics' attack and Nazianzen's defense of his friend
 - Or. 43's posthumous defense of the oikonomia
 - 381's pneumatological article cast in doxological form - "worshipped and glorified together with" rather than homoousios
 - the Theological Orations' own opening discipline of theological speech - not to everyone, not at all times
+retrieval:
+  prefer_instead:
+  - "participant asks about the fight over the doxology with outside objectors - retrieve cappadocian.story.doxology-stand instead"
 use_note:
   means: "Basil argued equal glorification for the Spirit but withheld the plain word God, against allies who demanded it, in a quarrel inside the winning side."
   not_for:
     - "a claim that Basil plainly called the Spirit God or applied homoousios to him"
     - "a settled verdict on why he held back, since his motives are contested"
-    - "the fight over the doxology with outside objectors, which sits in cappadocian.story.doxology-stand"
+    - "the fight over the doxology with outside objectors"
     - "the impatient critics' own account, which survives only in the circle's telling"
   years: {from: 375, to: 381}
   status: reviewed

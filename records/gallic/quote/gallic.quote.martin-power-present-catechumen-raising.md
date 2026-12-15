@@ -28,6 +28,7 @@ retrieval:
   - "participant asks how Martin himself experienced the moment before a miracle"
   prefer_instead:
   - "participant wants the miracle story told in full, with what came before and after - retrieve the fuller narrative context, not this one moment alone"
+  - "the participant asks for the whole raising narrative (retrieve gallic.quote.martin-raises-the-catechumen)"
 text: >-
   Having given himself for some time to earnest prayer, and perceiving by
   means of the Spirit of God that power was present, he then rose up for
@@ -54,7 +55,7 @@ use_note:
   means: "Sulpitius describes Martin praying over the dead catechumen, perceiving through the Spirit that divine power was present, and waiting for the outcome."
   not_for:
     - "a power Martin could command at will, when he perceives it and waits"
-    - "the whole raising narrative, which sits in gallic.quote.martin-raises-the-catechumen"
+    - "the whole raising narrative"
     - "a verified miracle rather than the hagiographer's account of one"
   years: {from: 397, to: 397}
   status: reviewed

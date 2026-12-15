@@ -73,7 +73,7 @@ senses:
 quick_meaning: 'Two persecutions, kept apart: one from the empire, one at our rival''s urging.'
 distortion_risk: medium
 use_note:
-  means: "On this record's reading, Donatists held two persecutions distinct: the empire's, suffered beside their rival, and a later one at that rival's urging."
+  means: "Donatists held two persecutions distinct: the empire's, suffered beside their rival, and a later one at that rival's urging."
   not_for:
     - "a claim that persecution here means only persecution by pagan Rome"
     - "a claim that it was a single continuous experience of suffering"

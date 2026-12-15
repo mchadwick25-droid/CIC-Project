@@ -30,6 +30,8 @@ retrieval:
   prefer_instead:
   - "participant wants Archebius's own words to the travelers - retrieve gallic.quote.archebius-see-the-old-men instead, or alongside"
   - "participant is asking about Gallic bishops as such - this is an Egyptian bishop's story, told by the man who founded Marseilles's houses"
+  - "the participant asks for Archebius's own words to the travelers (retrieve gallic.quote.archebius-see-the-old-men)"
+  - "the participant asks for the passage whose parenthesis sits inside this sentence (retrieve gallic.quote.cassian-archebius-expelled-from-monastic-system)"
 text: >-
   And when we arrived there, God gratified our wishes, and had brought about the arrival of that most
   blessed and excellent man Bishop Archebius, who had been carried off from the assembly of anchorites
@@ -61,10 +63,10 @@ relations:
 use_note:
   means: "Cassian recounts meeting Bishop Archebius, taken from the anchorites to be bishop of Panephysis, who kept his solitary strictness and called his election an expulsion."
   not_for:
-    - "Archebius's own words to the travelers, which sit in gallic.quote.archebius-see-the-old-men"
+    - "Archebius's own words to the travelers"
     - "a claim independently attested outside Cassian's own writings"
     - "a modesty formula, when Cassian presents the complaint as a real loss"
-    - "a separate witness from gallic.quote.cassian-archebius-expelled-from-monastic-system, whose parenthesis sits inside this sentence"
+    - "a separate witness from the other passage, whose parenthesis sits inside this sentence"
   years: {from: 426, to: 426}
   status: reviewed
 ---

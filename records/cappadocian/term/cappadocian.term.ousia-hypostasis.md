@@ -39,6 +39,7 @@ retrieval:
   prefer_instead:
   - the question is about HOW God can be known at all rather than WHAT is confessed -- retrieve akatalepsia/epinoia-energeia
     instead
+  - "participant asks about the wording of the letter - retrieve cappadocian.quote.ousia-and-hypostasis instead"
 relations:
 - type: associated-with
   target: cappadocian.term.agennetos
@@ -83,12 +84,12 @@ quick_meaning: 'Being and person: the two words we used to say one God is three 
   God.'
 distortion_risk: high
 use_note:
-  means: "Ousia meant what God is, one being, and hypostasis meant who God is, three persons, which together let this world confess one God in three."
+  means: "Ousia meant what God is, one being, and hypostasis meant who God is, three persons, which together let us confess one God in three."
   not_for:
-    - "one agreed scheme of the three teachers, which is contested in cappadocian.contested.settlement-historiography"
+    - "one agreed scheme of the three teachers, which is contested"
     - "Epistle 38 as certainly Basil's, since its attribution is contested"
-    - "later dogmatic formulas read back onto this era"
-    - "the wording of the letter, which sits in cappadocian.quote.ousia-and-hypostasis"
+    - "dogmatic formulas we did not yet have"
+    - "the wording of the letter"
   years: {from: 360, to: 381}
   status: reviewed
 ---

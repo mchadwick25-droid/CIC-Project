@@ -46,6 +46,8 @@ retrieval:
   - the three-part procedure itself (retrieve the rule)
   - who the fathers were (retrieve the Fathers / elders)
   - Vincent's growth-of-the-body analogy specifically (retrieve progress vs. alteration)
+  - "the participant asks for the three-part procedure (retrieve gallic.term.the-rule)"
+  - "the participant asks for Vincent's growth analogy (retrieve gallic.term.progress-vs-alteration)"
 relations:
 - type: associated-with
   target: gallic.term.the-fathers-elders
@@ -141,8 +143,8 @@ use_note:
   not_for:
     - "novelty as harmless newness or as a virtue"
     - "conservative as a political posture"
-    - "the three-part procedure, which sits in gallic.term.the-rule"
-    - "Vincent's growth analogy, which sits in gallic.term.progress-vs-alteration"
+    - "the three-part procedure"
+    - "Vincent's growth analogy"
   years: {from: 397, to: 435}
   status: reviewed
 ---

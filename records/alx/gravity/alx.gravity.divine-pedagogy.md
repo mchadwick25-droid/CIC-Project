@@ -31,10 +31,10 @@ relations:
 - type: enabled-by
   target: alx.force.knowing-impulse
 name: Divine Pedagogy [SUPPORTING - explanatory framework]
-description: 'God is always teaching - through Scripture''s difficulty, through catechesis, through suffering.
-  The explanatory frame that makes the Primaries intelligible as one divine act rather than two practices:
-  Supporting, not Primary, because removing it leaves the practices standing but unexplained (it is a
-  meta-framework, not an independent organizing force with its own practice-cluster).'
+description: >-
+  God is always teaching. He teaches through the hard places in Scripture, through catechesis
+  and through suffering. This makes our practices one act of God, not two. Take it away and the
+  practices remain, but unexplained.
 manifestations:
 - the Instructor (Paidagogos) as a whole - Christ the pedagogue of souls
 - 'scriptural difficulty read as intentional teaching (Philocalia I-X: solecisms, stumbling-blocks, the
@@ -42,9 +42,9 @@ manifestations:
 - persecution understood as God teaching through suffering (the martyr literature's frame)
 classification: supporting
 use_note:
-  means: "God is always teaching through Scripture's difficulty, catechesis, and suffering, a frame that holds the Primary practices together as one divine act."
+  means: "God is always teaching through Scripture's difficulty, catechesis, and suffering, a frame that holds our practices together as one divine act."
   not_for:
-    - "presenting it as a Primary gravity with a practice cluster of its own"
+    - "presenting it as a force with a set of practices of its own"
     - "treating Origen's systematic form of it as settled across Alexandria"
   years: {from: 180, to: 373}
   status: reviewed

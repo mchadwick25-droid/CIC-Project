@@ -50,7 +50,7 @@ quick_meaning: The council of elders around a bishop. It is one region's shape f
 use_note:
   means: "The council of elders around the overseer, which one letter says is tuned to him as strings are tuned to a harp."
   not_for:
-    - "a denominational governing body or a building"
+    - "a governing board or a building"
   years: {from: 70, to: 200}
   status: reviewed
 ---

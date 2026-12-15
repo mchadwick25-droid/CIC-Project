@@ -8,12 +8,14 @@ register: etic
 canon_cells:
 - F2-E
 use_note:
-  means: "Whether Augustine was fair to Pelagius stays open, since we have only his side."
+  means: Whether Augustine was fair to Pelagius stays open.
   not_for:
-    - "a claim that Augustine's report is the position Pelagius held"
-    - "a claim that later Reformation-era and modern uses of the controversy continue terms Augustine set correctly"
-    - "a claim that Pelagius's own words survive among our sources"
-  years: {from: 391, to: 430}
+  - a claim that Augustine's report is the position Pelagius held
+  - a claim that the terms Augustine set were set correctly
+  - a claim that the words of Pelagius that Augustine quotes show his whole view
+  years:
+    from: 391
+    to: 430
   status: reviewed
 confidence:
   citation_specificity: B
@@ -32,10 +34,8 @@ relations:
   target: lpc.term.grace
 - type: associated-with
   target: lpc.gravity.grace-and-human-incapacity
-claim: Augustine's own anti-Pelagian corpus accurately represents the position Pelagius himself held --
-  that a believer's own moral effort, unaided, is sufficient to obey what God commands -- and the later
-  Reformation-era and modern Catholic/Protestant use of this same controversy to stake out opposing positions
-  on grace and merit continues an argument whose terms Augustine himself correctly set.
+claim: >-
+  Augustine's writings against the Pelagians are right about what Pelagius himself held. On that reading, Pelagius held that a believer can keep God's commands by their own effort. They need no help.
 held_against:
 - This world's own build record names, without adjudicating it, a live modern scholarly reassessment of
   'whether the position we argue against is the one Pelagius himself actually held' (records/lpc/term/lpc.term.grace.md,

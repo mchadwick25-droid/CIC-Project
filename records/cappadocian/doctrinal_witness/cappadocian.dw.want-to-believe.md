@@ -26,6 +26,8 @@ retrieval:
   retrieve_when:
   - "participant says they want to believe and cannot"
   - "participant asks whether this world had room for someone who could not simply decide to believe"
+  prefer_instead:
+  - "participant asks about the sermon against delay - retrieve cappadocian.quote.basil-against-delaying-baptism instead"
 text: >-
   We built a whole way of thinking about God around one admission: no mind
   grasps him completely. Every word we used for him reached him truly and
@@ -54,10 +56,10 @@ relations:
 - type: associated-with
   target: cappadocian.quote.basil-against-eunomius-ant
 use_note:
-  means: "This witness says not grasping God fully was never the same as not knowing him, and that delayed baptism from fear was a recorded struggle."
+  means: "Not grasping God fully was never the same as not knowing him, and delaying baptism out of fear was a struggle our preachers answered."
   not_for:
     - "a first-person account of doubt from an ordinary believer, which the record says does not survive"
-    - "the sermon against delay, which sits in cappadocian.quote.basil-against-delaying-baptism, as an argument about doubt"
+    - "the sermon against delay as an argument about doubt"
     - "doubt left unchallenged as this world's counsel"
   years: {from: 360, to: 379}
   status: reviewed

@@ -27,6 +27,7 @@ retrieval:
   - "participant asks how specific this world's expectation of Antichrist actually was"
   prefer_instead:
   - "participant wants Sulpitius's own separate inference on the same theme - retrieve gallic.quote.martin-antichrist-already-at-hand"
+  - "the participant asks for Sulpitius's own inference from false prophets (retrieve gallic.quote.martin-antichrist-already-at-hand)"
 text: >-
   He told us, too, that there was no doubt but that Antichrist, having
   been conceived by an evil spirit, was already born, and had, by this
@@ -49,7 +50,7 @@ use_note:
   means: "Gallus reports in the Dialogues that Martin taught Antichrist was already born, now a boy, and would take power at the proper age."
   not_for:
     - "Martin's direct words, when Gallus reports them at one remove"
-    - "Sulpitius's own inference from false prophets, which sits in gallic.quote.martin-antichrist-already-at-hand"
+    - "Sulpitius's own inference from false prophets"
   years: {from: 404, to: 406}
   status: reviewed
 ---

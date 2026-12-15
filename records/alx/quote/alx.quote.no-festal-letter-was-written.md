@@ -41,7 +41,7 @@ relations:
 use_note:
   means: "The Festal Index for 356-7 records that George entered violently, Athanasius fled and was hunted, and so no Festal Letter was written."
   not_for:
-    - "Athanasius's own words, when the Index is a later headnote series"
+    - "Athanasius's own words, when the Index is a headnote series"
     - "pagan persecution, when this happened under a Christian emperor"
     - "a claim that the festal letters stopped for good, rather than for this year"
   years: {from: 356, to: 357}

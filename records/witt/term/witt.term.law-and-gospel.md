@@ -97,7 +97,7 @@ use_note:
   not_for:
     - "'Law and Gospel' as a labeled theological method or system"
     - "the pairing as Old Testament against New Testament"
-    - "the Gospel's own content, which sits in witt.term.gospel"
+    - "the Gospel's own content"
   years: {from: 1520, to: 1531}
   status: reviewed
 ---

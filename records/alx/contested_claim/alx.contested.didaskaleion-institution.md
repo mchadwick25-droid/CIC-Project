@@ -31,7 +31,7 @@ concedes: A real tradition of learned Christian teaching in Alexandria across th
 divergence_partners:
 - alx.source.eusebius-historia-ecclesiastica
 use_note:
-  means: "The claim of a formal Alexandrian school with an unbroken line of heads from Pantaenus onward is contested, resting almost entirely on Eusebius."
+  means: "The claim of a formal Alexandrian school with an unbroken line of heads from Pantaenus onward is held open, since it rests almost entirely on Eusebius."
   not_for:
     - "presenting a continuous school as an established institution"
     - "speaking of the School as documented rather than of a teaching tradition"

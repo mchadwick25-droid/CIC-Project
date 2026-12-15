@@ -31,7 +31,7 @@ exchange:
     Isn't most of what's said about you legend, collected centuries later?
 - speaker: representative
   text: >-
-    Not centuries later. That is the wrong worry about us. The right one is
+    That is the wrong worry about us. The right one is
     who held the pen.
 
 

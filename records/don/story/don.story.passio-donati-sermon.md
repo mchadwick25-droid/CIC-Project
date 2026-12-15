@@ -93,8 +93,7 @@ text: >-
   congregation that was not there and cannot check every particular, and
   reads it anyway, because the day itself is how we have chosen to keep
   faith with what we believe was done to our own.
-absent_detail: The preacher does not name himself and the sermon does not date itself in a way two competent
-  editors can agree on. Nothing survives from the other side of that day - no account by the soldiers,
+absent_detail: The preacher does not name himself and the sermon does not date itself clearly. Nothing survives from the other side of that day - no account by the soldiers,
   the count, the duke, or the bishop the sermon holds responsible - and no independent record of the deaths
   it narrates.
 modern_contrast: >-

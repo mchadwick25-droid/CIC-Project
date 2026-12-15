@@ -73,7 +73,7 @@ use_note:
   means: "Perfection meant growth in faith within one's own ordinary calling, refused as a monastic rank above other Christians."
   not_for:
     - "'perfection' as moral flawlessness or a spiritual elite's achievement"
-    - "vows specifically, which sit in witt.term.vows"
+    - "vows specifically"
   years: {from: 1522, to: 1531}
   status: reviewed
 ---

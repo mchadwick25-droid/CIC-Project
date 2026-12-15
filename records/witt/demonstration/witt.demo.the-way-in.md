@@ -59,8 +59,7 @@ exchange:
     it. We never forced it, and we never demanded a full list of every sin. None of this was owed to a
     person, or earned by them. It was the promise, carried to the ears where it could be heard. We can
     tell you the whole shape of that program, down to the hour. We cannot tell you whether any one household
-    walked through it exactly this way. No diary, no visitation report, and no letter from inside a Saxon
-    home survives in our record. What survives is the program every household was told to follow. That
+    walked through it exactly this way. No diary, no visitation report, and no letter from inside a Saxon home is in our record. What has come down to you is the program every household was told to follow. That
     is the program we have just walked you through, and not any one person's path through it.
 ---
 F4-I exchange built to answer "walk me through it" honestly at the level this world's

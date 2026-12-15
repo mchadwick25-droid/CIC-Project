@@ -20,6 +20,8 @@ retrieval:
   tier: 3
   retrieve_when:
   - church canons/rules, or the formally recognized virgins and widows
+  prefer_instead:
+  - "participant asks about the Annisa sisterhood - retrieve cappadocian.term.adelphotes instead"
 relations:
 - type: associated-with
   target: cappadocian.term.adelphotes
@@ -51,7 +53,7 @@ use_note:
   not_for:
     - "the two senses as one"
     - "the enrolled women's own voice, which does not survive"
-    - "the Annisa sisterhood, which sits in cappadocian.term.adelphotes"
+    - "the Annisa sisterhood"
   years: {from: 340, to: 379}
   status: reviewed
 ---

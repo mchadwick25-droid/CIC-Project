@@ -34,6 +34,8 @@ retrieval:
   - martyrs, relics, or shrines
   - the Forty of Sebaste specifically
   - why recent martyrdom mattered so much to this community
+  prefer_instead:
+  - "participant asks about the festival day itself - retrieve cappadocian.term.panegyris instead"
 relations:
 - type: associated-with
   target: cappadocian.term.anastasis
@@ -74,8 +76,8 @@ use_note:
   not_for:
     - "the worship of martyrs, which this world denied"
     - "reported wonders as verified events"
-    - "the martyr homilies as checkable texts, since they are unacquired"
-    - "the festival day itself, which sits in cappadocian.term.panegyris"
+    - "the martyr homilies as checkable texts, since we have not checked their wording"
+    - "the festival day itself"
   years: {from: 320, to: 394}
   status: reviewed
 ---

@@ -19,10 +19,10 @@ sources:
     outside the vendored corpus'
   license: public-domain
 relations: []
-statement: Could a woman carry real authority among us, and what did it cost her? One woman in our record
-  stands out. She is Marie Dentiere. In 1539 a work defending women's voice came out with no name on it.
-  Our record links it to her. Geneva's authorities seized it, and its printer was prosecuted. What it
-  cost her herself, our record does not say. What she actually argued, in her own words and her own reasoning,
+statement: Could a woman carry real authority among us, and what did it cost her? One woman among us stands
+  out. She is Marie Dentiere. In 1539 a work defending women's voice came out with no name on it. Our
+  sources link it to her. Geneva's authorities seized it, and its printer was prosecuted. What it cost
+  her herself, nothing we hold says. What she actually argued, in her own words and her own reasoning,
   has not reached us. We can tell you she wrote. We cannot yet show you what she said.
 why_sources_cannot_answer: 'Doc_02_Source_Ecology.md SS6 states this world''s own gender finding directly:
   Marie Dentiere wrote and was prosecuted for it, a real, consequential act of authority independently
@@ -35,10 +35,13 @@ nearest_material:
 - rzg.core.the-reformed-cities-zurich-and-geneva
 - rzg.gravity.consistorial-church-discipline
 use_note:
-  means: "The record links the anonymous 1539 work defending women's voice to Marie Dentiere and says Geneva's authorities seized it and prosecuted its printer, but it does not hold what she argued."
+  means: Our sources link the anonymous 1539 work defending women's voice to Marie Dentiere and say Geneva's
+    authorities seized it and prosecuted its printer, but we do not hold what she argued.
   not_for:
-    - "a claim that her arguments or reasoning can be reconstructed from this record"
-  years: {from: 1519, to: 1650}
+  - a claim that her arguments or reasoning can be reconstructed from what we hold
+  years:
+    from: 1519
+    to: 1650
   status: reviewed
 ---
 Celled to F6-P ('You've told me what women's days were like -- but could a woman carry real authority among you, and what did it cost her?') -- the fleet's own direct match, and the same cell don's own analogous womens-own-voice honest_limit uses for the identical shape of finding (consequential agency attested, the woman's own words not). No rzg.figure.* record for Dentiere exists in this world's own build (her own works remain unacquired, per Doc_02 SS6), so relations[] carries no edge -- unlike don's own analogous record, which could link to an already-built figure record; nearest_material lists the two records that come closest to her own context instead.

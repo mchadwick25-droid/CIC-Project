@@ -23,6 +23,8 @@ sources:
 retrieval:
   tier: 1
   retrieve_when: []
+  prefer_instead:
+  - "participant asks about the year no Festal Letter went out - retrieve alx.quote.no-festal-letter-was-written"
 text: >-
   Constantine's empire did not simply corrupt us. We lived both sides of
   that change inside one lifetime, and what we saw was double. Before
@@ -52,7 +54,7 @@ use_note:
   not_for:
     - "a simple story of a pure church corrupted by Constantine"
     - "a claim that church and empire simply merged"
-    - "the year Athanasius was hunted and no Festal Letter went out, which sits in alx.quote.no-festal-letter-was-written"
+    - "the year Athanasius was hunted and no Festal Letter went out"
   years: {from: 202, to: 373}
   status: reviewed
 ---

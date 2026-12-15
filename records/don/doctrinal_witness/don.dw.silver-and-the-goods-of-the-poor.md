@@ -70,11 +70,7 @@ text: >-
   offered as part of what made him what he became.
 
 
-  One reading holds that we were a church of the rural poor rising
-  against their landlords. That reading exists, it is serious, and it is
-  also the single most disputed argument anyone makes about us - there
-  is scholarship on both sides and we will not settle it by asserting
-  the half that flatters us. What is certain is narrower: in Numidia we
+  What we can show is narrow: in Numidia we
   were the dominant church, and imperial law thought our country members
   worth fining ten pounds of silver a head - and of all the ranks
   assessed at ten pounds in that law, ours is the only one reckoned in
@@ -106,7 +102,7 @@ use_note:
     - "a claim that the Donatists were a social protest movement of the rural poor"
     - "a claim about Donatist teaching on wealth beyond the court phrase 'the goods of the poor'"
     - "a claim about Donatist marriage or weddings"
-    - "a claim about the hushed letters of the 320 inquiry or the fines and exile of belonging, which sit in don.dw.what-we-did-with-the-power-we-had and don.dw.what-belonging-cost"
+    - "a claim about the hushed letters of the 320 inquiry or the fines and exile of belonging"
   years: {from: 311, to: 412}
   status: reviewed
 ---

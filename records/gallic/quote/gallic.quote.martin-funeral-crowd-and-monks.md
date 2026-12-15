@@ -30,6 +30,7 @@ retrieval:
   prefer_instead:
   - participant wants the procession's own ranks and orders, not the crowd's size - retrieve
     gallic.quote.martin-funeral-procession-ranks
+  - "the participant asks for the procession's ranks of old men, soldiers and virgins (retrieve gallic.quote.martin-funeral-procession-ranks)"
 text: >-
   But it is hardly credible what a multitude of human beings assembled at the performance of his
   funeral rites: the whole city poured forth to meet his body; all the inhabitants of the district and
@@ -56,7 +57,7 @@ use_note:
   means: "Sulpitius describes a vast crowd at Martin's funeral and reports that almost two thousand monks were said to have gathered."
   not_for:
     - "an exact count of monks, when the number is given as report"
-    - "the procession's ranks of old men, soldiers and virgins, which sit in gallic.quote.martin-funeral-procession-ranks"
+    - "the procession's ranks of old men, soldiers and virgins"
   years: {from: 397, to: 397}
   status: reviewed
 ---

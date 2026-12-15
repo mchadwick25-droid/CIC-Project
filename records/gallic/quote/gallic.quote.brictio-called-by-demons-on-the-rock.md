@@ -28,6 +28,7 @@ retrieval:
   - "participant asks what the two demons on the rock are said to have done"
   prefer_instead:
   - "participant wants the whole story in the world's own accessible voice - retrieve gallic.story.brictio-in-the-courtyard"
+  - "the participant asks for the reproof over horses and slaves (retrieve gallic.quote.brictio-horses-and-slaves)"
 text: >-
   Again, on a certain day, after he had sat down on that wooden seat of his (which you all know), placed
   in the small open court which surrounded his abode, he perceived two demons sitting on the lofty rock
@@ -51,8 +52,8 @@ use_note:
   means: "Gallus tells in the Dialogues how Martin saw two demons on the rock calling Brictio, who then burst in and heaped reproaches on Martin."
   not_for:
     - "an independently attested event, when the demons rest on Gallus's account"
-    - "the reproof over horses and slaves, which sits in gallic.quote.brictio-horses-and-slaves"
-    - "Brictio's own side of the quarrel, which the record does not give"
+    - "the reproof over horses and slaves"
+    - "Brictio's own side of the quarrel, which our books do not give"
   years: {from: 404, to: 406}
   status: reviewed
 ---

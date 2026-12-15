@@ -25,6 +25,7 @@ retrieval:
   - "conversation reaches humility or patience as a foundation to be laid, not a height reached at once"
   prefer_instead:
   - "participant wants the whole story first - retrieve gallic.story.paphnutius-and-the-hidden-book"
+  - "the participant asks about the theft story (retrieve gallic.quote.paphnutius-accused-and-the-book-found and its neighboring paphnutius quotes)"
 text: >-
   He then in his early youth already gave these signs of his future character, and even in his boyish
   years sketched the lines of that perfection which was to grow up in mature age. If then we want to
@@ -45,7 +46,7 @@ modern_rendering: >-
 use_note:
   means: "Piamun closes Paphnutius's story in Cassian's Conferences by saying his youth foreshadowed his perfection and that his hearers must lay the same foundation."
   not_for:
-    - "the events of the theft story, which sit in gallic.quote.paphnutius-accused-and-the-book-found and its neighboring paphnutius records"
+    - "the events of the theft story, which are given in the neighboring Paphnutius passages"
     - "a narrated event rather than the moral Piamun draws from the story"
   years: {from: 426, to: 435}
   status: reviewed

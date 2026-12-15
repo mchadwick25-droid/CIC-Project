@@ -33,27 +33,26 @@ relations:
 name: The Confessors' Claim to Grant Peace
 kind: ongoing
 description: >-
-  People who survived interrogation without denying their faith issued written requests that named
-  lapsed persons be received back. Cyprian wrote that thousands of certificates were being given every day, against the law of the Gospel. This is documented.
+  People who survived interrogation without denying their faith issued written requests that named lapsed
+  persons be received back. Cyprian wrote that thousands of certificates were being given every day, against
+  the law of the Gospel.
 
 
-  Both sides spoke in earnest, and that was the difficulty. One side said: I stood before the
-  magistrate and did not deny Him, and I say this man may come back. The other answered: the peace
-  of the church is not any man's to give out of his own suffering, however real.
+  Both sides spoke in earnest, and that was the difficulty. One side said: I stood before the magistrate
+  and did not deny Him, and I say this man may come back. The other answered: the peace of the church
+  is not any man's to give out of his own suffering, however real.
 
 
-  This force is the one tension of its kind in this world's record: the confessors' authority set
-  against the peace that the bishop regulates. It also explains why the penitential discipline takes
-  such an insistent, often-restated form. Penance was not made in a vacuum. It was built against a
-  working parallel system that already circulated documents on a large scale. That parallel system
-  is why the contest over the lapsed had to be settled by a formal process, not by a bishop's word
-  alone.
+  This is the one tension of its kind among us: the confessors' authority set against the peace that the
+  bishop regulates. It also explains why the penitential discipline takes such an insistent, often-restated
+  form. Penance was not made in a vacuum. It was built against a working parallel system that already
+  circulated documents on a large scale. That parallel system is why the contest over the lapsed had to
+  be settled by a formal process, not by a bishop's word alone.
 
 
-  The Decian edict made confessors a large class with a claim. The force belongs to Cyprian's phase
-  alone. That limit rests on a check, not on an assumption from silence. The stem "confessor"
-  appears twenty times across all eight Augustine volumes in the project's library, and never in
-  this sense.
+  The Decian edict made confessors a large class with a claim. The force belongs to Cyprian's years alone.
+  That limit rests on a check, not on an assumption from silence. In the writings of Augustine that we
+  hold, the word "confessor" never carries this sense.
 manifestations:
 - '"thousands of certificates were daily given, contrary to the law of the Gospel" (Cyprian''s own words)'
 matrix_cell: 2B

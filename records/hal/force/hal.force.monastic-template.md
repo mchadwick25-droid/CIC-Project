@@ -25,10 +25,7 @@ relations:
   target: hal.story.journey-to-bethlehem
 name: The Egyptian/Palestinian monastic movement as institutional template [2A - ongoing/external]
 kind: ongoing
-description: 'A pattern of desert withdrawal and communal discipline, witnessed firsthand on the
-  founding journey - Nitria''s communities coming out with Bishop Isidore to meet Paula - carried
-  back and adapted, not copied: Bethlehem''s organization borrows the Egyptian devotional and organizational
-  pattern while producing a distinctly Latin, literary variant.'
+description: "A pattern of desert withdrawal and shared discipline, seen firsthand on the founding journey. The monks of Nitria came out with Bishop Isidore to meet Paula. The pattern was carried back to Bethlehem and adapted there, not copied. Bethlehem borrowed the Egyptian way of prayer and order, and made of it a Latin, literary way of life of its own."
 manifestations:
 - the 385-386 journey's attested Nitria encounter (Isidore and an unnamed monastic multitude - the
   famous desert-father names in the same passage are a rhetorical flourish, not a reception roster)

@@ -17,12 +17,7 @@ sources: []
 relations: []
 name: The Wars of Kappel (1529, 1531) and Zwingli's death
 kind: ongoing
-description: The First War of Kappel (1529) was resolved without battle; the Second War of Kappel (1531)
-  killed Zwingli himself, fought between Reformed and Catholic Swiss cantons over the Confederacy's own
-  decentralized cantonal structure making reform a city-by-city political decision. Documented. This force
-  removes Zurich's own founding voice from the ongoing life of the movement he began - the direct precondition
-  for Bullinger's own forty-four-year pastorate and, through it, the Second Helvetic Confession, a fixed
-  text written because a founding generation's own oral method needed to outlive its founder.
+description: "The First War of Kappel (1529) was settled without a battle. The Second War of Kappel (1531) killed Zwingli himself. It was fought between Reformed and Catholic Swiss cantons. The Confederacy was split into cantons. This made reform a city-by-city political choice. The war took Zurich's founding voice out of the movement he began. It made Bullinger's forty-four years as pastor possible. Through them, it made the Second Helvetic Confession possible. That text was fixed for a reason. The founders' oral method needed to outlive its founder."
 manifestations:
 - our own pastor was killed in that same fighting
 - reform here was never a private conviction sheltered from the world's own violence

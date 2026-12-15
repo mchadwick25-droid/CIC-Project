@@ -49,6 +49,7 @@ retrieval:
   - whether prayer must follow a set form
   prefer_instead:
   - the participant means temptation as the occasion for prayer specifically (retrieve temptation)
+  - "the participant asks about the exchange about cold prayer at Luther's table (retrieve witt.story.household-and-kate-on-prayer)"
 relations:
 - type: associated-with
   target: witt.term.daily
@@ -101,8 +102,8 @@ use_note:
   means: "Prayer meant what is commanded as strictly as any commandment, promised an answer and given its form in the Lord's Prayer, though often prayed too coldly."
   not_for:
     - "prayer as spontaneous, private, optional devotion with set forms as lesser"
-    - "temptation as the occasion for prayer, which sits in witt.term.temptation"
-    - "the exchange about cold prayer at Luther's table, which sits in witt.story.household-and-kate-on-prayer"
+    - "temptation as the occasion for prayer"
+    - "the exchange about cold prayer at Luther's table"
   years: {from: 1520, to: 1546}
   status: reviewed
 ---

@@ -103,10 +103,10 @@ divergence_partners: []
 use_note:
   means: "The claim that the household catechism program failed in Saxon parishes is contested, and the visitation records it rests on are held only as a named absence."
   not_for:
-    - "the program's failure as established, when the visitation protocols are not in the library"
-    - "the prescribed program itself, which is attested and sits in witt.gravity.household-catechism"
-    - "the prescription as proof of practice, per witt.story.household-catechism-lesson-typical-practice"
-    - "the modern studies by Strauss, Scribner, Kittelson and Karant-Nunn as read, since they are named and not read"
+    - "the program's failure as established, when we do not hold the visitation protocols"
+    - "the prescribed program itself, which is attested"
+    - "the prescription as proof of practice"
+    - "any study of the visitation records, since we hold none"
   years: {from: 1529, to: 1531}
   status: reviewed
 ---

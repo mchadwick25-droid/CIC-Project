@@ -39,13 +39,7 @@ relations:
 - {type: illustrated-by, target: ijc.quote.secular-ruler-ecclesiastical-cause}
 name: Orthodoxy-Enforcement Through Imperial Power [PRIMARY]
 classification: primary
-description: 'The recurring use of state power to police the church''s confessional boundary - a mechanism
-  that outlives every particular content it enforces. Under Constantius II and Valens it enforced the
-  Homoian confession against Nicenes, with deposition and exile; under Theodosius it enforced the Nicene
-  confession, with the law itself naming who may be called the Catholic Church. The reversal is evidence
-  FOR the gravity, not against it: what persists is the mechanism. Cross-strand to Strands A and B only
-  - the Ambrosian strand''s orthodoxy-defense runs AGAINST, not through, imperial power, which reshapes
-  this gravity (demonstrating the state channel is not the only route) rather than instancing it.'
+description: "State power keeps policing the church's line of belief. This mechanism outlives every belief it enforces. Under Constantius II and Valens, it backed the Homoian confession against Nicenes. It used removal from office and exile. Under Theodosius, it backed the Nicene confession. The law itself named who may be called the Catholic Church. The reversal is evidence for the mechanism, not against it. That is what lasts. It serves two strands only. They are the Roman strand and the Constantinople strand. The Ambrosian strand defends right belief against the emperor, not through him. So the state is not the only route."
 manifestations:
 - the twin councils of 359 and the Constantinople creed of 360 - a confession pressed empire-wide
 - pro-Nicene bishops deposed and exiled under Constantius II and Valens

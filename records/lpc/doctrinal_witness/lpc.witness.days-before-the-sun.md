@@ -8,13 +8,17 @@ register: emic
 canon_cells:
 - F2-T
 use_note:
-  means: "Augustine said the days before the sun are past our senses, and that by Scripture's count less than 6,000 years had passed."
+  means: >-
+    Augustine said the days before the sun are past our senses, and that by Scripture's count less than
+    6,000 years had passed.
   not_for:
-    - "a claim that Augustine explained how those first days worked"
-    - "a claim that the histories he rejected as mendacious are described in their own words here"
-    - "a claim about Augustine's place in modern debates over the age of the earth or evolution"
-    - "a claim that Augustine held the first days were ordinary days"
-  years: {from: 413, to: 430}
+  - a claim that Augustine explained how those first days worked
+  - a claim that the histories he rejected as mendacious are described in their own words here
+  - a claim that Augustine's reckoning answers questions about the age of the earth beyond what he wrote
+  - a claim that Augustine held the first days were ordinary days
+  years:
+    from: 413
+    to: 430
   status: reviewed
 confidence:
   citation_specificity: A

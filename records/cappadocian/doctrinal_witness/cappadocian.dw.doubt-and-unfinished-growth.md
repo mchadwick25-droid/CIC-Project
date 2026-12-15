@@ -33,6 +33,8 @@ retrieval:
   retrieve_when:
   - "participant asks whether doubt was treated as sin here, or whether there was room for it"
   - "participant says they were baptized long ago and feel like the same person still"
+  prefer_instead:
+  - "participant asks about the ant argument against Eunomius - retrieve cappadocian.quote.basil-against-eunomius-ant instead"
 text: >-
   Our rules asked a believer not to waver over the Lord's words. That was
   the struggle of faith. But saying that no mind grasps God completely was
@@ -58,10 +60,10 @@ tensions:
 - the "no finish line" teaching (epektasis) is Gregory of Nyssa's own individual development; we do not
   claim the whole circle taught it as one shared doctrine
 use_note:
-  means: "This witness says overconfidence, not doubt, was the danger, and reports Gregory of Nyssa's teaching of endless growth toward a limitless God."
+  means: "Overconfidence, not doubt, was the danger, and Gregory of Nyssa taught endless growth toward a limitless God."
   not_for:
     - "endless growth toward God as the whole circle's shared doctrine rather than Gregory of Nyssa's own development"
-    - "the ant argument against Eunomius, which sits in cappadocian.quote.basil-against-eunomius-ant"
+    - "the ant argument against Eunomius"
     - "doubt approved as a resting place"
   years: {from: 361, to: 394}
   status: reviewed

@@ -32,6 +32,8 @@ retrieval:
   retrieve_when:
   - how human words can reach a God beyond words
   - the technical machinery behind divine incomprehensibility
+  prefer_instead:
+  - "participant asks about the claim that God's being exceeds every mind - retrieve cappadocian.term.akatalepsia instead"
 relations:
 - type: associated-with
   target: cappadocian.term.agennetos
@@ -67,10 +69,9 @@ distortion_risk: medium
 use_note:
   means: "Epinoia and energeia meant that human names for God arise by reflecting on his workings and reach him truly without capturing his essence."
   not_for:
-    - "later Byzantine debates about divine energies"
+    - "a developed doctrine of divine energies"
     - "concepts as human inventions with no tie to God"
     - "Basil's three-book Against Eunomius as a checked text"
-    - "the claim that God's being exceeds every mind, which sits in cappadocian.term.akatalepsia"
   years: {from: 335, to: 394}
   status: reviewed
 ---

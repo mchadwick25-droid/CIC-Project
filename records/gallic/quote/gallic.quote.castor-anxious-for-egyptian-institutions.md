@@ -26,6 +26,8 @@ retrieval:
   - "participant asks who first asked for Egyptian monastic customs to come to Gaul"
   prefer_instead:
   - "participant wants Cassian's own method for adapting those customs, not just the original request - retrieve gallic.quote.cassian-adapts-egypt-to-gaul"
+  - "the participant asks for Cassian's method for adapting those customs (retrieve gallic.quote.cassian-adapts-egypt-to-gaul)"
+  - "the participant asks for the clause on customs delivered by the Fathers (retrieve gallic.quote.customs-delivered-to-us-by-the-fathers)"
 text: >-
   Since, then, you are anxious that the institutions of the East and
   especially of Egypt should be established in your province, which is
@@ -45,9 +47,9 @@ relations:
 use_note:
   means: "Cassian writes that Bishop Castor wanted the institutions of the East and especially Egypt established in his province, which then had no monasteries."
   not_for:
-    - "Cassian's method for adapting those customs, which sits in gallic.quote.cassian-adapts-egypt-to-gaul"
+    - "Cassian's method for adapting those customs"
     - "a claim that all Gaul lacked monasteries, when the text speaks of Castor's province"
-    - "the clause on customs delivered by the Fathers, which sits in gallic.quote.customs-delivered-to-us-by-the-fathers"
+    - "the clause on customs delivered by the Fathers"
   years: {from: 415, to: 426}
   status: reviewed
 ---

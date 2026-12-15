@@ -32,7 +32,7 @@ modern_rendering: >-
   Allow each person to eat and drink, and give them work in proportion to how much they eat. Do
   not forbid fasting, and do not forbid eating either. But just as food is strong for the strong
   and weak for the weak, so also give them the food of their works.
-speaker_or_author: the angel of the Lord, in the Ethiopic recension of the Rule
+speaker_or_author: the angel of the Lord, as the rule handed down gives it
 license: verbatim
 modern_lens_note: >-
   "Suffer" here means permit, not endure. The provision is not a diet but a refusal of a single
@@ -46,6 +46,8 @@ retrieval:
   - "participant asks what they ate and how much, and whether fasting was required"
   - "participant asks whether everyone was held to the same standard or treated differently"
   - "participant asks how food and work were matched to a person"
+  prefer_instead:
+  - "participant asks for Palladius's Greek form of the same clause - retrieve desert.quote.pachomius-angel-tablet"
 relations:
 - type: illustrates
   target: desert.gravity.koinonia
@@ -54,9 +56,9 @@ relations:
 - type: associated-with
   target: desert.story.angel-hands-the-tablet
 use_note:
-  means: "In the Ethiopic Pachomian Rule the angel orders that each monk be allowed to eat and drink, with work assigned by the measure of his eating."
+  means: "The rule handed down under Pachomius's name says the angel orders that each monk be allowed to eat and drink, with work assigned by the measure of his eating."
   not_for:
-    - "Palladius's Greek form of the same clause, carried by desert.quote.pachomius-angel-tablet, as if the two were one text"
+    - "Palladius's Greek form of the same clause, as if the two were one text"
     - "a diet or efficiency rule rather than a refusal of a single standard for all"
     - "the angel's ordinance as a verified event rather than the founding narrative"
   years: {from: 318, to: 346}

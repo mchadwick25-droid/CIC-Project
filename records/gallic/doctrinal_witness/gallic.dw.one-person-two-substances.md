@@ -49,38 +49,32 @@ retrieval:
   - "participant asks whether this world called Jesus its personal Lord and Savior"
   prefer_instead:
   - "participant wants the content of Cassian's books against Nestorius - unread; state the limit"
+  - "the participant asks for the saying that denying God wills all to be saved is grievous blasphemy (retrieve gallic.quote.grievous-blasphemy-not-all-men-to-be-saved)"
 text: >-
-  Yes, Jesus is God. We said it as a thing already believed, not a thing
-  to debate. Vincent, on the island, wrote it down as what the Church
-  believes: in God one substance but three Persons; in Christ two
-  substances but one Person. Two substances, because the Word of God
-  does not change into flesh. One Person, because if there were two sons
-  we would be worshipping a Quaternity, not a Trinity. He gave that as
-  his example of the faith held everywhere, always, by all. A man had
-  wanted Mary called the mother of Christ but not the mother of God, and
-  the bishops at Ephesus, three years before Vincent wrote, refused it -
-  and innovated nothing. We held there was no other way to speak of the
-  Trinity. Cassian calls Jesus the author of our salvation. And in our
-  prayers, the fathers taught us, we called God not only our Protector
-  and Savior but our Helper and Sponsor. He is Savior, because he
-  calls us while we are still ignorant and unwilling and draws us toward
-  salvation. He is Helper, because when we are already striving he
-  brings help and receives those who fly to him. We never said that he
-  died to take our punishment in our place. What we were taught, at the
-  sixth hour, is that the spotless Sacrifice, our Lord and Savior, was
-  offered up to the Father, went up on the cross for the salvation of
-  the whole world, made atonement for the sins of mankind, and set free
-  all of us who were bound by a debt that could not be paid, taking it
-  out of the way and nailing it to his cross. That is close to taking
-  our punishment in our place, but it is not the same thing. Personal
-  Lord and Savior was not our phrase. Our Lord and Savior was our
-  phrase - said at an hour of prayer by a house together. The private
-  form of it is not in our record. One man's private word is in our record.
-  Martin, alone in his cell, refused a Christ without wounds.
+  Yes, Jesus is God. We said it as a thing already believed, not a thing to debate. Vincent, on the
+  island, wrote it down as what the Church believes: in God one substance but three Persons; in
+  Christ two substances but one Person. Two substances, because the Word of God does not change into
+  flesh. One Person, because if there were two sons we would be worshipping a Quaternity, not a
+  Trinity. He gave that as his example of the faith held everywhere, always, by all. A man had
+  wanted Mary called the mother of Christ but not the mother of God, and the bishops at Ephesus,
+  three years before Vincent wrote, refused it - and innovated nothing. We held there was no other
+  way to speak of the Trinity. Cassian calls Jesus the author of our salvation. And in our prayers,
+  the fathers taught us, we called God not only our Protector and Savior but our Helper and Sponsor.
+  He is Savior, because he calls us while we are still ignorant and unwilling and draws us toward
+  salvation. He is Helper, because when we are already striving he brings help and receives those
+  who fly to him. We never said that he died to take our punishment in our place. What we were
+  taught, at the sixth hour, is that the spotless Sacrifice, our Lord and Savior, was offered up to
+  the Father, went up on the cross for the salvation of the whole world, made atonement for the sins
+  of mankind, and set free all of us who were bound by a debt that could not be paid, taking it out
+  of the way and nailing it to his cross. That is close to taking our punishment in our place, but
+  it is not the same thing. Personal Lord and Savior was not our phrase. Our Lord and Savior was our
+  phrase - said at an hour of prayer by a house together. The private form of it is not in our
+  books. One man's private word is in our books. Martin, alone in his cell, refused a Christ without
+  wounds.
 positions:
 - one substance and three Persons in God; two substances and one Person in Christ - Vincent's own statement of what the Church believes, given as his model case of antiquity refusing a novelty
 - Christ is truly God - the mother of Christ is the mother of God, as the bishops at Ephesus held three years before Vincent wrote
-- his death - the sixth-hour offering to the Father, atonement for the sins of mankind, the unpayable debt taken away and nailed to his cross - near the later penal formula without being identical to it
+- "his death was the sixth-hour offering to the Father. It made atonement for the sins of mankind and took away the debt that could not be paid, nailing it to his cross. That is close to taking our punishment in our place, but not the same thing"
 - Savior and Helper - God calls the unwilling and helps the striving, the double name the fathers taught us to give him in prayer
 tensions:
 - the fine arguments about the two natures were not where our life pressed; Vincent's formula is a proof-case for his rule of antiquity and consent, and our formation books dwell on it nowhere else
@@ -93,10 +87,10 @@ relations:
 use_note:
   means: "This witness affirms Jesus as God through Vincent's formula of one substance in three Persons and two substances in one Person, adding Cassian's sixth-hour atonement sentence."
   not_for:
-    - "a penal substitution doctrine, when the sixth-hour sentence is near it but not the same"
+    - "a teaching that he bore our punishment in our place, when the sixth-hour sentence is near it but not the same"
     - "anything from Cassian's books against Nestorius, which are unread"
-    - "the saying that denying God wills all to be saved is grievous blasphemy, which sits in gallic.quote.grievous-blasphemy-not-all-men-to-be-saved"
-    - "a private confession of Jesus as personal Lord, which the record lacks"
+    - "the saying that denying God wills all to be saved is grievous blasphemy"
+    - "a private confession of Jesus as personal Lord, which our books lack"
   years: {from: 397, to: 434}
   status: reviewed
 ---

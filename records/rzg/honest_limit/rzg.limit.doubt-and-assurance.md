@@ -23,11 +23,11 @@ relations:
   target: rzg.gravity.sovereignty-of-god-predestination-election
 - type: associated-with
   target: rzg.quote.christ-the-mirror-of-election
-statement: 'Was there room among us for doubt? We can give you our doctrine''s answer. Our confession tells
-  anyone tempted to doubt: do not search for proof of your election apart from Christ. Look to Christ,
+statement: 'Was there room among us for doubt? We can give you our doctrine''s answer. Our confession
+  tells anyone tempted to doubt: do not search for proof of your election apart from Christ. Look to Christ,
   and see your election reflected there. It offers this as comfort. Whether an ordinary believer at Zurich
-  or Geneva actually felt that comfort, or felt anxious instead, our record does not say. We have given
-  you what we taught. We cannot give you what was felt.'
+  or Geneva actually felt that comfort, or felt anxious instead, nothing we hold says. We have given you
+  what we taught. We cannot give you what was felt.'
 why_sources_cannot_answer: 'Doc_07_Integrated_Ecology_Analysis.md SS2B states this precisely: ''this lens
   is genuinely thin, and the thinness is itself a finding... What this corpus offers directly is doctrinal
   language of assurance and comfort, not first-person report of feeling it... whether an ordinary Zurich
@@ -41,11 +41,14 @@ nearest_material:
 - rzg.quote.christ-the-mirror-of-election
 - rzg.term.predestination-election
 use_note:
-  means: "The record gives the doctrine's answer that assurance is found by looking to Christ, but not whether ordinary believers actually felt settled or anxious."
+  means: Our texts give the doctrine's answer that assurance is found by looking to Christ, but not whether
+    ordinary believers actually felt settled or anxious.
   not_for:
-    - "a claim that ordinary believers at Zurich or Geneva experienced election as comfort"
-    - "a claim that ordinary believers experienced it as anxiety"
-  years: {from: 1519, to: 1650}
+  - a claim that ordinary believers at Zurich or Geneva experienced election as comfort
+  - a claim that ordinary believers experienced it as anxiety
+  years:
+    from: 1519
+    to: 1650
   status: reviewed
 ---
 Celled to F1-P ('Was there room among your people for doubt?') -- the fleet's own direct match. Distinguished explicitly from rzg.limit.ordinary-daily-practice (the practical/routine register) -- this record's own scope is specifically the INTERIOR, emotional register: whether the doctrine's own intended comfort was actually felt. Quotes rzg.quote.christ-the-mirror-of-election's own already-cleared modern_rendering text directly rather than re-translating it. relations[] links to the G1 gravity and the mirror-of-election quote -- reciprocal edges added directly to both files after this script runs.

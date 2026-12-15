@@ -44,6 +44,8 @@ retrieval:
   retrieve_when:
   - "participant asks where a beginner started and what came next"
   - "participant asks whether there were stages, and what the whole thing was aiming at"
+  prefer_instead:
+  - "participant asks for Evagrius's chain from belief to charity - retrieve desert.quote.charity-is-the-offspring-of-apatheia"
 relations:
 - {type: illustrates, target: desert.gravity.spiritual-combat}
 use_note:
@@ -51,7 +53,7 @@ use_note:
   not_for:
     - "a transcript of the Egyptian elders' own words rather than Cassian's Latin summary written in Gaul"
     - "compunction as mere guilt feeling"
-    - "Evagrius's chain from belief to charity, carried by desert.quote.charity-is-the-offspring-of-apatheia"
+    - "Evagrius's chain from belief to charity"
   years: {from: 385, to: 429}
   status: reviewed
 ---

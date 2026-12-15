@@ -30,6 +30,7 @@ retrieval:
   - "participant asks how this world saw Christ in other people"
   prefer_instead:
   - "participant is asking what a house in Gaul did with a guest - the setting here is Egypt, and Cassian records no Gallic instance"
+  - "the participant asks for Christ shown in the beggar at Amiens (retrieve gallic.quote.the-cloak-divided-and-the-vision-of-christ)"
 text: >-
   The opportunity for fasting is always with me. But as I am going to
   conduct you on your way, I cannot always keep you with me. And a fast,
@@ -71,7 +72,7 @@ use_note:
   not_for:
     - "evidence that Gallic houses broke fasts for guests, which Cassian does not say"
     - "a Gallic teaching rather than Egypt's, received through Cassian's book"
-    - "Christ shown in the beggar at Amiens, which sits in gallic.quote.the-cloak-divided-and-the-vision-of-christ"
+    - "Christ shown in the beggar at Amiens"
   years: {from: 415, to: 426}
   status: reviewed
 ---

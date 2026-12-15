@@ -45,7 +45,7 @@ use_note:
   not_for:
     - "simple heroism or a pathological death wish"
     - "approval of volunteering for martyrdom, which Antony refused"
-    - "the SS8-9 tomb combat with demons, which is a different episode"
+    - "the tomb combat with demons, which is a different episode"
   years: {from: 303, to: 311}
   status: reviewed
 ---

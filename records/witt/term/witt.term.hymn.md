@@ -107,7 +107,7 @@ use_note:
   not_for:
     - "hymns as mere ornament or mood in a service"
     - "the German hymn as a total break with Latin"
-    - "a specific hymn's full text, since the library holds only openings and fragments"
+    - "a specific hymn's full text, since we hold only openings and fragments"
   years: {from: 1523, to: 1545}
   status: reviewed
 ---

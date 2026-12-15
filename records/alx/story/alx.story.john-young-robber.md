@@ -45,12 +45,7 @@ text: 'Clement told this as a story handed down about John. In a city near Ephes
   wept. John led him back, prayed with him, wrestled beside him in fasting, and did not leave until he
   had restored him to the church.'
 telling: "In a city not far from Ephesus, the aged apostle John once left a promising young man in the bishop's care. Clement, one of our teachers, passed this on as a true account, handed down and kept in memory.\n\nThe bishop taught the young man and baptized him. Then he relaxed his watch. The young man fell in with idle companions, and then with worse ones. At last he ran to the hills and became chief of a band of robbers.\n\nYears later John came back and asked the bishop to return what he had left in his keeping. The bishop wept. The young man was dead to God, he said, a robber on the mountain. The old apostle tore his clothes, called for a horse and rode out to the mountain himself.\n\nWhen the young man saw him, he fled. John forgot his age and rode after him. He begged his child not to run from his own father, old and unarmed. There was still hope of life for him, John said, and he would answer for him to Christ.\n\nThe young man stopped, threw down his weapons and wept. John led him back, prayed with him and fasted beside him in the struggle. He did not leave until he had restored him to the church."
-absent_detail: 'Clement does not name the city himself - he writes only ''one of the cities not far off''
-  - but his own aside does not exclude a name: the vendored text continues ''(the name of which some give,''
-  with the ANF editor noting ''Said to be Smyrna'' (traditionally Smyrna, per the editor''s note, though
-  Clement himself does not commit to it). The bishop and the young man remain unnamed. Whether the
-  events happened as told cannot be established - Clement''s own framing (''a true account... handed down'')
-  is the tier''s basis, and the telling keeps his attribution rather than asserting more.'
+absent_detail: "Clement does not name the city himself. He writes only of one of the cities not far off, and adds that some give its name, but he does not give it. The bishop and the young man remain unnamed. Whether the events happened as told cannot be established. Clement passes it on as a true account, handed down, and the telling keeps his attribution rather than claiming more."
 modern_contrast: >
   A modern reader may hear this as a simple crime-and-redemption arc (a
   reformed bandit chief, a feel-good ending) that skips past the harm the

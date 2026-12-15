@@ -42,6 +42,7 @@ retrieval:
   - "participant asks how we know our own practices went back to the apostles, or weren't later inventions"
   prefer_instead:
   - "participant wants an argument built on unbroken ordination back to the apostles -- our own claim is doctrinal continuity with Scripture and the ancient Church, not a chain of ordination"
+  - "the participant asks about the definition of the Church (retrieve witt.quote.congregation-of-saints)"
 text: >-
   We held that our practices were not later inventions, but we did not argue it the way you might expect.
   We did not trace an unbroken chain of ordination, hand laid on hand, back to the apostles themselves.
@@ -66,12 +67,12 @@ relations:
 - type: associated-with
   target: witt.quote.nothing-that-varies
 use_note:
-  means: "This witness holds that our continuity claim was agreement with Scripture and the ancient Church, argued in detail only for married clergy against later compulsory celibacy."
+  means: "This witness holds that our continuity claim was agreement with Scripture and the ancient Church, argued in detail only for married clergy against compulsory celibacy."
   not_for:
     - "a claim of apostolic succession by unbroken ordination"
     - "a claim that every retained practice was argued historically as clerical marriage was"
-    - "a word-for-word quotation of the Article XXIII marriage passage, which this record paraphrases"
-    - "the definition of the Church, which sits in witt.quote.congregation-of-saints"
+    - "a word-for-word quotation of the Article XXIII marriage passage, which we give only in paraphrase"
+    - "the definition of the Church"
   years: {from: 1530, to: 1530}
   status: reviewed
 ---

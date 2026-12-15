@@ -41,32 +41,15 @@ name: The Diocletianic persecution (303-305) and the traditio demand [1A - initi
 kind: initiating
 matrix_cell: 1A
 description: >-
-  From 303 to 305, Diocletian and his fellow emperors carried out a general persecution of
-  Christians. It included a specific demand. Clergy had to hand over scripture and sacred vessels
-  to the persecuting authorities, to be destroyed.
+  From 303 to 305, Diocletian and his fellow emperors carried out a general persecution of Christians. It included a specific demand. Clergy had to hand over scripture and sacred vessels to the persecuting authorities, to be destroyed.
 
-  That demand is documented, and so is the community's divided response to it. Our account of how
-  this world began rests on both.
+  That demand is documented, and so is our divided response to it. Our account of how we began rests on both. Specific accusations of traditio also back it up. Optatus's Appendix of Documents keeps these accusations, in the Acta Purgationis Felicis of 314.
 
-  They are also backed up by specific accusations of traditio, the handing over of scripture.
-  Optatus's Appendix of Documents preserves these accusations, in the Acta Purgationis Felicis of
-  314.
+  As we saw it, the persecutor did not just ask for property. He asked for the scriptures themselves. What a minister did in that moment was not a side issue for his standing afterward.
 
-  As this world saw it, the persecutor did not just ask for property. He asked for the scriptures
-  themselves. What a minister did in that moment was not a side issue for his standing afterward.
+  A hand that gave up what it was charged to guard cannot be trusted, later, to give what it claims to give. We did not reach this view after the fact. We held it to be simply true of what had happened.
 
-  A hand that gave up what it was charged to guard cannot be trusted, later, to give what it
-  claims to give. This was not a judgment reached after the fact. It was a conviction held to be
-  simply true of what had happened.
-
-  This force produced the charge of being a traditor, one who handed over the scriptures. The
-  whole purity doctrine turns on that charge.
-
-  It also set a pattern: persecution as a test that forms a church. The later Macarian repression
-  repeated that pattern and intensified it, and it is better attested.
-
-  Without this force, the central question about what makes a sacrament valid would never have
-  arisen at all.
+  The persecution produced the charge of being a traditor, one who handed over the scriptures. The whole purity doctrine turns on that charge. It also set a pattern: persecution as a test that forms a church. The Macarian repression repeated that pattern and made it stronger. Without this persecution, one question would never have come up. Can a hand that gave up the scriptures still give a true sacrament?
 manifestations:
 - the specific demand that clergy surrender scripture and sacred vessels for destruction
 - the community's divided response - some surrendering, some refusing - before any schism existed

@@ -45,6 +45,10 @@ sources:
 - source_id: gallic.source.npnf-editorial-apparatus
   locus: "Gibson's prolegomena (iv.i, editorial): Celestine's letter, 'Venerius of Marseilles' first; 'priests ought not to teach so as to invade the episcopal prerogative'; the Massilians 'clung to their views in spite of the authority of the Pope'"
   license: public-domain
+retrieval:
+  prefer_instead:
+  - "the participant asks for the pattern of monks seized into the see (retrieve gallic.gravity.monk-bishop)"
+  - "the participant asks how councils and synods were understood (retrieve gallic.term.council-synod)"
 relations:
 - type: tension-with
   target: gallic.gravity.monk-bishop
@@ -107,8 +111,8 @@ relations:
 name: "Ambivalence toward episcopal, synodal, and imperial authority [TENSIONAL]"
 classification: tensional
 description: >-
-  Bishops and synods guard the truth, yet the saint keeps fleeing them. The state, in this world's
-  own view, has no right to judge the Church's own causes.
+  Bishops and synods guard the truth, yet the saint keeps fleeing them. The state, in our own view,
+  has no right to judge the Church's own causes.
 
   At Tours, the office is the thing fled. Bishops resist Martin's election (Vita IX). Some of
   Martin's slanderers, Sulpitius says, turned out to be bishops themselves, though very few (Vita
@@ -122,9 +126,7 @@ description: >-
   At Marseilles, the office is a temptation. Cassian's Abbot Moses teaches that the devil can push a
   man to want holy orders under the pretext of doing good for many people (Conf. I.20). Vainglory
   brings a 'desire for the priesthood or diaconate' (Inst. XI.14). Archebius, made bishop against
-  his will, complained that he had been 'expelled' from the monastic life. And, as the editor tells
-  it, the Massilians held to their own views even against the authority of the Pope brought to bear
-  on them.
+  his will, complained that he had been 'expelled' from the monastic life.
 
   At Lérins, the counter-current runs the other way. Vincent rules that an ancient General Council's
   decrees should be preferred over the rashness and ignorance of a few (Comm. ch. 3), and names 'the
@@ -133,10 +135,8 @@ description: >-
   martyr, a view held against the consent of all is only his own private fancy (ch. 28).
 
   This tension never resolves evenly. Guarding antiquity by councils while fleeing synods, and
-  producing bishops while distrusting the office, keeps this world from being simply a school for
-  bishops. Over time it tips one way: the Lérins network becomes the very episcopate it once fled,
-  and the argument over grace comes to be carried forward by a synodal commission - a shift that
-  marks this world's own ending.
+  producing bishops while distrusting the office, keeps our houses from being simply a school for
+  bishops. Over time it tips one way: the Lérins network becomes the very episcopate it once fled.
 manifestations:
 - "Bishops 'impiously offering resistance' to Martin's election (Vita IX); calumniators 'no others than bishops!' (Vita XXVII)"
 - "At Trier, 'the priestly dignity had, with degenerate submissiveness, taken a second place to the royal retinue' (Vita XX); 'a secular ruler should be judge in an ecclesiastical cause' called 'a foul and unheard-of indignity' (SH II.50)"
@@ -148,9 +148,9 @@ use_note:
   means: "Bishops, synods and councils are honored as guardians of the truth while Martin flees office and shuns synods after Trier, so authority is honored and refused at once."
   not_for:
     - "anti-institutionalism, or rejection of bishops as such"
-    - "Martin's distrust of bishops or Vincent's reverence for councils as every voice's view, when each rests on one house, as in gallic.term.council-synod"
-    - "the pattern of monks seized into the see, which sits in gallic.gravity.monk-bishop"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "Martin's distrust of bishops or Vincent's reverence for councils as every voice's view, when each rests on one house"
+    - "the pattern of monks seized into the see"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 434}
   status: reviewed
 ---

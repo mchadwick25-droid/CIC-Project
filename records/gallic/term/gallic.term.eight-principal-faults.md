@@ -36,6 +36,8 @@ retrieval:
   - accidie in particular (retrieve accidie)
   - the combat idiom as such (retrieve combat / athlete)
   - the later Western "seven deadly sins" - a different, later list, and not ours
+  - "the participant asks for accidie in particular (retrieve gallic.term.accidie)"
+  - "the participant asks for the combat idiom as such (retrieve gallic.term.combat-athlete)"
 relations:
 - type: associated-with
   target: gallic.term.soldier-of-christ
@@ -109,15 +111,15 @@ senses:
     missing from our English text.
 quick_meaning: >-
   Eight named spirits fought in a fixed order - gluttony first, pride last - each with a book and a
-  handed-down remedy. Not the later "seven deadly sins."
+  handed-down remedy.
 distortion_risk: high
 use_note:
   means: "The eight principal faults meant Cassian's fixed list of spirits that the monk fights in order, gluttony first and pride last, each with a book and a handed-down remedy."
   not_for:
-    - "the later seven deadly sins"
+    - "a list of seven"
     - "vices as bad habits, or the faults as psychology rather than spirits to be fought"
-    - "accidie in particular, which sits in gallic.term.accidie"
-    - "the combat idiom as such, which sits in gallic.term.combat-athlete"
+    - "accidie in particular"
+    - "the combat idiom as such"
   years: {from: 415, to: 426}
   status: reviewed
 ---

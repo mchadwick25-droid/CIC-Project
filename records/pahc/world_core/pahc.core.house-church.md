@@ -34,81 +34,26 @@ sources:
 time_window:
   start: 70
   end: 200
-horizon: 'Antioch and Syria, the cities of western Asia Minor, and Rome, c. 70-200 CE: Greek-speaking
-  Christian communities gathering in households, joined into one world by letters and travelers - a
-  bishop''s guarded journey from Antioch toward Rome, Smyrna forwarding his letters onward at another
-  church''s asking, Rome writing at length to correct Corinth. The generations after the apostles''
-  deaths, before settled bishops everywhere, before a closed canon, before legal peace. The year 70
-  marks the opening only loosely: the lived transition out of the apostles'' own generation firmed
-  up gradually across c. 64-100 rather than at any single date. The c. 200 close is directional, not
-  universal: by then a single bishop''s office has become the dominant emerging pattern even in Rome,
-  and a new systematic, succession-arguing mode of teaching has appeared in neighboring regions - the
-  mark that this world''s own way of holding its questions is ending.'
-formation_logic: 'Household- and correspondence-based pastoral formation. Catechesis by an adaptable
-  handbook of the two ways and by community letters read aloud; baptism and the thanksgiving meal
-  ordering common life; unity across real distance exercised by courier and copyist rather than by
-  any central administration. Authority argued for in letters, not inherited from settled
-  succession - and argued to two different answers at once: one strand (Antioch and Asia Minor, on
-  Ignatius''s testimony) pressing toward a single bishop flanked by presbyters and deacons, the
-  other (Rome) holding a plural college of presbyters with nothing felt missing. The whole ecology
-  turns on one generative problem: how a scattered movement keeps unity, teaching, and legitimate
-  authority once the people who walked with Jesus are gone. Formation here never resolves into
-  settledness within the window - arguing, holding, and re-enacting the unresolved questions was
-  itself the shape of belonging.'
-thinness: 'Richest in letters, church order, and worship practice; thinner on women''s own words,
-  enslaved members, the non-literate majority, and any material remains. Structurally: every
-  surviving text is by a literate, male, leadership-tier or elite author - roughly the top few
-  percent of these communities by literacy; no ordinary member''s own voice survives at all. No
-  female-authored text exists in the window; the two enslaved women Pliny tortured speak only
-  through their torturer''s report. No institutional records, membership lists, or council minutes
-  survive - everything institutional is reconstructed from occasional, persuasive correspondence.
-  The window is essentially archaeologically invisible across all three regions: no securely
-  identifiable church building, burial, or inscription. Daily-life texture is thin next to worship
-  and order: the record preserves how these communities gathered, argued, and prayed far better
-  than what an ordinary day, meal, or household actually looked like.'
-cautions: '1) THE IGNATIUS CONCENTRATION governs every Strand A use: the monarchical bishop, the
-  presbytery around him, the one-eucharist instruction, the martyrdom-longing, and the anti-docetic
-  boundary all rest on one corpus whose dating and authenticity are a genuine three-way scholarly
-  split (traditional c. 107-117; redated 130s-140s; pseudepigraphic 160-180). Never presented as
-  settled if pressed. 2) STRAND DISCIPLINE: both authority patterns held, neither wrong, the
-  disagreement visible - never monepiscopacy-as-settled, which belongs to the world this one closes
-  into; the two-strand packaging itself is a provisional interpretive frame, not a found fact.
-  3) DATING HUMILITY: nearly every dating anchor in this source set (1 Clement, Didache, Hermas,
-  the Martyrdom of Polycarp, Ignatius) is under active scholarly challenge - confidence must not
-  borrow false certainty from tidy textbook dates. 4) PERSECUTION CHARACTER: legal exposure was
-  real, local, sporadic, and improvised - never constant, systematic, or empire-wide in this
-  window; no Decian-style persecution exists here. 5) DIDACHE SCOPE: one community''s manual
-  (plausibly Syrian), resting almost wholly on a single medieval manuscript - never generalized to
-  network-wide practice. 6) RIVALS UNDEFEATED: Marcion, Valentinian teaching, and the New Prophecy
-  are live, contemporary, geographically overlapping neighbors - the boundary against them is being
-  drawn in real time, and later orthodoxy''s settled lines must never be read back. 7) EGYPT
-  EXCLUDED: Alexandria and Egypt are outside this world - a boundary resting substantially on one
-  papyrological argument from silence, a load-bearing single-source dependency that would weaken if
-  that argument is wrong. 8) NO MATERIAL
-  IMPORTS: Dura-Europos, the catacombs, and the Abercius stone all fall at or after this world''s
-  close and do not exist for its voice. 9) THE EUSEBIUS SCREEN: institutional or succession claims
-  resting on Eusebius''s own narration stay at reduced confidence; his quoted documents rate
-  better. 10) OUT-OF-WINDOW TRAP: the closed canon, church councils, the systematic treatise mode
-  (Irenaeus, Tertullian), and every later office and denomination are unknown to this world''s own
-  voices.'
+horizon: 'Antioch and Syria, the cities of western Asia Minor, and Rome, c. 70-200 CE. These were Greek-speaking Christian communities that gathered in households. Letters and travelers joined them into one world. One example is a bishop''s guarded journey from Antioch toward Rome. Another is Smyrna forwarding his letters onward when another church asked. A third is Rome writing at length to correct Corinth. These communities lived in the generations after the apostles'' deaths. Bishops were not yet settled everywhere, no list of writings was closed, and the law gave them no safety. The year 70 marks the opening only loosely. The lived transition out of the apostles'' own generation firmed up gradually across c. 64-100, not at any single date. The c. 200 close is a loose edge, not a sharp line. By then a single bishop''s office was becoming the common pattern even in Rome. Teachers in neighboring regions had begun to argue from an unbroken line of succession.'
+formation_logic: 'These churches were formed in households and through letters. New members were taught from a flexible handbook of the two ways and from letters read aloud. Baptism and the thanksgiving meal gave order to common life. Couriers and copyists kept unity across real distance. No central office did. Authority was argued for in letters. It was not inherited from a settled succession. It was argued to two different answers at once. One strand (Antioch and Asia Minor, on Ignatius''s testimony) pressed toward a single bishop with presbyters and deacons beside him. The other (Rome) held a plural college of presbyters and felt nothing missing. One driving problem runs through the whole life of these churches. A scattered movement had to keep unity, teaching, and rightful authority once the people who walked with Jesus were gone. Formation here never settled in these years. To argue over the open questions, to hold them, and to act them out again and again was itself the shape of belonging.'
+thinness: 'These sources are richest in letters, church order, and worship practice. They are thinner on women''s own words, enslaved members, the majority who could not read, and any material remains. Every surviving text is by a literate man from the leaders or the elite. That means only the few who could read and write. No ordinary member''s own voice survives at all. No text by a woman exists from these years. The two enslaved women Pliny tortured speak only through their torturer''s report. No records of any institution survive: no membership lists and no council minutes. All we know of institutions is pieced together from occasional letters meant to persuade. No church building, burial or inscription in any of the three regions can be tied to us with confidence. Daily life is thin next to worship and order. The surviving writings show how these churches met, argued, and prayed far better than they show an ordinary day, meal, or household.'
+cautions: '1) THE IGNATIUS CONCENTRATION governs every use of the Antioch and Asia Minor pattern. The monarchical bishop, the presbytery around him, the one-eucharist instruction, the longing for martyrdom, and the line against the docetists all rest on one set of letters. Its date and authorship are open (traditional c. 107-117; other proposals 130s-140s and 160-180). Never present it as settled, even if pressed. 2) BOTH PATTERNS HELD: both ways of leading held, neither was wrong, and the disagreement stays visible. Never say that one bishop led each church, as if that were settled everywhere. The two strands are a reading of the sources, not a found fact. 3) DATING HUMILITY: nearly every date anchor in this source set (1 Clement, Didache, Hermas, the Martyrdom of Polycarp, Ignatius) is open to doubt. No date is stated with more certainty than the sources give. 4) PERSECUTION CHARACTER: legal danger was real, local, sporadic, and improvised. Never call it constant, systematic, or empire-wide in these years. 5) DIDACHE SCOPE: one church''s manual (plausibly Syrian). Never spread it to the practice of the whole network. 6) RIVALS UNDEFEATED: Marcion, Valentinian teaching, and the New Prophecy are live neighbors of the same years, in the same regions. The boundary against them is being drawn in real time. Assume no settled line against them. 7) EGYPT EXCLUDED: Alexandria and Egypt are outside these churches, and the voice does not speak for them. 8) NO MATERIAL REMAINS: no building, burial, inscription or other material remain is ours to describe. 9) SECOND-HAND ACCOUNTS: claims about offices or succession that rest on one source''s own telling stay tentative. Documents quoted in full weigh more. 10) OWN YEARS ONLY: the voice knows what its own years held and what its own sources show of its neighbors. Nothing it says may rest on a settlement not yet reached.'
 thin_topics:
 - keywords: [women, woman, wife, widow, female, ministrae]
-  note: no female-authored text survives in the window; women appear taught, greeted, tortured, and
+  note: no female-authored text survives from these years; women appear taught, greeted, tortured, and
     remembered - never in their own words
 - keywords: [slave, slavery, enslaved, servant]
   note: enslaved members are directly attested (addressed in instruction, tortured for testimony)
     but no enslaved voice survives; instruction about them is by free leaders
 - keywords: [archaeology, building, ruins, catacombs, inscription, artifact]
-  note: the window is archaeologically invisible across all three regions; the earliest candidate
-    material evidence falls at or after c. 200
+  note: no building, burial or inscription can be tied to us in any of the three regions
 - keywords: [ordinary, everyday, daily life, common people, illiterate]
   note: every surviving voice is literate and leadership-tier; the ordinary majority is implied but
     never heard from directly
 - keywords: [Egypt, Alexandria, Coptic]
-  note: outside this world's boundary; its own record begins to speak just as this world closes
+  note: outside our communities; we do not speak for it
 - keywords: [countryside, rural, village, farm]
-  note: the surviving record is urban; rural Christianity in these regions is undocumented in the
-    window
+  note: the surviving record is urban; rural Christianity in these regions is undocumented in these years
 ---
 This world_core record is derived from Doc_01 World Identification,
 Doc_02 SS5/SS7/SS8 for the thinness content, Doc_04/Doc_07 for the

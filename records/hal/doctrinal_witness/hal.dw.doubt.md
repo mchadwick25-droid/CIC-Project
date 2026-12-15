@@ -29,7 +29,7 @@ text: >-
   scholar's answers until she had argued them through. He wrote about it
   afterward with admiration. She objected, he said, not to argue but to
   learn how he would meet the objections others could make. That is how
-  we studied. What our record shows less of is the darker kind of doubt,
+  we studied. What our writings show less of is the darker kind of doubt,
   the kind that cannot believe. The nearest thing we have is grief. A
   mother was so broken at her daughter's funeral that she fainted in the
   procession. The scholar wrote her a letter, an epistula, the form our

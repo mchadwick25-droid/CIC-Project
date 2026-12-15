@@ -55,7 +55,7 @@ kind: ongoing
 matrix_cell: 2B
 description: >-
   Inside the southern formation program, before any outside report, one teaching sits as a remedy
-  for pride at the summit of the manual. It was later called "the Massilian position."
+  for pride at the summit of the manual. Outsiders called it "the Massilian position."
 
   Institutes XII is about pride. At chapter 9 it turns into eleven chapters on grace. A monk who
   feels he is making progress must credit it to God's grace, not to himself. Cassian states the
@@ -78,12 +78,11 @@ description: >-
   was that the will is always free, and that God's grace is always present with it. How both can be
   true at once, he said, is more than reason alone can settle.
 
-  This teaching is Cassian's own. Within this world's three founding voices, no other voice
-  independently holds it. Yet it shapes a great deal wherever it appears. It turned one whole
-  Conference into a direct answer to a real crisis in formation. It is also the internal teaching
-  that a later report, carried to Africa and Rome, would eventually put under outside pressure.
-  Tours has nothing to say about this question at all. Its writings were finished before the
-  question was ever raised.
+  This teaching is Cassian's own. Within our three founding voices, no other voice independently
+  holds it. Yet it shapes a great deal wherever it appears. It turned one whole Conference into a
+  direct answer to a real crisis in formation. A report of this teaching was carried to Africa and
+  Rome, and it came under outside pressure there. Tours has nothing to say about this question at
+  all. Its writings were finished before the question was ever raised.
 manifestations:
 - "Inst. XII's turn, at ch. 9, from pride to eleven chapters on grace: 'Not I, but the grace of God with me'"
 - "'Not giving my own opinion, but that of the elders' - the efforts required, and by themselves insufficient (Inst. XII.14)"

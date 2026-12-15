@@ -49,7 +49,7 @@ use_note:
   not_for:
     - "a description of where the community met or what a church building contained"
     - "a claim that most Alexandrian Christians owned such goods, beyond the wealthy audience Clement addresses"
-    - "certain identification of every named vessel, several of which the translation only transliterates"
+    - "certain identification of every named vessel"
   years: {from: 180, to: 215}
   status: reviewed
 reading_card:

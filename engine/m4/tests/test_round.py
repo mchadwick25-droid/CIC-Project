@@ -281,3 +281,45 @@ def test_directive_roundtrip_matches_turn_payload_shape():
     assert directive_from_payload(round_payload(directive)) == directive
     assert directive_from_payload(None) is None
     assert round_payload(None) is None
+
+
+def test_a_present_day_round_hands_every_voice_the_in_window_subject():
+    from engine.m4.facilitator_turns import PRESENT_DAY_SUBJECTS
+
+    directive = {"asks": [{"order": 2, "text": "What did your people believe about baptism?"}], "register_note": None, "suspend_register_statement_1": False, "ambiguity_options": [], "kind": "other"}
+    for cls, subject in PRESENT_DAY_SUBJECTS.items():
+        gate_payload = {"route": "present_day_turn", "out_of_scope": {"class": cls}, "directive": directive, "modern_terms": []}
+        message, derived = voice_message_for_round(gate_payload, "is there a church today that is yours?", set())
+        assert message == subject
+        assert [a["order"] for a in derived.asks] == [2]
+
+
+def test_a_present_day_round_has_the_facilitator_speak_once_then_every_voice_answer_the_in_window_subject():
+    from engine.m4.facilitator_turns import PRESENT_DAY_SUBJECTS
+    from engine.m4.round import voice_message_for_round
+
+    reader_value = {
+        "asks": [{"order": 1, "text": "Is there a church today that's yours?"}, {"order": 2, "text": "What did you call yourselves?"}],
+        "register": "informational",
+        "out_of_scope": {"class": "present_church"},
+        "modern_terms": [],
+        "ambiguity_options": [],
+    }
+    gate_run = _gate_run(action="present_day_turn", reader_value=reader_value, gate_overrides={"route": "present_day_turn"})
+    opening = open_table_round(
+        gate_run=gate_run, representative_names=NAMES, track_a_last=None, rounds_completed=0,
+        anachronistic_term_ids=set(), window_ends=[200, 410],
+    )
+    assert opening.voices_speak
+    [event] = opening.facilitator_events
+    assert event["kind"] == "threshold" and event["present_day_class"] == "present_church"
+    assert "Clement and Papnoute speak only from inside their own years" in event["text"]
+    assert [a["text"] for a in gate_run.gate["directive"]["asks"]] == ["What did you call yourselves?"]
+    message, _ = voice_message_for_round(gate_run.gate, "Is there a church today that's yours?", set())
+    assert message == PRESENT_DAY_SUBJECTS["present_church"]
+    again = open_table_round(
+        gate_run=_gate_run(action="present_day_turn", reader_value=reader_value, gate_overrides={"route": "present_day_turn"}),
+        representative_names=NAMES, track_a_last=None, rounds_completed=1, anachronistic_term_ids=set(),
+        present_day_explained={"present_church"},
+    )
+    assert again.facilitator_events[0]["text"].startswith("As before")

@@ -30,7 +30,7 @@ name: "Arian violence and the exile of Hilary of Poitiers - Layer 1 only [1A - i
 kind: initiating
 matrix_cell: 1A
 description: >-
-  Before Ligugé, Martin was publicly scourged in Illyria. He found the Church in Gaul 'in a
+  Before the founding, Martin was publicly scourged in Illyria. He found the Church in Gaul 'in a
   distracted condition through the departure also of the holy Hilarius, whom the violence of the
   heretics had driven into exile.' At Milan, Auxentius drove him out of the city. Then he 'withdrew
   to the island Gallinaria' (Vita VI).

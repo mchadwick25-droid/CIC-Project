@@ -51,8 +51,7 @@ telling: "Paula's voice was not kept. Our circle keeps her in the memorial Jerom
 absent_detail: 'Everything scene-level - her exact words, the completeness of her
   poverty, the deathbed psalms - is the epitaph''s idealizing art; whether the totality
   of her self-impoverishment is fact or genre is contested, and the one independent
-  witness to her life read the whole relationship differently. The closing sentence of
-  this telling is the record''s own honesty, and any use of this story should keep it.'
+  witness to her life read the whole relationship differently. The closing words of this telling say what we lack, and any telling of it should keep them.'
 modern_contrast: 'A modern reader often hears this as a straightforward biography of an admirable life. This world''s own record frames it differently: it is a memorial written to teach a formation ideal, in a genre that idealizes by design - the bare facts of her death and burial are better attested than any of the epitaph''s scene-level detail or quoted words.'
 use_note:
   means: "The life of Paula as her community chose to remember it, an idealizing formation tradition and not scene-level biography."

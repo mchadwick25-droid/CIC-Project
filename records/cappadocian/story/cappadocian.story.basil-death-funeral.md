@@ -24,6 +24,8 @@ retrieval:
   retrieve_when:
   - "participant asks how Basil died, or what happened at his funeral"
   - "participant asks whether this world's leaders were respected beyond their own community"
+  prefer_instead:
+  - "participant asks about Basil's life and work in full - retrieve cappadocian.figure.basil instead"
 relations:
 - type: associated-with
   target: cappadocian.figure.basil
@@ -61,12 +63,12 @@ modern_contrast: >-
   specific, checkable crowd count is not what a funeral oration is built to
   supply.
 use_note:
-  means: "Basil died as bishop of Caesarea on a date contested between 377 and 379, and only Gregory of Nazianzus claims that Jews and pagans mourned him."
+  means: "Basil died as bishop of Caesarea, and only Gregory of Nazianzus claims that Jews and pagans mourned him."
   not_for:
     - "a settled death date for Basil"
     - "the cross-religious mourning as independently confirmed, when it is the encomiast's claim"
     - "a crowd count, which a funeral oration is not built to supply"
-    - "Basil's life and work in full, which sits in cappadocian.figure.basil"
+    - "Basil's life and work in full"
   years: {from: 377, to: 379}
   status: reviewed
 ---

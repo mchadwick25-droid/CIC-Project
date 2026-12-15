@@ -26,6 +26,8 @@ retrieval:
   - "participant asks for the plainest statement of the grace-and-effort balance, in Cassian's own words"
   prefer_instead:
   - "participant wants the practical remedy for pride instead - retrieve gallic.quote.not-i-but-the-grace-of-god-with-me"
+  - "the participant asks for the habit of crediting progress to grace (retrieve gallic.quote.not-i-but-the-grace-of-god-with-me)"
+  - "the participant asks for Chaeremon's teaching that God wills all to be saved (retrieve gallic.quote.without-grievous-blasphemy-all-men-to-be-saved)"
 text: >-
   But clearly and most earnestly do I lay down, not giving my own
   opinion, but that of the elders, that perfection cannot possibly be
@@ -50,8 +52,8 @@ use_note:
   means: "Cassian, in Institutes XII, states as the elders' teaching that perfection needs human effort yet no one attains it by effort without God's grace."
   not_for:
     - "a settled verdict on Cassian's orthodoxy in the grace controversy"
-    - "the habit of crediting progress to grace, which sits in gallic.quote.not-i-but-the-grace-of-god-with-me"
-    - "Chaeremon's teaching that God wills all to be saved, which sits in gallic.quote.without-grievous-blasphemy-all-men-to-be-saved"
+    - "the habit of crediting progress to grace"
+    - "Chaeremon's teaching that God wills all to be saved"
   years: {from: 415, to: 426}
   status: reviewed
 ---

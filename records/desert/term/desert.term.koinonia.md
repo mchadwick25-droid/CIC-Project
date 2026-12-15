@@ -54,7 +54,7 @@ use_note:
   not_for:
     - "Hearing it as loose Christian fellowship or any monastery whatever"
     - "Applying it to the solitary or semi-solitary life, which had no equivalent institution"
-    - "Presenting Rule or Lives details as verified when they rest on consult-only scholarship"
+    - "Presenting Rule or Lives details as verified when they reach us only at second hand"
   years: {from: 318, to: 430}
   status: reviewed
 ---

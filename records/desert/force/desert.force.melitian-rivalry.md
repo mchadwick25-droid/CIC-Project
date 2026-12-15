@@ -26,19 +26,13 @@ name: "The Melitian schism as a persistent, doctrinally distinct rival ascetic m
 kind: ongoing
 description: "The Melitians were a rival ascetic movement, separate from the Nicene church this world's sources come from.
   Throughout their active life they occupied the same land and the same social world as this world's own Nicene
-  community. They had their own monastic archive and their own ways of organizing.
+  community. They had their own ways of organizing.
 
 
-  This world's Nicene sources say almost nothing about Melitian ascetics as a live, named rival. This record reads that
-  silence as possibly meaningful, not neutral. The reason is Athanasius. His role as the Melitian schism's most powerful
-  opponent in the church is documented. But this point comes from general background, not from a specific source
-  examined for this world.
+  Our Nicene sources say almost nothing about Melitian ascetics as a live, named rival. We read that silence as possibly meaningful, not neutral. The reason is Athanasius. He was the Melitian schism's most powerful opponent in the church.
 
 
-  Much of this world's written picture of itself was produced under his influence. The historian David Brakke reads
-  Athanasius's Life of Antony as a construction shaped by theological and political motives. This record draws its own
-  conclusion from both points: this literature had reason not to dwell on Melitian ascetic communities as legitimate
-  partners in the same way of forming a life."
+  Much of our written picture of ourselves was produced under his influence. He wrote the Life of Antony for his own purposes, and in it Antony will have nothing to do with the Melitians. From both points we draw a conclusion of our own. This writing had reason not to dwell on Melitian ascetic communities as rightful partners in the same way of forming a life."
 matrix_cell: 2A
 manifestations:
 - "the Nepheros archive's own Melitian community, documented in the same period and region as the Nicene-communion material this world otherwise centers"

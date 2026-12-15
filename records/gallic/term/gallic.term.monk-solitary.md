@@ -53,6 +53,8 @@ retrieval:
   - specifically why monks became bishops or what the office did to them (retrieve the monk-bishop)
   - specifically the act of entry (retrieve renunciation) or the building and its kinds (retrieve monastery / coenobium)
   - Benedictine or later medieval monasticism, which lies outside our window
+  - "the participant asks for the reception of a newcomer at the door (retrieve gallic.term.junior-novice)"
+  - "the participant asks for why monks became bishops (retrieve gallic.term.monk-bishop)"
 relations:
 - type: associated-with
   target: gallic.term.soldier-of-christ
@@ -141,10 +143,10 @@ distortion_risk: medium
 use_note:
   means: "A monk meant the man himself, cut off from marriage, kin, property and the world for stricter service of Christ, a name a soldier or bishop could bear at Tours."
   not_for:
-    - "a cloistered religious under a written Rule, or Benedictine and later medieval monasticism"
+    - "a cloistered religious under a written Rule"
     - "someone who by definition is not a soldier, a bishop or a city dweller"
-    - "the reception of a newcomer at the door, which sits in gallic.term.junior-novice"
-    - "why monks became bishops, which sits in gallic.term.monk-bishop"
+    - "the reception of a newcomer at the door"
+    - "why monks became bishops"
   years: {from: 397, to: 450}
   status: reviewed
 ---

@@ -41,8 +41,7 @@ exchange:
   text: >-
     We will not defend it, and we will not condemn it for you. We can tell you what our founder wrote in
     1525, when the common people rose against their lords. We hold those writings. We give only the lines
-    we have checked. They reach us in an English translation of 1931, and we give them in plain modern
-    English, not in his German.
+    we have checked. We give them in plain English, not in his German.
 
     He wrote to both sides. To the princes he said that the sword was at their throats, and that they were
     the cause of God's anger. He wrote that it would surely come upon them if they did not change their
@@ -59,13 +58,13 @@ exchange:
     those who had surrendered. His critics said he had. He wrote that his book proves the opposite. We do
     not settle that.
 
-    Those are his words, in plain modern English. How to judge them is yours to decide.
+    Those are his words, in plain English. How to judge them is yours to decide.
 use_note:
   means: "In 1525 Luther wrote to the princes, to the peasants, and later in an open letter about his harder tract, and the turn reports those lines with no defense and no verdict."
   not_for:
     - "a defense or a condemnation of Luther's 1525 writings"
     - "a claim about the effect of the writings or how many died"
-    - "any wording beyond the six 1525 quote records"
+    - "any wording beyond the six passages of his 1525 writings we give"
   years: {from: 1525, to: 1525}
   status: provisional
 ---

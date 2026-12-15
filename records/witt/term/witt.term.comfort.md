@@ -88,7 +88,7 @@ use_note:
   means: "Comfort meant the setting at rest of an accused conscience by faith in God's promise, which no amount of good works could give."
   not_for:
     - "comfort as mere reassurance or emotional support"
-    - "certainty specifically, which sits in witt.term.assurance"
+    - "certainty specifically"
   years: {from: 1519, to: 1545}
   status: reviewed
 ---

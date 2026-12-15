@@ -31,6 +31,7 @@ retrieval:
   prefer_instead:
   - "participant wants the general custom this incident illustrates - retrieve gallic.quote.weekly-service-and-sacred-vessels instead, or alongside"
   - "participant is asking about Marmoutier's common property specifically - a different, northern, descriptive text (retrieve gallic.term.monastery-coenobium)"
+  - "the participant asks for the weekly rotation and handover of vessels (retrieve gallic.quote.weekly-service-and-sacred-vessels)"
 text: >-
   During the week of a certain brother the steward passing by saw lying on the ground three lentil
   beans which had slipped out of the hand of the monk on duty for the week as he was hastily preparing
@@ -74,7 +75,7 @@ use_note:
   means: "Cassian, in Institutes IV, tells of a monk suspended from prayer for spilling three lentils, because monks treat all monastery goods as consecrated to the Lord."
   not_for:
     - "a Gallic incident, when Cassian sets it in the East without names"
-    - "the weekly rotation and handover of vessels, which sits in gallic.quote.weekly-service-and-sacred-vessels"
+    - "the weekly rotation and handover of vessels"
     - "routine cruelty rather than one example Cassian offers of reverence for sacred property"
   years: {from: 415, to: 426}
   status: reviewed

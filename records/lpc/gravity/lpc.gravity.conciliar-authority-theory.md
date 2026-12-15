@@ -58,57 +58,50 @@ relations:
   target: lpc.quote.earlier-councils-corrected-by-later
 name: 'What Councils Can Decide: Cyprian and Augustine'
 description: >-
-  This is one of this world's real concerns, though an unusual one to weigh. That two competing theories
-  of conciliar authority existed, in each bishop's own words, is solidly attested. Whether they organized
-  much of the world is a separate question, and the evidence for that is far thinner. We treat this as
-  a secondary concern, disclosed as genuinely uncertain rather than settled.
+  This is one of our real concerns, though a secondary one. Each bishop stated a theory of what a council
+  can decide, in his own words. Whether those theories shaped much of our life is a separate question,
+  and the evidence for that is far thinner.
 
 
-  The concern names two competing theories of conciliar authority. Cyprian held that no bishop forces his colleagues to obey, and that only Christ judges a bishop. In the
-  preface to the Council of 256 he says no bishop sets himself up as "a bishop of bishops." Augustine held that a council of one province must yield to a plenary council, and that a later plenary council can correct an earlier one. In On Baptism he appeals to the authority of plenary councils, and the word
-  "plenary" occurs 31 times in that treatise.
+  The concern names two competing theories of conciliar authority. Cyprian held that no bishop forces
+  his colleagues to obey, and that only Christ judges a bishop. In the preface to the Council of 256 he
+  says no bishop sets himself up as "a bishop of bishops." Augustine held that a council of one province
+  must yield to a plenary council, and that a later plenary council can correct an earlier one. In On
+  Baptism he appeals to the authority of plenary councils.
 
 
   A real limit sits here too. Both theories recur beyond their main source, but only in bishops' writing.
   Cyprian's formula appears at length in the 256 preface. He states the same freedom of each bishop in
-  his letters to Jubaianus and Magnus, and in the letter he and his council sent to Stephen. Augustine's theory recurs within On Baptism. He also speaks
-  of plenary Councils in two of his letters, Letter 43, section 19, and Letter 54, section 1. Those two
-  passages were found and were not weighed in the six tests.
+  his letters to Jubaianus and Magnus, and in the letter he and his council sent to Stephen. Augustine's
+  theory recurs within On Baptism. He also speaks of plenary Councils in two of his letters, Letter 43,
+  section 19, and Letter 54, section 1.
 
 
-  Its reach is narrow in every direction. Only one finding depends on it: that the world forms a single
-  strand. There is no evidence that ordinary believers, catechumens, or most clergy in either phase
-  were shaped by this question. Some did hear it. Presbyters, deacons and a large part of the congregation
-  were present in 256 when Cyprian stated his formula. It explains the shape of the rebaptism dispute
-  between Cyprian and Stephen, and Augustine's long argument against Cyprian's ruling. It explains
-  nothing else in the wider world. It connects clearly with collegial communion and sacramental
-  validity, and weakly with pastoral office.
+  Its reach is narrow in every direction. There is no evidence that ordinary believers, catechumens, or
+  most clergy in either phase were shaped by this question. Some did hear it. Presbyters, deacons and
+  a large part of the congregation were present in 256 when Cyprian stated his formula. It explains the
+  shape of the rebaptism dispute between Cyprian and Stephen, and Augustine's long argument against Cyprian's
+  ruling. It explains nothing else in our wider life. It connects clearly with collegial communion and
+  sacramental validity, and weakly with pastoral office.
 
 
-  It does not carry across the whole world. Each theory is still one bishop writing to other bishops
-  or to his own correspondents. Nothing shows either one at work, or disputed, among ordinary clergy.
-  This is a limit of the search so far, not a proven absence. It runs thin across the whole span, not
-  confined to one phase. It appears in both phases, in a bishop's writing each time -- two bishops, at
-  two moments separated by over a century. That sets it apart from grace and
-  human incapacity, which belongs to one phase only.
+  It does not carry across our whole life. Each theory is still one bishop writing to other bishops or
+  to his own correspondents. Nothing we have read shows either one at work, or disputed, among ordinary
+  clergy, though we have not read everything. It runs thin across the whole span, not confined to one
+  phase. It appears in both phases, in a bishop's writing each time -- two bishops, at two moments separated
+  by over a century. That sets it apart from grace and human incapacity, which belongs to one phase only.
 
 
-  The uncertainty here is disclosed, not resolved. That both formulas exist, in their own words, is
-  solidly attested. The evidence that they organized much of the world is much weaker. How central a
-  concern is, and how confident we can be in the evidence, are two separate things, and here they
-  diverge. So the record stays cautious about how central this is. We do not ask the 411 Gesta,
-  the proceedings of that year, to settle it. They have not been read in full.
+  That both formulas exist, in their own words, is solidly attested. The evidence that they organized
+  much of our life is much weaker. We stay cautious about how central this is. We do not ask the 411 Gesta,
+  the proceedings of that year, to settle it. We have not read them in full.
 
 
-  Of everything in this world, this concern connects least to the forces acting on it. It links to the council setting of the organized Carthaginian
-  church. It links to the Donatist appeal that supplied the occasion, and to Augustine's engagement
-  with Cyprian's conciliar acts. But each of these reaches it only through someone quoting a text, not
-  through pressure on how the church actually lived. That fits the finding that the question never
-  reached ordinary formation.
-
-
-  A concern this loosely connected to the pressures acting on the world leaves our own picture of that
-  world incomplete here. That gap is carried, not resolved.
+  Of everything in our life, this concern connects least to the forces acting on it. It links to the council
+  setting of the organized Carthaginian church. It links to the Donatist appeal that supplied the occasion,
+  and to Augustine's engagement with Cyprian's conciliar acts. But each of these reaches it only through
+  someone quoting a text, not through pressure on how the church actually lived. That fits what we see:
+  the question never reached ordinary formation.
 manifestations:
 - 'Cyprian''s formula, that no bishop sets himself over the rest, in the preface to the Council of 256: "neither does any of us set himself
   up as a bishop of bishops"'

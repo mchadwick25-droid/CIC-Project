@@ -61,7 +61,7 @@ modern_contrast: >
 use_note:
   means: "Before baptism one of us is taught the Two Ways, then baptized in running water where found, with fasting beforehand for baptizer and baptized."
   not_for:
-    - "a fixed confirmation-class curriculum set by a central authority"
+    - "a fixed curriculum set by a central authority"
     - "a record of one named person walking this path"
   years: {from: 80, to: 150}
   status: reviewed

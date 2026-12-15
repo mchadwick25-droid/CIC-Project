@@ -53,7 +53,7 @@ absent_detail: 'Every voice in this story is Jerome''s: the crowd''s words are h
   reconstruction of funeral murmur, the slander survives only in his rebuttal, and the
   Roman clergy''s side of the quarrel was never written down or did not survive. Whether
   any formal church process reviewed his conduct is not attested. Blaesilla herself -
-  her own choice, her own words - is entirely silent in the record; even her death''s
+  her own choice, her own words - is entirely silent in our letters; even her death''s
   cause is the crowd''s accusation and the circle''s grief, not a physician''s account.'
 modern_contrast: 'A modern reader often hears this as a straightforward disgrace-and-exile narrative - a man driven out for scandal. This world''s own record frames it differently: it preserves the crowd''s hostile murmur rather than omitting it, though only because Jerome himself recorded it in his own rebuttal - every voice in this telling is his, the Roman clergy''s own side was never written down or does not survive, and the departure becomes, in the community''s own later telling, the founding of Bethlehem rather than only a disgrace.'
 use_note:

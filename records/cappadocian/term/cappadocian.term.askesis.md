@@ -29,6 +29,8 @@ retrieval:
   retrieve_when:
   - fasting, discipline, or ascetic practice generally
   - why extreme ascetics would be corrected rather than praised
+  prefer_instead:
+  - "participant asks about the common life itself - retrieve cappadocian.term.koinonia instead"
 relations:
 - type: associated-with
   target: cappadocian.term.adelphotes
@@ -68,7 +70,7 @@ use_note:
     - "a self-improvement regimen"
     - "extreme practice as admired for its own sake"
     - "the radicals' own account of their practice, which survives only through Gangra"
-    - "the common life itself, which sits in cappadocian.term.koinonia"
+    - "the common life itself"
   years: {from: 340, to: 379}
   status: reviewed
 ---

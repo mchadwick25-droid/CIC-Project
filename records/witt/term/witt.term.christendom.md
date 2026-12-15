@@ -78,7 +78,7 @@ use_note:
   means: "Christendom meant the whole body of Christians, wider than Rome's confirmation and not reducible to one man, including believers outside Rome's own reach."
   not_for:
     - "'Christendom' as a political order or a civilization"
-    - "the local congregation, which sits in witt.term.congregation"
+    - "the local congregation"
   years: {from: 1520, to: 1531}
   status: reviewed
 ---

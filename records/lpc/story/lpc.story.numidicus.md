@@ -89,10 +89,11 @@ telling: 'Our bishop, Cyprian, sent us news that he said was a joy for all of us
 
 
   Our bishop saw why Numidicus had been left alive. Some of our presbyters had fallen away from the faith, so the Lord meant to add him to our clergy.'
-absent_detail: The three people this story is about left no word of their own. Numidicus's wife burned;
-  his daughter searched for his body, and he was found alive; Numidicus himself, our copy says, remained unwillingly.
+absent_detail: >-
+  The three people this story is about left no word of their own. Numidicus's wife burned; his daughter
+  searched for his body, and he was found alive; Numidicus himself, our copy says, remained unwillingly.
   What the wife thought she was doing, what the daughter found, and what Numidicus said when they revived
-  him are unrecoverable, and nothing in our own corpus supplies them.
+  him are unrecoverable, and nothing in our own writings supplies them.
 modern_contrast: 'A modern listener may hear burned, then preserved, as a cruel word-game played on a real
   death. We did say that, and mean it: this world did not treat a martyr''s death as a loss to be consoled
   but as a completion to be named correctly, even at the cost of sounding cold to an outsider.'

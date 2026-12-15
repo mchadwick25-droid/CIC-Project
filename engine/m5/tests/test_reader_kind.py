@@ -42,3 +42,19 @@ def test_a_fake_reader_returns_each_kind_and_it_reaches_the_directive():
         outcome = live_calls.call_reader(_Client(kind), "model", message="Who was he?")
         assert outcome.value["kind"] == kind
         assert assemble_directive(outcome.value).kind == kind
+
+
+PRESENT_DAY_CLASSES = ("present_church", "modern_scholarship", "voice_historicity")
+
+
+def test_the_reader_schema_lists_the_present_day_classes():
+    enum = live_calls._READER_TOOL["input_schema"]["properties"]["out_of_scope"]["properties"]["class"]["enum"]
+    assert enum == ["none", "system_nature", "later_age", "other_tradition", *PRESENT_DAY_CLASSES]
+
+
+def test_the_reader_prompt_names_each_present_day_class_and_tells_historicity_from_system_nature():
+    prompt = live_calls.READER_SYSTEM_PROMPT
+    for cls in PRESENT_DAY_CLASSES:
+        assert f'"{cls}"' in prompt
+    assert "did you exist" in prompt and "what would a historian say about you" in prompt
+    assert "are you an AI" in prompt and "how were you built" in prompt

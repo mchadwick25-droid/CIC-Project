@@ -79,7 +79,7 @@ use_note:
   not_for:
     - "good works as only charity or ritual"
     - "'faith alone' as the abolition of works"
-    - "merit specifically, which sits in witt.term.merit"
+    - "merit specifically"
   years: {from: 1517, to: 1531}
   status: reviewed
 ---

@@ -45,6 +45,8 @@ retrieval:
   - "participant asks who held authority among this world's people, or how anyone came to have it"
   - "participant asks how this world's faith first spread to the region"
   - "participant asks whether bishops were appointed, elected, or something else"
+  prefer_instead:
+  - "participant asks about how the faith first reached the region - retrieve cappadocian.story.thaumaturgus-legend instead"
 relations:
 - type: associated-with
   target: cappadocian.dw.authority-and-spread
@@ -57,7 +59,7 @@ modern_rendering: >-
 use_note:
   means: "Basil, writing early in his episcopate to his village bishops, condemns taking money for ordination as selling God's free gift."
   not_for:
-    - "evidence of how the faith first reached the region, which rests on the legend in cappadocian.story.thaumaturgus-legend"
+    - "evidence of how the faith first reached the region, which rests on legend"
     - "a claim that simony was widespread, when the letter answers one report"
     - "a general sermon against greed rather than a metropolitan's ruling to his own subordinates"
   years: {from: 370, to: 372}

@@ -39,7 +39,7 @@ relations:
 use_note:
   means: "Justin calls those who lived with reason, the Word, Christians before Christ, naming Socrates, Heraclitus, Abraham, and Daniel's three companions."
   not_for:
-    - "a liberal pluralist gesture rather than a claim about the Word's reach"
+    - "a claim that every belief is equally true rather than a claim about the Word's reach"
     - "a claim that sincere goodness of any kind makes someone Christian"
   years: {from: 153, to: 157}
   status: reviewed

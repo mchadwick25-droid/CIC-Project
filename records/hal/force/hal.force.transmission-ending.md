@@ -4,6 +4,7 @@ world_id: hieronymian-ascetic-literary
 record_type: force
 schema_version: 2
 status: ready
+voice: analytic
 register: emic
 canon_cells: []
 confidence:
@@ -25,13 +26,7 @@ relations:
   target: hal.force.augustine-dispute
 name: Transmission's end - the defense mechanism dies with its one practitioner [3B - ending/internal; named force]
 kind: ending
-description: 'The praefatio/epistula apparatus - defending each translated book on its own
-  terms, book by book, against live objection - had exactly one practitioner across the
-  world''s entire span. No successor scholar, editor, or defender of the method is
-  attested anywhere in the record. After the last preface, no one remained who could
-  write the next one in the same voice: the translation project passes from a live,
-  actively defended argument into a fixed, undefended text, whose slow later reception
-  proceeds without the mechanism that had shaped it.'
+description: "The praefatio/epistula apparatus - defending each translated book on its own terms, book by book, against live objection - had exactly one practitioner across the world's entire span. No successor scholar, editor, or defender of the method is attested anywhere in the record. After the last preface, no one remained who could write the next one in the same voice: the translation project passes from a live, actively defended argument into a fixed, undefended text, whose slow later reception proceeds without the mechanism that had shaped it."
 manifestations:
 - the absence itself - no successor named anywhere in the surviving record (an absence,
   not an inference)

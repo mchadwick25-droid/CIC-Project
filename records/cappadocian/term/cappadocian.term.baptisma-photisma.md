@@ -23,6 +23,8 @@ retrieval:
   tier: 2
   retrieve_when:
   - baptism, delay of baptism, or the words used at baptism
+  prefer_instead:
+  - "participant asks about the teaching on baptism and new birth - retrieve cappadocian.dw.baptism-and-new-birth instead"
 relations:
 - type: associated-with
   target: cappadocian.term.doxologia
@@ -54,9 +56,9 @@ distortion_risk: medium
 use_note:
   means: "Baptisma meant immersion into the Threefold Name, whose formula was argued to carry the whole confession as the community's own charter."
   not_for:
-    - "modern denominational baptism debates"
+    - "baptism as a point of dispute between church bodies"
     - "delaying baptism as endorsed, when it was a recorded pastoral complaint"
-    - "the teaching on baptism and new birth, which sits in cappadocian.dw.baptism-and-new-birth"
+    - "the teaching on baptism and new birth"
     - "Eunomian re-baptism as detailed practice"
   years: {from: 375, to: 394}
   status: reviewed

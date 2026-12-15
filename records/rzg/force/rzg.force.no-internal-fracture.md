@@ -18,7 +18,11 @@ relations:
   target: rzg.gravity.council-led-authority-vs-consistorial-independence
 name: No internal fracture closes this world within the window
 kind: ending
-description: "No internal fracture that closes this world is attested within the window. Zurich and Geneva are confirmed as one world with two strands, not a world split in two. On one question they never converged within the window: whether church discipline answers to the city council (Zurich) or stands apart from it (Geneva). This is the first tension (T1). Its lasting non-convergence is a held tension, not a rupture. This is documented. It is what makes T1 a real tensional gravity rather than a past episode that was settled. That non-convergence is itself the finding, not a gap in what is known."
+description: 'No internal fracture that ends our common life is attested in our years. We are one tradition
+  with two strands, not a tradition split in two. On one question we never converged: whether church discipline
+  answers to the city council (Zurich) or stands apart from it (Geneva). That lasting non-convergence
+  is a held tension, not a rupture. It is what makes this a standing difference rather than a past episode
+  that was settled. That we never converged is itself what we know, not a gap in what we know.'
 manifestations:
 - we were never one city, and we never pretended to be
 - 'we remain what we always were: one faith, arrived at twice'

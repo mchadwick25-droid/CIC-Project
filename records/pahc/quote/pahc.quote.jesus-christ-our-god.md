@@ -39,7 +39,7 @@ use_note:
   means: "Ignatius, warning against factions, calls Jesus Christ 'our God' in passing, as if no one needed convincing."
   not_for:
     - "an argued doctrine of Christ's divinity"
-    - "a claim that this world held a worked-out doctrine of the Trinity"
+    - "a claim that this world had worked out how Christ and the Father are one"
     - "a claim that the exact wording of this clause is secure"
   years: {from: 107, to: 180}
   status: reviewed

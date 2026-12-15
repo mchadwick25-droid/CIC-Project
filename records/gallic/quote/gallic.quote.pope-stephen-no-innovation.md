@@ -28,6 +28,8 @@ retrieval:
   - "participant asks what 'no innovation' meant as a rule in this world's own terms"
   prefer_instead:
   - "participant asks about the rebaptism controversy Stephen was addressing - this record carries only the rule Vincent quotes from his letter, not the controversy's history"
+  - "the participant asks for Pope Celestine's letter to Gaul (retrieve gallic.quote.vincent-celestines-letter-and-its-reading)"
+  - "the participant asks for Vincent's own keeper-not-author teaching (retrieve gallic.quote.not-an-author-but-a-keeper)"
 text: >-
   Let there be no innovation—nothing but what has been handed down.
 speaker_or_author: Pope Stephen, as quoted by Vincent of Lérins (Comm. ch. 6)
@@ -46,8 +48,8 @@ use_note:
   means: "Vincent quotes Pope Stephen's rule, written to Africa in the dispute over rebaptism, that nothing be innovated beyond what has been handed down."
   not_for:
     - "a verified text of Stephen's letter, which survives only through Vincent's and Cyprian's citations"
-    - "Pope Celestine's letter to Gaul, which sits in gallic.quote.vincent-celestines-letter-and-its-reading"
-    - "Vincent's own keeper-not-author teaching, which sits in gallic.quote.not-an-author-but-a-keeper"
+    - "Pope Celestine's letter to Gaul"
+    - "Vincent's own keeper-not-author teaching"
     - "a rule widely repeated in this world, when Vincent's single citation is its only witness here"
   years: {from: 434, to: 434}
   status: reviewed

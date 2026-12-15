@@ -27,6 +27,8 @@ retrieval:
   - "participant asks whether we baptized babies, or only adults who chose it for themselves"
   prefer_instead:
   - "participant means the sacrament's general meaning apart from the age question -- retrieve the baptism term instead"
+  - "the participant asks about the household catechism's daily-drowning teaching on baptism, not in this article (retrieve witt.term.baptism)"
+  - "the participant asks about the inborn-sin doctrine behind the article (retrieve witt.quote.article-ii-of-original-sin)"
 text: >-
   Of Baptism they teach that it is necessary to salvation, and that
   through Baptism is offered the grace of God, and that children are to
@@ -59,8 +61,8 @@ use_note:
   means: "Augsburg Confession Article IX (1530) teaches that baptism is necessary to salvation, that children are to be baptized, and condemns the Anabaptists who reject this."
   not_for:
     - "a claim that baptism here is the candidate's own decision or profession"
-    - "the household catechism's daily-drowning teaching on baptism, which sits in witt.term.baptism, not in this article"
-    - "the inborn-sin doctrine behind the article, which sits in witt.quote.article-ii-of-original-sin"
+    - "the household catechism's daily-drowning teaching on baptism, not in this article"
+    - "the inborn-sin doctrine behind the article"
   years: {from: 1530, to: 1530}
   status: reviewed
 ---

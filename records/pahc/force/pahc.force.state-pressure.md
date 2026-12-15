@@ -50,10 +50,8 @@ description: "HISTORICAL EVENT: Pliny's Letters 10.96-97 (about 111-113 CE, Bith
   But it came near enough that a member built some real part of their emotional life around it.
   Carrying the community's name in public was a legal risk and a claim about the truth at once,
   held as a single thing. FORMATION IMPACT: it sustains martyrdom-meaning as the community's direct
-  internal answer. It may explain why almost no records of the community's own organization survive.
-  Written records that could be seized carried their own risk. The pressure was also uneven. It was
-  never severe or central enough to make one strand's answer on authority displace the other's. So
-  the two-strand plurality lasted as long as it did."
+  internal answer. Written records that could be seized carried their own risk. The pressure was also uneven. It was
+  never severe or central enough to make one strand's answer on authority displace the other's. So both answers on authority could stand side by side."
 manifestations:
 - "Pliny's interrogation of Christians in Bithynia-Pontus, with two enslaved ministrae tortured for testimony"
 - "Nero scapegoating Christians for the Great Fire of Rome, per Tacitus"

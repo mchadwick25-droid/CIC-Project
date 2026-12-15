@@ -43,23 +43,13 @@ relations:
 - type: illustrated-by
   target: desert.quote.monks-like-hyenas
 name: "Person-based (elder) vs. office-based (Rule) authority [TENSIONAL]"
-description: "Two different models of legitimate spiritual authority stood side by side in this world, in the same decades. In one,
-  authority is earned through discernment and a personal bond. A living elder holds it through example and counsel, not
-  through an office. In the other, authority comes from a written Rule and an appointed office. This is the model of
-  koinonia, the Pachomian federation's own system of shared rule and shared property.
+description: "This world held two models of rightful spiritual authority, side by side, in the same decades. In one, a person earns authority through discernment and a personal bond. A living elder holds it through example and counsel, not an office. In the other, it comes from a written Rule and an appointed office. This is koinonia, the Pachomian system of shared rule and property.
 
 
-  This is not a separate force of its own. It is the friction between those two models. So by definition, it only
-  involves those two patterns. It shows up wherever the Pachomian federation meets the solitary hermits and the
-  settlements of Nitria, Kellia, and Scetis. Succession, discipline, and community life all worked differently,
-  depending on which model held in a given place. Life under each felt very different too: learning at an elder's side,
-  or living under communal rule.
+  The tension shows wherever the Pachomian federation meets the solitary hermits. It shows too where it meets the settlements of Nitria, Kellia and Scetis. Each place handled succession, discipline and common life in its own way. Life under each felt very different. In one you learned at an elder's side. In the other you lived under communal rule.
 
 
-  This tension explains why the Pachomian federation needed a written Rule at all. The hermits and the cell-based
-  settlements already had the elder model instead. The tension persists, unresolved, across this world's whole span,
-  from about the 320s to about 430. Like koinonia, it grows out of one specific problem this world faced: how to copy
-  Antony's path at a larger scale."
+  This tension is why the federation needed a written Rule. The hermits and the cell settlements already had the elder model. The tension is never settled in this world's span. Like koinonia, it grows out of one problem: how to copy Antony's path on a larger scale."
 classification: tensional
 manifestations:
 - "the Apophthegmata's entire organizing structure (by elder name) - itself the later compilers' own arrangement, not a transcript of authority's shape in real time - standing against the Pachomian Rule's formal offices, as the Latin Rule tradition transmits them (housemaster, steward; neither Palladius nor Sozomen supplies the office names directly)"

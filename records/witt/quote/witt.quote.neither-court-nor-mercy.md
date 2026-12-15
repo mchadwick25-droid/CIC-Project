@@ -101,7 +101,7 @@ use_note:
   not_for:
     - "a claim that Luther apologized for or withdrew the tract against the peasants"
     - "a paraphrase that goes beyond these lines, or this passage offered as the whole of Luther's view of 1525"
-    - "a claim that these are Luther's own German words -- they are a plain modern rendering of the 1931 English translation"
+    - "a claim that these are Luther's own German words -- they are a plain English rendering"
     - "a settled claim that the earlier tract itself asked mercy for those who surrendered"
   years: {from: 1525, to: 1525}
   status: provisional

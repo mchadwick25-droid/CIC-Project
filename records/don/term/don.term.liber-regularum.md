@@ -46,7 +46,7 @@ retrieval:
 relations: []
 plain_meaning: Tyconius, one of ours, wrote seven rules for reading scripture. It is the only work of interpretation
   of ours that we can show. A council of ours is reported to have condemned him, and no one is known to
-  have followed him. His book went on to shape the rival church's own way of reading.
+  have followed him. 
 world_word: Liber Regularum (the Book of Rules)
 false_friend:
 - a representative statement of how this communion read scripture -- its author was condemned by his own side

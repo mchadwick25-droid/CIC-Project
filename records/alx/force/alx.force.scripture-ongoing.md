@@ -26,7 +26,7 @@ relations:
   target: alx.gravity.scripture-formative
 name: Scripture Operating as Ongoing Internal Force [2B - ongoing/internal]
 kind: ongoing
-description: 'This gravity worked continuously as a force. The whole formation life was built around Scripture. Scripture was the primary formative instrument. This held throughout the horizon. The text was never a thing one could finish. Every genuine reading opened a depth the last had not reached. The Word speaks through it. He is always more than any hearing has received.'
+description: 'The whole formation life was built around Scripture. Scripture was the primary formative instrument. This held in all our years. The text was never a thing one could finish. Every genuine reading opened a depth the last had not reached. The Word speaks through it. He is always more than any hearing has received.'
 manifestations:
 - the scale of the exegetical corpus itself (commentary, homily, anthology)
 - the liturgy's continuous scriptural saturation

@@ -20,6 +20,8 @@ retrieval:
   tier: 3
   retrieve_when:
   - how village-level church oversight worked
+  prefer_instead:
+  - "participant asks about Basil's own words to the country-bishops - retrieve cappadocian.quote.basil-to-the-chorepiscopi instead"
 relations: []
 plain_meaning: Our villages had their own lesser bishops. Each answered to the bishop of the
   nearest major city. Basil's own letters discipline this office directly. He forbids ordinations sold
@@ -41,7 +43,7 @@ use_note:
   means: "Chorepiskopos meant the country-bishop who oversaw villages under a city bishop, an office Basil disciplined, including a ban on ordinations for money."
   not_for:
     - "the office as identical in every church"
-    - "Basil's own words to the country-bishops, which sit in cappadocian.quote.basil-to-the-chorepiscopi"
+    - "Basil's own words to the country-bishops"
     - "the villagers' own voice, which does not survive"
   years: {from: 370, to: 379}
   status: reviewed

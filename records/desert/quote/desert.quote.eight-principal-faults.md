@@ -49,7 +49,7 @@ use_note:
   means: "Cassian records Abbot Serapion of Scetis listing eight principal faults, from gluttony through dejection, acedia and vainglory to pride."
   not_for:
     - "the scheme as Cassian's or Serapion's invention, when it is Evagrian and Cassian leaves the source unnamed"
-    - "the list as the later seven deadly sins"
+    - "the eight faults merged into a shorter list or counted any other way"
     - "the faults as sins committed rather than thoughts that assail"
   years: {from: 385, to: 429}
   status: reviewed

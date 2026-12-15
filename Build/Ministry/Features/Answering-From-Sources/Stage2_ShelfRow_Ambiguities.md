@@ -1120,9 +1120,9 @@ None.
   - `npnf211_sulpitius-severus-vincent-lerins-cassian--the-sacred-history-chronica`
   - `npnf211_sulpitius-severus-vincent-lerins-cassian--the-commonitory-of-vincent-of-lerins`
 
-### Off-shelf (0)
+### Off-shelf (1)
 
-None.
+- `gallic.source.celestine-letter-to-the-gallic-bishops` (added 2026-12-15 by the horizon sweep): Celestine's letter of 431 is in `facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt`, lines 21219-21282, but that file has no row on gallic's shelf. The Library thread adds the row in `cic/corpus-map/_staging/facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.yaml` and re-merges.
 
 ## hal
 

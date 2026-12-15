@@ -36,6 +36,7 @@ retrieval:
   - "participant wants the earlier statement that grace still asks something of the will in return - retrieve gallic.quote.chaeremon-grace-requires-our-effort"
   - "participant wants the argument's origin and the husbandman analogy - retrieve gallic.quote.germanus-and-chaeremon-on-the-husbandman"
   - "participant wants the doctrine argued at full theological depth - retrieve gallic.term.grace, gallic.term.free-will"
+  - "the participant asks for the claim that grace looks for human effort (retrieve gallic.quote.chaeremon-grace-requires-our-effort)"
 text: >-
   And therefore it is laid down by all the Catholic fathers who have taught perfection of heart not by
   empty disputes of words, but in deed and act, that the first stage in the Divine gift is for each man
@@ -85,7 +86,7 @@ use_note:
   means: "Cassian reports Chaeremon teaching that grace kindles desire, enables virtue and preserves it without destroying free will, and that their union exceeds human reason."
   not_for:
     - "a settled verdict that the teaching is semi-Pelagian, when that label is contested"
-    - "the claim that grace looks for human effort, which sits in gallic.quote.chaeremon-grace-requires-our-effort"
+    - "the claim that grace looks for human effort"
     - "a complete theory of how grace and free will fit together, when Chaeremon calls that beyond human grasp"
     - "a statement on infants or guilt inherited from birth, which this passage does not contain"
   years: {from: 426, to: 426}

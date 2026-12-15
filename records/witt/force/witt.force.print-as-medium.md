@@ -39,25 +39,20 @@ relations:
 name: Print as medium and press [1A - initiating/external]
 kind: initiating
 matrix_cell: 1A
-description: 'The history of print here is documented almost entirely in the editors'' notes, not in the primary texts. The
-  Theses appeared in three editions within two months, at Wittenberg, Nürnberg, and as far away as Basel. The
-  Papacy at Rome appeared in twelve known quarto editions, with the printers named; Karsthans ran to ten editions;
-  and the Grunenberg press reached Duke George within days. Print was considered as a gravity in its own right.
-  Because its evidence comes almost only from the editors, not the world''s own voice, it was set aside as a
-  gravity and is carried here as a force instead. It is an initiating force in the strict sense: no text in this
-  library reaches a reader except through print, and the world''s first act was a printed disputation.
+description: 'We know these numbers only at one remove. The Theses appeared in three editions within two months, at Wittenberg, Nürnberg, and as far away
+  as Basel. The Papacy at Rome appeared in twelve known quarto editions, with the printers named; Karsthans ran
+  to ten editions; and the Grunenberg press reached Duke George within days. It is an initiating force in the strict sense: no text of ours reaches a reader except through print, and the world''s first act was a printed disputation.
 
-  The world does not name the press; it names what the press does, and it fears it. The medium is the way "the
-  divine truth" reaches "us simple laymen," in the fictional peasant''s demand for German (v3 10556-10558). It is
-  also the way hymns bring "the blessed Gospel" "into full play" (Hy 909-912). But already in 1539 the founder
-  wishes his own printed books "forgotten and destroyed," so that "the Bible would have kept its place in the
-  pulpit" (v1 260-261, 329-330). He has his own image of what books do to the Book: "the Bible has come to lie
-  forgotten in the dust under the bench" (v1 268-269).
+  The world does not name the press; it names what the press does, and it fears it. The medium is the way "the divine
+  truth" reaches "us simple laymen," in the fictional peasant''s demand for German (v3 10556-10558). It is also
+  the way hymns bring "the blessed Gospel" "into full play" (Hy 909-912). But already in 1539 the founder wishes
+  his own printed books "forgotten and destroyed," so that "the Bible would have kept its place in the pulpit" (v1
+  260-261, 329-330). He has his own image of what books do to the Book: "the Bible has come to lie forgotten in
+  the dust under the bench" (v1 268-269).
 
   Together with the laity''s own need for assurance, print gave rise to the gravity of German for the people: "the
   medium and the audience." Print is "the thing printed" for the authority of the Word and "the printed household
-  object" for the household catechism, and it made the printed quarto and the hymn-sheet the physical base of this
-  world''s body of sources. Its later turn against the world is a separate, internal force, print turned inward,
+  object" for the household catechism. Its later turn against the world is a separate, internal force, print turned inward,
   because by 1529-43 the pressure comes from the world''s own output.'
 manifestations:
 - the Theses in three editions within two months -- Wittenberg, Nürnberg, and Basel (v1 488-491)

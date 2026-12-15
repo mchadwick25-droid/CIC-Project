@@ -28,6 +28,8 @@ retrieval:
   - tradition versus the Bible
   - why unwritten customs would carry doctrinal weight
   - where this world's practices (facing east, standing to pray) came from
+  prefer_instead:
+  - "participant asks about the teaching in full - retrieve cappadocian.dw.unwritten-carries-too instead"
 relations:
 - type: associated-with
   target: cappadocian.term.baptisma-photisma
@@ -71,7 +73,7 @@ use_note:
     - "tradition set against Scripture as a rival authority"
     - "an infallible authority equal to the Bible"
     - "the argument as the era's common property, when it may be Basil's own forensic move"
-    - "the teaching in full, which sits in cappadocian.dw.unwritten-carries-too"
+    - "the teaching in full"
   years: {from: 375, to: 379}
   status: reviewed
 ---

@@ -45,12 +45,11 @@ exchange:
     office was never the only path our own trust ran along. The daughters of
     the covenant carried real standing of their own. They were women bound to
     the same lifelong vow as the men, living not in a desert but in their own
-    town, among their own kin. Later accounts say their choirs sang our hymns in
-    the churches, teaching our people what we believed. That was public. And here is the honest cost we can name plainly: that vow,
+    town, among their own kin. It is told, though none of our own writings says so, that their choirs sang our hymns in the churches, teaching our people what we believed. If so, that was public. And here is the honest cost we can name plainly: that vow,
     like the men's, meant giving up marriage for good. What we cannot honestly
     tell you is what any one of those women made of her own part in it, or
     what the cost felt like from the inside. Not one line written by a woman
-    of our own has come down to us - not from the choirs, not from anyone. We
+    of our own has come down to us - not from the daughters of the covenant, not from anyone. We
     can tell you how the men who wrote everything down praised them. We cannot
     give you their own words. We are not the ones to judge that gap for you;
     we can only name it plainly and let it stand.

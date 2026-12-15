@@ -43,7 +43,7 @@ relations:
 use_note:
   means: "Origen, in On First Principles preface 2, holds that only teaching agreeing with tradition handed down from the apostles in the churches is truth."
   not_for:
-    - "Origen's exact Greek wording, when the text survives in Rufinus's Latin"
+    - "Origen's exact Greek wording, when we hold his words in a Latin version"
     - "a claim that the rule meant a council, an office or a fixed book"
     - "a claim that scripture lacked authority, rather than being read inside the rule"
   years: {from: 203, to: 254}

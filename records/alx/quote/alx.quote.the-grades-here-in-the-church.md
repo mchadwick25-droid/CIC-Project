@@ -46,7 +46,7 @@ use_note:
   means: "Clement, in Stromateis VI.13, offers his opinion that the church's bishops, presbyters and deacons imitate the angelic glory and a heavenly order of advance."
   not_for:
     - "a description of how the offices actually functioned in Alexandria"
-    - "a claim that this church's three offices match a modern denomination's"
+    - "a claim that this church's three offices match another church's"
     - "Clement's speculation generalized as Alexandrian church order"
   years: {from: 180, to: 215}
   status: reviewed

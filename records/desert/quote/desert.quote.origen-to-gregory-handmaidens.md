@@ -61,7 +61,7 @@ use_note:
   not_for:
     - "a desert monk's view, or a text the desert elders are shown reading"
     - "a claim that the desert rejected learning outright, drawn from this contrast"
-    - "a date inside the 320-430 world, when the letter comes from the century before"
+    - "a date inside our years, when the letter comes from the century before"
   years: {from: 201, to: 253}
   status: reviewed
 ---

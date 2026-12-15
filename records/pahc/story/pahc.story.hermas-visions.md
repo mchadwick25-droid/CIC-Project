@@ -57,7 +57,7 @@ modern_contrast: >
 use_note:
   means: "A man in Rome named Hermas, who says he was once sold as a slave, reported visions given by an old woman who is the Church herself, granting one more chance to repent after baptism."
   not_for:
-    - "an early form of purgatory or indulgences"
+    - "a scheme of payment or punishment after death"
     - "a developed doctrine of merit, penance-scale or afterlife geography"
   years: {from: 90, to: 150}
   status: reviewed

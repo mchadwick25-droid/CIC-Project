@@ -74,9 +74,7 @@ absent_detail: >-
   She is not named, here or anywhere. Nothing is said about what she thought of the arrangement
   beyond that she was astonished and then joyful, and nothing about what it cost her to keep a
   wanted man in her house. Athanasius' own writings do not mention it, and neither does any other
-  source. The "thirty years" cannot be right. Budge's own bracketed gloss silently corrects
-  Palladius' "Constantine" to Constantius, which means the received text was already confused about
-  which emperor's reign this was.
+  source. The "thirty years" cannot be right, and the text is confused about which emperor's reign this was.
 modern_contrast: >-
   A modern reader will hear a story about a woman being useful to a great man, and will notice
   that she is the only person in it without a name. Both are fair. The story also takes things for
@@ -91,7 +89,7 @@ use_note:
   not_for:
     - "Dating it, counting its years, or presenting it as an established episode in Athanasius's life"
     - "Naming the woman, whom no source names"
-    - "Repeating the thirty years, which the record says cannot be right"
+    - "Repeating the thirty years, which cannot be right"
   years: {from: 388, to: 420}
   status: reviewed
 ---

@@ -2931,3 +2931,20 @@ Status: OPEN. Owner: the project lead, through the coach thread.
 - `m1:readability/witt`: 98 (spoken lines above the reading-level ceiling)
 - **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
 - **Owner.** This world's own build thread. Open.
+
+## OG-100. The horizon sweep of this world's voiced records, 2026-12-14.
+
+Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/witt.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/witt_R*.md`. The M1 horizon gate finds nothing in this world.
+
+Status: CLOSED for the sweep itself. Owner: horizon guard build session.
+
+
+## OG-101. The guard-text cleanup of this world's records, 2026-12-15.
+
+Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice reads), this world's guard lines were cleaned so none names a record id or the library's own terms. Pointers to other records moved to `retrieval.prefer_instead`. Sonnet drafted and Opus reviewed. A mechanical check confirmed that each rewritten guard names the same limit and that none got weaker.
+
+159 `not_for` lines across 122 records were rewritten, and 52 redirects were added. Reviews: `Build/Ministry/Features/Horizon-Guard/reviews/witt_guard_R1_review.md` (REVISE), `witt_guard_R2_review.md` (REVISE: five lines denied their own record and were deleted), `witt_guard_R3_review.md` (PASS).
+
+- Still open: `witt.dw.cold-and-careless-among-us` is still demoted on its only `retrieve_when` line by an older `prefer_instead` entry that shares "people". This was there before the cleanup.
+
+Status: CLOSED for the cleanup itself. The item above stays OPEN. Owner: this world's build thread.

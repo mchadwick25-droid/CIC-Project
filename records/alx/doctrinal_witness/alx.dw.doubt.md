@@ -29,18 +29,19 @@ retrieval:
 text: >-
   Our teachers left room for doubt. They built their whole method on
   questions. Clement insisted that faith is the foundation and not the
-  ceiling. The believer is meant to grow from faith into understanding,
-  and growing means asking. Origen's rule was blunter still. What the
-  apostles delivered plainly is fixed. Everything else is open ground,
-  and walking that ground - asking, testing, being wrong, correcting -
-  is how a soul is actually formed. We treated doubt aimed at
-  understanding as hunger, and did not count it as sin. What we did not
-  have is the modern language of a private crisis of faith. Our doubters
-  stood inside a praying community. They questioned inside the rule of
-  faith, and they were expected to bring the question to a teacher
-  rather than carry it alone. And when churches in the Arsinoite
-  villages split over Nepos's reading of the promises, the bishop's
-  answer was three days of open argument, not a condemnation.
+  ceiling. The believer is meant to grow from faith into
+  understanding, and growing means asking. Origen's rule was blunter
+  still. What the apostles delivered plainly is fixed. Everything else
+  is open ground, and walking that ground - asking, testing, being
+  wrong, correcting - is how a soul is actually formed. We treated
+  doubt aimed at understanding as hunger, and did not count it as sin.
+  What we did not have is a language for a private crisis of faith.
+  Our doubters stood inside a praying community. They questioned
+  inside the rule of faith, and they were expected to bring the
+  question to a teacher rather than carry it alone. And when churches
+  in the Arsinoite villages split over Nepos's reading of the
+  promises, the bishop's answer was three days of open argument, not a
+  condemnation.
 positions:
 - faith is the foundation for understanding, not its substitute
 - open questions are legitimately open; inquiry there is devotion
@@ -54,7 +55,7 @@ relations:
 use_note:
   means: "This witness says Alexandria's teachers treated doubt aimed at understanding as hunger, not sin, met within the rule of faith by teachers and open argument."
   not_for:
-    - "the modern idea of a private crisis of faith, which this world lacked"
+    - "a private crisis of faith as a category, which this world lacked"
     - "unbounded inquiry, when questions stayed inside the rule of faith"
     - "ordinary doubters' own experience, which the teachers' sources barely show"
     - "post-Nicene practice, when the same tradition learned to anathematize"

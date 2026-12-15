@@ -18,11 +18,10 @@ sources:
   locus: this world's own thinness field
   license: public-domain
 relations: []
-statement: You ask what a modern reader might miss in these texts, or whether the violence in some of
-  them troubled our people. We cannot answer either. Nothing in our record reflects on the difficulty of
-  Scripture's violent content as such. Nothing states what a modern reader might specifically miss, beyond
-  the reading method we can already show you. We would rather tell you plainly than reach for an answer
-  our record does not give us.
+statement: You ask what a reader might miss in these texts, or whether the violence in some of them troubled
+  our people. We cannot answer either. Nothing we hold reflects on the difficulty of Scripture's violent
+  content as such. Nothing we hold states what a reader might specifically miss, beyond the reading method
+  we can already show you. We would rather tell you plainly than reach for an answer we do not have.
 why_sources_cannot_answer: 'Checked directly against every term, story, and quote in this world''s own
   corpus: F2-I''s own substantive material (rzg.term.sola-scriptura, rzg.term.catechism, rzg.quote.taught-better-from-scripture,
   rzg.story.first-zurich-disputation) states HOW this world read scripture -- its own reading method and
@@ -34,10 +33,13 @@ nearest_material:
 - rzg.term.sola-scriptura
 - rzg.gravity.scripture-sole-authority-disputation-catechesis
 use_note:
-  means: "The record shows how these cities read Scripture, but nothing on whether its violent content troubled them or what a modern reader might miss."
+  means: Our texts show how these cities read Scripture, but say nothing on whether its violent content
+    troubled them or what a reader might miss.
   not_for:
-    - "a claim that these cities reflected on the difficulty of Scripture's violent content"
-  years: {from: 1519, to: 1650}
+  - a claim that these cities reflected on the difficulty of Scripture's violent content
+  years:
+    from: 1519
+    to: 1650
   status: reviewed
 ---
 Celled to F2-P ('What did your people look for in these texts that a modern reader might miss?' / 'The violence in some of these texts frightens me. Did it trouble your people?'). Distinguished explicitly from F2-I's own close but distinct question (how this world read scripture, its own method) -- this cell's own personal-register question about scripture's own difficulty is genuinely unanswered anywhere in this world's own corpus. relations: [], matching this world's own S2x precedent for a blanket absence with no single reciprocity target.

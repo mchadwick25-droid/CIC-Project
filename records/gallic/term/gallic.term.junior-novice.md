@@ -36,6 +36,8 @@ retrieval:
   - Tours, which has "disciples" and "the brethren of younger years" but no probationary grade (retrieve disciple / master)
   - the Benedictine novitiate as a canonical year
   - the elder's side of the relationship (retrieve elder / senior / abbot)
+  - "the participant asks for a forced turning to the monastic life, such as the murderer Moses of Calamus (retrieve gallic.term.conversion)"
+  - "the participant asks for a Tours grade, where disciples appear but no probationary rank (retrieve gallic.term.disciple-master)"
 relations:
 - type: associated-with
   target: gallic.term.example-imitation
@@ -124,10 +126,10 @@ distortion_risk: high
 use_note:
   means: "The junior meant the newcomer as Egypt receives him, scorned at the door, then a year under the guest-Elder, a standard Cassian says Gallic houses did not keep."
   not_for:
-    - "a Benedictine novitiate with a defined year and vows, or the scorning at the door as hazing"
+    - "a novitiate with fixed vows, or the scorning at the door as hazing"
     - "a documented reception at Marseilles, when Cassian says no one there kept Egypt's perseverance even a year"
-    - "a forced turning to the monastic life, such as the murderer Moses of Calamus, which sits in gallic.term.conversion"
-    - "a Tours grade, where disciples appear but no probationary rank, which sits in gallic.term.disciple-master"
+    - "a forced turning to the monastic life, such as the murderer Moses of Calamus"
+    - "a Tours grade, where disciples appear but no probationary rank"
   years: {from: 397, to: 426}
   status: reviewed
 ---

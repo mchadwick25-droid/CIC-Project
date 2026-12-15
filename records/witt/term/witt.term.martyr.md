@@ -26,6 +26,7 @@ retrieval:
   prefer_instead:
   - the participant wants a broader account of persecution among us -- our library holds only this one
     ballad
+  - "the participant asks about the account of the burning itself (retrieve witt.story.brussels-martyrs)"
 relations:
 - type: associated-with
   target: witt.term.we-are-all-priests
@@ -51,11 +52,11 @@ senses:
 quick_meaning: Two young monks burned for their faith, made priests by God alone.
 distortion_risk: medium
 use_note:
-  means: "Martyr meant the two young monks burned at Brussels, the world's one martyrology, remembered as 'true priests of God's own making' in a ballad."
+  means: "Martyr meant the two young monks burned at Brussels, our one martyr-song, remembered as 'true priests of God's own making' in a ballad."
   not_for:
     - "a broader account of persecution among the Wittenberg people, since only this one ballad is held"
     - "a martyr-cult, or a bare fact record, in place of the ballad's commemorative voice"
-    - "the account of the burning itself, which sits in witt.story.brussels-martyrs"
+    - "the account of the burning itself"
   years: {from: 1523, to: 1523}
   status: reviewed
 ---

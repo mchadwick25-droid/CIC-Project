@@ -27,6 +27,8 @@ retrieval:
   - "participant asks what counted as real spiritual achievement at Marseilles"
   prefer_instead:
   - "participant wants Cassian's own stated refusal to narrate miracles at all - retrieve gallic.quote.cassian-refuses-to-weave-a-tale-of-miracles"
+  - "the participant asks for Cassian's refusal to narrate miracles (retrieve gallic.quote.cassian-refuses-to-weave-a-tale-of-miracles)"
+  - "the participant asks about Martin's private exorcisms (retrieve gallic.quote.martin-exorcism-without-touch-or-reproach)"
 text: >-
   Humility therefore is the mistress of all virtues, it is the surest
   foundation of the heavenly building, it is the special and splendid
@@ -83,8 +85,8 @@ use_note:
   means: "Cassian reports Abbot Nesteros teaching that humility is the mistress of virtues and that one who shows off exorcisms or healings is far from Christ."
   not_for:
     - "a denial that a humble monk could work miracles"
-    - "Cassian's refusal to narrate miracles, which sits in gallic.quote.cassian-refuses-to-weave-a-tale-of-miracles"
-    - "a direct criticism of Martin, whose private exorcisms sit in gallic.quote.martin-exorcism-without-touch-or-reproach"
+    - "Cassian's refusal to narrate miracles"
+    - "a direct criticism of Martin, whose private exorcisms are given in another passage"
   years: {from: 426, to: 426}
   status: reviewed
 ---

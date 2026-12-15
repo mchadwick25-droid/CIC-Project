@@ -26,6 +26,8 @@ retrieval:
   - "participant wants an episode from Tours applying the same logic the south states systematically"
   prefer_instead:
   - "participant wants the south's own systematic statement of the same standard - retrieve gallic.quote.allegiance-to-antiquity-not-a-few"
+  - "the participant asks for Vincent's formal test of antiquity and consent (retrieve gallic.quote.believed-everywhere-always-by-all)"
+  - "the participant asks for the passage that opens with this same sentence (retrieve gallic.quote.martin-and-the-unattested-tomb)"
 text: >-
   He did so, he said, because he had great scruples on these points,
   inasmuch as no steady tradition respecting them had come down from
@@ -47,8 +49,8 @@ use_note:
   means: "Sulpitius reports Martin's stated reason for doubting a local martyr cult: no steady tradition about it had come down from antiquity."
   not_for:
     - "a general rejection of martyr cults or miracles"
-    - "Vincent's formal test of antiquity and consent, which sits in gallic.quote.believed-everywhere-always-by-all"
-    - "a separate witness from gallic.quote.martin-and-the-unattested-tomb, which opens with this same sentence and does not reach the tomb's test"
+    - "Vincent's formal test of antiquity and consent"
+    - "a separate witness from the other passage, which opens with this same sentence and does not reach the tomb's test"
   years: {from: 397, to: 397}
   status: reviewed
 ---

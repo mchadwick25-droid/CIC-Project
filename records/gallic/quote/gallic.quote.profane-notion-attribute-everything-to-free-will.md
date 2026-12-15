@@ -28,6 +28,7 @@ retrieval:
   - "participant wants the Conference's own words refusing that grace is deserved"
   prefer_instead:
   - "participant wants the companion refusal of a limited saving will - retrieve gallic.quote.grievous-blasphemy-not-all-men-to-be-saved"
+  - "the participant asks for the opposite refusal of a limited saving will (retrieve gallic.quote.without-grievous-blasphemy-all-men-to-be-saved)"
 text: >-
   But let no one imagine that we have brought forward these instances
   to try to make out that the chief share in our salvation rests with
@@ -54,7 +55,7 @@ use_note:
   means: "Chaeremon, in Cassian's Conference XIII, rejects as profane the notion that everything rests on free will and that grace follows each man's desert."
   not_for:
     - "Cassian as a teacher of salvation by free will, which this passage expressly refuses"
-    - "the opposite refusal of a limited saving will, which sits in gallic.quote.without-grievous-blasphemy-all-men-to-be-saved"
+    - "the opposite refusal of a limited saving will"
     - "a resolution of the contested grace teaching of Conference XIII"
   years: {from: 426, to: 426}
   status: reviewed

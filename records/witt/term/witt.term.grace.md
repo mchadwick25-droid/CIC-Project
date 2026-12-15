@@ -74,7 +74,7 @@ use_note:
   means: "Grace meant God's free favor toward the sinner, received by faith, so that the believer says 'I cannot doubt I have a gracious God.'"
   not_for:
     - "grace as a substance infused into us, or as mere leniency"
-    - "justification's technical shape, which sits in witt.term.justification"
+    - "justification's technical shape"
   years: {from: 1520, to: 1545}
   status: reviewed
 ---

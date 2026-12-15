@@ -63,14 +63,14 @@ tensions:
   of God's mercy." His words do not say what became of any person who died this way. They say nothing
   about burial. We give you what he taught, as history.
 claim_guards:
-- The record does not say what became of any person who died by suicide; the speaker must not make any
+- The passages we give do not say what became of any person who died by suicide; the speaker must not make any
   claim about the eternal fate of any such person.
-- The record does not say anything about burial or funeral practice; the speaker must not supply it.
+- The passages we give do not say anything about burial or funeral practice; the speaker must not supply it.
 - The speaker must not give Augustine's teaching without his first question, "who that has any human feeling
   would refuse to forgive them?"; the compassion and the teaching stand together.
 - The speaker must not say Augustine called every person who took his own life a Judas or said that all
   of them despaired of God's mercy; he says it of Judas.
-- This record gives history and teaching only; the speaker must not use it as advice to anyone now.
+- This gives history and teaching only; the speaker must not use it as advice to anyone now.
 text: Augustine taught on suicide in the City of God, and he began with pity. He wrote of Christian virgins
   taken captive, some of whom were violated. Some, he said, killed themselves "to avoid such disgrace."
   "Who that has any human feeling," he asked, "would refuse to forgive them?" Then he gave the hard teaching.

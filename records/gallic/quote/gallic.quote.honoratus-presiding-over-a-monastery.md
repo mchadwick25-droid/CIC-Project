@@ -45,7 +45,7 @@ relations:
 use_note:
   means: "Cassian describes one of the two brothers he addresses in Conferences Part II as presiding over a large monastery of brethren."
   not_for:
-    - "Cassian's own naming of Lerins, when that identification is the editors'"
+    - "Cassian's own naming of Lerins, when the text does not name it"
     - "a claim that Honoratus was already a bishop when addressed"
   years: {from: 426, to: 426}
   status: reviewed

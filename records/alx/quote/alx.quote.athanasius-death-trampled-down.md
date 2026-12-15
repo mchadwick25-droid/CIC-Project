@@ -39,6 +39,8 @@ retrieval:
   - "participant asks what Christ's resurrection actually accomplished"
   - "participant asks why the cross and the resurrection are held together instead of treated as two events"
   - "participant asks whether resurrection means more than a body brought back to life"
+  prefer_instead:
+  - "participant asks for Origen's argument from the disciples' sincerity - retrieve alx.quote.a-doctrine-they-would-not-have-taught"
 relations:
 - type: associated-with
   target: alx.term.anastasis
@@ -47,7 +49,7 @@ use_note:
   not_for:
     - "a claim that Christians of his day measurably stopped fearing death, which is his observation rather than a checkable fact"
     - "a claim that resurrection here means only a corpse brought back to life"
-    - "Origen's argument from the disciples' sincerity, which sits in alx.quote.a-doctrine-they-would-not-have-taught"
+    - "Origen's argument from the disciples' sincerity"
   years: {from: 296, to: 373}
   status: reviewed
 reading_card:

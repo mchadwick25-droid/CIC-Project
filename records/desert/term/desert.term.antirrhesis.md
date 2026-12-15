@@ -46,7 +46,7 @@ use_note:
   not_for:
     - "Hearing it as positive self-talk, affirmation, or arguing with oneself"
     - "Presenting it as the whole movement's shared practice, when it comes from one author, Evagrius"
-    - "Quoting Antirrhetikos wording, since no vendored text exists"
+    - "Quoting Antirrhetikos wording, since we have no text of it"
   years: {from: 385, to: 399}
   status: reviewed
 ---

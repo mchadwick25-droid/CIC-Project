@@ -19,7 +19,7 @@ sources:
 - source_id: alx.source.origen-philocalia
   locus: the Greek control where it exists
   license: public-domain
-claim: 'Origen himself taught the positions later condemned in his name, and taught them as settled doctrine. He held that souls exist before birth. He held that all things will be restored (apokatastasis). He held that rational beings come in grades. And he held that the Son ranks below the Father.'
+claim: 'Origen himself taught the positions his critics charged him with, and taught them as settled doctrine. He held that souls exist before birth. He held that all things will be restored (apokatastasis). He held that rational beings come in grades. And he held that the Son ranks below the Father.'
 held_against:
 - A large part of Origen survives only through Rufinus (who softened suspect passages in translation)
   and Jerome (who, after his turn, quoted adversarially) - fine-grained position-attributions pass through
@@ -43,10 +43,10 @@ relations:
 - type: associated-with
   target: alx.term.nous
 use_note:
-  means: "The claim that Origen taught the later-condemned positions as settled doctrine is contested, since his texts survive through Rufinus and Jerome."
+  means: "The claim that Origen taught the positions his critics charged him with as settled doctrine is contested, since his texts survive through Rufinus and Jerome."
   not_for:
     - "stating that Origen held pre-existence, universal restoration, graded rational beings, or the Son's subordination as settled doctrine"
-    - "citing the 553 condemnation as a fact of this world"
+    - "citing a formal condemnation of Origen as a fact of this world"
     - "taking Rufinus's or Jerome's wording as Origen's where a Greek text exists"
   years: {from: 203, to: 254}
   status: reviewed

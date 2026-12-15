@@ -28,6 +28,7 @@ retrieval:
   - "participant asks whether this world saw the barbarian collapse as purely external"
   prefer_instead:
   - "participant wants Salvian's fuller theological reading of the collapse as judgment - retrieve gallic.quote.salvian-ever-present-judgment-gallic-provinces"
+  - "the participant asks for flight to the barbarians (retrieve gallic.quote.salvian-free-men-in-seeming-captivity)"
 text: >-
   Hence I say that nothing can be more wicked than the rich who are
   murdering the poor by their so-called remedies, and nothing more
@@ -50,7 +51,7 @@ use_note:
   not_for:
     - "literal killing, when Salvian means the deadly effect of tax measures"
     - "a measured fiscal history rather than a preacher's indictment"
-    - "flight to the barbarians, which sits in gallic.quote.salvian-free-men-in-seeming-captivity"
+    - "flight to the barbarians"
   years: {from: 439, to: 450}
   status: reviewed
 ---

@@ -66,8 +66,8 @@ use_note:
   not_for:
     - "a claim that the naming contest ran only one way"
     - "a claim that the Donatist line held without exception, given the Maximianist clergy received back"
-    - "a claim that the pun on catholicus is attested beyond a modern editor's annotation"
-    - "a claim about how imperial law and the 411 judge assigned the name catholic, which sits in don.dw.the-word-catholic-and-no-door-today"
+    - "a claim that the pun on catholicus is attested beyond a single report"
+    - "a claim about how imperial law and the 411 judge assigned the name catholic"
   years: {from: 313, to: 411}
   status: reviewed
 ---

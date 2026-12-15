@@ -33,6 +33,7 @@ retrieval:
     retrieve gallic.quote.martin-imagined-soldiers-speech, which follows this moment in the letter
   - participant wants the deathbed's final words, not this earlier failing of strength - retrieve
     gallic.quote.martin-allow-me-dear-brother or gallic.quote.martin-rebukes-the-devil-and-dies
+  - "the participant asks for the refusal to turn on his side (retrieve gallic.quote.martin-allow-me-dear-brother)"
 text: >-
   he began suddenly to fail in bodily strength, and, assembling the brethren, he told them that he was
   on the point of dissolution. Then indeed, sorrow and grief took possession of all, and there was but
@@ -70,7 +71,7 @@ use_note:
   means: "Sulpitius tells how Martin's brethren begged him not to leave them and Martin, weeping, prayed to stay if still needed while yielding to God's will."
   not_for:
     - "an eyewitness account, when Sulpitius was not present at the death"
-    - "the refusal to turn on his side, which sits in gallic.quote.martin-allow-me-dear-brother"
+    - "the refusal to turn on his side"
   years: {from: 397, to: 397}
   status: reviewed
 ---

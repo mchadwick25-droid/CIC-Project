@@ -59,7 +59,7 @@ use_note:
   means: "The letter and the spirit meant that Scripture hides no second sense, the plain sense being the spiritual sense on which a Christian must stand."
   not_for:
     - "'the letter and the spirit' as legalism against freedom"
-    - "Law and Gospel as two kinds of speech, which sit in witt.term.law-and-gospel"
+    - "Law and Gospel as two kinds of speech"
   years: {from: 1521, to: 1521}
   status: reviewed
 ---

@@ -26,6 +26,7 @@ retrieval:
   - "participant asks how a false accusation could look convincing to a whole community"
   prefer_instead:
   - "participant wants the whole story in the world's own accessible voice - retrieve gallic.story.paphnutius-and-the-hidden-book"
+  - "the participant asks for the brother's scheme to plant the book (retrieve gallic.quote.paphnutius-the-brother-hides-his-own-book)"
 text: >-
   And when the whole service was ended as usual, in the presence of all the brethren he brought his
   complaint to S. Isidore who was Presbyter of this desert before this same Paphnutius, and declared that
@@ -63,7 +64,7 @@ use_note:
   not_for:
     - "an eyewitness record, when Piamun tells events from Paphnutius's youth decades later"
     - "theft as common in the desert, when the passage calls it unheard of"
-    - "the brother's scheme to plant the book, which sits in gallic.quote.paphnutius-the-brother-hides-his-own-book"
+    - "the brother's scheme to plant the book"
     - "a Gallic event, when the story is set in Egypt"
   years: {from: 426, to: 435}
   status: reviewed

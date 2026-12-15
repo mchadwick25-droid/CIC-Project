@@ -33,6 +33,8 @@ retrieval:
   - the pull between solitude and public duty or service
   - why someone might flee then accept church office
   - burnout, retreat, or the desire to withdraw
+  prefer_instead:
+  - "participant asks about the teaching on stillness and the summons - retrieve cappadocian.dw.stillness-and-the-summons instead"
 relations:
 - type: associated-with
   target: cappadocian.term.askesis
@@ -73,10 +75,9 @@ distortion_risk: high
 use_note:
   means: "Hesychia meant the stillness of a retreat for prayer, work and Scripture, a holy desire that kept yielding to the summons of office."
   not_for:
-    - "modern self-care or retreat culture"
-    - "later Byzantine hesychasm"
+    - "self-care or retreat as a comfort"
+    - "a settled method of prayer built on stillness"
     - "the plateau farmer's experience, since the tension belongs to the formed core"
-    - "the teaching on stillness and the summons, which sits in cappadocian.dw.stillness-and-the-summons"
   years: {from: 329, to: 390}
   status: reviewed
 ---

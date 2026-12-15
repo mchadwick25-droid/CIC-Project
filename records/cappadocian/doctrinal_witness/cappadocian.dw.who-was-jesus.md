@@ -37,6 +37,8 @@ retrieval:
   retrieve_when:
   - "participant asks who Jesus was to this world, or what mattered most about him"
   - "participant asks what the good news actually was here, or what his death and resurrection meant"
+  prefer_instead:
+  - "participant asks about the Catechetical Oration's wording - retrieve cappadocian.quote.gregory-nyssa-on-becoming-god instead"
 text: >-
   Jesus is the Son, one being with the Father, and he was the ground
   everything else in our life stood on. At the font we were signed into his
@@ -71,11 +73,11 @@ relations:
 - type: associated-with
   target: cappadocian.quote.gregory-nyssa-on-becoming-god
 use_note:
-  means: "This witness says Jesus was confessed as fully what the Father is, came so humans might become god, and was served in the poor."
+  means: "We confessed Jesus as fully what the Father is, as the one who came so that humans might become god, and as the one we served in the poor."
   not_for:
-    - "ransom language as the later penal substitution formula"
+    - "ransom language as a legal account of punishment taken in our place"
     - "theosis as becoming equal to God"
-    - "the Catechetical Oration's wording, which sits in cappadocian.quote.gregory-nyssa-on-becoming-god, as this witness's own"
+    - "the Catechetical Oration's wording as this witness's own"
   years: {from: 360, to: 394}
   status: reviewed
 ---

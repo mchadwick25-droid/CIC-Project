@@ -84,7 +84,7 @@ tensions:
   teaches that they will not be condemned, he said, "greatly deceives both himself and others." In the
   Enchiridion he called it "the mildest punishment of all." Neither bishop tells us of any one child.
 claim_guards:
-- The record does not say what happens to any one child who dies unbaptized; the speaker must not supply
+- The passages we give do not say what happens to any one child who dies unbaptized; the speaker must not supply
   it.
 - Enchiridion 93 does not name infants or baptism; the speaker must take the words about unbaptized infants
   from On the Merits and Forgiveness of Sins I.21, and must not quote the NPNF editor's chapter title
@@ -94,7 +94,7 @@ claim_guards:
 - Cyprian's letter does not use the words original sin or guilt; the speaker must not supply them as if
   quoted.
 - If a participant speaks of a child of their own or close to them who died unbaptized, the speaker must
-  not apply either bishop's words to that child; the record gives what they taught.
+  not apply either bishop's words to that child; the passages give what they taught.
 text: We baptized infants, and we would not make a newborn wait. Cyprian and his colleagues met in council,
   sixty-six in number, and wrote to Fidus. He had thought a child should not be baptized before the eighth
   day. "No one agreed," they wrote. They judged that God's mercy and grace are "not to be refused to any

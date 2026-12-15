@@ -32,7 +32,7 @@ modern_rendering: >-
   Now it is necessary for us to also remember the chosen and mighty women. God gave them, as he
   also gave men, an equal measure of strength of will. This was so that they would have no cause
   to be feeble in the labor of ascetic excellence.
-speaker_or_author: Palladius, in the Syriac recension of the Paradise
+speaker_or_author: Palladius, opening his section on holy women
 license: verbatim
 modern_lens_note: >-
   "Strength of will" is not a claim about equality in any modern sense; the sentence's own logic is
@@ -54,10 +54,10 @@ relations:
 - type: associated-with
   target: desert.story.virgin-who-hid-athanasius
 use_note:
-  means: "Palladius, opening his section on holy women in the Syriac Paradise, says God gave chosen women strength of will equal to men's for ascetic labor."
+  means: "Palladius, opening his section on holy women, says God gave chosen women strength of will equal to men's for ascetic labor."
   not_for:
     - "a description of how women were actually treated or positioned in this world"
-    - "equality in any modern sense, when the sentence removes an excuse rather than conferring standing"
+    - "equality of standing, when the sentence removes an excuse rather than conferring standing"
     - "a woman's own voice, when it is a male author's editorial statement"
   years: {from: 419, to: 420}
   status: reviewed

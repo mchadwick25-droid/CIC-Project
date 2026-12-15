@@ -48,6 +48,7 @@ retrieval:
   - whether clergy hold a higher station than others
   prefer_instead:
   - the participant means the priesthood-of-all-believers claim itself (retrieve we-are-all-priests)
+  - "the participant asks about the mocked claimed status of the 'spiritual' (retrieve witt.term.spiritual-geysterey)"
 relations:
 - type: associated-with
   target: witt.term.we-are-all-priests
@@ -91,8 +92,8 @@ use_note:
   means: "The spiritual and temporal estate meant the old division of Christians into clergy and everyone else, called a pure invention, every station being equally holy."
   not_for:
     - "'estate' as property, or 'spiritual' as inward or pious"
-    - "the priesthood claim itself, which sits in witt.term.we-are-all-priests"
-    - "the mocked claimed status of the 'spiritual', which sits in witt.term.spiritual-geysterey"
+    - "the priesthood claim itself"
+    - "the mocked claimed status of the 'spiritual'"
   years: {from: 1520, to: 1531}
   status: reviewed
 ---

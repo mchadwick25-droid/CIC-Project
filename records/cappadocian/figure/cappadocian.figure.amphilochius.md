@@ -28,9 +28,8 @@ dates:
   display: "c. 340/345 - after 394; bishop of Iconium; addressee of On the Holy Spirit and of Basil's canonical letters; named in the 381 communion law for the Asian diocese"
 narratable: true
 bridge_line: >-
-  A younger member of the circle. His request for a fuller answer became
-  Basil's On the Holy Spirit. He was bishop of Iconium, a city within this
-  world's region.
+  A younger member of the circle. His request for a fuller answer became Basil's On the Holy Spirit.
+  He was bishop of Iconium, a city within our region.
 relations:
 - type: associated-with
   target: cappadocian.story.doxology-stand

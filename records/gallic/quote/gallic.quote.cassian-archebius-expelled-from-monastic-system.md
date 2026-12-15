@@ -26,6 +26,7 @@ retrieval:
   - "participant wants Cassian's own words for Archebius's case, not a paraphrase"
   prefer_instead:
   - "participant wants Cassian's own dedications naming the shift from monk to bishop directly - retrieve a monk-bishop force/gravity record's own citations"
+  - "the participant asks for the passage whose sentence already contains this parenthesis (retrieve gallic.quote.archebius-carried-off-to-panephysis)"
 text: >-
   (for he vowed that he had not been summoned to that office as fit
   for it, but complained that he had been expelled from the monastic
@@ -51,7 +52,7 @@ use_note:
   means: "Cassian reports that Archebius denied being fit for the episcopate and complained he had been expelled from the monastic life as unworthy after thirty-seven years."
   not_for:
     - "Archebius's own direct speech, when it is Cassian's indirect report"
-    - "a separate passage from gallic.quote.archebius-carried-off-to-panephysis, whose sentence already contains this parenthesis"
+    - "a separate passage from the other, whose sentence already contains this parenthesis"
     - "a claim that all monk-bishops felt their office as a loss"
   years: {from: 426, to: 426}
   status: reviewed

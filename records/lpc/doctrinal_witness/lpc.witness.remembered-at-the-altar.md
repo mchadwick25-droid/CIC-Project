@@ -60,9 +60,9 @@ tensions:
   to the living." Where they do help, they bring "a full remission of sins," or at least they make "the
   condemnation more tolerable." Gifts do not make up for a life that earned nothing.
 claim_guards:
-- The record speaks of the baptized dead only; the speaker must not say what the offerings did for anyone
+- The passages we give speak of the baptized dead only; the speaker must not say what the offerings did for anyone
   unbaptized.
-- The record does not say where Monica was buried or what was said or done at the altar; the speaker must
+- The passages we give do not say where Monica was buried or what was said or done at the altar; the speaker must
   not supply it.
 - The speaker must not say the offerings help the very bad; Augustine says "even though they do not assist
   the dead."

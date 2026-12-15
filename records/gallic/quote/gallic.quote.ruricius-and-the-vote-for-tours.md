@@ -29,6 +29,8 @@ retrieval:
   prefer_instead:
   - "participant wants the psalm that answered the objectors - retrieve gallic.quote.the-psalm-that-answered-defensor instead, or alongside"
   - "participant wants the southern node's version of the same shape - retrieve gallic.quote.archebius-carried-off-to-panephysis alongside, not instead"
+  - "the participant asks for the psalm that answered the bishop Defensor (retrieve gallic.quote.the-psalm-that-answered-defensor)"
+  - "the participant asks how far the election was a capture (retrieve gallic.contested.election-as-capture)"
 text: >-
   Martin was called upon to undertake the episcopate of the church at Tours; but when he could not
   easily be drawn forth from his monastery, a certain Ruricius, one of the citizens, pretending that
@@ -71,8 +73,8 @@ use_note:
   means: "Sulpitius narrates how Martin was drawn to Tours by a ruse, acclaimed bishop by crowds, and opposed by some bishops who scorned his appearance."
   not_for:
     - "a neutral account of the objectors, when Sulpitius openly opposed them"
-    - "the election as uncontested in character, when that is weighed in gallic.contested.election-as-capture"
-    - "the psalm that answered the bishop Defensor, which sits in gallic.quote.the-psalm-that-answered-defensor"
+    - "the election as uncontested in character, when that is contested"
+    - "the psalm that answered the bishop Defensor"
     - "a standard procedure for episcopal elections throughout Gaul"
   years: {from: 397, to: 397}
   status: reviewed

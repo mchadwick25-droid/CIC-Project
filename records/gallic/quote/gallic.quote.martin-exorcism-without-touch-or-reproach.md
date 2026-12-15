@@ -27,6 +27,7 @@ retrieval:
   - "participant asks whether Martin's power was showy or restrained"
   prefer_instead:
   - "participant asks about the possessed themselves, or what happened after - retrieve the fuller Dialogues III.6 narrative"
+  - "the participant asks for Nesteros's teaching against showy exorcists (retrieve gallic.quote.humility-mistress-of-virtues-not-exorcism)"
 text: >-
   But if at any time Martin undertook the duty of exorcising the
   demons, he touched no one with his hands, and reproached no one in
@@ -55,7 +56,7 @@ use_note:
   means: "Gallus describes Martin exorcising without touch or rebuke, sending others out, bolting the doors and praying prostrate in sackcloth and ashes."
   not_for:
     - "proof that any particular exorcism occurred"
-    - "Nesteros's teaching against showy exorcists, which sits in gallic.quote.humility-mistress-of-virtues-not-exorcism"
+    - "Nesteros's teaching against showy exorcists"
     - "the ordinary practice of Gallic clergy, whom the text contrasts with Martin"
   years: {from: 404, to: 406}
   status: reviewed

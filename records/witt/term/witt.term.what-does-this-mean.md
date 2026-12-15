@@ -49,7 +49,7 @@ use_note:
   means: "'What does this mean?' meant the catechism's recurring question, asking a child to explain a teaching rather than recite it, in a father's staged voice."
   not_for:
     - "the question as a quiz to be passed"
-    - "the catechism's content broadly, which sits in witt.term.catechism"
+    - "the catechism's content broadly"
   years: {from: 1529, to: 1529}
   status: reviewed
 ---

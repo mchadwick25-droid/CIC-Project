@@ -35,6 +35,8 @@ retrieval:
   - "participant asks whether correction from an outside authority ever cost someone something real"
   - "participant asks how a simple, deeply devoted person experienced being corrected by someone more educated"
   - "participant asks whether losing a comforting picture of God can feel like losing God"
+  prefer_instead:
+  - "participant asks for the surrounding episode - retrieve desert.story.sarapion-anthropomorphite"
 relations:
 - type: associated-with
   target: desert.story.sarapion-anthropomorphite
@@ -44,7 +46,7 @@ use_note:
     - "a transcript, when it is Cassian's literary reconstruction"
     - "the Abbot Serapion of Conference V, a different elder"
     - "grief as mere sentimental attachment to a picture"
-    - "the surrounding episode, which is carried by desert.story.sarapion-anthropomorphite"
+    - "the surrounding episode"
   years: {from: 399, to: 399}
   status: reviewed
 ---

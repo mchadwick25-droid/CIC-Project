@@ -43,6 +43,8 @@ retrieval:
   - the participant means a court trial (the Priscillianist "trial" before Maximus - retrieve heretic / heresy and council / synod)
   - the question is about the athlete's combat as such (retrieve combat / athlete)
   - temptation by the devil in general (retrieve the devil / demons)
+  - "the participant asks for the athlete's combat as such (retrieve gallic.term.combat-athlete)"
+  - "the participant asks about heresy itself (retrieve gallic.term.heretic-heresy)"
 relations:
 - type: associated-with
   target: gallic.term.illusion
@@ -106,8 +108,8 @@ use_note:
   not_for:
     - "an ordeal or misfortune only"
     - "temptation as enticement to sin"
-    - "a court trial, such as the Priscillianist one, whose heresy sits in gallic.term.heretic-heresy"
-    - "the athlete's combat as such, which sits in gallic.term.combat-athlete"
+    - "a court trial, such as the Priscillianist one, whose heresy is a separate matter"
+    - "the athlete's combat as such"
   years: {from: 397, to: 434}
   status: reviewed
 ---

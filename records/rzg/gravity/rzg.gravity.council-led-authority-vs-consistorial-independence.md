@@ -32,16 +32,7 @@ relations:
   target: rzg.witness.what-we-have-not-agreed
 name: '[TENSIONAL] Council-Led Civic Authority (Zurich) vs. Consistorial Independence from Civil Control
   (Geneva)'
-description: 'We have never agreed, between our own two cities, who holds the final word over church discipline.
-  Zurich''s council has governed church and city as one body from our first days to our last. Geneva''s
-  own Consistory fought for, and only by 1555 substantially won, an independence from that same kind of
-  magistrate''s claim. Both poles are founded independently - Zurich''s in 1519, Geneva''s own Consistory
-  in 1541 - twenty-two years apart, by two different founding acts that never had occasion to converge.
-  We have not found the place where these become one arrangement, and we have not needed to: each city
-  holds its own legitimate answer to the same underlying question, and this world''s own life never converged
-  on Zurich''s own side within our own construction window. The wider Reformed world''s later convergence
-  toward a Geneva-influenced pattern is a fact about our own descendants, not about Zurich and Geneva
-  as we actually stood.'
+description: 'We have never agreed, between our own two cities, who holds the final word over church discipline. Zurich''s council has governed church and city as one body from our first days. Geneva''s own Consistory fought for independence from that same kind of magistrate''s claim. It only substantially won it by 1555. Each pole was founded on its own. Zurich''s began in 1519. Geneva''s Consistory began in 1541. That is twenty-two years apart. They were two different founding acts, and they never had occasion to meet. We have not found the place where these become one arrangement. We have not needed to. Each city holds its own legitimate answer to the same underlying question. In our years the two never came together.'
 manifestations:
 - Zurich's council governing church and city as one body, unbroken, 1519 to 1650
 - Geneva's own Consistory, founded 1541, fighting to stay independent of civil-council control

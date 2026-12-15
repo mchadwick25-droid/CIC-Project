@@ -23,7 +23,7 @@ text: "In the name of the holy Trinity. The ordinance which the angel of the Lor
 modern_rendering: >-
   In the name of the holy Trinity. This is the rule which the angel of the Lord gave to Abba
   Pachomius as a command.
-speaker_or_author: "the Ethiopic rule's own opening superscription"
+speaker_or_author: "the rule's own opening words"
 license: verbatim
 modern_lens_note: >-
   No significant modern-lens risk identified: "Trinity," "angel," and "Abba" are terms this world
@@ -39,10 +39,10 @@ relations:
 - type: associated-with
   target: desert.figure.pachomius
 use_note:
-  means: "The received Ethiopic recension of the Pachomian rules opens by calling itself the ordinance the angel of the Lord commanded to Abba Pachomius."
+  means: "The rule handed down under Pachomius's name opens by calling itself the ordinance the angel of the Lord commanded to Abba Pachomius."
   not_for:
     - "a claim that an angel in fact dictated the rule"
-    - "the Ethiopic wording as Jerome's Latin Praecepta or a Coptic original"
+    - "this wording as Jerome's Latin Praecepta or a Coptic original"
     - "the angel frame as only Palladius's or Sozomen's packaging, when it stands in the received rule text itself"
   years: {from: 320, to: 346}
   status: reviewed

@@ -44,12 +44,7 @@ relations:
 - type: illustrated-by
   target: hal.story.marcella-standing
 name: Independent female exegetical authority - Marcella [TENSIONAL]
-description: 'A woman recognized, in her own right and her own house, as the one to whom Roman clergy
-  brought disputed scriptural questions after 385 - the same recognition-currency Jerome held (personal
-  scriptural credibility, voluntarily recognized, outside office), held from a materially independent
-  position. A genuine counter-current the ecology cannot be honestly described without: it prevents
-  the world from being reducible to the patronage-and-reputation system around its central scholar.
-  Rome-based, single-sourced, and ended by the 410 sack.'
+description: "A woman was recognized, in her own right and in her own house, as the one to whom Roman clergy brought disputed questions of scripture after 385. She held the same standing Jerome held: learning in scripture, freely recognized, outside any office. She held it from a position that did not depend on him. This runs against the system of patronage and reputation around Jerome, and our story is not honest without it. It was based in Rome, it rests on one source, and it ended with the sack of 410."
 manifestations:
 - clergy, sometimes priests, bringing disputed scriptural questions to her house for resolution (Ep.
   127's claim - the sole attestation)
@@ -60,7 +55,7 @@ manifestations:
 - her materially independent position - her own settled wealth, needing no patron
 classification: tensional
 use_note:
-  means: "Marcella's reported independent exegetical authority is a tensional counter-current, real to the ecology but attested only by one post-mortem source."
+  means: "Marcella's reported independent standing as a scriptural authority runs against the patronage around Jerome, yet only one source, written after her death, attests it."
   not_for:
     - "presenting it as documented independent female authority"
     - "treating it as a rival pole to the patronage system"

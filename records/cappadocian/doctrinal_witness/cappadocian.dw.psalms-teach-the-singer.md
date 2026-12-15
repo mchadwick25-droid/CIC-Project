@@ -25,6 +25,8 @@ retrieval:
   retrieve_when:
   - "participant says they read scripture and come away confused or bored"
   - "participant asks whether the violence in some scripture texts troubled this world"
+  prefer_instead:
+  - "participant asks about the Neocaesarean night vigil - retrieve cappadocian.quote.basil-on-antiphonal-psalmody instead"
 text: >-
   For someone confused or bored by scripture, we would not counsel trying
   harder at reading. What worked for most of us was reception before
@@ -35,22 +37,20 @@ text: >-
   it was the only path there was, and we did not treat it as second-best. We
   cannot give you our teachers' answer on the violence in our scriptures.
 positions:
-- reception before analysis, practiced through repeated psalm-singing at fixed hours, was this world's
-  own actual method of scriptural formation for most believers
-- the psalms interpreting the singer, rather than the reverse, was treated as real theological
-  education, not a lesser substitute for it
+- reception before analysis was how most of us were formed in scripture. We sang psalms over and over,
+  at set hours
+- the psalms interpreting the singer, rather than the reverse, was treated as real theological education,
+  not a lesser substitute for it
 tensions:
 - we cannot give our teachers' answer on the violence in scripture
 relations:
 - type: associated-with
   target: cappadocian.quote.basil-on-antiphonal-psalmody
 use_note:
-  means: This witness says repeated psalm-singing at fixed hours, reception before analysis, was most
-    believers' real scriptural formation.
+  means: "Repeated psalm-singing at fixed hours, reception before analysis, was most believers' real scriptural formation."
   not_for:
-  - any account of how this world felt about violence in scripture, which these records do not give
-  - the Neocaesarean night vigil, which sits in cappadocian.quote.basil-on-antiphonal-psalmody, as every
-    community's practice
+  - any account of how this world felt about violence in scripture, which we do not give here
+  - the Neocaesarean night vigil as every community's practice
   - psalmody as a lesser substitute for study
   years:
     from: 360

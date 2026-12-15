@@ -26,11 +26,7 @@ relations:
   target: hal.force.sack-of-rome
 name: Marcella's household reading practice, pre-Jerome [1B - initiating/internal]
 kind: initiating
-description: 'A widow who had already chosen, on her own initiative, the discipline that
-  later became this world''s shared practice - plain dress, fasting, scriptural study in
-  her own house on the Aventine - before any outside teacher named or systematized it for
-  her. The internal seed of the world: the household Jerome arrived INTO, not one he
-  created.'
+description: "A widow had already chosen, on her own, the discipline that became our shared practice. She dressed plainly, fasted, and studied scripture in her own house on the Aventine. No outside teacher had yet named it or put it in order for her. This was the seed from within: the household Jerome arrived in, not one he made."
 manifestations:
 - her refusal of remarriage to a man of consular rank, and the ascetic commitment that
   followed (dating to her early widowhood)

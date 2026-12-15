@@ -33,6 +33,8 @@ retrieval:
   prefer_instead:
   - participant is asking about the later cult of Martin at Tours, the basilica, or Gregory of Tours -
     outside our window and evidence
+  - "the participant asks for the make-up and ranks of the funeral crowd (retrieve gallic.quote.martin-funeral-procession-ranks and gallic.quote.martin-funeral-crowd-and-monks)"
+  - "the participant asks for the death scene itself (retrieve gallic.quote.martin-rebukes-the-devil-and-dies)"
 text: >-
   each single person preferred that he himself should grieve, but that another should rejoice. Thus
   then this multitude, singing hymns of heaven, attended the body of the sainted man onwards to the
@@ -65,8 +67,8 @@ use_note:
   means: "Sulpitius, in Letter III to Bassula, sets Martin's psalm-singing funeral against a Roman triumph, its followers men who had overcome the world, and says hymns honor him."
   not_for:
     - "an established cult or feast of Martin, when the line is Sulpitius's rhetoric written months after the death"
-    - "the make-up and ranks of the funeral crowd, which sit in gallic.quote.martin-funeral-procession-ranks and gallic.quote.martin-funeral-crowd-and-monks"
-    - "the death scene itself, which sits in gallic.quote.martin-rebukes-the-devil-and-dies"
+    - "the make-up and ranks of the funeral crowd"
+    - "the death scene itself"
   years: {from: 397, to: 397}
   status: reviewed
 ---

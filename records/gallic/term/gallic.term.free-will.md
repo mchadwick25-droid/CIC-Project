@@ -55,6 +55,7 @@ retrieval:
   - predestination as Augustine's word (retrieve predestination)
   - modern philosophical free will (determinism, compatibilism), which is not our question
   - Tours, whose literature does not raise the matter
+  - "the participant asks for grace as such (retrieve gallic.term.grace)"
 relations:
 - type: associated-with
   target: gallic.term.purity-of-heart
@@ -142,7 +143,7 @@ use_note:
   not_for:
     - "a philosophical question about determinism"
     - "the Pelagian half of a grace-versus-works binary"
-    - "grace as such, which sits in gallic.term.grace"
+    - "grace as such"
     - "a Tours teaching, whose literature does not raise the matter"
   years: {from: 415, to: 434}
   status: reviewed

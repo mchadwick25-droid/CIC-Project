@@ -48,6 +48,10 @@ sources:
 - source_id: gallic.source.gennadius-de-viris-illustribus
   locus: "ch. XIX: Martin 'famous for signs and wonders and virtues' (ancient text; Richardson's 'Virtues or miracles' editorial)"
   license: public-domain
+retrieval:
+  prefer_instead:
+  - "the participant asks for the grace of the grace argument or the word's lexicon entry (retrieve gallic.gravity.grace-and-effort and gallic.term.virtus)"
+  - "the participant asks about Cassian and miracles (retrieve gallic.quote.cassian-refuses-to-weave-a-tale-of-miracles)"
 relations:
 - type: associated-with
   target: gallic.gravity.monk-bishop
@@ -127,8 +131,7 @@ description: >-
   senses that God's power is present, and raises the man back to life (Vita VII). Gallus reports
   that Martin himself used to say something else, too. He sensed less of that power as bishop than
   he remembered having before he held the office (Dial. II.4). One of Sulpitius's letters defends
-  that same power against a skeptic. Gennadius, writing later, calls Martin a man famous for signs,
-  wonders, and virtues.
+  that same power against a skeptic.
 
   Cassian refuses this on principle. He says plainly that he will not try to tell stories about
   God's wonders, however many he has witnessed himself. Such stories teach a reader nothing about
@@ -142,13 +145,9 @@ description: >-
 
   This gravity organizes the north's literature completely. The Vita, the Letters, and the Dialogues
   are all built from acts of power. The north's account of the episcopate, power lost through
-  office, depends on it too. But it rests mostly on one voice, Sulpitius's alone. Gennadius confirms
-  only that Martin was famous for signs, not that power organizes a monk's whole life. Cassian
-  refuses the whole approach outright. For that reason, it is a tensional gravity, not a primary
-  one. It is real and unresolved, resting on one voice rather than broad agreement. It is the steady
-  counter-force that keeps this world from being reduced to the south's interior program alone. It
-  does not organize the whole world. But the world cannot be described without it. No link between
-  this gravity and the grace controversy has been shown.
+  office, depends on it too. But it rests mostly on one voice, Sulpitius's alone. Cassian refuses
+  the whole approach outright. It is real and unresolved, and it keeps our houses from being only
+  the south's interior program.
 
   Under institutional pressure the gravity shifts rather than holds steady. Martin felt less power
   as bishop than as monk, by his own account. He felt a further loss after a forced communion with
@@ -166,9 +165,9 @@ use_note:
   means: "Miracle, exorcism and blessed objects hold the northern literature together while Cassian refuses wonder-tales on principle, so the saint's power and the monk's humility pull against each other."
   not_for:
     - "historical proof that the miracles occurred"
-    - "Cassian as a witness to wonders, when he declines them, as in gallic.quote.cassian-refuses-to-weave-a-tale-of-miracles"
-    - "the grace of the grace argument or the word's lexicon entry, which sit in gallic.gravity.grace-and-effort and gallic.term.virtus"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "Cassian as a witness to wonders, when he declines them"
+    - "the grace of the grace argument or the meaning of the word itself"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 435}
   status: reviewed
 ---

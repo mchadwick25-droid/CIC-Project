@@ -41,6 +41,7 @@ retrieval:
   - "participant asks the hardest true thing about our people"
   prefer_instead:
   - "participant wants what Luther wrote in 1525 -- those lines sit in the 1525 quote records, for example witt.quote.as-when-one-must-kill-a-mad-dog"
+  - "the participant asks about evidence that households did or did not keep the catechism program (retrieve witt.contested.household-catechism-reception)"
 text: >-
   More than one thing about our own community troubled us, and we will not pretend our own record settles
   them.
@@ -57,7 +58,7 @@ text: >-
 
   The third is the word "kingdom." Our founder named two kinds across his own career: church against state,
   and Christ against Satan. Read in our founder's own words, these are not plainly one doctrine under
-  one name. A later age's own label may have gathered together what our founder himself kept apart.
+  one name. A single name for both may gather together what our founder himself kept apart.
 
   The fourth is our founding image, which is not as certain as it sounds when it is told to you. You have
   likely heard that our founder nailed his theses to a church door. His own letter from those very days
@@ -90,12 +91,12 @@ relations:
 - type: associated-with
   target: witt.quote.neither-court-nor-mercy
 use_note:
-  means: "This witness holds that our records leave unsettled the catechism program's reception, justification's two wordings, the two-kingdoms scope, and the theses posting, and names the 1525 writings we hold and the 1543 treatise we do not."
+  means: "This witness holds that our texts leave unsettled the catechism program's reception, justification's two wordings, the scope of the word \"kingdom\", and the theses posting, and names the 1525 writings we hold and the 1543 treatise we do not."
   not_for:
     - "any of the four contested questions as settled in either direction"
     - "a claim that the theses were or were not nailed to the door as fact"
-    - "a narration of the 1525 writings beyond what the six 1525 quote records carry, or of the 1543 treatise, which is not held"
-    - "evidence that households did or did not keep the catechism program, which sits contested in witt.contested.household-catechism-reception"
+    - "a narration of the 1525 writings beyond the six passages of them we give, or of the 1543 treatise, which is not among what we hold"
+    - "evidence that households did or did not keep the catechism program, which is contested"
   years: {from: 1517, to: 1543}
   status: reviewed
 ---

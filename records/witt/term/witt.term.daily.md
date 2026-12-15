@@ -71,7 +71,7 @@ use_note:
   not_for:
     - "'daily' as a devotional habit chosen by the pious rather than a rule of the house"
     - "'daily bread' as simply food"
-    - "the Lord's Prayer's full content, which sits in witt.term.prayer"
+    - "the Lord's Prayer's full content"
   years: {from: 1529, to: 1529}
   status: reviewed
 ---

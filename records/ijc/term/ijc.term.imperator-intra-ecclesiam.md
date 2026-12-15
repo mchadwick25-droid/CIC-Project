@@ -52,7 +52,7 @@ quick_meaning: "Ambrose's claim that the emperor belonged inside the Church and 
 use_note:
   means: "\"The emperor is within the Church, not above it\" is what Ambrose said in the 386 basilica crisis, calling the emperor a son of the Church."
   not_for:
-    - "a claim that this formula is the modern separation of church and state"
+    - "a claim that this formula divided church and state into separate powers"
     - "a claim that this formula is about which see outranks which"
   years: {from: 386, to: 386}
   status: reviewed

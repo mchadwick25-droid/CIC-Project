@@ -41,6 +41,7 @@ retrieval:
   - a confessor as a priest who hears confession (that sense is later; retrieve penance / satisfaction or disclosure of thoughts)
   - actual martyrs of the persecutions
   - Priscillian's execution as a "martyrdom" (another world's territory)
+  - "the participant asks about the monk's telling of thoughts (retrieve gallic.term.disclosure-of-thoughts)"
 relations:
 - type: associated-with
   target: gallic.term.monk-solitary
@@ -107,10 +108,10 @@ distortion_risk: medium
 use_note:
   means: "Bloodless martyrdom covered three unconnected senses: Martin a martyr in will without bloodshed for Sulpitius, Vincent's Confessors suffering short of death, and Cassian's strict monks crucified daily."
   not_for:
-    - "a confessor as a priest who hears confessions, a later sense; the monk's telling of thoughts sits in gallic.term.disclosure-of-thoughts"
+    - "a confessor as a priest who hears confessions; the monk's telling of thoughts is a different matter"
     - "the three senses as one doctrine, when the voices do not cite one another"
-    - "white martyrdom as a later category read backward"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "a named category of bloodless martyrdom beyond what the three voices say"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 435}
   status: reviewed
 ---

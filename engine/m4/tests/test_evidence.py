@@ -517,13 +517,15 @@ def test_a_record_with_no_claim_guards_carries_no_such_key():
     assert all("claim_guards" not in c for c in selected)
 
 
-def test_render_evidence_block_renders_claim_guards_as_a_rider_on_the_candidate_line():
+def test_render_evidence_block_keeps_claim_guards_apart_from_the_candidate_line():
+    from engine.m4.evidence import LIMITS_HEAD
+
     evidence = {"candidates": [{"id": "fix.story.guarded", "record_type": "story", "head": "A soldier shared his cloak.", "claim_guards": _GUARDED["claim_guards"]}], "thin_ground": [], "figures_already_named": []}
-    block = render_evidence_block(evidence)
-    lines = [l for l in block.splitlines() if "[[fix.story.guarded]]" in l]
-    assert len(lines) == 1  # on the SAME line as the candidate, not a separate section
-    assert "MUST NOT ASSERT" in lines[0]
-    assert _GUARDED["claim_guards"][0] in lines[0]
+    block = render_evidence_block(evidence).splitlines()
+    candidate, guard = [l for l in block if "[[fix.story.guarded]]" in l]
+    assert "MUST NOT ASSERT" not in candidate
+    assert block.index(LIMITS_HEAD) < block.index(guard)
+    assert guard.startswith("- [[fix.story.guarded]] MUST NOT ASSERT: ") and _GUARDED["claim_guards"][0] in guard
 
 
 _UNKNOWN = {
@@ -552,12 +554,13 @@ def test_a_stories_absent_detail_rides_on_its_line_without_costing_a_candidate_i
     assert any(c["id"] == "fix.story.unknown" for c in chosen)
 
 
-def test_a_quote_line_carries_its_not_for_as_a_rider_and_a_voiced_quote_does_not():
+def test_a_quote_keeps_its_not_for_in_the_limits_section():
     quote = {"id": "fix.quote.q", "record_type": "quote", "head": "Words.", "speaker": "Augustine", "gist": "Correct in love.",
              "claim_guards": ["a claim that the blows are a church penalty"]}
     block = render_evidence_block({"candidates": [quote], "thin_ground": [], "figures_already_named": []})
     line = next(l for l in block.splitlines() if "[[quote:fix.quote.q]]" in l)
-    assert line.endswith("| means: Correct in love. | MUST NOT ASSERT: a claim that the blows are a church penalty")
+    assert line.endswith("| means: Correct in love.")
+    assert "- [[fix.quote.q]] MUST NOT ASSERT: a claim that the blows are a church penalty" in block.splitlines()
     voiced = render_evidence_block({"candidates": [{**quote, "already_told_this_session": True}], "thin_ground": [], "figures_already_named": []})
     assert "MUST NOT ASSERT" not in voiced
 
@@ -1607,7 +1610,7 @@ _DISTINCT_GUARD_RECORDS = (
 )
 
 
-def test_every_guard_line_of_a_record_reaches_its_rider_distinct_claims_included():
+def test_every_guard_line_of_a_record_reaches_its_limit_row_distinct_claims_included():
     from engine.m1.loader import load_world_records
 
     for world, rid in _DISTINCT_GUARD_RECORDS:
@@ -1615,7 +1618,7 @@ def test_every_guard_line_of_a_record_reaches_its_rider_distinct_claims_included
         guards = list(record.get("claim_guards") or []) + list((record.get("use_note") or {}).get("not_for") or [])
         assert len(guards) >= 2, rid
         candidate = {"id": rid, "record_type": record["record_type"], "head": "Head.", "claim_guards": guards}
-        line = next(l for l in render_evidence_block({"candidates": [candidate], "thin_ground": [], "figures_already_named": []}).splitlines() if rid in l)
+        line = next(l for l in render_evidence_block({"candidates": [candidate], "thin_ground": [], "figures_already_named": []}).splitlines() if rid in l and "MUST NOT ASSERT" in l)
         assert all(g in line for g in guards), (rid, [g for g in guards if g not in line])
 
 
@@ -1781,3 +1784,27 @@ def test_assemble_evidence_applies_the_cap_and_the_switch_off_reproduces_the_unc
     assert uncapped["candidates"][0]["id"] in {c["id"] for c in capped["candidates"]}
     monkeypatch.setattr(evidence, "OFFER_CAP", 1000)
     assert assemble_evidence(**kw) == uncapped
+
+
+def test_prefer_instead_condition_drops_the_pointer_in_either_form():
+    from engine.m4.evidence import prefer_instead_condition
+    dash = "participant asks about the kept memory - retrieve fix.term.the-real-match"
+    paren = "the participant asks about the kept memory (retrieve fix.term.the-real-match)"
+    assert prefer_instead_condition(dash) == "participant asks about the kept memory"
+    assert prefer_instead_condition(paren) == "the participant asks about the kept memory"
+    assert prefer_instead_condition("participant wants the doctrine") == "participant wants the doctrine"
+
+
+def test_prefer_instead_pointer_words_never_demote():
+    """The pointer's own id ("fix", "term") is not part of the ask."""
+    record = {"retrieval": {"prefer_instead": ["the participant asks about the kept memory (retrieve fix.term.the-real-match)"]}}
+    from engine.m4.evidence import _prefer_instead_demotes
+    assert not _prefer_instead_demotes({"fix", "term", "real", "match"}, record)
+    assert _prefer_instead_demotes({"memory"}, record)
+
+
+def test_prefer_instead_condition_never_keeps_a_record_id():
+    from engine.m4.evidence import prefer_instead_condition
+    note = "participant wants the whole story -- lpc.story.the-psalms-on-the-wall gives that"
+    assert "lpc" not in prefer_instead_condition(note)
+    assert "psalms" not in prefer_instead_condition(note)

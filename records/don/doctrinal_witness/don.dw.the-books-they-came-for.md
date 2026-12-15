@@ -101,7 +101,7 @@ use_note:
     - "a claim about how the Donatists argued for the resurrection"
     - "a claim that the Donatists appealed to eyewitness memory of Jesus"
     - "a claim that the Abitinian martyr acts are cleanly Donatist"
-    - "a claim about Cyprian's council of 256 as the precedent for rebaptism, which sits in don.dw.older-than-the-schism"
+    - "a claim about Cyprian's council of 256 as the precedent for rebaptism"
   years: {from: 311, to: 411}
   status: reviewed
 ---

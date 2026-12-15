@@ -87,7 +87,7 @@ use_note:
   not_for:
     - "'Scripture alone' as a slogan that the Fathers and councils are worthless, since no such Latin formula occurs in these texts"
     - "Luther's sharp wording as the Confession's own gentler position"
-    - "the Word's broader power, which sits in witt.term.the-word"
+    - "the Word's broader power"
   years: {from: 1520, to: 1546}
   status: reviewed
 ---

@@ -77,9 +77,9 @@ relations:
 - type: associated-with
   target: don.gravity.refusal-against-recourse
 use_note:
-  means: "On the compilers' contested reading, the three turns to imperial machinery were exceptions within a principled refusal, not opportunism; no Donatist account of them survives."
+  means: "On a contested reading, the three turns to imperial machinery were exceptions within a principled refusal, not opportunism; no Donatist account of them survives."
   not_for:
-    - "a claim that the label 'principled refusal against pragmatic exception' comes from the Donatists rather than the build's own synthesis"
+    - "a claim that the label 'principled refusal against pragmatic exception' comes from the Donatists"
     - "a claim that the three turns were opportunism all along"
     - "a claim that the Donatists experienced the three instances as exceptions to a principle"
   years: {from: 313, to: 399}

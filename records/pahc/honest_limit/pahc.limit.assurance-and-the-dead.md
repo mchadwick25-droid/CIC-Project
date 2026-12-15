@@ -40,7 +40,7 @@ nearest_material:
 - pahc.quote.two-ways-one-of-life-and-one-of-death
 relations: []
 use_note:
-  means: "The record's writers say that those made perfect in love now have a place among the godly and that the apostles and martyrs are with the Lord, and they hope for a rising when the Lord comes, with no full account of the time between."
+  means: "Our writers say that those made perfect in love now have a place among the godly and that the apostles and martyrs are with the Lord, and they hope for a rising when the Lord comes, with no full account of the time between."
   not_for:
     - "a claim that these writers set a present place with the Lord against the rising, or the rising against it"
     - "a claim about where any person went after death, including anyone the visitor names"

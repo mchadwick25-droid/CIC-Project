@@ -34,18 +34,15 @@ name: "The ascetic ferment and its ordering [2B - ongoing/internal]"
 kind: ongoing
 matrix_cell: 2B
 description: >-
-  The movement to give things up spread across Anatolia under the influence
-  of Eustathius of Sebaste. Its wildest forms were censured at the council
-  of Gangra, in the 340s; the date is contested. Some broke up households.
-  Some urged slaves to leave their masters. Some fasted against the feasts,
-  and some met apart. Over the next decades the movement was reordered into
-  brotherhoods and sisterhoods tied to the church, with growing rules. Some
-  of it alarmed even the friends of holiness. The bishops wrote their
-  censures. Others built instead: houses of the common life, with a rule,
-  obedience, and a door for guests. This force gave the ordered brotherhood
-  its form. It made the household a border zone. It staffed the poorhouses
-  with ascetic nurses. It also began the pattern of monks becoming bishops,
-  though that link is a modern reconstruction.
+  The movement to give things up spread across Anatolia under the influence of Eustathius of
+  Sebaste. Its wildest forms were censured at the council of Gangra, in the 340s; the date is not
+  settled. Some broke up households. Some urged slaves to leave their masters. Some fasted against
+  the feasts, and some met apart. Over the next decades the movement was reordered into brotherhoods
+  and sisterhoods tied to the church, with growing rules. Some of it alarmed even the friends of
+  holiness. The bishops wrote their censures. Others built instead: houses of the common life, with
+  a rule, obedience, and a door for guests. This force gave the ordered brotherhood its form. It
+  made the household a border zone. It staffed the poorhouses with ascetic nurses. It may also have
+  begun the pattern of monks becoming bishops, though no writing of ours says so.
 manifestations:
 - radical expressions - households dissolved, slaves encouraged to leave masters, fasts kept against feasts, separatist assemblies
 - the Gangra censures (c. 340s, date Contested)

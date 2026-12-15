@@ -26,11 +26,7 @@ relations:
   target: hal.story.marcella-death
 name: The 410 Gothic sack of Rome [3A - ending/external]
 kind: ending
-description: 'Alaric''s forces take Rome; Marcella''s Aventine household is broken into, she is roughly
-  handled by soldiers demanding treasure a household had already given away years before, and she
-  dies soon after. The single clearest ending-force within the world''s own span: it removes the
-  Rome pole''s independent center, and the world''s final decade is Bethlehem-concentrated in a way
-  its earlier decades were not.'
+description: "Alaric's forces took Rome in 410. Soldiers broke into Marcella's household on the Aventine and handled her roughly. They demanded treasure that the household had given away years before. She died soon after. This was the clearest ending in our years. It ended the Roman center of the circle. After it, our last decade centered on Bethlehem as our earlier decades had not."
 manifestations:
 - the soldiers in the house, and her reported calm (epitaph-genre detail, handled as such)
 - her death shortly after, with Principia beside her

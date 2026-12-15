@@ -33,6 +33,8 @@ retrieval:
   - "participant wants the surviving elite's moral ruin - retrieve gallic.quote.salvian-on-treves-ruined-elite"
   - "participant wants the circus petition and Salvian's rebuke - retrieve gallic.quote.salvian-on-the-demand-for-circuses"
   - "participant wants the whole episode told as a story - retrieve gallic.story.circuses-amid-the-ruins, which this record is drawn from"
+  - "the participant asks for the circus petition (retrieve gallic.quote.salvian-on-the-demand-for-circuses)"
+  - "the participant asks about the count of sacks (retrieve gallic.quote.salvian-on-treves-ruined-elite)"
 text: >-
   This can be quickly tested by the example of the greatest city of Gaul, three times destroyed by
   successive captures, yet when the whole city had been burned to the ground, its wickedness increased
@@ -67,8 +69,8 @@ relations:
 use_note:
   means: "Salvian, in On the Government of God, describes the greatest city of Gaul after repeated sacks, its dead lying unburied, a sight he says he himself endured."
   not_for:
-    - "a consistent count of the sacks, when Salvian says three here and four in gallic.quote.salvian-on-treves-ruined-elite"
-    - "the circus petition, which sits in gallic.quote.salvian-on-the-demand-for-circuses"
+    - "a consistent count of the sacks, when Salvian says three here and four in another passage"
+    - "the circus petition"
     - "a lament for the dead, when Salvian uses them as an indictment of the living"
   years: {from: 439, to: 450}
   status: reviewed

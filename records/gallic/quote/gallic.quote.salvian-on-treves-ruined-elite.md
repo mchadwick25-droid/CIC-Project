@@ -34,6 +34,8 @@ retrieval:
   - "participant wants the corpses and the aftermath - retrieve gallic.quote.salvian-on-the-unburied-dead"
   - "participant wants the circus petition and Salvian's rebuke - retrieve gallic.quote.salvian-on-the-demand-for-circuses"
   - "participant wants the whole episode told as a story - retrieve gallic.story.circuses-amid-the-ruins, which this record is drawn from"
+  - "the participant asks for the demand for circuses (retrieve gallic.quote.salvian-on-the-demand-for-circuses)"
+  - "the participant asks about the count of sacks (retrieve gallic.quote.salvian-on-the-unburied-dead)"
 text: >-
   I myself have seen men of lofty birth and honor, though already despoiled and plundered, still less
   ruined in fortunes than in morality; for, ravaged and stripped though they were, something still
@@ -64,9 +66,9 @@ relations:
 use_note:
   means: "Salvian, in On the Government of God, says Trier's despoiled nobles lost more in character than in fortune and that the city was stormed four times."
   not_for:
-    - "a settled number of sacks, when Salvian says three in gallic.quote.salvian-on-the-unburied-dead"
+    - "a settled number of sacks, when Salvian says three in another passage"
     - "a neutral report rather than a preacher's moral indictment"
-    - "the demand for circuses, which sits in gallic.quote.salvian-on-the-demand-for-circuses"
+    - "the demand for circuses"
   years: {from: 439, to: 450}
   status: reviewed
 ---

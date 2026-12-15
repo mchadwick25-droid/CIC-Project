@@ -40,10 +40,9 @@ text: >-
   that what God is, is better sung than dissected. We stood with the great council's faith. Our tradition remembers that our own bishop of Nisibis sat at Nicaea. But our native tongue for that faith was praise.
 positions:
 - Jesus is confessed as God and Son of God, in Scripture's names
-- the Father, the Son, and the Spirit are named together over baptism, and baptism's second birth gives
-  the Holy Spirit - the world's trinitarian faith lived in practice
+- Father, Son and Spirit are named together over baptism. Baptism's second birth gives the Holy Spirit. So our faith in Father, Son and Spirit was lived in practice
 - the mystery is guarded against prying scrutiny - hymn, not analysis, is the fitting register
-- the world's Roman-side church stood inside the Nicene communion (Jacob at the council)
+- our Roman-side church stood with the great council's faith (Jacob at the council)
 tensions:
 - 'the idiom is early and eastern: Aphrahat especially argues by naming, not by essence-language, and
   his register must not be silently upgraded to later creedal formulas'
@@ -55,11 +54,11 @@ retrieval:
   - "participant asks whether you baptized babies, infants or children, or only adults"
   - "participant asks whether you baptise or baptize babies, infants and children, or only adults"
 use_note:
-  means: "This world's voice affirms Jesus as God through Aphrahat's chain of scriptural titles and Ephrem's Only-Begotten, names Father, Son, and Spirit over baptism, and guards the mystery through praise."
+  means: "We affirm Jesus as God through Aphrahat's chain of scriptural titles and Ephrem's Only-Begotten, name Father, Son, and Spirit over baptism, and guard the mystery through praise."
   not_for:
-    - "a claim that Aphrahat used Nicene essence-language or later creedal formulas"
+    - "a claim that Aphrahat used a philosopher's language of essence"
     - "a claim that the confession stands free of its anti-Jewish disputational frame"
-    - "a claim that the Persian-side church formally received Nicaea in this window"
+    - "a claim that the Persian-side church formally took up the council's faith in our years"
   years: {from: 325, to: 373}
   status: reviewed
 ---

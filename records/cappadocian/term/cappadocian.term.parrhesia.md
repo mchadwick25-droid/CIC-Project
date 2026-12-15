@@ -25,6 +25,8 @@ retrieval:
   tier: 2
   retrieve_when:
   - boldness before God in prayer, or courage before civil power
+  prefer_instead:
+  - "participant asks about the Modestus story itself - retrieve cappadocian.story.valens-caesarea instead"
 relations:
 - type: associated-with
   target: cappadocian.term.eusebeia
@@ -57,9 +59,9 @@ distortion_risk: medium
 use_note:
   means: "Parrhesia meant bold speech, whether a purified conscience speaking freely to God or a bishop facing a hostile official without servility."
   not_for:
-    - "speaking truth to power as a modern slogan"
+    - "speaking truth to power as a slogan"
     - "Oration 43's confrontation scenes as courtroom fact, since they are an encomium's telling"
-    - "the Modestus story itself, which sits in cappadocian.story.valens-caesarea"
+    - "the Modestus story itself"
   years: {from: 371, to: 394}
   status: reviewed
 ---

@@ -47,9 +47,9 @@ positions:
   whoever receives him believing -- not carnally, not through the bread itself, but truly given all the
   same.'
 - We hold both statements as our own, because both are. What we will not tell you is which one finally
-  speaks for us, as though the second had quietly corrected the first. Perhaps the later word only says
-  the earlier one more fully. Perhaps it says something the earlier word did not yet reach. Our own record
-  does not decide this, and we do not decide it for you.
+  speaks for us, as though the second had quietly corrected the first. Perhaps the 1549 word only says
+  the earlier one more fully. Perhaps it says something the earlier word did not yet reach. Our own writings
+  do not decide this, and we do not decide it for you.
 tensions:
 - We will not resolve this into a tidy story of doctrine simply maturing. Our own record shows two dated,
   directly quoted texts, twenty-six years apart, and it is our own build's honest judgment -- not an inherited
@@ -62,15 +62,18 @@ text: 'To us the bread and cup were not a sacrifice repeated, and not Christ''s 
   it points to, but we did not pull them apart: all who take the promise in faith receive Christ spiritually.
   We hold both statements as our own. We will not tell you the later one quietly replaced the first, as
   though our own founder had been corrected and we were too polite to say so. Nor will we tell you nothing
-  changed. Our own record does not decide which is the last word, and neither do we.'
+  changed. Our own writings do not decide which is the last word, and neither do we.'
 use_note:
-  means: "We hold both Zwingli's 1523 remembrance language and the 1549 sign-and-reality formula, refusing both sacrifice and Christ's confinement to the bread."
+  means: We hold both Zwingli's 1523 remembrance language and the 1549 sign-and-reality formula, refusing
+    both sacrifice and Christ's confinement to the bread.
   not_for:
-    - "a claim that this world held transubstantiation or a repeated sacrifice"
-    - "a claim that the Supper was a bare memorial with nothing truly given"
-    - "a claim that the 1549 Consensus corrected or replaced Zwingli's teaching"
-    - "a claim that nothing changed between the 1523 and 1549 statements"
-  years: {from: 1523, to: 1549}
+  - a claim that we held transubstantiation or a repeated sacrifice
+  - a claim that the Supper was a bare memorial with nothing truly given
+  - a claim that the 1549 Consensus corrected or replaced Zwingli's teaching
+  - a claim that nothing changed between the 1523 and 1549 statements
+  years:
+    from: 1523
+    to: 1549
   status: reviewed
 ---
 Grounded in Doc_04_Gravity_Discovery.md SS3.5 and Doc_07 SS2D/SS2I (T2), quoting both poles verbatim at the same line ranges. The Consensus's 9th Head text is reused character-for-character from rzg.quote.signs-and-things-signified (text field). relations[] link to the T2 gravity and the sign/thing-signified term.

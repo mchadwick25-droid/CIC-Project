@@ -44,6 +44,8 @@ retrieval:
   retrieve_when:
   - "participant asks how this world's teachers actually read Genesis - for bare facts, for hidden codes, or something else"
   - "participant asks how looking closely at ordinary created things counts as real theology in this tradition"
+  prefer_instead:
+  - "participant asks about the psalms as the unlettered believer's education - retrieve cappadocian.dw.reading-scripture and cappadocian.term.psalmodia instead"
 relations:
 - type: associated-with
   target: cappadocian.dw.reading-scripture
@@ -57,7 +59,7 @@ use_note:
   means: "Basil's eighth Hexaemeron homily says the few syllables about the creation of birds disclose the Creator's wisdom once their meaning is closely examined."
   not_for:
     - "license for allegory or hidden codes, which Basil sets against plain attentive reading"
-    - "the psalms as the unlettered believer's education, which sits in cappadocian.dw.reading-scripture through cappadocian.term.psalmodia"
+    - "the psalms as the unlettered believer's education"
     - "this world's canon list, which the homily does not address"
   years: {from: 360, to: 379}
   status: reviewed

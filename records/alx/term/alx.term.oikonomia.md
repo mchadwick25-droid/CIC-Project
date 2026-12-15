@@ -55,11 +55,11 @@ distortion_risk: high
 use_note:
   means: "Oikonomia meant God's whole plan for saving creation, unfolding through graduated teaching and centered on the Incarnation, not an improvised rescue."
   not_for:
-    - "using the modern financial sense of economy"
+    - "using the financial sense of economy"
     - "describing it as a rescue made up after something went wrong"
   years: {from: 180, to: 373}
   status: reviewed
 ---
-Imported from the old system's richer lexicon (alexlex041, "Oikonomia") at Mark's direction, as a draft,
-not a final version. The old record's citation of Irenaeus of Lyon is omitted here since no corresponding
+Imported from the old system's richer lexicon (alexlex041, "Oikonomia").
+The old record's citation of Irenaeus of Lyon is omitted here since no corresponding
 source record exists yet in the new registry.

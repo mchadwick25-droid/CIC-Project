@@ -39,28 +39,13 @@ relations:
 - type: associated-with
   target: desert.story.kellia-day
 name: "Manual labor as ascetic discipline [PRIMARY]"
-description: "Cheironaxia is hand-work, done both to make a living and as a discipline in its own right, against idleness. This
-  world understood it as the discipline itself, not merely as economic necessity.
+description: "Cheironaxia is hand-work. People did it to make a living. They also did it as a discipline in its own right, against idleness. This world saw it as the discipline itself, not just a need of the economy.
 
 
-  Three kinds of evidence support it independently: texts, papyri, and archaeology. The texts include Athanasius and
-  Palladius. The papyri include the Nepheros archive, which comes with caveats. It belongs to the rival Melitian
-  movement. Its own editors read it as falling somewhere between forms of organization. It has no clean fit to any of
-  this world's three groups. The archaeology includes at least one excavated commercial center at Kellia.
+  Our texts show it, Athanasius and Palladius among them. Survival, almsgiving and the fight against idleness all depend on it directly. It was seen as formation in itself. It holds in every part of this world.
 
 
-  The case is strong on every count. It appears in every kind of evidence this world offers. Material survival,
-  almsgiving, and the discipline against idleness all depend on it directly. It was understood as formation in itself.
-  It directly explains the specific evidence for the settlements' economic ties to villages. And it holds across every
-  part of this world. The evidence documents it directly and scholars broadly accept it, with no gap between the two.
-
-
-  It reinforces withdrawal. It also reinforces the pattern of economic ties to villages, which its own evidence partly
-  supplies. The tension carried by that pattern is with withdrawal's rhetoric specifically, not with manual labor
-  itself. Some tension is also noted with a purely contemplative reading of Evagrius's systematic teaching. That is
-  noted only as a soft tension, not declared as a firm relationship. Manual labor grows stronger under the force that
-  set this world in motion, the fact that martyrdom was no longer available. It is a direct, central response to that
-  pressure, not something that merely existed alongside it."
+  It strengthens withdrawal and the pattern of economic ties to villages. The tension in that pattern is with withdrawal's rhetoric, not with manual labor itself. There is also a soft tension, and only a soft one, with a purely contemplative reading of Evagrius's systematic teaching. Manual labor grew stronger as martyrdom ended. It answers that pressure directly. It was not something that merely sat beside it."
 classification: primary
 manifestations:
 - "Antony working with his hands from the start of his withdrawal (Vita SS3)"
@@ -71,7 +56,7 @@ use_note:
   means: "Hand-work was held to be a discipline in its own right, not merely economic necessity, though the same labor supplied the settlements' village trade ties."
   not_for:
     - "Presenting it as a job separate from formation"
-    - "Presenting the Nepheros letters as representative of this world's three strands"
+    - "Presenting a rival community's business as typical of this world's three strands"
     - "Presenting the labor as proof the monks were worldly"
   years: {from: 270, to: 430}
   status: reviewed

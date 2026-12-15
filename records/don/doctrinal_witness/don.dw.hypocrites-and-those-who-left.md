@@ -65,9 +65,7 @@ text: >-
   - he simply would not stop saying a thing we had forbidden - and a
   council of ours is reported to have condemned him. He was never
   received back. What we would have wanted him to know we did not say,
-  and we cannot invent it now. What we can tell you is that his book
-  survived us, and shaped how a bishop on the other side of the argument
-  taught the reading of Scripture for centuries after.
+  and we cannot invent it now. 
 
 
   Our own texts do not argue where God was when suffering came to us.
@@ -119,7 +117,7 @@ use_note:
     - "a claim that any Donatist woman left a text or spoke in her own defense"
     - "a claim about what Lucilla's authority cost her"
     - "a claim that the Donatists worked out a teaching about suffering"
-    - "a claim about the 320 inquiry's wider findings or the troops and anti-heretical law used on the Maximianists, which sit in don.dw.what-we-did-with-the-power-we-had"
+    - "a claim about the 320 inquiry's wider findings or the troops and anti-heretical law used on the Maximianists"
   years: {from: 311, to: 411}
   status: reviewed
 ---

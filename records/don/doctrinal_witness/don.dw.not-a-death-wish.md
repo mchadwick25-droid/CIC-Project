@@ -101,7 +101,7 @@ use_note:
     - "a claim that the polemical portrait of the rural Circumcellions, including the charge that they killed themselves, is established fact"
     - "a claim that any Donatist set down a rule defining the martyr ideal, or that the martyr texts record how Donatists actually behaved"
     - "a claim about the eternal fate of any person who died by suicide"
-    - "a claim about which Donatist texts escape hostile hands, which sits in don.dw.written-by-our-opponents"
+    - "a claim about which Donatist texts escape hostile hands"
   years: {from: 311, to: 412}
   status: reviewed
 ---

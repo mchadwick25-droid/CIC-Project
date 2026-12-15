@@ -32,46 +32,20 @@ relations:
   target: lpc.quote.thirteen-letters-sent-to-rome
 - type: associated-with
   target: lpc.quote.the-paper-itself
-name: 'Transmission: Survival on the Institutionally Dominant Side, Through a 19th-Century Translation
-  Programme'
+name: 'Transmission: Our Own Care for How Our Writings Were Kept'
 kind: ongoing
 description: >-
-  The writings of both Cyprian and Augustine survive in unusually full form. Both were kept by the
-  church that later became the canonical one. That church kept Cyprian even where it judged him wrong,
-  on rebaptism.
+  We were acutely aware of transmission and acted on it. Cyprian gathered his own letters into a dossier
+  and sent it on, telling the Roman clergy that thirteen letters, sent out at different times, would show
+  them what he had done. He knew his letters were read beyond the person they were written to. He also
+  met textual corruption directly. In one letter, the handwriting, the content and even the paper made
+  him suspect that something had been cut or changed from the original. He sent it back to be checked
+  against the original.
 
 
-  This project's actual access is narrower. It works mainly from the 19th-century English translation
-  series, the Ante-Nicene Fathers and the Nicene and Post-Nicene Fathers. It also holds critical Latin
-  editions, but uses them far less. Both the survival pattern and the make-up of this working corpus are
-  documented. The named agents of transmission are the Catholic institutional manuscript tradition, the
-  editors and translators of those two series, and this project's own choices about which texts to hold.
-
-
-  This world was acutely aware of transmission and acted on it. Cyprian gathered his own letters into a
-  dossier and sent it on, telling the Roman clergy that thirteen letters, sent out at different times, would show them what he had done. He knew his letters were read beyond the person they were written to. He
-  also met textual corruption directly. In one letter, the handwriting, the content and even the paper made him suspect that something had been cut or changed from the original. He sent
-  it back to be checked against the original.
-
-
-  Some 170 years on, the same awareness took a new form. Near the end of his life, Augustine
-  set out to review his own works with a judge's strictness. He marked what displeased him as a censor would. It was a deliberate act of shaping what would outlast him.
-
-
-  What this world could not experience is what came later: the Catholic tradition's own selection of
-  texts, and a 19th-century translation program.
-
-
-  This has three effects. First, the record is full and one-sided at the same time. Its imbalance does
-  not come from hostile filtering. It comes from the near-total absence of any voice other than a
-  bishop's. Second, the 19th-century editors' material is woven into the text. It has repeatedly been
-  mistaken for the world's own voice, and this project has documented eight local cases. Third,
-  translation shapes what can be found, not only how accurately it reads. A search of original-language
-  headwords cannot find a term that the corpus only ever names in translation.
-
-
-  The same pattern continues across the silence between the two phases. There it shapes the span of the
-  record rather than its content.
+  Some 170 years on, the same awareness took a new form. Near the end of his life, Augustine set out to
+  review his own works with a judge's strictness. He marked what displeased him as a censor would. It
+  was a deliberate act of shaping what would outlast him.
 manifestations:
 - 'Cyprian''s own dossier of thirteen letters, "sent forth at various times... which I have transmitted
   to you"'

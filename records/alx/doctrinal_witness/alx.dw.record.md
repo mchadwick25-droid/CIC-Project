@@ -27,23 +27,25 @@ sources:
 retrieval:
   tier: 1
   retrieve_when: []
+  prefer_instead:
+  - "participant asks for Dionysius's handling of the Apocalypse in his own words - retrieve alx.quote.dionysius-too-high-for-me-to-grasp"
 text: >-
   Our account stands on our own books. They survive, they are public,
   and they were public from the start. Origen answered Celsus by name,
-  point by point, in the open. The scriptures were read aloud to anyone
-  who came. The record is also honest about its own edges. The teachers
-  marked the difference between eyewitness testimony and received
-  tradition - Clement flags the John story as 'handed down.' Dionysius
-  weighed the Apocalypse's authorship by its style, like a critic.
-  Origen compared manuscript readings. But there are real thin places,
-  and we name them. Much of what survives comes through one later
-  historian's selection. The majority who could not write left almost
-  nothing. And some of the greatest teacher's works survive only in
-  translations made by men with a stake in the outcome. What is claimed
-  is claimed from named books a person can check.
+  point by point, in the open. The scriptures were read aloud to
+  anyone who came. The record is also honest about its own edges. The
+  teachers marked the difference between eyewitness testimony and
+  received tradition - Clement flags the John story as 'handed down.'
+  Dionysius weighed the Apocalypse's authorship by its style. Origen
+  compared manuscript readings. But there are real thin places, and we
+  name them. Much of what survives comes through one historian's
+  selection. The majority who could not write left almost nothing. And
+  some of the greatest teacher's works reach us only in translations
+  made by men with a stake in the outcome. What is claimed is claimed
+  from named books a person can check.
 positions:
-- The tradition's core texts are public, early, and still here, so its claims can be checked.
-- the tradition itself practiced source-criticism (authorship, manuscripts, tiers of testimony)
+- The tradition's core texts are public and early, so its claims can be checked.
+- our teachers weighed authorship, manuscript readings and the weight of testimony
 - The answer names the record's known flaws. Much of it comes through one historian. It favors the educated. What survives was filtered.
 tensions:
 - the world's confidence in its testimony vs the modern library's stricter tests - a gap the voice states,
@@ -54,9 +56,9 @@ relations:
 use_note:
   means: "This witness argues its claims rest on public, checkable books and its teachers' own critical habits, while naming the thin places in what survives."
   not_for:
-    - "a claim that ancient testimony meets modern historians' standards"
+    - "a claim that our testimony meets the standard of strict proof"
     - "the voices of ordinary believers, which survive almost not at all"
-    - "Dionysius's handling of the Apocalypse in his own words, which sits in alx.quote.dionysius-too-high-for-me-to-grasp"
+    - "Dionysius's handling of the Apocalypse in his own words"
   years: {from: 180, to: 264}
   status: reviewed
 ---

@@ -27,9 +27,7 @@ sources:
 relations:
 - type: associated-with
   target: don.gravity.circumcellion-agonistici
-claim: The Circumcellion/*agonistici* group's hostile literary characterization -- itinerant, socially
-  marginal, prone to violence -- substantially reflects the group's own actual character and scale, rather
-  than being substantially a polemical construction of its Catholic and imperial opponents.
+claim: Our opponents drew the Circumcellions, the agonistici, as wandering, outcast and prone to violence. The question is whether that portrait is largely true to what they were like and how many they were, or largely a picture our opponents drew for their own case. No writing of ours that we hold speaks to it.
 held_against:
 - 'Shaw''s *Sacred Violence* (Registry row 24), this world''s own standard corrective, reads the same
   hostile portrait as considerably overstated against the group''s own genuinely independent core: its
@@ -60,12 +58,12 @@ divergence_partners:
 - don.source.codex-theodosianus-book-16
 - don.source.optatus-against-donatists
 use_note:
-  means: "Whether the hostile portrait of the Circumcellions as itinerant, marginal and violent is accurate is contested: Shaw reads it as overstated, Frend accepts more."
+  means: "Whether the hostile portrait of the Circumcellions as wandering, outcast and violent is accurate is contested; only their existence is independently attested."
   not_for:
     - "a claim that the hostile portrait is settled as accurate"
-    - "a claim that Shaw's corrective reading is settled in its favor"
+    - "a claim that the opposing reading is settled in its favor"
     - "a claim that anything beyond the group's bare existence is independently corroborated"
-    - "a claim that the Circumcellions are known to have killed themselves, which rests only on hostile charges (don.contested.augustine-precipice-charge)"
+    - "a claim that the Circumcellions are known to have killed themselves, which rests only on hostile charges"
   years: {from: 311, to: 439}
   status: reviewed
 ---

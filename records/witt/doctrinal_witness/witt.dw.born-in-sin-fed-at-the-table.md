@@ -39,6 +39,7 @@ retrieval:
   - "participant asks whether we believed people are saved by faith alone, not works"
   prefer_instead:
   - "participant wants a full philosophical treatment of transubstantiation as a rival theory -- we bind no one to a theory of the how, on either side"
+  - "the participant asks about the infant-baptism teaching (retrieve witt.dw.a-death-begun-that-a-child-receives)"
 text: >-
   We taught plainly that people are born already guilty, and we did not soften it. Since Adam's fall,
   everyone born the ordinary way is born with sin already in them -- not an act any infant has committed,
@@ -75,7 +76,7 @@ use_note:
     - "a claim that we held the bread and cup to be a symbol or memorial only"
     - "a claim that we made a theory of how Christ is present a condition of faith"
     - "a claim that faith alone meant good works did not matter"
-    - "the infant-baptism teaching, which sits in witt.dw.a-death-begun-that-a-child-receives"
+    - "the infant-baptism teaching"
   years: {from: 1520, to: 1530}
   status: reviewed
 ---

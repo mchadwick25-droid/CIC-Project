@@ -10,7 +10,6 @@ from engine.m9.holdings import DISPOSITIONS, holdings_for, report
 _GALLIC_NINETEEN = {
     "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
     "anf05_hippolytus-cyprian-caius-novatian.xml",
-    "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
     "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
     "npnf102_augustine-city-of-god-christian-doctrine.xml",
     "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
@@ -32,9 +31,11 @@ _GALLIC_NINETEEN = {
 
 def test_gallic_shows_nineteen_not_yet_assessed():
     """The literal Done bar in Build-Plan.md Stage 2d: "gallic's 19
-    unopened volumes show not-yet-assessed" - the nineteen named above stay
+    unopened volumes show not-yet-assessed" - the volumes named above stay
     not-yet-assessed; a volume vendored later and in scope adds to the
-    count, never subtracts."""
+    count, never subtracts. anf06 is not among them: gallic named its
+    "Dionysius" only as Dionysius Carthusianus, a fifteenth-century editor of
+    Cassian, never Dionysius of Alexandria."""
     rows = holdings_for("gallic")
     unassessed = {r["file"] for r in rows if r["disposition"] == "not yet assessed"}
     assert len(unassessed) >= 19 and _GALLIC_NINETEEN <= unassessed

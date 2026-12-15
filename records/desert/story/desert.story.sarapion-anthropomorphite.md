@@ -60,7 +60,7 @@ modern_contrast: "A modern reader might treat this as a simple story of a man le
 use_note:
   means: "In 399 the elder Sarapion at Scete could not accept Theophilus's letter that God has no body, and grieved when persuaded, as Cassian reports."
   not_for:
-    - "Presenting Cassian's dialogue as a transcript, since the Conferences are a later literary reconstruction"
+    - "Presenting Cassian's dialogue as a transcript, since the Conferences are a literary reconstruction"
     - "Conflating Sarapion with the Abbot Serapion of Conference V"
     - "Saying what became of Sarapion afterward, which is not recorded"
   years: {from: 399, to: 399}

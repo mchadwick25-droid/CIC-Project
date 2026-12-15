@@ -53,34 +53,11 @@ name: Oscillating imperial religious policy [2A - ongoing/external]
 kind: ongoing
 matrix_cell: 2A
 description: >-
-  Imperial religious policy toward this world swung back and forth across its whole time window.
+  The emperor's policy toward us swung back and forth across our whole life. In 313 the council at Rome, under Miltiades and at Constantine's order, ruled against us. In 314 the council at Arles did the same. Constantine's force against us from 316 to 321 failed and was reversed. In 361 Julian granted toleration and gave back our basilicas. With the Edict of Unity in 405 the laws pressed us again, through the conference of 411 and after it.
 
-  In 313 the Council of Rome ruled against the Donatist party. It met under Pope Miltiades, at
-  Constantine's own order. In 314 the Council of Arles ruled against them too.
+  Coercion, then toleration, then suppression. Through all of it we held one conviction: what has the emperor to do with the church? The state could grant us recognition or take it away. Neither settled who the true church was, and it was a condition to live inside, whichever way it turned.
 
-  Constantine's own coercive measures of 316-321 failed in practice and were reversed. In 361
-  Julian granted toleration, including the return of confiscated basilicas.
-
-  Sustained legal suppression resumed with the 405 Edict of Unity. It ran through the 411
-  Conference of Carthage and its aftermath — a documented sequence from end to end.
-
-  The emperor's favor swung back and forth across this whole span: coercion, then toleration, then
-  suppression again. Through all of it, this world held steady on one conviction: what has the
-  emperor to do with the church?
-
-  The state could grant its recognition or withdraw it. Neither ever settled who the true church
-  was. It was simply a condition to live and be formed inside, whichever way it turned.
-
-  This force kept this world's refusal of the state's religious authority alive across the whole
-  window. It is also the outside pressure behind a key tension. This world refused state authority
-  on principle, yet turned to it three times in practice.
-
-  Those three turns to imperial machinery came in 313, in 361, and in the 390s. Each came at
-  exactly the moment when the swinging policy briefly offered something to gain.
-
-  The policy also struck directly at this world's rite of rebaptism. Successive imperial edicts
-  named rebaptism as a legal offense. The Circumcellions, also called agonistici, were likewise
-  the direct target of specific imperial law: Codex Theodosianus 16.5.52.
+  Yet three times we turned to that same power, when its swing offered something: in 313, in 361 and in the 390s. The laws also struck at our rebaptism, and edict after edict named it an offense. They named the Circumcellions too, in the law that fined them in silver.
 manifestations:
 - the Council of Rome (313) and the Council of Arles (314), both ruling against the Donatist party
 - Constantine's coercive measures of 316-321, which failed in practice and were reversed

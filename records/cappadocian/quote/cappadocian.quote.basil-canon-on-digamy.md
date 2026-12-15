@@ -41,6 +41,9 @@ retrieval:
   retrieve_when:
   - "participant asks how long the penance for a second marriage actually lasted, in this world's own terms"
   - "participant asks whether this world treated second and third marriages the same way"
+  prefer_instead:
+  - "participant asks about the unequal blame of husbands and wives after separation - retrieve cappadocian.dw.marriage-ending instead"
+  - "participant asks about the four-stage penance for taking a wife by seduction or violence - retrieve cappadocian.quote.basil-canon-to-amphilochius instead"
 relations:
 - type: associated-with
   target: cappadocian.dw.marriage-ending
@@ -53,8 +56,8 @@ modern_rendering: >-
 use_note:
   means: "Canon IV of Basil's First Canonical Letter sets a graded penance of one or two years for a second marriage and three or four for a third."
   not_for:
-    - "the unequal blame of husbands and wives after separation, which sits in cappadocian.dw.marriage-ending, not in this canon"
-    - "the four-stage penance for taking a wife by seduction or violence, which sits in cappadocian.quote.basil-canon-to-amphilochius"
+    - "the unequal blame of husbands and wives after separation, which is not in this canon"
+    - "the four-stage penance for taking a wife by seduction or violence"
     - "a third marriage as permanent exclusion, when the canon still names a set term"
     - "these penance terms as uniform practice across every church of the era"
   years: {from: 374, to: 374}

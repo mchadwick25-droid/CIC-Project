@@ -26,6 +26,9 @@ retrieval:
   - "participant asks how the south's own reception logic is stated in Cassian's own words"
   prefer_instead:
   - "participant wants Vincent's own parallel statement of the same standard - retrieve a Comm. ch. 2 record where one exists"
+  - "the participant asks for the Egyptian rejection of sackcloth itself (retrieve gallic.quote.egyptian-sackcloth-utterly-disapproved)"
+  - "the participant asks for Vincent's threefold rule of universality, antiquity and consent (retrieve gallic.quote.believed-everywhere-always-by-all)"
+  - "the participant asks for the passage that carries the same sentence (retrieve gallic.quote.antiquity-and-the-fathers-unanimous-decision)"
 text: >-
   For we ought to give unhesitating allegiance and unquestioning
   obedience, not to those customs and rules which the will of a few
@@ -50,9 +53,9 @@ relations:
 use_note:
   means: "Cassian states in Institutes I.2 that obedience is owed to customs handed down by long antiquity and the fathers' consent, not to the inventions of a few."
   not_for:
-    - "a separate witness from gallic.quote.antiquity-and-the-fathers-unanimous-decision, which carries the identical sentence"
-    - "the Egyptian rejection of sackcloth itself, which sits in gallic.quote.egyptian-sackcloth-utterly-disapproved"
-    - "Vincent's threefold rule of universality, antiquity and consent, which sits in gallic.quote.believed-everywhere-always-by-all"
+    - "a separate witness from the other passage, which carries the same sentence"
+    - "the Egyptian rejection of sackcloth itself"
+    - "Vincent's threefold rule of universality, antiquity and consent"
   years: {from: 415, to: 426}
   status: reviewed
 ---

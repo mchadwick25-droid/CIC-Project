@@ -38,23 +38,7 @@ name: Institutional attrition under sustained legal pressure [3B - ending/intern
 kind: ending
 matrix_cell: 3B
 description: >-
-  This world's institutions wore away steadily in its final phase, ground down by sustained legal
-  pressure and the confiscation of property. The movement was not extinguished within this world's
-  own time window.
-
-  It carried on past 439, first under Vandal rule and then under Byzantine rule. We know about
-  that continuation only because the surviving record falls silent, not because any Donatist voice
-  narrates its own decline.
-
-  What this slow institutional erosion felt like from inside cannot be recovered from the
-  surviving sources. No direct account of it survives to be read.
-
-  The decline was real, and its actual end came after 439, not at that date. It unfolded
-  gradually, not in one sudden ending.
-
-  This force is also the reason our confidence stops precisely where it does. We can trace the
-  survival of this movement's own bishops, basilicas and councils only as far as the surviving
-  record goes. That is not the point where the movement itself actually ended.
+  In our last years, the laws that followed the verdict of 411, and the loss of our property, wore our churches down. It was a slow wearing-away under the law, not one sudden end at a single date. No account of ours that we hold tells what it was like to live through it.
 manifestations:
 - sustained legal pressure and property confiscation across the ending phase, attrition rather than extinction
 - the movement continuing past 439 under Vandal and then Byzantine rule

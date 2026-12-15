@@ -20,8 +20,7 @@ sources:
 - source_id: ijc.source.jerome-de-viris
   locus: ch. 103 (the securely-attested epigraphic program)
   license: public-domain
-claim: The decretals circulating under Damasus's name are authentic products of his chancery - early
-  evidence of Rome exercising decretal authority a generation before the first securely-dated decretal.
+claim: "The decretals under Damasus's name are real. They came from his own chancery. They show Rome issuing rulings of this kind early on."
 held_against:
 - Later canonical collections had every institutional incentive to backdate favorable rulings to an
   authoritative early pope, and much of the corpus transmitted under Damasus's name is judged of contested

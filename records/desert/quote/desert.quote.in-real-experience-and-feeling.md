@@ -40,7 +40,7 @@ use_note:
   means: The Macarian Homilies, whose author is disputed, say that whoever strives to please God will see heavenly goods in real experience and feeling.
   not_for:
     - "the words of Macarius the Egyptian or any securely identified desert elder"
-    - "consciously felt grace as uncontested teaching, when it drew the Messalian charge"
+    - "consciously felt grace as uncontested teaching"
   years: {from: 375, to: 430}
   status: reviewed
 ---

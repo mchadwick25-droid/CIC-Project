@@ -101,7 +101,7 @@ use_note:
     - "a claim about what undergoing rebaptism felt like"
     - "a claim that any ordinary Donatist left a statement of personal devotion"
     - "a claim that the Donatist examination of the minister is a preserved pastoral saying"
-    - "a claim about the forced-entry charges or lay reluctance over rewashing, which sit in don.dw.becoming-one-of-us"
+    - "a claim about the forced-entry charges or lay reluctance over rewashing"
   years: {from: 311, to: 411}
   status: reviewed
 ---

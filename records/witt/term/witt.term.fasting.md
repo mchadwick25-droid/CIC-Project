@@ -78,7 +78,7 @@ use_note:
   means: "Fasting meant a free, useful bodily discipline, refused only as a law forcing particular foods on particular days, with love for the weak guiding its use."
   not_for:
     - "a claim that Wittenberg abolished fasting, or made eating meat a badge of identity"
-    - "Christian liberty broadly, which sits in witt.term.must-and-free"
+    - "Christian liberty broadly"
   years: {from: 1522, to: 1531}
   status: reviewed
 ---

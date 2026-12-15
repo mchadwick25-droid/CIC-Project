@@ -27,6 +27,7 @@ retrieval:
   - "participant asks how Salvian judged Roman rule against barbarian rule"
   prefer_instead:
   - "participant wants the tax-injustice claim this flight is a response to - retrieve gallic.quote.salvian-rich-murdering-the-poor"
+  - "the participant asks for the tax burden itself (retrieve gallic.quote.salvian-rich-murdering-the-poor)"
 text: >-
   For they would rather live as free men, though in seeming captivity,
   than as captives in seeming liberty.
@@ -46,7 +47,7 @@ use_note:
   means: "Salvian, in On the Government of God, says Romans fleeing to the Goths and Bagaudae preferred freedom in seeming captivity to captivity in seeming liberty."
   not_for:
     - "a measured estimate of how many Romans fled, when Salvian is a preacher indicting Rome"
-    - "the tax burden itself, which sits in gallic.quote.salvian-rich-murdering-the-poor"
+    - "the tax burden itself"
     - "a view shared by the monastic writers of this world generally"
   years: {from: 439, to: 450}
   status: reviewed

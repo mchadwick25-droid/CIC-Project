@@ -38,16 +38,16 @@ positions:
 - death rules from Adam over all - the race is wounded, and the wound is inherited
 - Christ took sin and nailed it to the cross; salvation is healing as much as pardon
 - faith is the one foundation, and the works are the house built on it - neither without the other
-- the world's sacramental reverence predates the later analytical categories entirely
+- bread and cup were received with reverence, and no deeper questions were asked
 tensions:
 - '''original guilt'' and ''transubstantiation'' are later frames: the record answers beside them, not
   inside them - the difference is stated, never smoothed'
 use_note:
   means: "Aphrahat teaches that death has ruled all since Adam as an inherited wound, that Christ nailed sin to the cross, and that works rise on faith."
   not_for:
-    - "a statement of original guilt or transubstantiation, which are later frames"
+    - "a statement of inherited guilt or of what the bread and cup become, which we did not frame so"
     - "a claim of faith without works, or of works without faith"
-    - "a detailed eucharistic theology, which the record deliberately does not claim"
+    - "a detailed account of the bread and cup, which we did not give"
   years: {from: 337, to: 373}
   status: reviewed
 ---

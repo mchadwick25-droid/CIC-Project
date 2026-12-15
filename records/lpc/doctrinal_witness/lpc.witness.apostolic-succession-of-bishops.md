@@ -8,11 +8,15 @@ register: emic
 canon_cells:
 - F4-E
 use_note:
-  means: "Augustine named Rome's bishops from Peter to show the line from the apostles, but Cyprian gave no list."
+  means: >-
+    Augustine named Rome's bishops from Peter to show the line from the apostles, but Cyprian gave no
+    list.
   not_for:
-    - "a claim that Cyprian drew up a name list of his own"
-    - "a claim that either bishop's account is all a modern listener means by apostolic succession"
-  years: {from: 246, to: 430}
+  - a claim that Cyprian drew up a name list of his own
+  - a claim that either bishop's account covers everything meant by apostolic succession
+  years:
+    from: 246
+    to: 430
   status: reviewed
 confidence:
   citation_specificity: A

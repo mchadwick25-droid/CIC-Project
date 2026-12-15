@@ -21,6 +21,9 @@ retrieval:
   tier: 3
   retrieve_when:
   - the gap between Creator and creature, or why growth toward God never finishes
+  prefer_instead:
+  - "participant asks about the endless growth itself - retrieve cappadocian.term.epektasis instead"
+  - "participant asks about the incomprehensibility of God's being - retrieve cappadocian.term.akatalepsia instead"
 relations:
 - type: associated-with
   target: cappadocian.term.epektasis
@@ -50,8 +53,7 @@ use_note:
   not_for:
   - the whole circle's shared vocabulary, when it is mainly Gregory of Nyssa's development
   - distance or absence of God
-  - the endless growth itself, which sits in cappadocian.term.epektasis
-  - the incomprehensibility of God's being, which sits in cappadocian.term.akatalepsia
+  - the endless growth itself
   years:
     from: 372
     to: 394

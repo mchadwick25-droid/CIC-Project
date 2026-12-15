@@ -74,7 +74,7 @@ use_note:
   means: "Free will meant a will free for ordinary civil good but bound toward the righteousness God asks, which only the Holy Spirit gives."
   not_for:
     - "free will as a philosophical problem of determinism, or as denying all human choice"
-    - "a developed doctrine of predestination, which the library does not carry"
+    - "a developed doctrine of predestination, which our texts do not carry"
   years: {from: 1520, to: 1545}
   status: reviewed
 ---

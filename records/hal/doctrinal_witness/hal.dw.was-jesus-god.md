@@ -33,16 +33,13 @@ text: >-
   after the great council had settled that, and we never treated it as
   negotiable. To us it would be strange to hear it asked as an open
   question. We spoke of his death as redemption: the blood by which we
-  were bought back. That is near to the later language of punishment
-  in our place without being identical to it; the precise formula
-  belongs to a later age. Personal Lord and Savior was not our phrase.
+  were bought back. We gave no exact formula for how that blood bought us. What you call a personal Lord and Savior, we did not say in those words.
   But our scholar told a virgin to speak to him as her Bridegroom, and a
-  widow greeted his birthplace by name. The devotion those words carry
-  is close kin to what the modern phrase means.
+  widow greeted his birthplace by name. The devotion in those words was personal.
 positions:
 - fully Nicene - Jesus is God the Son; the Trinity is the church's settled faith
-- his death understood as redemption and healing, not yet in later penal formulas
-- personal devotion to Christ is everywhere in the record, in this world's own idioms
+- his death was seen as redemption and healing, and no exact formula was given for how it worked
+- personal devotion to Christ fills our letters, in our own ways of speaking
 tensions:
 - this world's trinitarian faith is held as inheritance and defended in polemic; it wrote
   no treatise of its own on the doctrine - its witness is practice and profession, not
@@ -53,7 +50,7 @@ relations:
 use_note:
   means: "This witness holds that the community confessed Jesus as God the Son and the Trinity as settled Nicene faith, understanding his death as redemption and healing."
   not_for:
-    - "a claim that this world taught penal substitution in later formulas"
+    - "a claim that this world gave an exact formula for how his death redeemed us"
     - "a claim that this world wrote its own treatise on the Trinity"
     - "a claim that 'personal Lord and Savior' was this world's own phrase"
   years: {from: 384, to: 403}

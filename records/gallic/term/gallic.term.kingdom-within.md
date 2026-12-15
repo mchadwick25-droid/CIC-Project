@@ -34,6 +34,7 @@ retrieval:
   - the question is about the goal/end pair (retrieve goal and end)
   - the kingdom as eschatological end only
   - Tours, where the reading is not used
+  - "the participant asks for the pair of goal and end (retrieve gallic.term.goal-and-end)"
 relations:
 - type: associated-with
   target: gallic.term.the-devil-demons
@@ -83,7 +84,7 @@ use_note:
   means: "The kingdom within meant Abbot Moses's reading that the kingdom of God is within you: a heart ruled by the devil or Christ, which no cell wall can guard."
   not_for:
     - "a comforting platitude that spirituality lives inside a person"
-    - "the pair of goal and end, which sits in gallic.term.goal-and-end"
+    - "the pair of goal and end"
     - "the kingdom as the eschatological end only"
     - "a Tours teaching, where the reading is not used"
   years: {from: 426, to: 435}

@@ -102,9 +102,11 @@ def test_real_pahc_regression_one_eucharist_under_bishop_og10():
 def test_fleet_survey_world_counts_match_the_og10_baseline():
     """Pinned against Build/worlds/pahc/Open_Gaps_Tracking.md OG-10's own table:
     record counts per world (not span counts, which move independently as
-    pairing/self-quote fixes land)."""
+    pairing/self-quote fixes land). alx is 7: alx.dw.apostolic now gives
+    Origen's succession sentence in the world's own words, since its "to the
+    present day" spoke from after the world's years."""
     baseline = {
-        "pahc": 14, "syr": 0, "desert": 0, "hal": 0, "alx": 8, "ijc": 6,
+        "pahc": 14, "syr": 0, "desert": 0, "hal": 0, "alx": 7, "ijc": 6,
         "cappadocian": 0, "don": 5, "rzg": 9, "witt": 49, "gallic": 51,
     }
     for world, expected in baseline.items():
@@ -134,14 +136,11 @@ def test_quoted_spans_by_family_pairs_double_and_single_independently():
 
 
 def test_a_real_close_ending_in_s_is_not_mistaken_for_a_possessive():
-    """An earlier version of this module tried to guess "possessive, not a
-    close" from local context alone (a word ending in s, an apostrophe,
-    then a lowercase word) and rejected real closes that happen to fit
-    that shape - "within us'" (not even a possessive - "us" just ends in
-    s) followed by "and he meant it", and "'nourishes'" (a one-word
-    quotation) followed by "the poor man's prayer". Both must still close
-    at the first single-quote mark after their own open, exactly like any
-    other close."""
+    """Local context alone (a word ending in s, an apostrophe, then a
+    lowercase word) cannot tell a possessive from a close. "within us'"
+    followed by "and he meant it", and "'nourishes'" (a one-word quotation)
+    followed by "the poor man's prayer", both close at the first single-quote
+    mark after their own open, like any other close."""
     text = "'the kingdom of God is within us' and he meant it plainly, not as a riddle."
     spans = quoted_spans_by_family(text)
     assert len(spans) == 1

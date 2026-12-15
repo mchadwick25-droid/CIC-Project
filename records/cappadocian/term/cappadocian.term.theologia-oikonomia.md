@@ -27,6 +27,8 @@ retrieval:
   retrieve_when:
   - the difference between 'theology' and 'economy' in this world's own vocabulary
   - whether a leader should ever hold back part of the truth
+  prefer_instead:
+  - "participant asks about the tension as one of the pulls on our life - retrieve cappadocian.gravity.precision-reserve instead"
 relations:
 - type: associated-with
   target: cappadocian.term.akatalepsia
@@ -66,7 +68,7 @@ use_note:
     - "theology as any religious talk"
     - "economy as finance"
     - "a settled verdict on Basil's reserve as wisdom or timidity"
-    - "the tension as a gravity, which sits in cappadocian.gravity.precision-reserve"
+    - "the tension as one of the pulls on our life"
   years: {from: 375, to: 381}
   status: reviewed
 ---

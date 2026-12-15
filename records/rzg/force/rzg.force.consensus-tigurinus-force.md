@@ -21,13 +21,7 @@ relations:
   target: rzg.gravity.zwinglis-remembrance-reading-vs-negotiated-consensus
 name: The Consensus Tigurinus (1549)
 kind: ongoing
-description: 'In 1549, Zurich''s own ministers and Geneva''s own Calvin put their names to a single jointly-negotiated
-  formula on the Supper neither city had used alone before. Documented, verified verbatim: ''Wherefore,
-  though we distinguish, as we ought, between the signs and the things signified, yet we do not disjoin
-  the reality from the signs.'' This is the direct textual bridge across the strand divide our two origins
-  opened - the one document in this world''s entire corpus literally co-authored across the boundary -
-  and the second pole of T2, resolving that tension in text without settling whether it is genuine synthesis
-  or diplomatic elasticity.'
+description: 'In 1549, Zurich''s own ministers and Geneva''s own Calvin signed one formula on the Supper. They had negotiated it together. Neither city had used it alone before. It reads: ''Wherefore, though we distinguish, as we ought, between the signs and the things signified, yet we do not disjoin the reality from the signs.'' This is the direct textual bridge across the divide our two origins opened. It is the one document of ours literally co-authored across that line. It is the second pole of our tension over the Supper. It settles that tension in text. It does not settle one question. Is the text a genuine synthesis, or diplomatic elasticity?'
 manifestations:
 - we do not divide the sign from the thing it signifies
 - Christ's own promise, received in faith, is truly given here - not carnally, but by the Spirit's own

@@ -47,7 +47,7 @@ divergence_partners:
 - the Roman Catholic position that ecclesiastical rank never followed civil rank, carried unbroken from
   Leo's own rejection
 use_note:
-  means: "On one reading, Canons 3 and 28 merely described Constantinople's already-accepted rank rather than inventing it; Rome's rejection and scholars dispute this."
+  means: "On one reading, Canons 3 and 28 merely described Constantinople's already-accepted rank rather than inventing it; Rome's rejection disputes this."
   not_for:
     - "a claim that Rome accepted the premise that ecclesiastical rank follows civil rank"
     - "a claim that the step from honor to jurisdiction was clearly continuous"

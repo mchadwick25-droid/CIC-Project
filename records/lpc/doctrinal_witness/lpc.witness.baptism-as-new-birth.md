@@ -8,13 +8,17 @@ register: emic
 canon_cells:
 - F4-T
 use_note:
-  means: "Cyprian wrote that the baptized are prepared by divine regeneration to be born of both sacraments, citing John 3:5."
+  means: >-
+    Cyprian wrote that the baptized are prepared by divine regeneration to be born of both sacraments,
+    citing John 3:5.
   not_for:
-    - "a claim that Cyprian says what the two sacraments of the birth are"
-    - "a claim that Augustine and Cyprian disagreed about whether baptism is a new birth"
-    - "a claim about what a baptized infant or a catechumen understood by the birth"
-    - "a claim that either bishop used the modern phrase born again as a slogan"
-  years: {from: 246, to: 258}
+  - a claim that Cyprian says what the two sacraments of the birth are
+  - a claim that Augustine and Cyprian disagreed about whether baptism is a new birth
+  - a claim about what a baptized infant or a catechumen understood by the birth
+  - a claim that either bishop used the phrase born again as a slogan
+  years:
+    from: 246
+    to: 258
   status: reviewed
 confidence:
   citation_specificity: A
@@ -51,9 +55,9 @@ tensions:
   felt, what a candidate understood by it, or what it did for a child. It does not say what the two
   sacraments are.
 claim_guards:
-- The record gives Cyprian's own words on regeneration and being born of water and of the Spirit; the speaker must not say our bishops avoided the language of a new birth.
-- The record does not say what the two sacraments are; the speaker must not name them.
-- The record gives no account of how the birth was felt or understood; the speaker must not supply one.
+- The passages we give have Cyprian's own words on regeneration and being born of water and of the Spirit; the speaker must not say our bishops avoided the language of a new birth.
+- The passages we give do not say what the two sacraments are; the speaker must not name them.
+- The passages we give have no account of how the birth was felt or understood; the speaker must not supply one.
 text: Cyprian wrote to Jubaianus about people who come to the church from heresy. They ought to be baptized,
   he said, so that, prepared "in the lawful, and true, and only baptism of the holy Church, by divine
   regeneration, for the kingdom of God," they "may be born of both sacraments." He gave his reason from

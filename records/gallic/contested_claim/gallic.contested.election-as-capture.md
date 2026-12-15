@@ -58,12 +58,7 @@ sources:
     episcopal, and secular aristocratic status - thesis-level only, verified as to existence and general argument,
     not read"
 claim: >-
-  The monk-bishop came to office as a captive, never as a candidate. Martin was drawn from his
-  monastery by a trick and made bishop of Tours by the one wish of all the people, over the impious
-  resistance of a few bishops whose only objection was that his clothing was mean and his hair
-  disgusting, and the objectors were confounded by a psalm; the same shape holds at every house -
-  Honoratus overtaken by the dignity he fled, Archebius "carried off" - so that nobody in this
-  world's own stories wanted the see.
+  The monk-bishop came to office as a captive, never as a candidate. Martin was drawn from his monastery by a trick. The one wish of all the people made him bishop of Tours. A few bishops resisted, impiously, and their only objection was that his clothing was mean and his hair disgusting. A psalm confounded the objectors. The same shape holds at every house: Honoratus overtaken by the dignity he fled, and Archebius "carried off". So nobody in our own stories wanted the see.
 held_against:
 - >-
   One witness for Tours, not present, and no friend to the objectors: Sulpitius met Martin later and
@@ -117,16 +112,20 @@ divergence_partners:
   interested party is the house itself, telling its own founder's rise as something done to him; the
   discipline is the same, and this record names the resemblance rather than inventing a new category
   for it.
+retrieval:
+  prefer_instead:
+  - "the participant asks for the story of Tours itself (retrieve gallic.story.election-at-tours)"
+  - "the participant asks for the pattern of monks becoming bishops (retrieve gallic.gravity.monk-bishop)"
 relations:
 - type: associated-with
   target: gallic.gravity.monk-bishop
 use_note:
-  means: "The claim that monk-bishops came to office as captives, never candidates, is contested, since the houses tell their own founders' stories and Martin's election is told at second hand."
+  means: "The claim that monk-bishops came to office as captives, never candidates, is disputed, since the houses tell their own founders' stories and Martin's election is told at second hand."
   not_for:
     - "the reluctance as total fact for every house"
-    - "the story of Tours itself, which sits in gallic.story.election-at-tours"
+    - "the story of Tours itself"
     - "a neutral account of the objecting bishops"
-    - "the pattern of monks becoming bishops, which sits in gallic.gravity.monk-bishop"
+    - "the pattern of monks becoming bishops"
   years: {from: 397, to: 430}
   status: reviewed
 ---

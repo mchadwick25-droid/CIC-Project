@@ -31,6 +31,7 @@ retrieval:
   prefer_instead:
   - participant wants the deathbed scene, where the letter's real weight sits - retrieve gallic.quote.martin-disciples-plea-and-his-reply or gallic.quote.martin-rebukes-the-devil-and-dies
   - participant is asking whether the episode "really happened" - this record carries the words, not an assessment of the event
+  - "the participant asks for the foreknowledge of death and journey to Condate (retrieve gallic.quote.martin-foreknows-death-and-goes-to-condate)"
 text: >-
   Then Martin, with a miraculous power in his words, commands the birds to leave the pool in which
   they were swimming, and to betake themselves to dry and desert regions; using with respect to those
@@ -55,7 +56,7 @@ use_note:
   means: "Sulpitius writes that on the road to Condate Martin commanded water birds to leave a pool, using the authority he used against demons."
   not_for:
     - "an eyewitness report, when Sulpitius says he was not present at Martin's death"
-    - "the foreknowledge of death and journey to Condate, which sits in gallic.quote.martin-foreknows-death-and-goes-to-condate"
+    - "the foreknowledge of death and journey to Condate"
   years: {from: 397, to: 397}
   status: reviewed
 ---

@@ -35,8 +35,7 @@ sources:
 relations:
 - type: associated-with
   target: syr.figure.bardaisan
-claim: Bardaisan of Edessa stands within this world's own doctrinal floor - a churchman whose theology,
-  followed to its own conclusion, lands inside the creed's content.
+claim: Bardaisan of Edessa stands within our common faith. He was a churchman, and his theology, followed through, ends inside what the creed holds.
 held_against:
 - 'On bodily resurrection, the best modern non-hostile reconstruction (Possekel) concludes his cosmology
   of an accidental primordial mixture plausibly entails - and that he argued exegetically for - the soul''s
@@ -62,7 +61,7 @@ use_note:
   not_for:
     - "a claim that Bardaisan's cosmology is this world's own teaching"
     - "a claim that Bardaisan is simply a heretic or a docetist"
-    - "a claim that his own voice survives unmediated"
+    - "a claim that his own voice comes to us unmediated"
   years: {from: 200, to: 373}
   status: reviewed
 ---

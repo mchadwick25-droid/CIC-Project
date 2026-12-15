@@ -99,12 +99,12 @@ description: >-
   south's fathers never name Martin or Sulpitius. Whether Cassian's refusal of miracle-tales is a
   veiled answer to Sulpitius is an open question.
 
-  This tension runs through this whole world. It splits every lens the same way - display against
+  This tension runs through both our houses. It splits every lens the same way - display against
   concealment, wonder against caution, a public act against a private ledger - and it even makes the
-  same word, compunction, curve in opposite directions at the two houses. The two halves of this
-  world's formation share a skeleton, but not a flesh. As an ongoing force, each house simply kept
-  living inside its own economy for the whole period; the two houses never argue with each other by
-  name in any surviving text.
+  same word, compunction, curve in opposite directions at the two houses. The two halves of our
+  formation share a skeleton, but not a flesh. As an ongoing force, each house simply kept living
+  inside its own economy for the whole period; the two houses never argue with each other by name in
+  any surviving text.
 manifestations:
 - "Martin's virtus present, not owned - shown before witnesses, in sackcloth, for the countryside (Vita VII; Dial. III.6)"
 - "Brictio's 'ridiculous fancies about visions' - doubt policed from within the north (Dial. III.15)"

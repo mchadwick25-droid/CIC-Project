@@ -54,31 +54,30 @@ kind: initiating
 matrix_cell: 1B
 description: >-
   The community at each house held from the start that leaving the world and staying within the
-  Church's reach could go together. This conviction is what sets this world apart. At Tours the
-  founder is 'monk and bishop.' He 'kept up the position of a bishop properly, yet in such a way as
-  not to lay aside the objects and virtues of a monk' (Vita X). The monastery lay about two miles
-  outside the bishop's own city. In the south, most of Cassian's work is addressed to bishops or to men
-  who became bishops. The Egyptian counter-case he carries west is a bishop who counted his see an
-  expulsion (Conf. XI.2). At Lérins, Hilary's sermon, as far as its rough Latin
-  can be read, says the dignity came to the man who had refused to go to it. Vincent writes from 'the seclusion of a Monastery.' He appeals
-  to 'the twofold authority of the Apostolic See.'
+  Church's reach could go together. This conviction is what sets us apart. At Tours the founder is
+  'monk and bishop.' He 'kept up the position of a bishop properly, yet in such a way as not to lay
+  aside the objects and virtues of a monk' (Vita X). The monastery lay about two miles outside the
+  bishop's own city. In the south, most of Cassian's work is addressed to bishops or to men who
+  became bishops. The Egyptian counter-case he carries west is a bishop who counted his see an
+  expulsion (Conf. XI.2). At Lérins, Hilary's sermon, as far as its rough Latin can be read, says
+  the dignity came to the man who had refused to go to it. Vincent writes from 'the seclusion of a
+  Monastery.' He appeals to 'the twofold authority of the Apostolic See.'
 
   To renounce the world was not to leave the Church. The monk went out of the city, onto an island,
-  or into a desert near the city. The Church did not let go of him. The churches
-  wanted their priests from among Martin's brethren, and the fillet fastened on the fugitive. The brethren did not feel this
-  as a contradiction. It was the shape of the life: fled, and overtaken. What the world could not
-  conceive was the monk who was his own master. That was the Sarabaite, the world's name for a
+  or into a desert near the city. The Church did not let go of him. The churches wanted their
+  priests from among Martin's brethren, and the fillet fastened on the fugitive. The brethren did
+  not feel this as a contradiction. It was the shape of the life: fled, and overtaken. What we could
+  not conceive was the monk who was his own master. That was the Sarabaite, our name for a
   renunciation that leaves everything, the fathers included.
 
   This conviction grounds the monk-bishop pattern directly. It also gives the ambivalence toward
-  authority its ground: no one can flee bishops and be made one without believing both are possible. It helps
-  explain why the withdrawal stayed close to the city. It made the community drawn to the office as
-  a destiny, and wary of wanting it. It made every founding story a capture. It made the world's
-  ending a change in how it spoke, not a collapse. It also roots the world's own sense of time
-  running out in the founding voices. Vincent's 'awful expectation' is the motive of a man who has
-  come into the harbor and means to stay. Cassian's 'fear of hell' (Conf. XI.6) is the beginner's
-  restraint inside the house. This is a thin motif, found in both houses, and it stands apart from
-  the barbarian force.
+  authority its ground: no one can flee bishops and be made one without believing both are possible.
+  It helps explain why the withdrawal stayed close to the city. It made the community drawn to the
+  office as a destiny, and wary of wanting it. It made every founding story a capture. It also roots
+  our own sense of time running out in the founding voices. Vincent's 'awful expectation' is the
+  motive of a man who has come into the harbor and means to stay. Cassian's 'fear of hell' (Conf.
+  XI.6) is the beginner's restraint inside the house. This is a thin motif, found in both houses,
+  and it stands apart from the barbarian force.
 manifestations:
 - "Martin 'monk and bishop' (Gennadius XIX), keeping 'the objects and virtues of a monk' in office (Vita X); the monastery about two miles outside his own city"
 - "Cassian's books addressed to bishops and men about to be bishops; Archebius, the Egyptian bishop who counted his see an expulsion (Conf. XI.2)"

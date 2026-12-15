@@ -27,6 +27,7 @@ retrieval:
   - "participant asks how the region came to be Christian at all"
   prefer_instead:
   - "participant wants a historically checkable account rather than this world's own founding legend, told as legend"
+  - "participant asks about Basil's grandmother's teaching - retrieve cappadocian.quote.macrina-the-elder-taught-me instead"
 relations:
 - type: associated-with
   target: cappadocian.figure.gregory-thaumaturgus
@@ -71,7 +72,7 @@ use_note:
   - census data on conversion
   - events in Thaumaturgus's own voice, since none survive
   - the night vision of the creed as history
-  - Basil's grandmother's teaching, which sits in cappadocian.quote.macrina-the-elder-taught-me
+  - Basil's grandmother's teaching
   years:
     from: 213
     to: 275

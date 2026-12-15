@@ -34,9 +34,9 @@ sources:
   locus: "editor's introduction framing the Ad Ablabium social-trinitarian-misreading question; Ayres'
     own essay in the same volume ('On Not Three People') makes the argument directly"
 claim: >-
-  The three Cappadocian authors held one coherent, agreed technical trinitarian scheme - ousia to
-  hypostasis as genus to instance - the tidy "Cappadocian settlement" that resolved the fourth
-  century's trinitarian argument into a stable formula later tradition simply inherited.
+  Our three teachers, Basil, Gregory of Nazianzus and Gregory of Nyssa, all used the words ousia and
+  hypostasis. They argued over them under real pressure. Whether they shared one agreed scheme for
+  those words, or each used the pair in his own way, our own writings do not settle.
 held_against:
 - Lewis Ayres reads "pro-Nicene" as a set of shared argumentative strategies converging across a wider
   field than three men between roughly 360 and 380, not one settled formula the Cappadocians alone
@@ -76,13 +76,16 @@ divergence_partners:
 relations:
 - type: associated-with
   target: cappadocian.gravity.triune-confession
+retrieval:
+  prefer_instead:
+  - "participant asks about the meaning of ousia and hypostasis - retrieve cappadocian.term.ousia-hypostasis instead"
 use_note:
-  means: "This record holds that the tidy Cappadocian settlement, in which three authors agreed one scheme of ousia and hypostasis, is contested as a later simplification."
+  means: "Whether our three teachers shared one agreed scheme of ousia and hypostasis is open to dispute."
   not_for:
     - "a claim that Basil, Gregory of Nazianzus and Gregory of Nyssa shared one agreed technical scheme"
-    - "Epistle 38 as certain proof of Basil's own view, since modern scholars reassign it to Gregory of Nyssa"
+    - "Epistle 38 as certain proof of Basil's own view, since its authorship is disputed"
     - "Ad Ablabium as a neutral exhibit for the settlement, when it is itself argued over"
-    - "the meaning of the two words, which sits in cappadocian.term.ousia-hypostasis"
+    - "the meaning of the two words"
   years: {from: 360, to: 381}
   status: reviewed
 ---

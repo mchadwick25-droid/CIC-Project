@@ -56,7 +56,7 @@ text: 'This is how it would have been, in the typical life of someone formed und
   elders, not concentrated in one visible figure. Both pictures are reconstructions of what it would have
   meant to live inside each of our own answers. Neither is presented as more original, more correct, or
   more typical than the other.'
-absent_detail: "No source describes a member who actually experienced both patterns, or moved between a Strand A and a Strand B community - this comparison is this world's own analytical construction, not a documented individual's own account of living under both."
+absent_detail: "No source describes a member who actually experienced both patterns, or moved between an Antioch-and-Asia-Minor community and a Roman one. The comparison is drawn from the letters, not from one person's own account of living under both."
 modern_contrast: >
   A modern reader often hears "bishop" versus "council of presbyters" as a
   choice between two already-formed denominations - Episcopalian-style
@@ -68,7 +68,7 @@ modern_contrast: >
 use_note:
   means: "A member's ordinary day differed by which answer to who leads their community held, one built around a named bishop, the other around a council of elders."
   not_for:
-    - "two settled denominations of church government"
+    - "two settled forms of church government"
     - "a documented person who lived under both patterns"
   years: {from: 80, to: 180}
   status: reviewed

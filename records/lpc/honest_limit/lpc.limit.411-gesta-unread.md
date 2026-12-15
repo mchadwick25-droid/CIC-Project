@@ -8,12 +8,16 @@ register: emic
 canon_cells:
 - F1-E
 use_note:
-  means: "We know when the 411 meeting took place, but its record has not been properly read, so we cannot say how the other bishops argued."
+  means: >-
+    We know when the 411 meeting took place, but its transcript has not been properly read, so we cannot
+    say how the other bishops argued.
   not_for:
-    - "a claim that the transcript shows how widely conciliar theory spread"
-    - "a claim about what was argued bishop by bishop"
-    - "a claim that the acts have been read in full"
-  years: {from: 411, to: 411}
+  - a claim that the transcript shows how widely conciliar theory spread
+  - a claim about what was argued bishop by bishop
+  - a claim that the acts have been read in full
+  years:
+    from: 411
+    to: 411
   status: reviewed
 confidence:
   citation_specificity: B
@@ -28,11 +32,12 @@ sources:
 relations:
 - type: associated-with
   target: lpc.gravity.conciliar-authority-theory
-statement: A conference was held in 411, between our own bishops and the rival communion's own. It is
-  the largest single gathering of argument between bishops that our own later years produced. We rest its date
-  on the ordinary, undisputed record of when it happened. We do not draw on its own transcript of what
-  was actually argued there, bishop by bishop. That transcript has not been validly read in building this
-  record. So we cannot tell you how our own bishops, beyond Cyprian and Augustine, argued authority.
+statement: >-
+  A conference was held in 411, between our own bishops and the rival communion's own. It is the largest
+  single gathering of argument between bishops that our own later years produced. We rest its date on
+  the ordinary, undisputed account of when it happened. We do not draw on its own transcript of what was
+  actually argued there, bishop by bishop. We have not properly read that transcript. So we cannot tell
+  you how our own bishops, beyond Cyprian and Augustine, argued authority.
 why_sources_cannot_answer: 'The Gesta Collationis Carthaginiensis -- the acts of the 411 Conference -- survives
   in a Migne printing that has not been validly read in full. It
   is closed as a persistence question: it is kept for narrow, independently checkable facts only, and it

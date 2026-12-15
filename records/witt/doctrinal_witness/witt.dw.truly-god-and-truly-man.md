@@ -41,6 +41,7 @@ retrieval:
   - "participant asks whether we would call Jesus our personal Lord and Savior"
   prefer_instead:
   - "participant wants an argued, technical defense of the Trinity as a formula -- our library holds no such argument, only the creed's own confession"
+  - "the participant asks about how we knew of Christ and the resurrection (retrieve witt.dw.how-the-promise-reached-us)"
 text: >-
   Our catechism gave every household these words to say about Jesus, and told the father to hear them
   each week. The household's answer was to be: I believe that Jesus Christ is truly God, born of the Father
@@ -76,7 +77,7 @@ use_note:
     - "'personal Lord and Savior' as our own phrase"
     - "an argued technical defense of the Trinity as a formula"
     - "a claim that our people settled Christ's divinity themselves, when they received it as inherited teaching"
-    - "how we knew of Christ and the resurrection, which sits in witt.dw.how-the-promise-reached-us"
+    - "how we knew of Christ and the resurrection"
   years: {from: 1520, to: 1531}
   status: reviewed
 ---

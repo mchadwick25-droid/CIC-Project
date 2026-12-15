@@ -37,6 +37,7 @@ retrieval:
   - chastity, or celibacy
   prefer_instead:
   - the participant means vows generally (retrieve vows)
+  - "the participant asks about marriage as the noblest estate (retrieve witt.term.marriage)"
 relations:
 - type: associated-with
   target: witt.term.marriage
@@ -71,8 +72,8 @@ use_note:
   means: "Chastity meant, in the Wittenberg argument, marriage for nearly everyone, with the monastic vow of celibacy called unchaste for most and the single life a rare gift."
   not_for:
     - "chastity as celibacy, or the argument as lowering a standard"
-    - "vows in general, which sit in witt.term.vows"
-    - "marriage as the noblest estate, which sits in witt.term.marriage"
+    - "vows in general"
+    - "marriage as the noblest estate"
   years: {from: 1523, to: 1531}
   status: reviewed
 ---

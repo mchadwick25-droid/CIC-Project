@@ -19,6 +19,7 @@ import yaml
 from engine.m1 import canon
 from engine.m1.loader import load_fleet_records
 from engine.m4 import evidence as m4_evidence
+from engine.m4 import facilitator_turns
 from engine.m4.facilitator_turns import voice_rejected_turn
 from engine.m4.rhythm import tally_from_transcript
 from engine.m4.turn import SESSION_TURN_CAP, UnhandledRoutingAction, run_turn
@@ -257,6 +258,8 @@ class LiveModelAnswerer:
             track_b_accumulator=None,
             track_a_last=None,
             check_ins_shown=frozenset(),
+            present_day_explained=frozenset(),
+            tradition_name=facilitator_turns.tradition_name(self.registry[self.world.world_key], self.world.frame),
             already_told_ids=set(),
             already_bridged_figure_ids=set(),
             already_bridged_gloss_ids=set(),

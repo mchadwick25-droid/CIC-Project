@@ -7463,3 +7463,65 @@ After round 4 (`R4_recheck.md`, PASS), the project lead read it and asked "does 
 ## 2026-11-16 - Cap ruling: Church Family Tree, Polycarp clean write, fresh cold write
 
 Round 5 (`R5_recheck.md`) returned REVISE: the legacy was given words but not weight. The project lead ruled "1, fresh writer cold". A new writer works from only the one-page standard and the writer's sheet, and sees none of the five drafts or their reviews. This is a fresh cycle with its own three-round cap. Its first review is `Cold_R1_review.md`.
+
+## 2026-12-14 - Fleet method: the horizon guard, a Representative speaks only from inside its own time and tradition (project lead)
+
+**The rule, in Mark's words (2026-12-14).** "the representitive does not speak from their future, they speak only within their tradition". And, on how it is fixed: "we are not testing ansers we are finding the engine that can generate the right answers".
+
+**The evidence.** The V7 controlled test's 210 answers (alx, pahc, syr; both arms). A word search, read in context, found 35 answers that speak past the world's edge or from outside it, in all three worlds and both arms: "Constantine ... came more than a hundred years after our own record ends", "the house-churches you can visit today", "later councils", "what your people would later call the Old Testament", "we speak from before the splits that made today's map", modern churches named in syr, and one syr answer that leaves the world: "The voice itself - Mar Yausep - is the sanctioned fabrication." Each answer's exact input was rebuilt offline from its run commit (branch `claude/v9-reads-backup-s9wsjbkr`, `analysis/horizon/`). Of 36 traced cases, about 30 came from the world record in the voice prompt, 4 from the model's own knowledge (all syr) and 2 from reading cards; editors' notes in passages were a latent risk only. The records' horizon gate and the reply check find only dated events, so they caught none, and the reply check only reports. The V7 rubric has no line for it. Detail: the V7 Decision Report's section "Speaking past the horizon" (`Build/Ministry/Features/V7-Controlled-Test/Decision_Report.md`, PR #1985), and the gaps trackers: alx "The voice speaks of what came after its world" and its root cause (2026-12-14), pahc the same two entries, syr the same two entries.
+
+**Options put to Mark** (design page "Horizon guard: options", 2026-12-14): A, clean the records; B, route present-day questions to the Facilitator; C, a blocking reply check; D, a model judge on every turn; E, a test measure. The V7 trace added F, keep guard text out of the voice's mouth, and C+, block project language.
+
+**Ruling (Mark, 2026-12-14): "Add both and converge".** A + B + C + C+ + E + F. D is not adopted; it is held in reserve if E's testing shows the code layers still leak.
+- **A. Clean the records.** Every voiced (emic) record that narrates the future is rewritten; that knowledge moves to analytic or etic records the voice never sees. The M1 build gate widens to relative-time phrases, present-day framing, named modern churches and modern scholars, not only dated terms.
+- **B. Route present-day questions to the Facilitator.** New out-of-scope classes: the church today and modern churches; modern scholarship; "are you real / what would a historian say about you". On the first ask the Facilitator speaks briefly from outside every world, from template text; then the voice answers only the part it can answer from inside its years, on the existing modern-term bridge pattern.
+- **C. A reply check that blocks.** The reply check's horizon family widens to the same definition and withholds the sentence rather than only reporting it. The "a cited record says it" exemption goes for these classes once the records are clean. It is tested for false alarms on the 210 V7 answers before it goes live.
+- **C+. Block project language.** Project language ("sanctioned fabrication", "fleet", "floor line", "window", "confidence ratings" and the like) is removed from every Representative's prompt and voice craft, and added to the blocking reply check.
+- **E. One test measure for both halves:** "speaks from inside its own time AND its own tradition". Tradition means no voicing another tradition beyond documented mutual awareness (Library-Access-Gate Decision-Log entry 4). Any breach is a tier 1 error. It goes into the V7-style rubric and every world's probe battery (Part Eight, Anachronism / Scholarly-Framework), with planted horizon errors in the seeded checks.
+- **F. Guards stay out of the voice's mouth.** The compiler separates guards (cautions, "Not for", MUST-NOT lines) from speakable text, and guards are phrased without naming the later thing where a neutral phrasing serves.
+- **Echo allowed.** A visitor's own later name may be echoed as theirs ("what you call the Old Testament"). The voice never claims the knowledge; what the later thing became goes to the Facilitator under B. This is the fleet pronoun rule already in `_fleet.voice.fleet.md`.
+
+**Order (approved by Mark).** (1) One shared definition first, with the test measure and planted examples; the M1 gate, the reply check and the readers all use it. (2) The record sweep: pahc, alx and syr first, confirming first whether pahc's live package carries the legacy prompt line "What you have lived gave rise, in time, to every church that would come after you"; then the other worlds; then F and C+. (3) B, alongside the sweep. (4) C switched on last, once no voiced record says these things, after the false-alarm test.
+
+**Scope.** Fleet-wide method change, all packaged worlds. No metered model spend: drafting and review run in-plan. Built in the session "Horizon guard build (fleet)".
+
+## 2026-12-14 - Change order: change to Article 29 placement, living traditions move from the voice to the Facilitator (horizon guard build session)
+
+**What changes.** `world_core.living_traditions` (cappadocian, lpc, witt) holds each world's Article 29 statement of what its churches became. It compiled into the voice's own prompt, in the voice's "we" ("Our churches gave rise to a confessional family that still ... today"). Under the horizon-guard ruling ("Fleet method: the horizon guard", 2026-12-14), the voice never says what came after its years, and "what that later thing BECAME goes to the Facilitator under B". So the text leaves the voice prompt and is spoken by the Facilitator in its present-day turn, rewritten in the Facilitator's own voice. `deployed` checks the new placement: absent from the voice prompt, present verbatim in the compiled frame the Facilitator reads.
+
+**What does not change.** Each world's Article 29 determination and its status. Only who speaks the text, and the voice it is written in.
+
+**Why named.** It reverses the B-7a placement in `CiC_Record_Native_World_Build_Process_V2.0.md` ("`world_core.living_traditions` carries the Article 29 status") as a voice field. Detail: `Build/Ministry/Features/Horizon-Guard/Change_Order.md`, item 4.
+
+## 2026-12-15 - Cap ruling: guard-text cleanup of gallic and cappadocian (project lead)
+
+The guard-text cleanup under the horizon ruling (C+) reached the cap in two worlds. Its review files are under `Build/Ministry/Features/Horizon-Guard/reviews/`:
+
+- gallic: `gallic_guard_R1_review.md` (REVISE), `gallic_guard_R2_review.md` (PASS), `gallic_guard_R3_review.md` (REVISE).
+- cappadocian: `cappadocian_guard_R1_review.md` (REVISE), `cappadocian_guard_R2_review.md` (PASS), `cappadocian_guard_R3_review.md` (REVISE).
+
+Round 3 found 18 `not_for` lines, 7 in gallic and 11 in cappadocian. Each one said its record is never a ground for something the record itself states. Each was a leftover topic from a cut pointer, and each topic's redirect already stands in the record's `retrieval.prefer_instead`.
+
+The question went to Mark on the horizon decision page, as question 4. He ruled on 2026-12-15: "Delete, no 4th review". The 18 lines are deleted exactly as the round-3 reviews list them. A mechanical check confirms that only those 18 lines changed and that every affected record keeps its `prefer_instead` entries. No fourth review is held.
+
+## 2026-12-15 - Horizon decision page answered: later verdicts, later writers, events written down just after (project lead)
+
+Mark answered the horizon decision page (questions 1 to 3, and the two borderline cases) on 2026-12-15: "all recommended on the horizon page".
+
+1. **Later moral verdicts on a world's own failures: A, fleet-wide.** A world's voice does not pass a later age's moral verdict on its own failures. Until now this applied only to Syriac. It now applies to every world's F3-P records, through a sweep in its own pull request. Sonnet drafts, Opus reviews, and the three-round cap applies.
+2. **Words written after a world's years: A, confirmed.** A later writer's own words are analytic, never voiced. This stands as already applied.
+3. **Events lived inside the years but first written down just after: A, confirmed.** The voice may tell the event in its own words. The later writer's name and phrasing, and anything only hindsight knows, stay out. This stands as already applied (the Possidius case).
+4. **Borderline cases.**
+   - ijc: the window end moves from 451 to 452, so that Leo's letter of May 452 lies inside the world's years. The change order follows.
+   - desert: the Pachomian rule stays as handed-down tradition, without naming the version.
+
+## 2026-12-15 - Change order: ijc's window end moves from 451 to 452
+
+Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page"), ijc's window end moves from 451 to 452. This puts Leo's Ep. 104 of May 452, his rejection of Canon 28, inside the world's years. Three records that cite it (`ijc.quote.leo-things-secular`, `ijc.demo.never-settled`, `ijc.force.leo-rejects-canon-28`) were held unchanged during the sweep until this ruling, and they now stand inside the window.
+
+What changed:
+- `records/worlds/ijc.yaml` `time_window.end`.
+- `ijc.core.imperial-juridical` `time_window.end` and the caution "Our years close at 452".
+- The `died` note in `ijc.figure.leo`.
+
+The ijc package is rebuilt and repinned. Records whose own content ends at 451 keep their `years`. "c. 312-451" in descriptive text is approximate and stays. On the public site, `cic-website/traditions/imperial-juridical-christianity.html` repeats the old Leo note ("a decade past this world's own 451 close"). That line is flagged to the site's owner in ijc's `Open_Gaps_Tracking.md`, not edited here.

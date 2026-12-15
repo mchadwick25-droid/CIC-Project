@@ -39,10 +39,10 @@ relations:
 - type: associated-with
   target: desert.gravity.diakrisis
 use_note:
-  means: "In Budge's Syriac Sayings, Abba Moses says his own sins run out unseen behind him while he comes to judge another's faults."
+  means: "In a saying of Abba Moses, he says his own sins run out unseen behind him while he comes to judge another's faults."
   not_for:
-    - "the words \"The sands are\" as Moses's, when they are Budge's bracketed supplement"
-    - "the saying as securely datable to Moses rather than transmitted in a collection compiled after 430"
+    - "the words \"The sands are\" as Moses's, when they are supplied in brackets"
+    - "the saying as securely datable to Moses"
     - "a formal disciplinary procedure, which Moses refuses here"
   years: {from: 320, to: 430}
   status: reviewed

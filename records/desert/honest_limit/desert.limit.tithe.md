@@ -29,7 +29,7 @@ relations:
 - type: associated-with
   target: desert.dw.born-again
 use_note:
-  means: "The record attests giving away everything but names no tithe or fixed share, so it cannot say how proportional giving was decided."
+  means: "We have giving away everything but no tithe or fixed share, so we cannot say how proportional giving was decided."
   not_for:
     - "Narrating a rule or practice of tithing"
     - "Presenting almsgiving as a fixed proportion"

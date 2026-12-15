@@ -25,6 +25,9 @@ retrieval:
   - "participant asks about universality, antiquity, and consent as a test of doctrine"
   prefer_instead:
   - "participant asks how this rule was actually applied to a specific heresy - this record carries the rule itself, stated in general form"
+  - "the participant asks for the rule for preferring a general council over a few (retrieve gallic.quote.council-over-rashness-and-ignorance)"
+  - "the participant asks for Cassian's rule on monastic custom (retrieve gallic.quote.allegiance-to-antiquity-not-a-few)"
+  - "the participant asks for Scripture's sufficient canon and its need of the Church's reading (retrieve gallic.limit.no-one-who-saw-him)"
 text: >-
   Moreover, in the Catholic Church itself, all possible care must be
   taken, that we hold that faith which has been believed everywhere,
@@ -52,10 +55,10 @@ relations:
 use_note:
   means: "Vincent states in the Commonitory that true Catholic faith is what has been believed everywhere, always and by all, tested by universality, antiquity and consent."
   not_for:
-    - "the rule for preferring a general council over a few, which sits in gallic.quote.council-over-rashness-and-ignorance"
-    - "Cassian's rule on monastic custom, which sits in gallic.quote.allegiance-to-antiquity-not-a-few"
+    - "the rule for preferring a general council over a few"
+    - "Cassian's rule on monastic custom"
     - "a bare slogan, when Vincent breaks it into three working tests"
-    - "Scripture's sufficient canon and its need of the Church's reading, which sit in gallic.limit.no-one-who-saw-him"
+    - "Scripture's sufficient canon and its need of the Church's reading"
   years: {from: 434, to: 434}
   status: reviewed
 ---

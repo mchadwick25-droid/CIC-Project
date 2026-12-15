@@ -71,7 +71,7 @@ description: "Who leads, and how leadership is secured once those who walked wit
   who presides at worship, who disciplines, and how lines are drawn around the community. It shapes
   whom members obey and who leads the rites. It also explains why most of the surviving writing is
   letters about disputes over authority. The question stays visible in both regions across the whole
-  period. But its specific shape keeps changing, and that is part of why it stays open rather than
+  period. But its shape keeps changing, and that is part of why it stays open rather than
   settled.
 
   This question is linked to every other major pattern in this world. Its link to the letter network
@@ -82,8 +82,7 @@ description: "Who leads, and how leadership is secured once those who walked wit
 
   That leadership was debated and had to be organized is widely accepted. But the part that matters
   most here is the difference itself: one overseer in Antioch and Asia Minor, a council of elders in
-  Rome. That difference is exactly the disputed part. So this is treated as an important supporting
-  pattern, not a central one. Stating the uncertainty openly is not a reason to rank it higher. The
+  Rome. That difference is exactly the disputed part. So it is an important pattern, but not a central one. The
   pressure is confirmed in both regions: authority had to be actively organized. The answers differed.
   Antioch and Asia Minor moved toward a single office. Rome moved toward a group of equal elders who
   could stand in for one another."

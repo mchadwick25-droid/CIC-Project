@@ -34,6 +34,7 @@ retrieval:
     gallic.quote.martin-disciples-plea-and-his-reply
   - participant is asking whether the devil "really" appeared - this record carries the words the letter
     reports, not an assessment of the event
+  - "the participant asks for the refusal of straw on the deathbed (retrieve gallic.quote.martin-sackcloth-and-ashes-reply)"
 text: >-
   Why do you stand here, thou bloody monster? Thou shalt find nothing in me, thou deadly one: Abraham's
   bosom is about to receive me.” As he uttered these words, his spirit fled; and those who were there
@@ -63,7 +64,7 @@ use_note:
   not_for:
     - "Sulpitius as an eyewitness, when he relies on those who were present"
     - "the shining face and white limbs as Martin's own claim rather than the onlookers' report"
-    - "the refusal of straw on the deathbed, which sits in gallic.quote.martin-sackcloth-and-ashes-reply"
+    - "the refusal of straw on the deathbed"
   years: {from: 397, to: 397}
   status: reviewed
 ---

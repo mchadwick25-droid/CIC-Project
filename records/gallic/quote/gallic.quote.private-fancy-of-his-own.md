@@ -25,6 +25,8 @@ retrieval:
   - "participant asks how Vincent's method treats a single teacher's dissenting opinion"
   prefer_instead:
   - "participant asks about a specific dissenting teacher Vincent has in mind - this record carries only his general rule, not a named case"
+  - "the participant asks for Vincent's threefold test (retrieve gallic.quote.believed-everywhere-always-by-all)"
+  - "the participant asks for the passage that carries the opening of this same sentence (retrieve gallic.quote.private-fancy-be-he-a-bishop)"
 text: >-
   But whatsoever a teacher holds, other than all, or contrary to all, be
   he holy and learned, be he a bishop, be he a Confessor, be he a
@@ -58,9 +60,9 @@ relations:
 use_note:
   means: "Vincent, in chapter 28 of the Commonitory, rules that a lone teacher's view against all, whatever his rank, is a private fancy, lest the Church follow one man's error."
   not_for:
-    - "a separate witness from gallic.quote.private-fancy-be-he-a-bishop, which carries the opening of this same sentence"
+    - "a separate witness from the other passage, which carries the opening of this same sentence"
     - "hostility to bishops as such, when the rule weighs every rank alike"
-    - "Vincent's threefold test, which sits in gallic.quote.believed-everywhere-always-by-all"
+    - "Vincent's threefold test"
   years: {from: 434, to: 434}
   status: reviewed
 ---

@@ -22,6 +22,7 @@ retrieval:
   - "participant asks what a classical education looked like for two future bishops"
   prefer_instead:
   - "participant wants the friendship's later strain or wound (retrieve cappadocian.story.sasima-wound instead)"
+  - "participant asks about the argument for taking only the honey from pagan letters - retrieve cappadocian.term.paideia-philosophia instead"
 relations:
 - type: associated-with
   target: cappadocian.figure.basil
@@ -63,9 +64,9 @@ use_note:
   means: "Gregory of Nazianzus remembered his student friendship with Basil as one soul in two bodies, a retrospect that evidences how he chose to portray it."
   not_for:
     - "Basil's own account of the friendship, since none survives"
-    - "the friendship as uncomplicated, when the wound told in cappadocian.story.sasima-wound followed it"
+    - "the friendship as uncomplicated, when the Sasima wound followed it"
     - "an independently corroborated report of what passed between the students at Athens"
-    - "the argument for taking only the honey from pagan letters, which sits in cappadocian.term.paideia-philosophia"
+    - "the argument for taking only the honey from pagan letters"
   years: {from: 329, to: 390}
   status: reviewed
 ---

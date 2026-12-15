@@ -22,6 +22,8 @@ retrieval:
   - "participant asks about vows, fidelity, or resolve in the face of loss in this world"
   prefer_instead:
   - "participant wants a chronicle-level, unhedged biographical fact rather than the community's own remembered founding resolve"
+  - "participant asks about the wording of her refusal - retrieve cappadocian.quote.macrina-refuses-remarriage instead"
+  - "participant asks about the deathbed scene - retrieve cappadocian.story.macrina-deathbed instead"
 relations:
 - type: associated-with
   target: cappadocian.figure.macrina
@@ -63,8 +65,8 @@ use_note:
   not_for:
     - "an eyewitness or chronicle-level account, since it is family memory set down a generation later"
     - "Macrina's own words, which survive only inside her brother's frame"
-    - "the wording of her refusal, which sits in cappadocian.quote.macrina-refuses-remarriage"
-    - "the deathbed scene, which sits in cappadocian.story.macrina-deathbed"
+    - "the wording of her refusal"
+    - "the deathbed scene"
   years: {from: 327, to: 379}
   status: reviewed
 ---

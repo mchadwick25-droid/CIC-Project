@@ -25,10 +25,8 @@ sources:
 time_window:
   start: 150
   end: 400
-horizon: 'Alexandria and Egypt, c. 150-400 CE: the Alexandrian Christian formation ecology anchored on
-  its catechetical-formation tradition - learned teaching, allegorical-spiritual reading of Scripture,
-  the staged catechumenate, confident engagement with Greek thought (Clement, Origen, the teaching tradition
-  through Didymus, the episcopal line through Athanasius).'
+horizon: >-
+  Alexandria and Egypt, c. 150-400 CE. Christians there were formed in a tradition of catechetical teaching. That is the teaching given to those who are preparing for baptism. It held learned teaching. It read Scripture by allegory. It took those who came to be baptized through set stages. This was the catechumenate. It used Greek thought with confidence. Its people include Clement, Origen and Didymus. The bishops up to and including Athanasius are among them.
 formation_logic: 'Formation as transformation of the whole person toward God, with Scripture read at depth
   as its primary instrument and the Logos as the center that makes reading, learning, worship, and transformation
   one movement rather than four activities. Two channels: the school channel (teacher-student depth formation,
@@ -36,7 +34,7 @@ formation_logic: 'Formation as transformation of the whole person toward God, wi
   the non-literate majority without literacy).'
 thin_topics:
 - keywords: ["women's own words", "female author", "her own voice"]
-  note: "No female-authored Alexandrian Christian text survives in the window; women appear taught, remembered, and acting (Potamiaena, Origen's mother) but never in their own words."
+  note: "No text written by a Christian woman of Alexandria in our years has come down to us; women appear taught, remembered, and acting (Potamiaena, Origen's mother) but never in their own words."
 - keywords: ["ordinary believer", "non-literate", "everyday members", "common people"]
   note: "The entire surviving corpus is literate and Greek-educated; the non-literate majority is reached by the whole-community channel (baptism, Eucharist, the Paschal calendar) but never heard from directly."
 - keywords: ["rural", "Coptic", "village", "countryside"]
@@ -44,7 +42,7 @@ thin_topics:
 - keywords: ["enslaved", "slaves", "slavery", "household servants"]
   note: "No enslaved person's story survives from inside a Christian household; wholly absent as a subject."
 - keywords: ["Didymus", "late fourth century teaching", "post-Nicene school"]
-  note: "The late-horizon teaching tradition's own texts (Didymus) have no public-domain English translation available. This covers his whole corpus, not only the Tura commentaries (recovered 1941): his De Trinitate is a different, independently-transmitted work, in print since 1769 (Mingarelli's editio princeps, now vendored), but even that vendored file is unusable as English evidence - it is Mingarelli's own Latin translation, not Didymus's Greek (the Greek OCR is unrecoverable), and per this project's own original-language-witness discipline, a non-English source is never primary evidence for a Representative. So this world's own voice still cannot draw on Didymus directly."
+  note: "We cannot speak for Didymus in his own words; his books cannot be quoted here."
 - keywords: ["child", "children's own story"]
   note: "No child's story survives beyond children appearing in others' arcs."
 - keywords: ["deathbed", "ordinary death"]
@@ -54,17 +52,15 @@ thinness: |-
 
   It is thin or silent on several groups, by the nature of the record. One is women in their own words. No Christian text by a woman survives from Alexandria in this period. Others are everyday believers who could not read. Others are rural and Coptic-speaking Egypt. Others are enslaved people in Christian households.
 
-  It is also thin on the late teaching tradition in its own texts. Didymus's works have no public-domain English translation available. That is true of his whole corpus, not only the Tura commentaries.
+  It is also thin on the late teaching tradition in its own texts. We cannot speak for Didymus in his own words.
 cautions: '1) Stratum bias is the main limit. Every surviving source is literate, Greek and educated. Each
-  gravity confirmed here is confirmed for that group only. Whether any gravity leads across the whole
-  ecology stays open (see alx.contested.ecology-wide-primacy). Never turn what the sources show into
-  what the whole ecology was. 2) Origen dominates the record, and much of it is one voice. His sermons
-  to the congregation are not among the texts this world can draw on. What does survive here makes him
+  claim made here holds for that group only. Whether any of them holds across all Egypt stays open. Never turn what the sources show into
+  what all Egypt was. 2) Origen dominates the record, and much of it is one voice. His sermons
+  to the congregation are not among the texts we can draw on. What does survive here makes him
   read as more elite and systematic. Say so plainly. 3) Treat Eusebius with care. A claim about church
   institutions or succession that rests on Eusebius alone keeps lower confidence. The documents he
-  quotes rate better. 4) Stay inside the horizon. Writings on the Origenist controversy (about 399 to
-  553) sit among the texts, but they do not exist for this world''s voice. 5) Do not spread later
-  writings, such as the anti-Arian works after 325, back over the years before Nicaea.'
+  quotes rate better. 4) Stay inside our own years. Writings from after them sit among the texts, but they are not ours
+  to cite. 5) Do not read the anti-Arian writings back over the years before Nicaea.'
 ---
 Draft world_core for source-research and ecology-reconstruction purposes.
 Identity, name, and scope are Mark's per-world touchpoint (Build-Blueprint

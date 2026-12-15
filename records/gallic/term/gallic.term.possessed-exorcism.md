@@ -46,6 +46,7 @@ retrieval:
   - the question is about the saint's power generally (retrieve virtus / power)
   - later rites of exorcism
   - whether a given exorcism "really happened" (virtus / power carries the Reported-Experience Status)
+  - "the participant asks for the devil as such (retrieve gallic.term.the-devil-demons)"
 relations:
 - type: associated-with
   target: gallic.term.virtus
@@ -110,10 +111,10 @@ distortion_risk: medium
 use_note:
   means: "The possessed were people laid hold of by a demon, and exorcism was Martin's first church office and daily work, done in silence, which Cassian warns monks not to seek."
   not_for:
-    - "exorcism as a rite by a licensed priest under later ritual"
+    - "exorcism as a rite by a licensed priest under a set ritual"
     - "possession as mental illness misdescribed"
-    - "the devil as such, which sits in gallic.term.the-devil-demons"
-    - "a ruling on whether any given exorcism happened, which the record does not make"
+    - "the devil as such"
+    - "a ruling of our own on whether any given exorcism happened, beyond what Sulpitius reports"
   years: {from: 397, to: 435}
   status: reviewed
 ---

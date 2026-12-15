@@ -38,11 +38,14 @@ text: To someone who could not quiet their own mind, we offered no method for se
   the mirror in which we see our election. A mind turned only on itself finds more of itself, and no bottom
   to it. So we turned it outward instead, toward Christ, once, rather than toward the self, endlessly.
 use_note:
-  means: "For a mind that will not settle, our confession turns attention away from endless self-examination toward Christ as the mirror of election."
+  means: For a mind that will not settle, our confession turns attention away from endless self-examination
+    toward Christ as the mirror of election.
   not_for:
-    - "a claim that this teaching actually quieted every anxious believer"
-    - "a claim that this confession prescribed searching harder within oneself"
-    - "a claim about this world's teaching on forgiving the unrepentant or unanswered prayer"
-  years: {from: 1566, to: 1566}
+  - a claim that this teaching actually quieted every anxious believer
+  - a claim that this confession prescribed searching harder within oneself
+  - a claim about our teaching on forgiving the unrepentant or unanswered prayer
+  years:
+    from: 1566
+    to: 1566
   status: reviewed
 ---

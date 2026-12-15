@@ -26,7 +26,7 @@ concedes: Real transmission from Alexandria toward the desert (the knowing-impul
   logic as Alexandria's own.
 divergence_partners: []
 use_note:
-  means: "The claim that desert monasticism continues Alexandria's way of forming people is contested and held open between this world and the Desert build."
+  means: "The claim that desert monasticism continues Alexandria's way of forming people is contested and held open between Alexandria and the desert."
   not_for:
     - "presenting Antony, Pachomius, or the desert sayings as Alexandrian formation practice"
     - "denying that real transmission from Alexandria toward the desert occurred"

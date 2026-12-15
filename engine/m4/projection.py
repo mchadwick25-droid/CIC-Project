@@ -64,6 +64,9 @@ class SessionState:
     last_turn_no: int | None = None
     safety: SafetyState = field(default_factory=SafetyState)
     pressed: dict[str, bool] = field(default_factory=lambda: {"later_age": False, "other_tradition": False})
+    # Present-day classes whose full Facilitator text has been shown; a later
+    # ask of the same class gets the short text.
+    present_day_explained: frozenset[str] = frozenset()
     degraded_turn_count: int = 0
     # The kind the previous voice turn answered under, so a follow-up
     # inherits how the previous question was asked.
@@ -124,6 +127,8 @@ def _fold(session_id: str, events: list[StoredEvent]) -> SessionState:
         elif event.event_type == "facilitator_turn":
             if payload.get("check_in_reason") in PERSONAL_CHECK_IN_REASONS:
                 state.safety.check_ins_shown = state.safety.check_ins_shown | {payload["check_in_reason"]}
+            if payload.get("present_day_class"):
+                state.present_day_explained = state.present_day_explained | {payload["present_day_class"]}
             state.transcript.append(
                 {
                     "speaker": "facilitator",

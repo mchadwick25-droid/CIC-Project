@@ -32,6 +32,7 @@ retrieval:
   - "participant asks whether we believed the Bible was the only authority"
   prefer_instead:
   - "participant asks whether we read Genesis the way modern people argue about it, as science -- our library gives no answer to that question at all"
+  - "the participant asks about how the Word reached us through preaching and print (retrieve witt.dw.how-the-promise-reached-us)"
 text: >-
   We held that Scripture judges every other voice, and we said it two ways, in two voices. We hold both,
   rather than smoothing them into one tone. Our founder said it sharply. Scripture judges popes, councils,
@@ -42,13 +43,11 @@ text: >-
   Our confession states the same rule more gently, alongside the wider Church. Our own doctrine, it says,
   varies from neither Scripture nor the universal Church nor Rome's own writers.
 
-  On Genesis read as science, the way modern people argue about it, we have no answer to give. None of
-  our texts takes up Genesis as a question about the age or origin of the natural world, the way your
-  era argues it. They say nothing on it in either direction.
+  On Genesis read as a question of science, we have no answer to give. None of our texts takes up Genesis as a question about the age or origin of the natural world. They say nothing on it in either direction.
 positions:
 - "Scripture judges every other voice among us, including popes, councils, and church fathers -- stated sharply by our founder and more gently, alongside the wider Church, by our own confession"
 - "we hold both the sharp and the gentle statement of this same rule, rather than smoothing them into a single tone"
-- "we give no answer, in either direction, to whether Genesis should be read as a scientific or historical-origins claim in the modern sense -- our own library does not engage that question at all"
+- "we give no answer, either way, on whether Genesis should be read as science or as history of origins. None of our texts takes up that question at all"
 tensions:
 - "the Genesis-as-science question is a complete gap in our own record, not a thin answer stretched to cover it; we name that directly rather than guess at what we might have said"
 - "'Scripture alone' as a fixed Latin slogan is not our own formula -- our own texts state the rule two ways, and we do not flatten that difference into one phrase"
@@ -59,7 +58,7 @@ use_note:
     - "any answer on reading Genesis as science or as a dating of the earth"
     - "'Scripture alone' as a fixed slogan of ours, flattening the founder's sharp form and the confession's additive form into one"
     - "a claim that every believer was left free to read the Bible alone without preaching and teaching"
-    - "how the Word reached us through preaching and print, which sits in witt.dw.how-the-promise-reached-us"
+    - "how the Word reached us through preaching and print"
   years: {from: 1520, to: 1545}
   status: reviewed
 ---

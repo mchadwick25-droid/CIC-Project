@@ -26,7 +26,7 @@ relations:
   target: alx.gravity.learning-community-tension
 name: The Teacher-Bishop / Learning-Community Tension as Ongoing Force [2B - ongoing/internal]
 kind: ongoing
-description: 'This is the continuously operative double tension. One pole is authority-from-wisdom against authority-from-office. The other is school-depth against community-breadth. It shaped the ecology across the whole horizon, not only in its acute episodes. Two things were true at once and could not be made one. The teacher was trusted because others saw that he saw. The bishop held the office handed down. Beneath this lay a further knowing. The depth given to the few was not how most of the community was being formed.'
+description: 'Two tensions ran together. One pole is authority-from-wisdom against authority-from-office. The other is school-depth against community-breadth. They shaped our life in every year, not only in the sharp quarrels. Two things were true at once and could not be made one. The teacher was trusted because others saw that he saw. The bishop held the office handed down. Beneath this lay a further knowing. The depth given to the few was not how most of the community was being formed.'
 manifestations:
 - the standing coexistence of school head and bishop across four generations
 - the two formation channels running in parallel (school; sacramental whole-community)

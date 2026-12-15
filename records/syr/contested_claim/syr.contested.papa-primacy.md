@@ -46,7 +46,7 @@ divergence_partners: []
 use_note:
   means: "The claim that Papa bar Aggai headed a settled parallel Persian hierarchy by the early fourth century is contested: his primacy was disputed and the structure fragile."
   not_for:
-    - "a claim that Papa was an undisputed Catholicos"
+    - "a claim that Papa was the undisputed head of all Persian bishops"
     - "a claim that no real Persian episcopal structure existed"
     - "a claim that the Simeon bar Sabbae anchor date of 341 is secure"
   years: {from: 315, to: 344}

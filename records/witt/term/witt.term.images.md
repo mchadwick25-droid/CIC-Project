@@ -71,7 +71,7 @@ use_note:
   means: "Images meant objects in worship neither commanded nor forbidden, free to keep or remove, removed only where people began to worship them and never by force."
   not_for:
     - "a claim that Wittenberg smashed images or forbade them outright"
-    - "saints and their invocation, which sit in witt.term.saints"
+    - "saints and their invocation"
   years: {from: 1522, to: 1545}
   status: reviewed
 ---

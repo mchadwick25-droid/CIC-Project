@@ -39,19 +39,16 @@ name: "The Eunomian movement [2A - ongoing/external]"
 kind: ongoing
 matrix_cell: 2A
 description: >-
-  Aetius and then Eunomius, born in the village of Corniaspa and probably of
-  partly Galatian descent, taught that the word unbegotten names God's very being. Eunomius' Apology, around 360, drew
-  Basil's refutation. Gregory of Nyssa carried it on after Basil's death.
-  The movement held its own assemblies and rebaptized those who joined it.
-  Accounts differ on who first changed the rite. This world said he claimed to know God as God
-  knows himself. It heard in that teaching a claim to grasp what no mind
-  can grasp. It heard in the rebaptism a claim that the first baptism had
-  failed. Against Eunomius the
-  teachers used the schools' own tools of argument. The fight made this
-  world spell out how words reach God: truly, yet never completely. It made
-  presumption the typical spiritual danger. It sharpened the line between
-  rebaptism and the graded welcome of those who came over from other groups.
-  And it humbled the schools' logic by logic.
+  Aetius and then Eunomius, born in the village of Corniaspa and probably of partly Galatian
+  descent, taught that the word unbegotten names God's very being. Eunomius' Apology, around 360,
+  drew Basil's refutation. Gregory of Nyssa carried it on after Basil's death. The movement held its
+  own assemblies and rebaptized those who joined it. Accounts differ on who first changed the rite.
+  We said he claimed to know God as God knows himself. We heard in that teaching a claim to grasp
+  what no mind can grasp. We heard in the rebaptism a claim that the first baptism had failed.
+  Against Eunomius the teachers used the schools' own tools of argument. The fight made us spell out
+  how words reach God: truly, yet never completely. It made presumption our typical spiritual
+  danger. It sharpened the line between rebaptism and the graded welcome of those who came over from
+  other groups. And it humbled the schools' logic by logic.
 manifestations:
 - Eunomius' Apology (c. 360), drawing Basil's refutation and, after Basil's death, Gregory of Nyssa's continuation
 - the claim that "unbegotten" (agennētos) names God's very essence

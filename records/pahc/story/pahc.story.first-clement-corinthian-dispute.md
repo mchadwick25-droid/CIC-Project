@@ -17,6 +17,9 @@ sources:
 - source_id: pahc.source.first-clement
   locus: "1, 44, 47"
   license: public-domain
+- source_id: pahc.source.eusebius-historia-ecclesiastica
+  locus: "4.23 (Dionysius of Corinth on reading the earlier letter written to Corinth through Clement)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -42,7 +45,7 @@ text: In this letter, the church at Rome tells us that the church at Corinth had
   a later church authority. It appeals - at length, and with real theological seriousness - as one church
   writing to another out of concern. Rome's own letter tells us Rome believed a dispute in a sister church
   was its business to address, even without any power to force a result.
-telling: "The church at Corinth had removed some of its presbyters, its elders, from office. The church at Rome answered with a long letter. It names no author, though later tradition says Clement wrote it. We usually date it around 96, though it may be as late as 140.\n\nRome's letter says the presbyters had served blamelessly and with honor. Only Rome's letter survives, and Corinth's own side of the dispute is lost.\n\nThe letter takes up the removal directly. It gives example after example of jealousy and strife destroying what unity had built. Rome wrote as one church to another, out of concern. It could only appeal, and it gave no orders the way a later church authority would.\n\nCorinth's action, the letter argues, broke proper order, and it calls on those who started the revolt to submit to the presbyters."
+telling: "The church at Corinth had removed some of its presbyters, its elders, from office. The church at Rome answered with a long letter. It names no author. Decades later, the church at Corinth still read it as the letter written to them through Clement. We think it was written around 96, though it may be as late as 140.\n\nRome's letter says the presbyters had served blamelessly and with honor. Only Rome's letter survives, and Corinth's own side of the dispute is lost.\n\nThe letter takes up the removal directly. It gives example after example of jealousy and strife destroying what unity had built. Rome wrote as one church to another, out of concern. It could only appeal, and it gave no orders.\n\nCorinth's action, the letter argues, broke proper order, and it calls on those who started the revolt to submit to the presbyters."
 absent_detail: "Corinth's own side of the dispute does not survive - only Rome's letter does. Why the Corinthian presbyters were actually removed, and what happened to anyone who still disagreed after Rome's letter arrived, is not something this world's own texts say."
 modern_contrast: >
   A modern reader often hears an unrequested letter correcting another
@@ -55,7 +58,7 @@ modern_contrast: >
 use_note:
   means: "The church at Rome wrote a long letter to Corinth, which had removed several elders, arguing that men who served blamelessly should not have been removed."
   not_for:
-    - "a bishop exercising jurisdiction over a neighboring diocese"
+    - "a bishop ruling over a neighboring church"
     - "Corinth's own side of the dispute"
   years: {from: 96, to: 96}
   status: reviewed

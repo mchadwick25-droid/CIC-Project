@@ -23,6 +23,8 @@ retrieval:
   retrieve_when:
   - "participant asks what this world actually believed about who God or Christ is"
   - "participant asks how God was known or experienced - through argument, or through contemplative stillness"
+  prefer_instead:
+  - "participant asks about the Macarian current beside this answer - retrieve desert.dw.the-heart-and-the-spirit"
 text: >-
   Most of us did not argue about God for a living. We were formed to see him. But when it
   mattered, one of us was called on to say plainly what we held: the Son of God is not some
@@ -36,7 +38,7 @@ text: >-
   among us called that contemplation.
 positions:
 - "the Son is not a lesser or created being but the Eternal Word of the Father's own being - stated plainly, in public, when called on"
-- "In the Life of Antony, as Athanasius reports it, Antony's own form of this boundary was refusal. It was not argument. But this world's own record shows public argument more than once. Antony argued against the Arians. The bishops had summoned him. He also argued against pagan philosophers. That was at his own mountain."
+- "In the Life of Antony, as Athanasius reports it, Antony's own form of this boundary was refusal. It was not argument. But our own accounts show public argument more than once. Antony argued against the Arians. The bishops had summoned him. He also argued against pagan philosophers. That was at his own mountain."
 - "God known through stilling the passions (apatheia), not chiefly through argument"
 - "contemplation (theoria) as an earned seeing, available in full only to a few"
 tensions:
@@ -54,8 +56,8 @@ use_note:
   means: "This witness pairs Antony's public Nicene confession and refusal of the Arians with the Evagrian teaching that God is seen through stilled passions."
   not_for:
     - "contemplative theoria as ordinary desert experience rather than that of a few"
-    - "a claim either source makes, when the joining is this record's own synthesis"
-    - "the desert's only answer, beside the Macarian current in desert.dw.the-heart-and-the-spirit"
+    - "a claim either source makes, when the joining of the two is not theirs"
+    - "the desert's only answer, beside the Macarian current"
   years: {from: 313, to: 399}
   status: reviewed
 ---

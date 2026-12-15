@@ -29,9 +29,9 @@ sources:
     by Conception'), which carry Basil's side of the argument here"
   license: public-domain
 claim: >-
-  Eunomius' agennētos ("unbegotten") argument - that this single word names God's own essence
-  exhaustively, delivering knowledge of God as God knows himself - is fairly represented by this
-  world's own working summary and refutation of it.
+  Eunomius argued from the word agennētos ("unbegotten"). He held that this one word names God's own
+  essence in full. It would give us knowledge of God as God knows himself. Our own working summary
+  and refutation of that argument represents it fairly.
 held_against:
 - Beyond Eunomius' one intact surviving work, the First Apology, his position reaches this world's own
   record almost entirely through his refuters - the Apology for the Apology survives only as quoted
@@ -61,13 +61,17 @@ divergence_partners:
 relations:
 - type: associated-with
   target: cappadocian.gravity.triune-confession
+retrieval:
+  prefer_instead:
+  - "participant asks about the meaning of the word agennetos - retrieve cappadocian.term.agennetos instead"
+  - "participant asks about the defeated Homoian court church's silence - retrieve cappadocian.contested.homoian-nicene-reversal instead"
 use_note:
-  means: "This record holds that the world's summary of Eunomius' agennetos argument is contested as a fair account, because most of his position survives only through his refuters."
+  means: "Whether our summary of Eunomius' agennetos argument is fair is open, because most of his position reaches you only through his refuters."
   not_for:
     - "Eunomius' own words as given by this world's summary of him, which is hostile paraphrase"
     - "Basil's Against Eunomius as a checked primary text, when only a scholarly summary and one short letter are held"
-    - "the meaning and use of the word itself, which sit in cappadocian.term.agennetos"
-    - "the defeated Homoian court church's silence, which sits in cappadocian.contested.homoian-nicene-reversal"
+    - "the meaning and use of the word itself"
+    - "the defeated Homoian court church's silence"
   years: {from: 335, to: 394}
   status: reviewed
 ---

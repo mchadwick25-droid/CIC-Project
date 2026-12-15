@@ -36,24 +36,22 @@ relations:
 name: An Already-Organized Carthaginian Church Capable of Sustained Collective Response
 kind: initiating
 description: >-
-  Cyprian took over a church big enough to hold real factions inside it. It could also call councils
-  of dozens of bishops. This is documented, in the councils themselves and in what Cyprian's letters
-  say about Felicissimus.
+  Cyprian took over a church big enough to hold real factions inside it. It could also call councils of
+  dozens of bishops. We know this from the councils themselves and from what Cyprian's letters say about
+  Felicissimus.
 
 
-  From the inside, this was not a gathering that had to be built. It was already standing, with its
-  own men of weight, its own quarrels, and its own ability to meet and decide together.
+  From the inside, this was not a gathering that had to be built. It was already standing, with its own
+  men of weight, its own quarrels, and its own ability to meet and decide together.
 
 
-  Because it was organized, bishops who disagreed could still keep communion. That needs colleagues
-  who can meet, and who already disagree. It also made a ruled process of penance possible. A loose
-  community could not have run one. And it gave both formulas of conciliar authority the councils they
-  speak about.
+  Because it was organized, bishops who disagreed could still keep communion. That needs colleagues who
+  can meet, and who already disagree. It also made a ruled process of penance possible. A loose community
+  could not have run one. And it gave both formulas of conciliar authority the councils they speak about.
 
 
-  A church organized enough to hold factions could also carry an election against a faction that
-  opposed it. And the councils that met and left written acts are what Augustine later read and argued
-  with.
+  A church organized enough to hold factions could also carry an election against a faction that opposed
+  it. And the councils that met and left written acts are what Augustine later read and argued with.
 manifestations:
 - councils of dozens of bishops, including the council of 256
 - the Felicissimus schism, a real internal faction the church was already organized enough to hold

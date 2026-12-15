@@ -26,12 +26,7 @@ relations:
   target: rzg.witness.why-the-children-too
 name: The Anabaptist schism (1525)
 kind: ongoing
-description: The first Swiss Brethren baptisms (21 January 1525), at Felix Manz's own house in Zurich
-  - Conrad Grebel baptizing Georg Blaurock, who then baptized the others present, including Manz - split
-  this world's own founding community from within, only two years after the First Zurich Disputation.
-  Grebel and Manz were both formerly of Zwingli's own reform circle. Documented. This force tests G3's
-  own scriptural method against a rival reading from inside - a direct continuation of Zwingli's own 1519
-  origin, not an unrelated contemporary movement.
+description: "The first Swiss Brethren baptisms came on 21 January 1525, at Felix Manz's own house in Zurich. They split our founding community from within. This was only two years after the First Zurich Disputation. Conrad Grebel baptized Georg Blaurock. Blaurock then baptized the others present, including Manz. Grebel and Manz had both been in Zwingli's own reform circle. A rival reading of Scripture arose inside our own circle. It tested our method. It directly continues Zwingli's own 1519 beginning. It is not an unrelated movement of the same years."
 manifestations:
 - some among us read the same Scripture and heard the same doctrine - and where we stopped, they went
   further

@@ -37,7 +37,7 @@ text: >-
   Rome, while her mother was carried out fainting. An old woman who had
   given everything away was beaten by soldiers demanding treasure she no
   longer had, or so Jerome was told. Our monastery was pillaged and
-  partly burned by fellow Christians. Our record shows those answers
+  partly burned by fellow Christians. Our letters show those answers
   doing real work - and also failing to stop the weeping. Our comfort
   letters argue and mourn at once. One of them pardons a mother's tears
   and still asks her to hold them back. It rebukes grief with no limits
@@ -46,7 +46,7 @@ text: >-
 positions:
 - suffering met with the tradition's answers - judgment, reward, the safety of the dead -
   openly argued
-- grief itself was allowed, and the record keeps the mourning beside the doctrine
+- grief itself was allowed, and our letters keep the mourning beside the doctrine
 - grief without limit was rebuked as unbelief
 - the community's own losses (the sack, Blaesilla, the attack) are told against itself,
   not smoothed

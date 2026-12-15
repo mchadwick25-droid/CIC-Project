@@ -37,6 +37,8 @@ retrieval:
   - "participant asks how anyone knows the resurrection really happened"
   - "participant asks what evidence this world had for its central claim"
   - "participant asks whether the disciples could have invented it"
+  prefer_instead:
+  - "participant asks for Athanasius's argument from Christians' fearlessness of death - retrieve alx.quote.athanasius-death-trampled-down"
 relations:
 - type: associated-with
   target: alx.dw.resurrection
@@ -45,7 +47,7 @@ use_note:
   not_for:
     - "a claim that Origen offers eyewitness or independent testimony to the resurrection rather than an inference from the disciples' conduct"
     - "a claim that the argument proves the resurrection happened, rather than that the disciples sincerely believed it"
-    - "Athanasius's later argument from Christians' present fearlessness of death, which sits in alx.quote.athanasius-death-trampled-down"
+    - "Athanasius's argument from Christians' fearlessness of death"
   years: {from: 248, to: 248}
   status: reviewed
 reading_card:

@@ -31,6 +31,7 @@ retrieval:
   - participant wants Martin's own one recorded sentence, not Sulpitius's expansion of it - retrieve
     gallic.quote.martin-disciples-plea-and-his-reply, which carries "O Lord, if I am still necessary..."
   - participant is asking whether Martin literally said these words - he did not; Sulpitius says so himself
+  - "the participant asks for the disciples' plea and Martin's actual reply at his death (retrieve gallic.quote.martin-disciples-plea-and-his-reply)"
 text: >-
   Terrible, indeed, Lord, is the struggle of bodily warfare, and surely it is now enough that I have
   continued the fight till now; but, if thou dost command me still to persevere in the same toil for
@@ -65,7 +66,7 @@ use_note:
   means: "Sulpitius, in Letter III, composes a soldier's prayer in Martin's voice to express what Martin's dying words meant, and presents it as his own expansion."
   not_for:
     - "Martin's own recorded words, when Sulpitius frames the speech as his own composition"
-    - "the disciples' plea and Martin's actual reply at his death, which sit in gallic.quote.martin-disciples-plea-and-his-reply"
+    - "the disciples' plea and Martin's actual reply at his death"
     - "evidence that Martin called himself a soldier on his deathbed"
   years: {from: 397, to: 397}
   status: reviewed

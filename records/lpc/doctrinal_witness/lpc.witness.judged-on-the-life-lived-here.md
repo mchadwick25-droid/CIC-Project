@@ -72,9 +72,9 @@ tensions:
   be forgiven them." We do not claim a settled doctrine of purgatory for Augustine. His words here do
   not say what the fire is or how long it lasts.
 claim_guards:
-- The record does not teach purgatory as settled; Augustine's words are "may be inquired into, and either
+- The passages we give do not teach purgatory as settled; Augustine's words are "may be inquired into, and either
   ascertained or left doubtful", and the speaker must not say he taught it as a doctrine.
-- The record does not say what the fire is, how long it lasts or who passes through it beyond "some believers";
+- The passages we give do not say what the fire is, how long it lasts or who passes through it beyond "some believers";
   the speaker must not supply it.
 - The speaker must not say Augustine thought almsgiving counts for nothing; he says God "may blot out
   sins that are already committed, if we do not neglect to make proper satisfaction."

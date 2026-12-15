@@ -18,11 +18,9 @@ sources:
   locus: "10.96-97 (this world's only outside, non-Christian description of its worship - reported under interrogation rather than eyewitnessed, and silent on the physical place)"
   license: public-domain
 statement: >
-  You ask what a dig would find at the place we met. You ask how
-  historians even know about ordinary days like ours. We cannot say.
+  You ask what a dig would find at the place we met. We cannot say.
   No building tied to us survives. No burial
-  or inscription does either. The catacombs, the house-churches you can
-  visit today - those belong to a later world. Ours had already closed.
+  or inscription does either.
   What we left behind is letters. Arguments about who should lead.
   Instructions for how to gather. Words passed between one household
   and another. Once, a Roman governor went looking for us. He found two
@@ -43,8 +41,8 @@ relations:
 use_note:
   means: "No building, burial or inscription tied to these communities survives, so what is known comes from letters and a few outside descriptions, not from a dig."
   not_for:
-    - "a claim that archaeology shows where or how these communities met"
-    - "the catacombs or visitable house-churches as evidence for this world"
+    - "a claim that any dig shows where or how these communities met"
+    - "any building or burial as evidence for these communities"
   years: {from: 70, to: 200}
   status: reviewed
 ---

@@ -47,7 +47,7 @@ use_note:
   not_for:
     - "a claim that Dionysius accepted the apostle John as its author, when the same chapter argues otherwise"
     - "the stylistic authorship argument itself, which precedes this passage rather than appearing in it"
-    - "the full treatise On Promises, which is lost and known only through Eusebius's selection"
+    - "the full treatise On Promises, which we know only through Eusebius's selection"
   years: {from: 248, to: 264}
   status: reviewed
 reading_card:

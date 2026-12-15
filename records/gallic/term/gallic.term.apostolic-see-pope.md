@@ -51,6 +51,8 @@ retrieval:
   - the question is about councils (retrieve council / synod)
   - the papacy as a later constitutional office - the title's later restriction to Rome is exactly the hearing this entry corrects
   - Celestine's letter's content - known here only through an editor's prolegomena
+  - "the participant asks for the question of bishops in general (retrieve gallic.term.monk-bishop)"
+  - "the participant asks for the authority of councils (retrieve gallic.term.council-synod)"
 relations:
 - type: associated-with
   target: gallic.term.catholic
@@ -115,10 +117,10 @@ distortion_risk: high
 use_note:
   means: "Pope meant a title of honor for any revered bishop, such as Cassian's Castor, while the Apostolic See meant Vincent's Rome, first in authority by its place and praised for being first in refusing novelty."
   not_for:
-    - "Pope as the bishop of Rome only, with the later constitutional office read back"
+    - "Pope as the bishop of Rome only, with a fixed office of Rome read into it"
     - "Vincent as a proof-text for papal supremacy"
-    - "the question of bishops in general, which sits in gallic.term.monk-bishop"
-    - "the authority of councils, which sits in gallic.term.council-synod"
+    - "the question of bishops in general"
+    - "the authority of councils"
   years: {from: 397, to: 434}
   status: reviewed
 ---

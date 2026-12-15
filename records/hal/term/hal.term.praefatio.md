@@ -45,7 +45,7 @@ relations:
 use_note:
   means: "Jerome's combative prefaces to his translations, in which he defended his method against named critics in a single self-justifying voice."
   not_for:
-    - "treating a preface as neutral scholarly apparatus"
+    - "treating a preface as a neutral introduction"
     - "treating the prefaces as independent corroboration of Jerome's claims"
   years: {from: 382, to: 420}
   status: reviewed

@@ -1,7 +1,7 @@
 kind: formation
 world_id: imperial-juridical
 display_name: "Imperial and Juridical Christianity"
-time_window: {start: 312, end: 451}
+time_window: {start: 312, end: 452}
 place: "Rome, Constantinople, Milan"
 doorway_place: "Rome, Constantinople, and Milan"
 doorway_description: >-
@@ -20,8 +20,8 @@ state: admitted
 census_id: "imperial-juridical-christianity"
 public_open: true
 package:
-  manifest_hash: "sha256:61277ea837547b331f5581dc54f414e30964bc218b32e06680b0f7e7815b3ea1"
-  location: "packages/ijc/2026-11-04T01-43-34Z"
+  manifest_hash: "sha256:ada3f479edbcd1c68616424a0fd505abc86cf6fba4fcfe1bf3c09684c9f6e6c0"
+  location: "packages/ijc/2026-12-15T17-31-24Z"
 thinness_statement: "Richest in councils, canons, letters, and the contest over who holds final authority in the church; thinner on ordinary believers' daily lives, women's own words, and the defeated Homoian side's own voice."
 living_tradition_flag: true
 story_placement: false

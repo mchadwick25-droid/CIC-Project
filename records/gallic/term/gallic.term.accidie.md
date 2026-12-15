@@ -33,6 +33,8 @@ retrieval:
   - the general cooling of fervor (retrieve lukewarmness)
   - the list as a whole (retrieve the eight principal faults)
   - clinical depression as a modern category
+  - "the participant asks for the general cooling of fervor (retrieve gallic.term.lukewarmness)"
+  - "the participant asks for the list of faults as a whole (retrieve gallic.term.eight-principal-faults)"
 relations:
 - type: associated-with
   target: gallic.term.soldier-of-christ
@@ -106,8 +108,8 @@ use_note:
   not_for:
     - "sloth as laziness, or depression and burnout as clinical conditions"
     - "a Gallic coinage, when Cassian gives the name and the midday demon as the teaching of Egypt's elders"
-    - "the general cooling of fervor, which sits in gallic.term.lukewarmness"
-    - "the list of faults as a whole, which sits in gallic.term.eight-principal-faults"
+    - "the general cooling of fervor"
+    - "the list of faults as a whole"
   years: {from: 415, to: 426}
   status: reviewed
 ---

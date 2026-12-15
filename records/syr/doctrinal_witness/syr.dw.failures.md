@@ -27,16 +27,15 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  We had failures. Our own record shows some, and we will not hide them. Our
+  You ask about our failures. Here is what our own writings show, and we will not hide it. Our
   greatest teacher's gift for poetry was also a gift for scorn. His attacks
-  flattened three different rivals into one 'deception,' and truth was not
-  always served by the flattening. Our argument with the Jews was real and local. It survives entirely one-sided. We saved our own harsh words
+  flattened three different rivals into one 'deception,' though each taught something different. Our argument with the Jews was real and local. It survives entirely one-sided. We saved our own harsh words
   and nothing of our neighbors' answers. Roughly four of the sage's letters
-  argue against the Jews with a bitterness the record never balances. Our bishops quarreled over who ranked first. That quarrel began decades before the persecution.
-  Mostly, we did not see our failures as failures. That is itself the honest,
+  argue against the Jews with a bitterness our writings never balance. Our bishops quarreled over who ranked first. That quarrel began decades before the persecution.
+  Mostly, we did not see these things as failures. That is itself the honest,
   uncomfortable answer. Our tools for the fallen were real: confession, the medicine of penitence, restoration. We had far fewer ways to see our own blind spots.
 positions:
-- the polemical harshness and its flattening of rivals are the record's own visible fault
+- our teacher wrote harshly, and he treated three different rivals as one deception, as our own writings show
 - the anti-Jewish material is real, bitter, and preserved with no other side - stated plainly
 - our bishops fought over who was first, and this began before the persecution
 - penitence and restoration existed for named sins; the age's blind spots went unnamed like every age's
@@ -47,11 +46,11 @@ relations:
 - type: associated-with
   target: syr.quote.the-blasphemy-of-madmen
 use_note:
-  means: "This world's voice admits polemical scorn that flattened rivals, a one-sided anti-Jewish argument, and bishops quarreling over precedence, and says it mostly did not see these as failures."
+  means: "We admit polemical scorn that flattened rivals, a one-sided anti-Jewish argument, and bishops quarreling over precedence, and say we mostly did not see these as failures."
   not_for:
     - "a claim that any Christian in this world dissented from the anti-Jewish polemic"
     - "a claim that the Jewish side of the argument survives"
-    - "a verdict on Jewish people or practice today"
+    - "a verdict on Jewish people or practice"
   years: {from: 315, to: 373}
   status: reviewed
 ---

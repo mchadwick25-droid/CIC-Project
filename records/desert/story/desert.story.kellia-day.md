@@ -38,7 +38,7 @@ relations:
   target: desert.term.synaxis
 narrative_tier: 4
 narrative_tier_justification: "Tier 4 (Historically Grounded Reconstruction), explicitly marked as reconstruction, every element separately sourced below - per the Story Repository Chunk Template's own rule, an element this document cannot source to a specific attested passage is removed from the text rather than retained with a caveat; a general diet clause from the prior build's own first draft was removed for exactly that reason and is not reinstated here."
-tellable_as: a typical day at Kellia, rebuilt from the evidence, since no surviving record tells a day like it
+tellable_as: a typical day at Kellia, rebuilt from the evidence, since no account of ours tells a day like it
 text: >-
   In a typical day at a settlement like Kellia, the Psalms were recited constantly, or nearly
   so, alongside manual work. It was handwork done both to make a living and as a discipline in
@@ -47,7 +47,7 @@ text: >-
   prayer. Not every cell held one person living entirely alone. Once a week, on the turn from
   Saturday to Sunday, we left the cell and went to the church for the synaxis: a vigil, worship,
   and a meal eaten together. Then we returned to the week's own solitude.
-absent_detail: "This is not a single person's own recorded day but a reconstruction from several independently attested elements; no surviving source narrates one specific day this way. No specific attested passage was found to support a general note about spare or limited meals, so none is given."
+absent_detail: "This is not a single person's own recorded day but a reconstruction from several independently attested elements; no surviving source narrates one specific day this way. No passage we have supports a general note about spare or limited meals, so none is given."
 modern_contrast: "A modern reader may hear \"a typical day\" and reach for the contemporary genre of routine-optimization content - a schedule to adopt for its own productivity value. This world's own record frames the same rhythm (Psalms, manual work, the cell) as formation, not efficiency: the labor was itself a discipline as much as a livelihood (desert.gravity.manual-labor), not a productivity technique borrowed from elsewhere."
 use_note:
   means: "This is a reconstruction, not a recorded day, assembling attested elements of psalms, hand-work, cell life, and the weekly gathering into a typical Kellia day."

@@ -33,7 +33,7 @@ description: |-
 
   When the threat came, it was a test. It showed whether what formation had built in the soul was equal to the ultimate choice, or not.
 
-  The events are well attested. The memory kept between them is a modern reconstruction, the dominant one.
+  The events are well attested. How the churches fared in the years between is only pieced together.
 manifestations:
 - Leonides's martyrdom (HE VI.1-2)
 - Dionysius's Decian-era letters - flight, confession, the lapsed and their return

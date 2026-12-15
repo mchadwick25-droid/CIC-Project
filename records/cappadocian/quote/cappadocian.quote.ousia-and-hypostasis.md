@@ -54,11 +54,11 @@ modern_rendering: >-
   specially and particularly indicated by the name -- is not made plain. Suppose instead
   we say "Paul." By what the name indicates, we set forth the nature subsisting.
 use_note:
-  means: "Letter XXXVIII, transmitted as Basil's but reassigned by many scholars to Gregory of Nyssa, distinguishes hypostasis, the particular named one, from the shared nature."
+  means: "Letter XXXVIII, which has come down as Basil's and also among Gregory of Nyssa's writings, distinguishes hypostasis, the particular named one, from the shared nature."
   not_for:
     - "a claim that Basil certainly wrote this letter"
-    - "hypostasis in the modern sense of a distinct personality"
-    - "proof that all three teachers shared one agreed technical scheme, a claim cappadocian.contested.settlement-historiography holds open"
+    - "hypostasis as a distinct personality or inner self"
+    - "proof that all three teachers shared one agreed technical scheme, a claim held open"
   years: {from: 360, to: 394}
   status: reviewed
 ---

@@ -31,11 +31,9 @@ relations:
   target: lpc.force.corpus-outliving-the-world
 name: The Vandal Invasion and the Siege of Hippo (430)
 kind: ending
-description: 'The Vandals crossed from Spain into Africa in the late 420s; the chronicles disagree on
-  the year, and Prosper''s enters the crossing under 427. In 430 they besieged Hippo. Augustine fell ill
-  in the third month of the siege, and he died on 28 August 430 -- a date Prosper, a near-contemporary
-  chronicler writing in Gaul, independently records. This is documented. Prosper also records the Vandal
-  capture of Carthage under 439, a different city, nine years later, and no part of where this world ends.
+description: >-
+  The Vandals crossed from Spain into Africa in the late 420s. In 430 they besieged Hippo. Augustine fell
+  ill in the third month of the siege, and he died on 28 August 430.
 
 
   This was an army on the road while the bishop lay dying inside the walls, with the people he answered
@@ -43,12 +41,8 @@ description: 'The Vandals crossed from Spain into Africa in the late 420s; the c
 
 
   This force closes the world the same way it opened, with violent pressure from outside on ordinary congregational
-  life -- the second of the two reasons for ending this world in 430. It also ends the recorded life of
-  the pastoral office here: the bond between this bishop and this flock ends when he does.
-
-
-  The invasion coincides with the survival of the world''s writings, but it does not cause it. The invasion
-  closes the world, and the writings outlive it. The inheritance was secured by copying, not by the siege.'
+  life. It also ends the life of the pastoral office here: the bond between this bishop and this flock
+  ends when he does.
 manifestations:
 - the siege of Hippo, begun in 430, in whose third month Augustine fell ill
 - Augustine's own death on 28 August 430, independently recorded by Prosper, a near-contemporary chronicler

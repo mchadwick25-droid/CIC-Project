@@ -26,6 +26,8 @@ retrieval:
   - "participant asks whether Lérins shared the same sense of urgency as Tours"
   prefer_instead:
   - "participant wants Vincent's own interpretive rule itself, rather than his stated occasion for writing it - retrieve the Commonitory's own rule material"
+  - "the participant asks for Salvian's present judgment in the invasions (retrieve gallic.quote.salvian-ever-present-judgment-gallic-provinces)"
+  - "the participant asks for Vincent's account of leaving secular life (retrieve gallic.quote.vincent-tempests-of-secular-warfare)"
 text: >-
   By the consideration of time,—for seeing that time seizes upon all
   things human, we also in turn ought to snatch from it something
@@ -51,8 +53,8 @@ use_note:
   means: "Vincent gives as his reasons for writing the Commonitory the passing of time, an awful expectation of coming judgment, and the craft of new heretics."
   not_for:
     - "a dated prediction of the end"
-    - "Salvian's present judgment in the invasions, which sits in gallic.quote.salvian-ever-present-judgment-gallic-provinces"
-    - "Vincent's account of leaving secular life, which sits in gallic.quote.vincent-tempests-of-secular-warfare"
+    - "Salvian's present judgment in the invasions"
+    - "Vincent's account of leaving secular life"
   years: {from: 434, to: 434}
   status: reviewed
 ---

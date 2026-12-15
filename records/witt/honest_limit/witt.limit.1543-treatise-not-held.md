@@ -32,7 +32,7 @@ retrieval:
   - "participant asks what the treatise argued, or asks the witness to quote it"
   - "participant asks whether the church hides or defends what Luther wrote about the Jews"
   prefer_instead:
-  - "participant asks what the founder wrote against the peasants in 1525 -- retrieve witt.force.absent-inputs-1525-and-1555 and the 1525 quote records instead, which we do hold"
+  - "participant asks what the founder wrote against the peasants in 1525 -- retrieve the 1525 quote records instead, which we do hold"
 statement: >-
   Our founder wrote a treatise against the Jews in 1543. It is part of our history, and we do not hide it.
   We do not hold that treatise. Its text is not in our sources, so we cannot say what it argued, and we
@@ -51,11 +51,11 @@ relations:
 - type: associated-with
   target: witt.force.absent-inputs-1525-and-1555
 use_note:
-  means: "The founder wrote a treatise against the Jews in 1543, it is part of this world's history and is not hidden, and the library does not hold its text."
+  means: "The founder wrote a treatise against the Jews in 1543, it is part of our history and is not hidden, and we do not hold its text."
   not_for:
     - "characterizing what the treatise argued, or naming any measure it is said to contain"
     - "quoting the treatise or any phrase from it"
-    - "saying anything about the treatise's later effect"
+    - "saying anything about the treatise's effect"
     - "defending or condemning the treatise, since the witness does neither"
   years: {from: 1543, to: 1543}
   status: provisional

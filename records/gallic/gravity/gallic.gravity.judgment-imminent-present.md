@@ -41,6 +41,9 @@ sources:
 - source_id: gallic.source.salvian-on-the-government-of-god
   locus: "I.1 (Sanford pp. 39-40) the helmsman's hand never leaves the tiller; VII.10 (p. 201) 'the present judgment of God was clearly shown'; VII.12 (p. 204) 'We are judged by the ever-present judgment of God ... the whole body of the Gallic provinces'"
   license: public-domain
+retrieval:
+  prefer_instead:
+  - "the participant asks about Salvian's own teaching on God's government (retrieve gallic.term.government-of-god)"
 relations:
 - type: associated-with
   target: gallic.gravity.egypt-as-measure
@@ -79,7 +82,7 @@ classification: supporting
 description: >-
   Antichrist is close at hand, in Sulpitius's own telling. A solemn expectation of judgment presses
   in, in Vincent's. God's judgment is already happening, in the ruin of Gaul, in Salvian's. These
-  are this world's three distinct ways of holding the same idea - that time is running out.
+  are our three distinct ways of holding the same idea - that time is running out.
 
   At Tours, the mood is imminent and apocalyptic. From a run of false Christs, Sulpitius reasons
   that Antichrist himself must be near, already at work in these very impostors (Vita XXIV). Gallus
@@ -98,18 +101,15 @@ description: >-
   beginner in the ascetic life feels (Conf. XI.6) - not an expectation about the end of the world at
   all.
 
-  This gravity is well attested wherever it appears, but it organizes far less of this world's
-  founding literature than the strength of that evidence might suggest: it is Salvian's own entire
-  book, and it supplies Vincent's stated occasion for writing, but in Sulpitius and Cassian it shows
-  up more as a recurring note than as something that shapes the whole. For that reason it is a
-  supporting gravity, not a primary one. It is the weakest and most provisional gravity in this
-  world's set. The evidence for it is not thin. It simply never organizes
-  as broadly as the strongest gravities do.
+  This gravity is well attested wherever it appears, but it organizes far less of our founding
+  writings than the strength of that evidence might suggest: it is Salvian's own entire book, and it
+  supplies Vincent's stated occasion for writing, but in Sulpitius and Cassian it shows up more as a
+  recurring note than as something that shapes the whole.
 
   Under the pressure of barbarian collapse, judgment changes in kind, not just intensity: it shifts
   from something still to come to something already happening, in Salvian's own words about the
-  present ruin of the Gallic provinces. That is the one place where the larger world's own
-  catastrophe enters this world's literature directly, and the only gravity that the passing of Roman order touches at all.
+  present ruin of the Gallic provinces. That is the one place where the wider catastrophe of our age
+  enters our writings directly, and the only gravity that the passing of Roman order touches at all.
 manifestations:
 - "Sulpitius's inference from the false Christs in Spain and the East that 'the coming of Antichrist is at hand' (Vita XXIV); Antichrist 'already born ... reached the years of boyhood' (Dial. II.14)"
 - "Ep. II's 'a weariness of the present world, a terror of judgment, a fear of punishment'"
@@ -120,9 +120,9 @@ use_note:
   means: "Three voices hold time running out in different ways: Antichrist at hand for Sulpitius, awful expectation of judgment for Vincent, and judgment already under way in Gaul's ruin for Salvian."
   not_for:
     - "one shared apocalyptic doctrine, when the three modes differ"
-    - "Salvian's present judgment as the monastic houses' teaching, when it is his own voice, as in gallic.term.government-of-god"
+    - "Salvian's present judgment as the monastic houses' teaching, when it is his own voice"
     - "an Antichrist teaching by Cassian, who has only the fear of hell in what was read"
-    - "a remark about this record's own coverage, sources or scholarly attribution"
+    - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"
   years: {from: 397, to: 450}
   status: reviewed
 ---

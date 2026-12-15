@@ -48,6 +48,8 @@ retrieval:
   - the specific noonday assault on the cell (retrieve accidie)
   - the climate of Gaul as such (retrieve Gaul - the Conf. Pref. II sentence is a pun, not an attestation)
   - lukewarm as mild modern disapproval
+  - "the participant asks for the specific noonday assault on the cell (retrieve gallic.term.accidie)"
+  - "the participant asks for the newcomer's old clothes kept by the steward against the day he grows cold (retrieve gallic.term.junior-novice)"
 relations:
 - type: associated-with
   target: gallic.term.grace
@@ -127,9 +129,9 @@ use_note:
   means: "Lukewarmness meant the monk's characteristic failure, cooling rather than apostasy, a disease of temperature that damns and that a gray head does not cure."
   not_for:
     - "mild disapproval, half-heartedness, or burnout as an understandable phase"
-    - "the specific noonday assault on the cell, which sits in gallic.term.accidie"
+    - "the specific noonday assault on the cell"
     - "a word for monks only, when Salvian uses it of ordinary Christians"
-    - "the newcomer's old clothes kept by the steward against the day he grows cold, which sit in gallic.term.junior-novice"
+    - "the newcomer's old clothes kept by the steward against the day he grows cold"
   years: {from: 404, to: 450}
   status: reviewed
 ---

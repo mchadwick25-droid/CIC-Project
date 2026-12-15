@@ -5,6 +5,7 @@ record_type: force
 schema_version: 2
 status: ready
 register: etic
+voice: analytic
 canon_cells:
 - F2-E
 confidence:

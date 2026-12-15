@@ -26,6 +26,7 @@ retrieval:
   - "participant asks whether Gallic monasticism was Egypt copied exactly, or Egypt adapted"
   prefer_instead:
   - "participant wants the original request this method answers - retrieve gallic.quote.castor-anxious-for-egyptian-institutions"
+  - "the participant asks for Castor's request for Egyptian institutions (retrieve gallic.quote.castor-anxious-for-egyptian-institutions)"
 text: >-
   In this, too, I will try to satisfy your directions, so that, if I
   happen to find that anything has been either withdrawn or added in
@@ -75,7 +76,7 @@ relations:
 use_note:
   means: "Cassian states in the Institutes preface that he will follow the ancient rule of Egypt and Palestine over any founder's fancy, adapting only where Gaul's conditions require."
   not_for:
-    - "Castor's request for Egyptian institutions, which sits in gallic.quote.castor-anxious-for-egyptian-institutions"
+    - "Castor's request for Egyptian institutions"
     - "a license for Gallic invention, when adaptation draws on other eastern custom"
     - "a description of how Gallic monasteries actually ran"
   years: {from: 415, to: 426}

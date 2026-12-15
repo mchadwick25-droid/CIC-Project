@@ -22,6 +22,9 @@ retrieval:
   tier: 3
   retrieve_when:
   - anger as a specifically named and disciplined vice
+  prefer_instead:
+  - "participant asks about envy - retrieve cappadocian.term.phthonos instead"
+  - "participant asks about greed - retrieve cappadocian.term.pleonexia instead"
 relations: []
 plain_meaning: We preached against anger directly. Anger, we said, is a passion that dresses itself
   up as justice, while it does real harm.
@@ -43,8 +46,8 @@ use_note:
   means: "Orge meant anger, a passion preached against because it dresses itself as justice."
   not_for:
     - "the homily's wording, since the text is unverified"
-    - "envy, which sits in cappadocian.term.phthonos"
-    - "greed, which sits in cappadocian.term.pleonexia"
+    - "envy"
+    - "greed"
   years: {from: 368, to: 379}
   status: reviewed
 ---

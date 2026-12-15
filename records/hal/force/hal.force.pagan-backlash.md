@@ -27,10 +27,7 @@ relations:
   target: hal.story.rome-crisis
 name: Pagan-aristocratic and social backlash against renunciation [2A - ongoing/external]
 kind: ongoing
-description: 'A resilient pagan senatorial culture, and a wider Roman society, that read aristocratic
-  renunciation as betrayal of family and rank: choosing this life invited real social judgment from
-  one''s own class - mockery, suspicion, and at the worst moment open hostility at a young woman''s
-  funeral. The force that made the renunciation-boundary genuinely costly to cross, not merely symbolic.'
+description: "Pagan families of the Senate, and Roman society beyond them, saw a noble's renunciation as a betrayal of family and rank. Choosing this life brought harsh judgment from one's own class. There was mockery and suspicion. At the worst moment there was open hostility at a young woman's funeral. This made renunciation a costly step, not just a symbol."
 manifestations:
 - the family resistance to Paula's divestment and departure (attested only through Jerome's own account
   - a structural silence, named)
