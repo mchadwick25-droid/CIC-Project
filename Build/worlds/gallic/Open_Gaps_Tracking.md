@@ -1251,7 +1251,17 @@ All 110 gallic verbatim quotes with no line span in their locus now name one: `c
 
 Status: CLOSED. Owner: Library record-defects thread.
 
-### OG-53. The horizon sweep of this world's voiced records, 2026-12-14.
+### OG-53. Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23).
+
+- **What.** These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count below still matched exactly:
+- `m9:source-kind/gallic`: 2 (absence records still needing their editorial pass)
+- `m9:emic-vendored-only/gallic`: 8 (emic records that cite a source the Library does not hold)
+- `m1:reciprocity/gallic`: 14 (records whose links to each other do not run both ways)
+- `m1:readability/gallic`: 44 (spoken lines above the reading-level ceiling)
+- **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+- **Owner.** This world's own build thread. Open.
+
+### OG-54. The horizon sweep of this world's voiced records, 2026-12-14.
 
 Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/gallic.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/gallic_R*.md`. The M1 horizon gate finds nothing in this world. Seven quotes in later or modern words (Gennadius; the editors Gibson and Heurtley) are now `voice: analytic`. Celestine's letter of 431 is a new source record, `gallic.source.celestine-letter-to-the-gallic-bishops`.
 
@@ -1260,7 +1270,7 @@ Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the h
 Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.
 
 
-### OG-54. The guard-text cleanup of this world's records, 2026-12-15.
+### OG-55. The guard-text cleanup of this world's records, 2026-12-15.
 
 Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice reads), this world's guard lines were cleaned so none names a record id or the library's own terms. Pointers to other records moved to `retrieval.prefer_instead`. Sonnet drafted and Opus reviewed. A mechanical check confirmed that each rewritten guard names the same limit and that none got weaker.
 

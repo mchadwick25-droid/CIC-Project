@@ -988,13 +988,21 @@ Traced at the project manager's request after Mark's ruling that "we are not tes
 - **What did not stop it.** The records' horizon gate and the reply check find only dated events, later years and centuries. They do not flag even Constantine.
 - **Status.** Mark ruled the guard's design on 2026-12-14, and it is being built in a separate session. Records are not changed here. Open.
 
-### OG-55. Correction to the root cause of "the voice speaks of what came after its world" (2026-12-14): the "gave rise" line, 2026-12-14.
+### OG-55. Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23).
+
+- **What.** These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count below still matched exactly:
+- `m1:reciprocity/pahc`: 2 (records whose links to each other do not run both ways)
+- `m1:readability/pahc`: 93 (spoken lines above the reading-level ceiling)
+- **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+- **Owner.** This world's own build thread. Open.
+
+### OG-56. Correction to the root cause of "the voice speaks of what came after its world" (2026-12-14): the "gave rise" line, 2026-12-14.
 
 The root-cause entry says the Representative's prompt tells the voice its life "gave rise, in time, to every church that would come after you". Checked by rebuilding the compiled prompts offline: the line is in neither pahc's live package (`packages/pahc/2026-11-18T23-05-02Z`, rebuilt from the `live` branch) nor main's package (`packages/pahc/2026-12-07T22-00-14Z`), and in no pahc record at either package's records commit. It exists only in the legacy file `Build/worlds/pahc/CiC_W1_Representative_Permanent_Prompt_Chloe.txt`, which the engine does not load (`engine.m10.deployed.assert_compiled_target` refuses legacy prompt files). The file is left as it is; whether it moves to `Archive/` is a separate decision. The rest of the root-cause entry stands.
 
 Status: CLOSED. Owner: horizon guard build session.
 
-### OG-56. The horizon sweep of this world's voiced records, 2026-12-14.
+### OG-57. The horizon sweep of this world's voiced records, 2026-12-14.
 
 Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/pahc.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/pahc_R*.md`. The M1 horizon gate finds nothing in this world. This closes "The voice speaks of what came after its world" and its root-cause entry (2026-12-14).
 
@@ -1003,7 +1011,7 @@ Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the h
 Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.
 
 
-### OG-57. The guard-text cleanup of this world's records, 2026-12-15.
+### OG-58. The guard-text cleanup of this world's records, 2026-12-15.
 
 Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice reads), this world's guard lines were cleaned so none names a record id or the library's own terms. Pointers to other records moved to `retrieval.prefer_instead`. Sonnet drafted and Opus reviewed. A mechanical check confirmed that each rewritten guard names the same limit and that none got weaker.
 

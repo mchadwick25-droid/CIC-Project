@@ -2058,3 +2058,12 @@ lead did not recall what the screen showed. Status: OPEN, for the project lead.
 
 Site work waits for the screen redesign (Settled Item 3), so none of these is being fixed now.
 
+## 2026-12-15 — Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23)
+
+These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count below still matched exactly:
+
+- `m1:readability-fleet/_fleet`: 5 (fleet voice and modern-term lines above the reading-level ceiling)
+
+**Asked of the owner (the fleet-content build thread).** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+
+Status: OPEN.
