@@ -9120,3 +9120,13 @@ The brief's last paragraph takes the card checker's words: "Records of the three
 Every question on the five pages takes the recommended option. This matches the rulings already logged above for each story, including Lyon's bull sentence ("…which tossed her about, and then she too was killed.") and the Alexander clause ("who had told the governor he too was a Christian"), and Easter's illustration left out with no change order. Where a Scillitan question had an earlier answer from Mark, that answer stands.
 
 **Lyon and Vienne, question 5 (Mark, 2026-12-15):** in reply to "Should Lyon keep the re-plan?" (the recommendation was to keep it): "Follow recommend". The re-plan stands. His earlier "B" (re-plan) governs this question, and the "All recommended" button does not reverse it.
+
+## 2026-12-15 — Lyon and Vienne planner questions 1 to 4, and story notes pages (Mark)
+
+**Mark:** in reply to "Should I take the recommendation on all five?": "Recommend all five" (2026-12-15, relayed by the production coordinator).
+
+- **Lyon question 1:** A. The return stays out of the first minute, which holds the stake.
+- **Lyon question 2:** A. The mother image comes at the festival's close.
+- **Lyon question 3:** A. Alexander is told as ruled; his signs stay on the card.
+- **Lyon question 4:** A. Biblias's question stays on the card.
+- **Story notes pages:** A. Batch 1's stories are released without them. They are built later by a named change order that gives the file path and the link. The gap is logged in `Open-Gaps.md` (537).
