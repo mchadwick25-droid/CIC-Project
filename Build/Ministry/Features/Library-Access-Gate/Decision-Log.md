@@ -334,3 +334,17 @@ half, and increment 8 (already CM-4-gated) wait for corpus-map.
 `D3-Converged-Design.md` §7 is amended with a note above its table
 recording this; the increment numbers stay as identifying labels for
 each increment's own scope — only their sequence moves.
+
+## 23. Thirty fleet waivers extended to 2027-01-15, with a review by each owner (2026-12-15)
+
+Thirty waivers in `engine/m9/enforce.py` carried the deadline 2026-12-14. None of their problems was fixed and no date was moved, so from 2026-12-15 the gate failed on `main` and on every pull request. Mark, 2026-12-15, after the waivers and the choices were explained: "yes extend to mid-January and ask for review".
+
+- The thirty deadlines move from 2026-12-14 to 2027-01-15. Counts, owners and every other waiver are unchanged.
+- On 2026-12-15, every one of the thirty still matched its count exactly, so none of the waived problems had yet been cleared.
+- Each owning build thread is asked, through the project manager thread, to report its real count and a date it can meet before 2027-01-15:
+  - readability in 13 worlds and the fleet voice text, about 1,200 lines;
+  - records citing sources the Library does not hold, in 6 worlds, about 127;
+  - reciprocity, in 5 worlds, about 70;
+  - lpc's OG-97 content batch, about 66;
+  - gallic's two absence records.
+- A waiver that reaches 2027-01-15 unchanged fails the gate again, as designed. Any further extension is Mark's call.
