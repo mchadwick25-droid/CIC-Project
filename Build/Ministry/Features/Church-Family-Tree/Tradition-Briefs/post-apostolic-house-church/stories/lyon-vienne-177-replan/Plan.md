@@ -57,7 +57,7 @@ Return and mercy rise from 22% to 31% by Mark's ruling (2026-12-15), with scenes
 | Last day: pressed to swear, refused, the crowd furious; Ponticus (L); Blandina last, the mother; the bull | F | R37, R38 | 85 |
 | Kept from burial though they tried; burned; the Rhône; the taunt | F | R39, R41 | 75 |
 
-About 1,215. A line is one sentence at its place.
+A line is one sentence at its place.
 
 ## Across the brief
 
@@ -68,7 +68,7 @@ About 1,215. A line is one sentence at its place.
 - R17: Sanctus's "I am a Christian", in Latin, for his name.
 - R24: Pothinus's one answer.
 - R42: "We are plain, humble confessors", "confessor" glossed before it.
-- R43: "They spoke up for everyone and accused no one" only; "set everyone free" misleads among prisoners (review 3.20).
+- R43: told as their acts, not quoted, so no "the churches say": they spoke up for everyone, accused no one. "Set everyone free" misleads among prisoners (review 3.20).
 - R41: the taunt, given to the men who did it.
 
 **Credits kept:** the sourcing sentences, and Sanctus's healing (R20, a wonder). Readings become the people's own: the churches' grief (R9), the prisoners' belief about Satan (R70), what his brothers saw in Sanctus (R19), what her fellow prisoners saw in Blandina (R29). Why, in `Open-Questions.md`.
