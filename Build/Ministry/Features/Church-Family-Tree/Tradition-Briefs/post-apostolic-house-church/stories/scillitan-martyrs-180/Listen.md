@@ -1,12 +1,18 @@
-# Listen: the Scillitan martyrs of Carthage, 180
+# The listen: The Scillitan Martyrs, 180
 
-Part 1 heard once, whole and straight through. Four stumbles.
+Heard once, whole and straight through, as a first-time listener: part 1, the only part, in its reordered form, where the record and its apparatus come after the death. It stands alone.
 
-| Part | Paragraph | Sentence | Stumble, with its bar number | Now | Settle it with | Rows |
-|---|---|---|---|---|---|---|
-| 1 | 2 | 5 | The split lost the join between Scilli and Ischle. The paragraph now reads as three flat statements about the record in a row (sentences 3 to 5), and the Greek sounds like a new topic, not the other side of the same question (bar 23, C02; bar 14, C01) | A Greek version says they came from Ischle in Numidia, west of Carthage. | A Greek version, though, says they came from Ischle in Numidia, west of Carthage. | R18, R37 |
-| 1 | 3 | 3 | "His people" heard twice close by: in the sentence before last it means Augustine's congregation, and here it means the Romans (bar 17, a phrase used again; bar 18) | Saturninus replied that his people were religious too, | Saturninus replied that the Romans were religious too, | R3 ("nos", rendered as "Rome's" for "sacris nostris" at R4, paragraph 4) |
-| 1 | 4 | 2 | "And he would not hear him": the "he" could be either man, and "and ... but" strings three clauses on one breath (bar 20) | Saturninus answered that Speratus was starting to speak evil of Rome's sacred rites, and he would not hear him, but told him to swear instead by the emperor's genius. | Saturninus answered that he would not hear Speratus, who was starting to speak evil of Rome's sacred rites, and told him to swear instead by the emperor's genius. | R4 (the charge stays in Saturninus's words, after "answered that"; Do not say) |
-| 1 | 5 | 4 | "His Lord, the Emperor" sounds aloud just like "his lord the emperor" in paragraph 1, which is Saturninus's emperor. A listener can hear Speratus paying his tax to the Roman emperor (bar 22; bar 18, two heard as one) | because he knew his Lord, the Emperor over the kings of all nations. | because he knew his Lord God, the Emperor over the kings of all nations. | R5, R20 (manuscript B reads "domnum deum", Robinson's apparatus, 7493-7497) |
+## Breaks
 
-Heard and left alone: paragraph 2 is still a stretch about the record, not the hearing. It is there because the plan puts it there: the date, the center, the one witness, the title, the Greek and Augustine. With the "though" restored, it reads as one train of thought. The rest of the part keeps the storyteller's rhythm, and the end has no flat run: the last two short sentences close the story, which is their job.
+| # | Part | Paragraph | Sentence | As heard | The fewest words that settle it | What the listener stumbles on, with its bar number | Rows |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | 13 | 2 | A Christian set it down in the form of a court record, and no one knows which one, or when. | A Christian set it down in the form of a court record, and no one knows who, or when. | Bar 20: "which one" comes straight after "a court record", so the ear can take it as which record rather than which Christian. "Who" can only mean the writer. | S1 |
+
+## Heard and held
+
+- The order now runs from the hearing, through the sentence and the death, to the record. "That day is all the record tells of them" joins the death to the record, so the turn from story to source is no jump in time or subject.
+- "In the Latin account" (paragraph 2) and "In the Latin" (paragraph 12) now come before the record is described. A listener still hears them as "the account written in Latin", and the Greek version is introduced later in its own sentence. No stumble.
+- "A quiet hearing" and "would not hear him" (paragraph 3), "his lord the emperor" (paragraph 1) and "the Emperor over the kings of all nations" (paragraph 4), and "Thanks be to God" in paragraphs 11 and 12 are the record's own echoes, and they are heard as echoes, not as repeats.
+- The time to think it over (paragraph 7) and the thirty days' delay (paragraph 9) are two offers, and "for the second time" marks them as two. No matter told twice.
+- Nartzalus is first named in the decree (paragraph 10). The decree's own list introduces him among the six, and he speaks in the next paragraph, so the credit keeps its person.
+- No chain of three or more unjoined acts (bar 23). The closing pairs ("All of them said ... They died ...") run to two, not three.

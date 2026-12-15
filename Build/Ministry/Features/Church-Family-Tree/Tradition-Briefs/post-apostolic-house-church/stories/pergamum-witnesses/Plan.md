@@ -25,26 +25,26 @@ Kind: story (testimony) · Parts: 1 of a top of 1 · Shape: the trial
 | The crowd | 3% | 3% |
 | The remains kept | 3% | 0: card |
 | Date, and whose record | 3% | 8% |
-| The center paragraph | — | 8% |
+| The center paragraph (out, by Mark's ruling of 2026-12-15 on outside 3.2) | — | 0% |
 | What came of them: the feast in the East (R45, R47, R48, R49, R54); the record still read (R38) | — | 2% |
 
-Lopsided: one hearing and its deaths, nothing of their lives before; said once, in the center paragraph. Torture is lighter because its rows are mostly speech, told under faith; date heavier, because the accounts disagree and the home rests on it.
+Lopsided: one hearing and its deaths, nothing of their lives before; said once, in scene 3 ("Of the two men the old sources tell only this hearing and what followed"). Torture is lighter because its rows are mostly speech, told under faith; date heavier, because the accounts disagree and the home rests on it.
 
-**Whose record, and where:** two accounts of one hearing, Greek and Latin, writers unknown (S1, S2); Eusebius, early in the fourth century, knew it as still read (R38). Scene 3.
+**Whose record, and where:** two accounts of one hearing, Greek and Latin, writers unknown (S1, S2); Eusebius, early in the fourth century, knew records of them as still read, with no version named (R38). Scene 3; the reading, at the close (scene 15).
 
 ## Part 1: The proconsul at Pergamum
 
 **Told short:** see `Short-Telling.txt`.
 
-**Rows** (in telling order): R1, R2, R38, R39, R40, R41, R24, R37, R45, R47, R48, R49, R54, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R25, R26, R28, R30, R31, R32, R34, R35, R36, R19, R20, R21, R22.
+**Rows** (in telling order): R1, R2, R38, R39, R40, R41, R24, R37, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R25, R26, R28, R30, R31, R32, R34, R36, R19, R20, R21, R22, R38, R45, R47, R48, R49, R54.
 
 **Scenes** (all in full):
 
 | # | Scene | Rows | Confidence | Words |
 |---|---|---|---|---|
 | 1 | Opening: the governor at Pergamum; the two brought; his name | R1, R2 | Documented | 60 |
-| 2 | Center; one day is all the record holds | — | — | 75 |
-| 3 | Two accounts, writers unknown, the Greek told; Eusebius: still read, his chapter on Marcus Aurelius, no year, a chapter that also holds Pionius of Smyrna, whose own record says Decius; the Latin: Decius, about 250; not settled; later the Greek, Armenian and Coptic churches kept a feast on 13 October | R38-R41, R24, R37, R45, R47, R48, R49, R54 | date Contested; feast as the calendars give it | 95 |
+| 2 | (out: the center paragraph, by Mark's ruling of 2026-12-15 on outside 3.2, "Take it out"; its pieces are told at their places in scenes 4 to 14) | — | — | 0 |
+| 3 | The second century or the third; of the two men, only this hearing and what followed; two accounts, writers unknown, the Greek told; Eusebius names Pergamum; his chapter on Marcus Aurelius, no year, a chapter that also holds Pionius of Smyrna, whose own record says Decius; the Latin: Decius, about 250; not settled | R38-R41, R24, R37 | date Contested | 90 |
 | 4 | The emperors' decrees; Carpus a Christian, worshiping Christ who rescued them from the devil's deceit; idol-worshipers become like their idols | R3, R4 | Documented | 60 |
 | 5 | True worshipers and the demons; the anger; the smile; gods who did not make heaven and earth; the living and the dead | R5, R6 | Documented | 70 |
 | 6 | Gods that never lived; God outside time; the devil fallen | R7, R8 | Documented | 55 |
@@ -53,9 +53,10 @@ Lopsided: one hearing and its deaths, nothing of their lives before; said once, 
 | 9 | Served God from youth; nothing more; three pairs; no sound | R12, R13 | Documented | 50 |
 | 10 | Burned alive; the hurry down; Papylus nailed first, prays in quiet, dies | R14, R15 | Documented; R15 Contested | 55 |
 | 11 | Carpus nailed, smiles; the glory; the soldier's fire; born of Eve; his prayer; dies | R16, R17, R18 | Contested (who spoke) | 90 |
-| 12 | The accounts part: alike up to the fire; the Latin gives the smile and the words on judgment to Papylus; in it Agathonice is arrested with them, questioned after, says her children have God, and is sentenced; in the Greek she stands in the crowd | R25, R26, R28, R30, R31, R32, R34, R35, R36 | Contested | 70 |
+| 12 | The accounts part: alike up to the fire; the Latin gives the smile and the words on judgment to Papylus; in it Agathonice is arrested with them, questioned after and sentenced (her answer on her children, R35, to the card); in the Greek she stands among the onlookers | R25, R26, R28, R30, R31, R32, R34, R36 | Contested | 70 |
 | 13 | She sees the glory (the Greek's voice); the meal; "Have pity on your son!"; her answer; rejoicing, she stretches herself on the stake; the onlookers' lament | R19, R20, R21 | Contested; R21 Documented | 90 |
 | 14 | Raised; the fire; three cries; her death | R22 | Documented | 40 |
+| 15 | What came of them: records still read early in the fourth century; later the Greek, Armenian and Coptic churches kept a feast on 13 October (moved here from scene 3 by Mark's ruling on outside 3.2, with outside 3.3) | R38, R45, R47, R48, R49, R54 | feast as the calendars give it | 25 |
 
 About 930 drafted.
 
@@ -72,7 +73,7 @@ About 930 drafted.
 - R22: "Lord, Lord, Lord…"; the end.
 Other speech in report.
 
-**Ending** (R22): her three cries and her death.
+**Ending** (R22, then R38, R45-R49, R54): her three cries and her death; then what came of them, the records still read and the feast (`kinds/story.md`: "End on the happening: its words, its end, or what came of it").
 
 **Traps:** no "bishop", "deacon", Optimus, Gurdos, 13 April or "in 250"; Eusebius never "dates it"; no beheading, lion, Sardis, physicians, servant, sister or virgin; Agathonice never "volunteered", "abandoned her son" or "beautiful", and never judged; "idols", "demons" and "Gehenna" only in their mouths; not "Do what you will" (R4) or "that for which I am here" (R20); no "transcript" or "eyewitness"; the governor unnamed; "emperors" plural; not "the first martyrs of Pergamum".
 

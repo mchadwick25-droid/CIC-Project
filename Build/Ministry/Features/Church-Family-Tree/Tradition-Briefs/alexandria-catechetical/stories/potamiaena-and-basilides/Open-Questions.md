@@ -28,6 +28,8 @@ Not writers, and not credits:
 
 ## Planner's reasoning, for the mend
 
+- **Plan round 2** (after the first plan test). The weights gain a "What came of them" row: Basilides's baptism and death (R18, R6), the others drawn by her appearing in dreams, in Eusebius's voice (R19), and the song and Palladius's telling. Its share is 21%. The seats' notes are taken in plain words the rows allow: "impious" becomes "an offense against their religion" (R10), with a clause saying her words are not kept; "outrage her body" becomes "men who would violate her" (R9); the crown is "a martyr's crown" (R17); and the oath is refused because "as a Christian he could not swear at all" (R15). The short telling is 146 words. The planned "gladiators" choice below now reads "men who would violate her".
+
 - **The shape.** The arc, told in order. Eusebius tells her death first and then goes back ("they say…"). The brief does not, so nothing is told twice.
 - **The opening.** It opens on the judge's threat. That keeps her purity, which her record dwells on, in the stakes. Her death and Basilides's end stay out of the opening.
 - **The short place.** It sits at the break between the trial and the road, so the apparatus does not stop a scene mid-action.

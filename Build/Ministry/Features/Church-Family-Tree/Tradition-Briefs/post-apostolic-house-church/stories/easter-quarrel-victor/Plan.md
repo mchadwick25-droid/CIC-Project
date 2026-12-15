@@ -30,21 +30,24 @@ Lopsided, said once: every word comes through Eusebius more than a century later
 
 **Told short:** see `Short-Telling.txt` (145 words).
 
-**Rows** (in telling order): R12, R6, R1, R2, R29, R14, R31, R36, R39, R3, R4, R26, R27, R5, R9, R7, R8, R10, R11, R15, R16, R25, R17, R19, R20, R21, R22, R23.
+**Rows** (in telling order): R12, R6, R1, R2, R29, R14, R3, R4, R26, R27, R5, R9, R7, R8, R10, R11, R15, R16, R25, R17, R19, R20, R21, R22, R23, R31, R36, R39.
+
+**Order changed by Mark's ruling of 2026-12-15** (outside review 3.6, "Move it to the end"): the center keeps Victor's attempt as the stakes; the silence on how the break ended and Nicaea in 325 close the brief, after Irenaeus's older example of Polycarp and Anicetus.
 
 **Scenes** (all in full; words):
 
 | Scene | Rows | Words |
 |---|---|---|
 | Opening: Polycrates calls Asia's bishops at Victor's asking; they agree to his letter, seeing his gray hair; "We keep the day…" | R12, R6 | 70 |
-| Center: Victor's time; the two customs; Victor tried to cut Asia off; no source of the time says whether the break took hold or how it ended; at Nicaea in 325 Asia kept the one day, though some kept the fourteenth long after (Mark, 2026-12-15); the sourcing line | R1, R2, R29, R14, R31, R36, R39 | 125 |
+| Center: Victor's time; the two customs; Victor tried to cut Asia off (the stakes); the sourcing line | R1, R2, R29, R14 | 95 |
 | The Sunday side: synods decree the Lord's day; the places; Theophilus and Narcissus claim the apostles; their quote | R3, R4, R26, R27 | 110 |
 | Asia holds: by the Gospel and the rule of faith; Philip and his daughters, John, Polycarp, bishops and martyrs by city | R5, R9, R7, R8 | 105 |
 | Polycrates: seven relatives; sixty-five years in the Lord; not frightened | R10, R11 | 75 |
 | Victor's attempt; the pleas and sharp rebukes | R14, R15 | 60 |
 | Irenaeus: keeps the Sunday, warns Victor, writes to most leaders; the fast differs; his quote | R16, R25, R17, R19 | 100 |
 | Rome's bishops: Anicetus and the four before him; none cast out; the thanksgiving sent | R20, R21 | 70 |
-| Polycarp and Anicetus: neither persuaded; the ending quote | R22, R23 | 90 |
+| Polycarp and Anicetus, set before Victor as Irenaeus's older example: neither persuaded; the quote | R22, R23 | 90 |
+| The close: how Victor's break ended, no source of the time says; at Nicaea in 325 Asia kept the one day, though some kept the fourteenth long after (Mark, 2026-12-15) | R14, R31, R36, R39 | 40 |
 
 About 805.
 
@@ -60,7 +63,7 @@ About 805.
 - R19: the difference over the fast confirms agreement in the faith.
 - R23: the ending. "Gave way to him in the thanksgiving" stays as words.
 
-**Ending** (R22, R23): Polycarp and Anicetus parting in peace, keeping the peace of the whole church, the last words of Irenaeus's letter the record keeps.
+**Ending** (R31, R36, R39; Mark, 2026-12-15): after Polycarp and Anicetus parting in peace, the last words of Irenaeus's letter the record keeps, the brief returns to Victor's break, says once that no source of the time tells whether it took hold or how it ended, and ends on Asia keeping the one day by 325, so the earlier peace is not heard as the quarrel's end.
 
 **Confidence, spoken plainly:** Victor's letters declaring the break: Documented, as Eusebius tells it (R14). Whether it took hold, and how it ended: Contested, late and differing (R40, R49, R51, R60); the brief says once that no source of the time says, and never that it took effect or was lifted. "Forty" (R17, R18): Contested; say "one day, others two, others more". The thanksgiving (R21, R23): Contested sense; keep the words.
 
@@ -88,5 +91,5 @@ About 805.
 **Flags for Mark:**
 - Length: about 800, past the 700 flag.
 - Names: ten.
-- The center gives the gap and 325 ahead of the scenes, as the Scillitan model gives its sentence.
+- The gap and 325 now close the brief (Mark, 2026-12-15); the center gives the quarrel and Victor's attempt.
 - Two waiting-list lines may close at the card.

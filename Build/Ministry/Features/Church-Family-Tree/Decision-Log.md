@@ -9042,3 +9042,14 @@ The three sentences after the opening exchange ("Told to sacrifice…" through "
 **Mark:** on point 3.6 of the outside review of the Easter quarrel, in reply to "Should the Easter quarrel's outcome move from the opening to the end?": "Move it to the end" (2026-12-15).
 
 Victor's threat to cut off Asia's churches stays in the opening, since it sets the stakes. Two things move to the close: the line that no source of the time says whether the break took hold or how it ended, and the Nicaea 325 sentence. The Polycarp and Anicetus meeting is marked as Irenaeus's earlier example, so a listener does not take it as the outcome of Victor's quarrel. This follows his rulings of the same day on the Scillitan martyrs and Pergamum.
+
+## 2026-12-15 — Four small rulings on the Scillitan brief after its outside review (Mark)
+
+**Mark** (2026-12-15), one question at a time, on the page https://claude.ai/artifact/4LoeJvEQEZBRWfhzugBRW6:
+
+1. **The twelve names (the herald's list):** "Leave the list". The brief keeps "In the Latin they are Speratus, … Secunda." The one copy that leaves out Generosa stays on the card.
+2. **The books:** "Leave the books". The brief gives Speratus's answer whole and adds no line on what the other books were.
+3. **Where the record is named:** "Keep it at the end". The record, its title and its places follow the death, as his ruling of the same day set. The standard's "early" for the one witness gives way to that order here.
+4. **The order of "Our religion is simple":** "Keep the new order". The line stays at the end of Saturninus's reply, beside Speratus's "the mystery of simplicity".
+
+All four follow the recommendations, so the brief stays as it is on each. The outside check, listen and last check on this brief are done.

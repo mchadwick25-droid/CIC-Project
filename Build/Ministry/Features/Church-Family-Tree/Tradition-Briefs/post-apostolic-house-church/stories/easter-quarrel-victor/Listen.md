@@ -1,5 +1,17 @@
 # Listen: the Easter quarrel under Victor of Rome
 
+## After the outside review
+
+Part 1 heard once, whole and straight through, as reshaped (the break's outcome and the Nicaea sentence now close the brief after the Polycarp and Anicetus example). One stumble.
+
+| Part | Paragraph | Sentence | Stumble, with its bar number | Now | Settle it with | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 14 | 1 | The listener has just heard of Anicetus "and the four before him". Polycarp's stay at Rome in Anicetus's own time is then called "an older example", which it is not: it is later than four of those bishops. The listener is left unsure what it is older than, or hears a false order (bar 20; bar 22) | Then he set before Victor an older example, the blessed Polycarp, | Then he set before Victor one example from those days, the blessed Polycarp, | R22 |
+
+Heard and left alone: the new close holds. "As for Victor's break" carries the listener back from Polycarp and Anicetus to Victor with no jump, and "By 325, when bishops met at Nicaea" marks its own time. Paragraph 3 now ends on Eusebius, and "In Victor's time" still settles the jump to paragraph 4. "At this" still ties the letters of paragraph 10 to the break first told in paragraph 3, so it is not heard as a second act. "The bishops' letters" in paragraph 3 comes before more than one letter has been told, but paragraph 4 brings the letters at once, so the listener is not lost. "Kept the peace of the whole church" and then "parted in peace" are both Irenaeus's words from the same sentence of his, so they are no repeat. Paragraph 7's "He named" twice follows Polycrates's own list. No chain of three or more unjoined acts (bar 23).
+
+## The round before
+
 Part 1 heard once, whole and straight through. Four stumbles.
 
 | Part | Paragraph | Sentence | Stumble, with its bar number | Now | Settle it with | Rows |

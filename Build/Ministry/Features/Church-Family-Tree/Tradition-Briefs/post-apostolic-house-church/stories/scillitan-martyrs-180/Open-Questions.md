@@ -18,7 +18,7 @@ The AI-skeptic flagged the opening line "It was 17 July 180, and this one hearin
 
 ## 4. Length and names
 
-707 words, 7 past the flag of about 700 (a note, not a stop). After the outside review: 694 words. Twelve names are in the herald's list and six of them speak; the brief names all twelve once, in the herald's own sentence.
+707 words, 7 past the flag of about 700 (a note, not a stop). After the outside review and its listen: 693 words. Twelve names are in the herald's list and six of them speak; the brief names all twelve once, in the herald's own sentence.
 
 ## 5. The outside review
 
@@ -30,7 +30,7 @@ Your two rulings of 2026-12-15 are applied:
 
 What bar 11 now gets: the first minute (about 150 words) holds the offer of pardon, Speratus answering for them all, and Saturninus's demand that they swear by the emperor's genius (word 112) and "Our religion is simple" (word 134). Speratus's refusal, "I do not know the empire of this world", comes at word 186, and Donata's "Honor to Caesar as Caesar, but fear to God" at word 314. The verdict comes only where the hearing reaches it. `standard/witness-aloud.md` asks that a one-witness brief say so "early"; under your ruling the record's line now comes after the death, and "in the Latin account" (P2) is the first word of it.
 
-New brief: 694 words, 40 sentences, grade 6.3, ease 81.0 (the alarm under 8.0 stands, as before; nothing was added or chopped to move it).
+New brief: 693 words after the listen's one fix ("no one knows who, or when"), 40 sentences, grade 6.3, ease 81.0 (the alarm under 8.0 stands, as before; nothing was added or chopped to move it).
 
 `python tools/check_tree_overlap.py` lists three names as spelled otherwise on the tree (Generosa, Januaria, Laetantius). Each is the Latin record's own spelling (R16, 7655-7656), as in the checked brief; no change.
 

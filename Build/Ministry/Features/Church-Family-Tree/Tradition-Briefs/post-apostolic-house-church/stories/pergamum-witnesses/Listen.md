@@ -1,5 +1,27 @@
 # The listen: the witnesses of Pergamum
 
+## After the outside review
+
+Heard once, whole and straight through, as a first-time listener: part 1 (the brief's one part), as reshaped in the outside mend. Paragraphs and sentences are counted as the brief now stands (19 paragraphs), as in Evidence.md, "The outside mend (2026-12-15)".
+
+No chain (bar 23) was heard. Seven stumbles were heard. Rows are given where Evidence.md lists them; where it does not, the rows are the ones the sentence already stands on. Items 3, 5 and 6 add or change wording against the Greek, so the last check tests them for truth before they are applied.
+
+| # | Paragraph, sentence | What the listener stumbles on | The sentence now | The fewest words that settle it | Rows |
+|---|---|---|---|---|---|
+| 1 | 3, 3 | A pronoun lost its person. "These deaths" comes right after Pionius's death and arrest under Decius, so it can be heard as the chapter's deaths, Pionius's among them. | "The Latin account puts these deaths under Decius too, and the old sources do not settle which is right." | "these deaths" becomes "the two men's deaths" | R24, R37 |
+| 2 | 10, 1 | A word repeated close by: "the governor turned to Papylus" (9.1), "called on him in turn" (10.1), "took turns tearing him" (10.3). | "When the governor called on him in turn to sacrifice, Papylus said ..." | Drop "in turn": "When the governor called on him to sacrifice, Papylus said ..." | R12 |
+| 3 | 12, 3 | A word repeated close by, in shifting senses: "no share in their evils" (12.3), "this share in him" (13.3), "take her share" (16.1). Three in five paragraphs. | "He told the onlookers he was rid of them now and had no share in their evils." | "no share in their evils" becomes "no part in their evils", if R16's line bears "part" as well as "share" | R16 |
+| 4 | 13, 3 | A pronoun lost its person. "Counting even him, a sinner, worthy of this share in him": the first "him" is Carpus, the second is Christ, in one clause. | "... he blessed the Lord Jesus Christ, the Son of God, for counting even him, a sinner, worthy of this share in him." | "this share in him" becomes "this share in Christ" (R18's "this share in you", Christ addressed) | R18 |
+| 5 | 15, 2 | A jump in time and place, new since the reshape. Agathonice is first met after both men are dead, through a paragraph on the two accounts. Her Latin arrest takes the listener back to the start; then "she stands by" does not say where, so the listener cannot place her at the burning they have just heard. | "In the Greek, which tells of no trial for her, she stands by." | "she stands by" becomes "she stands among the onlookers" (ties her to 12.3; R19's standing by) | R19 |
+| 6 | 16, 1 | An older stumble, a thing named with nothing to say what it is: "this meal", told with no meal in the scene. The mend's gloss ("speaking of the death before her") was taken out at the recheck under bar 1. | "At once she called out that this meal had been made ready for her, and that she must take her share and eat of the glorious meal." | Give her words as hers, so the figure is plainly her own: "At once she called out, 'This meal has been made ready for me,' and said she must take her share ..." if R19's wording is quotable; otherwise the last check words it or it goes to Mark | R19 |
+| 7 | 19, 1 | A pronoun lost its person. "Records of them" follows three paragraphs about Agathonice alone ("she", "her"); "them" has no near plural, and the listener must reach back for all three. | "Records of them were still being read early in the fourth century, and in later centuries the Greek, Armenian and Coptic churches kept their feast on 13 October." | "Records of them" becomes "Records of the three" | R38 |
+
+On 3: if R16's line gives only "share", leave 12.3 and let item 4 carry the fix; the senses of 13.3 and 16.1 are then the same and the stumble is smaller.
+
+On 5: paragraph 14, the source comparison, stands between Carpus's death and Agathonice. If item 5 does not place her, the smaller fix leaves the order; moving paragraph 14 to follow her death (before the close) is an order change for Mark, not a listen fix.
+
+## The earlier round
+
 Heard once, whole and straight through, as a first-time listener: part 1 (the brief's one part), after the mend. Paragraphs and sentences are counted as in Evidence.md, "Changed in the mend".
 
 No chain (bar 23) was heard. Eight stumbles were heard. Each fix adds no claim. Rows are given where Evidence.md lists them. Where it does not, the rows are the ones the sentence already stands on.

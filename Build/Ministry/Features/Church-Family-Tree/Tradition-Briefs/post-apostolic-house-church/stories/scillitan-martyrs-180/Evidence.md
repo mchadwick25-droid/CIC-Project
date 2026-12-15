@@ -78,6 +78,7 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | 1 | 8 | 3 | Asked whether they wanted time to think it over, he wanted none. | Asked whether they wanted time to think it over, he said that in a matter so just there was nothing to change. | Source-Check (bar 28): the reason cut before its act; manuscript A's sense | R11, R54, R30 |
 | 1 | 12 | 1 | Speratus gave thanks to God, and Nartzalus called them by the name for a witness who dies holding to Christ: "Today we are martyrs in heaven. | Speratus gave thanks to God, and Nartzalus spoke of martyrs, witnesses who die holding to Christ: "Today we are martyrs in heaven. | seats and Claims-Check note 3: the repeated gloss shape; "called them by the name" heard as odd | R15 |
 | 1 | 13 | 1 | ... twelve in all, six of them named only here. | ... twelve in all, six of them named only in this list. | Claims-Check note 2 and seats: "here" heard as this page | R16, R14 |
+| 1 | 13 | 2 | A Christian set it down in the form of a court record, and no one knows which one, or when. | A Christian set it down in the form of a court record, and no one knows who, or when. | Listen after the outside review (one break), applied as worded; holds against S1 (writer and date unknown) | S1 |
 
 ## Changed in the listen
 

@@ -2,13 +2,10 @@ seat: skeptic
 story_or_list: story
 match: yes
 
-1. Whose story is this?
-Potamiaena's, a young Christian woman tortured and burned at Alexandria around 202, and Basilides, the soldier who led her to her death. He was moved by pity, then by her promise to him, and he became a Christian martyr himself.
+1. Whose story is this? Potamiaena's, a young Christian woman tortured and executed at Alexandria around 202. Basilides, the soldier who protected her and then was converted and killed, is the second figure. Her mother Marcella dies with her.
 
-2. What did these people care about most?
-Potamiaena cared about holding to her answer and her Lord, even facing torture and the threat of abuse, and about the soldier who showed her pity. Basilides came to care about the faith he saw in her, enough to refuse the oath and die for it. The believers cared that he be baptized before he died.
+2. What did these people care about most? Potamiaena cared about holding to her faith and her refusal, even at the cost of her life. Basilides cared about pity for her, then his own refusal to swear an oath because he was a Christian. The telling ties them by her promise to ask her Lord for him, and his later vision of her crown.
 
-3. Is it a story or a list?
-A story. People act in order, one thing leads to the next, and the promise at the road is kept in prison.
+3. Is it a story or a list? A story. People act in order: torture, condemnation, the walk, the pitch, the oath, prison, baptism, death. It is compressed, and a few lines read like summary (the closing sentence about others and dreams), but it follows events.
 
-4. After opening Center.txt: yes. The center names the same two people and the promise to ask her Lord for him, kept when he refuses the oath and dies. I framed her care as faithfulness under threat; the center says she fought for her purity. Same ground, so no mismatch.
+4. Center.txt check: answers 1 and 2 match. Center names Potamiaena first, with Basilides and the promise as the link, and the oath and crown vision as his answer. One small gap: I took her cause as faith and refusal; the center names her purity (the threat of violation) first. The telling does state that threat, so I heard it, but I weighted it less. This does not change whose story it is or the link between the two.

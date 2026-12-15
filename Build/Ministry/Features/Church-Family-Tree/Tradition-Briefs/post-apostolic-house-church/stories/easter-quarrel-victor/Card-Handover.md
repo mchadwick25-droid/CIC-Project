@@ -17,7 +17,9 @@ For the card writer: what this brief's work turned up that the card may not hold
 - No source from outside the church is held on the quarrel.
 - The brief's one clause on those who held on after 325 ("some Christians still kept the fourteenth day long after", Mark's ruling of 2026-12-15) stands on Epiphanius alone (the 370s), who lists the fourteenth-day keepers among heresies, and names no place. The canon of Antioch (341) never says the fourteenth day, so it is no witness for the clause. Who they were and where (Hippolytus a generation after Victor, the canon of 341, Epiphanius's list) is for the card.
 - The spelling of the feast: the brief says "Easter" only. The tree already spells the Greek name two ways ("Pascal", "Pasha"); the card rules once on "Pascha" before it uses the word.
-- No source of the time says whether the break took hold or how it ended; the brief says it in those words.
+- No source of the time says whether the break took hold or how it ended; the brief says it in those words, at its close, after Irenaeus's older example of Polycarp and Anicetus, and then gives Nicaea (Mark's ruling of 2026-12-15). The card should keep the same distinction: the peace of Polycarp and Anicetus came a generation before, and is not how Victor's quarrel ended.
+- Irenaeus's "those after them" (the Greek) is "those with them" in Rufinus's Latin (R20, ANF 1's note). The brief keeps the Greek.
+- The month: the letters and Eusebius say only "the fourteenth day of the moon". "Nisan" is a modern editor's word (McGiffert's notes); the card may give it only as such.
 
 ## Told elsewhere
 
@@ -73,7 +75,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 |---|---|---|---|
 | Near the end of the second century | Eusebius: Victor became bishop "in the tenth year of the reign of Commodus"; Jerome's Chronicle sets the letters "in the fourth year of Severus" | No old source dates the quarrel more closely than Victor's time. Counting from the start of Commodus's reign in 180, Victor became bishop about 189 | R3, R14, R28, R43 |
 | more than a century later | no year in Eusebius's own work for this book | Eusebius wrote his Church History more than a hundred years after Victor's time | R1 |
-| By 325, when bishops met at Nicaea | none | The year of the council is not in dispute. Constantine's letter after it lists Asia among the places that kept the one day | R35, R36 |
+| By 325, when bishops met at Nicaea (the brief's last paragraph) | none | The year of the council is not in dispute. Constantine's letter after it lists Asia among the places that kept the one day | R35, R36 |
 | long after | Epiphanius, the 370s | Epiphanius, writing some fifty years after 325, still lists the fourteenth-day keepers | R39 |
 | a generation or more earlier | Irenaeus: "in the time of Anicetus"; Jerome adds "under Antoninus Pius" | Anicetus led the church at Rome several bishops before Victor | R22, R46 |
 | sixty-five years in the Lord | Polycrates's own words | He does not say whether he counts from birth or from baptism | R11 |
