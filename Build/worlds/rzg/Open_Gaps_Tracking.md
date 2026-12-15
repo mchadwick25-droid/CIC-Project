@@ -455,3 +455,9 @@ Status: CLOSED for the three documents and the Marburg cross-reference; OPEN for
 88. **Hegenwald's hearsay dropped from the narrated disputation story, 2026-11-20.** The review of the tree's narrator rewrites (`Build/Ministry/Features/Church-Family-Tree/World-Narration/the-reformed-cities-zurich-and-geneva/docstory-rzg.story.first-zurich-disputation.review.md`, confirmed in `Recheck_Round2.md`) found that the `rzg.story.first-zurich-disputation` telling says "Enemies of the new preaching mocked the gathering." Hegenwald reports it as hearsay: "certain enemies of the Gospel truth (as I hear) ridiculed the matter" (`cic/texts/zwingli_selected-works_jackson1901.txt` line 1617). Church in Conversation narrates it without the marker. The tree's text reads "Enemies of the new preaching, Hegenwald heard, mocked the gathering."
 
    Status: OPEN. Owner: this world's record owner (the fix goes in `records/rzg/` and the world rebuild).
+
+89. **Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23).** These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count still matched exactly:
+   - `m1:readability/rzg`: 78 (spoken lines above the reading-level ceiling)
+   **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+
+   Status: OPEN. Owner: this world's own build thread.

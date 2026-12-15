@@ -2796,3 +2796,15 @@ Mark accepted Stage 4 as the shadow proof on lpc (Decision-Log 49). These two it
 - **Done.** Each locus now cites the full passage, first word to last: ANF 5 lines 32371-32375, 56871-56884 and 43724-43730, and Weiskotten's Possidius lines 1808-1817. No quote text changed. Each record's body note now gives the same lines. Process notes were removed from those notes. The `m1:quote-locus/lpc` waiver is removed; the gate reports 0 for lpc.
 - **Review.** An independent Opus review checked each text at its span by two methods and tested that each span is tight. It found the shepherd span one line too long, which is now corrected, and a body-note slip in `clamour-and-tears`, also corrected. A targeted second Opus read rechecked the fixes.
 - **Owner.** Library record-defects thread. Closed.
+
+## OG-166. Waiver review, ruled 2026-12-15 (Library-Access-Gate DL 23).
+
+- **What.** These waivers in `engine/m9/enforce.py` came due on 2026-12-14 with nothing cleared, so the fleet gate failed for every change. Mark extended them to 2027-01-15 on 2026-12-15 and asked each owner for a review (Library-Access-Gate Decision-Log entry 23). On 2026-12-15 every count below still matched exactly:
+- `m1:reciprocity/lpc`: 1 (records whose links to each other do not run both ways)
+- `m1:retrieval-negatives-structured/lpc`: 47 (retrieval negatives not yet in the structured form)
+- `m1:readability/lpc`: 12 (spoken lines above the reading-level ceiling)
+- `m1:horizon/lpc`: 2 (lines that speak of what came after the world's window)
+- `m1:cells-required/lpc`: 2 (records missing a required coverage cell)
+- `m1:voice-perspective/lpc`: 2 (lines not written from the Representative's own perspective)
+- **Asked of the owner.** Read the real count after the horizon pull request merges, since it lowers some of these counts (readability fell in alx, pahc and syr). Then reply here with that count and a date before 2027-01-15 by which it will be cleared, or say it cannot be met. A waiver still unchanged on 2027-01-15 fails the gate again; any further extension is Mark's call.
+- **Owner.** This world's own build thread. Open.
