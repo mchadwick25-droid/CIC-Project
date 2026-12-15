@@ -7463,3 +7463,9 @@ After round 4 (`R4_recheck.md`, PASS), the project lead read it and asked "does 
 ## 2026-11-16 - Cap ruling: Church Family Tree, Polycarp clean write, fresh cold write
 
 Round 5 (`R5_recheck.md`) returned REVISE: the legacy was given words but not weight. The project lead ruled "1, fresh writer cold". A new writer works from only the one-page standard and the writer's sheet, and sees none of the five drafts or their reviews. This is a fresh cycle with its own three-round cap. Its first review is `Cold_R1_review.md`.
+
+## 2026-12-15 - Expired waiver deadlines moved to 31 January 2027 (project lead)
+
+Thirty `ACCEPTED_OPEN` waivers in `engine/m9/enforce.py` carried the deadline 2026-12-14. Once that date passed, they failed `python -m engine.m9.cli check` and its tests on every branch. The PM thread asked: "Extend the 30 expired waivers to 31 January?" Mark ruled on 2026-12-15: "Extend to 31 January".
+
+Each of the thirty now has the deadline 2027-01-31. Owners, counts and `approved_by` are unchanged, and no other deadline moved. Any waiver a later change fixes is still lowered or removed in that change, as usual.
