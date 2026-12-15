@@ -9055,3 +9055,14 @@ Victor's threat to cut off Asia's churches stays in the opening, since it sets t
 4. **The order of "Our religion is simple":** "Keep the new order". The line stays at the end of Saturninus's reply, beside Speratus's "the mystery of simplicity".
 
 All four follow the recommendations, so the brief stays as it is on each. The outside check, listen and last check on this brief are done.
+
+## 2026-12-15 — Pergamum: five small rulings after its outside review (Mark)
+
+**Mark** (2026-12-15), one at a time on the page https://claude.ai/artifact/YWcVA722PdHm4TU1MgnEYo, each answered "A", the recommendation (relayed by the production coordinator):
+
+1. **The kept remains (the Greek's bracketed ending):** they stay on the card.
+2. **Pionius in the dating:** he stays.
+3. **The comparison paragraph (questions 4 and 5, put to him as one):** it stays before Agathonice's scene, in the plan's order.
+4. **The date sentence ("It was the second century or the third"):** it stays where it is.
+
+The Pamfilus question (question 3 on the page) was already settled by his ruling of the same day. The brief stays as it is on all five.
