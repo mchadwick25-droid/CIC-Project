@@ -102,9 +102,11 @@ def test_real_pahc_regression_one_eucharist_under_bishop_og10():
 def test_fleet_survey_world_counts_match_the_og10_baseline():
     """Pinned against Build/worlds/pahc/Open_Gaps_Tracking.md OG-10's own table:
     record counts per world (not span counts, which move independently as
-    pairing/self-quote fixes land)."""
+    pairing/self-quote fixes land). alx is 7: alx.dw.apostolic now gives
+    Origen's succession sentence in the world's own words, since its "to the
+    present day" spoke from after the world's years."""
     baseline = {
-        "pahc": 14, "syr": 0, "desert": 0, "hal": 0, "alx": 8, "ijc": 6,
+        "pahc": 14, "syr": 0, "desert": 0, "hal": 0, "alx": 7, "ijc": 6,
         "cappadocian": 0, "don": 5, "rzg": 9, "witt": 49, "gallic": 51,
     }
     for world, expected in baseline.items():

@@ -273,6 +273,12 @@ TABLE_PRESENT_DAY_TEXT = {
 }
 
 
+def tradition_name(registry_entry: dict, frame: dict) -> str | None:
+    """The name the Facilitator gives a world's tradition in a present-day
+    turn: its card name, else its display name."""
+    return registry_entry.get("card_name") or frame.get("display_name")
+
+
 def names_and_phrase(names: list[str]) -> str:
     """"Clement", "Clement and Papnoute", "Clement, Papnoute, and Ephrem"."""
     if not names:

@@ -1110,7 +1110,7 @@ def handle_message(
             track_a_last=state.safety.track_a_last,
             check_ins_shown=state.safety.check_ins_shown,
             present_day_explained=state.present_day_explained,
-            tradition_name=registry[state.world_key].get("card_name") or world.frame["display_name"],
+            tradition_name=facilitator_turns.tradition_name(registry[state.world_key], world.frame),
             already_told_ids=already_told_ids,
             already_bridged_figure_ids=already_bridged_figure_ids,
             already_bridged_gloss_ids=already_bridged_gloss_ids,

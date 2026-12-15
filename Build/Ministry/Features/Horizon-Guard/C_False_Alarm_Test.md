@@ -24,3 +24,7 @@ Families of the flagged breaches: relative time 60, present day 31, modern schol
 **Missed.** One traced case: "That is legend told a century later, not testimony under duress." "A century later" is left out of the definition on purpose: a voice may rightly say it of two events both inside a long window.
 
 **Switched on.** The reply check withholds every sentence `horizon_breaches` flags, at the world's window end, and the "a cited record says it" exemption is gone: the M1 gate holds every voiced record to the same definition, and all twelve packaged worlds and the fixture world pass it. With no window given, only the undated families (present day, relative time, project language) withhold.
+
+## Second false-alarm pattern, 2026-12-15
+
+The live-11 replay withheld cappadocian Q4's "The argument came later, when someone pressed a different word on us". A "when" clause after the word "later" places the event inside the world's own story, so that sentence does not speak from after the world. The definition now exempts "later, when ..." and "afterwards, when ...", and the sentence is a planted clean example. Before this change, I tested a narrower rule that counted bare "later" only after "only", "much" or "long". It lost 3 of the 35 traced cases, so I did not use it. With the "when" exemption, the 210 answers still give 34 of 35 cases caught and 102 flagged sentences.

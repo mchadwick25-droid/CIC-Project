@@ -308,8 +308,11 @@ def test_the_replay_over_all_42_retest_drafts():
     # code writes the lead-in for a quote whose lead-in names no speaker,
     # so 2 quotes are placed that were cut. The absence rule then withholds 3
     # more: alx Q5, hal Q3 and pahc Q2, each a stated absence with no record
-    # behind it.
-    assert counts["cuts"] == 19
+    # behind it. The horizon check withholds 3 more (hal Q3's "the modern
+    # word", pahc Q6's "people who came after us" and "a later world"), and
+    # the absence rule a fourth: syr Q2's claim that the harmony survives only
+    # in fragments, which no voiced record states.
+    assert counts["cuts"] == 23
     # still cut: ijc Q2's creed clauses, ijc Q3's homoios phrases and desert
     # Q5's reworded saying, which the records they cite do not hold as theirs
     assert counts["overcuts_still_cut"] == 3
