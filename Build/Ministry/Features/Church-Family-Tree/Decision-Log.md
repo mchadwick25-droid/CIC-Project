@@ -9012,3 +9012,9 @@ Each brief is mended once, with its other findings, by the author who planned it
 - **Rome's martyrs of the apostles' generation** waits for an apostolic-era census entry (about 30 to 70, Rome and the eastern churches). That entry would also hold Antipas of Pergamum and Antioch's first bishops. Adding it is a separate census decision and nothing is decided on it yet. The census has no entry whose window holds Nero's persecution (about 64 to 68).
 
 Recorded in `Open-Gaps.md` (Rome's martyrs, no home).
+
+## 2026-12-15 — The Scillitan outcome leaves the opening (Mark, a change to his 2026-12-11 ruling)
+
+**Mark:** on stop (a) from the outside review of the Scillitan martyrs, which asks to take the verdict and the thanks out of the opening: "i would change it, that was a bad ruling on my part" (2026-12-15).
+
+This is a change to his ruling "A" of 2026-12-11 (bar 11 against bar 17: keep the center in the first minute), for this brief only. In the outside mend the verdict and the thanks leave the opening, and the hearing reaches them in order. Bar 11 is not changed. Whether it should be is a separate question the production coordinator will take to him.

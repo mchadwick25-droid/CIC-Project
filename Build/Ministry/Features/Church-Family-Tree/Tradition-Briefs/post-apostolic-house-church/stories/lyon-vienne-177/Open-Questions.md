@@ -6,7 +6,7 @@ The brief has one source, the churches' letter, and one later writer who kept it
 
 - **The letter's writers, as its source (one source).** 2.2 "The survivors of both churches told what happened in a letter to their brothers in Asia and Phrygia".
 - **Eusebius of Caesarea (a later writer, for what he did with the text).** 2.3 "it survives in the parts that Eusebius of Caesarea copied into his Church History"; 2.4 "He left out its list of names".
-- **The letter's writers, for their reading of God's work or a wonder.** 2.5 "God's grace, the writers say"; 5.4 "for Satan, as its writers saw it"; 6.3 "Blandina was filled with such power, the letter says"; 7.4 "Christ was suffering in him, the letter says"; 8.2 "by the same account, his body straightened"; 12.4 "Her fellow prisoners, the letter says, looked at their sister praying"; 14.1 "The wait was not wasted, the letter says"; 15.2 "In the letter's picture, the church was a virgin mother".
+- **The letter's writers, for their reading of God's work or a wonder.** 2.5 "God's grace, the writers say"; 5.4 "for Satan, as its writers saw it"; 6.3 "Blandina was filled with such power, the letter says"; 7.5 "Christ was suffering in him, the letter says"; 8.2 "by the same account, his body straightened"; 12.4 "Her fellow prisoners, the letter says, looked at their sister praying"; 14.1 "The wait was not wasted, the letter says"; 15.2 "In the letter's picture, the church was a virgin mother".
 - **The letter's writers, for a charge or blame.** 4.1 "like children born dead, in the letter's words"; 5.3 "like wild animals, the letter says".
 - **The letter's writers, for their own feeling or praise.** 3.2 "The letter uses that word for all who held to Christ" (its own word); 4.2 "The churches say they had not feared the punishments"; 15.1 "The churches say of them"; 17.4 "She came last, glad, the letter says".
 
@@ -30,9 +30,30 @@ Your ruling asked for about 1,000. The new plan held it; the Fable draft came to
 - A. Keep it as it stands.
 - B. Name more scenes to send to the card, and plan again.
 
-## 4. The outside review was not run
+## 4. The outside review (ChatGPT, 2026-12-15) and its mend
 
-`steps/outside-review.md` is your own paste in an outside chat. The recheck, the listen and the AI-skeptic reading were closed in its place.
+Your paste is saved as `Outside-Review.md`. Every point is ruled in `Evidence.md`, The outside review: 25 taken in whole or in part, 12 disputed with reasons from the letter, 1 agreeing with the plan, and the 4 below stopped for you. The brief is now **1,252 words, grade 8.4, ease 71.7** (from 1,199, 8.3, 72.2). Each change was held at its lines in the letter (Eusebius, Church History V.1-2, and the Greek where it matters). No card scene came back, and nothing the plan sent out was brought in.
+
+## Stops for Mark
+
+Each of these would bring back a piece the plan sent to the card, or re-plan the story (M33). The brief is left as it stands on each.
+
+**Stop 1. The number of the dead (outside review 2.1).** The reviewer asks for "The surviving passages name ten people. We do not know how many died." The letter's list of names was left out by Eusebius, who gives no number (`npnf201_eusebius-church-history-life-of-constantine.xml` 27741-27753: "Why should we transcribe the catalogue of the witnesses … or give the number of confessors"); forty-eight names come from Gregory of Tours four centuries later (R59, R60). The plan sends this to the card.
+- A. Leave it on the card (recommended). The brief already says Eusebius "left out its list of names and other passages", so no listener is told a number.
+- B. Add one sentence to 2.4 (about 10 words).
+
+**Stop 2. How Vettius Epagathus died (2.2).** The letter says only that he was "taken into the order of the witnesses" and was "well pleased even to lay down his life" (26964-26980). The plan sends "his death not given" to the card.
+- A. Leave it on the card (recommended). The brief tells him in a line, as you ruled, and 3.1 ends on his being counted among the witnesses.
+- B. Add "The letter does not say how he died" to 3.1 (about 8 words).
+
+**Stop 3. Why Alexander is in the arena (2.4).** The reviewer asks to remove him or say what brought him there. The letter: a Phrygian doctor long in Gaul stood by the judgment seat urging the deniers by signs to confess; the crowd blamed him; asked who he was, he said he was a Christian, and was sent to the beasts (27372-27386). The plan names him in a line (your ruling, 2026-12-10) and sends his signs to the card.
+- A. Leave the line as it is.
+- B. Add what became of him, within a line: "who had told the governor he too was a Christian" (about 9 words), leaving the signs on the card (recommended: it answers why he is there without the card scene).
+- C. Remove him (not recommended: it breaks your ruling naming him).
+
+**Stop 4. Two stories, the resolution told early, its moment in one sentence (the reviewer's closing).** A re-plan would: take the reversal out of the center paragraph (2.5), which bar 11 and the plan's center now require within the first minute; set the ten's denial and the community's answer as the spine, with the sufferings inside it; send one or two scenes now told in full (Sanctus's second torture, Maturus's arena day, or Pothinus) to the card to free about 100 words; and give the festival return a full scene, perhaps with Alexander's signs and the crowd's anger at the deniers confessing (27380-27384). The letter itself says the grace at the start (26890-26892) and interleaves the return with the sufferings (27328, after Attalus is sent back), so the brief's order is the letter's.
+- A. Keep the approved model with this round's mends (recommended). The return now has more weight inside the plan: Biblias's turn has its own sentence (9.2), and the festival says "They could have gone free, but … most of them said that they were Christians" (16.3).
+- B. Re-plan: a new plan and a fresh Fable telling, with every step run again.
 
 ## 5. For the card and the waiting list, after approval
 

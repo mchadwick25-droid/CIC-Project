@@ -18,7 +18,8 @@ A story has no card of its own (`kinds/story.md`). "The card" below is this stor
 - Spelling of the bishop of Rome: the research and its rows have "Eleutherus"; the census data holds both "Eleutherus" and "Eleutherius". The brief does not name him. The card should use the census's spelling for his own entry, one way throughout.
 - Spelling: "Biblias", as the census has it; Gregory of Tours has "Biblis" (R21, R60). "Pothinus", not Gregory's and Jerome's "Photinus" (R58, R67, R68).
 - Waiting list: `Tradition-Briefs/Waiting-List.md` holds no line for this story, though the tradition's handover sends it there ("a story brief, Gaul, about 177"). Its home is now this folder; the list wants the line added and closed, for the record.
-- Flags the plan raised for Mark: the length (about 1,150 words against a target of about 1,000 and a story flag of 700); nine names that act, past the six-name warning.
+- Flags the plan raised for Mark: the length (about 1,250 words after the outside review's mend, against a target of about 1,000 and a story flag of 700; Mark kept it at about 1,198, ruling A, 2026-12-14); nine names that act, past the six-name warning.
+- The outside review (2026-12-15) asked the brief to take back three pieces the plan sends here: the number of the dead, how Vettius Epagathus died, and why Alexander was in the arena. They stay here until Mark rules (Open-Questions.md, Stops for Mark).
 
 ## Told elsewhere
 
@@ -29,7 +30,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Vettius Epagathus in full: his plea that nothing godless is done among the Christians, the crowd shouting him down, "the Christians' advocate" who had the Advocate within him. The brief gives him one sentence | R7, R8 | the card | not yet made |
 | Maturus and Sanctus in the arena in full: the run between the whips, whatever the crowd called for, the fumes of the iron chair, Sanctus's one confession to the end. The brief gives Maturus one sentence | R14, R28 | the card | not yet made |
 | Attalus in full: from Pergamum, a pillar of the church; led round the arena behind a board reading "This is Attalus the Christian"; his words to the crowd from the iron chair, and his answer on the name of God. The brief gives him two lines | R14, R31, R36 | the card | not yet made |
-| Biblias's question: how could people eat children who think it wrong to taste the blood of animals? The brief gives her one sentence | R21 | the card | not yet made |
+| Biblias's question: how could people eat children who think it wrong to taste the blood of animals? The brief gives her two sentences | R21 | the card | not yet made |
 | Alexander in full: a doctor many years in Gaul, urging the others by signs to confess, "as if in travail"; his trial; his silence in the arena. The brief names him in a line | R35, R36 | the card | not yet made |
 | Ponticus in full: brought in every day to watch, pressed to swear by the gods; the crowd without pity for his youth. The brief gives him a clause | R37 | the card | not yet made |
 | Details of scenes the brief tells more briefly: the mob's robbery and dragging, and the commander of the soldiers at the market square; the grief over the ten; friends who turned; Sanctus's silence on whether he was slave or free, and "nothing painful where Christ's glory is"; the crowd shouting at Pothinus "as if he were Christ himself"; Blandina on the stake "in the shape of a cross", "small and weak and despised"; those who "stayed outside" and never had a trace of faith; Blandina's last torments and the pagans' own admission; the prayer for their torturers, like Stephen's; the Beast made to cast up alive those it had swallowed; the peace they left | R5, R6, R9, R13, R17, R19, R24, R29, R30, R34, R38, R43, R44 | the card | not yet made |
@@ -63,7 +64,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 - The letter says the ashes were swept into the Rhône so that no trace was left. Gregory of Tours, four centuries later, tells of the martyrs appearing at night and of a great church built over their gathered ashes.
 - A late commentator, Oecumenius, gives a passage he says is from Irenaeus, in which Blandina, not Biblias, answers the charge of eating flesh. Irenaeus's own words for it are not held.
 - The letter names no month or season, only "a public festival" that drew crowds from all peoples.
-- The prisoners' saying is given in part. In full they say that those already dead are the witnesses, "whom Christ thought worthy to be taken up while they were confessing him, and he set his seal on their witness by their death".
+- The prisoners' saying is given in part, with its first half in the narrator's words. In full they say that those already dead are the witnesses, "whom Christ thought worthy to be taken up while they were confessing him, and he set his seal on their witness by their death".
 
 ## Dates the brief told roughly, with how each is reached
 
