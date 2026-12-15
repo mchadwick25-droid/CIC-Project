@@ -1102,3 +1102,9 @@ Under the same ruling (C+: no build words in what the voice reads), 164 `use_not
 - Cap ruling, 2026-12-15: Mark ruled "Delete, no 4th review" (System Hub Decision Log, "Cap ruling: guard-text cleanup of gallic and cappadocian"). The 11 lines are deleted.
 
 Status: CLOSED for the cleanup itself. The items above stay OPEN. Owner: this world's build thread.
+
+### OG-69. The moral-verdict sweep of this world's failure answers, 2026-12-15.
+
+Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `cappadocian.dw.power-and-its-discipline` (text). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/cappadocian.md`.
+
+Status: CLOSED. Owner: this world's build thread.

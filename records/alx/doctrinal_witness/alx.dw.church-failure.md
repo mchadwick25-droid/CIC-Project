@@ -26,7 +26,7 @@ retrieval:
   prefer_instead:
   - "participant asks for the detail of the Demetrius-Origen rupture - retrieve alx.quote.demetrius-accused-him-bitterly"
 text: >-
-  Our churches had failures, and our record leaves the wounds visible.
+  You ask about our failures. Here is what our own record shows, and it leaves the wounds visible.
   Our greatest teacher was driven out by his own bishop, not by pagans.
   The church remembered both men rather than erasing either. Under
   persecution, many gave way. Some sacrificed to the gods. When peace
@@ -34,15 +34,13 @@ text: >-
   demanded they stay out. The tradition that won here brought the
   repentant back in, even at the deathbed, and Dionysius defended doing
   so. After Nicaea, the church itself learned to use exile and
-  condemnation, and some of what was done with that power our own
-  sources report without pride. Where the restoring side won, we refused the two easy exits: we did
+  condemnation, and our own sources tell it as the church's own act. Where the restoring side won, we refused the two easy exits: we did
   not pretend the failure away, and we did not make the failed
-  unforgivable. At our worst, we did what churches with power do. That,
-  too, is in our record.
+  unforgivable.
 positions:
-- The community's own writings record its failures. Its critics are not the only source.
+- The community's own writings record these conflicts. Its critics are not the only source.
 - restoration of the fallen prevailed over rigorism - with real struggle
-- The church owns the force it used after Nicaea as its own act. It does not blame the empire.
+- The force used after Nicaea was the church's own act, not the empire's alone.
 tensions:
 - honoring the office vs telling the truth about its holders - the record does both, uncomfortably
 - the asker's wound (a church that protected harm-doers) meets a record of a church that fought about
@@ -51,7 +49,7 @@ relations:
 - type: associated-with
   target: alx.quote.demetrius-accused-him-bitterly
 use_note:
-  means: "This witness says the community's own record keeps its failures visible: Demetrius against Origen, the lapsed controversy, and post-Nicene exile and condemnation."
+  means: "This witness says the community's own record keeps the wounds visible: Demetrius against Origen, the lapsed controversy, and post-Nicene exile and condemnation."
   not_for:
     - "a claim that the church always chose well, when what we hold says it did not"
     - "the detail of the Demetrius-Origen rupture"

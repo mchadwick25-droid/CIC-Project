@@ -137,3 +137,17 @@ Every field the regate graded was rewritten in shorter sentences and plainer wor
 
 - `ijc.gravity.orthodoxy-enforcement` description: "proof of the mechanism" replaced with "evidence for the mechanism, not against it" (finding 1).
 - `ijc.force.western-fragmentation` description: "will not last" replaced with "the political order the alliance was built beside is not permanent" (finding 2).
+
+## Moral-verdict sweep
+
+2026-12-15. One field changed.
+
+| Record | Field | Before | After |
+|---|---|---|---|
+| story.callinicum-synagogue | tellable_as | "where Ambrose used his power to shield the guilty." | "where Ambrose got the emperor to drop his order." |
+
+Read and left unchanged: gravity.orthodoxy-enforcement, quote.compelled-to-come-in, quote.secular-ruler-ecclesiastical-cause, quote.sozomen-thessalonica-law, story.emperor-penance, term.haeresis.
+
+### Round 1 revisions
+
+- story.callinicum-synagogue, tellable_as: "where Ambrose got the emperor to drop his order." changed to "where Ambrose used his power so those who burned it went free."

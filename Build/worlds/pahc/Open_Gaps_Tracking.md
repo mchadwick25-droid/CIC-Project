@@ -1018,3 +1018,9 @@ Under the horizon ruling of 2026-12-14 (C+: no build words in what the voice rea
 No guard line needed changing. One voiced rider changed: `pahc.story.one-eucharist-under-bishop` `absent_detail` now reads "Nothing we hold records ...". Review: `Build/Ministry/Features/Horizon-Guard/reviews/pahc_guard_R1_review.md` (PASS).
 
 Status: CLOSED. Owner: this world's build thread.
+
+### OG-59. The moral-verdict sweep of this world's failure answers, 2026-12-15.
+
+Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `pahc.witness.our-own-failures` (text). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/pahc.md`.
+
+Status: CLOSED. Owner: this world's build thread.

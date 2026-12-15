@@ -293,3 +293,11 @@ Rewrote the 33 fields the regate graded, for short sentences and plain words. Ev
 - `cappadocian.core.cappadocian` thinness: "Our writings name two places with material remains. One is" replaced with "For material culture, our writings name just two things. One is" (finding 2).
 - `cappadocian.core.cappadocian` cautions: caution 1 now reads "Never treat their rich narrative or their weight in the church as independent witness", and caution 5 "Never cite them as evidence of real contact" (finding 3).
 - `cappadocian.core.cappadocian` horizon and formation_logic: single-quoted YAML style restored, text unchanged (note 4).
+
+## Moral-verdict sweep
+
+| record id | field | old | new |
+|---|---|---|---|
+| cappadocian.dw.power-and-its-discipline | text | "That was not simple justice." | cut; the facts of the 381 law and its use against other Christians stay |
+
+Read and left unchanged: cappadocian.quote.basil-canon-to-amphilochius.

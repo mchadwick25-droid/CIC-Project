@@ -142,3 +142,11 @@ Fields graded by `engine/m10/regate.py` after the horizon sweep, rewritten to FK
 
 - `desert.contested.antony-literacy` claim: restored the literacy clause ("the plain country man ... who never learned his letters") (finding 1).
 - `desert.gravity.authority-tension` description: third paragraph now opens "This tension is why the federation needed a written Rule" and says "The tension is never settled in this world's span" (finding 2).
+
+## Moral-verdict sweep
+
+No field changed in the first pass; round 1 changed one (below). Read and left unchanged: desert.dw.melitian-power, desert.limit.communal-wrong-unrepaired, desert.quote.never-held-communion-with-the-schismatics.
+
+### Round 1 revisions
+
+- limit.communal-wrong-unrepaired, statement: "We cannot say, and we will not invent the story we wish we had." changed to "We cannot say, and we will not invent it."
