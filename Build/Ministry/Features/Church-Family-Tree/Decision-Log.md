@@ -9066,3 +9066,15 @@ All four follow the recommendations, so the brief stays as it is on each. The ou
 4. **The date sentence ("It was the second century or the third"):** it stays where it is.
 
 The Pamfilus question (question 3 on the page) was already settled by his ruling of the same day. The brief stays as it is on all five.
+
+## 2026-12-15 — The Easter quarrel: five small rulings after its outside review (Mark)
+
+**Mark** (2026-12-15), one at a time on the page https://claude.ai/artifact/5j8v5xEvpiwhAQAu333mt9, each answered "A", the recommendation (relayed by the production coordinator):
+
+1. **The leaven's two readings:** both stay on the card.
+2. **The thanksgiving "sent" and Anicetus "giving way":** the record's own words stay.
+3. **Later writers' settlements:** they stay on the card.
+4. **Re-plan around the two questions:** no re-plan.
+5. **A marked Wednesday illustration:** none, and no change order.
+
+The brief stays as it is on all five.
