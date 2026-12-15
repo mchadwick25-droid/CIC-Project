@@ -9106,3 +9106,9 @@ All seven leave the brief as it is.
 **Mark:** in reply to "Should the tree get a retired-stories list, so the old Scillitan and Lyon stories can be replaced?": "A" (2026-12-15, relayed by the production coordinator).
 
 **The change order.** The census gains `retiredStories` (id, date, reason, `replacedBy`); its permanence statement is extended to cover story ids; the validator lets a retired id pass, with checks against duplicates, reuse and dropped entries (as it does for links); and a test is added beside the existing story-text test. It is made in the batch pull request. `scillitan-martyrs` is retired at release, when its replacement goes live. `blandina-and-the-martyrs-of-lyon` is retired only when the re-planned Lyon is approved and live, not in this batch unless it is ready. Why a change order: the validator, run with `--base` in CI, fails any published story that disappears (`tools/validate-census.mjs`), and stories had no retirement list, unlike links and movements.
+
+## 2026-12-15 — Pergamum: the Coptic feast sentence (Mark)
+
+**Mark:** in reply to "Should Pergamum's last sentence say the Coptic church remembers only the two men?": "A" (2026-12-15, relayed by the production coordinator).
+
+The brief's last paragraph takes the card checker's words: "Records of the three were still being read early in the fourth century. In later centuries the Greek and Armenian churches kept their feast on 13 October, and the Coptic church remembered the two men that day." Reason: the Coptic notice names only Carpus, Papylus and Saint Peter, so "the Greek, Armenian and Coptic churches kept their feast" would let a listener believe the Coptic church keeps a feast of Agathonice. A last check follows on that change.

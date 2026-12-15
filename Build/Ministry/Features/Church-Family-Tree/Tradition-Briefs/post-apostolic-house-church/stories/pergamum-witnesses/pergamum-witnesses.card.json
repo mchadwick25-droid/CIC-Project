@@ -4,7 +4,7 @@
   "tier": "1",
   "verification": "checked directly against the primary text",
   "teaser": "Carpus and Papylus are brought before the Roman governor at Pergamum, refuse to sacrifice, and are burned alive. Agathonice, a mother, dies by fire after them, crying to the Lord for help.",
-  "caveat": "There are two accounts of the hearing and the burning, one in Greek and one in Latin. No one knows who wrote either, or when. We read printed editions of them, not the manuscripts. The Greek names Pergamum, and names no emperor, no governor and no day. The Latin calls Carpus a bishop and the second man Pamfilus, a deacon, names a governor, Optimus, and sets the deaths on 13 April under the emperor Decius. The telling follows the Greek and says where the Latin parts from it. The two accounts tell the hearing in the same order. They part over who smiled and spoke at the stake, over Carpus's last words, and over how Agathonice came to the fire. In the Greek she stands among the onlookers, sees the glory the Greek says Carpus saw, and goes to the stake, and the Greek tells of no trial for her. In the Latin she is arrested with the men, tried and sentenced. The date is Contested. Eusebius, writing in the early fourth century, says records of the three were still current. He tells of them in his chapter on the reign of Marcus Aurelius and gives no year. That chapter also holds Pionius of Smyrna, whose own record says he was arrested under Decius, about 250. We read Eusebius in English. The Greek ends by saying the Christians secretly kept the remains, and an earlier editor set that closing in brackets. Later calendars and books add more than either account holds: physicians and kin in the Greek and Armenian calendars, a march to Sardis, a speaking lion and death by the sword in the Greek calendars, a virgin in a Syriac chronicle of the ninth century, and many other women in a Dutch martyr book of 1660.",
+  "caveat": "There are two accounts of the hearing and the burning, one in Greek and one in Latin. No one knows who wrote either, or when. We read printed editions of them, not the manuscripts. The Greek names Pergamum, and names no emperor, no governor and no day. The Latin calls Carpus a bishop and the second man Pamfilus, a deacon, names a governor, Optimus, and sets the deaths on 13 April under the emperor Decius. The telling follows the Greek and says where the Latin parts from it. The two accounts tell the hearing in the same order, though the Latin leaves out some exchanges and adds others. They part over who smiled and spoke at the stake, over Carpus's last words, and over how Agathonice came to the fire. In the Greek she stands among the onlookers, sees the glory the Greek says Carpus saw, and goes to the stake, and the Greek tells of no trial for her. In the Latin she is arrested with the men, tried and sentenced. The date is Contested. Eusebius, writing in the early fourth century, says records of the three were still current. He tells of them in his chapter on the reign of Marcus Aurelius and gives no year. That chapter also holds Pionius of Smyrna, whose own record says he was arrested under Decius, about 250. We read Eusebius in English. The Greek ends by saying the Christians secretly kept the remains, and an earlier editor set that closing in brackets. Later calendars and books add more than either account holds: physicians and kin in the Greek and Armenian calendars, a march to Sardis, a speaking lion and death by the sword in the Synaxaristes, the Greek church's book of the saints, a virgin in a Syriac chronicle of the ninth century, and many other women in a Dutch martyr book of 1660.",
   "sources": [
     {
       "work": "The Martyrdom of the holy Carpus, Papylus and Agathonice, the shorter Greek account",
@@ -125,7 +125,7 @@
       "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
       "lines": "1250",
       "secondReading": "minor",
-      "uncertain": "Agathonice's first words, in the Greek account, where she stands among the onlookers. The Greek tells of no trial for her; the Latin account has her tried and sentenced and gives her other words. The scan prints τυῦτο for τοῦτο."
+      "uncertain": "Agathonice's first words, in the Greek account, where she stands among the onlookers. The Greek tells of no trial for her; the Latin account has her tried and sentenced and gives her other words. The scan garbles the word for this, reading τυῦτο, and no held print confirms the reading, so the printed wording gives only the words after it."
     },
     {
       "modern": "Have pity on your son!",
@@ -190,6 +190,13 @@
       "year": "1921",
       "publisher": "Société des Bollandistes, Brussels",
       "note": "Quotes the Greek of Eusebius's sentence on the three, Church History IV.15.48, in a footnote; that quotation guided the reading of the sentence."
+    },
+    {
+      "title": "Acta martyrum P. Theodorici Ruinart opera ac studio collecta, selecta atque illustrata",
+      "author": "Thierry Ruinart",
+      "year": "1859",
+      "publisher": "G. Joseph Manz, Regensburg",
+      "note": "A collection of martyr acts with the editor's prefaces; the preface to Polycarp reports how Rufinus, Ado and Notker name Papylus and the women who died with Agathonica."
     }
   ]
 }

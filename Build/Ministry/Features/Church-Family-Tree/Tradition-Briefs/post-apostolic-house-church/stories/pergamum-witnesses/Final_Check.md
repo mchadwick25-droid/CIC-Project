@@ -88,3 +88,25 @@ Fix 13 adds one sentence of 24 words and keeps the brief's words. "The two men" 
 - The caveat's "sees the glory the Greek says Carpus saw" is the Greek's voice. The Greek says "which Carpus said he had seen" (1246-1247), so "the glory Carpus said he had seen" would be closer.
 - Line 12.13's note says "Both accounts agree on the hooks". The Greek's word is scraped (ξέεσθαι, 1182). Only the Latin says hooks ("ungulari", 1251). The line's text glosses it, and the brief has "iron hooks", which the checks passed.
 - `Card_Edits.md` counts periods from zero ("period 12 (of 23)" is the census's thirteenth, "Carpus, Papylus and Agathonice die at Pergamum"), as the Scillitan record did. Each insertion is also named by headline, so the release cannot misplace it.
+
+## Applied
+
+Release step 1, by a fresh Opus hand, word for word. The card JSON parses.
+
+| # | Status |
+|---|---|
+| 1 | applied (card, glory `uncertain`) |
+| 2 | applied, all five rows (card, meal `printed` and `uncertain`; `Card_Edits.md`, The quotes and the quote table) |
+| 3 | applied (card, `caveat`) |
+| 4 | applied (card, `caveat`) |
+| 5 | applied (`Card_Edits.md`, open question 1) |
+| 6 | applied (`Card_Edits.md`, open question 2) |
+| 7 | applied (`Card_Edits.md`, open question 4) |
+| 8 | applied (`Card_Edits.md`, period 12b headline) |
+| 9 | applied (`Card_Edits.md`, line 12b.1) |
+| 10 | applied (`Card_Edits.md`, line 12c.1) |
+| 11 | applied, all five rows (`Card_Edits.md`, line 12c.1 twice, the plan table, Not found; card, `modernWorks`) |
+| 12 | applied, both places named (period 12 line 2 new `note`; line 12.14 `note`) |
+| 13 | held for Mark (changes the brief) |
+
+Second readings: all eleven stand as the card has them, so no `secondReading` changed. Not worded, so not touched: "councillor" also stands in two `Card_Edits.md` rows the fix does not name (the line 2 `reference` row's evidence, and the plan table's row on the governor's questions).
