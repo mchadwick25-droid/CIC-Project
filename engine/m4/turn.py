@@ -49,7 +49,7 @@ from engine.m4 import citation_attach
 from engine.m4.citation_attach import attach_citations
 from engine.m4.citation_cards import resolve_citation_sources
 from engine.m4.absence_rule import check_absence
-from engine.m4.output_check import REASON_HORIZON, check_horizon, ungrounded_horizon_mentions
+from engine.m4.output_check import REASON_HORIZON, check_horizon, horizon_breach_labels
 from engine.m4.leadin_support import shelf_files
 from engine.m4.quote_placement import PlacementContext, place_quotes
 from engine.m4.story_placement import place_stories
@@ -349,10 +349,11 @@ def apply_net(
     quote marker included. Only ok-verdict sentences' tags become
     citations.
 
-    window_end is the world's window close: a sentence that names something
-    after it, which none of the records the sentence cites names too, is
-    removed and the rest checked again, like a quotation reason above. None
-    removes nothing.
+    window_end is the world's window close: a sentence that speaks from
+    outside the world's own time (engine.m1.horizon.horizon_breaches) is
+    removed and the rest checked again, like a quotation reason above. With
+    None, only the undated families (present-day framing, relative time,
+    project language) remove a sentence.
 
     answer_record names a doctrinal witness whose text `raw_text` is, each
     sentence tagged with it (_record_reply): its sentences are placed by
@@ -402,8 +403,7 @@ def apply_net(
         for entry in net_result["sentences"]:
             if any(entry is g for g in going) or grounding_net.placed_key(entry["sentence"]) in shaped["placed_sentences"]:
                 continue
-            grounds = [grounding_net._groundable_text(repository_records[t]) for t in entry["tags"] if t in repository_records]
-            if ungrounded_horizon_mentions(entry["sentence"], window_end, grounds):
+            if horizon_breach_labels(entry["sentence"], window_end):
                 entry.update(verdict="withhold", why=REASON_HORIZON)
                 going.append(entry)
                 continue
