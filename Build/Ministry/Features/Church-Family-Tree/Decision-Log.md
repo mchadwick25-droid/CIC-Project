@@ -9024,3 +9024,9 @@ This is a change to his ruling "A" of 2026-12-11 (bar 11 against bar 17: keep th
 **Mark:** on stop (b) from the outside review of the Scillitan martyrs, the cut line "Speratus took up the governor's word": "Show the echo" (2026-12-15).
 
 In the outside mend Saturninus's "our religion is simple" (R3) is set close beside Speratus's "the mystery of simplicity" (R4), so the echo carries itself. No signpost line is added and nothing the Acts do not hold.
+
+## 2026-12-15 — The grandsons of Jude: the order against David's line comes back (Mark)
+
+**Mark:** on the main stop from the outside review of the grandsons of Jude, the missing stakes: "Add the order" (2026-12-15).
+
+One plain sentence goes in before the questioning: Domitian had ordered the descendants of David put to death. It carries no credit verb; the source line already covers it. This changes his 2026-12-11 ruling (told short, side accounts on the card) for this one piece only. The other requests from the review that ask for a credit verb or a carded piece (the decree and "no Roman account confirms", Jude's relationship, the names, "Hegesippus says", no formal title) stay as stops for him.
