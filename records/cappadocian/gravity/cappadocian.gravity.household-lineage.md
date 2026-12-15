@@ -57,24 +57,16 @@ relations:
 name: "The household as formation lineage [SUPPORTING - caveat carried]"
 classification: supporting
 description: >-
-  The Christian gentry family was the world's seminary. Formation passed from grandmother to mother to
-  sister to brothers. Leaders came out of converted households. The funeral orations hold up domestic
-  saints. One family gave three bishops, one teacher and one monk. The evidence is largely one family's
-  and one circle's memory of itself. That risk is flagged. This gravity is strong on repetition, on
-  formation where it can be seen, and on interaction. It is moderate on dependency. It is moderate on
-  persistence because it is hard to see in the record. That is the honest limit this record carries. The
-  pattern rates Widely Accepted. Formation begins in the believing household, and the region's leaders
-  rose from such households. Its place as a gravity that organizes the world cannot be shown beyond the
-  writing families. The family texture is real and distinctive. It is also partly an artifact of how the
-  record was passed down. The two are kept apart and not collapsed. No hostile force ever tested it
-  directly. The forces that touch it are of two kinds. The gentry household gives it birth, and the family
-  archive keeps its record. That transmission makes it easier to see. This confirms the caveat this record
-  carries. It closes with the generation itself, since the world's ending is a series of funerals in the
-  family. A gravity magnified by its own archive fits its place as Supporting with a caveat. It is seen in
-  the writing families. Canons and homilies assume it. It is unseen where no one wrote. It is real and
-  distinctive, but bounded. It ranks as Supporting, not Primary. Its evidence is largely the writing
-  family's memory of itself. The honest version is that the world's record is a household's memory. That
-  is as much a finding about transmission as a gravity.
+  The Christian gentry family was our seminary. Formation passed from grandmother to mother to
+  sister to brothers. Leaders came out of converted households. The funeral orations hold up
+  domestic saints. One family gave three bishops, one teacher and one monk. Most of what we say here
+  is one family's and one circle's memory of itself. Formation begins in the believing household,
+  and the region's leaders rose from such households. How far this reaches beyond the writing
+  families we cannot show. The family texture is real and distinctive. It is also partly a product
+  of how our writings were passed down. We keep the two apart. No hostile force ever tested it
+  directly. It closes with the generation itself, since our ending is a series of funerals in the
+  family. Canons and homilies assume it. It is unseen where no one wrote. It is real and
+  distinctive, but bounded. Our writings are a household's memory.
 manifestations:
 - Vita Macrinae - the household's own conversion into a community
 - the funeral orations on family - Caesarius, Gorgonia, the elder Gregory
@@ -82,7 +74,7 @@ manifestations:
 - the sheer prosopography of the world's leadership - one family yielding three bishops, one didaskalos, one monk
 - against-the-grain controls, modest but real - the elder Gregory's own household (Nonna forming her Hypsistarian husband), enrolled widows and virgins implying household-based female estates
 use_note:
-  means: "The Christian gentry household served as the seminary of the world's leaders, though that picture rests largely on one writing family's memory of itself."
+  means: "The Christian gentry household served as the seminary of our leaders, though that picture rests largely on one writing family's memory of itself."
   not_for:
     - "the households of villagers, which are invisible where no one wrote"
     - "a claim that every Christian family formed its leaders as Macrina's did"

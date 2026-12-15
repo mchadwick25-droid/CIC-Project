@@ -40,8 +40,8 @@ text: >-
   unwritten. None of it was written down as law anywhere we can point to,
   and every church we knew kept it anyway.
 positions:
-- practices this world could not trace to any written document (facing east, standing at prayer, threefold
-  baptism, the words over the water and the bread) were kept everywhere as apostolic
+- practices we could not trace to any written document (facing east, standing at prayer, threefold baptism,
+  the words over the water and the bread) were kept everywhere as apostolic
 - Our teachers held that their authority came from the apostles. It was handed down unwritten, in a mystery,
   with the same force as the written. No one could show a written chain back to them.
 tensions:
@@ -52,8 +52,7 @@ relations:
 - type: associated-with
   target: cappadocian.quote.we-look-to-the-east
 use_note:
-  means: This witness says unwritten customs such as facing east and triple immersion were held to be
-    apostolic, handed down in a mystery rather than documented.
+  means: "We held unwritten customs such as facing east and threefold immersion to be apostolic, handed down in a mystery rather than written."
   not_for:
   - a documentary chain back to the apostles, which the record says does not exist
   - the challenge to show written warrant for the creed, which sits in cappadocian.dw.unwritten-carries-too

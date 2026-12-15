@@ -64,7 +64,7 @@ modern_contrast: >-
   story with both of those things held together, told as the brother told
   it, rather than one substituted for the other.
 use_note:
-  means: "Gregory of Nyssa found Macrina dying in 379 and shaped their last talk into On the Soul and the Resurrection, so her words reach us only through him."
+  means: "Gregory of Nyssa found Macrina dying in 379 and shaped their last talk into On the Soul and the Resurrection, so her words reach you only through him."
   not_for:
     - "the dialogue's argument as entirely Macrina's own words"
     - "an independent witness to her death or funeral"

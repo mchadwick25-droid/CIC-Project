@@ -63,9 +63,7 @@ relations:
 - type: associated-with
   target: cappadocian.quote.macrina-the-elder-taught-me
 use_note:
-  means: This witness says the faith reached the community already given, through the scriptures, the
-    creed, the baptismal formula, the psalms and unwritten custom, not an eyewitness chain, though teachers'
-    lists still differed over a few books at the edge.
+  means: "The faith reached us already given, through the scriptures, the creed, the baptismal formula, the psalms and unwritten custom, not through an eyewitness chain, though teachers' lists still differed over a few books at the edge."
   not_for:
   - any living chain back to an eyewitness of Jesus
   - the deposit model as true of every believer, when Basil's own search for fathers in cappadocian.quote.macrina-the-elder-taught-me

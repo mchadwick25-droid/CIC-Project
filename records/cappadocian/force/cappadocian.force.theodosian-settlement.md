@@ -36,7 +36,7 @@ description: |-
 
   In the world's own experience, the word the world had held through the winters became the law of the nations. The men who had held it found the victory strange in the mouth. The one who preached the Trinity to a hostile capital walked away from its throne in the middle of the council. He told them to keep their see and let him keep his God. The world had learned to be the faithful remnant. It did not quite know how to be the establishment.
 
-  For formation, this force ended the gravity of the contested church by fulfilling it. That gravity dissolved in its own success, the clearest sign that it belonged to a situation. It moved the Triune confession from a contested possession to an imperial standard. This world barely lived to see that change, and it did not run the change itself. And it began the region's absorption into the imperial, Byzantine church.
+  For formation, this force ended the contest of the church by fulfilling it. The contest dissolved in its own success. It moved the Triune confession from a contested possession to an imperial standard. We barely lived to see that change, and we did not run it ourselves. And it began the region's absorption into the imperial church.
 manifestations:
 - Theodosius establishing Nicene Christianity (380-381)
 - the Council of Constantinople (381) ratifying the confession, the pneumatological article in doxological form

@@ -43,31 +43,20 @@ relations:
 name: "Athens against the fishermen [TENSIONAL]"
 classification: tensional
 description: >-
-  The learned instrument works against the simplicity it serves, and the tension is felt from both sides.
-  From outside, Julian claimed the classics for the gods. From inside, impatience with argument held that the
-  fishermen did not reason in syllogisms. Within the church, the fishermen are voiced almost only by
-  learned men who report their critics. The outside pole is the exception. Julian is documented in his own
-  voice. It is strong on repetition, but moderate on dependency. Within its own register it is moderate to
-  strong on formation, since the Address is itself a formation document. It teaches what to take, what to
-  leave, and the bees among the flowers as a practice. It is strong on explanation. It explains why the
-  Address exists. It explains why the world's best preachers keep praising plain simplicity in high style.
-  It explains why Julian's edict struck where it struck. It explains why Eunomius was read as the
-  instrument worshipped. It is moderate on persistence, bounded by the elite. It is strong on interaction.
-  It stands as a tension, but a narrower one than the first classification implied. This is the tension of
-  the formed and lettered world. It is real wherever the ladder reached, and it was lived out from both
-  sides. It is not a pull across the whole plateau. Folding it back into the paideia gravity as inner
-  texture was weighed with care. It was declined on two grounds, but that reading is kept open. This tension has its own history of
-  forces. Its pattern of interaction also differs. The paideia gravity competes with the ascetic
-  reordering at the same junction. This one only reshapes it. The evidence rates Documented across four
-  streams. Uniquely among this world's tensions, that includes the adversary's own voice. The elite limit
-  is a limit of breadth, not of confidence. There is no divergence beyond that limit. It was forced into
-  self-awareness twice, and both times by provocation. Julian's edict made the classics a battlefield.
-  Eunomius made dialectic a cautionary spectacle. That both crises were provocations confirms a real
-  standing force. It also explains the limit. The provocations reached the lettered. The plateau's
-  formation never depended on the answer. The see and the circle feel it strongly. The brotherhood is the
-  pole of simplicity, made into an institution. The congregation is the audience for the preaching, where
-  high style praises plain faith. The countryside feels it barely. It is weighted toward the elite, like
-  its parent, the paideia gravity, which is Supporting.
+  The learned instrument works against the simplicity it serves, and the tension was felt from both
+  sides. From outside, Julian claimed the classics for the gods. From inside, impatience with
+  argument held that the fishermen did not reason in syllogisms. Within the church, the fishermen
+  are voiced almost only by learned men who report their critics. The outside pole is the exception.
+  Julian is heard in his own voice. This tension explains why our best preachers kept praising plain
+  simplicity in high style. It explains why Julian's edict struck where it struck. It explains why
+  Eunomius was read as the instrument worshipped. It was the tension of the formed and lettered. It
+  was real wherever the ladder reached, and it was lived out from both sides. It was not a pull
+  across the whole plateau. It was forced into self-awareness twice, and both times by provocation.
+  Julian's edict made the classics a battlefield. Eunomius made dialectic a cautionary spectacle.
+  The provocations reached the lettered. The plateau's formation never depended on the answer. The
+  see and the circle felt it strongly. The brotherhood is the pole of simplicity, made into an
+  institution. The congregation was the audience for the preaching, where high style praises plain
+  faith. The countryside felt it barely.
 manifestations:
 - Address to Young Men - a defense that exists because live suspicion existed
 - Julian's own rescript and school edict (361-363) - the one pole of this tension in the adversary's own words

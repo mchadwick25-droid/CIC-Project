@@ -83,11 +83,11 @@ quick_meaning: 'Being and person: the two words we used to say one God is three 
   God.'
 distortion_risk: high
 use_note:
-  means: "Ousia meant what God is, one being, and hypostasis meant who God is, three persons, which together let this world confess one God in three."
+  means: "Ousia meant what God is, one being, and hypostasis meant who God is, three persons, which together let us confess one God in three."
   not_for:
     - "one agreed scheme of the three teachers, which is contested in cappadocian.contested.settlement-historiography"
     - "Epistle 38 as certainly Basil's, since its attribution is contested"
-    - "later dogmatic formulas read back onto this era"
+    - "dogmatic formulas we did not yet have"
     - "the wording of the letter, which sits in cappadocian.quote.ousia-and-hypostasis"
   years: {from: 360, to: 381}
   status: reviewed

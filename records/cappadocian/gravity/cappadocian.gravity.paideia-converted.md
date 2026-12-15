@@ -49,22 +49,17 @@ relations:
 name: "Paideia converted [SUPPORTING]"
 classification: supporting
 description: >-
-  The Greek ladder of formation was claimed for Christ. Athens was used, the classics were treated as
-  flowers for the bees, and rhetoric entered the pulpit. Two pressures worked against it. Julian's edict
-  came from outside: the classics belong to the gods. Impatience with argument came from inside: the
-  simplicity of fishermen. The second was split out as its own tension, Athens against the fishermen. It
-  is strong on repetition, explanation and interaction. It is moderate to strong on dependency. It is
-  strong on formation where it is present. It is moderate on persistence, bounded by the elite. That is
-  the honest limit this record carries and does not smooth over. It is a strong organizer of the
-  documented world. But the documented world is the lettered world. The moderate score on persistence
-  comes from what the evidence lets us see. It is ranked Supporting, despite its brilliance in the record.
-  It looks strong in the surviving texts, but its reach in the lived world was narrower. That gap is
-  stated and not closed by an upgrade. Julian forced it into self-awareness, since his edict made the
-  classics a battlefield. Eunomius did the same, since worshipped dialectic needs disciplined dialectic.
-  Both of its great crises were provocations from outside. That confirms it as a real force and explains
-  its elite limit. The see and the circle feel it strongly. The brotherhood feels it in two minds, since
-  the Rules place secular learning below other things. The household feels it unevenly. The countryside
-  feels it barely. It is weighted toward the elite.
+  The Greek ladder of formation was claimed for Christ. Athens was used, the classics were treated
+  as flowers for the bees, and rhetoric entered the pulpit. Two pressures worked against it.
+  Julian's edict came from outside: the classics belong to the gods. Impatience with argument came
+  from inside: the simplicity of fishermen. The second is its own tension, Athens against the
+  fishermen. The Greek ladder was a strong organizer of the world our writings show. But that world
+  is the lettered world, and its reach in the lived world was narrower. Julian forced it into
+  self-awareness, since his edict made the classics a battlefield. Eunomius did the same, since
+  worshipped dialectic needs disciplined dialectic. Both of its great crises were provocations from
+  outside. The see and the circle felt it strongly. The brotherhood felt it in two minds, since the
+  Rules place secular learning below other things. The household felt it unevenly. The countryside
+  felt it barely. It was weighted toward the elite.
 manifestations:
 - Address to Young Men - a formation document arguing what to take from pagan letters and what to leave, the bee-and-flowers discipline
 - the invectives against Julian and the school-edict crisis

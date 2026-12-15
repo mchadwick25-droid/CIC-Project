@@ -63,7 +63,7 @@ modern_contrast: >-
   obedience, an open door - as formation toward a stated goal, not
   efficiency or personal discipline pursued for itself.
 use_note:
-  means: "This reconstruction shows how prayer, work, obedience, common goods and hospitality fitted together in a brotherhood of the Iris valley, built from the Rules and letters."
+  means: "A brotherhood of the Iris valley at prayer, work, obedience, common goods and hospitality, pieced together from the Rules and letters."
   not_for:
     - "one person's recorded day or any named house, since none survives"
     - "the Rules' legislation as proof of how every house actually lived"

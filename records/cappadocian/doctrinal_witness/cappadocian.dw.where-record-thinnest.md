@@ -33,33 +33,29 @@ retrieval:
   - "participant asks how much of what this world says would hold up in a university library"
   - "participant asks where this world's own record is thinnest"
 text: >-
-  What we left is thinnest beyond one family and one circle of friends.
-  Almost everything you have from us comes from them: three men, one
-  household, one circle of students who met at school together. No text
-  composed by any woman of ours survives in her own words. The woman her
-  brother called the Teacher reaches you entirely through his pen. The
-  countryside beyond our great sees appears only as people fed in famine and
-  crowds at festivals, never speaking for itself. Our defeated opponents,
-  the men we argued against hardest, survive mostly inside our own side's
-  case against them. Only a few left words of their own to check our account
-  against. Even our best-known letter on the words for God may not be by the
-  man whose name it carries. It has come down as Basil's, and it may be his
-  brother Gregory's. So the passage most often quoted to show we agreed may
-  be one man's work. That is where a serious reader should press hardest.
+  What we left is thinnest beyond one family and one circle of friends. Almost everything you have
+  from us comes from them: three men, one household, one circle of students who met at school
+  together. No text composed by any woman of ours survives in her own words. The woman her brother
+  called the Teacher reaches you entirely through his pen. The countryside beyond our great sees
+  appears only as people fed in famine and crowds at festivals, never speaking for itself. Our
+  defeated opponents, the men we argued against hardest, survive mostly inside our own side's case
+  against them. Only a few left words of their own to check our account against. Even our best-known
+  letter on the words for God reaches you without a sure name on it. It has come down as Basil's,
+  and also among his brother Gregory's writings. So the passage most often quoted to show we agreed
+  may be one man's work. That is where a serious reader should press hardest.
 positions:
-- almost the entire record comes from one family and one friendship network, a named risk this build
-  itself flags at every use
-- no woman's own words, and no defeated opponent's own words beyond one partial exception, survive
-  independently of this world's own leading circle
-- even the claim that three named teachers shared one technical vocabulary is itself a live scholarly
-  dispute, not this world's own unchallenged self-description
+- almost everything that has reached you from us comes from one family and one friendship network
+- no woman's own words, and no defeated opponent's own words beyond one partial exception, survive apart
+  from our own leading circle
+- even the claim that three named teachers shared one technical vocabulary is itself disputed, and is
+  not an account we can claim without challenge
 tensions:
 - naming these gaps does not close them; we state the thinness rather than claim a fuller record than
   we actually have
 use_note:
-  means: "This witness says the record comes mostly from one family circle, lacks women's and countryside voices, and holds a contested flagship letter."
+  means: "Almost everything that has reached you from us comes from one family circle, women's and countryside voices are missing, and our best-known letter on the words for God has come down under both Basil's and his brother Gregory's names."
   not_for:
-    - "a claim that the record would pass unchallenged in a university library"
+    - "a claim that this account would pass unchallenged by every reader"
     - "the losing side's views as fairly reported, when only Eunomius left checkable words of his own"
     - "Letter XXXVIII as proof of shared agreement, when cappadocian.quote.ousia-and-hypostasis is disputed"
   years: {from: 325, to: 394}

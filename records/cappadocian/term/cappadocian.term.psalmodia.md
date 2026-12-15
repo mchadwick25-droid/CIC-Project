@@ -52,7 +52,7 @@ distortion_risk: medium
 use_note:
   means: "Psalmodia meant psalm-singing, including antiphonal night vigils that Basil defended as the churches' common custom against a charge of novelty."
   not_for:
-    - "a modern preference about worship style"
+    - "a preference about worship style"
     - "Basil's own wording, which sits in cappadocian.quote.basil-on-antiphonal-psalmody"
     - "the teaching on how psalms form the singer, which sits in cappadocian.dw.psalms-teach-the-singer"
   years: {from: 370, to: 379}

@@ -66,7 +66,7 @@ relations:
 - type: associated-with
   target: cappadocian.quote.basil-on-common-life
 use_note:
-  means: "This witness says belonging began at baptism, deepened in ascetic brotherhoods with common goods and fixed prayer, and allowed a graded penance path back."
+  means: "Belonging began at baptism, deepened in ascetic brotherhoods with common goods and fixed prayer, and allowed a graded path of penance back."
   not_for:
     - "the shape of the shared Eucharistic meal, which the record says it does not supply"
     - "the brotherhood's entry terms as the life of every ordinary believer"

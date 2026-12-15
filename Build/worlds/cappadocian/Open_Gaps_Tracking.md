@@ -1070,3 +1070,13 @@ The review of the tree's narrator rewrites (`Build/Ministry/Features/Church-Fami
 - `cappadocian.story.doxology-stand` telling: "More urgent voices wanted the plain word spoken, while his friends defended his restraint." The records put the quarrel among Basil's own allies (`cappadocian.gravity.precision-reserve`). Tree text: "Some of his own allies wanted the plain word spoken, while other friends defended his restraint."
 
 Status: OPEN. Owner: this world's record owner (the fix goes in `records/cappadocian/` and the world rebuild).
+
+### OG-66. The horizon sweep of this world's voiced records, 2026-12-14.
+
+Under Mark's ruling of 2026-12-14 (System Hub Decision Log, "Fleet method: the horizon guard"), every voiced record of this world was swept so the voice speaks only from inside its own years and tradition, against the shared definition (`engine/m1/data/horizon_definition.yaml`). Sonnet drafted; Opus reviewed. The change list is `Build/Ministry/Features/Horizon-Guard/sweep/cappadocian.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/cappadocian_R*.md`. The M1 horizon gate finds nothing in this world. `world_core.living_traditions` is now the Facilitator's text (Decision Log, "Change order: change to Article 29 placement", 2026-12-14; reviewed in `Build/Ministry/Features/Horizon-Guard/reviews/living-traditions_R1_review.md`).
+
+- Still open: `cappadocian.source.basil-against-eunomius` says `kind: unvendored` and that no text of the treatise is held, but `cic/texts/basil_opera-omnia-pg29-grc-lat_migne1857.txt` holds its Greek (Migne PG 29). The Library thread updates the source record.
+- Still open: four guard lines still use the build word "checked": the `not_for` lines of `cappadocian.term.akatalepsia`, `cappadocian.term.epinoia-energeia` and `cappadocian.contested.agennetos-transmission`, and one in `cappadocian.quote.basil-against-delaying-baptism`. The wording used for `term.epektasis` fits ("as a text we speak from here").
+- Still open: force and gravity records narrate in the third person ("the world", "this force"); not a horizon breach in itself.
+
+Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this world's build thread.

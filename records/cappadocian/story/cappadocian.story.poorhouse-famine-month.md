@@ -49,8 +49,8 @@ relations:
 narrative_tier: 4
 narrative_tier_justification: "Tier 4 (historically grounded reconstruction), doubly Inferential-Thin as Doc_09's own text states: no later famine at the complex is itself attested, only the recurring subsistence risk this region's own ecology carries and an institution built to answer it. Every element is separately sourced: the complex's Documented existence, staffing by ascetics, and negotiation with governors; the theological vocabulary reused from Basil's own earlier famine preaching, explicitly declared as a source for vocabulary rather than as this scene's own setting - that preaching belongs to c. 368/9, before Basil's episcopate and before the complex existed (Doc_02 §1.1's own correction, which this entry is deliberately built to respect rather than blur); the leper and the test of sympathy to Nazianzen's Oration 43, with Oration 14 and Nyssen's poverty preaching named but not held; pleonexia as the vice named, and oikonomos as the office, to this world's own term records; the granary-door imagery reused deliberately from this world's own famine story."
 tellable_as: >-
-  A later hard season, as it would have met the guest-house and infirmary
-  Basil built. We have no account of such a month itself.
+  A hard season, as it would have met the guest-house and infirmary Basil built. We have no account
+  of such a month itself.
 text: >-
   After Basil became bishop, and after the poorhouse-hospital complex he
   built outside Caesarea's walls was standing and staffed - a complex
@@ -77,7 +77,10 @@ text: >-
   this scene documents, honestly, is the founder's and the encomiast's own
   side of the story: no account survives of the complex from a patient's
   own cot, whichever crisis is imagined finding them there.
-absent_detail: "No specific later famine is itself attested; what is attested is the poorhouse complex's Documented existence and staffing, and the recurring regional subsistence risk that makes such a crisis plausible once the institution existed to meet one. This entry is documented only from the founder's and encomiast's own side - no account survives from a patient's own cot, a limit it inherits and does not escape by being set later than 368/9."
+absent_detail: No specific hard season of this kind is attested. What is attested is the poorhouse complex's
+  existence and staffing, and the recurring risk of hunger in our country, which makes such a crisis plausible
+  once the institution existed to meet one. We know it only from the founder's side and the speech in
+  his praise - no account survives from a patient's own cot.
 modern_contrast: >-
   A modern reader might expect an institution, once founded, to simply
   "have a history" of crises it responded to, documented as they happened.
@@ -87,7 +90,7 @@ modern_contrast: >-
   this scene is offered as what such a crisis would plausibly have found
   there, not as something known to have happened.
 use_note:
-  means: "This reconstruction imagines a later crisis meeting the poorhouse complex Basil built, with ascetic nurses and stewards, though no such famine is attested."
+  means: "Imagines a hard season meeting the poorhouse complex Basil built, with ascetic nurses and stewards, though no such famine is attested."
   not_for:
     - "a documented event"
     - "the famine of 368/9, which is told in cappadocian.story.famine-open-barns"

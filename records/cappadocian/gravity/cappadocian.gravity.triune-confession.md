@@ -68,34 +68,11 @@ relations:
   target: cappadocian.contested.agennetos-transmission
 name: "The Triune God confessed at the edge of the knowable [PRIMARY]"
 classification: primary
-description: >-
-  The world's irreducible doctrinal and doxological core: the incomprehensible (akatalēptos) God rightly
-  glorified in worship, defended with exactness against definition (Eunomius) and against demotion (the
-  Spirit-fighters), so that precision of confession is itself an act of reverence (eusebeia), and the
-  baptismal formula is the community's own charter.
-
-  This confession formed people; it was not merely a conclusion they reached. The fight was fought over the
-  very words ordinary worship uses - a doxology's preposition, the baptismal formula - and argued from
-  worship itself: baptism, belief, and the giving of glory, Basil argues, stand or fall together as one
-  connected sequence, so that rejecting his doxology as unauthorized means, by his own logic, also being
-  willing to reject baptism or the confession of faith. The argument reached down to the marketplace too -
-  the money-changers complaint is hostile witness to how far popular doctrinal talk had spread. Catechesis,
-  hymn-practice, festal preaching, and canonical discipline all carried the confession forward. Whoever was
-  baptized, sang, or kept a feast in this world was formed by the contested confession, not merely alongside
-  it.
-
-  The evidence for this runs across genuinely independent streams - dogmatic, liturgical, legislative,
-  homiletic, institutional - and is well documented. It sharpens under every hostile force and relaxes under
-  none: Homoian court pressure produces the doxology stand and the treatise defending it; Eunomian confidence
-  produces the drive toward precision about what cannot be defined; the ascetic rupture with Eustathius
-  produces the pneumatological line drawn in the sand. Under the Theodosian settlement it wins - and the
-  world's own distinct militancy dissolves with that victory; the confession's own success ends the world
-  that fought for it.
-
-  It runs across every register: the household (the creed taught at home), the brotherhood (the ascetic
-  critics' own arguments with Basil), the congregation (doxology, baptism, festal preaching), and the
-  bishop's own see (councils, canons). Across the pneumatological fracture, this confession is what is
-  actually being contested.
+description: |-
+  Our irreducible doctrinal and doxological core: the incomprehensible (akatalēptos) God rightly glorified in worship, defended with exactness against definition (Eunomius) and against demotion (the Spirit-fighters), so that precision of confession is itself an act of reverence (eusebeia), and the baptismal formula is the community's own charter.
+  This confession formed people; it was not merely a conclusion they reached. The fight was fought over the very words ordinary worship uses - a doxology's preposition, the baptismal formula - and argued from worship itself: baptism, belief, and the giving of glory, Basil argues, stand or fall together as one connected sequence, so that rejecting his doxology as unauthorized means, by his own logic, also being willing to reject baptism or the confession of faith. The argument reached down to the marketplace too - the money-changers complaint is hostile witness to how far popular doctrinal talk had spread. Catechesis, hymn-practice, festal preaching, and canonical discipline all carried the confession forward. Whoever was baptized, sang, or kept a feast among us was formed by the contested confession, not merely alongside it.
+  It sharpens under every hostile force and relaxes under none: Homoian court pressure produces the doxology stand and the treatise defending it; Eunomian confidence produces the drive toward precision about what cannot be defined; the ascetic rupture with Eustathius produces the pneumatological line drawn in the sand. Under Theodosius's settlement it wins.
+  It runs through every part of our life: the household (the creed taught at home), the brotherhood (the ascetic critics' own arguments with Basil), the congregation (doxology, baptism, festal preaching), and the bishop's own see (councils, canons). Across the pneumatological fracture, this confession is what is actually being contested.
 manifestations:
 - the whole translation of doctrine into worship's own words - a doxology's preposition, the baptismal formula argued as doctrine's warrant
 - the Contra Eunomium projects and the Theological Orations arguing right doxa against those who would define God and those who would demote the Spirit
@@ -104,7 +81,7 @@ manifestations:
 - Nicaea's defense, the 381 creed, and the communion law - the conciliar-credal stream
 - the Catechetical Oration and the baptismal orations forming new Christians directly in the confession
 use_note:
-  means: "The Triune God confessed with exactness at the edge of the knowable is this world's core gravity, formed in worship, baptism and the fight over a doxology."
+  means: "The Triune God confessed with exactness at the edge of the knowable is our core conviction, formed in worship, baptism and the fight over a doxology."
   not_for:
     - "the Trinity as one agreed technical scheme, which is contested in cappadocian.contested.settlement-historiography"
     - "Eunomius' position as fairly stated, which cappadocian.contested.agennetos-transmission shows reaches us through refuters"

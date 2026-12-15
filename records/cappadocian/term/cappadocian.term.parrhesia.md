@@ -57,7 +57,7 @@ distortion_risk: medium
 use_note:
   means: "Parrhesia meant bold speech, whether a purified conscience speaking freely to God or a bishop facing a hostile official without servility."
   not_for:
-    - "speaking truth to power as a modern slogan"
+    - "speaking truth to power as a slogan"
     - "Oration 43's confrontation scenes as courtroom fact, since they are an encomium's telling"
     - "the Modestus story itself, which sits in cappadocian.story.valens-caesarea"
   years: {from: 371, to: 394}

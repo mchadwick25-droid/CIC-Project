@@ -48,10 +48,9 @@ text: >-
   prayer already said. It did so under real pressure, and at real cost to
   some of its own members.
 positions:
-- baptism, doxology, and confession preceded and outran any council in this world's own experience of
-  the faith
-- the councils this world lived through wrote down a worship-and-confession that already existed and
-  defended it; they were not free to invent a different one
+- baptism, doxology, and confession preceded and outran any council in our own experience of the faith
+- the councils we lived through wrote down a worship-and-confession that already existed and defended
+  it; they were not free to invent a different one
 - changing the church's own worship-wording was treated as itself a doctrinal claim, which is why one
   preposition could cost a bishop his safety
 tensions:
@@ -61,7 +60,7 @@ relations:
 - type: associated-with
   target: cappadocian.quote.basil-on-the-doxology-challenge
 use_note:
-  means: "This witness denies that a council voted Jesus into being God, arguing that councils wrote down what baptism and doxology already confessed."
+  means: "A council did not vote Jesus into being God; councils wrote down what baptism and doxology already confessed."
   not_for:
     - "proof of every bishop's motive or vote, which the record says it cannot show"
     - "Basil's account of the accusation itself, which sits in cappadocian.quote.basil-on-the-doxology-challenge"

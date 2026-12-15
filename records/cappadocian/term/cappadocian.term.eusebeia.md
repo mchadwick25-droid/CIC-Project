@@ -77,7 +77,7 @@ use_note:
   means: "Eusebeia meant reverence, one virtue covering both exact confession of God and just use of money and power."
   not_for:
     - "private devotional feeling"
-    - "the single seamless posture as a sentence any author wrote, when it is this record's synthesis"
+    - "the single seamless posture as a sentence any author wrote, when it is a synthesis made from several"
     - "the teaching on love of the poor, which sits in cappadocian.term.philoptochia"
     - "the vice of grasping, which sits in cappadocian.term.pleonexia"
   years: {from: 325, to: 394}

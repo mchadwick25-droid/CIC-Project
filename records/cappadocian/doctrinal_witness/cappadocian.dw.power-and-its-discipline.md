@@ -48,12 +48,12 @@ text: >-
   justice. Our side now held the kind of power once used against us. We have
   little word of what our leaders did with it in the years right after.
 positions:
-- once establishment arrived under a friendly emperor, it used state power to enforce communion on this
-  world's own terms, including against other Christians, and we do not deny that
-- what this world's own leaders did with that power for the years before this world's own evidentiary
-  horizon is thinly documented, and we say so rather than claim innocence by silence
-- real disciplinary machinery (graded penance, terms of exclusion and return) existed for wrongdoing
-  inside this world's own communities
+- once establishment arrived under a friendly emperor, it used state power to enforce communion on our
+  own terms, including against other Christians, and we do not deny that
+- what our own leaders did with that power in the years after 381 is thinly documented, and we say so
+  rather than claim innocence by silence
+- real disciplinary machinery (graded penance, terms of exclusion and return) existed for wrongdoing inside
+  our own communities
 tensions:
 - we cannot tell you this world's own record ever grappled, in surviving text, with protecting a
   wrongdoer rather than disciplining one - if that failure happened here, it is not preserved in
@@ -62,7 +62,7 @@ relations:
 - type: associated-with
   target: cappadocian.quote.basil-canon-to-amphilochius
 use_note:
-  means: "This witness admits the 381 law used state power against other Christians and says canonical letters built graded penance for wrongdoing."
+  means: "The law of 381 used state power against other Christians, and our canonical letters built graded penance for wrongdoing among us."
   not_for:
     - "claims about what leaders did with power after 381, which the record says it cannot document"
     - "a claim that this world never shielded a wrongdoer, when the record is simply silent"

@@ -26,9 +26,9 @@ dates:
   display: "c. 327-379; led the Annisa ascetic community her own household's conversion produced; her own words do not survive independent of her brother's literary frame"
 narratable: true
 bridge_line: >-
-  Basil's elder sister, and the best known woman teacher of the circle. She
-  turned the family home into a house of prayer for women. We know her only
-  from her brother Gregory's book about her. Her own words do not reach us.
+  Basil's elder sister, and the best known woman teacher of the circle. She turned the family home
+  into a house of prayer for women. You know her only from her brother Gregory's book about her. Her
+  own words have not come down to you.
 relations:
 - type: associated-with
   target: cappadocian.story.macrina-deathbed

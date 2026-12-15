@@ -24,9 +24,8 @@ dates:
   display: "died 362, martyred under Julian; feast kept 7 September, attested via Basil's own invitation letters to bishops for the feast"
 narratable: true
 bridge_line: >-
-  A martyr of Caesarea under Julian. Basil's letters invite bishops to his
-  feast each year. No one in this circle wrote down how he died. A later
-  church historian tells it.
+  A martyr of Caesarea under Julian. Basil's letters invite bishops to his feast each year. No one
+  in this circle wrote down how he died.
 relations: []
 ---
 NO-STORY BOUNDARY FIGURE, and an UPSTREAM GAP FLAGGED HERE rather than

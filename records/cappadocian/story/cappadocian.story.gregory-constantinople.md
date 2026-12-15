@@ -52,7 +52,14 @@ text: >-
   his reasons for leaving, and of the arguments used against him, comes
   from Gregory's own telling in his orations, written by a man justifying,
   to himself and to posterity, a public defeat as much as a victory.
-telling: "The house was called Anastasia, which means resurrection. Gregory of Nazianzus gave it that name when he came to Constantinople in 379 to lead the small Nicene flock there. They worshipped in that private house, because a rival party, long favored by the emperors, still held the city's great churches.\n\nThere Gregory preached five sermons, later called the Theological Orations. In them he defended the doctrine of the Trinity to a capital he found mostly hostile to it, or uncaring.\n\nThen the tide turned, and a new emperor, Theodosius, favored the Nicene faith. A council met that would become the Council of Constantinople of 381. Gregory was made bishop of the city and given the council's presiding chair.\n\nHe did not hold the chair long. By his own account, some disputed whether his election was lawful under church rules. He says he was also worn out by the whole contest. He resigned before the council's work was done, and gave a farewell oration on his way out."
+telling: |-
+  The house was called Anastasia, which means resurrection. Gregory of Nazianzus gave it that name when he came to Constantinople in 379 to lead the small Nicene flock there. They worshipped in that private house, because a rival party, long favored by the emperors, still held the city's great churches.
+
+  There Gregory preached five sermons. In them he defended the doctrine of the Trinity to a capital he found mostly hostile to it, or uncaring.
+
+  Then the tide turned, and a new emperor, Theodosius, favored the Nicene faith. A council met at Constantinople in 381. Gregory was made bishop of the city and given the council's presiding chair.
+
+  He did not hold the chair long. By his own account, some disputed whether his election was lawful under church rules. He says he was also worn out by the whole contest. He resigned before the council's work was done, and gave a farewell oration on his way out.
 absent_detail: "No account of this episode survives from the Homoian establishment's own side, or from whoever specifically opposed Gregory's election on canonical grounds; both are known only through Gregory's own retrospective framing of them as adversaries."
 modern_contrast: >-
   A modern reader might expect a resignation this dramatic to need an
@@ -62,7 +69,7 @@ modern_contrast: >-
   does not adjudicate among them, because no other account exists to
   adjudicate against.
 use_note:
-  means: "Gregory of Nazianzus led a small Nicene congregation in Constantinople from 379, preached the Theological Orations, was made bishop and resigned, all in his own telling."
+  means: "Gregory of Nazianzus led a small Nicene congregation in Constantinople from 379, preached five sermons on the Trinity, was made bishop and resigned, all in his own telling."
   not_for:
     - "his account of his opponents' motives as independently checked"
     - "his reasons for resigning as settled"

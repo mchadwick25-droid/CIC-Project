@@ -67,7 +67,7 @@ distortion_risk: medium
 use_note:
   means: "Epinoia and energeia meant that human names for God arise by reflecting on his workings and reach him truly without capturing his essence."
   not_for:
-    - "later Byzantine debates about divine energies"
+    - "a developed doctrine of divine energies"
     - "concepts as human inventions with no tie to God"
     - "Basil's three-book Against Eunomius as a checked text"
     - "the claim that God's being exceeds every mind, which sits in cappadocian.term.akatalepsia"

@@ -47,8 +47,8 @@ text: >-
   of our teachers broke down and wept. She let him grieve for a while, then
   turned him toward hope.
 positions:
-- stillness was pursued as a real, holy desire by this world's own leaders, and was repeatedly, honestly
-  unachieved rather than mastered
+- stillness was pursued as a real, holy desire by our own leaders, and was repeatedly, honestly unachieved
+  rather than mastered
 - discipline (apatheia) meant ordering the passions toward love, never suppressing or erasing feeling
   itself
 tensions:
@@ -59,7 +59,7 @@ relations:
 - type: associated-with
   target: cappadocian.quote.basil-on-his-retreat
 use_note:
-  means: "This witness says this world's teachers longed for stillness, rarely kept it, and taught passions ordered toward love rather than erased."
+  means: "Our teachers longed for stillness, rarely kept it, and taught passions ordered toward love rather than erased."
   not_for:
     - "Basil's riverside letter in cappadocian.quote.basil-on-his-retreat as a defense of fleeing church office, which is Gregory of Nazianzus's Oration 2"
     - "a method for quieting a busy mind, which the record says it lacks"

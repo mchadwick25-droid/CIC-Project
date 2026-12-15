@@ -61,9 +61,7 @@ relations:
 - type: associated-with
   target: cappadocian.quote.basil-canon-on-digamy
 use_note:
-  means: This witness says remarriage after a spouse's death was allowed with a year or two of penance,
-    that leaving a spouse and remarrying was judged as adultery, and that Basil named custom's unequal
-    blame of husbands and wives.
+  means: "Remarriage after a spouse's death was allowed with a year or two of penance, leaving a spouse and remarrying was judged as adultery, and Basil named custom's unequal blame of husbands and wives."
   not_for:
   - a second marriage as an equal good to the first
   - the Moral Rules' single standard for both as the canonical practice

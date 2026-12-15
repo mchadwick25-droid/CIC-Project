@@ -66,7 +66,7 @@ relations:
 - type: associated-with
   target: cappadocian.quote.macrina-refuses-remarriage
 use_note:
-  means: "This witness says Macrina held real authority through household and community, never office, and that her words reach us only through her brother."
+  means: "Macrina held real authority through household and community, never office, and her words reach you only through her brother."
   not_for:
     - "any quoted words as Macrina's own, when Gregory of Nyssa shaped them"
     - "a claim that women held sees or pulpits in this world"

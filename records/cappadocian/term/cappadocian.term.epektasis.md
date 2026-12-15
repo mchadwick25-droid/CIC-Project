@@ -61,7 +61,7 @@ use_note:
     - "the whole world's shared teaching"
     - "generic spiritual-journey language"
     - "the permanent gap behind it, which sits in cappadocian.term.diastema"
-    - "the Life of Moses as a source this build holds"
+    - "the Life of Moses as a text we speak from here"
   years: {from: 372, to: 394}
   status: reviewed
 ---

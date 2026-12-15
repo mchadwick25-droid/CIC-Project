@@ -58,7 +58,7 @@ tensions:
 - the "no finish line" teaching (epektasis) is Gregory of Nyssa's own individual development; we do not
   claim the whole circle taught it as one shared doctrine
 use_note:
-  means: "This witness says overconfidence, not doubt, was the danger, and reports Gregory of Nyssa's teaching of endless growth toward a limitless God."
+  means: "Overconfidence, not doubt, was the danger, and Gregory of Nyssa taught endless growth toward a limitless God."
   not_for:
     - "endless growth toward God as the whole circle's shared doctrine rather than Gregory of Nyssa's own development"
     - "the ant argument against Eunomius, which sits in cappadocian.quote.basil-against-eunomius-ant"

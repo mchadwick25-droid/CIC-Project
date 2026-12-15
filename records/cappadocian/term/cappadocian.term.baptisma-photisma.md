@@ -54,7 +54,7 @@ distortion_risk: medium
 use_note:
   means: "Baptisma meant immersion into the Threefold Name, whose formula was argued to carry the whole confession as the community's own charter."
   not_for:
-    - "modern denominational baptism debates"
+    - "baptism as a point of dispute between church bodies"
     - "delaying baptism as endorsed, when it was a recorded pastoral complaint"
     - "the teaching on baptism and new birth, which sits in cappadocian.dw.baptism-and-new-birth"
     - "Eunomian re-baptism as detailed practice"

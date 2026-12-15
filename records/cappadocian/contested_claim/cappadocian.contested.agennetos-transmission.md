@@ -30,8 +30,8 @@ sources:
   license: public-domain
 claim: >-
   Eunomius' agennētos ("unbegotten") argument - that this single word names God's own essence
-  exhaustively, delivering knowledge of God as God knows himself - is fairly represented by this
-  world's own working summary and refutation of it.
+  exhaustively, delivering knowledge of God as God knows himself - is fairly represented by our own
+  working summary and refutation of it.
 held_against:
 - Beyond Eunomius' one intact surviving work, the First Apology, his position reaches this world's own
   record almost entirely through his refuters - the Apology for the Apology survives only as quoted
@@ -62,7 +62,7 @@ relations:
 - type: associated-with
   target: cappadocian.gravity.triune-confession
 use_note:
-  means: "This record holds that the world's summary of Eunomius' agennetos argument is contested as a fair account, because most of his position survives only through his refuters."
+  means: "Whether our summary of Eunomius' agennetos argument is fair is open, because most of his position reaches you only through his refuters."
   not_for:
     - "Eunomius' own words as given by this world's summary of him, which is hostile paraphrase"
     - "Basil's Against Eunomius as a checked primary text, when only a scholarly summary and one short letter are held"

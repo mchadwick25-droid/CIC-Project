@@ -41,7 +41,7 @@ use_note:
   means: "Exoria meant banishment, the means by which bishops were sent from their sees under hostile rulers."
   not_for:
     - "a claim that every bishop suffered exile"
-    - "the fifth-century church historians as this world's own voice"
+    - "historians who did not live in these years as our own voice"
     - "Gregory of Nyssa's exile as narrated, which sits in cappadocian.story.nyssa-exile"
   years: {from: 325, to: 394}
   status: reviewed

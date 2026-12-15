@@ -61,7 +61,7 @@ modern_contrast: >-
   specific, checkable crowd count is not what a funeral oration is built to
   supply.
 use_note:
-  means: "Basil died as bishop of Caesarea on a date contested between 377 and 379, and only Gregory of Nazianzus claims that Jews and pagans mourned him."
+  means: "Basil died as bishop of Caesarea, and only Gregory of Nazianzus claims that Jews and pagans mourned him."
   not_for:
     - "a settled death date for Basil"
     - "the cross-religious mourning as independently confirmed, when it is the encomiast's claim"

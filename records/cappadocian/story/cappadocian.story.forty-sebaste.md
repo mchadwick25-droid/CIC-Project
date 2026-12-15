@@ -65,7 +65,7 @@ modern_contrast: >-
   retold as this world's freshest martyr memory, not chronicled as it
   happened.
 use_note:
-  means: "Forty soldiers were left to freeze on a pond around 320, and the cult with its feast and family relics evidences this world's fresh martyr memory."
+  means: "Forty soldiers were left to freeze on a pond around 320, and the cult with its feast and family relics shows how fresh our memory of martyrs was."
   not_for:
     - "the passion details as eyewitness report, since they are traditional"
     - "the soldier who broke and the guard who took his place as attested fact"

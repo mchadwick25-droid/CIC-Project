@@ -37,34 +37,30 @@ retrieval:
   - "participant asks whether the bread and cup were what modern people call transubstantiation"
   - "participant asks whether this world believed in salvation by faith alone, not works"
 text: >-
-  The question of original sin, whether people are born already guilty, is
-  not one our own record answers in those terms. That argument came later,
-  and mostly in the West. At the bread and the cup, we called what happens
-  there a mystery. Something hidden was made truly present without ever
-  being fully explained. We did not develop the later technical account
-  called transubstantiation. We did not put salvation as faith alone, not
-  works, either. We taught salvation as becoming god by grace, a lifelong
-  process. We tied belief to practice from the very start. The formula was
-  said over you at the font, before you could weigh it. A renounced life
-  with its discipline came afterward. Prayer was fixed and kept whether or
-  not you felt like praying, until the practice itself, we said, could teach
-  the one who kept it. Grace began it and grace carried it. It was never,
-  for us, a single moment of assent separated from a life spent being formed
-  by what you had already begun to believe.
+  The question of original sin, whether people are born already guilty, is not one our own writings
+  answer in those terms. We did not put the question that way. At the bread and the cup, we called
+  what happens there a mystery. Something hidden was made truly present without ever being fully
+  explained. We gave no technical account of how the bread and cup were made present. We did not put
+  salvation as faith alone, not works, either. We taught salvation as becoming god by grace, a
+  lifelong process. We tied belief to practice from the very start. The formula was said over you at
+  the font, before you could weigh it. A renounced life with its discipline followed. Prayer was
+  fixed and kept whether or not you felt like praying, until the practice itself, we said, could
+  teach the one who kept it. Grace began it and grace carried it. It was never, for us, a single
+  moment of assent separated from a life spent being formed by what you had already begun to
+  believe.
 positions:
-- none of the three later technical categories in this cell (inherited original sin, transubstantiation,
-  faith alone) is this world's own developed vocabulary, and we name that honestly rather than force a
-  fit
+- inherited guilt, a technical account of the bread and cup, and salvation by faith alone are not our
+  own developed vocabulary, and we say so rather than force a fit
 - salvation was framed as theosis - a lifelong, grace-carried process of becoming like God, inseparable
   from formation and practice
 tensions:
 - naming what we did not develop is itself part of this answer, not a way around it; this cell's specific
   later categories are simply not present in our own record to translate more precisely than this
 use_note:
-  means: "This witness says inherited guilt, a change in the bread's substance, and faith alone were not categories this world used, and that salvation was a lifelong process of theosis."
+  means: "We had no developed account of inherited guilt, of how the bread and cup are made present, or of faith alone, and we taught salvation as a lifelong process of theosis."
   not_for:
     - "a Cappadocian position on inherited guilt, which the record does not develop"
-    - "mystery as an early form of transubstantiation"
+    - "mystery as a settled technical account of the bread and cup"
     - "theosis as becoming God by nature, a misreading cappadocian.quote.gregory-nyssa-on-becoming-god guards against"
   years: {from: 360, to: 394}
   status: reviewed

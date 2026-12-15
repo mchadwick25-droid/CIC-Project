@@ -51,7 +51,9 @@ text: >-
   the relationship itself. Both facts belong together: the sharpest
   surviving protest against slavery in antiquity comes from within our own
   record, and we did not act on it.
-absent_detail: "No response, agreement, disagreement, or practical consequence to this sermon survives anywhere else in this world's own evidence. Whether Gregory's own household held slaves, and how he squared that with his own argument here, is not addressed in the text and not otherwise attested."
+absent_detail: No response, agreement, disagreement, or practical consequence to this sermon survives
+  anywhere else in our own writings. Whether Gregory's own household held slaves, and how he squared that
+  with his own argument here, is not addressed in the text and not otherwise attested.
 modern_contrast: >-
   A modern reader might want this sermon to be evidence that this world
   opposed slavery as an institution. This world's own record will not

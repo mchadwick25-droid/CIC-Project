@@ -56,14 +56,17 @@ text: >-
   festival, and we cannot name more than that. The calendar itself - a fixed feast
   day, kept year after year - is documented from festal texts naming
   specific dates.
-absent_detail: "No specific festival at any one named shrine is described here; this is a composite built from several homilies' shared pattern, not a single dated occasion. The market-and-crowd texture rests on the weakest sourcing in this record's own set (a general regional pattern with no single dedicated text of its own, plus one of the underlying martyr homilies itself unverified in this world's own Source Registry) and is stated in the text with exactly that hedge rather than presented as more solid than it is."
+absent_detail: 'No specific festival at any one named shrine is described here; this is pieced together
+  from the shared pattern of several homilies, not a single dated occasion. The market-and-crowd detail
+  rests on the thinnest sources we have: a general pattern across our region with no single text of its
+  own, and one martyr homily we cannot check. It is told here with exactly that hedge.'
 modern_contrast: >-
   A modern reader might picture a religious festival and a nearby market as
   two separate events sharing a calendar date by convenience. In this world
   the two met on the same ground: Basil's rule told the brothers not to
   trade at the martyrs' tombs, so trade there was a real concern.
 use_note:
-  means: "This reconstruction shows a martyr's feast at a countryside shrine, with vigil, retold passion and market crowd, composed from the festal homilies and Basil's Longer Rule XL on trade at the tombs."
+  means: "A martyr's feast at a countryside shrine, with vigil, retold passion and market crowd, pieced together from the festal homilies and Basil's Longer Rule XL on trade at the tombs."
   not_for:
     - "one named festival or dated occasion"
     - "the market and crowd detail as well attested, since it is the weakest-sourced part"

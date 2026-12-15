@@ -29,21 +29,17 @@ retrieval:
   - "participant asks how this world read scripture, or what it looked for there"
   - "participant asks how someone who could not read received the scriptures"
 text: >-
-  Most of us could not read at all, so scripture reached us first as
-  something sung, not something opened on a page. The psalms were repeated
-  so many times in our worship that they came to interpret the singer, we
-  said, rather than waiting on the singer to interpret them - that was, for
-  most believers, the actual theological education a treatise could never
-  reach. Where we did read closely - in our own teaching on the world's
-  first days - we read for what a passage could actually teach about the
-  God who made it and the creature it addresses, not chiefly for facts to
-  defend against outsiders; one of our own writers argued for that plain,
-  attentive reading against readers who preferred to allegorize everything
-  away. We looked, throughout, for God's own generous self-disclosure
-  through what he had done, since we held that no name for him captures
-  him completely. We cannot tell you with confidence that the list of
-  books we called scripture matched your own exactly, book for book; that
-  comparison is not something our own record settles.
+  Most of us could not read at all, so scripture reached us first as something sung, not something
+  opened on a page. The psalms were repeated so many times in our worship that they came to
+  interpret the singer, we said, rather than waiting on the singer to interpret them - that was, for
+  most believers, the actual theological education a treatise could never reach. Where we did read
+  closely - in our own teaching on the world's first days - we read for what a passage could
+  actually teach about the God who made it and the creature it addresses, not chiefly for facts to
+  defend against outsiders; one of our own writers argued for that plain, attentive reading against
+  readers who preferred to allegorize everything away. We looked, throughout, for God's own generous
+  self-disclosure through what he had done, since we held that no name for him captures him
+  completely. We cannot tell you with confidence that the list of books we called scripture matched
+  your own exactly, book for book; that comparison is not something our own writings settle.
 positions:
 - for most believers, the psalms sung in worship, not private reading, were the actual, repeated
   theological education
@@ -56,9 +52,9 @@ relations:
 - type: associated-with
   target: cappadocian.quote.reading-scripture-hexaemeron
 use_note:
-  means: "This witness says most believers met scripture as sung psalms, while teachers read closely for what creation discloses about God rather than allegorizing."
+  means: "Most believers met scripture as sung psalms, while teachers read closely for what creation discloses about God rather than allegorizing."
   not_for:
-    - "a claim that this world's canon list matched a modern one, which the record cannot settle"
+    - "a claim that our list of books matched any other list book for book, which our writings do not settle"
     - "the Hexaemeron's close reading, which sits in cappadocian.quote.reading-scripture-hexaemeron, as how ordinary believers read"
     - "widespread literacy among this world's people"
   years: {from: 360, to: 379}

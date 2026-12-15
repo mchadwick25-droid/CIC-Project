@@ -26,7 +26,7 @@ name: "The plateau itself (climate, estates, the frontier road) [1A - initiating
 kind: initiating
 matrix_cell: 1A
 description: |-
-  This is a farming country high on a plateau, with harsh winters. Great estates stand over vulnerable smallholders. The region has a name for exporting slaves. Caesarea is a crossroads on the military road to the Armenian frontier. The risk of hunger keeps returning, and about 368/9 it came true as catastrophe. As regional history, this is documented or widely accepted.
+  This is a farming country high on a plateau, with harsh winters. Great estates stand over vulnerable smallholders. The region has a name for exporting slaves. Caesarea is a crossroads on the military road to the Armenian frontier. The risk of hunger keeps returning, and about 368/9 it came true as catastrophe.
 
   In the world's own experience, the sky decides the year here. The passes close, and everyone knows whose barns are full. The world did not speak of "the economy." It spoke of the hungry at the door and the seller waiting on the price. It spoke of the God who sends and withholds rain, and watches what men do in between.
 

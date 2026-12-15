@@ -57,7 +57,7 @@ quick_meaning: '''Unbegotten'': the opponents'' key word -- their claim that thi
   whole essence.'
 distortion_risk: low
 use_note:
-  means: "Agennetos meant unbegotten, the word Eunomius claimed names God's whole essence and which this world granted of the Father alone."
+  means: "Agennetos meant unbegotten, the word Eunomius claimed names God's whole essence and which we granted of the Father alone."
   not_for:
     - "Eunomius' exact words, since this world's summary of him is hostile paraphrase"
     - "a claim that the Cappadocians denied the Father is unbegotten"

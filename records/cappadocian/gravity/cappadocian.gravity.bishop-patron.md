@@ -56,21 +56,15 @@ name: "The bishop as public patron under famine and empire [SUPPORTING]"
 classification: supporting
 description: >-
   The bishop acts as public patron. He deals in grain, tax appeals and the poorhouse. He faces the
-  prefect's bench and seeks the governor's mercy. The gravity is strong on repetition and persistence. It
-  is moderate on dependency, formation and explanation. Its pull is moderate to strong within its
-  register. The evidence rates Documented across separate streams. These are the famine homilies, the
-  letters to governors and prefects, and the governing side of the canonical letters. The encomium's
-  account of the public Basil is marked as genre and is not load-bearing. The letters document the
-  patronage apart from Oration 43's own staging. There is no divergence. Strength and evidence match at
-  Supporting. Famine made it stronger. Famine drew the see into relief work, and then into a lasting
-  institution, the complex later called the Basileias. The court drew it out as well. The prefect's bench
-  and the tax appeals made the state both counterpart and adversary. The plateau's standing need grounds
-  it. It held and grew stronger across the span. It survives the world's end only as an exported model,
-  the monk-bishop synthesis. That model is a Dominant Modern Reconstruction. It is marked as such and is
-  not asserted at full confidence. The gravity is anchored at the see, but its objects and effects cross
-  the registers. Famine relief reaches the city crowd and the countryside. The tax and liturgy appeals
-  serve the propertied. Canonical discipline reaches the village penitent. It is anchored in the see and
-  crosses the registers in effect.
+  prefect's bench and seeks the governor's mercy. The famine homilies, the letters to governors and
+  prefects, and the governing side of the canonical letters show it. The letters show the patronage
+  apart from the staging of Gregory's funeral speech for Basil. Famine made it stronger. Famine drew
+  the see into relief work, and then into a lasting institution, the poorhouse complex. The court
+  drew it out as well. The prefect's bench and the tax appeals made the state both counterpart and
+  adversary. The plateau's standing need grounds it. It held and grew stronger across our years. The
+  bishop's see is its home, but its objects and effects reach well beyond the see. Famine relief
+  reaches the city crowd and the countryside. The tax and liturgy appeals serve the propertied.
+  Canonical discipline reaches the village penitent.
 manifestations:
 - famine homilies organizing relief - granaries opened, funded distribution for as long as the crisis lasted
 - correspondence with officials - tax appeals, the governor's mercy sought
@@ -83,7 +77,7 @@ use_note:
     - "Oration 43's Modestus and Epiphany scenes as courtroom fact, when they are an encomium's telling"
     - "the whole of Basil's work, when the ascetic reordering sits in cappadocian.gravity.ascetic-reordering"
     - "the poorhouse as already standing in the famine of 368/9, which came before it"
-    - "the bishop's patronage as a primary gravity, since it is classed supporting"
+    - "the bishop's patronage as the chief pull on our life, since it was one pull among others"
   years: {from: 368, to: 379}
   status: reviewed
 ---

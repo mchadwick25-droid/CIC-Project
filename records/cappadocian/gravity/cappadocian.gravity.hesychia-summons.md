@@ -53,20 +53,16 @@ relations:
 name: "Hēsychia against the summons [TENSIONAL]"
 classification: tensional
 description: >-
-  This is the pull between stillness and office: the retreat in Pontus
-  against the great city. Men fled ordination, and the philosopher was
-  drafted into service. The pull runs through the most important careers of
-  this world. The three authors voice it almost entirely about themselves.
-  Their careers also act it out, and that is evidence of another kind. The
-  pull explains odd public facts. The world's greatest speaker spent his
-  best years in flight. Basil wrote with longing of a riverbank retreat in
-  Pontus. He went back to it for a time, and then he was called away again.
-  The pull touches nearly every other pull in this world. It is the inner
-  cost of the ascetic life, the problem of renouncing learning, and the
-  shadow side of the bishop as patron. It grew strongest just when the
-  church most needed recruits. Its reach is bounded. It belonged to
-  ascetics, clergy and the circle of friends, not to the farmer of the
-  plateau.
+  This is the pull between stillness and office: the retreat in Pontus against the great city. Men
+  fled ordination, and the philosopher was drafted into service. The pull runs through the most
+  important careers of our age. The three teachers wrote of it almost entirely about themselves, and
+  their careers acted it out. The pull explains odd public facts. The world's greatest speaker spent
+  his best years in flight. Basil wrote with longing of a riverbank retreat in Pontus. He went back
+  to it for a time, and then he was called away again. The pull touches nearly every other pull
+  among us. It is the inner cost of the ascetic life, the problem of renouncing learning, and the
+  shadow side of the bishop as patron. It grew strongest just when the church most needed recruits.
+  Its reach is bounded. It belonged to ascetics, clergy and the circle of friends, not to the farmer
+  of the plateau.
 manifestations:
 - Basil's early letters describing the retreat ideal, set against the career he actually lived
 - Nazianzen's Oration 2, the flight narratives, the Sasima wound

@@ -70,7 +70,7 @@ nearest_material:
 - cappadocian.contested.settlement-historiography
 - cappadocian.contested.agennetos-transmission
 use_note:
-  means: "Nearly everything surviving here was written by one family and its school friends, so women, villagers and defeated opponents reach us only through them."
+  means: "Nearly everything of ours that has reached you was written by one family and its school friends, so women, villagers and defeated opponents reach you only through them."
   not_for:
     - "a claim that Macrina's own words survive, when they reach us only inside her brother's writing"
     - "a claim that any woman of this world left a line in her own hand"

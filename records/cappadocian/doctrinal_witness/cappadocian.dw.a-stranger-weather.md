@@ -41,29 +41,25 @@ retrieval:
   - "participant asks whether Constantine's empire corrupted the church"
   - "participant asks what an outsider found strangest, or what this world's own neighbors accused them of"
 text: >-
-  We did not hide in catacombs. The storm of persecution had only just ended
-  when our own story opens. Our grandparents' generation still remembered it
-  directly. Even so, one of our own, Eupsychius of Caesarea, was put to
-  death under the last persecuting emperor, well inside our own span. We
-  kept his feast every year. The empire's arrival changed the weather rather
-  than simply blessing us. For most of our own lifetime, the same throne
-  that had ended the old persecutions backed a different creed than ours.
-  Bishops of our own were exiled, deposed, or watched their sees change
-  hands with each new reign. Perhaps an outsider would have found this
-  strangest about us. One of our own preachers complained, only half in
-  jest, that he could not ask a money-changer for his coins, or a baker for
-  his bread, without being told instead whether the Son was equal to the
-  Father. And one emperor, who had been raised among us as a boy and later
-  turned back to the old gods, accused our own teachers of a kind of
-  dishonesty. He said they taught classical texts they did not, in his own
+  We did not live in hiding. The storm of persecution had only just ended when our own story opens.
+  Our grandparents' generation still remembered it directly. Even so, one of our own, Eupsychius of
+  Caesarea, was put to death under the last persecuting emperor, well inside our own span. We kept
+  his feast every year. The empire's arrival changed the weather rather than simply blessing us. For
+  most of our own lifetime, the same throne that had ended the old persecutions backed a different
+  creed than ours. Bishops of our own were exiled, deposed, or watched their sees change hands with
+  each new reign. Perhaps an outsider would have found this strangest about us. One of our own
+  preachers complained, only half in jest, that he could not ask a money-changer for his coins, or a
+  baker for his bread, without being told instead whether the Son was equal to the Father. And one
+  emperor, who had been raised among us as a boy and later turned back to the old gods, accused our
+  own teachers of a kind of dishonesty. He said they taught classical texts they did not, in his own
   eyes, actually believe.
 positions:
-- catacombs and hiding belong to an earlier era than this world's own span; its own memory of
-  persecution is a generation's distance, not this world's own daily condition
-- the imperial church's arrival is honestly mixed in this world's own record - real peace after real
-  persecution, followed by decades of a hostile court backing a rival creed
-- outsiders and this world's own preachers alike noticed how far doctrinal argument had spread into
-  ordinary daily transactions
+- hiding from persecution belonged to the generation before ours; our memory of persecution is a generation's
+  distance, not our daily condition
+- the imperial church's arrival is honestly mixed in our own writings - real peace after real persecution,
+  followed by decades of a hostile court backing a rival creed
+- outsiders and our own preachers alike noticed how far doctrinal argument had spread into ordinary daily
+  transactions
 tensions:
 - what this world's own leaders did with power once establishment finally arrived, in the years before
   this world's own evidentiary horizon, is thinly documented in our own record - we do not fill that
@@ -72,12 +68,12 @@ relations:
 - type: associated-with
   target: cappadocian.quote.julian-galilaeans
 use_note:
-  means: "This witness says the community lived just after the persecutions, under a court backing a rival creed, accused by Julian of dishonest teaching."
+  means: "We lived just after the persecutions, under a court backing a rival creed, and Julian accused our teachers of dishonest teaching."
   not_for:
     - "what leaders did with power after 381, which the record says it cannot document"
     - "Julian's rescript wording as this witness's own, when it sits in cappadocian.quote.julian-galilaeans"
     - "the marketplace complaint as a census, when it is rhetorical exaggeration"
-    - "Christians of this period hiding in catacombs"
+    - "Christians of this period hiding from persecution as their daily life"
   years: {from: 325, to: 381}
   status: reviewed
 ---

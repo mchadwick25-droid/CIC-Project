@@ -41,18 +41,15 @@ relations:
 name: "Renunciation against order [TENSIONAL]"
 classification: tensional
 description: >-
-  Radical renunciation pulled against the ordered common life. Some broke up
-  households. Some urged slaves to leave their masters. Some fasted against
-  the church's feasts and met apart. Against them stood the ordered
-  brotherhood, with its rule, its obedience and its door for guests. Most of
-  the evidence comes from councils and laws. The radicals speak only through
-  the lists of those who censured them. The censures and laws are well
-  documented. The radicals' own inner life is thin in the evidence. The
-  break came at the council of Gangra. After it, the movement was slowly
-  brought into ordered communities. The pull was never fully settled in this
-  period. It reached from household to brotherhood, to the congregation's
-  line between fast and feast, and to the village through Gangra's rules for
-  the parish.
+  Radical renunciation pulled against the ordered common life. Some broke up households. Some urged
+  slaves to leave their masters. Some fasted against the church's feasts and met apart. Against them
+  stood the ordered brotherhood, with its rule, its obedience and its door for guests. Most of the
+  evidence comes from councils and laws. The radicals speak only through the lists of those who
+  censured them. The censures and laws are plain in our sources. The radicals' own inner life is
+  thin in the evidence. The break came at the council of Gangra. After it, the movement was slowly
+  brought into ordered communities. The pull was never fully settled in our years. It reached from
+  household to brotherhood, to the congregation's line between fast and feast, and to the village
+  through Gangra's rules for the parish.
 manifestations:
 - the Gangra censures (c. 340s) - twenty canons against radical ascetic practice, the era's best against-the-grain record
 - the Asketikon's ordering answers - obedience against self-willed askesis, the slave-reception provisions
