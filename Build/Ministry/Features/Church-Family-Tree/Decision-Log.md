@@ -9078,3 +9078,13 @@ The Pamfilus question (question 3 on the page) was already settled by his ruling
 5. **A marked Wednesday illustration:** none, and no change order.
 
 The brief stays as it is on all five.
+
+## 2026-12-15 — The grandsons of Jude: seven small rulings after its outside review (Mark)
+
+**Mark** (2026-12-15), on the page https://claude.ai/artifact/To4K5WLYzkMagYhNPUErRs (relayed by the production coordinator):
+
+- **Question 1, "In Hegesippus's account" before the persecution:** "A". The persecution line stays as it is.
+- **Question 2, "As Eusebius tells it" before the hands:** "A, bad watch how many times it says he write or other references to source in the story,". The sentence stays. His note is a concern to watch, not a new engine rule: how often a story points at its sources ("he wrote", "says", "the Latin account", "Eusebius tells"). A count of every source reference in the six stories was made on request (65 in 4,936 words; kept in the scratchpad for now).
+- **Questions 3 to 7**, asked together as "Should all five stay out of the story?": "Yes". They are the leadership credit ("every church"), the decree and "No Roman account confirms", Jude's relationship, "their names have not survived", and "no formal title".
+
+All seven leave the brief as it is.

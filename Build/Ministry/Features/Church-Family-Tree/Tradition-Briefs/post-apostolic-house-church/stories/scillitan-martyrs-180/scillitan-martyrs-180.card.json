@@ -1,0 +1,228 @@
+{
+  "title": "The Scillitan martyrs at Carthage",
+  "when": "17 July 180",
+  "tier": "1",
+  "verification": "checked directly against the primary text",
+  "teaser": "Six Christians stand before the Roman governor at Carthage, who offers them pardon and then thirty days to think. They answer that they are Christians, and when twelve are sentenced to the sword, all of them give thanks to God.",
+  "caveat": "There is one account of the hearing. A Christian whose name and date are not known set it down in the form of a court record. It survives in three Latin copies that differ in places, and in a Greek version that follows the Latin closely and adds to it. We read printed editions of them, not the manuscripts. The telling follows the printed Latin text and credits the Greek where it differs. Both versions fix the day, 17 July. The year is worked out from the two consuls the record names. The Greek and one Latin copy give both names, the oldest Latin copy names one, and an old list of consuls sets the pair at the year its editor numbers 180. The record names no emperor. The Latin title calls them Scillitans, people of Scilli, a town whose site is not known. The Greek version says they came from Ischle in Numidia, and no other source we hold names that place. Two later Latin copies add a call to sacrifice to the gods and longer speeches, and later retellings add a night in prison and name the books. The oldest Latin and the Greek tell one hearing, an oath by the emperor's guardian spirit, and a sentence. What came afterward is known only from writers two and three hundred years later.",
+  "sources": [
+    {
+      "work": "The Passion of the Scillitan Martyrs, in Latin",
+      "type": "primary",
+      "note": "An unnamed Christian's record of the hearing at Carthage, in the form of a court record. Who wrote it, and when, is not known. Robinson's printed text follows the oldest of three Latin copies and takes a few readings from the later two, and his notes give the differences among the copies.",
+      "file": "cic/texts/perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+      "lines": "7372-7418, 7490-7549, 7634-7675"
+    },
+    {
+      "work": "The Martyrdom of the holy Speratus, the Greek version of the same record",
+      "type": "primary",
+      "note": "The same hearing in Greek, with additions. Where and when it was made is not known. It says they came from Ischle in Numidia and that they died on 17 July, the day of the hearing.",
+      "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "lines": "1464-1692"
+    },
+    {
+      "work": "Augustine of Hippo, sermon for the feast of the Scillitan martyrs, preached at Carthage in the Basilica Novarum",
+      "type": "primary",
+      "note": "Preached about two hundred years after the hearing, on their feast, in a basilica at Carthage.",
+      "file": "cic/texts/augustine_sermones-post-maurinos-reperti-lat_morin1930.txt",
+      "lines": "42612-42619"
+    },
+    {
+      "work": "Augustine of Hippo, sermon on the feast of the Scillitan martyrs",
+      "type": "primary",
+      "note": "Says the people could hear what the martyrs suffered when it was read aloud.",
+      "file": "cic/texts/augustine_sermones-post-maurinos-reperti-lat_morin1930.txt",
+      "lines": "6142, 6152-6153"
+    },
+    {
+      "work": "Augustine of Hippo, Sermon 37, on the strong woman of Proverbs, preached on their feast",
+      "type": "primary",
+      "note": "Says that in the reading of the martyrs' passion the people heard of women too. One manuscript's heading places it on their feast, in the Basilica Novarum.",
+      "file": "cic/texts/augustine_sermones-1-340-lat_migne-pl38.txt",
+      "lines": "15147-15148, 15178-15181"
+    },
+    {
+      "work": "Augustine of Hippo, Sermon 155, the heading in the Maurist edition",
+      "type": "primary",
+      "note": "A copyist's heading says it was preached in the basilica of the holy Scillitan martyrs. The sermon itself is not about them.",
+      "file": "cic/texts/augustine_sermones-ad-populum-lat_migne-gaume1841-t5.txt",
+      "lines": "60147"
+    },
+    {
+      "work": "Victor of Vita, History of the Vandal Persecution I.9",
+      "type": "primary",
+      "note": "An African bishop writing about three hundred years later. He names the basilica of Celerina, or of the Scillitans, among the churches at Carthage the Vandals handed over to their own religion.",
+      "file": "cic/texts/mgh-aa-3_victor-vitensis-corippus-halm1879.txt",
+      "lines": "508-512"
+    },
+    {
+      "work": "The Consularia Constantinopolitana, a list of Rome's consuls",
+      "type": "primary",
+      "note": "A later list of consuls. It names the pair, Praesens and Condianus, at the year its editor numbers 180.",
+      "file": "cic/texts/prosper_chronica-minora-1-lat_mommsen1892.txt",
+      "lines": "29918"
+    }
+  ],
+  "quotationOriginals": [
+    {
+      "modern": "Our religion is simple,",
+      "printed": "our religion is simple",
+      "work": "The Passion of the Scillitan Martyrs, English by J. Armitage Robinson (Ante-Nicene Fathers 9)",
+      "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+      "lines": "19778-19781",
+      "original": "Simplex est religio nostra",
+      "originalFile": "cic/texts/perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+      "originalLines": "7388",
+      "secondReading": "checked at card",
+      "uncertain": "These are Saturninus's words, in the Latin. The Greek (lines 1511-1513) has him say that the worship is simple."
+    },
+    {
+      "modern": "the mystery of simplicity,",
+      "printed": "the mystery of simplicity",
+      "work": "The Passion of the Scillitan Martyrs, English by J. Armitage Robinson (Ante-Nicene Fathers 9)",
+      "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+      "lines": "19782-19783",
+      "original": "mysterium simplicitatis",
+      "originalFile": "cic/texts/perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+      "originalLines": "7393",
+      "secondReading": "checked at card",
+      "uncertain": "The Greek version (lines 1516-1518) has the mystery of true simplicity."
+    },
+    {
+      "modern": "I do not know the empire of this world. Rather, I serve that God whom no one has seen, or can see with these eyes. I have stolen nothing. If I buy anything, I pay the tax,",
+      "printed": "The empire of this world I know not; but rather I serve that God, whom no man hath seen, nor with these eyes can see. I have committed no theft; but if I have bought anything I pay the tax",
+      "work": "The Passion of the Scillitan Martyrs, English by J. Armitage Robinson (Ante-Nicene Fathers 9)",
+      "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+      "lines": "19787-19791",
+      "original": "Ego imperium huius saeculi non cognosco, sed magis illi deo seruio quem nemo hominum uidit nec uidere his oculis potest. furtum non feci; sed si quid emero theloneum reddo",
+      "originalFile": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "originalLines": "1498-1501",
+      "secondReading": "same",
+      "uncertain": "The Latin is printed in Gebhardt (lines 1498-1501) without the line numbers that break Robinson's page (lines 7399-7403); the words are the same apart from spelling. The printed English goes on, because I know my Lord, the King of kings and Emperor of all nations. The telling gives that part in its own words, because the copies word the title differently: the oldest Latin copy reads Emperor of kings (lines 7493-7497)."
+    },
+    {
+      "modern": "The evil persuasion is to commit murder, or to bear false witness.",
+      "printed": "It is an ill persuasion to do murder, to speak false witness.",
+      "work": "The Passion of the Scillitan Martyrs, English by J. Armitage Robinson (Ante-Nicene Fathers 9)",
+      "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+      "lines": "19795-19796",
+      "original": "Mala est persuasio homicidium facere, falsum testimonium dicere.",
+      "originalFile": "cic/texts/perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+      "originalLines": "7508-7509",
+      "secondReading": "same",
+      "uncertain": "The Greek (lines 1554-1556) reads the same in sense."
+    },
+    {
+      "modern": "Honor to Caesar as Caesar, but fear to God.",
+      "printed": "Honour to Cæsar as Cæsar: but fear to God.",
+      "work": "The Passion of the Scillitan Martyrs, English by J. Armitage Robinson (Ante-Nicene Fathers 9)",
+      "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+      "lines": "19801-19802",
+      "original": "Honorem Caesari quasi Caesari, timorem autem deo.",
+      "originalFile": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "originalLines": "1543-1544",
+      "secondReading": "same",
+      "uncertain": "Robinson's page breaks the Latin with a line number (lines 7514-7515), so the Latin is given from Gebhardt's print of the same words. The Greek (lines 1561-1563) has the words we render honor to Caesar as Caesar, and fear to our God."
+    },
+    {
+      "modern": "I am a Christian,",
+      "printed": "I am a Christian.",
+      "work": "The Passion of the Scillitan Martyrs, English by J. Armitage Robinson (Ante-Nicene Fathers 9)",
+      "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+      "lines": "19803",
+      "original": "Christiana sum.",
+      "originalFile": "cic/texts/perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+      "originalLines": "7516",
+      "secondReading": "checked at card",
+      "uncertain": "Vestia's answer. The Greek (line 1563) has I stand a Christian. Two later Latin copies add, and I declare that I am nothing else (lines 7538-7541)."
+    },
+    {
+      "modern": "What I am, that I want to be.",
+      "printed": "What I am, that I wish to be.",
+      "work": "The Passion of the Scillitan Martyrs, English by J. Armitage Robinson (Ante-Nicene Fathers 9)",
+      "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+      "lines": "19804",
+      "original": "Quod sum, ipsud uolo esse.",
+      "originalFile": "cic/texts/perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+      "originalLines": "7517",
+      "secondReading": "same",
+      "uncertain": "Secunda's answer. The Greek (line 1565) has what I am, I mean to remain."
+    },
+    {
+      "modern": "I am a Christian,",
+      "printed": "I am a Christian.",
+      "work": "The Passion of the Scillitan Martyrs, English by J. Armitage Robinson (Ante-Nicene Fathers 9)",
+      "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+      "lines": "19807-19820",
+      "original": "Christianus sum",
+      "originalFile": "cic/texts/perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+      "originalLines": "7519-7528",
+      "secondReading": "checked at card",
+      "uncertain": "Speratus's answer when asked whether he persists (lines 19807-19808 and 7519), and again when offered thirty days (lines 19819-19820 and 7528). The Greek has I am a Christian at the first and I am a Christian, and cannot be moved at the second (lines 1568, 1604-1605)."
+    },
+    {
+      "modern": "Books, and letters of Paul, a just man.",
+      "printed": "Books and epistles of Paul, a just man.",
+      "work": "The Passion of the Scillitan Martyrs, English by J. Armitage Robinson (Ante-Nicene Fathers 9)",
+      "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+      "lines": "19815-19816",
+      "original": "Libri et epistulae Pauli uiri iusti.",
+      "originalFile": "cic/texts/perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+      "originalLines": "7525",
+      "secondReading": "same",
+      "uncertain": "This is the wording of the oldest Latin copy and the printed text. Two later Latin copies read the venerable books of the divine law, and Paul the apostle (lines 7548, 7634). The Greek has our books, and besides them the letters of Paul, the holy man (lines 1600-1602)."
+    },
+    {
+      "modern": "Today we are martyrs in heaven. Thanks be to God.",
+      "printed": "To-day we are martyrs in heaven;  thanks be to God.",
+      "work": "The Passion of the Scillitan Martyrs, English by J. Armitage Robinson (Ante-Nicene Fathers 9)",
+      "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+      "lines": "19828-19829",
+      "original": "Hodie martyres in caelis sumus: Deo gratias.",
+      "originalFile": "cic/texts/perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+      "originalLines": "7652-7653",
+      "secondReading": "same",
+      "uncertain": "Nartzalus's words. Two later Latin copies have we have been found worthy to be martyrs (line 7668). The Greek has today we are truly martyrs in heaven, pleasing to God (lines 1656-1657)."
+    },
+    {
+      "modern": "Thanks be to God.",
+      "printed": "Thanks be to God.",
+      "work": "The Passion of the Scillitan Martyrs, English by J. Armitage Robinson (Ante-Nicene Fathers 9)",
+      "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+      "lines": "19834",
+      "original": "Deo gratias.",
+      "originalFile": "cic/texts/perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+      "originalLines": "7658",
+      "secondReading": "checked at card",
+      "uncertain": "What all twelve say after the herald calls their names. Two later Latin copies add, and praise, who has deigned to lead us to a glorious passion for his name (lines 7673-7674). The Greek gives a longer prayer of thanks (lines 1665-1670)."
+    }
+  ],
+  "modernWorks": [
+    {
+      "title": "The Passion of S. Perpetua, newly edited from the MSS., with an appendix containing the original Latin text of the Scillitan martyrdom",
+      "author": "J. Armitage Robinson (editor)",
+      "year": "1891",
+      "publisher": "Cambridge University Press",
+      "note": "The Latin text of the Passion, with the readings of three Latin manuscripts in his notes; the quotations are rendered from it."
+    },
+    {
+      "title": "Acta martyrum selecta",
+      "author": "Oscar von Gebhardt (editor)",
+      "year": "1902",
+      "publisher": "Alexander Duncker, Berlin",
+      "note": "The Greek version of the Passion beside a printing of the Latin."
+    },
+    {
+      "title": "Ante-Nicene Fathers, volume 9: The Passion of the Scillitan Martyrs",
+      "author": "J. Armitage Robinson (translator)",
+      "note": "The English translation from the Latin whose wording is printed beside each quotation."
+    },
+    {
+      "title": "Chronica minora saec. IV. V. VI. VII, volume 1",
+      "author": "Theodor Mommsen (editor)",
+      "year": "1892",
+      "publisher": "Weidmann, Berlin (Monumenta Germaniae Historica)",
+      "note": "The list of Rome's consuls, with the year number the editor sets beside the pair named in the record."
+    }
+  ]
+}
