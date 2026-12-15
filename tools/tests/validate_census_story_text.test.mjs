@@ -68,7 +68,7 @@ test("history's own records are not builder notes", () => {
 });
 
 test("the census holds the gap stories, and a missing list fails", () => {
-  assert.equal(stories.length, 62);
+  assert.equal(stories.length, 61);
   assert.ok(run([]).some(l => l.includes("stories: missing or empty")));
 });
 
@@ -100,7 +100,7 @@ const home = census.movements.find(m => (m.documentedStories ?? []).length);
 function retire(id, patch = {}) {
   return { id, date: "2026-12-15", reason: "A plain reason.", replacedBy: { tradition: home.id, story: home.documentedStories[0].title }, ...patch };
 }
-function runRetired(list, retired, baseCensus = census) {
+function runRetired(list, retired, baseCensus = { ...census, retiredStories: [] }) {
   const dir = tempDir("census-stories-retired-");
   const base = join(dir, "base.json");
   writeFileSync(base, JSON.stringify(baseCensus));
