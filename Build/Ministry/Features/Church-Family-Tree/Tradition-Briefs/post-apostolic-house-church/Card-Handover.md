@@ -26,15 +26,15 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Justin's own turn to the Christians, and his fear of Crescens; the woman, Ptolemaeus and Lucius under Urbicus | R97, R98, R169, R170, R171, R172, R173 | justin-martyr | yes |
 | Hermas's own life and household, his rules on marriage and repentance, the prophet tested | R77, R79, R80, R81, R83, R84, R165, R166, R167 | hermas | yes |
 | Pliny's letter in full, and Trajan's reply | R38, R39, R41 | pliny-the-younger | yes |
-| The quarrel over the Easter fast under Victor, with Polycarp and Anicetus, Polycrates and Irenaeus | R116, R117, R118, R119, R120, R121, R122, R123, R126 | waiting list (a story brief), or polycrates-of-ephesus and irenaeus-of-lyon as now | waiting list |
+| The quarrel over the Easter fast under Victor, with Polycarp and Anicetus, Polycrates and Irenaeus | R116, R117, R118, R119, R120, R121, R122, R123, R126 | a story: made, stories/easter-quarrel-victor | no: waiting list |
 | The New Prophecy put out by the churches of Asia | R133 | montanism-the-new-prophecy | yes |
 | Octavius's answer, Caecilius's charges citing Fronto | R137, R138, R139, R140 | latin-apologists | yes |
 | Rome's line of overseers, its gifts to other churches, and its converted households under Commodus | R111, R114, R145, R146 | roman-church-third-century | yes |
-| The witnesses of Vienne and Lyon one by one: the deaths of Blandina, Sanctus and Pothinus, Attalus, the arena | R129 | waiting list (a story brief, Gaul, about 177); this brief tells the shutting out, the charges, the fall and the return | waiting list |
-| The witnesses of Pergamum: Carpus, Papylus, Agathonice | R141, R142, R143, R182, R183 | waiting list (a story brief) | waiting list |
-| Rome's martyrs of the apostles' generation | R7 | waiting list (an apostolic-era entry) | waiting list |
-| The Scillitan martyrs of Carthage | R149, R150, R151, R184 | waiting list (Latin Africa before Tertullian) | waiting list |
-| The grandsons of Jude, farmers who led churches | R177 | waiting list (the churches of Palestine) | waiting list |
+| The witnesses of Vienne and Lyon one by one: the deaths of Blandina, Sanctus and Pothinus, Attalus, the arena | R129 | a story: made, stories/lyon-vienne-177; this brief tells the shutting out, the charges, the fall and the return | no: waiting list |
+| The witnesses of Pergamum: Carpus, Papylus, Agathonice | R141, R142, R143, R182, R183 | a story: made, stories/pergamum-witnesses | no: waiting list |
+| Rome's martyrs of the apostles' generation | R7 | not made: an apostolic-era entry; its home waits on Mark's ruling | no: waiting list |
+| The Scillitan martyrs of Carthage | R149, R150, R151, R184 | a story: made, stories/scillitan-martyrs-180 | no: waiting list |
+| The grandsons of Jude, farmers who led churches | R177 | a story: made, stories/grandsons-of-jude | no: waiting list |
 | Christ as God, in an old sermon | R102 | the teaching segment | yes |
 | The rest of Rome's letter: Corinth's good past, the quarrel's course, rich and poor, the closing prayer, and the three messengers who carried it | R3, R4, R5, R6, R11, R12, R14, R15, R16, R155, R156 | the card | yes |
 | The rest of the Teaching: the Two Ways, baptism, travelers and prophets, leaders, correction | R21, R22, R24, R25, R26, R29, R30, R31, R32, R34, R35, R157, R158 | the card | yes |

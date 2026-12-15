@@ -8898,6 +8898,11 @@ An agent read six published pieces (National Geographic twice, Smithsonian twice
 
 **Next.** The flood story is mended in the arc shape for the five shortfalls above, under `Engine/steps/changes.md`, and comes back to Mark as the first story model.
 
+## 2026-12-10 — The flood story's toll moves into the scene
+
+**Mark:** on why the death toll stands before the scene in paragraph 2 of the mended flood story ("Why the toll beforetge scene"), then on the offer to name the stakes in paragraph 2 and hold the toll for the scene, where the water reaches the sleepers: "Yes". The question and answer reached this thread through the parent coordinator.
+
+Paragraph 2 now names the happening and what it changed, with no number of the dead. "More than two thousand of the people of Edessa" is told once, in paragraph 6, credited to the scribes. Applied under `Engine/steps/changes.md` (Mark's own changes); a fresh source checker found both changed sentences held. It raised one point of its own: paragraph 2's wording, "a flood would change the way the city lived beside its river", sits near a phrase the AI-skeptic reading had flagged under bar 17 in another sentence. The wording is Mark's, so the point goes to him.
 ## 2026-12-10 — The Edessa flood is a card line; brief engine change order M31: a story is about Christians
 
 **Mark's words.** On the mended flood story's paragraph 2: "You can't say the prince gave orders and not say what they are" (offered: cut the line, recommended, or name the orders there): "1". Then: "how is this a Christian story if the heart is he moved the workshops". Offered: keep it as a card line, not a story (recommended); retell it around the church; keep it as it is: "1". Then: "It must be about Christians in it, not just a mention, yes" and "Lyon is now the story to work on".
@@ -8905,6 +8910,24 @@ An agent read six published pieces (National Geographic twice, Smithsonian twice
 **What follows.** The flood is no longer a story brief and is not a story model; it stays a line on the Syriac card's timeline, and the story coordinator (claude/story-batch-1) takes the brief off the tree at its next pull request. The cut to paragraph 2 is not applied, since the brief is withdrawn. The first story model is the witnesses of Lyon and Vienne, about 177.
 
 **Change order M31.** `Engine/kinds/home.md` gains: "A story is about the Christians in it: they act, speak or suffer at its center. A happening that only mentions them is not a story; it may be a line on a card." Rulings 139/139, 124 locked files match, both standards replay as locked, 66 tests pass.
+
+## 2026-12-10 — Lyon and Vienne is planned again at about 1,000 words
+
+**Mark:** on the first full draft of the witnesses of Lyon and Vienne (2,113 words, planned at about 1,000): "I think stories are one story, but cutting has not worked well in the past   But it's too long". Offered: choose at the plan, separate stories in the letter, or a firm ceiling. Mark: "Look for other modern tellings, what do they include". Nine modern tellings were read (Christian History Institute, Christianity.com twice, Ligonier's 5 Minutes in Church History, Wikipedia, BibleStudyTools, Liturgies.net, Encyclopedia.com, Catholic.org): they run 550 to 1,100 words, none split; nearly all center Blandina and include Sanctus, Pothinus, the mob or arena, the charges of eating children and incest, and end on the ashes in the Rhône; most leave out Epagathus, Maturus, Attalus's placard, Biblis, Alexander and the letter itself, and give the returning fallen a line at most. Proposed: about 1,000 words, told in full: the shutting out, the charges, those who fell, Blandina, Sanctus and Pothinus, the fallen coming back through the witnesses (the letter's own weight), and the ashes; Epagathus, Attalus, Maturus, Biblis, Ponticus and Alexander named in a line, their scenes to the card. Mark: "Yes".
+
+The first draft is kept as the record of the run (`Tradition-Briefs/post-apostolic-house-church/stories/lyon-vienne-177-long-draft/`) and is not adopted. The research (73 rows) is kept. A new plan at about 1,000 words makes exactly that choice, a new brief is written from it, and every step runs again. A scene the plan sends to the card is no checker's finding. If a check would push the brief back past about 1,000 words by restoring card scenes, that is a stop for Mark, not a mend. The line choice on P12 S5 falls with the old draft. These words reached this thread through the parent coordinator.
+
+## 2026-12-10 — Lyon and Vienne is told again by a storyteller
+
+**Mark:** on the second brief of the witnesses of Lyon and Vienne: "What the grade level, it reads very child like, then this happened then this happened. Just flat sentences, no life or story telling skill". It reads at grade 7.7, ease 74.8 (`checks/check_brief.py`), whose alarm ("under 8.0: ask whether it talks down") all six seats passed over. The telling is a chain of one act per sentence, against ruling C02 ("Avoid runs of short sentences that each tell one act"). Offered: a storyteller's rewrite by a Fable author (recommended), a diagnosis first, or a pause on stories. Mark: "Yes" to the Fable rewrite.
+
+The research and the plan (about 1,000 words, the same scenes in full and the same scenes to the card) stand. A fresh Fable author writes the brief from scratch from them, shown neither earlier text. The grade alarm is a stop, not a note: a brief under 8.0 after any round goes to the coordinator. Mends are by Opus and keep each sentence's rhythm and joins; the listen hears the changed paragraphs for flatness and one-act chains as well as stumbles. The second draft is kept as a record (`Tradition-Briefs/post-apostolic-house-church/stories/lyon-vienne-177-second-draft/`). These words reached this thread through the parent coordinator.
+
+## 2026-12-10 — Lyon and Vienne is the first story model
+
+**Mark:** on the storyteller's brief of the witnesses of Lyon and Vienne about 177 (1,186 words, grade 8.5, ease 71.7): "This reads much better". Asked whether that was his approval of it as the first story model: "Yes".
+
+Its brief, `Plan.md` and `Evidence.md` are copied to `Engine/models/story/lyon-vienne-177/` (`Engine/steps/batch.md`). Still open for Mark: source check F2 (whether to restore "pressed to swear by the idols" in Blandina's last torture, which touches Ponticus's card scene) and the outside review. These words reached this thread through the parent coordinator.
 
 ## 2026-12-10 — The era 10 completeness sweep starts, at the eras 7 to 9 detail (Mark)
 
@@ -8949,6 +8972,19 @@ An agent read six published pieces (National Geographic twice, Smithsonian twice
 
 **Checks.** Rulings 140/140, 124 locked files match, both standards replay as locked, 66 tests pass, no page over its limit.
 
+## 2026-12-11 — The Scillitan martyrs is the second story model
+
+**Mark:** on the Scillitan martyrs of Carthage (the Fable author's telling A, 707 words, grade 6.4, ease 80.4): ruling "A" on the conflict between bar 11 and bar 17 (the opening stands, with the center in the first minute), knowing the grade; then, asked to approve it as a story model: "Yes" (2026-12-11).
+
+Its brief, `Plan.md` and `Evidence.md` are copied to `Engine/models/story/scillitan-martyrs-180/` (`Engine/steps/batch.md`). The story models are now Lyon and Vienne (the arc) and the Scillitan martyrs (the trial). No rule changed: the 8.0 grade alarm stays for every other story. These words reached this thread through the production coordinator.
+
+## 2026-12-11 — The grandsons of Jude is the third story model, told short
+
+**Mark:** on the first telling of the grandsons of Jude (572 words, then 571): "This is way to name calling, every sentence refers to an author, so and so says tskesmore space than the story, it was a better just to tell a short story than fill it". He chose A: retell it short, about 300 words, the source named once and no credit after it. The first telling is kept as a record (`Tradition-Briefs/post-apostolic-house-church/stories/grandsons-of-jude-first-telling/`).
+
+On the short telling (326 words, grade 8.3): "Yes" (2026-12-11), with the one source line reworded to cover both quotes ("Hegesippus, a Christian writing about eighty years later, is our only source, and his account reaches us through Eusebius of Caesarea, who quotes it and retells it."). He left the other conflicts with his ruling as the cost of it: "despised" told as fact, the decree and the order against David's line on the card, and no separate center in the first minute.
+
+The brief (332 words, grade 8.6, ease 70.7), `Plan.md` and `Evidence.md` are copied to `Engine/models/story/grandsons-of-jude/` (`Engine/steps/batch.md`). The story models are now Lyon and Vienne (the arc), the Scillitan martyrs (the trial) and the grandsons of Jude (the thin record, told straight). These words reached this thread through the production coordinator.
 ## 2026-12-11 — The folder's retired homes go to the archive (Mark)
 
 **What came to Mark.** The project manager's clean-up plan on one page (https://claude.ai/artifact/RbVBW3ZDhjuvV6e82jBuzS): move `Kit-3/`, `Brief-Engine/`, `Stage-Two-Kit/` and `Launch-Prompts/` (51 files) to the archive, keep the Brief Kit and every working folder where they are, and rewrite the README as a map of the folder today.
@@ -8959,9 +8995,25 @@ An agent read six published pieces (National Geographic twice, Smithsonian twice
 
 **Not changed.** The Brief Kit, its lock and its standing in `CLAUDE.md`; every working folder and log; `Code-Notes_2026-11-06.md` and `Handover_era1_2026-11-28.md`.
 
+## 2026-12-14 — How writers are named in stories: judge each story
+
+**Mark:** on how a story names its writers aloud: "Judge each story" (2026-12-14). No engine change and no new rule; `standard/witness-aloud.md` stays as it is.
+
+So he can judge each story, each story's `Open-Questions.md` carries a short list near its top: every writer named aloud in the brief, with the sentence that names them and why (the sources differ, a wonder, a charge, one source). No credit is trimmed to hit any count. His words on the grandsons of Jude stay in view ("so and so says takes more space than the story"), and the planner keeps side differences off the plan where they are not needed. These words reached this thread through the production coordinator.
+
+## 2026-12-14 — Six rulings on the story models
+
+**Mark:** "All six recommended" (2026-12-14), on the six points the project manager put to him. The four that reach the story models:
+
+- **Lyon, the letter's reason (F2): B.** The reason goes into Blandina's last-day scene: she and Ponticus were pressed to swear by the idols, refused, and the crowd grew furious (about 12 words, in the letter's wording). That sentence alone is rechecked, and the model copy in `Engine/models/story/lyon-vienne-177/` is updated.
+- **Lyon, length: A.** The brief stays at about 1,198 words. No new plan.
+- **The census stories `blandina-and-the-martyrs-of-lyon` and `scillitan-martyrs`** are replaced by the new models at release. Neither is removed until its replacement is live (ruling N17).
+- **Outside reviews for all three models** (Lyon, Scillitan, Jude), as `steps/outside-review.md` sets out. The three paste-ready texts go to Mark through the production coordinator.
+
+The other two rulings are the production coordinator's engine work (change orders 530 and 531, and the "Who runs what" line for M32).
 ## 2026-12-14 — Brief engine change orders M33 and M34: the plan binds the checks; a chain blocks (Mark)
 
-**What came to Mark.** Open-Gaps 530 and 531, through the project manager's thread, then the wording on one page (https://claude.ai/artifact/Gtv2DgADDQvLGjXwagAhvC).
+**What came to Mark.** Open-Gaps 538 (numbered 530 until 2026-12-15, when main took 530 for another entry) and 531, through the project manager's thread, then the wording on one page (https://claude.ai/artifact/Gtv2DgADDQvLGjXwagAhvC).
 
 **Decided (Mark).** "All six recommended" (items 5 and 6, relayed by the project manager's thread); on the wording and the two limits: "Approve both".
 
@@ -8974,6 +9026,145 @@ An agent read six published pieces (National Geographic twice, Smithsonian twice
 
 **Checks.** Rulings 142/142, 124 locked files match, both standards replay as locked, 68 tests pass, no page over its limit.
 
+## 2026-12-14 — Rome's martyrs is the third story in batch 1 (Mark)
+
+**Mark:** on which story is third in batch 1: "Rome's martyrs for the third story" (2026-12-14). The third story is Rome's martyrs of the apostles' generation, which completes the Scattered Households set. Potamiaena and Basilides stays paused for a later batch; her research hand was stopped before it wrote a file, so no research folder exists yet. Rome's martyrs runs as the others do: Opus research and plan, home from the census, a fresh Fable hand writes, and the full checks under M33 and M34.
+
+## 2026-12-15 — Two stops on batch 1 ruled: the Pamfilus clause and the Nicaea clause (Mark)
+
+**Mark:** "Add Pamfilus clause and the Nicaea clause" (2026-12-15), on the two stops the full checks sent him (https://claude.ai/artifact/KWMbkukzKqnzhGw4hrQT5E).
+
+- **Pergamum:** one clause comes back, "to Papylus, whom it calls Pamfilus". The rest of the Latin-only pieces stay on the card.
+- **The Easter quarrel:** a short clause is added to the line on Nicaea in 325, saying some churches still kept the fourteenth day long after. The three later sources stay on the card.
+
+Each brief is mended once, with its other findings, by the author who planned it.
+
+Mark confirmed these words as his on 2026-12-15, through the PM thread (relayed by the production coordinator and the PM session).
+
+## 2026-12-15 — Potamiaena is the third story in batch 1; Rome's martyrs waits (Mark)
+
+**Mark:** on the home for Rome's martyrs of the apostles' generation, answering the production coordinator's recommendation: "Potamiaena third now" (2026-12-15).
+
+- **Potamiaena, her mother Marcella and the soldier Basilides** (Alexandria, about 202; Eusebius, Church History VI.5) resumes as the third story in batch 1, on the usual chain: Opus research and plan, home from the census, a fresh Fable hand writes, and the full checks under M33 and M34.
+- **Rome's martyrs of the apostles' generation** waits for an apostolic-era census entry (about 30 to 70, Rome and the eastern churches). That entry would also hold Antipas of Pergamum and Antioch's first bishops. Adding it is a separate census decision and nothing is decided on it yet. The census has no entry whose window holds Nero's persecution (about 64 to 68).
+
+Recorded in `Open-Gaps.md` (Rome's martyrs, no home).
+
+## 2026-12-15 — The Scillitan outcome leaves the opening (Mark, a change to his 2026-12-11 ruling)
+
+**Mark:** on stop (a) from the outside review of the Scillitan martyrs, which asks to take the verdict and the thanks out of the opening: "i would change it, that was a bad ruling on my part" (2026-12-15).
+
+This is a change to his ruling "A" of 2026-12-11 (bar 11 against bar 17: keep the center in the first minute), for this brief only. In the outside mend the verdict and the thanks leave the opening, and the hearing reaches them in order. Bar 11 is not changed. Whether it should be is a separate question the production coordinator will take to him.
+
+## 2026-12-15 — The Scillitan echo is shown, not signposted (Mark)
+
+**Mark:** on stop (b) from the outside review of the Scillitan martyrs, the cut line "Speratus took up the governor's word": "Show the echo" (2026-12-15).
+
+In the outside mend Saturninus's "our religion is simple" (R3) is set close beside Speratus's "the mystery of simplicity" (R4), so the echo carries itself. No signpost line is added and nothing the Acts do not hold.
+
+## 2026-12-15 — The grandsons of Jude: the order against David's line comes back (Mark)
+
+**Mark:** on the main stop from the outside review of the grandsons of Jude, the missing stakes: "Add the order" (2026-12-15).
+
+One plain sentence goes in before the questioning: Domitian had ordered the descendants of David put to death. It carries no credit verb; the source line already covers it. This changes his 2026-12-11 ruling (told short, side accounts on the card) for this one piece only. The other requests from the review that ask for a credit verb or a carded piece (the decree and "no Roman account confirms", Jude's relationship, the names, "Hegesippus says", no formal title) stay as stops for him.
+
+## 2026-12-15 — Pergamum: the summary of the deaths leaves the opening (Mark)
+
+**Mark:** on point 3.2 of the outside review of the witnesses of Pergamum, in reply to "Should the summary of the deaths come out of Pergamum's opening?": "Take it out" (2026-12-15).
+
+The three sentences after the opening exchange ("Told to sacrifice…" through "…crying to the Lord for help") come out in the outside mend. Nothing they carried is lost: the deaths are told at the stake. This is the same question he answered the other way round for the Scillitan martyrs on the same day ("i would change it, that was a bad ruling on my part").
+
+## 2026-12-15 — The Easter quarrel: the outcome moves to the end (Mark)
+
+**Mark:** on point 3.6 of the outside review of the Easter quarrel, in reply to "Should the Easter quarrel's outcome move from the opening to the end?": "Move it to the end" (2026-12-15).
+
+Victor's threat to cut off Asia's churches stays in the opening, since it sets the stakes. Two things move to the close: the line that no source of the time says whether the break took hold or how it ended, and the Nicaea 325 sentence. The Polycarp and Anicetus meeting is marked as Irenaeus's earlier example, so a listener does not take it as the outcome of Victor's quarrel. This follows his rulings of the same day on the Scillitan martyrs and Pergamum.
+
+## 2026-12-15 — Four small rulings on the Scillitan brief after its outside review (Mark)
+
+**Mark** (2026-12-15), one question at a time, on the page https://claude.ai/artifact/4LoeJvEQEZBRWfhzugBRW6:
+
+1. **The twelve names (the herald's list):** "Leave the list". The brief keeps "In the Latin they are Speratus, … Secunda." The one copy that leaves out Generosa stays on the card.
+2. **The books:** "Leave the books". The brief gives Speratus's answer whole and adds no line on what the other books were.
+3. **Where the record is named:** "Keep it at the end". The record, its title and its places follow the death, as his ruling of the same day set. The standard's "early" for the one witness gives way to that order here.
+4. **The order of "Our religion is simple":** "Keep the new order". The line stays at the end of Saturninus's reply, beside Speratus's "the mystery of simplicity".
+
+All four follow the recommendations, so the brief stays as it is on each. The outside check, listen and last check on this brief are done.
+
+## 2026-12-15 — Pergamum: five small rulings after its outside review (Mark)
+
+**Mark** (2026-12-15), one at a time on the page https://claude.ai/artifact/YWcVA722PdHm4TU1MgnEYo, each answered "A", the recommendation (relayed by the production coordinator):
+
+1. **The kept remains (the Greek's bracketed ending):** they stay on the card.
+2. **Pionius in the dating:** he stays.
+3. **The comparison paragraph (questions 4 and 5, put to him as one):** it stays before Agathonice's scene, in the plan's order.
+4. **The date sentence ("It was the second century or the third"):** it stays where it is.
+
+The Pamfilus question (question 3 on the page) was already settled by his ruling of the same day. The brief stays as it is on all five.
+
+## 2026-12-15 — The Easter quarrel: five small rulings after its outside review (Mark)
+
+**Mark** (2026-12-15), one at a time on the page https://claude.ai/artifact/5j8v5xEvpiwhAQAu333mt9, each answered "A", the recommendation (relayed by the production coordinator):
+
+1. **The leaven's two readings:** both stay on the card.
+2. **The thanksgiving "sent" and Anicetus "giving way":** the record's own words stay.
+3. **Later writers' settlements:** they stay on the card.
+4. **Re-plan around the two questions:** no re-plan.
+5. **A marked Wednesday illustration:** none, and no change order.
+
+The brief stays as it is on all five.
+
+## 2026-12-15 — The grandsons of Jude: seven small rulings after its outside review (Mark)
+
+**Mark** (2026-12-15), on the page https://claude.ai/artifact/To4K5WLYzkMagYhNPUErRs (relayed by the production coordinator):
+
+- **Question 1, "In Hegesippus's account" before the persecution:** "A". The persecution line stays as it is.
+- **Question 2, "As Eusebius tells it" before the hands:** "A, bad watch how many times it says he write or other references to source in the story,". The sentence stays. His note is a concern to watch, not a new engine rule: how often a story points at its sources ("he wrote", "says", "the Latin account", "Eusebius tells"). A count of every source reference in the six stories was made on request (65 in 4,936 words; kept in the scratchpad for now).
+- **Questions 3 to 7**, asked together as "Should all five stay out of the story?": "Yes". They are the leadership credit ("every church"), the decree and "No Roman account confirms", Jude's relationship, "their names have not survived", and "no formal title".
+
+All seven leave the brief as it is.
+
+## 2026-12-15 — Lyon and Vienne: five rulings after its outside review, and a re-plan (Mark)
+
+**Mark** (2026-12-15), one at a time on the page https://claude.ai/artifact/9RLkQiqoXpmbrYyHXiyPZM (relayed by the production coordinator):
+
+1. **How Blandina died (the bull sentence):** "A", the checker's words: "…which tossed her about, and then she too was killed."
+2. **The number of the dead:** "A". It stays on the card.
+3. **How Vettius died:** "Leave Vettius on the card".
+4. **Why Alexander is in the arena:** "A". Add "who had told the governor he too was a Christian".
+5. **Re-plan around the community:** "B", re-plan.
+
+**What this means.** Lyon and Vienne is planned again around its two strands: the sufferings, and the church that nearly lost its ten deniers, held on to them, and saw most of them come back. An Opus hand plans, a fresh Fable hand writes, and the full checks run; Mark runs the outside review. Answers 1 and 4 are carried into the new plan, with his earlier rulings (the letter's reason in Blandina's last-day scene, length near 1,200, Alexander and Vettius in a line). His note on the Jude brief ("watch how many times it says he write or other references to source in the story") applies here first: the count found 18 source references in the current Lyon brief, 12 of which could go, so the new plan holds far fewer "the letter says" credits. The resolution is not announced early. Until the new brief is approved, the approved model text stays the model: `Engine/models/story/lyon-vienne-177/` is put back to the text approved with his ruling B of 2026-12-14 (1,199 words), before the outside-review round.
+
+## 2026-12-15 — The census gets a retired-stories list (change order, Mark)
+
+**Mark:** in reply to "Should the tree get a retired-stories list, so the old Scillitan and Lyon stories can be replaced?": "A" (2026-12-15, relayed by the production coordinator).
+
+**The change order.** The census gains `retiredStories` (id, date, reason, `replacedBy`); its permanence statement is extended to cover story ids; the validator lets a retired id pass, with checks against duplicates, reuse and dropped entries (as it does for links); and a test is added beside the existing story-text test. It is made in the batch pull request. `scillitan-martyrs` is retired at release, when its replacement goes live. `blandina-and-the-martyrs-of-lyon` is retired only when the re-planned Lyon is approved and live, not in this batch unless it is ready. Why a change order: the validator, run with `--base` in CI, fails any published story that disappears (`tools/validate-census.mjs`), and stories had no retirement list, unlike links and movements.
+
+## 2026-12-15 — Pergamum: the Coptic feast sentence (Mark)
+
+**Mark:** in reply to "Should Pergamum's last sentence say the Coptic church remembers only the two men?": "A" (2026-12-15, relayed by the production coordinator).
+
+The brief's last paragraph takes the card checker's words: "Records of the three were still being read early in the fourth century. In later centuries the Greek and Armenian churches kept their feast on 13 October, and the Coptic church remembered the two men that day." Reason: the Coptic notice names only Carpus, Papylus and Saint Peter, so "the Greek, Armenian and Coptic churches kept their feast" would let a listener believe the Coptic church keeps a feast of Agathonice. A last check follows on that change.
+
+## 2026-12-15 — "All recommended" on the five question pages (Mark)
+
+**Mark:** shown the five question pages (Pergamum 6 questions, Easter quarrel 5, Lyon and Vienne 5, Grandsons of Jude 7, Scillitan martyrs 4) and asked whether to send "all recommended" for all five: "All recommended" (2026-12-15, relayed by the PM thread).
+
+Every question on the five pages takes the recommended option. This matches the rulings already logged above for each story, including Lyon's bull sentence ("…which tossed her about, and then she too was killed.") and the Alexander clause ("who had told the governor he too was a Christian"), and Easter's illustration left out with no change order. Where a Scillitan question had an earlier answer from Mark, that answer stands.
+
+**Lyon and Vienne, question 5 (Mark, 2026-12-15):** in reply to "Should Lyon keep the re-plan?" (the recommendation was to keep it): "Follow recommend". The re-plan stands. His earlier "B" (re-plan) governs this question, and the "All recommended" button does not reverse it.
+
+## 2026-12-15 — Lyon and Vienne planner questions 1 to 4, and story notes pages (Mark)
+
+**Mark:** in reply to "Should I take the recommendation on all five?": "Recommend all five" (2026-12-15, relayed by the production coordinator).
+
+- **Lyon question 1:** A. The return stays out of the first minute, which holds the stake.
+- **Lyon question 2:** A. The mother image comes at the festival's close.
+- **Lyon question 3:** A. Alexander is told as ruled; his signs stay on the card.
+- **Lyon question 4:** A. Biblias's question stays on the card.
+- **Story notes pages:** A. Batch 1's stories are released without them. They are built later by a named change order that gives the file path and the link. The gap is logged in `Open-Gaps.md` (537).
 ## 2026-12-14 — The era 10 sweep ruled (Mark)
 
 **Decided (Mark, 2026-12-14).** At the gate (https://claude.ai/artifact/5LV4zHnQ8d4Pf5zNNTMDjj), in the CFT/CiC project manager session: "Era 10 gate questions all recommended". The gate page said "All recommended" takes every recommendation, so every recommendation is taken: the twelve cross-cutting questions and each candidate question, E-01 to E-157. Q5 was ruled earlier ("1 yes", 2026-12-11). Each item's ruled option is in `Build/Ministry/Operations/Audits/2026-12-10_era10-sweep/Outcomes.json`.

@@ -1,0 +1,20 @@
+{
+ "syriac-edessa-nisibis": {
+  "docstory-syr.story.edessa-flood-201": {
+   "file": "syriac-edessa-nisibis/docstory-syr.story.edessa-flood-201.mp3",
+   "chars": 1047,
+   "voiceId": "onegjDE2z0mQtp1g0HK7",
+   "model": "eleven_v4",
+   "apiSpeed": 1,
+   "tempo": 1,
+   "outputFormat": "mp3_44100_64",
+   "settings": {
+    "stability": 0.95,
+    "similarity_boost": 0.68,
+    "style": 0,
+    "use_speaker_boost": true
+   },
+   "text": "In November of the year 513 of the Greeks, around the year 201, the river Daisan rose against Edessa in the night. King Abgar stood on the great tower and watched the water by torchlight. That same hour the waters broke down the western wall and swept through the city, overthrowing the king's palace.\n\nThe Chronicle of Edessa sets down this account. It was compiled about 340 years later from the archives where the royal scribes had filed it, and no bishop or believer is named in it.\n\nOne line among the losses matters most for the history of the church. \"And they destroyed the temple of the church of the Christians.\" Whether the line is original, or was added later by another hand, is not settled. If it is original, a church building stood in Edessa to be destroyed, and that line is the earliest hard trace of a church there.\n\nThe entry goes on. \"More than two thousand men were killed in that event. The waters came upon many of them suddenly as they slept in the night, and they drowned. The city was filled with the sound of mourning.\""
+  }
+ }
+}

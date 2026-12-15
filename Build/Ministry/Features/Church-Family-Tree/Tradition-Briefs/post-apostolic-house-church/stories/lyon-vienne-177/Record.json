@@ -1,0 +1,20 @@
+{
+  "kind": "story",
+  "parts": 1,
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "PASS"
+    }
+  ],
+  "outcome": "",
+  "usage": {}
+}

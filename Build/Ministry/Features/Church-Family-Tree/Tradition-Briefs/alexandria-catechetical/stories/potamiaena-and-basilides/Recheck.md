@@ -1,0 +1,38 @@
+stops: 0
+sentences: 17
+not_held: 0
+findings: 0
+bars: none
+
+# Recheck: Potamiaena, her mother Marcella and the soldier Basilides
+
+I set the mended brief beside `checked/potamiaena-and-basilides.brief.txt`. Every change in the diff appears under Changed in the mend in `Evidence.md`, so no change went unlisted. Disputed is empty. I read each changed sentence with the sentence on either side. I tested each against bars 1 to 9, 15, 18, 22 and 25; against bars 4, 6 and 17 as the claims check reads them; and against bars 20, 21 and 23. The quotes were rendered again from Schwartz's Greek (E = `eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt`). No script was run, because this hand may only read and search. Word counts were taken by hand.
+
+Every prior finding is settled: source check F1, and claims check findings 1 and 2. Claims notes 1 to 3 and source notes 1 to 3 were taken up, and none leaves a fault. No row was taken out: the rows column of the mended `Evidence.md` carries every row that `checked/Evidence.md` carries. Paragraph 8's two quote sentences became one, and both stand on R15.
+
+| Part, ¶, S | Sentence (opening) | Held? | Bar | File and lines | Ruling |
+|---|---|---|---|---|---|
+| 1, 1, 2 | She was a virgin who had held out many times | held | | E 1617-1618, 1623-1624 (μυρία … πρὸς ἐραστὰς ἀγωνισαμένης; μυρία δὲ ἀνατλάσης) | "Held out many times" is weaker than the Greek's "countless" and is still true to it. No large number is told in the narrator's voice. No lover is named (Do not say, R7). 30 words: a background and the threat, joined by the record's "at last" (τέλος). Followable; keep. |
+| 1, 1, 3 | She thought a moment, and then she was asked what she had decided. | held | | E 1624-1625 (βραχύ τι πρὸς ἑαυτὴν ἐπισκεψαμένην ἐρωτηθεῖσαν ὅ τι κρίνειεν) | The order and sense match the Greek. The seats' unclear "it" and "decision" are gone. Joined by stakes before and feeling after, so not a chain (bar 23). |
+| 1, 1, 4 | Her answer, whose words the oldest account does not give | held | | E 1625, 1629; Research.md, Sources held S1, S3, S9 | True: Eusebius, early 300s, is the oldest held account, and later tellings give her words (Palladius, P 207). Source note 1 settled. It is a clause inside a sentence that tells her answer, not a sentence that only says what is missing (bar 17). |
+| 1, 2, 1 | All this was in the persecution that the emperor Severus had begun | held | | E 866-870; Dates table, rows 1-2 | "About 202" still falls on the persecution's start, and her death gets no year (Do not say, R2, R3). "All this was in" places the opening scene in time and draws no moral, so it is not a summing-up line (`standard/telling.md`). 25 words. |
+| 1, 2, 2 | Believers were brought there from all over Egypt to contend for God, as if in the greatest arena | held | | E 870-872 (ὥσπερ ἐπὶ μέγιστον ἀθλητῶν θεοῦ … στάδιον) | This carries the record's "athletes of God" image. "As if" keeps the arena as a picture. Source note 2 settled. |
+| 1, 3, 1 | Eusebius of Caesarea wrote her story down … from what the local people still told and sang of her | held | | E 1616-1617 (παρὰ τοῖς ἐπιχωρίοις ᾄδεται); E 1621 (φασί) | "Local" matches ἐπιχωρίοις exactly. Claims note 3 settled. See note 1. |
+| 1, 3, 2 | He names seven pupils of Origen, the Christian teacher of the city, who died as martyrs | held | | E 1483-1490, 1607-1615 (Plutarch to Herais, seven named) | Eusebius does name all seven. The sentence counts only Basilides of her story, so it does not make her a pupil (Do not say, R6, R26). "The Christian teacher of the city" says who a named person is; it is not a word from Words to explain, so no two glosses are stacked (bar 21). 21 words. See note 2. |
+| 1, 3, 3 | Only the seventh belongs to her story: Basilides | held | | E 1615-1616, 1745 | True of Eusebius's list: only Basilides's entry contains her. This closes claims note 1, and the seats' confusion over "seven" that the pastor's retelling shows. |
+| 1, 5, 2 | When she had gone … and before long she would repay him for what he had done for her." | held | | E 1750-1752 (ἀποτίσειν αὐτῷ, with the subject of ἐξαιτήσεσθαι) | F1 settled. It matches my rendering word for word. `Evidence.md` Quotes, Research.md R13 and Quotes offered now carry it, and the new Do not say row bars the passive. |
+| 1, 6, 1 | Having said this, she went to her end. | held | | E 1752 (ταῦτα δ᾽ εἰποῦσαν … τὴν ἔξοδον ὑποστῆναι) | Claims finding 1 settled: γενναίως is not in the narrator's voice. Nothing a listener needs is lost. |
+| 1, 7, 1 | Palladius, a bishop who collected stories of the desert monks more than two centuries later | held | | P 185, 205; Dates, "Palladius writes" | The time phrase stays on his writing. "Of her death" marks where the story jumps and where it comes back. He is named once, for his telling (bar 5). 23 words. |
+| 1, 7, 2 | In his, she is a slave who refused her master | held | | P 205-207 | The telling stays his (bar 6); neither telling is called right. |
+| 1, 8, 1 | Not long after her death, the fellow soldiers of Basilides asked him to swear an oath. | held | | E 1755-1757 | The record's "for some reason" (διά τινα αἰτίαν) names no reason. Dropping it adds none (bar 15), so it is no finding. |
+| 1, 8, 2 | "He insisted that he was not allowed to swear at all, for he was a Christian and confessed it openly." | held | | E 1757-1758 (μὴ ἐξεῖναι … ὀμνύναι διεβεβαιοῦτο· Χριστιανὸν γὰρ ὑπάρχειν καὶ τοῦτο ἐμφανῶς ὁμολογεῖν) | Matches my rendering word for word, with γάρ as "for". Source note 3 settled. Matches `Evidence.md` Quotes and Research.md Quotes offered. 20 words. |
+| 1, 8, 4 | There he stood by his confession, and he was held as a prisoner. | held | | E 1760-1761 (τὴν ἔνστασιν ὁμολογήσας, δεσμοῖς παραδίδοται) | "Stood by his confession" keeps both his stand and his confessing. It is not heard as a second "confessed" after the quote. Joined by the turn "at first … but", so not a chain. |
+| 1, 9, 4 | A crown was a victor's prize, and among Christians the reward of a martyr. | held | | Words to explain, "crown"; E 873 | Claims note 2 settled. |
+| 1, 10, 2 | The next day he gave his witness to the Lord, and he was beheaded. | held | | E 1767-1769 (τῇ μετέπειτα ἡμέρᾳ … μαρτυρίῳ τὴν κεφαλὴν ἀποτέμνεται) | Claims finding 2 settled: the praise διαπρέψας is not in the narrator's voice. "Witness" follows the gloss on martyrs in ¶3. |
+
+The brief was also read whole for bar 20 and 22. No sentence would leave a listener lost, or believing something false. Every retelling the seats gave from the checked brief has the old passive ("he would be repaid"), or counts her among Origen's seven, or both. The mend closes both. No run of one-act sentences forms a chain (bar 23, M34). Several changed sentences add a joining word or a picture to the run around them, and none removes one. A grade under 8.0 is an alarm only, by Mark's ruling. Nothing here asks for a cut to fit the plan.
+
+## Notes (not counted, never blocking)
+
+1. ¶3 S1: "the local people" comes straight after "Eusebius of Caesarea". On one hearing, a listener could take "local" to mean the people of Caesarea. "Her story" and ¶2's Alexandria make that reading unlikely. "The people of her own country", close to R6's own "the people of that country", would close it.
+2. ¶3 S2: "who died as martyrs" comes after "the Christian teacher of the city". A listener holds "pupils" across the appositive until the plural "martyrs" settles it. The sentence is followable. Moving "who died as martyrs" before the appositive would make that hearing easier.

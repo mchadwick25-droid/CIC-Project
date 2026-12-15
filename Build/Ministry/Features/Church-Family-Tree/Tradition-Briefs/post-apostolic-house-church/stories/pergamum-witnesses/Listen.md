@@ -1,0 +1,40 @@
+# The listen: the witnesses of Pergamum
+
+## After the outside review
+
+Heard once, whole and straight through, as a first-time listener: part 1 (the brief's one part), as reshaped in the outside mend. Paragraphs and sentences are counted as the brief now stands (19 paragraphs), as in Evidence.md, "The outside mend (2026-12-15)".
+
+No chain (bar 23) was heard. Seven stumbles were heard. Rows are given where Evidence.md lists them; where it does not, the rows are the ones the sentence already stands on. Items 3, 5 and 6 add or change wording against the Greek, so the last check tests them for truth before they are applied.
+
+| # | Paragraph, sentence | What the listener stumbles on | The sentence now | The fewest words that settle it | Rows |
+|---|---|---|---|---|---|
+| 1 | 3, 3 | A pronoun lost its person. "These deaths" comes right after Pionius's death and arrest under Decius, so it can be heard as the chapter's deaths, Pionius's among them. | "The Latin account puts these deaths under Decius too, and the old sources do not settle which is right." | "these deaths" becomes "the two men's deaths" | R24, R37 |
+| 2 | 10, 1 | A word repeated close by: "the governor turned to Papylus" (9.1), "called on him in turn" (10.1), "took turns tearing him" (10.3). | "When the governor called on him in turn to sacrifice, Papylus said ..." | Drop "in turn": "When the governor called on him to sacrifice, Papylus said ..." | R12 |
+| 3 | 12, 3 | A word repeated close by, in shifting senses: "no share in their evils" (12.3), "this share in him" (13.3), "take her share" (16.1). Three in five paragraphs. | "He told the onlookers he was rid of them now and had no share in their evils." | "no share in their evils" becomes "no part in their evils", if R16's line bears "part" as well as "share" | R16 |
+| 4 | 13, 3 | A pronoun lost its person. "Counting even him, a sinner, worthy of this share in him": the first "him" is Carpus, the second is Christ, in one clause. | "... he blessed the Lord Jesus Christ, the Son of God, for counting even him, a sinner, worthy of this share in him." | "this share in him" becomes "this share in Christ" (R18's "this share in you", Christ addressed) | R18 |
+| 5 | 15, 2 | A jump in time and place, new since the reshape. Agathonice is first met after both men are dead, through a paragraph on the two accounts. Her Latin arrest takes the listener back to the start; then "she stands by" does not say where, so the listener cannot place her at the burning they have just heard. | "In the Greek, which tells of no trial for her, she stands by." | "she stands by" becomes "she stands among the onlookers" (ties her to 12.3; R19's standing by) | R19 |
+| 6 | 16, 1 | An older stumble, a thing named with nothing to say what it is: "this meal", told with no meal in the scene. The mend's gloss ("speaking of the death before her") was taken out at the recheck under bar 1. | "At once she called out that this meal had been made ready for her, and that she must take her share and eat of the glorious meal." | Give her words as hers, so the figure is plainly her own: "At once she called out, 'This meal has been made ready for me,' and said she must take her share ..." if R19's wording is quotable; otherwise the last check words it or it goes to Mark | R19 |
+| 7 | 19, 1 | A pronoun lost its person. "Records of them" follows three paragraphs about Agathonice alone ("she", "her"); "them" has no near plural, and the listener must reach back for all three. | "Records of them were still being read early in the fourth century, and in later centuries the Greek, Armenian and Coptic churches kept their feast on 13 October." | "Records of them" becomes "Records of the three" | R38 |
+
+On 3: if R16's line gives only "share", leave 12.3 and let item 4 carry the fix; the senses of 13.3 and 16.1 are then the same and the stumble is smaller.
+
+On 5: paragraph 14, the source comparison, stands between Carpus's death and Agathonice. If item 5 does not place her, the smaller fix leaves the order; moving paragraph 14 to follow her death (before the close) is an order change for Mark, not a listen fix.
+
+## The earlier round
+
+Heard once, whole and straight through, as a first-time listener: part 1 (the brief's one part), after the mend. Paragraphs and sentences are counted as in Evidence.md, "Changed in the mend".
+
+No chain (bar 23) was heard. Eight stumbles were heard. Each fix adds no claim. Rows are given where Evidence.md lists them. Where it does not, the rows are the ones the sentence already stands on.
+
+| # | Paragraph, sentence | What the listener stumbles on | The sentence now | The fewest words that settle it | Rows |
+|---|---|---|---|---|---|
+| 1 | 3, 2 | A credit lost its time. "Of that time" once pointed to "early in the fourth century" in the same sentence. That date now sits in paragraph 2. The nearest time the listener has just heard is "no one knows ... when". | "... as does Eusebius of Caesarea, a church historian of that time who knew their record." | "of that time" becomes "of the early fourth century" | R38 |
+| 2 | 5, 1 | A jump in subject, an older stumble. After a paragraph on emperors and dating, the hearing starts again with no signal. | "The governor reminded the two men that the emperors' decrees required ..." | "At the hearing, the governor reminded the two men ..." | Its own rows (unchanged) |
+| 3 | 8, 3 | A word repeated close by, in the changed sentence: "deceived people ... tested people". | "Such gods deceived people, he said, because the devil ... tested people by God's leave, to lead them away from true worship." | Drop the first "people": "Such gods deceived, he said, because ..." | R8 |
+| 4 | 10, 3-4 | A pronoun lost its person, an older stumble. "Why he lied" comes right after the man in the crowd, so it can be heard as his lie. The next "he" (the governor) is then unclear too. | "... the governor demanded to know why he lied. Papylus asked if he wanted to learn that it was the truth: ..." | "why Papylus lied. He asked if the governor wanted to learn ..." | Its own rows (unchanged) |
+| 5 | 11, 2 | A word repeated close by, in the changed sentence: "nothing more ... nothing was greater". | "He was a Christian, and the governor would hear nothing more from him, for nothing was greater or finer than that." | "nothing more" becomes "no more" | R12 |
+| 6 | 12, 2 | A credit lost its target, in the changed sentence. "The open-air arena, the Greek says" is heard as the Greek's name for the place, not as its word on their motive. | "Both men hurried down to the amphitheater, the open-air arena, the Greek says, to be freed from the world the sooner." | Move the credit: "... the open-air arena, to be freed, the Greek says, from the world the sooner." | R14, R30 |
+| 7 | 13, 3 | A word repeated close by, in the changed sentence: "the astonished bystanders" in sentence 2, "the bystanders" in sentence 3. | "He was rid of them now, he told the bystanders, and had no share in their evils." | "he told the bystanders" becomes "he told the onlookers" | R16 |
+| 8 | 15, 4 with 17, 2-3 | A matter told twice, close by, and the two tellings jar. The Latin answer ("her children have God to keep them") comes first. Then the Greek scene gives the same answer about one "son", and "a mother" is heard a second time. The listener is unsure whether she had one child or several. | "She answers that her children have God to keep them, and is sentenced to the same death." | Let the Greek scene carry the answer: "In the Latin, Agathonice is arrested with the two men, and after they die she too is questioned and sentenced to the same death." | The paragraph 15 rows (R24-R32) other than the row for the Latin's answer, which is no longer used here |
+
+On 8: if the Latin's own words are wanted (children, plural), the last check may keep them and mark the difference instead, for example: "She answers, as she does in the Greek, that her children have God to keep them." That gives the listener the link but adds words. The cut is the smaller fix.
