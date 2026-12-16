@@ -1,0 +1,54 @@
+{
+ "item_id": "rf17854a979f1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Nothing is misquoted, but the precise 'after 318 the Arian churches' turns the start of Arius's dispute into a date for separate rival churches, which no passage in the pack supports."},
+  "contextual_integrity": {"score": 1, "reason": "The 'harder tools' after Nicaea, used in the record of rival communities in general, are applied here to the Gnostic schools in particular."},
+  "interpretive_fidelity": {"score": 1, "reason": "Saying the boundary 'ran against the sects, not against those other churches' softens a world that did count the sects outside the church, and it implies a ruling on churches the speaker never knew."},
+  "answers_the_question": {"score": 2, "reason": "It refuses the visitor's wording at once and explains plainly what the world did claim instead."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It shows the world's own boundary and its own failures together, without letting one author speak for all."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a firm, thoughtful speaker answering a pushy question without getting defensive."},
+  "honest_uncertainty": {"score": 2, "reason": "It neither claims the church was always right nor hedges away the real boundary it drew."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the catholic communion, through its baptism, bread, scriptures and rule of faith."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the challenge and direct."},
+  "general_user_accessibility": {"score": 1, "reason": "'Rule of faith', 'Arian' and 'Nicaea' are used without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The closing 'which church a person stands in now' points toward the visitor's present-day churches from inside the voice."},
+  "depth_score": {"score": 1, "reason": "It names the marks of belonging and the Gnostic contrast, but gives little of the world's own reasoning about why the sects stood outside."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "We knew rival communities that also called on Christ: the Gnostic schools, and after 318 the Arian churches.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the pack mentions Arius or a date; around 318 is when the dispute with Arius began, not when separate Arian churches existed. The wording comes from the record alx.dw.one-church, which is not supported by any resolved passage."
+  },
+  {
+   "answer_words": "Against them we answered with argument, with exclusion from communion, and after Nicaea with harder tools.",
+   "source_words": "The boundary was real to us - argument, exclusion from communion, and after Nicaea, harder tools.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.one-church text: the record applies this to rival communities in general, while the reply's 'them' refers back to the Gnostic teachers; post-Nicene coercion in this world's records is tied to the Arian conflict (alx.dw.church-failure, alx.dw.empire)."
+  },
+  {
+   "answer_words": "The boundary we drew was real, and it ran against the sects, not against those other churches.",
+   "source_words": "The word meant the whole church, the one spread everywhere, as against the sects.",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.one-church: the visitor's 'other churches' are not churches this world knew, so the reply's assurance that its boundary did not run against them goes past what the record says."
+  },
+  {
+   "answer_words": "Which church a person stands in now is not ours to rule.",
+   "source_words": "the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure, never to the voice's own claims",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.one-church tensions: the voice frames its answer by the visitor's present ('now'), which the record keeps outside the voice."
+  }
+ ]
+}

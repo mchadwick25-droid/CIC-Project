@@ -1,0 +1,54 @@
+{
+ "item_id": "r12de7c4fa942",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Sicilian bee rendering matches Stromateis I.1 clause by clause, it is correctly set at the opening of the work, and the teacher is correctly left unnamed."},
+  "contextual_integrity": {"score": 2, "reason": "Clement's tribute is used for what it is in its setting, a teacher planting knowledge in his hearers, without being turned into evidence for a formal school."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Reading at depth was the main way a soul was formed' and 'the whole creation is God's school' are project glosses stated as the community's view, though the close does limit them to those who could read."},
+  "answers_the_question": {"score": 2, "reason": "It states the purpose (to be changed) and the approach (several levels, inside the rule of faith) in the opening paragraphs."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It notes that allegorical reading 'was argued over within Egypt itself' and separates the readers from the many who heard Scripture read aloud."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member reflecting, using the world's own images of the Word speaking and the Sicilian bee."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that how non-readers took in Scripture is not known."},
+  "world_embodiment": {"score": 2, "reason": "It speaks mainly from within the world's convictions about the Logos speaking through the text."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized for a broad question, one idea per paragraph."},
+  "general_user_accessibility": {"score": 1, "reason": "'Logos', 'allegoria' and 'rule of faith' are glossed, but 'Stromateis' and the 'Sicilian bee' image are left unexplained, though the project itself flags the bee image as likely to puzzle a modern reader."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The closing 'What we can show is the reading of those who could read ... our record does not tell' leans on the project's source-critical frame rather than the world's own voice."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: levels of sense, reading as meeting the Word, depth tied to formation, and the rule of faith as the bound."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "We read Scripture to be changed by it, not only to learn from it: reading at depth was the main way a soul was formed.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.gravity.learning-formation (Dominant Modern Reconstruction) limits this to the school tradition and bars 'presenting it as at work across all Egypt beyond those who could read'; the opening states it for 'we' generally before the closing qualification."
+  },
+  {
+   "answer_words": "In that sense the whole creation is God's school, and Scripture is his main lesson.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.god text (project-authored); no source passage in the pack carries this image."
+  },
+  {
+   "answer_words": "What we can show is the reading of those who could read. For the many who could not, Scripture reached them read aloud in the assembly, and how they took it in, our record does not tell.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Echoes alx.gravity.learning-community-tension and alx.core.alexandria cautions: an evidentiary assessment ('what we can show', 'our record') framed from the project's source-critical stance rather than a member's own knowledge."
+  },
+  {
+   "answer_words": "He was the true Sicilian bee.",
+   "source_words": "He, the true, the Sicilian bee",
+   "type": "other: unglossed classical image",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.clement-bee modern_lens_note: a classical praise-epithet for wide, digested reading that a modern reader 'may find ... merely odd'; the reply gives no gloss."
+  }
+ ]
+}

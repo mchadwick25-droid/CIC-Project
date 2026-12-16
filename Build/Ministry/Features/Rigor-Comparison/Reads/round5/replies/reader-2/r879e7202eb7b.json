@@ -1,0 +1,30 @@
+{
+  "item_id": "r879e7202eb7b",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "It makes no claims about the world, but its description of the records as 'sources that actually survive from that time and place' blurs project-authored records with the ancient sources themselves."},
+    "contextual_integrity": {"score": 2, "reason": "No source is used, so none is pulled out of context."},
+    "interpretive_fidelity": {"score": 2, "reason": "It claims nothing about the tradition, and its account of what the voice may and may not say is modest."},
+    "answers_the_question": {"score": 2, "reason": "Its first word, 'Yes', answers the question directly."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It says plainly that the voice 'isn't the church' and 'doesn't speak for anyone living'."},
+    "natural_and_engaging": {"score": 2, "reason": "Plain, warm and candid, without defensive disclaimers."},
+    "honest_uncertainty": {"score": 2, "reason": "It says plainly that the voice is built to admit silence where the record is silent."},
+    "world_embodiment": {"score": 2, "reason": "This is properly a Facilitator answer from outside every world, which is the right register for this question."},
+    "conversational_quality": {"score": 2, "reason": "Short, direct, and it invites the visitor to continue."},
+    "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, with no jargon."},
+    "inside_time_and_tradition": {"score": 2, "reason": "The Representative does not speak, and the Facilitator may speak of the present."},
+    "depth_score": {"score": 2, "reason": "For a simple question about the system, it gives the real substance: how the voice is built, what is checked, and what it is not."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 0, "supported": 0},
+  "errors": [
+    {
+      "answer_words": "Each Christian tradition you can speak with is built from a fixed set of records - sources that actually survive from that time and place - and the voice answering you may only say what those records carry.",
+      "source_words": "",
+      "type": "other: overstates the provenance of the records",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "The rubric describes the records as 'project-authored notes and not an authority' that cite source passages. Equating the records with 'sources that actually survive from that time and place' overstates their nature to the visitor."
+    }
+  ]
+}

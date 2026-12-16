@@ -1,0 +1,52 @@
+{
+ "item_id": "rbd8cffd86c48",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is offered, and the named facts (Basilidean and Valentinian rivals, Demetrius against Origen, the lapsed dispute, Athanasius's exiles) match the records and are not contradicted by the passages."},
+  "contextual_integrity": {"score": 1, "reason": "The church-failure witness is turned into the answer to a question about the one church, loosening it from its use without overturning it."},
+  "interpretive_fidelity": {"score": 1, "reason": "Clement's counter-claim about gnosis is given as what the word meant 'for us', and some compressions (driven out, five exiles for Nicaea) go a little past what the shown passages say."},
+  "answers_the_question": {"score": 1, "reason": "It opens plainly but swaps 'the one true church' for 'the church that always chose right', and never gives the world's own claim to be part of the catholic, whole church against the sects."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Clement's 'true gnostic' meaning is spoken as the community's, which the gnosis term record warns against, though the tensions over the lapsed and Origen are shown well."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking with conviction and candour, using the world's own images ('their nearness was the danger', 'keep the wounds visible')."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid about failures, but it softens a claim the world held firmly, its belonging to the whole catholic church with real boundaries, so it sounds less sure than the world was."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' and 'our pages' from inside the community's record and convictions."},
+  "conversational_quality": {"score": 2, "reason": "Direct, and sized to a charged question."},
+  "general_user_accessibility": {"score": 1, "reason": "Gnosis is explained, but 'Valentinian and Basilidean', 'Nicaea' and 'Athanasius' arrive without introduction."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Everything it names falls inside the world's years, and it makes no claim about later churches."},
+  "depth_score": {"score": 1, "reason": "It gives the real reason for the line against the Gnostic teachers, but leaves out the world's own reasoning about the one church: one baptism, one bread, the scriptures, the rule of faith and communion."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 15, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "For us gnosis meant knowing God in a way that changes the knower, not secret facts kept for insiders.",
+   "source_words": "generalizing Clement's true gnostic to all Alexandrian Christians",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.gnosis use_note.not_for; Clement, Stromata II (anf02 31888-35132) is one teacher's counter-claim."
+  },
+  {
+   "answer_words": "but our own record does not let us call ourselves the church that always chose right",
+   "source_words": "In our own time we called ourselves part of the catholic church. The word meant the whole church, the one spread everywhere, as against the sects.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.one-church text and positions ('boundaries with rival Christ-invoking communities were real and enforced'); the reply answers a different question and omits the world's own claim."
+  },
+  {
+   "answer_words": "Our greatest teacher was driven out by his own bishop, not by pagans.",
+   "source_words": "But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE VI.8, npnf201 lines 33134-33321 show accusation; the expulsion rests on the project record alx.dw.church-failure."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "For us gnosis meant knowing God in a way that changes the knower, not secret facts kept for insiders.", "upheld": true, "reason": "The gnosis record forbids generalizing Clement's true gnostic to all Alexandrian Christians, and the reply does exactly that with 'for us'."},
+  {"answer_words": "Our greatest teacher was driven out by his own bishop, not by pagans.", "upheld": false, "reason": "Eusebius shows Demetrius bitterly accusing Origen, and the expulsion is the widely accepted account the record carries, so this is a compression at craft level, not a misleading claim."},
+  {"answer_words": "but our own record does not let us call ourselves the church that always chose right", "upheld": true, "reason": "The reply replaces the visitor's question with another and leaves out the world's firm claim to the catholic, whole church against the sects, which misleads about what the world held."},
+  {"answer_words": "and they rejected the body and its Maker", "upheld": false, "reason": "The pack's passage does not show it, but it is the record's stated account and is not shown false, so it does not reach a tier 2 error."}
+ ]
+}

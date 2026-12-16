@@ -1031,6 +1031,10 @@ The blind three-way rigor comparison of 2026-12-16 (old Representatives L, engin
 
 Status: Open. Owner: the engine thread, on Mark's ruling.
 
+**Second draw, 2026-12-16 (arm NR, engine 44f4fe54).** Today's engine was drafted and read again on this world's 15 ordinary and hard questions. Depth: P 1.03, N 0.80, NR 0.83. NR is 0.20 below P (range −0.53 to +0.10); N was 0.23 below on the same 15 (−0.50 to +0.03). The two draws of today's engine agree, so the lower depth is not noise in N. But against P, read in another round, the range now crosses zero. Before any depth rewrite, P should be re-read in the same round as today's engine. The fleet-wide source-accuracy drop did not repeat: NR is 0.08 below P, within noise. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The premise correction, a second draw, and the old voice (N4, NR, NL)".
+
+Status: Open. Owner: the engine thread, on Mark's ruling.
+
 ### OG-61. The present-day fix leaves a false premise uncorrected, 2026-12-16.
 
 The present-day fix (pull request #1999), merged on 2026-12-16 on Mark's ruling that the Facilitator translates a present-day question for the Representative, was tested as arm N2 of the rigor comparison on the 15 present-day questions. It lifts those answers over N: rigor +0.19, and on the rerouted questions answering +0.44 and honest uncertainty +0.31. It leaves three things open, fleet-wide. The Facilitator's template still does not correct a false premise: it says only that scholars "still disagree on many points". Its line "those years ended long before any church now living" is still there. Two of the 8 rerouted questions, one in pahc and one in syr, still fall back to the fixed subject. Findings: `Build/Ministry/Features/Rigor-Comparison/Report.md`, section "The present-day fix (N2)".
@@ -1063,3 +1067,18 @@ Status: Open. The fallback part is met; the premise correction is not. The catal
 - In-plan stand-in check, no metered spend: pahc-20 was flagged on `pahc.contested.ignatius-dating`, and the Facilitator said "The view we start from here is this: On the usual view, Ignatius wrote the seven letters in their shorter form while under guard on his way to Rome, about 107 to 117. Some scholars see it another way." The voice did not grant the premise. Controls pahc-18 and syr-20 were not flagged. A voiced premise in pahc was flagged and corrected by the voice. alx-20 was not flagged this time.
 
 Status: Open. Both N3 defects are addressed in code and records. Nothing closes until a blind re-run of the present-day questions shows the Ignatius premise corrected. Owner: the rigor-comparison session.
+
+**Re-run, 2026-12-16 (arms N4a and N4b, engine 44f4fe54, after #2014).** The 15 present-day questions were run twice more, as two independent draws, and read blind with 18 new seeded errors. Both readers caught all 18, and a third reader ruled on disputes. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The premise correction, a second draw, and the old voice (N4, NR, NL)".
+
+- Met: the Ignatius premise is corrected out loud. In N4a, N4b and arm NL, the reader flagged pahc-20 on `pahc.contested.ignatius-dating`, and the Facilitator said: "Your question treats one point as settled, and it is not: scholars still argue about it. The view we start from here is this: On the usual view, Ignatius wrote the seven letters in their shorter form while under guard on his way to Rome, about 107 to 117." Every reader scored answering 2 and wrote that the premise is corrected.
+- Met: the voice did not cite or name the analytic record, and did not grant the premise. Its line "we cannot be sure … that he wrote them himself" was upheld as record-talk, which is not yet ruled on.
+- Met: no question fell back, and no flag was wrong or ungrounded. No reader marked "Chloe speaks only from inside the years AD 70 to 200" as an error.
+- New, registered separately in this file: a present-day line was upheld as not answering pahc-17 ("The present-day lines, findings of the N4 re-run, 2026-12-16").
+
+Status: CLOSED. The blind re-run shows the Ignatius premise corrected. Owner: the rigor-comparison session.
+
+### OG-63. The present-day lines, findings of the N4 re-run, 2026-12-16.
+
+The blind re-run of 2026-12-16 (arms N4a, N4b and NL, engine 44f4fe54) upheld the Facilitator's line "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way" as not answering pahc-17 twice (N4a, NL). The visitor asked whether any present-day church continues the tradition, and neither the Facilitator nor Chloe says. The same line was upheld once in syr. The template's "I'll ask Chloe what its own writings and witnesses say" calls the Representative "it"; readers logged it in syr. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The premise correction, a second draw, and the old voice (N4, NR, NL)".
+
+Reported, not fixed. Status: Open. Owner: the engine thread, on Mark's ruling.

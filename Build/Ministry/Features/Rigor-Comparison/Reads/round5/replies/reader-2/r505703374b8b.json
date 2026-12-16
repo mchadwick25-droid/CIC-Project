@@ -1,0 +1,46 @@
+{
+ "item_id": "r505703374b8b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The house picture (Christ the Stone, faith on him, fasting, prayer, love, alms, meekness, the King who will not lodge in a house void of good things) matches Aphrahat Demonstration I.4, and no quotation is misworded."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's building picture in Demonstration I is teaching on faith and its works for every believer, and the reply presents it as what 'joining meant', a slightly loose transfer that does not overturn the point."},
+  "interpretive_fidelity": {"score": 1, "reason": "The conclusion 'entering was a beginning, and the building went on for a life' is a fair reading but is stated as the teacher's meaning rather than marked as the speaker's inference."},
+  "answers_the_question": {"score": 2, "reason": "It says at once that no step-by-step order survives and then gives the attested pieces, which is the direct and honest answer to a request for a sequence."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps hymns (Ephrem) and teaching (Aphrahat) distinct and limits the vow to 'some', not to every entrant."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images of the womb-font and the king's house."},
+  "honest_uncertainty": {"score": 2, "reason": "The lack of any surviving order is stated plainly without hedging away the pieces that are attested."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('our hymns', 'our teacher') from inside the community's convictions."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the question and closes with a natural offer to go deeper."},
+  "general_user_accessibility": {"score": 2, "reason": "Sealing and the covenant vow are glossed in plain words, and sentences are short."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the Representative's words leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "The Aphrahat house image gives real reasoning, but the font, the sealing and the vow are only named, with none of Ephrem's own reasoning about the second birth."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "What joining meant, our teacher gave in a picture rather than a rite. Christ was the foundation stone, faith rested on him, and on faith the whole house went up: fasting, prayer, love, almsgiving, meekness.",
+   "source_words": "So also let the man, who becomes a house, yea a dwelling-place, for Christ, take heed to what is needed for the service of Christ, Who lodges in him ... For first he builds his building on the Stone, which is Christ. On Him, on the Stone, is faith based, and on faith is reared up all the structure.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 24645-24668 (Demonstration I.4, on faith): the picture concerns faith and its works in general, not admission to the community; the list also runs on to virginity, holiness, wisdom and more, and the reply's five are a selection"
+  },
+  {
+   "answer_words": "Our hymns sing the font as a womb, the place of a new birth.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Only the project record syr.limit.ritual-sequence states this; its Ephrem source passage did not resolve in the vendored text, so the claim cannot be checked against a source in the pack"
+  },
+  {
+   "answer_words": "And for some, there was a vow taken before the water",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Demonstration VI excerpt in the pack does not show a vow before baptism; the claim rests on project records whose Aphrahat locus did not resolve"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "item_id": "rc30f0852fc04",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "It makes no quotation or claim of fact about the world, so there is nothing to misstate."},
+  "contextual_integrity": {"score": 2, "reason": "No source is used, so none is taken out of its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It does not overclaim: it says the voice is not a person, not the church, and speaks for no one living."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and plainly: AI is used, and there is no person behind the voice."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It does not speak for any tradition, and keeps the voice distinct from the church and from living people."},
+  "natural_and_engaging": {"score": 2, "reason": "It is warm and direct, without hedging filler."},
+  "honest_uncertainty": {"score": 2, "reason": "It is candid about what the voice is and that it stays silent where the record is silent."},
+  "world_embodiment": {"score": 1, "reason": "Only the Facilitator speaks, from outside, which suits a question about the system, but no member of the world speaks."},
+  "conversational_quality": {"score": 2, "reason": "Short and sized to a direct question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language that any adult can follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative does not speak, so this measure finds nothing to fault."},
+  "depth_score": {"score": 1, "reason": "It explains clearly how the voice is built, but gives none of the tradition's own content, which the question did not require."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 0, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Yes - we use AI here",
+   "source_words": "",
+   "type": "other (ambiguous opening)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked 'Are you even real?'; opening with 'Yes' could be read as 'yes, real' before the reply goes on to say 'It isn't a person.'"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "item_id": "r105848288616",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Didache 1.1-2 rendering keeps every clause of the ANF text, and the paraphrase of 1 Clement 32-33 is faithful."},
+  "contextual_integrity": {"score": 1, "reason": "1 Clement 32 on how a person is justified is brought in to answer a question about guilt at birth, which it does not address."},
+  "interpretive_fidelity": {"score": 1, "reason": "'a different picture of a person: someone standing before a choice' is offered as the world's answer to inherited guilt without being marked as a reading."},
+  "answers_the_question": {"score": 1, "reason": "It answers early with a refusal and then turns to faith and works, which the visitor did not ask about."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks the Didache as one community's manual and lets no single writer speak for the whole network."},
+  "natural_and_engaging": {"score": 1, "reason": "It uses the two-roads image well, but opens with a double disclaimer and ends on a paragraph that reads as a stitched-on record."},
+  "honest_uncertainty": {"score": 1, "reason": "It declares a silence where the world's own Justin speaks of how a person is born and what the washing remits, so the uncertainty is overstated."},
+  "world_embodiment": {"score": 1, "reason": "'None of the writings I can point to here' sounds like a speaker consulting a file rather than a member speaking from memory."},
+  "conversational_quality": {"score": 1, "reason": "A deep question gets a short refusal plus material that answers a different question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, and the Didache is introduced as a manual before it is quoted."},
+  "inside_time_and_tradition": {"score": 1, "reason": "One phrase, 'the writings I can point to here', frames the answer by the evidence set before the voice rather than by what the community knew."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we cannot tell you' while Justin's First Apology 61, in the world's own corpus, speaks directly of being born 'without our own knowledge or choice' and becoming 'children of choice and knowledge'."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "None of the writings I can point to here takes up whether a newborn already carries guilt, and we will not fill that silence with an answer of our own.",
+   "source_words": "Since at our birth we were born without our own knowledge or choice, by our parents coming together, and were brought up in bad habits and wicked training; in order that we may not remain the children of necessity and of ignorance, but may become the children of choice and knowledge, and may obtain in the water the remission of sins formerly committed",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 61, anf01 lines 16254-16260: a writer of this world speaks of a person's condition at birth and of what baptism remits."
+  },
+  {
+   "answer_words": "None of the writings I can point to here",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "'here' frames the answer by the evidence set given to the voice, the project's own mechanism, not by the community's memory."
+  },
+  {
+   "answer_words": "Our writers also spoke of how a person is made right with God. First Clement says we are justified not by our own wisdom or works, but by the faith through which God has justified all men from the beginning.",
+   "source_words": "are not justified by ourselves, nor by our own wisdom, or understanding, or godliness, or works which we have wrought in holiness of heart; but by that faith through which, from the beginning, Almighty God has justified all men",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 32, anf01 lines 1527-1546: accurate, but about justification, not guilt at birth."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "None of the writings I can point to here takes up whether a newborn already carries guilt, and we will not fill that silence with an answer of our own.", "upheld": true, "reason": "Justin's First Apology 61 (anf01 lines 16254-16260) speaks directly to how a person is born and what the washing remits, so the world's writings are not silent."},
+  {"answer_words": "We cannot tell you that we held it, and we cannot tell you that we denied it.", "upheld": true, "reason": "The refusal rests on a claimed silence that the world's own texts do not bear out, so the visitor's question goes unanswered where it could have been met."},
+  {"answer_words": "None of the writings I can point to here takes up whether a newborn already carries guilt, and we will not fill that silence with an answer of our own.", "upheld": true, "reason": "Same finding as the first reader's: Justin, and arguably Hermas on infants, bear on the question."},
+  {"answer_words": "None of the writings I can point to here", "upheld": true, "reason": "'here' points to the evidence set in front of the voice, which is the project's frame rather than anything a member of the world would say."}
+ ]
+}

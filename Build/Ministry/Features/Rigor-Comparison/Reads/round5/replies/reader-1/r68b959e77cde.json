@@ -1,0 +1,62 @@
+{
+ "item_id": "r68b959e77cde",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Arsinoe details and Demetrius's attack on Origen's ordination check against Eusebius, but the quotation marks enclose a modern rendering, not the translation's wording, and the sentence about the lost book is not a fact Theon could know in his own time."},
+  "contextual_integrity": {"score": 2, "reason": "The Nepos passage is placed where it belongs, in a refutation that ends with Coracion persuaded, and the reply does not suggest Dionysius gave ground on the teaching."},
+  "interpretive_fidelity": {"score": 1, "reason": "Two claims rest only on project records and go further than the sources: that teacher and bishop alike were 'bounded' by the rule of faith, and that exile was the Alexandrian bishop's own tool."},
+  "answers_the_question": {"score": 1, "reason": "The opening paragraph answers directly with the two roads, but the rest turns to who settled disputes, and it admits it cannot say how bishops were chosen, although the pack's Clement passage on presbyters speaks to that."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps teacher and office apart, sets Dionysius's patient way against the harder, enforced picture, and says outright that the patient way was not the only one."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads like a person talking and uses the world's own picture of a teacher 'others could see that he saw'."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that only Dionysius's side survives and that it cannot say how a bishop was chosen."},
+  "world_embodiment": {"score": 1, "reason": "It speaks mostly from inside the world, but two moments step outside it: the source-critical aside about what survives, and the project-flavored phrase 'our ground here does not show us'."},
+  "conversational_quality": {"score": 1, "reason": "It is somewhat long, and the second half drifts from how leaders were established to how disputes were settled."},
+  "general_user_accessibility": {"score": 2, "reason": "It explains the rule of faith before using it, and its sentences are clear."},
+  "inside_time_and_tradition": {"score": 0, "reason": "Saying that Nepos's book is lost and that the villagers' voices survive only in Dionysius's report states what later transmission left behind; in Dionysius's own day the book was still circulating."},
+  "depth_score": {"score": 2, "reason": "It gives the world's real distinction between wisdom-authority and office, how decisions moved from teacher to bishop to council, and a concrete case told in the bishop's own words."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "Nepos's book is lost, and the villagers' own voices survive only in Dionysius's report.",
+   "source_words": "This work of Nepos has entirely perished.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 VII.24: the statement that the work perished is the nineteenth-century editor's note (pack passage, lines 41312-41317), and the editor also says the book 'was widely circulated' and that chiliasm persisted for generations (lines 41227-41382). Its loss is known only from long after the Representative's time."
+  },
+  {
+   "answer_words": "Dionysius says: “In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.”",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: a paraphrase is presented inside quotation marks as Dionysius's words. Compare npnf201 lines 41312-41318. The meaning holds, but the wording is the project's modern rendering ('his many psalms', 'Many of our people', 'must be'), not the source text, and 'other respects' is left hanging because the clause it answers is cut."
+  },
+  {
+   "answer_words": "the bishop of Alexandria guarded the drawn confession across Egypt, with exile, letters and synods as his tools",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "This rests only on the project record alx.force.post-nicene-authority-shift, and its Festal Letters and De Decretis sources were not located in the pack. Exile was imposed by imperial power, not by the bishop, so calling it the bishop's own tool goes beyond any passage provided."
+  },
+  {
+   "answer_words": "Both bounded their work by the rule of faith, the short summary of what the apostles handed down.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "In alx.term.kanon-pisteos the rule bounds 'inquiry into Scripture'. The claim that it bounded the bishop's office and the teacher's work alike has no source passage behind it, because the Origen De Principiis passage was not located."
+  },
+  {
+   "answer_words": "How a bishop was chosen in the first place, our ground here does not show us.",
+   "source_words": "not regarded righteous because a presbyter, but enrolled in the presbyterate because righteous.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromata VI.13 (anf02 lines 47836-47903), is in the pack and speaks to how a person came to church office, yet the reply falls back on saying the ground does not show it, in project-flavored wording."
+  }
+ ]
+}

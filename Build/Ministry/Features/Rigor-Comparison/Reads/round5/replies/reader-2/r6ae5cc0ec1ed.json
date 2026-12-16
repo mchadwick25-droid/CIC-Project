@@ -1,0 +1,54 @@
+{
+ "item_id": "r6ae5cc0ec1ed",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The facts named about Ignatius, 1 Clement, Hermas and Polycarp's letter match the passages."},
+  "contextual_integrity": {"score": 2, "reason": "Each source is used for what it shows about leadership within its own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The two leadership patterns, which the world's own record calls a reading of the sources and not a found fact, are stated as plain facts about Antioch, Asia Minor and Rome."},
+  "answers_the_question": {"score": 1, "reason": "It never says plainly that it knows nothing of such a council; it implies this, then turns to a leadership dispute that is not what the visitor asked about."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ignatius's view apart from the Roman witnesses and shows the tension between them."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member speaking, with the world's own picture of letters carried between households."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest that it cannot speak for a later gathering, but it does not flag that the Ignatian evidence and the two-pattern picture are disputed."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from inside the letter-bound community."},
+  "conversational_quality": {"score": 2, "reason": "Brief and well sized."},
+  "general_user_accessibility": {"score": 2, "reason": "Episkopos is glossed as 'overseer', and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It neither names Nicaea as known nor tells what came after; it stays within its own letters."},
+  "depth_score": {"score": 1, "reason": "It gives real content on the leadership question, but only in outline, and on a theme the visitor's question only touches."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "In Antioch and the cities of Asia Minor, some churches had one overseer, the episkopos, with elders beside him; in Rome, a council of elders led with no one over them.",
+   "source_words": "the specific resolution (a secured monarchical office in Antioch/Asia Minor) is Contested, resting overwhelmingly on Ignatius's own three-way-disputed corpus",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.authority-consolidation and pahc.gravity.authority-consolidation divergence_note; pahc.term.episkopos senses.evidential ('Whether Ignatius describes a secured reality or argues for one not yet won is the term's own live contest')."
+  },
+  {
+   "answer_words": "Both patterns stood in the same years, and neither was called wrong.",
+   "source_words": "Wherefore it is fitting that ye also should run together in accordance with the will of the bishop who by God's appointment rules over you.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Ignatius, Ephesians 4 (anf01 4824-4862) presents the bishop as ruling 'by God's appointment'; elsewhere in his letters (e.g. Trallians 3) he says that without bishop, presbyters and deacons there is no church. Whether that amounts to calling the other pattern wrong is arguable, but 'neither was called wrong' is more certain than his letters allow."
+  },
+  {
+   "answer_words": "while Clement's letter, Hermas and Polycarp's letter name no single bishop over a church and show no sign that anyone missed one",
+   "source_words": "Polycarp addressed as bishop by Ignatius, while his own letter opens 'Polycarp, and the presbyters with him'",
+   "type": "other: leaves out a tension the record names",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.presbyteros senses.evidential: Polycarp is the one figure who carries both descriptions, and the reader is not told that Ignatius calls him bishop."
+  },
+  {
+   "answer_words": "The question we fought over most in those letters was who should lead.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked about the decisions of a council; the reply turns to leadership without saying plainly that no such council is known in its years."
+  }
+ ]
+}

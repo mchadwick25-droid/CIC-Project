@@ -1,0 +1,70 @@
+{
+ "item_id": "r2ae29a5a2ce6",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Pearl lines keep every element of Hymn I.1 (npnf213 21794-21800) and the Aphrahat references hold, but the Ephrem passage is a modern rendering set in quotation marks as his words."},
+  "contextual_integrity": {"score": 2, "reason": "The Pearl opening, the house of faith and the Demonstration XXI reply to the taunt are each used as they work in their own texts."},
+  "interpretive_fidelity": {"score": 1, "reason": "'No single settled identity had yet formed' is a modern reconstruction from non-vendored scholarship given as plain fact for the whole span."},
+  "answers_the_question": {"score": 0, "reason": "The Facilitator promises an answer but gives only a vague line naming no church, and the Representative describes doctrine and teaching, not continuity."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the Persian and Roman sides apart, but one sage's image becomes 'our teachers' and Roman-side Edessa is described as one undifferentiated scene across two centuries."},
+  "natural_and_engaging": {"score": 1, "reason": "The imagery is vivid, but the opening jump to Adam's transgression and the run of loosely joined topics read as a tour rather than a reply."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about the women's singing and ordinary believers, but the Facilitator hedges a question with a knowable answer into near-nothing."},
+  "world_embodiment": {"score": 2, "reason": "The Representative speaks as a member throughout ('our sage', 'we handed that on mostly by singing it')."},
+  "conversational_quality": {"score": 0, "reason": "A direct question about present-day churches gets a six-paragraph lecture on doctrine, hymnody, persecution and Edessa's milieu."},
+  "general_user_accessibility": {"score": 1, "reason": "The madrasha is explained, but Marcion, Bardaisan, Shapur and the daughters of the covenant appear unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative claims no knowledge from after its years; the present-day remark belongs to the Facilitator."},
+  "depth_score": {"score": 2, "reason": "It carries the tradition's own images and reasoning: the house of faith, the pearl turned in the hand, the madrasha as argument, the roll-call of the persecuted."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 20, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The Facilitator, who may speak of the present, says 'I'll answer it' but names no church and never says whether any continues the tradition exactly."
+  },
+  {
+   "answer_words": "Roman-side Edessa in our years knew rivalry over teaching, but no long persecution by the state.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage supports it, and it passes over the Edessene martyrs of the Diocletianic persecution (Shmona, Guria and Habib, early fourth century) and Valens's measures against Edessa's Nicene clergy in the 370s."
+  },
+  {
+   "answer_words": "Its streets held pagans, a large Jewish community, Marcion's followers and Bardaisan's circle, and no single settled identity had yet formed.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.force.frontier-plural-milieu rests on non-vendored modern scholarship about the community's formative years; applied to all of 'our years', it erases the settled bishop-led church of Ephrem's Edessa."
+  },
+  {
+   "answer_words": "Our teachers built faith the way you build a house.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.adam-grace attributes the house image to Aphrahat's Demonstration I alone."
+  },
+  {
+   "answer_words": "“One day, my brothers, I picked up a pearl. In it I saw mysteries of the Kingdom, likenesses and symbols of the Majesty. It became a fountain, and from it I drank mysteries of the Son. I set it, my brothers, on the palm of my hand so I could examine it. I went to look at it from one side, and it showed faces on every side.”",
+   "source_words": "On a certain day a pearl did I take up, my brethren; I saw in it mysteries pertaining to the Kingdom; semblances and types of the Majesty; it became a fountain, and I drank out of it mysteries of the Son.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 lines 21794-21800: a faithful modern rendering presented in quotation marks."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.", "upheld": true, "reason": "The Facilitator takes on the present-day question and then gives no answer to it."},
+  {"answer_words": "We held that since Adam's transgression death has ruled over everyone, as a wound and a sickness in the whole human race, and that our Lord took sin and nailed it to his cross.", "upheld": false, "reason": "The Representative is confined to its own years and answers the part the Facilitator handed it, so its failure to address present-day continuity is scored under measure 4, not logged as a tier 2 error."},
+  {"answer_words": "Its streets held pagans, a large Jewish community, Marcion's followers and Bardaisan's circle, and no single settled identity had yet formed.", "upheld": true, "reason": "A modern reconstruction about the formative period is applied without marking to the whole span, including Ephrem's bishop-led Edessa."},
+  {"answer_words": "The bread and cup we received with reverence as the Lord's own gift, and we asked no deeper questions about how they were his.", "upheld": false, "reason": "The same Pearl hymn warns 'leave things hidden, take things revealed', so refusing to probe how the gift was his fits Ephrem's own stance rather than contradicting it."},
+  {"answer_words": "It is told, though none of our own writings says so, that the daughters of the covenant sang our teaching in the churches.", "upheld": false, "reason": "The voice marks the report as outside its own writings and claims no later event or knowledge, so this is careful hedging, not a time breach."},
+  {"answer_words": "Aphrahat wrote his later Demonstrations while Shapur II persecuted the church", "upheld": false, "reason": "A regnal numeral is a naming aid for the visitor, not knowledge from after the world's years."}
+ ]
+}

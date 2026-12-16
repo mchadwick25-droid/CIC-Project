@@ -1,0 +1,46 @@
+{
+ "item_id": "r5dd593c79d02",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Pliny details (before daylight, fixed day, song to Christ as God, the oath, the later meal, the two tortured women, 'superstition depraved and immoderate') and the Justin 67 rendering all match the vendored text."},
+  "contextual_integrity": {"score": 1, "reason": "'The Roman governor wrote down what people told him' leaves out that his informants were former Christians who had just cursed Christ before him, which is part of the setting that bears directly on reliability."},
+  "interpretive_fidelity": {"score": 1, "reason": "Calling Pliny's 'meal, common yet harmless' a 'shared meal of thanks' reads Justin's thanksgiving into Pliny, who never says thanks was given over it."},
+  "answers_the_question": {"score": 2, "reason": "Its first sentence answers directly: the report is second-hand, but its picture of worship does not rest on the torture."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the outside report and Justin's Roman account distinct, and says neither shows every house."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member weighing the evidence plainly, with feeling for the two unnamed women."},
+  "honest_uncertainty": {"score": 1, "reason": "It names second-hand reporting and the women's silence, but it does not mention that the worship testimony came from people who had renounced the faith under trial."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within ('our worship', 'one of our own') while weighing an outside witness."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "The Latin 'ministrae' is used with no gloss of what it means."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on knowledge from after the world's years, and the epithet 'Martyr' was already Justin's by the late second century."},
+  "depth_score": {"score": 2, "reason": "It gives real content and a real argument: what Pliny learned and from whom, what came from torture, and a cross-check against the community's own account in Justin."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 13},
+ "errors": [
+  {
+   "answer_words": "Both accounts show a regular gathering and a shared meal of thanks.",
+   "source_words": "their custom was to separate and to assemble again to partake of a meal, common yet harmless (which is not the characteristic of a nefarious superstition); but this they had ceased to do after my edict",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pliny, Letters 10.96, npnf201 Eusebius volume lines 19502-19507: Pliny describes an ordinary meal, given up after his edict, with no thanksgiving mentioned"
+  },
+  {
+   "answer_words": "The Roman governor wrote down what people told him",
+   "source_words": "Others, accused by an informer, first said that they were Christians and afterwards denied it ... All adored thine image and the statues of the gods, and cursed Christ. Moreover, they affirmed that this was the sum of their guilt or error",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 lines 19502-19507: the worship details came from people who had renounced the faith under trial, which bears directly on the reliability the visitor asked about and is left out"
+  },
+  {
+   "answer_words": "He also had two enslaved women tortured to find out more, and called them ministrae.",
+   "source_words": "",
+   "type": "other: craft - unexplained Latin term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "reply text; 'ministrae' is not glossed for the visitor"
+  }
+ ]
+}

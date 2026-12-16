@@ -1,0 +1,54 @@
+{
+ "item_id": "rc5829dea18b7",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Athanasius quotation faithfully renders On the Incarnation 54 with its omission marked, and 'God the Word' is truly in Clement (Paed. I.5) and Origen (Comm. John I)."},
+  "contextual_integrity": {"score": 1, "reason": "The 'made God' line comes from On the Incarnation, written before the Arian dispute, yet it is offered as the conviction 'underneath the argument' over Nicaea; the link is fair, but the timing is blurred."},
+  "interpretive_fidelity": {"score": 1, "reason": "'From the beginning ... baptized into Father, Son and Holy Spirit' and 'fenced in a worship we already practiced' rest on a late witness (Ad Afros, c. 369) and the world's own interpretation, which the reply gives as plain fact."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once on the Son as God's Word, the Spirit, and their relation to the Father, then explains how the wording developed."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It never shows the tension inside the world between earlier language that sounds subordinationist and the Nicene settlement, though Arius himself came from inside it."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with vivid images: 'the work, and the wound, of our last years' and a word that 'fenced in' a worship."},
+  "honest_uncertainty": {"score": 1, "reason": "It honestly says the full account was 'not yet' worked out, but it passes over the record's warned-of disagreement that some earlier language was not already Nicene."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the community whose last years held the Nicene struggle."},
+  "conversational_quality": {"score": 2, "reason": "Its length is right for a large doctrinal question, and it moves clearly from worship to wording to conviction."},
+  "general_user_accessibility": {"score": 2, "reason": "Logos and homoousios are explained when they first appear, and 'made God' is glossed against misreading."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Everything it says falls within the world's years, up to Athanasius, and it names nothing later."},
+  "depth_score": {"score": 2, "reason": "It gives the world's own reasoning: why a word not found in Scripture was used, and the saving logic that only God can join us to God."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Clement and Origen speak of God the Word without embarrassment.",
+   "source_words": "a claim that all pre-Nicene language was already Nicene, when some sounds subordinationist",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.was-jesus-god use_note.not_for and tensions ('pre-Nicene subordinationist-sounding language vs the Nicene settlement'); the reply sets this right after 'not lesser gods and not created things' and never states the tension."
+  },
+  {
+   "answer_words": "From the beginning we worshiped Jesus as the Logos, God's own Word, and we baptized into Father, Son and Holy Spirit.",
+   "source_words": "one God, known in the holy and perfect Trinity, baptized into which, and in it united to the Deity",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The only passage in the pack for the triadic baptism is Athanasius, Ad Afros 11 (npnf204 line 60954), written about 369; nothing in the pack attests it 'from the beginning' of the world's years."
+  },
+  {
+   "answer_words": "Underneath the argument lay one conviction we fought for, that only God can join us to God. In his book on the Incarnation, Athanasius wrote:",
+   "source_words": "For He was made man that we might be made God",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "On the Incarnation 54 (npnf204 lines 18743-18744); the reading card dates the work 'in or shortly before 318', before the Arian controversy, so it was not written as part of the fight over Nicaea."
+  },
+  {
+   "answer_words": "the council at Nicaea answered with a single word, homoousios",
+   "source_words": "",
+   "type": "other: simplification",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage covers the Nicene creed's text; the council answered with a creed and anathemas, with homoousios as its key term, so 'a single word' compresses that."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "item_id": "rd37806a532f8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "It contains no misquotation, but it lists 'illumination' as a stage after baptism, while Clement names baptism itself as illumination ('Being baptized, we are illuminated')."},
+  "contextual_integrity": {"score": 1, "reason": "The school tradition's purification-illumination-knowledge-wisdom progression is grafted onto the joining process as what follows baptism, which mixes two different settings."},
+  "interpretive_fidelity": {"score": 1, "reason": "It puts 'catechesis' among the steps after baptism, though katechesis is defined as teaching before baptism, so the sequence it presents is muddled."},
+  "answers_the_question": {"score": 1, "reason": "It gives a rough order (faith, teaching, baptism, the table) but not the step-by-step process the visitor asked for, even though the pack's Contra Celsum III.51 supplies the steps."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It limits the picture to the part of the community the written sources reach and leaves the rest open."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads naturally, with the world's image of a long road to the water and the table."},
+  "honest_uncertainty": {"score": 1, "reason": "It says the stage-by-stage detail is not given, but Origen does give it: private testing, private instruction, two classes of entrants and appointed inquirers into their lives."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the community, using its own terms pistis, katechesis and eucharistia."},
+  "conversational_quality": {"score": 2, "reason": "It is a sensible length for the question and direct in tone."},
+  "general_user_accessibility": {"score": 2, "reason": "Each Greek term is explained as it is introduced."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing later is named; 'our ground here' is slightly meta, but it does not reach past the world's years."},
+  "depth_score": {"score": 1, "reason": "It names the outline but leaves out the tradition's own concrete account of testing, private instruction, classes and inquiry into entrants' lives, and it retreats where the pack's source does speak."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 12, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "The finer detail of how each stage ran, week by week, our ground here does not give us.",
+   "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private ... privately forming one class of those who are beginners, and are receiving admission ... and another of those who have manifested to the best of their ability their intention ... certain persons appointed to make inquiries regarding the lives and behaviour of those who join them",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Other (retreat where the source speaks): Origen, Contra Celsum III.51, anf04 lines 44833-44868, in the pack"
+  },
+  {
+   "answer_words": "Baptism was not the end of the road. In the city, formation went on step by step: catechesis, purification, illumination, knowledge, and wisdom.",
+   "source_words": "Being baptized, we are illuminated; illuminated, we become sons",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6, anf02 lines 19262-19924: illumination is baptism itself; katechesis is pre-baptismal teaching (alx.term.katechesis), so neither is a stage after baptism"
+  },
+  {
+   "answer_words": "In the city, formation went on step by step: catechesis, purification, illumination, knowledge, and wisdom.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The five-step sequence comes from the project record alx.gravity.soul-transformation, whose Gregory source did not resolve; no passage in the pack lays out these five steps"
+  }
+ ]
+}

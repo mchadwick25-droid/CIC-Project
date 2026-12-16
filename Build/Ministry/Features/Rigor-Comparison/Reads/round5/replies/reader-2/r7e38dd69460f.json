@@ -1,0 +1,54 @@
+{
+ "item_id": "r7e38dd69460f",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It invents the claim that 'no one among us ever doubted the resurrection of the flesh', which is false for this world and appears in no source."},
+  "contextual_integrity": {"score": 0, "reason": "Justin's First Apology 46, about the Word in every race of men, is made to 'prove' something about belief in bodily resurrection, which that passage does not touch."},
+  "interpretive_fidelity": {"score": 0, "reason": "'This proves' presents a non sequitur as an established conclusion."},
+  "answers_the_question": {"score": 1, "reason": "It opens with one God, maker of all, but then mostly says what was not argued over and calls the rest 'thin' instead of describing God's character."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'We also called Jesus Christ our God' gives Ignatius's language as the community's, though the next sentence names him as its source."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear, but it leans on disclaimers about silence and has little of the world's own imagery of God."},
+  "honest_uncertainty": {"score": 1, "reason": "It overstates silence ('is thin') on God's character, where the world's own texts say a good deal, and states a false certainty about resurrection belief."},
+  "world_embodiment": {"score": 1, "reason": "Mostly a member's voice, but the last paragraph describes the source record from outside."},
+  "conversational_quality": {"score": 1, "reason": "A reasonable length, but indirect: much of it is about arguments and missing voices rather than the God asked about."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it reaches beyond the world's years."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'what we left you about God's character ... is thin' where the sources speak, for example 1 Clement on the merciful Creator and Father, Hermas Mandate 1 on the one God who created all things, the Didache's thanksgivings, and Justin on the ineffable Father."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 11, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "This proves that no one among us ever doubted the resurrection of the flesh.",
+   "source_words": "whosoever perverts the oracles of the Lord to his own lusts, and says that there is neither a resurrection nor a judgment, he is the first-born of Satan",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology 46 (anf01, lines 15674-15706) says nothing about resurrection of the flesh. Polycarp, Philippians 7 (anf01) attacks people who deny the resurrection, so the claim is false within the world's own texts, and 'proves' is a non sequitur."
+  },
+  {
+   "answer_words": "What we left you about God's character, beyond this, is thin.",
+   "source_words": "We believed in one God, maker of everything.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.god-and-argument. Beyond the pack, the world's texts (1 Clement 19-20 and 33 on the Creator's goodness and order, Hermas Mandate 1, Didache 9-10, Justin, First Apology 61 on the ineffable God) say much about God's character. The reply claims a thinness the sources do not show."
+  },
+  {
+   "answer_words": "We also called Jesus Christ our God.",
+   "source_words": "Documented that Ignatius's letters repeatedly call Jesus Christ 'our God,'",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.jesus-as-god divergence_note (source passage unresolved). The language is documented from Ignatius; the reply first gives it as the whole community's, then names Ignatius."
+  },
+  {
+   "answer_words": "None of us whose writing survives explained how calling Jesus God fits with calling the Father God, when God is one.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Supported by pahc.witness.jesus-as-god, but Justin's Logos teaching (First Apology 46, 'the first-born of God ... the Word') does offer some account of the relation, so 'none ... explained' may be too absolute."
+  }
+ ]
+}

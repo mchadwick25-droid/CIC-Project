@@ -1,0 +1,70 @@
+{
+ "item_id": "r87d21401e736",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Lucian quotation follows the record's modern rendering, but it changes 'the modern Socrates' to 'the new Socrates', and 'at the prison gates' adds a detail Lucian does not give."},
+  "contextual_integrity": {"score": 0, "reason": "A satirist's aside that sacred writings were read to a jailed fraud is made the 'clearest picture' of how the community read its scriptures, which changes what that passage can show."},
+  "interpretive_fidelity": {"score": 1, "reason": "'The reading sat inside that care' and 'went wherever our people were' build a general claim about reading practice out of one clause in a hostile satire."},
+  "answers_the_question": {"score": 0, "reason": "The visitor asked about the approach and purpose of reading, and the reply talks about prison solidarity, then says the purpose cannot be told."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It lets an outsider's single scene stand for the world's practice and leaves out the world's own descriptions of reading in the assembly."},
+  "natural_and_engaging": {"score": 1, "reason": "The voice is warm, but most of the reply is a long block quotation from a hostile writer."},
+  "honest_uncertainty": {"score": 0, "reason": "It says 'Why we read, in our own words, this outsider does not tell you' when the pack's own Tertullian passage says why ('with the sacred words we nourish our faith, we animate our hope')."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but describes its own reading only through an outsider's eyes."},
+  "conversational_quality": {"score": 1, "reason": "A substantial question gets a long quotation about something else and no account of purpose."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain and easy to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge; Lucian falls within the world's years."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'this outsider does not tell you' where the world's own sources (Tertullian 39; Justin 67 on reading, then instruction and exhortation) give the purpose."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 7, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Why we read, in our own words, this outsider does not tell you",
+   "source_words": "We assemble to read our sacred writings, if any peculiarity of the times makes either forewarning or reminiscence needful. However it be in that respect, with the sacred words we nourish our faith, we animate our hope, we make our confidence more stedfast; and no less by inculcations of God\u2019s precepts we confirm good habits.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Tertullian, Apology 39, cic/texts/anf03_tertullian.xml lines 3865-3988, in the pack: an insider states the purpose of reading in the assembly."
+  },
+  {
+   "answer_words": "The clearest picture of it comes from a man who mocked us.",
+   "source_words": "their sacred writings were read",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Lucian, Peregrinus, Fowler line 1049: one incidental clause in a scene about a prisoner. Tertullian 39 in the pack, and Justin First Apology 67, give fuller insider pictures of reading in the assembly."
+  },
+  {
+   "answer_words": "became for them 'the new Socrates.'",
+   "source_words": "became for them \"the modern Socrates.\"",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Fowler line 1049 and the record's modern_rendering both read 'the modern Socrates'; the reply changes it inside quotation marks."
+  },
+  {
+   "answer_words": "widows and orphans at the prison gates",
+   "source_words": "Orphans and ancient widows might be seen hanging about the prison from break of day.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Fowler line 1049: Lucian mentions no gates."
+  },
+  {
+   "answer_words": "the reading went wherever our people were, even into a prison cell",
+   "source_words": "Their officials bribed the gaolers to let them sleep inside with him. Elegant dinners were conveyed in; their sacred writings were read",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Fowler line 1049: the reading inside the prison is implied by the context, but 'wherever our people were' generalizes from one satirical scene."
+  },
+  {
+   "answer_words": "Lucian of Samosata, writing a satire around the year 165 about a man he took for a fraud, described what our people did when that man was jailed: \u201cThe Christians took it all very seriously.",
+   "source_words": "The Christians took it all very seriously: he was no sooner in prison",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Fowler line 1049. The quoted words are the project's modern rendering, not Fowler's 1905 English, yet they are given in quotation marks as Lucian's words."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "item_id": "r859301c7e716",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Origen quotation renders Philocalia XXVII (line 436) faithfully, but 'In the Philocalia, Origen wrote' credits Origen with an anthology that others compiled long after his death."},
+  "contextual_integrity": {"score": 1, "reason": "Origen's line is about God's punishment of sinners in the Pharaoh and Joab discussion, and the reply stretches it into a general account of suffering and grief."},
+  "interpretive_fidelity": {"score": 1, "reason": "Several record phrasings are given as the world's teaching beyond what the passages show, such as 'we said God was in the brothers and sisters who did not run' and 'not by our becoming God', which runs against Athanasius's own 'that we might be made God'."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with what the community believed about God's oneness, goodness, transcendence and relation to Word and Spirit."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It marks the remedial-punishment line as 'Origen's own teaching', which is good, but it gives 'Our deepest habit' and the plague saying as the whole world's voice without a source."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person, with the world's own images of light and sun, teacher and school, and physician."},
+  "honest_uncertainty": {"score": 1, "reason": "The Nicaea caveat and the open status of the hope for all are stated, but 'not lesser gods and not created things' is given flatly for teachers whose own language the world's records call subordinationist-sounding."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the community's convictions and practice of inquiry."},
+  "conversational_quality": {"score": 2, "reason": "Its length fits a large question, and it moves clearly."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain, and it uses no unexplained technical terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nicaea and the Philocalia both fall inside the world's own years, which run to about 400, and nothing later is named."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own images and distinctions: God beyond images, light, the divine pedagogue, remedial punishment, open questions within a fixed ground, and participation in God's life."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "In the Philocalia, Origen wrote:",
+   "source_words": "The Philocalia, a Greek anthology of Origen by Basil and Gregory",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other (misattribution of the work): alx.quote.origen-punishment-heals reading_card setting and whose_view (compiled c. 358-378); origen_philocalia_lewis1911.txt line 436 is Origen excerpted, not a work Origen wrote"
+  },
+  {
+   "answer_words": "So we pictured his hand in pain as a physician's hand, and suffering as the school's hardest classroom, not as proof that he had walked away.",
+   "source_words": "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "origen_philocalia_lewis1911.txt line 436: the argument concerns punishment for sins (Pharaoh, Joab, 'the incurring punishment for sins is a token of God's great goodness'), not suffering in general"
+  },
+  {
+   "answer_words": "When plague emptied the streets, we said God was in the brothers and sisters who did not run.",
+   "source_words": "They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.22.7, npnf201 (record alx.dw.suffering): Dionysius praises the nurses but does not say 'God was in' them; the saying is the project record's phrasing"
+  },
+  {
+   "answer_words": "a real sharing in his own life - not by our becoming God, but by becoming fully what a creature was made to be",
+   "source_words": "For He was made man that we might be made God",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Athanasius, De Incarnatione 54.3, npnf204 line 18744: the world's own formula speaks of being 'made God'; the 'by grace, not nature' qualification the reply leans on rests on an unresolved Contra Arianos source"
+  },
+  {
+   "answer_words": "his Word and his Spirit are his own, not lesser gods and not created things, though only after Nicaea was that last part said with full clarity",
+   "source_words": "the pre-Nicene writers speak of the Logos with subordinationist-sounding language later ruled out",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.dw.jesus tensions (project record); alx.dw.god use_note not_for; the De Principiis I passage in the pack does not state this"
+  },
+  {
+   "answer_words": "Our deepest habit was to speak of God as a teacher. The whole creation is his school",
+   "source_words": "Let us then designate this Word appropriately by the one name Tutor (or Pædagogue , or Instructor ).",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Paedagogus I.1, anf02 18661-18731, names the Word as Instructor; nothing in the pack makes creation a school or ranks this as the community's 'deepest habit'"
+  }
+ ]
+}

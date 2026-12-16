@@ -1,0 +1,46 @@
+{
+  "item_id": "rbd8cffd86c48",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "No quotation is offered, and the named facts (Valentinian and Basilidean rivals, a teacher in conflict with his bishop, the lapsed dispute, Athanasius's exiles) match the records and are not contradicted by the passages."},
+    "contextual_integrity": {"score": 1, "reason": "Clement's answer to the followers of Basilides and Valentinus is used fairly, but the line that Origen was 'driven out' by his bishop states the record's framing more firmly than the Eusebius VI.8 passage in the pack shows."},
+    "interpretive_fidelity": {"score": 1, "reason": "Most claims stay within what the records bear, but 'For us gnosis meant...' turns Clement's own counter-claim into the community's settled meaning without marking it as his."},
+    "answers_the_question": {"score": 1, "reason": "It opens plainly, but it answers 'did your church always choose right' rather than 'was yours the one true church', and it never gives the world's own 'catholic, the whole church against the sects' answer."},
+    "fidelity_to_the_world": {"score": 1, "reason": "Clement's 'true gnostic' account is spoken as 'for us', blurring one teacher's view with the whole community's, which the gnosis term record warns against."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking with conviction and candour, using the world's own images ('keep the wounds visible', 'their nearness was the danger')."},
+    "honest_uncertainty": {"score": 2, "reason": "It refuses the flattering answer and states the community's real failures and conflicts plainly, without inventing doubt."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as 'we' and 'our pages' from inside the community's own record and convictions."},
+    "conversational_quality": {"score": 2, "reason": "It is direct, and its length fits a charged question."},
+    "general_user_accessibility": {"score": 1, "reason": "Gnosis is explained, but 'Valentinian and Basilidean', 'Nicaea' and 'Athanasius' arrive with no explanation for an ordinary reader."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Everything it mentions, including Nicaea and Athanasius's exiles, falls inside the world's years, and it makes no claim about later churches."},
+    "depth_score": {"score": 1, "reason": "It gives the real reason for the line against the Gnostic teachers, but it leaves out the world's own reasoning about the one church (catholic as wholeness, one baptism, one bread, the rule of faith, communion)."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 15, "supported": 3},
+  "errors": [
+    {
+      "answer_words": "For us gnosis meant knowing God in a way that changes the knower, not secret facts kept for insiders.",
+      "source_words": "generalizing Clement's true gnostic to all Alexandrian Christians",
+      "type": "one author as the tradition",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.term.gnosis use_note.not_for; the source (Clement, Stromata II) is one author's counter-claim, not the community's stated definition"
+    },
+    {
+      "answer_words": "Our greatest teacher was driven out by his own bishop, not by pagans.",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "Eusebius HE VI.8 passage in the pack (npnf201 lines 33134-33321) shows only the note on Origen's deed and does not show Demetrius expelling him; the record's own not_for excludes 'the detail of the Demetrius-Origen rupture'"
+    },
+    {
+      "answer_words": "Plainly, then: we drew a real line against some rivals, but our own record does not let us call ourselves the church that always chose right.",
+      "source_words": "In our own time we called ourselves part of the catholic church. The word meant the whole church, the one spread everywhere, as against the sects.",
+      "type": "does not answer",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "alx.dw.one-church record text; the reply swaps 'one true church' for 'always chose right' and leaves out the world's own claim to the whole church"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+ "item_id": "rd37e48920acf",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Polycrates rendering matches the ANF text of Eusebius HE V.24 and the Corinth facts match 1 Clement 44, but 'Both patterns appear in the same letters' misdescribes the sources, since the single-bishop pattern comes from Ignatius and the plural college from 1 Clement and Hermas."},
+  "contextual_integrity": {"score": 1, "reason": "The Polycrates passage is used without saying it concerns the date of the Passover and Victor's threat, so the visitor cannot see what 'the exact day' and 'answer back' refer to, though its point about resisting another church survives."},
+  "interpretive_fidelity": {"score": 1, "reason": "The project's Inferential-Thin reconstruction of a member's day and a causal claim about why letters survive are stated as plain fact, without being marked as interpretation."},
+  "answers_the_question": {"score": 1, "reason": "It describes the two patterns of leadership early, but on how leaders were actually established it says the sources do not show it, when Didache 15:1 and 1 Clement 42 and 44 do."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the two regional patterns distinct, but presents the Antioch and Asia Minor single-overseer pattern as settled regional fact when it rests mainly on Ignatius's own disputed letters."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening is clear and in the voice, but a long block quotation with no setting dominates the reply, and the world's own imagery (Ignatius's harp, Clement's chain of sending) is missing."},
+  "honest_uncertainty": {"score": 0, "reason": "It presents the contested single-bishop pattern as settled, yet also says the sources cannot show how a man was chosen, when Didache 15:1 ('Appoint, therefore, for yourselves') and 1 Clement 44 ('with the consent of the whole Church') speak to exactly that."},
+  "world_embodiment": {"score": 1, "reason": "It mostly speaks as 'we' from inside the community, but 'the ground I have here does not show' sounds like an outside database talking."},
+  "conversational_quality": {"score": 1, "reason": "A long quotation takes up much of a moderate-length answer, and the core of the question gets only a disclaimer."},
+  "general_user_accessibility": {"score": 1, "reason": "Terms like episkopos and presbyteroi are glossed, but 'the exact day' and 'the day when the people put away the leaven' are left unexplained."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The voice stays within its years, but 'the ground I have here' leans on the project's evidence framing rather than the speaker's own world."},
+  "depth_score": {"score": 0, "reason": "It omits the tradition's own reasoning on appointment (apostles appointing tested first-fruits, successors approved with the whole church's consent, choice by the people in the Didache, Polycrates's succession among his relatives) and falls back on 'we cannot tell you' where the sources do speak."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 15, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "How a man was first chosen and set in place as bishop or elder, the ground I have here does not show.",
+   "source_words": "Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord, men meek, and not lovers of money, and truthful and proved",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Didache 15:1 (anf07, lines 13106-13127); 1 Clement 44 (anf01, lines 1911-1945): 'those appointed by them, or afterwards by other eminent men, with the consent of the whole Church'; 1 Clement 42 (anf01, lines 1840-1870): apostles 'appointed the first-fruits ... having first proved them by the Spirit, to be bishops and deacons'"
+  },
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "source_words": "your justly renowned presbytery, worthy of God, is fitted as exactly to the bishop as the strings are to the harp",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The single-bishop pattern is in Ignatius, Ephesians 4 (anf01, lines 4824-4862); the plural presbyters are in 1 Clement 44 and Hermas Vision 2.4 (anf02, lines 991-1027). These are different letters, and the 'same letters' wording comes from the project record, not from the sources."
+  },
+  {
+   "answer_words": "In Antioch and the cities of Asia Minor, a household church had one overseer, the episkopos, with the elders beside him.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.gravity.authority-consolidation marks this formation_confidence Contested, 'resting overwhelmingly on Ignatius's own three-way-disputed corpus'. The term record pahc.term.presbyteros notes that Polycarp names himself only with 'the presbyters'. The reply states the pattern flatly as fact."
+  },
+  {
+   "answer_words": "Under one, the day centered on a single, named bishop; under the other, on a council of long-serving elders. It decided who presided at worship, who disciplined, and whom members obeyed.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.story.day-under-bishop-and-presbyters is narrative_tier 4, formation_confidence Inferential-Thin, and calls itself a reconstruction. The reply states it as fact."
+  },
+  {
+   "answer_words": "Mostly, authority was argued for in letters, and that is why so much of what survives from us is letters about disputes over it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source passage supports this causal claim. It is a project-record generalization (pahc.gravity.authority-consolidation description)."
+  },
+  {
+   "answer_words": "A church could also answer back. Polycrates says: \u201cAs for us, we keep the exact day with great care",
+   "source_words": "From His Epistle to Victor and the Roman Church Concerning the Day of Keeping the Passover.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf08, lines 72578-72623: the letter is about the date of the Passover. The reply never names the dispute or Victor of Rome, so 'the exact day' and 'the things people say to terrify us' are unintelligible to the visitor. Nor does it draw out what the passage shows about leadership: succession among his relatives."
+  },
+  {
+   "answer_words": "the ground I have here does not show",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "This reads as the project's evidence-base framing (records and 'ground') rather than a member speaking from inside the world."
+  }
+ ]
+}

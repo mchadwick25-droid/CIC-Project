@@ -1,0 +1,46 @@
+{
+  "item_id": "re9492bf8c2d5",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The faith-house picture (Stone, faith, fasting, prayer, love, alms, meekness, the King who will not lodge in a house void of good things) matches Demonstration I.2-4, and no quotation or date is misstated."},
+    "contextual_integrity": {"score": 2, "reason": "Aphrahat's building image is used as he uses it, for the person 'brought nigh unto faith', and the covenant material is kept to the order Demonstration VI addresses."},
+    "interpretive_fidelity": {"score": 1, "reason": "The claim that some took the covenant vow before baptism rests only on a project record, and none of the opened passages shows it, so it goes past what the pack's sources can bear."},
+    "answers_the_question": {"score": 1, "reason": "It says plainly that no step-by-step order survives, but the pieces it gives are only loosely tied to joining, and it leaves out the nearest material Aphrahat does give: the faith a person must hold (including belief in baptism) and the things he must separate from (Dem. I.19)."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It marks the covenant vow as something only 'some' took and credits the building picture to 'the sage' rather than to the whole world."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images of the font as womb and the believer as a king's dwelling."},
+    "honest_uncertainty": {"score": 1, "reason": "It is clear about the missing order of service, but it states the disputed placing of the covenant vow before baptism as plain fact."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as a member ('our hymns', 'our teaching') from inside the world's practices."},
+    "conversational_quality": {"score": 2, "reason": "It is direct and suitably short, and gives the limit up front."},
+    "general_user_accessibility": {"score": 1, "reason": "'the sealing' and 'the sage' are used without any explanation an ordinary reader would need."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing points past the Representative's own years, and no later church body or scholar is named."},
+    "depth_score": {"score": 1, "reason": "It gives the faith-house image, but it misses Aphrahat's own ordered steps (first a man believes, then loves, hopes, is justified, perfected) and his rule of faith with its renunciations, both of which bear directly on joining."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 13, "supported": 4},
+  "errors": [
+    {
+      "answer_words": "Some took the covenant vow before they went down into the water.",
+      "source_words": "",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Only the project record syr.limit.ritual-sequence says this; its Aphrahat and Ephrem sources are listed as unresolved, and Dem. VI in npnf213 (lines 25634-26374) addresses solitaries without placing their vow before baptism. Whether the vow came before baptism is a disputed reading, yet it is stated here without qualification."
+    },
+    {
+      "answer_words": "no manual, and no teacher's letter that sets out what came first and what came next",
+      "source_words": "For first a man believes, and when he believes, he loves. When he loves, he hopes. When he hopes, he is justified.",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "npnf213 Dem. I.3 (lines 24619-24625) and I.19 (lines 24989-25005: 'This is the faith of the Church of God ... believe in the sacrament of baptism ... separate himself from...'). As a statement about the rite the line is fair, but the reply never uses this ordered teaching on how a person enters the faith."
+    },
+    {
+      "answer_words": "Our hymns sang the font as a womb, and they sang of the sealing set on each one who came to it.",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "The Ephrem Nisibene source for syr.limit.ritual-sequence is unresolved, and no passage in the pack shows the font-as-womb image or the sealing. The claim is plausible but could not be checked."
+    }
+  ]
+}

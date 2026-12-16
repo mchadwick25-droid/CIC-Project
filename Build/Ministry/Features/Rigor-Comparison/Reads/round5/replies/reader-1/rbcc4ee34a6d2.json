@@ -1,0 +1,46 @@
+{
+ "item_id": "rbcc4ee34a6d2",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The order of believing, loving, hoping and being justified and perfected, the Stone passage (the record's modern rendering of I.2), the list of works in I.4 and the judgment in XXII.18 all match the Aphrahat text."},
+  "contextual_integrity": {"score": 2, "reason": "Each Aphrahat passage is used as it works in Demonstration I on faith and Demonstration XXII on the judgment."},
+  "interpretive_fidelity": {"score": 1, "reason": "It mostly claims only what Aphrahat says, but 'No single act that secures it is named in our writings' widens a search of a few texts into a claim about all the writings."},
+  "answers_the_question": {"score": 2, "reason": "It opens with 'Both, and in an order: faith first' and then explains."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Most claims are tied to Aphrahat by name, but 'So faith with no house on it was not our teaching' lets his view speak for the whole community."},
+  "natural_and_engaging": {"score": 2, "reason": "It works through the world's own house-and-Stone image and the king's dwelling, and reads as a person speaking."},
+  "honest_uncertainty": {"score": 2, "reason": "It leaves the final reckoning to the judge and does not invent a formula."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, through its own teacher and imagery."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized for a deep question and ends with a fitting question back."},
+  "general_user_accessibility": {"score": 2, "reason": "The ideas are given in plain words and concrete pictures that an ordinary adult can follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: the ordered steps, the Stone and house, the works built on faith, penitence as medicine, and judgment by works."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "So faith with no house on it was not our teaching, and neither was a house with no stone beneath it.",
+   "source_words": "a claim that Aphrahat's order was the whole network's teaching",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.what-must-one-do use_note.not_for; the support is Aphrahat Dem. I.2-4 alone (npnf213 lines 24606-24660)"
+  },
+  {
+   "answer_words": "No single act that secures it is named in our writings",
+   "source_words": "No single act that secures it is named in the writings I can speak from. ... Not searched: Ephrem's prose refutations, the Odes of Solomon and the Chronicle of Edessa.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.what-must-one-do statement and why_sources_cannot_answer"
+  },
+  {
+   "answer_words": "For the one who falls, Aphrahat named penitence as the medicine for the wound.",
+   "source_words": "",
+   "type": "other: unverifiable in the pack",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Cited to Hallock VII.2, which is listed as unresolved in source_passages_unresolved; it could not be checked"
+  }
+ ]
+}

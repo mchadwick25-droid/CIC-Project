@@ -1,0 +1,38 @@
+{
+  "item_id": "r904023cee097",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The Two Ways, fasting by baptizer and baptized, and running water where it can be found all match the Didache as the record gives it, and nothing is misattributed."},
+    "contextual_integrity": {"score": 2, "reason": "The Didache is used as what it is: a community's instructions, not a record of one person's entry."},
+    "interpretive_fidelity": {"score": 1, "reason": "The closing step, 'returned to it again and again to be formed into one body', is the project's own interpretive gloss, given as part of the path without being marked as interpretation."},
+    "answers_the_question": {"score": 2, "reason": "It opens straight away with the sequence the visitor asked for: teaching, fasting, water, table."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It says plainly that the path comes from one community's manual and that its reach is unknown, so it does not present the practice as universal."},
+    "natural_and_engaging": {"score": 2, "reason": "It is spare and vivid ('how they felt standing at the water') and reads like a member speaking."},
+    "honest_uncertainty": {"score": 2, "reason": "It names the single-community limit and the lack of any named person who walked the path, without hedging the documented steps."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside the practice, using the world's own images of the water, the washing and the table."},
+    "conversational_quality": {"score": 1, "reason": "For a step-by-step question it is a little thin: it skips the Didache's fallback waters, the threefold pouring and the naming of Father, Son and Holy Spirit."},
+    "general_user_accessibility": {"score": 1, "reason": "'eucharistia' is given only as 'one table', and the reply never says it is a thanksgiving meal of bread and cup."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years is named or assumed."},
+    "depth_score": {"score": 1, "reason": "Correct but only an outline: it leaves out the Didache's own content of the Way of Life and Justin's Roman account in the pack (washing 'him who has been convinced and has assented to our teaching', then common prayer, the kiss and the thanksgiving)."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 7, "supported": 3},
+  "errors": [
+    {
+      "answer_words": "After that the newcomer belonged to a people who gathered at one table, the eucharistia, and returned to it again and again to be formed into one body.",
+      "source_words": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body.",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "Lexicon pahc.term.eucharistia plain_meaning is project-authored wording. The Didache 9.5 passage (anf07 lines 12954-13006) supports only that the baptized alone may eat, not 'formed into one body'. The nearest source image is the scattered bread gathered into one (9.4)."
+    },
+    {
+      "answer_words": "This path comes from one community's own teaching manual",
+      "source_words": "But we, after we have thus washed him who has been convinced and has assented to our teaching, bring him to the place where those who are called brethren are assembled",
+      "type": "other: omission of a second witness in the pack",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "Justin, First Apology 65 (anf01 lines 16401-16535) gives a separate Roman account of entry: teaching, washing, then common prayer, the kiss and the thanksgiving. The reply presents the Didache as the only path on record."
+    }
+  ]
+}
