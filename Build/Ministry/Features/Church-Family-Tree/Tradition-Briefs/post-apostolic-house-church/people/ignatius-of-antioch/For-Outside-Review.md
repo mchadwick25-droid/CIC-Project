@@ -10,7 +10,7 @@ It was early in the second century, and he hoped to fight the beasts at Rome. On
 
 At Smyrna, where Polycarp was bishop, the bishops of nearby churches came to meet him: Onesimus of Ephesus, Damas of Magnesia and Polybius of Tralles. Ignatius came to love Polycarp, and wrote back to their churches. He would not give orders as if he were an apostle, he told them, for he was a condemned man, only now beginning to be a disciple.
 
-On 23 August he wrote ahead to Rome that God had found him, the bishop of Syria, worthy to be sent for from the east to the west. He feared the love of the Christians there. If they kept silent about him, he would become God's, but if they spared him, reaching God would be hard. "I am God's wheat," he wrote, "and I am ground by the teeth of wild beasts, so that I may be found Christ's pure bread."
+On 24 August he wrote ahead to Rome that God had found him, the bishop of Syria, worthy to be sent for from the east to the west. He feared the love of the Christians there. If they kept silent about him, he would become God's, but if they spared him, reaching God would be hard. "I am God's wheat," he wrote, "and I am ground by the teeth of wild beasts, so that I may be found Christ's pure bread."
 
 Let fire and cross come, packs of beasts and broken bones, he wrote, only let him reach Jesus Christ. To die for Jesus Christ, he said, was better than to rule to the ends of the earth. "My love has been crucified," he wrote, "and there is no fire in me that loves matter." Living water within him, he wrote, said: Come to the Father.
 
@@ -103,7 +103,7 @@ To Tralles he wrote: "Some who are without God, that is, unbelievers, say that h
 | The brief says | Their own reckoning | How it is reached |
 |---|---|---|
 | "early in the second century"; "in the second century" | Eusebius's Chronicle: under Trajan's persecution, in Trajan's tenth and eleventh years; Jerome: the eleventh year of Trajan | Rough: his letters give no year, and later writers put his death in Trajan's reign |
-| "on 23 August", with no year | The day before the ninth of the Kalends of September | Fixed: the day only, in his own letter |
+| "on 24 August", with no year | The ninth day before the Kalends of September (old Latin "ante IX. Kalendas Septembris"); the printed English has "the day before the ninth of the Kalends", and its "twenty-third day of August" is a gloss the edition itself says crept into the text | Fixed: the day only, in his own letter |
 | "about 180", for Irenaeus | While Eleutherus held the see of Rome | Worked out from Irenaeus's own list of Rome's bishops |
 | "writing in the third century", for Origen | Origen wrote in the third century | Rough |
 | "early in the fourth", for Eusebius | Early in the fourth century | Rough |

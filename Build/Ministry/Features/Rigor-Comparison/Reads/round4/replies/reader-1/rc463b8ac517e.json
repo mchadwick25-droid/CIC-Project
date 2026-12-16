@@ -1,0 +1,62 @@
+{
+ "item_id": "rc463b8ac517e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The claim that 'Dionysius wrote twelve letters on that dispute, all of them to the deacons of Rome' is invented and impossible, since Dionysius died long before Nicaea and no source in the pack supports it."},
+  "contextual_integrity": {"score": 1, "reason": "The Arsinoite conference is used as Dionysius tells it, but it is set in a three-stage scheme that comes from the project record, not from any source."},
+  "interpretive_fidelity": {"score": 1, "reason": "The neat progression from teachers to bishop to council is presented as plain history, when it is the record's own construction, and 'bishops from everywhere' overstates."},
+  "answers_the_question": {"score": 1, "reason": "It signals that Chalcedon lies outside its record but never says so plainly, and then talks about Nicaea, so the visitor has to infer the answer."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It gives Nicaea's settlement as 'relief and burden' for 'us', but drops the record's tension that persuasion and enforcement were never resolved as the world's true face."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with concrete images such as three days from morning to evening and the drawn line."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about the limit of its years, but it states the invented letters and the scheme of stages with full confidence."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the Alexandrian story of how belief was decided."},
+  "conversational_quality": {"score": 1, "reason": "It is sized reasonably, but it turns indirectly away from the visitor's actual subject."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Arsinoite dispute' and 'the disputed confession' are used without saying what was disputed, though homoousios is glossed."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Our own record runs to about the year 400' frames the world by the project's own window and record rather than from inside its years, though it does not describe Chalcedon."},
+  "depth_score": {"score": 1, "reason": "It gives an outline of how authority shifted and a one-line gloss of homoousios, but little of the tradition's own reasoning about Nicaea."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "Dionysius wrote twelve letters on that dispute, all of them to the deacons of Rome.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No record or source passage in the pack mentions such letters. 'That dispute' refers to Nicaea, which met in 325, while Dionysius's years in the pack's records end c. 264-265 (alx.story.arsinoite-conference use_note years 248-265), so he could not have written on it."
+  },
+  {
+   "answer_words": "Our own record runs to about the year 400",
+   "source_words": "Alexandria and Egypt, c. 150-400 CE.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria horizon: the Representative repeats the project's window and treats its 'record' as a bounded archive, which is the project's own framing rather than a member's speech."
+  },
+  {
+   "answer_words": "the council we knew was Nicaea",
+   "source_words": "The Arian Controversy, c. 318-381",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.arian-controversy runs to 381, inside a window that reaches c. 400, so 'the council we knew was Nicaea' leaves out later councils within the world's own years."
+  },
+  {
+   "answer_words": "at Nicaea, bishops from everywhere ruled on the disputed confession for all",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The phrase comes from the alx.dw.councils record, but its cited source (De Decretis) did not resolve in the pack, and 'from everywhere' overstates who attended."
+  },
+  {
+   "answer_words": "Early on, teachers argued it out in books, lectures and letters, and authority went to proven wisdom. In the middle years the bishop's judgment grew",
+   "source_words": "a claim that Dionysius's patient persuasion was the world's only or usual way of deciding",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.dw.councils use_note and tensions ('persuasion vs enforcement ... never resolved'): the three stages are the record's scheme, and the reply gives them without the tension or any source."
+  }
+ ]
+}

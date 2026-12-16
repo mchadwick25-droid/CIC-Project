@@ -241,7 +241,9 @@ def rights_clears(rights: str | None) -> bool:
     if not rights:
         return False
     r = rights.lower()
-    return "public domain" in r or "cc by" in r or r.startswith("owner-declared free")
+    if "public domain" in r or r.startswith("owner-declared free"):
+        return True
+    return "cc by" in r and not re.search(r"\bby[- ]nc\b|non-?commercial", r)
 
 
 def title_declared(header: str) -> str | None:
@@ -440,7 +442,7 @@ def report(rows: list[Row] | None = None) -> int:
 def render_readme(rows: list[Row] | None = None) -> str:
     rows = rows if rows is not None else build_rows()
     lines = [
-        "# Vendored public-domain source texts",
+        "# Vendored source texts",
         "",
         "Full text of editions this build's quote records cite, committed so that",
         "wording can be verified *reproducibly* -- by any session, at any time,",
@@ -456,10 +458,14 @@ def render_readme(rows: list[Row] | None = None) -> str:
         "will be overwritten the next time it runs. See `cic/texts/INTAKE.md` for the",
         "full procedure, from an attached file to a vendored, registered, findable text.",
         "",
-        "PUBLIC DOMAIN ONLY. Every file here must be out of copyright, and its own",
-        "provenance header must say so -- the `rights` column below is read fresh",
-        "from each file's own header every time this report runs, not trusted from",
-        "a claim made when the file was added. In-copyright editions (Holmes 2007,",
+        "FREE TO REDISTRIBUTE ONLY. Every file here rests on one of three bases,",
+        "and its own provenance header must say which: out of copyright (public",
+        "domain); an open licence that allows redistribution (CC BY or CC BY-SA),",
+        "whose attribution is carried into every quote; or the owner's own printed",
+        "statement that the text is free, copied into the header. A non-commercial",
+        "licence does not qualify. The `rights` column below is read fresh from",
+        "each file's own header every time this report runs, not trusted from a",
+        "claim made when the file was added. In-copyright editions (Holmes 2007,",
         "Ward 1975) are referenced by `source` record and never vendored --",
         "committing them would be redistribution.",
         "",

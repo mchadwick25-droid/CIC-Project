@@ -7,13 +7,12 @@
 # separately from the build context), point dockerfilePath at
 # engine/Dockerfile and leave dockerContext as the repo root.
 #
-# Frontend stage (one Render service, not two): builds cic-poc/frontend's
-# static bundle and lands it at cic-poc/frontend/dist, same source-tree-relative path engine/api/
-# app.py's own REPO_ROOT-based lookup expects locally, so nothing about
-# how the mount finds it differs between a dev checkout and this image.
-# engine/api/app.py serves it same-origin (no CORS_ORIGINS needed) -
-# guarded on the dist/ directory existing, so a build of this image with
-# the COPY below removed still runs API-only, same as it always did.
+# Stages: the frontend stage builds cic-poc/frontend's static bundle, which
+# engine/api/app.py serves same-origin (no CORS_ORIGINS needed) when
+# cic-poc/frontend/dist exists. The build stage holds the whole Library and
+# recompiles the world packages. The final stage copies only the compiled
+# output and the editions the engine reads, so the image does not carry the
+# Library.
 #
 # Required at runtime (engine/api/config.py):
 #   CIC_API_REGION      - required, no default; refuses to guess a
@@ -23,16 +22,14 @@
 #                         Never baked into this image. Production wants
 #                         its own IAM identity scoped to Bedrock invoke
 #                         on the models actually used — cic-bedrock-dev
-#                         is a dev-only identity (PHASE-1-LAUNCH.md
-#                         Stage 3).
+#                         is a dev-only identity.
 # Optional, all default sensibly (engine/api/config.py):
 #   CIC_API_VOICE_MODEL_PATTERN, CIC_API_SAFETY_MODEL_PATTERN,
 #   CIC_API_EVENTS_DB, CIC_API_USAGE_DB, CIC_API_WORLDS_YAML,
 #   CIC_API_DEFAULT_WORLD_KEY
 #   CIC_ENFORCE_ADMISSION - the doors-open switch ("1" = only
-#   admitted/open worlds are listed or seated; "0" = today's declared
-#   deferral, see render.yaml). It was absent from this list - the one
-#   config var the 2026-08-28 audit found shipped-but-undocumented.
+#   admitted/open worlds are listed or seated; "0" = serve built worlds
+#   that are not yet admitted, see render.yaml).
 
 FROM node:20-slim AS frontend-build
 WORKDIR /frontend
@@ -54,73 +51,53 @@ ENV VITE_ACCOUNTS_ENABLED=$VITE_ACCOUNTS_ENABLED
 RUN echo "Accounts app build: VITE_ACCOUNTS_ENABLED='${VITE_ACCOUNTS_ENABLED}'"
 RUN npm run build
 
-FROM python:3.11-slim
+FROM python:3.11-slim AS python-deps
 WORKDIR /app
-
-# engine/api/requirements.txt + engine/m1/requirements.txt is the exact
-# pair .github/workflows/ci.yml's api-tests job installs before running
-# the restore step below — api's own reqs (fastapi, uvicorn, anthropic
-# [bedrock], boto3, ...) plus m1's (jsonschema, pyyaml), which the M2
-# compiler restore needs and api's own requirements.txt has no reason to
-# duplicate.
+# engine/api/requirements.txt and engine/m1/requirements.txt are the pair
+# .github/workflows/ci.yml's api-tests job installs: the API's own packages plus
+# m1's (jsonschema, pyyaml), which the compiler restore needs.
 COPY engine/api/requirements.txt engine/api/requirements.txt
 COPY engine/m1/requirements.txt engine/m1/requirements.txt
 RUN pip install --no-cache-dir -r engine/api/requirements.txt -r engine/m1/requirements.txt
 
+# Build stage: has the whole Library. It recompiles the world packages and picks
+# out the editions the engine reads at run time. Nothing in this stage ships.
+FROM python-deps AS build
 COPY engine/ engine/
 COPY records/ records/
-# A world's search records and its site and Facilitator records, and its
-# Review-Artifacts folder; .dockerignore admits only those homes from
-# Build/worlds/. The M1 rendering-review gate (engine/m1/rendering_review.py)
-# reads a world's rendering review log and the review files it names from
-# Review-Artifacts, and its result is part of each package's gates-report.json,
-# so restore reproduces that report only if the folder is in the image.
+# A world's search records, site and Facilitator records and Review-Artifacts
+# folder; .dockerignore admits only those homes from Build/worlds/. The
+# rendering-review gate reads Review-Artifacts, and its result is part of each
+# package's gates-report.json, so restore reproduces that report only with them.
 COPY Build/worlds/ Build/worlds/
 COPY packages/ packages/
-# Two engine/m1/gates.py checks (gate_edition_rights_consistency, gate_
-# canonical_address) read cic/texts/<file> straight off disk to confirm a
-# record's cited edition/address actually resolves - _TEXTS_DIR there is
-# repo-root-relative, not records_root-relative, so restore below silently
-# sees every real citation as "does not exist" without this. Missing here
-# was harmless until those two gates existed (2026-09-02/09-03): nothing
-# else this image builds or serves reads cic/texts/, so the restore step
-# was the first thing to ever notice the absence - as a validation/gates-
-# report.json mismatch on every world except fix (whose only edition
-# reference is a deliberately-nonexistent fixture path, already accounted
-# for in its own pinned report).
+# The M1 gates read cic/texts/<file> to confirm a record's cited edition and
+# address resolve, and the compile reads each source's corpus-map row for the
+# edition's translator and year. Only the top-level corpus-map buckets are read.
 COPY cic/texts/ cic/texts/
-
-# The compile reads each source's corpus-map row for the edition's translator
-# and year (engine/m2/edition_facts.py), so restore needs the bucket files.
-# Only the top-level buckets: the staging folder is not read.
 COPY cic/corpus-map/*.yaml cic/corpus-map/
-
-# cic/engine/ was "not read by anything at runtime" until P3's item 2
-# (2026-09-23): engine/m1/quote_verbatim.py's _edition_apparatus_entries
-# now does `from cic.engine.texts_registry import apparatus_for` for every
-# quote citing an edition with a registered apparatus form. That import
-# was already live in restore's own gates.run_all() once item 3 registered
-# gate_quote_verbatim - harmless while report-only, a hard
-# ModuleNotFoundError on this image's own restore step the moment the gate
-# actually ran here, found and fixed the same day by an actual Docker
-# build (not assumed from the code alone).
 COPY cic/engine/ cic/engine/
-
-# Compiled world packages are DERIVED, not source (see .gitignore) — a
-# clean checkout carries only records/, records/worlds.yaml, and each
-# package's own manifest.json, nothing under compiled/. restore
-# recompiles every package the registry is pinned to (using each
-# manifest's own package_id/records_commit/compiler_version, never a
-# fresh package_id) and verifies every file hash against that manifest
-# before writing anything — "a build that does not reproduce them is not
-# this system" (PHASE-1-LAUNCH.md Stage 3). Same command CI runs before
-# any job that reads package bytes; fails the build loudly on a mismatch
-# rather than shipping an image with silently-wrong compiled content.
+# Compiled packages are derived, not source: a checkout carries each package's
+# manifest.json and nothing under compiled/. restore recompiles every package the
+# registry pins (with each manifest's own package_id, records_commit and
+# compiler_version) and verifies every file hash against the manifest before
+# writing, so a build that does not reproduce them fails here.
 RUN python -m engine.m2.cli restore
+# Exactly the editions that records name, plus cic/texts/REGISTRY.yaml.
+RUN python -m engine.m2.runtime_texts /runtime
 
-# Lands at /app/cic-poc/frontend/dist — engine/api/app.py resolves this
-# same path via REPO_ROOT (parents[2] from engine/api/config.py, i.e. this
-# WORKDIR) both here and in a local dev checkout.
+# Final stage: the code, the registry, the compiled packages, the corpus map, the
+# editions the engine reads, and the frontend. It does not carry the Library.
+FROM python-deps
+COPY --from=build /app/engine engine/
+COPY --from=build /app/records records/
+COPY --from=build /app/packages packages/
+COPY --from=build /app/cic/corpus-map cic/corpus-map/
+COPY --from=build /app/cic/engine cic/engine/
+COPY --from=build /runtime/cic/texts cic/texts/
+
+# Lands at /app/cic-poc/frontend/dist, the path engine/api/app.py resolves through
+# REPO_ROOT in this image and in a dev checkout alike.
 COPY --from=frontend-build /frontend/dist cic-poc/frontend/dist
 
 # Most hosts (Render, Railway, Fly.io) inject $PORT; default to 8000 for
@@ -137,6 +114,6 @@ EXPOSE 8000
 #
 # --no-access-log: uvicorn's access log writes each request's client IP
 # beside its path, and the path carries the session id, so it would join
-# an IP to a conversation (System Hub decisions 19 and 26). The app logs
+# an IP to a conversation. The app logs
 # each handled message itself, with the session id and never an IP.
 CMD ["sh", "-c", "uvicorn engine.api.app:app --host 0.0.0.0 --port ${PORT} --proxy-headers --forwarded-allow-ips='*' --no-access-log"]

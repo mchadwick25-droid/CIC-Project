@@ -1,0 +1,70 @@
+{
+ "item_id": "r5a19c2c48651",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "No source in the pack backs the claim that a present-day church keeps \"this same teaching ... just as we did\", and the long Timothy quotation cannot be checked against any passage or openable file, though the Palladius details about Didymus are accurate."},
+  "contextual_integrity": {"score": 1, "reason": "Didymus, an exceptional and famously learned teacher, is used to show that handing on the faith \"did not depend on being able to read\", which stretches Palladius's praise of one gifted man into a point about ordinary believers."},
+  "interpretive_fidelity": {"score": 0, "reason": "It asserts unbroken continuity of the \"same teaching\" into a present-day church, which no source can establish and the record expressly withholds from the voice."},
+  "answers_the_question": {"score": 1, "reason": "It gives a direct but unfounded answer in the first paragraph, then spends most of its length on formation channels and Timothy's canonical answers, which do not bear on the question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks for a later church (\"the Coptic church still hands on this same teaching today\"), though it does keep the school's depth and the whole community's breadth distinct, and it marks the men-only record."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening is vivid, but the long string of quoted questions and answers reads like a document dump rather than talk."},
+  "honest_uncertainty": {"score": 0, "reason": "Whether any present church is this world's heir is presented as settled, though the closing paragraph does name the limits of the sources."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within (\"We held what had been handed down to us\", \"the washing that made new\"), in the world's own terms."},
+  "conversational_quality": {"score": 0, "reason": "It is a long lecture with an extended quotation on fasting and marriage, in answer to a short question about present-day continuity."},
+  "general_user_accessibility": {"score": 1, "reason": "Mostly plain, but \"purification and illumination toward knowledge\", \"the offering\" and \"the break between Origen and his bishop Demetrius\" are left unexplained."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative claims knowledge of the present (\"still hands on this same teaching today\") and speaks for a later church body."},
+  "depth_score": {"score": 1, "reason": "It gives some of the tradition's own content (the deposit, the two channels, the teacher-student path), but the reasoning that bears on the question is thin."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 17, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "In Egypt the Coptic church still hands on this same teaching today, just as we did.",
+   "source_words": "the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure, never to the voice's own claims",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.dw.one-church, tensions and use_note not_for (\"a claim about any church outside this world's own years\"). The Representative claims knowledge of the present and names a later church body as its heir."
+  },
+  {
+   "answer_words": "this same teaching today, just as we did",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "No source passage speaks to continuity across centuries. The claim of identical teaching (\"just as we did\") is more certain than any source can bear."
+  },
+  {
+   "answer_words": "“Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance. What should be done in this case? Answer. Let him be illuminated, that is, baptized, for he is called by God. ... Question VIII. Should a woman who has just given birth keep the Paschal fast? Answer. No. ... Question X. Is a sick man required to keep the Paschal fast? Answer. No. Question XI. A clergyman is called to celebrate a marriage, and he has heard that it is incestuous. Should he comply and perform the offering? Answer. No; he must not share in other men's sins.”",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in the pack contains Timothy's canonical answers, and no file listed under files_you_may_open holds them, so the wording cannot be verified. The phrasing (\"that is, baptized\") reads as a modern rendering presented as a quotation."
+  },
+  {
+   "answer_words": "The handing-on did not depend on being able to read. Palladius met Didymus four times over ten years; blind from the age of four, Didymus never learned to read, yet he interpreted Scripture word by word.",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Palladius praises Didymus as an exceptional learned author (Lausiac History IV), not as evidence of how the faith passed to ordinary people who could not read. The details are accurate but not in this pack's passages."
+  },
+  {
+   "answer_words": "after the break between Origen and his bishop Demetrius, the weight of formation moved toward the bishop's teaching",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The Eusebius VI.8 passage shows Demetrius's turn against Origen, but no passage shows a general shift of formation toward the bishop's teaching."
+  },
+  {
+   "answer_words": "from the first instruction for baptism through purification and illumination toward knowledge and wisdom",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack sets out this staged sequence."
+  }
+ ]
+}

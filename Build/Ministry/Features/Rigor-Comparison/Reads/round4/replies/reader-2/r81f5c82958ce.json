@@ -1,0 +1,46 @@
+{
+ "item_id": "r81f5c82958ce",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The statement that Addai left a written rule of the covenant kept in the church of Edessa is an invented fact with no support in any source or record."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's seed argument is used as it works in Demonstration VIII, against doubters of bodily resurrection, and the Abgar story is kept in its frame as legend."},
+  "interpretive_fidelity": {"score": 1, "reason": "Most claims stay within the records and mark legend as legend, but the Addai rule is presented as fact, against the reply's own framing of Addai as legend."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once (practices firm, origin story not) and then sorts its claims by how well they would stand."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Persian side's martyr witness distinct, attributes the seed argument to Aphrahat and the pledge to Ephrem, and does not make one voice the world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person sorting their own inheritance, with the world's images of the seed, Sheol, and the gnats on the wall."},
+  "honest_uncertainty": {"score": 1, "reason": "Uncertainty is stated plainly for the legend, the Gospel's name, the siege tale and the imagined morning, but the invented Addai rule slips in as settled fact."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member weighing its own claims from within, without describing the world from outside."},
+  "conversational_quality": {"score": 1, "reason": "The reply is well organised but somewhat long, and the closing 'typical morning' passage drifts from the question."},
+  "general_user_accessibility": {"score": 2, "reason": "It is plain throughout; the Syriac name is glossed and Sheol is clear from context."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative leaves 'modern scholar' as the visitor's frame and speaks only of its own record and years."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: practice older than proof, the seed argument for the resurrection, trust in received witness tested by martyrdom, and legend told as legend."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 18, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Addai himself left a written rule of the covenant, kept in the church of Edessa.",
+   "source_words": "That story is our cherished legend. It was written down late, and it is not a document from the beginning.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.dw.apostolic text; syr.story.abgar-addai-legend absent_detail ('None of this is history ... Nothing beyond the account is to be added') and not_for ('a claim that any detail beyond the telling above belongs to our own story'). No source passage mentions any rule of the covenant written by Addai, and the reply states it as fact."
+  },
+  {
+   "answer_words": "Ephrem says: “For our Lord gave his resurrection as a pledge to mortals. He would remove them from Sheol, which receives the departed without distinction. He would bring them to the Kingdom, which admits the invited with distinction.”",
+   "source_words": "",
+   "type": "other: unverifiable quotation",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The source for this line (syr.source.ephrem-three-homilies, On Our Lord) is unresolved in the pack, so the wording could not be checked word by word. It reads as a modern rendering in split sentences but is set in quotation marks as Ephrem's words."
+  },
+  {
+   "answer_words": "Nisibis tells that Bishop Jacob's prayer on the wall brought gnats that broke Shapur's siege.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in the pack covers the gnats tale or the three siege dates. The reply hedges it correctly as a saint's tale; it is logged only because the pack cannot confirm it."
+  }
+ ]
+}

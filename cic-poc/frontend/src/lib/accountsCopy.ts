@@ -17,7 +17,7 @@ export const accountsCopy = {
   // In the Get more conversations panel and the more menu
   keepHeading: 'Keep your conversations',
   keepBody:
-    'Signing up allows you to keep your conversation and to purchase more conversations. The tokens are held by the account, not by a code in one browser. Codes stay for anyone without an account and for sponsors.',
+    'Signing up lets you keep your conversation. Your free tokens are held by the account, not by a code in one browser. Codes stay for anyone without an account and for sponsors.',
   signInOrUp: 'Sign in or sign up',
   menuSignIn: 'Sign in to keep this conversation',
   menuHome: 'My account',

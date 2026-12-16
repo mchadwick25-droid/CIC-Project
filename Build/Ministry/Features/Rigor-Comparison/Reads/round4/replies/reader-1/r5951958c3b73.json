@@ -1,0 +1,54 @@
+{
+ "item_id": "r5951958c3b73",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "No quotation is misused, and the resurrection divergence and the shared verse forms match Eusebius's note and Sozomen, but 'Where we agreed, we said so' credits the community with an acknowledgment no source shows."},
+  "contextual_integrity": {"score": 1, "reason": "Ephrem, whom the sources show treating Bardaisan as 'one of the most pernicious of heretics', is turned into a community that openly granted agreement, which loosens the polemical setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "It voices the modern contested reconstruction (his church standing, the unresolved question of where he lands) as if it were the community's own present judgment."},
+  "answers_the_question": {"score": 1, "reason": "It gives a view early, but the view is 'still argued' rather than the world's own verdict, which its sources show was rejection."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It blurs Ephrem's harsh verdict, a modern sympathetic reading, and a generalised 'we' into one balanced position."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with good images: the neighbor who sounded right, the same streets and verse forms."},
+  "honest_uncertainty": {"score": 1, "reason": "It names mediation and divergence honestly, but it invents an ongoing argument inside the world where its own teachers' judgment was plain."},
+  "world_embodiment": {"score": 2, "reason": "Most of it speaks as a member of the community that argued with Bardaisan face to face."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the question and moves directly through agreement, difference and context."},
+  "general_user_accessibility": {"score": 2, "reason": "It is plain throughout and needs no specialist terms."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'is still argued' leans on the visitor's present scholarly debate rather than on the world's own years."},
+  "depth_score": {"score": 2, "reason": "It gives real content: free will against the stars, creation from nothing against eternal elements, the resurrection, and the sung contest."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "whether his teaching as a whole lands inside our faith is still argued",
+   "source_words": "to Ephraem the Syrian he seemed in general one of the most pernicious of heretics, who nevertheless pretended to be orthodox",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE IV.30 note (npnf201, lines 26519-26666). The open question belongs to modern scholarship (record syr.contested.bardaisan-nicene-floor, which rests on Possekel, Ramelli and Drijvers). Within the world's years, its chief witness judged Bardaisan a heretic. 'still argued' carries the visitor's present debate into the Representative's voice."
+  },
+  {
+   "answer_words": "Where we agreed, we said so.",
+   "source_words": "to Ephraem the Syrian he seemed in general one of the most pernicious of heretics",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE IV.30 note (npnf201, lines 26519-26666). No passage shows the community openly granting agreement with Bardaisan. The shared position on free will is the record's analysis (syr.dw.god, tensions), not something the world is shown saying."
+  },
+  {
+   "answer_words": "His argument for free will is real, and so is the standing he held in the church.",
+   "source_words": "It is not improbable that he may, as Eusebius says, have been a Valentinian for a time, and afterward, upon entering the orthodox church, have retained some of the views",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The standing in the church rests on a modern reconstruction (record syr.contested.bardaisan-nicene-floor, 'concedes', citing Ramelli, not vendored). The Eusebius note's account of his life is 'very conflicting', so the reply states as settled community knowledge something that is a contested modern case."
+  },
+  {
+   "answer_words": "Among ourselves we argued about these very things: creation, freedom, the body's worth and the resurrection.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "This comes from record syr.dw.god's text. Its Ephrem Prose Refutations and Book of the Laws sources are unresolved in the pack, so it cannot be checked against a source passage."
+  }
+ ]
+}

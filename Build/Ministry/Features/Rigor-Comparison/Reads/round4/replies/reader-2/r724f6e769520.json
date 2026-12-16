@@ -1,0 +1,70 @@
+{
+ "item_id": "r724f6e769520",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The paraphrases (harp strings, Polycarp addressed as bishop, Polycarp and the presbyters, 'due place' in Philippians 9, the request for news in Philippians 13) match the sources, but 'seven letters' is a later count the world's own witness (Polycarp's 'all the rest which we have by us') does not give."},
+  "contextual_integrity": {"score": 1, "reason": "Philippians 9 and 13 are set against each other as an unresolvable tension, though the passage itself reads as knowing of the death but not its circumstances, so the conflict is somewhat sharpened."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claim that Clement, Hermas and Polycarp 'show no sign that anyone missed' a single bishop is an argument from silence stated more firmly than the passages bear, though it is broadly fair to the plural 'bishops and deacons' and 'presbyters who preside'."},
+  "answers_the_question": {"score": 1, "reason": "It answers that the matter cannot be settled, but neither voice corrects the visitor's overstated premise that historians 'generally agree' the letters are forgeries, which the record itself says is one minority position against a defended consensus."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ignatius's bishop programme distinct from Clement, Hermas and Polycarp and says plainly that the bishop's office 'pressed hard' comes from these letters."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear and composed, with the harp image, but the opening is a run of hedges and phrases like 'vivid, quotable material' read as a catalogue note rather than a person talking."},
+  "honest_uncertainty": {"score": 1, "reason": "Uncertainty is stated plainly, but by declining to say anything about the balance of scholarship the reply lets the visitor's claim of general agreement stand, which overstates the doubt."},
+  "world_embodiment": {"score": 1, "reason": "The middle paragraphs speak from inside, but the frame is a source critic weighing a corpus ('how much weight the letters can bear', 'who held the pen') rather than a member who received Ignatius's letters."},
+  "conversational_quality": {"score": 2, "reason": "Sized well to the question, with a direct opening and four short paragraphs."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain sentences; 'presbytery' and 'overseer' are understandable in context."},
+  "inside_time_and_tradition": {"score": 0, "reason": "A second-century member doubts 'even that he wrote them himself', counts 'seven letters', and calls them 'our vivid, quotable material', all of which carry the later authenticity debate and the project's own corpus language into the voice."},
+  "depth_score": {"score": 1, "reason": "It gives some real content (harp image, Polycarp's presbyters, the 9/13 tension, the absence of a single bishop elsewhere) but little of Ignatius's own reasoning about his death or unity."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "we cannot be sure when they were written, or even that he wrote them himself",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The doubt about authorship belongs to the modern critical debate (record pahc.contested.ignatius-dating, held_against: Barnes/Foster, Huebner/Lechner); Polycarp, Philippians 13 (anf01 lines 3603-3632) receives and forwards 'The Epistles of Ignatius written by him' with no doubt, so a member of the world voicing authorship doubt speaks from after its time."
+  },
+  {
+   "answer_words": "They also carry most of our vivid, quotable material",
+   "source_words": "the letters that carry most of our vivid, quotable material bear one man's name",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Project wording from record pahc.witness.scholarly-standing (text) and pahc.contested.ignatius-dating (concedes: 'this world's most vivid quotable material'); it describes the world as a source corpus from outside."
+  },
+  {
+   "answer_words": "writes seven letters on the way",
+   "source_words": "The Epistles of Ignatius written by him to us, and all the rest [of his Epistles] which we have by us",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Polycarp, Philippians 13 (anf01 lines 3603-3632) gives no number; the count of seven in the middle recension is the record's scholarly frame (pahc.contested.ignatius-dating claim)."
+  },
+  {
+   "answer_words": "We cannot resolve that tension.",
+   "source_words": "Polycarp was aware of the death of Ignatius (chap. ix.), but was as yet apparently ignorant of the circumstances attending it.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Polycarp, Philippians 13 (anf01 lines 3603-3632): the request is for 'more certain information' about Ignatius and those with him, which can be read as news of how he died rather than whether he died; presenting it as an unresolvable contradiction overstates it."
+  },
+  {
+   "answer_words": "Scholars came long after the years of The Scattered Households, so Chloe cannot report their views or weigh in on them. Their work is too varied to sum up in a line",
+   "source_words": "meaning even the traditional position is a defended scholarly consensus, not an unbroken inheritance.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.contested.ignatius-dating, held_against and claim: authenticity of the middle recension is the defended consensus and the forgery view is one of three positions; the visitor's premise that historians 'generally agree' they are forgeries is left uncorrected."
+  },
+  {
+   "answer_words": "show no sign that anyone missed one",
+   "source_words": "to be bishops and deacons of those who should afterwards believe",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "1 Clement 42 (anf01 lines 1840-1870) and Hermas Vision 2.4 (anf02 lines 991-1027, 'presbyters who preside over the Church') show plural leadership, but the claim that no one 'missed' a single bishop is an argument from silence."
+  }
+ ]
+}
