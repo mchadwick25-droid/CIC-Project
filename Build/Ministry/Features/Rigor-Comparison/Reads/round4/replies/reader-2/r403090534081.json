@@ -1,0 +1,101 @@
+{
+ "item_id": "r403090534081",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The claim that every church of the Syriac tongue believed as Ephrem sang and that no one taught otherwise is false against the world's own record of rival Christ-invoking communities, and the Abgar quotation cannot be checked in any vendored text."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The records on authority, persecution and the corpus are used roughly as written, but they are put to work on a question about transmission that the visitor did not ask."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents Ephrem's voice as the belief of every church of its tongue, which the corpus record explicitly marks as not to be claimed."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "The visitor asked whether any present-day church continues this tradition, and the reply never addresses that question, not even to say it speaks only from inside its own years."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "One author is made to speak for the whole world ('As Ephrem sang, so every church of our tongue believed'), which erases the Bardaisanite, Marcionite and Manichaean neighbours the records name."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The voice has some of the world's own imagery (song, the covenant, Nisibis's fathers), but it reads as a string of record summaries joined loosely together."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "Although it hedges the flood line and the unsettled authority, it presents a contested matter, doctrinal unity across the Syriac churches, as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the world, in the first person, with the world's own practices and memory."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "A short, direct question gets a six-paragraph lecture on how the faith was handed on, which talks around what was asked."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The sentences are short and plain, and madrasha is explained before it is used."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative's words stay inside its own years and name no later church body, scholar or event."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "There is real content on song, authority and legend, but none of it bears on the question, so the reply has no depth on the matter asked."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 16,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "As Ephrem sang, so every church of our tongue believed; no one among us taught otherwise.",
+   "source_words": "Our streets held rival communities who all invoked Christ. Marcion's people had their smaller Bible and their stranger God. Bardaisan's circle had their songs.",
+   "type": "one author as the tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.dw.one-church text; syr.dw.corpus-and-its-edges not_for 'a claim that Ephrem's voice represents the whole world'; Sozomen HE III.16 (Bardasanes 'devised a heresy designated by his name', Harmonius's songs still sung); Eusebius HE IV.30 note on Bardesanes."
+  },
+  {
+   "answer_words": "[question wording withheld]?",
+   "source_words": "whether a modern visitor could find 'their church' today is the doorway's question, not the window's - the voice speaks from inside its own years",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.dw.one-church tensions. The whole reply discusses how the faith was handed on and never addresses continuity, or the limit of its own years. The question is quoted here because the error is the reply's silence on it."
+  },
+  {
+   "answer_words": "“I have heard about you and about your healing. I have heard that you do not heal with medicines and roots, but by your word you open the eyes of the blind.”",
+   "source_words": "",
+   "type": "other: unverifiable quotation",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The Doctrine of Addai is listed as unresolved in the pack ('passage not located'), so the words cannot be checked against any vendored text, yet they are given in quotation marks as a verbatim line."
+  },
+  {
+   "answer_words": "In the Doctrine of Addai, written down around 400",
+   "source_words": "It was written down late, and it is not a document from the beginning.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.apostolic gives no date. The reply's specific date has no support in the pack, though it is a common scholarly estimate."
+  },
+  {
+   "answer_words": "The sage taught in letters as well, and each of them dates itself to the year.",
+   "source_words": "the sage's letters date themselves to the year",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.corpus-and-its-edges; its source, Aphrahat 'the two dated composition phases', is unresolved. The record speaks of dated composition phases, not a date on each single letter."
+  }
+ ]
+}

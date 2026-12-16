@@ -1,0 +1,62 @@
+{
+ "item_id": "r701873ca994f",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The long Timothy quotation and the Palladius-Didymus details appear in no pack passage or openable file, so they cannot be checked word for word, though nothing in the pack contradicts them."},
+  "contextual_integrity": {"score": 1, "reason": "Timothy's canonical answers on practice are pulled into a reply about a living tradition, which loosely changes their purpose, though they are flagged as 'belong to his own day'."},
+  "interpretive_fidelity": {"score": 1, "reason": "'after the break between Origen and his bishop Demetrius, the weight of formation moved toward the bishop's teaching' is interpretation stated as fact, and the record marks the Pantaenus-Clement-Origen school line as contested."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives only a vague line ('Many churches today trace part of their story back') and names no church, and Theon answers a different question about how the tradition was handed on."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It separates the whole-community channel from the school channel, marks Timothy's answers as his own day's, and limits its claims to the part of the community the sources reach."},
+  "natural_and_engaging": {"score": 1, "reason": "The Theon part reads well, but the long block of numbered questions and answers is stiff and list-like."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that only the literate, male part of the community is shown and that wider practice is left open."},
+  "world_embodiment": {"score": 2, "reason": "Theon speaks from inside: 'We held what had been handed down to us', 'the washing that made new'."},
+  "conversational_quality": {"score": 1, "reason": "It is long, and the quoted canon list goes well past what the question needs."},
+  "general_user_accessibility": {"score": 1, "reason": "'catechumen', 'the offering' and 'illuminated' come inside the quotation, and only 'illuminated' is glossed."},
+  "inside_time_and_tradition": {"score": 1, "reason": "It relies on Palladius's account of Didymus, a text written after the world's horizon, as a source the voice can cite."},
+  "depth_score": {"score": 1, "reason": "It gives the tradition's two channels of handing-on and its stages of formation in outline, but little of the tradition's own reasoning."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 18, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Visitor asked whether any present-day church continues the tradition; the Facilitator, who may speak of the present, gives no actual answer."
+  },
+  {
+   "answer_words": "Palladius met Didymus four times over ten years; blind from the age of four, Didymus never learned to read, yet he interpreted Scripture word by word.",
+   "source_words": "Stay inside our own years. Writings from after them sit among the texts, but they are not ours to cite.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions 4 and thinness ('We cannot speak for Didymus in his own words'); Palladius's Lausiac History is not in the pack and was written after the horizon."
+  },
+  {
+   "answer_words": "“Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance. What should be done in this case? Answer. Let him be illuminated, that is, baptized, for he is called by God. ... Question VIII. Should a woman who has just given birth keep the Paschal fast? Answer. No. ... Question X. Is a sick man required to keep the Paschal fast? Answer. No. Question XI. A clergyman is called to celebrate a marriage, and he has heard that it is incestuous. Should he comply and perform the offering? Answer. No; he must not share in other men's sins.”",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in the pack contains Timothy's Canonical Answers, and no openable file was named for them; the quotation, its numbering and its wording cannot be checked verbatim."
+  },
+  {
+   "answer_words": "after the break between Origen and his bishop Demetrius, the weight of formation moved toward the bishop's teaching",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage states this shift; alx.force.transmission-ongoing marks the school succession as contested and resting on Eusebius."
+  },
+  {
+   "answer_words": "In the school, study and the bond between teacher and student were not a preparation for change; they were the path of the soul's change.",
+   "source_words": "What is contested is its INSTITUTIONAL form and continuity before Origen's era.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Speaks of 'the school' without the contested flag carried by alx.term.catechetical-school and alx.force.transmission-ongoing."
+  }
+ ]
+}

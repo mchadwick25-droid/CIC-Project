@@ -1,0 +1,54 @@
+{
+ "item_id": "r91def70aeb2b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Clement passage is attributed correctly and keeps its sense, but what appears in quotation marks is a modern re-rendering, not the source's words ('He, the true, the Sicilian bee, gathering ... engendered in the souls of his hearers')."},
+  "contextual_integrity": {"score": 2, "reason": "Clement's tribute is used as what it is, a personal memory of a teacher, and it is not stretched into evidence of how a school was organized."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claim that the teaching bond 'weakened after the break between Origen and Demetrius, as the weight of formation moved toward the bishop's teaching' is stated as fact, and no source in the pack shows it."},
+  "answers_the_question": {"score": 1, "reason": "Theon speaks to the substance (teachers and students are well attested, an institution is not), but never says directly whether this undercuts the tradition's self-understanding."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Clement's personal tribute, Eusebius's construction and Gregory's Caesarean account distinct, and it places the Gregory account outside Alexandria."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking and uses Clement's own image of the bee."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that whether there was a formal school is open and that the succession rests on one historian."},
+  "world_embodiment": {"score": 1, "reason": "The opening paragraph speaks in a modern source-critical register ('rests almost entirely on Eusebius', 'we hold it open'), describing the world from outside."},
+  "conversational_quality": {"score": 2, "reason": "It is of a fitting length and stays on the topic of school versus circle."},
+  "general_user_accessibility": {"score": 1, "reason": "The 'Sicilian bee' image is left unexplained, and an ordinary reader may not see that it is high praise for wide, digested learning."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The voice takes up modern historiography and the project's own wording ('rests almost entirely on Eusebius', 'The teachers and their students are what our sources show well'), voicing a later scholarly doubt as the community's own position."},
+  "depth_score": {"score": 1, "reason": "It gives Clement's tribute and the didaskalos ideal, but little of the tradition's own reasoning about why teaching was soul-to-soul formation (for example, Clement's 'soul joined with soul' in sowing the word)."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "The picture of a school with an unbroken line of heads, from Pantaenus to Clement, Origen, Heraclas and Dionysius, rests almost entirely on Eusebius, so we hold it open rather than settled.",
+   "source_words": "Whether a formal institution with an office and a succession stood behind that memory was not a question the community itself stopped to settle.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.catechetical-school, senses.informational; the phrase repeats the use_note and held_against of alx.contested.didaskaleion-institution, which give modern scholarship's verdict, not a view the world held."
+  },
+  {
+   "answer_words": "The teachers and their students are what our sources show well. Whether a formal institution stood behind them, with an office handed from head to head, our own writings leave open.",
+   "source_words": "What our sources show well is the teachers and students. That it was a formal school rests almost entirely on Eusebius.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.catechetical-school, plain_meaning; this is the project's own wording, spoken as the world's view of its own records."
+  },
+  {
+   "answer_words": "“He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.”",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf02 lines 27492-27495 (Stromata I.1); the meaning is kept, but the words in quotation marks are the record's modern_rendering, not the source text."
+  },
+  {
+   "answer_words": "it weakened after the break between Origen and Demetrius, as the weight of formation moved toward the bishop's teaching",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source passage or record in the pack states this shift; alx.contested.didaskaleion-institution says only that the institutional form before Origen's era is contested."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "item_id": "r531f0e3a9871",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The claim that later councils condemned Bardaisan by name and settled the matter for good has no support in any source or record in the pack."},
+  "contextual_integrity": {"score": 1, "reason": "The contested-claim and doctrine records are used largely as written, but the closing line of the first paragraph overturns the record's point that the question stays contested."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents a settled verdict ('settled the matter for good') that the contested-claim record says the evidence does not establish."},
+  "answers_the_question": {"score": 2, "reason": "It answers early with a view: a rival with real common ground, whose teaching parts from ours on the resurrection and the elements."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'Our teachers' blurs what is largely Ephrem's own polemic into the world's collective action, though it marks the judgment as 'our side of the argument'."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's image of a neighbour who sounded right and arguments in the same streets and verse forms."},
+  "honest_uncertainty": {"score": 0, "reason": "It says the question 'is still argued' and then that councils 'settled the matter for good', so a contested matter is ultimately presented as closed."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's rivalry with Bardaisan, as a member would."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to a nuanced question and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain and needs no specialist knowledge."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative tells what came after its years ('Later councils would condemn Bardaisan by name')."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's actual distinctions: free will against fate, creation from nothing against eternal elements, the resurrection, and the mediated evidence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Later councils would condemn Bardaisan by name, and that settled the matter for good.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "The Representative narrates events after its own years (record syr.contested.bardaisan-nicene-floor years 200-373). No source passage or record mentions any conciliar condemnation of Bardaisan."
+  },
+  {
+   "answer_words": "Later councils would condemn Bardaisan by name, and that settled the matter for good.",
+   "source_words": "The claim that Bardaisan's theology lands inside the creed's content is contested",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.contested.bardaisan-nicene-floor use_note (formation_confidence Contested; not_for 'a claim that Bardaisan is simply a heretic'). It also contradicts the reply's own 'is still argued' in the opening sentence."
+  },
+  {
+   "answer_words": "Our teachers answered him as a rival",
+   "source_words": "The boundary is substantially Ephrem's own rhetorical achievement ... Ephrem-concentrated: Aphrahat never engages the triad by name.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.heresiological-self-definition description and not_for ('a claim that Aphrahat engaged the triad by name')."
+  },
+  {
+   "answer_words": "whether his teaching as a whole lands inside our faith is still argued",
+   "source_words": "while to Ephraem the Syrian he seemed in general one of the most pernicious of heretics",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE IV.30, note (npnf201 lines 26519-26666). The open dispute is the modern scholarly one; 'still argued' leans on the visitor's present."
+  }
+ ]
+}

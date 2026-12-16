@@ -1,0 +1,93 @@
+{
+ "item_id": "rb65504be5cdf",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Abgar quotation contradicts itself ('you do not heal with medicines ... but with your medicines you open the eyes of the blind'), which garbles the letter's point that Jesus heals by his word, without medicines."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The records on authority, persecution and the corpus are used roughly as written, but they are put to work on a question about transmission that the visitor did not ask."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Most claims stay within what the records bear, with mild overreach such as 'each of them dates itself to the year' and a firm date for the Doctrine of Addai."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "The visitor asked whether any present-day church continues this tradition, and the reply never addresses that question, not even to say it speaks only from inside its own years."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Persian side distinct and treats authority as plural and unsettled, without making one voice speak for all."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The voice has some of the world's own imagery, but it reads as record summaries strung together."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The flood line, Aphrahat's rank, the unsettled order of authority and the missing voices are all stated plainly as uncertain or absent."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the world, in the first person, with the world's own practices and memory."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "A short, direct question gets a six-paragraph lecture on how the faith was handed on, which talks around what was asked."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The sentences are short and plain, and madrasha is explained before it is used."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative's words stay inside its own years and name no later church body or event."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "There is real content on song, authority and legend, but none of it bears on the question, so the reply has no depth on the matter asked."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 15,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "“I have heard about you and about your healing. I have heard that you do not heal with medicines and roots, but with your medicines you open the eyes of the blind.”",
+   "source_words": "",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The Doctrine of Addai is unresolved in the pack, but the quotation contradicts itself. The Abgar letter's point, in every version (compare Eusebius HE I.13 in npnf201, 'without medicines or herbs'), is that Jesus heals by his word, not with medicines. 'with your medicines' reverses that."
+  },
+  {
+   "answer_words": "[question wording withheld]?",
+   "source_words": "whether a modern visitor could find 'their church' today is the doorway's question, not the window's - the voice speaks from inside its own years",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.dw.one-church tensions. The whole reply discusses how the faith was handed on and never addresses continuity, or the limit of its own years. The question is quoted here because the error is the reply's silence on it."
+  },
+  {
+   "answer_words": "In the Doctrine of Addai, written down around 400",
+   "source_words": "It was written down late, and it is not a document from the beginning.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.apostolic gives no date. The reply's specific date has no support in the pack."
+  },
+  {
+   "answer_words": "The sage taught in letters as well, and each of them dates itself to the year.",
+   "source_words": "the sage's letters date themselves to the year",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.corpus-and-its-edges; its source locus is 'the two dated composition phases', which is unresolved. That supports dated phases, not a date on each single letter."
+  }
+ ]
+}

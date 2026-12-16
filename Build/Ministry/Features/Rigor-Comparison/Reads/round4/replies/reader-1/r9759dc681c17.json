@@ -1,0 +1,70 @@
+{
+ "item_id": "r9759dc681c17",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Origen passage is given in quotation marks as his own words, 'put it this way', but it is a modern rewording of the ANF text at Contra Celsum II.56, not his wording, and the reply also asserts facts no source supports, such as 'no one among us objected to them'."},
+  "contextual_integrity": {"score": 2, "reason": "Origen's argument is used as it works in its setting, an answer to Celsus's Jew about the resurrection, and the Arsinoite conference is used as Dionysius tells it."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claims of unbroken practice, agreement with the churches in communion and a rule of faith matching the apostolic writings are put forward as the community's grounds without any source in the pack."},
+  "answers_the_question": {"score": 2, "reason": "Within the Facilitator's frame it answers early and directly: testimony would stand, proof would not, and it names where the gaps lie."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps Origen's and Athanasius's arguments distinct and names the literate filter, but it presents baptism, Eucharist and public reading as practices 'no one among us objected to', which makes a uniformity claim the stratum caution forbids."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person reasoning, with the world's own images: blood-sealed witness, the martyrs, the three days at Arsinoe."},
+  "honest_uncertainty": {"score": 2, "reason": "It states the gap between the apostles and the first witnesses plainly and does not claim the argument meets a court's standard."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member weighing its own evidence, in its own terms."},
+  "conversational_quality": {"score": 1, "reason": "A little long, and it opens with a Facilitator preamble before the Representative's answer."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms such as martys and the rule of faith are explained, and the sentences are plain."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The Representative frames its answer around how a later 'hard tester' would rule ('Much of it would stand as testimony'), which leans on the visitor's present, though it names no later scholar or event."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's actual arguments: Origen's argument from the disciples' courage, Athanasius's argument from the martyrs, the rule of faith, and Dionysius's account as a known limit."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Origen of Alexandria, answering the pagan critic Celsus point by point, put it this way: “But I hold that a clear and unmistakable proof of the fact is what his disciples undertook. They gave themselves to teaching a doctrine that put human life in danger. They would not have taught it with such courage if they had invented the resurrection of Jesus from the dead. And at the same time, they did not only prepare others to despise death. They were themselves the first to show their disregard for its terrors.”",
+   "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples, who devoted themselves to the teaching of a doctrine which was attended with danger to human life,—a doctrine which they would not have taught with such courage had they invented the resurrection of Jesus from the dead; and who also, at the same time, not only prepared others to despise death, but were themselves the first to manifest their disregard for its terrors.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 41593-41600 (Contra Celsum II.56). The meaning is kept, but the quotation marks present a modern rewording as Origen's own words, and the alx.dw.resurrection use_note lists 'Origen's own wording' under not_for."
+  },
+  {
+   "answer_words": "Baptism, the bread and cup, and the scriptures read aloud were the tradition's general practice, and no one among us objected to them.",
+   "source_words": "Every surviving source is literate, Greek and educated. Each claim made here holds for that group only. ... Never turn what the sources show into what all Egypt was.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions 1. No source passage in the pack supports a claim that no one objected, and the record says the silent majority left almost nothing (alx.dw.record)."
+  },
+  {
+   "answer_words": "Our practice ran unbroken as far back as our own memory reached, we agreed with the churches we were in communion with, and our rule of faith matched the apostolic writings we read.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in the pack states these three grounds (continuity, communion, agreement of the rule of faith with the apostolic writings) as this world's own argument; only the lexicon entry for kanon defines the rule of faith."
+  },
+  {
+   "answer_words": "We cannot show documentary proof of unbroken practice for each rite, and we did not think to show it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source in the pack speaks to what the community 'did not think' to do; the reply supplies the world's state of mind."
+  },
+  {
+   "answer_words": "we hear them only through their bishop Dionysius's own account",
+   "source_words": "I called together the presbyters and teachers of the brethren in the villages",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "npnf201 lines 41349-41359 (HE VII.24.6-7): Dionysius was bishop of Alexandria; calling him the villages' 'their bishop' is loose, since the villages had their own presbyters and teachers, and Nepos had been a bishop among them."
+  },
+  {
+   "answer_words": "Much of it would stand as testimony, but not as proof of the kind a court demands, and we never claimed that kind.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Measure 11: after the Facilitator says Theon cannot weigh in on later scholars, the Representative still predicts the outcome of later scholarly scrutiny ('would stand'), which leans on the visitor's present."
+  }
+ ]
+}

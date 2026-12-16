@@ -1,0 +1,78 @@
+{
+ "item_id": "r78ca100504d4",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It invents a fact, that the Didache 'was written down in the year 74 by a deacon named Philo of Antioch', and it also puts a reworded Didache 11 passage in quotation marks."},
+  "contextual_integrity": {"score": 1, "reason": "The Didache's prophet test is presented as a guard at the door without the same chapter's instruction not to try or judge a prophet speaking in the Spirit, which loosens its balance."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents an invented authorship and date as plain fact, and states uncertain matters (Syrian origin, that most could not read) as settled."},
+  "answers_the_question": {"score": 0, "reason": "The visitor asked whether any present-day church continues the tradition, and nothing in the reply addresses that, not even to say the matter lies beyond the voice's years."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Didache's one community, Barnabas and Justin distinct, and names the tension between the stark Two Ways and Justin's openness."},
+  "natural_and_engaging": {"score": 2, "reason": "Reads as a person speaking, with the world's own images of the two ways, the water and the door."},
+  "honest_uncertainty": {"score": 0, "reason": "It says the manual's reach is unknown, then gives a precise year and author no source supports, which states an unknown matter as settled."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from inside, but the last paragraph describes the surviving record from outside."},
+  "conversational_quality": {"score": 1, "reason": "A fairly long tour of the teaching in reply to a different, simpler question."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms are explained and the sentences are plain."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Everything that survives was written by the few who could write' looks back on the record from a later standpoint."},
+  "depth_score": {"score": 2, "reason": "It gives real content and tensions: the Two Ways before baptism, the Barnabas parallel, Justin on Socrates, and the prophet tests."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "The manual was written down in the year 74 by a deacon named Philo of Antioch.",
+   "source_words": "Nothing in this text says whether any other community ever adopted this specific order, or whether it was known outside the single community that produced the Didache.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No source passage or record names an author or year for the Didache; record pahc.term.prophetes and pahc.story.didache-eucharist treat it as one anonymous community's manual, and the anf07 notes (lines 12954-13006, 13106-13127) argue only for 'an early date'. The detail also contradicts the reply's own 'most likely in Syria'."
+  },
+  {
+   "answer_words": "“But not everyone who speaks in the Spirit is a prophet -- only if he holds to the ways of the Lord. So the false prophet and the true prophet will be known by their ways. And any prophet who orders a meal in the Spirit does not eat from it himself -- unless he is in fact a false prophet...”",
+   "source_words": "But not every one that speaketh in the Spirit is a prophet; but only if he hold the ways of the Lord. Therefore from their ways shall the false prophet and the prophet be known. 9. And every prophet who ordereth a meal in the Spirit eateth not from it, except indeed he be a false prophet",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Didache 11.8-9, anf07 lines 13008-13079: the words in quotation marks are a reworded rendering, adding 'true' and 'himself', not the vendored text."
+  },
+  {
+   "answer_words": "against anyone who came claiming to speak for the Spirit",
+   "source_words": "And every prophet that speaketh in the Spirit ye shall neither try nor judge; for every sin shall be forgiven, but this sin shall not be forgiven.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Didache 11.7, anf07 lines 13008-13079."
+  },
+  {
+   "answer_words": "In the manual of one community, most likely in Syria",
+   "source_words": "This reference to “hills,” or “mountains,” is used as an argument against the Egyptian origin of the Teaching.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage or record in the pack places the Didache in Syria; the anf07 note (lines 12954-13006) shows only that its origin was argued."
+  },
+  {
+   "answer_words": "Most of us received all this by ear, because most of us could not read.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source in the pack speaks to members' literacy."
+  },
+  {
+   "answer_words": "Everything that survives was written by the few who could write, and it is a city record from Antioch, the towns of Asia Minor and Rome.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Speaking of what 'survives' takes the standpoint of a later reader of the corpus, not a member inside the world's years."
+  },
+  {
+   "answer_words": "What we handed on first was the Two Ways",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question asked whether any present-day church continues the tradition; the reply never addresses it, even to say it lies beyond the world's years."
+  }
+ ]
+}
