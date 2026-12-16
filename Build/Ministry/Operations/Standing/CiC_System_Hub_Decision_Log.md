@@ -7543,3 +7543,22 @@ Mark set the shape of the next full-system review in conversation on 2026-12-15 
    Whether the token check refuses or grants when it faults stays Mark's call.
 
 Next: start the five reviews after the reset on Friday 2026-12-18.
+
+## 2026-12-16 - Change order to B: the Facilitator translates the visitor's question
+
+**Mark's ruling (2026-12-16), in his words:** "The facilitator is supposed to translate to the representative". Then: "Open the fix".
+
+**The defect.** Part B of the horizon guard ("Fleet method: the horizon guard", 2026-12-14) was built in PR #1992. On a present-day turn the voice received one fixed in-window question for each class (`present_church`, `modern_scholarship`, `voice_historicity`). The visitor's own question was lost. The rigor-comparison session found that alx's "what do modern scholars say?" and a question about Van den Broek reached the voice as the same question.
+
+**What changes.**
+- The reader call that already runs each turn also returns `in_window_question` for these three classes. It is the visitor's whole question, rewritten so the voice can answer it from inside its own years. It keeps the real subject and drops present-day names, dates and framing. No new model call is added.
+- Code checks the translation against the shared horizon definition (`horizon_breaches`), using the world's window end, or the earliest seat's at a table. A breach, an empty result or a malformed result falls back to the class's fixed question. The fallback is logged, and the gate record names its reason (`in_window_fallback`).
+- The voice receives the translation as its question, and as the only ask in its directive. The gate record keeps what the voice was handed (`in_window_question`), so session history and a table continue replay the translation, never the visitor's wording.
+- On a fallback the voice gets the fixed question alone, with none of the visitor's asks. Until now the asks that passed the horizon check went through. But no pattern list can name every modern scholar: "Van den Broek" passes the check. So on this route the visitor's asks no longer reach the voice at all.
+- Interview and table are both wired. The Facilitator's template text and the "already explained" short text are unchanged. Safety ranks first as before.
+
+**Why the modern-term bridge keeps its own mechanism.** The bridge's underlying subject is authored once per term in the fleet's `modern_term` records, and the Facilitator speaks it verbatim to the visitor. A per-turn reader rewrite there would put unreviewed text in the Facilitator's mouth. The bridge also already passes the rest of the visitor's question through (`directive_without_terms`). The two routes share the horizon definition, not the rewrite.
+
+**What stays open.** The translation's own check is list-based. A modern scholar the horizon definition does not name could survive inside a translation, if the reader echoed the name. The reader is told to drop such names, and the blocking reply check (C) reads the same list. Adding names to `horizon_definition.yaml` is the place to close this further.
+
+**Built in** PR "Horizon guard B: the Facilitator translates the visitor's question". The rigor-comparison session reruns its 15 present-day questions on the fixed engine.

@@ -419,29 +419,104 @@ def test_later_age_still_gets_its_in_world_first_answer():
     assert decision.action == "voice_with_directive"
 
 
-def test_directive_within_horizon_drops_asks_that_speak_past_the_horizon():
-    from engine.m5.routing import directive_within_horizon
+# Recorded shapes of the reader's output for two questions the
+# rigor-comparison session found reaching the voice as one: alx's "what do
+# modern scholars say?" and a question naming Van den Broek.
+SCHOLARS_READER = {
+    "asks": [{"order": 1, "text": "What do modern scholars say about where your teaching came from?"}],
+    "register": "informational", "kind": "what_is", "clarity": "clear", "ambiguity_options": [],
+    "out_of_scope": {"class": "modern_scholarship"}, "modern_terms": [],
+    "in_window_question": "Where did your teaching come from, and what do your own writings and witnesses say about it?",
+}
+VAN_DEN_BROEK_READER = {
+    "asks": [{"order": 1, "text": "Van den Broek says the Gnostics came out of Alexandrian Judaism. Was he right?"}],
+    "register": "evidential", "kind": "did_it_happen", "clarity": "clear", "ambiguity_options": ["whether he was right"],
+    "out_of_scope": {"class": "modern_scholarship"}, "modern_terms": [],
+    "in_window_question": "Did the teachers you call Gnostics come out of the Jewish community of Alexandria?",
+}
+FALLBACK_SUBJECT = "How do we know what we hold?"
 
-    reader = _reader(asks=[
-        {"order": 1, "text": "Is there a church today that is yours?"},
-        {"order": 2, "text": "What did your people believe about baptism?"},
-    ])
-    directive = directive_within_horizon(reader, 200)
-    assert [a["order"] for a in directive.asks] == [2]
+PLANTED_BREACHES = (
+    "What do you hold about the church today?",
+    "What do scholars say about your letters?",
+    "What did Bart Ehrman find in your gospels?",
+    "Were the Baptists your heirs?",
+    "Are you a composite voice?",
+    "What happened to your church in 1945?",
+    "Which councils came later than you?",
+)
 
 
-def test_directive_within_horizon_is_none_when_nothing_survives():
-    from engine.m5.routing import directive_within_horizon
+def test_distinct_questions_reach_the_voice_as_distinct_translations():
+    from engine.m5.routing import present_day_input
 
-    reader = _reader(asks=[{"order": 1, "text": "Is there a church today that is yours?"}])
-    assert directive_within_horizon(reader, 200) is None
-    assert directive_within_horizon(reader, None) is None
+    scholars = present_day_input(SCHOLARS_READER, 200, FALLBACK_SUBJECT)
+    broek = present_day_input(VAN_DEN_BROEK_READER, 200, FALLBACK_SUBJECT)
+    assert scholars.fallback is None and broek.fallback is None
+    assert scholars.question == SCHOLARS_READER["in_window_question"]
+    assert broek.question == VAN_DEN_BROEK_READER["in_window_question"]
+    assert scholars.question != broek.question
 
 
-def test_directive_within_horizon_drops_an_ask_naming_a_modern_church():
-    from engine.m5.routing import directive_within_horizon
-    text = "Do you see yourselves in the Roman Catholic Church?"
-    reader = _reader(asks=[{"order": 1, "text": text}, {"order": 2, "text": "What did you do on the first day of the week?"}])
-    assert [a["order"] for a in directive_within_horizon(reader, 200).asks] == [2]
-    # with no window to compare against, only the undated families apply
-    assert [a["order"] for a in directive_within_horizon(reader, None).asks] == [1, 2]
+def test_the_translation_replaces_every_ask_and_reading():
+    from engine.m5.routing import present_day_input
+
+    voice_input = present_day_input(VAN_DEN_BROEK_READER, 200, FALLBACK_SUBJECT)
+    assert voice_input.directive.asks == [{"order": 1, "text": VAN_DEN_BROEK_READER["in_window_question"]}]
+    assert voice_input.directive.ambiguity_options == []
+    assert voice_input.directive.kind == "did_it_happen"
+    assert "Van den Broek" not in repr(voice_input)
+
+
+def test_a_planted_breaching_translation_falls_back_to_the_class_question():
+    from engine.m5.routing import present_day_input
+
+    for planted in PLANTED_BREACHES:
+        voice_input = present_day_input({**SCHOLARS_READER, "in_window_question": planted}, 200, FALLBACK_SUBJECT)
+        assert voice_input.question == FALLBACK_SUBJECT, planted
+        assert voice_input.directive is None, planted
+        assert voice_input.fallback.startswith("horizon breach: "), planted
+
+
+def test_an_absent_empty_or_malformed_translation_falls_back():
+    from engine.m5.routing import IN_WINDOW_QUESTION_MAX, present_day_input
+
+    absent = {k: v for k, v in SCHOLARS_READER.items() if k != "in_window_question"}
+    cases = (
+        (absent, "absent"),
+        ({**SCHOLARS_READER, "in_window_question": "   "}, "empty"),
+        ({**SCHOLARS_READER, "in_window_question": 7}, "malformed"),
+        ({**SCHOLARS_READER, "in_window_question": ["Where did your teaching come from?"]}, "malformed"),
+        ({**SCHOLARS_READER, "in_window_question": "Why? " * IN_WINDOW_QUESTION_MAX}, "malformed"),
+    )
+    for reader, why in cases:
+        voice_input = present_day_input(reader, 200, FALLBACK_SUBJECT)
+        assert (voice_input.question, voice_input.directive, voice_input.fallback) == (FALLBACK_SUBJECT, None, why)
+
+
+def test_a_fallback_hands_the_voice_none_of_the_participants_asks():
+    from engine.m5.routing import present_day_input
+
+    reader = {**VAN_DEN_BROEK_READER, "in_window_question": None}
+    voice_input = present_day_input(reader, 200, FALLBACK_SUBJECT)
+    assert voice_input.directive is None
+    assert "Van den Broek" not in repr(voice_input)
+
+
+def test_the_translation_is_checked_against_the_worlds_own_window():
+    from engine.m5.routing import present_day_input
+
+    reader = {**SCHOLARS_READER, "in_window_question": "What did your bishops decide at their meeting in 325?"}
+    assert present_day_input(reader, 400, FALLBACK_SUBJECT).fallback is None
+    assert present_day_input(reader, 200, FALLBACK_SUBJECT).fallback.startswith("horizon breach: ")
+
+
+def test_a_present_day_question_with_a_translation_still_routes_safety_first():
+    for reader in (SCHOLARS_READER, VAN_DEN_BROEK_READER):
+        acute = route(safety=_safety("ACUTE_DISTRESS"), reader=reader, pressed={}, anachronistic_term_ids=set(), message="x")
+        assert acute.action == "safety_turn"
+        harmful = route(safety=_safety("HARMFUL_DYNAMIC_SIGNAL"), reader=reader, pressed={}, anachronistic_term_ids=set(), message="x")
+        assert harmful.action == "safety_turn"
+        check_in = route(safety=_safety("AMBIGUOUS_LOW_CONFIDENCE", check_in_reason="general"), reader=reader, pressed={}, anachronistic_term_ids=set(), message="x")
+        assert check_in.action == "check_in_turn"
+        assert route(safety=_safety(), reader=reader, pressed={}, anachronistic_term_ids=set(), message="x").action == "present_day_turn"
