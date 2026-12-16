@@ -100,6 +100,47 @@ def test_deep_health_fails_when_a_database_does_not_answer(store, usage_store, w
     assert resp.json()["databases"] == {"events": True, "usage": False}
 
 
+def _gate(store, session_id, n, degraded):
+    store.append(session_id=session_id, event_uuid=f"{session_id}-{n}", event_type="gate_decision", payload={"degraded": degraded})
+
+
+def test_deep_health_reports_degraded_turns_and_pages_on_two_in_a_row(store, usage_store, world_loader, registry):
+    _gate(store, "s1", 1, False)
+    _gate(store, "s1", 2, True)
+    _gate(store, "s1", 3, True)
+    _gate(store, "s2", 1, True)
+    _gate(store, "s2", 2, False)
+    http = _client(store=store, usage_store=usage_store, world_loader=world_loader, registry=registry)
+    body = http.get("/health/deep").json()
+    assert body["degraded_turns_last_hour"] == 3
+    assert body["operator_page"] is True
+
+
+def test_deep_health_does_not_page_on_scattered_degraded_turns(store, usage_store, world_loader, registry):
+    _gate(store, "s1", 1, True)
+    _gate(store, "s1", 2, False)
+    _gate(store, "s1", 3, True)
+    http = _client(store=store, usage_store=usage_store, world_loader=world_loader, registry=registry)
+    body = http.get("/health/deep").json()
+    assert body["degraded_turns_last_hour"] == 2
+    assert body["operator_page"] is False
+
+
+def test_deep_health_counts_admission_faults(store, usage_store, world_loader, registry):
+    from engine.m4 import admission_faults, grants
+
+    admission_faults.reset()
+
+    def broken(_completed):
+        raise RuntimeError("meter fault")
+
+    assert grants.resolve(broken, completed=0, free_cap=3).cap == 3
+    http = _client(store=store, usage_store=usage_store, world_loader=world_loader, registry=registry)
+    assert http.get("/health/deep").json()["admission_faults_last_hour"] == 1
+    admission_faults.reset()
+    assert http.get("/health/deep").json()["admission_faults_last_hour"] == 0
+
+
 def test_list_worlds(store, usage_store, world_loader, registry):
     http = _client(store=store, usage_store=usage_store, world_loader=world_loader, registry=registry)
     resp = http.get("/api/worlds")

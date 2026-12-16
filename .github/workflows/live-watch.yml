@@ -32,5 +32,6 @@ jobs:
       - run: python3 tools/live_watch.py
         env:
           ENGINE_URL: https://cic-engine.onrender.com
+          PUBLIC_URL: https://app.churchinconversation.com
           REPO: ${{ github.repository }}
           GITHUB_TOKEN: ${{ github.token }}
