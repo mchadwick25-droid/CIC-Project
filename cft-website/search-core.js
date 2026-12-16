@@ -85,7 +85,7 @@
   // How a sourced name is described to the visitor. The words come from the kind the names file records.
   const NAME_NOTE = {
     o: 'another name', l: 'an older name', p: 'another spelling',
-    x: 'a name its opponents gave it',
+    x: 'a name its opponents gave it', t: 'told in this entry',
   };
 
   // Dates: "1054", "c. 1054", "1054 AD", "1000-1100", "1000 to 1100", "11th century".

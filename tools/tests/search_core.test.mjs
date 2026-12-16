@@ -81,6 +81,7 @@ test('a sourced name keeps its kind, so the screen can say who gave it', () => {
   assert.equal(hit.via, 'x');
   assert.equal(S.NAME_NOTE[hit.via], 'a name its opponents gave it');
   assert.equal(S.NAME_NOTE.l, 'an older name');
+  assert.equal(S.NAME_NOTE.t, 'told in this entry');
 });
 
 test('a country finds the entries that list it, and an older name finds the country', () => {

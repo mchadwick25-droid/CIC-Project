@@ -16,7 +16,7 @@ export { TEXT_PATHS, visibleText };
 
 export const NAME_KIND = { name: 'n', short: 's', everyday: 'e', other: 'o' };
 export const SOURCED_KIND = {
-  'other name': 'o', 'older name': 'l', spelling: 'p', 'name given by opponents': 'x',
+  'other name': 'o', 'older name': 'l', spelling: 'p', 'name given by opponents': 'x', 'told here': 't',
 };
 
 export function extractFamilies(html) {
