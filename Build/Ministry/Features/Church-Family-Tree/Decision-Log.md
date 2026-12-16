@@ -9215,3 +9215,14 @@ The release number said only that links had changed. Between releases 60 (2026-1
 **Decided (Mark, 2026-12-16: "yes, correct it to 24 August").** The December full-system review's M2 and Open-Gaps 541 found that the released brief's "23 August" came from a gloss in the Ante-Nicene Fathers English, which that edition's own note says crept into the text, while the brief's research row R140 holds the old Latin, "ante IX. Kalendas Septembris", which is 24 August.
 
 **Done under the Brief Kit's rule for a sentence the sources do not hold, found in live text** (a named change order, by Mark's ruling). The brief, its part files, the card and the census say 24 August; the working files that state it as the brief's claim are corrected; the English edition's words stay a quotation, named as a gloss where the brief relies on them. Census release 62, dated 2026-12-16. The sentence is re-recorded in the next approved, capped recording run (Open-Gaps 542); the stale manifest fingerprint is what marks it.
+
+## 2026-12-16 — Two voices for documented stories (Mark, 2026-12-16)
+
+**Decided (Mark, 2026-12-16).** Asked which voice records the era 4 documented stories, Mark answered: "I want two voices, Alice as one but not until new scripts are done". Asked to choose between recording the 25 changed stories now in the older voice and again later in Alice (A) or waiting for Alice (B), he answered: "B".
+
+**What it means.**
+- A documented story's existing recording stays in the older voice and is not re-recorded as it stands: voice `onegjDE2z0mQtp1g0HK7`, model `eleven_v4`, `mp3_44100_64`, stability 0.95, similarity 0.68, style 0, speaker boost on. These match all 516 lines of `cft-website/audio/docstories/manifest.json` and the batch 8 balance (`Build/Ministry/Operations/Audits/2026-11-21_batch-8/recording/Balance.md`).
+- Alice records a documented story only once its new script is written through the brief kit.
+- Era 4's 25 changed documented stories are not recorded now. Their players stay hidden until their new scripts exist; each is then recorded once, in Alice. Option A was set aside.
+
+**Done.** `Brief-Kit/Recording_Settings.md`, "A person", says so, with the older voice's settings in one line. `Build/tools/generate_docstory_narration.mjs` takes `--voice-settings` and refuses a paid run without it, the voice id, the model and the output format; it prints all four before the first request. Open-Gaps 545 is closed (Open-Gaps 546); the 25 waiting players are Open-Gaps 547. Census release 63.

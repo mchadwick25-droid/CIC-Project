@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseArgs, docStoryEntries, planDocStories, staleKeys, fingerprint } from './generate_docstory_narration.mjs';
+import { requireDocStorySettings, parseArgs, docStoryEntries, planDocStories, staleKeys, fingerprint } from './generate_docstory_narration.mjs';
 
 const movements = [
   { id: 'a', documentedStories: [{ title: 'A0', text: 'one' }, { title: 'A1', text: '  ' }, { title: 'A2', text: 'three' }] },
@@ -57,4 +57,15 @@ test('the map computes the story fingerprint the generator writes, over the text
     for (const s of m.documentedStories || []) assert.equal(await browserHash(s.text), fingerprint(s.text));
   }
   assert.equal(await browserHash('caf\u00e9 \u2014 ok'), fingerprint('caf\u00e9 \u2014 ok'));
+});
+
+test('a paid run refuses without voice id, model, output format and voice settings on the command', () => {
+  const full = ['--voice-id', 'v', '--model', 'm', '--output-format', 'mp3_44100_64', '--voice-settings', '{"stability":0.95,"similarity_boost":0.68,"style":0,"use_speaker_boost":true}'];
+  assert.doesNotThrow(() => requireDocStorySettings(parseArgs(full)));
+  assert.deepEqual(parseArgs(full).voiceSettings, { stability: 0.95, similarity_boost: 0.68, style: 0, use_speaker_boost: true });
+  const without = (flag) => { const i = full.indexOf(flag); return full.filter((_, k) => k !== i && k !== i + 1); };
+  for (const [flag, re] of [['--voice-id', /--voice-id is required/], ['--model', /--model is required/], ['--output-format', /--output-format is required/], ['--voice-settings', /--voice-settings is required/]]) {
+    assert.throws(() => requireDocStorySettings(parseArgs(without(flag))), re);
+  }
+  assert.throws(() => parseArgs(['--voice-settings', '{"stability":2}']), /voice-settings/);
 });
