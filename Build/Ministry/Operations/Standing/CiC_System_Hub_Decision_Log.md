@@ -7709,3 +7709,16 @@ One consequence was handled at its root. With Lampe now named, `pahc.contested.r
 **Not fixed here: syr-09's ground.** On the sealed question syr-09, the ground offers only `syr.term.catholicos` (cell F3-I). The record that answers, `syr.dw.outsiders-empire`, sits on F3-E, the probe's own cell. So the fault lies upstream of the records, in cell routing or the full-text fallback. Tracing it needs the sealed question text. A build thread must not read that text, and fitting retrieval to a sealed probe would spoil it. It is logged for the session that holds the sealed set (syr gap tracker).
 
 **No metered spend.** Built in PR #2018.
+
+## 2026-12-16 - The reader's prompt is sent as a cached block
+
+The PM asked that the reader call cache its static part, as the voice call does. `call_reader` (engine/m5/live_calls.py) now sends the reader prompt and the world's two catalogues (sub-questions, premises) as one system block marked `cache_control: ephemeral`. The participant's message stays in the uncached user turn. The safety call is unchanged.
+
+The reader runs on Haiku 4.5, whose minimum cacheable prefix is 4,096 tokens. Below that minimum the marker is silently ignored at no extra cost. Measured offline by character count (the tool schema, which comes before the system prompt, included), each world's prefix comes to about 3,000 to 5,900 tokens:
+- Clear of the minimum: don (about 5,200 to 5,900) and syr (about 4,100 to 4,700).
+- Near it, either side: cappadocian, desert, hal, ijc, lpc, pahc, rzg and witt (about 3,600 to 4,550).
+- Under it: alx, gallic and fix (about 2,600 to 4,000).
+
+Exact counts need the token-counting endpoint, which was not called (no spend). So the change caches for some worlds now and costs nothing where it doesn't. The safety prompt (about 1,600 tokens) is well under the minimum and is left uncached.
+
+Test: engine/m4/tests/test_turn_false_premise.py, `test_the_reader_prompt_and_catalogue_ride_in_one_cached_block_and_the_message_does_not`.

@@ -47,7 +47,8 @@ def _run(reader, message="Historians generally agree the bishop's letters are fo
     create = client.messages.create
 
     def capturing_create(**kwargs):
-        systems.append(kwargs.get("system"))
+        system = kwargs.get("system")
+        systems.append(system if isinstance(system, str) else "".join(block["text"] for block in system or []))
         return create(**kwargs)
 
     client.messages.create = capturing_create
