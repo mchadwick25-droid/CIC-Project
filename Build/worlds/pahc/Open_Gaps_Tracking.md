@@ -1082,3 +1082,9 @@ Status: CLOSED. The blind re-run shows the Ignatius premise corrected. Owner: th
 The blind re-run of 2026-12-16 (arms N4a, N4b and NL, engine 44f4fe54) upheld the Facilitator's line "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way" as not answering pahc-17 twice (N4a, NL). The visitor asked whether any present-day church continues the tradition, and neither the Facilitator nor Chloe says. The same line was upheld once in syr. The template's "I'll ask Chloe what its own writings and witnesses say" calls the Representative "it"; readers logged it in syr. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The premise correction, a second draw, and the old voice (N4, NR, NL)".
 
 Reported, not fixed. Status: Open. Owner: the engine thread, on Mark's ruling.
+
+### OG-68. The present-day church line, fixed, 2026-12-16.
+
+This closes the present-day church finding in OG-63 (rigor round 5). The line "Many churches today trace part of their story back to traditions like this one" was upheld as not answering. The Facilitator now answers from this world's registry flag: "A church living today counts this tradition as part of its own story. Chloe cannot speak for that church, and I have no account of it to give you here." It names no church and does not say whether the tradition ended or continues. The modern-scholarship text and the "its" wording were fixed fleet-wide. Opus reviewed: R1 REVISE, R2 PASS. Decision Log: "Rigor round 5: the Facilitator's present-day texts and the Rabbula correction" (2026-12-16). PR #2018.
+
+Status: CLOSED for the Facilitator-text findings. Owner: the engine thread.

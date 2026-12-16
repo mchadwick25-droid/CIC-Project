@@ -523,9 +523,8 @@ def test_a_present_day_question_with_a_translation_still_routes_safety_first():
 
 
 def test_a_translation_naming_a_scholar_the_worlds_cite_falls_back():
-    # The gap #1999 left open: a modern scholar the horizon definition did
-    # not name survived inside the reader's translation. The definition now
-    # names the scholars the worlds' own records and sources cite.
+    # The horizon definition names the modern scholars the worlds' own
+    # records and sources cite, so a translation naming one falls back.
     from engine.m5.routing import vetted_in_window_question
 
     for question in (

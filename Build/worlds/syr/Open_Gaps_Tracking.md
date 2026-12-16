@@ -381,3 +381,11 @@ Reported, not fixed. Status: Open. Owner: the engine thread, on Mark's ruling.
 On the sealed question about believers hiding (syr-09), the turn ground offers only `syr.term.catholicos`, which does not bear on the question. The record that answers it, `syr.dw.outsiders-empire` ("We were not hiding"), is not offered, so the voice can only state a limit. The same single record was offered in arms P and N of the rigor comparison, and again in NR and NL (engine 44f4fe54). Two stand-in drafters reported it independently. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The premise correction, a second draw, and the old voice (N4, NR, NL)".
 
 Reported, not fixed. Status: Open. Owner: the engine thread.
+
+## 65. The present-day lines and the Rabbula correction, fixed; syr-09's ground handed on, 2026-12-16
+
+This closes "The present-day lines and the Rabbula correction, findings of the N4 re-run, 2026-12-16". The Facilitator now answers a question about churches today from the world's registry flag, without naming a church or saying whether the tradition ended. The modern-scholarship text no longer evades. No present-day text calls Mar Yausep "it". `syr.contested.rabbula-peshitta` `use_note.means` now says the four-gospel Peshitta may be older than Rabbula, so he may have spread it rather than made it. Opus wrote and reviewed these (R1 REVISE with 2 findings, R2 PASS). Decision Log: "Rigor round 5: the Facilitator's present-day texts and the Rabbula correction" (2026-12-16). PR #2018.
+
+"The syr-09 turn ground offers one unrelated record, 2026-12-16" stays open. `syr.dw.outsiders-empire` carries the probe's cell (F3-E), and the offered `syr.term.catholicos` carries F3-I. So the cause lies in cell routing or the full-text fallback. Tracing it needs the sealed question, which a build thread must not read. Owner: the session that holds the sealed set (the rigor-comparison or validation session).
+
+Status: CLOSED for entry 60. Entry 61 stays OPEN. Owner: the engine thread, and the sealed-set holder for entry 61.

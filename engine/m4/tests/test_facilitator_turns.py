@@ -128,9 +128,8 @@ def test_present_day_full_text_is_exact_for_each_class():
     assert event["text"] == (
         "That question is about churches in our own day, so I'll answer it, from outside every tradition here. "
         "Vera speaks only from inside the years AD 312 to 452, and cannot see past them. "
-        "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way. "
         "The Roman and Eastern churches each keep part of it. "
-        "I'll put to Vera the part of your question its own years can answer."
+        "I'll put to Vera the part of your question that those years can answer."
     )
     assert subject == "What did we call ourselves, and what did it mean to us to belong to the one church?"
 
@@ -138,9 +137,9 @@ def test_present_day_full_text_is_exact_for_each_class():
     assert event["text"] == (
         "That question is about modern scholarship, so I'll answer it, from outside every tradition here. "
         "Scholars came long after the year 452, so Vera cannot report their views or weigh in on them. "
-        "Their work is too varied to sum up in a line, so I won't treat any short summary of it as settled. "
-        "The source cards beside each answer show where the material comes from. "
-        "I'll ask Vera what its own writings and witnesses say, and where they fall silent."
+        "I can't report them to you either. This conversation is built to let the old writings speak, not to set out the scholars' debates. "
+        "The source cards beside each answer show what it rests on. "
+        "I'll ask Vera what the old writings and witnesses say, and where they fall silent."
     )
     assert subject == "How do we know what we hold? What do our own writings and witnesses tell us, and where do they fall silent?"
 
@@ -148,33 +147,50 @@ def test_present_day_full_text_is_exact_for_each_class():
     assert event["text"] == (
         "I'll answer that one myself, from outside every tradition here. Vera is not a person who lived. "
         "The name and role belong to a voice that speaks for the surviving sources of Church and Empire, so that you can talk with them. "
-        "Everything it says is meant to rest on those sources, and it says so when they run out. "
-        "I'll let it tell you what it speaks from."
+        "Vera is meant to say only what those sources hold, and to say so when they run out. "
+        "I'll let Vera tell you what those sources are."
     )
     assert subject == "Whose words do we speak from, and what do we hold?"
 
 
+def test_the_present_church_answer_follows_what_the_world_holds():
+    # The answer is the world's own reviewed living-traditions text, else
+    # the registry flag (a church living today counts the tradition in its
+    # own story), and never a church the world does not name.
+    with_flag = _present_day("present_church", living_tradition=True)[0]["text"]
+    assert "A church living today counts this tradition as part of its own story. Vera cannot speak for that church, and I have no account of it to give you here. " in with_flag
+    without = _present_day("present_church", living_tradition=False)[0]["text"]
+    assert "I have no church living today to name as this tradition's heir. " in without
+    spoken = "The Roman and Eastern churches each keep part of it."
+    assert "own story" not in _present_day("present_church", living_traditions=spoken, living_tradition=True)[0]["text"]
+    assert "Many churches" not in with_flag + without
+
+
 def test_present_day_short_text_is_exact_for_each_class():
     assert _present_day("present_church", explained=True)[0]["text"] == (
-        "As before, churches today are outside what Vera can speak of. I'll put to it the part its own years can answer."
+        "As before, churches today lie past the years Vera speaks from. I'll put to Vera the part those years can answer."
     )
     assert _present_day("modern_scholarship", explained=True)[0]["text"] == (
-        "As before, modern scholarship is outside what Vera can speak of. I'll ask it what its own sources say."
+        "As before, modern scholarship is outside what Vera can speak of. I'll ask Vera what the old writings say."
     )
     assert _present_day("voice_historicity", explained=True)[0]["text"] == (
-        "As before, Vera is not a person who lived. It is a voice for this tradition's surviving sources, "
-        "and I'll let it answer from them."
+        "As before, Vera is not a person who lived, but a voice for this tradition's surviving sources. "
+        "I'll let Vera answer from them."
     )
 
 
-def test_living_traditions_slot_is_empty_without_text_and_never_in_the_short_text_or_other_classes():
-    text = _present_day("present_church")[0]["text"]
-    assert "its own way. I'll put to Vera" in text
-    assert "{" not in text
+def test_no_present_day_text_calls_the_representative_it():
+    texts = [t for cls in facilitator_turns.PRESENT_DAY_TEXT.values() for t in cls.values()]
+    for text in texts:
+        assert " its own" not in text and " to it " not in text and " ask it " not in text and " let it " not in text
+
+
+def test_living_traditions_text_never_in_the_short_text_or_other_classes():
     spoken = "The Roman and Eastern churches each keep part of it."
     assert spoken not in _present_day("present_church", living_traditions="   ")[0]["text"]
     assert spoken not in _present_day("present_church", living_traditions=spoken, explained=True)[0]["text"]
     assert spoken not in _present_day("modern_scholarship", living_traditions=spoken)[0]["text"]
+    assert "{" not in _present_day("present_church")[0]["text"]
 
 
 def test_no_present_day_text_says_whether_a_tradition_ended_or_continues():
@@ -182,6 +198,7 @@ def test_no_present_day_text_says_whether_a_tradition_ended_or_continues():
     # ended. The texts name the voice's own years instead.
     texts = [t for cls in facilitator_turns.PRESENT_DAY_TEXT.values() for t in cls.values()]
     texts += [t for cls in facilitator_turns.TABLE_PRESENT_DAY_TEXT.values() for t in cls.values()]
+    texts += list(facilitator_turns.PRESENT_CHURCH_ANSWER.values()) + list(facilitator_turns.TABLE_PRESENT_CHURCH_ANSWER.values())
     for text in texts:
         assert "years of" not in text
         assert "now living" not in text
@@ -202,11 +219,9 @@ def test_present_day_turn_refuses_a_class_it_has_no_text_for():
 
 
 def test_every_present_day_text_meets_the_reading_bar_for_every_registered_world():
-    # The short voice_historicity line once named the tradition inside a
-    # long sentence, and failed the bar for worlds with long names (witt,
-    # aec). Every text is scored with each world's own name and years, as
-    # the engine fills them; a world with no Representative yet takes the
-    # longest name in the registry.
+    # Every text is scored with each world's own name, years and
+    # living-tradition answer, as the engine fills them; a world with no
+    # Representative yet takes the longest name in the registry.
     from engine.m7.turn_readability import score_turn
 
     registry = load_registry()
@@ -220,15 +235,29 @@ def test_every_present_day_text_meets_the_reading_bar_for_every_registered_world
         texts = [
             facilitator_turns.present_day_turn(
                 cls, representative_name=name, tradition=tradition, time_window=window, explained=explained,
+                living_traditions=_living_traditions_text(key), living_tradition=bool(entry.get("living_tradition_flag")),
             )[0]["text"]
             for cls in facilitator_turns.PRESENT_DAY_TEXT for explained in (False, True)
         ]
         texts += [
-            facilitator_turns.table_present_day_turn(cls, representative_names=[name, longest], explained=explained)[0]["text"]
-            for cls in facilitator_turns.TABLE_PRESENT_DAY_TEXT for explained in (False, True)
+            facilitator_turns.table_present_day_turn(
+                cls, representative_names=[name, longest], explained=explained, living_traditions=[flag],
+            )[0]["text"]
+            for cls in facilitator_turns.TABLE_PRESENT_DAY_TEXT for explained in (False, True) for flag in (False, True)
         ]
         for text in texts:
             score = score_turn(text)
             if not score.passed:
                 failures.append((key, text, score.failures))
     assert failures == []
+
+
+def _living_traditions_text(world_key: str) -> str | None:
+    from engine.m1.loader import load_world_records
+
+    try:
+        records = load_world_records(world_key)
+    except FileNotFoundError:
+        return None
+    core = next((r for r in records.values() if r.get("record_type") == "world_core"), None) or {}
+    return core.get("living_traditions")
