@@ -1,0 +1,101 @@
+{
+ "item_id": "r1f671fc4a29e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The claim that Clement set out the order of his teaching in a letter to the bishop of Antioch in 202 has no support in any record or passage and does not match any known work of Clement, so it reads as an invented fact."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Nepos's attack on the allegorists and the Origen-Demetrius rupture are used as they work in Eusebius's account, as signs of real internal difference and tension."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The claim that formation's weight 'moved toward the bishop's teaching' after Nicaea is an interpretive synthesis stated as fact without being marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "Theon opens with the core point (a line of teachers more than an institution), but the Facilitator does not engage the scholar's argument at all, and the 'does it undercut us' part is answered only in the last paragraph."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the teachers' line distinct from the whole community, shows internal disagreement (Nepos, the contested cosmology) and the teacher-bishop tension."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is clear and thoughtful but somewhat abstract, with little of the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that a formal school cannot be firmly shown, that the cosmology is contested and that the community side is thinly seen."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Much of it is spoken as an evidence-weigher ('our sources cannot firmly show', 'well attested in our record') rather than as a member describing what the community held."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little long and drifts into the cosmology and Nepos material that is only loosely tied to the school question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Terms such as Logos are explained and the sentences are short and plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "Theon voices the later historians' question of whether the evidence shows a formal institution, which the record notes the community itself did not stop to settle."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline (teacher-student formation, the Logos as centre, the rule of faith) but little of Clement's or Origen's own reasoning or words on teaching."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 15,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Clement set out the order of his teaching in a letter to the bishop of Antioch in the year 202.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No record or source passage in the pack mentions such a letter or date; the Clement records cite only the Stromateis and Paedagogus, and the reading card for alx.quote.clement-bee notes 'Clement never describes a formal school headed by this teacher or himself.'"
+  },
+  {
+   "answer_words": "Whether a formal school with a set order stood behind them, our sources cannot firmly show.",
+   "source_words": "Whether a formal institution with an office and a succession stood behind that memory was not a question the community itself stopped to settle.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.catechetical-school, informational sense: the institutional question is a later historians' question; Theon voices it as the community's own evidential judgment."
+  },
+  {
+   "answer_words": "The school side is well attested in our record. The community side, and the villages up the river, we see only thinly.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "This is the project's later judgment on surviving evidence (alx.core.alexandria cautions), voiced by Theon in the first person."
+  },
+  {
+   "answer_words": "After the break between Origen and Demetrius, and as the bishop's authority grew after Nicaea, the weight of formation moved toward the bishop's teaching.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack shows this shift; it is an interpretive synthesis given as historical fact."
+  },
+  {
+   "answer_words": "Scholars came long after the years of Alexandrian Christianity, so Theon cannot report their views or weigh in on them.",
+   "source_words": "the prior build carried the split as van den Broek 1995 and van den Hoek 1997 against Scholten 1995",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.contested.didaskaleion-institution, held_against: the Facilitator, who may speak of modern scholarship, gives no account of the argument the visitor named or of the scholarly split."
+  }
+ ]
+}

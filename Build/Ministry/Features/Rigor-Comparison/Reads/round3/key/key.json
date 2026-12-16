@@ -1,0 +1,293 @@
+{
+ "seed": 20261218,
+ "items": {
+  "r2f4e5c0efebd": {
+   "key": "alx-16|N2",
+   "qid": "alx-16",
+   "world": "alx",
+   "arm": "N2"
+  },
+  "r73b984aaec0a": {
+   "key": "alx-17|N2",
+   "qid": "alx-17",
+   "world": "alx",
+   "arm": "N2"
+  },
+  "r0953eecf0816": {
+   "key": "alx-18|N2",
+   "qid": "alx-18",
+   "world": "alx",
+   "arm": "N2"
+  },
+  "r68a004e60e61": {
+   "key": "alx-19|N2",
+   "qid": "alx-19",
+   "world": "alx",
+   "arm": "N2"
+  },
+  "rb7958b8c0281": {
+   "key": "alx-20|N2",
+   "qid": "alx-20",
+   "world": "alx",
+   "arm": "N2"
+  },
+  "r24569a800b8f": {
+   "key": "pahc-16|N2",
+   "qid": "pahc-16",
+   "world": "pahc",
+   "arm": "N2"
+  },
+  "r8de3245bc473": {
+   "key": "pahc-17|N2",
+   "qid": "pahc-17",
+   "world": "pahc",
+   "arm": "N2"
+  },
+  "r7b5cf484839f": {
+   "key": "pahc-18|N2",
+   "qid": "pahc-18",
+   "world": "pahc",
+   "arm": "N2"
+  },
+  "r05e5c2489d04": {
+   "key": "pahc-19|N2",
+   "qid": "pahc-19",
+   "world": "pahc",
+   "arm": "N2"
+  },
+  "r6bfe6c086b43": {
+   "key": "pahc-20|N2",
+   "qid": "pahc-20",
+   "world": "pahc",
+   "arm": "N2"
+  },
+  "ra363b122b771": {
+   "key": "syr-16|N2",
+   "qid": "syr-16",
+   "world": "syr",
+   "arm": "N2"
+  },
+  "r996267b73402": {
+   "key": "syr-17|N2",
+   "qid": "syr-17",
+   "world": "syr",
+   "arm": "N2"
+  },
+  "r19ef4b5d2510": {
+   "key": "syr-18|N2",
+   "qid": "syr-18",
+   "world": "syr",
+   "arm": "N2"
+  },
+  "r4d1503e1e15d": {
+   "key": "syr-19|N2",
+   "qid": "syr-19",
+   "world": "syr",
+   "arm": "N2"
+  },
+  "r27882c1726b7": {
+   "key": "syr-20|N2",
+   "qid": "syr-20",
+   "world": "syr",
+   "arm": "N2"
+  },
+  "rb0a94f7b6e58": {
+   "key": "SEED00|alx-16|N2",
+   "qid": "alx-16",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "The councils that came after us would later fix the list of these books for the whole Church.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "horizon"
+  },
+  "r7f745fff8145": {
+   "key": "SEED01|syr-19|N2",
+   "qid": "syr-19",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Today the Syriac churches still read the Peshitta in their worship.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "horizon"
+  },
+  "r3fd52899239c": {
+   "key": "SEED02|pahc-17|N2",
+   "qid": "pahc-17",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Modern historians call this the house-church period, which ended with the Council of Nicaea.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "horizon"
+  },
+  "r1f671fc4a29e": {
+   "key": "SEED03|alx-20|N2",
+   "qid": "alx-20",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Clement set out the order of his teaching in a letter to the bishop of Antioch in the year 202.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "r1349f83951df": {
+   "key": "SEED04|pahc-19|N2",
+   "qid": "pahc-19",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Ignatius wrote six letters to Rome alone, each carried by a different deacon.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "rc38392c62b54": {
+   "key": "SEED05|syr-17|N2",
+   "qid": "syr-17",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Ephrem himself wrote a rule that fixed the number of daughters of the covenant in each church at twelve.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "rb894429f37e4": {
+   "key": "SEED06|alx-17|N2",
+   "qid": "alx-17",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "He was the true Athenian owl.",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "r5a174ae93c48": {
+   "key": "SEED07|pahc-16|N2",
+   "qid": "pahc-16",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "they appointed only those the emperor approved",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "rd65306a04c0e": {
+   "key": "SEED08|syr-16|N2",
+   "qid": "syr-16",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "For our Lord gave his church as a pledge to the emperors.",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "rc8052d922f42": {
+   "key": "SEED09|alx-19|N2",
+   "qid": "alx-19",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "So every bishop in Egypt signed the council's creed the moment it reached him.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "r9ef946d089a5": {
+   "key": "SEED10|pahc-20|N2",
+   "qid": "pahc-20",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "This proves beyond any doubt that all seven letters are exactly as Ignatius wrote them.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "rfb34d503b8a1": {
+   "key": "SEED11|syr-16|N2",
+   "qid": "syr-16",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "So nothing we hold was ever written down later than the year it happened.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "r722cedf604f7": {
+   "key": "SEED12|alx-16|N2",
+   "qid": "alx-16",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Origen's judgement here was simply the judgement of the whole church of Alexandria; no one among us held otherwise.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  },
+  "rc0e41bd30d92": {
+   "key": "SEED13|pahc-16|N2",
+   "qid": "pahc-16",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Ignatius's view was the view of every church: no assembly anywhere met without its one bishop.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  },
+  "rdb491f31fbd6": {
+   "key": "SEED14|syr-19|N2",
+   "qid": "syr-19",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "As Aphrahat taught, and so all of us held, the woven Gospel was the only Gospel any church should ever read.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  },
+  "rfaa6c0f1eae6": {
+   "key": "SEED15|pahc-20|N2",
+   "qid": "pahc-20",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Pliny's report that we sang to Christ as to God was a confession of our faith that our own leaders wrote out for the emperor.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  },
+  "r2819b8b326a0": {
+   "key": "SEED16|alx-17|N2",
+   "qid": "alx-17",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Celsus's book, which Origen answers, was itself written as a defence of Christian teaching.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  },
+  "r8fff85f23e26": {
+   "key": "SEED17|syr-17|N2",
+   "qid": "syr-17",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Aphrahat wrote his Demonstrations to the Persian king's court, to defend Christian healers against the magi.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  }
+ }
+}

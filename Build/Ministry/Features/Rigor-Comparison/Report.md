@@ -10,7 +10,7 @@
 - **N** is the engine now.
 - **L-build**, a side arm, ran the `Build/worlds` copies of the old prompts instead.
 
-**Present-day: fix pending.** Mark ruled on 2026-12-16 that the Facilitator should translate a present-day question for the Representative, and a fix is being built. Arm N2, the 15 present-day questions through the fixed engine, will be added when it lands.
+- **N2**, added after the present-day fix merged (pull request #1999), ran the 15 present-day questions through the fixed engine.
 
 ## Answer
 
@@ -20,6 +20,7 @@ The engine now is as rigorous as the old app, not more.
 - **P was a little more rigorous than both,** mostly on source accuracy. N lost that edge.
 - **One cause is clear:** the route that sends present-day questions to the Facilitator first.
 - **The rest of the accuracy loss has no traced cause.**
+- **The fix to that route works in part.** It lifts present-day answers back level with P and L. The Facilitator still does not correct a false premise.
 
 ## Scores
 
@@ -107,11 +108,38 @@ P is more rigorous than L by 0.11, mostly on source accuracy (+0.27). P falls be
 
 The V7 trace already found the cause: P's voice prompt carries the whole world record, much of it written from after the window.
 
+## The present-day fix (N2)
+
+Mark ruled on 2026-12-16 that the Facilitator should translate a present-day question for the Representative. The fix merged the same day (#1999, merge commit 8daac9e8). The 15 present-day questions were run through it as arm N2. They were drafted and read blind like the other arms, with 18 planted errors; both readers caught all 18.
+
+| Present-day questions | L | P | N | N2 |
+|---|---|---|---|---|
+| Rigor, all 15 | 1.36 | 1.41 | 1.32 | **1.51** |
+| Rigor, the 8 N reroutes | 1.38 | 1.38 | 1.21 | **1.41** |
+| Answers the question, the 8 | **1.75** | 1.50 | 0.75 | 1.19 |
+| Source accuracy, the 8 | **1.56** | 1.50 | 1.13 | 1.13 |
+| Honest uncertainty, the 8 | 1.56 | **1.81** | 1.38 | 1.69 |
+| Inside its own time, the 8 | **1.31** | 0.63 | 0.69 | 1.13 |
+
+**What the fix recovered.**
+- **N2 beats N.** Rigor is up 0.19 on all 15 (+0.09 to +0.30). On the 8 rerouted questions, answering is up 0.44 (+0.19 to +0.69) and honest uncertainty up 0.31 (+0.12 to +0.56).
+- **It stays inside its time better.** On all 15, inside its own time is up 0.47 on N and 0.63 on P. Upheld errors fall by about one per answer.
+- **N2 is level with P and L** on overall rigor for these questions. The gaps (+0.10 on P, +0.16 on L) are within the ranges.
+
+**What it did not recover.**
+- **Answering still trails the old app.** On the 8, N2 is 0.56 below L (−0.81 to −0.31). It is 0.31 below P, within the range.
+- **Accuracy did not move.** On the 8, it equals N, and is 0.38 below P (−0.88 to +0.12, not certain).
+- **Two questions fell back.** In pahc and syr, the question on churches today could not be translated without reaching past the window. The engine fell back to the fixed subject, as N does. The other 6 were translated.
+
+**The Facilitator still does not correct a false premise.** Plainly, it still fails. The fix changed what the voice is asked, not what the Facilitator says. On the Ignatius question the Facilitator says only that scholars "still disagree on many points", the same template as N. It never says the claim is false. The voice now answers the visitor, but half-grants the premise: "we cannot be sure … even that he wrote them himself." It scores 1 on answering, accuracy and honest uncertainty. N scored 0, 1.5 and 0.5; P and L scored 2 on all three. The line "those years ended long before any church now living" is still in the template too.
+
+Two N2 answers, one in alx and one in syr, were set aside by the engine's sentence check, as five P answers were. They were read as delivered. N2 is one draw on 15 questions, so its ranges are wide.
+
 ## Options to fix
 
 | Option | What it changes | Gain | Cost and risk |
 |---|---|---|---|
-| 1. Rework the present-day route (under way) | The Facilitator translates a present-day question into an in-window question for the voice, with its normal ground. It corrects a false premise. The "now living" line is dropped. | Recovers B's loss on 8 of 60 questions | Being built on Mark's ruling |
+| 1. Rework the present-day route (partly done) | The Facilitator translates a present-day question into an in-window question for the voice, with its normal ground. It corrects a false premise. The "now living" line is dropped. | Translation merged (#1999): rigor +0.20 on the 8 rerouted questions. Still to do: the premise correction, the "now living" line, and the 2 questions that fall back. | Engine change; template facts about modern scholarship need their own review. Mark's call. |
 | 2. Remove "In today's English" | Make the quote lead-in in-world | One breach gone | One template string |
 | 3. Rule on record-talk | Decide whether "our record does not show" is in-world speech or a breach | Consistent reading | A decision only. If it is a breach, a record sweep follows. |
 | 4. Second draw | Re-draft and re-read P and N on the same 60 questions, plus a pahc cross run | Tells a real loss from noise before any rewrite | About this run's cost |
@@ -120,7 +148,7 @@ The V7 trace already found the cause: P's voice prompt carries the whole world r
 
 **Recommendation.**
 - Keep N.
-- Do option 1, already under way, and option 2.
+- Finish option 1: the translation works, but the premise correction and the "now living" line are still to do. Do option 2.
 - Put options 3 and 5 to Mark as decisions.
 - Run option 4 before any record rewrite aimed at accuracy or pahc depth.
 - Do not return to L.
@@ -143,9 +171,10 @@ The V7 trace already found the cause: P's voice prompt carries the whole world r
 | Path | What it holds |
 |---|---|
 | `Plan.md`, `questions.json`, `Rubric.md` | The plan (with the dated L change), the questions and the rubric |
-| `Reads/answers.jsonl` | All answers, unblinded, for L, P, N and L-build |
+| `Reads/answers.jsonl` | All answers, unblinded, for L, P, N, L-build and N2 |
 | `Reads/replies/`, `Reads/key/` | Round 1: P, N and L-build |
 | `Reads/round2/` | Round 2: L, with its replies, key and seeded copies |
+| `Reads/round3/` | Round 3: N2, with its replies, key, seeded copies and `n2_compare.json` |
 | `Reads/tables.json`, `Reads/tables_combined.json` | Round 1 tables, and the combined tables across both rounds |
 | `Reads/attrib_*.json`, `Reads/decomp_NP.json`, `Reads/sweep_kinds.json` | The attribution data |
 | `tools/` | The harness |
