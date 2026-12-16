@@ -52,7 +52,7 @@ function init(mount, census) {
         dates: m.dates || "",
         place: m.region || "",
         img: en.portrait || en.icon || "",
-        thumb: (en.portrait || en.icon || "").replace(/portraits\/([^/]+)\.[a-z]+$/, "portraits/thumb/$1.webp"),
+        thumb: en.thumb || "",
         tag: en.intro || en.subtitle || "",
         shaped: Array.isArray(en.shaped) ? en.shaped.join(", ") : (en.shaped || ""),
         shapedList: Array.isArray(en.shaped) ? en.shaped : [],
@@ -177,7 +177,7 @@ function init(mount, census) {
     var bandText = (e.no ? e.no + ". " : "") + e.name;
     var front = el("button", { type: "button", class: "cfront", "data-act": "front",
       "aria-label": w.rep + ", " + w.world + ", " + e.name + ". " + w.dates + ". Press to bring the card forward, then again to turn it over." });
-    var img = el("img", { src: w.img, alt: "", loading: "lazy", decoding: "async" });
+    var img = el("img", { src: w.thumb || w.img, alt: "", loading: "lazy", decoding: "async" });
     var talk = el("a", { class: "sidebtn left", "data-act": "talk", "aria-label": "Talk with " + w.rep }, [icon(ICON_TALK), el("span", { class: "lbl", text: "Talk" })]);
     var seat = el("button", { type: "button", class: "sidebtn right", "data-act": "seat", "aria-pressed": "false", "aria-label": "Add " + w.rep + " to the table" }, [icon(ICON_SEAT), el("span", { class: "lbl", text: "Table" })]);
     (mode === "table" ? seat : talk).classList.add("primary");
@@ -534,7 +534,12 @@ function init(mount, census) {
 function boot() {
   var mounts = document.querySelectorAll("[data-chooser]");
   if (!mounts.length) return;
-  var src = mounts[0].getAttribute("data-census") || "data/world-census.json";
+  [].forEach.call(mounts, function (m) {
+    if (m.querySelector("[data-chooser-loading]")) return;
+    var line = el("p", { class: "chooser-loading", "data-chooser-loading": "", role: "status", text: "Loading the traditions\u2026" });
+    m.insertBefore(line, m.firstChild);
+  });
+  var src = mounts[0].getAttribute("data-census") || "data/chooser.json";
   var cardAudio = fetch("audio/cards/manifest.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
   fetch(src).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (census) { return cardAudio.then(function (audio) { census.cardAudio = audio; return census; }); })
@@ -543,6 +548,8 @@ function boot() {
       [].forEach.call(mounts, function (m) {
         var fb = m.querySelector("[data-chooser-fallback]");
         if (fb) fb.hidden = false;
+        var line = m.querySelector("[data-chooser-loading]");
+        if (line) line.remove();
         m.setAttribute("data-ready", "");
       });
     });

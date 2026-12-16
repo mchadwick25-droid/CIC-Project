@@ -122,7 +122,7 @@ export function useConversation() {
       return session_id;
     } catch (error) {
       const message = error instanceof ApiRequestError ? error.message : 'We couldn\'t reach the room just now. Check your connection, then try again.';
-      const recoverable = error instanceof ApiRequestError && error.recoverable;
+      const recoverable = !(error instanceof ApiRequestError) || error.recoverable;
       setState((prev) => ({ ...prev, isLoading: false, error: message, errorRecoverable: recoverable }));
       return null;
     }
