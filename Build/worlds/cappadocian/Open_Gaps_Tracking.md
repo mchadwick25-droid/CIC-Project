@@ -1108,3 +1108,9 @@ Status: CLOSED for the cleanup itself. The items above stay OPEN. Owner: this wo
 Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `cappadocian.dw.power-and-its-discipline` (text). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/cappadocian.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+### OG-70. The absence statements of this world, 2026-12-16.
+
+Under Mark's ruling of 2026-12-16 (a gap in the Library is never voiced as the tradition's own absence), three source records were marked `unvendored` although the corpus map names a vendored file: Gregory of Nyssa's homilies on the Song of Songs, Ecclesiastes and the Beatitudes (Migne PG 44) and the Nicene subscription lists (Gelzer, Hilgenfeld, Cuntz). Both are now `kind: vendored` with a shelf row. `cappadocian.force.family-archive-transmission` no longer voices the Philocalia's compiler as a missing work. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.

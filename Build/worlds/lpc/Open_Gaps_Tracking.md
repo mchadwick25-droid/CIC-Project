@@ -2831,3 +2831,9 @@ Status: CLOSED for the cleanup itself. The item above stays OPEN. Owner: this wo
 Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. No field needed changing; the records already keep the facts and the rebukes made at the time. Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/lpc.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+## OG-170. The absence statements of this world, 2026-12-16.
+
+Under Mark's ruling of 2026-12-16 (a gap in the Library is never voiced as the tradition's own absence), the one Library-gap statement that named a work (`lpc.quote.many-have-learned-to-offer-the-other-cheek`, the Latin of De sermone Domini in monte) left the voiced fields. The rest are generic silences, listed in `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
