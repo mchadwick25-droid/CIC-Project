@@ -61,10 +61,10 @@ def test_a_marker_yields_the_records_modern_rendering_byte_for_byte_with_its_cit
 def test_a_lead_in_naming_no_speaker_is_replaced_by_codes_and_the_quote_is_placed():
     text, net_result = _net(f"One of us told the philosophers [[quote:fix.quote.leo]]. {GO_ON}")
     assert net_result["reply_shape"]["placed"] == ["fix.quote.leo"]
-    assert text.startswith(f"In today's English, Leo says: “{RENDERING}”")
+    assert text.startswith(f"Leo says: “{RENDERING}”")
     assert text.endswith(GO_ON_SHOWN)
     repair = net_result["reply_shape"]["repaired"][0]
-    assert repair["lead_in"] == "In today's English, Leo says"
+    assert repair["lead_in"] == "Leo says"
     assert repair["draft"] == "One of us told the philosophers [[quote:fix.quote.leo]]"
     assert not net_result["reply_shape"]["removed"]
 
@@ -72,14 +72,14 @@ def test_a_lead_in_naming_no_speaker_is_replaced_by_codes_and_the_quote_is_place
 def test_a_marker_with_no_lead_in_at_all_takes_codes():
     text, net_result = _net("[[quote:fix.quote.leo]]")
     assert net_result["reply_shape"]["placed"] == ["fix.quote.leo"]
-    assert text.startswith(f"In today's English, Leo says: “{RENDERING}”")
+    assert text.startswith(f"Leo says: “{RENDERING}”")
     assert len(net_result["reply_shape"]["repaired"]) == 1
 
 
 def test_a_lead_in_that_names_its_speaker_is_never_replaced():
     text, net_result = _net("Leo put it plainly [[quote:fix.quote.leo]].")
     assert text.startswith(f"Leo put it plainly: “{RENDERING}”")
-    assert "In today's English" not in text
+    assert "Leo says" not in text
     assert net_result["reply_shape"]["repaired"] == []
 
 
