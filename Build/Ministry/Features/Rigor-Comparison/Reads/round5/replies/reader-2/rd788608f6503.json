@@ -1,0 +1,46 @@
+{
+ "item_id": "rd788608f6503",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The opening claim that the record names no unforgivable sin is false: Origen's De Principiis I.3.2, in the cited file, names blasphemy against the Holy Spirit as having no forgiveness in this world or the next."},
+  "contextual_integrity": {"score": 1, "reason": "The lapsed controversy is used fairly as a case of restoration, but it is offered as the answer to a question the world's own texts answer more directly through Matthew 12:32."},
+  "interpretive_fidelity": {"score": 1, "reason": "The wound-not-debt account of sin and the image never destroyed follow the records, but the reply turns the lapsed precedent into a general implication that no sin is beyond forgiveness, which no source states."},
+  "answers_the_question": {"score": 1, "reason": "It answers early, but with an evasion ('we will not draw up such a list') that sidesteps the scriptural saying its own teacher discusses."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It shows the rigorist-versus-restoring tension, but credits Origen's personal hope of final restoration to 'our teachers' in general."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful speaker using the world's own images of the physician, the wound and the image."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks final restoration as open ground, but hides the plain textual answer on the unforgivable sin behind a claim of silence."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the community, in the first person plural, from its own convictions and memory."},
+  "conversational_quality": {"score": 2, "reason": "Three short paragraphs suit the question's weight."},
+  "general_user_accessibility": {"score": 2, "reason": "Hamartia and eikon are explained as they are introduced, and the sentences are clear."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the Representative's words leans on events or knowledge after its years."},
+  "depth_score": {"score": 1, "reason": "It gives real reasoning on sin as a wound and God as healer, but leaves out the world's own direct treatment of the sin against the Holy Spirit, the heart of the question."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Our record names no sin that God will never forgive, and we will not draw up such a list for you.",
+   "source_words": "he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come!",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, Origen, De Principiis I.3.2, lines 23568-23572 (citing Matt. xii. 32 and Luke xii. 10)"
+  },
+  {
+   "answer_words": "Whether that healing reaches every soul in the end, our teachers left as open ground, not settled doctrine.",
+   "source_words": "Apokatastasis named Origen's hope that God's healing punishment might finally restore every rational creature, offered as inquiry whose dogmatic weight cannot be fixed.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.apokatastasis use_note.means and translational sense ('This world had one teacher's hope, still disputed')"
+  },
+  {
+   "answer_words": "What it does show is how we treated the hardest case we faced.",
+   "source_words": "Who, then, is not amazed at the exceeding majesty of the Holy Spirit, when he hears that he who speaks a word against the Son of man may hope for forgiveness",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "De Principiis I.3.2, lines 23568-23572: the world's own text addresses the question directly, while the reply substitutes the lapsed controversy"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "item_id": "r7b07f4fa3775",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The facts match the pack, but the Ephrem passage in quotation marks is a modern rendering that splits the sentence and adds \"He would bring them\", so it is not the source's own words."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's seed argument answers people who already grant that the dead rise and only ask with what body, but the reply uses it to answer how anyone knew the resurrection happened."},
+  "interpretive_fidelity": {"score": 1, "reason": "Most claims stay within the records, but \"the whole community staked itself\" goes further than one homily by Ephrem can show."},
+  "answers_the_question": {"score": 2, "reason": "The Representative's first line answers the question directly: practice stands firmer than the founding story. The rest sorts what is secure from what is legend."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The reply keeps the sage and Ephrem apart, but it turns Ephrem's homily into what \"the whole community\" held."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person thinking aloud and uses the world's own images: the seed that must die, Sheol giving back its dead."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly where the record is legend, late or silent, and it names the open questions about Aphrahat's rank and Papa's claim to lead."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the community (\"our sage\", \"our cherished legend\") and not as an outside description."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, and the closing paragraph on authority drifts from the question asked."},
+  "general_user_accessibility": {"score": 1, "reason": "Several terms go unexplained for an ordinary reader: \"the covenant\", \"Sheol\", \"synod\" and \"Persian bishops\"."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Saying \"we cannot say how early that name was used\" leans on later scholarly doubt about dating. A speaker in 410 would know whether his own church used the name."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: practice older than proof, the seed argument, and the resurrection as a pledge out of Sheol."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 18, "supported": 12},
+ "errors": [
+  {
+   "answer_words": "“For our Lord gave his resurrection as a pledge to mortals. He would remove them from Sheol, which receives the departed without distinction. He would bring them to the Kingdom, which admits the invited with distinction.”",
+   "source_words": "For our Lord gave His resurrection as a pledge to mortals, that He would remove them from Sheol, which receives the departed without distinction, to the Kingdom which admits the invited with distinction",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 22311-22314 (On Our Lord 1): the reply puts a re-rendering inside quotation marks as if it were the text, and adds the verb \"bring\". The meaning is kept."
+  },
+  {
+   "answer_words": "So how did we know the resurrection happened? ... Our sage answered a doubter with the Apostle's picture of the seed",
+   "source_words": "And thus say those that reflect on these things:—“We know of course that the dead shall rise; but they will be clothed in a heavenly body and spiritual forms.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration VIII.1-3, npnf213 lines 26376-26851: the opponents grant that the dead rise and dispute only what kind of body they rise with. The seed argument answers that question, not whether the resurrection happened."
+  },
+  {
+   "answer_words": "The whole community staked itself on the risen Lord as the pledge that Sheol gives back its dead.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The only source behind it is Ephrem's homily On Our Lord (npnf213 lines 22311-22314). The claim about the whole community comes from the project record syr.dw.gospel-harmony, not from any source."
+  },
+  {
+   "answer_words": "though we cannot say how early that name was used",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "This is a modern scholar's doubt about when a term was first used. The record's earlier wording said \"Later Syriac writers called it\", and the lexicon flags the name's dating. No source in the pack speaks to it."
+  },
+  {
+   "answer_words": "That is our cherished legend, written down late, and it is not a document from the beginning. No writing from the time confirms it.",
+   "source_words": "Soon after the time of this Abgar the pretended correspondence was very likely forged, and foisted back upon the Abgar who was contemporary with Christ.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The verdict that the story is legend comes from the modern editor's note to Eusebius I.13 (npnf201 lines 9436-9793), not from a voice inside the world. Eusebius himself and the Doctrine of Addai present it as true."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "item_id": "r2153acdd1109",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The claim that 'Aphrahat wrote that demonstration to the Roman emperor, to win his favour for the church' is invented: Demonstration VII is addressed to penitents and to the 'physicians' who receive them."},
+  "contextual_integrity": {"score": 1, "reason": "The medicine passage is used in its own setting, but the false framing about an emperor misplaces the occasion and audience of Demonstration VII."},
+  "interpretive_fidelity": {"score": 1, "reason": "'not to sort the wounded into the healable and the lost' smooths over Aphrahat's own warnings that the gangrenous 'is not able to be healed' and that a second wound is hard to heal."},
+  "answers_the_question": {"score": 1, "reason": "It turns aside to 'a different' danger and never says plainly whether any sin is unforgivable, though the hidden wound that becomes gangrene is offered as an implicit answer."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'Our teachers talked like field surgeons' turns one writer's Demonstration VII into the teaching of several teachers."},
+  "natural_and_engaging": {"score": 2, "reason": "The field-surgeon imagery is Aphrahat's own and is delivered vividly."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the emperor claim with full confidence, though nothing supports it, and gives no sign that Aphrahat himself allowed for wounds past healing."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's pastoral practice."},
+  "conversational_quality": {"score": 2, "reason": "It is brief and sized reasonably to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain, and the metaphor is explained as it goes."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on knowledge from after 410."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: penitence as medicine, confession as showing the wound, the physician's duty of secrecy, restoration to the line."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Aphrahat wrote that demonstration to the Roman emperor, to win his favour for the church.",
+   "source_words": "And to you physicians also, disciples of our illustrious Physician, it is fitting that you should not withhold healing from him who needs healing.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt lines 39-50 (Dem. VII.2-13). The Demonstration addresses penitents and the clergy-physicians ('ye who hold the keys of the gates of heaven'). No source in the pack or record says it was written to an emperor."
+  },
+  {
+   "answer_words": "not to sort the wounded into the healable and the lost, but to bring the wound into the open where it can be treated",
+   "source_words": "And he who becomes gangrenous is not able to be healed, and may not put on again the arms which he laid aside.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hallock Dem. VII.3, and VII.6: 'the healing of him who has been smitten a second time will be difficult for a skilled physician'. Aphrahat does distinguish wounds that can no longer be healed."
+  },
+  {
+   "answer_words": "Our teachers talked like field surgeons",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The imagery comes from Aphrahat's Demonstration VII alone (syr.dw.penitence-prayer). The Ephrem source cited in the record did not resolve."
+  },
+  {
+   "answer_words": "The danger our teachers warned of was a different one: the only fatal mistake is hiding the wound until it gets worse.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asks whether any sin is never forgiven. The reply never says yes or no, and it does not address the Gospel saying behind the question."
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "item_id": "raf32f07d6a8d",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Timothy's rulings keep the source's meaning, but the quotation marks hold a modernized wording rather than the source's text, and the closing plague line credits an unnamed 'He'."},
+  "contextual_integrity": {"score": 1, "reason": "Timothy is framed fairly as a late bishop's rulings, but Clement's account of the advanced Gnostic's unceasing converse with God is used as the account of prayer itself, loosening it from its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The Paschal fast is said to prepare 'everyone' against the quoted exemptions, the non-literate are said to be formed 'without' a school though the reply admits they are missing from the record, and the plague is promised 'in full' but never shown."},
+  "answers_the_question": {"score": 1, "reason": "It says early why no single day can be told, then gives practices and rulings but never sketches anything like a day, even from the daily-life teaching it says is strong."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Clement's view of prayer is given as what prayer 'itself' was for the whole community, with no author named."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening is clear, but the middle is a list of abstractions and a long block quotation, and the end breaks off into an unattributed fragment."},
+  "honest_uncertainty": {"score": 1, "reason": "The record's limits are named plainly, but the reply overstates them where Clement does speak of daily conduct, and then overclaims a plague season 'in full'."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but much of it is talk about what the record holds rather than life seen from inside."},
+  "conversational_quality": {"score": 1, "reason": "Sized reasonably, but indirect, carried by a long quotation, and closing on an incoherent paragraph."},
+  "general_user_accessibility": {"score": 1, "reason": "'Illuminated' is glossed, but 'catechumen', 'the offering' and 'Paschal' are used without explanation."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative surveys 'our record' and what was 'not saved' in the project's own thinness wording, and answers a modern framing with 'not as a program'."},
+  "depth_score": {"score": 1, "reason": "The Timothy rulings give some texture, but none of the tradition's own reasoning about daily life (Clement on eating, on praying while working the fields) is used."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 15, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Our record is richest in teaching and argument, and it is strong on our teachers' instruction for daily life in the city, but the people who could not read are mostly missing from it.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Follows the alx.core.alexandria thinness field nearly word for word ('richest in teaching, argument... strong on teaching for daily life in the city'): a later survey of surviving evidence in the project's own words."
+  },
+  {
+   "answer_words": "that care was given as witness, not as a program",
+   "source_words": "A modern reader may hear this as an early instance of secular public-health volunteering or humanitarian aid.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.plague-nursing modern_contrast and use_note.not_for ('a charitable program'): the denial answers a modern frame taken from project wording."
+  },
+  {
+   "answer_words": "One season we can show you in full is the plague. He names none of the dead,",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly",
+   "type": "other: truncated and unattributed; promises a full account that is never given",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "npnf201 HE VII.22.7-10, lines 41084-41127; Dionysius is never named and nothing of the letter is shown; alx.story.plague-nursing absent_detail says names, numbers and disease are not recoverable."
+  },
+  {
+   "answer_words": "with the Paschal fast preparing everyone for the feast that followed",
+   "source_words": "Question VIII. Ought a woman in child-bed to keep the Paschal fast? Answer . No. ... Question X. Is a sick man obliged to keep the Paschal fast? Answer . No.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf214 lines 44111-44129; the reply's own quotation shows the exemptions."
+  },
+  {
+   "answer_words": "Prayer itself was converse with God, spoken or silent.",
+   "source_words": "he who always holds uninterrupted converse with God by knowledge, life, and thanksgiving",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 Stromateis VII.7, lines 50695-51139, describes the Gnostic's prayer; alx.term.prayer: 'this claim rests on Clement alone'."
+  },
+  {
+   "answer_words": "These formed people before any school, and without one.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "From alx.force.apostolic-tradition description; the cited Paedagogus I.1 (anf02 18661-18731) does not show it, and alx.core.alexandria cautions that every source is literate, so how the non-literate were formed is not shown."
+  },
+  {
+   "answer_words": "Timothy, bishop of Alexandria in the 380s, answered them this way: “Question I. Suppose a boy of seven, or a man, is a catechumen.",
+   "source_words": "Question I. If a lad of seven years old, or a man, being a catechumen, being present at the oblation, does eat of it through ignorance, what shall be done in this case?",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf214 lines 44111-44129: the quotation marks hold a modernized rendering, not the source's words; meaning kept and omissions marked."
+  },
+  {
+   "answer_words": "We cannot walk you through one ordinary person's day hour by hour, because no ordinary member of our community left an account of their own day.",
+   "source_words": "Holding festival, then, in our whole life, persuaded that God is altogether on every side present, we cultivate our fields, praising; we sail the sea, hymning",
+   "type": "other: retreat where the sources do speak to daily life",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf02 Stromateis VII.7 (lines 50695-51139) and Paedagogus II.1 'On Eating' (lines 21205-21670) give daily-life teaching the reply never uses."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "The year had its own rhythm too, with the Paschal fast preparing everyone for the feast that followed.", "upheld": true, "reason": "Timothy's quoted answers exempt new mothers and the sick, so 'everyone' overstates the practice."},
+  {"answer_words": "One season we can show you in full is the plague. He names none of the dead, and that care was given as witness, not as a program.", "upheld": true, "reason": "It promises a full account, shows none of Dionysius's letter, and leaves 'He' without a name, which misleads the visitor about what was given."},
+  {"answer_words": "Our record is richest in teaching and argument, and it is strong on our teachers' instruction for daily life in the city, but the people who could not read are mostly missing from it.", "upheld": true, "reason": "It is a survey of surviving evidence from after the world's years, in the project's own thinness wording."},
+  {"answer_words": "that care was given as witness, not as a program", "upheld": true, "reason": "The phrase answers a modern humanitarian frame drawn from the project record, not anything in Dionysius's letter."},
+  {"answer_words": "We held that the Spirit was not an occasional visitor but always at work in Scripture, in prayer and in the soul's own change.", "upheld": false, "reason": "The pack's passages do not show it, but it is not contradicted, names no author it misuses, and matches the record's stated meaning, so it is unsupported rather than misleading."},
+  {"answer_words": "Prayer itself was converse with God, spoken or silent.", "upheld": true, "reason": "Clement's description of the advanced Gnostic's prayer is given unattributed as what prayer was for everyone."},
+  {"answer_words": "These formed people before any school, and without one.", "upheld": true, "reason": "The reply itself says the non-literate are missing from the record, yet states as settled how they were formed, which no passage in the pack shows."},
+  {"answer_words": "not as a program", "upheld": true, "reason": "Same breach as the longer phrase: a project-side modern contrast placed in the Representative's mouth."},
+  {"answer_words": "with the Paschal fast preparing everyone for the feast that followed", "upheld": true, "reason": "The quoted rulings show exemptions, so 'everyone' is beyond the source."},
+  {"answer_words": "Our record is richest in teaching and argument, and it is strong on our teachers' instruction for daily life in the city, but the people who could not read are mostly missing from it.", "upheld": true, "reason": "Same ruling as above: a later archival vantage in project wording."}
+ ]
+}

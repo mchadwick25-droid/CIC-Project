@@ -1,0 +1,54 @@
+{
+ "item_id": "r00a8708fa2bc",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "No quotations are made and the named facts match the project records, but the qyama is placed beside Bardaisan's court circle as if the two were at the same time, which joins different periods."},
+  "contextual_integrity": {"score": 1, "reason": "The plural-Edessa material comes from the years around 200, before the kingdom ended, yet it is set 'around' covenant members first attested in 337, so the setting is used loosely."},
+  "interpretive_fidelity": {"score": 1, "reason": "The records list the covenant's tasks but never describe a day, so calling this 'the fullest day we can show you' and presenting the tasks as how 'their day was given' stretches the evidence a little."},
+  "answers_the_question": {"score": 1, "reason": "It names the covenant members' duties but never shows an actual day (hours, work, meals, prayer times), and it turns quickly to silence and a question back."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the vowed covenant apart from ordinary believers and names the women and the enslaved as distinct silences, without claiming one practice was universal."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with a vivid line ('They kept it in the street where they were born') and no disclaimers."},
+  "honest_uncertainty": {"score": 1, "reason": "The silences are stated plainly, but the singing is given as a duty of the covenant without the record's own warning that it rests only on later accounts."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' and 'our teachers' from inside the community and uses its own word, qyama."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and ends with a fitting question back."},
+  "general_user_accessibility": {"score": 1, "reason": "Most of it is clear, but Marcion and Bardaisan are named without explanation, and 'Those practices were already in place' has no clear referent after the paragraph on other faiths."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing is framed by later events or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of covenant life and the city's mix of faiths, but little of the tradition's own reasoning or texts about how a day was lived."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 11, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "Around them the city was crowded with other faiths. At Edessa there were pagans and a large Jewish community, Marcion's followers, and Bardaisan's circle at the king's court.",
+   "source_words": "Bardaisan at Abgar VIII's court while a church building stands by 201",
+   "type": "other: conflation of periods",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.force.frontier-plural-milieu manifestations (the royal court before the takeover in 214) against syr.term.qyama years 337-410 and senses.evidential ('Aphrahat's Demonstration 6 (337 CE) is the earliest firmly dated source')"
+  },
+  {
+   "answer_words": "Their day was given to the congregation's needs: the fast, the watch, the night vigil and the singing.",
+   "source_words": "This rating does not cover their singing in the churches. That rests only on later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.f5-women-own-words divergence_note; syr.term.qyama senses.evidential ('later accounts say the daughters of the covenant were the choirs')"
+  },
+  {
+   "answer_words": "The fullest day we can show you belongs to a member of the covenant",
+   "source_words": "The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.term.qyama senses.evidential; no record or source passage describes the course of a covenant member's day"
+  },
+  {
+   "answer_words": "Those practices were already in place when our writings begin.",
+   "source_words": "When our writings begin, the practices are already there: assembly on the first day, fasting, the covenant already established enough to need correcting",
+   "type": "other: unclear referent (craft)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.apostolic text; in the reply the sentence follows the list of other faiths, so 'those practices' seems to mean theirs"
+  }
+ ]
+}

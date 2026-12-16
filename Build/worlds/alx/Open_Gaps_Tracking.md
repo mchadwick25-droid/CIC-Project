@@ -1019,3 +1019,13 @@ Status: Open. The alx results meet the test, but the open limit above (code chec
 In alx no record is analytic, so the catalogue is unchanged here. The present-day lines now read "the years AD 150 to 400" and "the year 400".
 
 Status: Open. Nothing closes until a blind re-run. Owner: the rigor-comparison session.
+
+**Re-run, 2026-12-16 (arms N4a and N4b, engine 44f4fe54, after #2014).** The 15 present-day questions were run twice more, as two independent draws, and read blind with 18 new seeded errors. Both readers caught all 18, and a third reader ruled on disputes. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The premise correction, a second draw, and the old voice (N4, NR, NL)".
+
+- Met: alx-20 was flagged on `alx.contested.didaskaleion-institution` in both draws, and in arm NL. Each flag was grounded, and no reader upheld it as wrong.
+- Met: no question fell back to the fixed subject.
+- Met: no reader marked "Theon speaks only from inside the years AD 150 to 400" or "Scholars came long after the year 400" as an error.
+- Met across the fleet: the Ignatius premise (pahc-20) is now corrected out loud by the Facilitator in every draw, so the open limit this entry kept is no longer shown live on that question. Code still checks the record id, not the contradiction; the syr entry of the same date records where that showed (syr-19).
+- No Facilitator text in alx was upheld as an error.
+
+Status: CLOSED. The re-run meets this entry's test in alx. Owner: the rigor-comparison session.

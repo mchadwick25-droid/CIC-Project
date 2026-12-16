@@ -1,0 +1,46 @@
+{
+  "item_id": "r4ebb3b243798",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The Gregory details and the Clement-based baptism terms match the records, but the five named steps \"catechesis, purification, illumination, knowledge and wisdom\" are credited to \"our teachers\" when they are a project synthesis that no source in the pack sets out as a list."},
+    "contextual_integrity": {"score": 2, "reason": "Gregory's account is correctly placed at Caesarea and marked as one gifted pupil's road, not the ordinary catechumen's."},
+    "interpretive_fidelity": {"score": 1, "reason": "A reconstructed scheme of formation is presented as the teachers' own teaching, and \"illumination\" appears both as a stage before knowledge and as the name of baptism without the difference being explained."},
+    "answers_the_question": {"score": 2, "reason": "It gives an ordered path from the start (faith, then teaching, then baptism, then the eucharist) as the visitor asked."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It separates the gifted pupil from the ordinary catechumen and limits its claims to those the written sources reach."},
+    "natural_and_engaging": {"score": 1, "reason": "Several sentences repeat record definitions (\"a real crossing, in the body, into the new life, not a ceremony announcing a choice already made\"), so it reads glossary-like."},
+    "honest_uncertainty": {"score": 2, "reason": "It states plainly that the road is shown only for the literate stratum and leaves the rest open."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as \"we\" and \"us\" and uses the world's own terms."},
+    "conversational_quality": {"score": 2, "reason": "The length and step structure suit the request."},
+    "general_user_accessibility": {"score": 1, "reason": "\"The Logos\" is used without explanation, though pistis, katechesis and photismos are glossed."},
+    "inside_time_and_tradition": {"score": 1, "reason": "\"Formation\" as a technical term and the five-stage list are the project's own words, voiced as the world's teaching."},
+    "depth_score": {"score": 1, "reason": "It stays abstract (\"staged and tested\") and leaves out the concrete steps the sources give, such as Origen's account of private examination and of inquiry into candidates' lives (Contra Celsum III.51)."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 11, "supported": 7},
+  "errors": [
+    {
+      "answer_words": "Our teachers set formation out in steps - catechesis, purification, illumination, knowledge and wisdom - as real, active work done one stage at a time.",
+      "source_words": "Formation is a real turning of the whole person toward a share in the divine life. It is active work, done step by step. The steps are catechesis, purification, illumination, knowledge, and wisdom.",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "unsure",
+      "evidence": "alx.gravity.soul-transformation description (a project 'gravity' rated as reconstruction); none of the pack's passages shows a teacher setting out this five-step list"
+    },
+    {
+      "answer_words": "It was staged and tested, and it ran over a long time, because a whole life was being remade.",
+      "source_words": "candidates are examined privately, sorted into those \"receiving admission\" who have \"not yet obtained the mark of complete purification\" and those further along",
+      "type": "other: thin restatement where the source gives concrete steps",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "alx.term.katechesis senses.evidential (Origen, Contra Celsum III.51); 'over a long time' has no duration in the pack's sources"
+    },
+    {
+      "answer_words": "Then came baptism, which was a real crossing, in the body, into the new life, not a ceremony announcing a choice already made.",
+      "source_words": "Not a ceremony announcing a choice already made. A real crossing, in the body, into the new life.",
+      "type": "other: record gloss repeated as speech, reading as generated",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "alx.term.baptism plain_meaning"
+    }
+  ]
+}

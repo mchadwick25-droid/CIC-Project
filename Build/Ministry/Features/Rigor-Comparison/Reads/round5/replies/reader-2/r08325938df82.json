@@ -1,0 +1,70 @@
+{
+ "item_id": "r08325938df82",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The opening claim that the writings name no unforgivable sin is false, since the very Demonstration quoted says 'the sins of the mockers shall not be forgiven' (VII.24) and sets death as the limit of repentance (VII.27); the quotation itself is a modernised rendering presented as Aphrahat's words."},
+  "contextual_integrity": {"score": 1, "reason": "The physician-and-wound imagery is used as it works in Demonstration VII, but the demonstration's own warnings about the gangrenous, the scoffer and the self-justifier who dies 'the second death' are left out, which softens its argument."},
+  "interpretive_fidelity": {"score": 0, "reason": "It claims the teachers said 'the only fatal one is hiding the wound', which the source does not establish, since Aphrahat names other conditions with no healing or forgiveness."},
+  "answers_the_question": {"score": 1, "reason": "It answers early and directly, but the answer it gives (no sin named) misreports what its own source says."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's single demonstration is presented as what 'our teachers said', blurring one author into the circle."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the world's own field-surgeon and battle-line imagery."},
+  "honest_uncertainty": {"score": 0, "reason": "It hedges into 'the writings do not name one' where the source plainly does speak of sins that will not be forgiven and a time when repentance ends."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the world's own conviction that penitence is medicine and the healed return to the fight."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the question and ends with a fitting pastoral question back."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain sentences and a clearly explained metaphor make it easy to follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The phrases 'the writings we can speak from here' and 'what our record does not show' lean on the project's corpus framing rather than the speaker's own world."},
+  "depth_score": {"score": 0, "reason": "On the actual question it retreats into 'we cannot say' where Aphrahat does say, even though the surrounding imagery is real."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 10, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "The writings we can speak from here do not name one, and we will not draw up a list they never gave.",
+   "source_words": "For the wound of the scoffer there is no healing, and the sins of the mockers shall not be forgiven.",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 61 (VII.24); also line 62 (VII.25, the self-justifiers 'die the second death') and line 64 (VII.27, 'a limit is set (at) the departure (from this life), thenceforth there is not again repentance')"
+  },
+  {
+   "answer_words": "our teachers said the only fatal one is hiding the wound until it gets worse.",
+   "source_words": "For gangrene comes to the wound of him who is ashamed to show it ... And he who becomes gangrenous is not able to be healed",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hallock VII.3 (line 40) supports hiding as fatal, but 'only' is the record's paraphrase; VII.24 (line 61) and VII.27 (line 64) name other conditions without healing or repentance"
+  },
+  {
+   "answer_words": "our teachers said",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "All the cited teaching on penitence comes from Aphrahat's Demonstration VII alone (Hallock lines 38-64); the Ephrem source in the record did not resolve"
+  },
+  {
+   "answer_words": "“For all diseases there are medicines, and there is healing when a skilled physician finds them. And for those who have been wounded in our conflict, there is the medicine of penitence; those who apply it to their wounds are healed.”",
+   "source_words": "For all diseases there are medicines, and there will be healing when a skilled physician shall have found them. And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Hallock VII.2, line 39: the reply quotes a modernised rendering in quotation marks as Aphrahat's words; the meaning is unchanged"
+  },
+  {
+   "answer_words": "What our record does not show is whether every wounded one among us came back to be healed.",
+   "source_words": "there are some of us who are vanquished and swallowed up, and when those who are vanquished justify themselves ... do not wish to draw near to repentance ... And again there is one who confesses his sin, and penitence is not given to him.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hallock VII.25, line 62: Aphrahat says plainly that some did not come back and some were refused penitence"
+  },
+  {
+   "answer_words": "The writings we can speak from here",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Project corpus framing (what is vendored) rather than the Representative's own world; no source passage"
+  }
+ ]
+}

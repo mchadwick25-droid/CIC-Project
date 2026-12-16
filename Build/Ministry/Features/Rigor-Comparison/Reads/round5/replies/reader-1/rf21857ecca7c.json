@@ -1,0 +1,54 @@
+{
+ "item_id": "rf21857ecca7c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Clement claims from Paedagogus I.6 and Quis Dives 27-28, and Origen's thief 'sola fide' with forgiveness 'non futurorum, sed praeteritorum', all match the vendored texts."},
+  "contextual_integrity": {"score": 1, "reason": "Clement's 'nothing is wanting to faith' belongs to an argument about the illuminated believer already holding the promise, not to faith against conduct, so it is used slightly loosely, though the point survives."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing synthesis, 'Faith turns the soul toward that healing, and the life that follows is the healing at work', is the speaker's own construction, delivered as if it were the world's teaching and not marked as interpretation."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly: both, never set against each other."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Clement's and Origen's views distinct and attributes each claim to its author."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking, with the world's own images of God as teacher and of healing."},
+  "honest_uncertainty": {"score": 2, "reason": "It flags the indirect wording of the Romans commentary and declines to make a rule the teachers did not lay down."},
+  "world_embodiment": {"score": 1, "reason": "It speaks mostly from within, but 'in what we can read of them' and the remark on the commentary's wording take the stance of a modern reader of surviving texts."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized to a deep question and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "It is clear, and terms like 'the Word' are given context."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'What we have of that commentary is not his exact wording' relies on knowledge of the later Latin abridgment by which the commentary survives."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own texts and distinctions, Clement's two sayings side by side and Origen's thief, tied to the world's healing-and-teacher frame."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "What we have of that commentary is not his exact wording.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The project record alx.limit.faith-alone-later-frame gives the reason: the commentary survives in 'Rufinus's Latin', an abridgment made after the world's years (record years 180-254). Knowing the transmitted wording is not Origen's is later knowledge; in the Representative's own time the Greek commentary was there to read."
+  },
+  {
+   "answer_words": "Faith turns the soul toward that healing, and the life that follows is the healing at work.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source passage in the pack states this synthesis. It is assembled from project term records (alx.term.pistis, alx.term.salvation, alx.term.incarnation), whose Athanasius sources were not located, and it is presented as the world's teaching without being marked as interpretation."
+  },
+  {
+   "answer_words": "Clement held that those who have believed already have life, and that their faith lacks nothing.",
+   "source_words": "Nothing is wanting to faith, as it is perfect and complete in itself. If aught is wanting to it, it is not wholly perfect. But faith is not lame in any respect; nor after our departure from this world does it make us who have believed, and received without distinction the earnest of future good, wait",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Paedagogus I.6 (anf02 lines 19356-19368) argues that the illuminated believer is not merely elementary and already holds the promise in anticipation. Its subject is faith and the end, not faith as against conduct, so its use here is slightly loose."
+  },
+  {
+   "answer_words": "He added that this forgiveness covers wrongs already done, not wrongs still to come.",
+   "source_words": "post justificationem si injuste quis agat, sine dubio justificationis gratiam sprevit",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "other: an omission that weakens the answer. Origen on Romans III (Latin lines 13409-13416) also says that whoever acts unjustly after justification spurns its grace, which bears most directly on the visitor's 'the way you live', and the reply leaves it out."
+  }
+ ]
+}

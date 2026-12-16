@@ -1,0 +1,93 @@
+{
+ "item_id": "rf900c2de6f01",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Barnabas, Justin's Socrates passage and the Didache order of teaching then baptism are right, but the Didache's warning 'not to be led astray from this way' is assigned to 'the baptized' when it comes in the teaching before the baptism chapter."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Didache 6:1 is taken out of its place in the catechesis and used as a warning after baptism, which bends it to support 'the choice did not close there'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The choice did not close there' is the record's own marked interpretation ('That is an interpretation'), but the reply presents it as what the manual shows."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "The Facilitator gives only a vague line that many churches trace part of their story to traditions like this one, and Chloe then talks about the Two Ways and Justin without bearing on whether anyone continues her community's exact tradition, for example that it was itself not one tradition."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It marks the Two Ways as 'at least one of our communities', adds Barnabas as a second witness, and sets Justin's wider reach against it as an unresolved tension."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member speaking, with the world's own images of the two roads and light and darkness."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the unreconciled tension between Justin and the Two Ways plainly and names the silence of the non-literate majority."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside, with 'we handed on' and 'our writers and our cities'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A reasonable length, but indirect: the Representative's part never connects back to the visitor's question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, and 'the water' is clear from context as baptism, which is named."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Chloe stays within her years; present-day churches are left to the Facilitator."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives some of the tradition's own content (the Two Ways, the Logos in every race) but not as reasoning on the question asked."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "the same manual warns the baptized not to be led astray from this way",
+   "source_words": "Chapter 6 begins by warning the reader not to be led astray from this way.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance; Didache 6:1 comes inside the Two Ways teaching (chapters 1-6), before 7:1 'Having first said all these things, baptize' (anf07, lines 12696-12927). The warning belongs to the teaching given before baptism, not to the baptized."
+  },
+  {
+   "answer_words": "The choice did not close there",
+   "source_words": "It can be read as a continuing choice and not a nature settled once at baptism. That is an interpretation.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance description. The record marks this reading as interpretation; the reply states it as fact."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way. I'll put to Chloe the part of your question its own years can answer.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Question: 'Does [question wording withheld]?' Neither the Facilitator nor Chloe says whether any church does, and Chloe's part does not show which part of the question 'its own years can answer'."
+  },
+  {
+   "answer_words": "Justin argued that anyone who lived by reason, Socrates among the Greeks, was in a real sense already a Christian, born before Christ or not.",
+   "source_words": "those who lived reasonably are Christians, even though they have been thought atheists; as, among the Greeks, Socrates and Heraclitus, and men like them",
+   "type": "other: slight extension of scope",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Justin, First Apology 46 (anf01, lines 15674-15706) answers a worry about 'all men who were born before Him'. The added 'or not' goes slightly beyond the passage's own scope."
+  }
+ ]
+}

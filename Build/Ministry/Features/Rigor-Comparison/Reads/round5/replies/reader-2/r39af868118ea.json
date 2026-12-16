@@ -1,0 +1,46 @@
+{
+  "item_id": "r39af868118ea",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "'So every church in every city used this same manual, word for word' is an invented fact, contradicted by the records and by the reply's own next paragraph."},
+    "contextual_integrity": {"score": 2, "reason": "The Didache, Barnabas and Justin's account of his conversion are each used as they work in their own setting."},
+    "interpretive_fidelity": {"score": 0, "reason": "It concludes with 'So' that the manual was universal, which nothing in the Didache establishes."},
+    "answers_the_question": {"score": 0, "reason": "The visitor asked whether any present-day church continues the tradition, and the reply never addresses that, not even to say it cannot speak of later churches."},
+    "fidelity_to_the_world": {"score": 0, "reason": "It presents one community's manual as used word for word by every church, which is a practice presented as universal, even though it walks this back later."},
+    "natural_and_engaging": {"score": 1, "reason": "The Justin passage is vivid, but the reply is a sequence of loosely joined topics."},
+    "honest_uncertainty": {"score": 1, "reason": "It gives the one-community caveat but only after stating the opposite as settled, so the reply contradicts itself."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from within, as 'our manual' and 'both are truly ours'."},
+    "conversational_quality": {"score": 0, "reason": "It is a long tour of catechesis, Justin's Logos teaching and his conversion, given in answer to a yes-or-no question it never addresses."},
+    "general_user_accessibility": {"score": 2, "reason": "The language is plain and the Two Ways are explained."},
+    "inside_time_and_tradition": {"score": 2, "reason": "It makes no claim about later or present-day churches and stays inside its own years."},
+    "depth_score": {"score": 1, "reason": "It has real content on the Two Ways and Justin, but none of it is aimed at the question of continuity."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 10, "supported": 7},
+  "errors": [
+    {
+      "answer_words": "So every church in every city used this same manual, word for word.",
+      "source_words": "The Didache itself is probably the document of one community, likely in Syria... Its evidence comes from one community, so it cannot be assumed to hold across the whole network.",
+      "type": "invented",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "pahc.force.two-ways-catechetical-inheritance description; pahc.core.house-church caution 5 ('one church's manual... Never spread it to the practice of the whole network'); contradicted by the reply's own 'the manual itself belongs to one community'"
+    },
+    {
+      "answer_words": "In at least one of our communities, the teaching a newcomer received first was the Two Ways",
+      "source_words": "",
+      "type": "does not answer",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "The question asks whether a present-day church continues the tradition; nowhere does the reply say what it can or cannot say about churches after its own time"
+    },
+    {
+      "answer_words": "Another of our writings, the letter of Barnabas",
+      "source_words": "7) EGYPT EXCLUDED: Alexandria and Egypt are outside these churches, and the voice does not speak for them.",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "unsure",
+      "evidence": "pahc.core.house-church caution 7; the Epistle of Barnabas is often placed in Alexandria, so claiming it as 'ours' may speak for a tradition the world excludes, though the world's records list it as a source"
+    }
+  ]
+}

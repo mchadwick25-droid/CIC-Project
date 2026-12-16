@@ -1,0 +1,27 @@
+{
+ "item_id": "r95a8acea7924",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Its paraphrases of Clement's New Song, of Athanasius on the Word through whom all was made, and of On the Incarnation 54 match their sources; it presents no false quotations."},
+  "contextual_integrity": {"score": 2, "reason": "The Exhortation's New Song and Athanasius's line are used as they work in their own arguments."},
+  "interpretive_fidelity": {"score": 1, "reason": "Images from the project's records ('the doctor walking into the sickness', 'unbreakable life let loose') and the gloss 'while staying creatures' are given as the world's own words without marking them."},
+  "answers_the_question": {"score": 2, "reason": "It says at once, and in its own terms, who Jesus was."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names its teachers as the source, and it closes by saying the unlettered majority's own words are not kept."},
+  "natural_and_engaging": {"score": 2, "reason": "It is vivid, and it uses the world's own imagery (the New Song, stones into people)."},
+  "honest_uncertainty": {"score": 2, "reason": "It says the precise wording came late and that the voices of those who could not read are missing."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside: 'To us Jesus is God's own Word come among us in flesh'."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized for a deep but simple question."},
+  "general_user_accessibility": {"score": 2, "reason": "Logos and Christ are explained before they are used."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'the centre that makes our reading, learning, worship and changing one movement' is the project's analytic phrasing, and 'our record does not keep' speaks from an archive's vantage."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own images and reasoning: the New Song, healing from within, and sharing God's life."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 5},
+ "errors": [
+  {"answer_words": "he is the centre that makes our reading, learning, worship and changing one movement", "source_words": "the Logos as the center that makes reading, learning, worship, and transformation one movement rather than four activities", "type": "outside its time or tradition", "tier": 1, "confidence": "unsure", "evidence": "The alx.core.alexandria formation_logic field, lifted into the voice: the project's analytic summary, not an attested way the world spoke."},
+  {"answer_words": "How the many who could not read named him in their own words, our record does not keep.", "source_words": "", "type": "outside its time or tradition", "tier": 1, "confidence": "unsure", "evidence": "The alx.core.alexandria thinness field: a statement about what survives in the record, made from after the world's years."},
+  {"answer_words": "So his death is the doctor walking into the sickness, and his resurrection is unbreakable life let loose in human flesh.", "source_words": "", "type": "claim beyond the source", "tier": 3, "confidence": "unsure", "evidence": "These images come from alx.dw.jesus; the De Incarnatione 8-10 passages behind them are not in the pack, so the wording cannot be checked as the world's own."},
+  {"answer_words": "Athanasius taught that the Word became human so that we might be drawn into God's life, while staying creatures.", "source_words": "For He was made man that we might be made God", "type": "beyond the author's intent", "tier": 3, "confidence": "unsure", "evidence": "npnf204 line 18744 (On the Incarnation 54): 'while staying creatures' is an added interpretive gloss that is not marked as one; the sense is defensible, but it is not in the sentence."},
+  {"answer_words": "From the beginning we worshiped him as God's Word, and we baptized into Father, Son and Holy Spirit.", "source_words": "", "type": "claim beyond the source", "tier": 3, "confidence": "unsure", "evidence": "alx.dw.was-jesus-god rests the triadic baptism on Ad Afros (c. 369), which is not among this pack's passages; 'from the beginning' is more than the pack shows."}
+ ]
+}

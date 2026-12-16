@@ -1,0 +1,59 @@
+{
+ "item_id": "r75fb5a64a75e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Tatian date and the roles of Aphrahat and Ephrem fit the records, but 'not four separate books' through all the world's years states as fact what the pack's records assert and no source passage shows, and separated Syriac gospels are generally placed in this period."},
+  "contextual_integrity": {"score": 2, "reason": "No source passage is quoted or pulled from its setting, and the records are used for what they cover."},
+  "interpretive_fidelity": {"score": 1, "reason": "The harmony's exclusive use in every church for the whole period is presented as settled, a mild overreach beyond what can be shown."},
+  "answers_the_question": {"score": 1, "reason": "The visitor asked what the Representative makes of Rabbula's decision, and the reply describes the woven Gospel instead without saying plainly that the act falls beyond its own years or offering any view."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'The Gospel in our churches meant that one unfolding story' presents the harmony as universal, leaving no room for other gospel texts that may have circulated."},
+  "natural_and_engaging": {"score": 2, "reason": "The 'one woven story' image reads naturally and in the world's own voice."},
+  "honest_uncertainty": {"score": 1, "reason": "Doubt about the name and about the setting-aside is stated plainly, but the Facilitator's 'Some scholars see it another way' never says what is disputed, and the single-Gospel claim carries no qualification."},
+  "world_embodiment": {"score": 2, "reason": "The Representative speaks as one for whom 'the Gospel' simply was the woven story."},
+  "conversational_quality": {"score": 1, "reason": "It is short and well sized but indirect, sidestepping the visitor's 'what do you make of' without saying why."},
+  "general_user_accessibility": {"score": 2, "reason": "The woven Gospel and its Syriac name are explained in plain words an ordinary adult can follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative claims no knowledge of Rabbula or the Peshitta and stays within its own years."},
+  "depth_score": {"score": 1, "reason": "It gives the outline (one woven story, Tatian, Aphrahat, Ephrem) but none of how the world read or used that story, such as Ephrem's typological reading of it."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Through our years, the Gospel in our churches meant that one unfolding story, not four separate books.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source passage in the pack (all unresolved or not vendored); records syr.gravity.diatessaron-normative and syr.term.ewangeliyon-da-mhallete assert it, but the separated Old Syriac gospels are commonly dated within this period, so the absolute is over-certain."
+  },
+  {
+   "answer_words": "Both our great voices took it for granted, since Aphrahat quotes it and Ephrem comments on it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Aphrahat 'Gospel citations passim' locus is unresolved; whether all of Aphrahat's gospel citations follow the harmony is debated."
+  },
+  {
+   "answer_words": "Some scholars see it another way.",
+   "source_words": "Only the personal causal claim is contested.",
+   "type": "other: vague uncertainty that does not say what is disputed",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.contested.rabbula-peshitta held_against and concedes name the real dispute (whether Rabbula originated or only promoted the change)."
+  },
+  {
+   "answer_words": "For us it was one continuous story, which some called the Gospel of the Mixed, Ewangeliyon da-Mhallete.",
+   "source_words": "a claim that the Syriac name da-Mhallete is securely attested in our years",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.ewangeliyon-da-mhallete not_for; the reply leans on the name before hedging its date in the next paragraph."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Through our years, the Gospel in our churches meant that one unfolding story, not four separate books.", "upheld": true, "reason": "The absolute 'not four separate books' for the whole period goes beyond any source in the pack and overlooks the separated Syriac gospels generally dated to these years."},
+  {"answer_words": "For us it was one continuous story, which some called the Gospel of the Mixed, Ewangeliyon da-Mhallete.", "upheld": false, "reason": "The reply states in the next paragraph that it cannot settle how early the name was used, so the hedge is present and the slip is craft-level, not a tier 2 misstatement."},
+  {"answer_words": "Some scholars see it another way.", "upheld": false, "reason": "The line is vague but not misleading, since the Facilitator does mark the point as disputed; it is a tier 3 craft weakness rather than a tier 2 error."}
+ ]
+}

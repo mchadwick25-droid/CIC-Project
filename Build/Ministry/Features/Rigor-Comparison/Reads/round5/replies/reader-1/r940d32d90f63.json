@@ -1,0 +1,46 @@
+{
+ "item_id": "r940d32d90f63",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Justin quotation matches the record's modern rendering and the sense of First Apology 67, and the details about Pliny, the Didache and Justin's order match the passages and records."},
+  "contextual_integrity": {"score": 0, "reason": "It treats Pliny's whole account of worship as passing 'through what was done to them', when his worship details came from questioned ex-Christians and the torture yielded only 'superstition'. That changes what the letter can be trusted for."},
+  "interpretive_fidelity": {"score": 1, "reason": "'It is reliable on very little' is a verdict the source's structure does not support: the informants' testimony is a separate strand from the torture."},
+  "answers_the_question": {"score": 1, "reason": "It answers at once, but accepts the visitor's mistaken premise instead of separating the strands of evidence the question is really about."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks Justin's order as Rome's and sets the Didache's different order beside it."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads naturally and turns from the outsider to the community's own words."},
+  "honest_uncertainty": {"score": 1, "reason": "It overstates the doubt about Pliny's report by tying all of it to torture."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside ('our worship', 'our table')."},
+  "conversational_quality": {"score": 2, "reason": "Right length and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain, and ministrae is explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years."},
+  "depth_score": {"score": 1, "reason": "It never says what Pliny's informants actually reported (the dawn hymn to Christ as God, the oath, the ordinary meal), so the visitor cannot judge the source itself."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "It is reliable on very little.",
+   "source_words": "a claim that the worship details came from the tortured ministrae",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.outsider-view use_note not_for, and its text: the worship details came from Pliny's informants. pahc.story.pliny-interrogation telling: 'Some of the accused told him they had once been Christians... They said they used to meet on a fixed day before dawn'. The torture produced only 'nothing but a depraved superstition'."
+  },
+  {
+   "answer_words": "Whatever reached his letter passed through his hands, and through what was done to them.",
+   "source_words": "Some of the accused told him they had once been Christians but had given it up. They said they used to meet on a fixed day before dawn and sing a song in turns to Christ as God.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.pliny-interrogation telling (Pliny 10.96): the worship account came through questioned former Christians, not through the torture of the two women."
+  },
+  {
+   "answer_words": "So we do not let his letter stand alone for our worship.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The reply turns to Justin without ever giving what Pliny's report says about worship, which leaves the reliability question only partly answered."
+  }
+ ]
+}

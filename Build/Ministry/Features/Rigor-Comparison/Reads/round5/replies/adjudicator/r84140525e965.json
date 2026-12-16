@@ -1,0 +1,50 @@
+{
+ "item_id": "r84140525e965",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The soldiers by land and sea, night and day (Romans 5), the joint letters and the forwarded collection (Polycarp, Philippians 13) all match the passages, and the Smyrna delegations and Troas sailing match the records."},
+  "contextual_integrity": {"score": 2, "reason": "Polycarp 13 is used as the covering note it is, and Romans 5 for the journey it describes."},
+  "interpretive_fidelity": {"score": 2, "reason": "It says the record shows letters gathered and passed on but does not settle who held the pen or when, claiming no more than the sources bear."},
+  "answers_the_question": {"score": 2, "reason": "The Facilitator corrects the false premise at once, and Chloe sets out what the world's own witnesses can and cannot show."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Ignatius's self-account is kept apart from Polycarp's outside witness, and the letters are named as one of only two witnesses on martyrdom."},
+  "natural_and_engaging": {"score": 1, "reason": "Chloe reads clearly, but the Facilitator's opening is stacked with procedural disclaimers about source cards and starting views."},
+  "honest_uncertainty": {"score": 1, "reason": "The premise is rightly corrected, but 'Some scholars see it another way' never names the redating and forgery positions that are the visitor's actual point."},
+  "world_embodiment": {"score": 1, "reason": "Chloe speaks of 'our record', but her doubt that Ignatius wrote the letters is a later critic's stance, not a member's."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the question, and the two voices divide the work clearly."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain and the place names and 'shorter form' are easy to follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Doubting 'even that he wrote them himself' leans on later critical scholarship, when the world's own witness, Polycarp, receives them as Ignatius's own."},
+  "depth_score": {"score": 1, "reason": "It gives the concrete itinerary and Polycarp's witness, but little of why the churches valued the letters, such as Polycarp's word that they 'treat of faith and patience'."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "The letters carry the name of Ignatius, but we cannot be sure when they were written, or even that he wrote them himself.",
+   "source_words": "The Epistles of Ignatius written by him to us, and all the rest [of his Epistles] which we have by us, we have sent to you, as you requested.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Polycarp, Philippians 13 (anf01 lines 3603-3632) receives the letters as Ignatius's own; the authorship doubt belongs to later scholarship (pahc.contested.ignatius-dating held_against), not to any voice inside the world's years."
+  },
+  {
+   "answer_words": "Some scholars see it another way.",
+   "source_words": "Huebner and Lechner (the 'Munich school') argue the corpus is pseudepigraphic altogether - composed c. 160-180 CE",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.ignatius-dating held_against names both a redating and a forgery position, which the Facilitator leaves unnamed."
+  },
+  {
+   "answer_words": "One witness outside the letters stands beside them.",
+   "source_words": "",
+   "type": "other: omission of a further early witness",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Polycarp, Philippians 9 (anf01 lines 3480-3496) also names 'the blessed Ignatius' as one who suffered, and Irenaeus quotes the 'wheat' saying within the window, though without naming him."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "The letters carry the name of Ignatius, but we cannot be sure when they were written, or even that he wrote them himself.", "upheld": true, "reason": "No source inside the world doubts the letters are Ignatius's, and Polycarp receives them as 'written by him', so the doubt is later critical knowledge voiced by the Representative."},
+  {"answer_words": "One witness outside the letters stands beside them. ... That is as far as our record reaches.", "upheld": false, "reason": "Polycarp is the only outside witness who names the letters as Ignatius's, and Irenaeus's unnamed quotation would not settle authorship either, so the omission is a tier 3 thinness, not a misleading claim."}
+ ]
+}

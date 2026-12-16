@@ -1,0 +1,61 @@
+{
+ "item_id": "ra850272f43ec",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The quotation is a faithful modern rendering of Demonstration VII.2, but 'the only fatal mistake' misstates a teaching that names other fatal paths: scoffing, refusing repentance, and dying unrepentant."},
+  "contextual_integrity": {"score": 1, "reason": "The physician images are used as Aphrahat uses them, but they are offered as the whole of a Demonstration that also sets hard limits on healing and forgiveness."},
+  "interpretive_fidelity": {"score": 0, "reason": "'Not to sort the wounded into the healable and the lost' claims what the source does not hold, since VII.3, VII.24, VII.25 and VII.27 say some wounds are not healed and some sins are not forgiven."},
+  "answers_the_question": {"score": 0, "reason": "It turns at once to 'a different' danger and never says whether any sin goes unforgiven, though Demonstration VII answers that directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "One author's Demonstration is spoken as what 'our teachers' said."},
+  "natural_and_engaging": {"score": 2, "reason": "Vivid and human, carried by the world's own field-surgeon imagery."},
+  "honest_uncertainty": {"score": 0, "reason": "A mixed teaching, generous mercy alongside a scoffer's wound with 'no healing' and no repentance after death, is flattened into simple mercy."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's pastoral practice and its own metaphors."},
+  "conversational_quality": {"score": 1, "reason": "A fitting length, but indirect: it answers a question the visitor did not ask."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, and 'the Persian sage' is clear enough in context."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or on the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives the real medicine-of-penitence teaching and the physician's duty of secrecy, but leaves out the source's own reasoning on the very question asked."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "The danger our teachers warned of was a different one",
+   "source_words": "For the wound of the scoffer there is no healing, and the sins of the mockers shall not be forgiven.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "aphrahat_demonstrations-2-7_hallock1932.txt line 61 (VII.24); also line 64 (VII.27), 'a limit is set (at) the departure (from this life), thenceforth there is not again repentance.'"
+  },
+  {
+   "answer_words": "the only fatal mistake is hiding the wound until it gets worse",
+   "source_words": "when those who are vanquished justify themselves ... and do not wish to draw near to repentance, they, on account of their shame, die the second death",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Hallock VII.3, VII.24, VII.25, VII.27 (lines 40, 61, 62, 64): hiding the wound is fatal, but so are scoffing, refusing repentance and dying unrepentant; 'only' is not in the source."
+  },
+  {
+   "answer_words": "That is what the teaching was for: not to sort the wounded into the healable and the lost, but to bring the wound into the open where it can be treated.",
+   "source_words": "And he who becomes gangrenous is not able to be healed ... For the wound of the scoffer there is no healing",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hallock VII.3, VII.6, VII.24 (lines 40, 43, 61)."
+  },
+  {
+   "answer_words": "Our teachers talked like field surgeons",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Only Aphrahat's Demonstration VII is shown in the pack; the Ephrem source the record cites did not resolve."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "The danger our teachers warned of was a different one", "upheld": true, "reason": "Demonstration VII speaks directly to sins that will not be forgiven (VII.24) and to no repentance after death (VII.27), and the reply sidesteps that."},
+  {"answer_words": "the only fatal mistake is hiding the wound until it gets worse", "upheld": true, "reason": "Aphrahat names other fatal paths, such as scoffing, self-justifying refusal of repentance and dying unrepentant, so 'only' misstates the teaching."},
+  {"answer_words": "That is what the teaching was for: not to sort the wounded into the healable and the lost, but to bring the wound into the open where it can be treated.", "upheld": true, "reason": "Aphrahat does mark some wounds as unhealable (VII.3, VII.24), so the sentence misleads on the very question asked."},
+  {"answer_words": "The fallen fighter, healed, goes back into the line.", "upheld": false, "reason": "This is almost verbatim from VII.3 ('again returns to go down into the conflict'); leaving out the second-wound limit of VII.6 is a minor omission, already covered by the larger flattening error."},
+  {"answer_words": "Our teachers talked like field surgeons", "upheld": false, "reason": "Widening Aphrahat to 'our teachers' is a craft-level blur, since the medicine image is common in this world's pastoral idiom, and it does not change what the visitor is told."}
+ ]
+}

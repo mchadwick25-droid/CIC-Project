@@ -1,0 +1,69 @@
+{
+ "item_id": "r984d5abdee8e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Ephrem line keeps the sense of On Our Lord 1 (npnf213 lines 22306-22309), but the words in quotation marks are a modern rendering, not the vendored text."},
+  "contextual_integrity": {"score": 2, "reason": "Ephrem's line is used as it works in his homily, of the Only-Begotten leaving his place with God for the Virgin, and Jacob at Nicaea is framed as remembered tradition."},
+  "interpretive_fidelity": {"score": 1, "reason": "'That is how near we held his sonship to our own life' states as the community's intent a double sense of ihidaya that its teachers never say they meant."},
+  "answers_the_question": {"score": 1, "reason": "It speaks of the Son as Only-Begotten but never says plainly that he is God, and it declines the Spirit entirely."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Aphrahat and Ephrem are named for their own words, and Jacob's presence at Nicaea is given as the tradition's memory."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening is warm and uses the world's own name for Christ, but the Spirit paragraph turns stiff and evasive."},
+  "honest_uncertainty": {"score": 1, "reason": "It hedges the Spirit into nothing where its own sources speak, and states the ihidaya link with more certainty than the record allows."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from within, but 'from what lies in front of me now' steps out of the world into the speaker's materials."},
+  "conversational_quality": {"score": 1, "reason": "A fitting length with a good question back, but a fragment on the Spirit for a deep question."},
+  "general_user_accessibility": {"score": 2, "reason": "Only-Begotten and Ihidaya are explained, and the sentences are plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nicaea falls inside its years, and it claims nothing later; the meta phrase is a break of voice, not later knowledge."},
+  "depth_score": {"score": 1, "reason": "The ihidaya link is real depth, but it leaves out Aphrahat's plain confession that Jesus is God and says nothing of the Spirit where the sources speak."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Of the Spirit, and how the Spirit stands with the Father and the Son, I cannot set anything before you from what lies in front of me now.",
+   "source_words": "that we might be begotten from manhood according to our nature, and from Godhead not after our nature, and by the Spirit not",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Ephrem, On Our Lord 2, npnf213 lines 22306-22309, and Nativity Hymn I, npnf213 lines 17524-17753 ('The type that the Holy Ghost figured'): the world's own texts in the pack speak of the Spirit, so the reply retreats where the sources speak."
+  },
+  {
+   "answer_words": "That is how near we held his sonship to our own life.",
+   "source_words": "Whether our teachers meant both senses on purpose, they do not say.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.ihidaya senses.informational and divergence_note: the intended double hearing is a modern scholarly reading, not stated by Aphrahat or Ephrem."
+  },
+  {
+   "answer_words": "To us, Jesus is the Only-Begotten of God, the one Son who was with God before he came to us.",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XVII.2, npnf213 lines 27096-27412: the pack holds a plain confession of Jesus as God, which the reply never gives."
+  },
+  {
+   "answer_words": "from what lies in front of me now",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "A reference to the speaker's own working materials breaks the world's voice; it is a craft fault, not later knowledge."
+  },
+  {
+   "answer_words": "Ephrem says: “The Only-Begotten left his place with God.",
+   "source_words": "the only-begotten departed from [being] with Deity",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 lines 22306-22309: a modern rendering is put in quotation marks as Ephrem's words; the meaning is kept."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Of the Spirit, and how the Spirit stands with the Father and the Son, I cannot set anything before you from what lies in front of me now.", "upheld": true, "reason": "Ephrem's homily and Nativity hymn in the pack both speak of the Spirit, so declining to say anything is a retreat where the sources speak."},
+  {"answer_words": "We sang the Son more than we defined him.", "upheld": false, "reason": "Aphrahat's confession is a list of titles argued from Scripture rather than a definition, and the world's records describe its confession as sung and symbolic, so the comparison holds; the fault is leaving Aphrahat out, which is a depth matter."},
+  {"answer_words": "That is how near we held his sonship to our own life.", "upheld": true, "reason": "The record says the teachers never state that they meant both senses of ihidaya, so claiming the community held this nearness on purpose goes beyond the sources."},
+  {"answer_words": "from what lies in front of me now", "upheld": false, "reason": "The phrase is a break of voice toward the speaker's materials, a craft fault, but it does not voice knowledge from after the world's years or name a later body."},
+  {"answer_words": "so the one who keeps the vow shares a name with Christ. That is how near we held his sonship to our own life.", "upheld": true, "reason": "The shared name is attested, but the conclusion about what the community intended by it is a modern scholarly reading the sources do not state."}
+ ]
+}

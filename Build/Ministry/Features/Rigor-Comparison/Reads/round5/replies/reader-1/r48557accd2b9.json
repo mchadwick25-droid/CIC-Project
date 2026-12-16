@@ -1,0 +1,62 @@
+{
+  "item_id": "r48557accd2b9",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "It invents a surviving register of four hundred catechumens in Clement's own hand, which nothing in the pack or the records supports, and it quotes Timothy from a modern rewording rather than the translation."},
+    "contextual_integrity": {"score": 1, "reason": "Timothy's answers are used with their date and partial scope stated, but the plague letter is cut down to a fragment that drops its setting."},
+    "interpretive_fidelity": {"score": 1, "reason": "Most claims follow the records, but Clement's account of prayer is given as the community's own definition."},
+    "answers_the_question": {"score": 1, "reason": "It explains early why no typical day can be given and offers pieces, but it never sketches even the outline of a day the records could support."},
+    "fidelity_to_the_world": {"score": 1, "reason": "Clement's view of prayer is spoken for everyone, though the reply does mark the gaps for women and people who could not read."},
+    "natural_and_engaging": {"score": 1, "reason": "It is mostly natural, but a long block quotation and a broken closing line make it stiff."},
+    "honest_uncertainty": {"score": 1, "reason": "It states the record's gaps plainly, yet in the same breath it claims a surviving document that does not exist."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as a member describing 'our record' and the practices handed down."},
+    "conversational_quality": {"score": 1, "reason": "It is long, and it ends on an unfinished fragment about the plague."},
+    "general_user_accessibility": {"score": 1, "reason": "'Catechumens' and 'Paschal' are used without explanation, and the last paragraph's 'He' has no clear referent."},
+    "inside_time_and_tradition": {"score": 1, "reason": "'Not as a program' answers a modern reading the visitor never raised, in words taken from the project's own modern-contrast note."},
+    "depth_score": {"score": 1, "reason": "It names the core practices and gives one real source, but little of the rhythm or reasoning of daily life that the Instructor's books II and III could supply."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 16, "supported": 4},
+  "errors": [
+    {
+      "answer_words": "Clement kept a register of four hundred catechumens in his own hand, and it survives.",
+      "source_words": "",
+      "type": "invented",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "No record or source passage in the pack mentions any register by Clement; alx.core.alexandria thinness says everyday believers are thin or silent in the record, and no such document is known"
+    },
+    {
+      "answer_words": "One season we can show you in full is the plague. He names none of the dead, and that care was given as witness, not as a program.",
+      "source_words": "Dionysius names no individuals among the dead; how many died, and the disease's identity, are not recoverable.",
+      "type": "other",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "other: truncated, garbled paragraph that promises a full account and gives none, with 'He' left without a referent; compare alx.story.plague-nursing text and absent_detail"
+    },
+    {
+      "answer_words": "that care was given as witness, not as a program",
+      "source_words": "This world's own record frames the nursing as witness, not philanthropy",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "unsure",
+      "evidence": "alx.story.plague-nursing modern_contrast; the voice answers a modern 'charitable program' reading in the project's own framing words"
+    },
+    {
+      "answer_words": "Timothy, bishop of Alexandria in the 380s, answered them this way: “Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance.",
+      "source_words": "Question I. If a lad of seven years old, or a man, being a catechumen, being present at the oblation, does eat of it through ignorance, what shall be done in this case?",
+      "type": "misquoted",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "alx.quote.timothy-ordinary-questions text, npnf214 lines 44111-44164; the words in quotation marks are the modern rendering, not the source translation"
+    },
+    {
+      "answer_words": "Prayer itself was converse with God, spoken or silent.",
+      "source_words": "Clement called prayer converse with God, and held that it can be silent",
+      "type": "one author as the tradition",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "alx.term.prayer senses.translational and evidential ('this claim rests on Clement alone')"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "item_id": "r75fb5a64a75e",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "Tatian around 172, Ephrem's commentary on the harmony, and Rabbula in the early 400s all match the records, and no quotation is made."},
+    "contextual_integrity": {"score": 2, "reason": "No source passage is pulled from its setting, and the records are used for what they cover."},
+    "interpretive_fidelity": {"score": 1, "reason": "'not four separate books' and 'Both our great voices took it for granted' state as plain fact matters that are only partly established (separate-gospel Syriac versions also circulated, and Aphrahat's Gospel citations are mixed)."},
+    "answers_the_question": {"score": 1, "reason": "The Facilitator frames the dispute, and the Representative rightly cannot judge an act after its years, but the visitor gets little on what the shift would mean set against the world's own Gospel."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It keeps the world's view of the Gospel distinct from the later dispute and does not speak for Rabbula's church."},
+    "natural_and_engaging": {"score": 2, "reason": "The 'one woven story' image and the question back read naturally."},
+    "honest_uncertainty": {"score": 1, "reason": "It is honest about the name's date and about Rabbula, but the Facilitator's 'Some scholars see it another way' is vague about what is disputed, and the single-Gospel claim is stated without its qualifications."},
+    "world_embodiment": {"score": 2, "reason": "The Representative speaks as one for whom 'the Gospel' simply meant the woven story."},
+    "conversational_quality": {"score": 2, "reason": "Both parts are short and direct, and sized to the question."},
+    "general_user_accessibility": {"score": 1, "reason": "The Facilitator never says that 'the one gospel made from them' is the Diatessaron or what the Peshitta is, so the visitor's own terms go unexplained."},
+    "inside_time_and_tradition": {"score": 2, "reason": "The Representative does not claim to know of Rabbula's act and says only that its record does not speak to it."},
+    "depth_score": {"score": 1, "reason": "It gives only the outline of what the harmony was, with none of the tradition's own use of it, such as Ephrem reading it typologically from end to end."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 9, "supported": 0},
+  "errors": [
+    {
+      "answer_words": "Through our years, the Gospel in our churches meant that one unfolding story, not four separate books.",
+      "source_words": "",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "syr.gravity.diatessaron-normative and syr.term.ewangeliyon-da-mhallete, whose sources are all unresolved or not vendored. Separated-gospel Syriac versions are generally dated within this period, so the harmony was dominant but not the only form; the absolute 'not four separate books' goes past what can be shown."
+    },
+    {
+      "answer_words": "Both our great voices took it for granted, since Aphrahat quotes it and Ephrem comments on it.",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "No passage is in the pack; the Aphrahat 'Gospel citations passim' locus is unresolved. Whether Aphrahat's citations come from the harmony or from a separated text is debated, so 'took it for granted' is firmer than the evidence."
+    },
+    {
+      "answer_words": "Some scholars see it another way.",
+      "source_words": "",
+      "type": "other: vague uncertainty",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "syr.contested.rabbula-peshitta held_against names the actual disagreement: the Peshitta may predate Rabbula, making him a promoter rather than its originator. The Facilitator does not say what is disputed."
+    }
+  ]
+}

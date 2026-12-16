@@ -1,0 +1,52 @@
+{
+ "item_id": "rcc960b584a28",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Trallians 9 passage keeps every clause and rightly drops the bracketed 'truly', but it is given in quotation marks in a modernized wording ('So close your ears') rather than the source's text."},
+  "contextual_integrity": {"score": 2, "reason": "Trallians 9 is used as the argument against those who said he only seemed to suffer, and the Didache prayer as a thanksgiving over the cup."},
+  "interpretive_fidelity": {"score": 2, "reason": "It marks 'our God' as worship rather than worked-out teaching, and thanks offered through Jesus is borne out by Justin's 'praise and glory to the Father of the universe, through the name of the Son'."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly: a real man, our God, the one through whom thanks reached the Father."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ignatius is kept apart from the quieter voices, but the Didache's cup-first prayer is told as what 'we' said, though the form varied from church to church."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member speaking, with the world's own images of the holy vine of David and stopping one's ears."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that no one worked out how calling Jesus God fits with God being one, without hedging the rest."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from inside: 'our neighbors', 'our eucharistia', 'we thanked the Father'."},
+  "conversational_quality": {"score": 1, "reason": "The long block quotation fills most of the first paragraph, heavy for a request to speak in her own words."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain sentences, and eucharistia is glossed as the thanksgiving meal."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'None of us whose writing survives' speaks from a later vantage that knows which writings came down."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: the 'truly' chain against seeming, Christ's raising as the pledge of ours, the confession of him as God, and the Didache's own prayer words."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "When we gave thanks over the cup at the thanksgiving meal, our eucharistia, we thanked the Father for the holy vine of David his servant",
+   "source_words": "Three independent voices across all three regions - the Didache, Ignatius, Justin - each attest a genuinely different order.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.eucharistia evidential sense; Justin, First Apology 65 (anf01 lines 16401-16535) gives a different thanksgiving. One handbook's prayer is given as what 'we' said."
+  },
+  {
+   "answer_words": "None of us whose writing survives explained",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The phrase speaks from a later vantage that knows which writings survived."
+  },
+  {
+   "answer_words": "Ignatius says: “So close your ears when anyone tells you something that goes against Jesus Christ.",
+   "source_words": "Stop your ears, therefore, when any one speaks to you at variance with Jesus Christ",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf01 lines 6612-6623 (Trallians 9): modern rendering in quotation marks; meaning kept."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "He was also the one through whom our thanks reached the Father.", "upheld": false, "reason": "Justin, First Apology 65 in the pack has the president give 'praise and glory to the Father of the universe, through the name of the Son', and the Didache's doxology runs 'through Jesus Christ', so the claim is supported."},
+  {"answer_words": "When we gave thanks over the cup at the thanksgiving meal, our eucharistia, we thanked the Father for the holy vine of David his servant", "upheld": true, "reason": "One handbook's cup-first prayer is told as the community's own, though the record shows the form varied between churches."},
+  {"answer_words": "To us Jesus was a real man and also our God", "upheld": false, "reason": "The reply goes on to name Ignatius as its witness and marks the usage as worship, and the record itself has the voice say 'we called him God', so the 'us' is not a misleading spread of one author."},
+  {"answer_words": "None of us whose writing survives explained", "upheld": true, "reason": "It speaks from a vantage that knows which writings would survive, beyond the world's own years."}
+ ]
+}

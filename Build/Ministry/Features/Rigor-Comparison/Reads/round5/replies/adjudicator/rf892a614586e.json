@@ -1,0 +1,76 @@
+{
+ "item_id": "rf892a614586e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is offered, and the named facts (Aphrahat's self-dated Demonstrations, his synodal letter, the covenant, the Persian martyr bishops, the Abgar and Addai story) match the records and the passages from Sozomen, Eusebius and the Doctrine of Addai."},
+  "contextual_integrity": {"score": 2, "reason": "The hymn, the teacher's letter and the covenant are each used in their own setting, and the Persian persecution is kept to the Persian side."},
+  "interpretive_fidelity": {"score": 1, "reason": "The three-way scheme is the reply's own arrangement and is not marked as such, and 'our Jewish neighbors ... left no words that were kept' says more than the record, which speaks only of the Jewish answers to our teachers."},
+  "answers_the_question": {"score": 0, "reason": "The visitor asked whether any church today continues the tradition exactly; the Facilitator, who may speak of the present, gives only a vague gesture, and the Representative answers a different question about how the faith was handed on."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ephrem's sung teaching, Aphrahat's letters and the Persian side's martyr ideal distinct rather than letting one voice speak for all."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear but laid out as first, second and third strands ending in a menu, which reads a little stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "The Representative states its limits well, but the Facilitator hedges a question with a plain public answer into vagueness."},
+  "world_embodiment": {"score": 2, "reason": "The Representative speaks as a member of the world about 'our' hymns, letters and vows."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect: a well-made answer to a question the visitor did not ask."},
+  "general_user_accessibility": {"score": 1, "reason": "The teaching hymn and the covenant are explained, but 'a synod' and 'the Persian side' are used without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The Representative stays inside its years, but 'We tell it as our legend, not as our history' takes the later critical verdict on the Abgar story, which the world itself told as its history."},
+  "depth_score": {"score": 1, "reason": "It gives real content on how the tradition was carried, but little of the tradition's own reasoning and nothing that bears on continuity."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The visitor asked whether any present-day church continues the exact tradition; the Facilitator, who may speak of the present, gives no answer and names no church, and the Representative turns to another question"
+  },
+  {
+   "answer_words": "We tell it as our legend, not as our history.",
+   "source_words": "Soon after the time of this Abgar the pretended correspondence was very likely forged, and foisted back upon the Abgar who was contemporary with Christ.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE I.13 (npnf201 lines 9436-9793): Eusebius reports the story as fact and the forgery judgment is the modern editor's note; the Doctrine of Addai (addai_doctrine-of-addai.txt lines 18ff.) presents it as dated record"
+  },
+  {
+   "answer_words": "Ordinary believers, the daughters of the covenant, our Jewish neighbors and the enslaved left no words that were kept.",
+   "source_words": "Some of our arguments survive only from our side. The Jewish answers to our teachers were not kept at all.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.corpus-and-its-edges limits the silence to Jewish replies to our teachers; as worded, the line can be heard as saying no Jewish words of the region survive at all"
+  },
+  {
+   "answer_words": "We held our tradition as something sung, written in letters and lived under a vow, and we handed it on in those same three ways.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record sets out this three-part scheme; it is the reply's own arrangement of syr.force.transmission-ongoing and syr.dw.authority-lived"
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "upheld": true,
+   "reason": "The Facilitator may speak of the present day, yet gives neither a yes nor a no and names no church, so the visitor's direct question goes unanswered."
+  },
+  {
+   "answer_words": "Among us doctrine was taught by singing it, so the congregation learned the faith by keeping the tune.",
+   "upheld": false,
+   "reason": "The madrasha record gives this as the world's own practice, Bardaisan's circle also used sung teaching, and the reply itself sets Aphrahat's letters beside the hymn, so it does not make one author's method the only one."
+  },
+  {
+   "answer_words": "We tell it as our legend, not as our history.",
+   "upheld": true,
+   "reason": "Within these years the Abgar story was told as history (Eusebius reports it as fact and the Doctrine of Addai gives it dates), so calling it legend puts a later critical verdict in the Representative's mouth."
+  },
+  {
+   "answer_words": "Ordinary believers, the daughters of the covenant, our Jewish neighbors and the enslaved left no words that were kept.",
+   "upheld": true,
+   "reason": "The record limits the loss to the Jewish answers to our teachers, and the flat wording can be read as saying the Jewish communities of the region left no surviving words, which is misleading in scope."
+  }
+ ]
+}

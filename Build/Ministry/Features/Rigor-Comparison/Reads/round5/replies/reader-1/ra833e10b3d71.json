@@ -1,0 +1,70 @@
+{
+ "item_id": "ra833e10b3d71",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Ephrem quotation ends 'he might become the master of many' where the source reads 'He might become the brother of many', a misquotation that reverses the point of the line."},
+  "contextual_integrity": {"score": 2, "reason": "The sources it does use (Ephrem's On Our Lord and the ihidaya usage) are taken in their own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "'That is how near we held his sonship to our own life' presents the double sense of ihidaya as intended, which the record says is modern scholars' reading 'rather than stated by Aphrahat or Ephrem'."},
+  "answers_the_question": {"score": 1, "reason": "It answers the Son's relation to the Father only in part, never says plainly that the community called Jesus God, and declines the Spirit altogether."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ephrem's and Aphrahat's voices distinct and frames Jacob at Nicaea as what 'our tradition also remembers'."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own name for Christ and its own bond between the vowed life and the Son."},
+  "honest_uncertainty": {"score": 1, "reason": "It invents a silence on the Spirit where the pack's passages name the Spirit, and it leaves out that no fourth-century document confirms Jacob was at Nicaea."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly from within, but 'from what lies in front of me now' steps outside into the system's own frame."},
+  "conversational_quality": {"score": 2, "reason": "It is a fitting length and closes with a natural question back."},
+  "general_user_accessibility": {"score": 2, "reason": "Ihidaya and Only-Begotten are explained in plain words."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'I cannot set anything before you from what lies in front of me now' speaks from the project's retrieval frame, not from inside the world."},
+  "depth_score": {"score": 1, "reason": "It leaves out the plainest in-world statement of Christ's divinity, Aphrahat's 'Jesus our Lord is God, the Son of God ... Light of light', and gives the Spirit nothing, even though the pack's passages speak of the Spirit."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "so that, by a common manner of birth, though only-begotten, he might become the master of many.",
+   "source_words": "that by a common manner of birth, though only-begotten, He might become the brother of many.",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "npnf213 Ephrem, Three Homilies, On Our Lord 1, lines 22306-22309; syr.quote.ephrem-only-begotten-dwelling text and modern_rendering both read 'brother of many'"
+  },
+  {
+   "answer_words": "Of the Spirit, and how the Spirit stands with the Father and the Son, I cannot set anything before you from what lies in front of me now.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: the Representative uses the project's own frame (what material is 'in front of me now') rather than speaking from inside the world"
+  },
+  {
+   "answer_words": "Of the Spirit, and how the Spirit stands with the Father and the Son, I cannot set anything before you",
+   "source_words": "The type that the Holy Ghost figured to-day its meaning was [explained.]",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Ephrem, Nativity Hymn I, lines 17524-17753; On Our Lord 2 ('by the Spirit'), lines 22306-22314: the pack's passages do speak of the Spirit"
+  },
+  {
+   "answer_words": "To us, Jesus is the Only-Begotten of God, the one Son who was with God before he came to us.",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King's Son, Light of light",
+   "type": "other: understates the source on the question asked (divine status)",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat, Demonstration XVII.2, lines 27096-27412: the world's own plain statement that Jesus is God is left out of an answer about his divine status"
+  },
+  {
+   "answer_words": "so the one who keeps the vow shares a name with Christ. That is how near we held his sonship to our own life.",
+   "source_words": "Modern scholars read the double hearing of ihidaya (vowed celibate and Only-Begotten) as intended, a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.ihidaya divergence_note and senses.informational: 'Whether our teachers meant both senses on purpose, they do not say.'"
+  },
+  {
+   "answer_words": "Our tradition also remembers that Jacob, our bishop of Nisibis, stood among the bishops at the great council of Nicaea. No word of what he said or did there was kept.",
+   "source_words": "No document from the fourth century itself confirms that he was there.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.jacob-nicaea telling and use_note ('a tradition no contemporary document confirms'); the reply keeps 'tradition remembers' but drops the stated lack of confirmation"
+  }
+ ]
+}

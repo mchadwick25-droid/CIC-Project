@@ -1,0 +1,33 @@
+{
+ "item_id": "r0852b7b59407",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The harp image (Ephesians 4), 'subject to the presbyters and deacons' (Polycarp, Philippians 5), and the contrast between Ignatius's title for Polycarp and Polycarp's own salutation all match the sources and records."},
+  "contextual_integrity": {"score": 1, "reason": "The harp image is used slightly loosely, stretched over 'presbyters and deacons' where Ephesians 4 tunes only the presbytery to the bishop, though the point stands."},
+  "interpretive_fidelity": {"score": 2, "reason": "It sets the two patterns and the Polycarp tension side by side without forcing a reading, as the records direct."},
+  "answers_the_question": {"score": 2, "reason": "The first sentences answer directly that no such council stands in its years, so it cannot say what Nicaea decided."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ignatius's one-bishop pattern apart from the council of presbyters and shows the tension in Polycarp himself, without calling either wrong."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member talking and uses the world's own harp image."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the leadership question stayed open and invents no knowledge of the council."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside ('What we argued over', 'No one among us closed it') and turns to the world's own live question."},
+  "conversational_quality": {"score": 2, "reason": "Short and direct, moving naturally from the refusal to what the world did argue about."},
+  "general_user_accessibility": {"score": 2, "reason": "Bishop, presbyters and deacons are clear from context, and every sentence is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It treats Nicaea only as the visitor's name and claims no knowledge of it or of anything after its years."},
+  "depth_score": {"score": 2, "reason": "Instead of a bare refusal it gives the world's real argument over leadership, with Ignatius's image and the telling case of Polycarp."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 8, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "keep one bishop with presbyters and deacons beside him, tuned to him like the strings of a harp",
+   "source_words": "For your justly renowned presbytery, worthy of God, is fitted as exactly to the bishop as the strings are to the harp.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: image extended beyond its source. Ignatius, Ephesians 4, anf01 lines 4824-4862: the harp image fits the presbytery, not the deacons, to the bishop."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Elsewhere a council of presbyters was the ordinary shape of oversight", "upheld": false, "reason": "Hermas's 'presbyters who preside over the Church' and Polycarp's 'subject to the presbyters and deacons' support it, the force record uses this very wording, and 'Elsewhere' limits the claim rather than making it universal."}
+ ]
+}

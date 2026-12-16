@@ -1,0 +1,54 @@
+{
+  "item_id": "r9ffd54b8bd4d",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The Trallians 9 quotation follows the shorter recension clause by clause (correctly dropping the bracketed 'truly' before 'died'), and the Didache cup prayer is paraphrased faithfully."},
+    "contextual_integrity": {"score": 2, "reason": "Trallians 9 is correctly placed as Ignatius's answer to those who said Jesus only seemed to suffer, and the Didache line is placed at the cup."},
+    "interpretive_fidelity": {"score": 1, "reason": "'Others among us said the same thing more quietly' and 'none of us whose writing survives explained' both claim more than the passages show."},
+    "answers_the_question": {"score": 2, "reason": "The opening sentence answers directly: a real man of flesh, of David's line, crucified and raised."},
+    "fidelity_to_the_world": {"score": 1, "reason": "It credits Ignatius for 'truly' and the Didache for the cup prayer, but then turns the Didache's own order and Ignatius's 'our God' into what 'we' did, without the Roman or Didache voices that speak differently (the Didache calls Jesus 'Thy Servant')."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a believer speaking, with the world's own imagery of the vine of David and the 'truly' chain, though the double lead-in to the quotation is a little repetitive."},
+    "honest_uncertainty": {"score": 1, "reason": "It is honest that the confession of Jesus as God was not worked out, but it states flatly that no surviving writer explained it, which is stronger than the evidence allows."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as 'us' from inside the world's worship and its polemic against the seeming-teaching."},
+    "conversational_quality": {"score": 2, "reason": "Sized to the question; the long quotation is the heart of the answer rather than padding."},
+    "general_user_accessibility": {"score": 2, "reason": "Plain language throughout, with eucharistia glossed as 'the thanksgiving' when it is used."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years or uses later doctrinal vocabulary."},
+    "depth_score": {"score": 2, "reason": "It gives the tradition's own argument (the anti-docetic 'truly'), its eucharistic prayer and its confessional naming of Jesus as God."}
+  },
+  "depth": "rich",
+  "claims": {"substantive": 9, "supported": 4},
+  "errors": [
+    {
+      "answer_words": "Others among us said the same thing more quietly.",
+      "source_words": "We thank thee, our Father, for the holy vine of David Thy servant, which Thou madest known to us through Jesus Thy Servant",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "Didache 9 (anf07 lines 12954-12977) says nothing of Jesus being truly born, crucified or raised; only 1 Clement 49 ('His flesh for our flesh') gives partial support, and the reply names no source for 'others'"
+    },
+    {
+      "answer_words": "Over the cup at the thanksgiving, the eucharistia, we thanked the Father for the holy vine of David his servant, made known to us through Jesus.",
+      "source_words": "Three independent voices across all three regions - the Didache, Ignatius, Justin - each attest a genuinely different order.",
+      "type": "one author as the tradition",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.term.eucharistia, evidential sense; the Didache's cup-first prayer is one community's order, presented here as what 'we' did"
+    },
+    {
+      "answer_words": "And we called him our God, as Ignatius did again and again when he opened and closed his letters.",
+      "source_words": "Ignatius repeatedly calls Jesus Christ 'our God' in worship and greeting",
+      "type": "one author as the tradition",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.witness.jesus-as-god use_note; the pack's other voices use different titles (1 Clement 49 'Jesus Christ our Lord'; Didache 9 'Jesus Thy Servant')"
+    },
+    {
+      "answer_words": "none of us whose writing survives explained how he could be God when the Father is God, and God is one.",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "Justin, a voice of this world (pahc.source.justin-first-apology), does offer a reasoned account of the Son as the Word, honoured 'in the second place' (First Apology 13, 63; anf01, not in the pack's passages); the record limits its claim to 'six primary voices' and to there being no settled doctrine, not to there being no attempt at explanation"
+    }
+  ]
+}
