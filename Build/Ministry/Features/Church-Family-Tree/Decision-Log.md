@@ -9204,3 +9204,9 @@ One sentence is added at the festival, after those who kept to their denial. It 
 **Mark:** in reply to "Should Palladius's version move out of the story to the card?": "a" (2026-12-16, relayed by the production coordinator).
 
 Palladius comes out of the audio. The card carries the whole comparison: a later century, another emperor, no Marcella or Basilides, and no ancient source saying it is the same woman. The story goes straight from her death to Basilides.
+
+## 2026-12-16 — Potamiaena: the soldier's fate stays out of the opening (Mark)
+
+**Mark:** in reply to "Should the soldier's fate stay out of Potamiaena's opening?": "A" (2026-12-16, given in the PM thread and relayed by the production coordinator).
+
+The outside check's one stop (bar 11) is settled by keeping the opening as it is: "He would soon die for the same faith." is not added. The second naming of Eusebius, in the sentence that ties Basilides to Origen's pupils, stays as it is.
