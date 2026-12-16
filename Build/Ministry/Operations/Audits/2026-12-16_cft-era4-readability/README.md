@@ -2,7 +2,7 @@
 
 **Ruling carried out.** System Hub Decision Log, "2026-12-16 - Fix pass: the twelve open calls", item 7, option A (Mark: "approve all the recommendations"): the 660 narrated texts over the reading limit are rewritten one era at a time, starting with era 4; each era is recorded once with the approved settings; Mark listens to the first era before the rest go ahead. The entry reached `main` in pull request 2007, after this branch was cut.
 
-**Branch.** `claude/cft-era4-readability`, from `origin/main` at `4d9d0101f`. No pull request is open. Census release 62.
+**Branch.** `claude/cft-era4-readability`, from `origin/main` at `4d9d0101f`. Brought up to date with `main` before merge. Census release 63 (62 went to the Ignatius correction, pull request 2012).
 
 ## What changed
 
@@ -20,7 +20,7 @@ It is not a run of the brief engine. None of these was done:
 - any check by a fresh hand: the research check, source check, claims check, six seats, recheck, listen, AI-skeptic reading or outside review (Brief-Kit Part 3, reviews 1 to 3);
 - a card pass.
 
-So no text here has had an independent review, and none is certified by this pass. The 40 texts were never engine briefs: the briefs are "Pre-Survey Candidate" entries marked "AI-checked", and each story's `verification` reads "from reference summaries; primary text not yet read". They still carry things the kit bars and this pass did not judge: modern historians' readings told in the text, closing lines that sum up, "The window closes" lines, and words such as tonsure, office, see and miaphysite with no plain sense beside them. Removing those is a change of substance, which the brief asked this pass not to make.
+The pass itself had no fresh hand. An independent Opus review of the changed sentences against the live text then passed 39 of the 40 and made one blocking finding, on the Kollam plates story, which is applied word for word (`Review_Opus.md`). That review checks the changed sentences only. It is not the engine's steps above, so it does not certify the texts as engine briefs. The 40 texts were never engine briefs: the briefs are "Pre-Survey Candidate" entries marked "AI-checked", and each story's `verification` reads "from reference summaries; primary text not yet read". They still carry things the kit bars and this pass did not judge: modern historians' readings told in the text, closing lines that sum up, "The window closes" lines, and words such as tonsure, office, see and miaphysite with no plain sense beside them. Removing those is a change of substance, which the brief asked this pass not to make.
 
 ## Two repairs to broken sentences
 
@@ -88,13 +88,14 @@ Reason: a map story's player plays `audio/stories/<id>.mp3` with no check that t
 | kassia-the-hymnographer | 12.4 / 50.2 / 25 | 8.5 / 63.5 / 17 | 1064 |
 | hrotsvitha-of-gandersheim | 13.1 / 52.2 / 29 | 8.2 / 66.7 / 17 | 1227 |
 | peace-of-god | 16.0 / 39.9 / 34 | 7.9 / 63.4 / 14 | 1230 |
+
 ## Recordings
 
-Nothing was recorded. No ElevenLabs key is in the session's environment, the texts have had no independent review (Brief-Kit Part 3: "A story is recorded only once its brief and card have finished every step"), and the settings for a documented story are not clear (below).
+Nothing was recorded. No ElevenLabs key is in the session's environment, and a recording is a separate paid run that needs Mark's approval, the key and his ear on the first.
 
-The 40 recordings no longer match their texts. The tree pages and the map hide a player whose recording does not match, so these 40 players are hidden from the moment this branch is live; the mp3 files and manifest lines stay until replaced, as with the three person references (Open-Gaps, "The three person references: re-recording", 2026-11-24). Both dry runs list them.
+The 40 recordings no longer match their texts. The tree pages and the map hide a player whose recording does not match, so these 40 players are hidden from the moment this branch is live; the mp3 files and manifest lines stay until replaced, as with the three person references (Open-Gaps, "The three person references: re-recording", 2026-11-24).
 
-**The 15 tradition briefs (Daniel).** Settings as `Brief-Kit/Recording_Settings.md`, "A council or a tradition". The dry run plans 15 requests and 16,215 characters sent as text, one attempt each; a brief may take up to 3 attempts, each counted against the cap. One brief first, for Mark's ear:
+**To record: the 15 tradition briefs, in Daniel's approved tradition settings** (`Brief-Kit/Recording_Settings.md`, "A council or a tradition"). The dry run plans 15 requests and 16,215 characters sent as text, one attempt each; a brief may take up to 3 attempts, each counted against the cap. One brief first, for Mark's ear:
 
 ```
 node Build/tools/generate_tree_narration.mjs --only anglo-saxon-christianity --voice-id onwK4e9ZLuTAKqWW03F9 --model eleven_multilingual_v2 --output-format mp3_44100_64 --voice-settings '{"stability":0.95,"similarity_boost":0.68,"style":0,"use_speaker_boost":true}' --approved-run "<the run, with Mark's words>" --char-cap 3192
@@ -108,15 +109,11 @@ node Build/tools/generate_tree_narration.mjs --dry-run --only anglo-saxon-christ
 
 After each run: the printed settings checked against the settings page, the read-back (`check_narration_words.mjs --id <slug> --transcript <file>`), `python Build/tools/align_tree_narration.py --only <slug>`, and `node Build/tools/generate_tree_pages.mjs`.
 
-**The 25 documented stories: not ready to record.** 34,899 characters, which is past the 25,000 a run allows, so at least two runs. The settings are open: `Recording_Settings.md` says documented stories use Alice's voice id, model and voice settings, but all 516 lines of `cft-website/audio/docstories/manifest.json` are voice `onegjDE2z0mQtp1g0HK7` on `eleven_v4`, and `Build/tools/generate_docstory_narration.mjs` takes no `--voice-settings`, so it cannot pass the approved settings on the command. Mark's ruling is needed before a command can be written. The plan, free:
-
-```
-node Build/tools/generate_docstory_narration.mjs --dry-run --only anglo-saxon-christianity-1,anglo-saxon-christianity-0,bagratid-armenian-christianity-0,byzantine-imperial-church-macedonian-0,byzantine-imperial-church-macedonian-1,cluniac-reform-monasticism-0,cluniac-reform-monasticism-1,coptic-christianity-under-early-islam-1,cyrillo-methodian-slavic-christianity-1,cyrillo-methodian-slavic-christianity-0,georgian-revival-tao-klarjeti-0,georgian-revival-tao-klarjeti-1,iconophile-byzantine-monasticism-0,iconophile-byzantine-monasticism-1,kievan-rus-christianity-0,kievan-rus-christianity-1,late-anglo-saxon-christianity-1,late-anglo-saxon-christianity-0,melkite-arabic-christianity-1,mozarabic-christianity-0,mozarabic-christianity-1,paulicians-0,scandinavian-conversion-christianity-1,scandinavian-conversion-christianity-0,st-thomas-christians-of-india-0
-```
+**Waiting: the 25 documented stories.** Mark ruled on 2026-12-16 on the voices (Decision-Log, "Two voices for documented stories"). Existing documented-story recordings stay in the older voice. Alice records a documented story only once its new script is written through the brief kit. These 25 are not recorded now: their players stay hidden until their new scripts are written, then they are recorded once, in Alice. They come to 34,899 characters, past the 25,000 a run allows, so two runs. The tool now needs `--voice-settings` on the command, with the voice id, model and output format, and prints all four before the first request.
 
 ## Checks run on the branch
 
-- `node tools/validate-census.mjs --base <main's census> --atlas cft-website/index.html --tree cft-website/tree cic-website/data/world-census.json`: 0 errors, 4 warnings (the four `shortName` lengths already on `main`). Release 62 satisfies the release rule.
+- `node tools/validate-census.mjs --base <main's census> --atlas cft-website/index.html --tree cft-website/tree cic-website/data/world-census.json`: 0 errors, 4 warnings (the four `shortName` lengths already on `main`). Release 63 satisfies the release rule.
 - `python -m engine.m1.profile_readability --census`: 1,195 texts graded, 620 listed, 0 new failing, 0 stale.
 - `python -m engine.m6.cli atlas-check`: no differences.
 - `node Build/tools/check_narration_words.mjs --all`: 1,248 scripts, every one says the approved words.

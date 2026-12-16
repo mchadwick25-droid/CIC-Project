@@ -14,10 +14,11 @@
  * Usage:
  *   ELEVENLABS_API_KEY=... node Build/tools/generate_docstory_narration.mjs \
  *     --voice-id <id> --model <model_id> --output-format <fmt> \
- *     --approved-run "<name>" --char-cap <n> [options]
+ *     --voice-settings '<json>' --approved-run "<name>" --char-cap <n> [options]
  *
- * --voice-id, --model and --output-format are required (except --dry-run) and
- * never read from the environment. So are --approved-run (the run Mark
+ * --voice-id, --model, --output-format and --voice-settings (a JSON object, as
+ * the tree tool takes it) are required (except --dry-run) and never read from
+ * the environment. So are --approved-run (the run Mark
  * approved after hearing its sample) and --char-cap (its character limit; a
  * run that plans more refuses to start). The run prints the settings it sends and
  * one line per request with the credits charged.
@@ -32,7 +33,7 @@ import fs from 'fs';
 import path from 'path';
 import crypto from 'crypto';
 import { fileURLToPath } from 'url';
-import { defaultVoiceSettings, requireApprovedRun, requireVoiceAndModel, synthesizeWithCost, worldsDataDir } from './generate_tree_narration.mjs';
+import { parseVoiceSettings, requireApprovedRun, requireVoiceAndModel, synthesizeWithCost, worldsDataDir } from './generate_tree_narration.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..', '..');
@@ -41,7 +42,7 @@ export const docStoryAudioDir = path.join(rootDir, 'cft-website/audio/docstories
 export const manifestPath = path.join(docStoryAudioDir, 'manifest.json');
 
 export function parseArgs(argv) {
-  const opts = { dryRun: false, only: null, limit: null, force: false, voiceId: null, model: null, outputFormat: null, approvedRun: null, charCap: null };
+  const opts = { dryRun: false, only: null, limit: null, force: false, voiceId: null, model: null, outputFormat: null, voiceSettings: null, approvedRun: null, charCap: null };
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i];
     if (arg === '--dry-run') opts.dryRun = true;
@@ -51,6 +52,7 @@ export function parseArgs(argv) {
     else if (arg === '--voice-id') opts.voiceId = argv[++i];
     else if (arg === '--model') opts.model = argv[++i];
     else if (arg === '--output-format') opts.outputFormat = argv[++i];
+    else if (arg === '--voice-settings') opts.voiceSettings = parseVoiceSettings(argv[++i]);
     else if (arg === '--approved-run') opts.approvedRun = argv[++i];
     else if (arg === '--char-cap') opts.charCap = Number(argv[++i]);
     else throw new Error(`unrecognized argument: ${arg}`);
@@ -59,6 +61,13 @@ export function parseArgs(argv) {
     throw new Error(`--limit must be a non-negative integer, got ${opts.limit}`);
   }
   return opts;
+}
+
+/** The paid settings a run needs on its command line; none is read from the environment. */
+export function requireDocStorySettings(opts) {
+  requireVoiceAndModel(opts);
+  if (!opts.outputFormat || opts.outputFormat.startsWith('--')) throw new Error('--output-format is required and is never read from the environment.');
+  if (!opts.voiceSettings) throw new Error('--voice-settings is required and is never read from the environment.');
 }
 
 export const audioPathFor = (key) => path.join(docStoryAudioDir, `${key}.mp3`);
@@ -111,9 +120,8 @@ async function run() {
   if (opts.dryRun) { toGenerate.forEach((e) => console.log(`  would generate: ${e.key} (${e.text.length} chars)`)); return; }
   if (toGenerate.length === 0) { console.log('Nothing to do.'); return; }
 
-  requireVoiceAndModel(opts);
+  requireDocStorySettings(opts);
   requireApprovedRun(opts, totalChars);
-  if (!opts.outputFormat || opts.outputFormat.startsWith('--')) throw new Error('--output-format is required and is never read from the environment.');
   const apiKey = process.env.ELEVENLABS_API_KEY;
   if (!apiKey) throw new Error('ELEVENLABS_API_KEY is not set.');
 
@@ -123,7 +131,7 @@ async function run() {
   console.log(`voice id      : ${opts.voiceId}`);
   console.log(`model         : ${opts.model}`);
   console.log(`output format : ${opts.outputFormat}`);
-  console.log(`settings      : ${JSON.stringify(defaultVoiceSettings)}`);
+  console.log(`settings      : ${JSON.stringify(opts.voiceSettings)}`);
   console.log(`items         : ${toGenerate.length}   characters: ${totalChars}`);
   console.log('===========================================');
 
@@ -131,12 +139,12 @@ async function run() {
   const failed = [];
   for (const e of toGenerate) {
     try {
-      const { audio, cost } = await synthesizeWithCost(e.text, { apiKey, voiceId: opts.voiceId, modelId: opts.model, outputFormat: opts.outputFormat });
+      const { audio, cost } = await synthesizeWithCost(e.text, { apiKey, voiceId: opts.voiceId, modelId: opts.model, outputFormat: opts.outputFormat, voiceSettings: opts.voiceSettings });
       fs.writeFileSync(audioPathFor(e.key), audio);
-      manifest[e.key] = { hash: e.hash, voiceId: opts.voiceId, model: opts.model, outputFormat: opts.outputFormat, chars: e.text.length };
+      manifest[e.key] = { hash: e.hash, voiceId: opts.voiceId, model: opts.model, outputFormat: opts.outputFormat, voiceSettings: opts.voiceSettings, chars: e.text.length };
       fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 1) + '\n');
       ok++; credits += cost;
-      console.log(`  ok: ${e.key} voice=${opts.voiceId} model=${opts.model} format=${opts.outputFormat} chars=${e.text.length} cost=${cost} bytes=${audio.length}`);
+      console.log(`  ok: ${e.key} voice=${opts.voiceId} model=${opts.model} format=${opts.outputFormat} settings=${JSON.stringify(opts.voiceSettings)} chars=${e.text.length} cost=${cost} bytes=${audio.length}`);
     } catch (err) {
       failed.push(e.key);
       console.log(`  FAILED: ${e.key} - ${err.message}`);

@@ -24,7 +24,7 @@ The run prints, before the first request: the `respellings` line (live and held 
 
 ## A person
 
-Alice. Documented stories use the same voice id, model and voice settings. `eleven_multilingual_v2` reads no audio tags, so a person run sends no `--open-tag` or `--closing-tag`.
+Alice. A documented story is recorded in Alice, with the same voice id, model and voice settings, only once its new script is written through this kit. A documented story's existing recording stays in the older voice and is not re-recorded as it stands: voice `onegjDE2z0mQtp1g0HK7`, model `eleven_v4`, `mp3_44100_64`, voice settings `{"stability":0.95,"similarity_boost":0.68,"style":0,"use_speaker_boost":true}`. `eleven_multilingual_v2` reads no audio tags, so a person run sends no `--open-tag` or `--closing-tag`.
 
 `node Build/tools/generate_tree_narration.mjs --people --only <slug> --person-voice-id Xb7hH8MSUJpSbSDYk0k2 --model eleven_multilingual_v2 --output-format mp3_44100_128 --voice-settings '{"stability":0.95,"similarity_boost":0.68,"style":0,"use_speaker_boost":true,"speed":0.95}' --approved-run "<the run, with Mark's words>" --char-cap <cap>`
 
