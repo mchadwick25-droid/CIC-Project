@@ -1,0 +1,121 @@
+{
+  "title": "The witnesses of Vienne and Lyon",
+  "when": "About 177",
+  "tier": "1",
+  "verification": "checked directly against the primary text",
+  "teaser": "About 177, the Christians of Lyon and Vienne in Gaul are arrested, tortured and tried before the Roman governor, and about ten of them deny Christ. The prisoners who hold firm care for the fallen, and when most of the fallen confess again at a public festival, the governor beheads those he takes for Roman citizens and sends the rest to the beasts.",
+  "caveat": "There is one account of what happened: the letter the survivors of the two churches sent to the brothers in Asia and Phrygia. It names no writer. It survives only in the parts Eusebius of Caesarea chose to copy into his Church History, early in the fourth century, and he says he left out other matters and the letter's list of the witnesses. So nearly all that is left tells of suffering, and nothing survives from the governor's side or from the pagans of Lyon except what the letter reports. That the slaves' charges were false is the letter's word. We read the letter in Greek and in English, and Eusebius's own words in English. The year is worked out from Eusebius's count of the emperor's reign, and the Latin of his Chronicle sets the martyrs of Gaul about ten years earlier. The surviving parts name ten of the prisoners and give no number of the dead. A list of forty-eight names comes from Gregory of Tours, about four hundred years later. The letter does not say how Vettius Epagathus died. It reports the healing of Sanctus's body as a wonder, and gives as its writers' own reading that Satan wanted the slanders from the prisoners, that Christ suffered in Sanctus, that the others saw in Blandina the one crucified for them, and that the church was a mother receiving her children alive. The old writers differ on Pothinus's age. Gregory of Tours says the martyrs' ashes were gathered and a church built over them, and the letter says they were swept into the Rhône.",
+  "sources": [
+    {
+      "work": "The letter of the churches of Vienne and Lyon to the brothers in Asia and Phrygia, in English, in Eusebius's Church History V.1 to V.3",
+      "type": "primary",
+      "note": "Written in Gaul by the surviving Christians of the two churches soon after the deaths it tells. It names no writer, and survives only in the parts Eusebius copied. The English is McGiffert's.",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "26870-27653"
+    },
+    {
+      "work": "The letter of the churches of Vienne and Lyon, in Greek, as Gebhardt prints it from Eusebius",
+      "type": "primary",
+      "note": "The Greek of the same parts. The scan has faults in places.",
+      "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "lines": "1701-2384"
+    },
+    {
+      "work": "The letter of the churches of Vienne and Lyon, in Greek, as Routh prints it",
+      "type": "primary",
+      "note": "The Greek of the same parts, with Routh's Latin notes. The scan has faults in places.",
+      "file": "cic/texts/apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+      "lines": "15941-18300"
+    },
+    {
+      "work": "Eusebius of Caesarea, Church History V, his own words around the letter, in English",
+      "type": "primary",
+      "note": "Written at Caesarea in Palestine early in the fourth century, about 130 years after the deaths. He gives the year, says to whom the letter was sent and what he leaves out of it.",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "26677-26813, 27741-27753"
+    }
+  ],
+  "quotationOriginals": [
+    {
+      "modern": "I am a Christian, and nothing wicked is done among us.",
+      "printed": "I am a Christian, and there is nothing vile done by us.",
+      "work": "Church History V, English by A. C. McGiffert (Nicene and Post-Nicene Fathers, series 2, volume 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "27089-27090",
+      "original": "παρ’ ἡμῖν οὐδὲν φαῦλον γίνεται",
+      "originalFile": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "originalLines": "1873",
+      "secondReading": "same",
+      "uncertain": "Blandina's words, as the letter reports them. The scans of both Greek prints damage the first words of the sentence, and Gebhardt's line 1872 shows them with two letters misread, so the original given here is the clean part. The Greek has her say that she is a Christian, as the rendering does."
+    },
+    {
+      "modern": "I am a Christian.",
+      "printed": "I am a Christian.",
+      "work": "Church History V, English by A. C. McGiffert (Nicene and Post-Nicene Fathers, series 2, volume 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "27101",
+      "original": "Χριστιανός εἰμι",
+      "originalFile": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+      "originalLines": "1882",
+      "secondReading": "same",
+      "uncertain": "Sanctus's answer to every question. The letter is in Greek and says he answered in the Roman tongue, Latin. His Latin words are not kept, and the Greek gives them as these words."
+    },
+    {
+      "modern": "If you are worthy, you will know.",
+      "printed": "If thou art worthy, thou shalt know.",
+      "work": "Church History V, English by A. C. McGiffert (Nicene and Post-Nicene Fathers, series 2, volume 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "27186-27187",
+      "original": "ἐὰν ἧς ἄξιος, γνώσῃ",
+      "originalFile": "cic/texts/apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+      "originalLines": "17141",
+      "secondReading": "same",
+      "uncertain": "Pothinus's answer when the governor asked who the God of the Christians was. Gebhardt prints the same words at lines 1980 and 1981."
+    },
+    {
+      "modern": "We are plain, humble confessors.",
+      "printed": "we are lowly and humble confessors.",
+      "work": "Church History V, English by A. C. McGiffert (Nicene and Post-Nicene Fathers, series 2, volume 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "27547",
+      "original": "Ἡμεῖς δὲ ὁμόλογοι μέτριοι",
+      "originalFile": "cic/texts/apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+      "originalLines": "18745",
+      "secondReading": "same",
+      "uncertain": "The prisoners' answer to those who called them witnesses. Routh prints the Greek for confessors, and Gebhardt prints a different word, we confess as plain and humble (lines 2325 and 2326). The Greek for plain means moderate or ordinary."
+    },
+    {
+      "modern": "Now let us see if they will rise again, and if their God can help them and take them out of our hands.",
+      "printed": "Now let us see if they will rise again, and if their God is able to help them, and to deliver them out of our hands.",
+      "work": "Church History V, English by A. C. McGiffert (Nicene and Post-Nicene Fathers, series 2, volume 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "27502-27504",
+      "original": "νῦν ἰδωμεν εἰ ἀναστήσονται, καὶ εἰ δύναται βοηθῆσαι αὐτοῖς",
+      "originalFile": "cic/texts/apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+      "originalLines": "18579-18582",
+      "secondReading": "same",
+      "uncertain": "The words of the men who burned the bodies, as the letter reports them. The scans of both Greek prints damage the end of the sentence, so the original given here stops where the print is clean. Gebhardt prints the sentence at lines 2290 to 2293."
+    }
+  ],
+  "modernWorks": [
+    {
+      "title": "Nicene and Post-Nicene Fathers, series 2, volume 1: Eusebius, Church History, Life of Constantine, Oration in Praise of Constantine",
+      "author": "Arthur Cushman McGiffert (translator); Philip Schaff (editor)",
+      "note": "The English of the letter and of Eusebius's own words, printed beside each quotation; his Greek for this book is not in our Library."
+    },
+    {
+      "title": "Acta martyrum selecta: Ausgewählte Märtyrerakten und andere Urkunden aus der Verfolgungszeit der christlichen Kirche",
+      "author": "Oscar von Gebhardt (editor)",
+      "year": "1902",
+      "publisher": "Alexander Duncker, Berlin",
+      "note": "The Greek of the letter's parts as Eusebius keeps them; the quotations are rendered from it and from Routh."
+    },
+    {
+      "title": "Reliquiae sacrae, volume 1, second edition",
+      "author": "Martin Joseph Routh (editor)",
+      "year": "1846",
+      "publisher": "Oxford University Press",
+      "note": "The Greek of the letter and of the witnesses' letter to Eleutherus, with the editor's Latin notes."
+    }
+  ]
+}
