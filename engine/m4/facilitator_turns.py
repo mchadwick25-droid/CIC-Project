@@ -181,42 +181,62 @@ PRESENT_DAY_TEXT = {
     "present_church": {
         "full": (
             "That question is about churches in our own day, so I'll answer it, from outside every tradition here. "
-            "{representative_name} speaks only from inside the years {span}, and cannot see past them. Many churches "
-            "today trace part of their story back to traditions like this one, and each tells that story in its own "
-            "way. {living_traditions}I'll put to {representative_name} the part of your question its own years can "
-            "answer."
+            "{representative_name} speaks only from inside the years {span}, and cannot see past them. "
+            "{present_church_answer}I'll put to {representative_name} the part of your question that those years "
+            "can answer."
         ),
         "short": (
-            "As before, churches today are outside what {representative_name} can speak of. "
-            "I'll put to it the part its own years can answer."
+            "As before, churches today lie past the years {representative_name} speaks from. "
+            "I'll put to {representative_name} the part those years can answer."
         ),
     },
     "modern_scholarship": {
         "full": (
             "That question is about modern scholarship, so I'll answer it, from outside every tradition here. "
             "Scholars came long after the year {end}, so {representative_name} cannot report their views or weigh in "
-            "on them. Their work is too varied to sum up in a line, so I won't treat any short summary of "
-            "it as settled. The source cards beside each answer show where the material comes from. I'll ask "
-            "{representative_name} what its own writings and witnesses say, and where they fall silent."
+            "on them. I can't report them to you either. This conversation is built to let the old writings speak, "
+            "not to set out the scholars' debates. The source cards beside each answer show what it rests on. I'll "
+            "ask {representative_name} what the old writings and witnesses say, and where they fall silent."
         ),
         "short": (
             "As before, modern scholarship is outside what {representative_name} can speak of. "
-            "I'll ask it what its own sources say."
+            "I'll ask {representative_name} what the old writings say."
         ),
     },
     "voice_historicity": {
         "full": (
             "I'll answer that one myself, from outside every tradition here. {representative_name} is not a person "
             "who lived. The name and role belong to a voice that speaks for the surviving sources of {tradition}, so "
-            "that you can talk with them. Everything it says is meant to rest on those sources, and it says so when "
-            "they run out. I'll let it tell you what it speaks from."
+            "that you can talk with them. {representative_name} is meant to say only what those sources hold, and to "
+            "say so when they run out. I'll let {representative_name} tell you what those sources are."
         ),
         "short": (
-            "As before, {representative_name} is a voice for the surviving sources of {tradition}, "
-            "not a person who lived. I'll let it answer from those sources."
+            "As before, {representative_name} is not a person who lived, but a voice for this tradition's "
+            "surviving sources. I'll let {representative_name} answer from them."
         ),
     },
 }
+
+# The present-day answer about churches today, from what each world holds:
+# its own reviewed living-traditions text when it has one, else the
+# registry's living_tradition_flag: a church living today counts the
+# tradition in its own story. Neither line says whether a tradition ended or
+# continues, and neither names a church.
+PRESENT_CHURCH_ANSWER = {
+    True: (
+        "A church living today counts this tradition as part of its own story. {representative_name} cannot speak "
+        "for that church, and I have no account of it to give you here. "
+    ),
+    False: "I have no church living today to name as this tradition's heir. ",
+}
+TABLE_PRESENT_CHURCH_ANSWER = {
+    True: (
+        "A church living today counts at least one tradition here as part of its own story. No voice here can "
+        "speak for that church, and I have no account of it to give you here. "
+    ),
+    False: "I have no church living today to name as heir to any tradition here. ",
+}
+
 
 # What the voice is asked when the reader's translation is absent or fails
 # the horizon check: the part of the question its own years can answer.
@@ -232,8 +252,7 @@ TABLE_PRESENT_DAY_TEXT = {
         "full": (
             "That question is about churches in our own day, so I'll answer it, from outside every tradition here. "
             "{representative_names} each speak only from inside their own span of years, and cannot see past it. "
-            "Many churches today trace part of their story back to traditions like these, and each tells that story "
-            "in its own way. I'll put to each of them the part of your question their own years can answer."
+            "{present_church_answer}I'll put to each of them the part of your question their own years can answer."
         ),
         "short": (
             "As before, churches today are outside what anyone at this table can speak of. I'll put to each of "
@@ -244,13 +263,14 @@ TABLE_PRESENT_DAY_TEXT = {
         "full": (
             "That question is about modern scholarship, so I'll answer it, from outside every tradition here. "
             "Scholars came long after the years each voice here speaks from, so none of them can report "
-            "their views or weigh in on them. Their work is too varied to sum up in a line, so I won't treat any "
-            "short summary of it as settled. The source cards beside each answer show where the material comes "
-            "from. I'll ask each of them what their own writings and witnesses say, and where they fall silent."
+            "their views or weigh in on them. I can't report them to you either. This conversation is built to let "
+            "the old writings speak, not to set out the scholars' debates. The source cards beside each answer show "
+            "what it rests on. I'll ask each of them what their own writings and witnesses say, and where they fall "
+            "silent."
         ),
         "short": (
             "As before, modern scholarship is outside what anyone at this table can speak of. I'll ask each of "
-            "them what their own sources say."
+            "them what their own old writings say."
         ),
     },
     "voice_historicity": {
@@ -258,7 +278,7 @@ TABLE_PRESENT_DAY_TEXT = {
             "I'll answer that one myself, from outside every tradition here. {representative_names} are not "
             "people who lived. Each name and role belongs to a voice that speaks for one tradition's surviving "
             "sources, so that you can talk with them. Everything they say is meant to rest on those sources, and "
-            "they say so when the sources run out. I'll let each of them tell you what it speaks from."
+            "they say so when the sources run out. I'll let each of them tell you what those sources are."
         ),
         "short": (
             "As before, each voice here speaks for one tradition's surviving sources and is not a person who "
@@ -330,14 +350,18 @@ def names_and_phrase(names: list[str]) -> str:
     return f"{', '.join(names[:-1])}, and {names[-1]}"
 
 
-def table_present_day_turn(out_of_scope_class: str, *, representative_names: list[str], explained: bool = False) -> tuple[dict, str]:
+def table_present_day_turn(
+    out_of_scope_class: str, *, representative_names: list[str], explained: bool = False,
+    living_traditions: list[bool] | None = None,
+) -> tuple[dict, str]:
     """The table's present-day turn: (facilitator_event, in_window_subject).
     One Facilitator text for every seat; no one world's living-traditions
     text, since a table seats several worlds."""
     if out_of_scope_class not in TABLE_PRESENT_DAY_TEXT:
         raise KeyError(f"no present-day text for out_of_scope class {out_of_scope_class!r}")
     template = TABLE_PRESENT_DAY_TEXT[out_of_scope_class]["short" if explained else "full"]
-    text = template.format(representative_names=names_and_phrase(representative_names))
+    answer = TABLE_PRESENT_CHURCH_ANSWER[any(living_traditions or [])]
+    text = template.format(representative_names=names_and_phrase(representative_names), present_church_answer=answer)
     return {"kind": "threshold", "text": text, "present_day_class": out_of_scope_class}, PRESENT_DAY_SUBJECTS[out_of_scope_class]
 
 
@@ -350,13 +374,14 @@ def year_span(start: int, end: int) -> str:
 
 def present_day_turn(
     out_of_scope_class: str, *, representative_name: str, tradition: str, time_window: dict,
-    living_traditions: str | None = None, explained: bool = False,
+    living_traditions: str | None = None, living_tradition: bool = False, explained: bool = False,
 ) -> tuple[dict, str]:
     """Returns (facilitator_event, in_window_subject). `explained` is whether
     this class has already had its full text in the session; the short text
     is used from then on. `living_traditions` is the world's compiled
     living_traditions_facilitator text, spoken only by the present_church
-    full text. `time_window` is the world's {start, end}: the texts name the
+    full text as its answer; without it, `living_tradition` (the registry's
+    living_tradition_flag) picks PRESENT_CHURCH_ANSWER. `time_window` is the world's {start, end}: the texts name the
     voice's years, never the tradition's, since no text may say whether a
     tradition ended or continues. Every slot is passed in; nothing is
     composed here beyond the fixed text."""
@@ -366,10 +391,13 @@ def present_day_turn(
             f"routing only reaches present_day_turn for {sorted(PRESENT_DAY_TEXT)}"
         )
     template = PRESENT_DAY_TEXT[out_of_scope_class]["short" if explained else "full"]
-    living = f"{living_traditions.strip()} " if out_of_scope_class == "present_church" and isinstance(living_traditions, str) and living_traditions.strip() else ""
+    if isinstance(living_traditions, str) and living_traditions.strip():
+        answer = f"{living_traditions.strip()} "
+    else:
+        answer = PRESENT_CHURCH_ANSWER[bool(living_tradition)].format(representative_name=representative_name)
     start, end = time_window["start"], time_window["end"]
     text = template.format(
-        representative_name=representative_name, tradition=tradition, living_traditions=living,
+        representative_name=representative_name, tradition=tradition, present_church_answer=answer,
         span=year_span(start, end), end=end,
     )
     return {"kind": "threshold", "text": text, "present_day_class": out_of_scope_class}, PRESENT_DAY_SUBJECTS[out_of_scope_class]

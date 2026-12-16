@@ -57,7 +57,8 @@ test("a named item carries nothing beyond its name and the Library's fact: no da
 });
 
 test("the window and the id are checked, and an id is used once", () => {
-  assert.equal(validate([{ ...bare, loggedIn: "era 10" }]).length, 1);
+  assert.equal(validate([{ ...bare, loggedIn: "era 10" }]).length, 0);
+  assert.equal(validate([{ ...bare, loggedIn: "era 11" }]).length, 1);
   assert.equal(validate([{ ...bare, id: "Not A Slug" }]).length, 1);
   assert.equal(validate([bare, { ...bare, name: "Another" }]).length, 1);
 });
