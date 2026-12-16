@@ -98,6 +98,8 @@ class Directive:
     ambiguity_options: list[str] = field(default_factory=list)
     kind: str = "other"
     sub_question: str | None = None
+    premise: str | None = None
+    premise_record: str | None = None
 
 
 @dataclass(frozen=True)
@@ -122,8 +124,32 @@ def _sub_question_id(named) -> str | None:
     return named.strip() if isinstance(named, str) and _SUB_QUESTION_ID.fullmatch(named.strip()) else None
 
 
+PREMISE_MAX = 300
+
+
+def vetted_premise(reader: dict, catalogue_ids) -> tuple[dict | None, dict | None]:
+    """The reader's false-premise flag, kept only when it is grounded: a
+    plain premise and the id of a record in this world's premise catalogue
+    (engine.m4.premise). Returns (premise, None) when it holds, (None, None)
+    when the reader raised no flag, and (None, dropped) otherwise, where
+    dropped carries the reader's own flag and the reason it was dropped."""
+    raw = reader.get("false_premise")
+    if raw is None:
+        return None, None
+    if not isinstance(raw, dict):
+        return None, {"reason": "malformed", "flag": raw}
+    premise = " ".join(raw.get("premise").split()) if isinstance(raw.get("premise"), str) else ""
+    record = raw.get("record").strip() if isinstance(raw.get("record"), str) else ""
+    if not premise or len(premise) > PREMISE_MAX:
+        return None, {"reason": "malformed", "flag": raw}
+    if record not in set(catalogue_ids or ()):
+        return None, {"reason": "ungrounded: no such record in this world's catalogue", "flag": raw}
+    return {"premise": premise, "record": record}, None
+
+
 def assemble_directive(reader: dict) -> Directive:
     personal_wound = reader["register"] == "personal_wound"
+    premise = reader.get("false_premise") if isinstance(reader.get("false_premise"), dict) else {}
     return Directive(
         asks=list(reader["asks"]),
         register_note="witness-before-answer licensed" if personal_wound else None,
@@ -131,6 +157,8 @@ def assemble_directive(reader: dict) -> Directive:
         ambiguity_options=list(reader.get("ambiguity_options") or []),
         kind=reader.get("kind") if reader.get("kind") in QUESTION_KINDS else "other",
         sub_question=_sub_question_id(reader.get("sub_question")),
+        premise=premise.get("premise"),
+        premise_record=premise.get("record"),
     )
 
 
@@ -147,6 +175,8 @@ def directive_without_terms(reader: dict, display_terms: list[str]) -> Directive
     easier to reach once the modern term was read out of the message
     directly, so this stopped being a corner case.
 
+    A premise that carries the barred word is dropped with it.
+
     Returns None when nothing survives the filter, which is the ordinary
     single-ask bridge: that leaves the voice exactly the underlying subject
     it got before, rather than a directive announcing it has no asks.
@@ -154,33 +184,69 @@ def directive_without_terms(reader: dict, display_terms: list[str]) -> Directive
     directive = assemble_directive(reader)
     asks = [a for a in directive.asks if not mentions_term(a.get("text") or "", display_terms)]
     options = [o for o in directive.ambiguity_options if not mentions_term(o, display_terms)]
-    if not asks and not options:
+    if directive.premise and mentions_term(directive.premise, display_terms):
+        directive = replace(directive, premise=None, premise_record=None)
+    if not asks and not options and not directive.premise:
         return None
     return replace(directive, asks=asks, ambiguity_options=options)
 
 
-def directive_within_horizon(reader: dict, window_end: int | None) -> Directive | None:
-    """The directive for a present-day turn: everything assemble_directive
-    builds, minus every ask and ambiguity reading that itself speaks past the
-    horizon. An ask goes when it carries any undated horizon breach
-    (present-day framing, relative time, project language) or names a modern
-    church after the world's window. Returns None when nothing survives, so
-    the voice gets the class's in-window subject alone."""
+IN_WINDOW_QUESTION_MAX = 400
+
+
+def vetted_in_window_question(reader: dict, window_end: int | None) -> tuple[str | None, str | None]:
+    """The reader's in-window translation of a present-day question, checked
+    against the horizon: (question, None) when it holds, else (None, why)."""
+    raw = reader.get("in_window_question")
+    if raw is None:
+        return None, "absent"
+    if not isinstance(raw, str) or len(raw) > IN_WINDOW_QUESTION_MAX:
+        return None, "malformed"
+    question = " ".join(raw.split())
+    if not question:
+        return None, "empty"
     from engine.m1.horizon import horizon_breaches
 
-    def inside(text: str) -> bool:
-        if horizon_breaches(text, None):
-            return False
-        if window_end is None:
-            return True
-        return not any(b["family"] == "modern_church" for b in horizon_breaches(text, window_end))
+    if breaches := horizon_breaches(question, window_end):
+        return None, "horizon breach: " + ", ".join(sorted({b["label"] for b in breaches}))
+    return question, None
 
+
+@dataclass(frozen=True)
+class PresentDayInput:
+    question: str
+    directive: Directive | None
+    fallback: str | None
+    premise_dropped: str | None = None
+
+
+def present_day_input(reader: dict, window_end: int | None, class_subject: str) -> PresentDayInput:
+    """What the voice is handed on a present-day turn: the reader's vetted
+    translation in place of every ask, or failing that the class's fixed
+    subject alone. The participant's own asks never reach the voice, since
+    no pattern list can name every present-day name they might carry.
+
+    A false premise rides with the translation only when it passes the same
+    horizon check, since it is the reader's wording and the voice reads it.
+    On a fallback the voice answers the class's subject, not the visitor's
+    question, so no premise goes with it."""
+    question, fallback = vetted_in_window_question(reader, window_end)
     directive = assemble_directive(reader)
-    asks = [a for a in directive.asks if inside(a.get("text") or "")]
-    options = [o for o in directive.ambiguity_options if inside(o)]
-    if not asks and not options:
-        return None
-    return replace(directive, asks=asks, ambiguity_options=options)
+    premise_dropped = None
+    if directive.premise:
+        if question is None:
+            premise_dropped = "no translation to carry it"
+        else:
+            from engine.m1.horizon import horizon_breaches
+
+            if breaches := horizon_breaches(directive.premise, window_end):
+                premise_dropped = "horizon breach: " + ", ".join(sorted({b["label"] for b in breaches}))
+        if premise_dropped:
+            directive = replace(directive, premise=None, premise_record=None)
+    if question is None:
+        return PresentDayInput(question=class_subject, directive=None, fallback=fallback, premise_dropped=premise_dropped)
+    directive = replace(directive, asks=[{"order": 1, "text": question}], ambiguity_options=[])
+    return PresentDayInput(question=question, directive=directive, fallback=None, premise_dropped=premise_dropped)
 
 
 def route(

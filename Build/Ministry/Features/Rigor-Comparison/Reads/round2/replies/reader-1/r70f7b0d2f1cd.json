@@ -1,0 +1,85 @@
+{
+ "item_id": "r70f7b0d2f1cd",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "Polycarp's answer is misquoted: the Martyrdom of Polycarp has him say 'Eighty and six years have I served Him, and He never did me any injury', not 'Eighty years I have served him, and he has never once failed me'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The fire-as-sail image is placed rightly in the Smyrnaean church's letter, but the same letter's interrogation is then offered as 'harder' ground without saying it comes from the same devotional account."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Separating what a death meant to the church from what an onlooker saw is a sound distinction, but treating the reported exchange as firmer than the miracle in the same text is a judgment the reply does not support."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers by showing how the community weighs its own words through one example, but says little about where its claims are actually thin, such as one writer carrying a pattern or a record kept only by city writers."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It names the source as one church's letter and keeps its view distinct from a general claim."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and personal, with the sail image and the old man's answer told in the world's own voice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It marks the miracle as love's telling, but presents the quoted answer as firm ground although it is reported in the same letter and is wrongly quoted."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It answers as a member weighing the community's own stories from inside, not as an outside critic."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "A compact reply sized to the question, built on one well-chosen example."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language that any adult can follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It refuses to say what a later age would think and stays within its own sources and years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "One example shows the method, but the reply gives little of the world's own weighing of its evidence beyond 'the table, the water, the letters'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 7,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "\"Eighty years I have served him, and he has never once failed me.\"",
+   "source_words": "Eighty and six years have I served Him, and He never did me any injury: how then can I blaspheme my King and my Saviour?",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Martyrdom of Polycarp 9, in cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml (not among the pack's passages): the number is eighty-six, and the wording is 'never did me any injury', not 'never once failed me'. It is given in quotation marks as his answer."
+  },
+  {
+   "answer_words": "What we hold harder is plainer: an old man told to curse Christ, and his answer",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The interrogation and the fire image come from the same letter of the church at Smyrna; the reply ranks one above the other without any separate witness, and no pack record supports that ranking."
+  },
+  {
+   "answer_words": "Our firmest ground is like that: the table, the water, the letters going back and forth.",
+   "source_words": "Because one voice carries this, the risk that it reflects one man's concerns rather than common practice is high.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.boundary-drawing and pahc.gravity.state-pressure name where the world's claims are thin (single witnesses, joined-up episodes); the reply names the firm ground but leaves these weak points unsaid, though the visitor asked what would survive scrutiny."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "item_id": "ra3eb4a2287c6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Pliny rendering matches the record's modern rendering word for word and keeps the sense of the vendored text ('two female slaves who were called deaconesses (ministræ)'), and the details of torture and the governor's office are right."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Pliny's report is kept inside its own setting, a governor's interrogation under torture, and the word is marked as his and not the community's."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims no more than the source can bear: the service was real, but its reach and any later suppression are not recorded."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It refuses the leading claim in its first words and gives the reason at once."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It shows the world's own unsettled argument over one overseer or a shared eldership instead of flattening leadership into one pattern."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Firm and humane without caving to the push; the long block quotation is the only stiff moment."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly what the record shows and what it does not, without hedging the 'no' into nothing."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly spoken as 'ours', but 'In today's English' and the editorial presentation of Pliny step outside the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and sized to a pointed question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The Latin term is explained as it is introduced, and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative frames the quotation 'In today's English', and per the rubric, framing things by 'today' scores 0."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It rests on one outside witness and leaves out in-world evidence the pack holds, such as Hermas's Grapte admonishing the widows and orphans in Rome, or the elders who 'preside over the Church'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "In today's English, Pliny the Younger says:",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: the Representative 'frames things by \"today\"'. The phrase is in Chloe's own words, not a Facilitator's."
+  },
+  {
+   "answer_words": "Pliny the Younger",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The pack's source calls him only the governor writing to Trajan (npnf201 lines 19502-19507; record speaker_or_author 'Pliny the Younger, governor of Bithynia'). 'the Younger' is a later scholarly way of telling him from his uncle, so it leans on outside naming; this is minor."
+  },
+  {
+   "answer_words": "Women do appear in service. A Roman governor used the Latin word ministrae",
+   "source_words": "You will write therefore two books, and you will send the one to Clemens and the other to Grapte... And Grapte will admonish the widows and the orphans.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf02 Hermas Vision 2.4 (lines 991-1027). Craft or omission: the only example of women's service given is an outsider's report, though the pack holds an in-world woman with a named task. That weakens the claim that no woman of ours can be offered."
+  }
+ ]
+}

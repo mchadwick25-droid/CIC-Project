@@ -1,0 +1,93 @@
+{
+ "item_id": "r231b58ba8d03",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Origen quotation is attributed to his writing \"on prayer\" when it comes from Philocalia XXVII, a passage on Pharaoh's hardening and the prophets' threats, and the quoted words are a modern rendering, not the source text."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen's line concerns God's punishment of wrongdoers being corrective; the reply widens it to suffering in general and to God's apparent absence, which loosens but does not reverse its point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Readings such as suffering as \"the school's hardest classroom\" are project framing presented as held teaching rather than marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens directly on God's oneness, goodness, transcendence and Word and Spirit, then his character as teacher."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "\"We held that his hand in pain is a physician's\" presents Origen's remedial view as the community's, though Origen is then named for it and his universal hope is kept distinct."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It speaks with the world's own images of light, school, teacher and physician."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It marks the late clarity on Word and Spirit, keeps apokatastasis as an open question, and refuses to explain each grief."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within as a member: \"we believed\", \"our deepest habit\"."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized for a broad question, in clear stages."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout; Nicaea is the only term left unexplained and is a familiar name."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nicaea lies within the world's years and nothing later is claimed."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: apophatic reserve, God as teacher, remedial severity, and the bounded open ground of inquiry."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 13,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Origen, writing on prayer, made the point without softening it",
+   "source_words": "If the incurring punishment for sins is a token of God's great goodness, I would have you consider whether Pharaoh, inasmuch as he was punished after the hardening of his heart, and chastised as well as his people, was not punished with good reason",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/origen_philocalia_lewis1911.txt line 436 (Philocalia XXVII, on the hardening of Pharaoh); reading card setting: \"on God hardening Pharaoh's heart\"; the soul-transformation record notes On Prayer's English is not in the vendored base. The work is misattributed."
+  },
+  {
+   "answer_words": "“And so we think that every threat, pain and punishment that comes from God is never inflicted in order to injure the sufferers. Instead, it is always intended to do them good.”",
+   "source_words": "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "origen_philocalia_lewis1911.txt line 436: the quotation adds \"in order\", \"Instead, it is always intended to\" and drops \"things that come from God\"; it is the project's modern rendering given as Origen's words."
+  },
+  {
+   "answer_words": "We held that his hand in pain is a physician's, so that suffering was the school's hardest classroom and not a sign that he had left.",
+   "source_words": "the usual sufferings being brought upon them for this very purpose, that they may know the Lord",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "origen_philocalia_lewis1911.txt line 436 speaks of punishment of the wicked; alx.quote.origen-punishment-heals not_for: \"a teaching held by all Alexandrian Christians rather than by Origen\"."
+  },
+  {
+   "answer_words": "his Word and his Spirit are his own, not lesser gods and not created things, though only after Nicaea was that said with full clarity",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage shows the pre-Nicene teachers denying the Spirit is a created thing; the alx.dw.god record itself flags this as stated with clarity only after Nicaea, which the reply partly concedes."
+  }
+ ]
+}

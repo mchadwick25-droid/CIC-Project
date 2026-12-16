@@ -1,0 +1,133 @@
+{
+ "item_id": "r10dec80ed925",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted and the Greek gloss is right, but the archery picture is given as the world's own image when the pack's Clement passage uses the physician, and the archery rests only on a project record."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's physician frame, which still keeps 'righteous judgment' and 'Thy sins be forgiven thee', is narrowed into a picture in which sin carries no guilt at all."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'An arrow that misses is guilty of nothing' goes past the record, which says only that the teachers did not speak of guilt at birth and that the doctor's imagery outweighed the courtroom's."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says 'no' at once, but leaves out what the teachers actually held a person carries from birth: a real, universal fall from Adam, inherited as death and weakness."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Clement's own physician image is not named and is replaced by an archery image the sources do not show, voiced for the whole community."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and personal, carried by one clear image."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states the no-guilt picture as settled where the sources keep judgment and forgiveness beside healing."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world's convictions about the image, the wound, baptism and turning."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Right length for the question, direct and unhurried."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain and easy to follow; hamartia is explained when it is used."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "No later knowledge or outside framing appears in the Representative's words."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real reasoning about sin as misdirection and healing, but leaves out the Adamic fall, inherited mortality and the soul's own consent, which are central to the world's witness."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Our word for sin is missing the mark (hamartia), and the picture is archery.",
+   "source_words": "by which manifestly sins are meant which are contrary to reason. ... the paternal Word is the only Pæonian physician of human infirmities, and the holy charmer of the sick soul.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.2 (anf02 lines 18785-18786): the attested picture is sin as contrary to reason, healed by the Word as physician; the archery image rests only on project record alx.term.hamartia (named-not-rechecked)."
+  },
+  {
+   "answer_words": "An arrow that misses is guilty of nothing; it has not landed where it was sent.",
+   "source_words": "the sin that had been committed before is held up to reprobation by the succeeding expression “therefore,” according to which the righteous judgment follows.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.2 (anf02 lines 18785-18786), which also has the Word say 'Thy sins be forgiven thee'; record alx.dw.original-sin: 'The fall is ratified, not just suffered.'"
+  },
+  {
+   "answer_words": "Guilt is not our word. We do not picture a newborn in a courtroom, owing a debt.",
+   "source_words": "Adam's fall cast its shadow over every soul. Death and disorder came down to all of us, and no one reached God unwounded. Our teachers spoke of inherited death and weakness.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.original-sin text and positions ('a real, universal fall: inherited mortality and disorder'). The denial itself is supported, but the reply never says what was inherited from Adam, which is the substance of the question."
+  },
+  {
+   "answer_words": "it is a wound in direction, not a sentence.",
+   "source_words": "The penalty of death was real, but the need was to be turned back, not only forgiven.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.hamartia senses.translational says 'not only'; the reply says 'not'. The world's own lexicon (thanatos, hamartia) leans the same way, so this is a sharpening rather than a misleading claim."
+  },
+  {
+   "answer_words": "So a soul declared innocent but still aimed wrong has not been helped; it needs turning.",
+   "source_words": "He heals the soul itself by precepts and gifts—by precepts indeed, in course of time, but being liberal in His gifts, He says to us sinners, \"Thy sins be forgiven thee.\"",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.2 (anf02 lines 18785-18786): forgiveness is itself one of the Word's healing gifts."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Our word for sin is missing the mark (hamartia), and the picture is archery. An arrow that misses is guilty of nothing; it has not landed where it was sent.",
+   "upheld": true,
+   "reason": "Upheld as two errors, logged separately by the second reader: the archery picture is not in the world's sources, and 'guilty of nothing' runs against Clement's 'righteous judgment' and forgiveness of sins (anf02 18785-18786)."
+  },
+  {
+   "answer_words": "Our word for sin is missing the mark (hamartia), and the picture is archery.",
+   "upheld": true,
+   "reason": "The pack's Clement passage frames sin as contrary to reason, healed by the physician; the archery image rests only on an unchecked project record yet is voiced as the world's own picture."
+  },
+  {
+   "answer_words": "An arrow that misses is guilty of nothing; it has not landed where it was sent.",
+   "upheld": true,
+   "reason": "Clement keeps sin under 'righteous judgment' and names forgiveness as a gift, and the record says the doctor's imagery outweighed the courtroom's, not that it removed guilt."
+  },
+  {
+   "answer_words": "Guilt is not our word. We do not picture a newborn in a courtroom, owing a debt.",
+   "upheld": true,
+   "reason": "The denial of guilt at birth is supported, but the reply leaves out the inherited fall, death and weakness from Adam that alx.dw.original-sin gives as the world's real answer to this exact question."
+  },
+  {
+   "answer_words": "Sin is that aim bent toward lesser goods that cannot fill it, a real condition we all share.",
+   "upheld": false,
+   "reason": "The reply says nothing about infant baptism, and the Origen material the first reader cites is not in the pack; the sentence itself matches the hamartia record. Its silence on the inherited fall is ruled under the 'Guilt is not our word' entry."
+  },
+  {
+   "answer_words": "it is a wound in direction, not a sentence.",
+   "upheld": false,
+   "reason": "Downgraded to tier 3: describing the shared condition as a wound rather than a verdict follows the record's 'doctor's imagery outweighed the courtroom's' and the world's own thanatos and hamartia entries; only 'not' for 'not only' sharpens it."
+  }
+ ]
+}

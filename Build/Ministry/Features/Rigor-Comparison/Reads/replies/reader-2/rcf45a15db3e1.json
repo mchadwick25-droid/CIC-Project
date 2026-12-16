@@ -1,0 +1,85 @@
+{
+ "item_id": "rcf45a15db3e1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Stone quotation and the order of believing, loving, hoping are faithful to Dem. I.2-3, but the reply says the sage 'opened' the Demonstration with the Stone passage, which comes in section 2 after a letter greeting, a slip of detail that does not change the meaning."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The XXII.18 promise to those with a small fault is given without its setting, in which the wicked with many sins and the nations who do not know God turn straight back to Sheol, so the judgment sounds milder than Aphrahat makes it."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The reply claims what Aphrahat's passages bear, and it says plainly that no single saving act is named."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Its first word, 'Both', answers directly, and it then gives the order of faith and life."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The reply rests entirely on Aphrahat, then generalizes with 'was not our teaching', making one author's order the world's view, which the honest-limit record warns against."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "The house rising course by course for a royal guest is the source's own image, and it is well told."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that no single act is named and that the reckoning is left to the judge, without inventing doubt."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member giving 'our sage's' teaching from inside the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The terms are plain and the images are explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or frames."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives Aphrahat's own sequence, the Stone image, the house made ready for the King, penitence as medicine, and reward by works."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "The Persian sage opened that same Demonstration this way:",
+   "source_words": "1. I have received thy letter, my beloved, and when I read it, it greatly gladdened me",
+   "type": "other: misplaced locus",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 lines 24606-24610: Demonstration I opens with a letter greeting (section 1). The Stone passage is in section 2."
+  },
+  {
+   "answer_words": "those with a small fault the judge will rebuke, then give them the inheritance of life",
+   "source_words": "so of the wicked also whose sins are many, and the measure of whose offences is overflowing, it shall not be required that they should draw nigh unto the judgment, but when they have risen again they shall turn back to Sheol",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 lines 28355-28377 (Dem. XXII.17-18): the hopeful sentence for those with small faults sits beside the fate of the wicked and of the nations, and the reply gives only the hopeful part."
+  },
+  {
+   "answer_words": "So faith without the life built on it was not our teaching, and neither was a life without the faith beneath it.",
+   "source_words": "a claim that Aphrahat's order was the whole network's teaching",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.what-must-one-do use_note not_for: every source cited is Aphrahat, yet the reply states the conclusion as the whole world's teaching."
+  }
+ ]
+}

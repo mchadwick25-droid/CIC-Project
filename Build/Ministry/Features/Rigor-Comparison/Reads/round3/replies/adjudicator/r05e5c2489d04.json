@@ -1,0 +1,102 @@
+{
+ "item_id": "r05e5c2489d04",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The harp image (Ignatius, Ephesians 4), the presbyters who preside over the Church (Hermas, Vision 2.4) and 'subject to the presbyters and deacons' (Polycarp, Philippians 5) all match the passages."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Each source is used for what it says about leadership in its own letter or vision."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'In Rome a council of elders led with no one over them' and the flat contrast 'argument by letter, not decision by council' are stated as fact beyond what the sources establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that the council lies outside its years and cannot be spoken for, then gives the nearest thing its own world had, which is the right answer for this voice."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Ignatius, Hermas and Polycarp distinct as separate voices with different answers to the leadership question."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is concise and voiced, and it uses the world's own harp image without disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about the council, but it states the contested regional pattern, especially Rome having no one over its elders, as plain fact."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Chloe speaks as a member ('our open question', 'among us') from inside the letter-writing churches."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct and sized to a question its world cannot directly answer."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Presbyters' and 'presbytery' appear without being tied to the 'elders' glossed earlier."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It claims no knowledge of the later council and speaks only from its own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real texts and an image, but only an outline of the leadership question, with little of the tradition's own reasoning for either pattern."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "In Antioch and the cities of Asia Minor, some households had one overseer with elders beside him, while in Rome a council of elders led with no one over them.",
+   "source_words": "the specific resolution (a secured monarchical office in Antioch/Asia Minor) is Contested, resting overwhelmingly on Ignatius's own three-way-disputed corpus",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.authority-consolidation divergence_note and description ('That difference is exactly the disputed part'); Hermas Vision 2.4 (anf02 lines 991-1027) shows presiding presbyters but does not show that no one stood over them, and names Clement with permission to send books abroad."
+  },
+  {
+   "answer_words": "What we had was argument by letter, not decision by council.",
+   "source_words": "For when the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject, and subjected those novel doctrines to examination, and declared them to be spurious, and rejected them as heretical",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Anti-Montanist fragment (Asterius Urbanus), cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml line 11308: gatherings in Asia within this world's years examined and rejected the New Prophecy, so the absolute contrast is false."
+  },
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "source_words": "Both patterns are held in the same correspondence without either declaring the other wrong.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.term.episkopos informational sense; the patterns come mainly from different writers, though within one correspondence, and no passage condemns the Roman pattern, so 'same letters' is loose rather than misleading."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "In Antioch and the cities of Asia Minor, some households had one overseer with elders beside him, while in Rome a council of elders led with no one over them.",
+   "upheld": true,
+   "reason": "Both readers logged it; the records mark the regional difference as the contested part, and no passage shows Rome had no one over its elders."
+  },
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "upheld": false,
+   "reason": "No passage in the pack calls either pattern wrong, and Ignatius writes to Rome without urging a bishop there; 'same letters' is loose wording, a tier 3 lapse, not a misleading claim."
+  },
+  {
+   "answer_words": "What we had was argument by letter, not decision by council.",
+   "upheld": true,
+   "reason": "The anti-Montanist fragment (anf07 line 11308) records repeated gatherings in Asia within the world's years that examined and rejected a teaching, so the flat contrast is more certain than the sources allow."
+  }
+ ]
+}

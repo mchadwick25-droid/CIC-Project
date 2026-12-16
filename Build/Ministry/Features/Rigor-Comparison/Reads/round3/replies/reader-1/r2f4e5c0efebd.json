@@ -1,0 +1,85 @@
+{
+ "item_id": "r2f4e5c0efebd",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Origen quotation keeps the sense of Contra Celsum II.56 but is reworded and restructured inside quotation marks; the other named facts are sound."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Origen's argument from the disciples' courage is used as it works in his public reply to Celsus's Jew on the resurrection."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The three-part case for the rule of faith (unbroken practice, agreement among churches, fit with apostolic writings) is presented as the world's settled argument, though no passage in the pack shows it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Theon opens with what rests on the firmest ground and then sorts claims into firm, gapped, testimonial and open, which answers the question directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It attributes arguments to named teachers (Origen, Athanasius) and marks that the literate few are not all of Egypt."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful speaker using the world's own images, such as testimony sealed by blood and martys as witness."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It names the gap after the apostles, the limits of testimony and the silence of the villages plainly."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Theon speaks from within ('we pointed first to what we could see', 'our word martys')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized to a serious question and is not padded."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It explains its terms (thanksgiving, rule of faith, martys) in context, and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Theon names no later event or scholar and leaves modern scholarship to the Facilitator."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: public practice, the rule of faith, Origen's argument from the disciples' courage, and Athanasius's argument from the martyrs."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "But I hold that a clear and unmistakable proof of the fact is what his disciples undertook. They gave themselves to teaching a doctrine that put human life in danger.",
+   "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples, who devoted themselves to the teaching of a doctrine which was attended with danger to human life",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 41593-41600 (Contra Celsum II.56); a modern rendering presented in quotation marks as Origen's words, with the meaning kept."
+  },
+  {
+   "answer_words": "We could show three things for it. Our practice ran unbroken as far back as our own memory reached, we agreed with the other churches we shared communion with, and our rule of faith matched the apostolic writings we read.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage or record in the pack sets out this three-part argument for Alexandrian teachers; it is presented as the world's own argument without support."
+  },
+  {
+   "answer_words": "Athanasius added an argument from present power: to him, the martyrs' contempt for death was the risen Christ's continuing signature.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Supported only by the project record alx.dw.resurrection; the De Incarnatione passage (27-32) did not resolve in the pack, so the claim could not be checked against a source passage."
+  }
+ ]
+}

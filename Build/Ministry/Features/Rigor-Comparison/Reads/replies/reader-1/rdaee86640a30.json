@@ -1,0 +1,93 @@
+{
+ "item_id": "rdaee86640a30",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The roll-call is a faithful modern rendering of Demonstration XXI.22, but it is set in quotation marks while differing in wording from the vendored translation ('of confessors, and of the persecuted'; 'sold and cast into the pit')."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The litany is used as Aphrahat uses it, as his answer to the taunt that Christian prayer had not stopped the persecutors (XXI.1)."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'On one great point we stood with Bardaisan: the stars do not rule us' flattens Bardaisan's position, since he kept a place for the stars and fate; the record's own wording is taken over without that limit."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly (one God, maker of all, good and just), and the rest fills out his character through the world's controversies and its persecution."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The polemical boundary against Marcion, Bardaisan and Mani is largely Ephrem's construction, as the record itself notes, but it is voiced as what 'we' held, with no sign of whose view it is; the Persian/Roman difference is kept."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is vivid and spoken, with the world's own roll-call of the persecuted."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It does not mark that its picture of the rivals is polemical rather than neutral, a tension the record names."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's own arguments and its sufferings."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The long quoted litany takes up much of a reply to a broad question about God's character."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Marcion, Bardaisan and Mani are named without any gloss of who they were."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It stays inside the world's years and voices."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's real distinctions (creation from nothing, the one Maker who is Father of Jesus, free will against fate) and Aphrahat's own text on God's presence with the persecuted."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 15,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "“Hear, my beloved, these names of martyrs, confessors, and the persecuted. Abel was murdered, and his blood cried out from the earth. Jacob was persecuted, and he fled and became an exile. Joseph was persecuted, and he was sold and thrown into the pit. Moses was persecuted, and he fled to Midian.”",
+   "source_words": "Hear, my beloved, these names of martyrs, of confessors, and of the persecuted. Abel was murdered, and his blood cried out from the earth. Jacob was persecuted, and fled and became an exile. Joseph was persecuted, and sold and cast into the pit. Moses was persecuted, and fled to Midian.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27954-27958 (Demonstration XXI.22); the reply gives the record's modern_rendering inside quotation marks, and the meaning is unchanged"
+  },
+  {
+   "answer_words": "On one great point we stood with Bardaisan: the stars do not rule us, and free will is God's gift, which nothing can compel.",
+   "source_words": "In passing over to the new faith Bardaisan could not shake off the ancient glamour of the stars",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26519-26666 (Eusebius HE IV.30, editor's note): Bardaisan kept a role for the stars and fate, so 'the stars do not rule us' overstates the agreement"
+  },
+  {
+   "answer_words": "Against Marcion we held that the Maker of this world is the Father of Jesus, not a lesser or harsher god. Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order. Against Mani we refused a world split between two powers.",
+   "source_words": "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.god, tensions; Ephrem's Prose Refutations is the source, and the passage was not located"
+  },
+  {
+   "answer_words": "God did not spare that line from suffering, but he was with it, and he promised it resurrection.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.suffering asserts the promise of resurrection; the trimmed Demonstration XXI passages in the pack do not show it"
+  }
+ ]
+}

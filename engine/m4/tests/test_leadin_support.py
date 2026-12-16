@@ -103,7 +103,7 @@ def test_a_time_relation_no_source_states_is_unresolved():
 
 def test_a_lead_in_with_no_added_detail_needs_no_support():
     assert extract_details("Cyprian said", _words()) == []
-    assert extract_details("In today's English, Cyprian says", _words()) == []
+    assert extract_details("Cyprian says", _words()) == []
 
 
 def test_placement_keeps_a_supported_lead_in_and_records_its_support():
@@ -116,7 +116,7 @@ def test_placement_keeps_a_supported_lead_in_and_records_its_support():
 def test_placement_replaces_an_unsupported_lead_in_with_codes_and_still_places_the_quote():
     shaped = _place("Cyprian wrote to Fortunatus [[quote:fix.quote.late]].")
     assert shaped["placed"] == ["fix.quote.late"]
-    assert shaped["text"].startswith("In today's English, Cyprian says: “")
+    assert shaped["text"].startswith("Cyprian says: “")
     assert shaped["repaired"][0]["why"] == REPAIR_LEAD_IN_UNSUPPORTED
     assert [d["detail"] for d in shaped["repaired"][0]["unresolved"]] == ["Fortunatus"]
     assert shaped["leadin_support"] == {}

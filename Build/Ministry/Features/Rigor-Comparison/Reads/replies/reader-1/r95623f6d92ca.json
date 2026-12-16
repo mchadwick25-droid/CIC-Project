@@ -1,0 +1,85 @@
+{
+ "item_id": "r95623f6d92ca",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Justin rendering and the Didache and deacon details match anf01 lines 16401-16507 and anf07 lines 12954-13006, but 'ministrae' is glossed flatly as 'deaconesses', which the world's own lexicon marks as not established."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "It treats the tortured women as the source of the worship report without saying what Pliny actually drew from them, so the source's own setting is used loosely, though the main caution still holds."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Its caution about the women's lost voice is well judged, but equating ministrae with deaconesses goes beyond what any source in the pack establishes."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers early ('reliable on what the governor did, and not on what the women thought') but never weighs what the letter actually reports about worship, which is what the visitor asked about."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Justin to Rome, the Didache order to one community, and says the fullest account is not the most typical."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member speaking, with a humane line about the enslaved sister's lost voice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid about the women's silence and Justin's limits, but presents 'deaconesses' as settled where the equivalence is open."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'us' and 'our meal' and frames the women as sisters within the community."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The second half on Justin and the Didache runs longer than the question needs and moves away from the reliability point."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ministrae and diakonoi are both explained in plain words when they first appear."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'In today's English' in the Representative's voice leans on the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a sound outline of the limits of a coerced outside report and corroboration from inside writers, but not the content of the outside report itself or how it compares with the inside accounts."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 14,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "two enslaved women, whom he called ministrae, deaconesses,",
+   "source_words": "deaconess as a settled office title (the equivalence with diakonos is not established)",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "lexicon_risk_flags pahc.term.ministrae false_friend; pahc.term.diakonos senses.evidential: 'whether it translates diakonos is not settled by any source this world holds'."
+  },
+  {
+   "answer_words": "In today's English, Justin Martyr says:",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: the Representative's own voice frames the quotation by the visitor's 'today'."
+  },
+  {
+   "answer_words": "It is reliable on what the governor did, and not on what the women thought.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The question asks how reliable the outside record of worship is; the reply never states what that record says about worship, or that the women's examination is only one part of the letter's basis (Pliny 10.96 is unresolved in the pack, so this is judged from the reply's own coverage)."
+  }
+ ]
+}

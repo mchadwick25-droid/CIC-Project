@@ -1,0 +1,93 @@
+{
+ "item_id": "re5ef4c037bc8",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Justin material matches First Apology 46, but 'God's nature was not what we fought over' is contradicted by Justin's own attack on Marcion for teaching 'some other god greater than the Creator'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin 46 is used fairly, but 1 Clement's protest at removing presbyters is recast as a dispute over 'one bishop or a council of elders', a framing the letter does not set out."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'No one whose writing survives explained how calling Jesus God fits with calling the Father God' claims more than the record can bear, since Justin, one of this world's own writers, does argue the Word's relation to the Father."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives two lines on God's character (one Creator, the Word in every people, Jesus called God), then turns to what the community did not argue about, leaving God's character itself largely undescribed."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It names Justin and Ignatius as the source of each view rather than making either speak for the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking plainly, not as a list."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid about the urban, literate record, but it states as settled that God's nature was never disputed, which the world's own sources dispute."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we' and 'our' from inside the community."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is a reasonable length for the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain and needs no specialist knowledge."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'No one whose writing survives' looks back from a later vantage on which texts survived."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives little of the tradition's own picture of God, such as God as Father and Lord of all, creator, merciful, or the Word as first-born, and spends most of its length on what was not argued."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 11,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "God's nature was not what we fought over.",
+   "source_words": "Marcion of Pontus, who is even at this day alive, and teaching his disciples to believe in some other god greater than the Creator.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 26 (and 58), in cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml: Justin contends against Marcion over whether the Creator is the highest God, a dispute over God's nature within this world's years. The reply follows the project record pahc.witness.god-and-argument, which overstates."
+  },
+  {
+   "answer_words": "No one whose writing survives explained how calling Jesus God fits with calling the Father God, when God is one.",
+   "source_words": "We have been taught that Christ is the first-born of God, and we have declared above that He is the Word of whom every race of men were partakers",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706) and his wider apology (e.g. ch. 13, the Son 'in the second place') do offer an account of the Word's relation to the Father; the pahc.witness.jesus-as-god record itself notes that a related triad word is attested in this period. 'No one' is too absolute."
+  },
+  {
+   "answer_words": "Our real arguments, letter after letter, were over who should lead us, one bishop or a council of elders",
+   "source_words": "But we see that ye have removed some men of excellent behaviour from the ministry, which they fulfilled blamelessly and with honour.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "1 Clement 42, 44 (anf01 lines 1840-1945) protests the removal of presbyters and does not argue 'one bishop' against 'a council'; that contrast is the project's own framing of Ignatius set beside Rome."
+  },
+  {
+   "answer_words": "No one whose writing survives",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The phrase judges the record by what has survived down to a later age, a frame from outside the speaker's own years."
+  }
+ ]
+}

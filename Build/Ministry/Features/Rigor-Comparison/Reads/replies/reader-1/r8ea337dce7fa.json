@@ -1,0 +1,109 @@
+{
+ "item_id": "r8ea337dce7fa",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The details of the vow ('renewed each day, before the same eyes', 'the kin who watched them promise') appear in no source or record and are invented."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The covenant vow is set as a 'second step' after conversion, cut off from the baptismal setting in which Aphrahat places it, although that setting would not wholly overturn the point."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents an invented daily renewal of the vow as the order's practice."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "Asked for the steps of joining, it leaves out baptism entirely, describes the vow of a minority instead, and ends by asking the visitor which they meant."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It rightly marks the vow as belonging to 'some among us, not all', but it leaves out the font, the sealing and the vow taken before the water, which the world's sources do keep."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The prose is spare and pleasant, but the closing question-back feels evasive."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It hedges into near-silence about 'the rite itself, the words and the water' even though the world's hymns and teaching attest the font, the sealing and the pre-baptismal vow, and it invents certainty about daily renewal."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world, with its own founding story and vowed order."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is short and indirect for a question that asked for steps."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain, with qyama glossed where it is used."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing is spoken from after the world's years."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It retreats into 'our record keeps far less of the rite' where the sources do speak of the font as a womb, the sealing and the vow before baptism."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 7,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "The vow did not end when its first warmth faded. It was renewed each day, before the same eyes.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source passage or record (syr.term.qyama, syr.limit.ritual-sequence) speaks of daily renewal of the covenant vow."
+  },
+  {
+   "answer_words": "They stayed in the town, among the kin who watched them promise.",
+   "source_words": "They stayed in town, among their own kin, and served the congregation",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The syr.term.qyama record says they lived among kin; nothing says kin witnessed the vow. The record syr.limit.ritual-sequence says the vow was 'taken before the water'."
+  },
+  {
+   "answer_words": "Our record keeps the shape of that call, and far less of the rite itself, the words and the water.",
+   "source_words": "What we kept is hymns and teaching: the font sung as a womb, the sealing set on each one, the covenant vow taken before the water. The pieces are real and we can show you each of them.",
+   "type": "other: retreat into silence where sources speak",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The record syr.limit.ritual-sequence limits only the sequence; the elements (font, sealing, vow) are attested."
+  },
+  {
+   "answer_words": "The second step belonged to some among us, not all. A man or woman could go further and take a kept vow of celibacy for life (qyama).",
+   "source_words": "the covenant vow taken before the water",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The record syr.limit.ritual-sequence, and Aphrahat (Hallock VII.20) on warning those of the covenant 'before baptism': the vow is tied to baptism, not a later 'further' stage after conversion."
+  },
+  {
+   "answer_words": "If you mean how someone first came among us, the turning is where it starts. If you mean how someone came to stand among the vowed, the next stage is what that daily renewing asked. Which is pressing on you?",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question asked for the steps of joining; baptism is never described."
+  },
+  {
+   "answer_words": "Addai turned the people of Edessa from Bel, Nebo and Tar'atha to the one true God.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack covers the Addai story or these gods' names; it is plausible from the Doctrine of Addai, but it cannot be checked here."
+  }
+ ]
+}

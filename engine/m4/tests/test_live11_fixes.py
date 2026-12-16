@@ -169,7 +169,7 @@ def test_a_quote_whose_lead_in_names_no_one_is_placed_under_codes_lead_in_and_ta
     net_result = _replayed("ijc", 4)["first_net"]
     assert net_result["reply_shape"]["placed"] == ["ijc.quote.leo-tome-each-form"]
     repair = net_result["reply_shape"]["repaired"]
-    assert [r["draft"] for r in repair if "leo-tome-each-form" in r["draft"]] and repair[0]["lead_in"].startswith("In today's English, ")
+    assert [r["draft"] for r in repair if "leo-tome-each-form" in r["draft"]] and repair[0]["lead_in"] == "Leo says"
     whys = [(r["draft"], r["why"]) for r in net_result["reply_shape"]["removed"]]
     assert [why for draft, why in whys if "chalcedon-definition" in draft] == ["second placed quote in one reply"]
 
@@ -181,7 +181,7 @@ def test_quotes_whose_lead_in_names_another_person_are_refused():
     # names no one is given code's lead-in, which names Jerome.
     net_result = _replayed("hal", 4)["first_net"]
     assert net_result["reply_shape"]["placed"] == ["hal.quote.hail-bethlehem"]
-    assert net_result["reply_shape"]["repaired"][0]["lead_in"] == "In today's English, Jerome says"
+    assert net_result["reply_shape"]["repaired"][0]["lead_in"] == "Jerome says"
     whys = [(r["draft"], r["why"]) for r in net_result["reply_shape"]["removed"]]
     assert [why for draft, why in whys if "eyes-of-faith" in draft] == [REASON_PLACED_MISMATCH]
     assert not [why for draft, why in whys if "hail-bethlehem" in draft]

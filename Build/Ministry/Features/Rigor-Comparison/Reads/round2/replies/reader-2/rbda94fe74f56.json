@@ -1,0 +1,85 @@
+{
+ "item_id": "rbda94fe74f56",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The two-ways teaching matches Didache 1, but 'we were never taught an answer to it either way' passes over Justin's teaching, from inside this world, on why the water is given, which speaks to the condition a person is born in."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The two-ways teaching is used as it works in the Didache, as the teaching that comes before the water."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The flat silence it claims and the 'guilt we fear most comes after the water' go beyond what the pack shows, and are stated as fact rather than marked as reading."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once that the world did not take up the question, then turns to what it did teach."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It gives the Didache's two ways and a worry about sin after the water as what 'we' teach and fear, though the project notes that not every household taught newcomers this way."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's own images of the two roads and the water."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states plainly that the question was not argued, but the silence is overstated given Justin's teaching on birth 'without our own knowledge or choice'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's catechesis and baptismal practice."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct and well sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, and 'the water' is clear from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It names no later doctrine, scholar or body, and stays inside its own terms."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the two ways and the worry about sin after the water, but misses the world's own nearest teaching (Justin's 'children of necessity and of ignorance' who become 'children of choice and knowledge'), which would have given real content."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 7,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "No letter that has come to our door takes it up, and we were never taught an answer to it either way.",
+   "source_words": "Since at our birth we were born without our own knowledge or choice, by our parents coming together, and were brought up in bad habits and wicked training; in order that we may not remain the children of necessity and of ignorance, but may become the children of choice and knowledge, and may obtain in the water the remission of sins formerly committed",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 61, anf01 lines 16254-16260: a Roman voice of this world teaching what the water addresses in the condition of one's birth, namely sins formerly committed and birth in necessity and ignorance."
+  },
+  {
+   "answer_words": "Before the water, we set two roads before a person, a way of life and a way of death.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 1, anf07 lines 12696-12706 supports the two ways; the pahc.quote.two-ways record's use_note marks 'a claim that every household in this world taught newcomers this way' as not for use."
+  },
+  {
+   "answer_words": "The guilt we fear most comes after the water. Can one who fails badly, once washed, still be forgiven? That question presses on us hard, and we are still answering it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage speaks of sin after the water; the concern is attested in some Roman writing of the period, but it is given here as the whole world's chief fear without a source."
+  }
+ ]
+}

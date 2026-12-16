@@ -1,0 +1,93 @@
+{
+ "item_id": "r987a573201ec",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and no named fact is contradicted by the sources."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's account of prayer as the whole life's posture describes his advanced 'gnostic', and here it is laid over the unlettered farmer's path without saying so."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "\"We know he was formed truly\" and \"The Spirit prays in one who cannot read as surely as in one who can\" claim more than the sources show about the unlettered majority."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that the farmer's inner hours cannot be told, then gives what can be said about prayer."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It names the divide between readers and non-readers, but it smooths over the world's own two-tier view (the simple believer and the advanced gnostic) with an assurance of equality the sources do not give."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and direct, with the world's image of prayer as turning to listen, and a real question back to the visitor."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It refuses well to invent the farmer's heart, then states that 'We know he was formed truly', a certainty its own record marks as thin."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of a reading community about one outside it, in the world's own terms."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and sized to a request it rightly declines in part."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout, with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of the world's account of prayer, but none of its own texts or images (for example Clement's farmers who 'cultivate our fields, praising')."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "We know he was formed truly.",
+   "source_words": "It is thin or silent on several groups, by the nature of the record... Others are everyday believers who could not read.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria thinness and cautions ('Never turn what the sources show into what all Egypt was'); no source shows the inner formation of an unlettered farmer."
+  },
+  {
+   "answer_words": "The Spirit prays in one who cannot read as surely as in one who can.",
+   "source_words": "as only a very few individuals devote themselves earnestly to study",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Origen, Contra Celsum I.9 (anf04 lines 36325-36595) and Clement's gnostic ideal (Stromateis VII.7) keep a distinction between the simple believer and the advanced; the reply asserts parity as settled, with no source."
+  },
+  {
+   "answer_words": "In time the turning grows steady, until prayer is the way a soul stands rather than an act at an hour.",
+   "source_words": "not in a specified place, or selected temple, or at certain festivals and on appointed days, but during his whole life, the Gnostic in every place... honours God",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromateis VII.7, anf02 lines 50695-51139: this describes the Gnostic, the advanced believer, not the ordinary path of an unlettered believer."
+  },
+  {
+   "answer_words": "It begins with words borrowed from the community, the Psalms said until they become one's own.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record or passage in the pack describes how prayer begins with borrowed Psalms for an unlettered believer."
+  }
+ ]
+}

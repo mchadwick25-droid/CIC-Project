@@ -9201,3 +9201,11 @@ Every question on the five pages takes the recommended option. This matches the 
 - A date on a cataloguer's card or library slip is treated as a header and does not count as a held line (Schweitzer, Azariah, Barratt, Oldham). A death the census states stays usable, as ruled on 2026-11-12 (Rauschenbusch, Machen).
 
 **Not ruled here.** Five differences between held prints are shown and not settled (the supplement's S1 to S5). The Bazin French file's date and rights basis go to the Library thread (Open-Gaps 539).
+
+## 2026-12-16 — Change order: every change to the census is a new release
+
+The release number said only that links had changed. Between releases 60 (2026-12-05) and the review of 2026-12-16, 17 commits changed movements and stories and the number stayed at 60, so two different files carried it. No earlier ruling set another rule for numbering; the 2026-11-07 change order only fixed the order releases ship in.
+
+**Rule.** `tools/validate-census.mjs --base` fails when the published census differs from the base in any field other than `meta.release` and the credit line and the release number and date did not both change. The number must rise and the date must not go back. The credit line (`meta.license.credit`) must read exactly as the release number and date give it, and the data page already takes both from `meta.release`. Run against the base the pull request targets, so each pull request that changes the census needs its own number.
+
+**Release 61 (2026-12-16)** is cut under this rule: it carries the 17 changes since release 60 and the map's resynced copy (`why` now syncs for built worlds, and the Imperial and Juridical end year 452). Test: `tools/tests/validate_census_release.test.mjs`.

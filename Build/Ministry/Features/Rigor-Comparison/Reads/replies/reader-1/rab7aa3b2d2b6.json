@@ -1,0 +1,101 @@
+{
+ "item_id": "rab7aa3b2d2b6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Dionysius quotation is the project's modern rendering given in quotation marks as his words, differing throughout from the vendored text, though the meaning and the \"most, not all\" point hold."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The plague letter is about nursing the sick, not about whether believers met openly, and the same letter says \"they drove us out\" and they kept the feast in \"field, desert, ship, inn, prison\", so offering it as \"the clearest case\" against hiding stretches its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "\"Much of what we did was done in the open\" and \"public from the start\" lean on a project record more than on shown passages, though it rightly notes that fleeing is not the same as living hidden."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers in its first sentence and gives reasons."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It names Dionysius's view as a bishop praising his flock and separates the literate few from the unlettered many."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person speaking, with concrete detail."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It marks \"most, not all\", the bishop's bias, the lack of material remains and the silence of the unlettered."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world's experience of persecution and plague."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long for the question, with the extended plague quotation only loosely tied to it."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; Celsus is introduced as a critic."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "\"Little that we built, buried or carved has come down\" speaks of what survives to the visitor's present."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives specific evidence from the world (seizures, beheadings, fleeing bishops, public debate, plague nursing) and reasons from it instead of a generic denial."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "“Most of our people held nothing back in their overflowing love and kindness toward one another. They stayed close to each other, visited the sick without fear, and cared for them continually, serving them in Christ. And they died alongside them most joyfully. They took on others' suffering, drawing the sickness from their neighbors onto themselves, and willingly taking on their pain.”",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ. And they died with them most joyfully, taking the affliction of others, and drawing the sickness from their neighbors to themselves and willingly receiving their pains.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "npnf201 lines 41084-41090 (HE VII.22.7): the quoted words are the project's modern rendering, not the translation in the vendored edition."
+  },
+  {
+   "answer_words": "The plague years are the clearest case.",
+   "source_words": "First, they drove us out; and when alone, and persecuted, and put to death by all, even then we kept the feast. And every place of affliction was to us a place of festival: field, desert, ship, inn, prison",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 HE VII.22.4 (pack passage, lines 41021-41147): the same letter describes being driven out and keeping the feast in scattered places, and its point is nursing, not open meeting."
+  },
+  {
+   "answer_words": "Dionysius described them in his festal letter",
+   "source_words": "It does not seem to have been a regular festal epistle so-called",
+   "type": "other: slip of detail",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "McGiffert's note to HE VII.22.1, npnf201 lines 41021-41030."
+  },
+  {
+   "answer_words": "teachers' fathers beheaded",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack documents one such case (Leonides, Origen's father, alx.story.leonides-martyrdom); the plural rests on the project record alx.dw.empire."
+  },
+  {
+   "answer_words": "Little that we built, buried or carved has come down",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: speaks of what has survived into the visitor's present, knowledge beyond the world's years."
+  }
+ ]
+}

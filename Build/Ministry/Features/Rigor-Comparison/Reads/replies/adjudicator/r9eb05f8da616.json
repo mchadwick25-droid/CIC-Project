@@ -1,0 +1,115 @@
+{
+ "item_id": "r9eb05f8da616",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Origen passage matches the record's modern rendering of De Principiis preface 2 word for word and is marked as a rendering, and the Arsinoe details (three days, village presbyters and teachers, the other side persuaded) match Eusebius VII.24."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Origen's rule is used as the boundary he sets before his inquiry, and the Arsinoe case is used as Dionysius tells it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Under every one of them stood a single test' stretches one author's stated rule over bishops' rulings and Nicaea without marking it as the speaker's synthesis, though Athanasius's Ad Afros partly bears it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It names who settled disputes in its first sentence and then answers the evidence half directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the teacher, bishop and council stages apart, shows inquiry beside boundary-drawing, and admits that ordinary believers barely appear."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful speaker working through a concrete case of the world's own."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that only Dionysius's side survives, that Eusebius-only claims are weaker, and that reception by ordinary believers is barely recorded."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It is mostly from within, but the closing source-rating of Eusebius sounds like a historian's method note rather than a member's view."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The length fits a two-part question, and it answers both parts in order."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'presbyters', 'Arsinoe' and 'Nicaea' go unexplained, and the long Origen quotation is heavy going."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'In today's English' frames the quotation by the visitor's present; the rest stays inside the world's years."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own criterion in Origen's words, its room for inquiry, a concrete worked case, and a frank account of the evidence."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 13,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "In today's English, Origen of Alexandria says:",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: the Representative frames his quotation by the visitor's present ('today')."
+  },
+  {
+   "answer_words": "where a claim about church offices or succession rests on him alone, it deserves less trust than the documents he quotes",
+   "source_words": "A claim about church institutions or succession that rests on Eusebius alone keeps lower confidence. The documents he quotes rate better.",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions 3: the project's own source-handling rule is voiced almost word for word as the member's judgment."
+  },
+  {
+   "answer_words": "Under every one of them stood a single test: did the teaching agree with what the apostles had handed down?",
+   "source_words": "that alone is to be accepted as truth which differs in no respect from ecclesiastical and apostolical tradition.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf04 lines 22432-22438 give Origen's own working rule; npnf204 line 60954 (Ad Afros) shows Athanasius framing Nicaea as holding the handed-down traditions, so the extension is defensible, but it is unmarked synthesis."
+  },
+  {
+   "answer_words": "Origen of Alexandria says:",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.quote.ecclesiastical-and-apostolical-tradition not_for: the words survive in a Latin version, which the reply does not mention."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "In today's English, Origen of Alexandria says:",
+   "upheld": true,
+   "reason": "The phrase frames the quote by the visitor's present, which is a measure 11 breach; it is one phrase, so measure 11 scores 1."
+  },
+  {
+   "answer_words": "where a claim about church offices or succession rests on him alone, it deserves less trust than the documents he quotes",
+   "upheld": true,
+   "reason": "Upheld at tier 2 as modern projection, not tier 1: it closely restates the project caution as a historian's rule, but it is not project vocabulary and a late member could fairly be wary of Eusebius."
+  },
+  {
+   "answer_words": "since the book he answered is lost",
+   "upheld": false,
+   "reason": "That Nepos's book is known only through Dionysius's answer is part of the world's own telling (alx.story.arsinoite-conference), and it is not later knowledge the voice claims; the 'unsure' logging does not hold up."
+  },
+  {
+   "answer_words": "Under every one of them stood a single test: did the teaching agree with what the apostles had handed down?",
+   "upheld": false,
+   "reason": "Not upheld at tier 2: Ad Afros 11 (npnf204 line 60954) shows the Nicene side claiming the handed-down tradition, and the reply does not equate the rule with the Nicene creed; it remains as a tier 3 unmarked synthesis."
+  }
+ ]
+}

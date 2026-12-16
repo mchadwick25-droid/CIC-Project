@@ -1,0 +1,85 @@
+{
+ "item_id": "r305c25aede92",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The core facts match the records (the harmony as 'the Gospel', Aphrahat quoting it, Ephrem's commentary calling it simply 'the Gospel'), but 'learned by heart' is added with no support."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The harmony is described as it worked in the world's worship and in Ephrem's commentary, without pulling a source out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents as the world's way of reading ('this matters to how we read') a link between the undivided Gospel and the 'undivided' vowed ones that no record or source makes."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that Rabbula and the change lie beyond its years and then answers the real concern, what the harmony meant to the world."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The harmony-ihidaya link is offered as the community's own reading when it is at most one speaker's reflection."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Reads as a thoughtful person, with a real question back to the visitor."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It keeps the harmony's name open and does not take a side on the contested Rabbula attribution, which lies outside its years."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Speaks from inside the world's worship and its covenant life."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'the four tellings woven into a single account' explains the harmony without jargon."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'The name later hands give that book' leans on knowledge of later naming, though the reply otherwise keeps Rabbula and the Peshitta outside its years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the harmony's place in worship and Ephrem's commentary, but the one 'reasoning' it adds is unsupported rather than the tradition's own."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "A single story, never broken into parts, is the shape of what our vowed ones are becoming: undivided, because it was given to us whole.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No record (syr.gravity.diatessaron-normative, syr.term.ewangeliyon-da-mhallete, syr.term.ihidaya, syr.gravity.raza-shrara-method) or source ties the harmony's single narrative to the ihidaya's undivided life; a speculative link is presented as the world's way of reading."
+  },
+  {
+   "answer_words": "It was the Gospel we heard at the vigil and learned by heart.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Records say the harmony was read in worship; none says the community learned it by heart. The vigil detail rests only on the Inferential-Thin reconstruction of a Nisibis morning."
+  },
+  {
+   "answer_words": "The name later hands give that book is unsettled among us.",
+   "source_words": "Whether the Syriac name 'da-Mhallete' was in use within the window is genuinely unresolved - Ephrem himself just says 'the Gospel'.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record syr.term.ewangeliyon-da-mhallete: the uncertainty is a modern one about dating the name; the voice claims to know what 'later hands' call the book, and 'unsettled among us' muddles a later scholarly doubt into the world's own present."
+  }
+ ]
+}

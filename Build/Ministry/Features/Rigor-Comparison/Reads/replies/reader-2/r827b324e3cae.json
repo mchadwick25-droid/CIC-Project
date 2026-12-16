@@ -1,0 +1,93 @@
+{
+ "item_id": "r827b324e3cae",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The facts match the records and passages, but the quoted Anonymous puts the rendering's added words 'those who had been led astray' inside quotation marks, where the source has only 'they'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Ignatius is kept to his own anti-docetic and bishop-centred argument, and the Asian meetings are correctly framed as a dispute over a prophetic movement, not over the Lord's flesh."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It marks the limits plainly: the instruction survives but its practice does not, the Melito fragment is uncertain, and the Asian account is hostile and one-sided."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that no single office settled disputes, then answers the evidence half directly with Ignatius, Melito and the Anonymous."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Ignatius's program as one voice, sets it against the Roman material, and keeps the Asian meetings distinct."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Mostly clear, but the third paragraph ('much rests on that one man. His argument ... is developed by essentially one writer among us') is repetitive and reads like an evidence audit."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Uncertainty about practice, authorship and hostile witness is stated plainly and specifically, without hedging the documented points."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks mostly as a member, but the evidential self-assessment ('developed by essentially one writer among us') and the scholarly label for the Anonymous are outside description."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A two-part question deserves this length, but the evidence paragraph repeats itself."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Terms such as 'eucharist', 'the New Prophecy' and 'Valentinus' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative uses the project's and later scholarship's label 'The Anonymous anti-Montanist writer' and the project's evidence-audit phrasing 'developed by essentially one writer among us', not words from inside the world."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the real mechanisms (letters, the bishop-centred eucharist, Asia's repeated meetings and expulsion) with their own texts and the evidential limits of each."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 18,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "The Anonymous anti-Montanist writer, an opponent of that movement, reported what the churches did",
+   "source_words": "The Anonymous anti-Montanist writer (c. 192-193 CE), addressing Avircius Marcellus; printed by ANF under the conjectural name 'Asterius Urbanus,' not treated as a real attribution here",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.asia-rejected-new-prophecy speaker_or_author: 'Anonymous anti-Montanist writer' is the project's and modern scholarship's label (the movement is called 'the New Prophecy' in-world), taken over by the Representative."
+  },
+  {
+   "answer_words": "His argument for the Lord's real flesh is developed by essentially one writer among us, and the Roman letters show nothing like it.",
+   "source_words": "Among the sources from inside this world, essentially one writer develops this: Ignatius.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "pahc.gravity.boundary-drawing description: the reply repeats the project's evidentiary analysis in its own words, as a member would not; it also restates 'much rests on that one man' redundantly."
+  },
+  {
+   "answer_words": "Because of that, those who had been led astray were thrown out of the Church and shut out of communion.",
+   "source_words": "they were in consequence of that expelled from the Church and debarred from communion.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf07 line 11308: the source has 'they'; 'those who had been led astray' is the rendering's clarification, presented inside quotation marks as the writer's words."
+  },
+  {
+   "answer_words": "Where one voice did try to settle things, it was Ignatius",
+   "source_words": "the authority dispute at Corinth",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.god-and-argument cites First Clement 42, 44 for the authority dispute at Corinth, where Rome's letter also tried to settle a dispute; naming Ignatius as the one voice that tried narrows the picture."
+  }
+ ]
+}

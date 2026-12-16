@@ -1,0 +1,101 @@
+{
+ "item_id": "r1782633f59d6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted, but the central claim that letters from other assemblies are 'the writing that forms us most' is not supported by the pack, which speaks of the community's 'sacred writings' being read (Tertullian 39; Lucian)."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The pack's sources are barely used, and the reply's picture of reading leaves aside the setting they give: sacred writings read at assembly to nourish faith and read to a prisoner."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents as the world's teaching a purpose no pack source states ('to be made one people with those we will never meet'), and ranks letters above the sacred writings on no evidence."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers the approach (read aloud, together) early, but the purpose it gives skips the purpose the sources state: to nourish faith, hope and confidence and to confirm good habits."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It separates the Roman practice from 'our roof', but speaks of 'our' household reading without saying which church, and presents letter-reading as what forms the whole world most."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person at the table speaking, with concrete images of the letter arriving at the door and being copied on."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is plain that no set of writings is closed, but it states unsupported points about letters and purpose with full confidence."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside a household gathering, through its practices of reading aloud, arguing and copying."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and direct, sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, with 'ekklesia' and the day of the sun glossed."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative stays inside its own years; '(Sunday)' is a gloss for the visitor, not a claim of later knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives an outline of how reading happened, but none of the tradition's own reasons from the pack (sacred words to nourish faith, forewarning and reminiscence, exhortation and censure) and nothing of what was read."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 11,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "The writing that forms us most is the letter from another assembly, the church (ekklesia).",
+   "source_words": "We assemble to read our sacred writings, if any peculiarity of the times makes either forewarning or reminiscence needful. ... with the sacred words we nourish our faith, we animate our hope, we make our confidence more stedfast",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Tertullian, Apology 39 (anf03 lines 3865-3988); Lucian, Death of Peregrine (lucian_works-vol4 line 1049): 'their sacred writings were read'; no pack source ranks letters above the sacred writings"
+  },
+  {
+   "answer_words": "We read for this above all: to be made one people with those we will never meet.",
+   "source_words": "with the sacred words we nourish our faith, we animate our hope, we make our confidence more stedfast; and no less by inculcations of God’s precepts we confirm good habits",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Tertullian, Apology 39 (anf03 lines 3865-3988): the stated purpose of reading is to nourish faith, hope and confidence and to confirm good habits, not the one the reply gives"
+  },
+  {
+   "answer_words": "Then we copy it and send it on to the next household that needs it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage speaks of copying and forwarding letters; plausible for the period but unsupported here"
+  },
+  {
+   "answer_words": "we read it before everyone and argue over what it asks of us",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage describes arguing over a received letter"
+  },
+  {
+   "answer_words": "Under our roof, the letter sets the measure.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: an unclear claim about how long or by what rule reading runs, set against Justin's Roman practice with no source for it"
+  }
+ ]
+}

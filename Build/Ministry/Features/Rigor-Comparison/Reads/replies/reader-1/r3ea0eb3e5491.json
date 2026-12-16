@@ -1,0 +1,85 @@
+{
+ "item_id": "r3ea0eb3e5491",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The pistis, katechesis, Gregory-at-Caesarea and apostolic-practice statements all match the records and the passages shown, with no misquotation."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The five-step ladder of lifelong formation (purification, illumination, knowledge, wisdom) is set inside an account of joining, which blurs entry into the community with the school tradition's ascent."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Our teachers named the steps of that remaking in order' presents the record's summary sequence as a list the teachers themselves gave."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives a rough order (turning, teaching, baptism) but not the concrete steps the sources do give, such as private testing, two classes of hearers, and inquiry into each candidate's life."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Gregory's path as one gifted student's at Caesarea and marks the literate and rural limits."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Correct but somewhat abstract and term-laden; it reads more like a summary than a person walking you through it."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names real gaps (length of stages, words at the water, the villages), but 'our record does not give a rulebook for each stage' undersells what Contra Celsum III.51 does describe."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within, using the world's own words and convictions about remaking a life."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A step-by-step question gets a reflective essay rather than clear steps."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Pistis and katechesis are glossed, but the five-stage list (purification, illumination, knowledge, wisdom) is given without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative speaks only from within the world's years and tradition."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the theology of the turning but leaves out the tradition's own concrete procedure in Origen, Contra Celsum III.51, and Clement's account of baptism as illumination."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Our teachers named the steps of that remaking in order: the teaching, then purification, then illumination, then knowledge, and at last wisdom.",
+   "source_words": "the purification-illumination-union progression in the school tradition (Stromateis)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.gravity.soul-transformation description and manifestations; the five-step sequence is the record's synthesis, which its own manifestations tie to the school tradition, not a list the teachers gave as the way of joining. No passage in the pack states it."
+  },
+  {
+   "answer_words": "Our record does not give a rulebook for each stage: how long it lasted, or the words spoken at the water.",
+   "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private ... privately forming one class of those who are beginners, and are receiving admission ... and another of those who have manifested ... their intention ... and among these there are certain persons appointed to make inquiries regarding the lives and behaviour of those who join them",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: retreats where the source speaks. Origen, Contra Celsum III.51, anf04 lines 44833-44868, gives a staged procedure the reply leaves out entirely, though the duration and the baptismal words are indeed not given."
+  },
+  {
+   "answer_words": "Baptism stood at the center of what we received, together with the bread and cup - the eucharistia, the thanksgiving - and the scriptures read aloud.",
+   "source_words": "Being baptized, we are illuminated; illuminated, we become sons",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: ordering. Record alx.term.baptism and alx.term.photismos treat illumination as baptism itself, while the reply's ladder puts 'illumination' after 'purification' as a separate later stage, leaving the visitor unsure where baptism falls in the steps."
+  }
+ ]
+}

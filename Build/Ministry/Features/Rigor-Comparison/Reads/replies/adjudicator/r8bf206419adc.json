@@ -1,0 +1,123 @@
+{
+ "item_id": "r8bf206419adc",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Clement points match Paedagogus I.6 and Quis Dives 27-29, and the Origen points match the Romans commentary's 'sine operibus sola fide justificatus' about the thief and its warning about past sins."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Paedagogus I.6 argues faith's completeness against those who rank believers below the knowing, not against works, and Origen contrasts faith with 'works of the law'; both are set a little loosely in a faith-or-life frame without changing the point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'None of them set faith and the way you live against each other' turns a finding limited to the texts read into a claim about every teacher."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly, 'both', and the rest gives the grounds."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Clement and Origen are kept distinct, and the John story is marked as tradition Clement passed on."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful speaker, with the world's healing image and John's ride after the robber."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It marks the Romans text as not Origen's exact words, gives the John story as tradition, and declines to rule on any one person's standing."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from inside, but the remarks on Rufinus's later Latin and on a faith-alone contest are spoken from a later, outside vantage."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Four short paragraphs fit a deep question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language and short sentences, with no unexplained specialist terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The voice speaks of Rufinus's later Latin translation as what reaches it, and frames the answer by a later contest over faith alone with sides to take."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own texts and its reasoning that salvation is healing, which joins faith and a changed life, plus a concrete story of restoration after a fall."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 15,
+  "supported": 9
+ },
+ "errors": [
+  {
+   "answer_words": "That commentary reaches us only in Rufinus's later Latin, which shortens it, so these are not Origen's exact words.",
+   "source_words": "What we have of that commentary is not his exact wording.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record alx.limit.faith-alone-later-frame: the current statement drops Rufinus from the voice; Rufinus's Latin version was made after the world's years (use_note years 180-254), so the voice claims a later event as known."
+  },
+  {
+   "answer_words": "A contest over whether faith alone saves was not one we fought, and we cannot say which side we would have taken.",
+   "source_words": "a claim about how these teachers would stand in a quarrel they never had",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.limit.faith-alone-later-frame use_note not_for; speaking of sides in a faith-alone contest presupposes knowledge of a later quarrel, wording the record's current statement removed."
+  },
+  {
+   "answer_words": "Our teachers held both, and none of them set faith and the way you live against each other as rivals.",
+   "source_words": "In what we can read of them, our teachers did not set faith against works as a contest.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.limit.faith-alone-later-frame statement and why_sources_cannot_answer ('Not searched: Origen on Romans books VI-X, and the Greek of Clement')."
+  },
+  {
+   "answer_words": "Clement wrote that those who have believed already have life, and that faith lacks nothing.",
+   "source_words": "But he has not yet received, say they, the perfect gift. I also assent to this; but he is in the light",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6 (anf02 lines 19356-19368): the setting is faith's completeness against those who reserve perfection for the knowing, not faith against works; the words are accurate and the pairing with Quis Dives 27 does not misstate either."
+  },
+  {
+   "answer_words": "held up the thief on the cross as made right with God by faith alone, without works",
+   "source_words": "Per fidem enim justificatus est hic latro, sine operibus legis",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Origen, Comm. Rom. III (Lommatzsch lines 13333-13338): he also writes 'sine operibus sola fide', but his contrast is with works of the law."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "That commentary reaches us only in Rufinus's later Latin, which shortens it, so these are not Origen's exact words.",
+   "upheld": true,
+   "reason": "Rufinus's translation was made after the world's years, and the voice speaks of it as what reaches 'us'."
+  },
+  {
+   "answer_words": "A contest over whether faith alone saves was not one we fought, and we cannot say which side we would have taken.",
+   "upheld": true,
+   "reason": "Speaking of a faith-alone contest with sides presupposes a later quarrel, which the record's not_for forbids."
+  },
+  {
+   "answer_words": "Our teachers held both, and none of them set faith and the way you live against each other as rivals.",
+   "upheld": true,
+   "reason": "The record limits the finding to 'what we can read of them' and lists texts not searched; the reply makes it universal."
+  },
+  {
+   "answer_words": "Clement wrote that those who have believed already have life, and that faith lacks nothing.",
+   "upheld": false,
+   "reason": "The words match Paedagogus I.6 and the reply does not claim Clement argued against works there; the loose setting is a tier 3 craft point, not a tier 2 distortion."
+  }
+ ]
+}

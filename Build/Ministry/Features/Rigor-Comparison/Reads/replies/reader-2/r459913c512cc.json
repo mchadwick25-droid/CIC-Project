@@ -1,0 +1,117 @@
+{
+ "item_id": "r459913c512cc",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Polycrates quotation is a faithful rendering of Eusebius HE V.24 (anf08 lines 72614-72623), but the reply asserts an invented, unsourced fact that the monarchical episcopate 'was complete by the Council of Nicaea'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "1 Clement and Polycrates are used in their own settings, but presenting Polycrates' Passover defiance as a general rule that 'one church could not simply command another' stretches one quarrel into a principle."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The two regional patterns are stated as plain fact ('a household had one overseer', 'no one over them') although the records mark the Antioch/Rome difference as Contested and resting largely on Ignatius."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It describes who held authority and how it was contested, but explicitly declines to say how leaders were chosen, which is the core of 'how leadership was established'."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the two patterns distinct and says neither was called wrong, then undercuts this with a teleological 'move to the monarchical episcopate' framing."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Mostly a clear voice, but the long block quotation dominates and the Nicaea sentence reads like an encyclopedia insert."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flags the lost Corinthian side honestly, but flattens the contested regional picture into settled fact."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Speaks mostly as 'we', but steps outside to cite 'modern scholars' and a later council."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Reasonably sized, though the very long quotation makes it lean toward recitation."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Episkopos and presbyteroi are glossed, but 'monarchical episcopate' is dropped in unexplained."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative cites 'Modern scholars' and the Council of Nicaea (325), both after the world's years, as known."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the two patterns and two real disputes, but omits the tradition's own reasoning on appointment (apostolic succession in 1 Clement 42/44, the Didache's 'appoint for yourselves', 'consent of the whole Church') and says it cannot lay out what the sources do say."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 15,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "Modern scholars call this the move to the monarchical episcopate, which was complete by the Council of Nicaea.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Records' use_note years 70-200; Nicaea (325) and modern scholarship lie beyond the world's window; no pack source speaks to this."
+  },
+  {
+   "answer_words": "which was complete by the Council of Nicaea",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source in the pack supports any completion date; pahc.gravity.authority-consolidation not_for 'a secured monarchical office everywhere'."
+  },
+  {
+   "answer_words": "In Rome, a council of elders, the presbyteroi, held the whole trust with no one over them.",
+   "source_words": "the presbyters who preside over the Church",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas Vision 2.4 (anf02 lines 991-1027) shows plural presiding presbyters, but also Clemens sending books abroad; records mark the regional difference formation_confidence 'Contested'."
+  },
+  {
+   "answer_words": "In Antioch and the cities of Asia Minor, a household had one overseer, the episkopos, with the elders beside him.",
+   "source_words": "the specific resolution (a secured monarchical office in Antioch/Asia Minor) is Contested, resting overwhelmingly on Ignatius's own three-way-disputed corpus",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.authority-consolidation divergence_note; Ignatius Ephesians 4 (anf01 lines 4824-4862) is exhortation, not proof of a secured reality."
+  },
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "source_words": "Wherefore it is fitting that ye should run together in accordance with the will of your bishop",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The patterns appear in different letters (Ignatius vs 1 Clement/Hermas), not the same letters; Ignatius argues strongly for the one-bishop pattern."
+  },
+  {
+   "answer_words": "The step-by-step way a man was chosen and set in office I cannot lay out for you here.",
+   "source_words": "Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord, men meek, and not lovers of money, and truthful and proved",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Didache 15:1 (anf07 lines 13106-13127) and 1 Clement 42, 44 ('those appointed by them, or afterwards by other eminent men, with the consent of the whole Church', anf01 lines 1840-1945) speak directly to how leaders were appointed."
+  },
+  {
+   "answer_words": "One church also could not simply command another.",
+   "source_words": "am not frightened at the things which are said to terrify us",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Polycrates to Victor (anf08 lines 72614-72623) shows one bishop's refusal, not a general rule; record lens note says Victor did cut Asia out of communion."
+  }
+ ]
+}

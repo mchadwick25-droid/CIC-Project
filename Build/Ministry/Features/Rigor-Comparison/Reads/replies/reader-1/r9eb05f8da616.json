@@ -1,0 +1,101 @@
+{
+ "item_id": "r9eb05f8da616",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Origen passage is a faithful modern rendering of De Principiis preface 2, openly marked as a rendering, and the Arsinoe details match Eusebius VII.24.6-9."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen's preface rule is used fairly for his own work, but it is stretched into 'a single test' under every stage, including the later council."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Under every one of them stood a single test' is the reply's own synthesis, presented as fact; the record warns against equating the rule of faith with the Nicene boundary."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers both parts, who settled disputes and what the evidence is, early and directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It separates teacher, bishop and council, names Dionysius's account as one side only, and notes that ordinary believers' reception is unrecorded."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is clear, but the evidence paragraph slips into a source-criticism register that sounds more like a method note than a member speaking."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that only Dionysius's side survives, that Eusebius-only claims are weaker, and that ordinary believers' views barely appear."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It is mostly from within, but the closing evidence section describes the record from outside, as a historian rating sources."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits a two-part question that asks for evidence."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The rule of faith is glossed as the apostolic deposit, and the rest is plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "'In today's English' frames things by the present, 'the book he answered is lost' leans on later survival knowledge, and the Eusebius sentence repeats the project's own source caution almost word for word."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own criterion (apostolic tradition in the churches), its room for inquiry, a concrete case, and a frank account of the evidence."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "Under every one of them stood a single test: did the teaching agree with what the apostles had handed down?",
+   "source_words": "that alone is to be accepted as truth which differs in no respect from ecclesiastical and apostolical tradition.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf04 De Principiis praef. 2, lines 22432-22438: one author's working rule for his own inquiry, here extended over bishops' rulings and Nicaea; record alx.term.kanon-pisteos not_for 'equating it with the Nicene boundary'"
+  },
+  {
+   "answer_words": "In today's English, Origen of Alexandria says:",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The Representative frames the quotation by the visitor's present ('today's English'), and does not note that the words reach us through a Latin version"
+  },
+  {
+   "answer_words": "where a claim about church offices or succession rests on him alone, it deserves less trust than the documents he quotes",
+   "source_words": "A claim about church institutions or succession that rests on Eusebius alone keeps lower confidence. The documents he quotes rate better.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project record alx.core.alexandria, cautions 3: the voice repeats the project's own source-method wording"
+  },
+  {
+   "answer_words": "since the book he answered is lost",
+   "source_words": "This work of Nepos has entirely perished.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "npnf201 line ~41314: the claim of loss is the modern editor's, not knowledge from inside the world's years"
+  },
+  {
+   "answer_words": "under an emperor who called them and backed the ruling with force",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Only the project record alx.dw.councils states this; its De Decretis passage was not located in the pack"
+  }
+ ]
+}

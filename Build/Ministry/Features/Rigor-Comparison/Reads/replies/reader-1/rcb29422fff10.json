@@ -1,0 +1,85 @@
+{
+ "item_id": "rcb29422fff10",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "It names no text, person or date, and says plainly that it does not know the account the visitor means, so nothing is misquoted or misattributed."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is quoted or used, so none is pulled out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "General claims about why persecutors tortured and about worship being unreportable to outsiders are given as the world's teaching without any support in the pack's passages."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers early: weigh such testimony carefully, because torture shapes what is said, and an outsider's report reaches only the surface."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It presents worship as a reality that 'cannot be carried out of the room in a report' as the world's settled view, which sits uneasily with the world's own record that 'the scriptures were read aloud to anyone who came', and it shows no such tension."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the image of what 'cannot be carried out of the room'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that it does not know the account, and it answers conditionally."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, through the mysterion and the catechumen's road."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and direct, and it closes with a fitting question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Mysterion is glossed and the reasoning is plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It does not claim knowledge of a later or outside account, and it speaks only from within."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The mysterion point is the world's own, but it draws on none of the world's texts on weighing testimony, such as Origen's opening on false witness in Contra Celsum, which is in the pack."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 6,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Our persecutors used torture to break a person, not to find the truth",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack speaks to the purpose of torture. Roman judicial torture of slaves was formally a means of getting testimony, so 'not to find the truth' overstates it as a general claim."
+  },
+  {
+   "answer_words": "what the bread is, and what the soul receives at the table, cannot be carried out of the room in a report",
+   "source_words": "The scriptures were read aloud to anyone who came.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The alx.dw.record text stresses openness. The lexicon flags mysterion's false friend as 'a secret teaching reserved for an inner circle'. No passage in the pack supports reserve around the eucharist as this world's view."
+  },
+  {
+   "answer_words": "what a broken body says is shaped by what the torturer wants to hear",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Plausible, but not drawn from any source in the pack. It is a general view of torture testimony rather than the world's own words."
+  }
+ ]
+}

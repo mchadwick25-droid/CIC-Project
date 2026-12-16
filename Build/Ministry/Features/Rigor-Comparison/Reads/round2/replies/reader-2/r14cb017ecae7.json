@@ -1,0 +1,109 @@
+{
+ "item_id": "r14cb017ecae7",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Gushtazad story gets several facts wrong against Sozomen II.9-10: he had 'recently' yielded, was not brought before the king with Simeon, turned back because Simeon rebuked him, and was executed while Simeon was in prison, not before his eyes."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A martyr narrative about apostasy and return is made to carry the whole answer on unforgivable sin, while the pack's directly relevant teaching (Aphrahat VII, 'God does not reject the penitent') goes unused."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Our record names no sin past all forgiving' is a fair inference from Aphrahat VII, but it is drawn from silence and not marked as such."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The direct answer comes only at the end and rests on one story, not on the world's own teaching on penitence."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'Among us the fall we feared most was denial' generalizes a Persian-side martyr memory to the whole world without marking whose memory it is."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The story is told vividly, but 'That is as far as this stage goes' reads as scripted."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flags the martyr account as told 'in its own dress', but it states the wrong details with full confidence."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member keeping the community's own martyr memory."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is indirect for a direct yes-or-no question, and it closes with a personal probe."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain and the story is easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Our record' leans on the project's own word for its material and not on the world's own speech."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It leaves out the tradition's own reasoning in the pack: penitence as medicine, the one innocent among the embodied, Ezekiel's 'I take no delight in the death which the sinner dieth'."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "years before, under pressure, he had renounced his faith",
+   "source_words": "the eunuch had been formerly a Christian, but had recently yielded to authority, and had worshiped the sun.",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Sozomen, HE II.9 (npnf202 lines 28926-28928)."
+  },
+  {
+   "answer_words": "Then he was brought before the king with Simeon our bishop, saw Simeon stand firm, and returned.",
+   "source_words": "When Symeon was being conducted to prison, Usthazanes ... arose to do him reverence. Symeon reproachfully forbade him in a loud and haughty voice, averted his countenance, and passed by",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Sozomen, HE II.9 (npnf202 lines 28922-28934): he met Simeon at the palace gates, and Simeon's rebuke is what turned him back; he was not brought before the king with Simeon."
+  },
+  {
+   "answer_words": "He was put to death first, before Simeon's own eyes",
+   "source_words": "In this manner the honorable life of Usthazanes was terminated, and when the intelligence was brought to Symeon in the prison, he offered thanksgiving to God on his account.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Sozomen, HE II.10 (npnf202 lines 28986-28989): Simeon was in prison and was told of the death."
+  },
+  {
+   "answer_words": "Among us the fall we feared most was denial",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the pack ranks denial as the most feared sin; syr.dw.penitence-prayer speaks of all being wounded and restored by penitence."
+  },
+  {
+   "answer_words": "Our record names no sin past all forgiving.",
+   "source_words": "For God does not reject the penitent, for Ezekiel the prophet said: \"I take no delight in the death which the sinner dieth, but that he may turn from his evil way and live\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: Aphrahat VII.2 (aphrahat_demonstrations-2-7_hallock1932.txt line 39) answers the question directly but goes unused; 'Our record' is the project's own word."
+  },
+  {
+   "answer_words": "Our record",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "'record' appears to be the project's own term and not the world's own speech."
+  }
+ ]
+}

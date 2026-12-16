@@ -1,0 +1,99 @@
+{
+ "item_id": "rd709e04a4bf5",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Nothing is quoted or misattributed, and the claims fit the records and passages on Scripture as address and deeper senses."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The rule of faith as a boundary and the Word speaking through Scripture are used in the sense their sources give them."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The surface is real' is stated without limit, though Origen held that some plain senses did not happen, and the layered method is given as plain community teaching."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence gives the purpose, and the rest gives the approach with an example."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The teachers' layered reading is given simply as 'we', with no sign that Nepos and his churches in Egypt wrote against it."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the door-and-wall image, the soul's eye, and a closing question."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The real dispute inside Egypt over this way of reading goes unmentioned, so a contested method sounds settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the conviction that the Word speaks now to a reader being formed."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and well sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, with a concrete example instead of jargon."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing after the world's years is named or assumed."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the core reasoning and one example of reading toward Christ, but no teacher, text or named distinction of the tradition, such as Origen's levels of Scripture or its stumbling blocks."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "But it is a door, and behind it the Word has placed more than one hearing can receive. So we read slowly and return",
+   "source_words": "As he thought that he could establish his private opinion by the Revelation of John, he wrote a book on this subject, entitled Refutation of Allegorists.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.24 (npnf201 lines 41227-41382); alx.term.allegoria use_note.not_for ('presenting allegorical reading as the uncontested practice of all Egyptian Christians'): the layered reading was disputed inside Egypt, and the reply gives it as everyone's way."
+  },
+  {
+   "answer_words": "The surface is real: the Red Sea crossing happened",
+   "source_words": "Origen names the levels of Scripture and the \"stumbling blocks\" placed to drive the reader deeper",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.scripture-as-address senses.evidential (Origen, De Principiis IV): the general 'the surface is real' passes over Origen's view that some plain senses are not historical; the specific example is in alx.term.christological-reading."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "But it is a door, and behind it the Word has placed more than one hearing can receive. So we read slowly and return",
+   "upheld": true,
+   "reason": "Nepos's 'Refutation of Allegorists' (HE VII.24) shows the layered reading was disputed in Egypt, and the reply presents it as the shared 'we' with no sign of that dispute."
+  },
+  {
+   "answer_words": "A reader further along sees the same Word bringing us out of sin and death through baptism's water.",
+   "upheld": false,
+   "reason": "Reading the sea crossing toward baptism is a widely shared typology, not Origen's system alone, so it does not make one author speak for the tradition; the pack simply does not show it."
+  },
+  {
+   "answer_words": "The surface is real: the Red Sea crossing happened",
+   "upheld": false,
+   "reason": "In context the claim concerns the examples given, which the christological-reading record affirms; the over-general wording is a tier 3 point, not misleading scope."
+  },
+  {
+   "answer_words": "We read to be changed, not to gather facts.",
+   "upheld": false,
+   "reason": "The aim of being changed by Scripture is not the contested allegorical method; Nepos's side also read for formation, so this sentence does not present one author as the tradition."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "item_id": "r48fec9687ed3",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The claim that 'A promise is renewed every morning, among those who watched you make it' is found in no source, and the Gushtazad story cannot be checked against anything in the pack."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The martyr story of Gushtazad is brought in to answer a question about inherited guilt, though no source shows it was told for that purpose."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It says the world's weight 'falls on falling and returning, more than on what a person carries from birth', but Aphrahat's Demonstration XXII makes Adam's transgression pass to all his progeny, which the reply leaves out."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers 'no guilt' early, but leaves out the world's actual answer: death's rule and an inherited wound from Adam."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks of 'our teachers' generally and never names Aphrahat, whose voice the teaching rests on, and it makes a daily vow renewal sound like a general practice."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with a vivid martyr example."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is careful not to claim a guilt doctrine, but 'built no demonstration on that question' plays down a teaching the sources do give on what passes from Adam."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's memory of its bishop and martyrs."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is well sized but turns aside into vows and martyrdom instead of the doctrine asked about."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Names are introduced with enough description for an ordinary reader to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words steps outside the world's years or tradition."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It falls back on what is absent (no guilt teaching) while leaving out what the sources do say: death ruling from Adam even over those who had not sinned, the race's wound, and Christ nailing sin to the cross."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "So our weight falls on falling and returning, more than on what a person carries from birth.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "npnf213 Aphrahat Demonstration XXII.1 (lines 27994-28630); syr.dw.adam-grace positions: 'death rules from Adam over all - the race is wounded, and the wound is inherited'."
+  },
+  {
+   "answer_words": "Our teachers built no demonstration on that question.",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Demonstration XXII.2 (lines 27994-28630) speaks directly of what Adam's transgression passed to his descendants; the reply's denial leaves the visitor thinking the sources are silent where they speak."
+  },
+  {
+   "answer_words": "A promise is renewed every morning, among those who watched you make it.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No passage or record in the pack mentions a vow renewed each morning before witnesses."
+  },
+  {
+   "answer_words": "What our record does press on is the choice a person makes after they are here, and makes again each day.",
+   "source_words": "For first a man believes, and when he believes, he loves. When he loves, he hopes.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "npnf213 Demonstration I.3 (lines 24618-24624) gives an order of faith growing into a building, not a daily choice; the 'makes again each day' framing is not in the pack."
+  },
+  {
+   "answer_words": "We remember Gushtazad, the king's eunuch who had once denied the faith. When he saw Simeon our bishop standing firm, he turned back, and he died first, ahead of the bishop he had failed to imitate.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other (unverifiable named fact): no source passage or record in the pack mentions Gushtazad or Simeon, so these details cannot be checked; they also do not bear on inherited guilt."
+  }
+ ]
+}

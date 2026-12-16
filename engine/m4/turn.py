@@ -37,13 +37,14 @@ engine.m4.sentence_stream): each sentence carries the marks the finished
 plan gives it, and the finished reply's plan is authoritative.
 """
 import functools
+import logging
 import re
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from typing import Callable
 
 from engine.m1.loader import load_fleet_records
-from engine.m4 import crisis_resources, facilitator_turns, grounding_net
+from engine.m4 import crisis_resources, evidence, facilitator_turns, grounding_net, premise
 from engine.m4.generation import stream_voice_turn
 from engine.m4 import citation_attach
 from engine.m4.citation_attach import attach_citations
@@ -75,9 +76,11 @@ from engine.m5 import live_calls
 from engine.m5.anachronism import terms_in_message
 from engine.m5.failure import CallOutcome, resolve_gate
 from engine.m5.safety_accumulation import safety_state_events
-from engine.m5.routing import Directive, check_in_reason_for, directive_without_terms, directive_within_horizon
+from engine.m5.routing import Directive, PresentDayInput, check_in_reason_for, directive_without_terms, present_day_input, vetted_premise
 from engine.m8.usage import UsageRecord, record_usage
 
+
+logger = logging.getLogger(__name__)
 
 SESSION_TURN_CAP = 10  # Build/reference/Redesign-Spec/Artifact-6-Operations.md "per-session turn cap" (was DECIDABLE, default 40) - resolved to 10 after the live memory-growth measurement (engine/m8/live_memory_growth_run.py) showed real per-turn cost climbing, not flat, as session history accumulates. Counted in completed VOICE turns (len(history)//2), the same unit that actually drives the cost growth - a session's history is built by engine.api.wiring.history_from_transcript, which only pairs a participant message with a turn that got a real Representative reply, so facilitator-only turns (safety check-ins, system-nature, etc.) do not themselves consume the cap.
 
@@ -124,13 +127,19 @@ def run_gate(
     world_key: str | None = None,
     check_ins_shown: frozenset[str] | set[str] = frozenset(),
     sub_question_catalogue: str | None = None,
+    premise_catalogue: dict[str, str] | None = None,
 ) -> GateRun:
     """The gate half of run_turn, verbatim - see run_turn's docstring for
     the semantics of each input. world_key tags the two gate calls' usage
     records: the one-to-one interview passes its world; the Table passes
     None, since one gate call there serves several worlds. The sealed safety call still gets an empty
     window and an empty accumulator (the RECORDED, NOT CONSULTED discipline;
-    engine.m5.safety_accumulation's own module docstring)."""
+    engine.m5.safety_accumulation's own module docstring).
+
+    premise_catalogue is {record id: statement} (engine.m4.premise): the
+    world's own statements the reader may cite for a false premise. A flag
+    whose record is not in it is dropped before routing, so every directive
+    built from the reader carries only a grounded premise."""
     usage_records: list[UsageRecord] = []
 
     # Concurrent, not sequential (Build-Plan.md Stage 0a): the two calls
@@ -141,7 +150,11 @@ def run_gate(
     # which future actually completes first.
     with ThreadPoolExecutor(max_workers=2) as pool:
         safety_future = pool.submit(live_calls.call_safety, safety_client, safety_model_id, message=participant_message, recent_window=[], accumulator={})
-        reader_future = pool.submit(live_calls.call_reader, safety_client, safety_model_id, message=participant_message, sub_question_catalogue=sub_question_catalogue)
+        reader_future = pool.submit(
+            live_calls.call_reader, safety_client, safety_model_id, message=participant_message,
+            sub_question_catalogue=sub_question_catalogue,
+            premise_catalogue=premise.reader_catalogue(premise_catalogue) if premise_catalogue else None,
+        )
         safety_outcome = safety_future.result()
         reader_outcome = reader_future.result()
 
@@ -160,6 +173,14 @@ def run_gate(
     # dictionary lookup of the message, not the reader's judgement.
     if reader_outcome.value is not None:
         reader_outcome.value["modern_terms"] = terms_in_message(participant_message, load_fleet_records())
+    # The false premise, settled once the same way: only a flag grounded in
+    # the catalogue stays in the reader's output that routing reads.
+    kept_premise, dropped_premise = (None, None)
+    if reader_outcome.value is not None:
+        kept_premise, dropped_premise = vetted_premise(reader_outcome.value, premise_catalogue or {})
+        reader_outcome.value.pop("false_premise", None)
+        if kept_premise is not None:
+            reader_outcome.value["false_premise"] = kept_premise
 
     gate_result = resolve_gate(
         safety_outcome=safety_outcome, reader_outcome=reader_outcome, pressed=pressed,
@@ -168,6 +189,9 @@ def run_gate(
     gate = _gate_decision_payload(
         safety_outcome=safety_outcome, reader_outcome=reader_outcome, gate_result=gate_result
     )
+    if kept_premise is not None or dropped_premise is not None:
+        gate["false_premise"] = kept_premise
+        gate["false_premise_dropped"] = dropped_premise
     # RECORDED, NOT CONSULTED. The prior accumulator comes in from the
     # caller (same seam as `pressed`) and goes only into the next
     # safety_state payload - it is deliberately NOT passed to
@@ -238,7 +262,23 @@ def _directive_payload(directive: Directive | None) -> dict | None:
         "suspend_register_statement_1": directive.suspend_register_statement_1,
         "ambiguity_options": list(directive.ambiguity_options),
         "kind": directive.kind,
+        "premise": directive.premise,
+        "premise_record": directive.premise_record,
     }
+
+
+def record_present_day_input(gate: dict, voice_input: PresentDayInput, out_of_scope_class: str) -> None:
+    """Writes what the voice is handed on a present-day turn into the gate
+    payload, so history and a table continue re-derive it from the log, and
+    logs a fallback to the class's fixed question."""
+    gate["directive"] = _directive_payload(voice_input.directive)
+    gate["in_window_question"] = voice_input.question
+    gate["in_window_fallback"] = voice_input.fallback
+    if voice_input.premise_dropped is not None:
+        gate["false_premise_dropped"] = {"reason": voice_input.premise_dropped, "flag": gate.get("false_premise")}
+        gate["false_premise"] = None
+    if voice_input.fallback is not None:
+        logger.warning("present-day translation fell back to the %s question: %s", out_of_scope_class, voice_input.fallback)
 
 
 def _gate_decision_payload(*, safety_outcome: CallOutcome, reader_outcome: CallOutcome, gate_result) -> dict:
@@ -1298,6 +1338,7 @@ def run_turn(
         world_key=world.world_key,
         check_ins_shown=check_ins_shown,
         sub_question_catalogue=world.frame.get("subquestion_catalogue") if world.frame.get("subquestion_routing") else None,
+        premise_catalogue=premise.catalogue_entries(evidence.repository_records_by_id(world.repository)),
     )
     usage_records = list(gate_run.usage_records)
     safety_outcome = gate_run.safety_outcome
@@ -1362,10 +1403,6 @@ def run_turn(
         )
 
     if action == "present_day_turn":
-        # The Facilitator answers from outside every world; the voice is
-        # handed only the in-window subject of the class, never the
-        # participant's present-day wording, plus the asks that do not
-        # themselves speak past its horizon.
         out_of_scope_class = reader_outcome.value["out_of_scope"]["class"]
         facilitator_event, subject = facilitator_turns.present_day_turn(
             out_of_scope_class,
@@ -1374,11 +1411,11 @@ def run_turn(
             living_traditions=world.frame.get("living_traditions_facilitator"),
             explained=out_of_scope_class in present_day_explained,
         )
-        present_day_directive = directive_within_horizon(reader_outcome.value, (world.frame.get("time_window") or {}).get("end"))
-        gate["directive"] = _directive_payload(present_day_directive)
+        voice_input = present_day_input(reader_outcome.value, (world.frame.get("time_window") or {}).get("end"), subject)
+        record_present_day_input(gate, voice_input, out_of_scope_class)
         voice_event, voice_usage_records = _run_ordinary_voice_turn(
             voice_client=voice_client, voice_model_id=voice_model_id, world=world,
-            participant_message=subject, directive=present_day_directive,
+            participant_message=voice_input.question, directive=voice_input.directive,
             session_id=session_id, already_told_ids=already_told_ids,
             already_bridged_figure_ids=already_bridged_figure_ids,
             already_bridged_gloss_ids=already_bridged_gloss_ids, history=history,

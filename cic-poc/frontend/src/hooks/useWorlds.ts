@@ -1,9 +1,9 @@
 /**
- * Fetches GET /api/worlds once on mount. Each world's place in the list,
+ * Fetches GET /api/worlds on mount, and again when `retry` is called. Each world's place in the list,
  * portrait and accent colour come with it, from its registry entry, so an
  * admitted world appears without a new build of the app.
  */
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { getWorlds } from '../lib/api';
 import type { WorldEntry } from '../data/worlds';
 import type { WorldSummary } from '../types/conversation';
@@ -39,6 +39,12 @@ interface WorldsState {
 
 export function useWorlds() {
   const [state, setState] = useState<WorldsState>({ worlds: [], isLoading: true, error: null });
+  const [attempt, setAttempt] = useState(0);
+
+  const retry = useCallback(() => {
+    setState((prev) => ({ ...prev, isLoading: true, error: null }));
+    setAttempt((n) => n + 1);
+  }, []);
 
   useEffect(() => {
     let cancelled = false;
@@ -52,12 +58,12 @@ export function useWorlds() {
       })
       .catch(() => {
         if (cancelled) return;
-        setState({ worlds: [], isLoading: false, error: 'Could not load the traditions.' });
+        setState({ worlds: [], isLoading: false, error: "We couldn't load the traditions just now. Check your connection, then try again." });
       });
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [attempt]);
 
-  return state;
+  return { ...state, retry };
 }

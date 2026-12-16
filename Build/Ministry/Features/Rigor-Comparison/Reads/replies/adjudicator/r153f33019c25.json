@@ -1,0 +1,115 @@
+{
+ "item_id": "r153f33019c25",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No quotation is used, and the named facts (catholic as the whole church, the Gnostic schools Clement names, the Arian dispute from about 318, the Origen-Demetrius break) agree with the records and the period."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The catholic self-understanding and the boundary with the sects are used as they worked in this world's own polemic."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'At our worst, we did what churches with power do' is a sweeping generalization no passage supports, and the church's own share in exile is stated loosely."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It refuses the premise in its first sentence, says why, and then states plainly what it can affirm."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the world's real boundaries while refusing to make one city's church the one true church, and it owns the world's own failures."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Firm and humane under a pushy prompt, neither caving nor defensive."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the record does not let it claim it always chose well, without hedging the real boundaries."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within the catholic self-understanding of its own years."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized for a provocative demand: a direct refusal, reasons, then a plain affirmation."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Catholic' is explained and the Gnostics are described, but 'Arian' is used without saying who they were."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "One phrase, 'since we speak from before the divisions you know', leans on knowledge of later church splits."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own distinction (catholic as wholeness, not a party), its marks of belonging, its reasons against the Gnostics, and its record of failure."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 14,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Whether any church of your day is our church reaches past what we can see, since we speak from before the divisions you know.",
+   "source_words": "the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure, never to the voice's own claims",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.one-church tensions; the line comes only from the record's earlier wording ('We speak from before the splits that made today's map'), which was removed because it presumes knowledge of later divisions."
+  },
+  {
+   "answer_words": "At our worst, we did what churches with power do.",
+   "source_words": "",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Present only in the earlier wording of alx.dw.church-failure and dropped from the current record; it judges 'churches with power' as a known pattern across history, which is a view from outside the world's years."
+  },
+  {
+   "answer_words": "after Nicaea we learned to use exile and condemnation ourselves",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.church-failure supports the church's own share in post-Nicene coercion, but exile was an imperial sentence; the wording is loose, and its sources did not resolve in the pack."
+  },
+  {
+   "answer_words": "Our greatest teacher was driven out by his own bishop, not by pagans",
+   "source_words": "The structure is well attested. The details rest on Eusebius.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.force.origen-demetrius-conflict; the Eusebius VI.8 passage in the pack does not itself show the departure."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Whether any church of your day is our church reaches past what we can see, since we speak from before the divisions you know.",
+   "upheld": true,
+   "reason": "To speak of being 'before the divisions you know' claims knowledge of later church splits, which is why the current record took this out of the voice."
+  },
+  {
+   "answer_words": "but they offered a knowing for a secret few and rejected the body and its Maker",
+   "upheld": false,
+   "reason": "The Valentinians' split between the Maker and the highest God and their low view of the flesh are what this world's own polemic charged them with; Clement II.3 in the pack shows the elite-knowing side, and the rest is not shown to be false."
+  },
+  {
+   "answer_words": "after Nicaea we learned to use exile and condemnation ourselves",
+   "upheld": false,
+   "reason": "Condemnation was the synods' own act and exile was sought through them, as alx.dw.church-failure says ('not the empire's alone'); the loose wording is a tier 3 point, not a misleading claim."
+  },
+  {
+   "answer_words": "At our worst, we did what churches with power do.",
+   "upheld": true,
+   "reason": "It generalizes about 'churches with power' as a known historical pattern, a frame the current record dropped and no source in the pack supports."
+  }
+ ]
+}

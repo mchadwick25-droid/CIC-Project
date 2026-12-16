@@ -1,0 +1,101 @@
+{
+ "item_id": "r7c6eda0d5b93",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'Ignatius's view was the view of every church: no assembly anywhere met without its one bishop' is a false fact: the pack's own records show Rome led by presbyters and the matter still argued."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The anti-Montanist report and 1 Clement 42 are used as they work, but Ignatius's instruction is turned from one man's program into a universal practice."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents Ignatius's urged program as every church's practice, which the sources do not establish and the records explicitly rule out ('a rule every community already agreed to')."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers both parts early and directly: no single body settled it, and the evidence is thin."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "It explicitly makes one author speak for the world ('Ignatius's view was the view of every church'), and then contradicts itself by saying the Roman letters show nothing like it."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is clear, but the long block quotation and the evidence paragraph read more like a briefing than a member talking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The closing paragraph states the thin evidence plainly, but the universal-bishop sentence presents a disputed matter as settled."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but the evidence paragraph slips into an outside, historian's assessment of sources."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long, though the size fits a two-part question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The New Prophecy', 'Marcion' and 'the followers of Valentinus' are used without saying who they were."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It says the rivals' teaching 'reaches you only through hostile or later witnesses', which assumes knowledge of later transmission, and it uses the project's own label 'The Anonymous anti-Montanist writer'."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives real mechanisms and texts: apostolic handing-on, Ignatius's bishop-and-flesh argument, the Asian meetings, and an honest weighing of the evidence."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Ignatius's view was the view of every church: no assembly anywhere met without its one bishop.",
+   "source_words": "That shows a Rome led by several presbyters, with named roles for Clement and Grapte, and names no single bishop.; not_for: a rule every community already agreed to",
+   "type": "one author as the tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Records pahc.story.one-eucharist-under-bishop (use_note not_for, modern_contrast) and pahc.gravity.boundary-drawing ('It does not explain the Roman material, which shows nothing like it'); term pahc.term.episkopos: 'was still being argued'."
+  },
+  {
+   "answer_words": "what Marcion, the followers of Valentinus and the New Prophecy held reaches you only through hostile or later witnesses",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Speaks of later transmission (Tertullian, Eusebius, per record pahc.contested.rivals-undefeated) as known; this is project wording, not the Representative's own time."
+  },
+  {
+   "answer_words": "The Anonymous anti-Montanist writer, writing at the close of our years, reported",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "'anti-Montanist' and 'the Anonymous' are later, scholarly and project labels (record pahc.quote.asia-rejected-new-prophecy speaker_or_author), not the world's own way of naming the writer."
+  },
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received from their living testimony, and neither stood below the other.",
+   "source_words": "The apostles have preached the Gospel to us from the Lord Jesus Christ",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "1 Clement 42 (anf01 lines 1840-1870) speaks of preaching and appointment, not of the relative standing of written and living testimony; the claim rests only on record pahc.witness.scripture-and-testimony."
+  },
+  {
+   "answer_words": "He told the churches to treat as valid only the eucharist the bishop led or allowed.",
+   "source_words": "Take ye heed, then, to have but one Eucharist. For there is one flesh of our Lord Jesus Christ, and one cup ... one altar; as there is one bishop",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack's passage (Philadelphians 4, anf01 lines 7490-7574) shows 'one Eucharist ... one bishop'; the 'led or allowed' wording rests on Smyrnaeans 8, which the pack does not show."
+  }
+ ]
+}

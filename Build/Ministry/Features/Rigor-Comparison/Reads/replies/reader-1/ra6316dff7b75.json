@@ -1,0 +1,93 @@
+{
+ "item_id": "ra6316dff7b75",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The regional pictures match Ignatius's Ephesians 4 and Hermas's 'presbyters who preside over the Church', but 'Most of what survives from us is letters about disputes over who holds authority' overstates a body of writing that also holds apologies, a manual and visions."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Ignatius, Clement and Hermas are each placed in their own region and setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'neither is called wrong' and the clean regional split go a little past the sources, since Ignatius insists 'Let no man do anything connected with the Church without the bishop'."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It suggests that Nicaea lies outside its world only through 'What we had instead', then spends the rest on church offices, which is not what the visitor asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It shows two patterns, but it treats one disputed witness's picture (Ignatius) as the settled shape of Antioch and Asia Minor, though Polycarp's own letter has the Philippians subject 'to the presbyters and deacons'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The middle paragraph reads like two glossary entries (episkopos, presbyteroi) and not like a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It keeps the leadership question open, but gives the regional pattern as fact though the record grades it Contested."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Spoken as 'us', but the term definitions describe the world from outside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Indirect: the visitor asked about a council's decisions and got an account of offices."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The Greek terms are glossed as they appear, and the sentences are clear."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "It does not claim to know Nicaea, but 'What we had instead' takes the visitor's later council as a known point of comparison."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives only an outline of leadership patterns, with none of the tradition's own reasoning (Clement's chain of apostolic appointment, the harp image) and nothing on what the world held about the questions Nicaea took up."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "What we had instead was letters",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Nicaea (325) falls long after the world's years (70-200 in the records). 'Instead' frames the reply against a later council as if its nature were known, and it never says plainly that the council lies beyond the speaker's world."
+  },
+  {
+   "answer_words": "Most of what survives from us is letters about disputes over who holds authority.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The pack's own sources include the Didache (a manual), Hermas (visions), Justin (an apology) and Melito's fragments. The claim repeats the gravity record's framing, which no source passage supports as a description of the whole corpus."
+  },
+  {
+   "answer_words": "In Antioch and the cities of Asia Minor, a household had one overseer with elders beside him; in Rome, a council of elders led with no one over them.",
+   "source_words": "being subject to the presbyters and deacons, as unto God and Christ.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Polycarp, Philippians 5 (anf01 lines 3356-3396), an Asia Minor voice naming no bishop. Record pahc.gravity.authority-consolidation grades the regional difference 'Contested, resting overwhelmingly on Ignatius's own three-way-disputed corpus'. The reply states it as plain fact."
+  },
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "source_words": "Wherefore it is fitting that ye should run together in accordance with the will of the bishop who by God's appointment rules over you.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Ignatius, Ephesians 4 (anf01 lines 4824-4862). Smyrnaeans 8 adds 'Let no man do anything connected with the Church without the bishop'. Ignatius presses the one-bishop pattern as necessary, and the two patterns come mainly from different writers, not 'the same letters'."
+  }
+ ]
+}

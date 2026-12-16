@@ -1,0 +1,85 @@
+{
+ "item_id": "raaf799f2a1be",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The account of Hermas (the old woman who is the Church, the Shepherd, one repentance after baptism before the door closes) matches the Shepherd and the record, with no misquotation."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Hermas is placed in Rome and his message is framed as a vision he reports, which is how his text works."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'we argue still about how far that mercy reaches' and 'The washing makes a person new' are unmarked claims with no support in the pack's passages, though they are plausible."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It reframes the question as sin after baptism and never says plainly whether any sin is unforgivable, and it leaves out the world's own handbook saying that speaking against a prophet speaking in the Spirit 'shall not be forgiven' (Didache 11.7)."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Hermas is kept as one Roman voice, and the reply says that not every household holds his view the same way."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Quiet and personal, with the world's own images of the water and the door."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It marks the vision as Hermas's own report and notes that households differ, without hedging the content away."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside a pastoral fear the world actually had."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well to a weighty question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'after the water' and 'the washing' stand for baptism without ever saying so, which an ordinary visitor may not follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives Hermas's real teaching on one repentance but no other voice from the world on unforgivable sin, and none of Hermas's own words."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Our question is narrower than yours, though. Can someone who fails badly after the water still be forgiven?",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The Didache (11.7, anf07; not in this pack) names a sin that 'shall not be forgiven': testing or judging a prophet who speaks in the Spirit. The reply says the world's question was only 'narrower' and leaves out this direct answer from the world's own handbook."
+  },
+  {
+   "answer_words": "Not every household holds it the same way, and we argue still about how far that mercy reaches.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack documents disagreement among households over Hermas's one repentance; the record notes only that nothing says how widely his visions circulated or were received (pahc.story.hermas-visions absent_detail)."
+  },
+  {
+   "answer_words": "he was told that God grants one repentance after the water for serious sin. One, and only one.",
+   "source_words": "",
+   "type": "other: supported only by the project record, not by the pack's source passages",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack's Hermas passages (Vision 2.4, anf02 lines 991-1027; Mandate 9, lines 2377-2431) do not contain the one-repentance teaching (it is in Mandate 4.3 and Vision 2.2). The claim rests on the record pahc.story.hermas-visions and is believed accurate."
+  }
+ ]
+}

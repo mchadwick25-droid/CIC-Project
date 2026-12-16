@@ -1,0 +1,143 @@
+{
+ "item_id": "r4746d0d7f2ae",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It states as fact that during the twenty-year vacancy 'the teaching was received all the same' and that a teacher's demonstration 'held people together while no office did', though the record says the vacancy's interior 'is attested nowhere and is not invented'."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The Persian primatial vacancy under Shapur is turned into a general 'among us' pattern, and Aphrahat's Demonstration 6 of 337 is moved forward to fill a vacancy that began about a decade later."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents suppositions as fact: the teacher holding the people together, and bishop, teacher and martyr-memory standing 'side by side, none simply ruling the others'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It goes straight to how authority was passed on (ordination down a line, reaching to Antioch) and how it was contested."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It marks the Miles dispute as Persian but blurs the Persian vacancy into a general 'among us', against the world's own rule never to blur the two sides."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It has a voice, but 'The second stage is less tidy' and the closing question feel staged."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It marks the Addai line as a founding story, but states the invented life of the vacancy without any hedge."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member about its own founders, losses and quarrels."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "A fair length for a broad question, moving directly through its points."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Addai, Aggai, Palut, Serapion, Miles of Susa and 'the royal city' come with no explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It names no later body, scholar or event; calling the Addai line a founding story rather than a checked record is the world's own honest-limit voice, not later knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "Real names and a real tension, but much of the reasoning is the reply's own construction rather than the tradition's words."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "A teacher's patient demonstration to the vowed ones held people together while no office did.",
+   "source_words": "the lived interior of the long vacancy is attested nowhere and is not invented.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.force.shapur-persecution, description; syr.force.qyama-commitment dates Demonstration 6 to 337, before the vacancy after Barba'shmin."
+  },
+  {
+   "answer_words": "Among us a bishop's seat could stand empty twenty years, and the teaching was received all the same.",
+   "source_words": "the lived interior of the long vacancy is attested nowhere and is not invented.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.force.shapur-persecution: nothing is known of how the teaching fared during the vacancy."
+  },
+  {
+   "answer_words": "Among us a bishop's seat could stand empty twenty years",
+   "source_words": "after Barba'shmin a primatial seat that stands empty for some twenty years because taking it means near-certain death",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.force.shapur-persecution: one Persian primatial seat under persecution, not a general pattern; syr.gravity.persecution-endurance: 'We never blur the two sides.'"
+  },
+  {
+   "answer_words": "So bishop, teacher and martyr's memory stood side by side, none simply ruling the others.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage in the pack describes martyr-memory as a seat of authority or such a balance; interpretation stated as fact."
+  },
+  {
+   "answer_words": "Addai named Aggai to follow him, but Aggai was killed before he could lay hands on anyone. So Palut went to Antioch, where Serapion ordained him.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Not in the pack; it follows the Addai legend and is hedged as a founding story, so it cannot be checked here but is not shown false."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "A teacher's patient demonstration to the vowed ones held people together while no office did.",
+   "upheld": true,
+   "reason": "The record states the vacancy's interior is attested nowhere, and Aphrahat's Demonstration 6 (337) predates the vacancy, so this is an invented role."
+  },
+  {
+   "answer_words": "Among us a bishop's seat could stand empty twenty years, and the teaching was received all the same.",
+   "upheld": true,
+   "reason": "'The teaching was received all the same' supplies exactly the lived interior the record says is unattested, and the vacancy is widened from one Persian seat to 'among us'."
+  },
+  {
+   "answer_words": "Among us a bishop's seat could stand empty twenty years",
+   "upheld": true,
+   "reason": "The record ties the twenty-year vacancy to one Persian primatial seat under Shapur; presenting it as a general pattern misstates its scope."
+  },
+  {
+   "answer_words": "Addai named Aggai to follow him, but Aggai was killed before he could lay hands on anyone. So Palut went to Antioch, where Serapion ordained him.",
+   "upheld": false,
+   "reason": "Not upheld at tier 2: the reply tells the legend as the community's founding story and labels it as such, and nothing in the pack shows the retelling false; at most a tier 3 unsupported detail."
+  },
+  {
+   "answer_words": "But it teaches that even our surest claim to a rightful line was settled by reaching outward, to another city's bishop.",
+   "upheld": false,
+   "reason": "The lesson follows directly from the story as told (ordination sought at Antioch) and is framed as what the founding story teaches, not as history."
+  },
+  {
+   "answer_words": "So bishop, teacher and martyr's memory stood side by side, none simply ruling the others.",
+   "upheld": true,
+   "reason": "No source or record supports martyr-memory as a seat of authority or this balance; it is the reply's synthesis stated as fact."
+  },
+  {
+   "answer_words": "Our record never settled which carried the final word.",
+   "upheld": false,
+   "reason": "It names no later event, body or scholar; a community saying its own writings never settled a question is its honest-limit voice, not post-period knowledge."
+  },
+  {
+   "answer_words": "We hold this as our founding story, not a checked record.",
+   "upheld": false,
+   "reason": "This marks the legend as legend, as the world's cautions require; the phrasing claims no knowledge from after the world's years."
+  }
+ ]
+}

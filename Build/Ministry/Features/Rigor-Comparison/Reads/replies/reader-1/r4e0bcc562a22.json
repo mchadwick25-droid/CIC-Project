@@ -1,0 +1,93 @@
+{
+ "item_id": "r4e0bcc562a22",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Dionysius quotation ends with an invented sentence, 'But the bishop's word must be loved and obeyed above all', where the source reads 'But the truth should be loved and honored most of all.'"
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The altered last line turns Dionysius's appeal to truth over a loved man into an appeal to episcopal obedience, reversing the point of the passage he wrote while refuting Nepos by argument."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "By putting a claim of episcopal command into Dionysius's mouth, the reply has the source teach something it does not say and in fact works against."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens directly with the two roads of authority, teacher and bishop, and then traces how that changed."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the teacher and bishop poles distinct, shows the Origen and Demetrius rupture as an internal tension, and offers Arsinoe as a best case rather than the usual way."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member speaking, with vivid images such as 'people saw that he saw' and the three days from morning to evening."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It plainly says the record does not show how bishops were chosen, and notes that Nepos's side survives only through Dionysius."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community ('our greatest teacher', 'a wound inside our own household')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to a broad question, in four focused paragraphs."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain, and names like Arsinoe and Nicaea are given enough context to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Nepos's book is lost' leans on the later survival record (the modern editor's 'entirely perished'), and 'our record here does not show' sounds like the project's own frame rather than the world's voice."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own distinction between wisdom-authority and office-authority, a concrete episode with its method, and the later shift toward conciliar enforcement."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 15,
+  "supported": 11
+ },
+ "errors": [
+  {
+   "answer_words": "But the bishop's word must be loved and obeyed above all.",
+   "source_words": "But the truth should be loved and honored most of all.",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "npnf201 Eusebius HE VII.24.4, lines 41312-41317 (also the record alx.quote.dionysius-nepos text and modern_rendering)"
+  },
+  {
+   "answer_words": "Dionysius wrote of the late bishop whose reading he was refuting: “In many other respects I approve of Nepos and love him. ... But the bishop's word must be loved and obeyed above all.”",
+   "source_words": "But the truth should be loved and honored most of all. And while we should praise and approve ungrudgingly what is said aright, we ought to examine and correct what does not seem to have been written soundly.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "npnf201 HE VII.24.4-5, lines 41312-41341: Dionysius sets truth above personal loyalty and proposes argument, not obedience to a bishop"
+  },
+  {
+   "answer_words": "Nepos's book is lost",
+   "source_words": "This work of Nepos has entirely perished.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "npnf201 line ~41314: the statement of loss is the modern editor's note, not knowledge from inside the world's years"
+  },
+  {
+   "answer_words": "with an emperor who called the council and backed it with force",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Only the project record alx.dw.councils states this; its De Decretis source passage was not located in the pack"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "item_id": "rb518a3fe05e3",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Way of Life wording and the teaching-before-water order are accurate to the Didache as generally known, but 'the widow' is attached to the Way of Life's giving without support, and Hermas's teaching on one repentance after baptism is placed loosely in 'a vision'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Didache's catechesis is used for what it is, but one community's manual is spoken of as what 'we teach', and Hermas's one repentance (a limited, once-only allowance) is softened into a general 'not shut out'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Reading God's character from the Way of Life's commands is marked as the community's way of knowing him, but 'merciful past what we expected' and 'has not given up on us' go beyond what any passage in the pack shows."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once and directly: God as maker, giver and merciful Father, known through his way."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It names Hermas as one Roman voice and admits households differ on him, but treats the Didache's teaching as the practice of every gathering."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a believer speaking, with the world's own images of the water, the Way of Life and the giving hand."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that households read Hermas differently and still argue how far mercy runs, without inventing doubt elsewhere."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "God is described from inside the community's practice of catechesis, giving and prayer rather than from outside."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two short paragraphs sized well to a broad question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'the water' and the Way of Life are clear enough from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It speaks only from inside the world's own texts and years, with no later frame."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the Way of Life and Hermas's mercy but leaves out the world's other main ways of speaking of God, such as one maker of all, Justin's Word present in every people, and Ignatius calling Jesus Christ 'our God'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "He wants his gifts shared without grudging, with the widow and the one who cannot pay back.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack holds the Way of Life; the Didache's giving commands (give to all who ask, do not ask it back, do not grumble when giving) are not known to name the widow, so 'the widow' looks like it was added to the Way of Life teaching from elsewhere."
+  },
+  {
+   "answer_words": "In Rome, Hermas wrote of a vision. It showed him that even one who failed after the water was not shut out.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas is not in the pack. His teaching on sin after baptism is a single, limited repentance, set out mainly in the Mandates (Mandate 4) rather than as a general vision. 'Not shut out' leaves out the once-only limit that made the teaching disputed."
+  },
+  {
+   "answer_words": "Before anyone comes to the water, we teach them the first words of the Way of Life",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon flag pahc.term.baptisma warns against reading 'a uniform rite' into the world; the Didache's catechesis is one community's manual, given here as what 'we' all do."
+  },
+  {
+   "answer_words": "And he is merciful past what we expected.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack record or passage supports this as the world's characterisation of God; it is interpretation spoken as the world's view."
+  }
+ ]
+}

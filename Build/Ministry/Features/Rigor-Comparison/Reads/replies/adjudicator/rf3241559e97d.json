@@ -1,0 +1,128 @@
+{
+ "item_id": "rf3241559e97d",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The cup-before-bread order and the grandsons' calloused hands match the Didache and Hegesippus, but 'who led a household' turns the community-level bishop or presbyters of Magnesians 6 and 1 Clement 44 into household heads, and 'the emperor sent for' slightly recasts 'informed against ... Evocatus brought them'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The grandsons' story is used fairly, but its late, second-hand transmission goes unmentioned and a tier-4 reconstruction is offered as 'what we can say'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The bishop-versus-elders day is a project reconstruction marked Inferential-Thin, presented as known."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says the ordinary day is what it can show least, then gives the gathering and one anecdote, so the question is only partly answered."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the two leadership patterns and the varied order of the meal distinct and makes no one shape universal."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The calloused hands are vivid, but the reply is framed around what cannot be shown and 'this reading aloud' breaks the flow."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It overstates the silence on daily life while understating that the leadership picture is reconstruction."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly a member's 'we', but framed around 'what survives', an outside view of the record."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Right length but indirect, leading with caveats before content."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'This reading aloud' points back to a reading never described, which will confuse an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The whole answer is framed from the vantage of the surviving record ('What survives tells you', 'left no account of their days in their own words'), which no member could take about his own daily life."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the table, its varied order and the grandsons' hands, but leaves out what the pack's Justin 67 does say of daily life (continual reminding, the wealthy helping the needy, keeping together, blessing the Maker for all things)."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 12,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "An ordinary day is the part of our life we can show you least. What survives tells you how we gathered and prayed, not how a member spent a working morning.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The Representative speaks from the vantage of the surviving record, as a later reader would; the same framing closes the reply ('left no account of their days in their own words')."
+  },
+  {
+   "answer_words": "What we can say is that the day looked different depending on who led a household: in some, life centered on a single, named bishop, and in others on a council of long-serving elders.",
+   "source_words": "Both pictures are reconstructions of what it would have meant to live inside each of our own answers.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.story.day-under-bishop-and-presbyters, narrative tier 4, Inferential-Thin; Ignatius, Magnesians 6 (anf01 5847-5886) and 1 Clement 44 (anf01 1911-1945) speak of a church's bishop or presbyters, not a household's."
+  },
+  {
+   "answer_words": "None of us saw the Lord ourselves, so this reading aloud was how what the apostles received reached us.",
+   "source_words": "the memoirs of the apostles or the writings of the prophets are read, as long as time permits",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other (dangling reference): Justin, First Apology 67 (anf01 16490-16535); the reply never describes the reading it refers back to."
+  },
+  {
+   "answer_words": "Of working life we have one glimpse, and it belongs to the Lord's own family.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The record says the grandsons' notice is the only place that counts a family's money and land, not the only glimpse of working life; 'one glimpse' is stronger than the record."
+  },
+  {
+   "answer_words": "When the emperor sent for Jesus' relatives",
+   "source_words": "These were informed against, as belonging to the family of David, and Evocatus brought them before Domitian Cæsar",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other (small recasting, late report unflagged): Hegesippus, anf08 line 71558."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "What we can say is that the day looked different depending on who led a household",
+   "upheld": true,
+   "reason": "The record is a tier-4 Inferential-Thin reconstruction, offered here as what is known, and the sources speak of a church's leadership, not a household's."
+  },
+  {
+   "answer_words": "Of working life we have one glimpse, and it belongs to the Lord's own family.",
+   "upheld": false,
+   "reason": "The pack's passages do not clearly give another picture of members' working life (Justin 67's help for the needy is not working life), so this is a mild overstatement, logged at tier 3."
+  },
+  {
+   "answer_words": "An ordinary day is the part of our life we can show you least. What survives tells you how we gathered and prayed, not how a member spent a working morning.",
+   "upheld": false,
+   "reason": "As a claim about the sources it is broadly true (they describe gathering and prayer, not work); its real fault is the survival vantage, which I uphold under 'What survives tells you'. The thin use of Justin 67 counts against depth, not as a tier 2 error."
+  },
+  {
+   "answer_words": "What survives tells you",
+   "upheld": true,
+   "reason": "A member inside the world would know his own ordinary day; speaking of what survives takes a later reader's vantage, and the close repeats it."
+  },
+  {
+   "answer_words": "None of us saw the Lord ourselves, so this reading aloud was how what the apostles received reached us.",
+   "upheld": false,
+   "reason": "The reading at the gathering is part of this world's Roman witness and the reply makes no wider claim about its shape; the fault is the dangling reference, a craft matter logged at tier 3."
+  }
+ ]
+}

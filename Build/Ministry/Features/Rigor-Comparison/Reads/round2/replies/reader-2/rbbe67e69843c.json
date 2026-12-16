@@ -1,0 +1,77 @@
+{
+ "item_id": "rbbe67e69843c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It credits the two tortured women with telling Pliny about the dawn gathering, hymn, oath and meal, when in Pliny's letter (as the pack's record tells it) that account came from former Christians, and from the women he got only 'a depraved superstition'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Pliny episode is used in its right setting as an outsider's coerced report, but its testimony is reassigned to the women within that setting."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It says the source records what was 'forced out of them', which the record expressly marks not_for 'any words of the two women themselves'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once and plainly that no such voice survives and that it will not invent one."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It does not let a literate writer speak for the enslaved and keeps the silence as theirs."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Grave, humane and direct, without disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the absence of the women's own words plainly and does not fill it."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member holding the loss of these women as the community's own."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two short paragraphs fit a hard, personal question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'recognised service' is clear enough without a technical term."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing relies on later knowledge or modern framing."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It offers the one nearest witness and the reason for silence, but the detail it gives from that witness is misattributed."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "He wrote down what they told him: the dawn gathering, the hymn, the oath, the harmless meal. That is what was forced out of them, in his words.",
+   "source_words": "Some of the accused told him they had once been Christians but had given it up. They said they used to meet on a fixed day before dawn and sing a song in turns to Christ as God. ... To learn the truth, he tortured two enslaved women who were called ministrae. ... What he found, in his own words, was \"nothing but a depraved superstition that went too far.\"",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record pahc.story.pliny-interrogation, telling, and its use_note not_for 'any words of the two women themselves'; Pliny, Letters 10.96 (the Pliny passage did not resolve in the pack)."
+  },
+  {
+   "answer_words": "A governor in Bithynia tortured two enslaved women of ours",
+   "source_words": "But Bithynia-Pontus is not one of this world's own regions, so it adds a third example, not a third region.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record pahc.gravity.state-pressure (not in this pack, but the same world) places Bithynia outside the world's regions; 'of ours' is loose but defensible as shared faith."
+  }
+ ]
+}

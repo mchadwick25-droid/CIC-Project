@@ -1,0 +1,109 @@
+{
+ "item_id": "r7f418c1c5e77",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It invents a setting for Aphrahat's teaching on penitence (written 'to the Persian king's court, to defend Christian healers against the magi'), and it gives martyrdom details that no source in the pack supports."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Demonstration VII speaks to spiritual 'physicians, disciples of our wise Physician' about healing sinners, and the reply turns it into a defence of medical healers at court."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The closing claim that the record names no sin past forgiving is fair, but it rests on one story rather than on the teaching the source actually gives ('God does not reject the penitent')."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The direct answer comes only in the last paragraph, after a story, and it is put as the record's silence rather than as the tradition's teaching."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A Persian-side persecution memory is presented as the fall 'we feared most' for the whole world, although Roman-side communities mostly escaped state persecution."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The story is told with feeling, but the meta line 'That is as far as this stage goes' breaks the voice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flags the martyr-record's 'own dress', but it states the doubtful details of the story and the invented setting with no hedge."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the world, through its own martyr memory and its bishop."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It answers indirectly through a story and leaves the direct answer to the end, though the closing pastoral question fits."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences an ordinary adult can follow; names are briefly placed."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's own years, though 'this stage' is scaffolding rather than the world's voice."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It leaves out the tradition's own reasoning on this exact question, penitence as medicine and the line 'God does not reject the penitent', and offers only one narrative."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 11,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "Aphrahat wrote his words about penitence to the Persian king's court, to defend Christian healers against the magi.",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy, that by it ye may heal the wounds of the sick.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 39 (Dem. VII.2): the 'physicians' are those who minister penitence within the church, and the medicine is penitence for those 'smitten in our conflict'; no address to the king's court or defence against the magi; syr.quote.aphrahat-medicine-penitence use_note.not_for 'a literal medical claim'"
+  },
+  {
+   "answer_words": "Then he was brought before the king with Simeon our bishop, saw Simeon stand firm, and returned. He was put to death first, before Simeon's own eyes, going ahead of the bishop he had once failed to imitate.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "No record or passage in this pack covers Gushtazad (Sozomen's Usthazanes). In the tradition I recall (Sozomen II.9), Usthazanes was moved by Symeon passing him at the palace gate and was executed before Symeon, not 'before Simeon's own eyes' after a joint appearance; the Sozomen file is not among this item's openable files, so this cannot be checked"
+  },
+  {
+   "answer_words": "years before, under pressure, he had renounced his faith",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source in the pack; 'years before' is a time span not supported by anything the item provides"
+  },
+  {
+   "answer_words": "Among us the fall we feared most was denial: setting down the faith when the king demanded it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source in the pack ranks denial as the most feared fall; the claim also spreads Persian-side persecution to the whole world, against the world's caution that persecution differs by side"
+  },
+  {
+   "answer_words": "That is as far as this stage goes.",
+   "source_words": "",
+   "type": "other: meta scaffolding breaks the voice",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply text"
+  },
+  {
+   "answer_words": "Our record names no sin past all forgiving.",
+   "source_words": "For God does not reject the penitent, for Ezekiel the prophet said: \"I take no delight in the death which the sinner dieth, but that he may turn from his evil way and live\"",
+   "type": "other: argues from silence where the source speaks",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "aphrahat_demonstrations-2-7_hallock1932.txt line 39 gives a positive teaching that the reply does not use"
+  }
+ ]
+}

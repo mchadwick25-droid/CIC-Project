@@ -1,4 +1,4 @@
-import { renderHook, waitFor } from '@testing-library/react';
+import { act, renderHook, waitFor } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { useWorlds } from './useWorlds';
 import * as api from '../lib/api';
@@ -46,5 +46,16 @@ describe('useWorlds', () => {
     const { result } = renderHook(() => useWorlds());
     await waitFor(() => expect(result.current.isLoading).toBe(false));
     expect(result.current.worlds.map((w) => w.worldKey)).toEqual(['a']);
+  });
+
+  it('says so plainly when the list fails, and loads it again on retry', async () => {
+    const spy = vi.spyOn(api, 'getWorlds').mockRejectedValueOnce(new Error('down'));
+    const { result } = renderHook(() => useWorlds());
+    await waitFor(() => expect(result.current.error).not.toBeNull());
+    expect(result.current.error).toBe("We couldn't load the traditions just now. Check your connection, then try again.");
+    spy.mockResolvedValue({ worlds: [summary('a', { order: 1, accent_color: '#111111', portrait: '/a.webp' })] });
+    act(() => result.current.retry());
+    await waitFor(() => expect(result.current.worlds).toHaveLength(1));
+    expect(result.current.error).toBeNull();
   });
 });

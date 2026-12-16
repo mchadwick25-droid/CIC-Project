@@ -1,0 +1,77 @@
+{
+ "item_id": "r1b72abaa6caf",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No quotation is made, and its named facts (the Mark founding tradition, the Arian teaching that the Son was a creature, the council's confession) do not misstate the record."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Mark story is told as a story the community tells ('We tell that'), not as documented fact."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The reading that the Mark story makes Alexandria 'no later or lesser' but never makes others lesser is an interpretation the pack does not show, and it is not marked as one."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and explains the one-church frame behind the refusal."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "By saying the contested line 'ran through the house, not around it', it softens the world's real boundary against sects (Gnostic schools, and later Arian churches) that it held to be outside the catholic church."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member speaking with conviction, using the image of the house and its line."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It marks the Mark founding as a told story rather than a settled fact and invents no doubt elsewhere."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside the world's own conviction of one church gathered around the one Word."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct, firm and sized to a pushy question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout, and the creature-Son teaching is explained in plain words."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It stays within its own years and names no later body or event."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own grounds: apostolic founding, one church, and the confession as the test against the creature-Son teaching."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "But that contest came from inside our own house, from readers of the same Scriptures. The line we drew ran through the house, not around it.",
+   "source_words": "In our own time we called ourselves part of the catholic church. The word meant the whole church, the one spread everywhere, as against the sects. ... The boundary was real to us - argument, exclusion from communion, and after Nicaea, harder tools.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.one-church text and use_note not_for 'a claim that boundaries with Gnostic and Arian communities were soft or unenforced'; Clement, Stromateis II.3 (anf02 lines 32104-32722) answers the followers of Basilides and Valentinus as outsiders."
+  },
+  {
+   "answer_words": "That story claims we are no later or lesser than the churches tracing themselves to Peter or Paul. It does not make them lesser than us.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record or passage in the pack speaks to the Mark founding tradition or to what it claimed relative to other apostolic sees."
+  }
+ ]
+}

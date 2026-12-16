@@ -1,0 +1,109 @@
+{
+ "item_id": "rfa9d24f9567a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Polycrates rendering follows the vendored letter, and the Corinth dispute, the blameless elders and the single overseer in Ignatius's churches all match the passages."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Polycrates is used fairly, as resistance to Rome, but placing him beside the claim that Rome had 'no one over them' ignores that by his time Rome had a named bishop, Victor."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The regional split (one overseer in Antioch and Asia Minor, a council in Rome) is stated as fact although the records rate it Contested, and the composite 'one day was built around' story is given as fact when it is Inferential-Thin."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It describes the two patterns, but on how leaders were actually established it says 'I cannot lay out for you here', even though 1 Clement 44 and Didache 15 in the pack say exactly that."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the regions distinct, but presents Rome as led by a council 'with no one over them' across the whole period, while naming 'Victor of Rome' as Rome's voice in the same reply."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is clear, but the long block quotation from Polycrates and the sentences lifted from the records make it read as assembled more than spoken."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about Corinth's lost side and about whose voices survive, but flattens the contested regional split into settled fact."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member ('among us', 'we reached two different answers'), with the world's own disputes."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is long for the question, mostly because of the extended Polycrates quotation, which bears only indirectly on how leaders were established."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Episkopos and presbyteroi are glossed, and the Passover dispute is explained enough to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Everything cited, including Polycrates and Victor in the 190s, falls inside the world's years, and nothing later is claimed."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real cases (Corinth, Polycrates), but leaves out the world's own reasoning on establishing office: the apostles appointing successors 'with the consent of the whole Church' (1 Clement 42, 44) and 'Appoint, therefore, for yourselves' (Didache 15)."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "The step-by-step way a man was chosen and set in office I cannot lay out for you here.",
+   "source_words": "We are of opinion, therefore, that those appointed by them, or afterwards by other eminent men, with the consent of the whole Church, and who have blamelessly served the flock of Christ ... cannot be justly dismissed from the ministry.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "1 Clement 44 (anf01 lines 1911-1945) and Didache 15.1 ('Appoint, therefore, for yourselves, bishops and deacons', anf07 lines 13106-13127) both describe how leaders were established, so the reply withholds what the pack's sources do say."
+  },
+  {
+   "answer_words": "In Rome, a council of elders, the presbyteroi, held the whole trust with no one over them.",
+   "source_words": "Polycrates, Bishop of Ephesus ... From His Epistle to Victor and the Roman Church",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The same reply names 'Victor of Rome' in the 190s (anf08 lines 72578-72600). The council picture rests on 1 Clement and Hermas (earlier), and the records rate the regional split Contested, so it cannot be stated flatly for the whole period."
+  },
+  {
+   "answer_words": "In Antioch and the cities of Asia Minor, a household had one overseer, the episkopos, with the elders beside him.",
+   "source_words": "the specific resolution (a secured monarchical office in Antioch/Asia Minor) is Contested, resting overwhelmingly on Ignatius's own three-way-disputed corpus",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The pahc.gravity.authority-consolidation divergence_note; the reply does not mention that this rests mainly on Ignatius."
+  },
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "source_words": "Wherefore it is fitting that ye should run together in accordance with the will of your bishop",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The single overseer appears in Ignatius (Ephesians 4, Magnesians 6) and the presiding presbyters in Hermas and 1 Clement; the passages do not show both in the same letters. The sentence copies the project record's wording."
+  },
+  {
+   "answer_words": "One day was built around a single, named bishop; another was built around a council of long-serving elders.",
+   "source_words": "Both pictures are reconstructions of what it would have meant to live inside each of our own answers.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.day-under-bishop-and-presbyters is rated Inferential-Thin and labelled a reconstruction; the reply states it as fact."
+  },
+  {
+   "answer_words": "and mostly by those who already led",
+   "source_words": "Everything we left behind was written by the few among us who could write",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pahc.limit.ordinary-majority statement says the writers were literate and urban, not that they were mostly leaders; Hermas, for one, writes as an ordinary member."
+  }
+ ]
+}
