@@ -114,6 +114,7 @@ Sanctus's "I am a Christian." is in row R17 and is not in the research file's Qu
 | Part | Paragraph | Sentence | Before | After | Finding it answers | Rows |
 |---|---|---|---|---|---|---|
 | 1 | 6 | 1 and 2 | They all trembled for Blandina, a slave, and her mistress, a prisoner herself, feared she was too weak in body to confess boldly. | They all trembled for Blandina, a slave. Her mistress, a prisoner herself, feared Blandina was too weak in body to confess boldly. | Last check, paragraph 6 sentence 1: the long sentence split; "she" named as Blandina, since the fear was for her (R15), not the mistress's own | R14, R15 |
+| 1 | 18 | 1 | For six days the remains lay in the open under guard, and the Christians tried by night, with money and with pleading, but could not bury them. | For six days the remains lay in the open under guard, and by night the Christians tried to bury them, with money and pleading, but could not. | Last check, paragraph 18 sentence 1: "the Christians tried by night", after a run of trials, first heard as a trial held at night; "by night" now comes before the subject, so "tried to bury them" can only mean an attempt. The second "with" is dropped to offset "to"; length unchanged | R39, R41 |
 
 ## Disputed
 
